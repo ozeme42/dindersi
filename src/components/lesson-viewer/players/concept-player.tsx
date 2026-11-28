@@ -693,7 +693,7 @@ export function ConceptExplanationPlayer({
     isSingleCardMode?: boolean; 
     fontSizeScale?: 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge'; 
     isTeacher?: boolean; 
-    presentationTheme?: 'game-3d' | 'sketchnote' | 'cosmic-dark' | 'vibrant-studio' | 'clean-light';
+    presentationTheme?: string;
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
     isAutoReadEnabled?: boolean;
 }) {
@@ -701,6 +701,7 @@ export function ConceptExplanationPlayer({
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isGame3D = presentationTheme === 'game-3d';
     const isSketchnote = presentationTheme === 'sketchnote';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const scrollRef = useRef<HTMLDivElement>(null);
 
     // Kilitlenmeyi önleyen güvenli ses referansları
@@ -983,18 +984,18 @@ export function ConceptExplanationPlayer({
             case 3:
                 return "grid-cols-1 sm:grid-cols-3 lg:grid-cols-3 max-w-7xl mx-auto w-full";
             case 4:
-                return "grid-cols-2 sm:grid-cols-2 md:grid-cols-4 w-full";
+                return "grid-cols-1 sm:grid-cols-2 md:grid-cols-4 w-full";
             case 5:
-                return "grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-5 xl:grid-cols-5 w-full";
+                return "grid-cols-1 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-5 xl:grid-cols-5 w-full";
             case 6:
-                return "grid-cols-2 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 xl:grid-cols-6 w-full";
+                return "grid-cols-1 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-6 xl:grid-cols-6 w-full";
             case 7:
-                return "grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 xl:grid-cols-7 w-full";
+                return "grid-cols-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 xl:grid-cols-7 w-full";
             case 8:
-                return "grid-cols-2 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-8 2xl:grid-cols-8 w-full";
+                return "grid-cols-1 sm:grid-cols-4 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-8 2xl:grid-cols-8 w-full";
             default:
                 // 9 veya daha fazla kart: Ekrana sığabildiği kadar yan yana dizilsin
-                return "grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-8 w-full";
+                return "grid-cols-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-8 w-full";
         }
     };
 
@@ -1023,7 +1024,7 @@ export function ConceptExplanationPlayer({
             {/* ══ KAVRAM ODAK / BÜYÜTME MODALI ══ */}
             {focusedEntry && focusedEntry.item.concept !== '[BAŞLIK]' && (
                 <div
-                    className="fixed inset-0 z-[210] flex items-center justify-center bg-slate-950/80 backdrop-blur-xl p-4 sm:p-6"
+                    className="fixed inset-0 z-[210] flex items-center justify-center bg-slate-950/80 backdrop-blur-xl p-3 sm:p-6 overflow-y-auto"
                     onClick={() => {
                         stopSpeech();
                         setFocusedConceptIdx(null);
@@ -1035,10 +1036,10 @@ export function ConceptExplanationPlayer({
                         transition={{ duration: 0.2 }}
                         onClick={(e) => e.stopPropagation()}
                         className={cn(
-                            "relative w-full max-w-4xl rounded-[2rem] p-6 sm:p-10 md:p-12 shadow-2xl flex flex-col items-center text-center overflow-hidden",
+                            "relative w-full max-w-4xl max-h-[90dvh] rounded-3xl sm:rounded-[2rem] p-5 sm:p-10 md:p-12 shadow-2xl flex flex-col items-center text-center overflow-y-auto",
                             isSketchnote
                                 ? "bg-[#fffdf7] text-[#1e293b] border-[3px] border-[#1e293b] shadow-[8px_8px_0_#1e293b]"
-                                : presentationTheme === 'clean-light'
+                                : isLightTheme
                                     ? "bg-white text-slate-900 border-2 border-indigo-200 shadow-2xl"
                                     : "bg-slate-900/95 text-white border-2 border-amber-400/50 shadow-[0_0_90px_rgba(245,158,11,0.28)]"
                         )}
@@ -1049,7 +1050,7 @@ export function ConceptExplanationPlayer({
                                     "px-3.5 py-1 rounded-full text-sm font-black",
                                     isSketchnote
                                         ? "bg-[#fefce8] text-[#854d0e] border-2 border-[#eab308]"
-                                        : presentationTheme === 'clean-light'
+                                        : isLightTheme
                                             ? "bg-indigo-100 text-indigo-800 border border-indigo-200"
                                             : "bg-amber-400/20 text-amber-300 border border-amber-400/40"
                                 )}>
@@ -1070,7 +1071,7 @@ export function ConceptExplanationPlayer({
                                         "w-11 h-11 rounded-2xl flex items-center justify-center transition-all cursor-pointer border",
                                         speakingIndex === focusedEntry.origIdx
                                             ? "bg-emerald-500 text-white border-emerald-400 shadow-md"
-                                            : (isSketchnote || presentationTheme === 'clean-light')
+                                            : (isSketchnote || isLightTheme)
                                                 ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
                                                 : "bg-white/10 hover:bg-white/20 text-white border-white/20"
                                     )}
@@ -1086,7 +1087,7 @@ export function ConceptExplanationPlayer({
                                     }}
                                     className={cn(
                                         "w-11 h-11 rounded-2xl flex items-center justify-center transition-colors cursor-pointer border",
-                                        (isSketchnote || presentationTheme === 'clean-light')
+                                        (isSketchnote || isLightTheme)
                                             ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
                                             : "bg-white/10 hover:bg-white/20 text-white border-white/20"
                                     )}
@@ -1100,7 +1101,7 @@ export function ConceptExplanationPlayer({
                         <h2 className={cn(
                             "font-black uppercase tracking-wide leading-tight mb-6 max-w-full break-words",
                             isSketchnote ? "font-['Caveat',cursive] text-4xl sm:text-5xl md:text-6xl text-[#0f172a]" :
-                            presentationTheme === 'clean-light' ? "text-3xl sm:text-4xl md:text-5xl text-indigo-950" :
+                            isLightTheme ? "text-3xl sm:text-4xl md:text-5xl text-indigo-950" :
                             "text-3xl sm:text-4xl md:text-5xl text-amber-300"
                         )}>
                             {focusedEntry.item.concept}
@@ -1113,7 +1114,7 @@ export function ConceptExplanationPlayer({
                                     onClick={() => revealSingleDef(focusedEntry.origIdx)}
                                     className={cn(
                                         "w-full max-w-2xl py-8 px-6 rounded-3xl border-2 border-dashed font-bold text-xl sm:text-2xl flex flex-col items-center justify-center gap-3 transition-all cursor-pointer",
-                                        (isSketchnote || presentationTheme === 'clean-light')
+                                        (isSketchnote || isLightTheme)
                                             ? "border-amber-500 bg-amber-50 hover:bg-amber-100 text-amber-900"
                                             : "border-amber-400/60 bg-amber-500/10 hover:bg-amber-500/20 text-amber-200"
                                     )}
@@ -1126,13 +1127,13 @@ export function ConceptExplanationPlayer({
                                     "w-full max-w-3xl max-h-[45vh] overflow-y-auto rounded-3xl p-6 sm:p-8 text-xl sm:text-2xl md:text-3xl leading-relaxed font-semibold",
                                     isSketchnote
                                         ? "bg-[#fefce8] border-2 border-[#eab308] text-slate-900 font-['Patrick_Hand',cursive]"
-                                        : presentationTheme === 'clean-light'
+                                        : isLightTheme
                                             ? "bg-indigo-50/70 border border-indigo-200 text-slate-800"
                                             : "bg-black/45 border border-white/15 text-slate-100"
                                 )}>
                                     <p
                                         className="[&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1 [&_mark]:rounded data-[light=true]:[&_strong]:bg-[#fef08a] data-[light=true]:[&_strong]:text-[#854d0e] data-[light=true]:[&_strong]:px-1.5 data-[light=true]:[&_strong]:rounded"
-                                        data-light={isSketchnote || presentationTheme === 'clean-light'}
+                                        data-light={isSketchnote || isLightTheme}
                                         dangerouslySetInnerHTML={{ __html: focusedEntry.item.definition }}
                                     />
                                 </div>
@@ -1150,7 +1151,7 @@ export function ConceptExplanationPlayer({
                                     }}
                                     className={cn(
                                         "px-5 py-3 rounded-2xl font-bold flex items-center gap-2 border cursor-pointer transition-all",
-                                        (isSketchnote || presentationTheme === 'clean-light')
+                                        (isSketchnote || isLightTheme)
                                             ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
                                             : "bg-white/10 hover:bg-white/20 text-white border-white/20"
                                     )}
@@ -1215,7 +1216,7 @@ export function ConceptExplanationPlayer({
             ) : !isGame3D ? (
                 <div className={cn(
                     "flex flex-col sm:flex-row items-center justify-between gap-2.5 mb-3 py-2.5 px-4 sm:py-3 sm:px-5 rounded-2xl border relative overflow-hidden backdrop-blur-xl transition-colors",
-                    presentationTheme === 'clean-light'
+                    isLightTheme
                         ? "bg-white border-slate-200/90 text-slate-900 shadow-md"
                         : "bg-slate-900/90 border-white/10 text-white shadow-xl"
                 )}>
@@ -1227,9 +1228,9 @@ export function ConceptExplanationPlayer({
                         <div className="flex flex-col items-center sm:items-start text-center sm:text-left">
                             <h2 className={cn(
                                 "font-black text-lg md:text-2xl tracking-tight",
-                                presentationTheme === 'clean-light' ? "text-slate-900" : "text-white"
+                                isLightTheme ? "text-slate-900" : "text-white"
                             )}>{title || 'Anahtar Kavramlar'}</h2>
-                            <p className={cn("text-xs font-medium", presentationTheme === 'clean-light' ? "text-slate-500" : "text-slate-400")}>
+                            <p className={cn("text-xs font-medium", isLightTheme ? "text-slate-500" : "text-slate-400")}>
                                 Büyütmek için herhangi bir kavram kartına tıklayabilirsiniz.
                             </p>
                         </div>
@@ -1246,7 +1247,7 @@ export function ConceptExplanationPlayer({
                                     "px-3.5 py-1.5 rounded-full text-xs font-black border flex items-center gap-1.5 transition-all cursor-pointer",
                                     hideDefinitions
                                         ? "bg-amber-400 text-slate-950 border-amber-300 shadow-md"
-                                        : presentationTheme === 'clean-light'
+                                        : isLightTheme
                                             ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
                                             : "bg-white/10 hover:bg-white/20 text-slate-200 border-white/20"
                                 )}
@@ -1258,7 +1259,7 @@ export function ConceptExplanationPlayer({
                         )}
                         <span className={cn(
                             "px-3 py-1 rounded-full text-xs font-extrabold border transition-colors",
-                            presentationTheme === 'clean-light'
+                            isLightTheme
                                 ? (visibleCount === totalCards ? "bg-emerald-100 text-emerald-800 border-emerald-300" : "bg-indigo-100 text-indigo-800 border-indigo-300")
                                 : (visibleCount === totalCards 
                                     ? "bg-emerald-500/20 text-emerald-300 border-emerald-500/30 shadow-[0_0_12px_rgba(16,185,129,0.3)]" 
@@ -1524,7 +1525,7 @@ export function ConceptExplanationPlayer({
                                             ? isSketchnote
                                                 ? "bg-[#fef08a] text-[#854d0e] border-[#ca8a04] shadow-[2px_2px_0_#ca8a04]"
                                                 : "bg-indigo-600 text-white border-indigo-400 shadow-md"
-                                            : (isSketchnote || presentationTheme === 'clean-light')
+                                            : (isSketchnote || isLightTheme)
                                                 ? "bg-white text-slate-700 border-slate-300 hover:bg-slate-100"
                                                 : "bg-white/10 text-slate-300 border-white/15 hover:bg-white/20"
                                     )}
@@ -1547,7 +1548,7 @@ export function ConceptExplanationPlayer({
                                             "tracking-widest uppercase text-center px-4 font-black",
                                             isSketchnote
                                                 ? "font-['Caveat',cursive] text-2xl md:text-3xl text-[#1e293b] bg-[#fefce8] border-2 border-[#eab308] rounded-xl py-1 shadow-[2px_2px_0_#eab308]"
-                                                : presentationTheme === 'clean-light'
+                                                : isLightTheme
                                                     ? "text-xl md:text-2xl text-indigo-800"
                                                     : "text-xl md:text-2xl text-indigo-300 drop-shadow-sm"
                                         )}>{item.definition}</h3>

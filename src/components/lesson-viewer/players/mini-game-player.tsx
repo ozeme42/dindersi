@@ -174,7 +174,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
 }) => {
   const { user } = useAuth();
   const isStudent = user?.role === 'student' || (typeof window !== 'undefined' && window.location.pathname.startsWith('/student'));
-  const isLightMode = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+  const isLightMode = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [activeTemplate, setActiveTemplate] = useState<string>(step.gameTemplate || 'carkifelek');
@@ -444,20 +444,21 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       ref={containerRef}
       className={`relative flex flex-col w-full overflow-hidden transition-all duration-300 ${
         isFullscreen 
-          ? 'fixed inset-0 z-50 bg-slate-950 p-2 md:p-4' 
+          ? 'fixed inset-0 z-50 bg-slate-950 p-2 md:p-4 min-h-[100dvh]' 
           : cn(
-              'rounded-2xl md:rounded-3xl border shadow-2xl',
+              'rounded-2xl md:rounded-3xl border shadow-2xl min-h-[380px] sm:min-h-[580px]',
               isLightMode ? 'border-indigo-200 bg-white' : 'border-white/10 bg-slate-950/80 backdrop-blur-xl',
               className
             )
       }`}
-      style={isStandalone && !isFullscreen ? undefined : {
-        height: isFullscreen ? '100vh' : 'calc(100vh - 220px)',
-        minHeight: isFullscreen ? '100vh' : '580px'
+      style={isStandalone && !isFullscreen ? undefined : isFullscreen ? {
+        height: '100dvh'
+      } : {
+        height: 'calc(100dvh - 220px)'
       }}
     >
       {/* Oyun Üst Başlık & Kontrol Çubuğu */}
-      <div className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 bg-gradient-to-r from-slate-900/90 via-slate-800/80 to-slate-900/90 border-b border-white/10 select-none">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-3 sm:px-4 py-2.5 sm:py-3 bg-gradient-to-r from-slate-900/90 via-slate-800/80 to-slate-900/90 border-b border-white/10 select-none">
         {/* Sol: Oyun Bilgisi */}
         <div className="flex items-center gap-3">
           <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500/20 to-orange-500/20 border border-amber-500/30 text-2xl shadow-inner">
@@ -612,16 +613,26 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
 
       {/* ══ TÜM OYUNLAR AÇILIR MENÜSÜ (DRAWER / OVERLAY) ══ */}
       {showAllTemplates && (
-        <div className="p-4 bg-slate-900/98 border-b border-indigo-500/30 shadow-2xl backdrop-blur-md animate-in fade-in-50 duration-200 z-20">
-          <div className="flex items-center justify-between mb-3">
-            <div className="flex items-center gap-2">
-              <span className="text-xl">🎮</span>
-              <span className="text-sm font-bold text-white">Etkinlik Oyun Şablonunu Seçin</span>
-              <span className="text-xs text-slate-400 hidden sm:inline">— Sorularınız anında seçtiğiniz oyuna aktarılır</span>
+        <div className="p-3 sm:p-4 bg-slate-900/98 border-b border-indigo-500/30 shadow-2xl backdrop-blur-md animate-in fade-in-50 duration-200 z-20">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-2 mb-3">
+            <div className="flex items-center justify-between sm:justify-start gap-2 min-w-0">
+              <div className="flex items-center gap-2 min-w-0">
+                <span className="text-xl shrink-0">🎮</span>
+                <span className="text-xs sm:text-sm font-bold text-white truncate">Etkinlik Oyun Şablonunu Seçin</span>
+                <span className="text-xs text-slate-400 hidden sm:inline">— Sorularınız anında seçtiğiniz oyuna aktarılır</span>
+              </div>
+              <Button
+                size="sm"
+                variant="ghost"
+                onClick={() => setShowAllTemplates(false)}
+                className="sm:hidden text-slate-400 hover:text-white h-8 w-8 p-0 rounded-lg shrink-0"
+              >
+                <X className="w-4 h-4" />
+              </Button>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 min-w-0">
               {/* Kategori Filtresi */}
-              <div className="flex items-center bg-slate-950 p-1 rounded-xl border border-white/10 text-xs">
+              <div className="flex flex-wrap items-center bg-slate-950 p-1 rounded-xl border border-white/10 text-[11px] sm:text-xs gap-1 w-full sm:w-auto">
                 <button
                   onClick={() => setFilterCategory('all')}
                   className={`px-2.5 py-1 rounded-lg font-bold transition-all ${filterCategory === 'all' ? 'bg-indigo-600 text-white' : 'text-slate-400 hover:text-white'}`}
@@ -633,14 +644,14 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
                   className={`px-2.5 py-1 rounded-lg font-bold transition-all flex items-center gap-1 ${filterCategory === 'kavram' ? 'bg-fuchsia-600 text-white' : 'text-slate-400 hover:text-white'}`}
                 >
                   <span>🧠</span>
-                  <span>Anahtar Kavram Oyunları</span>
+                  <span>Kavram Oyunları</span>
                 </button>
                 <button
                   onClick={() => setFilterCategory('soru')}
                   className={`px-2.5 py-1 rounded-lg font-bold transition-all flex items-center gap-1 ${filterCategory === 'soru' ? 'bg-amber-600 text-white' : 'text-slate-400 hover:text-white'}`}
                 >
                   <span>🎯</span>
-                  <span>Test & Soru Oyunları</span>
+                  <span>Test Oyunları</span>
                 </button>
               </div>
 
@@ -648,7 +659,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
                 size="sm"
                 variant="ghost"
                 onClick={() => setShowAllTemplates(false)}
-                className="text-slate-400 hover:text-white h-7 w-7 p-0 rounded-lg"
+                className="hidden sm:inline-flex text-slate-400 hover:text-white h-7 w-7 p-0 rounded-lg shrink-0"
               >
                 <X className="w-4 h-4" />
               </Button>

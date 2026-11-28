@@ -166,7 +166,7 @@ export function CourseSidebar({
                                                 {unitCompleted ? <GraduationCap className={cn("w-4 h-4", isDark ? "text-emerald-400" : "text-emerald-600")} /> : unitIndex + 1}
                                             </div>
                                             <span className={cn(
-                                                "font-black text-sm text-left flex-1 leading-tight",
+                                                "font-black text-sm text-left flex-1 min-w-0 break-words leading-tight",
                                                 unitCompleted ? unitCompletedText : unitStarted ? unitStartedText : unitDefaultText
                                             )}>
                                                 {unit.title}

@@ -288,11 +288,11 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
       case 4:
         return (
             <div className="space-y-6 w-full">
-              <div className="flex flex-col sm:flex-row justify-between items-center pb-4 border-b border-white/10 gap-4">
-                  <h3 className="text-xl font-bold text-white flex items-center gap-2"><Shield className="h-6 w-6 text-purple-400"/> Takım Yönetimi</h3>
-                  <div className="flex gap-2">
-                      <Button onClick={distributePlayers} variant="secondary" size="sm" disabled={teams.length === 0 || unassignedPlayers.length === 0} className="bg-slate-800 text-white hover:bg-slate-700 border border-white/10"><Shuffle className="mr-2 h-4 w-4"/>Rastgele Dağıt</Button>
-                      <Button onClick={addTeam} size="sm" className="bg-purple-600 hover:bg-purple-500 text-white"><UserPlus className="mr-2 h-4 w-4"/>Takım Ekle</Button>
+              <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center pb-4 border-b border-white/10 gap-3 sm:gap-4">
+                  <h3 className="text-lg sm:text-xl font-bold text-white flex items-center gap-2"><Shield className="h-5 w-5 sm:h-6 sm:w-6 text-purple-400 shrink-0"/> Takım Yönetimi</h3>
+                  <div className="flex flex-wrap gap-2 w-full sm:w-auto">
+                      <Button onClick={distributePlayers} variant="secondary" size="sm" disabled={teams.length === 0 || unassignedPlayers.length === 0} className="flex-1 sm:flex-initial bg-slate-800 text-white hover:bg-slate-700 border border-white/10"><Shuffle className="mr-1.5 sm:mr-2 h-4 w-4"/>Rastgele Dağıt</Button>
+                      <Button onClick={addTeam} size="sm" className="flex-1 sm:flex-initial bg-purple-600 hover:bg-purple-500 text-white"><UserPlus className="mr-1.5 sm:mr-2 h-4 w-4"/>Takım Ekle</Button>
                   </div>
               </div>
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -307,15 +307,15 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
                          <ScrollArea className="h-[300px] pr-2">
                             <div className="space-y-2">
                                 {unassignedPlayers.map(player => (
-                                    <div key={player} className="flex items-center gap-2 p-2 rounded-lg bg-slate-950 border border-white/5 hover:border-white/10 group transition-all">
-                                            <span className="flex-1 font-medium text-slate-300 truncate text-sm">{player === user?.displayName ? `${player} (Sen)` : player}</span>
-                                            <div className="flex gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <div key={player} className="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 p-2.5 rounded-lg bg-slate-950 border border-white/5 hover:border-white/10 group transition-all">
+                                            <span className="flex-1 min-w-0 font-medium text-slate-300 truncate text-sm">{player === user?.displayName ? `${player} (Sen)` : player}</span>
+                                            <div className="flex flex-wrap gap-1.5 sm:gap-1 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity shrink-0">
                                                 {teams.map((team, index) => (
                                                     <button 
                                                         key={team.id} 
                                                         onClick={() => assignPlayer(player, team.id)} 
                                                         className={cn(
-                                                            "h-6 w-6 rounded flex items-center justify-center text-xs font-bold transition-transform hover:scale-110",
+                                                            "h-8 w-8 sm:h-6 sm:w-6 rounded-md sm:rounded flex items-center justify-center text-xs font-bold transition-transform hover:scale-110",
                                                             index === 0 ? "bg-red-500/20 text-red-400 hover:bg-red-500 hover:text-white" :
                                                             index === 1 ? "bg-blue-500/20 text-blue-400 hover:bg-blue-500 hover:text-white" :
                                                             index === 2 ? "bg-green-500/20 text-green-400 hover:bg-green-500 hover:text-white" :
@@ -373,9 +373,9 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
                                       <ScrollArea className="h-48 pr-2">
                                           <div className="space-y-1">
                                             {team.players.map(player => (
-                                                <div key={player} className="flex items-center justify-between p-2 rounded bg-black/20 hover:bg-black/40 group transition-colors">
-                                                    <span className="font-medium text-slate-300 text-sm truncate">{player === user?.displayName ? `${player} (Sen)` : player}</span>
-                                                    <Button size="icon" variant="ghost" className="h-6 w-6 opacity-0 group-hover:opacity-100 text-slate-500 hover:text-red-400" onClick={() => unassignPlayer(player, team.id)}><Trash2 className="h-3 w-3"/></Button>
+                                                <div key={player} className="flex items-center justify-between gap-2 p-2 rounded bg-black/20 hover:bg-black/40 group transition-colors">
+                                                    <span className="font-medium text-slate-300 text-sm truncate min-w-0 flex-1">{player === user?.displayName ? `${player} (Sen)` : player}</span>
+                                                    <Button size="icon" variant="ghost" className="h-9 w-9 sm:h-6 sm:w-6 opacity-85 sm:opacity-0 sm:group-hover:opacity-100 text-slate-400 hover:text-red-400 shrink-0" onClick={() => unassignPlayer(player, team.id)}><Trash2 className="h-3.5 w-3.5 sm:h-3 sm:w-3"/></Button>
                                                 </div>
                                             ))}
                                             {team.players.length === 0 && <p className="text-center text-xs text-slate-500 py-8 italic border-2 border-dashed border-white/5 rounded-xl m-2">Oyuncu bekliyor...</p>}
@@ -401,15 +401,15 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
                 </CardHeader>
                 <CardContent className="space-y-6 pt-4">
                      <div className="space-y-2 text-sm text-slate-300">
-                         <div className="flex justify-between border-b border-white/5 pb-2"><span>Ders:</span> <span className="text-white font-medium">{selection.courseName}</span></div>
-                         <div className="flex justify-between border-b border-white/5 pb-2"><span>Ünite:</span> <span className="text-white font-medium">{selection.unitName}</span></div>
-                         <div className="flex justify-between"><span>Konu:</span> <span className="text-white font-medium">{selection.topicName}</span></div>
+                         <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Ders:</span> <span className="text-white font-medium text-right truncate">{selection.courseName}</span></div>
+                         <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Ünite:</span> <span className="text-white font-medium text-right truncate">{selection.unitName}</span></div>
+                         <div className="flex justify-between gap-4"><span className="shrink-0">Konu:</span> <span className="text-white font-medium text-right truncate">{selection.topicName}</span></div>
                      </div>
                      
-                     <div className="grid grid-cols-2 gap-4">
+                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                          {teams.map(team => (
-                             <div key={team.id} className="bg-slate-950 p-3 rounded-lg border border-white/5 text-center">
-                                 <p className="font-bold text-white mb-1">{team.name}</p>
+                             <div key={team.id} className="bg-slate-950 p-3 rounded-lg border border-white/5 text-center min-w-0">
+                                 <p className="font-bold text-white mb-1 truncate">{team.name}</p>
                                  <p className="text-xs text-purple-400 font-medium">{team.players.length} Oyuncu</p>
                              </div>
                          ))}
@@ -430,7 +430,7 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden flex flex-col">
+    <div className="min-h-[100dvh] bg-slate-950 font-sans text-slate-100 p-3 sm:p-6 md:p-8 pb-28 md:pb-8 relative overflow-x-hidden flex flex-col">
         
         {/* Arka Plan */}
         <div className="fixed inset-0 pointer-events-none z-0">
@@ -439,13 +439,13 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
         </div>
 
       <div className="max-w-7xl mx-auto w-full relative z-10 flex-grow flex flex-col">
-        <div className="text-center mb-8">
-          <h1 className="text-3xl font-black font-headline text-white tracking-tight uppercase drop-shadow-lg">Takım Yarışması</h1>
-          <p className="text-slate-400 mt-1">Takımları kur ve rekabeti başlat.</p>
+        <div className="text-center mb-6 sm:mb-8">
+          <h1 className="text-2xl sm:text-3xl font-black font-headline text-white tracking-tight uppercase drop-shadow-lg">Takım Yarışması</h1>
+          <p className="text-slate-400 text-sm sm:text-base mt-1">Takımları kur ve rekabeti başlat.</p>
         </div>
 
         {/* Stepper */}
-        <div className="flex justify-center items-center mb-8 px-4">
+        <div className="flex justify-center items-center mb-6 sm:mb-8 px-1 sm:px-4">
           <div className="relative flex items-center justify-between w-full max-w-4xl">
               <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
               <div 
@@ -479,16 +479,16 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
           <CardHeader className="border-b border-white/5 pb-4">
             <CardTitle className="text-xl text-white">{steps.find(s => s.id === currentStep)?.name}</CardTitle>
           </CardHeader>
-          <CardContent className="flex-grow flex justify-center items-start p-6 overflow-y-auto min-h-[400px]">
+          <CardContent className="flex-grow flex justify-center items-start p-4 sm:p-6 overflow-y-auto min-h-[280px] sm:min-h-[400px]">
              {renderContent()}
           </CardContent>
-          <CardFooter className="flex justify-between p-6 border-t border-white/5 bg-slate-900/50">
+          <CardFooter className="flex justify-between gap-2 p-4 sm:p-6 border-t border-white/5 bg-slate-900/50">
             {currentStep === 1 ? (
-                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10">
-                    <Link href="/student/yarismalar"><ArrowLeft className="mr-2 h-4 w-4" /> Geri Dön</Link>
+                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10 px-3 sm:px-4 shrink-0">
+                    <Link href="/student/yarismalar"><ArrowLeft className="mr-1.5 sm:mr-2 h-4 w-4" /> Geri Dön</Link>
                 </Button>
             ) : (
-                <Button variant="ghost" onClick={handleBack} className="text-slate-400 hover:text-white hover:bg-white/10"><ArrowLeft className="mr-2 h-4 w-4" /> Geri</Button>
+                <Button variant="ghost" onClick={handleBack} className="text-slate-400 hover:text-white hover:bg-white/10 px-3 sm:px-4 shrink-0"><ArrowLeft className="mr-1.5 sm:mr-2 h-4 w-4" /> Geri</Button>
             )}
 
             {currentStep < steps.length ? (
@@ -497,13 +497,13 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
                     (currentStep === 2 && !selection.unitId) ||
                     (currentStep === 3 && !selection.topicId) || 
                     (currentStep === 4 && (teams.some(t => t.players.length === 0) || unassignedPlayers.length > 0))
-                } className="bg-purple-600 hover:bg-purple-500 text-white shadow-lg shadow-purple-900/20 px-8">
-                    İleri <ArrowRight className="ml-2 h-4 w-4" />
+                } className="bg-purple-600 hover:bg-purple-500 text-white shadow-lg shadow-purple-900/20 px-5 sm:px-8 shrink-0">
+                    İleri <ArrowRight className="ml-1.5 sm:ml-2 h-4 w-4" />
                 </Button> 
             ) : (
-              <Button asChild className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg shadow-emerald-900/20 px-8 h-12 rounded-xl text-lg animate-pulse">
+              <Button asChild className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg shadow-emerald-900/20 px-4 sm:px-8 h-11 sm:h-12 rounded-xl text-sm sm:text-lg animate-pulse shrink-0">
                 <Link href={getGameUrl()}>
-                    <PartyPopper className="mr-2 h-5 w-5" /> Yarışmayı Başlat
+                    <PartyPopper className="mr-1.5 sm:mr-2 h-4 w-4 sm:h-5 sm:w-5" /> Yarışmayı Başlat
                 </Link>
               </Button>
             )}

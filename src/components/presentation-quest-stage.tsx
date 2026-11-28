@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Sparkles, Star, Crown, Gem, Volume2, CheckCircle2, ChevronRight } from 'lucide-react';
+import { Sparkles, Star, Crown, Gem, Volume2, Moon, BookOpen, Compass, Sun } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { motion } from 'framer-motion';
 import { playSound } from '@/lib/audio-service';
@@ -27,69 +27,69 @@ interface PresentationQuestStageProps {
 const PORTAL_COLORS = [
     // 0: Safir Mavi Portalı
     {
-        bg: 'linear-gradient(180deg, #1e3a8a 0%, #0f172a 50%, #020617 100%)',
+        bg: 'linear-gradient(180deg, #1e3a8a 0%, #0f172a 55%, #020617 100%)',
         border: '#38bdf8',
         shadowBorder: '#0369a1',
         glow: 'rgba(56, 189, 248, 0.45)',
         badgeBg: 'linear-gradient(135deg, #38bdf8 0%, #0284c7 100%)',
         badgeBorder: '#bae6fd',
         textColor: '#ffffff',
-        icon: '🌙',
+        IconComp: Moon,
     },
     // 1: Amber Altın Portalı
     {
-        bg: 'linear-gradient(180deg, #78350f 0%, #451a03 50%, #1c0a00 100%)',
+        bg: 'linear-gradient(180deg, #78350f 0%, #451a03 55%, #1c0a00 100%)',
         border: '#fbbf24',
         shadowBorder: '#92400e',
         glow: 'rgba(245, 158, 11, 0.5)',
         badgeBg: 'linear-gradient(135deg, #fbbf24 0%, #d97706 100%)',
         badgeBorder: '#fef3c7',
         textColor: '#ffffff',
-        icon: '📜',
+        IconComp: BookOpen,
     },
     // 2: Zümrüt Yeşil Portalı
     {
-        bg: 'linear-gradient(180deg, #065f46 0%, #022c22 50%, #011a14 100%)',
+        bg: 'linear-gradient(180deg, #065f46 0%, #022c22 55%, #011a14 100%)',
         border: '#34d399',
         shadowBorder: '#047857',
         glow: 'rgba(16, 185, 129, 0.45)',
         badgeBg: 'linear-gradient(135deg, #34d399 0%, #059669 100%)',
         badgeBorder: '#a7f3d0',
         textColor: '#ffffff',
-        icon: '🌴',
+        IconComp: Compass,
     },
     // 3: Ametist Mor Portalı
     {
-        bg: 'linear-gradient(180deg, #581c87 0%, #2e1065 50%, #15052e 100%)',
+        bg: 'linear-gradient(180deg, #581c87 0%, #2e1065 55%, #15052e 100%)',
         border: '#c084fc',
         shadowBorder: '#4c1d95',
         glow: 'rgba(192, 132, 252, 0.45)',
         badgeBg: 'linear-gradient(135deg, #c084fc 0%, #7e22ce 100%)',
         badgeBorder: '#f3e8ff',
         textColor: '#ffffff',
-        icon: '✨',
+        IconComp: Sparkles,
     },
     // 4: Yakut Kırmızı Portalı
     {
-        bg: 'linear-gradient(180deg, #881337 0%, #4c0519 50%, #200109 100%)',
+        bg: 'linear-gradient(180deg, #881337 0%, #4c0519 55%, #200109 100%)',
         border: '#fb7185',
         shadowBorder: '#9f1239',
         glow: 'rgba(251, 113, 133, 0.45)',
         badgeBg: 'linear-gradient(135deg, #fb7185 0%, #e11d48 100%)',
         badgeBorder: '#ffe4e6',
         textColor: '#ffffff',
-        icon: '🌅',
+        IconComp: Sun,
     },
     // 5: Hazine Topaz Portalı
     {
-        bg: 'linear-gradient(180deg, #92400e 0%, #451a03 50%, #180600 100%)',
+        bg: 'linear-gradient(180deg, #92400e 0%, #451a03 55%, #180600 100%)',
         border: '#fde047',
         shadowBorder: '#854d0e',
         glow: 'rgba(253, 224, 71, 0.5)',
         badgeBg: 'linear-gradient(135deg, #fde047 0%, #ca8a04 100%)',
         badgeBorder: '#fefce8',
         textColor: '#ffffff',
-        icon: '🏆',
+        IconComp: Crown,
     },
 ];
 
@@ -202,8 +202,8 @@ export function PresentationQuestStage({
                                                 boxShadow: '0 6px 18px rgba(0,0,0,0.5), inset 0 2px 3px rgba(255,255,255,0.7)',
                                             }}
                                         >
-                                            <span className="text-xl sm:text-2xl md:text-3xl filter drop-shadow shrink-0">
-                                                {item.icon || color.icon}
+                                            <span className="shrink-0 text-amber-950">
+                                                <color.IconComp className="w-5 h-5 sm:w-6 sm:h-6" />
                                             </span>
                                             <h3 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-black text-amber-950 uppercase tracking-wide drop-shadow-sm truncate">
                                                 {item.title}

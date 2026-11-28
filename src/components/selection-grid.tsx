@@ -75,7 +75,7 @@ export function SelectionGrid<T extends { id: string; [key: string]: any }>({
   ];
 
   return (
-    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 w-full">
+    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 w-full">
       {allItems.map((item, index) => {
         const isSelected = selectedId === item.id;
         const displayName = String(item[titleKey] || item.name);
@@ -91,7 +91,7 @@ export function SelectionGrid<T extends { id: string; [key: string]: any }>({
             onClick={() => onSelect(item.id, displayName)}
             disabled={disabled}
             className={cn(
-              "relative group flex flex-col items-center justify-center p-6 min-h-[160px] rounded-2xl border-2 transition-all duration-300 outline-none overflow-hidden backdrop-blur-sm shadow-lg",
+              "relative group flex flex-col items-center justify-center p-4 pt-10 sm:p-6 sm:pt-11 min-h-[115px] sm:min-h-[160px] rounded-2xl border-2 transition-all duration-300 outline-none overflow-hidden backdrop-blur-sm shadow-lg",
               disabled && "opacity-30 cursor-not-allowed grayscale border-white/5 bg-slate-900/40",
               !disabled && isSelected && (isSpecial ? "bg-gradient-to-br from-purple-600/40 to-fuchsia-600/40 border-purple-400 shadow-[0_0_30px_rgba(168,85,247,0.4)] text-white" : theme.selected),
               !disabled && !isSelected && (isSpecial ? "border-purple-500/40 bg-purple-500/10 text-purple-200 hover:border-purple-400" : theme.base)
@@ -118,7 +118,7 @@ export function SelectionGrid<T extends { id: string; [key: string]: any }>({
               {isSelected ? <Check className="w-4 h-4 text-white stroke-[3] animate-in zoom-in" /> : isCompleted && <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" />}
             </div>
 
-            <span className="relative z-10 text-center font-bold text-lg leading-tight break-words w-full drop-shadow-md">
+            <span className="relative z-10 text-center font-bold text-base sm:text-lg leading-tight break-words w-full drop-shadow-md">
               {displayName}
             </span>
 

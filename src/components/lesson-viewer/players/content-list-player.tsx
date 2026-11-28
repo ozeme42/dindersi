@@ -5,13 +5,20 @@ import { splitHtmlIntoSentences } from '../tts-helper';
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { 
     Sparkles, CheckCircle2, Volume2, VolumeX, Maximize2, X, Target, 
-    Crown, Zap, Flame, Star, Gem, Feather 
+    Crown, Zap, Flame, Star, Gem, Feather, LayoutGrid, Rows3, Focus,
+    ChevronLeft, ChevronRight, Quote as QuoteIcon
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import type { ContentStep, ObjectiveListStep, AccordionStep } from '@/lib/types';
 import { motion } from 'framer-motion';
+import { PresentationQuestStage } from '@/components/presentation-quest-stage';
+import {
+    isEditorialPresentationTheme,
+    isLightPresentationTheme,
+    type SlideLayoutMode,
+} from '@/lib/presentation-themes';
 import { 
     speakTurkishText, 
     stopAllTurkishSpeech, 
@@ -19,6 +26,18 @@ import {
     HighlightedSentence, 
     TypewriterText 
 } from '../tts-helper';
+
+function isQuoteOrRuleHtml(rawHtml: string): boolean {
+    if (!rawHtml) return false;
+    if (/<blockquote\b/i.test(rawHtml)) return true;
+    const plain = rawHtml.replace(/<[^>]*>/g, '').trim();
+    if (/«[^»]{12,}»/.test(plain)) return true;
+    if (/^(Hadis-i\s*Şerif|Ayet-i\s*Kerime|Altın\s*Kural|Hz\.\s*Peygamber\s*\(?s\.a\.v\.?\)?\s*(buyurdu|şöyle\s*buyur))/i.test(plain)) return true;
+    if (/\((Bakara|Âl-i\s*İmran|Nisa|Maide|En'?am|A'?raf|Enfal|Tevbe|Yunus|Hud|Yusuf|Ra'?d|İbrahim|Hicr|Nahl|İsra|Kehf|Meryem|Taha|Enbiya|Hac|Mü'?minun|Nur|Furkan|Şuara|Neml|Kasas|Ankebut|Rum|Lokman|Secde|Ahzab|Sebe|Fatır|Yasin|Saffat|Sad|Zümer|Mü'?min|Fussilet|Şura|Zuhruf|Duhan|Casiye|Ahkaf|Muhammed|Fetih|Hucurat|Kaf|Zariyat|Tur|Necm|Kamer|Rahman|Vakıa|Hadid|Mücadele|Haşr|Mümtehine|Saff|Cuma|Münafikun|Tegabün|Talak|Tahrim|Mülk|Kalem|Hakka|Mearic|Nuh|Cin|Müzzemmil|Müddessir|Kıyamet|İnsan|Mürselat|Nebe|Naziat|Abese|Tekvir|İnfitar|Mutaffifin|İnşikak|Büruc|Tarık|A'?la|Gaşiye|Fecr|Beled|Şems|Leyl|Duha|İnşirah|Tin|Alak|Kadir|Beyyine|Zilzal|Adiyat|Karia|Tekasür|Asr|Hümeze|Fil|Kureyş|Maun|Kevser|Kafirun|Nasr|Tebbet|İhlas|Felak|Nas|Buhari|Müslim|Tirmizi|Ebu\s*Davud|Nesai|İbn\s*Mace)[^)]*\)/i.test(plain)) {
+        return true;
+    }
+    return false;
+}
 
 const useTeacherMode = () => {
     const { user } = useAuth();
@@ -48,7 +67,7 @@ export function ContentListPlayer({
     animationSpeed?: 'off' | 'slow' | 'normal' | 'fast';
     fontSizeScale?: 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge';
     isTeacher?: boolean;
-    presentationTheme?: 'game-3d' | 'sketchnote' | 'cosmic-dark' | 'vibrant-studio' | 'clean-light';
+    presentationTheme?: string;
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
     isAutoReadEnabled?: boolean;
 }) {
@@ -65,6 +84,8 @@ export function ContentListPlayer({
     const [isSpeechSyncedTyping, setIsSpeechSyncedTyping] = useState<boolean>(false);
     const [isSpeechPreparing, setIsSpeechPreparing] = useState<boolean>(false);
     const [completedSentences, setCompletedSentences] = useState<Record<number, boolean>>({});
+    const [layoutMode, setLayoutMode] = useState<SlideLayoutMode>('auto');
+    const [game3DView, setGame3DView] = useState<'board' | 'portal'>('board');
 
     // Kilitlenmeyi önleyen güvenli referanslar
     const autoReadTimerRef = useRef<NodeJS.Timeout | null>(null);
@@ -81,7 +102,8 @@ export function ContentListPlayer({
 
     const isGame3D = presentationTheme === 'game-3d';
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightBoard = (presentationTheme === 'clean-light' || isSketchnote) && !isGame3D;
+    const isEditorialGold = isEditorialPresentationTheme(presentationTheme);
+    const isLightBoard = isLightPresentationTheme(presentationTheme) && !isGame3D;
 
     const fontClass = 
         (presentationFont === 'sketchnote' || isSketchnote) ? 'font-sketchnote' :
@@ -707,7 +729,7 @@ export function ContentListPlayer({
             {/* ══ SİNEMA / DEV EKRAN ODAK MODALI ══ */}
             {isModalOpen && latestSentence && (
                 <div 
-                    className="fixed inset-0 z-[200] flex items-center justify-center bg-slate-950/80 backdrop-blur-2xl p-4 sm:p-6" 
+                    className="fixed inset-0 z-[200] flex items-center justify-center bg-slate-950/80 backdrop-blur-2xl p-3 sm:p-6 overflow-y-auto" 
                     onClick={() => {
                         stopSpeech();
                         setIsModalOpen(false);
@@ -719,23 +741,30 @@ export function ContentListPlayer({
                         exit={{ opacity: 0, scale: 0.9, y: 20 }}
                         transition={{ type: "spring", stiffness: 320, damping: 28 }}
                         className={cn(
-                            "relative w-full max-w-5xl p-8 sm:p-12 md:p-16 rounded-[2.5rem] flex flex-col items-center text-center overflow-hidden",
+                            "relative w-full max-w-5xl max-h-[90dvh] overflow-y-auto p-5 pt-16 sm:p-12 md:p-16 rounded-3xl sm:rounded-[2.5rem] flex flex-col items-center text-center",
                             isSketchnote
                                 ? "bg-[#fffdf7] text-[#1e293b] border-[3px] border-[#1e293b] shadow-[8px_8px_0_#1e293b]"
-                                : isLightBoard
-                                    ? "bg-white text-slate-900 border-2 border-indigo-200 shadow-2xl"
-                                    : "bg-slate-900/95 text-white border-2 border-white/25 shadow-[0_0_120px_rgba(129,140,248,0.4)]"
+                                : isEditorialGold
+                                    ? "bg-[#fffdf9] text-slate-900 border-[1.5px] border-[#c8a24a]/60 shadow-[0_30px_90px_rgba(120,85,20,0.2)]"
+                                    : isLightBoard
+                                        ? "bg-white text-slate-900 border-2 border-indigo-200 shadow-2xl"
+                                        : "bg-slate-900/95 text-white border-2 border-white/25 shadow-[0_0_120px_rgba(129,140,248,0.4)]"
                         )}
                         onClick={(e) => e.stopPropagation()}
                     >
                         {!isSketchnote && (
                             <>
                                 {!isLightBoard && <div className="absolute inset-0 bg-gradient-to-br from-indigo-900/40 via-purple-900/30 to-pink-900/40 pointer-events-none" />}
-                                <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-cyan-400 via-indigo-500 to-pink-500" />
+                                <div className={cn(
+                                    "absolute top-0 left-0 right-0 h-1.5",
+                                    isEditorialGold
+                                        ? "bg-gradient-to-r from-[#0f5132] via-[#c89a38] to-[#0f766e]"
+                                        : "bg-gradient-to-r from-cyan-400 via-indigo-500 to-pink-500"
+                                )} />
                             </>
                         )}
                         
-                        <div className="absolute top-6 right-6 flex items-center gap-2 z-30">
+                        <div className="absolute top-3 right-3 sm:top-6 sm:right-6 flex items-center gap-2 z-30">
                             {isModalMasked && (
                                 <button
                                     type="button"
@@ -827,12 +856,19 @@ export function ContentListPlayer({
                         "relative z-20 rounded-2xl border flex-shrink-0 w-full max-w-full overflow-hidden mb-2.5 sm:mb-3 transition-all duration-300",
                         isSketchnote
                             ? "border-[2.5px] border-[#1e293b] bg-white py-2.5 px-4 sm:px-5 shadow-[4px_4px_0_#1e293b]"
-                            : isLightBoard 
-                                ? "border-slate-200/90 bg-white py-2.5 px-4 sm:px-5 shadow-md" 
-                                : "border-white/15 bg-slate-900/90 py-2.5 px-4 sm:px-5 shadow-xl backdrop-blur-xl"
+                            : isEditorialGold
+                                ? "border-[#c8a24a]/45 bg-[#fffdf8]/95 py-2.5 px-4 sm:px-5 shadow-[0_12px_34px_rgba(120,85,20,0.08)]"
+                                : isLightBoard 
+                                    ? "border-slate-200/90 bg-white py-2.5 px-4 sm:px-5 shadow-md" 
+                                    : "border-white/15 bg-slate-900/90 py-2.5 px-4 sm:px-5 shadow-xl backdrop-blur-xl"
                     )}>
                         {!isSketchnote && (
-                            <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-cyan-400 via-indigo-500 to-pink-500" />
+                            <div className={cn(
+                                "absolute top-0 left-0 right-0 h-1.5",
+                                isEditorialGold
+                                    ? "bg-gradient-to-r from-[#0f5132] via-[#c89a38] to-[#0f766e]"
+                                    : "bg-gradient-to-r from-cyan-400 via-indigo-500 to-pink-500"
+                            )} />
                         )}
                         <div className="relative flex flex-col sm:flex-row items-center justify-between gap-3">
                             <div className="flex items-center gap-3 text-center sm:text-left">
@@ -840,9 +876,11 @@ export function ContentListPlayer({
                                     "p-2.5 rounded-2xl border shrink-0",
                                     isSketchnote
                                         ? "bg-[#fefce8] border-2 border-[#eab308] text-[#854d0e] shadow-[2px_2px_0_#eab308]"
-                                        : isLightBoard 
-                                            ? "bg-indigo-50 border-indigo-200 text-indigo-600 shadow-inner" 
-                                            : "bg-indigo-500/20 border-indigo-500/30 text-indigo-300 shadow-inner"
+                                        : isEditorialGold
+                                            ? "bg-gradient-to-br from-[#fef9e7] to-[#f3e5c0] border-[#c8a24a]/50 text-[#8a6318] shadow-xs"
+                                            : isLightBoard 
+                                                ? "bg-indigo-50 border-indigo-200 text-indigo-600 shadow-inner" 
+                                                : "bg-indigo-500/20 border-indigo-500/30 text-indigo-300 shadow-inner"
                                 )}>
                                     <Sparkles className="h-5 w-5" />
                                 </div>
@@ -865,13 +903,15 @@ export function ContentListPlayer({
                                         <>
                                             <h2 className={cn(
                                                 "font-black tracking-tight text-lg sm:text-2xl md:text-3xl",
-                                                isLightBoard 
-                                                    ? "text-transparent bg-clip-text bg-gradient-to-r from-indigo-900 via-purple-900 to-pink-800" 
-                                                    : "text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-200 to-indigo-200 drop-shadow-md"
+                                                isEditorialGold
+                                                    ? "editorial-heading text-slate-900"
+                                                    : isLightBoard 
+                                                        ? "text-transparent bg-clip-text bg-gradient-to-r from-indigo-900 via-purple-900 to-pink-800" 
+                                                        : "text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-200 to-indigo-200 drop-shadow-md"
                                             )}>
                                                 {step.title}
                                             </h2>
-                                            <p className={cn("text-[11px] sm:text-xs font-medium", isLightBoard ? "text-slate-500" : "text-slate-400")}>
+                                            <p className={cn("text-[11px] sm:text-xs font-medium", isEditorialGold ? "text-amber-900/70" : isLightBoard ? "text-slate-500" : "text-slate-400")}>
                                                 Maddelere tıklayarak odağı değiştirebilir, hoparlör ikonuyla seslendirebilirsiniz.
                                             </p>
                                         </>
@@ -879,7 +919,63 @@ export function ContentListPlayer({
                                 </div>
                             </div>
 
-                            <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+                            <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
+                                {isTeacher && sentences.length > 1 && !isSingleCardMode && (
+                                    <div
+                                        className={cn(
+                                            "inline-flex items-center p-0.5 rounded-full border text-[11px] font-bold",
+                                            isEditorialGold
+                                                ? "bg-[#f6efe0] border-[#c8a24a]/35 text-slate-700"
+                                                : isLightBoard
+                                                    ? "bg-slate-100 border-slate-200 text-slate-700"
+                                                    : "bg-white/5 border-white/15 text-slate-300"
+                                        )}
+                                        title="Slayt Yerleşim Düzeni"
+                                    >
+                                        {[
+                                            { id: 'auto' as const, label: 'Akıllı', Icon: Sparkles },
+                                            { id: 'bento' as const, label: 'Bento', Icon: LayoutGrid },
+                                            { id: 'list' as const, label: 'Liste', Icon: Rows3 },
+                                            { id: 'spotlight' as const, label: 'Odak', Icon: Focus },
+                                        ].map(({ id, label, Icon }) => (
+                                            <button
+                                                key={id}
+                                                type="button"
+                                                onClick={() => setLayoutMode(id)}
+                                                className={cn(
+                                                    "px-2.5 py-1 rounded-full flex items-center gap-1 transition-all cursor-pointer",
+                                                    layoutMode === id
+                                                        ? isEditorialGold
+                                                            ? "bg-[#0f5132] text-amber-100 shadow-xs"
+                                                            : isLightBoard
+                                                                ? "bg-white text-indigo-700 shadow-xs"
+                                                                : "bg-indigo-600 text-white shadow-xs"
+                                                        : "hover:opacity-80"
+                                                )}
+                                            >
+                                                <Icon className="w-3 h-3" />
+                                                <span className="hidden md:inline">{label}</span>
+                                            </button>
+                                        ))}
+                                    </div>
+                                )}
+
+                                {visibleSentences.length >= 1 && visibleSentences.length <= 6 && (
+                                    <button
+                                        type="button"
+                                        onClick={() => setGame3DView(prev => prev === 'board' ? 'portal' : 'board')}
+                                        className={cn(
+                                            "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
+                                            game3DView === 'portal'
+                                                ? "bg-amber-400 text-amber-950 border-amber-200 shadow"
+                                                : "bg-white/10 hover:bg-white/20 text-amber-100 border-white/20"
+                                        )}
+                                        title="3D Portal Kartları ile Sabit Pano arasında geçiş yap"
+                                    >
+                                        <LayoutGrid className="w-3.5 h-3.5" />
+                                        <span>{game3DView === 'portal' ? 'Pano Görünümü' : 'Portal Kartları'}</span>
+                                    </button>
+                                )}
                                 {hasKeyTerms && (
                                     <button
                                         type="button"
@@ -995,6 +1091,22 @@ export function ContentListPlayer({
                                         ))}
                                     </div>
                                 )}
+                                {visibleSentences.length >= 1 && visibleSentences.length <= 6 && (
+                                    <button
+                                        type="button"
+                                        onClick={() => setGame3DView(prev => prev === 'board' ? 'portal' : 'board')}
+                                        className={cn(
+                                            "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
+                                            game3DView === 'portal'
+                                                ? "bg-amber-400 text-amber-950 border-amber-200 shadow"
+                                                : "bg-white/10 hover:bg-white/20 text-amber-100 border-white/20"
+                                        )}
+                                        title="3D Portal Kartları ile Sabit Pano arasında geçiş yap"
+                                    >
+                                        <LayoutGrid className="w-3.5 h-3.5" />
+                                        <span>{game3DView === 'portal' ? 'Pano Görünümü' : 'Portal Kartları'}</span>
+                                    </button>
+                                )}
                                 {hasKeyTerms && (
                                     <button
                                         type="button"
@@ -1018,7 +1130,22 @@ export function ContentListPlayer({
                             </div>
                         </div>
 
-                        {/* YAZILAR BU SABİT ZEMİN ÜZERİNE TEK TEK GELİR */}
+                        {/* YAZILAR BU SABİT ZEMİN ÜZERİNE TEK TEK GELİR VEYA 3D PORTAL KARTLARI AÇILIR */}
+                        {game3DView === 'portal' && visibleSentences.length <= 6 ? (
+                            <div className="relative z-10 flex-1 overflow-y-auto custom-scroll py-2">
+                                <PresentationQuestStage
+                                    items={visibleSentences.map((s, idx) => ({
+                                        title: `Bilgi ${idx + 1}`,
+                                        text: s,
+                                    }))}
+                                    revealedCount={visibleSentences.length}
+                                    onItemClick={(idx) => setManualFocusIndex(idx)}
+                                    onSpeakItem={(e, txt, idx) => handleSpeakSentence(e, txt, idx)}
+                                    speakingIndex={speakingIndex}
+                                    fontSizeScale={fontSizeScale}
+                                />
+                            </div>
+                        ) : (
                         <div className="relative z-10 flex-1 overflow-y-auto custom-scroll pr-1.5 flex flex-col gap-3.5 sm:gap-4.5 md:gap-5 justify-start">
                             {visibleSentences.map((sentence, index) => {
                                 if (isSingleCardMode && index !== activeIndex) return null;
@@ -1104,40 +1231,32 @@ export function ContentListPlayer({
                                 );
                             })}
                         </div>
+                        )}
                     </div>
                 </div>
-            ) : (
-                /* ══ DİĞER TEMALAR İÇİN STANDART CÜMLE LİSTESİ (VEYA TEK KART ODAK SAHNESİ) ══ */
+            ) : (() => {
+                const effectiveLayout: 'spotlight' | 'bento' | 'list' =
+                    isSingleCardMode || layoutMode === 'spotlight'
+                        ? 'spotlight'
+                        : layoutMode === 'bento'
+                            ? 'bento'
+                            : layoutMode === 'list'
+                                ? 'list'
+                                : (isTeacher &&
+                                   visibleSentences.length >= 2 &&
+                                   visibleSentences.length <= 6 &&
+                                   visibleSentences.every(s => s.replace(/<[^>]*>/g, '').trim().length <= 220))
+                                    ? 'bento'
+                                    : 'list';
+
+                const isOddBentoTopFull = effectiveLayout === 'bento' && visibleSentences.length % 2 === 1;
+
+                /* ══ DİĞER TEMALAR İÇİN ZENGİN MİZANPAJ: SAHNE ODAĞI / BENTO / LİSTE / ALINTI ══ */
+                return (
                 <div className={cn(
                     "relative w-full flex flex-col items-center", 
                     isTeacher ? "pb-16 mt-1" : "pb-8 mt-1"
                 )}>
-                {isSingleCardMode && visibleSentences.length > 1 && (
-                    <div className="flex flex-wrap items-center justify-center gap-1.5 mb-3 w-full">
-                        {visibleSentences.map((_, idx) => (
-                            <button
-                                key={idx}
-                                type="button"
-                                onClick={() => setManualFocusIndex(idx)}
-                                className={cn(
-                                    "px-3 py-1 rounded-full text-xs font-black border transition-all cursor-pointer",
-                                    activeIndex === idx
-                                        ? isSketchnote
-                                            ? "bg-[#fef08a] text-[#854d0e] border-[#ca8a04] shadow-[2px_2px_0_#ca8a04]"
-                                            : "bg-indigo-600 text-white border-indigo-400 shadow-md"
-                                        : isSketchnote
-                                            ? "bg-white text-slate-700 border-slate-300 hover:bg-slate-100"
-                                            : isLightBoard
-                                                ? "bg-white text-slate-700 border-slate-300 hover:bg-slate-100"
-                                                : "bg-white/10 text-slate-300 border-white/15 hover:bg-white/20"
-                                )}
-                            >
-                                #{idx + 1}
-                            </button>
-                        ))}
-                    </div>
-                )}
-
                 {visibleSentences.length === 0 ? (
                     <div className={cn(
                         "w-full max-w-lg mx-auto p-8 text-center rounded-3xl border shadow-xl",
@@ -1149,23 +1268,199 @@ export function ContentListPlayer({
                         <p className={cn("text-base font-bold", (isSketchnote || isLightBoard) ? "text-slate-900" : "text-white")}>{step.title || 'İçerik'}</p>
                         <p className="text-xs opacity-75 mt-1">Bu adımda henüz gösterilecek cümle bulunmuyor.</p>
                     </div>
-                ) : (
+                ) : effectiveLayout === 'spotlight' ? (() => {
+                    const spotSentence = visibleSentences[activeIndex] ?? visibleSentences[0];
+                    const isSpotQuote = isQuoteOrRuleHtml(spotSentence);
+                    const isSpotMasked = hideKeyTerms && !revealedKeywords[activeIndex] && /<(strong|b|mark)\b/i.test(spotSentence);
+                    return (
+                        <div className="w-full max-w-5xl mx-auto flex flex-col items-center gap-4 py-2 sm:py-4">
+                            <motion.div
+                                key={`spot-${activeIndex}`}
+                                initial={animationSpeed !== 'off' ? { opacity: 0, scale: 0.96, y: 12 } : false}
+                                animate={{ opacity: 1, scale: 1, y: 0 }}
+                                transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+                                className={cn(
+                                    "relative w-full min-h-[42vh] sm:min-h-[48vh] rounded-[2rem] border p-6 sm:p-10 md:p-14 flex flex-col justify-between overflow-hidden shadow-2xl",
+                                    isEditorialGold
+                                        ? "bg-[#fffdf9]/95 border-[#c8a24a]/55 text-slate-900 shadow-[0_28px_70px_rgba(120,85,20,0.14)]"
+                                        : isSketchnote
+                                            ? "bg-[#fffdf7] border-[3.5px] border-[#1e293b] text-slate-900 shadow-[8px_8px_0_#1e293b]"
+                                            : isLightBoard
+                                                ? "bg-white border-indigo-200 text-slate-900 shadow-2xl"
+                                                : "bg-slate-900/90 border-white/15 text-white backdrop-blur-2xl shadow-[0_25px_70px_rgba(0,0,0,0.7)]"
+                                )}
+                            >
+                                {/* Ambient top hairline */}
+                                <div
+                                    className={cn(
+                                        "absolute top-0 left-8 right-8 h-1 rounded-full",
+                                        isEditorialGold
+                                            ? "bg-gradient-to-r from-transparent via-[#c89a38] to-transparent"
+                                            : "bg-gradient-to-r from-transparent via-indigo-400 to-transparent"
+                                    )}
+                                />
+
+                                {/* Top Metadata Bar */}
+                                <div className="flex items-center justify-between gap-2 z-10">
+                                    <div className="flex items-center gap-2">
+                                        <span className={cn(
+                                            "px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border",
+                                            isEditorialGold
+                                                ? "bg-[#0f5132] text-amber-100 border-[#c8a24a]"
+                                                : isSketchnote
+                                                    ? "bg-[#fef08a] text-[#854d0e] border-[#1e293b]"
+                                                    : isLightBoard
+                                                        ? "bg-indigo-600 text-white border-indigo-500"
+                                                        : "bg-indigo-500/25 text-indigo-200 border-indigo-400/40"
+                                        )}>
+                                            {isSpotQuote ? '✦ Hikmet & Kaynak Alıntı' : `Sahne Odağı • ${activeIndex + 1} / ${visibleSentences.length}`}
+                                        </span>
+                                    </div>
+
+                                    <div className="flex items-center gap-1.5">
+                                        {isSpotMasked && (
+                                            <button
+                                                type="button"
+                                                onClick={() => setRevealedKeywords(prev => ({ ...prev, [activeIndex]: true }))}
+                                                className="px-3 py-1 rounded-xl text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-xs cursor-pointer"
+                                            >
+                                                Kelimeyi Aç
+                                            </button>
+                                        )}
+                                        <button
+                                            type="button"
+                                            onClick={(e) => handleSpeakSentence(e, spotSentence, activeIndex)}
+                                            className={cn(
+                                                "w-9 h-9 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
+                                                speakingIndex === activeIndex
+                                                    ? "bg-emerald-500 text-white border-emerald-400"
+                                                    : isLightBoard
+                                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                                        : "bg-white/10 hover:bg-white/20 text-white border-white/15"
+                                            )}
+                                            title={speakingIndex === activeIndex ? "Durdur" : "Seslendir"}
+                                        >
+                                            {speakingIndex === activeIndex ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+                                        </button>
+                                        <button
+                                            type="button"
+                                            onClick={() => {
+                                                setModalSentence(spotSentence);
+                                                setIsModalOpen(true);
+                                            }}
+                                            className={cn(
+                                                "w-9 h-9 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
+                                                isLightBoard
+                                                    ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                                    : "bg-white/10 hover:bg-white/20 text-white border-white/15"
+                                            )}
+                                            title="Tam Ekran Sahneye Al"
+                                        >
+                                            <Maximize2 className="w-4 h-4" />
+                                        </button>
+                                    </div>
+                                </div>
+
+                                {/* Center Hero Statement */}
+                                <div className="flex-1 flex items-center justify-center gap-3 sm:gap-6 py-6 sm:py-10">
+                                    {visibleSentences.length > 1 && (
+                                        <button
+                                            type="button"
+                                            onClick={() => setManualFocusIndex(Math.max(0, activeIndex - 1))}
+                                            disabled={activeIndex === 0}
+                                            className={cn(
+                                                "w-10 h-10 sm:w-12 sm:h-12 rounded-full border flex items-center justify-center transition-all shrink-0 cursor-pointer disabled:opacity-25 disabled:cursor-not-allowed",
+                                                isLightBoard ? "bg-slate-100 hover:bg-slate-200 border-slate-300 text-slate-800" : "bg-white/10 hover:bg-white/20 border-white/20 text-white"
+                                            )}
+                                            title="Önceki Madde"
+                                        >
+                                            <ChevronLeft className="w-5 h-5" />
+                                        </button>
+                                    )}
+
+                                    <div className={cn(
+                                        "flex-1 text-center select-text max-w-3xl mx-auto",
+                                        fontClass,
+                                        isSpotQuote && isEditorialGold && "editorial-heading italic",
+                                        fontSizeScale === 'xl' || fontSizeScale === 'huge'
+                                            ? "text-3xl sm:text-5xl md:text-6xl leading-tight font-black"
+                                            : fontSizeScale === 'lg'
+                                                ? "text-2xl sm:text-4xl md:text-5xl leading-snug font-black"
+                                                : "text-2xl sm:text-3xl md:text-4xl leading-snug font-black",
+                                        isSpotMasked && maskClasses
+                                    )}>
+                                        {isSpotQuote && (
+                                            <QuoteIcon className={cn("w-8 h-8 mx-auto mb-3 opacity-50", isEditorialGold ? "text-[#b8892c]" : "text-indigo-400")} />
+                                        )}
+                                        {renderSentenceBody({
+                                            html: spotSentence,
+                                            targetIdx: activeIndex,
+                                            speechIdx: activeIndex,
+                                            allowTypewriter: isTeacher && activeIndex === visibleSentences.length - 1,
+                                            lightBoardMode: isLightBoard,
+                                        })}
+                                    </div>
+
+                                    {visibleSentences.length > 1 && (
+                                        <button
+                                            type="button"
+                                            onClick={() => setManualFocusIndex(Math.min(visibleSentences.length - 1, activeIndex + 1))}
+                                            disabled={activeIndex >= visibleSentences.length - 1}
+                                            className={cn(
+                                                "w-10 h-10 sm:w-12 sm:h-12 rounded-full border flex items-center justify-center transition-all shrink-0 cursor-pointer disabled:opacity-25 disabled:cursor-not-allowed",
+                                                isLightBoard ? "bg-slate-100 hover:bg-slate-200 border-slate-300 text-slate-800" : "bg-white/10 hover:bg-white/20 border-white/20 text-white"
+                                            )}
+                                            title="Sonraki Madde"
+                                        >
+                                            <ChevronRight className="w-5 h-5" />
+                                        </button>
+                                    )}
+                                </div>
+
+                                {/* Bottom Step Pips */}
+                                {visibleSentences.length > 1 && (
+                                    <div className="flex flex-wrap items-center justify-center gap-1.5 pt-2">
+                                        {visibleSentences.map((_, idx) => (
+                                            <button
+                                                key={idx}
+                                                type="button"
+                                                onClick={() => setManualFocusIndex(idx)}
+                                                className={cn(
+                                                    "h-2.5 rounded-full transition-all duration-300 cursor-pointer",
+                                                    idx === activeIndex
+                                                        ? (isEditorialGold ? "w-8 bg-[#0f5132]" : isSketchnote ? "w-8 bg-[#ca8a04]" : "w-8 bg-indigo-500")
+                                                        : (isLightBoard ? "w-2.5 bg-slate-300 hover:bg-slate-400" : "w-2.5 bg-white/25 hover:bg-white/40")
+                                                )}
+                                                title={`Madde #${idx + 1}`}
+                                            />
+                                        ))}
+                                    </div>
+                                )}
+                            </motion.div>
+                        </div>
+                    );
+                })() : (
                 <div className={cn(
-                    "w-full flex flex-col gap-2.5 sm:gap-3 md:gap-3.5 transition-all duration-300",
-                    isSingleCardMode ? "max-w-4xl mx-auto" : "max-w-full"
+                    "w-full transition-all duration-300 max-w-full",
+                    effectiveLayout === 'bento'
+                        ? "grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4.5 items-stretch"
+                        : "flex flex-col gap-2.5 sm:gap-3 md:gap-3.5"
                 )}>
                     {visibleSentences.map((sentence, index) => {
-                        if (isSingleCardMode && index !== activeIndex) return null;
                         const style = styles[index % styles.length]; 
                         const sketchnoteItem = SKETCHNOTE_PALETTE[index % SKETCHNOTE_PALETTE.length];
                         const isHero = index === activeIndex;
-                        const shouldAnimate = isTeacher && index === visibleSentences.length - 1 && !isSingleCardMode; 
+                        const isQuote = isQuoteOrRuleHtml(sentence);
+                        const shouldSpanFull = effectiveLayout === 'bento' && (isQuote || (isOddBentoTopFull && index === 0));
+                        const shouldAnimate = isTeacher && index === visibleSentences.length - 1; 
                         const isSentenceMasked = hideKeyTerms && !revealedKeywords[index] && /<(strong|b|mark)\b/i.test(sentence);
                         const actionBtnCls = isSketchnote
                             ? "bg-white/90 hover:bg-white text-[#1e293b] border-[1.5px] border-[#1e293b]/40 shadow-[1.5px_1.5px_0_rgba(30,41,59,0.2)]"
-                            : isLightBoard
-                                ? "bg-white/25 hover:bg-white/40 text-white border border-white/40"
-                                : "bg-white/10 hover:bg-white/20 text-white/85 hover:text-white border border-white/15";
+                            : isEditorialGold
+                                ? "bg-[#f6efe0] hover:bg-[#ede1c7] text-[#5c4212] border border-[#c8a24a]/45"
+                                : isLightBoard
+                                    ? "bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300"
+                                    : "bg-white/10 hover:bg-white/20 text-white/85 hover:text-white border border-white/15";
                         
                         return (
                             <motion.div
@@ -1177,6 +1472,7 @@ export function ContentListPlayer({
                                 onClick={() => setManualFocusIndex(index)}
                                 className={cn(
                                     "group relative rounded-2xl md:rounded-3xl transition-all duration-300 cursor-pointer overflow-hidden w-full",
+                                    shouldSpanFull && "md:col-span-2",
                                     isSketchnote
                                         ? cn(
                                             sketchnoteItem.bg,
@@ -1185,31 +1481,51 @@ export function ContentListPlayer({
                                             sketchnoteItem.shadow,
                                             isHero ? sketchnoteItem.heroRing : "opacity-95 hover:opacity-100"
                                         )
-                                        : (isGame3D || isLightBoard)
-                                            ? (isHero ? style.teacherHeroCard : style.teacherCalmCard)
-                                            : (isHero ? style.heroCard : style.calmCard),
+                                        : isEditorialGold
+                                            ? cn(
+                                                isQuote
+                                                    ? "bg-gradient-to-br from-[#fcf8ee] via-[#fffdf9] to-[#f4ebd6] border-[1.5px] border-[#b8892c]/65 shadow-[0_18px_45px_rgba(146,105,30,0.13)]"
+                                                    : isHero
+                                                        ? "bg-white border-[1.5px] border-[#0f766e]/55 ring-2 ring-[#c8a24a]/45 shadow-[0_20px_50px_rgba(15,118,110,0.12)]"
+                                                        : "bg-[#fffdf9]/95 border border-[#c8a24a]/35 hover:border-[#c8a24a]/65 shadow-[0_10px_28px_rgba(120,85,20,0.06)]"
+                                            )
+                                            : isLightBoard
+                                                ? cn(
+                                                    isHero
+                                                        ? "bg-white border-2 border-indigo-400 shadow-[0_16px_40px_rgba(99,102,241,0.14)] ring-2 ring-indigo-500/15"
+                                                        : "bg-white/95 border border-slate-200 hover:border-indigo-300 shadow-sm"
+                                                )
+                                                : (isGame3D
+                                                    ? (isHero ? style.teacherHeroCard : style.teacherCalmCard)
+                                                    : (isHero ? style.heroCard : style.calmCard)),
                                     isHero 
-                                        ? "scale-[1.008] z-20" 
-                                        : "hover:scale-[1.004] z-10"
+                                        ? "scale-[1.006] z-20" 
+                                        : "hover:scale-[1.003] z-10"
                                 )}
                             >
                                 {!isSketchnote && (
                                     <div className={cn(
                                         "absolute top-0 left-0 right-0 h-1 bg-gradient-to-r",
-                                        (isGame3D || isLightBoard) ? "from-white/40 via-white/80 to-white/40" : style.heroTopLine
+                                        isEditorialGold
+                                            ? "from-transparent via-[#c89a38]/85 to-transparent"
+                                            : isLightBoard
+                                                ? "from-indigo-400/50 via-purple-400/70 to-sky-400/50"
+                                                : style.heroTopLine
                                     )} />
                                 )}
                                 
-                                <div className="relative p-3.5 sm:p-5 md:p-6 flex flex-col gap-2 sm:gap-3 w-full">
+                                <div className="relative p-3.5 sm:p-5 md:p-6 flex flex-col gap-2 sm:gap-3 w-full h-full justify-between">
                                     <div className="flex flex-col sm:flex-row items-stretch sm:items-start gap-3 sm:gap-4 md:gap-5 w-full">
                                         <div className="flex items-center justify-between sm:justify-start gap-2 shrink-0">
                                             <div className={cn(
-                                                "w-9 h-9 sm:w-11 sm:h-11 rounded-2xl flex items-center justify-center font-black text-xs sm:text-sm tracking-tight transition-all duration-300 shadow-md",
+                                                "w-9 h-9 sm:w-11 sm:h-11 rounded-2xl flex items-center justify-center font-black text-xs sm:text-sm tracking-tight transition-all duration-300 shadow-sm",
                                                 isSketchnote
                                                     ? cn("rounded-full border-2 border-white/70 text-white shadow-[2px_2px_0_rgba(0,0,0,0.2)]", sketchnoteItem.numBg)
-                                                    : (isGame3D || isLightBoard) 
-                                                        ? (isHero ? style.teacherHeroBadge : style.teacherCalmBadge)
-                                                        : (isHero ? style.heroBadge : style.calmBadge)
+                                                    : isEditorialGold
+                                                        ? (isHero ? "bg-gradient-to-br from-[#0f5132] to-[#0f766e] text-amber-100 border border-[#c8a24a]" : "bg-[#f6efe0] text-[#785315] border border-[#c8a24a]/45")
+                                                        : isLightBoard
+                                                            ? (isHero ? "bg-indigo-600 text-white border border-indigo-400" : "bg-slate-100 text-indigo-700 border border-slate-200")
+                                                            : (isGame3D ? (isHero ? style.teacherHeroBadge : style.teacherCalmBadge) : (isHero ? style.heroBadge : style.calmBadge))
                                             )}>
                                                 <span className={cn("font-mono font-extrabold text-xs sm:text-sm", isSketchnote && "font-['Patrick_Hand',cursive] text-base")}>
                                                     #{index + 1}
@@ -1217,16 +1533,26 @@ export function ContentListPlayer({
                                             </div>
 
                                             <div className="sm:hidden flex items-center">
-                                                {isHero ? (
+                                                {isQuote ? (
+                                                    <div className={cn(
+                                                        "flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider border",
+                                                        isEditorialGold ? "bg-amber-500/15 text-[#785315] border-[#c8a24a]/50" : "bg-amber-500/20 text-amber-300 border-amber-400/40"
+                                                    )}>
+                                                        <QuoteIcon className="w-3 h-3" />
+                                                        <span>Alıntı / İlke</span>
+                                                    </div>
+                                                ) : isHero ? (
                                                     <div className={cn(
                                                         "flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider shadow-sm",
                                                         isSketchnote
                                                             ? "bg-[#fefce8] text-[#854d0e] border-[1.5px] border-[#ca8a04] shadow-[1.5px_1.5px_0_#ca8a04]"
-                                                            : (isGame3D || isLightBoard) 
-                                                                ? "bg-white text-slate-950 font-black shadow-md" 
-                                                                : "bg-emerald-500/25 text-emerald-300 border border-emerald-400/50"
+                                                            : isEditorialGold
+                                                                ? "bg-emerald-950/10 text-[#0f5132] border border-[#0f766e]/30 font-black"
+                                                                : isLightBoard
+                                                                    ? "bg-indigo-50 text-indigo-800 border border-indigo-200 font-black"
+                                                                    : "bg-emerald-500/25 text-emerald-300 border border-emerald-400/50"
                                                     )}>
-                                                        <span className={cn("w-2 h-2 rounded-full", isSketchnote ? "bg-[#ca8a04]" : isLightBoard ? "bg-emerald-600" : "bg-emerald-400")} />
+                                                        <span className={cn("w-2 h-2 rounded-full", isSketchnote ? "bg-[#ca8a04]" : isEditorialGold ? "bg-[#0f766e]" : isLightBoard ? "bg-indigo-600" : "bg-emerald-400")} />
                                                         <span>Şimdi İnceleniyor</span>
                                                     </div>
                                                 ) : (
@@ -1234,9 +1560,11 @@ export function ContentListPlayer({
                                                         "flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold border transition-colors",
                                                         isSketchnote
                                                             ? cn(sketchnoteItem.badgeBg, sketchnoteItem.badgeText, sketchnoteItem.badgeBorder, "font-bold")
-                                                            : isLightBoard 
-                                                                ? "bg-white/25 text-white border-white/40" 
-                                                                : "bg-white/10 text-slate-300 border-white/15"
+                                                            : isEditorialGold
+                                                                ? "bg-[#f6efe0] text-[#785315] border-[#c8a24a]/35"
+                                                                : isLightBoard 
+                                                                    ? "bg-slate-100 text-slate-600 border-slate-200" 
+                                                                    : "bg-white/10 text-slate-300 border-white/15"
                                                     )}>
                                                         <CheckCircle2 className="w-3 h-3" />
                                                         <span>İncelendi</span>
@@ -1276,16 +1604,30 @@ export function ContentListPlayer({
 
                                         <div className="flex-1 min-w-0 flex flex-col justify-center gap-1 sm:gap-1.5">
                                             <div className="hidden sm:flex items-center gap-2">
-                                                {isHero ? (
+                                                {isQuote ? (
+                                                    <div className={cn(
+                                                        "flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-black uppercase tracking-wider border",
+                                                        isEditorialGold
+                                                            ? "bg-amber-500/12 text-[#785315] border-[#c8a24a]/50"
+                                                            : isLightBoard
+                                                                ? "bg-amber-50 text-amber-800 border-amber-300"
+                                                                : "bg-amber-500/20 text-amber-300 border-amber-400/40"
+                                                    )}>
+                                                        <QuoteIcon className="w-3 h-3" />
+                                                        <span>Ayet / Hadis / Altın İlke</span>
+                                                    </div>
+                                                ) : isHero ? (
                                                     <div className={cn(
                                                         "flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-black uppercase tracking-wider shadow-sm animate-in fade-in zoom-in-95 duration-200",
                                                         isSketchnote
                                                             ? "bg-[#fefce8] text-[#854d0e] border-[1.5px] border-[#ca8a04] shadow-[1.5px_1.5px_0_#ca8a04] font-bold"
-                                                            : isLightBoard 
-                                                                ? "bg-white text-slate-950 font-black shadow-md" 
-                                                                : "bg-emerald-500/25 text-emerald-300 border border-emerald-400/50"
+                                                            : isEditorialGold
+                                                                ? "bg-emerald-950/10 text-[#0f5132] border border-[#0f766e]/30 font-black"
+                                                                : isLightBoard 
+                                                                    ? "bg-indigo-50 text-indigo-800 border border-indigo-200 font-black" 
+                                                                    : "bg-emerald-500/25 text-emerald-300 border border-emerald-400/50"
                                                     )}>
-                                                        <span className={cn("w-2 h-2 rounded-full", isSketchnote ? "bg-[#ca8a04]" : isLightBoard ? "bg-emerald-600" : "bg-emerald-400")} />
+                                                        <span className={cn("w-2 h-2 rounded-full", isSketchnote ? "bg-[#ca8a04]" : isEditorialGold ? "bg-[#0f766e]" : isLightBoard ? "bg-indigo-600" : "bg-emerald-400")} />
                                                         <span>Şimdi İnceleniyor</span>
                                                     </div>
                                                 ) : (
@@ -1293,9 +1635,11 @@ export function ContentListPlayer({
                                                         "flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border transition-colors",
                                                         isSketchnote
                                                             ? cn(sketchnoteItem.badgeBg, sketchnoteItem.badgeText, sketchnoteItem.badgeBorder, "font-bold")
-                                                            : isLightBoard 
-                                                                ? "bg-white/25 text-white border-white/40" 
-                                                                : "bg-white/10 text-slate-300 border-white/15"
+                                                            : isEditorialGold
+                                                                ? "bg-[#f6efe0] text-[#785315] border-[#c8a24a]/35"
+                                                                : isLightBoard 
+                                                                    ? "bg-slate-100 text-slate-600 border-slate-200" 
+                                                                    : "bg-white/10 text-slate-300 border-white/15"
                                                     )}>
                                                         <CheckCircle2 className="w-3.5 h-3.5" />
                                                         <span>İncelendi</span>
@@ -1303,7 +1647,7 @@ export function ContentListPlayer({
                                                 )}
                                                 <span className={cn(
                                                     "text-[11px] font-semibold opacity-80",
-                                                    isSketchnote ? "text-slate-700 font-bold" : (isLightBoard ? "text-white/95" : "text-slate-300")
+                                                    isSketchnote ? "text-slate-700 font-bold" : (isEditorialGold || isLightBoard) ? "text-slate-500" : "text-slate-300"
                                                 )}>
                                                     Madde {index + 1} / {visibleSentences.length}
                                                 </span>
@@ -1325,11 +1669,14 @@ export function ContentListPlayer({
                                                 "z-10 select-text transition-colors duration-200",
                                                 fontClass,
                                                 getSentenceFontSize(isHero),
+                                                isQuote && isEditorialGold && "editorial-heading italic text-center py-2 px-2",
                                                 isSketchnote
                                                     ? "text-[#1e293b] font-bold [&_mark]:bg-[#fef08a] [&_mark]:text-[#854d0e] [&_strong]:bg-[#fef08a] [&_strong]:text-[#854d0e] [&_strong]:px-1.5 [&_strong]:rounded-[4px] [&_b]:bg-[#fef08a] [&_b]:text-[#854d0e] [&_b]:px-1.5 [&_b]:rounded-[4px]"
-                                                    : isLightBoard 
-                                                        ? (isHero ? style.teacherHeroText : style.teacherCalmText)
-                                                        : (isHero ? style.heroText : style.calmText),
+                                                    : isEditorialGold
+                                                        ? "text-[#19222d] font-bold"
+                                                        : isLightBoard 
+                                                            ? "text-slate-900 font-bold"
+                                                            : (isGame3D ? (isHero ? style.teacherHeroText : style.teacherCalmText) : (isHero ? style.heroText : style.calmText)),
                                                 isSentenceMasked && maskClasses
                                             )}>
                                                 {renderSentenceBody({
@@ -1346,12 +1693,14 @@ export function ContentListPlayer({
                                                     "mt-0.5 pt-1 border-t flex items-center justify-between text-[10px] sm:text-[11px] font-medium",
                                                     isSketchnote
                                                         ? cn(sketchnoteItem.border, sketchnoteItem.badgeText, "font-bold")
-                                                        : isLightBoard
-                                                            ? "border-white/25 text-white/90"
-                                                            : "border-white/10 text-slate-400"
+                                                        : isEditorialGold
+                                                            ? "border-[#c8a24a]/30 text-[#785315]"
+                                                            : isLightBoard
+                                                                ? "border-slate-200 text-slate-500"
+                                                                : "border-white/10 text-slate-400"
                                                 )}>
                                                     <span className="flex items-center gap-1">
-                                                        <Sparkles className={cn("w-3 h-3", isSketchnote ? sketchnoteItem.badgeText : "text-amber-300")} />
+                                                        <Sparkles className={cn("w-3 h-3", isSketchnote ? sketchnoteItem.badgeText : isEditorialGold ? "text-[#b8892c]" : "text-amber-400")} />
                                                         <span>Aktif Sunum Maddesi</span>
                                                     </span>
                                                     <span className="hidden sm:inline opacity-85">
@@ -1397,7 +1746,8 @@ export function ContentListPlayer({
                 </div>
                 )}
             </div>
-            )}
+            );
+            })()}
         </div>
     );
 }

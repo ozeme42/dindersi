@@ -263,17 +263,17 @@ export function QuestionDialog({
             presenterTheme === 'light' ? "bg-white text-slate-900" : "bg-[#0b101b] text-white"
         )}>
             {/* ─── 1. ÜST BAR: SAYAÇ & SKOR / PUAN (SmartboardTopluTestPage) ─── */}
-            <header className="px-6 py-4 flex items-center justify-between z-10 shrink-0 select-none border-b border-slate-100 dark:border-white/10">
+            <header className="px-3 sm:px-6 py-3 sm:py-4 flex items-center justify-between gap-2 z-10 shrink-0 select-none border-b border-slate-100 dark:border-white/10">
                 {/* Sol Sayaç: 0:26 veya Soru Numarası */}
                 <div 
                     onClick={() => timerDuration > 0 && setIsTimerRunning(r => !r)}
-                    className={cn("flex items-center gap-2 group", timerDuration > 0 && "cursor-pointer")}
+                    className={cn("flex items-center gap-2 group shrink-0", timerDuration > 0 && "cursor-pointer")}
                     title={timerDuration > 0 ? (isTimerRunning ? "Sayacı Duraklat" : "Sayacı Başlat") : undefined}
                 >
                     {timerDuration > 0 ? (
                         <>
                             <span className={cn(
-                                "text-3xl sm:text-4xl md:text-5xl font-black font-mono tracking-tight transition-colors",
+                                "text-xl sm:text-4xl md:text-5xl font-black font-mono tracking-tight transition-colors",
                                 presenterTheme === 'light' ? "text-slate-900 group-hover:text-indigo-600" : "text-white group-hover:text-indigo-400",
                                 timeLeft <= 10 && "text-rose-600 animate-pulse"
                             )}>
@@ -288,7 +288,7 @@ export function QuestionDialog({
                     ) : (
                         <div className="flex items-center gap-2">
                             <span className={cn(
-                                "text-2xl sm:text-4xl md:text-5xl font-black tracking-tight",
+                                "text-lg sm:text-4xl md:text-5xl font-black tracking-tight",
                                 presenterTheme === 'light' ? "text-slate-900" : "text-white"
                             )}>
                                 SORU {number}
@@ -300,19 +300,19 @@ export function QuestionDialog({
                 {/* Orta Bilgi (Varsa Öğrenci / Takım) */}
                 {activeStudentName && (
                     <div className={cn(
-                        "flex items-center gap-2 px-4 py-1.5 rounded-full border font-black text-sm sm:text-base",
+                        "flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-4 py-1 sm:py-1.5 rounded-full border font-black text-xs sm:text-base max-w-[115px] sm:max-w-xs min-w-0",
                         presenterTheme === 'light' ? "bg-slate-100 border-slate-200 text-slate-800" : "bg-white/10 border-white/15 text-white"
                     )}>
-                        <User className="w-4 h-4 text-indigo-500" />
-                        <span>{activeStudentName}</span>
+                        <User className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-indigo-500 shrink-0" />
+                        <span className="truncate">{activeStudentName}</span>
                     </div>
                 )}
 
                 {/* Sağ Skor: ✔ +10 Puan & Kapat Butonu */}
-                <div className="flex items-center gap-3 sm:gap-6">
+                <div className="flex items-center gap-2 sm:gap-6 shrink-0">
                     <div 
                         className={cn(
-                            "flex items-center gap-1.5 text-3xl sm:text-4xl md:text-5xl font-black select-none group",
+                            "flex items-center gap-1 sm:gap-1.5 text-lg sm:text-4xl md:text-5xl font-black select-none group",
                             presenterTheme === 'light' ? "text-slate-900" : "text-white"
                         )}
                         title="Soru Puanı"
@@ -326,32 +326,32 @@ export function QuestionDialog({
                         <button
                             onClick={onClose}
                             className={cn(
-                                "w-10 h-10 sm:w-12 sm:h-12 rounded-2xl border-2 flex items-center justify-center transition-all cursor-pointer active:scale-95",
+                                "w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl border-2 flex items-center justify-center transition-all cursor-pointer active:scale-95",
                                 presenterTheme === 'light' 
                                     ? "border-slate-200 hover:border-slate-300 text-slate-500 hover:text-black bg-white hover:bg-slate-50" 
                                     : "border-white/10 hover:border-white/20 text-slate-400 hover:text-white bg-slate-900"
                             )}
                             title="Soruyu Kapat / Geri Dön"
                         >
-                            <X className="w-6 h-6 stroke-[2.5]" />
+                            <X className="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.5]" />
                         </button>
                     )}
                 </div>
             </header>
 
             {/* ─── 2. ANA ALAN: DEV SORU & 4 RENKLİ 3D ŞIKLAR (BİREBİR TOPLU TEST) ─── */}
-            <main className="flex-1 flex flex-col justify-between items-center px-4 sm:px-8 py-2 max-w-7xl mx-auto w-full overflow-y-auto">
-                <div className="w-full flex-1 flex flex-col justify-between items-center max-w-6xl mx-auto py-2">
+            <main className="flex-1 flex flex-col justify-between items-center px-3 sm:px-8 py-2 max-w-7xl mx-auto w-full overflow-y-auto">
+                <div className="w-full flex-1 flex flex-col justify-between items-center max-w-6xl mx-auto py-2 gap-3 sm:gap-0">
                     {/* DEV SORU METNİ - EKRANIN ODAK NOKTASI */}
-                    <div className="flex-1 flex flex-col items-center justify-center max-w-5xl mx-auto w-full px-4 text-center my-auto min-h-[160px] sm:min-h-[200px]">
+                    <div className="flex-1 flex flex-col items-center justify-center max-w-5xl mx-auto w-full px-1 sm:px-4 text-center my-auto min-h-[90px] sm:min-h-[200px]">
                         <h2 className={cn(
-                            "font-black tracking-tight leading-snug select-text",
+                            "font-black tracking-tight leading-snug select-text break-words w-full",
                             presenterTheme === 'light' ? "text-slate-900" : "text-white",
                             questionText.length > 140 
-                                ? "text-2xl sm:text-3xl md:text-4xl lg:text-5xl" 
+                                ? "text-base sm:text-3xl md:text-4xl lg:text-5xl" 
                                 : questionText.length > 80 
-                                    ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl" 
-                                    : "text-3xl sm:text-5xl md:text-6xl lg:text-7xl"
+                                    ? "text-lg sm:text-4xl md:text-5xl lg:text-6xl" 
+                                    : "text-xl sm:text-5xl md:text-6xl lg:text-7xl"
                         )}>
                             {questionText}
                         </h2>
@@ -378,19 +378,19 @@ export function QuestionDialog({
                         <div className="w-full max-w-4xl mx-auto pb-4">
                             {!showOpenAnswer ? (
                                 <div className={cn(
-                                    "p-8 md:p-12 rounded-3xl border-3 border-dashed flex flex-col items-center justify-center text-center gap-4 transition-all",
+                                    "p-4 sm:p-8 md:p-12 rounded-2xl sm:rounded-3xl border-2 sm:border-3 border-dashed flex flex-col items-center justify-center text-center gap-3 sm:gap-4 transition-all",
                                     presenterTheme === 'light' 
                                         ? "bg-slate-50 border-slate-300 text-slate-800" 
                                         : "bg-slate-900/60 border-slate-700 text-slate-200"
                                 )}>
-                                    <div className="w-20 h-20 rounded-2xl bg-amber-500/10 border-2 border-amber-500/30 flex items-center justify-center text-amber-500 shadow-sm">
-                                        <MessageSquareText className="w-10 h-10" />
+                                    <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-2xl bg-amber-500/10 border-2 border-amber-500/30 flex items-center justify-center text-amber-500 shadow-sm">
+                                        <MessageSquareText className="w-7 h-7 sm:w-10 sm:h-10" />
                                     </div>
-                                    <h3 className="text-2xl md:text-3xl font-black text-amber-600">
+                                    <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-amber-600">
                                         Açık Uçlu Soru
                                     </h3>
                                     <p className={cn(
-                                        "max-w-xl text-lg md:text-xl font-bold leading-relaxed",
+                                        "max-w-xl text-sm sm:text-lg md:text-xl font-bold leading-relaxed",
                                         presenterTheme === 'light' ? "text-slate-700" : "text-slate-300"
                                     )}>
                                         ✏️ Bu sorunun cevabını sözlü veya defterinize yanıtladıktan sonra model cevabı tahtada açınız.
@@ -399,26 +399,26 @@ export function QuestionDialog({
                                         variant="outline"
                                         onClick={() => setShowOpenAnswer(true)}
                                         className={cn(
-                                            "mt-2 rounded-xl font-black border-2 h-12 px-6 text-base bg-transparent",
+                                            "mt-1 sm:mt-2 rounded-xl font-black border-2 h-11 sm:h-12 px-4 sm:px-6 text-sm sm:text-base bg-transparent",
                                             presenterTheme === 'light'
                                                 ? "border-amber-500/40 text-amber-700 hover:bg-amber-50"
                                                 : "border-amber-400/50 text-amber-300 hover:bg-amber-500/20"
                                         )}
                                     >
-                                        <Eye className="w-5 h-5 mr-2" /> Model Cevabı Tahtada Aç
+                                        <Eye className="w-4 h-4 sm:w-5 sm:h-5 mr-2 shrink-0" /> Model Cevabı Tahtada Aç
                                     </Button>
                                 </div>
                             ) : (
                                 <div className={cn(
-                                    "p-8 md:p-10 rounded-3xl border-3 shadow-xl animate-in fade-in duration-200",
+                                    "p-4 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl border-2 sm:border-3 shadow-xl animate-in fade-in duration-200",
                                     presenterTheme === 'light' 
                                         ? "bg-emerald-50 border-emerald-400 text-slate-900" 
                                         : "bg-emerald-950/60 border-emerald-500/50 text-white"
                                 )}>
-                                    <div className="flex items-center justify-between mb-4">
-                                        <div className="flex items-center gap-3 text-emerald-600">
-                                            <CheckCircle2 className="w-8 h-8" />
-                                            <h3 className="text-xl md:text-2xl font-black uppercase tracking-wider">
+                                    <div className="flex flex-wrap items-center justify-between gap-2 mb-3 sm:mb-4">
+                                        <div className="flex items-center gap-2 sm:gap-3 text-emerald-600 min-w-0">
+                                            <CheckCircle2 className="w-6 h-6 sm:w-8 sm:h-8 shrink-0" />
+                                            <h3 className="text-base sm:text-xl md:text-2xl font-black uppercase tracking-wider">
                                                 Model Cevap & Değerlendirme Kriteri
                                             </h3>
                                         </div>
@@ -426,13 +426,13 @@ export function QuestionDialog({
                                             variant="ghost"
                                             size="sm"
                                             onClick={() => setShowOpenAnswer(false)}
-                                            className="text-slate-500 hover:text-slate-800"
+                                            className="text-slate-500 hover:text-slate-800 shrink-0"
                                         >
                                             <EyeOff className="w-4 h-4 mr-1" /> Gizle
                                         </Button>
                                     </div>
                                     <div className={cn(
-                                        "text-xl md:text-2xl font-bold leading-relaxed whitespace-pre-line p-6 rounded-2xl border-2",
+                                        "text-base sm:text-xl md:text-2xl font-bold leading-relaxed whitespace-pre-line break-words p-4 sm:p-6 rounded-2xl border-2",
                                         presenterTheme === 'light' 
                                             ? "bg-white border-emerald-200 text-slate-900 shadow-sm" 
                                             : "bg-slate-950/80 border-emerald-500/30 text-slate-100"
@@ -440,20 +440,20 @@ export function QuestionDialog({
                                         {correctAnswer || 'Model cevap belirtilmemiş.'}
                                     </div>
                                     {!isRevealed && (
-                                        <div className="mt-5 flex flex-col sm:flex-row gap-3 justify-end">
+                                        <div className="mt-4 sm:mt-5 flex flex-col sm:flex-row gap-2.5 sm:gap-3 justify-end">
                                             <Button
                                                 type="button"
                                                 onClick={() => revealAnswer('__wrong__', false)}
-                                                className="h-12 px-6 rounded-xl font-black text-base bg-rose-600 hover:bg-rose-500 text-white shadow-md"
+                                                className="h-11 sm:h-12 px-4 sm:px-6 rounded-xl font-black text-sm sm:text-base bg-rose-600 hover:bg-rose-500 text-white shadow-md"
                                             >
-                                                <X className="w-5 h-5 mr-2" /> Yanlış Bildi {penaltyValue > 0 ? `(-${penaltyValue})` : ''}
+                                                <X className="w-5 h-5 mr-2 shrink-0" /> Yanlış Bildi {penaltyValue > 0 ? `(-${penaltyValue})` : ''}
                                             </Button>
                                             <Button
                                                 type="button"
                                                 onClick={() => revealAnswer('__manual_correct__', false)}
-                                                className="h-12 px-6 rounded-xl font-black text-base bg-emerald-600 hover:bg-emerald-500 text-white shadow-md"
+                                                className="h-11 sm:h-12 px-4 sm:px-6 rounded-xl font-black text-sm sm:text-base bg-emerald-600 hover:bg-emerald-500 text-white shadow-md"
                                             >
-                                                <CheckCircle2 className="w-5 h-5 mr-2" /> Doğru Bildi (+{pointsValue})
+                                                <CheckCircle2 className="w-5 h-5 mr-2 shrink-0" /> Doğru Bildi (+{pointsValue})
                                             </Button>
                                         </div>
                                     )}
@@ -462,7 +462,7 @@ export function QuestionDialog({
                         </div>
                     ) : isTrueFalse ? (
                         /* DOĞRU / YANLIŞ 2 DEV 3D BUTON (SmartboardTopluTestPage) */
-                        <div className="w-full max-w-4xl mx-auto grid grid-cols-2 gap-4 sm:gap-6 pb-2">
+                        <div className="w-full max-w-4xl mx-auto grid grid-cols-2 gap-3 sm:gap-6 pb-2">
                             {['Doğru', 'Yanlış'].map((choice, oIdx) => {
                                 const isGreen = choice === 'Doğru';
                                 const themeStyle = isGreen ? OPTION_STYLES[3] : OPTION_STYLES[1]; // Green : Red
@@ -481,27 +481,27 @@ export function QuestionDialog({
                                             themeStyle.bg,
                                             themeStyle.hoverBg,
                                             themeStyle.shadow,
-                                            "min-h-[140px] sm:min-h-[170px] md:min-h-[200px] lg:min-h-[220px]",
+                                            "min-h-[84px] sm:min-h-[170px] md:min-h-[200px] lg:min-h-[220px]",
                                             "hover:brightness-105 active:translate-y-1",
-                                            isRevealed && isCorrectChoice && "ring-8 ring-emerald-400 ring-offset-4 ring-offset-white scale-105 z-10 animate-pulse",
-                                            isRevealed && isSelected && !isCorrectChoice && "ring-8 ring-rose-500 ring-offset-4 ring-offset-white scale-105 z-10",
+                                            isRevealed && isCorrectChoice && "ring-4 sm:ring-8 ring-emerald-400 ring-offset-2 sm:ring-offset-4 ring-offset-white scale-[1.02] sm:scale-105 z-10 animate-pulse",
+                                            isRevealed && isSelected && !isCorrectChoice && "ring-4 sm:ring-8 ring-rose-500 ring-offset-2 sm:ring-offset-4 ring-offset-white scale-[1.02] sm:scale-105 z-10",
                                             isRevealed && !isCorrectChoice && !isSelected && "opacity-35 grayscale-[35%] scale-[0.98]"
                                         )}
                                     >
                                         {/* Doğru Cevap Rozeti */}
                                         {isRevealed && isCorrectChoice && (
-                                            <div className="absolute -top-3 -right-3 bg-white text-emerald-600 rounded-full p-2 shadow-2xl border-2 border-emerald-500 animate-bounce">
-                                                <Check className="w-6 h-6 stroke-[4]" />
+                                            <div className="absolute -top-2.5 -right-2.5 sm:-top-3 sm:-right-3 bg-white text-emerald-600 rounded-full p-1.5 sm:p-2 shadow-2xl border-2 border-emerald-500 animate-bounce">
+                                                <Check className="w-4 h-4 sm:w-6 sm:h-6 stroke-[4]" />
                                             </div>
                                         )}
                                         {/* Yanlış Rozeti */}
                                         {isRevealed && isSelected && !isCorrectChoice && (
-                                            <div className="absolute -top-3 -right-3 bg-white text-rose-600 rounded-full p-2 shadow-2xl border-2 border-rose-500 animate-bounce">
-                                                <X className="w-6 h-6 stroke-[4]" />
+                                            <div className="absolute -top-2.5 -right-2.5 sm:-top-3 sm:-right-3 bg-white text-rose-600 rounded-full p-1.5 sm:p-2 shadow-2xl border-2 border-rose-500 animate-bounce">
+                                                <X className="w-4 h-4 sm:w-6 sm:h-6 stroke-[4]" />
                                             </div>
                                         )}
 
-                                        <span className="font-black text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl uppercase tracking-wider">
+                                        <span className="font-black text-white text-xl sm:text-4xl md:text-5xl lg:text-6xl uppercase tracking-wider">
                                             {choice}
                                         </span>
                                     </button>
@@ -511,14 +511,14 @@ export function QuestionDialog({
                     ) : (
                         /* ÇOKTAN SEÇMELİ: 4 RENKLİ 3D ŞIKLAR (SmartboardTopluTestPage BİREBİR) */
                         <div className={cn(
-                            "w-full max-w-6xl mx-auto grid gap-4 sm:gap-6 pb-2",
+                            "w-full max-w-6xl mx-auto grid gap-3 sm:gap-6 pb-2",
                             (options || []).length === 4 
-                                ? "grid-cols-2 md:grid-cols-4" 
+                                ? "grid-cols-1 sm:grid-cols-2 md:grid-cols-4" 
                                 : (options || []).length === 3 
                                     ? "grid-cols-1 sm:grid-cols-3" 
                                     : (options || []).length === 5 
-                                        ? "grid-cols-2 sm:grid-cols-3 md:grid-cols-5" 
-                                        : "grid-cols-2"
+                                        ? "grid-cols-1 sm:grid-cols-3 md:grid-cols-5" 
+                                        : "grid-cols-1 sm:grid-cols-2"
                         )}>
                             {(options || []).map((opt: any, oIdx: number) => {
                                 const themeStyle = OPTION_STYLES[oIdx % OPTION_STYLES.length];
@@ -531,38 +531,38 @@ export function QuestionDialog({
                                         onClick={() => !isRevealed && revealAnswer(opt, false)}
                                         disabled={isRevealed}
                                         className={cn(
-                                            "relative flex flex-col items-center justify-center text-center p-4 sm:p-6 rounded-2xl md:rounded-3xl cursor-pointer select-none transition-all duration-150 transform",
+                                            "relative flex flex-col items-center justify-center text-center p-3.5 sm:p-6 rounded-2xl md:rounded-3xl cursor-pointer select-none transition-all duration-150 transform",
                                             themeStyle.bg,
                                             themeStyle.hoverBg,
                                             themeStyle.shadow,
-                                            "min-h-[140px] sm:min-h-[170px] md:min-h-[200px] lg:min-h-[220px]",
+                                            "min-h-[68px] sm:min-h-[170px] md:min-h-[200px] lg:min-h-[220px]",
                                             "hover:brightness-105 active:translate-y-1",
-                                            isRevealed && isCorrectOption && "ring-8 ring-emerald-400 ring-offset-4 ring-offset-white scale-105 z-10 animate-pulse",
-                                            isRevealed && isSelected && !isCorrectOption && "ring-8 ring-rose-500 ring-offset-4 ring-offset-white scale-105 z-10",
+                                            isRevealed && isCorrectOption && "ring-4 sm:ring-8 ring-emerald-400 ring-offset-2 sm:ring-offset-4 ring-offset-white scale-[1.02] sm:scale-105 z-10 animate-pulse",
+                                            isRevealed && isSelected && !isCorrectOption && "ring-4 sm:ring-8 ring-rose-500 ring-offset-2 sm:ring-offset-4 ring-offset-white scale-[1.02] sm:scale-105 z-10",
                                             isRevealed && !isCorrectOption && !isSelected && "opacity-35 grayscale-[35%] scale-[0.98]"
                                         )}
                                     >
                                         {/* Doğru Cevap Rozeti */}
                                         {isRevealed && isCorrectOption && (
-                                            <div className="absolute -top-3 -right-3 bg-white text-emerald-600 rounded-full p-2 shadow-2xl border-2 border-emerald-500 animate-bounce">
-                                                <Check className="w-6 h-6 stroke-[4]" />
+                                            <div className="absolute -top-2.5 -right-2.5 sm:-top-3 sm:-right-3 bg-white text-emerald-600 rounded-full p-1.5 sm:p-2 shadow-2xl border-2 border-emerald-500 animate-bounce">
+                                                <Check className="w-4 h-4 sm:w-6 sm:h-6 stroke-[4]" />
                                             </div>
                                         )}
 
                                         {/* Yanlış Rozeti */}
                                         {isRevealed && isSelected && !isCorrectOption && (
-                                            <div className="absolute -top-3 -right-3 bg-white text-rose-600 rounded-full p-2 shadow-2xl border-2 border-rose-500 animate-bounce">
-                                                <X className="w-6 h-6 stroke-[4]" />
+                                            <div className="absolute -top-2.5 -right-2.5 sm:-top-3 sm:-right-3 bg-white text-rose-600 rounded-full p-1.5 sm:p-2 shadow-2xl border-2 border-rose-500 animate-bounce">
+                                                <X className="w-4 h-4 sm:w-6 sm:h-6 stroke-[4]" />
                                             </div>
                                         )}
 
                                         <span className={cn(
                                             "font-black text-white leading-snug break-words hyphens-auto w-full",
                                             String(opt).length > 30 
-                                                ? "text-lg sm:text-xl md:text-2xl" 
+                                                ? "text-sm sm:text-xl md:text-2xl" 
                                                 : String(opt).length > 15 
-                                                    ? "text-xl sm:text-2xl md:text-3xl" 
-                                                    : "text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+                                                    ? "text-base sm:text-2xl md:text-3xl" 
+                                                    : "text-lg sm:text-3xl md:text-4xl lg:text-5xl"
                                         )}>
                                             {opt}
                                         </span>
@@ -576,27 +576,27 @@ export function QuestionDialog({
 
             {/* ─── 3. ALT KONTROL & GEZİNTİ BARI (SmartboardTopluTestPage) ─── */}
             <footer className={cn(
-                "px-6 py-4 flex items-center justify-between z-10 shrink-0 select-none border-t",
+                "px-3 sm:px-6 py-3 sm:py-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] flex items-center justify-between gap-2 z-10 shrink-0 select-none border-t",
                 presenterTheme === 'light' ? "border-slate-200 bg-white" : "border-slate-800 bg-[#0b101b]"
             )}>
                 {/* Sol: Tema Değiştirici (Güneş / Ay) */}
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-2 sm:gap-3 shrink-0">
                     <button
                         onClick={() => setPresenterTheme(presenterTheme === 'light' ? 'dark' : 'light')}
                         className={cn(
-                            "w-12 h-12 md:w-14 md:h-14 rounded-2xl border-2 flex items-center justify-center transition-all shadow-sm active:scale-95 cursor-pointer",
+                            "w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-xl sm:rounded-2xl border-2 flex items-center justify-center transition-all shadow-sm active:scale-95 cursor-pointer",
                             presenterTheme === 'light'
                                 ? "bg-white border-slate-300 hover:border-slate-400 text-slate-800 hover:bg-slate-50"
                                 : "bg-slate-900 border-slate-700 text-white hover:bg-slate-800"
                         )}
                         title={presenterTheme === 'light' ? "Koyu Gece Teması" : "Beyaz Tahta Teması"}
                     >
-                        {presenterTheme === 'light' ? <Moon className="w-6 h-6 text-purple-600 shrink-0" /> : <Sun className="w-6 h-6 text-amber-500 shrink-0" />}
+                        {presenterTheme === 'light' ? <Moon className="w-5 h-5 sm:w-6 sm:h-6 text-purple-600 shrink-0" /> : <Sun className="w-5 h-5 sm:w-6 sm:h-6 text-amber-500 shrink-0" />}
                     </button>
                 </div>
 
                 {/* Orta: Soru Numarası VEYA Devam Et Butonu */}
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-2 sm:gap-4 min-w-0">
                     {isRevealed ? (
                         <Button
                             onClick={() => {
@@ -605,14 +605,14 @@ export function QuestionDialog({
                                     onClose();
                                 }
                             }}
-                            className="bg-indigo-600 hover:bg-indigo-500 text-white font-black rounded-2xl px-8 sm:px-12 h-12 sm:h-14 shadow-lg shadow-indigo-500/25 text-lg sm:text-xl active:scale-95 cursor-pointer flex items-center gap-2 animate-in zoom-in-95 duration-200"
+                            className="bg-indigo-600 hover:bg-indigo-500 text-white font-black rounded-2xl px-5 sm:px-12 h-11 sm:h-14 shadow-lg shadow-indigo-500/25 text-sm sm:text-xl active:scale-95 cursor-pointer flex items-center gap-2 animate-in zoom-in-95 duration-200"
                         >
                             <span>Devam Et</span>
-                            <ArrowRight className="w-5 h-5 sm:w-6 sm:h-6" />
+                            <ArrowRight className="w-4 h-4 sm:w-6 sm:h-6 shrink-0" />
                         </Button>
                     ) : (
                         <div className={cn(
-                            "text-2xl sm:text-3xl md:text-4xl font-black tracking-wider select-none",
+                            "text-lg sm:text-3xl md:text-4xl font-black tracking-wider select-none truncate",
                             presenterTheme === 'light' ? "text-slate-800" : "text-white"
                         )}>
                             SORU {number}
@@ -621,18 +621,18 @@ export function QuestionDialog({
                 </div>
 
                 {/* Sağ Butonlar: Ses & Tam Ekran (SmartboardTopluTestPage) */}
-                <div className="flex items-center gap-2 sm:gap-4">
+                <div className="flex items-center gap-1.5 sm:gap-4 shrink-0">
                     <button
                         onClick={() => setIsMuted(!isMuted)}
                         className={cn(
-                            "p-2.5 rounded-xl transition-all active:scale-95 cursor-pointer",
+                            "p-2 sm:p-2.5 rounded-xl transition-all active:scale-95 cursor-pointer",
                             presenterTheme === 'light' 
                                 ? "text-slate-700 hover:text-black hover:bg-slate-100" 
                                 : "text-slate-300 hover:text-white hover:bg-slate-800"
                         )}
                         title={isMuted ? "Sesi Aç" : "Sesi Kapat"}
                     >
-                        {isMuted ? <VolumeX className="w-7 h-7 md:w-8 md:h-8" /> : <Volume2 className="w-7 h-7 md:w-8 md:h-8" />}
+                        {isMuted ? <VolumeX className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8" /> : <Volume2 className="w-6 h-6 sm:w-7 sm:h-7 md:w-8 md:h-8" />}
                     </button>
 
                     <button

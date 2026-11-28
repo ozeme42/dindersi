@@ -458,12 +458,12 @@ export function PdfSlidePlayer({
                                         onClick={goToPrevPage}
                                         disabled={currentPage <= 1}
                                         className={cn(
-                                            "absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 w-12 h-20 md:w-16 md:h-28 rounded-2xl bg-black/40 hover:bg-black/80 text-white/70 hover:text-white border border-white/15 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer z-20 shadow-2xl",
+                                            "absolute left-1.5 sm:left-4 top-1/2 -translate-y-1/2 w-9 h-14 sm:w-12 sm:h-20 md:w-16 md:h-28 rounded-xl sm:rounded-2xl bg-black/40 hover:bg-black/80 text-white/70 hover:text-white border border-white/15 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer z-20 shadow-2xl",
                                             currentPage <= 1 ? "opacity-0 pointer-events-none" : "hover:scale-105 active:scale-95"
                                         )}
                                         title="Önceki Slayt (Sol Ok)"
                                     >
-                                        <ChevronLeft className="w-8 h-8 md:w-10 md:h-10 text-white drop-shadow-md" />
+                                        <ChevronLeft className="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 text-white drop-shadow-md" />
                                     </button>
 
                                     <button
@@ -471,12 +471,12 @@ export function PdfSlidePlayer({
                                         onClick={goToNextPage}
                                         disabled={currentPage >= numPages}
                                         className={cn(
-                                            "absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 w-12 h-20 md:w-16 md:h-28 rounded-2xl bg-black/40 hover:bg-black/80 text-white/70 hover:text-white border border-white/15 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer z-20 shadow-2xl",
+                                            "absolute right-1.5 sm:right-4 top-1/2 -translate-y-1/2 w-9 h-14 sm:w-12 sm:h-20 md:w-16 md:h-28 rounded-xl sm:rounded-2xl bg-black/40 hover:bg-black/80 text-white/70 hover:text-white border border-white/15 backdrop-blur-md flex items-center justify-center transition-all cursor-pointer z-20 shadow-2xl",
                                             currentPage >= numPages ? "opacity-0 pointer-events-none" : "hover:scale-105 active:scale-95"
                                         )}
                                         title="Sonraki Slayt (Sağ Ok veya Boşluk)"
                                     >
-                                        <ChevronRight className="w-8 h-8 md:w-10 md:h-10 text-white drop-shadow-md" />
+                                        <ChevronRight className="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 text-white drop-shadow-md" />
                                     </button>
                                 </>
                             )}
@@ -510,7 +510,7 @@ export function PdfSlidePlayer({
             {!isTrulyFullscreen && (
                 <div className="absolute top-3 left-3 right-3 sm:left-6 sm:right-6 z-30 flex items-center justify-between pointer-events-none animate-in fade-in duration-200">
                     {/* Sol Bilgi Kapsülü */}
-                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto max-w-[60%] sm:max-w-md">
+                    <div className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto max-w-[52%] sm:max-w-md min-w-0">
                         <span className="p-1 rounded-lg bg-rose-500/20 text-rose-400 border border-rose-500/30 flex-shrink-0">
                             <FileText className="w-3.5 h-3.5" />
                         </span>
@@ -632,10 +632,10 @@ export function PdfSlidePlayer({
                             <Layers className="w-5 h-5 transition-transform group-hover:scale-110" />
                         </button>
                     ) : (
-                        <div className="flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-2xl bg-slate-950/90 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.7)] select-none">
+                        <div className="flex items-center gap-1 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 rounded-2xl bg-slate-950/90 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.7)] select-none max-w-[calc(100vw-1rem)] overflow-x-auto no-scrollbar">
                             {/* Taşıma Tutamacı */}
                             <div 
-                                className="cursor-grab active:cursor-grabbing p-1 -ml-1 text-slate-400 hover:text-white transition-colors flex items-center justify-center touch-none"
+                                className="hidden sm:flex cursor-grab active:cursor-grabbing p-1 -ml-1 text-slate-400 hover:text-white transition-colors items-center justify-center touch-none shrink-0"
                                 title="Slayt çubuğunu ekranda istediğin yere sürükle"
                             >
                                 <GripHorizontal className="w-4 h-4" />
@@ -645,7 +645,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={goToFirstPage}
                                 disabled={currentPage <= 1}
-                                className="p-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer"
+                                className="hidden sm:flex p-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer shrink-0"
                                 title="İlk Slayt (Home)"
                             >
                                 <ChevronsLeft className="w-4 h-4" />
@@ -656,7 +656,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={goToPrevPage}
                                 disabled={currentPage <= 1}
-                                className="px-2.5 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer"
+                                className="px-2 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer shrink-0"
                                 title="Önceki Slayt (Sol Ok)"
                             >
                                 <ChevronLeft className="w-4 h-4" />
@@ -667,7 +667,7 @@ export function PdfSlidePlayer({
                             <button
                                 type="button"
                                 onClick={() => setShowThumbnails(true)}
-                                className="px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs md:text-sm shadow-lg shadow-rose-600/30 flex items-center gap-2 cursor-pointer transition-all hover:scale-105 active:scale-95"
+                                className="px-2.5 sm:px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs md:text-sm shadow-lg shadow-rose-600/30 flex items-center gap-1.5 sm:gap-2 cursor-pointer transition-all hover:scale-105 active:scale-95 shrink-0 whitespace-nowrap"
                                 title="Tüm Slaytları Görüntüle"
                             >
                                 <Grid className="w-3.5 h-3.5" />
@@ -679,7 +679,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={goToNextPage}
                                 disabled={currentPage >= numPages}
-                                className="px-2.5 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer"
+                                className="px-2 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer shrink-0"
                                 title="Sonraki Slayt (Sağ Ok veya Boşluk)"
                             >
                                 <span className="hidden sm:inline">Sonraki</span>
@@ -691,7 +691,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={goToLastPage}
                                 disabled={currentPage >= numPages}
-                                className="p-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer"
+                                className="hidden sm:flex p-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer shrink-0"
                                 title="Son Slayt (End)"
                             >
                                 <ChevronsRight className="w-4 h-4" />

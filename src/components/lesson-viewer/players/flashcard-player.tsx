@@ -237,10 +237,10 @@ export const FlashcardItem = ({
             return "text-2xl sm:text-3xl md:text-3xl";
         }
 
-        if (maxWordLen > 14 || totalLen > 24) return "text-xs xs:text-sm sm:text-base md:text-lg";
-        if (maxWordLen > 9 || totalLen > 16) return "text-sm xs:text-base sm:text-lg md:text-xl";
-        if (maxWordLen > 5 || totalLen > 10) return "text-base xs:text-lg sm:text-xl md:text-2xl";
-        return "text-lg xs:text-xl sm:text-2xl md:text-3xl";
+        if (maxWordLen > 14 || totalLen > 24) return "text-sm sm:text-base md:text-lg";
+        if (maxWordLen > 9 || totalLen > 16) return "text-base sm:text-lg md:text-xl";
+        if (maxWordLen > 5 || totalLen > 10) return "text-lg sm:text-xl md:text-2xl";
+        return "text-xl sm:text-2xl md:text-3xl";
     };
 
     const getDefFontSize = (defText: string) => {
@@ -275,12 +275,12 @@ export const FlashcardItem = ({
             return "text-xl sm:text-2xl md:text-3xl leading-relaxed";
         }
 
-        if (len > 500) return "text-[7px] xs:text-[7.5px] sm:text-[8.5px] md:text-[9.5px] leading-tight";
-        if (len > 350) return "text-[8px] xs:text-[8.5px] sm:text-[10px] md:text-[11px] leading-tight sm:leading-snug";
-        if (len > 220) return "text-[9px] xs:text-[10px] sm:text-[11px] md:text-xs leading-tight sm:leading-snug";
-        if (len > 130) return "text-[10.5px] xs:text-[11px] sm:text-xs md:text-sm leading-tight sm:leading-snug";
-        if (len > 70) return "text-xs xs:text-sm sm:text-base md:text-lg leading-snug";
-        return "text-sm xs:text-base sm:text-lg md:text-xl leading-relaxed";
+        if (len > 500) return "text-[9px] sm:text-[9.5px] leading-tight";
+        if (len > 350) return "text-[10px] sm:text-[10.5px] md:text-[11px] leading-tight sm:leading-snug";
+        if (len > 220) return "text-[11px] sm:text-xs leading-tight sm:leading-snug";
+        if (len > 130) return "text-xs md:text-sm leading-tight sm:leading-snug";
+        if (len > 70) return "text-sm sm:text-base md:text-lg leading-snug";
+        return "text-base sm:text-lg md:text-xl leading-relaxed";
     };
 
     const scaleStyles = {
@@ -347,7 +347,7 @@ export const FlashcardItem = ({
                             isSketchnote ? activeTheme.badge : "text-white bg-white/20 px-2 py-0.5 sm:px-3 sm:py-1 border border-white/30 backdrop-blur-md"
                         )}>
                             <Sparkles className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-amber-500" />
-                            <span className="hidden xs:inline">Kavram</span>
+                            <span className="hidden sm:inline">Kavram</span>
                         </div>
                     </div>
 
@@ -394,7 +394,7 @@ export const FlashcardItem = ({
                             isSketchnote ? activeTheme.badge : "text-white bg-white/20 px-2 py-0.5 sm:px-3 sm:py-1 border border-white/30 backdrop-blur-md"
                         )}>
                             <CheckCircle className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-emerald-600" />
-                            <span className="hidden xs:inline">Tanım</span>
+                            <span className="hidden sm:inline">Tanım</span>
                         </div>
                     </div>
 
@@ -445,7 +445,7 @@ export function FlashcardPlayer({
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightTheme = presentationTheme === 'clean-light';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
 
     const cardScale: 'xs' | 'sm' | 'md' | 'lg' | 'xl' = 
         (fontSizeScale === 'huge' || fontSizeScale === 'xl') ? 'xl' :
@@ -491,10 +491,10 @@ export function FlashcardPlayer({
             if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
             if (totalCards === 2) return "grid-cols-1 sm:grid-cols-2 max-w-4xl mx-auto w-full";
             if (totalCards === 3) return "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto w-full";
-            if (totalCards === 4) return "grid-cols-2 md:grid-cols-4 w-full";
-            if (totalCards === 5 || totalCards === 6) return "grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 w-full";
-            if (totalCards >= 7 && totalCards <= 8) return "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 w-full";
-            return "grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4";
+            if (totalCards === 4) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-4 w-full";
+            if (totalCards === 5 || totalCards === 6) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 w-full";
+            if (totalCards >= 7 && totalCards <= 8) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 w-full";
+            return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4";
         }
 
         if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
@@ -632,7 +632,7 @@ export function AnagramFlashcardPlayer({
 }) {
     const isTeacher = useTeacherMode();
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightTheme = presentationTheme === 'clean-light';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
 
     const cardScale: 'xs' | 'sm' | 'md' | 'lg' | 'xl' = 
         (fontSizeScale === 'huge' || fontSizeScale === 'xl') ? 'xl' :
@@ -709,10 +709,10 @@ export function AnagramFlashcardPlayer({
             return "text-2xl sm:text-3xl md:text-4xl";
         }
 
-        if (maxWordLen > 11 || totalLen > 18) return "text-xs xs:text-sm sm:text-base md:text-lg";
-        if (maxWordLen > 8 || totalLen > 13) return "text-sm xs:text-base sm:text-lg md:text-xl";
-        if (maxWordLen > 5 || totalLen > 8) return "text-base xs:text-lg sm:text-xl md:text-2xl";
-        return "text-lg xs:text-xl sm:text-2xl md:text-3xl";
+        if (maxWordLen > 11 || totalLen > 18) return "text-sm sm:text-base md:text-lg";
+        if (maxWordLen > 8 || totalLen > 13) return "text-base sm:text-lg md:text-xl";
+        if (maxWordLen > 5 || totalLen > 8) return "text-lg sm:text-xl md:text-2xl";
+        return "text-xl sm:text-2xl md:text-3xl";
     };
 
     const scaleStyles = {
@@ -748,10 +748,10 @@ export function AnagramFlashcardPlayer({
             if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
             if (totalCards === 2) return "grid-cols-1 sm:grid-cols-2 max-w-4xl mx-auto w-full";
             if (totalCards === 3) return "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto w-full";
-            if (totalCards === 4) return "grid-cols-2 md:grid-cols-4 w-full";
-            if (totalCards === 5 || totalCards === 6) return "grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 w-full";
-            if (totalCards >= 7 && totalCards <= 8) return "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 w-full";
-            return "grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4";
+            if (totalCards === 4) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-4 w-full";
+            if (totalCards === 5 || totalCards === 6) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 w-full";
+            if (totalCards >= 7 && totalCards <= 8) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 w-full";
+            return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4";
         }
 
         if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
@@ -887,7 +887,7 @@ export function AnagramFlashcardPlayer({
                                             isSketchnote ? theme.badge : "text-white bg-white/20 px-2 py-0.5 sm:px-3 sm:py-1 border border-white/30 backdrop-blur-md"
                                         )}>
                                             <Puzzle className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
-                                            <span className="hidden xs:inline">Anagram</span>
+                                            <span className="hidden sm:inline">Anagram</span>
                                         </div>
                                     </div>
 
@@ -941,7 +941,7 @@ export function AnagramFlashcardPlayer({
                                             isSketchnote ? theme.badge : "text-white bg-white/20 px-2 py-0.5 sm:px-3 sm:py-1 border border-white/30 backdrop-blur-md"
                                         )}>
                                             <CheckCircle className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-emerald-600" />
-                                            <span className="hidden xs:inline">Çözüm</span>
+                                            <span className="hidden sm:inline">Çözüm</span>
                                         </div>
                                     </div>
 

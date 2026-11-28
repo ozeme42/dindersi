@@ -113,7 +113,7 @@ function DersNotlariPage() {
     }, [activeCourseData]);
 
     return (
-        <div className="min-h-screen bg-[#050314] w-full pb-24 md:pb-12 pt-4 md:pt-6 relative overflow-hidden font-sans">
+        <div className="min-h-[100dvh] bg-[#050314] w-full pb-28 md:pb-12 pt-4 md:pt-6 relative overflow-hidden font-sans">
             {/* Ambient Background Glows */}
             <div className="fixed inset-0 pointer-events-none z-0">
                 <div className="absolute top-[-10%] left-[-10%] w-[600px] h-[600px] bg-indigo-600/15 rounded-full blur-[140px]" />
@@ -125,13 +125,13 @@ function DersNotlariPage() {
             <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
                 
                 {/* HERO BANNER */}
-                <div className="relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-white/[0.07] via-white/[0.03] to-transparent backdrop-blur-2xl p-6 md:p-8 mb-8 shadow-2xl">
+                <div className="relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-white/[0.07] via-white/[0.03] to-transparent backdrop-blur-2xl p-4 sm:p-6 md:p-8 mb-6 md:mb-8 shadow-2xl">
                     <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-indigo-400/50 to-transparent" />
                     
-                    <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-                        <div>
-                            <div className="flex items-center gap-2 mb-3">
-                                <Button asChild variant="ghost" size="sm" className="h-8 px-3 text-slate-400 hover:text-white hover:bg-white/10 rounded-xl group">
+                    <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5 sm:gap-6">
+                        <div className="min-w-0">
+                            <div className="flex flex-wrap items-center gap-2 mb-3">
+                                <Button asChild variant="ghost" size="sm" className="h-9 sm:h-8 px-2.5 sm:px-3 text-slate-400 hover:text-white hover:bg-white/10 rounded-xl group">
                                     <Link href="/student" className="flex items-center gap-1.5 text-xs font-bold">
                                         <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
                                         Öğrenci Paneli
@@ -141,11 +141,11 @@ function DersNotlariPage() {
                                 <span className="text-xs font-bold text-indigo-400 uppercase tracking-wider">Çalışma Panosu</span>
                             </div>
                             
-                            <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight flex items-center gap-3.5">
-                                <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-600 flex items-center justify-center shadow-lg shadow-indigo-500/25 shrink-0">
-                                    <BookOpen className="w-6 h-6 md:w-7 md:h-7 text-white" />
+                            <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-white tracking-tight flex items-center gap-3 sm:gap-3.5">
+                                <div className="w-11 h-11 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-600 flex items-center justify-center shadow-lg shadow-indigo-500/25 shrink-0">
+                                    <BookOpen className="w-5 h-5 md:w-7 md:h-7 text-white" />
                                 </div>
-                                <span>Ders <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-300 to-cyan-300">Notları</span></span>
+                                <span className="min-w-0 break-words">Ders <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-300 to-cyan-300">Notları</span></span>
                             </h1>
                             <p className="text-slate-300/80 text-sm md:text-base mt-2 max-w-xl leading-relaxed font-medium">
                                 Konu özetleri, kavram haritaları ve interaktif ders içerikleriyle sınava ve derslere eksiksiz hazırlan!
@@ -153,37 +153,37 @@ function DersNotlariPage() {
                         </div>
 
                         {/* Canlı İstatistik Çipleri */}
-                        <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
-                            <div className="flex-1 sm:flex-none bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-4 shadow-xl backdrop-blur-xl flex items-center gap-3.5 min-w-[140px]">
-                                <div className="w-11 h-11 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center shrink-0">
-                                    <BookOpen className="w-6 h-6 text-indigo-400" />
+                        <div className="grid grid-cols-3 sm:flex sm:flex-nowrap items-stretch sm:items-center gap-2 sm:gap-3 shrink-0 w-full lg:w-auto">
+                            <div className="bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-2.5 sm:p-4 shadow-xl backdrop-blur-xl flex flex-col sm:flex-row items-center sm:items-center text-center sm:text-left gap-1.5 sm:gap-3.5 min-w-0 sm:min-w-[140px]">
+                                <div className="w-8 h-8 sm:w-11 sm:h-11 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center shrink-0">
+                                    <BookOpen className="w-4 h-4 sm:w-6 sm:h-6 text-indigo-400" />
                                 </div>
-                                <div>
-                                    <span className="text-[10px] font-black uppercase tracking-wider text-slate-400 block">Ders Sayısı</span>
-                                    <span className="text-xl md:text-2xl font-black text-white font-mono leading-none">{courses.length}</span>
-                                    <span className="text-[10px] font-bold text-slate-400 ml-1">Ders</span>
-                                </div>
-                            </div>
-
-                            <div className="flex-1 sm:flex-none bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-4 shadow-xl backdrop-blur-xl flex items-center gap-3.5 min-w-[140px]">
-                                <div className="w-11 h-11 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
-                                    <Layers className="w-6 h-6 text-purple-400" />
-                                </div>
-                                <div>
-                                    <span className="text-[10px] font-black uppercase tracking-wider text-slate-400 block">Toplam Ünite</span>
-                                    <span className="text-xl md:text-2xl font-black text-white font-mono leading-none">{stats.totalUnits}</span>
-                                    <span className="text-[10px] font-bold text-slate-400 ml-1">Ünite</span>
+                                <div className="min-w-0">
+                                    <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-slate-400 block truncate">Ders</span>
+                                    <span className="text-lg sm:text-xl md:text-2xl font-black text-white font-mono leading-none">{courses.length}</span>
+                                    <span className="hidden sm:inline text-[10px] font-bold text-slate-400 ml-1">Ders</span>
                                 </div>
                             </div>
 
-                            <div className="flex-1 sm:flex-none bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-4 shadow-xl backdrop-blur-xl flex items-center gap-3.5 min-w-[140px]">
-                                <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0">
-                                    <FileText className="w-6 h-6 text-cyan-400" />
+                            <div className="bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-2.5 sm:p-4 shadow-xl backdrop-blur-xl flex flex-col sm:flex-row items-center sm:items-center text-center sm:text-left gap-1.5 sm:gap-3.5 min-w-0 sm:min-w-[140px]">
+                                <div className="w-8 h-8 sm:w-11 sm:h-11 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center shrink-0">
+                                    <Layers className="w-4 h-4 sm:w-6 sm:h-6 text-purple-400" />
                                 </div>
-                                <div>
-                                    <span className="text-[10px] font-black uppercase tracking-wider text-slate-400 block">Toplam Konu</span>
-                                    <span className="text-xl md:text-2xl font-black text-white font-mono leading-none">{stats.totalTopics}</span>
-                                    <span className="text-[10px] font-bold text-slate-400 ml-1">Konu</span>
+                                <div className="min-w-0">
+                                    <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-slate-400 block truncate">Ünite</span>
+                                    <span className="text-lg sm:text-xl md:text-2xl font-black text-white font-mono leading-none">{stats.totalUnits}</span>
+                                    <span className="hidden sm:inline text-[10px] font-bold text-slate-400 ml-1">Ünite</span>
+                                </div>
+                            </div>
+
+                            <div className="bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-2.5 sm:p-4 shadow-xl backdrop-blur-xl flex flex-col sm:flex-row items-center sm:items-center text-center sm:text-left gap-1.5 sm:gap-3.5 min-w-0 sm:min-w-[140px]">
+                                <div className="w-8 h-8 sm:w-11 sm:h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center shrink-0">
+                                    <FileText className="w-4 h-4 sm:w-6 sm:h-6 text-cyan-400" />
+                                </div>
+                                <div className="min-w-0">
+                                    <span className="text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-slate-400 block truncate">Konu</span>
+                                    <span className="text-lg sm:text-xl md:text-2xl font-black text-white font-mono leading-none">{stats.totalTopics}</span>
+                                    <span className="hidden sm:inline text-[10px] font-bold text-slate-400 ml-1">Konu</span>
                                 </div>
                             </div>
                         </div>
@@ -196,7 +196,7 @@ function DersNotlariPage() {
                 <>
                     {/* DERS SEÇİM TABS */}
                     {courses.length > 1 && (
-                        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar mb-8 pb-1">
+                        <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 sm:overflow-x-auto no-scrollbar mb-6 sm:mb-8 py-1.5 px-1">
                             {courses.map((course) => {
                                 const isCourseActive = activeCourseId === course.id;
                                 const { short, full } = getCourseDisplayInfo(course.title);
@@ -205,9 +205,9 @@ function DersNotlariPage() {
                                         key={course.id} 
                                         onClick={() => setActiveCourseId(course.id)} 
                                         className={cn(
-                                            "flex items-center gap-2 px-5 py-3 rounded-2xl font-black text-xs md:text-sm transition-all duration-300 focus-visible:outline-none shrink-0 shadow-lg", 
+                                            "flex items-center gap-2 px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-2xl font-black text-xs md:text-sm transition-all duration-300 focus-visible:outline-none sm:shrink-0 shadow-lg text-left", 
                                             isCourseActive 
-                                                ? "bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-[0_0_20px_rgba(99,102,241,0.35)] scale-105 border border-indigo-400/50" 
+                                                ? "bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-[0_0_20px_rgba(99,102,241,0.35)] sm:scale-105 border border-indigo-400/50" 
                                                 : "bg-[#0e0c26]/80 text-slate-400 hover:bg-white/10 hover:text-white border border-white/10"
                                         )}
                                     >
@@ -258,11 +258,11 @@ function DersNotlariPage() {
                                                     "group/card flex items-center justify-between p-3.5 md:p-4 rounded-2xl bg-cyan-950/40 transition-all duration-300 shadow-md focus-visible:outline-none focus-visible:ring-2 border border-cyan-500/30 hover:bg-cyan-900/50 hover:border-cyan-400/60 hover:-translate-y-0.5 backdrop-blur-sm"
                                                 )}
                                             >
-                                                <div className="flex-1 pr-3 flex items-center gap-3">
+                                                <div className="flex-1 min-w-0 pr-3 flex items-center gap-3">
                                                     <div className="w-10 h-10 rounded-xl bg-cyan-950/60 border border-cyan-500/40 flex items-center justify-center shrink-0 shadow-inner">
                                                         <BookOpen className="w-5 h-5 text-cyan-400" />
                                                     </div>
-                                                    <h4 className="text-xs md:text-sm font-black leading-tight transition-colors text-cyan-200 group-hover/card:text-white uppercase tracking-wider">
+                                                    <h4 className="text-xs md:text-sm font-black leading-tight transition-colors text-cyan-200 group-hover/card:text-white uppercase tracking-wider break-words min-w-0">
                                                         Ünite Özeti
                                                     </h4>
                                                 </div>
@@ -282,11 +282,11 @@ function DersNotlariPage() {
                                                         "hover:shadow-md hover:-translate-y-0.5 backdrop-blur-sm", theme.topicHoverBg, theme.topicHoverBorder
                                                     )}
                                                 >
-                                                    <div className="flex-1 pr-3 flex items-center gap-3">
+                                                    <div className="flex-1 min-w-0 pr-3 flex items-center gap-3">
                                                         <div className="w-10 h-10 rounded-xl bg-black/40 border border-white/10 flex items-center justify-center shrink-0">
                                                             <Layers className={cn("w-5 h-5", theme.topicText)} />
                                                         </div>
-                                                        <h4 className={cn("text-xs md:text-sm font-bold leading-tight transition-colors text-slate-200 group-hover/card:text-white")}>
+                                                        <h4 className={cn("text-xs md:text-sm font-bold leading-tight transition-colors text-slate-200 group-hover/card:text-white break-words min-w-0")}>
                                                             {topic.title}
                                                         </h4>
                                                     </div>

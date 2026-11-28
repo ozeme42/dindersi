@@ -62,7 +62,7 @@ export function PresentationRemoteModal({
     onStartTimer,
     presentationTheme = 'sketchnote'
 }: PresentationRemoteModalProps) {
-    const isLightUi = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+    const isLightUi = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
     const { toast } = useToast();
     const [sessionCode, setSessionCode] = useState<string>('');
     const [qrDataUrl, setQrDataUrl] = useState<string>('');

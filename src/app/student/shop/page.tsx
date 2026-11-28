@@ -250,7 +250,7 @@ export default function ShopPage() {
     }
 
     return (
-        <div className="min-h-screen bg-[#050314] pb-24 md:pb-12 text-slate-100 relative overflow-hidden font-sans">
+        <div className="min-h-[100dvh] bg-[#050314] pb-28 md:pb-12 text-slate-100 relative overflow-x-hidden font-sans">
             
             {/* Cosmic Ambient Effects */}
             <div className="fixed inset-0 pointer-events-none z-0">
@@ -263,13 +263,13 @@ export default function ShopPage() {
             <div className="relative z-10 max-w-7xl mx-auto p-4 sm:p-6 md:p-8">
                 
                 {/* HERO BANNER & STATS */}
-                <div className="relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-white/[0.07] via-white/[0.03] to-transparent backdrop-blur-2xl p-6 md:p-8 mb-8 shadow-2xl">
+                <div className="relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-white/[0.07] via-white/[0.03] to-transparent backdrop-blur-2xl p-4 sm:p-6 md:p-8 mb-6 sm:mb-8 shadow-2xl">
                     <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent" />
                     
-                    <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-                        <div>
-                            <div className="flex items-center gap-2 mb-3">
-                                <Button asChild variant="ghost" size="sm" className="h-8 px-3 text-slate-400 hover:text-white hover:bg-white/10 rounded-xl group">
+                    <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5 sm:gap-6">
+                        <div className="min-w-0">
+                            <div className="flex flex-wrap items-center gap-2 mb-3">
+                                <Button asChild variant="ghost" size="sm" className="h-9 sm:h-8 px-2.5 sm:px-3 text-slate-400 hover:text-white hover:bg-white/10 rounded-xl group">
                                     <Link href="/student" className="flex items-center gap-1.5 text-xs font-bold">
                                         <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
                                         Öğrenci Paneli
@@ -279,11 +279,11 @@ export default function ShopPage() {
                                 <span className="text-xs font-bold text-cyan-400 uppercase tracking-wider">Kozmik Mağaza</span>
                             </div>
                             
-                            <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight flex items-center gap-3.5">
-                                <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/25 shrink-0">
-                                    <ShoppingCart className="w-6 h-6 md:w-7 md:h-7 text-white" />
+                            <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-white tracking-tight flex items-center gap-3 sm:gap-3.5">
+                                <div className="w-11 h-11 md:w-14 md:h-14 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/25 shrink-0">
+                                    <ShoppingCart className="w-5 h-5 md:w-7 md:h-7 text-white" />
                                 </div>
-                                <span>Kozmik <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-indigo-400">Market</span></span>
+                                <span className="min-w-0 break-words">Kozmik <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-indigo-400">Market</span></span>
                             </h1>
                             <p className="text-slate-300/80 text-sm md:text-base mt-2 max-w-xl leading-relaxed font-medium">
                                 Kazandığın puanlarla benzersiz avatar çerçeveleri ve rozetler kuşan, profilinle sınıfta ve liderlik tablosunda fark yarat!
@@ -291,21 +291,21 @@ export default function ShopPage() {
                         </div>
 
                         {/* Canlı İstatistikler & Kullanıcı Kartı */}
-                        <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
+                        <div className="flex flex-col sm:flex-row sm:flex-nowrap items-stretch sm:items-center gap-3 shrink-0">
                             {/* Bakiye Kartı */}
-                            <div className="flex-1 sm:flex-none bg-[#0e0c26]/90 border border-yellow-500/30 rounded-2xl p-4 shadow-xl backdrop-blur-xl flex items-center gap-3.5 min-w-[170px]">
-                                <div className="w-11 h-11 rounded-xl bg-yellow-500/10 border border-yellow-500/30 flex items-center justify-center shrink-0">
-                                    <Gem className="w-6 h-6 text-yellow-400 fill-yellow-400 animate-pulse" />
+                            <div className="flex-1 sm:flex-none bg-[#0e0c26]/90 border border-yellow-500/30 rounded-2xl p-3.5 sm:p-4 shadow-xl backdrop-blur-xl flex items-center gap-3 sm:gap-3.5 min-w-0 sm:min-w-[170px]">
+                                <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-yellow-500/10 border border-yellow-500/30 flex items-center justify-center shrink-0">
+                                    <Gem className="w-5 h-5 sm:w-6 sm:h-6 text-yellow-400 fill-yellow-400 animate-pulse" />
                                 </div>
-                                <div>
+                                <div className="min-w-0">
                                     <span className="text-[10px] font-black uppercase tracking-wider text-yellow-400/90 block">Kullanılabilir Bakiye</span>
-                                    <span className="text-xl md:text-2xl font-black text-white font-mono leading-none">{(user.score || 0).toLocaleString()}</span>
+                                    <span className="text-lg sm:text-xl md:text-2xl font-black text-white font-mono leading-none">{(user.score || 0).toLocaleString()}</span>
                                     <span className="text-[10px] font-bold text-yellow-300 ml-1">XP</span>
                                 </div>
                             </div>
 
                             {/* Profil Kartı */}
-                            <div className="flex-1 sm:flex-none bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-3.5 shadow-xl backdrop-blur-xl flex items-center gap-3 min-w-[200px]">
+                            <div className="flex-1 sm:flex-none bg-[#0e0c26]/90 border border-white/10 rounded-2xl p-3.5 shadow-xl backdrop-blur-xl flex items-center gap-3 min-w-0 sm:min-w-[200px]">
                                 <div className="relative shrink-0">
                                     <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 to-violet-500 rounded-full blur opacity-60" />
                                     <UserAvatar user={user} className="w-12 h-12 border-2 border-slate-800 relative z-10" />
@@ -327,25 +327,25 @@ export default function ShopPage() {
                 
                 {/* SEKME SEÇİCİ VE ÜRÜN IZGARASI */}
                 <Tabs defaultValue="frames" className="w-full">
-                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
-                        <TabsList className="bg-[#0e0c26]/90 border border-white/10 p-1.5 rounded-2xl h-auto inline-flex shadow-xl backdrop-blur-xl self-start">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6 sm:mb-8">
+                        <TabsList className="bg-[#0e0c26]/90 border border-white/10 p-1.5 rounded-2xl h-auto grid grid-cols-2 sm:inline-flex w-full sm:w-auto shadow-xl backdrop-blur-xl">
                             <TabsTrigger 
                                 value="frames" 
-                                className="data-[state=active]:bg-cyan-500 data-[state=active]:text-white data-[state=active]:shadow-[0_0_20px_rgba(6,182,212,0.4)] text-slate-400 px-6 py-3 rounded-xl transition-all font-black text-sm flex items-center gap-2.5"
+                                className="data-[state=active]:bg-cyan-500 data-[state=active]:text-white data-[state=active]:shadow-[0_0_20px_rgba(6,182,212,0.4)] text-slate-400 px-3 sm:px-6 py-2.5 sm:py-3 rounded-xl transition-all font-black text-xs sm:text-sm flex items-center justify-center gap-1.5 sm:gap-2.5 min-w-0"
                             >
-                                <Frame className="w-4 h-4" /> 
-                                <span>Çerçeveler</span>
-                                <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/15 ml-1">
+                                <Frame className="w-4 h-4 shrink-0" /> 
+                                <span className="truncate">Çerçeveler</span>
+                                <span className="text-[10px] px-1.5 sm:px-2 py-0.5 rounded-full bg-white/15 shrink-0">
                                     {SHOP_ITEMS.filter(i => i.type === 'avatarFrame').length}
                                 </span>
                             </TabsTrigger>
                             <TabsTrigger 
                                 value="badges" 
-                                className="data-[state=active]:bg-violet-600 data-[state=active]:text-white data-[state=active]:shadow-[0_0_20px_rgba(139,92,246,0.4)] text-slate-400 px-6 py-3 rounded-xl transition-all font-black text-sm flex items-center gap-2.5"
+                                className="data-[state=active]:bg-violet-600 data-[state=active]:text-white data-[state=active]:shadow-[0_0_20px_rgba(139,92,246,0.4)] text-slate-400 px-3 sm:px-6 py-2.5 sm:py-3 rounded-xl transition-all font-black text-xs sm:text-sm flex items-center justify-center gap-1.5 sm:gap-2.5 min-w-0"
                             >
-                                <Award className="w-4 h-4" /> 
-                                <span>Rozetler</span>
-                                <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/15 ml-1">
+                                <Award className="w-4 h-4 shrink-0" /> 
+                                <span className="truncate">Rozetler</span>
+                                <span className="text-[10px] px-1.5 sm:px-2 py-0.5 rounded-full bg-white/15 shrink-0">
                                     {SHOP_ITEMS.filter(i => i.type === 'avatarBadge').length}
                                 </span>
                             </TabsTrigger>

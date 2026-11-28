@@ -561,7 +561,7 @@ export default function ElifbaPortalPage() {
 
     return (
         <div className={cn(
-            "min-h-screen flex flex-col transition-colors duration-300",
+            "min-h-[100dvh] flex flex-col transition-colors duration-300 overflow-x-hidden",
             ambianceTheme === 'dark' 
                 ? "bg-gradient-to-b from-[#0b1220] via-[#101b30] to-[#090e18] text-slate-100" 
                 : "bg-gradient-to-b from-slate-100 via-amber-50/40 to-sky-50/50 text-slate-800"
@@ -569,16 +569,16 @@ export default function ElifbaPortalPage() {
             
             {/* ÜST BAŞLIK BAR */}
             <header className={cn(
-                "sticky top-0 z-40 backdrop-blur-xl border-b px-4 sm:px-8 py-3 transition-colors",
+                "sticky top-0 z-40 backdrop-blur-xl border-b px-3 sm:px-8 py-3 transition-colors",
                 ambianceTheme === 'dark' 
                     ? "bg-[#0b1220]/90 border-white/10" 
                     : "bg-white/90 border-slate-200 shadow-sm"
             )}>
-                <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+                <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                     
                     {/* Sol: Geri & Başlık */}
-                    <div className="flex items-center gap-3">
-                        <Link href="/">
+                    <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                        <Link href="/" className="shrink-0">
                             <Button variant="ghost" size="icon" className={cn(
                                 "h-9 w-9 rounded-xl border transition-colors",
                                 ambianceTheme === 'dark' ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-300 hover:bg-slate-100 text-slate-700"
@@ -587,21 +587,21 @@ export default function ElifbaPortalPage() {
                             </Button>
                         </Link>
 
-                        <div className="flex flex-col">
-                            <div className="flex items-center gap-2">
+                        <div className="flex flex-col min-w-0">
+                            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                                 <span className={cn(
-                                    "font-black text-lg md:text-xl tracking-tight text-transparent bg-clip-text",
+                                    "font-black text-base sm:text-lg md:text-xl tracking-tight text-transparent bg-clip-text",
                                     ambianceTheme === 'dark'
                                         ? "bg-gradient-to-r from-amber-300 via-emerald-300 to-cyan-400"
                                         : "bg-gradient-to-r from-teal-700 via-emerald-600 to-blue-700"
                                 )}>
                                     İnteraktif Elifba & Dualar
                                 </span>
-                                <Badge className="bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 border-emerald-500/30 text-[10px] font-black px-2 py-0.5">
+                                <Badge className="bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 border-emerald-500/30 text-[10px] font-black px-2 py-0.5 shrink-0">
                                     36 Ünite
                                 </Badge>
                             </div>
-                            <span className="text-xs text-slate-400 dark:text-slate-400">
+                            <span className="text-[11px] sm:text-xs text-slate-400 dark:text-slate-400">
                                 Akıllı Tahta Uyumlu • Renkli Sesli Kur'an Öğrenimi
                             </span>
                         </div>
@@ -609,57 +609,57 @@ export default function ElifbaPortalPage() {
 
                     {/* Orta: Ana Sekmeler */}
                     <div className={cn(
-                        "flex items-center p-1 rounded-2xl border shadow-inner transition-colors",
+                        "flex flex-wrap items-center justify-center gap-1 p-1 rounded-2xl border shadow-inner transition-colors w-full sm:w-auto max-w-full",
                         ambianceTheme === 'dark' ? "bg-slate-900/90 border-white/10" : "bg-slate-200/80 border-slate-300"
                     )}>
                         <button
                             type="button"
                             onClick={() => handleTabChange('cuz')}
                             className={cn(
-                                "px-3.5 sm:px-4 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-2 cursor-pointer",
+                                "px-2.5 sm:px-4 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 sm:gap-2 cursor-pointer",
                                 activeTab === 'cuz'
                                     ? "bg-gradient-to-r from-teal-600 to-emerald-600 text-white shadow-lg shadow-emerald-950/40"
                                     : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
                             )}
                         >
-                            <BookOpen className="w-3.5 h-3.5" /> Elifba Cüzü (28 Ders)
+                            <BookOpen className="w-3.5 h-3.5 shrink-0" /> Elifba Cüzü (28 Ders)
                         </button>
                         <button
                             type="button"
                             onClick={() => handleTabChange('dua')}
                             className={cn(
-                                "px-3.5 sm:px-4 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-2 cursor-pointer",
+                                "px-2.5 sm:px-4 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 sm:gap-2 cursor-pointer",
                                 activeTab === 'dua'
                                     ? "bg-gradient-to-r from-rose-600 to-pink-600 text-white shadow-lg shadow-rose-950/40"
                                     : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
                             )}
                         >
-                            <Sparkles className="w-3.5 h-3.5" /> Namaz Duaları (8 Dua)
+                            <Sparkles className="w-3.5 h-3.5 shrink-0" /> Namaz Duaları (8 Dua)
                         </button>
                         <button
                             type="button"
                             onClick={() => handleTabChange('classic')}
                             className={cn(
-                                "px-3 sm:px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer",
+                                "px-2.5 sm:px-3.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer",
                                 activeTab === 'classic'
                                     ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-indigo-950/40"
                                     : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
                             )}
                             title="Orijinal Web Sürümü"
                         >
-                            <ExternalLink className="w-3 h-3" /> Klasik Sürüm
+                            <ExternalLink className="w-3 h-3 shrink-0" /> Klasik Sürüm
                         </button>
                     </div>
 
                     {/* Sağ: Tema Değiştirici & Öğretmen Takip */}
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 w-full lg:w-auto max-w-full">
                         {/* Aydınlık / Koyu Zemin Ambiansı */}
                         <Button
                             variant="ghost"
                             size="icon"
                             onClick={() => setAmbianceTheme(prev => prev === 'dark' ? 'light' : 'dark')}
                             className={cn(
-                                "h-9 w-9 rounded-xl border transition-colors",
+                                "h-9 w-9 rounded-xl border transition-colors shrink-0",
                                 ambianceTheme === 'dark' ? "border-white/10 hover:bg-white/10 text-amber-300" : "border-slate-300 hover:bg-slate-200 text-slate-700"
                             )}
                             title={ambianceTheme === 'dark' ? "Aydınlık Sınıf Temasına Geç" : "Koyu Akıllı Tahta Temasına Geç"}
@@ -671,7 +671,7 @@ export default function ElifbaPortalPage() {
                         <Link href="/elifba/macera">
                             <Button 
                                 size="sm" 
-                                className="bg-gradient-to-r from-amber-400 via-orange-400 to-amber-500 hover:from-amber-300 hover:to-orange-300 text-slate-950 font-black h-9 px-3.5 rounded-xl text-xs shadow-md shadow-orange-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95"
+                                className="bg-gradient-to-r from-amber-400 via-orange-400 to-amber-500 hover:from-amber-300 hover:to-orange-300 text-slate-950 font-black h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md shadow-orange-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95 whitespace-normal"
                                 title="Büyük Elifba Macerası: 19 Aşamalı Harita Yolculuğu ve Rozetler"
                             >
                                 <span>🗺️ Büyük Elifba Macerası</span>
@@ -682,10 +682,10 @@ export default function ElifbaPortalPage() {
                         <Button 
                             size="sm" 
                             onClick={() => setIsPracticeOpen(true)}
-                            className="bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 hover:from-emerald-400 hover:to-indigo-500 text-white font-black h-9 px-3.5 rounded-xl text-xs shadow-md shadow-emerald-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95"
+                            className="bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 hover:from-emerald-400 hover:to-indigo-500 text-white font-black h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md shadow-emerald-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95 whitespace-normal"
                             title="Bu adımı interaktif egzersiz ve oyunla çalış, sınıfta okumaya hazırlan"
                         >
-                            <Gamepad2 className="w-4 h-4 text-amber-300" />
+                            <Gamepad2 className="w-4 h-4 text-amber-300 shrink-0" />
                             <span>Oyunla Çalış &amp; Pekiştir</span>
                         </Button>
 
@@ -693,16 +693,16 @@ export default function ElifbaPortalPage() {
                         <Button 
                             size="sm" 
                             onClick={() => setIsWorksheetPrintOpen(true)}
-                            className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black h-9 px-3.5 rounded-xl text-xs shadow-md shadow-amber-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95"
+                            className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md shadow-amber-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95 whitespace-normal"
                             title="Bu adımı veya çoklu adımları A4 çalışma yaprağı olarak yazdır"
                         >
-                            <Printer className="w-4 h-4" />
+                            <Printer className="w-4 h-4 shrink-0" />
                             <span>Çalışma Kağıdı Yazdır</span>
                         </Button>
 
                         <Link href="/teacher/quran-tracker">
-                            <Button size="sm" className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold h-9 px-3.5 rounded-xl text-xs shadow-md">
-                                <GraduationCap className="w-4 h-4 mr-1.5" />
+                            <Button size="sm" className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md whitespace-normal">
+                                <GraduationCap className="w-4 h-4 mr-1.5 shrink-0" />
                                 Öğretmen Takip Tablosu
                             </Button>
                         </Link>

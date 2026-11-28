@@ -372,9 +372,9 @@ function DersNotlariDisplayPage() {
 
     if (error || !content) {
          return (
-            <div className="min-h-screen bg-slate-950 flex flex-col items-center justify-center p-8 text-center">
-                <div className="bg-slate-900/50 p-8 rounded-3xl border border-red-500/20 max-w-md w-full backdrop-blur-sm">
-                    <p className="text-red-400 mb-6 font-medium text-lg">{error || "Bu konu için içerik bulunmuyor."}</p>
+            <div className="min-h-[100dvh] bg-slate-950 flex flex-col items-center justify-center p-4 sm:p-8 text-center">
+                <div className="bg-slate-900/50 p-5 sm:p-8 rounded-3xl border border-red-500/20 max-w-md w-full backdrop-blur-sm">
+                    <p className="text-red-400 mb-6 font-medium text-base sm:text-lg break-words">{error || "Bu konu için içerik bulunmuyor."}</p>
                     <Button asChild className="bg-white/10 hover:bg-white/20 text-white border border-white/10 w-full">
                         <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4"/> Geri Dön</Link>
                     </Button>
@@ -395,8 +395,8 @@ function DersNotlariDisplayPage() {
         <div 
             ref={mainContentRef} 
             className={cn(
-                "w-full min-h-screen bg-slate-950 flex flex-col relative overflow-hidden transition-all", 
-                !isFullscreen ? "pb-24 md:pb-8" : "pb-0"
+                "w-full min-h-[100dvh] bg-slate-950 flex flex-col relative overflow-x-hidden transition-all", 
+                !isFullscreen ? "pb-28 md:pb-8" : "pb-0"
             )}
         >
              {!isFullscreen && (
@@ -408,24 +408,24 @@ function DersNotlariDisplayPage() {
 
             <div className={cn(
                 "sticky top-0 z-30 w-full border-b border-white/10 bg-slate-950/80 backdrop-blur-xl transition-all shadow-md",
-                !isFullscreen && "pt-4"
+                !isFullscreen && "pt-3 sm:pt-4"
             )}>
-                 <div className="container mx-auto px-4 pb-4">
-                    <div className="flex items-center justify-between gap-4">
-                        <div className="flex items-center gap-3 overflow-hidden">
+                 <div className="max-w-7xl mx-auto px-3 sm:px-6 pb-3 sm:pb-4">
+                    <div className="flex items-center justify-between gap-2 sm:gap-4">
+                        <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 overflow-hidden">
                             {!isFullscreen && (
-                                <Button asChild size="sm" className="shrink-0 bg-white/10 text-white hover:bg-white/20 font-extrabold rounded-xl h-10 px-4 transition-all">
+                                <Button asChild size="sm" className="shrink-0 bg-white/10 text-white hover:bg-white/20 font-extrabold rounded-xl h-10 px-3 sm:px-4 transition-all">
                                     <Link href={backUrl} className="flex items-center gap-2">
                                         <ArrowLeft className="h-5 w-5 stroke-[2px]"/>
                                         <span className="hidden sm:inline">Geri</span>
                                     </Link>
                                 </Button>
                             )}
-                            <h1 className="text-lg md:text-xl font-black text-white truncate drop-shadow-md tracking-wide">
+                            <h1 className="text-base sm:text-lg md:text-xl font-black text-white truncate drop-shadow-md tracking-wide min-w-0">
                                 {content?.title || 'Ders Notu'}
                             </h1>
                         </div>
-                        <div className="flex items-center gap-2">
+                        <div className="flex items-center gap-2 shrink-0">
                             <div className="[&_button]:!bg-white/10 [&_button]:!text-white [&_button]:!border [&_button]:!border-white/20 [&_button]:!h-10 [&_button]:!w-10 [&_button]:!rounded-xl [&_button:hover]:!bg-white/20">
                                 <FullscreenToggle elementRef={mainContentRef} />
                             </div>
@@ -435,27 +435,27 @@ function DersNotlariDisplayPage() {
             </div>
             
             <main className={cn(
-                "flex-grow flex flex-col min-h-0 relative z-10 transition-all duration-300",
-                !isFullscreen ? "container mx-auto px-4 pt-6" : "p-0"
+                "flex-grow flex flex-col min-h-0 relative z-10 transition-all duration-300 w-full",
+                !isFullscreen ? "max-w-7xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6" : "p-0"
             )}>
                 <Tabs defaultValue={defaultTab} className="w-full h-full flex flex-col items-center">
-                    <div className="flex justify-center mb-6 w-full px-2">
-                        <TabsList className="flex flex-wrap w-full max-w-2xl bg-slate-900/80 border border-white/20 p-1.5 rounded-[2rem] h-auto min-h-[4rem] shadow-2xl backdrop-blur-xl gap-1">
+                    <div className="flex justify-center mb-4 sm:mb-6 w-full">
+                        <TabsList className="flex flex-wrap w-full max-w-2xl bg-slate-900/80 border border-white/20 p-1.5 rounded-2xl sm:rounded-[2rem] h-auto min-h-[3.25rem] sm:min-h-[4rem] shadow-2xl backdrop-blur-xl gap-1">
                             {hasOzet && (
-                                <TabsTrigger value="ozet" className="flex-1 rounded-full text-sm md:text-base font-bold data-[state=active]:bg-cyan-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[3rem]">
-                                    <LayoutTemplate className="w-4 h-4 md:w-5 md:h-5 mr-2" />
+                                <TabsTrigger value="ozet" className="flex-1 rounded-full text-xs sm:text-sm md:text-base font-bold data-[state=active]:bg-cyan-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[2.75rem] sm:min-h-[3rem] px-2.5 sm:px-4">
+                                    <LayoutTemplate className="w-4 h-4 md:w-5 md:h-5 mr-1.5 sm:mr-2 shrink-0" />
                                     <span>Özet</span>
                                 </TabsTrigger>
                             )}
                             {hasKavramlar && (
-                                <TabsTrigger value="kavramlar" className="flex-1 rounded-full text-sm md:text-base font-bold data-[state=active]:bg-indigo-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[3rem]">
-                                    <BookOpen className="w-4 h-4 md:w-5 md:h-5 mr-2" />
+                                <TabsTrigger value="kavramlar" className="flex-1 rounded-full text-xs sm:text-sm md:text-base font-bold data-[state=active]:bg-indigo-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[2.75rem] sm:min-h-[3rem] px-2.5 sm:px-4">
+                                    <BookOpen className="w-4 h-4 md:w-5 md:h-5 mr-1.5 sm:mr-2 shrink-0" />
                                     <span>Kavramlar</span>
                                 </TabsTrigger>
                             )}
                             {hasNotlar && (
-                                <TabsTrigger value="notlar" className="flex-1 rounded-full text-sm md:text-base font-bold data-[state=active]:bg-amber-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[3rem]">
-                                    <StickyNote className="w-4 h-4 md:w-5 md:h-5 mr-2" />
+                                <TabsTrigger value="notlar" className="flex-1 rounded-full text-xs sm:text-sm md:text-base font-bold data-[state=active]:bg-amber-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[2.75rem] sm:min-h-[3rem] px-2.5 sm:px-4">
+                                    <StickyNote className="w-4 h-4 md:w-5 md:h-5 mr-1.5 sm:mr-2 shrink-0" />
                                     <span>Notlar</span>
                                 </TabsTrigger>
                             )}
@@ -468,18 +468,18 @@ function DersNotlariDisplayPage() {
                                 ref={ozetContainerRef} 
                                 className={cn(
                                     "flex flex-col flex-grow transition-all duration-300",
-                                    isFullscreen ? "fixed inset-0 z-[100] bg-slate-950 p-4" : "w-full"
+                                    isFullscreen ? "fixed inset-0 z-[100] bg-slate-950 p-3 sm:p-4" : "w-full"
                                 )}
                             >
-                                <div className={cn("flex justify-between mb-2 w-full mx-auto px-2", !isFullscreen ? "max-w-[98%]" : "")}>
-                                    <div className="text-cyan-400 font-black text-sm flex items-center">
-                                        <LayoutTemplate className="w-4 h-4 mr-1.5" />
+                                <div className={cn("flex flex-wrap items-center justify-between gap-2 mb-2 w-full mx-auto px-1 sm:px-2", !isFullscreen ? "max-w-[98%]" : "")}>
+                                    <div className="text-cyan-400 font-black text-xs sm:text-sm flex items-center">
+                                        <LayoutTemplate className="w-4 h-4 mr-1.5 shrink-0" />
                                         Etkileşimli Özet
                                     </div>
                                     <div className="flex items-center gap-2">
                                         <div className="flex items-center bg-slate-800/80 rounded-lg p-1 border border-white/10">
                                             <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.max(0.5, z - 0.1))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md"><Minus className="h-4 w-4"/></Button>
-                                            <span className="text-[10px] font-bold text-slate-300 w-10 text-center">ZOOM</span>
+                                            <span className="hidden sm:inline text-[10px] font-bold text-slate-300 w-10 text-center">ZOOM</span>
                                             <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.min(2.5, z + 0.1))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md"><Plus className="h-4 w-4"/></Button>
                                         </div>
                                         <div className="[&_button]:!bg-cyan-600 [&_button]:!text-white [&_button]:!border [&_button]:!border-cyan-400 [&_button]:!h-10 [&_button]:!px-3 [&_button]:!w-auto [&_button]:!rounded-lg [&_button:hover]:!bg-cyan-500 shadow-lg">
@@ -489,10 +489,10 @@ function DersNotlariDisplayPage() {
                                 </div>
                                 <div className={cn(
                                     "mx-auto flex-grow flex flex-col bg-white overflow-hidden",
-                                    !isFullscreen ? "w-full max-w-[98%] rounded-2xl border-4 border-slate-700 shadow-2xl mb-12 min-h-[75vh]" : "w-full h-full rounded-xl border-0 shadow-none"
+                                    !isFullscreen ? "w-full max-w-[98%] rounded-2xl border-2 sm:border-4 border-slate-700 shadow-2xl mb-6 sm:mb-12 min-h-[65dvh] sm:min-h-[75vh]" : "w-full h-full rounded-xl border-0 shadow-none"
                                 )}>
                                     <iframe
-                                        srcDoc={content.htmlContent + `<style>body { zoom: ${zoomLevel}; transform-origin: top center; padding: 20px; font-family: sans-serif; }</style>`}
+                                        srcDoc={content.htmlContent + `<style>* { box-sizing: border-box !important; } html, body { max-width: 100% !important; width: 100% !important; overflow-x: hidden !important; margin: 0 !important; } body { zoom: ${zoomLevel}; transform-origin: top center; padding: 12px !important; font-family: sans-serif; overflow-wrap: break-word; } img, video, svg, canvas, iframe { max-width: 100% !important; height: auto !important; } table { display: block; overflow-x: auto; max-width: 100% !important; } @media (max-width: 639px) { [style*="width:"] { max-width: 100% !important; } h1 { font-size: clamp(1.15rem, 5.2vw, 1.75rem) !important; } h2 { font-size: clamp(1.05rem, 4.5vw, 1.45rem) !important; } } @media (min-width: 640px) { body { padding: 20px !important; } }</style>`}
                                         className="w-full h-full flex-grow border-0 bg-white"
                                         title={content.title}
                                         sandbox="allow-scripts allow-same-origin"
@@ -515,21 +515,21 @@ function DersNotlariDisplayPage() {
 
                     {hasNotlar && (
                         <TabsContent value="notlar" className="w-full mt-0 flex-grow data-[state=inactive]:hidden animate-in fade-in zoom-in-95 duration-300 focus:outline-none">
-                            <div className="w-full max-w-6xl mx-auto px-2 mt-4 pb-20">
-                                <div className="relative p-4 rounded-2xl border border-white/10 bg-[#161233] flex-shrink-0 mb-8 w-full text-center overflow-hidden shadow-lg">
+                            <div className="w-full max-w-6xl mx-auto px-1 sm:px-2 mt-2 sm:mt-4 pb-8">
+                                <div className="relative p-3 sm:p-4 rounded-2xl border border-white/10 bg-[#161233] flex-shrink-0 mb-5 sm:mb-8 w-full text-center overflow-hidden shadow-lg">
                                     <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-500/40 to-transparent" />
-                                    <h2 className="font-black text-white text-xl md:text-3xl uppercase tracking-wide">Önemli Notlar</h2>
+                                    <h2 className="font-black text-white text-lg sm:text-xl md:text-3xl uppercase tracking-wide">Önemli Notlar</h2>
                                 </div>
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 p-2">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 md:gap-8 p-1 sm:p-2">
                                     {content.notes.length > 0 ? (() => {
                                         let noteIndex = 1;
                                         return content.notes.map((note, index) => {
                                             if (note.startsWith('[BAŞLIK]')) {
                                                 const title = note.replace('[BAŞLIK]', '').trim();
                                                 return (
-                                                    <div key={index} className="col-span-1 md:col-span-2 mt-8 mb-2 flex items-center gap-4 w-full">
+                                                    <div key={index} className="col-span-1 md:col-span-2 mt-6 sm:mt-8 mb-2 flex items-center gap-3 sm:gap-4 w-full min-w-0">
                                                         <div className="h-px bg-gradient-to-r from-transparent via-amber-500/50 to-transparent flex-1" />
-                                                        <h3 className="text-lg md:text-2xl font-black text-amber-400 tracking-wider uppercase drop-shadow-md text-center px-2">{title}</h3>
+                                                        <h3 className="text-base sm:text-lg md:text-2xl font-black text-amber-400 tracking-wider uppercase drop-shadow-md text-center px-2 break-words">{title}</h3>
                                                         <div className="h-px bg-gradient-to-r from-transparent via-amber-500/50 to-transparent flex-1" />
                                                     </div>
                                                 );
@@ -547,11 +547,11 @@ function DersNotlariDisplayPage() {
                                             const currentNoteNum = noteIndex++;
 
                                             return (
-                                                <div key={index} className={cn("flex items-start gap-4 md:gap-5 p-5 md:p-6 rounded-3xl border-2 shadow-xl backdrop-blur-sm transition-all duration-300 hover:scale-[1.01]", style.bg, style.border)}>
-                                                    <div className={cn("flex-shrink-0 flex items-center justify-center w-12 h-12 md:w-14 md:h-14 rounded-2xl text-white font-black text-2xl md:text-3xl border mt-1", style.circle)}>
+                                                <div key={index} className={cn("flex items-start gap-3 sm:gap-4 md:gap-5 p-4 sm:p-5 md:p-6 rounded-2xl sm:rounded-3xl border-2 shadow-xl backdrop-blur-sm transition-all duration-300 hover:scale-[1.01] min-w-0", style.bg, style.border)}>
+                                                    <div className={cn("flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-xl sm:rounded-2xl text-white font-black text-lg sm:text-2xl md:text-3xl border mt-0.5 sm:mt-1", style.circle)}>
                                                         {currentNoteNum}
                                                     </div>
-                                                    <p className="font-medium text-slate-200 leading-snug pt-1 text-base md:text-lg">
+                                                    <p className="font-medium text-slate-200 leading-snug pt-0.5 sm:pt-1 text-sm sm:text-base md:text-lg min-w-0 flex-1 break-words">
                                                         {note}
                                                     </p>
                                                 </div>

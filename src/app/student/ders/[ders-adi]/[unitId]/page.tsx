@@ -516,26 +516,26 @@ function PageContent() {
                 )}>
                     {/* MOBİL BAŞLIK — sadece mobilde, sadece content view'da */}
                     {!isFullscreen && view === 'content' && (
-                        <div className={cn("md:hidden relative flex items-center justify-between px-3 py-2.5 backdrop-blur-2xl border-b z-20 shrink-0", mobileHeaderBg)}>
+                        <div className={cn("md:hidden relative flex items-center justify-between gap-2 px-3 py-2.5 backdrop-blur-2xl border-b z-20 shrink-0", mobileHeaderBg)}>
                             {theme === 'dark' && <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-indigo-500/30 to-transparent" />}
                             <Button
                                 variant="ghost"
                                 size="sm"
                                 onClick={() => setView('map')}
-                                className={cn("h-9 px-3 rounded-xl border gap-1.5 font-black text-xs", mobileBackBtn)}
+                                className={cn("h-9 px-2.5 sm:px-3 rounded-xl border gap-1 font-black text-xs shrink-0", mobileBackBtn)}
                             >
                                 <ChevronLeft className="h-4 w-4" />
                                 Dersler
                             </Button>
 
-                            <div className="flex items-center gap-1.5 overflow-hidden px-2">
+                            <div className="flex items-center justify-center gap-1.5 min-w-0 flex-1 overflow-hidden px-1">
                                 <GraduationCap className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
                                 <p className={cn("font-black text-xs truncate", titleColor)}>
                                     {activeContentData?.data.title}
                                 </p>
                             </div>
 
-                            <div className="flex items-center gap-2">
+                            <div className="flex items-center gap-1.5 shrink-0">
                                 <FullscreenToggle
                                     elementRef={mainContentRef}
                                     className={cn("h-9 w-9 rounded-xl border transition-colors", backBtnCls)}

@@ -235,15 +235,15 @@ function TeamCompetitionComponent() {
                         </CardTitle>
                         <CardDescription className="text-slate-400 text-lg">Tüm sorular tamamlandı.</CardDescription>
                     </CardHeader>
-                    <CardContent className="space-y-8">
+                    <CardContent className="space-y-6 sm:space-y-8 p-4 sm:p-6">
                          <div className="flex flex-col items-center gap-2">
                             {isDraw ? (
-                                <p className="text-3xl font-black text-slate-300">BERABERE!</p>
+                                <p className="text-2xl sm:text-3xl font-black text-slate-300">BERABERE!</p>
                             ) : (
                                 <>
-                                    <p className="text-lg text-slate-300 font-medium uppercase tracking-widest">KAZANAN TAKIM</p>
-                                    <p className="text-5xl font-black text-transparent bg-clip-text bg-gradient-to-b from-white to-slate-400 drop-shadow-sm">{winner?.name}</p>
-                                    <div className="px-6 py-2 bg-purple-500/10 rounded-full border border-purple-500/30 text-purple-400 font-bold text-xl">
+                                    <p className="text-sm sm:text-lg text-slate-300 font-medium uppercase tracking-widest">KAZANAN TAKIM</p>
+                                    <p className="text-3xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-b from-white to-slate-400 drop-shadow-sm text-center break-words max-w-full">{winner?.name}</p>
+                                    <div className="px-5 sm:px-6 py-2 bg-purple-500/10 rounded-full border border-purple-500/30 text-purple-400 font-bold text-lg sm:text-xl">
                                         {winner?.score} Puan
                                     </div>
                                 </>
@@ -282,7 +282,7 @@ function TeamCompetitionComponent() {
     }
 
     return (
-         <div className={cn("min-h-screen bg-slate-950 text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden flex flex-col font-sans selection:bg-purple-500/30", isFullscreen ? "h-screen" : "")}>
+         <div className={cn("min-h-[100dvh] bg-slate-950 text-slate-100 p-3 sm:p-6 md:p-8 pb-[max(2rem,env(safe-area-inset-bottom))] relative overflow-x-hidden flex flex-col font-sans selection:bg-purple-500/30", isFullscreen ? "h-[100dvh]" : "")}>
             
              {/* Arka Plan */}
              <div className="fixed inset-0 pointer-events-none z-0">
@@ -293,36 +293,36 @@ function TeamCompetitionComponent() {
 
             <div className="max-w-7xl mx-auto w-full relative z-10 flex-grow flex flex-col">
                 {/* Header */}
-                <div className="flex flex-col sm:flex-row justify-between items-center mb-8 gap-4 border-b border-white/5 pb-6">
-                    <div>
-                         <h1 className="text-3xl font-black text-white tracking-tight uppercase drop-shadow-md flex items-center gap-3">
-                            <Users className="h-8 w-8 text-purple-400" />
-                            Takım Savaşı
+                <div className="flex flex-wrap justify-between items-center mb-5 sm:mb-8 gap-3 sm:gap-4 border-b border-white/5 pb-4 sm:pb-6">
+                    <div className="min-w-0">
+                         <h1 className="text-xl sm:text-3xl font-black text-white tracking-tight uppercase drop-shadow-md flex items-center gap-2.5 sm:gap-3">
+                            <Users className="h-6 w-6 sm:h-8 sm:w-8 text-purple-400 shrink-0" />
+                            <span>Takım Savaşı</span>
                         </h1>
-                        <div className="flex items-center gap-4 mt-2 text-sm text-slate-400 font-medium">
+                        <div className="flex items-center gap-3 sm:gap-4 mt-1.5 sm:mt-2 text-xs sm:text-sm text-slate-400 font-medium">
                             <span className="flex items-center gap-1"><Target className="h-4 w-4 text-emerald-400"/> {answeredQuestions.length} / {questions.length} Soru</span>
                             <span className="w-px h-4 bg-white/10"/>
                             <span className="flex items-center gap-1"><Timer className="h-4 w-4 text-orange-400"/> {questionTimer > 0 ? `${questionTimer}sn` : 'Süresiz'}</span>
                         </div>
                     </div>
-                    <div className="flex gap-2">
+                    <div className="flex gap-2 shrink-0">
                         {/* FullscreenToggle bileşeni olmadığı için manuel eklendi */}
                         <Button variant="outline" size="icon" onClick={() => !document.fullscreenElement ? document.documentElement.requestFullscreen() : document.exitFullscreen()} className="border-white/10 text-slate-400 hover:text-white hover:bg-white/5 bg-slate-900/50 backdrop-blur-md">
                             {isFullscreen ? <ArrowLeft className="h-4 w-4"/> : <ArrowLeft className="h-4 w-4 rotate-180"/>} {/* İkon placeholder */}
                         </Button>
-                        <Button asChild variant="outline" className="border-white/10 text-slate-400 hover:text-white hover:bg-white/5 bg-slate-900/50 backdrop-blur-md">
-                            <Link href="/student/yarismalar/takim"><ArrowLeft className="mr-2 h-4 w-4" /> Çıkış</Link>
+                        <Button asChild variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900/50 backdrop-blur-md h-10 px-3 sm:px-4">
+                            <Link href="/student/yarismalar/takim"><ArrowLeft className="mr-1.5 sm:mr-2 h-4 w-4" /> Çıkış</Link>
                         </Button>
                     </div>
                 </div>
                 
                 {/* Takımlar Grid */}
-                <div className="mb-8 overflow-x-auto pb-4 custom-scrollbar">
-                     <div className="flex sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 min-w-max sm:min-w-0">
+                <div className="mb-5 sm:mb-8 overflow-x-auto pt-2 pb-4 px-1 custom-scrollbar">
+                     <div className="flex sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 min-w-max sm:min-w-0">
                         {sortedTeams.map((team) => {
                             const isActive = team.id === activeTeamId;
                             return (
-                                <div key={team.id} className="w-64 sm:w-auto">
+                                <div key={team.id} className="w-52 sm:w-auto">
                                     <TeamScoreCard 
                                         team={team}
                                         isActive={isActive}
@@ -337,24 +337,24 @@ function TeamCompetitionComponent() {
                 
                 {/* Soru Izgarası */}
                 <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl flex-grow flex flex-col overflow-hidden">
-                    <CardHeader className="border-b border-white/5 pb-4">
-                        <div className="flex items-center justify-between">
-                            <CardTitle className="text-xl text-white font-bold flex items-center gap-2">
-                                <span className="bg-purple-500/20 text-purple-400 p-1.5 rounded-lg border border-purple-500/30"><Target className="h-5 w-5"/></span>
+                    <CardHeader className="border-b border-white/5 p-4 sm:p-6 pb-3 sm:pb-4">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                            <CardTitle className="text-lg sm:text-xl text-white font-bold flex items-center gap-2">
+                                <span className="bg-purple-500/20 text-purple-400 p-1.5 rounded-lg border border-purple-500/30"><Target className="h-4 w-4 sm:h-5 sm:w-5"/></span>
                                 Soru Seçimi
                             </CardTitle>
-                            <div className="flex items-center gap-2">
-                                <Button variant="outline" size="sm" onClick={handleSelectRandomQuestion} disabled={!activeTeamId} className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900">
-                                    <Shuffle className="mr-2 h-4 w-4"/> Rastgele
+                            <div className="flex flex-wrap items-center gap-2">
+                                <Button variant="outline" size="sm" onClick={handleSelectRandomQuestion} disabled={!activeTeamId} className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900 h-9 px-2.5 sm:px-3 text-xs sm:text-sm">
+                                    <Shuffle className="mr-1.5 sm:mr-2 h-3.5 w-3.5 sm:h-4 sm:w-4"/> Rastgele
                                 </Button>
-                                <Badge variant="outline" className="bg-indigo-500/10 text-indigo-300 border-indigo-500/30 px-3 py-1 text-sm animate-pulse">
+                                <Badge variant="outline" className="bg-indigo-500/10 text-indigo-300 border-indigo-500/30 px-2.5 sm:px-3 py-1 text-xs sm:text-sm animate-pulse max-w-[160px] sm:max-w-none truncate">
                                     Sıra: {teams.find(t => t.id === activeTeamId)?.name}
                                 </Badge>
                             </div>
                         </div>
                     </CardHeader>
-                    <CardContent className="p-6 overflow-y-auto flex-grow min-h-[300px]">
-                        <div className="grid grid-cols-5 sm:grid-cols-8 md:grid-cols-10 lg:grid-cols-12 gap-3">
+                    <CardContent className="p-3.5 sm:p-6 overflow-y-auto flex-grow min-h-[240px] sm:min-h-[300px]">
+                        <div className="grid grid-cols-5 sm:grid-cols-8 md:grid-cols-10 lg:grid-cols-12 gap-2 sm:gap-3">
                             {questions.map((q, i) => {
                                 const qNum = i + 1;
                                 const isAnswered = answeredQuestions.includes(qNum);
@@ -362,7 +362,7 @@ function TeamCompetitionComponent() {
                                     <Button 
                                         key={i} 
                                         className={cn(
-                                            "aspect-square h-auto w-auto text-xl font-black rounded-xl border-b-[4px] active:border-b-0 active:translate-y-[4px] transition-all relative overflow-hidden group",
+                                            "aspect-square h-auto min-h-[44px] w-full px-0 min-w-0 text-base sm:text-xl font-black rounded-xl border-b-[4px] active:border-b-0 active:translate-y-[4px] transition-all relative overflow-hidden group",
                                             isAnswered 
                                                 ? "bg-slate-800 border-slate-900 text-slate-600 cursor-not-allowed opacity-50" 
                                                 : "bg-purple-600 hover:bg-purple-500 border-purple-800 text-white shadow-lg shadow-purple-900/20"
@@ -371,7 +371,7 @@ function TeamCompetitionComponent() {
                                         onClick={() => setOpenedQuestion({ number: qNum, question: q })}
                                     >
                                         <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                                        {isAnswered ? <Check className="h-6 w-6"/> : qNum}
+                                        {isAnswered ? <Check className="h-5 w-5 sm:h-6 sm:w-6"/> : qNum}
                                     </Button>
                                 )
                             })}

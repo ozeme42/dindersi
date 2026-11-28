@@ -261,38 +261,38 @@ function QuizGame() {
                     <div className={cn("absolute top-1/4 left-1/2 -translate-x-1/2 w-96 h-96 rounded-full blur-3xl opacity-20 bg-gradient-to-r", grade.color)} />
                 </div>
 
-                <div className="relative w-full max-w-sm flex flex-col gap-4 animate-in fade-in slide-in-from-bottom-4 duration-500">
+                <div className="relative w-full max-w-sm flex flex-col gap-3 sm:gap-4 animate-in fade-in slide-in-from-bottom-4 duration-500">
                     {/* Score Circle */}
-                    <div className={cn("w-full rounded-[2rem] p-8 text-center bg-[#161233] border border-white/10 relative overflow-hidden", grade.glow)}>
+                    <div className={cn("w-full rounded-3xl sm:rounded-[2rem] p-5 sm:p-8 text-center bg-[#161233] border border-white/10 relative overflow-hidden", grade.glow)}>
                         <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r via-white/10 from-transparent to-transparent" />
                         <div className={cn("absolute top-0 left-0 right-0 h-1 bg-gradient-to-r", grade.color)} style={{ width: `${percentage}%` }} />
                         
-                        <div className="text-6xl mb-3">{grade.emoji}</div>
-                        <h2 className={cn("text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r mb-1", grade.color)}>{grade.label}</h2>
-                        <p className="text-slate-500 text-sm font-bold uppercase tracking-widest mb-6">Test Tamamlandı</p>
+                        <div className="text-4xl sm:text-6xl mb-3">{grade.emoji}</div>
+                        <h2 className={cn("text-2xl sm:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r mb-1", grade.color)}>{grade.label}</h2>
+                        <p className="text-slate-400 sm:text-slate-500 text-xs sm:text-sm font-bold uppercase tracking-widest mb-4 sm:mb-6">Test Tamamlandı</p>
                         
                         <div className="flex items-end justify-center gap-1 mb-2">
-                            <span className={cn("text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r", grade.color)}>{percentage}</span>
-                            <span className="text-3xl font-black text-slate-500 mb-2">%</span>
+                            <span className={cn("text-5xl sm:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r", grade.color)}>{percentage}</span>
+                            <span className="text-2xl sm:text-3xl font-black text-slate-500 mb-1 sm:mb-2">%</span>
                         </div>
                         <p className="text-slate-400 text-sm font-medium">{correctCount} doğru / {questions.length - correctCount} yanlış</p>
                     </div>
 
                     {/* Stats Row */}
-                    <div className="grid grid-cols-3 gap-3">
-                        <div className="bg-[#161233] border border-white/8 rounded-2xl p-4 text-center">
-                            <Zap className="w-5 h-5 text-amber-400 mx-auto mb-1.5" />
-                            <p className="text-xl font-black text-white">+{score}</p>
+                    <div className="grid grid-cols-3 gap-2.5 sm:gap-3">
+                        <div className="bg-[#161233] border border-white/8 rounded-2xl p-3 sm:p-4 text-center">
+                            <Zap className="w-4 h-4 sm:w-5 sm:h-5 text-amber-400 mx-auto mb-1.5" />
+                            <p className="text-lg sm:text-xl font-black text-white">+{score}</p>
                             <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Puan</p>
                         </div>
-                        <div className="bg-[#161233] border border-white/8 rounded-2xl p-4 text-center">
-                            <Flame className="w-5 h-5 text-orange-400 mx-auto mb-1.5" />
-                            <p className="text-xl font-black text-white">{maxStreak}</p>
+                        <div className="bg-[#161233] border border-white/8 rounded-2xl p-3 sm:p-4 text-center">
+                            <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-orange-400 mx-auto mb-1.5" />
+                            <p className="text-lg sm:text-xl font-black text-white">{maxStreak}</p>
                             <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">Seri</p>
                         </div>
-                        <div className="bg-[#161233] border border-white/8 rounded-2xl p-4 text-center">
-                            <Trophy className="w-5 h-5 text-cyan-400 mx-auto mb-1.5" />
-                            <p className="text-xl font-black text-white">{isPassed ? '✓' : '✗'}</p>
+                        <div className="bg-[#161233] border border-white/8 rounded-2xl p-3 sm:p-4 text-center">
+                            <Trophy className="w-4 h-4 sm:w-5 sm:h-5 text-cyan-400 mx-auto mb-1.5" />
+                            <p className="text-lg sm:text-xl font-black text-white">{isPassed ? '✓' : '✗'}</p>
                             <p className="text-[10px] font-bold text-slate-500 uppercase tracking-wider">{isPassed ? 'Geçti' : 'Kaldı'}</p>
                         </div>
                     </div>
@@ -336,17 +336,17 @@ function QuizGame() {
     const progress = ((currentQuestionIndex + 1) / questions.length) * 100;
 
     return (
-        <div className="min-h-screen flex flex-col bg-[#09071a] relative overflow-hidden">
+        <div className="min-h-[100dvh] flex flex-col bg-[#09071a] relative overflow-x-hidden">
             {/* Background radial glow */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden">
                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-indigo-600/10 rounded-full blur-3xl" />
             </div>
 
             {/* ── TOP BAR ── */}
-            <div className="relative z-10 flex-shrink-0 px-4 pt-safe-top pt-4">
-                <div className="flex items-center justify-between mb-3">
+            <div className="relative z-10 flex-shrink-0 px-4 pt-[max(1rem,env(safe-area-inset-top))]">
+                <div className="flex items-center justify-between mb-3 gap-2">
                     {/* Back + title */}
-                    <Link href={getBackLink()} className="flex items-center gap-1.5 text-slate-400 hover:text-white transition-colors group">
+                    <Link href={getBackLink()} className="flex items-center gap-1.5 text-slate-400 hover:text-white transition-colors group min-h-[40px] px-2 -ml-2">
                         <ChevronLeft className="w-5 h-5 group-hover:-translate-x-0.5 transition-transform" />
                         <span className="text-sm font-bold">Geri</span>
                     </Link>
@@ -381,7 +381,7 @@ function QuizGame() {
             </div>
 
             {/* ── QUESTION CARD ── */}
-            <div className="relative z-10 flex-1 flex flex-col px-4 pb-6 pt-4 gap-4 overflow-y-auto">
+            <div className="relative z-10 flex-1 flex flex-col px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-4 gap-4 overflow-y-auto">
 
                 {/* Question number badge */}
                 <div className="flex items-center gap-2">
@@ -392,8 +392,8 @@ function QuizGame() {
                 </div>
 
                 {/* Question text */}
-                <div className="bg-[#161233]/80 border border-white/8 rounded-3xl p-5 backdrop-blur-sm shadow-xl">
-                    <p className="text-base md:text-xl font-bold text-white leading-relaxed">
+                <div className="bg-[#161233]/80 border border-white/8 rounded-2xl sm:rounded-3xl p-4 sm:p-5 backdrop-blur-sm shadow-xl">
+                    <p className="text-base md:text-xl font-bold text-white leading-relaxed break-words">
                         {currentQuestion.text}
                     </p>
                 </div>
@@ -437,7 +437,7 @@ function QuizGame() {
                                 <span className={cn('flex-shrink-0 w-8 h-8 rounded-xl border flex items-center justify-center text-xs font-black transition-all', letterStyle)}>
                                     {OPTION_LETTERS[i]}
                                 </span>
-                                <span className="flex-1 text-sm md:text-base leading-snug">{option}</span>
+                                <span className="flex-1 min-w-0 break-words text-sm md:text-base leading-snug">{option}</span>
                                 {icon}
                             </button>
                         );

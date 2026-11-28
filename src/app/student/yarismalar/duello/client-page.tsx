@@ -319,7 +319,7 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
                                         <Input 
                                             value={settings.pullStrength.Kolay} 
                                             onChange={(e) => setSettings(s => ({...s, pullStrength: {...s.pullStrength, Kolay: parseInt(e.target.value) || 0}}))} 
-                                            className="bg-slate-950 border-white/10 text-white h-8 text-center"
+                                            className="bg-slate-950 border-white/10 text-white h-9 sm:h-8 text-center"
                                         />
                                     </div>
                                     <div className="space-y-1">
@@ -327,7 +327,7 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
                                         <Input 
                                             value={settings.pullStrength.Orta} 
                                             onChange={(e) => setSettings(s => ({...s, pullStrength: {...s.pullStrength, Orta: parseInt(e.target.value) || 0}}))} 
-                                            className="bg-slate-950 border-white/10 text-white h-8 text-center"
+                                            className="bg-slate-950 border-white/10 text-white h-9 sm:h-8 text-center"
                                         />
                                     </div>
                                     <div className="space-y-1">
@@ -335,7 +335,7 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
                                         <Input 
                                             value={settings.pullStrength.Zor} 
                                             onChange={(e) => setSettings(s => ({...s, pullStrength: {...s.pullStrength, Zor: parseInt(e.target.value) || 0}}))} 
-                                            className="bg-slate-950 border-white/10 text-white h-8 text-center"
+                                            className="bg-slate-950 border-white/10 text-white h-9 sm:h-8 text-center"
                                         />
                                     </div>
                                 </div>
@@ -355,20 +355,20 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
                              <CardDescription className="text-slate-400">Son kontrolleri yapın ve mücadeleyi başlatın.</CardDescription>
                         </CardHeader>
                          <CardContent className="space-y-6 pt-4">
-                            <div className="flex items-center justify-between gap-4 p-4 bg-slate-950 rounded-xl border border-white/5">
-                                <div className="text-center w-1/2 border-r border-white/10 pr-4">
-                                    <p className="text-xs font-bold text-blue-400 uppercase tracking-wider mb-1">MAVİ KÖŞE</p>
-                                    <p className="font-black text-white text-lg truncate">{selection.player1Name}</p>
+                            <div className="flex items-center justify-between gap-3 sm:gap-4 p-3.5 sm:p-4 bg-slate-950 rounded-xl border border-white/5">
+                                <div className="text-center w-1/2 min-w-0 border-r border-white/10 pr-2 sm:pr-4">
+                                    <p className="text-[11px] sm:text-xs font-bold text-blue-400 uppercase tracking-wider mb-1">MAVİ KÖŞE</p>
+                                    <p className="font-black text-white text-base sm:text-lg truncate">{selection.player1Name}</p>
                                 </div>
-                                <div className="text-center w-1/2 pl-4">
-                                    <p className="text-xs font-bold text-red-400 uppercase tracking-wider mb-1">KIRMIZI KÖŞE</p>
-                                    <p className="font-black text-white text-lg truncate">{selection.player2Name}</p>
+                                <div className="text-center w-1/2 min-w-0 pl-2 sm:pl-4">
+                                    <p className="text-[11px] sm:text-xs font-bold text-red-400 uppercase tracking-wider mb-1">KIRMIZI KÖŞE</p>
+                                    <p className="font-black text-white text-base sm:text-lg truncate">{selection.player2Name}</p>
                                 </div>
                             </div>
                              <div className="space-y-2 text-sm text-slate-300">
-                                 <div className="flex justify-between border-b border-white/5 pb-2"><span>Ders:</span> <span className="text-white font-medium">{selection.courseName}</span></div>
-                                 <div className="flex justify-between border-b border-white/5 pb-2"><span>Ünite:</span> <span className="text-white font-medium">{selection.unitName}</span></div>
-                                 <div className="flex justify-between border-b border-white/5 pb-2"><span>Konu:</span> <span className="text-white font-medium">{selection.topicName}</span></div>
+                                 <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Ders:</span> <span className="text-white font-medium text-right truncate">{selection.courseName}</span></div>
+                                 <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Ünite:</span> <span className="text-white font-medium text-right truncate">{selection.unitName}</span></div>
+                                 <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Konu:</span> <span className="text-white font-medium text-right truncate">{selection.topicName}</span></div>
                              </div>
                         </CardContent>
                     </Card>
@@ -379,7 +379,7 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden flex flex-col">
+    <div className="min-h-[100dvh] bg-slate-950 font-sans text-slate-100 p-3 sm:p-6 md:p-8 pb-28 md:pb-8 relative overflow-x-hidden flex flex-col">
         
         {/* Arka Plan */}
         <div className="fixed inset-0 pointer-events-none z-0">
@@ -389,13 +389,13 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
         </div>
 
       <div className="max-w-5xl mx-auto w-full relative z-10 flex-grow flex flex-col">
-        <div className="text-center mb-8">
-          <h1 className="text-3xl font-black font-headline text-white tracking-tight uppercase drop-shadow-lg">Düello Kurulumu</h1>
-          <p className="text-slate-400 mt-1">Savaşçıları seç ve mücadeleyi başlat.</p>
+        <div className="text-center mb-6 sm:mb-8">
+          <h1 className="text-2xl sm:text-3xl font-black font-headline text-white tracking-tight uppercase drop-shadow-lg">Düello Kurulumu</h1>
+          <p className="text-slate-400 text-sm sm:text-base mt-1">Savaşçıları seç ve mücadeleyi başlat.</p>
         </div>
         
          {/* Stepper */}
-        <div className="flex justify-center items-center mb-8 px-4">
+        <div className="flex justify-center items-center mb-6 sm:mb-8 px-1 sm:px-4">
           <div className="relative flex items-center justify-between w-full max-w-2xl">
               <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
               <div 
@@ -429,16 +429,16 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
           <CardHeader className="border-b border-white/5 pb-4">
             <CardTitle className="text-xl text-white">{steps.find(s => s.id === currentStep)?.name}</CardTitle>
           </CardHeader>
-          <CardContent className="flex-grow flex justify-center items-start p-6 overflow-y-auto min-h-[400px]">
+          <CardContent className="flex-grow flex justify-center items-start p-4 sm:p-6 overflow-y-auto min-h-[280px] sm:min-h-[400px]">
              {renderContent()}
           </CardContent>
-          <CardFooter className="flex justify-between p-6 border-t border-white/5 bg-slate-900/50">
+          <CardFooter className="flex justify-between gap-2 p-4 sm:p-6 border-t border-white/5 bg-slate-900/50">
             {currentStep === 1 ? (
-                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10">
-                    <Link href="/student/yarismalar"><ArrowLeft className="mr-2 h-4 w-4" /> Geri Dön</Link>
+                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10 px-3 sm:px-4 shrink-0">
+                    <Link href="/student/yarismalar"><ArrowLeft className="mr-1.5 sm:mr-2 h-4 w-4" /> Geri Dön</Link>
                 </Button>
             ) : (
-                <Button variant="ghost" onClick={handleBack} className="text-slate-400 hover:text-white hover:bg-white/10"><ArrowLeft className="mr-2 h-4 w-4" /> Geri</Button>
+                <Button variant="ghost" onClick={handleBack} className="text-slate-400 hover:text-white hover:bg-white/10 px-3 sm:px-4 shrink-0"><ArrowLeft className="mr-1.5 sm:mr-2 h-4 w-4" /> Geri</Button>
             )}
 
             {currentStep < steps.length ? (
@@ -447,13 +447,13 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
                     (currentStep === 2 && !selection.unitId) ||
                     (currentStep === 3 && !selection.topicId) ||
                     (currentStep === 4 && (!selection.player1Name || !selection.player2Name))
-                } className="bg-rose-600 hover:bg-rose-500 text-white shadow-lg shadow-rose-900/20 px-8">
-                    İleri <ArrowRight className="ml-2 h-4 w-4" />
+                } className="bg-rose-600 hover:bg-rose-500 text-white shadow-lg shadow-rose-900/20 px-5 sm:px-8 shrink-0">
+                    İleri <ArrowRight className="ml-1.5 sm:ml-2 h-4 w-4" />
                 </Button> 
             ) : (
-                <Button asChild className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg shadow-emerald-900/20 px-8 h-12 rounded-xl text-lg animate-pulse">
+                <Button asChild className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg shadow-emerald-900/20 px-4 sm:px-8 h-11 sm:h-12 rounded-xl text-sm sm:text-lg animate-pulse shrink-0">
                     <Link href={getGameUrl()}>
-                        <Swords className="mr-2 h-5 w-5" /> Düelloyu Başlat
+                        <Swords className="mr-1.5 sm:mr-2 h-4 w-4 sm:h-5 sm:w-5" /> Düelloyu Başlat
                     </Link>
                 </Button>
             )}

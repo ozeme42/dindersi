@@ -342,33 +342,33 @@ export default function StudentMissionsPage() {
     return progress && (progress.completionCount > 0 || progress.completed === true);
   };
 
-  if (isLoading && courses.length === 0) return <div className="h-screen flex items-center justify-center bg-slate-950 text-white"><Loader2 className="animate-spin h-12 w-12 text-cyan-500"/></div>;
+  if (isLoading && courses.length === 0) return <div className="min-h-[100dvh] flex items-center justify-center bg-slate-950 text-white"><Loader2 className="animate-spin h-12 w-12 text-cyan-500"/></div>;
 
   if (activeCourse) {
     const allTopics = activeCourse.units.flatMap(u => u.topics || []);
 
     return (
-      <div className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-8 relative font-sans">
+      <div className="min-h-[100dvh] bg-slate-950 text-slate-100 p-4 md:p-8 pb-28 md:pb-12 relative font-sans">
         <MissionBackground />
         <div className="relative z-10 max-w-6xl mx-auto">
           
-          <div className="flex items-center gap-4 mb-8">
-            <Button variant="ghost" onClick={() => setActiveCourse(null)} className="hover:bg-white/10 text-slate-300">
-              <ChevronLeft className="mr-2 h-5 w-5"/> Derslere Dön
+          <div className="flex flex-wrap items-center gap-2 sm:gap-4 mb-6 sm:mb-8">
+            <Button variant="ghost" onClick={() => setActiveCourse(null)} className="hover:bg-white/10 text-slate-300 shrink-0 h-10 px-3">
+              <ChevronLeft className="mr-1.5 h-5 w-5"/> Derslere Dön
             </Button>
-            <div className="flex-1">
-               <h2 className="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 tracking-tight">
+            <div className="flex-1 min-w-0">
+               <h2 className="text-2xl sm:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 tracking-tight break-words">
                  {activeCourse.title}
                </h2>
             </div>
           </div>
 
-          <div className="space-y-16">
+          <div className="space-y-10 sm:space-y-16">
             {activeCourse.units.map((unit) => (
                 <div key={unit.id} className="relative">
-                    <div className="flex items-center gap-3 mb-8 pl-2">
-                        <div className="h-8 w-1.5 bg-gradient-to-b from-indigo-500 to-purple-500 rounded-full"/>
-                        <h3 className="text-2xl font-black text-white uppercase tracking-wider">{unit.title}</h3>
+                    <div className="flex items-center gap-3 mb-5 sm:mb-8 pl-1 sm:pl-2">
+                        <div className="h-7 sm:h-8 w-1.5 bg-gradient-to-b from-indigo-500 to-purple-500 rounded-full shrink-0"/>
+                        <h3 className="text-xl sm:text-2xl font-black text-white uppercase tracking-wider break-words min-w-0">{unit.title}</h3>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -408,10 +408,10 @@ export default function StudentMissionsPage() {
                                                 <Gamepad2 className="w-24 h-24 text-white -rotate-12" />
                                             </div>
                                             
-                                            <CardContent className="p-6 flex flex-col h-full relative z-10">
-                                                <div className="flex items-start justify-between mb-4">
+                                            <CardContent className="p-4 sm:p-6 flex flex-col h-full relative z-10">
+                                                <div className="flex items-start justify-between gap-2 mb-3 sm:mb-4">
                                                     <div className={cn(
-                                                        "h-8 px-3 rounded-lg flex items-center justify-center font-bold text-xs transition-colors border",
+                                                        "h-8 px-2.5 sm:px-3 rounded-lg flex items-center justify-center font-bold text-xs transition-colors border shrink-0",
                                                         isCompleted 
                                                             ? "bg-green-500/20 text-green-400 border-green-500/30" 
                                                             : "bg-slate-800 text-slate-400 border-slate-700"
@@ -419,14 +419,14 @@ export default function StudentMissionsPage() {
                                                         {isCompleted ? <span className="flex items-center gap-1"><CheckCircle2 className="w-3 h-3"/> TAMAMLANDI</span> : `GÖREV ${currentIndex + 1}`}
                                                     </div>
                                                     
-                                                    <div className="flex items-center gap-1.5 bg-yellow-500/10 border border-yellow-500/30 px-2 py-1 rounded text-[10px] font-bold text-yellow-400 shadow-[0_0_10px_rgba(234,179,8,0.2)]">
+                                                    <div className="flex items-center gap-1.5 bg-yellow-500/10 border border-yellow-500/30 px-2 py-1 rounded text-[10px] font-bold text-yellow-400 shadow-[0_0_10px_rgba(234,179,8,0.2)] shrink-0">
                                                         <Trophy className="w-3 h-3" /> 
                                                         <span>{TOPIC_REWARD.toLocaleString()} XP</span>
                                                     </div>
                                                 </div>
                                                 
                                                 <h4 className={cn(
-                                                    "font-black text-xl mb-3 line-clamp-2 leading-tight transition-colors",
+                                                    "font-black text-lg sm:text-xl mb-3 line-clamp-2 leading-tight transition-colors break-words",
                                                     isUnlocked ? "text-white group-hover:text-indigo-300" : "text-slate-500"
                                                 )}>
                                                     {topic.title}
@@ -463,35 +463,35 @@ export default function StudentMissionsPage() {
 
         {/* --- OYUN HARİTASI MODALI --- */}
         <Dialog open={!!selectedTopic} onOpenChange={(open) => !open && setSelectedTopic(null)}>
-            <DialogContent className="bg-[#020617]/95 backdrop-blur-xl border-slate-800 text-white max-w-2xl max-h-[90vh] overflow-hidden flex flex-col p-0 shadow-2xl">
+            <DialogContent className="bg-[#020617]/95 backdrop-blur-xl border-slate-800 text-white max-w-2xl max-h-[90dvh] overflow-hidden flex flex-col p-0 shadow-2xl">
                 <DialogDescription className="sr-only">Görev detayları ve oyun listesi</DialogDescription>
                 
                 <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-50 pointer-events-none">
                     <Confetti active={showConfetti} config={{ elementCount: 200, spread: 360, startVelocity: 40 }} />
                 </div>
 
-                <DialogHeader className="p-6 pb-4 border-b border-white/5 bg-gradient-to-r from-indigo-900/20 to-purple-900/20 relative overflow-hidden">
+                <DialogHeader className="p-4 sm:p-6 pb-4 pr-10 sm:pr-12 border-b border-white/5 bg-gradient-to-r from-indigo-900/20 to-purple-900/20 relative overflow-hidden">
                     <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-10"></div>
-                    <DialogTitle className="text-2xl font-black flex items-center gap-3 text-white relative z-10">
-                        <div className="p-2 bg-indigo-500/20 rounded-lg border border-indigo-500/30">
-                            <Map className="h-6 w-6 text-indigo-400"/>
+                    <DialogTitle className="text-lg sm:text-2xl font-black flex items-center gap-2.5 sm:gap-3 text-white relative z-10 min-w-0">
+                        <div className="p-2 bg-indigo-500/20 rounded-lg border border-indigo-500/30 shrink-0">
+                            <Map className="h-5 w-5 sm:h-6 sm:w-6 text-indigo-400"/>
                         </div>
-                        {selectedTopic?.title}
+                        <span className="break-words min-w-0 text-left">{selectedTopic?.title}</span>
                     </DialogTitle>
-                    <div className="flex items-center gap-2 mt-2 relative z-10">
+                    <div className="flex flex-wrap items-center gap-2 mt-2 relative z-10">
                         <Badge variant="outline" className="border-yellow-500/30 text-yellow-400 bg-yellow-500/10">
                             <Trophy className="w-3 h-3 mr-1" /> Ödül: {TOPIC_REWARD.toLocaleString()} XP
                         </Badge>
-                        <span className="text-slate-400 text-xs font-medium ml-2">Tüm görevleri tamamla!</span>
+                        <span className="text-slate-400 text-xs font-medium">Tüm görevleri tamamla!</span>
                     </div>
                 </DialogHeader>
 
-                <div className="flex-1 overflow-y-auto p-6 relative custom-scrollbar">
-                    <div className="absolute left-[39px] top-6 bottom-6 w-0.5 bg-slate-800 z-0">
+                <div className="flex-1 overflow-y-auto p-4 sm:p-6 relative custom-scrollbar">
+                    <div className="absolute left-[39px] sm:left-[51px] top-6 bottom-6 w-0.5 bg-slate-800 z-0">
                         <div className="absolute inset-0 bg-gradient-to-b from-indigo-500 via-purple-500 to-transparent opacity-50" />
                     </div>
 
-                    <div className="space-y-6">
+                    <div className="space-y-4 sm:space-y-6">
                         {MISSION_STEPS.map((step, index) => {
                             const data = gameData[step.type] || { completed: false, score: 0 };
                             const isPassed = data.completed;
@@ -507,53 +507,53 @@ export default function StudentMissionsPage() {
 
                             return (
                                 <div key={step.type} className={cn(
-                                    "relative z-10 group flex items-center gap-4 p-1 rounded-2xl transition-all duration-300",
+                                    "relative z-10 group flex items-start sm:items-center gap-3 sm:gap-4 p-1 rounded-2xl transition-all duration-300",
                                     isUnlocked ? "opacity-100" : "opacity-50 grayscale pointer-events-none"
                                 )}>
                                     <div className={cn(
-                                        "w-12 h-12 rounded-full flex items-center justify-center border-4 shrink-0 shadow-lg transition-transform group-hover:scale-110 z-10 bg-[#020617]",
+                                        "w-10 h-10 sm:w-12 sm:h-12 mt-2 sm:mt-0 rounded-full flex items-center justify-center border-4 shrink-0 shadow-lg transition-transform group-hover:scale-110 z-10 bg-[#020617]",
                                         isPassed ? "border-emerald-500 text-emerald-400 shadow-emerald-500/20" :
                                         isUnlocked ? "border-indigo-500 text-indigo-400 shadow-indigo-500/20 animate-pulse" : 
                                         "border-slate-800 text-slate-600 bg-slate-900"
                                     )}>
-                                        {isPassed ? <CheckCircle2 className="h-6 w-6"/> : isUnlocked ? <span className="font-bold text-lg">{index + 1}</span> : <Lock className="h-5 w-5"/>}
+                                        {isPassed ? <CheckCircle2 className="h-5 w-5 sm:h-6 sm:w-6"/> : isUnlocked ? <span className="font-bold text-base sm:text-lg">{index + 1}</span> : <Lock className="h-4 w-4 sm:h-5 sm:w-5"/>}
                                     </div>
 
                                     <div className={cn(
-                                        "flex-1 flex items-center justify-between p-4 rounded-xl border backdrop-blur-md transition-all",
+                                        "flex-1 min-w-0 flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3 sm:p-4 rounded-xl border backdrop-blur-md transition-all",
                                         isPassed ? "bg-emerald-950/20 border-emerald-500/20" :
                                         isUnlocked ? `bg-slate-900/60 ${step.border} shadow-lg hover:bg-slate-800` :
                                         "bg-slate-950 border-slate-800"
                                     )}>
-                                        <div className="flex items-center gap-4">
-                                            <div className={cn("p-2.5 rounded-xl shadow-inner", step.bg, step.color)}>
+                                        <div className="flex items-center gap-3 min-w-0">
+                                            <div className={cn("p-2 sm:p-2.5 rounded-xl shadow-inner shrink-0", step.bg, step.color)}>
                                                 {step.icon}
                                             </div>
-                                            <div>
-                                                <h4 className={cn("font-bold text-sm md:text-base", isPassed ? "text-emerald-400" : "text-slate-200")}>
+                                            <div className="min-w-0 flex-1">
+                                                <h4 className={cn("font-bold text-sm md:text-base break-words", isPassed ? "text-emerald-400" : "text-slate-200")}>
                                                     {step.label}
                                                 </h4>
                                                 <div className="flex flex-col gap-0.5">
-                                                    <p className="text-xs text-slate-500 font-medium">{step.desc}</p>
-                                                    <span className="text-[10px] text-slate-600">
+                                                    <p className="text-xs text-slate-400 sm:text-slate-500 font-medium break-words">{step.desc}</p>
+                                                    <span className="text-[10px] text-slate-500 sm:text-slate-600">
                                                         {isPassed ? "Tamamlandı" : "Görevi Tamamla"}
                                                     </span>
                                                 </div>
                                             </div>
                                         </div>
 
-                                        <div className="flex flex-col items-end gap-2">
-                                            {data.score > 0 && (
+                                        <div className="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-white/5 shrink-0">
+                                            {data.score > 0 ? (
                                                 <Badge variant="secondary" className={cn("text-[10px] font-mono", isPassed ? "bg-emerald-500/20 text-emerald-400" : "bg-slate-800 text-slate-400")}>
                                                     {data.score.toLocaleString()} Puan
                                                 </Badge>
-                                            )}
+                                            ) : <span className="sm:hidden" />}
                                             
                                             <Button 
                                                 size="sm" 
                                                 disabled={!isUnlocked}
                                                 onClick={() => handleStartGame(step.type)}
-                                                className={cn("h-8 px-4 text-xs font-bold rounded-lg transition-all shadow-md", 
+                                                className={cn("h-9 sm:h-8 px-4 text-xs font-bold rounded-lg transition-all shadow-md", 
                                                 isPassed ? "bg-emerald-600/20 text-emerald-400 hover:bg-emerald-600/30" : 
                                                 isUnlocked ? "bg-indigo-600 hover:bg-indigo-500 text-white shadow-indigo-500/20" : 
                                                 "bg-slate-800 text-slate-500"
@@ -618,20 +618,20 @@ export default function StudentMissionsPage() {
 
   // --- DERS LİSTESİ ---
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 p-4 md:p-8 relative overflow-hidden font-sans">
+    <div className="min-h-[100dvh] bg-slate-950 text-slate-100 p-4 md:p-8 pb-28 md:pb-12 relative overflow-hidden font-sans">
       <MissionBackground />
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* Modern Hero Header */}
-        <div className="relative rounded-[2rem] p-6 md:p-8 mb-8 md:mb-12 bg-gradient-to-r from-purple-950/60 via-slate-900/80 to-indigo-950/60 border border-purple-500/20 backdrop-blur-2xl shadow-2xl overflow-hidden">
+        <div className="relative rounded-3xl sm:rounded-[2rem] p-4 sm:p-6 md:p-8 mb-6 md:mb-12 bg-gradient-to-r from-purple-950/60 via-slate-900/80 to-indigo-950/60 border border-purple-500/20 backdrop-blur-2xl shadow-2xl overflow-hidden">
             <div className="absolute top-0 right-0 w-96 h-96 bg-fuchsia-500/10 rounded-full blur-[100px] pointer-events-none" />
             <div className="absolute bottom-0 left-1/3 w-64 h-64 bg-indigo-500/10 rounded-full blur-[80px] pointer-events-none" />
             <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-fuchsia-400/40 to-transparent" />
             
-            <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-                <div className="space-y-3">
-                    <div className="flex items-center gap-3">
-                        <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-fuchsia-500 to-purple-600 flex items-center justify-center shadow-lg shadow-purple-500/30 text-white shrink-0">
-                            <Compass className="w-6 h-6" />
+            <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-5 sm:gap-6">
+                <div className="space-y-2.5 sm:space-y-3 min-w-0">
+                    <div className="flex items-center gap-3 flex-wrap">
+                        <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-fuchsia-500 to-purple-600 flex items-center justify-center shadow-lg shadow-purple-500/30 text-white shrink-0">
+                            <Compass className="w-5 h-5 sm:w-6 sm:h-6" />
                         </div>
                         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/30 text-purple-300 text-[11px] font-black uppercase tracking-widest">
                             <Trophy className="w-3 h-3 text-amber-400" /> Macera Sezonu
@@ -645,15 +645,15 @@ export default function StudentMissionsPage() {
                     </p>
                 </div>
 
-                <div className="flex flex-wrap sm:flex-nowrap gap-3 shrink-0">
-                    <div className="bg-black/40 border border-white/10 rounded-2xl p-4 min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
+                <div className="grid grid-cols-2 sm:flex sm:flex-nowrap gap-3 shrink-0 w-full lg:w-auto">
+                    <div className="bg-black/40 border border-white/10 rounded-2xl p-3 sm:p-4 sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
                         <BookOpen className="w-5 h-5 text-purple-400 mb-1" />
-                        <span className="text-xl md:text-2xl font-black text-white tabular-nums">{courses.length}</span>
+                        <span className="text-lg sm:text-xl md:text-2xl font-black text-white tabular-nums">{courses.length}</span>
                         <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Aktif Ders</span>
                     </div>
-                    <div className="bg-black/40 border border-white/10 rounded-2xl p-4 min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
+                    <div className="bg-black/40 border border-white/10 rounded-2xl p-3 sm:p-4 sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
                         <Trophy className="w-5 h-5 text-amber-400 mb-1" />
-                        <span className="text-xl md:text-2xl font-black text-amber-300 tabular-nums">+{TOPIC_REWARD.toLocaleString()}</span>
+                        <span className="text-lg sm:text-xl md:text-2xl font-black text-amber-300 tabular-nums">+{TOPIC_REWARD.toLocaleString()}</span>
                         <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Bölüm Başı XP</span>
                     </div>
                 </div>
@@ -661,7 +661,7 @@ export default function StudentMissionsPage() {
         </div>
 
         {courses.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 pb-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8 pb-4">
             {courses.map((course) => {
                 const totalTopics = course.units.reduce((acc, u) => acc + (u.topics?.length || 0), 0);
                 let completedTopicsInCourse = 0;
@@ -692,8 +692,8 @@ export default function StudentMissionsPage() {
                             </div>
                         </div>
 
-                        <div className="p-8 flex-1 flex flex-col">
-                            <h3 className="text-3xl font-black text-white group-hover:text-indigo-300 transition-colors line-clamp-2 leading-tight mb-6">
+                        <div className="p-5 sm:p-8 flex-1 flex flex-col">
+                            <h3 className="text-2xl sm:text-3xl font-black text-white group-hover:text-indigo-300 transition-colors line-clamp-2 leading-tight mb-4 sm:mb-6 break-words">
                                 {course.title}
                             </h3>
 
@@ -721,12 +721,12 @@ export default function StudentMissionsPage() {
             })}
             </div>
         ) : (
-            <div className="text-center py-32 border-2 border-dashed border-slate-800 rounded-[3rem] bg-slate-900/30 backdrop-blur-sm">
-                <div className="w-24 h-24 bg-slate-800 rounded-full flex items-center justify-center mx-auto mb-6">
-                    <X className="h-10 w-10 text-slate-500" />
+            <div className="text-center py-16 sm:py-32 px-4 border-2 border-dashed border-slate-800 rounded-3xl sm:rounded-[3rem] bg-slate-900/30 backdrop-blur-sm">
+                <div className="w-20 h-20 sm:w-24 sm:h-24 bg-slate-800 rounded-full flex items-center justify-center mx-auto mb-5 sm:mb-6">
+                    <X className="h-9 w-9 sm:h-10 sm:w-10 text-slate-500" />
                 </div>
-                <p className="text-slate-400 text-2xl font-bold">Bu sınıfa ait ders bulunamadı.</p>
-                <p className="text-slate-500 mt-2">Öğretmeniniz henüz içerik eklememiş olabilir.</p>
+                <p className="text-slate-400 text-xl sm:text-2xl font-bold">Bu sınıfa ait ders bulunamadı.</p>
+                <p className="text-slate-500 text-sm sm:text-base mt-2">Öğretmeniniz henüz içerik eklememiş olabilir.</p>
             </div>
         )}
       </div>

@@ -35,6 +35,11 @@ import { PresentationDrawingBoard } from "@/components/presentation-drawing-boar
 import { PdfSlidePlayer } from "@/components/pdf-slide-player";
 import { isGameStep } from "@/lib/lesson-cache";
 import { splitHtmlIntoSentences } from "./lesson-viewer/tts-helper";
+import {
+    isEditorialPresentationTheme,
+    isLightPresentationTheme,
+    type PresentationThemeId,
+} from "@/lib/presentation-themes";
 
 // --- TİP TANIMLAMALARI ---
 type LocalProgress = {
@@ -67,7 +72,7 @@ export type LessonContentViewerProps = {
     onCloseWheelButton?: () => void;
     isTeacherMode?: boolean;
     isPerfMode?: boolean;
-    presentationTheme?: 'game-3d' | 'sketchnote' | 'cosmic-dark' | 'vibrant-studio' | 'clean-light';
+    presentationTheme?: PresentationThemeId;
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
     isAutoReadEnabled?: boolean;
 };
@@ -146,8 +151,8 @@ export function LessonContentViewer({
     onCloseWheelButton,
     isTeacherMode,
     isPerfMode = (animationSpeed === 'off'),
-    presentationTheme = 'sketchnote',
-    presentationFont = 'sketchnote',
+    presentationTheme = 'editorial-gold',
+    presentationFont = 'jakarta',
     isAutoReadEnabled = false
 }: LessonContentViewerProps) {
     const { user } = useAuth();
@@ -155,7 +160,8 @@ export function LessonContentViewer({
     const isTeacher = typeof isTeacherMode === 'boolean' ? isTeacherMode : authIsTeacher;
     const isGame3D = presentationTheme === 'game-3d';
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightBoard = (presentationTheme === 'clean-light' || isSketchnote) && !isGame3D;
+    const isEditorialGold = isEditorialPresentationTheme(presentationTheme);
+    const isLightBoard = isLightPresentationTheme(presentationTheme) && !isGame3D;
     const isVibrantStudio = presentationTheme === 'vibrant-studio';
     const isCosmicDark = presentationTheme === 'cosmic-dark' || (!isLightBoard && !isVibrantStudio && !isGame3D);
     const { toast } = useToast();
@@ -176,6 +182,31 @@ export function LessonContentViewer({
     const [showResumeDialog, setShowResumeDialog] = useState(false);
     const [savedStepIndex, setSavedStepIndex] = useState<number | null>(null);
     const [hideUI, setHideUI] = useState(false); // UI Gizleme State'i
+    const [isDockIdle, setIsDockIdle] = useState(false);
+    const [isDockHovered, setIsDockHovered] = useState(false);
+
+    // Sunum modunda hareketsiz kalınca alt dock'u yumuşakça süzerek sahneyi öne çıkar
+    useEffect(() => {
+        if (!isTeacher || hideUI || isDockHovered) {
+            setIsDockIdle(false);
+            return;
+        }
+        let timer = setTimeout(() => setIsDockIdle(true), 4500);
+        const wakeDock = () => {
+            setIsDockIdle(false);
+            clearTimeout(timer);
+            timer = setTimeout(() => setIsDockIdle(true), 4500);
+        };
+        window.addEventListener('pointermove', wakeDock, { passive: true });
+        window.addEventListener('keydown', wakeDock);
+        window.addEventListener('touchstart', wakeDock, { passive: true });
+        return () => {
+            clearTimeout(timer);
+            window.removeEventListener('pointermove', wakeDock);
+            window.removeEventListener('keydown', wakeDock);
+            window.removeEventListener('touchstart', wakeDock);
+        };
+    }, [isTeacher, hideUI, isDockHovered]);
 
     // Mobil / tablet ekran tespiti (oyunlu adımları mobilde gizlemek için)
     const checkIsMobileScreen = () => {
@@ -718,7 +749,7 @@ export function LessonContentViewer({
                     e.preventDefault();
                     handleContinueOrNext();
                 }
-            } else if ((e.key === 'm' || e.key === 'M') && !['INPUT', 'TEXTAREA'].includes(activeEl?.tagName || '')) {
+            } else if ((e.key === 'v' || e.key === 'V') && !['INPUT', 'TEXTAREA'].includes(activeEl?.tagName || '')) {
                 e.preventDefault();
                 setHideUI(prev => !prev);
             }
@@ -833,7 +864,7 @@ export function LessonContentViewer({
                         <span className="text-[11px] sm:text-xs font-black uppercase tracking-wider text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-1 rounded-lg flex-shrink-0">
                             Adım {currentStepIndex + 1} / {steps.length}
                         </span>
-                        <span className="text-xs sm:text-sm font-bold text-slate-300 truncate hidden xs:inline">
+                        <span className="text-xs sm:text-sm font-bold text-slate-300 truncate hidden sm:inline">
                             {currentStep?.title || topic?.title}
                         </span>
                     </div>
@@ -910,13 +941,34 @@ export function LessonContentViewer({
                !isFullWidthStep && (isTeacher ? "py-2 px-3 md:px-6" : "py-3 sm:py-5 px-3 sm:px-6 md:px-8 max-w-4xl mx-auto")
            )}>
               <AnimatePresence mode="wait" custom={direction}>
+                {(() => {
+                    const dur = animationSpeed === 'slow' ? 0.45 : animationSpeed === 'fast' ? 0.18 : 0.30;
+                    const stepKind = currentStep?.type;
+                    const isCardReveal = stepKind === 'flashcard' || stepKind === 'anagramFlashcard';
+                    const isQuizZoom = stepKind === 'hookQuestion' || stepKind === 'mcq' || stepKind === 'tf' || stepKind === 'fitb';
+                    const motionInitial = animationSpeed === 'off'
+                        ? false
+                        : isCardReveal
+                            ? { opacity: 0, scale: 0.95, y: 14 }
+                            : isQuizZoom
+                                ? { opacity: 0, scale: 0.94 }
+                                : { opacity: 0, x: direction * 44, scale: 0.988 };
+                    const motionExit = animationSpeed === 'off'
+                        ? undefined
+                        : isCardReveal
+                            ? { opacity: 0, scale: 0.96, y: -10 }
+                            : isQuizZoom
+                                ? { opacity: 0, scale: 1.02 }
+                                : { opacity: 0, x: direction * -44, scale: 0.988 };
+
+                    return (
                 <motion.div
                     key={currentStepIndex}
                     custom={direction}
-                    initial={animationSpeed === 'off' ? false : { opacity: 0, x: direction * 50 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    exit={animationSpeed === 'off' ? undefined : { opacity: 0, x: direction * -50 }}
-                    transition={animationSpeed === 'off' ? { duration: 0 } : { duration: 0.35, ease: [0.32, 0.72, 0, 1] }}
+                    initial={motionInitial}
+                    animate={{ opacity: 1, x: 0, y: 0, scale: 1 }}
+                    exit={motionExit}
+                    transition={animationSpeed === 'off' ? { duration: 0 } : { duration: dur, ease: [0.22, 1, 0.36, 1] }}
                     className={cn(
                         "w-full flex flex-col items-center justify-start relative",
                         (isTeacher || isFullWidthStep) ? "h-full" : "min-h-full flex-1"
@@ -962,6 +1014,8 @@ export function LessonContentViewer({
                     }}
                   />
                 </motion.div>
+                    );
+                })()}
               </AnimatePresence>
            </div>
         </div>
@@ -1068,18 +1122,22 @@ export function LessonContentViewer({
         })() : isTeacher ? (() => {
             const dockBtnBaseClass = isSketchnote
                 ? "bg-white hover:bg-[#fefce8] text-[#1e293b] font-black border-2 border-[#1e293b]/35 shadow-[1.5px_1.5px_0_rgba(30,41,59,0.2)]"
-                : isLightBoard
-                ? "bg-slate-100 hover:bg-slate-200 text-slate-950 font-black border border-slate-300 shadow-xs"
-                : isVibrantStudio
-                    ? "bg-[#131635] hover:bg-[#1f2452] text-white font-black border border-purple-400/40 shadow-xs"
-                    : "bg-slate-900/90 hover:bg-slate-800 text-white font-black border border-white/20 shadow-xs";
+                : isEditorialGold
+                    ? "bg-[#f6efe0] hover:bg-[#ede1c7] text-[#5c4212] font-black border border-[#c8a24a]/45 shadow-xs"
+                    : isLightBoard
+                        ? "bg-slate-100 hover:bg-slate-200 text-slate-950 font-black border border-slate-300 shadow-xs"
+                        : isVibrantStudio
+                            ? "bg-[#131635] hover:bg-[#1f2452] text-white font-black border border-purple-400/40 shadow-xs"
+                            : "bg-slate-900/90 hover:bg-slate-800 text-white font-black border border-white/20 shadow-xs";
 
             return (
                 <div
+                    onMouseEnter={() => { setIsDockHovered(true); setIsDockIdle(false); }}
+                    onMouseLeave={() => setIsDockHovered(false)}
                     className={cn(
-                        "z-30 transition-all duration-300 ease-in-out px-3 pb-2 pt-1 w-full",
+                        "z-30 transition-all duration-300 ease-in-out px-3 pb-2.5 pt-1 w-full",
                         isImmersiveStep ? "absolute bottom-0 left-0 right-0 pointer-events-none" : "flex-shrink-0 relative",
-                        hideUI ? "h-0 p-0 overflow-hidden opacity-0 pointer-events-none" : "opacity-100"
+                        hideUI ? "h-0 p-0 overflow-hidden opacity-0 pointer-events-none" : (isDockIdle ? "opacity-30 hover:opacity-100" : "opacity-100")
                     )}
                     onClick={(e) => e.stopPropagation()}
                 >
@@ -1096,27 +1154,31 @@ export function LessonContentViewer({
                                     "h-5 px-3 rounded-t-xl text-xs font-black border-t border-x shadow-md backdrop-blur-md transition-all flex items-center justify-center cursor-pointer",
                                     isSketchnote
                                         ? "bg-[#fffdf7] hover:bg-[#fefce8] text-[#1e293b] border-[#1e293b]/40"
-                                        : isLightBoard
-                                        ? "bg-white hover:bg-slate-100 text-slate-950 border-slate-300 shadow-slate-200/50"
-                                        : isVibrantStudio
-                                            ? "bg-[#0b0e22] hover:bg-[#141836] text-white border-purple-500/40 shadow-[0_4px_15px_rgba(168,85,247,0.2)]"
-                                            : "bg-slate-950 hover:bg-slate-900 text-white border-white/20 shadow-black/60"
+                                        : isEditorialGold
+                                            ? "bg-[#fffdf8] hover:bg-[#f6efe0] text-[#785315] border-[#c8a24a]/50"
+                                            : isLightBoard
+                                                ? "bg-white hover:bg-slate-100 text-slate-950 border-slate-300 shadow-slate-200/50"
+                                                : isVibrantStudio
+                                                    ? "bg-[#0b0e22] hover:bg-[#141836] text-white border-purple-500/40 shadow-[0_4px_15px_rgba(168,85,247,0.2)]"
+                                                    : "bg-slate-950 hover:bg-slate-900 text-white border-white/20 shadow-black/60"
                                 )}
-                                title="Alt Menüyü Gizle"
+                                title="Alt Menüyü Gizle (V)"
                             >
                                 <ChevronDown className="h-3.5 w-3.5" />
                             </button>
                         </div>
                     )}
                     <div className={cn(
-                        "presentation-dock w-full max-w-5xl mx-auto rounded-2xl sm:rounded-3xl backdrop-blur-2xl flex items-center justify-between gap-2 px-3 py-1.5 pointer-events-auto transition-all duration-300",
+                        "presentation-dock w-full max-w-4xl mx-auto rounded-2xl sm:rounded-full backdrop-blur-2xl flex items-center justify-between gap-2 px-3 sm:px-4 py-1.5 pointer-events-auto transition-all duration-300",
                         isSketchnote
                             ? "bg-[#fffdf7]/98 border-[2.5px] border-[#1e293b] shadow-[4px_4px_0_#1e293b] text-[#1e293b]"
-                            : isLightBoard
-                            ? "bg-white/95 border border-slate-300 shadow-[0_10px_30px_rgba(15,23,42,0.1)] text-slate-950"
-                            : isVibrantStudio
-                                ? "bg-[#090b1c]/95 border-2 border-purple-500/40 shadow-[0_14px_45px_rgba(168,85,247,0.35)] text-white"
-                                : "bg-slate-950/92 border border-white/15 shadow-[0_14px_45px_rgba(0,0,0,0.9)] text-white"
+                            : isEditorialGold
+                                ? "bg-[#fffdf8]/95 border border-[#c8a24a]/50 shadow-[0_14px_42px_rgba(120,85,20,0.16)] text-slate-900"
+                                : isLightBoard
+                                    ? "bg-white/95 border border-slate-300 shadow-[0_10px_30px_rgba(15,23,42,0.1)] text-slate-950"
+                                    : isVibrantStudio
+                                        ? "bg-[#090b1c]/95 border-2 border-purple-500/40 shadow-[0_14px_45px_rgba(168,85,247,0.35)] text-white"
+                                        : "bg-slate-950/92 border border-white/15 shadow-[0_14px_45px_rgba(0,0,0,0.9)] text-white"
                     )}>
 
                         {/* SOL: Geri + Araçlar + Çark + Tam Ekran */}
@@ -1247,17 +1309,17 @@ export function LessonContentViewer({
                                             className={cn(
                                                 "h-1.5 flex-1 rounded-full transition-all duration-200 cursor-pointer hover:h-2",
                                                 idx === currentStepIndex
-                                                    ? (isSketchnote ? "bg-[#ca8a04] h-2" : isLightBoard ? "bg-indigo-600 h-2" : isVibrantStudio ? "bg-fuchsia-400 h-2" : "bg-indigo-400 h-2")
+                                                    ? (isSketchnote ? "bg-[#ca8a04] h-2" : isEditorialGold ? "bg-[#0f5132] h-2" : isLightBoard ? "bg-indigo-600 h-2" : isVibrantStudio ? "bg-fuchsia-400 h-2" : "bg-indigo-400 h-2")
                                                     : idx < currentStepIndex
-                                                        ? (isSketchnote ? "bg-[#1e293b]/50" : isLightBoard ? "bg-indigo-300" : "bg-indigo-400/50")
-                                                        : (isSketchnote ? "bg-slate-300" : isLightBoard ? "bg-slate-200" : "bg-white/15")
+                                                        ? (isSketchnote ? "bg-[#1e293b]/50" : isEditorialGold ? "bg-[#c8a24a]/70" : isLightBoard ? "bg-indigo-300" : "bg-indigo-400/50")
+                                                        : (isSketchnote ? "bg-slate-300" : isEditorialGold ? "bg-[#c8a24a]/25" : isLightBoard ? "bg-slate-200" : "bg-white/15")
                                             )}
                                         />
                                     ))
                                 ) : (
                                     <div className={cn("w-full h-1.5 rounded-full overflow-hidden", isLightBoard ? "bg-slate-200" : "bg-white/15")}>
                                         <div
-                                            className={cn("h-full rounded-full transition-all duration-300", isSketchnote ? "bg-[#ca8a04]" : "bg-indigo-500")}
+                                            className={cn("h-full rounded-full transition-all duration-300", isSketchnote ? "bg-[#ca8a04]" : isEditorialGold ? "bg-[#0f5132]" : "bg-indigo-500")}
                                             style={{ width: `${((currentStepIndex + 1) / Math.max(steps.length, 1)) * 100}%` }}
                                         />
                                     </div>
@@ -1351,7 +1413,9 @@ export function LessonContentViewer({
                                                     ? (isLastStep
                                                         ? "bg-[#22c55e] hover:bg-[#16a34a] text-white border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b]"
                                                         : "bg-[#38bdf8] hover:bg-[#0ea5e9] text-[#0f172a] border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b]")
-                                                    : hasUnrevealedItems
+                                                    : isEditorialGold
+                                                        ? "bg-gradient-to-r from-[#0f5132] via-[#146c43] to-[#0f766e] hover:brightness-110 text-amber-50 border border-[#c8a24a]/60 shadow-sm"
+                                                        : hasUnrevealedItems
                                                     ? (isLightBoard
                                                         ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white border border-indigo-400/50 shadow-sm"
                                                         : isVibrantStudio
@@ -1503,7 +1567,7 @@ export function LessonContentViewer({
                                     onClick={handleContinueOrNext}
                                     disabled={!isNextButtonEnabled || (isLastStep && isFinished)}
                                     className={cn(
-                                        "flex-1 h-12 sm:h-13 rounded-2xl font-black text-sm sm:text-base transition-all duration-200 active:scale-[0.98] relative overflow-hidden flex items-center justify-center gap-2 shadow-lg cursor-pointer",
+                                        "flex-1 min-h-12 sm:min-h-[3.25rem] h-auto py-2 px-3 sm:px-4 rounded-2xl font-black text-sm sm:text-base transition-all duration-200 active:scale-[0.98] relative overflow-hidden flex items-center justify-center gap-2 shadow-lg cursor-pointer",
                                         !isNextButtonEnabled
                                             ? (isLightBoard 
                                                 ? "bg-slate-200 border-2 border-slate-300 text-slate-700 cursor-not-allowed font-extrabold"

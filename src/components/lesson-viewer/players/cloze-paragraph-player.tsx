@@ -139,7 +139,7 @@ export function ClozeParagraphPlayer({
     const [checkedResults, setCheckedResults] = useState<Record<string, boolean> | null>(null);
 
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightBoard = presentationTheme === 'clean-light';
+    const isLightBoard = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const isLightMode = isSketchnote || isLightBoard;
 
     // Yeni adıma geçildiğinde sıfırla

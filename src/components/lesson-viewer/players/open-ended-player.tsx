@@ -497,7 +497,7 @@ export function OpenEndedQuestionsPlayer({
             `}} />
 
             {/* ══ 1. ÜST KONTROL ÇUBUĞU (AKILLI TAHTA KONTROLLERİ) ══ */}
-            <div className="w-full mb-3 px-3 py-2 rounded-2xl bg-white/90 backdrop-blur-md border border-[#D8C7A5] shadow-md flex items-center justify-between gap-2 z-30 shrink-0 text-[#4a2c11]">
+            <div className="w-full mb-3 px-3 py-2 rounded-2xl bg-white/90 backdrop-blur-md border border-[#D8C7A5] shadow-md flex flex-wrap items-center justify-between gap-2 z-30 shrink-0 text-[#4a2c11]">
                 {/* Sol: Rozet */}
                 <div className="flex items-center gap-2">
                     <span className="p-1.5 rounded-xl bg-amber-100 border border-amber-300 text-amber-800 text-xs font-black">
@@ -587,14 +587,14 @@ export function OpenEndedQuestionsPlayer({
             </div>
 
             {/* ══ 2. ANA DEFTER KONTEYNERİ (Görselin Birebir Aynısı - Sağa Sola Tam Yaslı) ══ */}
-            <main className="notebook-page w-full rounded-sm pl-8 sm:pl-14 pr-4 sm:pr-10 pt-8 sm:pt-10 pb-16 sm:pb-24 my-2 relative">
+            <main className="notebook-page w-full rounded-sm pl-5 sm:pl-14 pr-3 sm:pr-10 pt-6 sm:pt-10 pb-14 sm:pb-24 my-2 relative">
                 
                 {/* Sol Kenar Spiral Halkalar (Tam 14 adet) */}
                 <SpiralRingsColumn count={14} />
 
                 {/* Üst Başlık ve İkon */}
-                <header className="flex items-center justify-center gap-3 sm:gap-4 mb-8 sm:mb-10 pt-1">
-                    <h1 className="title-font text-3xl sm:text-5xl font-bold text-center select-none">
+                <header className="flex items-center justify-center gap-2.5 sm:gap-4 mb-6 sm:mb-10 pt-1">
+                    <h1 className="title-font text-2xl sm:text-5xl font-bold text-center select-none break-words">
                         {pageTitle}
                     </h1>
                     

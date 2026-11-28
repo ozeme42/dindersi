@@ -502,17 +502,17 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
             "space-y-4 md:space-y-8 flex flex-col items-center mx-auto p-4 w-full",
             isTeacher ? "max-w-full justify-center" : "max-w-5xl justify-center"
         )}>
-            <div className="bg-white/95 p-5 md:p-8 rounded-3xl border-2 border-indigo-200 shadow-xl shadow-indigo-100/50 backdrop-blur-md w-full max-w-6xl text-center">
-                 <p className={cn("font-black italic text-slate-900", isTeacher ? "text-3xl sm:text-4xl md:text-5xl leading-snug tracking-tight" : "text-xl md:text-3xl")}>"{step.definition}"</p>
+            <div className="bg-white/95 p-4 sm:p-5 md:p-8 rounded-2xl sm:rounded-3xl border-2 border-indigo-200 shadow-xl shadow-indigo-100/50 backdrop-blur-md w-full max-w-6xl text-center">
+                 <p className={cn("font-black italic text-slate-900 break-words", isTeacher ? "text-3xl sm:text-4xl md:text-5xl leading-snug tracking-tight" : "text-lg sm:text-xl md:text-3xl")}>"{step.definition}"</p>
             </div>
              
             {/* CEVAP ALANI */}
             <div className={cn(
-                "flex flex-wrap justify-center items-center gap-x-4 gap-y-2 md:gap-x-8 md:gap-y-4 p-4 md:p-8 rounded-3xl bg-white/95 border-2 border-indigo-200 shadow-xl shadow-indigo-100/50 w-full max-w-6xl", 
-                isTeacher ? "min-h-[12rem]" : "min-h-[8rem]"
+                "flex flex-wrap justify-center items-center gap-x-3 gap-y-2 sm:gap-x-4 md:gap-x-8 md:gap-y-4 p-3 sm:p-4 md:p-8 rounded-2xl sm:rounded-3xl bg-white/95 border-2 border-indigo-200 shadow-xl shadow-indigo-100/50 w-full max-w-6xl", 
+                isTeacher ? "min-h-[12rem]" : "min-h-[6rem] sm:min-h-[8rem]"
             )}>
                 {targetWords.map((word, wordIndex) => (
-                    <div key={wordIndex} className="flex flex-nowrap gap-1 md:gap-2">
+                    <div key={wordIndex} className="flex flex-wrap justify-center gap-1 md:gap-2 max-w-full">
                         {word.split('').map((char, charIndex) => {
                             const letterObj = constructedLetters[globalCharIndex];
                             globalCharIndex++;
@@ -525,7 +525,7 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
                                     onClick={() => letterObj && !isAnswerRevealed && handleConstructedClick(letterObj)} 
                                     className={cn(
                                         "rounded-lg md:rounded-xl flex items-center justify-center font-black cursor-pointer shadow-md transition-all border-b-2 md:border-b-4",
-                                        isTeacher ? "h-20 w-16 text-4xl border-b-8" : "h-10 w-8 text-lg md:h-14 md:w-10 md:text-2xl md:border-b-4 text-sm",
+                                        isTeacher ? "h-20 w-16 text-4xl border-b-8" : "h-9 w-7 text-base sm:h-10 sm:w-8 sm:text-lg md:h-14 md:w-10 md:text-2xl md:border-b-4",
                                         showCard
                                             ? cn(
                                                 "bg-white active:translate-y-1 active:border-b-0",
@@ -887,7 +887,7 @@ export function SentenceScrambleGame({
 // 9. HtmlSlidePlayer
 export function HtmlSlidePlayer({ step, onSlideScrolledToEnd, presentationTheme }: { step: HtmlSlideStep, onSlideScrolledToEnd: () => void, presentationTheme?: string }) {
     const iframeRef = useRef<HTMLIFrameElement>(null);
-    const isLightSlide = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+    const isLightSlide = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
     const fullDocument = useMemo(() => {
         let content = step.htmlContent || '';
@@ -1033,7 +1033,7 @@ export function DrawingCanvas({ stepIndex, presentationTheme = 'sketchnote' }: {
 
     if (!isTeacher) return null;
 
-    const isLightBoard = presentationTheme === 'clean-light';
+    const isLightBoard = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const isSketchnote = presentationTheme === 'sketchnote';
     const isGame3D = presentationTheme === 'game-3d';
 
@@ -1080,7 +1080,7 @@ export function ConceptMapPlayer({ step, isFullscreen, presentationTheme = 'sket
     const [focusedNodeId, setFocusedNodeId] = useState<string | null>(null);
 
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightTheme = presentationTheme === 'clean-light';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const isGame3D = presentationTheme === 'game-3d';
     const isLightCanvas = isSketchnote || isLightTheme;
     
@@ -1622,33 +1622,33 @@ export function MatchingPlayer({
     };
 
     return (
-        <div className="w-full h-full flex flex-col justify-between overflow-hidden p-2 sm:p-3 md:p-4 select-none">
+        <div className="w-full h-full flex flex-col justify-between overflow-hidden p-1.5 sm:p-3 md:p-4 select-none">
             {/* ══ 1. ÜST BİLGİ & KONTROL ÇUBUĞU (KOMPAKT SABİT BAR) ══ */}
             <div className={cn(
-                "w-full h-12 md:h-14 flex-shrink-0 flex items-center justify-between gap-3 px-3 sm:px-4 rounded-2xl border mb-2 md:mb-3 shadow-md",
+                "w-full min-h-12 md:min-h-14 py-1.5 flex-shrink-0 flex flex-wrap items-center justify-between gap-2 px-2.5 sm:px-4 rounded-2xl border mb-2 md:mb-3 shadow-md",
                 isSketchnote 
                     ? "bg-[#fefce8] border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b]" 
-                    : presentationTheme === 'clean-light'
+                    : (presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold')
                         ? "bg-white/95 border-indigo-200 text-slate-900"
                         : "bg-slate-900/90 border-white/10 text-white"
             )}>
                 {/* Sol: Tur & Skor Rozeti */}
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5 sm:gap-2">
                     <span className={cn(
-                        "px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-xl text-xs sm:text-sm font-black flex items-center gap-1.5 shadow-sm",
+                        "px-2 py-0.5 sm:px-3 sm:py-1 rounded-xl text-[11px] sm:text-sm font-black flex items-center gap-1 sm:gap-1.5 shadow-sm",
                         isSketchnote ? "bg-[#fde047] text-slate-900 border-2 border-[#1e293b]" : "bg-indigo-600 text-white"
                     )}>
                         <span>🎯</span>
-                        <span>Tur: {roundIndex + 1} / {totalRounds}</span>
+                        <span>Tur: {roundIndex + 1}/{totalRounds}</span>
                     </span>
 
                     <span className={cn(
-                        "px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-1.5",
+                        "px-2 py-0.5 sm:px-3 sm:py-1 rounded-xl text-[11px] sm:text-sm font-bold flex items-center gap-1 sm:gap-1.5",
                         isSketchnote ? "bg-white text-slate-800 border-2 border-[#1e293b]" : "bg-slate-800 text-slate-200 border border-white/10"
                     )}>
                         <span>⭐</span>
                         <strong className="text-emerald-600 font-black">{matchedIds.size}</strong>
-                        <span>/ {currentRoundPairs.length} Eşleşti</span>
+                        <span>/{currentRoundPairs.length} <span className="hidden sm:inline">Eşleşti</span></span>
                     </span>
                 </div>
 
@@ -1741,7 +1741,7 @@ export function MatchingPlayer({
                     <p className="text-xs opacity-80">Bu konu için Kavram ve Notlar Stüdyosu&apos;na kavram ve tanım eklendiğinde burada görünecektir.</p>
                 </div>
             ) : (
-                <div className="flex-1 w-full min-h-0 grid grid-cols-2 gap-3 sm:gap-4 md:gap-6 relative">
+                <div className="flex-1 w-full min-h-0 grid grid-cols-2 gap-2 sm:gap-4 md:gap-6 relative">
                     {/* SOL SÜTUN: KAVRAMLAR */}
                     <div className="flex flex-col h-full gap-2 sm:gap-3 min-h-0">
                         {currentRoundPairs.map((pair, index) => {
@@ -1758,7 +1758,7 @@ export function MatchingPlayer({
                                     onClick={() => handleConceptClick(pair.id)}
                                     disabled={isMatched}
                                     className={cn(
-                                        "flex-1 min-h-0 w-full rounded-2xl md:rounded-3xl border-[3px] md:border-[3.5px] p-3 sm:p-4 md:p-5 flex items-center justify-between gap-3 text-left transition-all duration-150 cursor-pointer overflow-hidden",
+                                        "flex-1 min-h-0 w-full rounded-xl sm:rounded-2xl md:rounded-3xl border-2 sm:border-[3px] md:border-[3.5px] p-2 sm:p-4 md:p-5 flex items-center justify-between gap-1.5 sm:gap-3 text-left transition-all duration-150 cursor-pointer overflow-hidden",
                                         isMatched
                                             ? `${matchedTheme.card} cursor-default opacity-95`
                                             : isWrong
@@ -1772,10 +1772,10 @@ export function MatchingPlayer({
                                                         : "bg-slate-900/90 hover:bg-slate-800 text-white border-indigo-500/30 shadow-[0_5px_0_#1e1b4b] active:translate-y-1 active:shadow-none")
                                     )}
                                 >
-                                    <div className="flex items-center gap-3 sm:gap-4 md:gap-5 flex-1 min-w-0">
+                                    <div className="flex items-center gap-1.5 sm:gap-4 md:gap-5 flex-1 min-w-0">
                                         {/* Numara Rozeti */}
                                         <span className={cn(
-                                            "w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-2xl flex items-center justify-center font-black text-lg sm:text-xl md:text-2xl shrink-0 border-2 transition-all shadow-sm",
+                                            "w-7 h-7 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-lg sm:rounded-2xl flex items-center justify-center font-black text-xs sm:text-xl md:text-2xl shrink-0 border-2 transition-all shadow-sm",
                                             isMatched
                                                 ? `${matchedTheme.badge} border-white/60 text-white`
                                                 : isSelected
@@ -1788,10 +1788,10 @@ export function MatchingPlayer({
                                         {/* Kavram Metni (Dev & Okunabilir) */}
                                         <span 
                                             className={cn(
-                                                "leading-tight font-black tracking-tight select-none break-words line-clamp-2",
+                                                "leading-tight font-black tracking-tight select-none break-words line-clamp-3 sm:line-clamp-2 min-w-0",
                                                 isSketchnote ? "font-['Caveat',cursive] font-extrabold text-slate-900" : "text-white"
                                             )}
-                                            style={{ fontSize: 'clamp(1.4rem, 3.2vh, 2.75rem)' }}
+                                            style={{ fontSize: 'clamp(0.8rem, 2.6vw, 2.5rem)' }}
                                         >
                                             {pair.concept}
                                         </span>
@@ -1799,7 +1799,7 @@ export function MatchingPlayer({
 
                                     {isMatched && (
                                         <span className={cn(
-                                            "text-xs md:text-sm font-black uppercase tracking-wider px-3 py-1 rounded-full border shadow-sm shrink-0",
+                                            "hidden sm:inline-flex text-xs md:text-sm font-black uppercase tracking-wider px-3 py-1 rounded-full border shadow-sm shrink-0",
                                             matchedTheme.pill
                                         )}>
                                             ✓ Eşleşti
@@ -1826,7 +1826,7 @@ export function MatchingPlayer({
                                     onClick={() => handleDefClick(def.id)}
                                     disabled={isMatched}
                                     className={cn(
-                                        "flex-1 min-h-0 w-full rounded-2xl md:rounded-3xl border-[3px] md:border-[3.5px] p-3 sm:p-4 md:p-5 flex items-center justify-between gap-3 text-left transition-all duration-150 cursor-pointer overflow-hidden",
+                                        "flex-1 min-h-0 w-full rounded-xl sm:rounded-2xl md:rounded-3xl border-2 sm:border-[3px] md:border-[3.5px] p-2 sm:p-4 md:p-5 flex items-center justify-between gap-1.5 sm:gap-3 text-left transition-all duration-150 cursor-pointer overflow-hidden",
                                         isMatched
                                             ? `${matchedTheme.card} cursor-default opacity-95`
                                             : isWrong
@@ -1840,10 +1840,10 @@ export function MatchingPlayer({
                                                         : "bg-slate-900/90 hover:bg-slate-800 text-white border-purple-500/30 shadow-[0_5px_0_#1e1b4b] active:translate-y-1 active:shadow-none")
                                     )}
                                 >
-                                    <div className="flex items-center gap-3 sm:gap-4 md:gap-5 flex-1 min-w-0">
+                                    <div className="flex items-center gap-1.5 sm:gap-4 md:gap-5 flex-1 min-w-0">
                                         {/* Harf Rozeti */}
                                         <span className={cn(
-                                            "w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-2xl flex items-center justify-center font-black text-lg sm:text-xl md:text-2xl shrink-0 border-2 transition-all shadow-sm",
+                                            "w-7 h-7 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-lg sm:rounded-2xl flex items-center justify-center font-black text-xs sm:text-xl md:text-2xl shrink-0 border-2 transition-all shadow-sm",
                                             isMatched
                                                 ? `${matchedTheme.badge} border-white/60 text-white`
                                                 : isSelected
@@ -1856,10 +1856,10 @@ export function MatchingPlayer({
                                         {/* Tanım Metni (Ferah, Akıllı Tahta İçin Okunabilir) */}
                                         <p 
                                             className={cn(
-                                                "leading-snug select-none break-words line-clamp-3 md:line-clamp-4",
+                                                "leading-snug select-none break-words line-clamp-4 min-w-0",
                                                 isSketchnote ? "font-['Patrick_Hand',cursive] font-bold text-slate-800" : "font-semibold text-slate-100"
                                             )}
-                                            style={{ fontSize: 'clamp(1.05rem, 2.3vh, 1.85rem)' }}
+                                            style={{ fontSize: 'clamp(0.75rem, 2vw, 1.85rem)' }}
                                         >
                                             {def.text}
                                         </p>
@@ -1867,7 +1867,7 @@ export function MatchingPlayer({
 
                                     {isMatched && (
                                         <span className={cn(
-                                            "text-xs md:text-sm font-black uppercase tracking-wider px-3 py-1 rounded-full border shadow-sm shrink-0",
+                                            "hidden sm:inline-flex text-xs md:text-sm font-black uppercase tracking-wider px-3 py-1 rounded-full border shadow-sm shrink-0",
                                             matchedTheme.pill
                                         )}>
                                             ✓ Eşleşti

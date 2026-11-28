@@ -561,7 +561,7 @@ export function CategorySortingPlayer({
     return (
         <div
             ref={containerRef}
-            className="relative w-full h-full min-h-[640px] flex flex-col justify-between overflow-hidden select-none"
+            className="relative w-full h-full min-h-[420px] sm:min-h-[640px] flex flex-col justify-between overflow-x-hidden overflow-y-auto select-none"
             style={{
                 background: 'radial-gradient(ellipse 120% 80% at 50% 15%, #1e3a8a 0%, #0d1b3e 40%, #060b1e 100%)',
                 fontFamily: `'Baloo 2', 'Trebuchet MS', Arial, sans-serif`,
@@ -686,20 +686,20 @@ export function CategorySortingPlayer({
 
             {/* 👑 2. ÜST HUD: 3D AHŞAP TABELA, ASILI ZİNCİRLER, PUAN, SEVİYE, KRONOMETRE & BUTONLAR */}
             <header className="relative z-20 w-full px-3 sm:px-6 pt-2 pb-1 flex flex-col items-center">
-                <div className="w-full flex items-center justify-between gap-3">
+                <div className="w-full flex flex-wrap lg:flex-nowrap items-center justify-between gap-2 sm:gap-3">
                     {/* Sol Bölüm: 3D Yıldız Puan Kapsülü ve Seviye Madalyası */}
-                    <div className="flex items-center gap-2.5 flex-shrink-0">
+                    <div className="order-1 flex items-center gap-2 flex-shrink-0">
                         {/* 3D Puan Kapsülü */}
                         <div
-                            className="flex items-center gap-2 px-3.5 py-1.5 rounded-2xl border-3 border-amber-400/80 shadow-[0_8px_20px_rgba(0,0,0,0.6)]"
+                            className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-2xl border-3 border-amber-400/80 shadow-[0_8px_20px_rgba(0,0,0,0.6)]"
                             style={{
                                 background: 'linear-gradient(180deg, #1e3a8a 0%, #0c4a6e 100%)',
                             }}
                         >
-                            <span className="text-2xl filter drop-shadow-[0_2px_4px_#f59e0b]">⭐</span>
+                            <span className="text-lg sm:text-2xl filter drop-shadow-[0_2px_4px_#f59e0b]">⭐</span>
                             <div className="flex flex-col leading-none">
-                                <span className="text-xl md:text-2xl font-black text-amber-300 drop-shadow">{score}</span>
-                                <span className="text-[10px] text-amber-100 font-extrabold uppercase tracking-wider">Puan</span>
+                                <span className="text-base sm:text-xl md:text-2xl font-black text-amber-300 drop-shadow">{score}</span>
+                                <span className="text-[9px] sm:text-[10px] text-amber-100 font-extrabold uppercase tracking-wider">Puan</span>
                             </div>
                         </div>
 
@@ -721,16 +721,16 @@ export function CategorySortingPlayer({
                     </div>
 
                     {/* Merkez: 3D Oymalı Asılı Ahşap Tabela ve Kurdele */}
-                    <div className="flex-1 max-w-2xl text-center px-2 flex flex-col items-center relative">
+                    <div className="order-3 lg:order-2 w-full lg:w-auto lg:flex-1 max-w-2xl text-center px-0 sm:px-2 flex flex-col items-center relative mt-1 lg:mt-0">
                         {/* Asılı Çift Zincir/Halat */}
-                        <div className="w-48 h-3 flex justify-between px-6 pointer-events-none -mb-1 z-10">
+                        <div className="hidden lg:flex w-48 h-3 justify-between px-6 pointer-events-none -mb-1 z-10">
                             <div className="w-1.5 h-4 bg-gradient-to-b from-amber-200 via-amber-600 to-amber-900 rounded-full shadow" />
                             <div className="w-1.5 h-4 bg-gradient-to-b from-amber-200 via-amber-600 to-amber-900 rounded-full shadow" />
                         </div>
 
                         {/* 3D Ahşap Tabela */}
                         <div
-                            className="w-full px-6 py-2 rounded-2xl border-4 border-amber-600/90 shadow-[0_10px_25px_rgba(0,0,0,0.8),inset_0_3px_6px_rgba(255,255,255,0.35)] relative overflow-hidden"
+                            className="w-full px-3 sm:px-6 py-1.5 sm:py-2 rounded-2xl border-3 sm:border-4 border-amber-600/90 shadow-[0_10px_25px_rgba(0,0,0,0.8),inset_0_3px_6px_rgba(255,255,255,0.35)] relative overflow-hidden"
                             style={{
                                 background: 'linear-gradient(180deg, #854d0e 0%, #713f12 35%, #451a03 100%)',
                             }}
@@ -741,15 +741,15 @@ export function CategorySortingPlayer({
                             <div className="absolute bottom-1.5 left-2 w-2 h-2 rounded-full bg-amber-300 shadow-inner" />
                             <div className="absolute bottom-1.5 right-2 w-2 h-2 rounded-full bg-amber-300 shadow-inner" />
 
-                            <h1 className="text-xl md:text-2xl lg:text-3xl font-black text-amber-200 tracking-wide filter drop-shadow-[0_3px_5px_rgba(0,0,0,0.9)] truncate">
+                            <h1 className="text-sm sm:text-xl md:text-2xl lg:text-3xl font-black text-amber-200 tracking-wide filter drop-shadow-[0_3px_5px_rgba(0,0,0,0.9)] truncate">
                                 {titleText}
                             </h1>
                         </div>
 
                         {/* Alt Dalgalı Kurdele Yönergesi */}
-                        <div className="relative -mt-1 z-10 max-w-xl">
+                        <div className="relative -mt-1 z-10 max-w-full sm:max-w-xl">
                             <div
-                                className="px-5 py-1 rounded-full border-2 border-amber-300/80 shadow-[0_4px_12px_rgba(0,0,0,0.5)] text-amber-950 font-black text-xs md:text-sm tracking-tight truncate"
+                                className="px-3 sm:px-5 py-1 rounded-full border-2 border-amber-300/80 shadow-[0_4px_12px_rgba(0,0,0,0.5)] text-amber-950 font-black text-[11px] sm:text-xs md:text-sm tracking-tight truncate max-w-full"
                                 style={{
                                     background: 'linear-gradient(180deg, #fffbeb 0%, #fef3c7 40%, #fde68a 100%)',
                                 }}
@@ -760,34 +760,34 @@ export function CategorySortingPlayer({
                     </div>
 
                     {/* Sağ Bölüm: 3D Kronometre Cep Saati & Yuvarlak Butonlar */}
-                    <div className="flex items-center gap-2 flex-shrink-0">
+                    <div className="order-2 lg:order-3 flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
                         {/* 3D Kronometre (Zaman Sınırı Yok) */}
                         <div
-                            className="flex items-center gap-2 px-3 py-1.5 rounded-2xl border-3 border-amber-400/80 shadow-[0_8px_20px_rgba(0,0,0,0.6)]"
+                            className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-2xl border-3 border-amber-400/80 shadow-[0_8px_20px_rgba(0,0,0,0.6)]"
                             style={{
                                 background: 'linear-gradient(180deg, #1e3a8a 0%, #0c4a6e 100%)',
                             }}
                         >
-                            <span className="text-2xl filter drop-shadow">⏱️</span>
+                            <span className="text-lg sm:text-2xl filter drop-shadow">⏱️</span>
                             <div className="flex flex-col leading-none">
-                                <span className="text-lg md:text-xl font-black text-white font-mono drop-shadow">
+                                <span className="text-sm sm:text-lg md:text-xl font-black text-white font-mono drop-shadow">
                                     {fmtTime(elapsedTime)}
                                 </span>
-                                <span className="text-[9px] text-sky-200 font-extrabold uppercase tracking-wider">Süre</span>
+                                <span className="text-[8px] sm:text-[9px] text-sky-200 font-extrabold uppercase tracking-wider">Süre</span>
                             </div>
                         </div>
 
                         {/* 3D Tam Ekran Butonu */}
                         <button
                             onClick={toggleFullscreen}
-                            className="w-10 h-10 rounded-full border-3 border-amber-400/90 flex items-center justify-center text-amber-200 shadow-xl hover:scale-105 active:scale-95 transition-all"
+                            className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-3 border-amber-400/90 flex items-center justify-center text-amber-200 shadow-xl hover:scale-105 active:scale-95 transition-all"
                             style={{
                                 background: 'linear-gradient(180deg, #b45309 0%, #78350f 100%)',
                                 boxShadow: '0 4px 12px rgba(0,0,0,0.6), inset 0 2px 4px rgba(255,255,255,0.3)',
                             }}
                             title={isFullscreen ? 'Tam Ekrandan Çık' : 'Tam Ekran'}
                         >
-                            {isFullscreen ? <Minimize2 size={18} /> : <Maximize2 size={18} />}
+                            {isFullscreen ? <Minimize2 size={16} /> : <Maximize2 size={16} />}
                         </button>
 
                         {/* 3D Duraklat Butonu */}
@@ -796,14 +796,14 @@ export function CategorySortingPlayer({
                                 triggerSound('pop');
                                 setIsPaused(p => !p);
                             }}
-                            className="w-10 h-10 rounded-full border-3 border-sky-400/90 flex items-center justify-center text-sky-100 shadow-xl hover:scale-105 active:scale-95 transition-all"
+                            className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-3 border-sky-400/90 flex items-center justify-center text-sky-100 shadow-xl hover:scale-105 active:scale-95 transition-all"
                             style={{
                                 background: 'linear-gradient(180deg, #0284c7 0%, #0369a1 100%)',
                                 boxShadow: '0 4px 12px rgba(0,0,0,0.6), inset 0 2px 4px rgba(255,255,255,0.3)',
                             }}
                             title={isPaused ? 'Devam Et' : 'Duraklat'}
                         >
-                            {isPaused ? <Play size={18} /> : <Pause size={18} />}
+                            {isPaused ? <Play size={16} /> : <Pause size={16} />}
                         </button>
 
                         {/* 3D Ses Butonu */}
@@ -811,27 +811,27 @@ export function CategorySortingPlayer({
                             onClick={() => {
                                 setIsMuted(m => !m);
                             }}
-                            className="w-10 h-10 rounded-full border-3 border-sky-400/90 flex items-center justify-center text-sky-100 shadow-xl hover:scale-105 active:scale-95 transition-all"
+                            className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border-3 border-sky-400/90 flex items-center justify-center text-sky-100 shadow-xl hover:scale-105 active:scale-95 transition-all"
                             style={{
                                 background: 'linear-gradient(180deg, #0284c7 0%, #0369a1 100%)',
                                 boxShadow: '0 4px 12px rgba(0,0,0,0.6), inset 0 2px 4px rgba(255,255,255,0.3)',
                             }}
                             title={isMuted ? 'Sesi Aç' : 'Sesi Kapat'}
                         >
-                            {isMuted ? <VolumeX size={18} /> : <Volume2 size={18} />}
+                            {isMuted ? <VolumeX size={16} /> : <Volume2 size={16} />}
                         </button>
                     </div>
                 </div>
             </header>
 
             {/* 🕌 3. ORTA ALAN: KATEGORİ SAYISI KADAR DİNAMİK 3D KABİNLER (PORTALLAR - EKRANA YAYILAN) */}
-            <main className="relative z-10 flex-1 w-full px-3 sm:px-6 py-2 flex items-stretch min-h-[360px]">
+            <main className="relative z-10 flex-1 w-full px-3 sm:px-6 py-2 flex items-stretch min-h-[260px] sm:min-h-[360px]">
                 {/* KATEGORİ SAYISI KADAR DİNAMİK 3D KABİNLER (PORTALLAR) */}
                 <div
-                    className="w-full grid gap-3 sm:gap-4 md:gap-6 items-stretch h-full min-h-[360px]"
+                    className="w-full grid grid-cols-1 sm:grid-cols-[var(--cat-cols)] gap-3 sm:gap-4 md:gap-6 items-stretch h-full min-h-[260px] sm:min-h-[360px]"
                     style={{
-                        gridTemplateColumns: `repeat(${categories.length}, minmax(0, 1fr))`,
-                    }}
+                        '--cat-cols': `repeat(${categories.length}, minmax(0, 1fr))`,
+                    } as React.CSSProperties}
                 >
                     {categories.map((cat, idx) => {
                         const theme = PORTAL_THEMES[idx % PORTAL_THEMES.length];
@@ -874,7 +874,7 @@ export function CategorySortingPlayer({
                                 >
                                     {/* Tepe İkonu Rozeti */}
                                     <div
-                                        className="w-11 h-11 -mt-6 mb-1 rounded-full border-3 border-amber-300 flex items-center justify-center text-2xl shadow-lg"
+                                        className="w-10 h-10 sm:w-11 sm:h-11 -mt-1 sm:-mt-4 mb-1 rounded-full border-3 border-amber-300 flex items-center justify-center text-xl sm:text-2xl shadow-lg"
                                         style={{
                                             background: 'linear-gradient(180deg, #fef08a 0%, #f59e0b 100%)',
                                         }}
@@ -886,7 +886,7 @@ export function CategorySortingPlayer({
                                     <div className="w-full flex items-center justify-between gap-1 px-1">
                                         <div className="flex-1 min-w-0 text-center">
                                             <h2
-                                                className="text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl font-black leading-snug tracking-wide text-white filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] break-words line-clamp-2 px-1"
+                                                className="text-sm sm:text-lg md:text-xl lg:text-2xl xl:text-3xl font-black leading-snug tracking-wide text-white filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] break-words line-clamp-2 px-1"
                                                 title={cat.name}
                                             >
                                                 {cat.name.toUpperCase()}

@@ -70,6 +70,7 @@ function McqStepView({
 }) {
     const isGame3D = presentationTheme === 'game-3d';
     const isSketchnote = presentationTheme === 'sketchnote';
+    const isEditorialGold = presentationTheme === 'editorial-gold';
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
 
     const [classVoteMode, setClassVoteMode] = React.useState<boolean>(isTeacher);
@@ -173,6 +174,8 @@ function McqStepView({
                         ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)] mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
                         : isSketchnote
                         ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b] mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
+                        : isEditorialGold
+                        ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)] mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
                         : isDarkTheme
                         ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
                         : "border-2 border-indigo-200 bg-white/95 backdrop-blur-2xl mb-4 md:mb-6 p-6 sm:p-8 md:p-10 shadow-indigo-100/60") 
@@ -301,7 +304,7 @@ function McqStepView({
                                 )}>
                                     {String.fromCharCode(65 + index)}
                                 </span>
-                                <span className={cn("flex-1 leading-snug", isSketchnote && "font-['Patrick_Hand',cursive] font-bold text-slate-900")}>{option}</span>
+                                <span className={cn("flex-1 min-w-0 break-words leading-snug", isSketchnote && "font-['Patrick_Hand',cursive] font-bold text-slate-900")}>{option}</span>
                                 {isVoted && <span className="px-2.5 py-0.5 rounded-full text-xs font-black bg-amber-400 text-slate-950 ml-2 shrink-0">Seçim</span>}
                                 {isRevealed && isCorrect && <CheckCircle2 className="w-6 h-6 text-emerald-200 flex-shrink-0 ml-2" />}
                                 {isRevealed && isSelected && !isCorrect && <XCircle className="w-6 h-6 text-rose-200 flex-shrink-0 ml-2" />}
@@ -349,6 +352,7 @@ function TfStepView({
     const correctOption = step.isTrue ? "Doğru" : "Yanlış";
     const isGame3D = presentationTheme === 'game-3d';
     const isSketchnote = presentationTheme === 'sketchnote';
+    const isEditorialGold = presentationTheme === 'editorial-gold';
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
 
     const [classVoteMode, setClassVoteMode] = React.useState<boolean>(isTeacher);
@@ -372,7 +376,7 @@ function TfStepView({
     };
 
     const getTfButtonSize = () => {
-        if (!isTeacher) return "h-14 sm:h-16 w-36 sm:w-48 text-base sm:text-lg rounded-2xl";
+        if (!isTeacher) return "h-14 sm:h-16 w-full sm:w-48 text-base sm:text-lg rounded-2xl";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') {
             return "h-44 sm:h-52 md:h-60 w-64 sm:w-80 md:w-[28rem] text-4xl sm:text-5xl md:text-6xl border-b-[8px] md:border-b-[12px] rounded-3xl";
         }
@@ -416,6 +420,8 @@ function TfStepView({
                         ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)] mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
                         : isSketchnote
                         ? "border-[3.5px] border-[#1e293b] bg-[#fff7ed] text-slate-900 shadow-[6px_6px_0_#1e293b] mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
+                        : isEditorialGold
+                        ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)] mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
                         : isDarkTheme
                         ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
                         : "border-2 border-purple-200 bg-white/95 backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-12 shadow-purple-100/60") 
@@ -565,6 +571,7 @@ function FitbStepView({
 }) {
     const isGame3D = presentationTheme === 'game-3d';
     const isSketchnote = presentationTheme === 'sketchnote';
+    const isEditorialGold = presentationTheme === 'editorial-gold';
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
 
     const [classVoteMode, setClassVoteMode] = React.useState<boolean>(isTeacher);
@@ -650,6 +657,8 @@ function FitbStepView({
                         ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85)] mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
                         : isSketchnote
                         ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b] mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
+                        : isEditorialGold
+                        ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)] mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
                         : isDarkTheme
                         ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
                         : "border-2 border-amber-200 bg-white/95 backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-10 shadow-amber-100/60")

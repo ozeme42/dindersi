@@ -101,7 +101,7 @@ export function HookQuestionPlayer({
 }) {
     const isTeacher = useTeacherMode();
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightPresTheme = presentationTheme === 'clean-light' || isSketchnote;
+    const isLightPresTheme = presentationTheme === 'clean-light' || isSketchnote || presentationTheme === 'editorial-gold';
     const containerRef = useRef<HTMLDivElement>(null);
     const [isFullscreen, setIsFullscreen] = useState(Boolean(propIsFullscreen));
     const [showThoughtStarter, setShowThoughtStarter] = useState(false);
@@ -799,12 +799,12 @@ export function NotebookNotePlayer({
         if (count <= 1) return "grid-cols-1 max-w-2xl mx-auto";
         if (count === 2) return "grid-cols-1 sm:grid-cols-2";
         if (count === 3) return "grid-cols-1 sm:grid-cols-3";
-        if (count === 4) return "grid-cols-2 lg:grid-cols-4";
-        if (count <= 6) return "grid-cols-2 md:grid-cols-3";
-        if (count <= 8) return "grid-cols-2 md:grid-cols-4";
-        if (count <= 10) return "grid-cols-2 md:grid-cols-3 lg:grid-cols-5";
-        if (count <= 12) return "grid-cols-2 md:grid-cols-3 lg:grid-cols-4";
-        return "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5";
+        if (count === 4) return "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4";
+        if (count <= 6) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3";
+        if (count <= 8) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-4";
+        if (count <= 10) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5";
+        if (count <= 12) return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4";
+        return "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5";
     };
 
     const getNotesGridColsClass = (count: number, isSplit: boolean) => {
@@ -1288,7 +1288,7 @@ export function ProcessFlowPlayer({
 }) {
     const isTeacher = useTeacherMode();
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightTheme = presentationTheme === 'clean-light';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const [activeStepIndex, setActiveStepIndex] = useState(0);
     const [sequentialLock, setSequentialLock] = useState(false);
     const [highestUnlockedIdx, setHighestUnlockedIdx] = useState(0);
@@ -1573,7 +1573,7 @@ export function ConceptMatrixPlayer({
 }) {
     const isTeacher = useTeacherMode();
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightTheme = presentationTheme === 'clean-light';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const [focusedIndex, setFocusedIndex] = useState<number | null>(null);
     const [hideContents, setHideContents] = useState<boolean>(false);
     const [revealedQuads, setRevealedQuads] = useState<Record<number, boolean>>({});
@@ -1896,7 +1896,7 @@ export function CategoryTablePlayer({
 }) {
     const isTeacher = useTeacherMode();
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightTheme = presentationTheme === 'clean-light';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const categories = step.categories || [];
     const [checkedItems, setCheckedItems] = useState<{ [key: string]: boolean }>({});
     const [hideExamples, setHideExamples] = useState<boolean>(false);
@@ -2334,7 +2334,7 @@ export function TopicOutlinePlayer({
     const isTeacher = useTeacherMode();
     const isSketchnote = presentationTheme === 'sketchnote';
     const isGame3D = presentationTheme === 'game-3d';
-    const isLightTheme = presentationTheme === 'clean-light';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
 
     const GAME_3D_OUTLINE_THEMES = [
         { bg: 'linear-gradient(180deg, #1e40af 0%, #1e3a8a 50%, #0f172a 100%)', border: '#38bdf8', borderDark: '#0369a1', glow: 'rgba(56, 189, 248, 0.45)', badgeBg: 'linear-gradient(135deg, #38bdf8 0%, #0284c7 100%)', icon: '🌙' },

@@ -21,12 +21,17 @@ export default function StudentLayout({
         '/student/yarismalar/takim/oyun'
     ].some(path => pathname.startsWith(path));
 
+    const isLightDashboard = pathname === '/student';
+
     return (
         <AuthGuard role="student">
-            <div className="min-h-screen bg-[#09071a] text-white flex flex-col">
+            <div className={cn(
+                "min-h-[100dvh] flex flex-col overflow-x-hidden transition-colors duration-200",
+                isLightDashboard ? "bg-[#f2f7ff] text-slate-900" : "bg-[#070913] text-white"
+            )}>
                 {!isDistractionFree && <StudentSidebar />}
                 <div className={cn(
-                    "flex-1 flex flex-col min-w-0 transition-all duration-200",
+                    "flex-1 flex flex-col min-w-0 w-full transition-all duration-200",
                     !isDistractionFree && "md:pl-72"
                 )}>
                     {children}

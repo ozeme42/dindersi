@@ -47,55 +47,55 @@ const ModernCourseCard = ({ course }: { course: EnrichedCourse }) => {
                 {/* Üst Dekorasyon */}
                 <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-cyan-500/10 to-transparent blur-3xl rounded-full pointer-events-none group-hover:bg-cyan-500/20 transition-colors" />
 
-                <div className="p-6 md:p-8 flex-1 flex flex-col gap-6">
+                <div className="p-4 sm:p-6 md:p-8 flex-1 flex flex-col gap-4 sm:gap-6">
                     
                     {/* Header: Sınıf & İkon */}
-                    <div className="flex justify-between items-start">
-                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-slate-800 to-slate-900 border border-white/10 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500 group-hover:border-cyan-500/30">
-                            <BrainCircuit className="w-7 h-7 text-cyan-400" />
+                    <div className="flex justify-between items-start gap-2">
+                        <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-slate-800 to-slate-900 border border-white/10 flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500 group-hover:border-cyan-500/30 shrink-0">
+                            <BrainCircuit className="w-6 h-6 sm:w-7 sm:h-7 text-cyan-400" />
                         </div>
-                        <Badge variant="outline" className="bg-white/5 border-white/10 text-slate-400 backdrop-blur-md px-3 py-1 text-xs tracking-wide">
-                            <GraduationCap className="w-3.5 h-3.5 mr-1.5" />
-                            {course.className}
+                        <Badge variant="outline" className="bg-white/5 border-white/10 text-slate-400 backdrop-blur-md px-2.5 sm:px-3 py-1 text-xs tracking-wide max-w-[60%] truncate">
+                            <GraduationCap className="w-3.5 h-3.5 mr-1.5 shrink-0" />
+                            <span className="truncate">{course.className}</span>
                         </Badge>
                     </div>
 
                     {/* Başlık */}
-                    <div>
-                        <h3 className="text-2xl font-black text-white leading-tight mb-1 group-hover:text-cyan-300 transition-colors">
+                    <div className="min-w-0">
+                        <h3 className="text-xl sm:text-2xl font-black text-white leading-tight mb-1 group-hover:text-cyan-300 transition-colors break-words">
                             {/* displayTitle kullanıyoruz */}
                             {course.displayTitle || course.title}
                         </h3>
-                        <p className="text-xs text-slate-500 font-medium flex items-center gap-1">
-                            <Sparkles className="w-3 h-3 text-amber-400" />
+                        <p className="text-xs text-slate-400 font-medium flex items-center gap-1">
+                            <Sparkles className="w-3 h-3 text-amber-400 shrink-0" />
                             {course.totalQuestionBankTests || 0} Test Mevcut
                         </p>
                     </div>
 
                     {/* İstatistikler (Grid) - KONULAR (SOL), TESTLER (SAĞ) */}
-                    <div className="grid grid-cols-2 gap-3 mt-auto">
+                    <div className="grid grid-cols-2 gap-2.5 sm:gap-3 mt-auto">
                         
                         {/* 1. SOL TARAFTA: Konu Anlatımı İlerlemesi */}
-                        <div className="bg-slate-950/50 p-3 rounded-2xl border border-white/5 group-hover:border-violet-500/20 transition-colors">
-                            <div className="flex items-center gap-2 mb-2 text-violet-400">
-                                <BookOpen className="w-4 h-4" />
-                                <span className="text-[10px] font-bold uppercase tracking-wider">Konular</span>
+                        <div className="bg-slate-950/50 p-2.5 sm:p-3 rounded-2xl border border-white/5 group-hover:border-violet-500/20 transition-colors min-w-0">
+                            <div className="flex items-center gap-1.5 sm:gap-2 mb-2 text-violet-400">
+                                <BookOpen className="w-4 h-4 shrink-0" />
+                                <span className="text-[10px] font-bold uppercase tracking-wider truncate">Konular</span>
                             </div>
                             <div className="flex items-end justify-between mb-1">
-                                <span className="text-xl font-black text-white">{course.completedTopicsCount || 0}</span>
+                                <span className="text-lg sm:text-xl font-black text-white">{course.completedTopicsCount || 0}</span>
                                 <span className="text-[10px] text-slate-500 mb-1">/ {course.topicsCount || 0}</span>
                             </div>
                             <Progress value={course.lessonProgress || 0} className="h-1.5 bg-slate-800" indicatorClassName="bg-violet-500" />
                         </div>
 
                         {/* 2. SAĞ TARAFTA: Soru Bankası İlerlemesi */}
-                        <div className="bg-slate-950/50 p-3 rounded-2xl border border-white/5 group-hover:border-cyan-500/20 transition-colors">
-                            <div className="flex items-center gap-2 mb-2 text-cyan-400">
-                                <Target className="w-4 h-4" />
-                                <span className="text-[10px] font-bold uppercase tracking-wider">Testler</span>
+                        <div className="bg-slate-950/50 p-2.5 sm:p-3 rounded-2xl border border-white/5 group-hover:border-cyan-500/20 transition-colors min-w-0">
+                            <div className="flex items-center gap-1.5 sm:gap-2 mb-2 text-cyan-400">
+                                <Target className="w-4 h-4 shrink-0" />
+                                <span className="text-[10px] font-bold uppercase tracking-wider truncate">Testler</span>
                             </div>
                             <div className="flex items-end justify-between mb-1">
-                                <span className="text-xl font-black text-white">{course.passedTests || 0}</span>
+                                <span className="text-lg sm:text-xl font-black text-white">{course.passedTests || 0}</span>
                                 <span className="text-[10px] text-slate-500 mb-1">/ {course.totalQuestionBankTests || 0}</span>
                             </div>
                             <Progress value={course.questionBankProgress || 0} className="h-1.5 bg-slate-800" indicatorClassName="bg-cyan-500" />
@@ -104,21 +104,21 @@ const ModernCourseCard = ({ course }: { course: EnrichedCourse }) => {
                     </div>
 
                     {/* Aksiyon Butonları */}
-                    <div className="grid grid-cols-5 gap-3 pt-2">
+                    <div className="grid grid-cols-5 gap-2 sm:gap-3 pt-1 sm:pt-2">
                         {/* Ders Butonu (Küçük) */}
-                        <Button asChild variant="ghost" className="col-span-2 h-12 rounded-xl bg-slate-800/50 text-slate-400 hover:text-white hover:bg-slate-800 border border-transparent hover:border-white/10 font-bold text-xs">
+                        <Button asChild variant="ghost" className="col-span-2 h-11 sm:h-12 px-2 sm:px-3 rounded-xl bg-slate-800/50 text-slate-300 hover:text-white hover:bg-slate-800 border border-transparent hover:border-white/10 font-bold text-xs">
                             <Link href={`/student/ders/${course.id}`}>
-                                <PlayCircle className="w-4 h-4 mr-2" />
-                                DERS
+                                <PlayCircle className="w-4 h-4 mr-1 sm:mr-2 shrink-0" />
+                                <span>DERS</span>
                             </Link>
                         </Button>
 
                         {/* Test Çöz Butonu (Büyük - Gradient) */}
-                        <Button asChild className="col-span-3 h-12 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white shadow-lg shadow-cyan-900/20 font-bold text-xs tracking-wider relative overflow-hidden group/btn border-0">
+                        <Button asChild className="col-span-3 h-11 sm:h-12 px-2 sm:px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white shadow-lg shadow-cyan-900/20 font-bold text-xs tracking-wider relative overflow-hidden group/btn border-0">
                             <Link href={`/student/soru-bankasi/${course.id}`}>
                                 <div className="absolute inset-0 bg-white/20 translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300" />
                                 <span className="relative z-10 flex items-center justify-center">
-                                    TEST ÇÖZ <ChevronRight className="w-4 h-4 ml-1" />
+                                    TEST ÇÖZ <ChevronRight className="w-4 h-4 ml-1 shrink-0" />
                                 </span>
                             </Link>
                         </Button>
@@ -300,28 +300,28 @@ export default function SoruBankasiPage() {
     const totalPassed = courses.reduce((acc, c) => acc + (c.passedTests || 0), 0);
 
     return (
-        <div className="min-h-screen bg-[#020617] pb-24 md:pb-12 overflow-x-hidden relative selection:bg-cyan-500/30 font-sans">
+        <div className="min-h-[100dvh] bg-[#020617] pb-28 md:pb-12 overflow-x-hidden relative selection:bg-cyan-500/30 font-sans">
             <CyberBackground />
 
             <div className="relative z-10 max-w-7xl mx-auto p-4 sm:p-6 md:p-8">
                 
                 {/* Modern Hero Header */}
-                <div className="relative rounded-[2rem] p-6 md:p-8 mb-8 md:mb-10 bg-gradient-to-r from-cyan-950/60 via-slate-900/80 to-indigo-950/60 border border-cyan-500/20 backdrop-blur-2xl shadow-2xl overflow-hidden">
+                <div className="relative rounded-3xl sm:rounded-[2rem] p-4 sm:p-6 md:p-8 mb-6 md:mb-10 bg-gradient-to-r from-cyan-950/60 via-slate-900/80 to-indigo-950/60 border border-cyan-500/20 backdrop-blur-2xl shadow-2xl overflow-hidden">
                     <div className="absolute top-0 right-0 w-96 h-96 bg-cyan-500/10 rounded-full blur-[100px] pointer-events-none" />
                     <div className="absolute bottom-0 left-1/3 w-64 h-64 bg-indigo-500/10 rounded-full blur-[80px] pointer-events-none" />
                     <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-400/40 to-transparent" />
                     
-                    <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-                        <div className="space-y-3">
-                            <div className="flex items-center gap-3">
-                                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 text-white shrink-0">
-                                    <Map className="w-6 h-6" />
+                    <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-5 sm:gap-6">
+                        <div className="space-y-2.5 sm:space-y-3 min-w-0">
+                            <div className="flex items-center gap-3 flex-wrap">
+                                <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 text-white shrink-0">
+                                    <Map className="w-5 h-5 sm:w-6 sm:h-6" />
                                 </div>
                                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-300 text-[11px] font-black uppercase tracking-widest">
                                     <Sparkles className="w-3 h-3" /> Soru Bankası
                                 </div>
                             </div>
-                            <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight leading-tight">
+                            <h1 className="text-2xl sm:text-3xl md:text-5xl font-black text-white tracking-tight leading-tight">
                                 Macera <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-300 to-blue-400">Haritası</span>
                             </h1>
                             <p className="text-slate-300/80 text-sm md:text-base max-w-2xl font-medium leading-relaxed">
@@ -330,21 +330,21 @@ export default function SoruBankasiPage() {
                         </div>
 
                         {/* Hızlı İstatistik Kartları */}
-                        <div className="flex flex-wrap sm:flex-nowrap gap-3 shrink-0">
-                            <div className="bg-black/40 border border-white/10 rounded-2xl p-4 min-w-[100px] sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
-                                <BookOpen className="w-5 h-5 text-cyan-400 mb-1" />
-                                <span className="text-xl md:text-2xl font-black text-white tabular-nums">{courses.length}</span>
-                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Aktif Ders</span>
+                        <div className="grid grid-cols-3 sm:flex sm:flex-nowrap gap-2 sm:gap-3 shrink-0 w-full lg:w-auto">
+                            <div className="bg-black/40 border border-white/10 rounded-2xl p-2.5 sm:p-4 min-w-0 sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
+                                <BookOpen className="w-4 h-4 sm:w-5 sm:h-5 text-cyan-400 mb-1" />
+                                <span className="text-lg sm:text-xl md:text-2xl font-black text-white tabular-nums">{courses.length}</span>
+                                <span className="text-[9px] sm:text-[10px] font-bold text-slate-400 uppercase tracking-wider truncate w-full">Aktif Ders</span>
                             </div>
-                            <div className="bg-black/40 border border-white/10 rounded-2xl p-4 min-w-[100px] sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
-                                <Target className="w-5 h-5 text-indigo-400 mb-1" />
-                                <span className="text-xl md:text-2xl font-black text-white tabular-nums">{totalTests}</span>
-                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Toplam Test</span>
+                            <div className="bg-black/40 border border-white/10 rounded-2xl p-2.5 sm:p-4 min-w-0 sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
+                                <Target className="w-4 h-4 sm:w-5 sm:h-5 text-indigo-400 mb-1" />
+                                <span className="text-lg sm:text-xl md:text-2xl font-black text-white tabular-nums">{totalTests}</span>
+                                <span className="text-[9px] sm:text-[10px] font-bold text-slate-400 uppercase tracking-wider truncate w-full">Toplam Test</span>
                             </div>
-                            <div className="bg-black/40 border border-white/10 rounded-2xl p-4 min-w-[100px] sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
-                                <Trophy className="w-5 h-5 text-amber-400 mb-1" />
-                                <span className="text-xl md:text-2xl font-black text-amber-300 tabular-nums">{totalPassed}</span>
-                                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Çözülen</span>
+                            <div className="bg-black/40 border border-white/10 rounded-2xl p-2.5 sm:p-4 min-w-0 sm:min-w-[110px] flex flex-col items-center justify-center text-center backdrop-blur-md">
+                                <Trophy className="w-4 h-4 sm:w-5 sm:h-5 text-amber-400 mb-1" />
+                                <span className="text-lg sm:text-xl md:text-2xl font-black text-amber-300 tabular-nums">{totalPassed}</span>
+                                <span className="text-[9px] sm:text-[10px] font-bold text-slate-400 uppercase tracking-wider truncate w-full">Çözülen</span>
                             </div>
                         </div>
                     </div>
@@ -352,17 +352,17 @@ export default function SoruBankasiPage() {
                 
                 {/* İçerik */}
                 {isLoading ? (
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
                         {Array.from({ length: 3 }).map((_, i) => <LoadingSkeleton key={i} />)}
                     </div>
                 ) : courses.length > 0 ? (
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
                         {courses.map((course) => (
                             <ModernCourseCard key={course.id} course={course} />
                         ))}
                     </div>
                 ) : (
-                    <div className="flex flex-col items-center justify-center p-12 text-center rounded-[2.5rem] bg-slate-900/50 border border-white/5 animate-in zoom-in duration-500">
+                    <div className="flex flex-col items-center justify-center p-6 sm:p-12 text-center rounded-3xl sm:rounded-[2.5rem] bg-slate-900/50 border border-white/5 animate-in zoom-in duration-500">
                         <div className="w-20 h-20 bg-slate-800/50 rounded-full flex items-center justify-center mb-6">
                              <BookOpen className="h-10 w-10 text-slate-500" />
                         </div>

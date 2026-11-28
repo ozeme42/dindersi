@@ -33,24 +33,24 @@ function ResultCard({ question, studentAnswer, index }: { question: Question, st
 
     return (
         <Card className={cn("w-full", isCorrect ? 'border-green-300 dark:border-green-800' : 'border-red-300 dark:border-red-800')}>
-            <CardHeader>
-                <CardTitle className="text-base flex items-start gap-3">
-                    <span className="font-bold text-primary">{index + 1}.</span>
-                    <span className="flex-1">{question.text}</span>
+            <CardHeader className="p-4 sm:p-6">
+                <CardTitle className="text-sm sm:text-base flex items-start gap-2.5 sm:gap-3 min-w-0">
+                    <span className="font-bold text-primary shrink-0">{index + 1}.</span>
+                    <span className="flex-1 min-w-0 break-words leading-snug">{question.text}</span>
                 </CardTitle>
             </CardHeader>
-            <CardContent className="space-y-3">
-                <div className={cn("p-2 rounded-md", isCorrect ? "bg-green-100 dark:bg-green-900/30" : "bg-red-100 dark:bg-red-900/30")}>
+            <CardContent className="p-4 sm:p-6 pt-0 sm:pt-0 space-y-3">
+                <div className={cn("p-2.5 sm:p-3 rounded-md", isCorrect ? "bg-green-100 dark:bg-green-900/30" : "bg-red-100 dark:bg-red-900/30")}>
                     <p className="text-xs font-semibold">Senin Cevabın:</p>
-                    <div className="flex items-center gap-2 mt-1">
-                        {isCorrect ? <CheckCircle2 className="h-5 w-5 text-green-600" /> : <XCircle className="h-5 w-5 text-red-600" />}
-                        <p className="font-medium">{getAnswerText(studentAnswer)}</p>
+                    <div className="flex items-start gap-2 mt-1 min-w-0">
+                        {isCorrect ? <CheckCircle2 className="h-5 w-5 text-green-600 shrink-0 mt-0.5" /> : <XCircle className="h-5 w-5 text-red-600 shrink-0 mt-0.5" />}
+                        <p className="font-medium text-sm sm:text-base break-words min-w-0 flex-1">{getAnswerText(studentAnswer)}</p>
                     </div>
                 </div>
                  {!isCorrect && (
-                    <div className="p-2 rounded-md bg-muted">
+                    <div className="p-2.5 sm:p-3 rounded-md bg-muted">
                         <p className="text-xs font-semibold">Doğru Cevap:</p>
-                        <p className="font-medium mt-1">{getAnswerText(question.correctAnswer ?? (question.isTrue ? 'Doğru' : 'Yanlış'))}</p>
+                        <p className="font-medium text-sm sm:text-base mt-1 break-words">{getAnswerText(question.correctAnswer ?? (question.isTrue ? 'Doğru' : 'Yanlış'))}</p>
                     </div>
                 )}
             </CardContent>
@@ -124,37 +124,37 @@ function ExamResultsPage() {
     }, 0);
     
     return (
-        <div className="container mx-auto p-4 sm:p-6 md:p-8">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 md:px-8 py-4 sm:py-6 md:py-8 pb-28 md:pb-12 overflow-x-hidden">
             <div className="mb-6">
                 <Button asChild variant="outline" size="sm" className="mb-4">
                     <Link href="/student/deneme">
                         <ArrowLeft className="mr-2 h-4 w-4" /> Deneme Sınavlarıma Dön
                     </Link>
                 </Button>
-                <h1 className="text-3xl font-bold font-headline">{assignment.title}</h1>
-                <p className="text-muted-foreground">Sınav Sonuç Detayları</p>
+                <h1 className="text-2xl sm:text-3xl font-bold font-headline break-words">{assignment.title}</h1>
+                <p className="text-muted-foreground text-sm sm:text-base">Sınav Sonuç Detayları</p>
             </div>
             
             <Card className="mb-6 bg-card/80 backdrop-blur-sm">
-                <CardHeader>
+                <CardHeader className="p-4 sm:p-6">
                     <CardTitle>Genel Sonuç</CardTitle>
                 </CardHeader>
-                <CardContent className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                    <div className="flex flex-col items-center justify-center p-4 bg-muted rounded-lg">
-                        <span className="text-3xl font-bold text-primary">{scoreEvent.points}</span>
-                        <span className="text-sm text-muted-foreground">Puan</span>
+                <CardContent className="p-4 sm:p-6 pt-0 sm:pt-0 grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+                    <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
+                        <span className="text-2xl sm:text-3xl font-bold text-primary">{scoreEvent.points}</span>
+                        <span className="text-xs sm:text-sm text-muted-foreground">Puan</span>
                     </div>
-                     <div className="flex flex-col items-center justify-center p-4 bg-muted rounded-lg">
-                        <span className="text-3xl font-bold text-green-600">{correctCount}</span>
-                        <span className="text-sm text-muted-foreground">Doğru</span>
+                     <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
+                        <span className="text-2xl sm:text-3xl font-bold text-green-600">{correctCount}</span>
+                        <span className="text-xs sm:text-sm text-muted-foreground">Doğru</span>
                     </div>
-                     <div className="flex flex-col items-center justify-center p-4 bg-muted rounded-lg">
-                        <span className="text-3xl font-bold text-red-600">{questions.length - correctCount}</span>
-                        <span className="text-sm text-muted-foreground">Yanlış</span>
+                     <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
+                        <span className="text-2xl sm:text-3xl font-bold text-red-600">{questions.length - correctCount}</span>
+                        <span className="text-xs sm:text-sm text-muted-foreground">Yanlış</span>
                     </div>
-                    <div className="flex flex-col items-center justify-center p-4 bg-muted rounded-lg">
-                        <span className="text-3xl font-bold">{questions.length}</span>
-                        <span className="text-sm text-muted-foreground">Toplam Soru</span>
+                    <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
+                        <span className="text-2xl sm:text-3xl font-bold">{questions.length}</span>
+                        <span className="text-xs sm:text-sm text-muted-foreground">Toplam Soru</span>
                     </div>
                 </CardContent>
             </Card>

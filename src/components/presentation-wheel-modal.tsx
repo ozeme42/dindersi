@@ -256,7 +256,7 @@ export function PresentationWheelModal({
     onClose,
     presentationTheme = 'sketchnote'
 }: PresentationWheelModalProps) {
-    const isLightStage = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+    const isLightStage = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
     // Veri durumları
     const [allClasses, setAllClasses] = useState<SchoolClass[]>(cachedClasses || []);

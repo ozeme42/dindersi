@@ -159,18 +159,18 @@ function QuestionTestOverlay({ topic, difficulty, testIndex, onComplete, onBack,
                     <div className={cn("absolute top-1/3 left-1/2 -translate-x-1/2 w-80 h-80 rounded-full blur-3xl opacity-20 bg-gradient-to-r", grade.color)} />
                 </div>
 
-                <div className="relative w-full max-w-sm flex flex-col gap-3 animate-in fade-in slide-in-from-bottom-4 duration-500 py-6">
+                <div className="relative w-full max-w-sm flex flex-col gap-3 animate-in fade-in slide-in-from-bottom-4 duration-500 py-4 sm:py-6 px-1">
                     {/* Score card */}
-                    <div className={cn("w-full rounded-[2rem] p-7 text-center bg-[#161233] border border-white/10 relative overflow-hidden", grade.glow)}>
+                    <div className={cn("w-full rounded-3xl sm:rounded-[2rem] p-5 sm:p-7 text-center bg-[#161233] border border-white/10 relative overflow-hidden", grade.glow)}>
                         <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r" style={{ backgroundImage: `linear-gradient(to right, transparent, ${hasPassed ? '#10b981' : '#f43f5e'}, transparent)` }} />
-                        <div className="text-5xl mb-3">{grade.emoji}</div>
-                        <h2 className={cn("text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r mb-1", grade.color)}>{grade.label}</h2>
-                        <p className="text-slate-500 text-xs font-bold uppercase tracking-widest mb-5">{topic.title} · {difficulty}</p>
+                        <div className="text-4xl sm:text-5xl mb-3">{grade.emoji}</div>
+                        <h2 className={cn("text-2xl sm:text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r mb-1", grade.color)}>{grade.label}</h2>
+                        <p className="text-slate-400 sm:text-slate-500 text-xs font-bold uppercase tracking-widest mb-4 sm:mb-5 break-words">{topic.title} · {difficulty}</p>
                         <div className="flex items-end justify-center gap-1 mb-1">
-                            <span className={cn("text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r", grade.color)}>{successRate}</span>
-                            <span className="text-2xl font-black text-slate-500 mb-2">%</span>
+                            <span className={cn("text-5xl sm:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r", grade.color)}>{successRate}</span>
+                            <span className="text-2xl font-black text-slate-500 mb-1 sm:mb-2">%</span>
                         </div>
-                        <p className="text-slate-500 text-sm">{correctCount} doğru · {questions.length - correctCount} yanlış</p>
+                        <p className="text-slate-400 sm:text-slate-500 text-sm">{correctCount} doğru · {questions.length - correctCount} yanlış</p>
                     </div>
 
                     {/* Stats */}
@@ -227,9 +227,9 @@ function QuestionTestOverlay({ topic, difficulty, testIndex, onComplete, onBack,
             </div>
 
             {/* TOP BAR */}
-            <div className="relative z-10 flex-shrink-0 px-4 pt-5 pb-3">
-                <div className="flex items-center justify-between mb-3">
-                    <button onClick={onBack} className="flex items-center gap-1.5 text-slate-400 hover:text-white transition-colors group p-1">
+            <div className="relative z-10 flex-shrink-0 px-4 pt-[max(1rem,env(safe-area-inset-top))] pb-3">
+                <div className="flex items-center justify-between mb-3 gap-2">
+                    <button onClick={onBack} className="flex items-center gap-1.5 text-slate-400 hover:text-white transition-colors group min-h-[40px] px-2 -ml-2">
                         <ChevronLeft className="w-5 h-5 group-hover:-translate-x-0.5 transition-transform" />
                         <span className="text-sm font-bold">Çık</span>
                     </button>
@@ -270,19 +270,19 @@ function QuestionTestOverlay({ topic, difficulty, testIndex, onComplete, onBack,
             </div>
 
             {/* QUESTION AREA */}
-            <div className="relative z-10 flex-1 overflow-y-auto px-4 pb-6 pt-3 flex flex-col gap-4">
+            <div className="relative z-10 flex-1 overflow-y-auto px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-3 flex flex-col gap-4">
                 {/* Question number */}
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 min-w-0">
                     <div className="w-6 h-6 rounded-lg bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center flex-shrink-0">
                         <span className="text-[10px] font-black text-indigo-400">{currentIndex + 1}</span>
                     </div>
                     <div className="h-px flex-1 bg-white/5" />
-                    <span className="text-[10px] font-bold text-slate-600 uppercase tracking-wider">{topic.title}</span>
+                    <span className="text-[10px] font-bold text-slate-500 sm:text-slate-600 uppercase tracking-wider truncate max-w-[60%]">{topic.title}</span>
                 </div>
 
                 {/* Question text */}
-                <div className="bg-[#161233]/80 border border-white/8 rounded-3xl p-5 backdrop-blur-sm shadow-xl">
-                    <p className="text-base md:text-xl font-bold text-white leading-relaxed">
+                <div className="bg-[#161233]/80 border border-white/8 rounded-2xl sm:rounded-3xl p-4 sm:p-5 backdrop-blur-sm shadow-xl">
+                    <p className="text-base md:text-xl font-bold text-white leading-relaxed break-words">
                         {currentQuestion?.text}
                     </p>
                 </div>
@@ -334,7 +334,7 @@ function QuestionTestOverlay({ topic, difficulty, testIndex, onComplete, onBack,
                                 <span className={cn('flex-shrink-0 w-8 h-8 rounded-xl border-2 flex items-center justify-center text-xs font-black transition-all', letterStyle)}>
                                     {currentQuestion?.type === 'Doğru/Yanlış' ? (opt === 'Doğru' ? '✓' : '✗') : OPTION_LETTERS[idx]}
                                 </span>
-                                <span className="flex-1 text-sm md:text-base leading-snug">{opt.toString()}</span>
+                                <span className="flex-1 min-w-0 break-words text-sm md:text-base leading-snug">{opt.toString()}</span>
                                 {icon}
                             </button>
                         );
@@ -577,7 +577,7 @@ function QuestionBankCoursePageComponent() {
     }
 
     return (
-        <div className={cn("min-h-screen font-sans transition-colors duration-300 relative", theme === 'dark' ? 'bg-[#09071a] text-slate-100' : 'bg-slate-50 text-slate-900')}>
+        <div className={cn("min-h-[100dvh] font-sans transition-colors duration-300 relative overflow-x-hidden", theme === 'dark' ? 'bg-[#09071a] text-slate-100' : 'bg-slate-50 text-slate-900')}>
             {/* Background */}
             {theme === 'dark' && (
                 <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
@@ -588,26 +588,26 @@ function QuestionBankCoursePageComponent() {
 
             <div className="relative z-10">
                 {/* HEADER */}
-                <div className={cn("sticky top-0 z-30 backdrop-blur-xl border-b px-4 pt-5 pb-4", theme === 'dark' ? 'bg-[#09071a]/90 border-white/5' : 'bg-white/90 border-slate-200')}>
-                    <div className="flex items-center gap-3 max-w-7xl mx-auto">
-                        <Link href="/student/soru-bankasi" className="flex items-center gap-1 transition-colors group flex-shrink-0" style={{ color: theme === 'dark' ? '#94a3b8' : '#64748b' }}>
+                <div className={cn("sticky top-0 z-30 backdrop-blur-xl border-b px-3 sm:px-4 pt-3 sm:pt-5 pb-3 sm:pb-4", theme === 'dark' ? 'bg-[#09071a]/90 border-white/5' : 'bg-white/90 border-slate-200')}>
+                    <div className="flex items-center gap-2 sm:gap-3 max-w-7xl mx-auto">
+                        <Link href="/student/soru-bankasi" className="flex items-center justify-center min-w-[36px] min-h-[36px] -ml-1 rounded-xl transition-colors group flex-shrink-0" style={{ color: theme === 'dark' ? '#94a3b8' : '#64748b' }}>
                             <ChevronLeft className="w-5 h-5 group-hover:-translate-x-0.5 transition-transform" />
                         </Link>
                         <div className="flex-1 min-w-0">
-                            <h1 className={cn("text-lg font-black truncate", theme === 'dark' ? 'text-white' : 'text-slate-900')}>
+                            <h1 className={cn("text-base sm:text-lg font-black truncate", theme === 'dark' ? 'text-white' : 'text-slate-900')}>
                                 {course?.title || 'Yükleniyor...'}
                             </h1>
                             {classRank && (
                                 <div className="flex items-center gap-1.5 mt-0.5">
-                                    <Trophy className="w-3 h-3 text-amber-400" />
-                                    <span className="text-xs font-bold text-amber-400">Sınıf Sıralaması: #{classRank.rank}</span>
+                                    <Trophy className="w-3 h-3 text-amber-400 shrink-0" />
+                                    <span className="text-[11px] sm:text-xs font-bold text-amber-400 truncate">Sınıf Sıralaması: #{classRank.rank}</span>
                                 </div>
                             )}
                         </div>
-                        <div className="flex items-center gap-2">
-                            <div className={cn("flex items-center gap-1.5 rounded-full px-3 py-1.5", theme === 'dark' ? 'bg-amber-500/10 border border-amber-500/25' : 'bg-amber-50 border border-amber-200')}>
-                                <Star className={cn("w-3.5 h-3.5 fill-current", theme === 'dark' ? 'text-amber-400' : 'text-amber-500')} />
-                                <span className={cn("text-xs font-black", theme === 'dark' ? 'text-amber-400' : 'text-amber-600')}>Ünite başı 10.000 XP</span>
+                        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                            <div className={cn("flex items-center gap-1 sm:gap-1.5 rounded-full px-2.5 sm:px-3 py-1 sm:py-1.5", theme === 'dark' ? 'bg-amber-500/10 border border-amber-500/25' : 'bg-amber-50 border border-amber-200')}>
+                                <Star className={cn("w-3 h-3 sm:w-3.5 sm:h-3.5 fill-current shrink-0", theme === 'dark' ? 'text-amber-400' : 'text-amber-500')} />
+                                <span className={cn("text-[11px] sm:text-xs font-black whitespace-nowrap", theme === 'dark' ? 'text-amber-400' : 'text-amber-600')}><span className="hidden sm:inline">Ünite başı </span>10.000 XP</span>
                             </div>
                             {/* Theme toggle */}
                             <button onClick={toggleTheme} className={cn("w-9 h-9 rounded-2xl border transition-all flex items-center justify-center flex-shrink-0", theme === 'dark' ? 'bg-white/5 border-white/10 text-slate-400 hover:text-white hover:bg-white/10' : 'bg-slate-100 border-slate-200 text-slate-500 hover:bg-slate-200')}>
@@ -618,8 +618,8 @@ function QuestionBankCoursePageComponent() {
                 </div>
 
                 {/* CONTENT — desktop: wider max-width */}
-                <div className="px-4 md:px-8 pb-32 pt-6 max-w-7xl mx-auto space-y-6">
-                    <Accordion type="multiple" className="w-full space-y-6">
+                <div className="px-4 md:px-8 pb-32 pt-5 sm:pt-6 max-w-7xl mx-auto space-y-6">
+                    <Accordion type="multiple" className="w-full space-y-5 sm:space-y-6">
                     {sortedUnits.map((unit) => {
                             const unitTopics = unit.topics || [];
                             const allUnitTopicsCompleted = unitTopics.length > 0 && unitTopics.every(t => isTopicCompleted(t.id));
@@ -629,9 +629,9 @@ function QuestionBankCoursePageComponent() {
                             return (
                         <AccordionItem key={unit.id} value={unit.id} className="border-0 bg-transparent p-0 m-0">
                             {/* Unit header — Ödül Kartı */}
-                            <AccordionTrigger className="hover:no-underline p-0 m-0 block focus:outline-none">
+                            <AccordionTrigger className="hover:no-underline p-0 m-0 w-full block focus:outline-none">
                             <div className={cn(
-                                "relative rounded-3xl border overflow-hidden mb-4 p-4",
+                                "relative rounded-3xl border overflow-hidden mb-4 p-3.5 sm:p-4 w-full text-left",
                                 allUnitTopicsCompleted
                                     ? "bg-gradient-to-r from-amber-950/60 to-yellow-950/40 border-amber-500/30"
                                     : theme === 'dark'
@@ -658,9 +658,9 @@ function QuestionBankCoursePageComponent() {
                                                 ? <Trophy className="w-5 h-5" />
                                                 : <BookOpen className="w-5 h-5" />}
                                         </div>
-                                        <div className="min-w-0">
-                                            <h2 className={cn("text-sm font-black uppercase tracking-wider truncate", theme === 'dark' ? 'text-white' : (allUnitTopicsCompleted ? 'text-amber-900' : 'text-indigo-900'))}>{unit.title}</h2>
-                                            <p className={cn("text-[11px] font-medium mt-0.5", theme === 'dark' ? 'text-slate-500' : 'text-slate-400')}>
+                                        <div className="min-w-0 flex-1">
+                                            <h2 className={cn("text-xs sm:text-sm font-black uppercase tracking-wider line-clamp-2 break-words leading-snug", theme === 'dark' ? 'text-white' : (allUnitTopicsCompleted ? 'text-amber-900' : 'text-indigo-900'))}>{unit.title}</h2>
+                                            <p className={cn("text-[11px] font-medium mt-0.5", theme === 'dark' ? 'text-slate-400 sm:text-slate-500' : 'text-slate-500')}>
                                                 {allUnitTopicsCompleted 
                                                     ? '✓ Ünite tamamlandı!'
                                                     : `${completedTopicsCount}/${unitTopics.length} konu tamamlandı`}
@@ -670,18 +670,18 @@ function QuestionBankCoursePageComponent() {
 
                                     {/* XP Reward Badge */}
                                     <div className={cn(
-                                        "flex flex-col items-center justify-center rounded-2xl border px-3 py-2 flex-shrink-0",
+                                        "flex flex-col items-center justify-center rounded-2xl border px-2.5 sm:px-3 py-1.5 sm:py-2 flex-shrink-0",
                                         allUnitTopicsCompleted
                                             ? "bg-amber-500/15 border-amber-500/30"
                                             : "bg-indigo-500/10 border-indigo-500/20"
                                     )}>
                                         <div className="flex items-center gap-1">
-                                            <Star className={cn("w-3.5 h-3.5 fill-current", allUnitTopicsCompleted ? "text-amber-400" : "text-indigo-400")} />
-                                            <span className={cn("text-base font-black", allUnitTopicsCompleted ? "text-amber-300" : "text-indigo-300")}>
+                                            <Star className={cn("w-3 h-3 sm:w-3.5 sm:h-3.5 fill-current", allUnitTopicsCompleted ? "text-amber-400" : "text-indigo-400")} />
+                                            <span className={cn("text-sm sm:text-base font-black", allUnitTopicsCompleted ? "text-amber-300" : "text-indigo-300")}>
                                                 10.000
                                             </span>
                                         </div>
-                                        <span className={cn("text-[9px] font-bold uppercase tracking-wider mt-0.5", allUnitTopicsCompleted ? "text-amber-500" : "text-indigo-500")}>
+                                        <span className={cn("text-[8px] sm:text-[9px] font-bold uppercase tracking-wider mt-0.5", allUnitTopicsCompleted ? "text-amber-500" : "text-indigo-500")}>
                                             {allUnitTopicsCompleted ? 'XP Kazanıldı' : 'XP Ödülü'}
                                         </span>
                                     </div>
@@ -814,16 +814,16 @@ function QuestionBankCoursePageComponent() {
 
             {/* TOPIC DETAIL DIALOG */}
             <Dialog open={!!selectedTopic} onOpenChange={(open) => !open && setSelectedTopic(null)}>
-                <DialogContent className={cn("backdrop-blur-xl border text-white max-w-lg max-h-[85dvh] w-[95vw] overflow-hidden flex flex-col p-0 shadow-2xl rounded-3xl", theme === 'dark' ? 'bg-[#09071a]/98 border-white/8' : 'bg-white border-slate-200')}>
-                    <DialogHeader className={cn("px-5 pt-5 pb-4 border-b relative overflow-hidden shrink-0", theme === 'dark' ? 'border-white/5' : 'border-slate-100')}>
+                <DialogContent className={cn("backdrop-blur-xl border text-white max-w-lg max-h-[85dvh] w-[calc(100%-1.5rem)] sm:w-full overflow-hidden flex flex-col p-0 shadow-2xl rounded-3xl", theme === 'dark' ? 'bg-[#09071a]/98 border-white/8' : 'bg-white border-slate-200')}>
+                    <DialogHeader className={cn("px-4 sm:px-5 pt-4 sm:pt-5 pb-3.5 sm:pb-4 pr-10 sm:pr-12 border-b relative overflow-hidden shrink-0", theme === 'dark' ? 'border-white/5' : 'border-slate-100')}>
                         <div className="absolute inset-0 bg-gradient-to-r from-indigo-900/10 to-purple-900/10 pointer-events-none" />
-                        <DialogTitle className={cn("text-lg font-black relative z-10 flex items-center gap-3", theme === 'dark' ? 'text-white' : 'text-slate-900')}>
-                            <div className="w-9 h-9 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center flex-shrink-0">
+                        <DialogTitle className={cn("text-base sm:text-lg font-black relative z-10 flex items-center gap-2.5 sm:gap-3 min-w-0", theme === 'dark' ? 'text-white' : 'text-slate-900')}>
+                            <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center flex-shrink-0">
                                 <BookOpen className="h-4 w-4 text-indigo-400" />
                             </div>
-                            <span className="truncate">{selectedTopic?.title}</span>
+                            <span className="truncate min-w-0">{selectedTopic?.title}</span>
                         </DialogTitle>
-                        <p className="relative z-10 text-slate-500 text-xs mt-1 pl-12">Seviyeleri sırasıyla tamamla</p>
+                        <p className="relative z-10 text-slate-500 text-xs mt-1 pl-10 sm:pl-12">Seviyeleri sırasıyla tamamla</p>
                     </DialogHeader>
                     
                     <div className="flex-1 overflow-y-auto w-full p-4 space-y-3 pb-6">

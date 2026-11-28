@@ -673,6 +673,36 @@ mark, .mark-phosphor, .hl-yellow {
   display: inline;
 }
 
+/* Tezhip & Editoryal Tema Tipografi ve Vurgu Sistemi */
+[data-presentation-theme="editorial-gold"] .editorial-heading {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  letter-spacing: -0.015em;
+}
+
+[data-presentation-theme="editorial-gold"] strong,
+[data-presentation-theme="editorial-gold"] b {
+  color: #0f5132;
+  background: linear-gradient(120deg, rgba(217, 165, 32, 0.22) 0%, rgba(16, 185, 129, 0.14) 100%);
+  padding: 0 5px;
+  border-radius: 4px;
+  border-bottom: 1.5px solid rgba(180, 130, 32, 0.45);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+[data-presentation-theme="editorial-gold"] mark,
+[data-presentation-theme="editorial-gold"] .mark-phosphor {
+  background: linear-gradient(120deg, #fde68a 0%, #fcd34d 100%) !important;
+  color: #78350f !important;
+  padding: 1px 6px !important;
+  border-radius: 5px !important;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.28; transform: scale(0.9); }
+  50% { opacity: 0.95; transform: scale(1.25); }
+}
+
 /* Sketchnote Temasında Güçlü Vurgular */
 .theme-sketchnote strong,
 .theme-sketchnote b,
@@ -754,6 +784,16 @@ div.smartboard-clean-font .hl-yellow {
 }
 .units-scrollbar::-webkit-scrollbar-thumb:hover {
   background: rgba(100, 116, 139, 0.7);
+}
+
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar,
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* ══ GENEL YAZDIRMA AYARLARI (@media print) ══ */

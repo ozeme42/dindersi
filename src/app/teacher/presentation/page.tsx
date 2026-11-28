@@ -7,7 +7,8 @@ import {
     Maximize2, X, Zap, Timer, Users, EyeOff, LayoutGrid, Play, Pause, 
     RotateCcw, Sparkles, BookOpen, HelpCircle, CheckCircle2, ChevronRight, 
     ChevronDown, ChevronUp, Check, Trophy, Volume2, VolumeX, Shuffle, Pencil, Minus, Plus,
-    Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock
+    Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock,
+    Crosshair, Flashlight, Clapperboard
 } from 'lucide-react';
 import { doc, getDoc, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
@@ -32,8 +33,18 @@ import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { PresentationDrawingBoard } from '@/components/presentation-drawing-board';
 import { PresentationWheelModal } from '@/components/presentation-wheel-modal';
 import { PresentationRemoteModal } from '@/components/presentation-remote-modal';
-import { PresentationSceneBackground } from '@/components/presentation-scenes';
+import { PresentationSceneBackground, EditorialIlluminationBackground } from '@/components/presentation-scenes';
 import { PresentationWoodenHeader } from '@/components/presentation-wooden-header';
+import { PresentationLaserSpotlight, type StagePointerMode } from '@/components/presentation-laser-spotlight';
+import { PresentationTeamScoreboard, DEFAULT_CLASSROOM_TEAMS, type ClassroomTeam } from '@/components/presentation-team-scoreboard';
+import { PresentationCoverSlide } from '@/components/presentation-cover-slide';
+import {
+    PRESENTATION_THEMES_META,
+    VALID_PRESENTATION_THEMES,
+    isLightPresentationTheme,
+    isEditorialPresentationTheme,
+    type PresentationThemeId,
+} from '@/lib/presentation-themes';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import Link from 'next/link';
@@ -89,7 +100,21 @@ function PresentationPageContent() {
     ];
 
     const [isSingleCardMode, setIsSingleCardMode] = useState(false);
-    const [animationSpeed, setAnimationSpeed] = useState<'off' | 'slow' | 'normal' | 'fast'>('off');
+    const [animationSpeed, setAnimationSpeed] = useState<'off' | 'slow' | 'normal' | 'fast'>('normal');
+    useEffect(() => {
+        if (typeof window !== 'undefined') {
+            const savedSpeed = localStorage.getItem('presentation_anim_speed_v2');
+            if (savedSpeed === 'off' || savedSpeed === 'slow' || savedSpeed === 'normal' || savedSpeed === 'fast') {
+                setAnimationSpeed(savedSpeed);
+            }
+        }
+    }, []);
+    const updateAnimationSpeed = useCallback((v: 'off' | 'slow' | 'normal' | 'fast') => {
+        setAnimationSpeed(v);
+        if (typeof window !== 'undefined') {
+            localStorage.setItem('presentation_anim_speed_v2', v);
+        }
+    }, []);
     const [fontSizeScale, setFontSizeScale] = useState<'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge'>('md');
     const [isAutoReadEnabled, setIsAutoReadEnabled] = useState<boolean>(() => {
         if (typeof window !== 'undefined') {
@@ -203,11 +228,11 @@ function PresentationPageContent() {
 
     const [isPerfMode, setIsPerfMode] = useState<boolean>(() => {
         if (typeof window !== 'undefined') {
-            const saved = localStorage.getItem('presentation_perf_mode');
+            const saved = localStorage.getItem('presentation_perf_mode_v2');
             if (saved !== null) return saved === 'true';
-            return true; // Varsayılan olarak akıllı tahta dostu hızlı mod açık
+            return false; // Varsayılan olarak akıcı sinematik görünüm açık
         }
-        return true;
+        return false;
     });
 
     useEffect(() => {
@@ -219,7 +244,7 @@ function PresentationPageContent() {
             }
         }
         try {
-            localStorage.setItem('presentation_perf_mode', String(isPerfMode));
+            localStorage.setItem('presentation_perf_mode_v2', String(isPerfMode));
         } catch (_) {}
         return () => {
             if (typeof document !== 'undefined') {
@@ -411,96 +436,120 @@ function PresentationPageContent() {
     // 7. Mobil Kumanda (QR Kod Oturumu)
     const [isRemoteModalOpen, setIsRemoteModalOpen] = useState(false);
 
-    // 8. Sunum Teması (Defter / Sketchnote Varsayılan)
-    const [presentationTheme, setPresentationTheme] = useState<'game-3d' | 'sketchnote' | 'cosmic-dark' | 'vibrant-studio' | 'clean-light'>('sketchnote');
+    // 7b. Sahne Araçları: Lazer/Fener, Takım Yarışı Skorbarı, Bölüm Kapağı & Canlı Skor
+    const [pointerMode, setPointerMode] = useState<StagePointerMode>('off');
+    const [isTeamBoardOpen, setIsTeamBoardOpen] = useState(false);
+    const [teams, setTeams] = useState<ClassroomTeam[]>(DEFAULT_CLASSROOM_TEAMS);
+    const [isCoverOpen, setIsCoverOpen] = useState(false);
+    const [liveScore, setLiveScore] = useState<number>(0);
+    const [blackoutBreakSeconds, setBlackoutBreakSeconds] = useState<number | null>(null);
+
+    useEffect(() => {
+        if (!isBlackout) {
+            setBlackoutBreakSeconds(null);
+            return;
+        }
+        if (blackoutBreakSeconds === null || blackoutBreakSeconds <= 0) return;
+        const id = setInterval(() => {
+            setBlackoutBreakSeconds(prev => {
+                if (prev === null) return null;
+                if (prev <= 1) {
+                    if (isSoundEnabled) {
+                        try { playSound('timeUp'); } catch {}
+                    }
+                    return 0;
+                }
+                return prev - 1;
+            });
+        }, 1000);
+        return () => clearInterval(id);
+    }, [isBlackout, blackoutBreakSeconds, isSoundEnabled]);
+
+    // 8. Sunum Teması (Tezhip & Editoryal Varsayılan)
+    const [presentationTheme, setPresentationTheme] = useState<PresentationThemeId>('editorial-gold');
 
     useEffect(() => {
         if (typeof window !== 'undefined') {
-            const saved = localStorage.getItem('presentation_theme_v4');
-            if (saved === 'game-3d' || saved === 'sketchnote' || saved === 'cosmic-dark' || saved === 'vibrant-studio' || saved === 'clean-light') {
-                setPresentationTheme(saved as any);
+            const saved = localStorage.getItem('presentation_theme_v5') as PresentationThemeId | null;
+            if (saved && VALID_PRESENTATION_THEMES.includes(saved)) {
+                setPresentationTheme(saved);
             } else {
-                setPresentationTheme('sketchnote');
-                localStorage.setItem('presentation_theme_v4', 'sketchnote');
-                localStorage.setItem('presentation_theme_v3', 'sketchnote');
-                localStorage.setItem('presentation_theme_v2', 'sketchnote');
-                localStorage.setItem('presentation_theme', 'sketchnote');
+                setPresentationTheme('editorial-gold');
+                localStorage.setItem('presentation_theme_v5', 'editorial-gold');
             }
         }
     }, []);
 
-    const handleThemeChange = useCallback((newTheme: 'game-3d' | 'sketchnote' | 'cosmic-dark' | 'vibrant-studio' | 'clean-light') => {
+    const applyThemeDefaults = (targetTheme: PresentationThemeId, setFontFn: any, setPatFn: any) => {
+        if (targetTheme === 'editorial-gold') {
+            setFontFn('jakarta');
+            setPatFn('aurora');
+            if (typeof window !== 'undefined') {
+                localStorage.setItem('presentation_font_v4', 'jakarta');
+                localStorage.setItem('presentation_bg_pattern_v4', 'aurora');
+            }
+        } else if (targetTheme === 'sketchnote') {
+            setFontFn('sketchnote');
+            setPatFn('notebook-dots');
+            if (typeof window !== 'undefined') {
+                localStorage.setItem('presentation_font_v4', 'sketchnote');
+                localStorage.setItem('presentation_bg_pattern_v4', 'notebook-dots');
+            }
+        } else if (targetTheme === 'game-3d') {
+            setFontFn('outfit');
+            setPatFn('aurora');
+            if (typeof window !== 'undefined') {
+                localStorage.setItem('presentation_font_v4', 'outfit');
+                localStorage.setItem('presentation_bg_pattern_v4', 'aurora');
+            }
+        } else {
+            setFontFn((prevFont: string) => {
+                if (prevFont === 'sketchnote') {
+                    if (typeof window !== 'undefined') {
+                        localStorage.setItem('presentation_font_v4', 'outfit');
+                    }
+                    return 'outfit';
+                }
+                return prevFont;
+            });
+            setPatFn('aurora');
+            if (typeof window !== 'undefined') {
+                localStorage.setItem('presentation_bg_pattern_v4', 'aurora');
+            }
+        }
+    };
+
+    const handleThemeChange = useCallback((newTheme: PresentationThemeId) => {
         setPresentationTheme(newTheme);
         if (typeof window !== 'undefined') {
-            localStorage.setItem('presentation_theme_v4', newTheme);
-            localStorage.setItem('presentation_theme_v3', newTheme);
-            localStorage.setItem('presentation_theme_v2', newTheme);
-            localStorage.setItem('presentation_theme', newTheme);
+            localStorage.setItem('presentation_theme_v5', newTheme);
         }
-        if (newTheme === 'sketchnote') {
-            setPresentationFont('sketchnote');
-            setPresentationBgPattern('notebook-dots');
-            if (typeof window !== 'undefined') {
-                localStorage.setItem('presentation_font_v3', 'sketchnote');
-                localStorage.setItem('presentation_font_v2', 'sketchnote');
-                localStorage.setItem('presentation_font', 'sketchnote');
-                localStorage.setItem('presentation_bg_pattern_v3', 'notebook-dots');
-                localStorage.setItem('presentation_bg_pattern_v2', 'notebook-dots');
-                localStorage.setItem('presentation_bg_pattern', 'notebook-dots');
-            }
-        } else if (newTheme === 'game-3d') {
-            setPresentationFont('outfit');
-            setPresentationBgPattern('aurora');
-            if (typeof window !== 'undefined') {
-                localStorage.setItem('presentation_font_v3', 'outfit');
-                localStorage.setItem('presentation_bg_pattern_v3', 'aurora');
-            }
-        }
+        applyThemeDefaults(newTheme, setPresentationFont, setPresentationBgPattern);
     }, []);
 
     const cycleTheme = useCallback(() => {
         setPresentationTheme(prev => {
-            const themes: ('game-3d' | 'sketchnote' | 'clean-light' | 'cosmic-dark' | 'vibrant-studio')[] = ['game-3d', 'sketchnote', 'clean-light', 'cosmic-dark', 'vibrant-studio'];
-            const nextIdx = (themes.indexOf(prev) + 1) % themes.length;
-            const next = themes[nextIdx];
+            const nextIdx = (VALID_PRESENTATION_THEMES.indexOf(prev) + 1) % VALID_PRESENTATION_THEMES.length;
+            const next = VALID_PRESENTATION_THEMES[nextIdx];
             if (typeof window !== 'undefined') {
-                localStorage.setItem('presentation_theme_v4', next);
-                localStorage.setItem('presentation_theme_v3', next);
-                localStorage.setItem('presentation_theme_v2', next);
-                localStorage.setItem('presentation_theme', next);
+                localStorage.setItem('presentation_theme_v5', next);
             }
-            if (next === 'sketchnote') {
-                setPresentationFont('sketchnote');
-                setPresentationBgPattern('notebook-dots');
-                if (typeof window !== 'undefined') {
-                    localStorage.setItem('presentation_font_v3', 'sketchnote');
-                    localStorage.setItem('presentation_font_v2', 'sketchnote');
-                    localStorage.setItem('presentation_font', 'sketchnote');
-                    localStorage.setItem('presentation_bg_pattern_v3', 'notebook-dots');
-                    localStorage.setItem('presentation_bg_pattern_v2', 'notebook-dots');
-                    localStorage.setItem('presentation_bg_pattern', 'notebook-dots');
-                }
-            } else if (next === 'game-3d') {
-                setPresentationFont('outfit');
-                setPresentationBgPattern('aurora');
-            }
+            applyThemeDefaults(next, setPresentationFont, setPresentationBgPattern);
             return next;
         });
     }, []);
 
-    // 9. Sunum Yazı Tipi (Defter El Yazısı Varsayılan)
-    const [presentationFont, setPresentationFont] = useState<'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair'>('sketchnote');
+    // 9. Sunum Yazı Tipi (Modern Jakarta + Editoryal Playfair İkilisi Varsayılan)
+    const [presentationFont, setPresentationFont] = useState<'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair'>('jakarta');
 
     useEffect(() => {
         if (typeof window !== 'undefined') {
-            const savedFont = localStorage.getItem('presentation_font_v3') as any;
+            const savedFont = localStorage.getItem('presentation_font_v4') as any;
             if (savedFont && ['sketchnote', 'outfit', 'poppins', 'jakarta', 'playfair'].includes(savedFont)) {
                 setPresentationFont(savedFont);
             } else {
-                setPresentationFont('sketchnote');
-                localStorage.setItem('presentation_font_v3', 'sketchnote');
-                localStorage.setItem('presentation_font_v2', 'sketchnote');
-                localStorage.setItem('presentation_font', 'sketchnote');
+                setPresentationFont('jakarta');
+                localStorage.setItem('presentation_font_v4', 'jakarta');
             }
         }
     }, []);
@@ -508,39 +557,33 @@ function PresentationPageContent() {
     const handleFontChange = useCallback((newFont: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair') => {
         setPresentationFont(newFont);
         if (typeof window !== 'undefined') {
-            localStorage.setItem('presentation_font_v3', newFont);
-            localStorage.setItem('presentation_font_v2', newFont);
-            localStorage.setItem('presentation_font', newFont);
+            localStorage.setItem('presentation_font_v4', newFont);
         }
     }, []);
 
     const cycleFont = useCallback(() => {
         setPresentationFont(prev => {
-            const fonts: ('sketchnote' | 'playfair' | 'outfit' | 'poppins' | 'jakarta')[] = ['sketchnote', 'playfair', 'outfit', 'poppins', 'jakarta'];
+            const fonts: ('sketchnote' | 'playfair' | 'outfit' | 'poppins' | 'jakarta')[] = ['jakarta', 'playfair', 'outfit', 'poppins', 'sketchnote'];
             const nextIdx = (fonts.indexOf(prev) + 1) % fonts.length;
             const next = fonts[nextIdx];
             if (typeof window !== 'undefined') {
-                localStorage.setItem('presentation_font_v3', next);
-                localStorage.setItem('presentation_font_v2', next);
-                localStorage.setItem('presentation_font', next);
+                localStorage.setItem('presentation_font_v4', next);
             }
             return next;
         });
     }, []);
 
-    // 10. Arka Plan Deseni (Defter Noktaları Varsayılan)
-    const [presentationBgPattern, setPresentationBgPattern] = useState<'notebook-dots' | 'spotlight' | 'aurora' | 'matrix' | 'minimal'>('notebook-dots');
+    // 10. Arka Plan Deseni (Aurora Varsayılan)
+    const [presentationBgPattern, setPresentationBgPattern] = useState<'notebook-dots' | 'spotlight' | 'aurora' | 'matrix' | 'minimal'>('aurora');
 
     useEffect(() => {
         if (typeof window !== 'undefined') {
-            const savedPattern = localStorage.getItem('presentation_bg_pattern_v3') as any;
+            const savedPattern = localStorage.getItem('presentation_bg_pattern_v4') as any;
             if (savedPattern && ['notebook-dots', 'spotlight', 'aurora', 'matrix', 'minimal'].includes(savedPattern)) {
                 setPresentationBgPattern(savedPattern);
             } else {
-                setPresentationBgPattern('notebook-dots');
-                localStorage.setItem('presentation_bg_pattern_v3', 'notebook-dots');
-                localStorage.setItem('presentation_bg_pattern_v2', 'notebook-dots');
-                localStorage.setItem('presentation_bg_pattern', 'notebook-dots');
+                setPresentationBgPattern('aurora');
+                localStorage.setItem('presentation_bg_pattern_v4', 'aurora');
             }
         }
     }, []);
@@ -548,17 +591,17 @@ function PresentationPageContent() {
     const handleBgPatternChange = useCallback((newPattern: 'notebook-dots' | 'spotlight' | 'aurora' | 'matrix' | 'minimal') => {
         setPresentationBgPattern(newPattern);
         if (typeof window !== 'undefined') {
-            localStorage.setItem('presentation_bg_pattern', newPattern);
+            localStorage.setItem('presentation_bg_pattern_v4', newPattern);
         }
     }, []);
 
     const cycleBgPattern = useCallback(() => {
         setPresentationBgPattern(prev => {
-            const patterns: ('notebook-dots' | 'spotlight' | 'aurora' | 'matrix' | 'minimal')[] = ['notebook-dots', 'spotlight', 'aurora', 'matrix', 'minimal'];
+            const patterns: ('notebook-dots' | 'spotlight' | 'aurora' | 'matrix' | 'minimal')[] = ['aurora', 'spotlight', 'notebook-dots', 'matrix', 'minimal'];
             const nextIdx = (patterns.indexOf(prev) + 1) % patterns.length;
             const next = patterns[nextIdx];
             if (typeof window !== 'undefined') {
-                localStorage.setItem('presentation_bg_pattern', next);
+                localStorage.setItem('presentation_bg_pattern_v4', next);
             }
             return next;
         });
@@ -687,7 +730,22 @@ function PresentationPageContent() {
             } else if (e.key === 'h' || e.key === 'H') {
                 e.preventDefault();
                 toggleHeaderPinned();
+            } else if (e.key === 'l' || e.key === 'L') {
+                e.preventDefault();
+                setPointerMode(prev => prev === 'laser' ? 'off' : 'laser');
+            } else if (e.key === 's' || e.key === 'S') {
+                e.preventDefault();
+                setPointerMode(prev => prev === 'spotlight' ? 'off' : 'spotlight');
+            } else if (e.key === 'w' || e.key === 'W') {
+                e.preventDefault();
+                setIsTeamBoardOpen(prev => !prev);
+            } else if (e.key === 'c' || e.key === 'C') {
+                e.preventDefault();
+                setIsCoverOpen(prev => !prev);
             } else if (e.key === 'Escape') {
+                setPointerMode('off');
+                setIsCoverOpen(false);
+                setIsTeamBoardOpen(false);
                 setIsRemoteModalOpen(false);
                 setIsBlackout(false);
                 setIsTimerOpen(false);
@@ -934,6 +992,7 @@ function PresentationPageContent() {
                 presentationFont === 'playfair' ? 'font-playfair' :
                 'font-outfit',
                 presentationTheme === 'game-3d' && "bg-[#020617] text-white",
+                presentationTheme === 'editorial-gold' && "bg-[#f7f1e3] text-slate-900",
                 presentationTheme === 'sketchnote' && "bg-[#faf8f3] text-slate-900 theme-sketchnote",
                 presentationTheme === 'cosmic-dark' && "bg-[#050811] text-slate-100",
                 presentationTheme === 'vibrant-studio' && "bg-[#070614] text-white",
@@ -942,13 +1001,18 @@ function PresentationPageContent() {
                 (isPerfMode || animationSpeed === 'off') && "perf-mode"
             )}
         >
+            {/* ═══ TEZHİP & EDİTORYAL SAHNE (EDITORIAL GOLD) ═══ */}
+            {presentationTheme === 'editorial-gold' && (
+                <EditorialIlluminationBackground />
+            )}
+
             {/* ═══ 3D OYUN DÜNYASI SAHNELERİ & PARILTILI İSLAMİ MOTİFLER ═══ */}
             {presentationTheme === 'game-3d' && (
                 <PresentationSceneBackground stepIndex={currentStepIndex} />
             )}
 
             {/* ═══ 0. RENKLİ DEFTER KAĞIDI NOKTALI TABAN (SKETCHNOTE NOTEBOOK GRID) ═══ */}
-            {(presentationTheme === 'sketchnote' || presentationBgPattern === 'notebook-dots') && presentationTheme !== 'game-3d' && (
+            {(presentationTheme === 'sketchnote' || (presentationBgPattern === 'notebook-dots' && presentationTheme !== 'editorial-gold')) && presentationTheme !== 'game-3d' && (
                 <div 
                     className="absolute inset-0 pointer-events-none z-0"
                     style={{
@@ -960,7 +1024,7 @@ function PresentationPageContent() {
             )}
 
             {/* ═══ 1. DERİN SAHNE TABANI (BASE AMBIENT STAGE GRADIENT) ═══ */}
-            {presentationTheme !== 'sketchnote' && presentationTheme !== 'game-3d' && (
+            {presentationTheme !== 'sketchnote' && presentationTheme !== 'game-3d' && presentationTheme !== 'editorial-gold' && (
                 <div 
                     className={cn(
                         "absolute inset-0 pointer-events-none z-0 transition-opacity duration-700",
@@ -972,7 +1036,7 @@ function PresentationPageContent() {
             )}
 
             {/* ═══ 2. SAHNE TEPE SPOT IŞIĞI (KEYNOTE OVERHEAD STAGE SPOTLIGHT) ═══ */}
-            {presentationBgPattern !== 'minimal' && (
+            {presentationBgPattern !== 'minimal' && presentationTheme !== 'editorial-gold' && (
                 <div 
                     className={cn(
                         "absolute top-0 left-1/2 -translate-x-1/2 w-[140vw] max-w-[1700px] h-[50vh] pointer-events-none z-0 transition-opacity duration-700",
@@ -984,7 +1048,7 @@ function PresentationPageContent() {
             )}
 
             {/* ═══ 3. SADE & SAKİN ORTAM IŞIĞI (GPU DOSTU STATİK PARILTI) ═══ */}
-            {presentationTheme !== 'sketchnote' && presentationTheme !== 'game-3d' && presentationBgPattern === 'aurora' && (
+            {presentationTheme !== 'sketchnote' && presentationTheme !== 'game-3d' && presentationTheme !== 'editorial-gold' && presentationBgPattern === 'aurora' && (
                 <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
                     <div className={cn(
                         "absolute -top-[18%] -left-[10%] w-[55vw] h-[55vw] rounded-full blur-[120px] opacity-60",
@@ -1002,7 +1066,7 @@ function PresentationPageContent() {
             )}
             
             {/* ═══ 5. MASKELİ NOKTALI IZGARA (KEYNOTE DOT MATRIX GRID) ═══ */}
-            {presentationBgPattern !== 'minimal' && (
+            {presentationBgPattern !== 'minimal' && presentationTheme !== 'editorial-gold' && (
                 <div 
                     className={cn(
                         "absolute inset-0 pointer-events-none z-0 transition-opacity duration-500",
@@ -1017,9 +1081,11 @@ function PresentationPageContent() {
             <div 
                 className={cn(
                     "absolute inset-0 pointer-events-none z-0 transition-opacity duration-700",
-                    presentationTheme === 'clean-light'
-                        ? "bg-[radial-gradient(ellipse_at_center,transparent_55%,rgba(148,163,184,0.2)_100%)]"
-                        : "bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,4,8,0.72)_100%)]"
+                    presentationTheme === 'editorial-gold'
+                        ? "bg-[radial-gradient(ellipse_at_center,transparent_62%,rgba(146,105,30,0.08)_100%)]"
+                        : presentationTheme === 'clean-light'
+                            ? "bg-[radial-gradient(ellipse_at_center,transparent_55%,rgba(148,163,184,0.2)_100%)]"
+                            : "bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(2,4,8,0.72)_100%)]"
                 )} 
             />
 
@@ -1049,7 +1115,7 @@ function PresentationPageContent() {
                     <PresentationWoodenHeader
                         title={(content as any)?.steps?.[currentStepIndex]?.title || content?.title || 'Ders Sunumu'}
                         subtitle={unitName || (content as any)?.title || 'İlim ve İbadet Dünyası'}
-                        score={250 + currentStepIndex * 50}
+                        score={liveScore || (currentStepIndex * 50)}
                         currentStep={currentStepIndex}
                         totalSteps={totalStepsCount || (content as any)?.steps?.length || 1}
                         elapsedTime={timerSeconds}
@@ -1088,9 +1154,11 @@ function PresentationPageContent() {
                         ? "bg-slate-950/92 backdrop-blur-2xl border-b border-white/10 text-white shadow-black/80"
                         : presentationTheme === 'vibrant-studio'
                             ? "bg-[#0b1329]/95 backdrop-blur-2xl border-b border-indigo-500/25 text-white shadow-indigo-950/50"
-                            : presentationTheme === 'sketchnote'
-                                ? "bg-[#fffdf7]/95 backdrop-blur-xl border-b-2 border-[#1e293b]/15 text-[#1e293b] shadow-amber-900/5"
-                                : "bg-white/95 backdrop-blur-2xl border-b border-slate-200/90 text-slate-900 shadow-slate-200/50",
+                            : presentationTheme === 'editorial-gold'
+                                ? "bg-[#fffdf8]/95 backdrop-blur-2xl border-b border-[#c8a24a]/40 text-slate-900 shadow-[0_6px_24px_rgba(120,85,20,0.08)]"
+                                : presentationTheme === 'sketchnote'
+                                    ? "bg-[#fffdf7]/95 backdrop-blur-xl border-b-2 border-[#1e293b]/15 text-[#1e293b] shadow-amber-900/5"
+                                    : "bg-white/95 backdrop-blur-2xl border-b border-slate-200/90 text-slate-900 shadow-slate-200/50",
                     (isHeaderPinned || isHeaderHovered) 
                         ? "translate-y-0 opacity-100 pointer-events-auto" 
                         : "-translate-y-full opacity-0 pointer-events-none"
@@ -1100,31 +1168,40 @@ function PresentationPageContent() {
                     <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
                         <div className={cn(
                             "p-2 rounded-xl border shadow-xs transition-colors shrink-0",
-                            presentationTheme === 'sketchnote'
-                                ? "bg-[#fefce8] border-[#eab308] text-[#854d0e]"
-                                : presentationTheme === 'clean-light'
-                                    ? "bg-indigo-50 border-indigo-200 text-indigo-700"
-                                    : "bg-white/10 border-white/15 text-indigo-300"
+                            presentationTheme === 'editorial-gold'
+                                ? "bg-[#fef9e7] border-[#c8a24a]/50 text-[#8a6318]"
+                                : presentationTheme === 'sketchnote'
+                                    ? "bg-[#fefce8] border-[#eab308] text-[#854d0e]"
+                                    : presentationTheme === 'clean-light'
+                                        ? "bg-indigo-50 border-indigo-200 text-indigo-700"
+                                        : "bg-white/10 border-white/15 text-indigo-300"
                         )}>
                             <Presentation className="h-4 w-4" />
                         </div>
                         <div className="flex items-center gap-1.5 sm:gap-2 text-xs md:text-sm font-bold min-w-0">
                             <span className={cn(
                                 "truncate max-w-[110px] md:max-w-[170px] hidden lg:inline font-semibold",
-                                (presentationTheme === 'clean-light' || presentationTheme === 'sketchnote') ? "text-slate-500" : "text-slate-400"
+                                isLightPresentationTheme(presentationTheme) ? "text-slate-500" : "text-slate-400"
                             )}>{unitName || courseName || 'Ders'}</span>
                             <ChevronRight className="h-3.5 w-3.5 opacity-40 hidden lg:inline shrink-0" />
                             <span className={cn(
                                 "font-black truncate max-w-[150px] sm:max-w-[260px] md:max-w-[360px]",
-                                presentationTheme === 'sketchnote'
-                                    ? "text-slate-900 font-['Caveat',cursive] text-xl md:text-2xl"
-                                    : presentationTheme === 'clean-light'
-                                        ? "text-slate-900"
-                                        : "text-white"
+                                presentationTheme === 'editorial-gold'
+                                    ? "editorial-heading text-slate-900 text-base md:text-lg"
+                                    : presentationTheme === 'sketchnote'
+                                        ? "text-slate-900 font-['Caveat',cursive] text-xl md:text-2xl"
+                                        : presentationTheme === 'clean-light'
+                                            ? "text-slate-900"
+                                            : "text-white"
                             )}>{content.title}</span>
                             {presentationTheme === 'sketchnote' && (
                                 <span className="hidden xl:inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#e0f2fe] text-[#0369a1] border border-[#0284c7] font-bold text-[11px] shrink-0">
                                     🕌 Atölye Defteri
+                                </span>
+                            )}
+                            {presentationTheme === 'editorial-gold' && (
+                                <span className="hidden xl:inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#0f5132]/10 text-[#0f5132] border border-[#c8a24a]/45 font-bold text-[11px] shrink-0">
+                                    ✦ Tezhip Vitrin
                                 </span>
                             )}
                         </div>
@@ -1135,7 +1212,7 @@ function PresentationPageContent() {
                         {/* Hızlı A- / A+ Punto Kontrolü */}
                         <div className={cn(
                             "flex items-center p-0.5 rounded-xl border text-xs font-black",
-                            (presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                            isLightPresentationTheme(presentationTheme)
                                 ? "bg-slate-100 border-slate-300 text-slate-800"
                                 : "bg-white/10 border-white/15 text-white"
                         )}>
@@ -1169,7 +1246,7 @@ function PresentationPageContent() {
                                     type="button"
                                     className={cn(
                                         "flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-black transition-all cursor-pointer",
-                                        (presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                                        isLightPresentationTheme(presentationTheme)
                                             ? "bg-white hover:bg-slate-100 border-slate-300 text-slate-800 shadow-xs"
                                             : "bg-white/10 hover:bg-white/15 border-white/15 text-white"
                                     )}
@@ -1183,8 +1260,8 @@ function PresentationPageContent() {
                             <PopoverContent
                                 align="center"
                                 className={cn(
-                                    "w-[340px] sm:w-[400px] p-4 rounded-2xl border shadow-2xl space-y-4 z-[90]",
-                                    (presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                                    "w-[340px] sm:w-[430px] p-4 rounded-2xl border shadow-2xl space-y-4 z-[90]",
+                                    isLightPresentationTheme(presentationTheme)
                                         ? "bg-white border-slate-200 text-slate-900"
                                         : "bg-slate-950 border-white/15 text-white"
                                 )}
@@ -1193,27 +1270,21 @@ function PresentationPageContent() {
                                     <div className="flex items-center justify-between text-[11px] font-black uppercase tracking-wider opacity-70">
                                         <span>Sunum Teması (M)</span>
                                     </div>
-                                    <div className="grid grid-cols-5 gap-1.5">
-                                        {[
-                                            { id: 'game-3d', label: '3D Oyun', icon: '🎮' },
-                                            { id: 'sketchnote', label: 'Defter', icon: '📒' },
-                                            { id: 'clean-light', label: 'Aydınlık', icon: '☀️' },
-                                            { id: 'cosmic-dark', label: 'Kozmik', icon: '🌙' },
-                                            { id: 'vibrant-studio', label: 'Canlı', icon: '⚡' },
-                                        ].map(t => (
+                                    <div className="grid grid-cols-3 gap-1.5">
+                                        {PRESENTATION_THEMES_META.map(t => (
                                             <button
                                                 key={t.id}
                                                 type="button"
-                                                onClick={() => handleThemeChange(t.id as any)}
+                                                onClick={() => handleThemeChange(t.id)}
                                                 className={cn(
                                                     "flex flex-col items-center justify-center p-2 rounded-xl border text-[11px] font-bold transition-all cursor-pointer",
                                                     presentationTheme === t.id
-                                                        ? "border-indigo-500 bg-indigo-500/15 ring-1 ring-indigo-500 font-black"
+                                                        ? "border-amber-500 bg-amber-500/15 ring-1 ring-amber-500 font-black"
                                                         : "border-slate-500/20 hover:bg-slate-500/10"
                                                 )}
                                             >
-                                                <span className="text-base mb-0.5">{t.icon}</span>
-                                                <span className="truncate w-full text-center text-[10px]">{t.label}</span>
+                                                <span className="text-base mb-0.5">{t.glyph}</span>
+                                                <span className="truncate w-full text-center text-[10px]">{t.shortLabel}</span>
                                             </button>
                                         ))}
                                     </div>
@@ -1305,7 +1376,7 @@ function PresentationPageContent() {
                         )}
                     </div>
 
-                    {/* SAĞ: Sayaç & Çizim & Kumanda & Çıkış */}
+                    {/* SAĞ: Sahne Araçları & Sayaç & Çizim & Kumanda & Çıkış */}
                     <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
                         {/* Canlı sayaç çalışıyorsa göster */}
                         {isTimerRunning && (
@@ -1319,6 +1390,80 @@ function PresentationPageContent() {
                             </button>
                         )}
 
+                        {/* Hızlı Lazer İşaretçi (L) */}
+                        <Button
+                            variant="ghost"
+                            size="sm"
+                            onClick={() => setPointerMode(prev => prev === 'laser' ? 'off' : 'laser')}
+                            className={cn(
+                                "h-9 px-2.5 rounded-xl font-bold text-xs gap-1 transition-all border cursor-pointer",
+                                pointerMode === 'laser'
+                                    ? "bg-rose-500/20 text-rose-500 border-rose-500/50"
+                                    : (isLightPresentationTheme(presentationTheme)
+                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                        : "bg-white/5 hover:bg-white/10 text-slate-200 border-white/10")
+                            )}
+                            title="Lazer İşaretçi (L)"
+                        >
+                            <Crosshair className="w-3.5 h-3.5 text-rose-500" />
+                            <span className="hidden xl:inline">Lazer</span>
+                        </Button>
+
+                        {/* Hızlı Sahne Feneri / Spotlight (S) */}
+                        <Button
+                            variant="ghost"
+                            size="sm"
+                            onClick={() => setPointerMode(prev => prev === 'spotlight' ? 'off' : 'spotlight')}
+                            className={cn(
+                                "h-9 px-2.5 rounded-xl font-bold text-xs gap-1 transition-all border cursor-pointer",
+                                pointerMode === 'spotlight'
+                                    ? "bg-amber-500/25 text-amber-600 border-amber-500/60"
+                                    : (isLightPresentationTheme(presentationTheme)
+                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                        : "bg-white/5 hover:bg-white/10 text-slate-200 border-white/10")
+                            )}
+                            title="Odak Feneri / Spotlight (S)"
+                        >
+                            <Flashlight className="w-3.5 h-3.5 text-amber-500" />
+                            <span className="hidden xl:inline">Fener</span>
+                        </Button>
+
+                        {/* Takım Yarışı Skorbarı (W) */}
+                        <Button
+                            variant="ghost"
+                            size="sm"
+                            onClick={() => setIsTeamBoardOpen(prev => !prev)}
+                            className={cn(
+                                "h-9 px-2.5 rounded-xl font-bold text-xs gap-1 transition-all border cursor-pointer",
+                                isTeamBoardOpen
+                                    ? "bg-amber-500/25 text-amber-600 border-amber-500/60"
+                                    : (isLightPresentationTheme(presentationTheme)
+                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                        : "bg-white/5 hover:bg-white/10 text-slate-200 border-white/10")
+                            )}
+                            title="Takım Skor Tahtası (W)"
+                        >
+                            <Trophy className="w-3.5 h-3.5 text-amber-500" />
+                            <span className="hidden xl:inline">Skor</span>
+                        </Button>
+
+                        {/* Kapak Sahnesi (C) */}
+                        <Button
+                            variant="ghost"
+                            size="sm"
+                            onClick={() => setIsCoverOpen(true)}
+                            className={cn(
+                                "h-9 px-2.5 rounded-xl font-bold text-xs gap-1 transition-all border cursor-pointer",
+                                isLightPresentationTheme(presentationTheme)
+                                    ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
+                                    : "bg-white/5 hover:bg-white/10 text-slate-200 border-white/10"
+                            )}
+                            title="Ders Kapak Sahnesi (C)"
+                        >
+                            <Clapperboard className="w-3.5 h-3.5 text-emerald-500" />
+                            <span className="hidden xl:inline">Kapak</span>
+                        </Button>
+
                         {/* Hızlı Çizim & Tahta Butonu (D) */}
                         <Button
                             variant="ghost"
@@ -1328,7 +1473,7 @@ function PresentationPageContent() {
                                 "h-9 px-2.5 sm:px-3 rounded-xl font-bold text-xs gap-1.5 transition-all border cursor-pointer",
                                 isDrawingOpen 
                                     ? "bg-cyan-500/25 text-cyan-600 border-cyan-500/60" 
-                                    : ((presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                                    : (isLightPresentationTheme(presentationTheme)
                                         ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
                                         : "bg-white/5 hover:bg-white/10 text-slate-200 border-white/10")
                             )}
@@ -1347,7 +1492,7 @@ function PresentationPageContent() {
                                 "h-9 px-2.5 sm:px-3 rounded-xl font-bold text-xs gap-1.5 transition-all border cursor-pointer",
                                 isRemoteModalOpen 
                                     ? "bg-indigo-500/25 text-indigo-600 border-indigo-500/60" 
-                                    : ((presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                                    : (isLightPresentationTheme(presentationTheme)
                                         ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
                                         : "bg-white/5 hover:bg-white/10 text-slate-200 border-white/10")
                             )}
@@ -1364,7 +1509,7 @@ function PresentationPageContent() {
                             onClick={handleExit}
                             className={cn(
                                 "h-9 px-3 rounded-xl font-extrabold text-xs gap-1.5 transition-all border cursor-pointer active:scale-95",
-                                (presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                                isLightPresentationTheme(presentationTheme)
                                     ? "bg-rose-50 hover:bg-rose-600 text-rose-600 hover:text-white border-rose-200"
                                     : "bg-rose-500/15 hover:bg-rose-600 text-rose-300 hover:text-white border-rose-500/30"
                             )}
@@ -1381,7 +1526,7 @@ function PresentationPageContent() {
                                 "h-9 px-2.5 rounded-xl text-xs font-bold flex items-center gap-1 border transition-all cursor-pointer",
                                 isHeaderPinned
                                     ? "bg-indigo-600 text-white border-indigo-500 shadow-xs"
-                                    : ((presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                                    : (isLightPresentationTheme(presentationTheme)
                                         ? "bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-200" 
                                         : "bg-white/10 hover:bg-white/15 text-slate-300 border-white/15")
                             )}
@@ -1399,7 +1544,7 @@ function PresentationPageContent() {
                             }}
                             className={cn(
                                 "h-9 w-9 rounded-xl flex items-center justify-center border transition-all cursor-pointer",
-                                (presentationTheme === 'clean-light' || presentationTheme === 'sketchnote')
+                                isLightPresentationTheme(presentationTheme)
                                     ? "bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-200"
                                     : "bg-white/10 hover:bg-white/15 text-slate-300 border-white/15"
                             )}
@@ -1424,7 +1569,7 @@ function PresentationPageContent() {
                     unitTitle={unitName!}
                     onTopicComplete={noOp}
                     progress={undefined}
-                    onProgressUpdate={noOp}
+                    onProgressUpdate={(_, prog) => setLiveScore(prog?.score || 0)}
                     onMultiAnswer={noOp}
                     onAllTfAnswered={noOp}
                     isFullscreen={true}
@@ -1450,7 +1595,7 @@ function PresentationPageContent() {
             {/* ══ SUNUM ARAÇLARI & AYARLAR PANELİ (İKİ SEKMELİ KOMUTA MERKEZİ) ══ */}
             <AnimatePresence>
                 {isToolsOpen && (() => {
-                    const isLightUi = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+                    const isLightUi = isLightPresentationTheme(presentationTheme);
                     const sectionDivider = cn("space-y-2 pt-2.5 border-t", isLightUi ? "border-slate-200" : "border-white/10");
                     const optionIdle = isLightUi
                         ? "border-slate-200 bg-slate-100/70 text-slate-700 hover:border-slate-300"
@@ -1647,6 +1792,60 @@ function PresentationPageContent() {
                                             </button>
                                         </div>
 
+                                        {/* 1b. Sahne Odak, Lazer, Takım Skoru & Kapak Araçları */}
+                                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                                            <button
+                                                type="button"
+                                                onClick={() => { setPointerMode(prev => prev === 'laser' ? 'off' : 'laser'); setIsToolsOpen(false); }}
+                                                className={cn(
+                                                    "flex items-center justify-between p-2.5 rounded-xl border text-xs font-black transition-all cursor-pointer",
+                                                    pointerMode === 'laser'
+                                                        ? "bg-rose-500 text-white border-rose-400 shadow"
+                                                        : (isLightUi ? "bg-rose-50/90 hover:bg-rose-100 border-rose-200 text-rose-800" : "bg-rose-500/15 hover:bg-rose-500/25 border-rose-500/30 text-rose-200")
+                                                )}
+                                            >
+                                                <span className="flex items-center gap-1.5"><Crosshair className="w-3.5 h-3.5" /> Lazer</span>
+                                                <span className="text-[10px] font-mono opacity-65">L</span>
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => { setPointerMode(prev => prev === 'spotlight' ? 'off' : 'spotlight'); setIsToolsOpen(false); }}
+                                                className={cn(
+                                                    "flex items-center justify-between p-2.5 rounded-xl border text-xs font-black transition-all cursor-pointer",
+                                                    pointerMode === 'spotlight'
+                                                        ? "bg-amber-500 text-slate-950 border-amber-400 shadow"
+                                                        : (isLightUi ? "bg-amber-50/90 hover:bg-amber-100 border-amber-200 text-amber-900" : "bg-amber-500/15 hover:bg-amber-500/25 border-amber-500/30 text-amber-200")
+                                                )}
+                                            >
+                                                <span className="flex items-center gap-1.5"><Flashlight className="w-3.5 h-3.5" /> Fener</span>
+                                                <span className="text-[10px] font-mono opacity-65">S</span>
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => { setIsTeamBoardOpen(prev => !prev); setIsToolsOpen(false); }}
+                                                className={cn(
+                                                    "flex items-center justify-between p-2.5 rounded-xl border text-xs font-black transition-all cursor-pointer",
+                                                    isTeamBoardOpen
+                                                        ? "bg-emerald-600 text-white border-emerald-500 shadow"
+                                                        : (isLightUi ? "bg-emerald-50/90 hover:bg-emerald-100 border-emerald-200 text-emerald-900" : "bg-emerald-500/15 hover:bg-emerald-500/25 border-emerald-500/30 text-emerald-200")
+                                                )}
+                                            >
+                                                <span className="flex items-center gap-1.5"><Trophy className="w-3.5 h-3.5" /> Takımlar</span>
+                                                <span className="text-[10px] font-mono opacity-65">W</span>
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => { setIsCoverOpen(true); setIsToolsOpen(false); }}
+                                                className={cn(
+                                                    "flex items-center justify-between p-2.5 rounded-xl border text-xs font-black transition-all cursor-pointer",
+                                                    isLightUi ? "bg-indigo-50/90 hover:bg-indigo-100 border-indigo-200 text-indigo-900" : "bg-indigo-500/15 hover:bg-indigo-500/25 border-indigo-500/30 text-indigo-200"
+                                                )}
+                                            >
+                                                <span className="flex items-center gap-1.5"><Clapperboard className="w-3.5 h-3.5" /> Kapak</span>
+                                                <span className="text-[10px] font-mono opacity-65">C</span>
+                                            </button>
+                                        </div>
+
                                         {/* 2. Hızlı Dikkat & Sınıf Sesleri Barı */}
                                         <div className={sectionDivider}>
                                             <span className={cn("text-[11px] font-bold uppercase tracking-wider", mutedTone)}>Dikkat & Sınıf Sesleri</span>
@@ -1765,67 +1964,22 @@ function PresentationPageContent() {
                                                     Sunum Atmosferi (M)
                                                 </span>
                                             </div>
-                                            <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5">
-                                                <button
-                                                    onClick={() => handleThemeChange('game-3d')}
-                                                    className={cn(
-                                                        "flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition-all cursor-pointer text-center",
-                                                        presentationTheme === 'game-3d'
-                                                            ? "border-amber-400 bg-amber-500/20 text-amber-400 font-black"
-                                                            : optionIdle
-                                                    )}
-                                                >
-                                                    <span className="text-lg mb-0.5">🎮</span>
-                                                    <span className="text-[11px] font-black leading-tight">3D Oyun</span>
-                                                </button>
-                                                <button
-                                                    onClick={() => handleThemeChange('sketchnote')}
-                                                    className={cn(
-                                                        "flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition-all cursor-pointer text-center",
-                                                        presentationTheme === 'sketchnote'
-                                                            ? cn("border-amber-500 bg-amber-500/20 font-black", isLightUi ? "text-amber-800" : "text-amber-200")
-                                                            : optionIdle
-                                                    )}
-                                                >
-                                                    <Sparkles className="w-4 h-4 mb-1 text-amber-500" />
-                                                    <span className="text-[11px] font-bold leading-tight font-['Patrick_Hand']">Defter</span>
-                                                </button>
-                                                <button
-                                                    onClick={() => handleThemeChange('clean-light')}
-                                                    className={cn(
-                                                        "flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition-all cursor-pointer text-center",
-                                                        presentationTheme === 'clean-light'
-                                                            ? cn("border-amber-500 bg-amber-500/15 font-black", isLightUi ? "text-amber-700" : "text-amber-300")
-                                                            : optionIdle
-                                                    )}
-                                                >
-                                                    <Sun className="w-4 h-4 mb-1 text-amber-500" />
-                                                    <span className="text-[11px] font-bold leading-tight">Aydınlık</span>
-                                                </button>
-                                                <button
-                                                    onClick={() => handleThemeChange('cosmic-dark')}
-                                                    className={cn(
-                                                        "flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition-all cursor-pointer text-center",
-                                                        presentationTheme === 'cosmic-dark'
-                                                            ? cn("border-indigo-500 bg-indigo-500/20 font-black", isLightUi ? "text-indigo-700" : "text-white")
-                                                            : optionIdle
-                                                    )}
-                                                >
-                                                    <Moon className="w-4 h-4 mb-1 text-indigo-400" />
-                                                    <span className="text-[11px] font-bold leading-tight">Kozmik</span>
-                                                </button>
-                                                <button
-                                                    onClick={() => handleThemeChange('vibrant-studio')}
-                                                    className={cn(
-                                                        "flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition-all cursor-pointer text-center",
-                                                        presentationTheme === 'vibrant-studio'
-                                                            ? cn("border-purple-500 bg-purple-500/20 font-black", isLightUi ? "text-purple-700" : "text-white")
-                                                            : optionIdle
-                                                    )}
-                                                >
-                                                    <Zap className="w-4 h-4 mb-1 text-amber-400" />
-                                                    <span className="text-[11px] font-bold leading-tight">Canlı</span>
-                                                </button>
+                                            <div className="grid grid-cols-3 gap-1.5">
+                                                {PRESENTATION_THEMES_META.map(t => (
+                                                    <button
+                                                        key={t.id}
+                                                        onClick={() => handleThemeChange(t.id)}
+                                                        className={cn(
+                                                            "flex flex-col items-center justify-center p-2 rounded-2xl border-2 transition-all cursor-pointer text-center",
+                                                            presentationTheme === t.id
+                                                                ? cn("border-amber-500 bg-amber-500/15 font-black", isLightUi ? "text-amber-900" : "text-amber-300")
+                                                                : optionIdle
+                                                        )}
+                                                    >
+                                                        <span className="text-lg mb-0.5">{t.glyph}</span>
+                                                        <span className="text-[11px] font-black leading-tight">{t.shortLabel}</span>
+                                                    </button>
+                                                ))}
                                             </div>
                                         </div>
 
@@ -1987,13 +2141,17 @@ function PresentationPageContent() {
                                             <div className="flex items-center justify-between">
                                                 <Label className={cn("text-xs font-bold flex items-center gap-1.5", labelTone)}>
                                                     <Gauge className="w-3.5 h-3.5 text-emerald-500" />
-                                                    Akıllı Tahta Hızlı Mod
+                                                    Akıllı Tahta Tasarruf Modu
                                                 </Label>
                                                 <Switch 
                                                     checked={isPerfMode} 
                                                     onCheckedChange={(checked) => {
                                                         setIsPerfMode(checked);
-                                                        if (checked) setAnimationSpeed('off');
+                                                        if (checked) {
+                                                            updateAnimationSpeed('off');
+                                                        } else if (animationSpeed === 'off') {
+                                                            updateAnimationSpeed('normal');
+                                                        }
                                                     }} 
                                                 />
                                             </div>
@@ -2003,7 +2161,7 @@ function PresentationPageContent() {
                                                     <Zap className="w-3.5 h-3.5 text-amber-500" />
                                                     Yazı Animasyon Hızı
                                                 </Label>
-                                                <Select value={animationSpeed} onValueChange={(v: any) => setAnimationSpeed(v)}>
+                                                <Select value={animationSpeed} onValueChange={(v: any) => updateAnimationSpeed(v)}>
                                                     <SelectTrigger className={cn("w-[100px] h-7 text-xs", isLightUi ? "bg-slate-100 border-slate-200 text-slate-900" : "bg-white/10 border-white/20 text-white")}>
                                                         <SelectValue />
                                                     </SelectTrigger>
@@ -2056,7 +2214,7 @@ function PresentationPageContent() {
             {/* ══ 1. SINIF GERİ SAYIM SAYACI MODALI (PREMİUM HALKA GRAFİK + CANLI EKLEME) ══ */}
             <AnimatePresence>
                 {isTimerOpen && (() => {
-                    const isLightUi = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+                    const isLightUi = isLightPresentationTheme(presentationTheme);
                     const safeInit = Math.max(1, initialTimerSeconds);
                     const progress = Math.max(0, Math.min(1, timerSeconds / safeInit));
                     const radius = 84;
@@ -2260,7 +2418,7 @@ function PresentationPageContent() {
             {/* ══ 3. SLAYT ÇEKMECESİ (TÜRKÇE ETİKETLER & ARAMA / FİLTRE) ══ */}
             <AnimatePresence>
                 {isSlideDrawerOpen && (() => {
-                    const isLightUi = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+                    const isLightUi = isLightPresentationTheme(presentationTheme);
                     const allSteps = content.steps || [];
                     const hiddenCount = allSteps.filter((s: any) => s.isPublished === false).length;
                     const q = slideDrawerQuery.trim().toLowerCase();
@@ -2290,12 +2448,31 @@ function PresentationPageContent() {
                                         </p>
                                     </div>
                                 </div>
-                                <button
-                                    onClick={() => setIsSlideDrawerOpen(false)}
-                                    className={cn("p-2 rounded-xl cursor-pointer transition-colors", isLightUi ? "hover:bg-slate-100 text-slate-500" : "hover:bg-white/10 text-slate-400")}
-                                >
-                                    <X className="w-5 h-5" />
-                                </button>
+                                <div className="flex items-center gap-1.5">
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            setIsSlideDrawerOpen(false);
+                                            setIsCoverOpen(true);
+                                        }}
+                                        className={cn(
+                                            "px-2.5 py-1.5 rounded-xl text-xs font-black flex items-center gap-1 border cursor-pointer transition-colors",
+                                            isLightUi
+                                                ? "bg-emerald-50 hover:bg-emerald-100 border-emerald-200 text-emerald-800"
+                                                : "bg-emerald-500/20 hover:bg-emerald-500/30 border-emerald-400/35 text-emerald-200"
+                                        )}
+                                        title="Bölüm Kapağını Göster (C)"
+                                    >
+                                        <Clapperboard className="w-3.5 h-3.5" />
+                                        <span>Kapak</span>
+                                    </button>
+                                    <button
+                                        onClick={() => setIsSlideDrawerOpen(false)}
+                                        className={cn("p-2 rounded-xl cursor-pointer transition-colors", isLightUi ? "hover:bg-slate-100 text-slate-500" : "hover:bg-white/10 text-slate-400")}
+                                    >
+                                        <X className="w-5 h-5" />
+                                    </button>
+                                </div>
                             </div>
 
                             {/* Arama & Filtre Barı */}
@@ -2406,7 +2583,7 @@ function PresentationPageContent() {
                 })()}
             </AnimatePresence>
 
-            {/* ══ 4. TAHTAYI KARART (SERENE ODAK SAHNESİ) ══ */}
+            {/* ══ 4. TAHTAYI KARART (SİNEMATİK DİKKAT & MOLA SAHNESİ) ══ */}
             <AnimatePresence>
                 {isBlackout && (
                     <motion.div 
@@ -2414,9 +2591,11 @@ function PresentationPageContent() {
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
                         onClick={() => setIsBlackout(false)}
-                        className="fixed inset-0 z-[100] bg-gradient-to-b from-[#040711] via-[#02040a] to-black flex flex-col items-center justify-between p-6 sm:p-10 cursor-pointer select-none"
+                        className="fixed inset-0 z-[100] bg-gradient-to-b from-[#040711] via-[#02040a] to-black flex flex-col items-center justify-between p-6 sm:p-10 cursor-pointer select-none overflow-hidden"
                     >
-                        <div className="flex items-center gap-3 text-xs font-mono font-bold text-slate-400 bg-white/5 border border-white/10 px-4 py-1.5 rounded-full">
+                        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[70vw] max-w-2xl h-64 bg-amber-500/10 rounded-full blur-[130px] pointer-events-none" />
+
+                        <div className="relative z-10 flex items-center gap-3 text-xs font-mono font-bold text-slate-300 bg-white/5 border border-white/10 px-4 py-1.5 rounded-full backdrop-blur-xl">
                             <Clock className="w-3.5 h-3.5 text-amber-400" />
                             <span>{currentTime}</span>
                             {content?.steps?.[currentStepIndex]?.title && (
@@ -2429,25 +2608,32 @@ function PresentationPageContent() {
                             )}
                         </div>
 
-                        <div className="flex flex-col items-center gap-5 text-center max-w-2xl">
-                            <div className="w-20 h-20 rounded-3xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-300">
-                                <EyeOff className="w-10 h-10" />
+                        <div className="relative z-10 flex flex-col items-center gap-5 text-center max-w-2xl">
+                            <div className="w-20 h-20 rounded-3xl bg-white/5 border border-white/15 flex items-center justify-center text-amber-300 shadow-2xl">
+                                {blackoutBreakSeconds !== null ? (
+                                    <span className="font-mono font-black text-3xl text-amber-300">
+                                        {blackoutBreakSeconds}
+                                    </span>
+                                ) : (
+                                    <EyeOff className="w-10 h-10" />
+                                )}
                             </div>
                             <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-                                {blackoutMessage}
+                                {blackoutBreakSeconds === 0 ? 'Süre Tamamlandı! ⏰' : blackoutMessage}
                             </h2>
-                            <p className="text-xs sm:text-sm text-slate-500 uppercase tracking-widest">
+                            <p className="text-xs sm:text-sm text-slate-400 uppercase tracking-widest">
                                 Devam etmek için boşluğa dokunun veya &apos;B&apos; tuşuna basın
                             </p>
                         </div>
 
                         <div
-                            className="flex flex-wrap items-center justify-center gap-2"
+                            className="relative z-10 flex flex-wrap items-center justify-center gap-2"
                             onClick={(e) => e.stopPropagation()}
                         >
                             {[
                                 'Dikkat Öğretmende 👨‍🏫',
-                                'Sessiz Düşünme & Dinleme 🤫',
+                                '1 Dk Düşün & Eşinle Paylaş 💭',
+                                'Sessiz Okuma & Dinleme 🤫',
                                 'Deftere Not Alalım ✏️',
                             ].map(cue => (
                                 <button
@@ -2464,6 +2650,19 @@ function PresentationPageContent() {
                                     {cue}
                                 </button>
                             ))}
+                            <button
+                                type="button"
+                                onClick={() => setBlackoutBreakSeconds(prev => prev === null ? 60 : null)}
+                                className={cn(
+                                    "px-3.5 py-1.5 rounded-full text-xs font-black border transition-all cursor-pointer flex items-center gap-1.5",
+                                    blackoutBreakSeconds !== null
+                                        ? "bg-emerald-500/25 border-emerald-400/60 text-emerald-200"
+                                        : "bg-indigo-500/20 border-indigo-400/40 text-indigo-200 hover:bg-indigo-500/30"
+                                )}
+                            >
+                                <Timer className="w-3.5 h-3.5" />
+                                <span>{blackoutBreakSeconds !== null ? 'Sayacı Kapat' : '60sn Düşünme Sayacı'}</span>
+                            </button>
                         </div>
                     </motion.div>
                 )}
@@ -2472,7 +2671,7 @@ function PresentationPageContent() {
             {/* ══ 6. KAYNAK METİN & ÖZET ÇEKMECESİ (K) — ARAMA, SESLİ OKUMA & OKUMA BOYUTU ══ */}
             <AnimatePresence>
                 {isSourceTextOpen && (() => {
-                    const isLightUi = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote';
+                    const isLightUi = isLightPresentationTheme(presentationTheme);
                     const wordsCount = sourceText ? sourceText.trim().split(/\s+/).filter(Boolean).length : 0;
                     const readMinutes = Math.max(1, Math.ceil(wordsCount / 140));
                     const sizeClassMap = {
@@ -2704,10 +2903,40 @@ function PresentationPageContent() {
             <PresentationDrawingBoard
                 isOpen={isDrawingOpen}
                 onClose={() => setIsDrawingOpen(false)}
-                isDarkMode={presentationTheme !== 'sketchnote' && presentationTheme !== 'clean-light'}
+                isDarkMode={!isLightPresentationTheme(presentationTheme)}
             />
 
-            {/* ══ 6. MOBİL KUMANDA & QR KOD MODALI ══ */}
+            {/* ══ 6. LAZER İŞARETÇİ & SAHNE FENERİ (SPOTLIGHT) KATMANI ══ */}
+            <PresentationLaserSpotlight
+                mode={pointerMode}
+                onClose={() => setPointerMode('off')}
+            />
+
+            {/* ══ 7. CANLI TAKIM YARIŞI SKOR TAHTASI ══ */}
+            <PresentationTeamScoreboard
+                isOpen={isTeamBoardOpen}
+                onClose={() => setIsTeamBoardOpen(false)}
+                teams={teams}
+                setTeams={setTeams}
+                presentationTheme={presentationTheme}
+            />
+
+            {/* ══ 8. SİNEMATİK BÖLÜM KAPAĞI (C) ══ */}
+            <PresentationCoverSlide
+                isOpen={isCoverOpen}
+                onStart={() => {
+                    setIsCoverOpen(false);
+                    setJumpToStep(0);
+                }}
+                onClose={() => setIsCoverOpen(false)}
+                courseTitle={courseName || ''}
+                unitTitle={unitName || ''}
+                topicTitle={(content as any)?.title || topicName || ''}
+                steps={(content as any)?.steps || []}
+                presentationTheme={presentationTheme}
+            />
+
+            {/* ══ 9. MOBİL KUMANDA & QR KOD MODALI ══ */}
             <PresentationRemoteModal
                 isOpen={isRemoteModalOpen}
                 onClose={() => setIsRemoteModalOpen(false)}

@@ -100,22 +100,22 @@ export function WheelOfFortune({
   };
 
   return (
-    <div className="relative flex items-center justify-center w-full h-full max-w-[500px] max-h-[500px] mx-auto aspect-square p-4">
+    <div className="relative flex items-center justify-center w-full h-full max-w-[330px] sm:max-w-[460px] md:max-w-[500px] max-h-[500px] mx-auto aspect-square p-3 sm:p-4">
       
       {/* İBRE (OK) - SAĞ TARAFTA */}
-      <div className="absolute right-[-10px] top-1/2 -translate-y-1/2 z-30 flex items-center filter drop-shadow-xl transform rotate-180">
+      <div className="absolute right-[-4px] sm:right-[-10px] top-1/2 -translate-y-1/2 z-30 flex items-center filter drop-shadow-xl transform rotate-180">
         <div 
-            className="w-0 h-0 border-t-[20px] border-t-transparent border-b-[20px] border-b-transparent border-l-[35px] border-l-white"
+            className="w-0 h-0 border-t-[14px] sm:border-t-[20px] border-t-transparent border-b-[14px] sm:border-b-[20px] border-b-transparent border-l-[24px] sm:border-l-[35px] border-l-white"
         ></div>
       </div>
 
       {/* GÖLGE */}
-      <div className="absolute inset-4 rounded-full shadow-[0_0_20px_rgba(0,0,0,0.5)] z-0"></div>
+      <div className="absolute inset-3 sm:inset-4 rounded-full shadow-[0_0_20px_rgba(0,0,0,0.5)] z-0"></div>
 
       {/* DÖNEN ÇARK */}
       <div
         ref={wheelRef}
-        className="w-full h-full rounded-full relative z-10 overflow-hidden border-[6px] border-slate-900"
+        className="w-full h-full rounded-full relative z-10 overflow-hidden border-[5px] sm:border-[6px] border-slate-900"
         style={{
           transform: `rotate(${rotation}deg)`,
           transition: `transform ${spinDuration}s cubic-bezier(0.15, 0, 0.10, 1)`,
@@ -135,13 +135,13 @@ export function WheelOfFortune({
           return (
             <div
               key={index}
-              className="absolute top-0 left-0 w-full h-full flex items-center justify-end pr-10" // pr-10: Yazıyı kenardan içeri iter
+              className="absolute top-0 left-0 w-full h-full flex items-center justify-end pr-4 sm:pr-10" // pr: Yazıyı kenardan içeri iter
               style={{
                   transform: `rotate(${rotateValue}deg)`,
                   transformOrigin: 'center', 
               }}
             >
-                <span className="text-white font-bold text-lg sm:text-xl md:text-2xl drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)] select-none">
+                <span className="text-white font-bold text-xs sm:text-xl md:text-2xl drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)] select-none">
                   {segment.label}
                 </span>
             </div>
@@ -155,8 +155,8 @@ export function WheelOfFortune({
         disabled={isSpinning}
         className={cn(
           "absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-40",
-          "w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-slate-100 border-4 border-slate-300 shadow-[0_0_15px_rgba(0,0,0,0.3)]",
-          "flex items-center justify-center font-black text-slate-800 tracking-wider text-lg",
+          "w-16 h-16 sm:w-24 sm:h-24 rounded-full bg-slate-100 border-4 border-slate-300 shadow-[0_0_15px_rgba(0,0,0,0.3)]",
+          "flex items-center justify-center font-black text-slate-800 tracking-wider text-sm sm:text-lg",
           "transition-all active:scale-95 hover:scale-105 hover:bg-white",
           isSpinning && "opacity-90 cursor-not-allowed scale-100"
         )}

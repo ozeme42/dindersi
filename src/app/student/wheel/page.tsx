@@ -92,7 +92,7 @@ export default function WheelPage() {
     }
 
     return (
-        <div className="min-h-screen bg-[#050314] text-white p-4 sm:p-6 md:p-8 overflow-hidden relative font-sans selection:bg-amber-500/30 flex flex-col justify-center">
+        <div className="min-h-[100dvh] bg-[#050314] text-white p-3 sm:p-6 md:p-8 pb-28 md:pb-12 overflow-x-hidden relative font-sans selection:bg-amber-500/30 flex flex-col justify-center">
             
             {/* Cosmic Ambient Effects */}
             <div className="fixed inset-0 pointer-events-none z-0">
@@ -103,31 +103,31 @@ export default function WheelPage() {
             </div>
             
             {/* Top Navigation Bar */}
-            <div className="w-full max-w-6xl mx-auto flex items-center justify-between relative z-20 mb-6 sm:mb-8">
-                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10 rounded-xl px-4 py-2 text-sm font-bold group">
-                    <Link href="/student" className="flex items-center gap-2">
+            <div className="w-full max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 relative z-20 mb-5 sm:mb-8">
+                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10 rounded-xl px-2.5 sm:px-4 py-2 text-xs sm:text-sm font-bold group shrink-0">
+                    <Link href="/student" className="flex items-center gap-1.5 sm:gap-2">
                         <ArrowLeft className="h-4 w-4 group-hover:-translate-x-1 transition-transform"/> 
                         <span>Panele Dön</span>
                     </Link>
                 </Button>
 
-                <div className="flex items-center gap-2 bg-[#0e0c26]/90 border border-yellow-500/30 px-3.5 py-1.5 rounded-2xl backdrop-blur-md shadow-lg">
-                    <Sparkles className="w-4 h-4 text-yellow-400 animate-pulse" />
-                    <span className="text-xs font-black text-yellow-300">Büyük Ödül: 50.000 XP</span>
+                <div className="flex items-center gap-1.5 sm:gap-2 bg-[#0e0c26]/90 border border-yellow-500/30 px-3 sm:px-3.5 py-1.5 rounded-2xl backdrop-blur-md shadow-lg shrink-0">
+                    <Sparkles className="w-4 h-4 text-yellow-400 animate-pulse shrink-0" />
+                    <span className="text-[11px] sm:text-xs font-black text-yellow-300">Büyük Ödül: 50.000 XP</span>
                 </div>
             </div>
 
             {/* Main Stage Grid */}
-            <div className="w-full max-w-6xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="w-full max-w-6xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
                 
                 {/* Left Column: Rules, Title, and Reward List */}
-                <div className="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left space-y-5 animate-in slide-in-from-left-8 duration-700">
-                    <div className="inline-flex items-center p-2 px-3.5 bg-amber-500/15 rounded-full border border-amber-500/30 backdrop-blur-md">
+                <div className="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left space-y-4 sm:space-y-5 animate-in slide-in-from-left-8 duration-700">
+                    <div className="inline-flex items-center p-1.5 sm:p-2 px-3 sm:px-3.5 bg-amber-500/15 rounded-full border border-amber-500/30 backdrop-blur-md">
                         <Trophy className="h-4 w-4 text-amber-400 mr-2 shrink-0" />
-                        <span className="text-amber-200 text-xs font-black uppercase tracking-widest">Haftalık Seri Bonus Çarkı</span>
+                        <span className="text-amber-200 text-[11px] sm:text-xs font-black uppercase tracking-widest">Haftalık Seri Bonus Çarkı</span>
                     </div>
 
-                    <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-600 drop-shadow-2xl leading-none">
+                    <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-600 drop-shadow-2xl leading-none">
                         ŞANS ÇARKI
                     </h1>
 
@@ -136,7 +136,7 @@ export default function WheelPage() {
                     </p>
 
                     {/* Ödül Dağılım Kartı */}
-                    <div className="w-full bg-[#0e0c26]/80 border border-white/10 rounded-3xl p-5 backdrop-blur-xl shadow-xl space-y-3">
+                    <div className="w-full bg-[#0e0c26]/80 border border-white/10 rounded-2xl sm:rounded-3xl p-4 sm:p-5 backdrop-blur-xl shadow-xl space-y-3">
                         <div className="flex items-center justify-between pb-2 border-b border-white/10">
                             <span className="text-xs font-black uppercase tracking-wider text-slate-400">Çarktaki Ödüller</span>
                             <span className="text-xs font-bold text-emerald-400">Garantili XP</span>
@@ -184,26 +184,28 @@ export default function WheelPage() {
             
             {/* KAZANMA POP-UP EKRANI */}
             {winner && (
-                 <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+                 <div className="fixed inset-0 z-50 flex items-center justify-center p-4 overflow-y-auto">
                     <div className="absolute inset-0 bg-slate-950/90 backdrop-blur-md animate-in fade-in duration-500" />
                     
-                    <div className="relative bg-slate-900 border-2 border-amber-500/30 rounded-[2rem] p-10 text-center max-w-sm w-full shadow-2xl animate-in zoom-in-95 slide-in-from-bottom-10 duration-500 overflow-hidden">
+                    <div className="relative bg-slate-900 border-2 border-amber-500/30 rounded-[2rem] p-6 sm:p-10 mt-10 text-center max-w-sm w-full shadow-2xl animate-in zoom-in-95 slide-in-from-bottom-10 duration-500 overflow-visible">
                         
                         {/* Arka Plan Işıltısı */}
-                        <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-amber-500/20 via-transparent to-transparent pointer-events-none" />
-
-                        <div className="absolute -top-12 left-1/2 -translate-x-1/2">
-                            <Star className="h-24 w-24 text-yellow-400 fill-yellow-400 animate-[spin_4s_linear_infinite] drop-shadow-[0_0_30px_rgba(250,204,21,0.8)]" />
+                        <div className="absolute inset-0 rounded-[2rem] overflow-hidden pointer-events-none">
+                            <div className="w-full h-full bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-amber-500/20 via-transparent to-transparent" />
                         </div>
 
-                        <h2 className="text-4xl font-black text-white mt-8 mb-2 tracking-tight">TEBRİKLER!</h2>
-                        <p className="text-slate-400 text-sm mb-6 font-medium">Hesabına yatan ödül:</p>
+                        <div className="absolute -top-10 sm:-top-12 left-1/2 -translate-x-1/2 z-10">
+                            <Star className="h-20 w-20 sm:h-24 sm:w-24 text-yellow-400 fill-yellow-400 animate-[spin_4s_linear_infinite] drop-shadow-[0_0_30px_rgba(250,204,21,0.8)]" />
+                        </div>
 
-                        <div className="py-6 bg-slate-950 rounded-2xl border border-white/5 mb-6 relative group">
+                        <h2 className="relative text-3xl sm:text-4xl font-black text-white mt-6 sm:mt-8 mb-2 tracking-tight">TEBRİKLER!</h2>
+                        <p className="relative text-slate-400 text-sm mb-5 sm:mb-6 font-medium">Hesabına yatan ödül:</p>
+
+                        <div className="py-5 sm:py-6 bg-slate-950 rounded-2xl border border-white/5 mb-5 sm:mb-6 relative group">
                             {/* Kazanılan ödülün rengine göre parıltı */}
                             <div className="absolute inset-0 opacity-20 rounded-2xl animate-pulse" style={{ backgroundColor: winner.color }} />
                             <span 
-                                className="relative text-5xl font-black text-transparent bg-clip-text tracking-tighter drop-shadow-sm"
+                                className="relative text-4xl sm:text-5xl font-black text-transparent bg-clip-text tracking-tighter drop-shadow-sm"
                                 style={{ 
                                     backgroundImage: `linear-gradient(to right, #fff, ${winner.color})` 
                                 }}
@@ -216,7 +218,7 @@ export default function WheelPage() {
                             onClick={() => router.push('/student')} 
                             size="lg" 
                             disabled={isClaiming}
-                            className="w-full h-14 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-lg rounded-xl shadow-lg shadow-emerald-900/20 transition-all hover:scale-[1.02]"
+                            className="relative w-full h-12 sm:h-14 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-bold text-base sm:text-lg rounded-xl shadow-lg shadow-emerald-900/20 transition-all hover:scale-[1.02]"
                         >
                             {isClaiming ? (
                                 <>

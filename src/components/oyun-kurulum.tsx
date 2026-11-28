@@ -389,19 +389,19 @@ function GeneralOyunKurulum({
         }
     }
 
-    if (isRedirecting) return <div className="flex h-screen items-center justify-center bg-[#0f172a] text-white"><Loader2 className="h-16 w-16 text-cyan-500 animate-spin" /></div>;
+    if (isRedirecting) return <div className="flex min-h-[100dvh] items-center justify-center bg-[#0f172a] text-white"><Loader2 className="h-16 w-16 text-cyan-500 animate-spin" /></div>;
   
     return (
-      <div className="min-h-screen bg-[#0f172a] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-800 via-[#0f172a] to-black p-2 md:p-10 pb-24 font-sans text-white">
-          <div className="max-w-7xl mx-auto flex items-center justify-between mb-4 md:mb-12 pt-2">
-              <button onClick={handleBack} className="p-2 md:p-4 bg-white/5 hover:bg-white/10 rounded-lg md:rounded-2xl border border-white/10 transition-all group shrink-0">
+      <div className="min-h-[100dvh] bg-[#0f172a] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-800 via-[#0f172a] to-black p-3 sm:p-4 md:p-10 pb-28 md:pb-12 font-sans text-white overflow-x-hidden">
+          <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 mb-4 md:mb-12 pt-2">
+              <button onClick={handleBack} className="p-2.5 md:p-4 bg-white/5 hover:bg-white/10 rounded-xl md:rounded-2xl border border-white/10 transition-all group shrink-0">
                   <ArrowLeft className="h-5 w-5 md:h-8 md:w-8 text-slate-400 group-hover:text-white transition-colors" />
               </button>
-              <div className="text-center mx-2 overflow-hidden flex-1"><h1 className="text-lg md:text-4xl font-black uppercase tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-200 to-blue-400 truncate">{pageTitle}</h1></div>
-              <div className="w-9 md:w-20 shrink-0"></div>
+              <div className="text-center mx-1 sm:mx-2 overflow-hidden flex-1 min-w-0"><h1 className="text-base sm:text-lg md:text-4xl font-black uppercase tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-200 to-blue-400 truncate">{pageTitle}</h1></div>
+              <div className="w-10 md:w-20 shrink-0"></div>
           </div>
   
-          <div className="max-w-4xl mx-auto mb-4 md:mb-12 px-1">
+          <div className="max-w-4xl mx-auto mb-5 md:mb-12 px-1">
               <div className="relative flex justify-between items-center">
                   <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
                   <div className="absolute top-1/2 left-0 h-1 bg-gradient-to-r from-cyan-500 to-blue-600 shadow-[0_0_15px_#3b82f6] -z-10 rounded-full transition-all duration-700 ease-out" style={{ width: `${((currentStep - 1) / (stepsToDisplay.length - 1)) * 100}%` }}></div>
@@ -412,18 +412,18 @@ function GeneralOyunKurulum({
                               <div className={cn("w-8 h-8 md:w-14 md:h-14 rounded-full flex items-center justify-center border-2 md:border-4 transition-all duration-500 z-10 font-black text-xs md:text-xl shadow-xl", isActive ? "bg-blue-600 border-blue-400 text-white scale-110 shadow-blue-500/50" : "bg-slate-900 border-slate-700 text-slate-500")}>
                                   {isActive && !isCurrent ? <Check className="h-3 w-3 md:h-6 md:w-6" /> : step.id}
                               </div>
-                              <span className={cn("text-[9px] md:text-sm font-bold uppercase tracking-wider transition-colors duration-300", isCurrent ? "text-blue-400" : isActive ? "text-white" : "text-slate-600")}>{step.name}</span>
+                              <span className={cn("text-[10px] md:text-sm font-bold uppercase tracking-wider transition-colors duration-300 text-center", isCurrent ? "text-blue-400" : isActive ? "text-white" : "text-slate-600")}>{step.name}</span>
                           </div>
                       );
                   })}
               </div>
           </div>
   
-          <GlassPanel className="max-w-5xl mx-auto min-h-[600px] flex flex-col">
-              <div className="p-3 md:p-6 border-b border-white/5 bg-black/20 flex justify-between items-center">
+          <GlassPanel className="max-w-5xl mx-auto min-h-[420px] md:min-h-[600px] flex flex-col">
+              <div className="p-3.5 sm:p-4 md:p-6 border-b border-white/5 bg-black/20 flex justify-between items-center">
                   <h2 className="text-base md:text-2xl font-bold text-white flex items-center gap-2">Seçim Ekranı</h2>
               </div>
-              <div className="flex-grow p-2 md:p-8 lg:p-12 overflow-y-auto">{renderStepContent()}</div>
+              <div className="flex-grow p-3 sm:p-4 md:p-8 lg:p-12 overflow-y-auto">{renderStepContent()}</div>
           </GlassPanel>
       </div>
     );

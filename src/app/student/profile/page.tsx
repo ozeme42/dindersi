@@ -115,7 +115,7 @@ function EditProfileForm({ user, classes, schools, onSave, onCancel, isSaving }:
                 </div>
             )}
 
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="space-y-2">
                     <Label htmlFor="class">Sınıf</Label>
                     <Select value={selectedClassId} onValueChange={(value) => { setSelectedClassId(value); setSelectedBranch(''); }}>
@@ -313,7 +313,7 @@ function ProfilePage() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 pb-24 md:pb-12 text-slate-100 relative overflow-hidden font-sans selection:bg-indigo-500/30">
+    <div className="min-h-[100dvh] bg-slate-950 pb-28 md:pb-12 text-slate-100 relative overflow-x-hidden font-sans selection:bg-indigo-500/30">
         
         {/* Arka Plan Efektleri */}
         <div className="fixed inset-0 pointer-events-none z-0">
@@ -321,29 +321,29 @@ function ProfilePage() {
             <div className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[120px]" />
         </div>
 
-        <div className="relative z-10 max-w-5xl mx-auto p-4 sm:p-6 md:p-8 space-y-8">
+        <div className="relative z-10 max-w-5xl mx-auto p-4 sm:p-6 md:p-8 space-y-6 sm:space-y-8">
             
             {/* Header Area */}
-            <div className="flex items-center justify-between">
-                 <div className="flex items-center gap-4">
-                    <Button variant="ghost" size="icon" asChild className="text-slate-400 hover:text-white hover:bg-white/10 rounded-xl hidden md:flex">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+                 <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
+                    <Button variant="ghost" size="icon" asChild className="text-slate-400 hover:text-white hover:bg-white/10 rounded-xl hidden md:flex shrink-0">
                          <Link href="/student"><ArrowLeft className="h-6 w-6"/></Link>
                     </Button>
-                    <div>
-                        <h1 className="text-3xl md:text-4xl font-black tracking-tight text-white">Profilim</h1>
-                        <p className="text-slate-400 text-sm font-medium">Hesap bilgilerin, okul tanımlamaların ve güvenlik ayarların.</p>
+                    <div className="min-w-0">
+                        <h1 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-white">Profilim</h1>
+                        <p className="text-slate-400 text-xs sm:text-sm font-medium">Hesap bilgilerin, okul tanımlamaların ve güvenlik ayarların.</p>
                     </div>
                  </div>
                  
-                 <div className="flex items-center gap-3">
+                 <div className="flex items-center gap-2 sm:gap-3 shrink-0">
                       <Button asChild variant="outline" className="hidden md:flex border-white/10 text-slate-300 hover:text-white hover:bg-white/5 rounded-xl">
                           <Link href="/student">Panele Dön</Link>
                       </Button>
                       
                       <AlertDialog>
                         <AlertDialogTrigger asChild>
-                            <Button variant="destructive" className="bg-red-600 hover:bg-red-500 text-white font-bold px-6 shadow-lg shadow-red-900/20 rounded-xl" disabled={isLoggingOut}>
-                                {isLoggingOut ? <Loader2 className="mr-2 h-4 w-4 animate-spin"/> : <LogOut className="mr-2 h-4 w-4"/>}
+                            <Button variant="destructive" className="bg-red-600 hover:bg-red-500 text-white font-bold h-10 px-3.5 sm:px-6 shadow-lg shadow-red-900/20 rounded-xl flex items-center gap-2" disabled={isLoggingOut}>
+                                {isLoggingOut ? <Loader2 className="h-4 w-4 animate-spin"/> : <LogOut className="h-4 w-4"/>}
                                 <span className="hidden sm:inline">Çıkış Yap</span>
                             </Button>
                         </AlertDialogTrigger>
@@ -363,20 +363,20 @@ function ProfilePage() {
                  </div>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
                   
                   {/* Sol Kolon: Ana Profil Kartı */}
-                  <Card className="lg:col-span-7 overflow-visible bg-slate-900/60 backdrop-blur-md border border-white/10 shadow-2xl rounded-[2.5rem] relative mt-16 group hover:border-indigo-500/30 transition-all duration-500">
-                     <div className="absolute -top-16 left-1/2 -translate-x-1/2 w-32 h-32 rounded-full p-1 bg-gradient-to-br from-cyan-500 via-violet-500 to-fuchsia-500 shadow-[0_0_50px_rgba(139,92,246,0.4)] z-20 group-hover:scale-105 transition-transform duration-500">
+                  <Card className="lg:col-span-7 overflow-visible bg-slate-900/60 backdrop-blur-md border border-white/10 shadow-2xl rounded-3xl sm:rounded-[2.5rem] relative mt-14 sm:mt-16 group hover:border-indigo-500/30 transition-all duration-500">
+                     <div className="absolute -top-14 sm:-top-16 left-1/2 -translate-x-1/2 w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-cyan-500 via-violet-500 to-fuchsia-500 shadow-[0_0_50px_rgba(139,92,246,0.4)] z-20 group-hover:scale-105 transition-transform duration-500">
                           <div className="w-full h-full rounded-full bg-slate-900 p-1">
-                             <UserAvatar user={user} className="w-full h-full text-4xl rounded-full" />
+                             <UserAvatar user={user} className="w-full h-full text-3xl sm:text-4xl rounded-full" />
                           </div>
-                          <div className="absolute bottom-0 right-0 bg-slate-900 rounded-full p-2 border border-white/10 shadow-lg">
-                             <ShieldCheck className="h-5 w-5 text-emerald-400" />
+                          <div className="absolute bottom-0 right-0 bg-slate-900 rounded-full p-1.5 sm:p-2 border border-white/10 shadow-lg">
+                             <ShieldCheck className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-400" />
                           </div>
                      </div>
 
-                     <CardContent className="pt-20 pb-8 px-6 flex flex-col items-center text-center">
+                     <CardContent className="pt-20 pb-6 sm:pb-8 px-4 sm:px-6 flex flex-col items-center text-center">
                          
                          <div className="w-full">
                              {isEditMode ? (
@@ -389,28 +389,28 @@ function ProfilePage() {
                                      isSaving={isSaving}
                                  />
                              ) : (
-                                 <div className="space-y-6 animate-in fade-in duration-500">
-                                     <div>
-                                         <div className="flex items-center justify-center gap-3">
-                                             <h2 className="text-3xl font-black text-white tracking-tight">{user.displayName}</h2>
-                                             <Button variant="ghost" size="icon" className="h-8 w-8 text-slate-400 hover:text-cyan-400 hover:bg-cyan-400/10 rounded-lg transition-colors" onClick={() => setIsEditMode(true)}>
+                                 <div className="space-y-5 sm:space-y-6 animate-in fade-in duration-500">
+                                     <div className="min-w-0">
+                                         <div className="flex items-center justify-center gap-2 sm:gap-3">
+                                             <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight break-words min-w-0">{user.displayName}</h2>
+                                             <Button variant="ghost" size="icon" className="h-9 w-9 sm:h-8 sm:w-8 text-slate-400 hover:text-cyan-400 hover:bg-cyan-400/10 rounded-lg transition-colors shrink-0" onClick={() => setIsEditMode(true)}>
                                                  <Edit className="h-4 w-4" />
                                              </Button>
                                          </div>
-                                         <p className="text-sm text-slate-400 flex items-center justify-center gap-2 mt-2 font-medium">
-                                             <Mail className="h-3.5 w-3.5 opacity-70"/> {user.email}
+                                         <p className="text-xs sm:text-sm text-slate-400 flex items-center justify-center gap-1.5 sm:gap-2 mt-2 font-medium break-all px-2">
+                                             <Mail className="h-3.5 w-3.5 opacity-70 shrink-0"/> <span>{user.email}</span>
                                          </p>
                                      </div>
 
-                                     <div className="flex flex-col gap-2 items-center justify-center">
-                                         <Badge variant="secondary" className="bg-slate-800/80 text-slate-300 border border-white/5 py-2 px-4 rounded-xl text-sm font-medium w-fit">
-                                             <SchoolIcon className="h-4 w-4 mr-2 text-cyan-400"/> {user.schoolName || 'Okul Belirtilmemiş'}
+                                     <div className="flex flex-col gap-2 items-center justify-center w-full">
+                                         <Badge variant="secondary" className="bg-slate-800/80 text-slate-300 border border-white/5 py-2 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-medium max-w-full h-auto whitespace-normal text-center break-words">
+                                             <SchoolIcon className="h-4 w-4 mr-1.5 sm:mr-2 text-cyan-400 shrink-0"/> <span>{user.schoolName || 'Okul Belirtilmemiş'}</span>
                                          </Badge>
-                                         <Badge variant="secondary" className="bg-slate-800/80 text-slate-300 border border-white/5 py-2 px-4 rounded-xl text-sm font-medium w-fit">
-                                             <GraduationCap className="h-4 w-4 mr-2 text-indigo-400"/> {user.class || 'Sınıf Belirtilmemiş'}
+                                         <Badge variant="secondary" className="bg-slate-800/80 text-slate-300 border border-white/5 py-2 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-medium max-w-full h-auto whitespace-normal text-center break-words">
+                                             <GraduationCap className="h-4 w-4 mr-1.5 sm:mr-2 text-indigo-400 shrink-0"/> <span>{user.class || 'Sınıf Belirtilmemiş'}</span>
                                           </Badge>
-                                          <Badge variant="outline" className="border-amber-500/30 text-amber-400 bg-amber-500/10 py-2 px-4 rounded-xl text-sm font-bold shadow-[0_0_15px_rgba(245,158,11,0.1)] w-fit">
-                                             <Star className="h-4 w-4 mr-2 fill-amber-400/20"/> {user.score?.toLocaleString() || 0} Puan
+                                          <Badge variant="outline" className="border-amber-500/30 text-amber-400 bg-amber-500/10 py-2 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-bold shadow-[0_0_15px_rgba(245,158,11,0.1)] max-w-full">
+                                             <Star className="h-4 w-4 mr-1.5 sm:mr-2 fill-amber-400/20 shrink-0"/> {user.score?.toLocaleString() || 0} Puan
                                           </Badge>
                                      </div>
                                  </div>
@@ -461,7 +461,7 @@ function ProfilePage() {
 
 export default function ProfilePageSuspense() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-cyan-500"/></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-cyan-500"/></div>}>
             <ProfilePage/>
         </Suspense>
     )

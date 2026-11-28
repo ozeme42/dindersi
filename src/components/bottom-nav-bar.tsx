@@ -2,57 +2,78 @@
 
 import Link from 'next/link';
 import { usePathname, useSearchParams } from 'next/navigation';
-import { 
-  Home, Trophy, User, PenSquare, Users, MonitorPlay, 
-  ClipboardList, ShoppingCart, DollarSign, LayoutGrid, Gamepad2, Star, Sparkles, ChevronDown, PlayCircle, Menu, X, LogOut, Swords, Library, FileText, ChevronRight, ArrowRight, Scale, BookOpen
+import {
+    Home,
+    Trophy,
+    User,
+    Users,
+    Gamepad2,
+    Scale,
+    BookOpen,
 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { cn } from '@/lib/utils';
-import { useState } from 'react';
 
-// --- Özelleştirilmiş NavLink Bileşeni ---
-const NavLink = ({ href, icon: Icon, label }: { href: string; icon: React.ElementType; label: string }) => {
+const NavLink = ({
+    href,
+    icon: Icon,
+    label,
+    isLightTheme,
+}: {
+    href: string;
+    icon: React.ElementType;
+    label: string;
+    isLightTheme: boolean;
+}) => {
     const pathname = usePathname();
-    // Tam eşleşme veya alt klasör kontrolü
-    const isActive = (href === '/' || href === '/student') 
-        ? pathname === href 
-        : pathname.startsWith(href);
+    const isActive =
+        href === '/' || href === '/student'
+            ? pathname === href
+            : pathname.startsWith(href);
 
     return (
-        <Link href={href} className="group flex flex-col items-center justify-center w-full h-full relative overflow-hidden">
-            
-            {/* Aktiflik Işığı (Üst Çizgi) */}
-            {isActive && (
-                <span className="absolute top-0 w-12 h-[3px] bg-cyan-400 rounded-b-full shadow-[0_0_10px_rgba(34,211,238,0.8)] animate-in fade-in zoom-in duration-300" />
-            )}
-
-            {/* İkon Kutusu */}
-            <div className={cn(
-                "relative p-1.5 rounded-xl transition-all duration-300 ease-out group-active:scale-90",
-                isActive 
-                    ? "bg-cyan-500/10 -translate-y-1" 
-                    : "hover:bg-white/5"
-            )}>
-                {/* Aktif ise ikonun arkasında flu bir parlama */}
-                {isActive && <div className="absolute inset-0 bg-cyan-400/20 blur-lg rounded-full" />}
-                
-                <Icon 
+        <Link
+            href={href}
+            className="group flex flex-col items-center justify-center flex-1 min-w-0 h-full px-1 py-1 relative"
+        >
+            <div
+                className={cn(
+                    'relative flex items-center justify-center w-11 h-8 rounded-full transition-all duration-200 group-active:scale-90',
+                    isLightTheme
+                        ? isActive
+                            ? 'bg-gradient-to-r from-sky-500 to-indigo-500 shadow-sm shadow-sky-500/30'
+                            : 'hover:bg-slate-100'
+                        : isActive
+                          ? 'bg-emerald-500/15 ring-1 ring-emerald-400/25'
+                          : 'hover:bg-white/[0.04]'
+                )}
+            >
+                <Icon
                     className={cn(
-                        "h-6 w-6 transition-colors duration-300 relative z-10",
-                        isActive 
-                            ? "text-cyan-400 fill-cyan-400/20" 
-                            : "text-slate-500 group-hover:text-slate-300"
-                    )} 
+                        'h-[19px] w-[19px] transition-colors duration-200',
+                        isLightTheme
+                            ? isActive
+                                ? 'text-white'
+                                : 'text-slate-400 group-hover:text-slate-700'
+                            : isActive
+                              ? 'text-emerald-400'
+                              : 'text-slate-400 group-hover:text-slate-200'
+                    )}
                 />
             </div>
 
-            {/* Etiket */}
-            <span className={cn(
-                "text-[10px] font-medium mt-1 transition-all duration-300",
-                isActive 
-                    ? "text-cyan-100 translate-y-0" 
-                    : "text-slate-600 group-hover:text-slate-400"
-            )}>
+            <span
+                className={cn(
+                    'text-[10px] mt-1 max-w-full truncate px-0.5 transition-colors duration-200 leading-none',
+                    isLightTheme
+                        ? isActive
+                            ? 'font-extrabold text-sky-700'
+                            : 'font-semibold text-slate-500 group-hover:text-slate-800'
+                        : isActive
+                          ? 'font-bold text-white'
+                          : 'font-medium text-slate-400 group-hover:text-slate-200'
+                )}
+            >
                 {label}
             </span>
         </Link>
@@ -64,25 +85,29 @@ export function BottomNavBar() {
     const pathname = usePathname();
     const searchParams = useSearchParams();
 
-    // 1. Giriş/Kayıt sayfalarında veya kullanıcı yoksa gizle
     if (!user || pathname === '/login' || pathname === '/register') {
         return null;
     }
-    
+
     const isEmbedded = searchParams.get('embedded') === 'true';
 
-    // 2. Tam odaklanılması gereken sunum ve oyun sayfalarında gizle
     const distractionFreePaths = [
-        '/student/ders/', // Ders akışı ve tüm alt sayfaları
-        '/oyunlar/',      // Tüm oyun sayfaları
-        '/student/deneme/', // Deneme çözme ve sonuç ekranı
-        '/teacher/presentation', // Akıllı tahta ders sunumu
-        '/teacher/smartboard/'   // Akıllı tahta sınıf oyunları
+        '/student/ders/',
+        '/oyunlar/',
+        '/student/deneme/',
+        '/student/soru-bankasi/coz',
+        '/student/yarismalar/bireysel/oyun',
+        '/student/yarismalar/duello/oyun',
+        '/student/yarismalar/takim/oyun',
+        '/teacher/presentation',
+        '/teacher/smartboard/',
     ];
 
-    if (isEmbedded || distractionFreePaths.some(p => pathname.startsWith(p))) {
+    if (isEmbedded || distractionFreePaths.some((p) => pathname.startsWith(p))) {
         return null;
     }
+
+    const isLightTheme = pathname === '/student';
 
     const studentLinks = [
         { href: '/student', icon: Home, label: 'Panel' },
@@ -99,23 +124,30 @@ export function BottomNavBar() {
         { href: '/leaderboard', icon: Trophy, label: 'Liderlik' },
         { href: '/teacher/scales', icon: Scale, label: 'Ölçekler' },
     ];
-    
-    const links = user.role === 'teacher' || user.role === 'superadmin' ? teacherLinks : studentLinks;
+
+    const links =
+        user.role === 'teacher' || user.role === 'superadmin'
+            ? teacherLinks
+            : studentLinks;
 
     return (
-        <div className="md:hidden fixed bottom-0 left-0 right-0 z-50">
-            {/* Arka plan Blur Efekti ve Sınır Çizgisi */}
-            <div className="absolute inset-0 bg-slate-950/80 backdrop-blur-2xl border-t border-white/10 shadow-[0_-10px_40px_rgba(0,0,0,0.6)]" />
-            
-            {/* Menü İçeriği - Safe area eklenerek */}
-            <div 
-                className="relative flex items-stretch justify-around px-2 pt-2"
-                style={{ paddingBottom: 'max(env(safe-area-inset-bottom), 16px)' }}
+        <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50">
+            <div
+                className={cn(
+                    'absolute inset-0 backdrop-blur-2xl transition-colors duration-200',
+                    isLightTheme
+                        ? 'bg-white/94 border-t border-slate-200/90 shadow-[0_-10px_30px_-10px_rgba(15,23,42,0.12)]'
+                        : 'bg-[#080b15]/92 border-t border-white/[0.08] shadow-[0_-12px_36px_rgba(0,0,0,0.65)]'
+                )}
+            />
+            <div
+                className="relative flex items-center justify-around px-1.5 pt-2"
+                style={{ paddingBottom: 'max(env(safe-area-inset-bottom), 10px)' }}
             >
-                {links.map(link => (
-                    <NavLink key={link.href} {...link} />
+                {links.map((link) => (
+                    <NavLink key={link.href} {...link} isLightTheme={isLightTheme} />
                 ))}
             </div>
-        </div>
+        </nav>
     );
 }
