@@ -64,15 +64,15 @@ export default function CourseRedirectPage() {
     
     if (error) {
         return (
-             <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950 text-red-400 p-4 text-center">
+             <div className="flex min-h-[100dvh] items-center justify-center bg-[#f2f7ff] text-rose-600 font-bold p-4 text-center">
                 {error}
             </div>
         )
     }
 
     return (
-        <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950">
-            <Loader2 className="h-12 w-12 animate-spin text-cyan-500" />
+        <div className="flex min-h-[100dvh] items-center justify-center bg-[#f2f7ff]">
+            <Loader2 className="h-10 w-10 animate-spin text-sky-500" />
         </div>
     );
 }

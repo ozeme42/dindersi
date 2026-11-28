@@ -11,14 +11,15 @@ function YazilacaklarPage() {
             pageIcon={Columns}
             targetPath="student/yazilacaklar"
             dataType="yazilacaklar"
-            isStatic={true} // Menü ve içerik dosyadan gelsin
+            isStatic={true}
+            variant="student-light"
         />
     );
 }
 
 export default function YazilacaklarSuspense() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-[#0f172a]"><Loader2 className="h-12 w-12 animate-spin text-white" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-[#f2f7ff]"><Loader2 className="h-10 w-10 animate-spin text-sky-500" /></div>}>
             <YazilacaklarPage />
         </Suspense>
     );

@@ -1,8 +1,8 @@
 'use client';
 
 import { Suspense, useEffect, useState, useRef } from 'react';
-import { useRouter, useParams } from 'next/navigation';
-import { Loader2, ArrowLeft, LayoutTemplate, BookOpen, Plus, Minus } from 'lucide-react';
+import { useParams } from 'next/navigation';
+import { Loader2, ArrowLeft, LayoutTemplate, Plus, Minus } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
@@ -20,7 +20,7 @@ function OzetDisplayPage() {
     const mainContentRef = useRef<HTMLDivElement>(null);
     const [isFullscreen, setIsFullscreen] = useState(false);
     const [zoomLevel, setZoomLevel] = useState(1.0);
-    
+
     const backUrl = `/student/ozetler`;
 
     useEffect(() => {
@@ -56,96 +56,87 @@ function OzetDisplayPage() {
         };
         fetchData();
     }, [courseId, unitId, topicId]);
-    
+
     if (isLoading) {
         return (
-            <div className="min-h-screen bg-slate-800 flex justify-center items-center">
-                <Loader2 className="h-12 w-12 animate-spin text-cyan-400"/>
+            <div className="min-h-[100dvh] bg-[#f2f7ff] flex justify-center items-center">
+                <Loader2 className="h-10 w-10 animate-spin text-sky-500"/>
             </div>
         );
     }
-    
+
     if (error || !content) {
         return (
-            <div className="min-h-[100dvh] bg-slate-800 flex flex-col items-center justify-center p-4 sm:p-8 text-center">
-                <div className="bg-slate-700 p-5 sm:p-8 rounded-3xl border border-red-400/30 max-w-md w-full backdrop-blur-sm shadow-xl">
-                    <p className="text-red-300 mb-6 font-medium text-base sm:text-lg break-words">{error || "Bu içerik bulunamadı."}</p>
-                    <Button asChild className="bg-white text-slate-900 hover:bg-slate-200 border-0 w-full font-bold">
+            <div className="min-h-[100dvh] bg-[#f2f7ff] flex flex-col items-center justify-center p-4 sm:p-8 text-center">
+                <div className="bg-white p-6 sm:p-8 rounded-3xl border-2 border-rose-200 border-b-[4px] border-b-rose-300 max-w-md w-full shadow-sm">
+                    <p className="text-rose-600 mb-6 font-bold text-base sm:text-lg break-words">{error || "Bu içerik bulunamadı."}</p>
+                    <Button asChild className="bg-sky-600 hover:bg-sky-500 text-white w-full font-extrabold rounded-2xl h-11">
                         <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4"/> Geri Dön</Link>
                     </Button>
                 </div>
             </div>
         )
     }
-    
+
     return (
-        <div 
-            ref={mainContentRef} 
+        <div
+            ref={mainContentRef}
             className={cn(
-                "w-full min-h-[100dvh] bg-slate-800 flex flex-col relative overflow-x-hidden transition-all", 
+                "w-full min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 flex flex-col relative overflow-x-hidden transition-all",
                 !isFullscreen ? "pb-28 md:pb-8" : "pb-0"
             )}
         >
-             {!isFullscreen && (
-                <div className="fixed inset-0 pointer-events-none z-0 opacity-50">
-                    <div className="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-cyan-400/20 rounded-full blur-[120px]" />
-                    <div className="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-violet-400/20 rounded-full blur-[120px]" />
-                </div>
-            )}
-
             <div className={cn(
-                "sticky top-0 z-30 w-full border-b border-white/20 bg-slate-700/90 backdrop-blur-xl transition-all shadow-md",
-                !isFullscreen && "pt-3 sm:pt-4"
+                "sticky top-0 z-30 w-full border-b border-slate-200/80 bg-white/85 backdrop-blur-xl transition-all shadow-sm",
+                !isFullscreen && "pt-3 sm:pt-3.5"
             )}>
-                 <div className="max-w-7xl mx-auto px-3 sm:px-6 pb-3 sm:pb-4">
+                 <div className="max-w-7xl mx-auto px-3 sm:px-6 pb-3 sm:pb-3.5">
                     <div className="flex items-center justify-between gap-2 sm:gap-4">
                         <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 overflow-hidden">
                             {!isFullscreen && (
-                                <Button asChild size="sm" className="shrink-0 bg-white text-slate-900 hover:bg-cyan-300 hover:text-slate-950 font-extrabold rounded-xl h-10 px-3 sm:px-4 shadow-lg border-2 border-white/50 transition-all">
-                                    <Link href={backUrl} className="flex items-center gap-2">
-                                        <ArrowLeft className="h-5 w-5 stroke-[3px]"/>
+                                <Button asChild size="sm" variant="outline" className="shrink-0 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 font-extrabold rounded-xl h-10 px-3 sm:px-4">
+                                    <Link href={backUrl} className="flex items-center gap-1.5">
+                                        <ArrowLeft className="h-4 w-4 stroke-[2.5px]"/>
                                         <span className="hidden sm:inline">Geri</span>
                                     </Link>
                                 </Button>
                             )}
-                            <h1 className="text-base sm:text-lg md:text-xl font-black text-white truncate drop-shadow-md tracking-wide min-w-0">
+                            <h1 className="text-sm sm:text-lg md:text-xl font-headline font-black text-slate-900 truncate tracking-tight min-w-0">
                                 {content?.title || 'Özet'}
                             </h1>
                         </div>
                         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                             <div className="flex items-center bg-slate-800/50 rounded-lg p-1 border border-white/10">
-                                <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.max(0.5, z - 0.1))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md"><Minus className="h-4 w-4"/></Button>
-                                <span className="hidden sm:inline text-[10px] font-bold text-slate-300 w-10 text-center">ZOOM</span>
-                                <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.min(2.5, z + 0.1))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md"><Plus className="h-4 w-4"/></Button>
+                             <div className="flex items-center bg-white rounded-xl p-1 border-2 border-slate-200 shadow-sm">
+                                <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.max(0.5, z - 0.1))} className="h-8 w-8 text-slate-700 hover:bg-slate-100 rounded-lg"><Minus className="h-4 w-4"/></Button>
+                                <span className="hidden sm:inline text-[10px] font-extrabold text-slate-500 w-10 text-center">ZOOM</span>
+                                <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.min(2.5, z + 0.1))} className="h-8 w-8 text-slate-700 hover:bg-slate-100 rounded-lg"><Plus className="h-4 w-4"/></Button>
                             </div>
-                            <div className="[&_button]:!bg-white [&_button]:!text-slate-900 [&_button]:!border-2 [&_button]:!border-white/50 [&_button]:!h-10 [&_button]:!w-10 [&_button]:!rounded-xl [&_button]:!shadow-lg [&_button:hover]:!bg-cyan-300">
+                            <div className="[&_button]:!bg-sky-500 [&_button]:!text-white [&_button]:!border-2 [&_button]:!border-sky-600 [&_button]:!h-10 [&_button]:!w-10 [&_button]:!rounded-xl [&_button:hover]:!bg-sky-600">
                                 <FullscreenToggle elementRef={mainContentRef} />
                             </div>
                         </div>
                     </div>
                  </div>
             </div>
-            
+
             <div className={cn(
                 "flex-grow flex flex-col min-h-0 relative z-10 transition-all duration-300 w-full",
                 !isFullscreen ? "max-w-7xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6" : "p-0"
             )}>
                 <div className={cn(
                     "w-full transition-all duration-300 flex flex-col bg-white",
-                    !isFullscreen ? "h-[72dvh] sm:h-[80vh] rounded-2xl border-2 sm:border-4 border-slate-600/50 shadow-2xl overflow-hidden" : "h-full rounded-none"
+                    !isFullscreen ? "h-[72dvh] sm:h-[80vh] rounded-3xl border-2 border-slate-200 border-b-[5px] border-b-slate-300 shadow-md overflow-hidden" : "h-full rounded-none"
                 )}>
-                    
                     {!isFullscreen && (
-                        <div className="h-10 bg-slate-200 border-b border-slate-300 flex items-center px-3 sm:px-4 gap-2 shrink-0">
+                        <div className="h-10 bg-slate-100 border-b border-slate-200 flex items-center px-3 sm:px-4 gap-2 shrink-0">
                             <div className="flex gap-1.5 sm:gap-2 shrink-0">
-                                <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full bg-red-500 border border-red-600/30 shadow-sm" />
-                                <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full bg-amber-500 border border-amber-600/30 shadow-sm" />
-                                <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full bg-emerald-500 border border-emerald-600/30 shadow-sm" />
+                                <div className="w-3 h-3 rounded-full bg-rose-400" />
+                                <div className="w-3 h-3 rounded-full bg-amber-400" />
+                                <div className="w-3 h-3 rounded-full bg-emerald-400" />
                             </div>
-                            
                             <div className="ml-2 sm:ml-4 flex-1 min-w-0 flex justify-center">
-                                <div className="bg-white border border-slate-300 rounded-lg px-3 sm:px-6 py-1 text-xs text-slate-600 font-bold flex items-center gap-2 shadow-sm truncate">
-                                    <LayoutTemplate className="w-3.5 h-3.5 text-cyan-600 shrink-0" />
+                                <div className="bg-white border border-slate-200 rounded-lg px-3 sm:px-6 py-1 text-xs text-slate-600 font-bold flex items-center gap-2 shadow-sm truncate">
+                                    <LayoutTemplate className="w-3.5 h-3.5 text-sky-600 shrink-0" />
                                     <span className="truncate">Özet Modülü</span>
                                 </div>
                             </div>
@@ -165,7 +156,7 @@ function OzetDisplayPage() {
 
 export default function Page() {
     return (
-        <Suspense fallback={<div className="min-h-screen bg-slate-800 flex justify-center items-center"><Loader2 className="h-12 w-12 animate-spin text-cyan-400"/></div>}>
+        <Suspense fallback={<div className="min-h-[100dvh] bg-[#f2f7ff] flex justify-center items-center"><Loader2 className="h-10 w-10 animate-spin text-sky-500"/></div>}>
             <OzetDisplayPage />
         </Suspense>
     );

@@ -10,13 +10,13 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { useToast } from '@/hooks/use-toast';
-import { 
-  Loader2, ArrowLeft, Mail, GraduationCap, Trophy, Award, Medal, 
-  Edit, KeySquare, LogOut, Crown, Save, Shield, Star, 
+import {
+  Loader2, ArrowLeft, Mail, GraduationCap,
+  Edit, KeySquare, LogOut, Save, Shield, Star,
   Lock, ShieldCheck, School as SchoolIcon, PlusCircle
 } from 'lucide-react';
 import { UserAvatar } from '@/components/user-avatar';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
 import {
@@ -31,20 +31,20 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger, DialogFooter } from '@/components/ui/dialog';
-import { updateUserPassword } from '@/ai/flows/update-user-password-flow'; 
+import { updateUserPassword } from '@/ai/flows/update-user-password-flow';
 import { signOut } from 'firebase/auth';
 import { useRouter } from 'next/navigation';
 
 // --- Edit Profile Form Component ---
-function EditProfileForm({ user, classes, schools, onSave, onCancel, isSaving }: { 
-    user: UserProfile, 
-    classes: SchoolClass[], 
+function EditProfileForm({ user, classes, schools, onSave, onCancel, isSaving }: {
+    user: UserProfile,
+    classes: SchoolClass[],
     schools: School[],
-    onSave: (data: any) => void, 
-    onCancel: () => void, 
-    isSaving: boolean 
+    onSave: (data: any) => void,
+    onCancel: () => void,
+    isSaving: boolean
 }) {
-    const [displayName, setDisplayName] = useState(user.displayName || ''); 
+    const [displayName, setDisplayName] = useState(user.displayName || '');
     const [selectedClassId, setSelectedClassId] = useState('');
     const [selectedBranch, setSelectedBranch] = useState('');
     const [selectedSchoolId, setSelectedSchoolId] = useState('');
@@ -71,13 +71,13 @@ function EditProfileForm({ user, classes, schools, onSave, onCancel, isSaving }:
     const handleSave = () => {
         const selectedClass = classes.find(c => c.id === selectedClassId);
         const newClassString = selectedClass ? `${selectedClass.name} - ${selectedBranch}` : user.class;
-        
+
         let newSchoolString = user.schoolName;
-        if(selectedSchoolId === 'new') {
+        if (selectedSchoolId === 'new') {
             newSchoolString = newSchoolName.trim();
         } else {
             const selectedSchool = schools.find(s => s.id === selectedSchoolId);
-            if(selectedSchool) newSchoolString = selectedSchool.name;
+            if (selectedSchool) newSchoolString = selectedSchool.name;
         }
 
         if (displayName === user.displayName && newClassString === user.class && newSchoolString === user.schoolName) {
@@ -91,53 +91,53 @@ function EditProfileForm({ user, classes, schools, onSave, onCancel, isSaving }:
     const selectedClassData = classes.find(c => c.id === selectedClassId);
 
     return (
-        <div className="space-y-4 animate-in fade-in slide-in-from-bottom-2 duration-300 p-4 bg-slate-900/50 rounded-xl border border-white/5 backdrop-blur-md"> 
-            <div className="space-y-2 group">
-                <Label htmlFor="displayName" className="text-slate-300 font-medium">Ad Soyad</Label>
-                <Input id="displayName" value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="Ad Soyad Giriniz" className="bg-slate-950 border-white/10 text-white h-11 focus:border-indigo-500/50 rounded-lg transition-all"/>
+        <div className="space-y-4 animate-in fade-in slide-in-from-bottom-2 duration-300 p-4 bg-slate-50 rounded-2xl border-2 border-slate-200/80 text-left">
+            <div className="space-y-1.5">
+                <Label htmlFor="displayName" className="text-slate-700 font-bold text-xs uppercase tracking-wider">Ad Soyad</Label>
+                <Input id="displayName" value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="Ad Soyad Giriniz" className="bg-white border-2 border-slate-200 text-slate-900 h-11 focus-visible:border-sky-400 rounded-xl font-semibold"/>
             </div>
-            
-             <div className="space-y-2">
-                <Label htmlFor="school">Okul</Label>
+
+             <div className="space-y-1.5">
+                <Label htmlFor="school" className="text-slate-700 font-bold text-xs uppercase tracking-wider">Okul</Label>
                 <Select value={selectedSchoolId} onValueChange={setSelectedSchoolId}>
-                    <SelectTrigger id="school" className="bg-slate-950 border-white/10 text-white h-11 rounded-lg"><SelectValue placeholder="Okulunuzu seçin..." /></SelectTrigger>
-                    <SelectContent className="bg-slate-900 border-white/10 text-white">
+                    <SelectTrigger id="school" className="bg-white border-2 border-slate-200 text-slate-900 h-11 rounded-xl font-semibold"><SelectValue placeholder="Okulunuzu seçin..." /></SelectTrigger>
+                    <SelectContent className="bg-white border-slate-200 text-slate-900">
                         {schools.map(s => <SelectItem key={s.id} value={s.id}>{s.name}</SelectItem>)}
-                        <SelectItem value="new"><span className="flex items-center gap-2"><PlusCircle className="h-4 w-4 text-cyan-400"/>Diğer (Yeni Okul Ekle)</span></SelectItem>
+                        <SelectItem value="new"><span className="flex items-center gap-2 font-bold text-sky-600"><PlusCircle className="h-4 w-4"/>Diğer (Yeni Okul Ekle)</span></SelectItem>
                     </SelectContent>
                 </Select>
              </div>
 
             {selectedSchoolId === 'new' && (
-                <div className="space-y-2 group animate-in slide-in-from-top-2">
-                    <Label htmlFor="new-school-name">Yeni Okul Adı</Label>
-                    <Input id="new-school-name" value={newSchoolName} onChange={e => setNewSchoolName(e.target.value)} placeholder="Okulun tam adını girin" className="bg-slate-950 border-white/10 text-white h-11 rounded-xl focus-visible:ring-cyan-500/50 focus-visible:border-cyan-500"/>
+                <div className="space-y-1.5 animate-in slide-in-from-top-2">
+                    <Label htmlFor="new-school-name" className="text-slate-700 font-bold text-xs uppercase tracking-wider">Yeni Okul Adı</Label>
+                    <Input id="new-school-name" value={newSchoolName} onChange={e => setNewSchoolName(e.target.value)} placeholder="Okulun tam adını girin" className="bg-white border-2 border-slate-200 text-slate-900 h-11 rounded-xl font-semibold"/>
                 </div>
             )}
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="space-y-2">
-                    <Label htmlFor="class">Sınıf</Label>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div className="space-y-1.5">
+                    <Label htmlFor="class" className="text-slate-700 font-bold text-xs uppercase tracking-wider">Sınıf</Label>
                     <Select value={selectedClassId} onValueChange={(value) => { setSelectedClassId(value); setSelectedBranch(''); }}>
-                        <SelectTrigger id="class" className="bg-slate-950 border-white/10 text-white h-11 rounded-lg"><SelectValue placeholder="Seçiniz" /></SelectTrigger>
-                        <SelectContent className="bg-slate-900 border-white/10 text-white">
+                        <SelectTrigger id="class" className="bg-white border-2 border-slate-200 text-slate-900 h-11 rounded-xl font-semibold"><SelectValue placeholder="Seçiniz" /></SelectTrigger>
+                        <SelectContent className="bg-white border-slate-200 text-slate-900">
                             {classes.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}
                         </SelectContent>
                     </Select>
                 </div>
-                <div className="space-y-2">
-                    <Label htmlFor="branch">Şube</Label>
+                <div className="space-y-1.5">
+                    <Label htmlFor="branch" className="text-slate-700 font-bold text-xs uppercase tracking-wider">Şube</Label>
                     <Select value={selectedBranch} onValueChange={setSelectedBranch} disabled={!selectedClassData || selectedClassData.branches?.length === 0}>
-                        <SelectTrigger id="branch" className="bg-slate-950 border-white/10 text-white h-11 rounded-lg"><SelectValue placeholder="Seçiniz" /></SelectTrigger>
-                        <SelectContent className="bg-slate-900 border-white/10 text-white">
+                        <SelectTrigger id="branch" className="bg-white border-2 border-slate-200 text-slate-900 h-11 rounded-xl font-semibold"><SelectValue placeholder="Seçiniz" /></SelectTrigger>
+                        <SelectContent className="bg-white border-slate-200 text-slate-900">
                             {selectedClassData?.branches?.map(b => <SelectItem key={b} value={b}>{b}</SelectItem>)}
                         </SelectContent>
                     </Select>
                 </div>
             </div>
-            <div className="flex justify-end gap-3 pt-4 border-t border-white/5 mt-2">
-                <Button variant="ghost" onClick={onCancel} disabled={isSaving} className="text-slate-400 hover:text-white hover:bg-white/5 rounded-lg">İptal</Button>
-                <Button onClick={handleSave} disabled={isSaving || !displayName || (!selectedSchoolId && !newSchoolName) || !selectedClassId || !selectedBranch} className="bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg shadow-lg shadow-indigo-900/20">
+            <div className="flex justify-end gap-2.5 pt-3 border-t border-slate-200/80 mt-2">
+                <Button variant="ghost" onClick={onCancel} disabled={isSaving} className="text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 rounded-xl font-bold">İptal</Button>
+                <Button onClick={handleSave} disabled={isSaving || !displayName || (!selectedSchoolId && !newSchoolName) || !selectedClassId || !selectedBranch} className="bg-gradient-to-r from-sky-500 to-indigo-600 border-b-[3px] border-b-indigo-800 hover:brightness-105 text-white rounded-xl font-extrabold shadow-sm">
                     {isSaving && <Loader2 className="mr-2 h-4 w-4 animate-spin"/>}
                     <Save className="mr-2 h-4 w-4"/> Kaydet
                 </Button>
@@ -173,7 +173,7 @@ function PasswordChangeDialog({ user, onPasswordChanged }: { user: UserProfile, 
                 setNewPassword('');
                 setConfirmPassword('');
                 setIsOpen(false);
-                onPasswordChanged(); 
+                onPasswordChanged();
             } else {
                 setError(result.error || "Bir hata oluştu.");
             }
@@ -183,34 +183,34 @@ function PasswordChangeDialog({ user, onPasswordChanged }: { user: UserProfile, 
             setIsSaving(false);
         }
     };
-    
+
     return (
         <Dialog open={isOpen} onOpenChange={setIsOpen}>
             <DialogTrigger asChild>
-                 <Button variant="outline" className="w-full justify-start h-12 bg-slate-900/50 border-white/10 hover:border-indigo-500/50 hover:bg-slate-900 text-slate-300 hover:text-white transition-all group"> 
-                    <KeySquare className="mr-3 h-5 w-5 text-indigo-400 group-hover:text-indigo-300"/>
+                 <Button variant="outline" className="w-full justify-start h-12 bg-slate-50 border-2 border-slate-200 border-b-[3px] border-b-slate-300 hover:bg-indigo-50/60 hover:border-indigo-300 text-slate-800 rounded-2xl font-bold transition-all group">
+                    <KeySquare className="mr-3 h-5 w-5 text-indigo-500"/>
                     Şifre Değiştir
                 </Button>
             </DialogTrigger>
-            <DialogContent className="bg-slate-900 border-white/10 text-white sm:max-w-md">
+            <DialogContent className="bg-white border-2 border-slate-200 text-slate-900 sm:max-w-md rounded-3xl">
                 <DialogHeader>
-                    <DialogTitle>Şifre Değiştir</DialogTitle>
-                    <DialogDescription className="text-slate-400">Yeni bir şifre belirleyin. Güvenliğiniz için bu işlem sonrası oturumunuz kapatılacaktır.</DialogDescription>
+                    <DialogTitle className="font-headline font-black text-slate-900">Şifre Değiştir</DialogTitle>
+                    <DialogDescription className="text-slate-500 font-medium">Yeni bir şifre belirleyin. Güvenliğiniz için bu işlem sonrası oturumunuz kapatılacaktır.</DialogDescription>
                 </DialogHeader>
-                <div className="space-y-4 py-4">
-                    <div className="space-y-2">
-                        <Label htmlFor="new-password">Yeni Şifre</Label>
-                        <Input id="new-password" type="password" value={newPassword} onChange={e => setNewPassword(e.target.value)} className="bg-slate-950 border-white/10 text-white focus:border-indigo-500/50" />
+                <div className="space-y-4 py-3">
+                    <div className="space-y-1.5">
+                        <Label htmlFor="new-password" className="text-slate-700 font-bold text-xs uppercase tracking-wider">Yeni Şifre</Label>
+                        <Input id="new-password" type="password" value={newPassword} onChange={e => setNewPassword(e.target.value)} className="bg-slate-50 border-2 border-slate-200 text-slate-900 rounded-xl" />
                     </div>
-                      <div className="space-y-2">
-                        <Label htmlFor="confirm-password">Yeni Şifre (Tekrar)</Label>
-                        <Input id="confirm-password" type="password" value={confirmPassword} onChange={e => setConfirmPassword(e.target.value)} className="bg-slate-950 border-white/10 text-white focus:border-indigo-500/50" />
+                      <div className="space-y-1.5">
+                        <Label htmlFor="confirm-password" className="text-slate-700 font-bold text-xs uppercase tracking-wider">Yeni Şifre (Tekrar)</Label>
+                        <Input id="confirm-password" type="password" value={confirmPassword} onChange={e => setConfirmPassword(e.target.value)} className="bg-slate-50 border-2 border-slate-200 text-slate-900 rounded-xl" />
                     </div>
-                    {error && <p className="text-sm text-red-400 bg-red-400/10 p-2 rounded border border-red-500/20">{error}</p>}
+                    {error && <p className="text-sm text-rose-600 bg-rose-50 p-2.5 rounded-xl border border-rose-200 font-semibold">{error}</p>}
                 </div>
                  <DialogFooter>
-                    <DialogClose asChild><Button type="button" variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/5">İptal</Button></DialogClose>
-                    <Button onClick={handlePasswordChange} disabled={isSaving} className="bg-indigo-600 hover:bg-indigo-500 text-white">
+                    <DialogClose asChild><Button type="button" variant="ghost" className="text-slate-500 hover:text-slate-900 hover:bg-slate-100 rounded-xl font-bold">İptal</Button></DialogClose>
+                    <Button onClick={handlePasswordChange} disabled={isSaving} className="bg-gradient-to-r from-indigo-500 to-violet-600 border-b-[3px] border-b-indigo-800 text-white rounded-xl font-extrabold">
                         {isSaving && <Loader2 className="mr-2 h-4 w-4 animate-spin"/>}
                         Güncelle
                     </Button>
@@ -230,14 +230,13 @@ function ProfilePage() {
   const [isSaving, setIsSaving] = useState(false);
   const [isLoggingOut, setIsLoggingOut] = useState(false);
 
-  // Fetch classes and schools
   useEffect(() => {
     async function fetchData() {
         if (!user) return;
         try {
             const classesQuery = query(collection(db, "classes"), orderBy("createdAt", "asc"));
             const schoolsQuery = query(collection(db, "schools"), orderBy("name", "asc"));
-            
+
             const [classesSnapshot, schoolsSnapshot] = await Promise.all([
                 getDocs(classesQuery),
                 getDocs(schoolsQuery)
@@ -254,7 +253,7 @@ function ProfilePage() {
             console.error("Error fetching data: ", error);
         }
     }
-    
+
     if (user) {
         fetchData();
     }
@@ -274,10 +273,9 @@ function ProfilePage() {
         if (data.schoolName && !schools.some(s => s.name === data.schoolName)) {
             await addDoc(collection(db, "schools"), { name: data.schoolName });
         }
-        
+
         toast({ title: "Başarılı", description: "Profil bilgileriniz güncellendi." });
         setIsEditMode(false);
-        // Let onSnapshot handle the update
     } catch (error) {
         console.error("Error updating profile: ", error);
         toast({ title: "Hata", description: "Profil güncellenirken bir sorun oluştu.", variant: "destructive" });
@@ -285,7 +283,7 @@ function ProfilePage() {
         setIsSaving(false);
     }
   };
-  
+
   const handleLogout = async () => {
     setIsLoggingOut(true);
     try {
@@ -300,63 +298,56 @@ function ProfilePage() {
   };
 
   if (loading) {
-    return <div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-cyan-500" /></div>;
+    return <div className="flex h-[100dvh] items-center justify-center bg-[#f2f7ff]"><Loader2 className="h-10 w-10 animate-spin text-sky-500" /></div>;
   }
 
   if (!user) {
     return (
-        <div className="flex h-screen items-center justify-center flex-col gap-4 bg-slate-950 text-white">
-            <p className="text-slate-400">Lütfen giriş yapın.</p>
-            <Link href="/login"><Button>Giriş Yap</Button></Link>
+        <div className="flex h-[100dvh] items-center justify-center flex-col gap-4 bg-[#f2f7ff] text-slate-900">
+            <p className="text-slate-600 font-semibold">Lütfen giriş yapın.</p>
+            <Link href="/login"><Button className="bg-sky-500 hover:bg-sky-600 text-white rounded-xl font-bold">Giriş Yap</Button></Link>
         </div>
     );
   }
 
   return (
-    <div className="min-h-[100dvh] bg-slate-950 pb-28 md:pb-12 text-slate-100 relative overflow-x-hidden font-sans selection:bg-indigo-500/30">
-        
-        {/* Arka Plan Efektleri */}
-        <div className="fixed inset-0 pointer-events-none z-0">
-            <div className="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-violet-600/10 rounded-full blur-[120px]" />
-            <div className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[120px]" />
+    <div className="min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] pb-28 md:pb-12 text-slate-900 relative overflow-x-hidden font-sans">
+        <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+            <div className="absolute -top-32 left-1/4 w-[460px] h-[340px] bg-sky-200/40 rounded-full blur-[110px]" />
+            <div className="absolute bottom-0 right-1/4 w-[400px] h-[320px] bg-indigo-200/35 rounded-full blur-[100px]" />
         </div>
 
-        <div className="relative z-10 max-w-5xl mx-auto p-4 sm:p-6 md:p-8 space-y-6 sm:space-y-8">
-            
+        <div className="relative z-10 max-w-5xl mx-auto px-3.5 sm:px-6 md:px-8 pt-4 sm:pt-6 space-y-6">
             {/* Header Area */}
             <div className="flex flex-wrap items-center justify-between gap-3">
-                 <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
-                    <Button variant="ghost" size="icon" asChild className="text-slate-400 hover:text-white hover:bg-white/10 rounded-xl hidden md:flex shrink-0">
-                         <Link href="/student"><ArrowLeft className="h-6 w-6"/></Link>
+                 <div className="flex items-center gap-3 min-w-0 flex-1">
+                    <Button variant="outline" size="icon" asChild className="bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50 rounded-xl shrink-0">
+                         <Link href="/student"><ArrowLeft className="h-5 w-5"/></Link>
                     </Button>
                     <div className="min-w-0">
-                        <h1 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-white">Profilim</h1>
-                        <p className="text-slate-400 text-xs sm:text-sm font-medium">Hesap bilgilerin, okul tanımlamaların ve güvenlik ayarların.</p>
+                        <h1 className="text-2xl sm:text-3xl font-headline font-black tracking-tight text-slate-900">Profilim</h1>
+                        <p className="text-slate-500 text-xs sm:text-sm font-semibold">Hesap bilgilerin, okul tanımlamaların ve güvenlik ayarların.</p>
                     </div>
                  </div>
-                 
+
                  <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-                      <Button asChild variant="outline" className="hidden md:flex border-white/10 text-slate-300 hover:text-white hover:bg-white/5 rounded-xl">
-                          <Link href="/student">Panele Dön</Link>
-                      </Button>
-                      
                       <AlertDialog>
                         <AlertDialogTrigger asChild>
-                            <Button variant="destructive" className="bg-red-600 hover:bg-red-500 text-white font-bold h-10 px-3.5 sm:px-6 shadow-lg shadow-red-900/20 rounded-xl flex items-center gap-2" disabled={isLoggingOut}>
+                            <Button variant="destructive" className="bg-rose-500 hover:bg-rose-600 border-b-[3px] border-b-rose-700 text-white font-extrabold h-10 px-3.5 sm:px-5 shadow-sm rounded-xl flex items-center gap-2" disabled={isLoggingOut}>
                                 {isLoggingOut ? <Loader2 className="h-4 w-4 animate-spin"/> : <LogOut className="h-4 w-4"/>}
                                 <span className="hidden sm:inline">Çıkış Yap</span>
                             </Button>
                         </AlertDialogTrigger>
-                        <AlertDialogContent className="bg-slate-900 border-white/10 text-white rounded-2xl">
+                        <AlertDialogContent className="bg-white border-2 border-slate-200 text-slate-900 rounded-3xl">
                             <AlertDialogHeader>
-                                <AlertDialogTitle>Çıkış Yapılıyor</AlertDialogTitle>
-                                <AlertDialogDescription className="text-slate-400">
+                                <AlertDialogTitle className="font-headline font-black">Çıkış Yapılıyor</AlertDialogTitle>
+                                <AlertDialogDescription className="text-slate-500 font-medium">
                                     Oturumunuzu kapatmak istediğinize emin misiniz?
                                 </AlertDialogDescription>
                             </AlertDialogHeader>
                             <AlertDialogFooter>
-                                <AlertDialogCancel className="bg-transparent border-white/10 text-slate-300 hover:bg-white/5 hover:text-white">İptal</AlertDialogCancel>
-                                <AlertDialogAction onClick={handleLogout} className="bg-red-600 hover:bg-red-500 text-white border-none">Evet, Çıkış Yap</AlertDialogAction>
+                                <AlertDialogCancel className="bg-white border-2 border-slate-200 text-slate-700 hover:bg-slate-50 rounded-xl font-bold">İptal</AlertDialogCancel>
+                                <AlertDialogAction onClick={handleLogout} className="bg-rose-500 hover:bg-rose-600 text-white border-none rounded-xl font-extrabold">Evet, Çıkış Yap</AlertDialogAction>
                             </AlertDialogFooter>
                         </AlertDialogContent>
                     </AlertDialog>
@@ -364,53 +355,51 @@ function ProfilePage() {
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
-                  
                   {/* Sol Kolon: Ana Profil Kartı */}
-                  <Card className="lg:col-span-7 overflow-visible bg-slate-900/60 backdrop-blur-md border border-white/10 shadow-2xl rounded-3xl sm:rounded-[2.5rem] relative mt-14 sm:mt-16 group hover:border-indigo-500/30 transition-all duration-500">
-                     <div className="absolute -top-14 sm:-top-16 left-1/2 -translate-x-1/2 w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-cyan-500 via-violet-500 to-fuchsia-500 shadow-[0_0_50px_rgba(139,92,246,0.4)] z-20 group-hover:scale-105 transition-transform duration-500">
-                          <div className="w-full h-full rounded-full bg-slate-900 p-1">
+                  <Card className="lg:col-span-7 overflow-visible bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-sm rounded-3xl relative mt-14 sm:mt-16 group hover:border-sky-300 transition-all duration-300">
+                     <div className="absolute -top-14 sm:-top-16 left-1/2 -translate-x-1/2 w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-sky-400 via-indigo-500 to-emerald-400 shadow-lg z-20 group-hover:scale-105 transition-transform duration-300">
+                          <div className="w-full h-full rounded-full bg-white p-1">
                              <UserAvatar user={user} className="w-full h-full text-3xl sm:text-4xl rounded-full" />
                           </div>
-                          <div className="absolute bottom-0 right-0 bg-slate-900 rounded-full p-1.5 sm:p-2 border border-white/10 shadow-lg">
-                             <ShieldCheck className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-400" />
+                          <div className="absolute bottom-0 right-0 bg-white rounded-full p-1.5 sm:p-2 border-2 border-emerald-200 shadow-md">
+                             <ShieldCheck className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-500" />
                           </div>
                      </div>
 
                      <CardContent className="pt-20 pb-6 sm:pb-8 px-4 sm:px-6 flex flex-col items-center text-center">
-                         
                          <div className="w-full">
                              {isEditMode ? (
-                                 <EditProfileForm 
-                                     user={user as UserProfile} 
-                                     classes={classes} 
+                                 <EditProfileForm
+                                     user={user as UserProfile}
+                                     classes={classes}
                                      schools={schools}
-                                     onSave={handleSaveProfile} 
+                                     onSave={handleSaveProfile}
                                      onCancel={() => setIsEditMode(false)}
                                      isSaving={isSaving}
                                  />
                              ) : (
                                  <div className="space-y-5 sm:space-y-6 animate-in fade-in duration-500">
                                      <div className="min-w-0">
-                                         <div className="flex items-center justify-center gap-2 sm:gap-3">
-                                             <h2 className="text-2xl sm:text-3xl font-black text-white tracking-tight break-words min-w-0">{user.displayName}</h2>
-                                             <Button variant="ghost" size="icon" className="h-9 w-9 sm:h-8 sm:w-8 text-slate-400 hover:text-cyan-400 hover:bg-cyan-400/10 rounded-lg transition-colors shrink-0" onClick={() => setIsEditMode(true)}>
+                                         <div className="flex items-center justify-center gap-2">
+                                             <h2 className="text-2xl sm:text-3xl font-headline font-black text-slate-900 tracking-tight break-words min-w-0">{user.displayName}</h2>
+                                             <Button variant="ghost" size="icon" className="h-9 w-9 text-slate-400 hover:text-sky-600 hover:bg-sky-50 rounded-xl transition-colors shrink-0" onClick={() => setIsEditMode(true)}>
                                                  <Edit className="h-4 w-4" />
                                              </Button>
                                          </div>
-                                         <p className="text-xs sm:text-sm text-slate-400 flex items-center justify-center gap-1.5 sm:gap-2 mt-2 font-medium break-all px-2">
-                                             <Mail className="h-3.5 w-3.5 opacity-70 shrink-0"/> <span>{user.email}</span>
+                                         <p className="text-xs sm:text-sm text-slate-500 flex items-center justify-center gap-1.5 mt-1.5 font-semibold break-all px-2">
+                                             <Mail className="h-3.5 w-3.5 text-slate-400 shrink-0"/> <span>{user.email}</span>
                                          </p>
                                      </div>
 
                                      <div className="flex flex-col gap-2 items-center justify-center w-full">
-                                         <Badge variant="secondary" className="bg-slate-800/80 text-slate-300 border border-white/5 py-2 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-medium max-w-full h-auto whitespace-normal text-center break-words">
-                                             <SchoolIcon className="h-4 w-4 mr-1.5 sm:mr-2 text-cyan-400 shrink-0"/> <span>{user.schoolName || 'Okul Belirtilmemiş'}</span>
+                                         <Badge variant="secondary" className="bg-sky-50 text-sky-800 border-2 border-sky-200 py-2 px-4 rounded-2xl text-xs sm:text-sm font-bold max-w-full h-auto whitespace-normal text-center break-words">
+                                             <SchoolIcon className="h-4 w-4 mr-2 text-sky-500 shrink-0"/> <span>{user.schoolName || 'Okul Belirtilmemiş'}</span>
                                          </Badge>
-                                         <Badge variant="secondary" className="bg-slate-800/80 text-slate-300 border border-white/5 py-2 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-medium max-w-full h-auto whitespace-normal text-center break-words">
-                                             <GraduationCap className="h-4 w-4 mr-1.5 sm:mr-2 text-indigo-400 shrink-0"/> <span>{user.class || 'Sınıf Belirtilmemiş'}</span>
+                                         <Badge variant="secondary" className="bg-indigo-50 text-indigo-800 border-2 border-indigo-200 py-2 px-4 rounded-2xl text-xs sm:text-sm font-bold max-w-full h-auto whitespace-normal text-center break-words">
+                                             <GraduationCap className="h-4 w-4 mr-2 text-indigo-500 shrink-0"/> <span>{user.class || 'Sınıf Belirtilmemiş'}</span>
                                           </Badge>
-                                          <Badge variant="outline" className="border-amber-500/30 text-amber-400 bg-amber-500/10 py-2 px-3 sm:px-4 rounded-xl text-xs sm:text-sm font-bold shadow-[0_0_15px_rgba(245,158,11,0.1)] max-w-full">
-                                             <Star className="h-4 w-4 mr-1.5 sm:mr-2 fill-amber-400/20 shrink-0"/> {user.score?.toLocaleString() || 0} Puan
+                                          <Badge variant="outline" className="border-2 border-amber-200 text-amber-800 bg-amber-50 py-2 px-4 rounded-2xl text-xs sm:text-sm font-black max-w-full">
+                                             <Star className="h-4 w-4 mr-2 text-amber-500 fill-amber-400 shrink-0"/> {user.score?.toLocaleString() || 0} Puan
                                           </Badge>
                                      </div>
                                  </div>
@@ -420,32 +409,31 @@ function ProfilePage() {
                   </Card>
 
                   {/* Sağ Kolon: Hesap Durumu & Güvenlik */}
-                  <div className="lg:col-span-5 space-y-6 lg:mt-16">
-                      <Card className="bg-slate-900/60 backdrop-blur-md border border-white/10 rounded-[2rem] shadow-xl overflow-hidden">
-                         <CardHeader className="pb-3 border-b border-white/5">
-                             <CardTitle className="text-base font-bold text-slate-200 flex items-center gap-2">
-                                 <Shield className="h-4 w-4 text-cyan-400"/> Hesap Durumu
+                  <div className="lg:col-span-5 space-y-5 lg:mt-16">
+                      <Card className="bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 rounded-3xl shadow-sm overflow-hidden">
+                         <CardHeader className="pb-3 border-b border-slate-100">
+                             <CardTitle className="text-base font-headline font-black text-slate-900 flex items-center gap-2">
+                                 <Shield className="h-4 w-4 text-sky-500"/> Hesap Durumu
                              </CardTitle>
                          </CardHeader>
                          <CardContent className="pt-4 space-y-3">
-                             <div className="flex items-center justify-between p-3.5 rounded-xl bg-slate-950/50 border border-white/5">
-                                 <span className="text-xs font-semibold text-slate-400">Üyelik Tipi</span>
-                                 <Badge variant="secondary" className="bg-emerald-500/15 border-emerald-500/30 text-emerald-400 font-bold uppercase text-[10px]">
+                             <div className="flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80">
+                                 <span className="text-xs font-bold text-slate-500">Üyelik Tipi</span>
+                                 <Badge variant="secondary" className="bg-emerald-100 border border-emerald-200 text-emerald-800 font-extrabold uppercase text-[10px]">
                                      Öğrenci
                                  </Badge>
                              </div>
-                             <div className="flex items-center justify-between p-3.5 rounded-xl bg-slate-950/50 border border-white/5">
-                                 <span className="text-xs font-semibold text-slate-400">Toplam Puan</span>
-                                 <span className="text-sm font-black text-amber-400 tabular-nums">{(user.score || 0).toLocaleString()} XP</span>
+                             <div className="flex items-center justify-between p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200">
+                                 <span className="text-xs font-bold text-amber-800">Toplam Puan</span>
+                                 <span className="text-sm font-black text-amber-700 tabular-nums">{(user.score || 0).toLocaleString()} XP</span>
                              </div>
                          </CardContent>
                       </Card>
 
-                      <Card className="bg-slate-900/60 backdrop-blur-md border border-white/10 rounded-[2rem] shadow-xl overflow-hidden">
-                         <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-indigo-500 to-transparent opacity-50" />
-                         <CardHeader className="pb-3 border-b border-white/5">
-                             <CardTitle className="text-base font-bold text-slate-200 flex items-center gap-2">
-                                 <Lock className="h-4 w-4 text-indigo-400"/> Güvenlik
+                      <Card className="bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 rounded-3xl shadow-sm overflow-hidden">
+                         <CardHeader className="pb-3 border-b border-slate-100">
+                             <CardTitle className="text-base font-headline font-black text-slate-900 flex items-center gap-2">
+                                 <Lock className="h-4 w-4 text-indigo-500"/> Güvenlik
                              </CardTitle>
                          </CardHeader>
                          <CardContent className="pt-4 space-y-3">
@@ -461,7 +449,7 @@ function ProfilePage() {
 
 export default function ProfilePageSuspense() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-cyan-500"/></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-[#f2f7ff]"><Loader2 className="h-10 w-10 animate-spin text-sky-500"/></div>}>
             <ProfilePage/>
         </Suspense>
     )

@@ -42,31 +42,39 @@ const getGradient = (index: number) => {
 };
 
 // --- UI COMPONENTS ---
-const GlassPanel = ({ children, className }: { children: React.ReactNode, className?: string }) => (
+const GlassPanel = ({ children, className, isLight }: { children: React.ReactNode, className?: string, isLight?: boolean }) => (
     <div className={cn(
-        "backdrop-blur-xl bg-[#0f172a]/80 border border-white/10 rounded-2xl md:rounded-[2.5rem] shadow-2xl overflow-hidden relative transition-all duration-300",
+        isLight
+            ? "bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 rounded-3xl shadow-sm overflow-hidden relative transition-all duration-300"
+            : "backdrop-blur-xl bg-[#0f172a]/80 border border-white/10 rounded-2xl md:rounded-[2.5rem] shadow-2xl overflow-hidden relative transition-all duration-300",
         className
     )}>
-        <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-500 opacity-50"></div>
+        {!isLight && <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-500 opacity-50"></div>}
         {children}
     </div>
 );
 
-const SearchInput = ({ value, onChange }: { value: string, onChange: (val: string) => void }) => (
+const SearchInput = ({ value, onChange, isLight }: { value: string, onChange: (val: string) => void, isLight?: boolean }) => (
     <div className="relative w-full max-w-md mx-auto mb-6 group">
-        <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-xl blur opacity-20 group-hover:opacity-40 transition-opacity duration-300"></div>
-        <div className="relative bg-[#0f172a] border border-white/10 rounded-xl flex items-center px-4 py-3 shadow-xl">
-            <Search className="h-5 w-5 text-slate-400 mr-3" />
+        {!isLight && <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-xl blur opacity-20 group-hover:opacity-40 transition-opacity duration-300"></div>}
+        <div className={cn(
+            "relative rounded-2xl flex items-center px-4 py-3",
+            isLight ? "bg-slate-50 border-2 border-slate-200 focus-within:border-sky-400" : "bg-[#0f172a] border border-white/10 shadow-xl"
+        )}>
+            <Search className={cn("h-5 w-5 mr-3", isLight ? "text-slate-400" : "text-slate-400")} />
             <input 
                 type="text" 
                 value={value}
                 onChange={(e) => onChange(e.target.value)}
                 placeholder="Listede ara..." 
-                className="bg-transparent border-none outline-none text-white placeholder-slate-500 w-full text-sm md:text-base font-medium"
+                className={cn(
+                    "bg-transparent border-none outline-none w-full text-sm md:text-base font-medium",
+                    isLight ? "text-slate-900 placeholder-slate-400" : "text-white placeholder-slate-500"
+                )}
             />
             {value && (
-                <button onClick={() => onChange('')} className="ml-2 hover:bg-white/10 p-1 rounded-full transition-colors">
-                    <XCircle className="h-5 w-5 text-slate-400 hover:text-white" />
+                <button onClick={() => onChange('')} className={cn("ml-2 p-1 rounded-full transition-colors", isLight ? "hover:bg-slate-200" : "hover:bg-white/10")}>
+                    <XCircle className={cn("h-5 w-5", isLight ? "text-slate-400 hover:text-slate-700" : "text-slate-400 hover:text-white")} />
                 </button>
             )}
         </div>
@@ -74,33 +82,38 @@ const SearchInput = ({ value, onChange }: { value: string, onChange: (val: strin
 );
 
 const SelectionCard = ({ 
-    title, subtitle, icon: Icon, onClick, delay = 0, color = "from-slate-700 to-slate-800", hasContent = true,
-}: { title: string, subtitle?: string, icon: any, onClick: () => void, delay?: number, color?: string, isActive?: boolean, hasContent?: boolean }) => (
+    title, subtitle, icon: Icon, onClick, delay = 0, color = "from-slate-700 to-slate-800", hasContent = true, isLight = false,
+}: { title: string, subtitle?: string, icon: any, onClick: () => void, delay?: number, color?: string, isActive?: boolean, hasContent?: boolean, isLight?: boolean }) => (
     <button 
         onClick={onClick}
         disabled={!hasContent}
         className={cn(
-            "group relative w-full overflow-hidden rounded-2xl p-[1px] transition-all duration-300 text-left h-full flex flex-col",
-            hasContent ? "hover:scale-[1.02] hover:-translate-y-1 hover:shadow-2xl hover:shadow-cyan-500/10" : "opacity-40 cursor-not-allowed",
+            "group relative w-full overflow-hidden rounded-2xl transition-all duration-200 text-left h-full flex flex-col",
+            isLight
+                ? (hasContent ? "border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 bg-white hover:border-sky-300 hover:-translate-y-0.5 active:translate-y-[1px] shadow-sm" : "border-2 border-slate-200/60 bg-slate-100 opacity-50 cursor-not-allowed")
+                : cn("p-[1px]", hasContent ? "hover:scale-[1.02] hover:-translate-y-1 hover:shadow-2xl hover:shadow-cyan-500/10" : "opacity-40 cursor-not-allowed"),
             "animate-in slide-in-from-bottom-4 fade-in fill-mode-forwards"
         )}
         style={{ animationDelay: `${delay}ms` }}
     >
-        <div className={cn("absolute inset-0 opacity-40 group-hover:opacity-100 transition-opacity bg-gradient-to-br", color)}></div>
-        <div className="relative h-full w-full bg-[#1e293b] rounded-[15px] p-4 md:p-5 flex items-center gap-4 md:gap-6 border border-white/5 group-hover:bg-[#1e293b]/95 transition-colors">
-            <div className={cn("h-12 w-12 md:h-14 md:w-14 rounded-xl flex items-center justify-center shadow-lg shrink-0 bg-gradient-to-br text-white transition-transform group-hover:scale-110 duration-300 border border-white/10", color)}>
-                <Icon className="h-6 w-6 md:h-7 md:w-7 drop-shadow-md" />
+        {!isLight && <div className={cn("absolute inset-0 opacity-40 group-hover:opacity-100 transition-opacity bg-gradient-to-br", color)}></div>}
+        <div className={cn(
+            "relative h-full w-full flex items-center gap-3.5 md:gap-5 transition-colors",
+            isLight ? "p-3.5 md:p-4" : "bg-[#1e293b] rounded-[15px] p-4 md:p-5 border border-white/5 group-hover:bg-[#1e293b]/95"
+        )}>
+            <div className={cn("h-11 w-11 md:h-13 md:w-13 rounded-xl flex items-center justify-center shadow-md shrink-0 bg-gradient-to-br text-white transition-transform group-hover:scale-105 duration-300", color)}>
+                <Icon className="h-5 w-5 md:h-6 md:w-6" />
             </div>
             <div className="flex-grow min-w-0 flex flex-col justify-center">
                 {subtitle && (
-                    <div className="inline-flex self-start items-center px-2 py-0.5 rounded-full bg-white/5 border border-white/10 mb-1.5">
-                        <span className="text-[10px] md:text-[11px] font-bold text-slate-400 uppercase tracking-wider truncate max-w-[150px]">{subtitle}</span>
+                    <div className={cn("inline-flex self-start items-center px-2 py-0.5 rounded-full border mb-1", isLight ? "bg-slate-100 border-slate-200" : "bg-white/5 border-white/10")}>
+                        <span className={cn("text-[10px] font-bold uppercase tracking-wider truncate max-w-[150px]", isLight ? "text-slate-600" : "text-slate-400")}>{subtitle}</span>
                     </div>
                 )}
-                <h3 className="font-bold text-slate-100 text-sm md:text-base lg:text-lg leading-tight group-hover:text-white transition-colors line-clamp-2">{title}</h3>
-                 {!hasContent && <span className="text-[10px] text-red-400/70 font-semibold mt-1">İçerik Yok</span>}
+                <h3 className={cn("font-extrabold text-sm md:text-base leading-snug line-clamp-2", isLight ? "text-slate-900 group-hover:text-sky-700" : "text-slate-100 group-hover:text-white")}>{title}</h3>
+                 {!hasContent && <span className="text-[10px] text-rose-500 font-semibold mt-1">İçerik Yok</span>}
             </div>
-            <div className="h-8 w-8 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-cyan-500 group-hover:text-white transition-all shrink-0 ml-auto opacity-50 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0">
+            <div className={cn("h-8 w-8 rounded-xl flex items-center justify-center transition-all shrink-0 ml-auto", isLight ? "bg-slate-100 text-slate-400 group-hover:bg-sky-500 group-hover:text-white" : "bg-white/5 group-hover:bg-cyan-500 group-hover:text-white opacity-50 group-hover:opacity-100")}>
                 <ArrowRight className="h-4 w-4" />
             </div>
         </div>
@@ -111,7 +124,7 @@ const SelectionCard = ({
 type OyunKurulumProps = {
     pageTitle?: string; gameName?: string; gamePath?: string; pageIcon?: React.ElementType; gameIcon?: React.ElementType;
     targetPath?: string; dataType: 'games' | 'yazilacaklar' | 'ozetler' | 'questions'; isStatic?: boolean;
-    studentClassId?: string | null; 
+    studentClassId?: string | null; variant?: 'default' | 'student-light';
 }
 
 export function OyunKurulum(props: OyunKurulumProps) {
@@ -137,8 +150,9 @@ export function OyunKurulum(props: OyunKurulumProps) {
 
 function GeneralOyunKurulum({ 
     pageTitle: initialPageTitle, gameName, gamePath, pageIcon: PageIconProp, gameIcon,
-    targetPath, dataType, isStatic = false, studentClassId 
+    targetPath, dataType, isStatic = false, studentClassId, variant = 'default'
 }: OyunKurulumProps) {
+    const isLight = variant === 'student-light';
     const { user } = useAuth();
     const router = useRouter();
     const searchParams = useSearchParams();
@@ -334,9 +348,9 @@ function GeneralOyunKurulum({
     };
   
     const renderStepContent = () => {
-        if (isLoading || isClassFetching) return <div className="flex flex-col items-center justify-center h-48 md:h-96 gap-4 animate-pulse"><div className="relative"><Loader2 className="h-10 w-10 md:h-20 md:w-20 text-cyan-400 animate-spin" /><div className="absolute inset-0 bg-cyan-400/20 blur-xl rounded-full"></div></div><p className="text-sm md:text-2xl font-bold text-cyan-200">İçerikler Yükleniyor...</p></div>;
+        if (isLoading || isClassFetching) return <div className="flex flex-col items-center justify-center h-48 md:h-96 gap-4 animate-pulse"><Loader2 className={cn("h-10 w-10 md:h-16 md:w-16 animate-spin", isLight ? "text-sky-500" : "text-cyan-400")} /><p className={cn("text-sm md:text-xl font-bold", isLight ? "text-slate-500" : "text-cyan-200")}>İçerikler Yükleniyor...</p></div>;
         
-        const gridClasses = "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5 pb-10";
+        const gridClasses = "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4 pb-6";
         
         switch(currentStep) {
             case 1:
@@ -344,15 +358,15 @@ function GeneralOyunKurulum({
 
                 return (
                     <>
-                        <SearchInput value={searchQuery} onChange={setSearchQuery} />
+                        <SearchInput value={searchQuery} onChange={setSearchQuery} isLight={isLight} />
 
                         <div className={gridClasses}>
                             {finalFilteredCourses.length > 0 ? finalFilteredCourses.map((course, idx) => (
-                                <SelectionCard key={course.id} title={course.title} subtitle={course.className} icon={(course as any).icon || Book} color={(course as any).color || getGradient(idx)} onClick={() => handleSelectCourse(course as EnrichedCourse)} delay={idx * 50} />
+                                <SelectionCard key={course.id} isLight={isLight} title={course.title} subtitle={course.className} icon={(course as any).icon || Book} color={(course as any).color || getGradient(idx)} onClick={() => handleSelectCourse(course as EnrichedCourse)} delay={idx * 50} />
                             )) : (
-                                <div className="col-span-full flex flex-col items-center justify-center py-10 text-slate-400 space-y-2">
+                                <div className={cn("col-span-full flex flex-col items-center justify-center py-10 space-y-2", isLight ? "text-slate-500" : "text-slate-400")}>
                                   <Book className="h-12 w-12 opacity-50 mb-2" />
-                                  <p className="text-lg font-medium text-white">Ders Bulunamadı</p>
+                                  <p className={cn("text-lg font-bold", isLight ? "text-slate-900" : "text-white")}>Ders Bulunamadı</p>
                                   <p className="text-sm">Kayıtlı olduğunuz {dbUserClass || "sınıfa"} ait ders görünmüyor.</p>
                                 </div>
                             )}
@@ -363,11 +377,11 @@ function GeneralOyunKurulum({
               const filteredUnits = filterItems(units);
               return (
                   <>
-                      <SearchInput value={searchQuery} onChange={setSearchQuery} />
+                      <SearchInput value={searchQuery} onChange={setSearchQuery} isLight={isLight} />
                       <div className={gridClasses}>
-                          {dataType === 'games' && !searchQuery && <SelectionCard key="all-units" title="Tüm Üniteler (Karma)" subtitle="Genel Tekrar" icon={Sparkles} color="from-yellow-600 to-amber-500" onClick={() => handleSelectUnit({ id: 'all', title: 'Tüm Üniteler' } as Unit)} delay={0} />}
+                          {dataType === 'games' && !searchQuery && <SelectionCard key="all-units" isLight={isLight} title="Tüm Üniteler (Karma)" subtitle="Genel Tekrar" icon={Sparkles} color="from-yellow-600 to-amber-500" onClick={() => handleSelectUnit({ id: 'all', title: 'Tüm Üniteler' } as Unit)} delay={0} />}
                           {filteredUnits.length > 0 ? filteredUnits.map((unit, idx) => (
-                              <SelectionCard key={unit.id} title={unit.title} subtitle={selection.courseName} icon={Library} color={selection.courseColor} onClick={() => handleSelectUnit(unit as Unit)} delay={(idx + 1) * 50} hasContent={dataType === 'games' || (unit as any).hasUnitOzet || (unit.topics && unit.topics.some((t: any) => t.hasOzetContent || t.hasYazilacaklarContent))} />
+                              <SelectionCard key={unit.id} isLight={isLight} title={unit.title} subtitle={selection.courseName} icon={Library} color={selection.courseColor} onClick={() => handleSelectUnit(unit as Unit)} delay={(idx + 1) * 50} hasContent={dataType === 'games' || (unit as any).hasUnitOzet || (unit.topics && unit.topics.some((t: any) => t.hasOzetContent || t.hasYazilacaklarContent))} />
                           )) : <p className="col-span-full text-center text-slate-500 py-10">Aradığınız kriterde ünite bulunamadı.</p>}
                       </div>
                   </>
@@ -376,11 +390,11 @@ function GeneralOyunKurulum({
               const filteredTopics = filterItems(topics);
               return (
                   <>
-                      <SearchInput value={searchQuery} onChange={setSearchQuery} />
+                      <SearchInput value={searchQuery} onChange={setSearchQuery} isLight={isLight} />
                       <div className={gridClasses}>
-                          {dataType === 'games' && !searchQuery && <SelectionCard key="all-topics" title="Tüm Konular (Karma)" subtitle="Ünite Tekrarı" icon={Sparkles} color="from-yellow-600 to-amber-500" onClick={() => handleSelectTopic('all', 'Tüm Konular')} delay={0} />}
+                          {dataType === 'games' && !searchQuery && <SelectionCard key="all-topics" isLight={isLight} title="Tüm Konular (Karma)" subtitle="Ünite Tekrarı" icon={Sparkles} color="from-yellow-600 to-amber-500" onClick={() => handleSelectTopic('all', 'Tüm Konular')} delay={0} />}
                           {filteredTopics.length > 0 ? filteredTopics.map((topic, idx) => (
-                              <SelectionCard key={topic.id} title={topic.title} subtitle={selection.unitName} icon={ListTodo} color={selection.courseColor} onClick={() => handleSelectTopic(topic.id, topic.title)} delay={(idx + 1) * 50} hasContent={true} />
+                              <SelectionCard key={topic.id} isLight={isLight} title={topic.title} subtitle={selection.unitName} icon={ListTodo} color={selection.courseColor} onClick={() => handleSelectTopic(topic.id, topic.title)} delay={(idx + 1) * 50} hasContent={true} />
                           )) : <p className="col-span-full text-center text-slate-500 py-10">Bu ünite için görüntülenecek içerik bulunamadı.</p>}
                       </div>
                   </>
@@ -389,41 +403,61 @@ function GeneralOyunKurulum({
         }
     }
 
-    if (isRedirecting) return <div className="flex min-h-[100dvh] items-center justify-center bg-[#0f172a] text-white"><Loader2 className="h-16 w-16 text-cyan-500 animate-spin" /></div>;
+    if (isRedirecting) return <div className={cn("flex min-h-[100dvh] items-center justify-center", isLight ? "bg-[#f2f7ff] text-slate-900" : "bg-[#0f172a] text-white")}><Loader2 className={cn("h-12 w-12 animate-spin", isLight ? "text-sky-500" : "text-cyan-500")} /></div>;
   
     return (
-      <div className="min-h-[100dvh] bg-[#0f172a] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-800 via-[#0f172a] to-black p-3 sm:p-4 md:p-10 pb-28 md:pb-12 font-sans text-white overflow-x-hidden">
-          <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 mb-4 md:mb-12 pt-2">
-              <button onClick={handleBack} className="p-2.5 md:p-4 bg-white/5 hover:bg-white/10 rounded-xl md:rounded-2xl border border-white/10 transition-all group shrink-0">
-                  <ArrowLeft className="h-5 w-5 md:h-8 md:w-8 text-slate-400 group-hover:text-white transition-colors" />
+      <div className={cn(
+          "min-h-[100dvh] p-3 sm:p-4 md:p-8 pb-28 md:pb-12 font-sans overflow-x-hidden",
+          isLight
+            ? "bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900"
+            : "bg-[#0f172a] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-800 via-[#0f172a] to-black text-white"
+      )}>
+          <div className="max-w-6xl mx-auto flex items-center justify-between gap-2 mb-5 md:mb-8 pt-1">
+              <button onClick={handleBack} className={cn(
+                  "p-2.5 md:p-3 rounded-xl md:rounded-2xl border-2 transition-all group shrink-0",
+                  isLight
+                    ? "bg-white border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50"
+                    : "bg-white/5 hover:bg-white/10 border-white/10"
+              )}>
+                  <ArrowLeft className={cn("h-5 w-5 md:h-6 md:w-6 transition-colors", isLight ? "" : "text-slate-400 group-hover:text-white")} />
               </button>
-              <div className="text-center mx-1 sm:mx-2 overflow-hidden flex-1 min-w-0"><h1 className="text-base sm:text-lg md:text-4xl font-black uppercase tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-200 to-blue-400 truncate">{pageTitle}</h1></div>
-              <div className="w-10 md:w-20 shrink-0"></div>
+              <div className="text-center mx-1 sm:mx-2 overflow-hidden flex-1 min-w-0">
+                  <h1 className={cn(
+                      "text-lg sm:text-xl md:text-3xl font-headline font-black tracking-tight truncate",
+                      isLight ? "text-slate-900" : "uppercase text-transparent bg-clip-text bg-gradient-to-r from-cyan-200 to-blue-400"
+                  )}>{pageTitle}</h1>
+              </div>
+              <div className="w-10 md:w-12 shrink-0"></div>
           </div>
   
-          <div className="max-w-4xl mx-auto mb-5 md:mb-12 px-1">
+          <div className="max-w-3xl mx-auto mb-6 md:mb-8 px-1">
               <div className="relative flex justify-between items-center">
-                  <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
-                  <div className="absolute top-1/2 left-0 h-1 bg-gradient-to-r from-cyan-500 to-blue-600 shadow-[0_0_15px_#3b82f6] -z-10 rounded-full transition-all duration-700 ease-out" style={{ width: `${((currentStep - 1) / (stepsToDisplay.length - 1)) * 100}%` }}></div>
+                  <div className={cn("absolute top-1/2 left-0 w-full h-1.5 -z-10 rounded-full", isLight ? "bg-slate-200" : "bg-slate-800")}></div>
+                  <div className="absolute top-1/2 left-0 h-1.5 bg-gradient-to-r from-sky-500 to-indigo-600 -z-10 rounded-full transition-all duration-700 ease-out" style={{ width: `${((currentStep - 1) / (stepsToDisplay.length - 1)) * 100}%` }}></div>
                   {stepsToDisplay.slice(0, 3).map((step) => {
                       const isActive = currentStep >= step.id; const isCurrent = currentStep === step.id;
                       return (
-                          <div key={step.id} className="flex flex-col items-center gap-1">
-                              <div className={cn("w-8 h-8 md:w-14 md:h-14 rounded-full flex items-center justify-center border-2 md:border-4 transition-all duration-500 z-10 font-black text-xs md:text-xl shadow-xl", isActive ? "bg-blue-600 border-blue-400 text-white scale-110 shadow-blue-500/50" : "bg-slate-900 border-slate-700 text-slate-500")}>
-                                  {isActive && !isCurrent ? <Check className="h-3 w-3 md:h-6 md:w-6" /> : step.id}
+                          <div key={step.id} className="flex flex-col items-center gap-1.5">
+                              <div className={cn(
+                                  "w-9 h-9 md:w-12 md:h-12 rounded-full flex items-center justify-center border-2 md:border-4 transition-all duration-300 z-10 font-black text-xs md:text-lg shadow-sm",
+                                  isActive
+                                    ? "bg-gradient-to-br from-sky-500 to-indigo-600 border-white text-white scale-105 shadow-md"
+                                    : (isLight ? "bg-white border-slate-200 text-slate-400" : "bg-slate-900 border-slate-700 text-slate-500")
+                              )}>
+                                  {isActive && !isCurrent ? <Check className="h-4 w-4 md:h-5 md:w-5" /> : step.id}
                               </div>
-                              <span className={cn("text-[10px] md:text-sm font-bold uppercase tracking-wider transition-colors duration-300 text-center", isCurrent ? "text-blue-400" : isActive ? "text-white" : "text-slate-600")}>{step.name}</span>
+                              <span className={cn("text-[11px] md:text-xs font-extrabold uppercase tracking-wider transition-colors duration-300 text-center", isCurrent ? (isLight ? "text-sky-600" : "text-blue-400") : isActive ? (isLight ? "text-slate-900" : "text-white") : "text-slate-400")}>{step.name}</span>
                           </div>
                       );
                   })}
               </div>
           </div>
   
-          <GlassPanel className="max-w-5xl mx-auto min-h-[420px] md:min-h-[600px] flex flex-col">
-              <div className="p-3.5 sm:p-4 md:p-6 border-b border-white/5 bg-black/20 flex justify-between items-center">
-                  <h2 className="text-base md:text-2xl font-bold text-white flex items-center gap-2">Seçim Ekranı</h2>
+          <GlassPanel isLight={isLight} className="max-w-5xl mx-auto min-h-[400px] md:min-h-[520px] flex flex-col">
+              <div className={cn("p-3.5 sm:p-4 md:p-5 border-b flex justify-between items-center", isLight ? "border-slate-100 bg-slate-50/70" : "border-white/5 bg-black/20")}>
+                  <h2 className={cn("text-base md:text-xl font-headline font-black flex items-center gap-2", isLight ? "text-slate-900" : "text-white")}>Seçim Ekranı</h2>
               </div>
-              <div className="flex-grow p-3 sm:p-4 md:p-8 lg:p-12 overflow-y-auto">{renderStepContent()}</div>
+              <div className="flex-grow p-3.5 sm:p-5 md:p-7 overflow-y-auto">{renderStepContent()}</div>
           </GlassPanel>
       </div>
     );

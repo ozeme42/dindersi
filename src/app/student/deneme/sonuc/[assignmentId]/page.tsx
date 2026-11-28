@@ -1,19 +1,16 @@
-
 'use client';
 
 import { useState, useEffect, Suspense, useCallback } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { useParams } from 'next/navigation';
 import { getExamResultDetails, type ExamResultDetails } from './actions';
 import type { Question } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle, BookCopy, BarChart3, Clock } from 'lucide-react';
+import { Loader2, ArrowLeft, CheckCircle2, XCircle, AlertTriangle } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
-import { format } from 'date-fns';
-import { tr } from 'date-fns/locale';
 
 function ResultCard({ question, studentAnswer, index }: { question: Question, studentAnswer: string | boolean | null, index: number }) {
     let isCorrect = false;
@@ -32,25 +29,25 @@ function ResultCard({ question, studentAnswer, index }: { question: Question, st
     };
 
     return (
-        <Card className={cn("w-full", isCorrect ? 'border-green-300 dark:border-green-800' : 'border-red-300 dark:border-red-800')}>
-            <CardHeader className="p-4 sm:p-6">
-                <CardTitle className="text-sm sm:text-base flex items-start gap-2.5 sm:gap-3 min-w-0">
-                    <span className="font-bold text-primary shrink-0">{index + 1}.</span>
-                    <span className="flex-1 min-w-0 break-words leading-snug">{question.text}</span>
+        <Card className={cn("w-full bg-white rounded-3xl border-2 border-b-[4px] shadow-sm", isCorrect ? 'border-emerald-300 border-b-emerald-400' : 'border-rose-300 border-b-rose-400')}>
+            <CardHeader className="p-4 sm:p-5">
+                <CardTitle className="text-sm sm:text-base flex items-start gap-2.5 min-w-0 text-slate-900 font-extrabold">
+                    <span className={cn("w-7 h-7 rounded-lg flex items-center justify-center text-xs shrink-0", isCorrect ? "bg-emerald-100 text-emerald-700" : "bg-rose-100 text-rose-700")}>{index + 1}</span>
+                    <span className="flex-1 min-w-0 break-words leading-snug pt-0.5">{question.text}</span>
                 </CardTitle>
             </CardHeader>
-            <CardContent className="p-4 sm:p-6 pt-0 sm:pt-0 space-y-3">
-                <div className={cn("p-2.5 sm:p-3 rounded-md", isCorrect ? "bg-green-100 dark:bg-green-900/30" : "bg-red-100 dark:bg-red-900/30")}>
-                    <p className="text-xs font-semibold">Senin Cevabın:</p>
+            <CardContent className="p-4 sm:p-5 pt-0 sm:pt-0 space-y-2.5">
+                <div className={cn("p-3 rounded-2xl border", isCorrect ? "bg-emerald-50 border-emerald-200 text-emerald-950" : "bg-rose-50 border-rose-200 text-rose-950")}>
+                    <p className="text-[11px] font-extrabold uppercase tracking-wider opacity-75">Senin Cevabın</p>
                     <div className="flex items-start gap-2 mt-1 min-w-0">
-                        {isCorrect ? <CheckCircle2 className="h-5 w-5 text-green-600 shrink-0 mt-0.5" /> : <XCircle className="h-5 w-5 text-red-600 shrink-0 mt-0.5" />}
-                        <p className="font-medium text-sm sm:text-base break-words min-w-0 flex-1">{getAnswerText(studentAnswer)}</p>
+                        {isCorrect ? <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" /> : <XCircle className="h-5 w-5 text-rose-600 shrink-0 mt-0.5" />}
+                        <p className="font-bold text-sm sm:text-base break-words min-w-0 flex-1">{getAnswerText(studentAnswer)}</p>
                     </div>
                 </div>
                  {!isCorrect && (
-                    <div className="p-2.5 sm:p-3 rounded-md bg-muted">
-                        <p className="text-xs font-semibold">Doğru Cevap:</p>
-                        <p className="font-medium text-sm sm:text-base mt-1 break-words">{getAnswerText(question.correctAnswer ?? (question.isTrue ? 'Doğru' : 'Yanlış'))}</p>
+                    <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 text-slate-900">
+                        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Doğru Cevap</p>
+                        <p className="font-bold text-sm sm:text-base mt-1 break-words text-emerald-700">{getAnswerText(question.correctAnswer ?? (question.isTrue ? 'Doğru' : 'Yanlış'))}</p>
                     </div>
                 )}
             </CardContent>
@@ -58,15 +55,13 @@ function ResultCard({ question, studentAnswer, index }: { question: Question, st
     );
 }
 
-
 function ExamResultsPage() {
     const { user } = useAuth();
     const params = useParams();
-    const router = useRouter();
     const { toast } = useToast();
 
     const assignmentId = params.assignmentId as string;
-    
+
     const [details, setDetails] = useState<ExamResultDetails | null>(null);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
@@ -88,19 +83,19 @@ function ExamResultsPage() {
     useEffect(() => {
         fetchResults();
     }, [fetchResults]);
-    
+
     if (isLoading) {
-        return <div className="flex h-screen items-center justify-center"><Loader2 className="h-8 w-8 animate-spin" /> Yükleniyor...</div>;
+        return <div className="flex h-[100dvh] items-center justify-center bg-[#f2f7ff] text-slate-600 font-bold"><Loader2 className="h-8 w-8 animate-spin text-violet-500 mr-2" /> Yükleniyor...</div>;
     }
-    
+
     if (error || !details) {
         return (
-            <div className="flex h-screen items-center justify-center text-center p-4">
-                <div>
-                     <AlertTriangle className="mx-auto h-12 w-12 text-destructive mb-4" />
-                    <h2 className="text-xl font-semibold">Sonuçlar Yüklenemedi</h2>
-                    <p className="text-muted-foreground">{error || "Bir hata oluştu."}</p>
-                     <Button asChild variant="outline" className="mt-4">
+            <div className="flex h-[100dvh] items-center justify-center text-center p-4 bg-[#f2f7ff]">
+                <div className="bg-white border-2 border-slate-200 rounded-3xl p-8 max-w-md shadow-sm">
+                     <AlertTriangle className="mx-auto h-12 w-12 text-rose-500 mb-4" />
+                    <h2 className="text-xl font-black text-slate-900">Sonuçlar Yüklenemedi</h2>
+                    <p className="text-slate-500 font-medium mt-1">{error || "Bir hata oluştu."}</p>
+                     <Button asChild variant="outline" className="mt-5 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 rounded-2xl font-extrabold">
                         <Link href="/student/deneme">
                             <ArrowLeft className="mr-2 h-4 w-4" /> Deneme Sınavlarıma Dön
                         </Link>
@@ -122,47 +117,49 @@ function ExamResultsPage() {
         }
         return count + (isCorrect ? 1 : 0);
     }, 0);
-    
-    return (
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 md:px-8 py-4 sm:py-6 md:py-8 pb-28 md:pb-12 overflow-x-hidden">
-            <div className="mb-6">
-                <Button asChild variant="outline" size="sm" className="mb-4">
-                    <Link href="/student/deneme">
-                        <ArrowLeft className="mr-2 h-4 w-4" /> Deneme Sınavlarıma Dön
-                    </Link>
-                </Button>
-                <h1 className="text-2xl sm:text-3xl font-bold font-headline break-words">{assignment.title}</h1>
-                <p className="text-muted-foreground text-sm sm:text-base">Sınav Sonuç Detayları</p>
-            </div>
-            
-            <Card className="mb-6 bg-card/80 backdrop-blur-sm">
-                <CardHeader className="p-4 sm:p-6">
-                    <CardTitle>Genel Sonuç</CardTitle>
-                </CardHeader>
-                <CardContent className="p-4 sm:p-6 pt-0 sm:pt-0 grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
-                    <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
-                        <span className="text-2xl sm:text-3xl font-bold text-primary">{scoreEvent.points}</span>
-                        <span className="text-xs sm:text-sm text-muted-foreground">Puan</span>
-                    </div>
-                     <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
-                        <span className="text-2xl sm:text-3xl font-bold text-green-600">{correctCount}</span>
-                        <span className="text-xs sm:text-sm text-muted-foreground">Doğru</span>
-                    </div>
-                     <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
-                        <span className="text-2xl sm:text-3xl font-bold text-red-600">{questions.length - correctCount}</span>
-                        <span className="text-xs sm:text-sm text-muted-foreground">Yanlış</span>
-                    </div>
-                    <div className="flex flex-col items-center justify-center p-3 sm:p-4 bg-muted rounded-lg">
-                        <span className="text-2xl sm:text-3xl font-bold">{questions.length}</span>
-                        <span className="text-xs sm:text-sm text-muted-foreground">Toplam Soru</span>
-                    </div>
-                </CardContent>
-            </Card>
 
-            <div className="space-y-4">
-                {questions.map((q, index) => (
-                    <ResultCard key={q.id} question={q} studentAnswer={studentAnswers[index]} index={index} />
-                ))}
+    return (
+        <div className="min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 overflow-x-hidden">
+            <div className="max-w-4xl mx-auto px-3.5 sm:px-6 md:px-8 py-4 sm:py-6 md:py-8 pb-28 md:pb-12">
+                <div className="mb-5">
+                    <Button asChild variant="outline" size="sm" className="mb-3 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 rounded-xl font-extrabold text-slate-700">
+                        <Link href="/student/deneme">
+                            <ArrowLeft className="mr-1.5 h-4 w-4" /> Denemelere Dön
+                        </Link>
+                    </Button>
+                    <h1 className="text-2xl sm:text-3xl font-black font-headline text-slate-900 break-words">{assignment.title}</h1>
+                    <p className="text-slate-500 font-semibold text-sm">Sınav Sonuç Detayları</p>
+                </div>
+
+                <Card className="mb-6 bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 rounded-3xl shadow-sm">
+                    <CardHeader className="p-4 sm:p-5 pb-2">
+                        <CardTitle className="font-headline font-black text-slate-900">Genel Sonuç</CardTitle>
+                    </CardHeader>
+                    <CardContent className="p-4 sm:p-5 pt-2 grid grid-cols-2 md:grid-cols-4 gap-3">
+                        <div className="flex flex-col items-center justify-center p-3 bg-amber-50 border-2 border-amber-200 rounded-2xl">
+                            <span className="text-2xl sm:text-3xl font-black text-amber-600 tabular-nums">{scoreEvent.points}</span>
+                            <span className="text-xs font-bold text-amber-800">Puan</span>
+                        </div>
+                         <div className="flex flex-col items-center justify-center p-3 bg-emerald-50 border-2 border-emerald-200 rounded-2xl">
+                            <span className="text-2xl sm:text-3xl font-black text-emerald-600 tabular-nums">{correctCount}</span>
+                            <span className="text-xs font-bold text-emerald-800">Doğru</span>
+                        </div>
+                         <div className="flex flex-col items-center justify-center p-3 bg-rose-50 border-2 border-rose-200 rounded-2xl">
+                            <span className="text-2xl sm:text-3xl font-black text-rose-600 tabular-nums">{questions.length - correctCount}</span>
+                            <span className="text-xs font-bold text-rose-800">Yanlış</span>
+                        </div>
+                        <div className="flex flex-col items-center justify-center p-3 bg-sky-50 border-2 border-sky-200 rounded-2xl">
+                            <span className="text-2xl sm:text-3xl font-black text-sky-700 tabular-nums">{questions.length}</span>
+                            <span className="text-xs font-bold text-sky-900">Toplam Soru</span>
+                        </div>
+                    </CardContent>
+                </Card>
+
+                <div className="space-y-4">
+                    {questions.map((q, index) => (
+                        <ResultCard key={q.id} question={q} studentAnswer={studentAnswers[index]} index={index} />
+                    ))}
+                </div>
             </div>
         </div>
     );
@@ -170,7 +167,7 @@ function ExamResultsPage() {
 
 export default function Page() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center"><Loader2 className="h-12 w-12 animate-spin" /></div>}>
+        <Suspense fallback={<div className="flex h-[100dvh] items-center justify-center bg-[#f2f7ff]"><Loader2 className="h-10 w-10 animate-spin text-violet-500" /></div>}>
             <ExamResultsPage />
         </Suspense>
     );

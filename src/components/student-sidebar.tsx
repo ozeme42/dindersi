@@ -36,7 +36,7 @@ export function StudentSidebar() {
     const { user, logout } = useAuth();
     const [pendingExams, setPendingExams] = useState(0);
 
-    const isLightTheme = pathname === '/student';
+    const isLightTheme = true;
 
     // Sınav bildirim rozetini önbellekten çek (ekstra Firestore okuması yapmaz)
     useEffect(() => {

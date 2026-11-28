@@ -107,7 +107,7 @@ export function BottomNavBar() {
         return null;
     }
 
-    const isLightTheme = pathname === '/student';
+    const isLightTheme = pathname.startsWith('/student');
 
     const studentLinks = [
         { href: '/student', icon: Home, label: 'Panel' },

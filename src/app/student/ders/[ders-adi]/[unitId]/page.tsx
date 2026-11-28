@@ -46,7 +46,7 @@ function PageContent() {
     const [isFullscreen, setIsFullscreen] = useState(false);
     const [isSaving, setIsSaving] = useState(false);
     const { themeMode: globalTheme, setThemeMode: setGlobalTheme } = useTheme();
-    const [theme, setTheme] = useState<Theme>('dark');
+    const [theme, setTheme] = useState<Theme>('light');
 
     const startTopicIdFromUrl = useMemo(() => searchParams.get('topicId'), [searchParams]);
     const isTeacher = user?.role === 'teacher' || user?.role === 'superadmin';
@@ -417,7 +417,7 @@ function PageContent() {
     }, [activeContentData]);
 
     // --- TEMA TOKENLERİ ---
-    const bgColor = theme === 'dark' ? 'bg-[#09071a]' : 'bg-slate-50';
+    const bgColor = theme === 'dark' ? 'bg-[#09071a]' : 'bg-[#f2f7ff]';
     const sidebarBg = theme === 'dark' ? 'bg-[#0d0b22]/90 border-white/8' : 'bg-white border-slate-200';
     const headerBg = theme === 'dark' ? 'bg-[#09071a]/60 border-white/8' : 'bg-white/90 border-slate-100';
     const titleColor = theme === 'dark' ? 'text-white' : 'text-slate-900';
@@ -583,12 +583,9 @@ function PageContent() {
 export default function Page() {
     return (
         <Suspense fallback={
-            <div className="flex h-screen items-center justify-center bg-[#09071a]">
-                <div className="relative w-16 h-16">
-                    <div className="absolute inset-0 rounded-2xl bg-indigo-600/20 blur-xl animate-pulse" />
-                    <div className="relative w-16 h-16 rounded-2xl bg-indigo-900/30 border border-indigo-500/20 flex items-center justify-center">
-                        <BookOpen className="h-7 w-7 text-indigo-400" />
-                    </div>
+            <div className="flex h-[100dvh] items-center justify-center bg-[#f2f7ff]">
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center shadow-lg">
+                    <BookOpen className="h-6 w-6 text-white animate-pulse" />
                 </div>
             </div>
         }>

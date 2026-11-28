@@ -2,18 +2,16 @@
 
 import { useState, useEffect, useCallback, Suspense, useRef } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
-import Link from 'next/link';
-import { getDenemeQuestionsAction, submitDenemeScoreAction } from '../actions'; 
-import type { Question, Assignment } from '@/lib/types';
+import { getDenemeQuestionsAction, submitDenemeScoreAction } from '../actions';
+import type { Question } from '@/lib/types';
 import { Button } from '@/components/ui/button';
-import { Loader2, ArrowRight, ArrowLeft, ClipboardCheck, PartyPopper, CheckCircle2, Timer, AlertTriangle } from 'lucide-react';
+import { Loader2, ArrowRight, ArrowLeft, CheckCircle2, Timer } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
 import { useAuth } from '@/context/auth-context';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { doc, getDoc } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
-import { isFuture } from 'date-fns';
 
 function DenemeGame() {
     const { user } = useAuth();
@@ -23,27 +21,20 @@ function DenemeGame() {
     const [questions, setQuestions] = useState<Question[]>([]);
     const [error, setError] = useState<string | null>(null);
     const { toast } = useToast();
-    
+
     const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
     const [answers, setAnswers] = useState<(string | boolean | null)[]>([]);
     const [isFinished, setIsFinished] = useState(false);
     const [isSubmitting, setIsSubmitting] = useState(false);
-    
+
     const assignmentId = searchParams.get('assignmentId');
     const durationParam = parseInt(searchParams.get('duration') || '0');
-    const duration = durationParam > 0 ? durationParam * 60 : 0; 
+    const duration = durationParam > 0 ? durationParam * 60 : 0;
 
     const [timeLeft, setTimeLeft] = useState(duration);
     const timerRef = useRef<NodeJS.Timeout>();
 
-    const [isFullscreen, setIsFullscreen] = useState(false);
     const mainContentRef = useRef<HTMLDivElement>(null);
-
-    useEffect(() => {
-        const handleFullscreenChange = () => setIsFullscreen(!!document.fullscreenElement);
-        document.addEventListener('fullscreenchange', handleFullscreenChange);
-        return () => document.removeEventListener('fullscreenchange', handleFullscreenChange);
-    }, []);
 
     const fetchQuest = useCallback(async () => {
         setIsLoading(true);
@@ -71,7 +62,7 @@ function DenemeGame() {
                 setQuestions(result.questions);
                 setAnswers(new Array(result.questions.length).fill(null));
             }
-        } catch(e) {
+        } catch (e) {
             setError("Veri alınırken bir hata oluştu.");
         } finally {
             setIsLoading(false);
@@ -95,7 +86,7 @@ function DenemeGame() {
         }
         return () => clearInterval(timerRef.current);
     }, [isLoading, questions, isFinished, duration]);
-    
+
     const handleAnswer = (answer: string | boolean) => {
         const newAnswers = [...answers];
         newAnswers[currentQuestionIndex] = answer;
@@ -110,7 +101,7 @@ function DenemeGame() {
             setIsFinished(true);
         }
     };
-    
+
     const handlePrev = () => {
         if (currentQuestionIndex > 0) {
             setCurrentQuestionIndex(currentQuestionIndex - 1);
@@ -141,57 +132,72 @@ function DenemeGame() {
             setIsSubmitting(false);
         }
     };
-    
+
     useEffect(() => { if (isFinished) handleSaveAndExit(); }, [isFinished]);
 
     const formatTime = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
-    if (isLoading) return <div className="h-[100dvh] bg-slate-950 flex items-center justify-center"><Loader2 className="h-10 w-10 animate-spin text-cyan-500" /></div>;
+    if (isLoading) return (
+        <div className="h-[100dvh] bg-[#f2f7ff] flex items-center justify-center">
+            <Loader2 className="h-10 w-10 animate-spin text-violet-500" />
+        </div>
+    );
+
+    if (error) return (
+        <div className="h-[100dvh] bg-[#f2f7ff] flex flex-col items-center justify-center p-6 text-center gap-4">
+            <p className="text-rose-600 font-bold">{error}</p>
+            <Button onClick={() => router.push('/student/deneme')} variant="outline" className="bg-white border-2 border-slate-200 rounded-2xl">Denemelere Dön</Button>
+        </div>
+    );
 
     const currentQuestion = questions[currentQuestionIndex];
     const isLastQuestion = currentQuestionIndex === questions.length - 1;
+    const progress = questions.length > 0 ? ((currentQuestionIndex + 1) / questions.length) * 100 : 0;
 
     return (
-        /* 100dvh kullanarak tam ekran yüksekliğini mobil araç çubuklarına göre ayarlar */
-        <div ref={mainContentRef} className="flex flex-col min-h-[100dvh] bg-slate-950 text-white overflow-x-hidden">
-            
+        <div ref={mainContentRef} className="flex flex-col min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 overflow-x-hidden">
             {/* ÜST HUD */}
-            <header className="sticky top-0 z-50 w-full bg-slate-900/95 backdrop-blur-md border-b border-white/10 px-3 sm:px-6 py-3 shrink-0">
-                <div className="max-w-4xl mx-auto flex justify-between items-center gap-2">
-                    <div className="min-w-0 flex-1">
-                        <p className="text-[10px] text-slate-400 font-black uppercase tracking-tighter">Soru {currentQuestionIndex + 1} / {questions.length}</p>
-                        <h2 className="text-xs sm:text-sm font-bold text-indigo-400 truncate uppercase">
-                            {searchParams.get('assignmentTitle') || 'Deneme'}
-                        </h2>
+            <header className="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-xl border-b border-slate-200/80 px-3.5 sm:px-6 py-3 shrink-0">
+                <div className="max-w-4xl mx-auto space-y-2.5">
+                    <div className="flex justify-between items-center gap-2">
+                        <div className="min-w-0 flex-1">
+                            <p className="text-[10px] text-slate-400 font-extrabold uppercase tracking-wider">Soru {currentQuestionIndex + 1} / {questions.length}</p>
+                            <h2 className="text-xs sm:text-sm font-black text-violet-700 truncate uppercase">
+                                {searchParams.get('assignmentTitle') || 'Deneme'}
+                            </h2>
+                        </div>
+                        <div className="flex items-center gap-2 shrink-0">
+                            {duration > 0 && (
+                                <div className={cn("px-2.5 py-1.5 rounded-xl border-2 font-mono text-xs font-black", timeLeft < 60 ? "bg-rose-50 border-rose-300 text-rose-600 animate-pulse" : "bg-sky-50 border-sky-200 text-sky-700")}>
+                                    <Timer className="inline h-3.5 w-3.5 mr-1" /> {formatTime(timeLeft)}
+                                </div>
+                            )}
+                            <FullscreenToggle elementRef={mainContentRef} className="h-9 w-9 bg-white border-slate-200 text-slate-600 hover:bg-slate-50" />
+                        </div>
                     </div>
-                    <div className="flex items-center gap-2 shrink-0">
-                        {duration > 0 && (
-                            <div className={cn("px-2.5 py-1 rounded-md border font-mono text-xs font-bold", timeLeft < 60 ? "bg-red-500/20 border-red-500 text-red-500 animate-pulse" : "bg-slate-950 border-white/10 text-cyan-400")}>
-                                <Timer className="inline h-3 w-3 mr-1" /> {formatTime(timeLeft)}
-                            </div>
-                        )}
-                        <FullscreenToggle elementRef={mainContentRef} className="h-10 w-10" />
+                    <div className="h-2 w-full bg-slate-100 rounded-full overflow-hidden border border-slate-200/80 p-[1px]">
+                        <div className="h-full bg-gradient-to-r from-violet-500 to-sky-500 rounded-full transition-all duration-300" style={{ width: `${progress}%` }} />
                     </div>
                 </div>
             </header>
 
-            {/* ANA İÇERİK - Flex-grow ile alanı doldurur */}
+            {/* ANA İÇERİK */}
             <main className="flex-grow mx-auto max-w-2xl w-full p-4 pt-5 sm:pt-6 flex flex-col justify-start">
-                <div className="bg-slate-900/40 border border-white/5 p-4 sm:p-5 rounded-2xl mb-5 sm:mb-6 shadow-inner">
-                    <p className="text-base md:text-xl font-medium leading-relaxed text-slate-100 break-words">{currentQuestion?.text}</p>
+                <div className="bg-white border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 p-4 sm:p-6 rounded-3xl mb-5 shadow-sm">
+                    <p className="text-base md:text-xl font-bold leading-relaxed text-slate-900 break-words">{currentQuestion?.text}</p>
                 </div>
 
-                <div className="grid gap-3 mb-8 sm:mb-10">
+                <div className="grid gap-2.5 mb-8">
                     {currentQuestion?.type === 'Doğru/Yanlış' ? (
                         ["Doğru", "Yanlış"].map((opt) => (
-                            <Button key={opt} onClick={() => handleAnswer(opt === 'Doğru')} className={cn("h-14 sm:h-16 text-base sm:text-lg rounded-xl border-2 transition-all font-bold", answers[currentQuestionIndex] === (opt === 'Doğru') ? "bg-indigo-600 border-indigo-400 text-white shadow-lg shadow-indigo-500/20" : "bg-slate-900/50 border-white/5 text-slate-400 hover:text-white")}>
+                            <Button key={opt} variant="outline" onClick={() => handleAnswer(opt === 'Doğru')} className={cn("h-14 sm:h-16 text-base sm:text-lg rounded-2xl border-2 border-b-[4px] transition-all font-extrabold", answers[currentQuestionIndex] === (opt === 'Doğru') ? "bg-violet-600 border-violet-700 border-b-violet-900 text-white hover:bg-violet-600 hover:text-white" : "bg-white border-slate-200 border-b-slate-300 text-slate-800 hover:bg-violet-50/60 hover:border-violet-300")}>
                                 {opt}
                             </Button>
                         ))
                     ) : (
                         currentQuestion?.options?.map((opt, i) => (
-                            <Button key={i} onClick={() => handleAnswer(opt)} className={cn("h-auto py-3.5 sm:py-4 px-4 sm:px-5 text-left justify-start rounded-xl border-2 transition-all whitespace-normal leading-tight min-w-0", answers[currentQuestionIndex] === opt ? "bg-indigo-600 border-indigo-400 text-white shadow-lg shadow-indigo-500/20" : "bg-slate-900/50 border-white/5 text-slate-400 hover:text-white")}>
-                                <span className={cn("w-7 h-7 rounded-md flex items-center justify-center shrink-0 mr-3 text-xs font-black", answers[currentQuestionIndex] === opt ? "bg-white text-indigo-600" : "bg-slate-800 text-slate-500")}>{['A','B','C','D','E'][i]}</span> 
+                            <Button key={i} variant="outline" onClick={() => handleAnswer(opt)} className={cn("h-auto py-3.5 sm:py-4 px-4 text-left justify-start rounded-2xl border-2 border-b-[4px] transition-all whitespace-normal leading-snug min-w-0 font-bold", answers[currentQuestionIndex] === opt ? "bg-violet-600 border-violet-700 border-b-violet-900 text-white hover:bg-violet-600 hover:text-white" : "bg-white border-slate-200 border-b-slate-300 text-slate-800 hover:bg-violet-50/60 hover:border-violet-300")}>
+                                <span className={cn("w-8 h-8 rounded-xl border-2 flex items-center justify-center shrink-0 mr-3 text-xs font-black", answers[currentQuestionIndex] === opt ? "bg-white text-violet-700 border-white" : "bg-slate-100 border-slate-200 text-slate-600")}>{['A', 'B', 'C', 'D', 'E'][i]}</span>
                                 <span className="text-sm md:text-base break-words min-w-0 flex-1">{opt}</span>
                             </Button>
                         ))
@@ -199,28 +205,27 @@ function DenemeGame() {
                 </div>
             </main>
 
-            {/* ALT NAVIGASYON - STICKY VE DVH UYUMLU */}
-            <footer className="sticky bottom-0 z-50 w-full bg-slate-900/98 backdrop-blur-xl border-t border-white/10 p-3 sm:p-4 pb-[max(1rem,env(safe-area-inset-bottom))] shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
-                {/* safe-area padding çakışmayı önler */}
-                <div className="mx-auto flex items-center justify-between gap-3 sm:gap-4 max-w-2xl">
-                    <Button 
-                        variant="ghost" 
-                        onClick={handlePrev} 
+            {/* ALT NAVİGASYON */}
+            <footer className="sticky bottom-0 z-50 w-full bg-white/95 backdrop-blur-xl border-t border-slate-200 p-3 sm:p-4 pb-[max(1rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(15,23,42,0.06)]">
+                <div className="mx-auto flex items-center justify-between gap-3 max-w-2xl">
+                    <Button
+                        variant="outline"
+                        onClick={handlePrev}
                         disabled={currentQuestionIndex === 0}
-                        className="text-slate-400 hover:text-white h-12 px-3 sm:px-4 rounded-xl shrink-0"
+                        className="bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 h-12 px-3 sm:px-4 rounded-2xl shrink-0 font-extrabold"
                     >
                         <ArrowLeft className="h-5 w-5 mr-1" />
-                        <span className="text-sm font-bold">Geri</span>
+                        <span className="text-sm">Geri</span>
                     </Button>
 
-                    <Button 
+                    <Button
                         onClick={handleNext}
-                        disabled={answers[currentQuestionIndex] === null}
+                        disabled={answers[currentQuestionIndex] === null || isSubmitting}
                         className={cn(
-                            "flex-1 h-12 sm:h-14 font-black text-sm sm:text-base rounded-xl transition-all shadow-xl active:scale-95",
-                            isLastQuestion 
-                                ? "bg-emerald-600 hover:bg-emerald-500 text-white shadow-emerald-500/20" 
-                                : "bg-white text-slate-950 hover:bg-indigo-50 shadow-white/10"
+                            "flex-1 h-12 sm:h-14 font-black text-sm sm:text-base rounded-2xl border-b-[4px] transition-all active:translate-y-[1px] text-white",
+                            isLastQuestion
+                                ? "bg-emerald-500 hover:bg-emerald-600 border-emerald-700"
+                                : "bg-gradient-to-r from-violet-500 to-purple-600 hover:brightness-105 border-purple-800"
                         )}
                     >
                         {isLastQuestion ? (
@@ -231,24 +236,13 @@ function DenemeGame() {
                     </Button>
                 </div>
             </footer>
-
-            <style jsx>{`
-                /* Mobil alt menü (home bar) için güvenli alan ayarı */
-                .pb-safe {
-                    padding-bottom: calc(env(safe-area-inset-bottom, 16px) + 12px);
-                }
-                /* Sayfa kaydırma sırasında adres çubuğu değişse bile butonları yerinde tutar */
-                main {
-                    min-height: calc(100dvh - 140px);
-                }
-            `}</style>
         </div>
     );
 }
 
 export default function DenemeOyunPage() {
     return (
-        <Suspense fallback={<div className="h-[100dvh] bg-slate-950 flex items-center justify-center"><Loader2 className="h-10 w-10 animate-spin text-cyan-500" /></div>}>
+        <Suspense fallback={<div className="h-[100dvh] bg-[#f2f7ff] flex items-center justify-center"><Loader2 className="h-10 w-10 animate-spin text-violet-500" /></div>}>
             <DenemeGame />
         </Suspense>
     )
