@@ -120,8 +120,8 @@ const WordList = ({
     // İlk sütunda 10 kavrama kadar dikeyde ekrana sığacak, okunaklı ve hafif büyük boyut
     const dynamicStyle = {
         fontSize: isDense
-            ? `clamp(0.9rem, min(calc(${fontSize} * 0.9rem), 2.0dvh), 1.38rem)`
-            : `clamp(1.0rem, min(calc(${fontSize} * 1.0rem), 2.3dvh), 1.5rem)`,
+            ? `clamp(1.0rem, min(calc(${fontSize} * 1.0rem), 2.2dvh), 1.52rem)`
+            : `clamp(1.1rem, min(calc(${fontSize} * 1.1rem), 2.5dvh), 1.65rem)`,
         lineHeight: '1.2'
     };
 
@@ -327,7 +327,7 @@ const WordList = ({
                                 return (
                                     <div 
                                         key={word} 
-                                        style={{ fontSize: `clamp(0.92rem, calc(${fontSize} * 0.96rem), 1.35rem)` }}
+                                        style={{ fontSize: `clamp(1.02rem, calc(${fontSize} * 1.06rem), 1.5rem)` }}
                                         className={cn(
                                             "transition-all duration-300 font-black px-2 py-2.5 min-h-[40px] flex items-center justify-center rounded-xl border-2 text-center truncate uppercase shadow-xs",
                                             isFound 
