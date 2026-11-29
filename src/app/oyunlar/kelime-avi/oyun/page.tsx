@@ -117,12 +117,14 @@ const WordList = ({
     const hasSecondColumn = secondColumnWords.length > 0;
     const isDense = words.length >= 8;
 
-    // Font büyütme tuşuna göre ölçeklenir; akıllı tahta için büyük başlangıç
+    // Font büyütme tuşuna göre ölçeklenir; kelimeler kesilmez
     const dynamicStyle = {
         fontSize: isDense
-            ? `clamp(1.1rem, calc(${fontSize} * 1.18rem), 3.5rem)`
-            : `clamp(1.25rem, calc(${fontSize} * 1.35rem), 3.5rem)`,
-        lineHeight: '1.2'
+            ? `clamp(0.95rem, calc(${fontSize} * 1.0rem), 2.8rem)`
+            : `clamp(1.05rem, calc(${fontSize} * 1.1rem), 2.8rem)`,
+        lineHeight: '1.25',
+        wordBreak: 'break-word' as const,
+        overflowWrap: 'break-word' as const,
     };
 
     const renderWordPill = (word: string) => {
@@ -133,14 +135,14 @@ const WordList = ({
                 style={dynamicStyle}
                 title={word.toLocaleUpperCase('tr-TR')}
                 className={cn(
-                    "transition-all duration-300 font-black rounded-lg xl:rounded-xl border flex items-center justify-between uppercase tracking-tight shadow-sm select-none min-w-0",
+                    "transition-all duration-300 font-black rounded-lg xl:rounded-xl border flex items-center gap-1.5 justify-between uppercase tracking-tight shadow-sm select-none min-w-0 w-full",
                     isDense ? "px-2 py-1.5" : "px-2.5 py-2",
                     isFound 
                         ? "bg-emerald-500/25 border-emerald-500/50 text-emerald-400 line-through opacity-75 shadow-inner" 
                         : cn(theme.themePillIdle, "hover:scale-[1.02] border-white/20")
                 )}
             >
-                <span className="truncate pr-1">{word.toLocaleUpperCase('tr-TR')}</span>
+                <span className="break-words leading-tight flex-1 min-w-0">{word.toLocaleUpperCase('tr-TR')}</span>
                 {isFound && (
                     <span className="bg-emerald-500 text-white rounded-full w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-[10px] xl:text-xs font-black flex-shrink-0 shadow-xs">
                         ✓
@@ -327,7 +329,7 @@ const WordList = ({
                                 return (
                                     <div 
                                         key={word} 
-                                        style={{ fontSize: `clamp(1.1rem, calc(${fontSize} * 1.15rem), 3.5rem)` }}
+                                        style={{ fontSize: `clamp(0.95rem, calc(${fontSize} * 1.0rem), 2.8rem)` }}
                                         className={cn(
                                             "transition-all duration-300 font-black px-2 py-2.5 min-h-[40px] flex items-center justify-center rounded-xl border-2 text-center truncate uppercase shadow-xs",
                                             isFound 
