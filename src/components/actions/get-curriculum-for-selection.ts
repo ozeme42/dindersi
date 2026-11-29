@@ -19,9 +19,41 @@ export type ClassGroup = {
 
 // In-memory cache for manifest.json with mtime tracking (0ms latency, instant updates on file changes)
 let CACHED_MANIFEST: { mtime: number; data: any } | null = null;
+const LIVE_FLAGS_TTL_MS = 20_000;
+let LIVE_FLAGS_CACHE: {
+    fetchedAt: number;
+    yazTopicIds: Set<string>;
+    ozetTopicIds: Set<string>;
+    flowTopicIds: Set<string>;
+} | null = null;
 
 export async function clearCurriculumSelectionCache() {
     CACHED_MANIFEST = null;
+    LIVE_FLAGS_CACHE = null;
+}
+
+async function getLiveContentFlags(forceRefresh: boolean = false) {
+    if (!forceRefresh && LIVE_FLAGS_CACHE && (Date.now() - LIVE_FLAGS_CACHE.fetchedAt) < LIVE_FLAGS_TTL_MS) {
+        return LIVE_FLAGS_CACHE;
+    }
+    const yazTopicIds = new Set<string>();
+    const ozetTopicIds = new Set<string>();
+    const flowTopicIds = new Set<string>();
+    try {
+        const adminDb = getAdminDb();
+        const [yazSnap, ozetSnap, flowSnap] = await Promise.all([
+            adminDb.collectionGroup('topics').where('hasYazilacaklarContent', '==', true).select().get().catch(() => null),
+            adminDb.collectionGroup('topics').where('hasOzetContent', '==', true).select().get().catch(() => null),
+            adminDb.collectionGroup('topics').where('hasFlowContent', '==', true).select().get().catch(() => null),
+        ]);
+        yazSnap?.docs.forEach(d => yazTopicIds.add(d.id));
+        ozetSnap?.docs.forEach(d => ozetTopicIds.add(d.id));
+        flowSnap?.docs.forEach(d => flowTopicIds.add(d.id));
+    } catch {
+        // Fallback silently when Firebase Admin is unavailable locally
+    }
+    LIVE_FLAGS_CACHE = { fetchedAt: Date.now(), yazTopicIds, ozetTopicIds, flowTopicIds };
+    return LIVE_FLAGS_CACHE;
 }
 
 async function getLoadedManifest(forceRefresh: boolean = false): Promise<any | null> {
@@ -59,6 +91,26 @@ export async function getCurriculumForSelection(
         const manifest = await getLoadedManifest(forceRefresh);
         if (manifest && manifest.classGroups && (isStatic || isStatic === undefined)) {
             let classGroups: ClassGroup[] = JSON.parse(JSON.stringify(manifest.classGroups));
+            const liveFlags = await getLiveContentFlags(forceRefresh);
+
+            // Canlı Firestore bayraklarını manifest üzerine bindir
+            if (liveFlags.yazTopicIds.size > 0 || liveFlags.ozetTopicIds.size > 0 || liveFlags.flowTopicIds.size > 0) {
+                classGroups = classGroups.map(group => ({
+                    ...group,
+                    courses: (group.courses || []).map(course => ({
+                        ...course,
+                        units: (course.units || []).map(unit => ({
+                            ...unit,
+                            topics: (unit.topics || []).map((topic: any) => ({
+                                ...topic,
+                                hasYazilacaklarContent: topic.hasYazilacaklarContent || liveFlags.yazTopicIds.has(topic.id),
+                                hasOzetContent: topic.hasOzetContent || liveFlags.ozetTopicIds.has(topic.id),
+                                hasFlowContent: topic.hasFlowContent || liveFlags.flowTopicIds.has(topic.id),
+                            }))
+                        }))
+                    }))
+                }));
+            }
 
             // Veri tipine göre konuları ve üniteleri filtrele
             if (dataType === 'ozetler' || dataType === 'yazilacaklar') {

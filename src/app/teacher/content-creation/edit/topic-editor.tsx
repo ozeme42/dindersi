@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { updateTopicContent } from './actions';
+import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
 import { setCachedSteps } from '@/lib/lesson-cache';
 import { generateCustomPromptStep } from '@/ai/flows/generate-custom-prompt-step';
 import Link from 'next/link';
@@ -1297,25 +1298,47 @@ export function TopicEditor({
             return;
         }
 
-        // 1. ÖNCELİK: Statik /curriculum/yazilacaklar/${topicId}.json (Kavram & Notlar Stüdyosu'nun ana kayıt dosyası)
+        // 1. ÖNCELİK: Canlı Firestore + Statik zaman damgalı Kavram & Notlar Stüdyosu verisi
         try {
-            const res = await fetch(`/curriculum/yazilacaklar/${topicId}.json?v=${Date.now()}`);
-            if (res.ok) {
-                const data = await res.json();
-                if (Array.isArray(data?.notes) && data.notes.length > 0) {
-                    notesList = data.notes.filter(Boolean);
-                }
-                if (Array.isArray(data?.conceptDefinitions) && data.conceptDefinitions.length > 0) {
-                    definitionsList = data.conceptDefinitions
-                        .filter((item: any) => item && (item.concept || item.term) && (item.definition || item.meaning))
-                        .map((item: any) => ({
-                            concept: String(item.concept || item.term).trim(),
-                            definition: String(item.definition || item.meaning).trim()
-                        }));
-                }
+            const liveStudio = await getLiveTopicYazilacaklarAction({
+                courseId: courseId || undefined,
+                unitId: unitId || undefined,
+                topicId
+            });
+            if (liveStudio.success && (liveStudio.notes.length > 0 || liveStudio.conceptDefinitions.length > 0)) {
+                notesList = liveStudio.notes.filter(Boolean);
+                definitionsList = liveStudio.conceptDefinitions
+                    .filter((item) => item && item.concept && item.definition)
+                    .map((item) => ({
+                        concept: item.concept.trim(),
+                        definition: item.definition.trim()
+                    }));
             }
         } catch (err) {
-            console.warn("Statik yazilacaklar dosyası okunamadı:", err);
+            console.warn("Canlı Stüdyo verisi okunamadı:", err);
+        }
+
+        // 2. ÖNCELİK: Statik /curriculum/yazilacaklar/${topicId}.json (yalnızca canlı/birleşik veri boşsa)
+        if (notesList.length === 0 && definitionsList.length === 0) {
+            try {
+                const res = await fetch(`/curriculum/yazilacaklar/${topicId}.json?v=${Date.now()}`);
+                if (res.ok) {
+                    const data = await res.json();
+                    if (Array.isArray(data?.notes) && data.notes.length > 0) {
+                        notesList = data.notes.filter(Boolean);
+                    }
+                    if (Array.isArray(data?.conceptDefinitions) && data.conceptDefinitions.length > 0) {
+                        definitionsList = data.conceptDefinitions
+                            .filter((item: any) => item && (item.concept || item.term) && (item.definition || item.meaning))
+                            .map((item: any) => ({
+                                concept: String(item.concept || item.term).trim(),
+                                definition: String(item.definition || item.meaning).trim()
+                            }));
+                    }
+                }
+            } catch (err) {
+                console.warn("Statik yazilacaklar dosyası okunamadı:", err);
+            }
         }
 
         // 2. ÖNCELİK: Firestore writingContent (courses/.../topics/${topicId})

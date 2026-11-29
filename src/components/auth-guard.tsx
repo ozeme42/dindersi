@@ -41,6 +41,12 @@ export function AuthGuard({ children, role }: AuthGuardProps) {
       return;
     }
 
+    if (user.role === "pending") {
+      auth.signOut();
+      router.push("/login");
+      return;
+    }
+
     const requiredRoles = (Array.isArray(role) ? role : [role]) as string[];
 
     // If the user's role does not match the required roles for this page,

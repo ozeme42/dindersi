@@ -13,7 +13,7 @@ import { useToast } from '@/hooks/use-toast';
 import {
   Loader2, ArrowLeft, Mail, GraduationCap,
   Edit, KeySquare, LogOut, Save, Shield, Star,
-  Lock, ShieldCheck, School as SchoolIcon, PlusCircle
+  Lock, ShieldCheck, School as SchoolIcon, PlusCircle, AtSign
 } from 'lucide-react';
 import { UserAvatar } from '@/components/user-avatar';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -386,7 +386,13 @@ function ProfilePage() {
                                                  <Edit className="h-4 w-4" />
                                              </Button>
                                          </div>
-                                         <p className="text-xs sm:text-sm text-slate-500 flex items-center justify-center gap-1.5 mt-1.5 font-semibold break-all px-2">
+                                         {user.username && (
+                                             <p className="text-xs sm:text-sm text-sky-600 flex items-center justify-center gap-1 mt-1 font-extrabold">
+                                                 <AtSign className="h-3.5 w-3.5 shrink-0" />
+                                                 <span>{user.username}</span>
+                                             </p>
+                                         )}
+                                         <p className="text-xs sm:text-sm text-slate-500 flex items-center justify-center gap-1.5 mt-1 font-semibold break-all px-2">
                                              <Mail className="h-3.5 w-3.5 text-slate-400 shrink-0"/> <span>{user.email}</span>
                                          </p>
                                      </div>
@@ -417,6 +423,12 @@ function ProfilePage() {
                              </CardTitle>
                          </CardHeader>
                          <CardContent className="pt-4 space-y-3">
+                             {user.username && (
+                                 <div className="flex items-center justify-between p-3.5 rounded-2xl bg-sky-50/70 border border-sky-200 gap-2">
+                                     <span className="text-xs font-bold text-sky-800 shrink-0">Kullanıcı Adı</span>
+                                     <span className="text-sm font-black text-sky-700 truncate">@{user.username}</span>
+                                 </div>
+                             )}
                              <div className="flex items-center justify-between p-3.5 rounded-2xl bg-slate-50 border border-slate-200/80">
                                  <span className="text-xs font-bold text-slate-500">Üyelik Tipi</span>
                                  <Badge variant="secondary" className="bg-emerald-100 border border-emerald-200 text-emerald-800 font-extrabold uppercase text-[10px]">

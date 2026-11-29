@@ -7,6 +7,7 @@ export type { GetQuizOutput };
 import path from 'path';
 import fs from 'fs/promises';
 import { db } from "@/lib/firebase"; 
+import { getAdminDb } from "@/lib/firebase-admin";
 import { collection, doc, getDoc, query, where, getDocs, limit as firestoreLimit, Query, and, collectionGroup } from "firebase/firestore";
 import { normalizeTr, isDefinitionValidAndClean } from "./quiz-validation";
 import { normalizeConcept } from "./concept-utils";
@@ -198,17 +199,36 @@ export async function getQuestionsFromBank(params: GetQuizInput): Promise<GetQui
     }
 }
 
-// Global module-level in-memory caches for ultra-fast response times (0ms on warm reads)
+// Global module-level in-memory caches for fast response times (short TTL on topic cache for live parity)
 const STATIC_FILE_CACHE = new Map<string, any[]>();
 const STATIC_TOPIC_CACHE = new Map<string, (ActivityItem | Question)[]>();
+const STATIC_TOPIC_TIMESTAMPS = new Map<string, number>();
+const STATIC_TOPIC_TTL_MS = 20_000;
 let CACHED_MANIFEST: any = null;
 
 export async function clearStaticGameCache() {
     STATIC_FILE_CACHE.clear();
     STATIC_TOPIC_CACHE.clear();
+    STATIC_TOPIC_TIMESTAMPS.clear();
     CACHED_MANIFEST = null;
     MEMORY_CACHE.clear();
 }
+
+const getStaticTopicCached = (key: string): (ActivityItem | Question)[] | null => {
+    if (!STATIC_TOPIC_CACHE.has(key)) return null;
+    const ts = STATIC_TOPIC_TIMESTAMPS.get(key) || 0;
+    if (Date.now() - ts > STATIC_TOPIC_TTL_MS) {
+        STATIC_TOPIC_CACHE.delete(key);
+        STATIC_TOPIC_TIMESTAMPS.delete(key);
+        return null;
+    }
+    return STATIC_TOPIC_CACHE.get(key) || null;
+};
+
+const setStaticTopicCached = (key: string, items: (ActivityItem | Question)[]) => {
+    STATIC_TOPIC_CACHE.set(key, items);
+    STATIC_TOPIC_TIMESTAMPS.set(key, Date.now());
+};
 
 const readJsonFile = async (filePath: string): Promise<any | null> => {
     if (STATIC_FILE_CACHE.has(filePath)) {
@@ -234,9 +254,65 @@ const getFileMtimeMs = async (filePath: string): Promise<number | null> => {
     }
 };
 
+const parseStudioIsoMs = (val: unknown): number => {
+    if (!val || typeof val !== 'string') return 0;
+    const ms = Date.parse(val);
+    return Number.isFinite(ms) ? ms : 0;
+};
+
+async function resolveTopicPathFromManifest(topicIdToFetch: string): Promise<{ courseId: string; unitId: string } | null> {
+    const manifest = await getManifestCached();
+    if (!manifest?.classGroups) return null;
+    for (const cg of manifest.classGroups) {
+        for (const c of cg.courses || []) {
+            for (const u of c.units || []) {
+                for (const t of u.topics || []) {
+                    if (t.id === topicIdToFetch) {
+                        return { courseId: c.id, unitId: u.id };
+                    }
+                }
+            }
+        }
+    }
+    return null;
+}
+
+async function fetchLiveTopicDoc(
+    topicIdToFetch: string,
+    resolvedCourseId: string,
+    resolvedUnitId: string
+): Promise<any | null> {
+    try {
+        const adminDb = getAdminDb();
+        if (resolvedCourseId && resolvedUnitId) {
+            const snap = await adminDb
+                .collection('courses').doc(resolvedCourseId)
+                .collection('units').doc(resolvedUnitId)
+                .collection('topics').doc(topicIdToFetch)
+                .get();
+            if (snap.exists) return snap.data();
+        }
+        const rootSnap = await adminDb.collection('topics').doc(topicIdToFetch).get();
+        if (rootSnap.exists) return rootSnap.data();
+    } catch {
+        // Fallback to client SDK below
+    }
+    try {
+        if (resolvedCourseId && resolvedUnitId) {
+            const cSnap = await getDoc(doc(db, 'courses', resolvedCourseId, 'units', resolvedUnitId, 'topics', topicIdToFetch));
+            if (cSnap.exists()) return cSnap.data();
+        }
+        const rSnap = await getDoc(doc(db, 'topics', topicIdToFetch));
+        if (rSnap.exists()) return rSnap.data();
+    } catch {
+        // Ignore read error
+    }
+    return null;
+}
+
 /**
  * Loads ONLY registered "Kavram & Notlar Stüdyosu" data (concepts, conceptDefinitions, activitySentences)
- * for a single topicId. Never reads presentation flows/steps or raw sourceTexts.
+ * for a single topicId. Prioritizes newer live Firestore writingContent over baked static JSONs.
  */
 async function readStudioItemsForTopic(
     topicIdToFetch: string,
@@ -246,12 +322,23 @@ async function readStudioItemsForTopic(
     const activityItemsPath = path.join(process.cwd(), 'public', 'curriculum', 'activityItems', `${topicIdToFetch}.json`);
     const yazilacaklarPath = path.join(process.cwd(), 'public', 'curriculum', 'yazilacaklar', `${topicIdToFetch}.json`);
 
-    const [actRaw, actItemsRaw, yazRaw, actMtime, yazMtime] = await Promise.all([
+    let resolvedCourseId = (context?.courseId && context.courseId !== 'all' && context.courseId !== 'preview-course') ? context.courseId : '';
+    let resolvedUnitId = (context?.unitId && context.unitId !== 'all' && context.unitId !== 'preview-unit') ? context.unitId : '';
+    if (!resolvedCourseId || !resolvedUnitId) {
+        const loc = await resolveTopicPathFromManifest(topicIdToFetch);
+        if (loc) {
+            if (!resolvedCourseId) resolvedCourseId = loc.courseId;
+            if (!resolvedUnitId) resolvedUnitId = loc.unitId;
+        }
+    }
+
+    const [actRaw, actItemsRaw, yazRaw, actMtime, yazMtime, liveTopicData] = await Promise.all([
         readJsonFile(activityPath),
         readJsonFile(activityItemsPath),
         readJsonFile(yazilacaklarPath),
         getFileMtimeMs(activityPath),
         getFileMtimeMs(yazilacaklarPath),
+        fetchLiveTopicDoc(topicIdToFetch, resolvedCourseId, resolvedUnitId),
     ]);
 
     const activityData: any[] = (Array.isArray(actRaw) && actRaw.length > 0)
@@ -267,6 +354,34 @@ async function readStudioItemsForTopic(
             }))
             .filter((cd: { concept: string; definition: string }) => !!cd.concept)
         : [];
+    const yazConcepts: string[] = Array.isArray(yazObj?.concepts)
+        ? yazObj.concepts.map((c: any) => String(typeof c === 'string' ? c : (c?.text || c?.term || '')).trim()).filter(Boolean)
+        : [];
+    const yazSentences: string[] = Array.isArray(yazObj?.activitySentences)
+        ? yazObj.activitySentences.map((s: any) => String(typeof s === 'string' ? s : (s?.text || '')).trim()).filter(Boolean)
+        : [];
+
+    const liveWc = liveTopicData?.writingContent || {};
+    const liveDefs: { concept: string; definition: string }[] = Array.isArray(liveWc?.conceptDefinitions)
+        ? liveWc.conceptDefinitions
+            .map((cd: any) => ({
+                concept: String(cd?.concept || cd?.term || '').trim(),
+                definition: String(cd?.definition || '').trim(),
+            }))
+            .filter((cd: { concept: string; definition: string }) => !!cd.concept)
+        : [];
+    const liveConcepts: string[] = Array.isArray(liveWc?.concepts)
+        ? liveWc.concepts.map((c: any) => String(typeof c === 'string' ? c : (c?.text || c?.term || '')).trim()).filter(Boolean)
+        : [];
+    const liveSentences: string[] = Array.isArray(liveWc?.activitySentences)
+        ? liveWc.activitySentences.map((s: any) => String(typeof s === 'string' ? s : (s?.text || '')).trim()).filter(Boolean)
+        : [];
+
+    const liveUpdatedAtMs = parseStudioIsoMs(liveWc?.updatedAt) || parseStudioIsoMs(liveTopicData?.updatedAt);
+    const staticUpdatedAtMs = parseStudioIsoMs(yazObj?.updatedAt);
+    const liveHasData = liveDefs.length > 0 || liveConcepts.length > 0 || liveSentences.length > 0;
+    const staticHasData = yazDefs.length > 0 || yazConcepts.length > 0 || yazSentences.length > 0 || activityData.length > 0;
+    const preferLive = liveHasData && (!staticHasData || liveUpdatedAtMs > staticUpdatedAtMs);
 
     const hasValidYazDefs = yazDefs.some(cd => cd.concept && cd.definition);
     const preferYazOverOlderActConcepts = Boolean(
@@ -311,75 +426,86 @@ async function readStudioItemsForTopic(
         }
     };
 
-    // 1. Öncelik: public/curriculum/yazilacaklar/${topicId}.json (Kavram & Notlar Stüdyosu tanım listesi)
-    for (const cd of yazDefs) {
-        registerDefinition(cd.concept, cd.definition);
-    }
-
-    // 2. public/curriculum/activities/${topicId}.json (Sadece concept, definition, sentence tipleri)
-    for (const item of activityData) {
-        if (!item || typeof item !== 'object') continue;
-        if (item.type === 'sentence') {
-            const txt = String(item.content?.text || '').trim();
-            if (txt) sentencesSet.add(txt);
-            continue;
-        }
-        if (preferYazOverOlderActConcepts) {
-            continue;
-        }
-        if (item.type === 'concept') {
-            const term = String(item.content?.text || item.content?.term || '').trim();
-            if (term) registerConcept(term);
-        } else if (item.type === 'definition') {
-            const term = String(item.content?.term || item.content?.concept || '').trim();
-            const def = String(item.content?.definition || item.content?.meaning || '').trim();
-            if (term) registerDefinition(term, def);
-        }
-    }
-
-    // 3. Yerel dosyalarda kayıtlı Stüdyo verisi yoksa Firestore'daki kayıtlı activityItems ve writingContent'ten çek
-    if (conceptMap.size === 0 && defMap.size === 0 && sentencesSet.size === 0) {
+    const loadFirestoreActivityItems = async (includeConceptsAndDefs: boolean) => {
         try {
-            const qAct = query(collection(db, "activityItems"), where("topicId", "==", topicIdToFetch));
-            const snapAct = await getDocs(qAct);
-            snapAct.docs.forEach(d => {
-                const item = d.data() as any;
-                if (item.type === 'concept') {
+            let docsData: any[] = [];
+            try {
+                const adminDb = getAdminDb();
+                const snapAdmin = await adminDb.collection('activityItems').where('topicId', '==', topicIdToFetch).get();
+                docsData = snapAdmin.docs.map(d => d.data());
+            } catch {
+                const qAct = query(collection(db, "activityItems"), where("topicId", "==", topicIdToFetch));
+                const snapAct = await getDocs(qAct);
+                docsData = snapAct.docs.map(d => d.data());
+            }
+            docsData.forEach(item => {
+                if (item?.type === 'sentence') {
+                    const txt = String(item.content?.text || '').trim();
+                    if (txt) sentencesSet.add(txt);
+                } else if (includeConceptsAndDefs && item?.type === 'concept') {
                     const term = String(item.content?.text || item.content?.term || '').trim();
                     if (term) registerConcept(term);
-                } else if (item.type === 'definition') {
+                } else if (includeConceptsAndDefs && item?.type === 'definition') {
                     const term = String(item.content?.term || item.content?.concept || '').trim();
                     const def = String(item.content?.definition || item.content?.meaning || '').trim();
                     if (term) registerDefinition(term, def);
-                } else if (item.type === 'sentence') {
-                    const txt = String(item.content?.text || '').trim();
-                    if (txt) sentencesSet.add(txt);
                 }
             });
         } catch (err) {
-            console.warn(`Firestore activityItems fallback warning for ${topicIdToFetch}:`, err);
+            console.warn(`Firestore activityItems warning for ${topicIdToFetch}:`, err);
+        }
+    };
+
+    if (preferLive) {
+        // 1. Öncelik: Canlı Firestore writingContent daha güncel
+        for (const cd of liveDefs) {
+            registerDefinition(cd.concept, cd.definition);
+        }
+        for (const c of liveConcepts) {
+            registerConcept(c);
+        }
+        for (const s of liveSentences) {
+            sentencesSet.add(s);
+        }
+        if (sentencesSet.size === 0 || (conceptMap.size === 0 && defMap.size === 0)) {
+            await loadFirestoreActivityItems(conceptMap.size === 0 && defMap.size === 0);
+        }
+    } else {
+        // 1. Statik public/curriculum/yazilacaklar/${topicId}.json
+        for (const cd of yazDefs) {
+            registerDefinition(cd.concept, cd.definition);
+        }
+        for (const c of yazConcepts) {
+            registerConcept(c);
+        }
+        for (const s of yazSentences) {
+            sentencesSet.add(s);
         }
 
-        try {
-            let topicSnap = null;
-            if (context?.courseId && context?.unitId && context.unitId !== 'all' && context.courseId !== 'all') {
-                topicSnap = await getDoc(doc(db, 'courses', context.courseId, 'units', context.unitId, 'topics', topicIdToFetch));
+        // 2. Statik public/curriculum/activities/${topicId}.json (concept, definition, sentence)
+        for (const item of activityData) {
+            if (!item || typeof item !== 'object') continue;
+            if (item.type === 'sentence') {
+                const txt = String(item.content?.text || '').trim();
+                if (txt) sentencesSet.add(txt);
+                continue;
             }
-            if (!topicSnap || !topicSnap.exists()) {
-                topicSnap = await getDoc(doc(db, 'topics', topicIdToFetch));
+            if (preferYazOverOlderActConcepts) {
+                continue;
             }
-            if (topicSnap && topicSnap.exists()) {
-                const tData = topicSnap.data() as any;
-                if (Array.isArray(tData?.writingContent?.conceptDefinitions)) {
-                    for (const cd of tData.writingContent.conceptDefinitions) {
-                        const term = String(cd?.concept || cd?.term || '').trim();
-                        const def = String(cd?.definition || '').trim();
-                        if (term) registerDefinition(term, def);
-                    }
-                }
+            if (item.type === 'concept') {
+                const term = String(item.content?.text || item.content?.term || '').trim();
+                if (term) registerConcept(term);
+            } else if (item.type === 'definition') {
+                const term = String(item.content?.term || item.content?.concept || '').trim();
+                const def = String(item.content?.definition || item.content?.meaning || '').trim();
+                if (term) registerDefinition(term, def);
             }
-        } catch (err) {
-            console.warn(`Firestore writingContent fallback warning for ${topicIdToFetch}:`, err);
+        }
+
+        // 3. Yerel dosyalarda kayıtlı Stüdyo verisi yoksa Firestore activityItems'tan çek
+        if (conceptMap.size === 0 && defMap.size === 0 && sentencesSet.size === 0) {
+            await loadFirestoreActivityItems(true);
         }
     }
 

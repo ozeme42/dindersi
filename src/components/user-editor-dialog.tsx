@@ -22,10 +22,17 @@ import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Loader2, PlusCircle } from "lucide-react";
 import { useAuth } from "@/context/auth-context";
+import { normalizeUsernameInput } from "@/lib/utils";
+
+const USERNAME_REGEX = /^[a-z0-9_.-]{3,30}$/;
 
 const UserEditorSchema = z.object({
   uid: z.string().optional(),
   displayName: z.string().min(3, "Ad Soyad en az 3 karakter olmalıdır."),
+  username: z.string().optional().refine((val) => {
+    if (!val || !val.trim()) return true;
+    return USERNAME_REGEX.test(normalizeUsernameInput(val));
+  }, "Kullanıcı adı 3-30 karakter olmalı ve yalnızca küçük harf, rakam, nokta, tire veya alt çizgi içermelidir."),
   email: z.string().optional(),
   role: z.enum(['student', 'teacher', 'superadmin', 'guest', 'pending']),
   password: z.string().optional(),
@@ -66,6 +73,7 @@ export function UserEditorDialog({ isOpen, onOpenChange, user, onSave, isSaving,
         resolver: zodResolver(UserEditorSchema),
         defaultValues: {
             displayName: '',
+            username: '',
             role: 'student',
             classId: null,
             branch: null,
@@ -92,6 +100,7 @@ export function UserEditorDialog({ isOpen, onOpenChange, user, onSave, isSaving,
                 reset({
                     uid: user.uid,
                     displayName: user.displayName || '',
+                    username: user.username || '',
                     email: user.email || '',
                     role: user.role || 'student',
                     classId: userClass?.id || null,
@@ -103,7 +112,7 @@ export function UserEditorDialog({ isOpen, onOpenChange, user, onSave, isSaving,
                 });
             } else {
                 reset({
-                    displayName: '', email: '', role: 'student', classId: null, branch: null, score: 0, password: '', schoolId: null, newSchoolName: '',
+                    displayName: '', username: '', email: '', role: 'student', classId: null, branch: null, score: 0, password: '', schoolId: null, newSchoolName: '',
                 });
             }
         }
@@ -126,6 +135,19 @@ export function UserEditorDialog({ isOpen, onOpenChange, user, onSave, isSaving,
                             <Label htmlFor="displayName">Ad Soyad</Label>
                             <Input id="displayName" {...register("displayName")} />
                             {errors.displayName && <p className="text-sm text-destructive mt-1">{errors.displayName.message}</p>}
+                        </div>
+
+                        <div>
+                            <Label htmlFor="username">Kullanıcı Adı</Label>
+                            <Input
+                                id="username"
+                                autoCapitalize="none"
+                                autoCorrect="off"
+                                spellCheck={false}
+                                placeholder="Örn: ahmet123 (boşsa otomatik oluşturulur)"
+                                {...register("username")}
+                            />
+                            {errors.username && <p className="text-sm text-destructive mt-1">{errors.username.message}</p>}
                         </div>
 
                         {currentUser?.role === 'superadmin' && (

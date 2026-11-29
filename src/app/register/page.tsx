@@ -6,15 +6,14 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Loader2, Info, Gamepad2, User, Lock, ArrowLeft, LogIn, UserPlus, Mail, AtSign, ShieldAlert, AlertTriangle } from 'lucide-react';
-import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { createUserWithEmailAndPassword } from 'firebase/auth';
+import { createUserWithEmailAndPassword, signOut } from 'firebase/auth';
 import { auth, db } from '@/lib/firebase';
 import { collection, query, where, getDocs, doc, setDoc, addDoc, serverTimestamp, orderBy } from 'firebase/firestore';
 import type { UserProfile, SchoolClass, School } from '@/lib/types';
-import { normalizeNameToEmailLocalPart } from '@/lib/utils';
+import { cn, normalizeUsernameInput } from '@/lib/utils';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { getLeaderboardSettings } from '@/app/leaderboard/actions';
 import { PlusCircle } from 'lucide-react';
@@ -103,9 +102,9 @@ export default function RegisterPage() {
     setIsSubmitting(true);
 
     const formData = new FormData(e.currentTarget);
-    const displayName = (formData.get('display-name') as string).trim();
-    const rawUsername = (formData.get('username') as string).trim().toLowerCase();
-    const email = (formData.get('email') as string).trim().toLowerCase();
+    const displayName = ((formData.get('display-name') as string) || '').trim();
+    const rawUsername = normalizeUsernameInput((formData.get('username') as string) || '');
+    const email = ((formData.get('email') as string) || '').trim().toLowerCase();
     const password = formData.get('password') as string;
     
     if (!displayName || !rawUsername || !email || !password || !selectedClassId || !selectedBranch || (!selectedSchoolId && !newSchoolName)) {
@@ -182,7 +181,11 @@ export default function RegisterPage() {
         if (selectedSchoolId === 'new') {
             finalSchoolName = newSchoolName.trim().split(' ').map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase()).join(' ');
             if (finalSchoolName && !schools.some(s => s.name.toLowerCase() === finalSchoolName.toLowerCase())) {
-                 await addDoc(collection(db, "schools"), { name: finalSchoolName });
+                 try {
+                     await addDoc(collection(db, "schools"), { name: finalSchoolName });
+                 } catch {
+                     // Öğrenci rolünde doğrudan schools yazma yetkisi yoksa okul adı kullanıcı profilinden okunur
+                 }
             }
         } else {
             finalSchoolName = schools.find(s => s.id === selectedSchoolId)?.name || '';
@@ -206,10 +209,11 @@ export default function RegisterPage() {
         };
 
         await setDoc(doc(db, "users", user.uid), userProfile);
+        await signOut(auth);
         
         toast({ 
             title: "Kayıt Başarılı!", 
-            description: "Hesabınız oluşturuldu. " + (roleForNewUser === 'pending' ? 'Öğretmeninizin onayı sonrası giriş yapabilirsiniz.' : 'Hemen giriş yapabilirsiniz.') 
+            description: "Hesabınız oluşturuldu. " + (roleForNewUser === 'pending' ? 'Öğretmeninizin onayı sonrası giriş yapabilirsiniz.' : 'Kullanıcı adınız ve şifrenizle hemen giriş yapabilirsiniz.') 
         });
         router.push('/login');
 
@@ -227,14 +231,14 @@ export default function RegisterPage() {
   
   if (isLoading || settingsLoading) {
       return (
-        <div className="flex h-screen items-center justify-center bg-slate-950">
+        <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950">
             <Loader2 className="h-12 w-12 animate-spin text-cyan-500" />
         </div>
       )
   }
 
   return (
-    <div className="min-h-screen bg-[#2b1055] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-900 via-[#2b1055] to-black flex items-center justify-center p-4 font-sans text-white">
+    <div className="min-h-[100dvh] bg-[#2b1055] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-900 via-[#2b1055] to-black flex items-center justify-center p-4 font-sans text-white">
       
       <div className="w-full max-w-md animate-in zoom-in-95 duration-500">
         
@@ -248,7 +252,7 @@ export default function RegisterPage() {
             <p className="text-indigo-200/60 font-medium mt-2">Maceraya katılmak için kaydol.</p>
         </div>
 
-        <GlassCard className="p-8">
+        <GlassCard className="p-5 sm:p-8">
             {/* Onay ve Gerçek İsim Bilgilendirme Uyarısı */}
             <div className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-4 flex items-start gap-3 text-amber-200 mb-6">
                 <ShieldAlert className="h-6 w-6 text-amber-400 shrink-0 mt-0.5" />

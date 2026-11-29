@@ -3,9 +3,41 @@
 import type { UserProfile, SchoolClass, School } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import { saveLocalGuestStudent } from "@/app/teacher/smartboard/sync-actions";
-import { normalizeNameToEmailLocalPart } from "@/lib/utils";
+import { normalizeNameToEmailLocalPart, normalizeUsernameInput } from "@/lib/utils";
 import { getAdminAuth, getAdminDb } from "@/lib/firebase-admin";
 import { FieldValue } from "firebase-admin/firestore";
+
+const USERNAME_REGEX = /^[a-z0-9_.-]{3,30}$/;
+
+async function ensureUniqueUsername(
+    db: FirebaseFirestore.Firestore,
+    seed: string,
+    excludeUid?: string,
+    takenSet?: Set<string>
+): Promise<string> {
+    let base = normalizeUsernameInput(normalizeNameToEmailLocalPart(seed) || seed).replace(/[^a-z0-9_.-]/g, '');
+    if (base.length < 3) {
+        base = (base + 'ogr').slice(0, Math.max(3, base.length + 3));
+    }
+    base = base.slice(0, 26);
+
+    let candidate = base;
+    let suffix = 1;
+    while (true) {
+        const inSet = takenSet?.has(candidate);
+        let inDb = false;
+        if (!inSet) {
+            const snap = await db.collection('users').where('username', '==', candidate).get();
+            inDb = snap.docs.some(d => d.id !== excludeUid);
+        }
+        if (!inSet && !inDb) {
+            takenSet?.add(candidate);
+            return candidate;
+        }
+        suffix += 1;
+        candidate = `${base.slice(0, 26)}${suffix}`;
+    }
+}
 
 // --- YARDIMCI FONKSİYON: RECURSIVE (DERİNLEMESİNE) SERIALIZER ---
 const deepSerialize = (data: any): any => {
@@ -116,6 +148,7 @@ export async function getStudentData(teacher?: UserProfile): Promise<{ students:
 type SaveUserData = {
     uid?: string;
     displayName: string;
+    username?: string;
     email?: string;
     role: 'student' | 'teacher' | 'superadmin' | 'guest' | 'pending';
     class?: string;
@@ -125,7 +158,7 @@ type SaveUserData = {
 };
 
 export async function saveUser(data: SaveUserData): Promise<{ success: boolean; error?: string }> {
-    const { uid, displayName, email, role, class: className, schoolName, password, score } = data;
+    const { uid, displayName, username, email, role, class: className, schoolName, password, score } = data;
     
     try {
         const auth = getAdminAuth();
@@ -136,6 +169,18 @@ export async function saveUser(data: SaveUserData): Promise<{ success: boolean; 
             const schoolQuery = await schoolsRef.where('name', '==', schoolName).limit(1).get();
             if (schoolQuery.empty) {
                 await schoolsRef.add({ name: schoolName });
+            }
+        }
+
+        const cleanedUsername = username ? normalizeUsernameInput(username) : '';
+        if (cleanedUsername && !USERNAME_REGEX.test(cleanedUsername)) {
+            return { success: false, error: 'Kullanıcı adı 3-30 karakter olmalı; sadece harf, rakam, nokta, tire ve alt çizgi içerebilir.' };
+        }
+        if (cleanedUsername) {
+            const duplicateSnap = await db.collection('users').where('username', '==', cleanedUsername).get();
+            const hasConflict = duplicateSnap.docs.some(d => d.id !== uid);
+            if (hasConflict) {
+                return { success: false, error: `"${cleanedUsername}" kullanıcı adı başka bir kullanıcı tarafından kullanılıyor.` };
             }
         }
 
@@ -150,13 +195,17 @@ export async function saveUser(data: SaveUserData): Promise<{ success: boolean; 
             }
             
             const userDocRef = db.collection('users').doc(uid);
-            await userDocRef.update({
+            const firestoreUpdate: Record<string, any> = {
                 displayName,
                 role,
                 class: className || '',
                 schoolName: schoolName || '',
                 score: score || 0,
-            });
+            };
+            if (cleanedUsername) {
+                firestoreUpdate.username = cleanedUsername;
+            }
+            await userDocRef.update(firestoreUpdate);
 
         } else { // Yeni Kayıt
             if (!password) {
@@ -164,6 +213,7 @@ export async function saveUser(data: SaveUserData): Promise<{ success: boolean; 
             }
             
             const finalEmail = email || `${normalizeNameToEmailLocalPart(displayName)}@degerleroyunu.com`;
+            const finalUsername = cleanedUsername || await ensureUniqueUsername(db, displayName);
             
             const newUserRecord = await auth.createUser({
                 email: finalEmail,
@@ -173,6 +223,7 @@ export async function saveUser(data: SaveUserData): Promise<{ success: boolean; 
 
             const userProfile: Omit<UserProfile, 'uid'> = {
                 displayName,
+                username: finalUsername,
                 email: finalEmail,
                 role,
                 class: className || '',
@@ -207,6 +258,13 @@ export async function bulkAddStudents(names: string[], className: string, school
         }
     }
 
+    const existingUsernameSnap = await db.collection('users').select('username').get();
+    const takenUsernames = new Set<string>(
+        existingUsernameSnap.docs
+            .map(d => normalizeUsernameInput((d.data() as any).username || ''))
+            .filter(Boolean)
+    );
+
     const successfulCreations: any[] = [];
     const failedCreations: any[] = [];
 
@@ -216,6 +274,7 @@ export async function bulkAddStudents(names: string[], className: string, school
 
         const email = `${normalizeNameToEmailLocalPart(finalDisplayName)}@degerleroyunu.com`;
         const password = '123456'; 
+        const generatedUsername = await ensureUniqueUsername(db, finalDisplayName, undefined, takenUsernames);
 
         try {
             const userRecord = await auth.createUser({
@@ -226,6 +285,7 @@ export async function bulkAddStudents(names: string[], className: string, school
 
             const userProfile: Omit<UserProfile, 'uid'> = {
                 displayName: finalDisplayName,
+                username: generatedUsername,
                 email,
                 role: 'student',
                 class: className,
@@ -244,7 +304,7 @@ export async function bulkAddStudents(names: string[], className: string, school
                     const userDoc = await db.collection('users').doc(existingUser.uid).get();
                     if (!userDoc.exists) {
                          const userProfile: Omit<UserProfile, 'uid'> = {
-                            displayName: finalDisplayName, email, role: 'student', class: className, schoolName, score: 0, createdAt: FieldValue.serverTimestamp() as any, ownedItems: [], teacherId: teacherId || undefined,
+                            displayName: finalDisplayName, username: generatedUsername, email, role: 'student', class: className, schoolName, score: 0, createdAt: FieldValue.serverTimestamp() as any, ownedItems: [], teacherId: teacherId || undefined,
                         };
                         successfulCreations.push({ uid: existingUser.uid, profile: userProfile });
                     }

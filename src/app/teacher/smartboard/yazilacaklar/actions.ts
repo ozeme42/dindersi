@@ -9,6 +9,8 @@ import { clearStaticGameCache } from '@/lib/quiz-actions';
 import { revalidatePath, revalidateTag } from 'next/cache';
 import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
 import { normalizeConcept } from '@/lib/concept-utils';
+import { db as clientDb } from '@/lib/firebase';
+import { collection, doc, getDoc, getDocs, query, setDoc, where } from 'firebase/firestore';
 
 export { normalizeConcept };
 
@@ -43,6 +45,7 @@ export interface YazilacaklarTopicItem {
     notesCount: number;
     activitySentencesCount: number;
     hasContent: boolean;
+    updatedAt?: string;
     // Geriye dönük uyumluluk takma adı
     sentences?: string[];
 }
@@ -50,8 +53,370 @@ export interface YazilacaklarTopicItem {
 const YAZILACAKLAR_DIR = path.join(process.cwd(), 'public', 'curriculum', 'yazilacaklar');
 const ACTIVITIES_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activities');
 const ACTIVITY_ITEMS_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
+const ACTIVITY_COUNTS_PATH = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
+const OZETLER_DIR = path.join(process.cwd(), 'public', 'curriculum', 'ozetler');
 const MANIFEST_PATH = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
 const SOURCE_TEXTS_PATH = path.join(process.cwd(), 'public', 'curriculum', 'source-texts.json');
+
+function parseIsoMillis(val: any): number {
+    if (!val) return 0;
+    if (typeof val === 'number') return Number.isFinite(val) ? val : 0;
+    if (typeof val === 'string') {
+        const ms = Date.parse(val);
+        return Number.isFinite(ms) ? ms : 0;
+    }
+    if (typeof val === 'object') {
+        if (typeof val.toDate === 'function') {
+            return val.toDate().getTime();
+        }
+        if (typeof val.seconds === 'number') {
+            return val.seconds * 1000;
+        }
+        if (val instanceof Date) {
+            return val.getTime();
+        }
+    }
+    return 0;
+}
+
+function deduplicateStudioLists(params: {
+    concepts?: string[];
+    conceptDefinitions?: Array<{ concept?: string; term?: string; definition?: string; meaning?: string }>;
+    notes?: string[];
+    activitySentences?: string[];
+}) {
+    const conceptMap = new Map<string, string>();
+    const defMap = new Map<string, ConceptItem>();
+
+    const registerConcept = (raw: string) => {
+        const clean = String(raw || '').trim();
+        if (!clean) return;
+        const key = normalizeConcept(clean);
+        if (!key) return;
+        const existing = conceptMap.get(key);
+        if (!existing || clean.length > existing.length || /[îâû'’]/i.test(clean)) {
+            conceptMap.set(key, clean);
+        }
+    };
+
+    const registerDefinition = (rawTerm: string, rawDef: string) => {
+        const cleanTerm = String(rawTerm || '').trim();
+        const cleanDef = String(rawDef || '').trim();
+        if (!cleanTerm && !cleanDef) return;
+        const key = normalizeConcept(cleanTerm);
+        if (!key) return;
+        registerConcept(cleanTerm);
+        const existing = defMap.get(key);
+        if (!existing) {
+            defMap.set(key, { concept: cleanTerm, definition: cleanDef });
+        } else {
+            if (!existing.definition && cleanDef) {
+                existing.definition = cleanDef;
+            }
+            if (cleanTerm.length > existing.concept.length || /[îâû'’]/i.test(cleanTerm)) {
+                existing.concept = cleanTerm;
+            }
+        }
+    };
+
+    (params.concepts || []).forEach(c => registerConcept(c));
+    (params.conceptDefinitions || []).forEach(cd => {
+        if (!cd) return;
+        registerDefinition(cd.concept || cd.term || '', cd.definition || cd.meaning || '');
+    });
+
+    const notesSet = new Set<string>();
+    (params.notes || []).forEach(n => {
+        const clean = String(n || '').trim();
+        if (clean) notesSet.add(clean);
+    });
+
+    const sentencesSet = new Set<string>();
+    (params.activitySentences || []).forEach(s => {
+        const clean = String(s || '').trim();
+        if (clean) sentencesSet.add(clean);
+    });
+
+    return {
+        concepts: Array.from(conceptMap.values()),
+        conceptDefinitions: Array.from(defMap.values()),
+        notes: Array.from(notesSet),
+        activitySentences: Array.from(sentencesSet),
+    };
+}
+
+function resolveCourseUnitFromManifest(manifest: any, topicId: string): { courseId?: string; unitId?: string; title?: string } {
+    for (const cg of manifest?.classGroups || []) {
+        for (const c of cg.courses || []) {
+            for (const u of c.units || []) {
+                const t = (u.topics || []).find((x: any) => x.id === topicId);
+                if (t) {
+                    return { courseId: c.id, unitId: u.id, title: t.title };
+                }
+            }
+        }
+    }
+    return {};
+}
+
+async function writeTopicStudioFilesToDisk(params: {
+    courseId: string;
+    unitId: string;
+    topicId: string;
+    concepts: string[];
+    conceptDefinitions: ConceptItem[];
+    notes: string[];
+    activitySentences: string[];
+    updatedAt: string;
+    sourceText?: string;
+}): Promise<boolean> {
+    const { courseId, unitId, topicId, concepts, conceptDefinitions, notes, activitySentences, updatedAt, sourceText } = params;
+    try {
+        await fs.mkdir(YAZILACAKLAR_DIR, { recursive: true });
+        await fs.mkdir(ACTIVITIES_DIR, { recursive: true });
+        await fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true });
+
+        // 1. yazilacaklar/${topicId}.json
+        await fs.writeFile(
+            path.join(YAZILACAKLAR_DIR, `${topicId}.json`),
+            JSON.stringify({
+                notes,
+                conceptDefinitions,
+                concepts,
+                activitySentences,
+                updatedAt,
+            }, null, 2),
+            'utf-8'
+        );
+
+        // 2. activities/${topicId}.json & activityItems/${topicId}.json (preserve non-studio types)
+        const actFilePath = path.join(ACTIVITIES_DIR, `${topicId}.json`);
+        let existingActivityItems: any[] = [];
+        try {
+            const raw = await fs.readFile(actFilePath, 'utf-8');
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) existingActivityItems = parsed;
+        } catch {}
+
+        const otherActivityItems = existingActivityItems.filter(
+            item => item && item.type !== 'definition' && item.type !== 'concept' && item.type !== 'sentence'
+        );
+
+        const allSyncedItems = [
+            ...otherActivityItems,
+            ...concepts.map((term, idx) => ({
+                id: `concept_${topicId}_${idx}`,
+                type: 'concept',
+                topicId,
+                unitId,
+                courseId,
+                content: { text: term },
+                updatedAt,
+            })),
+            ...conceptDefinitions.map((cd, idx) => ({
+                id: `def_${topicId}_${idx}`,
+                type: 'definition',
+                topicId,
+                unitId,
+                courseId,
+                content: { term: cd.concept, definition: cd.definition },
+                updatedAt,
+            })),
+            ...activitySentences.map((sentence, idx) => ({
+                id: `sentence_${topicId}_${idx}`,
+                type: 'sentence',
+                topicId,
+                unitId,
+                courseId,
+                content: { text: sentence },
+                updatedAt,
+            })),
+        ];
+
+        const actJson = JSON.stringify(allSyncedItems, null, 2);
+        await fs.writeFile(actFilePath, actJson, 'utf-8');
+        await fs.writeFile(path.join(ACTIVITY_ITEMS_DIR, `${topicId}.json`), actJson, 'utf-8');
+
+        // 3. activity-counts.json
+        try {
+            let counts: Record<string, number> = {};
+            try {
+                counts = JSON.parse(await fs.readFile(ACTIVITY_COUNTS_PATH, 'utf-8'));
+            } catch {}
+            counts[topicId] = allSyncedItems.length;
+            await fs.writeFile(ACTIVITY_COUNTS_PATH, JSON.stringify(counts, null, 2), 'utf-8');
+        } catch {}
+
+        // 4. manifest.json hasYazilacaklarContent bayrağı
+        try {
+            const manifest = JSON.parse(await fs.readFile(MANIFEST_PATH, 'utf-8'));
+            let modified = false;
+            for (const cg of manifest.classGroups || []) {
+                for (const c of cg.courses || []) {
+                    for (const u of c.units || []) {
+                        const t = (u.topics || []).find((x: any) => x.id === topicId);
+                        if (t) {
+                            t.hasYazilacaklarContent = notes.length > 0 || conceptDefinitions.length > 0 || concepts.length > 0;
+                            modified = true;
+                            break;
+                        }
+                    }
+                    if (modified) break;
+                }
+                if (modified) break;
+            }
+            if (modified) {
+                await fs.writeFile(MANIFEST_PATH, JSON.stringify(manifest, null, 2), 'utf-8');
+            }
+        } catch {}
+
+        // 5. source-texts.json
+        if (typeof sourceText === 'string') {
+            try {
+                let sourceTextsMap: { topics: Record<string, string>; units: Record<string, string> } = { topics: {}, units: {} };
+                try {
+                    sourceTextsMap = JSON.parse(await fs.readFile(SOURCE_TEXTS_PATH, 'utf-8'));
+                } catch {}
+                if (!sourceTextsMap.topics) sourceTextsMap.topics = {};
+                sourceTextsMap.topics[topicId] = sourceText.trim();
+                await fs.writeFile(SOURCE_TEXTS_PATH, JSON.stringify(sourceTextsMap, null, 2), 'utf-8');
+            } catch {}
+        }
+
+        return true;
+    } catch {
+        // Canlı/bulut sunucularda dosya sistemi salt-okunur olabilir; Firestore kaydı ana kaynak olarak geçerlidir.
+        return false;
+    }
+}
+
+async function writeTopicStudioToFirestore(params: {
+    courseId: string;
+    unitId: string;
+    topicId: string;
+    concepts: string[];
+    conceptDefinitions: ConceptItem[];
+    notes: string[];
+    activitySentences: string[];
+    updatedAt: string;
+    sourceText?: string;
+}): Promise<boolean> {
+    const { courseId, unitId, topicId, concepts, conceptDefinitions, notes, activitySentences, updatedAt, sourceText } = params;
+    const hasYazilacaklarContent = notes.length > 0 || conceptDefinitions.length > 0 || concepts.length > 0;
+    const writingContent = {
+        notes,
+        conceptDefinitions,
+        concepts,
+        activitySentences,
+        updatedAt,
+    };
+
+    try {
+        const adminDb = getAdminDb();
+        if (adminDb) {
+            if (courseId && unitId) {
+                const topicPayload: Record<string, any> = {
+                    writingContent,
+                    hasYazilacaklarContent,
+                    updatedAt: new Date(updatedAt),
+                };
+                if (typeof sourceText === 'string') {
+                    topicPayload.sourceText = sourceText.trim();
+                }
+                await adminDb
+                    .collection('courses')
+                    .doc(courseId)
+                    .collection('units')
+                    .doc(unitId)
+                    .collection('topics')
+                    .doc(topicId)
+                    .set(topicPayload, { merge: true });
+            }
+
+            // Firestore activityItems senkronizasyonu (500 işlem limitini aşmamak için parçalı batch)
+            const collRef = adminDb.collection('activityItems');
+            const existingSnap = await collRef.where('topicId', '==', topicId).get();
+            const ops: Array<{ kind: 'delete'; ref: FirebaseFirestore.DocumentReference } | { kind: 'set'; ref: FirebaseFirestore.DocumentReference; data: any }> = [];
+
+            existingSnap.docs.forEach(d => {
+                const data = d.data();
+                if (data.type === 'definition' || data.type === 'concept' || data.type === 'sentence') {
+                    ops.push({ kind: 'delete', ref: d.ref });
+                }
+            });
+
+            const createdDate = new Date(updatedAt);
+            concepts.forEach(term => {
+                ops.push({
+                    kind: 'set',
+                    ref: collRef.doc(),
+                    data: { type: 'concept', content: { text: term }, topicId, unitId, courseId, createdAt: createdDate },
+                });
+            });
+            conceptDefinitions.forEach(cd => {
+                ops.push({
+                    kind: 'set',
+                    ref: collRef.doc(),
+                    data: { type: 'definition', content: { term: cd.concept, definition: cd.definition }, topicId, unitId, courseId, createdAt: createdDate },
+                });
+            });
+            activitySentences.forEach(sentence => {
+                ops.push({
+                    kind: 'set',
+                    ref: collRef.doc(),
+                    data: { type: 'sentence', content: { text: sentence }, topicId, unitId, courseId, createdAt: createdDate },
+                });
+            });
+
+            for (let i = 0; i < ops.length; i += 400) {
+                const batch = adminDb.batch();
+                for (const op of ops.slice(i, i + 400)) {
+                    if (op.kind === 'delete') batch.delete(op.ref);
+                    else batch.set(op.ref, op.data);
+                }
+                await batch.commit();
+            }
+            return true;
+        }
+    } catch (adminErr) {
+        console.warn('Admin SDK Firestore sync warning, trying client fallback:', adminErr);
+    }
+
+    try {
+        if (courseId && unitId) {
+            const topicPayload: Record<string, any> = {
+                writingContent,
+                hasYazilacaklarContent,
+            };
+            if (typeof sourceText === 'string') {
+                topicPayload.sourceText = sourceText.trim();
+            }
+            await setDoc(doc(clientDb, 'courses', courseId, 'units', unitId, 'topics', topicId), topicPayload, { merge: true });
+            return true;
+        }
+    } catch (clientErr) {
+        console.warn('Client SDK writingContent fallback warning:', clientErr);
+    }
+
+    return false;
+}
+
+async function invalidateStudioCaches() {
+    await clearStaticGameCache().catch(() => {});
+    try {
+        await clearCurriculumSelectionCache();
+        (revalidateTag as any)('curriculum');
+        revalidatePath('/');
+        revalidatePath('/student');
+        revalidatePath('/student/ders-notlari');
+        revalidatePath('/student/yazilacaklar');
+        revalidatePath('/curriculum');
+        revalidatePath('/oyunlar');
+        revalidatePath('/teacher/smartboard/yazilacaklar');
+        revalidatePath('/teacher/smartboard/yazilacaklar/oyun');
+        revalidatePath('/teacher/activity-data');
+    } catch {}
+}
 
 const formatCourseTitle = (title: string): string => {
     if (!title) return '';
@@ -84,17 +449,17 @@ const formatCourseTitle = (title: string): string => {
 
 
 /**
- * Loads all topics with their comprehensive activity bank data:
- * - concepts (kelimeler)
- * - conceptDefinitions (kavram-tanım çiftleri)
- * - notes (deftere yazılacak özet notlar)
- * - activitySentences (oyunlar için kısa etkinlik cümleleri)
+ * Loads all topics merging static curriculum files AND live Firestore records.
+ * Picks whichever source has the newest explicit `updatedAt` timestamp so live cloud
+ * edits are never masked by stale baked JSON files, while local files also stay usable offline.
  */
 export async function loadAllYazilacaklarData(): Promise<{ success: boolean; items: YazilacaklarTopicItem[]; error?: string }> {
     try {
-        await fs.mkdir(YAZILACAKLAR_DIR, { recursive: true });
-        await fs.mkdir(ACTIVITIES_DIR, { recursive: true });
-        await fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true });
+        await Promise.all([
+            fs.mkdir(YAZILACAKLAR_DIR, { recursive: true }).catch(() => {}),
+            fs.mkdir(ACTIVITIES_DIR, { recursive: true }).catch(() => {}),
+            fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true }).catch(() => {}),
+        ]);
 
         // 1. Manifest
         let manifest: any = { classGroups: [] };
@@ -114,19 +479,79 @@ export async function loadAllYazilacaklarData(): Promise<{ success: boolean; ite
             console.warn('source-texts.json read warning in loadAllYazilacaklarData:', e);
         }
 
-        // 3. Existing Yazilacaklar files
+        // 3. Existing static directories
         let existingYazilacaklarFiles: Set<string> = new Set();
-        try {
-            const fileList = await fs.readdir(YAZILACAKLAR_DIR);
-            existingYazilacaklarFiles = new Set(fileList.map(f => f.toLowerCase()));
-        } catch (e) {}
-
-        // 4. Existing Activities files
         let existingActivityFiles: Set<string> = new Set();
+        await Promise.all([
+            fs.readdir(YAZILACAKLAR_DIR).then(list => {
+                existingYazilacaklarFiles = new Set(list.map(f => f.toLowerCase()));
+            }).catch(() => {}),
+            fs.readdir(ACTIVITIES_DIR).then(list => {
+                existingActivityFiles = new Set(list.map(f => f.toLowerCase()));
+            }).catch(() => {}),
+        ]);
+
+        // 4. Live Firestore snapshot (1 topics collectionGroup + 1 activityItems query)
+        const liveTopicsMap = new Map<string, {
+            writingContent?: any;
+            sourceText?: string;
+            updatedAtMs: number;
+            updatedAtIso?: string;
+        }>();
+        const liveActMap = new Map<string, {
+            concepts: string[];
+            conceptDefinitions: ConceptItem[];
+            activitySentences: string[];
+            updatedAtMs: number;
+        }>();
+
         try {
-            const actList = await fs.readdir(ACTIVITIES_DIR);
-            existingActivityFiles = new Set(actList.map(f => f.toLowerCase()));
-        } catch (e) {}
+            const adminDb = getAdminDb();
+            if (adminDb) {
+                const [topicsSnap, actSnap] = await Promise.all([
+                    adminDb.collectionGroup('topics').select('writingContent', 'sourceText', 'updatedAt').get(),
+                    adminDb.collection('activityItems').select('topicId', 'type', 'content', 'createdAt', 'updatedAt').get(),
+                ]);
+
+                for (const d of topicsSnap.docs) {
+                    const data = d.data();
+                    const wc = data?.writingContent;
+                    const wcMs = parseIsoMillis(wc?.updatedAt) || parseIsoMillis(data?.updatedAt);
+                    liveTopicsMap.set(d.id, {
+                        writingContent: wc,
+                        sourceText: typeof data?.sourceText === 'string' ? data.sourceText : undefined,
+                        updatedAtMs: wcMs,
+                        updatedAtIso: wc?.updatedAt || (wcMs ? new Date(wcMs).toISOString() : undefined),
+                    });
+                }
+
+                for (const d of actSnap.docs) {
+                    const data = d.data();
+                    const tId = String(data?.topicId || '').trim();
+                    if (!tId) continue;
+                    let bucket = liveActMap.get(tId);
+                    if (!bucket) {
+                        bucket = { concepts: [], conceptDefinitions: [], activitySentences: [], updatedAtMs: 0 };
+                        liveActMap.set(tId, bucket);
+                    }
+                    const itemMs = parseIsoMillis(data?.updatedAt) || parseIsoMillis(data?.createdAt);
+                    if (itemMs > bucket.updatedAtMs) bucket.updatedAtMs = itemMs;
+
+                    if (data.type === 'concept' && (data.content?.text || data.content?.term)) {
+                        bucket.concepts.push(String(data.content?.text || data.content?.term));
+                    } else if (data.type === 'definition' && (data.content?.term || data.content?.concept)) {
+                        bucket.conceptDefinitions.push({
+                            concept: String(data.content?.term || data.content?.concept),
+                            definition: String(data.content?.definition || data.content?.meaning || ''),
+                        });
+                    } else if (data.type === 'sentence' && data.content?.text) {
+                        bucket.activitySentences.push(String(data.content.text));
+                    }
+                }
+            }
+        } catch (liveErr) {
+            console.warn('Live Firestore read warning in loadAllYazilacaklarData:', liveErr);
+        }
 
         const items: YazilacaklarTopicItem[] = [];
 
@@ -142,154 +567,155 @@ export async function loadAllYazilacaklarData(): Promise<{ success: boolean; ite
                         const topicId = topic.id;
                         const jsonFileName = `${topicId}.json`.toLowerCase();
 
-                        // Store unique concepts and definitions by normalized key
-                        const conceptsMap = new Map<string, string>(); // normKey -> bestDisplayName
-                        const conceptDefinitionsMap = new Map<string, { concept: string; definition: string }>(); // normKey -> item
-                        let notesList: string[] = [];
-                        let activitySentencesList: string[] = [];
+                        // ── Static Side ──
+                        const staticConcepts: string[] = [];
+                        const staticDefs: ConceptItem[] = [];
+                        const staticNotes: string[] = [];
+                        const staticSentences: string[] = [];
+                        let staticUpdatedAtIso = '';
+                        let staticUpdatedAtMs = 0;
 
-                        const registerConcept = (term: string) => {
-                            const clean = (term || '').trim();
-                            if (!clean) return;
-                            const key = normalizeConcept(clean);
-                            if (!key) return;
-                            if (!conceptsMap.has(key)) {
-                                conceptsMap.set(key, clean);
-                            } else {
-                                const existing = conceptsMap.get(key)!;
-                                // Keep the richer/longer version (e.g. Semî' over Semi)
-                                if (clean.length > existing.length || /[îâû'’]/i.test(clean)) {
-                                    conceptsMap.set(key, clean);
-                                }
-                            }
-                        };
-
-                        const registerDefinition = (term: string, def: string) => {
-                            const cleanTerm = (term || '').trim();
-                            const cleanDef = (def || '').trim();
-                            if (!cleanTerm) return;
-                            const key = normalizeConcept(cleanTerm);
-                            if (!key) return;
-                            registerConcept(cleanTerm);
-                            if (!conceptDefinitionsMap.has(key)) {
-                                conceptDefinitionsMap.set(key, { concept: cleanTerm, definition: cleanDef });
-                            } else {
-                                const existing = conceptDefinitionsMap.get(key)!;
-                                if (!existing.definition && cleanDef) {
-                                    existing.definition = cleanDef;
-                                }
-                                if (cleanTerm.length > existing.concept.length || /[îâû'’]/i.test(cleanTerm)) {
-                                    existing.concept = cleanTerm;
-                                }
-                            }
-                        };
-
-                        let yazilacaklarIsMuchNewer = false;
-                        // ── A. Read from public/curriculum/yazilacaklar/${topicId}.json ──
                         if (existingYazilacaklarFiles.has(jsonFileName)) {
                             try {
                                 const yazPath = path.join(YAZILACAKLAR_DIR, `${topicId}.json`);
-                                const raw = await fs.readFile(yazPath, 'utf-8');
-                                const parsed = JSON.parse(raw);
-                                if (Array.isArray(parsed.notes)) {
-                                    parsed.notes.forEach((n: any) => {
-                                        if (typeof n === 'string' && n.trim()) notesList.push(n.trim());
+                                const parsed = JSON.parse(await fs.readFile(yazPath, 'utf-8'));
+                                if (typeof parsed?.updatedAt === 'string') {
+                                    staticUpdatedAtIso = parsed.updatedAt;
+                                    staticUpdatedAtMs = parseIsoMillis(parsed.updatedAt);
+                                }
+                                if (Array.isArray(parsed?.notes)) {
+                                    parsed.notes.forEach((n: any) => typeof n === 'string' && staticNotes.push(n));
+                                }
+                                if (Array.isArray(parsed?.conceptDefinitions)) {
+                                    parsed.conceptDefinitions.forEach((cd: any) => {
+                                        if (cd?.concept) staticDefs.push({ concept: cd.concept, definition: cd.definition || '' });
                                     });
                                 }
-                                let hasValidDefsInYaz = false;
-                                if (Array.isArray(parsed.conceptDefinitions)) {
-                                    parsed.conceptDefinitions.forEach((c: any) => {
-                                        if (c && c.concept && c.concept.trim()) {
-                                            hasValidDefsInYaz = true;
-                                            registerDefinition(c.concept, c.definition || '');
-                                        }
-                                    });
+                                if (Array.isArray(parsed?.concepts)) {
+                                    parsed.concepts.forEach((c: any) => typeof c === 'string' && staticConcepts.push(c));
                                 }
-                                if (hasValidDefsInYaz && existingActivityFiles.has(jsonFileName)) {
-                                    try {
-                                        const actPath = path.join(ACTIVITIES_DIR, `${topicId}.json`);
-                                        const [yStat, aStat] = await Promise.all([fs.stat(yazPath), fs.stat(actPath)]);
-                                        if (yStat.mtimeMs - aStat.mtimeMs > 60_000) {
-                                            yazilacaklarIsMuchNewer = true;
-                                        }
-                                    } catch {
-                                        // ignore stat errors
-                                    }
+                                if (Array.isArray(parsed?.activitySentences)) {
+                                    parsed.activitySentences.forEach((s: any) => typeof s === 'string' && staticSentences.push(s));
                                 }
-                            } catch (readErr) {
-                                console.warn(`Error reading yazilacaklar for ${topicId}:`, readErr);
-                            }
+                            } catch {}
                         }
 
-                        // ── B. Read from public/curriculum/activities/${topicId}.json ──
                         if (existingActivityFiles.has(jsonFileName)) {
                             try {
-                                const rawAct = await fs.readFile(path.join(ACTIVITIES_DIR, `${topicId}.json`), 'utf-8');
-                                const parsedAct = JSON.parse(rawAct);
-                                if (Array.isArray(parsedAct)) {
-                                    parsedAct.forEach((it: any) => {
+                                const rawAct = JSON.parse(await fs.readFile(path.join(ACTIVITIES_DIR, `${topicId}.json`), 'utf-8'));
+                                if (Array.isArray(rawAct)) {
+                                    rawAct.forEach((it: any) => {
                                         if (!it) return;
-                                        if (!yazilacaklarIsMuchNewer && it.type === 'concept' && it.content?.text) {
-                                            registerConcept(it.content.text);
-                                        } else if (!yazilacaklarIsMuchNewer && it.type === 'definition' && it.content?.term) {
-                                            registerDefinition(it.content.term, it.content.definition || '');
+                                        const itMs = parseIsoMillis(it.updatedAt);
+                                        if (itMs > staticUpdatedAtMs) staticUpdatedAtMs = itMs;
+                                        if (it.type === 'concept' && it.content?.text) {
+                                            staticConcepts.push(it.content.text);
+                                        } else if (it.type === 'definition' && it.content?.term) {
+                                            staticDefs.push({ concept: it.content.term, definition: it.content.definition || '' });
                                         } else if (it.type === 'sentence' && it.content?.text) {
-                                            const sentence = it.content.text.trim();
-                                            if (sentence && !activitySentencesList.includes(sentence)) {
-                                                activitySentencesList.push(sentence);
-                                            }
+                                            staticSentences.push(it.content.text);
                                         }
                                     });
                                 }
-                            } catch (actErr) {
-                                console.warn(`Error reading activities for ${topicId}:`, actErr);
-                            }
+                            } catch {}
                         }
 
-                        // ── C. Fallback from manifest topic writingContent if still empty ──
-                        if (notesList.length === 0 && Array.isArray(topic.writingContent?.notes)) {
-                            topic.writingContent.notes.forEach((n: string) => {
-                                if (typeof n === 'string' && n.trim()) notesList.push(n.trim());
-                            });
+                        if (staticNotes.length === 0 && Array.isArray(topic.writingContent?.notes)) {
+                            topic.writingContent.notes.forEach((n: string) => typeof n === 'string' && staticNotes.push(n));
                         }
-                        if (conceptDefinitionsMap.size === 0 && Array.isArray(topic.writingContent?.conceptDefinitions)) {
+                        if (staticDefs.length === 0 && Array.isArray(topic.writingContent?.conceptDefinitions)) {
                             topic.writingContent.conceptDefinitions.forEach((c: any) => {
-                                if (c && c.concept) {
-                                    registerDefinition(c.concept, c.definition || '');
-                                }
+                                if (c?.concept) staticDefs.push({ concept: c.concept, definition: c.definition || '' });
                             });
                         }
 
-                        // Convert maps to arrays
-                        const concepts = Array.from(conceptsMap.values());
-                        const conceptDefinitions: ConceptItem[] = Array.from(conceptDefinitionsMap.values());
+                        const staticDeduped = deduplicateStudioLists({
+                            concepts: staticConcepts,
+                            conceptDefinitions: staticDefs,
+                            notes: staticNotes,
+                            activitySentences: staticSentences,
+                        });
+                        const staticHasContent = staticDeduped.concepts.length > 0 || staticDeduped.conceptDefinitions.length > 0 || staticDeduped.notes.length > 0 || staticDeduped.activitySentences.length > 0;
 
-                        const sourceText = (sourceTextsMap.topics[topicId] || topic.sourceText || '').trim();
+                        // ── Live Firestore Side ──
+                        const liveTopic = liveTopicsMap.get(topicId);
+                        const liveAct = liveActMap.get(topicId);
+                        const liveWc = liveTopic?.writingContent;
+                        const liveUpdatedAtMs = Math.max(liveTopic?.updatedAtMs || 0, liveAct?.updatedAtMs || 0);
 
-                        // Count definitions that actually have a non-empty explanation
-                        const validDefinitionsCount = conceptDefinitions.filter(d => d.definition && d.definition.trim()).length;
+                        const liveHasWritingContent = Boolean(
+                            liveWc && (
+                                (Array.isArray(liveWc.notes) && liveWc.notes.length > 0) ||
+                                (Array.isArray(liveWc.conceptDefinitions) && liveWc.conceptDefinitions.length > 0) ||
+                                (Array.isArray(liveWc.concepts) && liveWc.concepts.length > 0) ||
+                                (Array.isArray(liveWc.activitySentences) && liveWc.activitySentences.length > 0)
+                            )
+                        );
+                        const liveHasActItems = Boolean(
+                            liveAct && (liveAct.concepts.length > 0 || liveAct.conceptDefinitions.length > 0 || liveAct.activitySentences.length > 0)
+                        );
+
+                        const useLive = Boolean(
+                            (liveHasWritingContent || liveHasActItems) && (
+                                !staticHasContent ||
+                                liveUpdatedAtMs > staticUpdatedAtMs + 1000 ||
+                                (liveHasWritingContent && liveUpdatedAtMs > 0 && staticUpdatedAtMs === 0)
+                            )
+                        );
+
+                        let chosen = staticDeduped;
+                        let chosenUpdatedAt = staticUpdatedAtIso || (staticUpdatedAtMs ? new Date(staticUpdatedAtMs).toISOString() : undefined);
+
+                        if (useLive) {
+                            const mergedLive = deduplicateStudioLists({
+                                concepts: [
+                                    ...(Array.isArray(liveWc?.concepts) ? liveWc.concepts : []),
+                                    ...(liveAct?.concepts || []),
+                                ],
+                                conceptDefinitions: [
+                                    ...(Array.isArray(liveWc?.conceptDefinitions) ? liveWc.conceptDefinitions : []),
+                                    ...(liveAct?.conceptDefinitions || []),
+                                ],
+                                notes: Array.isArray(liveWc?.notes) ? liveWc.notes : staticDeduped.notes,
+                                activitySentences: [
+                                    ...(Array.isArray(liveWc?.activitySentences) ? liveWc.activitySentences : []),
+                                    ...(liveAct?.activitySentences || []),
+                                ],
+                            });
+                            chosen = mergedLive;
+                            chosenUpdatedAt = liveTopic?.updatedAtIso || (liveUpdatedAtMs ? new Date(liveUpdatedAtMs).toISOString() : undefined);
+                        }
+
+                        const sourceText = (
+                            (useLive && liveTopic?.sourceText)
+                                ? liveTopic.sourceText
+                                : (sourceTextsMap.topics[topicId] || liveTopic?.sourceText || topic.sourceText || '')
+                        ).trim();
+
+                        const validDefinitionsCount = chosen.conceptDefinitions.filter(d => d.definition && d.definition.trim()).length;
 
                         items.push({
                             id: topicId,
-                            topicId: topicId,
+                            topicId,
                             unitId: unit.id,
                             courseId: course.id,
                             grade: String(grade),
-                            className: className,
+                            className,
                             courseTitle: fullCourseTitle,
                             unitTitle: unit.title,
                             title: topic.title,
-                            sourceText: sourceText,
-                            concepts,
-                            conceptDefinitions,
-                            notes: notesList,
-                            activitySentences: activitySentencesList,
-                            sentences: activitySentencesList, // alias
-                            conceptsCount: concepts.length,
+                            sourceText,
+                            concepts: chosen.concepts,
+                            conceptDefinitions: chosen.conceptDefinitions,
+                            notes: chosen.notes,
+                            activitySentences: chosen.activitySentences,
+                            sentences: chosen.activitySentences,
+                            conceptsCount: chosen.concepts.length,
                             definitionsCount: validDefinitionsCount,
-                            notesCount: notesList.length,
-                            activitySentencesCount: activitySentencesList.length,
-                            hasContent: concepts.length > 0 || conceptDefinitions.length > 0 || notesList.length > 0 || activitySentencesList.length > 0,
+                            notesCount: chosen.notes.length,
+                            activitySentencesCount: chosen.activitySentences.length,
+                            hasContent: chosen.concepts.length > 0 || chosen.conceptDefinitions.length > 0 || chosen.notes.length > 0 || chosen.activitySentences.length > 0,
+                            updatedAt: chosenUpdatedAt,
                         });
                     }
                 }
@@ -305,17 +731,12 @@ export async function loadAllYazilacaklarData(): Promise<{ success: boolean; ite
 
 /**
  * Saves all 4 content types cleanly separated:
- * - concepts (kelime havuzu)
- * - conceptDefinitions (kavram-tanım eşleşmeleri)
- * - notes (deftere yazılacak özet notlar)
- * - activitySentences (oyunlar için kısa cümleler)
+ * - concepts, conceptDefinitions, notes, activitySentences (+ optional sourceText)
  *
- * Simultaneously writes to:
- * 1. public/curriculum/yazilacaklar/${topicId}.json (notes & conceptDefinitions)
- * 2. public/curriculum/activities/${topicId}.json & activityItems/${topicId}.json (concepts, definitions, sentences)
- * 3. Firestore topic.writingContent (notes & conceptDefinitions)
- * 4. Firestore activityItems collection (all active game items)
- * 5. Clears game cache so all games immediately update!
+ * Cloud-safe order:
+ * 1. Writes to live Firestore FIRST (Admin SDK -> Client fallback) with `updatedAt` timestamp.
+ * 2. Synchronizes local JSON files when filesystem is writable (non-fatal on read-only live servers).
+ * 3. Clears static game & curriculum selection caches + revalidates paths.
  */
 export async function saveCentralActivityDataAction(params: {
     courseId: string;
@@ -325,280 +746,414 @@ export async function saveCentralActivityDataAction(params: {
     conceptDefinitions: ConceptItem[];
     notes?: string[];
     activitySentences?: string[];
-    sentences?: string[]; // fallback alias
-    sourceText?: string; // Optional source text update
-}): Promise<{ success: boolean; error?: string }> {
+    sentences?: string[];
+    sourceText?: string;
+}): Promise<{ success: boolean; syncedToFiles?: boolean; savedToFirestore?: boolean; updatedAt?: string; error?: string }> {
     try {
-        const { courseId, unitId, topicId, concepts, conceptDefinitions, sourceText } = params;
+        const { topicId, sourceText } = params;
         if (!topicId) {
             return { success: false, error: 'Geçersiz konu kimliği.' };
         }
 
-        // Clean arrays & deduplicate concepts using normalizeConcept
-        const conceptMap = new Map<string, string>();
-        (concepts || []).forEach(c => {
-            const trimmed = c.trim();
-            if (!trimmed) return;
-            const key = normalizeConcept(trimmed);
-            if (!key) return;
-            if (!conceptMap.has(key)) {
-                conceptMap.set(key, trimmed);
-            } else {
-                const existing = conceptMap.get(key)!;
-                if (trimmed.length > existing.length || /[îâû'’]/i.test(trimmed)) {
-                    conceptMap.set(key, trimmed);
-                }
-            }
+        let { courseId, unitId } = params;
+        if (!courseId || !unitId) {
+            try {
+                const manifest = JSON.parse(await fs.readFile(MANIFEST_PATH, 'utf-8'));
+                const resolved = resolveCourseUnitFromManifest(manifest, topicId);
+                if (!courseId && resolved.courseId) courseId = resolved.courseId;
+                if (!unitId && resolved.unitId) unitId = resolved.unitId;
+            } catch {}
+        }
+
+        const deduped = deduplicateStudioLists({
+            concepts: params.concepts,
+            conceptDefinitions: params.conceptDefinitions,
+            notes: params.notes,
+            activitySentences: params.activitySentences || params.sentences,
         });
 
-        // Clean definitions and deduplicate using normalizeConcept
-        const defMap = new Map<string, ConceptItem>();
-        (conceptDefinitions || []).forEach(cd => {
-            const term = (cd.concept || '').trim();
-            const def = (cd.definition || '').trim();
-            if (!term && !def) return;
-            const key = normalizeConcept(term);
-            if (!key) return;
+        const updatedAt = new Date().toISOString();
 
-            // Also ensure concept is registered in conceptMap
-            if (!conceptMap.has(key)) {
-                conceptMap.set(key, term);
-            } else {
-                const existing = conceptMap.get(key)!;
-                if (term.length > existing.length || /[îâû'’]/i.test(term)) {
-                    conceptMap.set(key, term);
-                }
-            }
-
-            if (!defMap.has(key)) {
-                defMap.set(key, { concept: term, definition: def });
-            } else {
-                const existing = defMap.get(key)!;
-                if (!existing.definition && def) {
-                    existing.definition = def;
-                }
-                if (term.length > existing.concept.length || /[îâû'’]/i.test(term)) {
-                    existing.concept = term;
-                }
-            }
+        // 1. Live Firestore FIRST (works identically in production cloud & localhost)
+        const savedToFirestore = await writeTopicStudioToFirestore({
+            courseId,
+            unitId,
+            topicId,
+            concepts: deduped.concepts,
+            conceptDefinitions: deduped.conceptDefinitions,
+            notes: deduped.notes,
+            activitySentences: deduped.activitySentences,
+            updatedAt,
+            sourceText,
         });
 
-        const finalConcepts = Array.from(conceptMap.values());
-        const cleanedDefinitions = Array.from(defMap.values());
+        // 2. Static files sync (best-effort; skipped gracefully on read-only cloud hosting)
+        const syncedToFiles = await writeTopicStudioFilesToDisk({
+            courseId,
+            unitId,
+            topicId,
+            concepts: deduped.concepts,
+            conceptDefinitions: deduped.conceptDefinitions,
+            notes: deduped.notes,
+            activitySentences: deduped.activitySentences,
+            updatedAt,
+            sourceText,
+        });
 
-        // Deftere yazılacak notlar (Özet)
-        const cleanedNotes = (params.notes || []).map(n => n.trim()).filter(Boolean);
-
-        // Oyunlar için kısa cümleler (Cümle Kurma, D/Y, Tornado)
-        const cleanedActivitySentences = (params.activitySentences || params.sentences || []).map(s => s.trim()).filter(Boolean);
-
-        // ── 1. Save to Yazılacaklar JSON (Defter Notları + Tanımlar) ──
-        await fs.mkdir(YAZILACAKLAR_DIR, { recursive: true });
-        const yazilacaklarData = {
-            notes: cleanedNotes,
-            conceptDefinitions: cleanedDefinitions,
-            updatedAt: new Date().toISOString()
-        };
-        await fs.writeFile(
-            path.join(YAZILACAKLAR_DIR, `${topicId}.json`),
-            JSON.stringify(yazilacaklarData, null, 2),
-            'utf-8'
-        );
-
-        // ── 2. Save to Firestore topic.writingContent ──
-        try {
-            const adminDb = getAdminDb();
-            if (adminDb && courseId && unitId) {
-                const topicRef = adminDb.collection('courses').doc(courseId).collection('units').doc(unitId).collection('topics').doc(topicId);
-                await topicRef.set({
-                    writingContent: {
-                        notes: cleanedNotes,
-                        conceptDefinitions: cleanedDefinitions
-                    }
-                }, { merge: true });
-            }
-        } catch (fsErr) {
-            console.warn('Firestore writingContent sync warning:', fsErr);
+        if (!savedToFirestore && !syncedToFiles) {
+            return { success: false, error: 'Ne canlı veritabanına ne de yerel dosyalara kaydedilemedi.' };
         }
 
-        // ── 3. Save to Etkinlik Veri Bankası (activities & activityItems) ──
-        try {
-            await fs.mkdir(ACTIVITIES_DIR, { recursive: true });
-            await fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true });
+        await invalidateStudioCaches();
 
-            const actFilePath = path.join(ACTIVITIES_DIR, `${topicId}.json`);
-            let existingActivityItems: any[] = [];
-            try {
-                const raw = await fs.readFile(actFilePath, 'utf-8');
-                existingActivityItems = JSON.parse(raw);
-                if (!Array.isArray(existingActivityItems)) existingActivityItems = [];
-            } catch (e) {
-                existingActivityItems = [];
-            }
-
-            // Diğer etkinlik tiplerini koru (matching, flashcard, sorting vb.)
-            const otherActivityItems = existingActivityItems.filter(
-                item => item.type !== 'definition' && item.type !== 'concept' && item.type !== 'sentence'
-            );
-
-            // Yeni activityItems öğeleri oluştur
-            const newConceptItems = finalConcepts.map((term, idx) => ({
-                id: `concept_${topicId}_${idx}`,
-                type: 'concept',
-                topicId,
-                unitId,
-                courseId,
-                content: { text: term },
-                updatedAt: new Date().toISOString()
-            }));
-
-            const newDefinitionItems = cleanedDefinitions.map((cd, idx) => ({
-                id: `def_${topicId}_${idx}`,
-                type: 'definition',
-                topicId,
-                unitId,
-                courseId,
-                content: {
-                    term: cd.concept,
-                    definition: cd.definition
-                },
-                updatedAt: new Date().toISOString()
-            }));
-
-            const newSentenceItems = cleanedActivitySentences.map((sentence, idx) => ({
-                id: `sentence_${topicId}_${idx}`,
-                type: 'sentence',
-                topicId,
-                unitId,
-                courseId,
-                content: { text: sentence },
-                updatedAt: new Date().toISOString()
-            }));
-
-            const allSyncedItems = [
-                ...otherActivityItems,
-                ...newConceptItems,
-                ...newDefinitionItems,
-                ...newSentenceItems
-            ];
-
-            // activities/${topicId}.json yaz
-            await fs.writeFile(
-                actFilePath,
-                JSON.stringify(allSyncedItems, null, 2),
-                'utf-8'
-            );
-
-            // activityItems/${topicId}.json yaz
-            const actItemsFilePath = path.join(ACTIVITY_ITEMS_DIR, `${topicId}.json`);
-            await fs.writeFile(
-                actItemsFilePath,
-                JSON.stringify(allSyncedItems, null, 2),
-                'utf-8'
-            );
-
-            // Firestore activityItems koleksiyonu senkronizasyonu
-            try {
-                const adminDb = getAdminDb();
-                if (adminDb) {
-                    const batch = adminDb.batch();
-                    const collRef = adminDb.collection('activityItems');
-
-                    // Eski kayıtları sil
-                    const existingSnap = await collRef
-                        .where('topicId', '==', topicId)
-                        .get();
-
-                    existingSnap.docs.forEach(d => {
-                        const data = d.data();
-                        if (data.type === 'definition' || data.type === 'concept' || data.type === 'sentence') {
-                            batch.delete(d.ref);
-                        }
-                    });
-
-                    // Yenileri ekle
-                    [...newConceptItems, ...newDefinitionItems, ...newSentenceItems].forEach(item => {
-                        const newDoc = collRef.doc();
-                        batch.set(newDoc, {
-                            type: item.type,
-                            content: item.content,
-                            topicId,
-                            unitId,
-                            courseId,
-                            createdAt: new Date()
-                        });
-                    });
-
-                    await batch.commit();
-                }
-            } catch (actDbErr) {
-                console.warn('Firestore activityItems batch sync warning:', actDbErr);
-            }
-
-            // Oyun önbelleğini temizle (Kavram Düellosu, Anlat Bakalım, Anagram, Çarkıfelek anında görsün)
-            await clearStaticGameCache().catch(() => {});
-        } catch (syncErr) {
-            console.warn('Etkinlik Veri Bankası sync warning:', syncErr);
-        }
-
-        // ── 4. Manifest güncelleme & cache temizleme ──
-        try {
-            const manifestRaw = await fs.readFile(MANIFEST_PATH, 'utf-8');
-            const manifest = JSON.parse(manifestRaw);
-            let updated = false;
-
-            for (const cg of manifest.classGroups || []) {
-                for (const c of cg.courses || []) {
-                    for (const u of c.units || []) {
-                        const t = (u.topics || []).find((x: any) => x.id === topicId);
-                        if (t) {
-                            t.hasYazilacaklarContent = (cleanedNotes.length > 0 || cleanedDefinitions.length > 0 || finalConcepts.length > 0);
-                            updated = true;
-                            break;
-                        }
-                    }
-                    if (updated) break;
-                }
-                if (updated) break;
-            }
-
-            if (updated) {
-                await fs.writeFile(MANIFEST_PATH, JSON.stringify(manifest, null, 2), 'utf-8');
-            }
-        } catch (mErr) {
-            console.warn('Manifest local update warning in saveCentralActivityDataAction:', mErr);
-        }
-
-        // ── 5. Kaynak metin güncellendiyse source-texts.json'a kaydet ──
-        if (typeof sourceText === 'string') {
-            try {
-                let sourceTextsMap: { topics: Record<string, string>; units: Record<string, string> } = { topics: {}, units: {} };
-                try {
-                    const raw = await fs.readFile(SOURCE_TEXTS_PATH, 'utf-8');
-                    sourceTextsMap = JSON.parse(raw);
-                } catch {}
-                sourceTextsMap.topics[topicId] = sourceText.trim();
-                await fs.writeFile(SOURCE_TEXTS_PATH, JSON.stringify(sourceTextsMap, null, 2), 'utf-8');
-            } catch (srcErr) {
-                console.warn('source-texts.json update warning:', srcErr);
-            }
-        }
-
-        try {
-            await clearCurriculumSelectionCache();
-            (revalidateTag as any)('curriculum');
-            revalidatePath('/');
-            revalidatePath('/student');
-            revalidatePath('/curriculum');
-            revalidatePath('/teacher/smartboard/yazilacaklar');
-            revalidatePath('/teacher/smartboard/yazilacaklar/oyun');
-            revalidatePath('/teacher/activity-data');
-        } catch {}
-
-        return { success: true };
+        return { success: true, savedToFirestore, syncedToFiles, updatedAt };
     } catch (error: any) {
         console.error('saveCentralActivityDataAction error:', error);
         return { success: false, error: error.message || 'Kaydedilirken hata oluştu.' };
+    }
+}
+
+/**
+ * Bidirectional sync between Live Firestore and local `public/curriculum/` JSON files.
+ * - Live newer or missing on disk -> writes JSON files locally.
+ * - Local newer or missing in Firestore -> pushes to Firestore.
+ */
+export async function syncCentralStudioBidirectionalAction(): Promise<{
+    success: boolean;
+    pulledFromLive: number;
+    pushedToLive: number;
+    readOnlyFs?: boolean;
+    error?: string;
+}> {
+    try {
+        const adminDb = getAdminDb();
+        if (!adminDb) {
+            return { success: false, pulledFromLive: 0, pushedToLive: 0, error: 'Admin veritabanı bağlantısı kurulamadı.' };
+        }
+
+        const manifestRaw = await fs.readFile(MANIFEST_PATH, 'utf-8');
+        const manifest = JSON.parse(manifestRaw);
+
+        const [topicsSnap, actSnap] = await Promise.all([
+            adminDb.collectionGroup('topics').select('writingContent', 'sourceText', 'updatedAt').get(),
+            adminDb.collection('activityItems').select('topicId', 'type', 'content', 'createdAt', 'updatedAt').get(),
+        ]);
+
+        const liveTopicsMap = new Map<string, { writingContent?: any; sourceText?: string; updatedAtMs: number }>();
+        for (const d of topicsSnap.docs) {
+            const data = d.data();
+            const ms = parseIsoMillis(data?.writingContent?.updatedAt) || parseIsoMillis(data?.updatedAt);
+            liveTopicsMap.set(d.id, {
+                writingContent: data?.writingContent,
+                sourceText: typeof data?.sourceText === 'string' ? data.sourceText : undefined,
+                updatedAtMs: ms,
+            });
+        }
+
+        const liveActMap = new Map<string, { concepts: string[]; conceptDefinitions: ConceptItem[]; activitySentences: string[]; updatedAtMs: number }>();
+        for (const d of actSnap.docs) {
+            const data = d.data();
+            const tId = String(data?.topicId || '').trim();
+            if (!tId) continue;
+            let bucket = liveActMap.get(tId);
+            if (!bucket) {
+                bucket = { concepts: [], conceptDefinitions: [], activitySentences: [], updatedAtMs: 0 };
+                liveActMap.set(tId, bucket);
+            }
+            const ms = parseIsoMillis(data?.updatedAt) || parseIsoMillis(data?.createdAt);
+            if (ms > bucket.updatedAtMs) bucket.updatedAtMs = ms;
+            if (data.type === 'concept' && (data.content?.text || data.content?.term)) {
+                bucket.concepts.push(String(data.content?.text || data.content?.term));
+            } else if (data.type === 'definition' && (data.content?.term || data.content?.concept)) {
+                bucket.conceptDefinitions.push({
+                    concept: String(data.content?.term || data.content?.concept),
+                    definition: String(data.content?.definition || data.content?.meaning || ''),
+                });
+            } else if (data.type === 'sentence' && data.content?.text) {
+                bucket.activitySentences.push(String(data.content.text));
+            }
+        }
+
+        let sourceTextsMap: { topics: Record<string, string>; units: Record<string, string> } = { topics: {}, units: {} };
+        try {
+            sourceTextsMap = JSON.parse(await fs.readFile(SOURCE_TEXTS_PATH, 'utf-8'));
+        } catch {}
+
+        let pulledFromLive = 0;
+        let pushedToLive = 0;
+        let readOnlyFs = false;
+
+        for (const cg of manifest.classGroups || []) {
+            for (const c of cg.courses || []) {
+                for (const u of c.units || []) {
+                    for (const t of u.topics || []) {
+                        const topicId = t.id;
+                        let localJson: any = null;
+                        let actJson: any[] = [];
+                        try {
+                            localJson = JSON.parse(await fs.readFile(path.join(YAZILACAKLAR_DIR, `${topicId}.json`), 'utf-8'));
+                        } catch {}
+                        try {
+                            const rawAct = JSON.parse(await fs.readFile(path.join(ACTIVITIES_DIR, `${topicId}.json`), 'utf-8'));
+                            if (Array.isArray(rawAct)) actJson = rawAct;
+                        } catch {}
+
+                        let localUpdatedAtMs = parseIsoMillis(localJson?.updatedAt);
+                        for (const it of actJson) {
+                            const ms = parseIsoMillis(it?.updatedAt);
+                            if (ms > localUpdatedAtMs) localUpdatedAtMs = ms;
+                        }
+
+                        const localDeduped = deduplicateStudioLists({
+                            concepts: [
+                                ...(Array.isArray(localJson?.concepts) ? localJson.concepts : []),
+                                ...actJson.filter(i => i?.type === 'concept').map(i => i.content?.text),
+                            ],
+                            conceptDefinitions: [
+                                ...(Array.isArray(localJson?.conceptDefinitions) ? localJson.conceptDefinitions : []),
+                                ...actJson.filter(i => i?.type === 'definition').map(i => ({ concept: i.content?.term, definition: i.content?.definition })),
+                            ],
+                            notes: Array.isArray(localJson?.notes) ? localJson.notes : [],
+                            activitySentences: [
+                                ...(Array.isArray(localJson?.activitySentences) ? localJson.activitySentences : []),
+                                ...actJson.filter(i => i?.type === 'sentence').map(i => i.content?.text),
+                            ],
+                        });
+                        const localHasData = localDeduped.concepts.length > 0 || localDeduped.conceptDefinitions.length > 0 || localDeduped.notes.length > 0 || localDeduped.activitySentences.length > 0;
+
+                        const liveTopic = liveTopicsMap.get(topicId);
+                        const liveAct = liveActMap.get(topicId);
+                        const liveWc = liveTopic?.writingContent;
+                        const liveUpdatedAtMs = Math.max(liveTopic?.updatedAtMs || 0, liveAct?.updatedAtMs || 0);
+
+                        const liveDeduped = deduplicateStudioLists({
+                            concepts: [
+                                ...(Array.isArray(liveWc?.concepts) ? liveWc.concepts : []),
+                                ...(liveAct?.concepts || []),
+                            ],
+                            conceptDefinitions: [
+                                ...(Array.isArray(liveWc?.conceptDefinitions) ? liveWc.conceptDefinitions : []),
+                                ...(liveAct?.conceptDefinitions || []),
+                            ],
+                            notes: Array.isArray(liveWc?.notes) ? liveWc.notes : [],
+                            activitySentences: [
+                                ...(Array.isArray(liveWc?.activitySentences) ? liveWc.activitySentences : []),
+                                ...(liveAct?.activitySentences || []),
+                            ],
+                        });
+                        const liveHasData = liveDeduped.concepts.length > 0 || liveDeduped.conceptDefinitions.length > 0 || liveDeduped.notes.length > 0 || liveDeduped.activitySentences.length > 0;
+
+                        if (liveHasData && (!localHasData || liveUpdatedAtMs > localUpdatedAtMs + 1000)) {
+                            const updatedIso = liveUpdatedAtMs ? new Date(liveUpdatedAtMs).toISOString() : new Date().toISOString();
+                            const wrote = await writeTopicStudioFilesToDisk({
+                                courseId: c.id,
+                                unitId: u.id,
+                                topicId,
+                                concepts: liveDeduped.concepts,
+                                conceptDefinitions: liveDeduped.conceptDefinitions,
+                                notes: liveDeduped.notes,
+                                activitySentences: liveDeduped.activitySentences,
+                                updatedAt: updatedIso,
+                                sourceText: liveTopic?.sourceText,
+                            });
+                            if (wrote) pulledFromLive++;
+                            else readOnlyFs = true;
+                        } else if (localHasData && (!liveHasData || localUpdatedAtMs > liveUpdatedAtMs + 1000)) {
+                            const updatedIso = localUpdatedAtMs ? new Date(localUpdatedAtMs).toISOString() : new Date().toISOString();
+                            const pushed = await writeTopicStudioToFirestore({
+                                courseId: c.id,
+                                unitId: u.id,
+                                topicId,
+                                concepts: localDeduped.concepts,
+                                conceptDefinitions: localDeduped.conceptDefinitions,
+                                notes: localDeduped.notes,
+                                activitySentences: localDeduped.activitySentences,
+                                updatedAt: updatedIso,
+                                sourceText: sourceTextsMap.topics?.[topicId],
+                            });
+                            if (pushed) pushedToLive++;
+                        }
+                    }
+                }
+            }
+        }
+
+        await invalidateStudioCaches();
+
+        return { success: true, pulledFromLive, pushedToLive, readOnlyFs };
+    } catch (error: any) {
+        console.error('syncCentralStudioBidirectionalAction error:', error);
+        return { success: false, pulledFromLive: 0, pushedToLive: 0, error: error.message || 'Senkronizasyon hatası.' };
+    }
+}
+
+/**
+ * Reads a single topic's freshest Kavram & Notlar data by comparing local files
+ * and live Firestore `writingContent.updatedAt` (with fallback to `activityItems`).
+ */
+export async function getLiveTopicYazilacaklarAction(params: {
+    courseId?: string;
+    unitId?: string;
+    topicId: string;
+}): Promise<{
+    success: boolean;
+    title?: string;
+    concepts: string[];
+    conceptDefinitions: ConceptItem[];
+    notes: string[];
+    activitySentences: string[];
+    htmlContent?: string;
+    sourceText?: string;
+    updatedAt?: string;
+    source: 'live' | 'static' | 'empty';
+}> {
+    const emptyRes = {
+        success: true,
+        concepts: [],
+        conceptDefinitions: [],
+        notes: [],
+        activitySentences: [],
+        source: 'empty' as const,
+    };
+    const topicId = String(params.topicId || '').trim();
+    if (!topicId) return emptyRes;
+
+    try {
+        let { courseId, unitId } = params;
+        let topicTitle = '';
+
+        try {
+            const manifest = JSON.parse(await fs.readFile(MANIFEST_PATH, 'utf-8'));
+            const resolved = resolveCourseUnitFromManifest(manifest, topicId);
+            if (!courseId && resolved.courseId) courseId = resolved.courseId;
+            if (!unitId && resolved.unitId) unitId = resolved.unitId;
+            if (resolved.title) topicTitle = resolved.title;
+        } catch {}
+
+        // 1. Static read
+        let localJson: any = null;
+        let actJson: any[] = [];
+        let localHtml = '';
+        let localSourceText = '';
+        await Promise.all([
+            fs.readFile(path.join(YAZILACAKLAR_DIR, `${topicId}.json`), 'utf-8').then(r => { localJson = JSON.parse(r); }).catch(() => {}),
+            fs.readFile(path.join(ACTIVITIES_DIR, `${topicId}.json`), 'utf-8').then(r => { const p = JSON.parse(r); if (Array.isArray(p)) actJson = p; }).catch(() => {}),
+            fs.readFile(path.join(OZETLER_DIR, `${topicId}.html`), 'utf-8').then(r => { localHtml = r; }).catch(() => {}),
+            fs.readFile(SOURCE_TEXTS_PATH, 'utf-8').then(r => { localSourceText = JSON.parse(r)?.topics?.[topicId] || ''; }).catch(() => {}),
+        ]);
+
+        let localUpdatedAtMs = parseIsoMillis(localJson?.updatedAt);
+        for (const it of actJson) {
+            const ms = parseIsoMillis(it?.updatedAt);
+            if (ms > localUpdatedAtMs) localUpdatedAtMs = ms;
+        }
+
+        const staticDeduped = deduplicateStudioLists({
+            concepts: [
+                ...(Array.isArray(localJson?.concepts) ? localJson.concepts : []),
+                ...actJson.filter(i => i?.type === 'concept').map(i => i.content?.text),
+            ],
+            conceptDefinitions: [
+                ...(Array.isArray(localJson?.conceptDefinitions) ? localJson.conceptDefinitions : []),
+                ...actJson.filter(i => i?.type === 'definition').map(i => ({ concept: i.content?.term, definition: i.content?.definition })),
+            ],
+            notes: Array.isArray(localJson?.notes) ? localJson.notes : [],
+            activitySentences: [
+                ...(Array.isArray(localJson?.activitySentences) ? localJson.activitySentences : []),
+                ...actJson.filter(i => i?.type === 'sentence').map(i => i.content?.text),
+            ],
+        });
+        const staticHasData = staticDeduped.concepts.length > 0 || staticDeduped.conceptDefinitions.length > 0 || staticDeduped.notes.length > 0 || staticDeduped.activitySentences.length > 0;
+
+        // 2. Live Firestore read (Admin SDK preferred, client fallback)
+        let liveTopicData: any = null;
+        let liveActItems: any[] = [];
+        try {
+            const adminDb = getAdminDb();
+            if (adminDb && courseId && unitId) {
+                const snap = await adminDb.collection('courses').doc(courseId).collection('units').doc(unitId).collection('topics').doc(topicId).get();
+                if (snap.exists) liveTopicData = snap.data();
+                if (!liveTopicData?.writingContent) {
+                    const actSnap = await adminDb.collection('activityItems').where('topicId', '==', topicId).get();
+                    liveActItems = actSnap.docs.map(d => d.data());
+                }
+            }
+        } catch {
+            try {
+                if (courseId && unitId) {
+                    const snap = await getDoc(doc(clientDb, 'courses', courseId, 'units', unitId, 'topics', topicId));
+                    if (snap.exists()) liveTopicData = snap.data();
+                }
+                if (!liveTopicData?.writingContent) {
+                    const actSnap = await getDocs(query(collection(clientDb, 'activityItems'), where('topicId', '==', topicId)));
+                    liveActItems = actSnap.docs.map(d => d.data());
+                }
+            } catch {}
+        }
+
+        if (liveTopicData?.title && !topicTitle) {
+            topicTitle = String(liveTopicData.title);
+        }
+
+        const liveWc = liveTopicData?.writingContent;
+        let liveUpdatedAtMs = parseIsoMillis(liveWc?.updatedAt) || parseIsoMillis(liveTopicData?.updatedAt);
+        liveActItems.forEach(it => {
+            const ms = parseIsoMillis(it?.updatedAt) || parseIsoMillis(it?.createdAt);
+            if (ms > liveUpdatedAtMs) liveUpdatedAtMs = ms;
+        });
+
+        const liveDeduped = deduplicateStudioLists({
+            concepts: [
+                ...(Array.isArray(liveWc?.concepts) ? liveWc.concepts : []),
+                ...liveActItems.filter(i => i?.type === 'concept').map(i => i.content?.text),
+            ],
+            conceptDefinitions: [
+                ...(Array.isArray(liveWc?.conceptDefinitions) ? liveWc.conceptDefinitions : []),
+                ...liveActItems.filter(i => i?.type === 'definition').map(i => ({ concept: i.content?.term || i.concept, definition: i.content?.definition })),
+            ],
+            notes: Array.isArray(liveWc?.notes) ? liveWc.notes : [],
+            activitySentences: [
+                ...(Array.isArray(liveWc?.activitySentences) ? liveWc.activitySentences : []),
+                ...liveActItems.filter(i => i?.type === 'sentence').map(i => i.content?.text),
+            ],
+        });
+        const liveHasData = liveDeduped.concepts.length > 0 || liveDeduped.conceptDefinitions.length > 0 || liveDeduped.notes.length > 0 || liveDeduped.activitySentences.length > 0;
+
+        const useLive = Boolean(
+            liveHasData && (
+                !staticHasData ||
+                liveUpdatedAtMs > localUpdatedAtMs + 1000 ||
+                (liveWc?.updatedAt && localUpdatedAtMs === 0)
+            )
+        );
+
+        const chosen = useLive ? liveDeduped : staticDeduped;
+        const chosenSource = useLive ? 'live' : (staticHasData ? 'static' : 'empty');
+        const htmlContent = (typeof liveTopicData?.htmlContent === 'string' && liveTopicData.htmlContent.trim())
+            ? liveTopicData.htmlContent
+            : localHtml;
+        const sourceText = (typeof liveTopicData?.sourceText === 'string' && liveTopicData.sourceText.trim())
+            ? liveTopicData.sourceText
+            : localSourceText;
+        const updatedAt = useLive
+            ? (liveWc?.updatedAt || (liveUpdatedAtMs ? new Date(liveUpdatedAtMs).toISOString() : undefined))
+            : (localJson?.updatedAt || (localUpdatedAtMs ? new Date(localUpdatedAtMs).toISOString() : undefined));
+
+        return {
+            success: true,
+            title: topicTitle || undefined,
+            concepts: chosen.concepts,
+            conceptDefinitions: chosen.conceptDefinitions,
+            notes: chosen.notes,
+            activitySentences: chosen.activitySentences,
+            htmlContent: htmlContent || undefined,
+            sourceText: sourceText || undefined,
+            updatedAt,
+            source: chosenSource,
+        };
+    } catch (error: any) {
+        console.warn('getLiveTopicYazilacaklarAction warning:', error);
+        return emptyRes;
     }
 }
 

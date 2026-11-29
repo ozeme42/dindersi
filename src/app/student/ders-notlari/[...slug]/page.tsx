@@ -12,6 +12,7 @@ import { db } from '@/lib/firebase';
 import { getCachedData, setCachedData } from '@/lib/lesson-cache';
 import { ConceptExplanationPlayer } from '@/components/lesson-content-viewer';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
+import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
 
 async function getAllDefinitionsForTopic(topicId: string, topicData?: any): Promise<{ concept: string; definition: string }[]> {
     if (!topicId) return [];
@@ -205,10 +206,11 @@ function DersNotlariDisplayPage() {
         if (cached) {
             setContent(cached);
             setIsLoading(false);
-            return;
+            if (topicId === 'unit-summary') return;
+        } else {
+            setIsLoading(true);
         }
 
-        setIsLoading(true);
         setError(null);
         try {
             let courseData: any = null;
@@ -301,6 +303,10 @@ function DersNotlariDisplayPage() {
                 setContent(unitContent);
 
             } else {
+                const liveStudio = await getLiveTopicYazilacaklarAction({ courseId, unitId, topicId }).catch(() => null);
+                if (!topicTitle && liveStudio?.title) {
+                    topicTitle = liveStudio.title;
+                }
                 if (!topicTitle) {
                     try {
                         const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
@@ -312,14 +318,34 @@ function DersNotlariDisplayPage() {
                     } catch (e) {}
                 }
 
-                const definitions = await getAllDefinitionsForTopic(topicId, topicData);
-                const notes = await getAllNotesForTopic(topicId, topicData);
-                const htmlContent = await getHtmlContentForTopic(topicId, topicData);
+                const isLiveAuthoritative = Boolean(liveStudio?.success && liveStudio.source === 'live');
+                let definitions = (liveStudio?.success && liveStudio.conceptDefinitions.length > 0)
+                    ? liveStudio.conceptDefinitions.filter(cd => cd.concept && cd.definition)
+                    : [];
+                let notes = (liveStudio?.success && liveStudio.notes.length > 0)
+                    ? liveStudio.notes
+                    : [];
+                let htmlContent = (liveStudio?.success && liveStudio.htmlContent)
+                    ? liveStudio.htmlContent
+                    : '';
+
+                if (definitions.length === 0 && !isLiveAuthoritative) {
+                    definitions = await getAllDefinitionsForTopic(topicId, topicData);
+                }
+                if (notes.length === 0 && !isLiveAuthoritative) {
+                    notes = await getAllNotesForTopic(topicId, topicData);
+                }
+                if (!htmlContent) {
+                    htmlContent = await getHtmlContentForTopic(topicId, topicData);
+                }
 
                 if (!topicTitle) topicTitle = 'Ders Notu';
 
                 if (definitions.length === 0 && notes.length === 0 && !htmlContent) {
-                     throw new Error('Bu konu için henüz özet veya ders notu eklenmemiş.');
+                     if (!cached) {
+                         throw new Error('Bu konu için henüz özet veya ders notu eklenmemiş.');
+                     }
+                     return;
                 }
 
                 const topicContent: TopicContent = {
@@ -334,7 +360,9 @@ function DersNotlariDisplayPage() {
             }
 
         } catch (e: any) {
-            setError(e.message || 'İçerik alınırken bir hata oluştu.');
+            if (!cached) {
+                setError(e.message || 'İçerik alınırken bir hata oluştu.');
+            }
         } finally {
             setIsLoading(false);
         }

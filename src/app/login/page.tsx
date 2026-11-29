@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Loader2, Info, User, Lock, ArrowLeft, LogIn, UserPlus } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { cn, normalizeUsernameInput } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -49,8 +49,9 @@ export default function LoginPage() {
     setPendingApproval(false);
 
     const formData = new FormData(e.currentTarget);
-    const loginInput = (formData.get('display-name') as string).trim();
+    const loginInput = ((formData.get('login-identifier') as string) || '').trim();
     const password = formData.get('password') as string;
+    const normalizedUsername = normalizeUsernameInput(loginInput);
 
     if (!loginInput || !password) {
         toast({ title: "Eksik Bilgi", description: "Lütfen tüm alanları doldurun.", variant: "destructive" });
@@ -61,8 +62,8 @@ export default function LoginPage() {
     try {
         let userDoc: any = null;
 
-        // 1. E-posta ile giriş
-        if (loginInput.includes('@')) {
+        // 1. E-posta ile giriş (başında '@' olan kullanıcı adlarını hariç tut)
+        if (loginInput.includes('@') && !loginInput.startsWith('@')) {
             const emailQuery = query(collection(db, 'users'), where("email", "==", loginInput.toLowerCase()));
             const querySnapshot = await getDocs(emailQuery);
             if (!querySnapshot.empty) {
@@ -70,21 +71,39 @@ export default function LoginPage() {
             }
         }
 
-        // 2. Kullanıcı Adı ile giriş
-        if (!userDoc) {
-            const usernameQuery = query(collection(db, 'users'), where("username", "==", loginInput.toLowerCase()));
+        // 2. Kullanıcı Adı ile giriş ('@kullanici' veya büyük/küçük harf duyarsız)
+        if (!userDoc && normalizedUsername) {
+            const usernameQuery = query(collection(db, 'users'), where("username", "==", normalizedUsername));
             const querySnapshot = await getDocs(usernameQuery);
             if (!querySnapshot.empty) {
                 userDoc = querySnapshot.docs[0];
+            } else if (loginInput !== normalizedUsername && !loginInput.startsWith('@')) {
+                const rawUsernameQuery = query(collection(db, 'users'), where("username", "==", loginInput));
+                const rawSnap = await getDocs(rawUsernameQuery);
+                if (!rawSnap.empty) {
+                    userDoc = rawSnap.docs[0];
+                }
             }
         }
 
-        // 3. Ad Soyad ile giriş (eski kayıtlar için tam geriye dönük uyumluluk)
-        if (!userDoc) {
+        // 3. Ad Soyad ile giriş (eski kayıtlar ve öğretmen panelinden eklenenler için uyumluluk)
+        if (!userDoc && !loginInput.startsWith('@')) {
             const usersQuery = query(collection(db, 'users'), where("displayName", "==", loginInput));
             const querySnapshot = await getDocs(usersQuery);
             if (!querySnapshot.empty) {
                 userDoc = querySnapshot.docs[0];
+            } else {
+                const titleCased = loginInput
+                    .split(/\s+/)
+                    .filter(Boolean)
+                    .map(word => word.charAt(0).toLocaleUpperCase('tr-TR') + word.slice(1).toLocaleLowerCase('tr-TR'))
+                    .join(' ');
+                if (titleCased && titleCased !== loginInput) {
+                    const titledSnap = await getDocs(query(collection(db, 'users'), where("displayName", "==", titleCased)));
+                    if (!titledSnap.empty) {
+                        userDoc = titledSnap.docs[0];
+                    }
+                }
             }
         }
 
@@ -141,14 +160,14 @@ export default function LoginPage() {
   
   if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') {
       return (
-        <div className="flex h-screen items-center justify-center bg-slate-950">
+        <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950">
             <Loader2 className="h-12 w-12 animate-spin text-cyan-500" />
         </div>
       )
   }
 
   return (
-    <div className="min-h-screen bg-[#2b1055] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-900 via-[#2b1055] to-black flex items-center justify-center p-4 font-sans text-white">
+    <div className="min-h-[100dvh] bg-[#2b1055] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-900 via-[#2b1055] to-black flex items-center justify-center p-4 font-sans text-white">
       
       <div className="w-full max-w-md animate-in zoom-in-95 duration-500">
         
@@ -174,7 +193,7 @@ export default function LoginPage() {
             </h1>
         </div>
 
-        <GlassCard className="p-8">
+        <GlassCard className="p-5 sm:p-8">
             
             {/* ALERT BOXES */}
             {loginAttemptFailed && (
@@ -183,7 +202,7 @@ export default function LoginPage() {
                     <div>
                         <h4 className="font-bold text-red-300 text-sm">Giriş Başarısız</h4>
                         <p className="text-xs text-red-200/70 mt-1">
-                            Kullanıcı adınızı veya şifrenizi kontrol edin. Liderlik tablosundan tam isminize bakabilirsiniz.
+                            Kullanıcı adınızı, e-posta adresinizi veya şifrenizi kontrol edin.
                         </p>
                     </div>
                 </div>
@@ -205,15 +224,19 @@ export default function LoginPage() {
                 
                 {/* USERNAME / EMAIL / NAME INPUT */}
                 <div className="space-y-2 group">
-                    <Label htmlFor="display-name" className="text-xs font-bold text-indigo-300 uppercase tracking-wider ml-1">Kullanıcı Adı, E-posta veya Ad Soyad</Label>
+                    <Label htmlFor="login-identifier" className="text-xs font-bold text-indigo-300 uppercase tracking-wider ml-1">Kullanıcı Adı, E-posta veya Ad Soyad</Label>
                     <div className="relative">
                         <User className="absolute left-3 top-3 h-5 w-5 text-indigo-400 group-focus-within:text-cyan-400 transition-colors" />
                         <Input 
-                            id="display-name" 
-                            name="display-name" 
+                            id="login-identifier" 
+                            name="login-identifier" 
                             type="text" 
-                            placeholder="Kullanıcı adınız, e-postanız veya adınız" 
-                            className="pl-10 bg-black/20 border-white/10 text-white placeholder:text-white/20 h-12 rounded-xl focus-visible:ring-cyan-500/50 focus-visible:border-cyan-500 transition-all"
+                            autoComplete="username"
+                            autoCapitalize="none"
+                            autoCorrect="off"
+                            spellCheck={false}
+                            placeholder="Örn: ahmet123 veya adınız" 
+                            className="pl-10 bg-black/20 border-white/10 text-white placeholder:text-white/25 h-12 rounded-xl focus-visible:ring-cyan-500/50 focus-visible:border-cyan-500 transition-all"
                         />
                     </div>
                 </div>

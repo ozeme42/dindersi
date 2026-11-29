@@ -73,6 +73,7 @@ const slugify = (text: string) => {
 const UserEditorSchema = z.object({
   uid: z.string().optional(),
   displayName: z.string().min(3, "Ad Soyad en az 3 karakter olmalıdır."),
+  username: z.string().optional(),
   email: z.string().optional(),
   role: z.enum(['student', 'teacher', 'superadmin', 'guest', 'pending']),
   password: z.string().optional(),

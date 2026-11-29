@@ -20,6 +20,21 @@ export function normalizeNameToEmailLocalPart(name: string): string {
     .replace(/[^a-z0-9.-]/g, '');
 }
 
+/**
+ * Giriş ve kayıt akışlarında kullanıcı adını standartlaştırmak için baştaki '@' işaretini
+ * kaldırır ve Türkçe 'İ'/'I' karakterlerini güvenli biçimde küçük ASCII formuna çevirir.
+ */
+export function normalizeUsernameInput(raw: string): string {
+  if (!raw) return '';
+  return raw
+    .trim()
+    .replace(/^@+/, '')
+    .replace(/İ/g, 'i')
+    .replace(/I/g, 'i')
+    .replace(/\u0307/g, '')
+    .toLowerCase();
+}
+
 // GÜNCELLENMİŞ FONKSİYON: Türkçe karakterleri korur.
 export const cleanForAnagram = (text: string): string => {
   if (!text) return '';

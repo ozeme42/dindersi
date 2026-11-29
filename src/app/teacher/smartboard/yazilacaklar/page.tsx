@@ -32,9 +32,11 @@ import {
 } from '@/components/ui/accordion';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
+import { FolderSync as StudioSyncIcon } from 'lucide-react';
 import {
     loadAllYazilacaklarData,
     saveCentralActivityDataAction,
+    syncCentralStudioBidirectionalAction,
     generateCentralActivityAiAction,
     type YazilacaklarTopicItem,
     type ConceptItem
@@ -153,6 +155,7 @@ function CentralActivityStudioContent() {
     const [hasUnsavedChanges, setHasUnsavedChanges] = useState<boolean>(false);
     const [isSaving, setIsSaving] = useState<boolean>(false);
     const [isGeneratingAi, setIsGeneratingAi] = useState<boolean>(false);
+    const [isSyncingFiles, setIsSyncingFiles] = useState<boolean>(false);
     const [isAiDialogOpen, setIsAiDialogOpen] = useState<boolean>(false);
 
     // Smartboard Preview state
@@ -686,8 +689,16 @@ function CentralActivityStudioContent() {
 
             if (res.success) {
                 toast({
-                    title: "Başarıyla Kaydedildi & Senkronize Edildi!",
-                    description: "Kelimeler, Tanımlar, Defter Notları ve Oyun Cümleleri tüm dosya ve oyunlara yansıtıldı.",
+                    title: res.savedToFirestore && res.syncedToFiles
+                        ? "Başarıyla Kaydedildi & Senkronize Edildi!"
+                        : res.savedToFirestore
+                            ? "Canlı Veritabanına Kaydedildi!"
+                            : "Yerel Dosyalara Kaydedildi",
+                    description: res.savedToFirestore && res.syncedToFiles
+                        ? "Kelimeler, Tanımlar, Defter Notları ve Oyun Cümleleri hem canlı veritabanına hem yerel dosyalara yansıtıldı."
+                        : res.savedToFirestore
+                            ? "Canlı veritabanına kaydedildi (tüm oyun ve öğrenci ekranlarında aktif)."
+                            : "Yerel dosyalar güncellendi (canlı veritabanına erişilemedi).",
                     className: "bg-emerald-950 border-emerald-500 text-white"
                 });
                 setHasUnsavedChanges(false);
@@ -982,6 +993,50 @@ function CentralActivityStudioContent() {
                             </Link>
                         </Button>
 
+                        <Button
+                            size="sm"
+                            variant="outline"
+                            onClick={async () => {
+                                if (isSyncingFiles) return;
+                                setIsSyncingFiles(true);
+                                try {
+                                    const syncRes = await syncCentralStudioBidirectionalAction();
+                                    if (!syncRes.success) {
+                                        toast({
+                                            title: "Eşitleme Başarısız",
+                                            description: syncRes.error || "Canlı ve yerel içerikler eşitlenemedi.",
+                                            variant: "destructive"
+                                        });
+                                        return;
+                                    }
+                                    if (syncRes.pulledFromLive > 0) {
+                                        setIsRefreshing(true);
+                                        loadData(true);
+                                    }
+                                    toast({
+                                        title: syncRes.readOnlyFs ? "Canlı Ortam Doğrulandı" : "Dosyalar ve Canlı Eşitlendi!",
+                                        description: syncRes.readOnlyFs
+                                            ? `Salt okunur dosya sistemi: ${syncRes.pulledFromLive} canlı içerik tarandı.`
+                                            : `Canlıdan yerel dosyalara ${syncRes.pulledFromLive} konu çekildi, yerelden canlıya ${syncRes.pushedToLive} konu gönderildi.`,
+                                        className: "bg-indigo-950 border-indigo-500 text-white"
+                                    });
+                                } catch (err: any) {
+                                    toast({
+                                        title: "Eşitleme Hatası",
+                                        description: err?.message || "Beklenmeyen bir hata oluştu.",
+                                        variant: "destructive"
+                                    });
+                                } finally {
+                                    setIsSyncingFiles(false);
+                                }
+                            }}
+                            disabled={isSyncingFiles || isLoading || isSaving}
+                            className="border-indigo-500/30 text-indigo-200 hover:text-white hover:bg-indigo-500/20 bg-indigo-950/40 h-9 rounded-xl text-xs font-bold"
+                            title="Canlı Firestore ile yerel public/curriculum dosyalarını çift yönlü eşitler"
+                        >
+                            <StudioSyncIcon className={cn("h-3.5 w-3.5 mr-1.5", isSyncingFiles && "animate-spin text-indigo-300")} />
+                            {isSyncingFiles ? "Eşitleniyor..." : "Dosyalarla Eşitle"}
+                        </Button>
                         <Button
                             size="sm"
                             variant="outline"

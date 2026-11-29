@@ -2,6 +2,8 @@
 'use server';
 
 import { db } from "@/lib/firebase";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { getLiveTopicYazilacaklarAction } from "@/app/teacher/smartboard/yazilacaklar/actions";
 import { doc, getDoc, collection, query, where, getDocs, orderBy } from "firebase/firestore";
 import type { Topic, YazilacaklarContent, SchoolClass, Course, Unit, UserProfile } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
@@ -13,9 +15,26 @@ let MANIFEST_CACHE: any = null;
 export async function getYazilacaklarContent(courseId: string, unitId: string, topicId: string): Promise<{ data?: YazilacaklarContent; title?: string; error?: string }> {
     noStore();
     try {
-        // 1. STATİK JSON ÖNCELİĞİ (0 FIRESTORE READS):
-        const filePath = path.join(process.cwd(), 'public', 'curriculum', 'yazilacaklar', `${topicId}.json`);
+        // 1. CANLI FIRESTORE + STATİK ZAMAN DAMGALI BİRLEŞTİRİCİ
         let title = '';
+        try {
+            const liveStudio = await getLiveTopicYazilacaklarAction({ courseId, unitId, topicId });
+            if (liveStudio.title) title = liveStudio.title;
+            if (liveStudio.success && (liveStudio.conceptDefinitions.length > 0 || liveStudio.notes.length > 0)) {
+                return {
+                    data: {
+                        notes: liveStudio.notes,
+                        conceptDefinitions: liveStudio.conceptDefinitions,
+                    },
+                    title
+                };
+            }
+        } catch (liveErr) {
+            console.warn("Live studio fetch warning in student yazilacaklar:", liveErr);
+        }
+
+        // 2. STATİK MANIFEST + DOSYA FALLBACK:
+        const filePath = path.join(process.cwd(), 'public', 'curriculum', 'yazilacaklar', `${topicId}.json`);
 
         // Başlığı bulmak için manifest önbelleğini kullan
         try {
@@ -104,12 +123,25 @@ export async function getCurriculumForYazilacaklar(userId: string): Promise<{ co
                 );
 
                 if (group && group.courses && group.courses.length > 0) {
+                    const liveYazTopicIds = new Set<string>();
+                    try {
+                        const adminDb = getAdminDb();
+                        const yazSnap = await adminDb
+                            .collectionGroup('topics')
+                            .where('hasYazilacaklarContent', '==', true)
+                            .select()
+                            .get();
+                        yazSnap.docs.forEach(d => liveYazTopicIds.add(d.id));
+                    } catch {
+                        // Ignore admin SDK unavailability
+                    }
+
                     const enrichedCourses: EnrichedCourseWithYazilacaklar[] = [];
                     for (const course of group.courses) {
                         const enrichedUnits: EnrichedCourseWithYazilacaklar['units'] = [];
                         for (const unit of course.units || []) {
                             const topicsWithFlag = (unit.topics || [])
-                                .filter((t: any) => t.hasYazilacaklarContent)
+                                .filter((t: any) => t.hasYazilacaklarContent || liveYazTopicIds.has(t.id))
                                 .map((t: any) => ({
                                     ...t,
                                     hasYazilacaklarContent: true

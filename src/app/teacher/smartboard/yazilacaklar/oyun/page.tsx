@@ -11,6 +11,7 @@ import { db } from '@/lib/firebase';
 import { cn } from '@/lib/utils';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
+import { getLiveTopicYazilacaklarAction } from '../actions';
 
 async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
     if (!topicId) return [];
@@ -77,20 +78,40 @@ function YazilacaklarDisplayPage() {
             let definitions: { concept: string; definition: string }[] = [];
             let notes: string[] = [];
 
-            // 1. Try Firestore
+            // 1. Canlı Firestore & Statik Zaman Damgalı Stüdyo Verisi
             try {
-                const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                const topicSnap = await getDoc(topicRef);
-                if (topicSnap.exists()) {
-                    topicData = topicSnap.data() as Topic;
-                    definitions = await getDefinitionsForTopic(topicId);
-                    notes = topicData.writingContent?.notes || [];
-                    if (definitions.length === 0 && topicData.writingContent?.conceptDefinitions) {
-                        definitions = topicData.writingContent.conceptDefinitions;
+                const liveStudio = await getLiveTopicYazilacaklarAction({ courseId, unitId, topicId });
+                if (liveStudio.success && (liveStudio.conceptDefinitions.length > 0 || liveStudio.notes.length > 0)) {
+                    definitions = liveStudio.conceptDefinitions
+                        .filter((cd) => cd.concept && cd.definition)
+                        .map((cd) => ({ concept: cd.concept, definition: cd.definition }));
+                    notes = liveStudio.notes;
+                    if (liveStudio.title) {
+                        topicData = { id: topicId, title: liveStudio.title } as Topic;
                     }
                 }
-            } catch (fsErr) {
-                console.warn("Firestore fetch error, falling back to static:", fsErr);
+            } catch (liveErr) {
+                console.warn("Live studio fetch warning:", liveErr);
+            }
+
+            // 2. Try Firestore topic doc / legacy activityItems fallback
+            if ((definitions.length === 0 && notes.length === 0) || !topicData) {
+                try {
+                    const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
+                    const topicSnap = await getDoc(topicRef);
+                    if (topicSnap.exists()) {
+                        topicData = topicSnap.data() as Topic;
+                        if (definitions.length === 0 && notes.length === 0) {
+                            definitions = await getDefinitionsForTopic(topicId);
+                            notes = topicData.writingContent?.notes || [];
+                            if (definitions.length === 0 && topicData.writingContent?.conceptDefinitions) {
+                                definitions = topicData.writingContent.conceptDefinitions;
+                            }
+                        }
+                    }
+                } catch (fsErr) {
+                    console.warn("Firestore fetch error, falling back to static:", fsErr);
+                }
             }
 
             // 2. Static JSON fallback (/curriculum/yazilacaklar/${topicId}.json)

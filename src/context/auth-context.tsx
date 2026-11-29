@@ -8,6 +8,7 @@ import { auth, db } from '@/lib/firebase';
 import { Loader2 } from 'lucide-react';
 
 export interface AuthUser extends User {
+    username?: string;
     role?: 'student' | 'teacher' | 'superadmin' | 'guest' | 'pending';
     ownedItems?: string[];
     equippedFrameUrl?: string | null;

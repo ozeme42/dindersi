@@ -1,0 +1,391 @@
+[
+  {
+    "question": "Bir arkadaşınıza hediye verirken bunu sırf başkalarına gösteriş yapmak için mi, yoksa ona duyduğunuz samimi sevgi nedeniyle mi vermek istersiniz?",
+    "thoughtStarter": "Yaptığımız ibadetlerin ve güzel davranışların Allah katında değerli sayılması için sizce en önemli şart nedir? Fikirlerinizi sınıfça paylaşın.",
+    "tag": "Merak & Düşünce Sorusu",
+    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "isPublished": true
+  },
+  {
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İbadetlerin geçerli olması için gerekli olan 4 temel ilkeyi açıklayabileceksiniz.",
+      "İman, niyet, ihlas ve sünnete uygunluk kavramlarını birbirinden ayırt edebileceksiniz.",
+      "İbadet yaparken samimiyetin ve Peygamberimizin sünnetine uymanın önemini kavrayabileceksiniz."
+    ],
+    "isPublished": true
+  },
+  {
+    "items": [
+      {
+        "concept": "Salih Amel",
+        "definition": ""
+      },
+      {
+        "concept": "Riya",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Niyet"
+      },
+      {
+        "definition": "",
+        "concept": "Sünnete Uygunluk"
+      },
+      {
+        "concept": "Kelime-i Tevhit",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "İbadet"
+      },
+      {
+        "concept": "İhlas",
+        "definition": ""
+      },
+      {
+        "concept": "İtaat",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "İman"
+      }
+    ],
+    "title": "Anahtar Kavramlar",
+    "type": "conceptExplanation"
+  },
+  {
+    "title": "🎮 Kelime Avı Etkinliği",
+    "type": "activityLink",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "activityLabel": "Kelime Avı",
+    "isPublished": true,
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "activityType": "/oyunlar/kelime-avi/oyun"
+  },
+  {
+    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1XK18-d80EhA7iXeSkF9rkCNhL_7fkbJa/view?usp=drive_link",
+    "title": "PDF / Sunu Slaytı"
+  },
+  {
+    "items": [
+      {
+        "title": "İbadetin Temel İlkeleri: İman ve Niyet",
+        "number": 1
+      },
+      {
+        "number": 2,
+        "title": "İbadette İhlas ve Samimiyet"
+      },
+      {
+        "title": "Sünnete Uygunluk ve İbadetlerde Devamlılık",
+        "number": 3
+      }
+    ],
+    "title": "2. İbadetin Temel İlkeleri - Konu Başlıkları",
+    "type": "topicOutline",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "isPublished": true
+  },
+  {
+    "isPublished": true,
+    "content": "<ul><li>İbadetlerin Allah katında geçerli olması için öncelikle <mark>iman</mark> etmek gerekir.</li><li><mark>Niyet</mark>, yapılan bir işin ve ibadetin amacını belirlemek demektir.</li><li>İbadetler yalnızca <mark>Allah rızası</mark> için yapılmalı, gösteriş ve çıkarlardan uzak tutulmalıdır.</li></ul>",
+    "type": "content",
+    "title": "İbadetin Temel İlkeleri: İman ve Niyet"
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "carkifelek",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1795963876623-1",
+        "question": "Yapılan bir işin ve ibadetin amacını belirlemeye ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Niyet",
+          "Amel",
+          "İhlas",
+          "İman"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795963876633-2",
+        "question": "İbadetlerin Allah katında geçerli olması için öncelikle aşağıdakilerden hangisi gereklidir?",
+        "options": [
+          "Toplumsal itibar kazanmak",
+          "İman etmek",
+          "Çıkar sağlamak",
+          "Gösteriş yapmak"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795963876633-3",
+        "question": "İbadetler yapılırken aşağıdakilerden hangisinden kesinlikle uzak tutulmalıdır?",
+        "options": [
+          "Niyet ve amaçtan",
+          "İman esaslarından",
+          "Gösteriş ve çıkarlardan",
+          "Allah rızasından"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ]
+  },
+  {
+    "isPublished": true,
+    "type": "content",
+    "title": "İbadette İhlas ve Samimiyet",
+    "content": "<ul><li><mark>İhlas</mark>; ibadetlerde ve davranışlarda sadece Allah'ın hoşnutluğunu gözetmektir.</li><li>İbadetin özü, kalpten ve içten gelen bir samimiyetle yerine getirilmesidir.</li><li>Peygamberler, zorluklara rağmen dünyevi çıkarları reddederek <mark>ihlaslı kul</mark> olmanın en güzel örnekleridir.</li></ul>"
+  },
+  {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "İbadetlerde ve davranışlarda sadece Allah'ın hoşnutluğunu gözetmeye [1] denir. İbadetin özü, kalpten ve içten gelen bir [2] ile yerine getirilmesidir. Karşılaştıkları zorluklara rağmen dünyevi çıkarları reddeden [3], ihlaslı kul olmanın en güzel örnekleridir.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "ihlas",
+        "hint": "İbadet ve davranışları gösterişten uzak, sadece Allah rızası için yapma ilkesi."
+      },
+      {
+        "id": "2",
+        "targetWord": "samimiyet",
+        "hint": "İçtenlik, dürüstlük ve kalpten gelen bağlılık duygusu."
+      },
+      {
+        "id": "3",
+        "targetWord": "peygamberler",
+        "hint": "Allah'ın emir ve yasaklarını insanlara ulaştıran, en güzel örnek şahsiyetler."
+      }
+    ],
+    "distractors": [
+      "riya",
+      "ihsan"
+    ]
+  },
+  {
+    "content": "<ul><li>İbadetler, Hz. Muhammed'in (<mark>sav</mark>) açıkladığı ve uyguladığı şekliyle yapılmalıdır.</li><li>Peygamberimizin söz ve davranışlarını takip etmeye <mark>sünnete uygunluk</mark> adı verilir.</li><li>İslam'da az da olsa <mark>devamlı</mark> yapılan ibadetler Allah katında en sevimli amellerdendir.</li></ul>",
+    "isPublished": true,
+    "title": "Sünnete Uygunluk ve İbadetlerde Devamlılık",
+    "type": "content"
+  },
+  {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "id": "gen-q-1795963973087-1",
+        "question": "Sözlükte samimi bağlılık, temizlik ve saflık anlamına gelen, söz ve davranışlarda sadece Allah rızasını gözetmeyi ifade eden ilke aşağıdakilerden hangisidir?",
+        "options": [
+          "Sünnete uygunluk",
+          "İhlas",
+          "Niyet",
+          "İman"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795963973088-2",
+        "question": "İslam dininde yapılan iyi ve güzel davranışların ibadet sayılması ve iyi bir kul olmanın ilk şartı aşağıdakilerden hangisidir?",
+        "options": [
+          "Toplumsal takdir kazanmak",
+          "Gösteriş yapmak",
+          "İman etmek",
+          "Dünyevi çıkar gözetmek"
+        ],
+        "correctAnswerIndex": 2
+      },
+      {
+        "id": "gen-q-1795963973088-3",
+        "question": "İbadet ederken Hz. Muhammed'in (sav) uygulamalarını takip etmek ve onun öğrettiği şekilde hareket etmek ibadetin temel ilkelerinden hangisidir?",
+        "options": [
+          "İman",
+          "Sünnete uygunluk",
+          "Niyet",
+          "İhlas"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795963973088-4",
+        "question": "Peygamber Efendimiz'in (sav) ibadetler konusunda müminlere tavsiye ettiği 'Allah katında amellerin en sevimlisi...' hadisi amellerin hangi yönünü vurgulamaktadır?",
+        "options": [
+          "İnsanlar tarafından övülmesini",
+          "Az da olsa devamlı olmasını",
+          "Zorluk derecesini",
+          "Çok ve gösterişli olmasını"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795963973088-5",
+        "question": "\"Bir işin yapılış amacını ortaya koyan, ibadet edecek kimsenin hangi ibadeti yapacağına karar vermesini sağlayan ilkeye ___ denir.\" Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "İhlas",
+          "Niyet",
+          "Sünnete uygunluk",
+          "Tasdik"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795963973088-6",
+        "question": "\"İbadetlerin geçerli olmasında temel şartlardan biri olan niyet esas olarak ___ ile yapılır, dil ile de söylenir.\" Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Kalp",
+          "Göz",
+          "Beden",
+          "Akıl"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795963973088-7",
+        "question": "\"Sözlük anlamı inanmak ve tasdik etmek olan, Allah'ın varlığına ve birliğine kesin bir şekilde inanmayı ifade eden kavrama ___ denir.\" Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Niyet",
+          "İhlas",
+          "Sünnet",
+          "İman"
+        ],
+        "correctAnswerIndex": 3
+      }
+    ]
+  },
+  {
+    "title": "📊 İbadetin Temel İlkeleri Tablosu",
+    "type": "categoryTable",
+    "tableTitle": "İbadetlerin Kabul Şartları ve Temel İlkeler",
+    "categories": [
+      {
+        "color": "emerald",
+        "name": "İman",
+        "items": [
+          "Allah'ın varlığına ve birliğine inanmaktır.",
+          "Güzel davranışların ibadet sayılması için ilk koşuldur.",
+          "Kelime-i tevhit ile kabul edilir."
+        ],
+        "badge": "Temel Şart"
+      },
+      {
+        "name": "Niyet",
+        "color": "amber",
+        "items": [
+          "İbadetin hangi amaçla yapılacağına karar vermektir.",
+          "İbadetin yalnız Allah rızası için yapılmasıdır.",
+          "Kalp ile yapılır, dil ile ifade edilir."
+        ],
+        "badge": "Yapılış Amacı"
+      },
+      {
+        "badge": "Samimiyet",
+        "name": "İhlas",
+        "items": [
+          "Söz ve davranışlarda sadece Allah'ın hoşnutluğunu aramaktır.",
+          "Gösterişten (riya) ve dünyevi çıkarlardan uzak durmaktır.",
+          "İbadetlerin özünü oluşturan içtenliktir."
+        ],
+        "color": "indigo"
+      },
+      {
+        "name": "Sünnete Uygunluk",
+        "color": "rose",
+        "items": [
+          "İbadetleri Peygamberimizin uyguladığı şekilde yapmaktır.",
+          "Belirli vakit, şekil ve kurallara uymayı gerektirir.",
+          "Hz. Muhammed'in (sav) öğrettiği biçimde yerine getirilir."
+        ],
+        "badge": "Peygamberi Örnek Alma"
+      }
+    ],
+    "isPublished": true,
+    "description": "İslam dininde ibadetlerin geçerli ve Allah katında makbul olması için 4 temel ilkeye uyulması gerekir."
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. İbadetin Temel İlkeleri - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "1. İslam dininde ibadetlerin geçerli ve makbul olması; iman, niyet, ihlas ve sünnete uygunluk ilkelerine bağlıdır.",
+      "2. Güzel ve hayırlı davranışlarımızın Allah katında ibadet değeri kazanabilmesi için öncelikle iman şarttır.",
+      "3. Niyet, ibadetin yapılış amacını belirler; niyet kalp ile yapılır ve ibadetler sadece Allah rızası için yerine getirilir.",
+      "4. İhlas, kalbi gösteriş ve dünyevi beklentilerden arındırarak Rabbimize samimiyetle ve içtenlikle yönelmektir.",
+      "5. İbadetler, Peygamber Efendimiz'in (sav) gösterdiği ve öğrettiği şekil, vakit ve şartlara (sünnete) uygun olarak yapılmalıdır.",
+      "6. İbadetin temel ilkeleri birbirinin tamamlayıcısıdır; biri eksik olduğunda ibadet hedeflenen manevi gayesine ulaşamaz.",
+      "7. Peygamber Efendimiz, Allah katında amellerin en sevimlisi olanının az da olsa devamlı yapılanı olduğunu bildirmiştir."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "İman",
+        "definition": "Yüce Allah'ın varlığına, birliğine, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kaza ve kadere kalpten kesin bir şekilde inanıp tasdik etmektir."
+      },
+      {
+        "concept": "Niyet",
+        "definition": "Yapılacak bir eylemin amacını belirleme, kalben ne için ve kimin rızası için yapılacağına karar verme durumudur."
+      },
+      {
+        "concept": "İhlas",
+        "definition": "Kötü duygulardan, gösterişten ve çıkar düşüncesinden arınarak eylemlerde sadece Allah'ın hoşnutluğunu gözetme samimiyetidir."
+      },
+      {
+        "concept": "Kelime-i Tevhit",
+        "definition": "Yüce Allah’ın birliğini ve Hz. Muhammed’in O’nun kulu ve elçisi olduğunu ilan eden temel inanç esası."
+      },
+      {
+        "concept": "Riya",
+        "definition": "Kulluk vazifelerini sırf insanların övgüsünü kazanmak ve dünyevi çıkar sağlamak amacıyla yapmak, gösterişte bulunmak."
+      },
+      {
+        "concept": "Salih Amel",
+        "definition": "Yüce Allah'ın hoşnutluğunu kazanmak amacıyla yapılan her türlü faydalı, doğru, ahlaki ve güzel davranış."
+      },
+      {
+        "concept": "İbadet",
+        "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun emirlerini yerine getirme, yasaklarından kaçınma ve O'na yönelme çabalarının tümüdür."
+      },
+      {
+        "concept": "İtaat",
+        "definition": "Buyruklara, emirlere ve koyulan kurallara saygıyla uyma, boyun eğme ve içtenlikle bağlılık gösterme tutumudur."
+      },
+      {
+        "concept": "Sünnete Uygunluk",
+        "definition": "Kulluk görevlerinde ve dini uygulamalarda Hz. Muhammed'in (sav) gösterdiği, öğrettiği ve bizzat uyguladığı biçimi esas alma ilkesidir."
+      }
+    ],
+    "suggestedMinutes": 6,
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "activityLabel": "Kavram Eşleştirme",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "activityLabel": "Kavram Avı",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "isPublished": true
+  }
+]

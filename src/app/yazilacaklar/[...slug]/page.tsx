@@ -11,6 +11,7 @@ import { cn } from '@/lib/utils';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { getCurriculumForSelection } from '@/components/actions/get-curriculum-for-selection';
+import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
 
 function YazilacaklarDisplayPage() {
     const params = useParams();
@@ -51,12 +52,16 @@ function YazilacaklarDisplayPage() {
             if (fetchError) throw new Error(fetchError);
             
             let foundTopic = null;
+            let foundCourseId = '';
+            let foundUnitId = '';
             for (const group of classGroups) {
                 for (const course of group.courses) {
                     for (const unit of course.units) {
                         const topic = unit.topics.find((t: any) => t.id === topicId);
                         if(topic) {
                             foundTopic = topic;
+                            foundCourseId = course.id;
+                            foundUnitId = unit.id;
                             break;
                         }
                     }
@@ -64,19 +69,42 @@ function YazilacaklarDisplayPage() {
                 }
                 if(foundTopic) break;
             }
-            
+            if (!foundCourseId && slug && slug.length >= 3) {
+                foundCourseId = slug[0];
+                foundUnitId = slug[1];
+            }
+
             if (foundTopic) {
                 setTopicTitle((foundTopic as any).title);
             }
 
-            // İçerik verisini statik dosyadan çek
+            // İçerik verisini Canlı Firestore + Statik zaman damgalı önceliğiyle çek
             let data: YazilacaklarContent = { notes: [], conceptDefinitions: [] };
             try {
-                const res = await fetch(`/curriculum/yazilacaklar/${topicId}.json`);
-                if (res.ok) {
-                    data = await res.json();
+                const liveRes = await getLiveTopicYazilacaklarAction({
+                    courseId: foundCourseId || undefined,
+                    unitId: foundUnitId || undefined,
+                    topicId
+                });
+                if (liveRes.success && (liveRes.notes.length > 0 || liveRes.conceptDefinitions.length > 0)) {
+                    data = {
+                        notes: liveRes.notes,
+                        conceptDefinitions: liveRes.conceptDefinitions
+                    };
+                    if (!foundTopic && liveRes.title) {
+                        setTopicTitle(liveRes.title);
+                    }
                 }
             } catch (e) {}
+
+            if ((data.notes?.length || 0) === 0 && (data.conceptDefinitions?.length || 0) === 0) {
+                try {
+                    const res = await fetch(`/curriculum/yazilacaklar/${topicId}.json`);
+                    if (res.ok) {
+                        data = await res.json();
+                    }
+                } catch (e) {}
+            }
 
             if ((data.notes?.length || 0) === 0 && (data.conceptDefinitions?.length || 0) === 0) {
                 try {
