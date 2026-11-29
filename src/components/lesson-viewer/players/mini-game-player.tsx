@@ -350,7 +350,11 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   const iframeSrc = useMemo(() => {
     try {
       const hashStr = encodeURIComponent(JSON.stringify(gameData));
-      return `/games/oyun-atolyesi.html#${hashStr}`;
+      // kelime-avi kendi bağımsız dosyasını kullanır
+      const baseFile = activeTemplate === 'kelime-avi'
+        ? '/games/kelime-avi.html'
+        : '/games/oyun-atolyesi.html';
+      return `${baseFile}#${hashStr}`;
     } catch (e) {
       console.error('Hash serileştirme hatası:', e);
       return '/games/oyun-atolyesi.html';
