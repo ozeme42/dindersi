@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
@@ -2322,14 +2322,14 @@ body.sb-kelime-avi .ka-kagit::before,body.sb-kelime-avi .ka-kagit::after{content
 body.sb-kelime-avi .ka-kagit::before{left:-22px;transform:rotate(-34deg)}
 body.sb-kelime-avi .ka-kagit::after{right:-22px;transform:rotate(36deg)}
 body.sb-kelime-avi .ka-tablo{--boy:10;position:relative;display:grid;grid-template-columns:repeat(var(--boy),1fr);gap:2px;padding:4px;border-radius:4px;width:100%;aspect-ratio:1;touch-action:none;user-select:none;-webkit-user-select:none;background-image:linear-gradient(rgba(70,130,200,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(70,130,200,.12) 1px,transparent 1px);background-size:calc(100% / var(--boy)) calc(100% / var(--boy))}
-body.sb-kelime-avi .ka-h{position:relative;z-index:1;border:0;border-radius:50%;background:transparent;color:#2a3326;font-family:var(--baslik);font-weight:800;font-size:clamp(1.05rem,calc((100vh - 170px) / var(--boy) * .62),2.8rem);display:grid;place-items:center;cursor:pointer;padding:0;aspect-ratio:1;touch-action:none;transition:transform .15s,color .2s}
+body.sb-kelime-avi .ka-h{position:relative;z-index:1;border:0;border-radius:50%;background:transparent;color:#2a3326;font-family:var(--baslik);font-weight:800;font-size:calc(clamp(1.05rem,calc((100vh - 170px) / var(--boy) * .62),2.8rem) * var(--ka-fs, 1));display:grid;place-items:center;cursor:pointer;padding:0;aspect-ratio:1;touch-action:none;transition:transform .15s,color .2s}
 body.sb-kelime-avi .ka-h:hover{color:#1a6b2f;transform:scale(1.12)}
 body.sb-kelime-avi .ka-h.secim{transform:scale(1.15);color:#7a4a00}
 body.sb-kelime-avi .ka-h.bulundu{color:#1c241a}
 body.sb-kelime-avi .ka-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 body.sb-kelime-avi .ka-svg line{stroke-linecap:round}
 body.sb-kelime-avi .ka-bulunan{opacity:.72}
-body.sb-kelime-avi .ka-bulunan.ciziliyor{stroke-dasharray:var(--uz) var(--uz);stroke-dashoffset:var(--uz);animation:ka-ciz .38s ease-out forwards}
+body.sb-kelime-avi .ka-bulunan.ciziliyor{stroke-dasharray:var(--uz) var(--uz);stroke-dashoffset:var(--uz);animation:ka-ciz .15s ease-out forwards}
 @keyframes ka-ciz{to{stroke-dashoffset:0}}
 body.sb-kelime-avi .ka-gecici{stroke:rgba(255,190,50,.55);fill:rgba(255,190,50,.55)}
 body.sb-kelime-avi .ka-gecici.bas{stroke:none;animation:ka-nabiz .9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
@@ -2358,6 +2358,11 @@ body.sb-kelime-avi .ucan.ka-yildiz{font-size:2.6rem;color:#ffd166;text-shadow:0 
 @media (max-width:900px),(orientation:portrait){body.sb-kelime-avi .ka-ekran{grid-template-columns:1fr}
 body.sb-kelime-avi .ka-kagit{width:min(100%,70vh)}}
 
+/* kelime-avi font kontrol */
+body.sb-kelime-avi .ka-font-ctrl{display:flex;align-items:center;gap:5px;background:rgba(0,0,0,.3);border-radius:12px;padding:5px 10px;border:1.5px solid rgba(255,255,255,.15);flex-shrink:0;align-self:flex-start}
+body.sb-kelime-avi .ka-font-btn{width:32px;height:32px;border:0;border-radius:8px;background:rgba(255,255,255,.12);color:#fff;font-weight:800;font-size:1rem;cursor:pointer;display:grid;place-items:center;transition:background .15s;flex-shrink:0}
+body.sb-kelime-avi .ka-font-btn:hover{background:rgba(255,255,255,.28)}
+body.sb-kelime-avi .ka-font-val{font-size:.85rem;font-weight:800;min-width:3em;text-align:center;color:#ffd166}
 
 /* bulmaca */
 body.sb-bulmaca .s-bulmaca{background:radial-gradient(ellipse 55% 50% at 32% 40%,rgba(90,150,230,.22),transparent 70%),linear-gradient(#123563,#0b2342)}
@@ -10227,7 +10232,9 @@ function kaDene(hat) {
   const s = hat.map(([x, y]) => G.tablo.g[y][x]).join(""), ters = [...s].reverse().join("");
   const i = G.kel.findIndex((k, j) => !G.bulunan.has(j) && (k === s || k === ters) && (() => { const c = kaCizgi(G.tablo.yer[j], k.length).map(p => p.join()); const h = hat.map(p => p.join()); return c.every(p => h.includes(p)); })());
   if (i < 0) { SES.cal("yanlis"); return false; }
-  G.bulunan.set(i, G.bulunan.size); G.sonBulunan = i; SES.cal("harf"); kaCiz(i);
+  G.bulunan.set(i, G.bulunan.size); G.sonBulunan = i; SES.cal("harf");
+  kaCizgi(G.tablo.yer[i], G.kel[i].length).forEach(([x,y]) => kaH(x,y)?.classList.add("bulundu"));
+  kaCiz(i);
   const c = kaCizgi(G.tablo.yer[i], G.kel[i].length), b1 = kaH(...c[0])?.getBoundingClientRect(), b2 = kaH(...c[c.length - 1])?.getBoundingClientRect();
   if (b1 && b2) { const x = (b1.left + b2.right) / 2, y = (b1.top + b2.bottom) / 2; ucur({ left: x - 24, top: y - 24, width: 48, height: 48 }, $$("#kaListe li")[i], "★", "ka-yildiz", 650, () => yaylan($$("#kaListe li")[i], "ka-pop"), false); }
   if (G.bulunan.size === G.kel.length) setTimeout(() => turBitti({ dogru: true, baslik: "Hepsini buldun!", puan: G.kel.length * 20 + hizBonusu() }), 400);
@@ -10258,8 +10265,22 @@ const SABLON = {
     G.tablo = kaTabloUret(G.kel, OY.data.ayar.zorluk);
     if (!G.tablo) { G.kel = G.kel.slice(0, 3); r.items = r.items.slice(0, 3); G.tablo = kaTabloUret(G.kel, "kolay"); }
     $("#govde").innerHTML = `<div class="ka-ekran"><div class="ka-tablo-kap"><div class="ka-kagit"><div class="ka-tablo" id="kaTablo"></div></div></div>
-      <div class="ka-sag"><div class="ka-baslik"><svg viewBox="0 0 24 24" class="ka-buyutec" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="rgba(180,230,255,.35)" stroke="#ffd166" stroke-width="2.6"/><path d="M15 15l6 6" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/></svg>Kelimeler <span id="kaSay"></span></div><ol class="ka-liste" id="kaListe"></ol></div></div>`;
+      <div class="ka-sag"><div class="ka-baslik"><svg viewBox="0 0 24 24" class="ka-buyutec" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="rgba(180,230,255,.35)" stroke="#ffd166" stroke-width="2.6"/><path d="M15 15l6 6" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/></svg>Kelimeler <span id="kaSay"></span></div><div class="ka-font-ctrl"><button class="ka-font-btn" id="kaFontAz">A-</button><span class="ka-font-val" id="kaFontVal">100%</span><button class="ka-font-btn" id="kaFontBuy">A+</button></div><ol class="ka-liste" id="kaListe"></ol></div></div>`;
     kaHucreler(); kaCiz();
+    // Font büyütme kontrolü
+    let kaFs = +(localStorage.getItem('ka_font_scale') || 1);
+    const kaFsGuncelle = v => {
+      kaFs = Math.max(0.6, Math.min(2.5, v));
+      localStorage.setItem('ka_font_scale', kaFs);
+      const pct = Math.round(kaFs * 100);
+      const fv = $('#kaFontVal'); if (fv) fv.textContent = pct + '%';
+      const kaTbl = $('#kaTablo'); if (kaTbl) kaTbl.style.setProperty('--ka-fs', kaFs);
+      const liEl = $('#kaListe');
+      if (liEl) liEl.style.fontSize = `clamp(.9rem,calc(${kaFs} * 1.6vw),3rem)`;
+    };
+    $('#kaFontAz')?.addEventListener('click', () => kaFsGuncelle(kaFs - 0.1));
+    $('#kaFontBuy')?.addEventListener('click', () => kaFsGuncelle(kaFs + 0.1));
+    kaFsGuncelle(kaFs);
     const tablo = $("#kaTablo"); let surukle = null;
     requestAnimationFrame(kaBoya);
     if (window.ResizeObserver) { const ro = new ResizeObserver(() => { if (!document.body.contains(tablo)) return ro.disconnect(); kaBoya(); }); ro.observe(tablo); }
