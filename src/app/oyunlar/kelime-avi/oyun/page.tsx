@@ -321,21 +321,21 @@ const WordList = ({
             {isOpen && (
                 <div className={cn("absolute top-12 left-2 right-2 border-2 shadow-2xl p-3 animate-in slide-in-from-top-2 z-50 rounded-2xl max-h-[55dvh] flex flex-col overflow-hidden backdrop-blur-xl", theme.cardBg, theme.cardBorder, theme.cardShadow)}>
                     <div className="min-h-0 flex-1 overflow-y-auto custom-scrollbar pr-0.5 pb-1">
-                        <div className="grid grid-cols-2 gap-2 auto-rows-max">
+                        <div className="grid grid-cols-3 gap-1.5 auto-rows-max">
                             {words.map(word => {
                                 const isFound = foundWords.has(word);
                                 return (
                                     <div 
                                         key={word} 
-                                        style={{ fontSize: `clamp(0.92rem, calc(${fontSize} * 0.96rem), 1.35rem)` }}
+                                        style={{ fontSize: `clamp(0.6rem, calc(${fontSize} * 0.65rem), 0.9rem)` }}
                                         className={cn(
-                                            "transition-all duration-300 font-black px-2 py-2.5 min-h-[40px] flex items-center justify-center rounded-xl border-2 text-center truncate uppercase shadow-xs",
+                                            "transition-all duration-300 font-black px-1.5 py-1.5 min-h-[32px] flex items-center justify-center rounded-lg border-2 text-center uppercase shadow-xs",
                                             isFound 
                                                 ? "bg-emerald-500/25 border-emerald-500/50 text-emerald-400 line-through opacity-75" 
                                                 : theme.themePillIdle
                                         )}
                                     >
-                                        <span className="truncate w-full">{word.toLocaleUpperCase('tr-TR')}</span>
+                                        <span className="break-all w-full leading-tight">{word.toLocaleUpperCase('tr-TR')}</span>
                                     </div>
                                 );
                             })}
