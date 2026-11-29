@@ -117,11 +117,11 @@ const WordList = ({
     const hasSecondColumn = secondColumnWords.length > 0;
     const isDense = words.length >= 8;
 
-    // İlk sütunda 10 kavrama kadar dikeyde ekrana sığacak, okunaklı ve hafif büyük boyut
+    // Font büyütme tuşuna göre ölçeklenir; akıllı tahta için büyük başlangıç
     const dynamicStyle = {
         fontSize: isDense
-            ? `clamp(1.0rem, min(calc(${fontSize} * 1.0rem), 2.2dvh), 1.52rem)`
-            : `clamp(1.1rem, min(calc(${fontSize} * 1.1rem), 2.5dvh), 1.65rem)`,
+            ? `clamp(1.1rem, calc(${fontSize} * 1.18rem), 3.5rem)`
+            : `clamp(1.25rem, calc(${fontSize} * 1.35rem), 3.5rem)`,
         lineHeight: '1.2'
     };
 
@@ -327,7 +327,7 @@ const WordList = ({
                                 return (
                                     <div 
                                         key={word} 
-                                        style={{ fontSize: `clamp(1.02rem, calc(${fontSize} * 1.06rem), 1.5rem)` }}
+                                        style={{ fontSize: `clamp(1.1rem, calc(${fontSize} * 1.15rem), 3.5rem)` }}
                                         className={cn(
                                             "transition-all duration-300 font-black px-2 py-2.5 min-h-[40px] flex items-center justify-center rounded-xl border-2 text-center truncate uppercase shadow-xs",
                                             isFound 
