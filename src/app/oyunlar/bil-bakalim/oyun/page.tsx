@@ -244,7 +244,7 @@ function BilBakalimInnerGame() {
 
     if (gameState === 'loading') {
         return (
-            <div className="h-screen w-screen flex flex-col items-center justify-center bg-slate-950 text-white gap-4">
+            <div className="min-h-[100dvh] w-full flex flex-col items-center justify-center bg-slate-950 text-white gap-4">
                 <Loader2 className="animate-spin h-12 w-12 text-indigo-500" />
                 <p className="text-lg font-bold tracking-wider animate-pulse">Bil Bakalım Yükleniyor...</p>
             </div>
@@ -253,7 +253,7 @@ function BilBakalimInnerGame() {
 
     if (gameState === 'error') {
         return (
-            <div className="h-screen w-screen bg-slate-950 flex items-center justify-center text-center p-4">
+            <div className="min-h-[100dvh] w-full bg-slate-950 flex items-center justify-center text-center p-4">
                 <div className="bg-slate-900/90 backdrop-blur-md p-8 rounded-3xl border border-white/10 shadow-2xl max-w-md w-full text-white">
                     <XOctagon className="h-16 w-16 text-rose-400 mx-auto mb-4" />
                     <h2 className="text-2xl font-black mb-2">Soru Bulunamadı</h2>
@@ -286,8 +286,8 @@ function BilBakalimInnerGame() {
             timeLeft={elapsedSeconds}
             backUrl={backUrl}
             isFinished={gameState === 'won' || gameState === 'finished'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 flex flex-col justify-between overflow-hidden p-2 sm:p-4 select-none"
+            fitToScreen={gameState !== 'won' && gameState !== 'finished'}
+            contentClassName={cn("w-full min-h-0 flex flex-col justify-between p-2 sm:p-4 select-none", (gameState === 'won' || gameState === 'finished') ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 160, spread: 130, startVelocity: 40 }} />
@@ -325,7 +325,7 @@ function BilBakalimInnerGame() {
                         theme.cardBorder,
                         theme.cardShadow
                     )}>
-                        <div className="flex items-center justify-between gap-2 mb-1.5 sm:mb-2">
+                        <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5 sm:mb-2">
                             <span className={cn(
                                 "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider",
                                 theme.scoreBadge
@@ -362,7 +362,7 @@ function BilBakalimInnerGame() {
                     </div>
 
                     {/* 2. ANA ALAN: CEVAP KAROLARI (WORDWALL FIND THE MATCH GRID) */}
-                    <div className="flex-1 min-h-0 flex items-center justify-center p-1 sm:p-2">
+                    <div className="flex-1 min-h-0 overflow-y-auto flex items-start sm:items-center justify-center p-1 sm:p-2">
                         <div className={cn(
                             "w-full h-full max-h-full grid gap-2.5 sm:gap-3.5 md:gap-4 items-center justify-center",
                             getGridColsClass()
@@ -421,7 +421,7 @@ function BilBakalimInnerGame() {
                     </div>
 
                     {/* 3. ALT BİLGİ & İLERLEME ÇUBUĞU */}
-                    <div className="shrink-0 w-full px-2 py-1 flex items-center justify-between text-xs font-bold text-slate-400">
+                    <div className="shrink-0 w-full px-2 py-1 flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-400">
                         <span>Hedef: Tüm kartları eleyerek tahtayı temizle</span>
                         <span>{allCards.length - remainingCardsCount} / {allCards.length} Tamamlandı</span>
                     </div>
@@ -448,7 +448,7 @@ function BilBakalimInnerGame() {
 export default function BilBakalimPage() {
     return (
         <Suspense fallback={
-            <div className="h-screen w-screen flex flex-col items-center justify-center bg-slate-950 text-white gap-3">
+            <div className="min-h-[100dvh] w-full flex flex-col items-center justify-center bg-slate-950 text-white gap-3">
                 <Loader2 className="animate-spin h-10 w-10 text-indigo-500" />
                 <span className="font-bold tracking-widest text-slate-400 uppercase text-xs">Yükleniyor...</span>
             </div>

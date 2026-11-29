@@ -326,7 +326,7 @@ export function QuestionDialog({
                         <button
                             onClick={onClose}
                             className={cn(
-                                "w-9 h-9 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl border-2 flex items-center justify-center transition-all cursor-pointer active:scale-95",
+                                "w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl border-2 flex items-center justify-center transition-all cursor-pointer active:scale-95",
                                 presenterTheme === 'light' 
                                     ? "border-slate-200 hover:border-slate-300 text-slate-500 hover:text-black bg-white hover:bg-slate-50" 
                                     : "border-white/10 hover:border-white/20 text-slate-400 hover:text-white bg-slate-900"
@@ -340,7 +340,7 @@ export function QuestionDialog({
             </header>
 
             {/* ─── 2. ANA ALAN: DEV SORU & 4 RENKLİ 3D ŞIKLAR (BİREBİR TOPLU TEST) ─── */}
-            <main className="flex-1 flex flex-col justify-between items-center px-3 sm:px-8 py-2 max-w-7xl mx-auto w-full overflow-y-auto">
+            <main className="flex-1 flex flex-col justify-between items-center px-4 sm:px-8 pt-3 pb-5 max-w-7xl mx-auto w-full overflow-y-auto overflow-x-hidden">
                 <div className="w-full flex-1 flex flex-col justify-between items-center max-w-6xl mx-auto py-2 gap-3 sm:gap-0">
                     {/* DEV SORU METNİ - EKRANIN ODAK NOKTASI */}
                     <div className="flex-1 flex flex-col items-center justify-center max-w-5xl mx-auto w-full px-1 sm:px-4 text-center my-auto min-h-[90px] sm:min-h-[200px]">
@@ -462,7 +462,7 @@ export function QuestionDialog({
                         </div>
                     ) : isTrueFalse ? (
                         /* DOĞRU / YANLIŞ 2 DEV 3D BUTON (SmartboardTopluTestPage) */
-                        <div className="w-full max-w-4xl mx-auto grid grid-cols-2 gap-3 sm:gap-6 pb-2">
+                        <div className="w-full max-w-4xl mx-auto grid grid-cols-2 gap-3 sm:gap-6 px-1.5 pb-4">
                             {['Doğru', 'Yanlış'].map((choice, oIdx) => {
                                 const isGreen = choice === 'Doğru';
                                 const themeStyle = isGreen ? OPTION_STYLES[3] : OPTION_STYLES[1]; // Green : Red
@@ -511,7 +511,7 @@ export function QuestionDialog({
                     ) : (
                         /* ÇOKTAN SEÇMELİ: 4 RENKLİ 3D ŞIKLAR (SmartboardTopluTestPage BİREBİR) */
                         <div className={cn(
-                            "w-full max-w-6xl mx-auto grid gap-3 sm:gap-6 pb-2",
+                            "w-full max-w-6xl mx-auto grid gap-3 sm:gap-6 px-1.5 pb-4",
                             (options || []).length === 4 
                                 ? "grid-cols-1 sm:grid-cols-2 md:grid-cols-4" 
                                 : (options || []).length === 3 

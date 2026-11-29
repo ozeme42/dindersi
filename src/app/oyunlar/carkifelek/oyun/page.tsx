@@ -138,6 +138,20 @@ const wheelStyles = `
     pointer-events: none;
   }
 
+  @media (max-width: 640px) {
+    .wheel-wrapper {
+      width: min(74vmin, 300px);
+      height: min(74vmin, 300px);
+      padding: 6px;
+    }
+    .slice-text {
+      left: -34px;
+      width: 68px;
+      height: 122px;
+      padding-top: 12px;
+    }
+  }
+
   @media (min-width: 768px) {
     .slice-text { 
         left: -50px;
@@ -543,9 +557,9 @@ function CarkifelekBoard({
 
             {/* ─── AKILLI TAHTA TOPLU SORU ÇÖZÜMÜ BİREBİR EKRANI (TAM EKRAN, SIFIR ÇERÇEVE) ─── */}
             {(gameState === 'question' || gameState === 'feedback') && currentQuestion && currentSlice && (
-                <div className="fixed inset-0 z-[100] flex flex-col justify-between select-none overflow-hidden font-sans transition-colors duration-200 bg-white text-slate-900">
+                <div className="fixed inset-0 z-[100] flex flex-col justify-between select-none overflow-y-auto overflow-x-hidden font-sans transition-colors duration-200 bg-white text-slate-900">
                     {/* ─── 1. ÜST BAR: SAYAÇ & SKOR (SmartboardTopluTestPage) ─── */}
-                    <header className="px-6 py-4 flex items-center justify-between z-10 shrink-0 select-none border-b border-slate-100">
+                    <header className="px-3 sm:px-6 py-2.5 sm:py-4 flex flex-wrap items-center justify-between gap-2 z-10 shrink-0 select-none border-b border-slate-100">
                         {/* Sol: Geri Sayım Sayacı: 0:15 */}
                         <div className="flex items-center gap-2">
                             {timeLeft !== null && feedback === null ? (
@@ -582,10 +596,10 @@ function CarkifelekBoard({
                     </header>
 
                     {/* ─── 2. ANA ALAN: DEV SORU & 4 RENKLİ 3D ŞIKLAR (BİREBİR TOPLU TEST) ─── */}
-                    <main className="flex-1 flex flex-col justify-between items-center px-4 sm:px-8 py-2 max-w-7xl mx-auto w-full overflow-hidden">
+                    <main className="flex-1 min-h-0 flex flex-col justify-between items-center px-3 sm:px-8 py-2 max-w-7xl mx-auto w-full overflow-y-auto overflow-x-hidden">
                         <div className="w-full flex-1 flex flex-col justify-between items-center max-w-6xl mx-auto py-2">
                             {/* DEV SORU METNİ - EKRANIN ODAK NOKTASI */}
-                            <div className="flex-1 flex flex-col items-center justify-center max-w-5xl mx-auto w-full px-4 text-center my-auto min-h-[160px] sm:min-h-[200px]">
+                            <div className="flex-1 flex flex-col items-center justify-center max-w-5xl mx-auto w-full px-2 sm:px-4 text-center my-auto min-h-[100px] sm:min-h-[200px]">
                                 <h2 className={cn(
                                     "font-black tracking-tight leading-snug select-text text-slate-900",
                                     currentQuestion.text.length > 140 
@@ -602,7 +616,7 @@ function CarkifelekBoard({
                             <div className={cn(
                                 "w-full max-w-6xl mx-auto grid gap-4 sm:gap-6 pb-2",
                                 (currentQuestion.options || []).length === 4 
-                                    ? "grid-cols-2 md:grid-cols-4" 
+                                    ? "grid-cols-1 sm:grid-cols-2 md:grid-cols-4 px-1.5 pb-3" 
                                     : (currentQuestion.options || []).length === 3 
                                         ? "grid-cols-1 sm:grid-cols-3" 
                                         : "grid-cols-2"
@@ -623,10 +637,10 @@ function CarkifelekBoard({
                                                 themeStyle.bg,
                                                 themeStyle.hoverBg,
                                                 themeStyle.shadow,
-                                                "min-h-[140px] sm:min-h-[170px] md:min-h-[200px] lg:min-h-[220px]",
+                                                "min-h-[72px] sm:min-h-[170px] md:min-h-[200px] lg:min-h-[220px]",
                                                 "hover:brightness-105 active:translate-y-1",
-                                                isAnswered && isCorrect && "ring-8 ring-emerald-400 ring-offset-4 ring-offset-white scale-105 z-10 animate-pulse",
-                                                isAnswered && isSelected && !isCorrect && "ring-8 ring-rose-500 ring-offset-4 ring-offset-white scale-105 z-10",
+                                                isAnswered && isCorrect && "ring-4 sm:ring-8 ring-emerald-400 ring-offset-2 sm:ring-offset-4 ring-offset-white scale-[1.02] sm:scale-105 z-10 animate-pulse",
+                                                isAnswered && isSelected && !isCorrect && "ring-4 sm:ring-8 ring-rose-500 ring-offset-2 sm:ring-offset-4 ring-offset-white scale-[1.02] sm:scale-105 z-10",
                                                 isAnswered && !isCorrect && !isSelected && "opacity-35 grayscale-[35%] scale-[0.98]"
                                             )}
                                         >
@@ -661,7 +675,7 @@ function CarkifelekBoard({
                     </main>
 
                     {/* ─── 3. ALT KONTROL BARI (SmartboardTopluTestPage) ─── */}
-                    <footer className="px-6 py-4 flex items-center justify-between z-10 shrink-0 select-none border-t border-slate-200 bg-white">
+                    <footer className="px-3 sm:px-6 py-2.5 sm:py-4 flex flex-wrap items-center justify-between gap-2 z-10 shrink-0 select-none border-t border-slate-200 bg-white">
                         <div className="text-sm font-bold text-slate-500">
                             Çarkıfelek Sorusu
                         </div>
@@ -1019,7 +1033,7 @@ function CarkifelekGameClient() {
 
     if (gameState === 'loading') {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950 text-white">
+            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950 text-white">
                 <Loader2 className="h-14 w-14 animate-spin text-purple-500" />
             </div>
         );
@@ -1027,7 +1041,7 @@ function CarkifelekGameClient() {
 
     if (gameState === 'error') {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950 text-white p-4">
+            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950 text-white p-4">
                 <div className="max-w-md w-full rounded-3xl bg-slate-900 border border-white/10 p-6 sm:p-8 text-center shadow-2xl space-y-4">
                     <div className="mx-auto w-14 h-14 rounded-2xl bg-rose-500/20 border border-rose-500/40 flex items-center justify-center">
                         <X className="w-7 h-7 text-rose-400" />
@@ -1057,8 +1071,8 @@ function CarkifelekGameClient() {
             score={gameMode === 'single' ? score : (teamScores[currentTeamTurn] || 0)}
             backUrl={backUrl}
             isFinished={gameState === 'finished'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden p-1 sm:p-2.5 flex flex-col justify-center items-center"
+            fitToScreen={gameState !== 'finished'}
+            contentClassName={cn("w-full min-h-0 p-1 sm:p-2.5 flex flex-col justify-center items-center", gameState === 'finished' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             <CarkifelekBoard
                 gameState={gameState}
@@ -1098,7 +1112,7 @@ function CarkifelekGameClient() {
 
 export default function CarkifelekGamePage() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-purple-500" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-purple-500" /></div>}>
             <CarkifelekGameClient />
         </Suspense>
     );

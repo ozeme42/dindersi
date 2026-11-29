@@ -54,22 +54,22 @@ const TeamScoreCard = ({ team, isActive, colorIndex, rank }: { team: Team, isAct
                 </div>
             )}
 
-            <CardHeader className="pb-2 relative z-10 flex flex-row items-center justify-between">
-                 <div className="flex items-center gap-3">
+            <CardHeader className="pb-2 px-3 sm:px-6 pt-4 sm:pt-6 relative z-10 flex flex-row items-center justify-between gap-2">
+                 <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1">
                     <div className={cn(
-                        "h-10 w-10 flex items-center justify-center rounded-full border-2 text-lg font-black bg-slate-950 shadow-lg",
+                        "h-8 w-8 sm:h-10 sm:w-10 shrink-0 flex items-center justify-center rounded-full border-2 text-sm sm:text-lg font-black bg-slate-950 shadow-lg",
                         rank === 0 ? "text-yellow-400 border-yellow-400" : 
                         rank === 1 ? "text-slate-300 border-slate-300" : 
                         rank === 2 ? "text-orange-400 border-orange-400" : "text-white border-white/20"
                     )}>
-                        {rank === 0 && <Crown className="h-5 w-5" />}
-                        {rank === 1 && <Award className="h-5 w-5" />}
-                        {rank === 2 && <Award className="h-5 w-5" />}
+                        {rank === 0 && <Crown className="h-4 w-4 sm:h-5 sm:w-5" />}
+                        {rank === 1 && <Award className="h-4 w-4 sm:h-5 sm:w-5" />}
+                        {rank === 2 && <Award className="h-4 w-4 sm:h-5 sm:w-5" />}
                         {rank > 2 && <span>#{rank + 1}</span>}
                     </div>
-                    <CardTitle className="text-white text-lg font-bold truncate">{team.name}</CardTitle>
+                    <CardTitle className="text-white text-sm sm:text-lg font-bold truncate min-w-0">{team.name}</CardTitle>
                  </div>
-                 <span className={cn("text-3xl font-black tabular-nums tracking-tight", isActive ? "text-white scale-110" : "text-white/80")}>
+                 <span className={cn("text-xl sm:text-3xl font-black tabular-nums tracking-tight shrink-0", isActive ? "text-white scale-105 sm:scale-110" : "text-white/80")}>
                     {team.score}
                 </span>
             </CardHeader>
@@ -254,15 +254,15 @@ function TeamCompetitionComponent() {
                             <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Sıralama</h4>
                             <div className="space-y-2">
                                 {sortedTeams.map((t, i) => (
-                                    <div key={t.id} className="flex justify-between items-center p-3 rounded-lg bg-slate-900 border border-white/5 hover:bg-white/5 transition-colors">
-                                        <div className="flex items-center gap-3">
+                                    <div key={t.id} className="flex justify-between items-center gap-2 p-3 rounded-lg bg-slate-900 border border-white/5 hover:bg-white/5 transition-colors">
+                                        <div className="flex items-center gap-3 min-w-0 flex-1">
                                             <span className={cn(
-                                                "font-black text-lg w-6 text-center",
+                                                "font-black text-lg w-6 text-center shrink-0",
                                                 i === 0 ? "text-yellow-400" : i === 1 ? "text-slate-300" : i === 2 ? "text-orange-400" : "text-slate-600"
                                             )}>{i + 1}</span>
-                                            <span className="font-medium text-white">{t.name}</span>
+                                            <span className="font-medium text-white truncate">{t.name}</span>
                                         </div>
-                                        <span className="font-bold text-emerald-400">{t.score}</span>
+                                        <span className="font-bold text-emerald-400 shrink-0">{t.score}</span>
                                     </div>
                                 ))}
                             </div>
@@ -282,7 +282,7 @@ function TeamCompetitionComponent() {
     }
 
     return (
-         <div className={cn("min-h-[100dvh] bg-slate-950 text-slate-100 p-3 sm:p-6 md:p-8 pb-[max(2rem,env(safe-area-inset-bottom))] relative overflow-x-hidden flex flex-col font-sans selection:bg-purple-500/30", isFullscreen ? "h-[100dvh]" : "")}>
+         <div className={cn("min-h-[100dvh] bg-slate-950 text-slate-100 p-3 sm:p-6 md:p-8 pb-[max(2rem,env(safe-area-inset-bottom))] relative overflow-x-hidden flex flex-col font-sans selection:bg-purple-500/30", isFullscreen ? "min-h-[100dvh]" : "")}>
             
              {/* Arka Plan */}
              <div className="fixed inset-0 pointer-events-none z-0">
@@ -317,12 +317,12 @@ function TeamCompetitionComponent() {
                 </div>
                 
                 {/* Takımlar Grid */}
-                <div className="mb-5 sm:mb-8 overflow-x-auto pt-2 pb-4 px-1 custom-scrollbar">
-                     <div className="flex sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 min-w-max sm:min-w-0">
+                <div className="mb-5 sm:mb-8 pt-2 pb-2 px-1">
+                     <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-4">
                         {sortedTeams.map((team) => {
                             const isActive = team.id === activeTeamId;
                             return (
-                                <div key={team.id} className="w-52 sm:w-auto">
+                                <div key={team.id} className="w-full min-w-0">
                                     <TeamScoreCard 
                                         team={team}
                                         isActive={isActive}

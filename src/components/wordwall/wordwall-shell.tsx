@@ -177,27 +177,27 @@ export function WordwallShell({
                 ref={containerRef}
                 className={cn(
                     "relative w-full flex flex-col justify-between transition-colors duration-300 select-none",
-                    fitToScreen ? "h-[100dvh] max-h-[100dvh] overflow-hidden" : "min-h-[100dvh] overflow-x-hidden",
+                    fitToScreen && !isFinished ? "h-[100dvh] max-h-[100dvh] overflow-hidden" : "min-h-[100dvh] overflow-x-hidden",
                     theme.wrapper,
                     className
                 )}
                 style={theme.stageOverlay ? { backgroundImage: theme.stageOverlay } : undefined}
             >
-            {/* ═══ 1. ÜST DURUM ÇUBUĞU (HEADER - TAM EKRANDA ULTRA KOMPAKT) ═══ */}
+            {/* ═══ 1. ÜST DURUM ÇUBUĞU (HEADER - TAM EKRANDA & MOBİLDE KOMPAKT) ═══ */}
             <header className={cn(
-                "sticky top-0 z-40 w-full flex items-center justify-between gap-2 md:gap-4 transition-all flex-shrink-0",
-                isFullscreen ? "px-2.5 py-1 sm:px-4 sm:py-1.5" : "px-3 py-2 sm:px-5 sm:py-3",
+                "sticky top-0 z-40 w-full flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-2 gap-y-1.5 md:gap-4 transition-all flex-shrink-0",
+                isFullscreen ? "px-2.5 py-1.5 sm:px-4 sm:py-1.5" : "px-2.5 py-2 sm:px-5 sm:py-3",
                 theme.headerBg,
                 theme.headerBorder
             )}>
                 {/* Sol: Geri Butonu + Oyun & Konu Başlığı */}
-                <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+                <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 sm:flex-initial">
                     <button
                         type="button"
                         onClick={handleBack}
                         className={cn(
                             "rounded-xl border transition-transform active:scale-90 flex-shrink-0 flex items-center justify-center cursor-pointer",
-                            isFullscreen ? "p-1.5 rounded-lg border" : "p-2 sm:p-2.5 rounded-xl border-2",
+                            isFullscreen ? "p-2 sm:p-1.5 rounded-lg border" : "p-2 sm:p-2.5 rounded-xl border-2",
                             theme.buttonIdle
                         )}
                         title="Geri Dön"
@@ -205,9 +205,9 @@ export function WordwallShell({
                         <ArrowLeft className={cn(isFullscreen ? "w-4 h-4" : "w-4 h-4 sm:w-5 sm:h-5")} />
                     </button>
 
-                    <div className={cn("min-w-0", isFullscreen ? "flex items-center gap-2" : "flex flex-col")}>
-                        <h1 className={cn("font-black tracking-tight truncate flex items-center gap-1.5", isFullscreen ? "text-xs sm:text-sm" : "text-xs sm:text-base md:text-lg")}>
-                            <span>{title}</span>
+                    <div className={cn("min-w-0 flex-1", isFullscreen ? "flex items-center gap-2" : "flex flex-col")}>
+                        <h1 className={cn("font-black tracking-tight truncate flex items-center gap-1.5", isFullscreen ? "text-xs sm:text-sm" : "text-sm sm:text-base md:text-lg")}>
+                            <span className="truncate">{title}</span>
                         </h1>
                         {subtitle && (
                             <span className={cn("opacity-75 font-semibold truncate", isFullscreen ? "text-[11px] hidden md:inline before:content-['•'] before:mr-1.5" : "text-[10px] sm:text-xs")}>
@@ -217,69 +217,74 @@ export function WordwallShell({
                     </div>
                 </div>
 
-                {/* Orta: Soru Sayacı & Süre (Masaüstü & Geniş Ekranlar) */}
-                <div className="flex items-center gap-1.5 sm:gap-3">
-                    {/* Soru İlerlemesi */}
-                    {showProgress && currentQuestionIndex !== undefined && totalQuestions !== undefined && (
-                        <div className={cn(
-                            "rounded-xl border font-black flex items-center gap-1.5 shadow-sm",
-                            isFullscreen ? "px-2 py-0.5 text-xs" : "px-2.5 py-1 sm:px-3 sm:py-1.5 text-xs sm:text-sm",
-                            theme.badgeCounter
-                        )}>
-                            <span className="opacity-75 text-[10px] sm:text-xs">Soru</span>
-                            <span className={cn("font-mono font-black", isFullscreen ? "text-xs sm:text-sm" : "text-sm sm:text-base")}>
-                                {Math.min(totalQuestions, currentQuestionIndex + 1)} / {totalQuestions}
-                            </span>
-                        </div>
-                    )}
+                {/* Orta: Soru Sayacı, Süre, Canlar & Skor (Mobilde alt şerit, Masaüstünde orta) */}
+                {( (showProgress && currentQuestionIndex !== undefined && totalQuestions !== undefined) ||
+                   (showTimer && timeLeft !== undefined) ||
+                   lives !== undefined ||
+                   score !== undefined ) && (
+                    <div className="order-3 sm:order-2 w-full sm:w-auto flex items-center justify-center flex-wrap gap-1.5 sm:gap-3 pt-1 sm:pt-0 border-t border-white/10 sm:border-t-0">
+                        {/* Soru İlerlemesi */}
+                        {showProgress && currentQuestionIndex !== undefined && totalQuestions !== undefined && (
+                            <div className={cn(
+                                "rounded-lg sm:rounded-xl border font-black flex items-center gap-1 sm:gap-1.5 shadow-sm",
+                                isFullscreen ? "px-2 py-0.5 text-[11px] sm:text-xs" : "px-2 py-0.5 sm:px-3 sm:py-1.5 text-[11px] sm:text-sm",
+                                theme.badgeCounter
+                            )}>
+                                <span className="opacity-75 text-[10px] sm:text-xs hidden xs:inline">Soru</span>
+                                <span className={cn("font-mono font-black", isFullscreen ? "text-xs sm:text-sm" : "text-xs sm:text-base")}>
+                                    {Math.min(totalQuestions, currentQuestionIndex + 1)}/{totalQuestions}
+                                </span>
+                            </div>
+                        )}
 
-                    {/* Geri Sayım / Kronometre */}
-                    {showTimer && timeLeft !== undefined && (
-                        <div className={cn(
-                            "rounded-xl border font-mono font-black flex items-center gap-1.5 transition-all shadow-sm",
-                            isFullscreen ? "px-2 py-0.5 text-xs" : "px-2.5 py-1 sm:px-3 sm:py-1.5 text-xs sm:text-sm",
-                            isTimeUrgent ? theme.timerWarningBadge : theme.timerBadge
-                        )}>
-                            <Clock className={cn(isFullscreen ? "w-3 h-3" : "w-3.5 h-3.5 sm:w-4 sm:h-4", isTimeUrgent && "animate-spin")} />
-                            <span>{formatTime(timeLeft)}</span>
-                        </div>
-                    )}
+                        {/* Geri Sayım / Kronometre */}
+                        {showTimer && timeLeft !== undefined && (
+                            <div className={cn(
+                                "rounded-lg sm:rounded-xl border font-mono font-black flex items-center gap-1 sm:gap-1.5 transition-all shadow-sm",
+                                isFullscreen ? "px-2 py-0.5 text-[11px] sm:text-xs" : "px-2 py-0.5 sm:px-3 sm:py-1.5 text-[11px] sm:text-sm",
+                                isTimeUrgent ? theme.timerWarningBadge : theme.timerBadge
+                            )}>
+                                <Clock className={cn(isFullscreen ? "w-3 h-3" : "w-3.5 h-3.5 sm:w-4 sm:h-4", isTimeUrgent && "animate-spin")} />
+                                <span>{formatTime(timeLeft)}</span>
+                            </div>
+                        )}
 
-                    {/* Canlar (Lives) */}
-                    {lives !== undefined && (
-                        <div className={cn(
-                            "flex items-center border",
-                            isFullscreen ? "gap-0.5 px-1.5 py-0.5 rounded-lg" : "gap-0.5 sm:gap-1 px-2 py-1 sm:px-2.5 sm:py-1.5 rounded-xl",
-                            theme.livesContainer
-                        )}>
-                            {Array.from({ length: maxLives }).map((_, i) => (
-                                <Heart
-                                    key={i}
-                                    className={cn(
-                                        isFullscreen ? "w-3 h-3" : "w-3.5 h-3.5 sm:w-4 sm:h-4",
-                                        "transition-all",
-                                        i < lives ? "text-rose-500 fill-rose-500 animate-pulse" : theme.livesHeartInactive
-                                    )}
-                                />
-                            ))}
-                        </div>
-                    )}
+                        {/* Canlar (Lives) */}
+                        {lives !== undefined && (
+                            <div className={cn(
+                                "flex items-center border",
+                                isFullscreen ? "gap-0.5 px-1.5 py-0.5 rounded-lg" : "gap-0.5 sm:gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1.5 rounded-lg sm:rounded-xl",
+                                theme.livesContainer
+                            )}>
+                                {Array.from({ length: maxLives }).map((_, i) => (
+                                    <Heart
+                                        key={i}
+                                        className={cn(
+                                            isFullscreen ? "w-3 h-3" : "w-3.5 h-3.5 sm:w-4 sm:h-4",
+                                            "transition-all",
+                                            i < lives ? "text-rose-500 fill-rose-500 animate-pulse" : theme.livesHeartInactive
+                                        )}
+                                    />
+                                ))}
+                            </div>
+                        )}
 
-                    {/* Puan / Skor */}
-                    {score !== undefined && (
-                        <div className={cn(
-                            "rounded-xl border font-black flex items-center gap-1.5 shadow-sm",
-                            isFullscreen ? "px-2 py-0.5 text-xs" : "px-2.5 py-1 sm:px-3 sm:py-1.5 text-xs sm:text-sm",
-                            theme.scoreBadge
-                        )}>
-                            <Trophy className={cn(isFullscreen ? "w-3 h-3 text-amber-400" : "w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400")} />
-                            <span className={cn("font-mono font-black", isFullscreen ? "text-xs sm:text-sm" : "text-sm sm:text-base")}>{score}</span>
-                        </div>
-                    )}
-                </div>
+                        {/* Puan / Skor */}
+                        {score !== undefined && (
+                            <div className={cn(
+                                "rounded-lg sm:rounded-xl border font-black flex items-center gap-1 sm:gap-1.5 shadow-sm",
+                                isFullscreen ? "px-2 py-0.5 text-[11px] sm:text-xs" : "px-2 py-0.5 sm:px-3 sm:py-1.5 text-[11px] sm:text-sm",
+                                theme.scoreBadge
+                            )}>
+                                <Trophy className={cn(isFullscreen ? "w-3 h-3 text-amber-400" : "w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400")} />
+                                <span className={cn("font-mono font-black", isFullscreen ? "text-xs sm:text-sm" : "text-xs sm:text-base")}>{score}</span>
+                            </div>
+                        )}
+                    </div>
+                )}
 
                 {/* Sağ: Ses & Tam Ekran Araçları */}
-                <div className="flex items-center gap-1 sm:gap-2 flex-shrink-0">
+                <div className="order-2 sm:order-3 flex items-center gap-1 sm:gap-2 flex-shrink-0">
                     {/* Tam ekrandayken hızlı tema / renk değiştirici (alttaki bar gizlendiğinde renk seçebilmek için) */}
                     {isFullscreen && (
                         <div className="relative wordwall-theme-dropdown">
@@ -373,10 +378,11 @@ export function WordwallShell({
             {/* ═══ 2. OYUN ANA SAHNESİ (STAGE) ═══ */}
             <main className={cn(
                 "flex-1 flex flex-col items-center justify-center w-full transition-all",
-                fitToScreen 
+                fitToScreen && !isFinished
                     ? (isFullscreen ? "min-h-0 overflow-hidden max-w-none p-1 sm:p-1.5" : "min-h-0 overflow-hidden max-w-none p-1.5 sm:p-3 md:p-4")
                     : "max-w-5xl mx-auto p-3 sm:p-6 md:p-8",
-                contentClassName
+                contentClassName,
+                isFinished && "!overflow-y-auto !max-h-none !h-auto justify-start sm:justify-center touch-auto"
             )}>
                 {children}
             </main>

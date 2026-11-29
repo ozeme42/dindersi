@@ -44,10 +44,8 @@ function BalloonBoard({
         <div 
             ref={gameAreaRef}
             className="w-full h-full relative cursor-crosshair overflow-hidden touch-none"
-            onMouseMove={handleInput} 
-            onMouseDown={handleInput} 
-            onTouchMove={handleInput} 
-            onTouchStart={handleInput}
+            onPointerMove={handleInput} 
+            onPointerDown={handleInput}
         >
             <style jsx global>{`
                 .balloon {
@@ -189,9 +187,9 @@ function BalloonBoard({
 
             {/* Hedef Soru Paneli */}
             {gameState === 'playing' && currentLevel && (
-                <div className="question-panel" style={{ bottom: '70px' }}>
+                <div className="question-panel top-2 sm:top-auto sm:bottom-[56px] pointer-events-none px-2 z-30">
                     <div className={cn(
-                        "p-3 sm:p-4 rounded-2xl border-2 shadow-2xl backdrop-blur-xl pointer-events-auto max-w-lg text-center flex flex-col items-center gap-1 animate-in zoom-in-95 duration-200",
+                        "p-2.5 sm:p-4 rounded-2xl border-2 shadow-2xl backdrop-blur-xl pointer-events-none max-w-lg text-center flex flex-col items-center gap-1 animate-in zoom-in-95 duration-200",
                         theme.cardBg,
                         theme.cardBorder,
                         theme.cardShadow
@@ -443,10 +441,10 @@ function Game() {
         setTimeout(() => setEffects(prev => prev.filter(e => e.id !== id)), 600);
     };
 
-    const handleInput = (e: React.MouseEvent | React.TouchEvent) => {
+    const handleInput = (e: React.PointerEvent) => {
         if (gameState !== 'playing' || !dimensions.width) return;
-        const clientX = 'clientX' in e ? e.clientX : e.touches[0].clientX;
-        const clientY = 'clientY' in e ? e.clientY : e.touches[0].clientY;
+        const clientX = e.clientX;
+        const clientY = e.clientY;
         const rect = gameAreaRef.current?.getBoundingClientRect();
         if (!rect) return;
         const targetX = clientX - rect.left;
@@ -458,7 +456,7 @@ function Game() {
         const deg = Math.atan2(dx, -dy) * (180 / Math.PI);
         const clampedAngle = Math.max(-70, Math.min(70, deg));
         setAngle(clampedAngle);
-        if (e.type === 'mousedown' || e.type === 'touchstart') shoot(clampedAngle);
+        if (e.type === 'pointerdown') shoot(clampedAngle);
     };
 
     const shoot = (fireAngle: number) => {
@@ -485,7 +483,7 @@ function Game() {
 
     if (gameState === 'loading') {
         return (
-            <div className="flex items-center justify-center h-screen bg-slate-950 text-white">
+            <div className="flex items-center justify-center min-h-[100dvh] bg-slate-950 text-white">
                 <Loader2 className="h-12 w-12 animate-spin text-sky-400" />
             </div>
         );
@@ -493,7 +491,7 @@ function Game() {
 
     if (gameState === 'error') {
         return (
-            <div className="flex items-center justify-center h-screen bg-slate-950 text-white text-center p-4">
+            <div className="flex items-center justify-center min-h-[100dvh] bg-slate-950 text-white text-center p-4">
                 <div className="bg-slate-900 border border-red-500/30 p-8 rounded-3xl max-w-sm">
                     <AlertTriangle className="mx-auto h-12 w-12 text-rose-400 mb-4" />
                     <h2 className="text-xl font-bold mb-2">Oyun Başlatılamadı</h2>
@@ -517,8 +515,8 @@ function Game() {
             maxLives={3}
             backUrl={backUrl}
             isFinished={gameState === 'gameover'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden relative select-none touch-none p-0"
+            fitToScreen={gameState !== 'gameover'}
+            contentClassName={cn("w-full min-h-0 relative select-none p-0", gameState === 'gameover' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden touch-none")}
         >
             {gameState === 'gameover' ? (
                 <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
@@ -551,7 +549,7 @@ function Game() {
 
 export default function BalonAvcisiGamePage() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-sky-400" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-sky-400" /></div>}>
             <Game />
         </Suspense>
     );

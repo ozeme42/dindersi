@@ -91,7 +91,7 @@ function TornadoBoard({
 
     if (gameState === 'setup') {
         return (
-            <div className="w-full h-full flex items-center justify-center p-4">
+            <div className="w-full min-h-full flex items-center justify-center p-2 sm:p-4 overflow-y-auto my-auto">
                 <div className={cn("w-full max-w-lg p-6 sm:p-8 rounded-2xl border-2 shadow-2xl backdrop-blur-xl text-center", theme.cardBg, theme.cardBorder, theme.cardText)}>
                     <div className="mx-auto w-16 h-16 rounded-full flex items-center justify-center mb-4 bg-indigo-500/20 border border-indigo-500/30">
                         <Wind className="h-8 w-8 text-indigo-400" />
@@ -161,7 +161,7 @@ function TornadoBoard({
     if (gameState === 'finished') {
         const sortedScores = Object.entries(puanlar).sort(([, a], [, b]) => b - a);
         return (
-            <div className="w-full h-full flex items-center justify-center p-4">
+            <div className="w-full min-h-full flex items-center justify-center p-2 sm:p-4 overflow-y-auto my-auto">
                 <div className={cn("w-full max-w-lg p-6 sm:p-8 rounded-2xl border-2 shadow-2xl backdrop-blur-xl text-center", theme.cardBg, theme.cardBorder, theme.cardText)}>
                     <Trophy className="h-16 w-16 mx-auto text-amber-400 animate-bounce mb-3" />
                     <h2 className="text-3xl font-black uppercase tracking-wider mb-2">Oyun Bitti!</h2>
@@ -188,14 +188,14 @@ function TornadoBoard({
                     <div className={cn("rounded-xl border p-3.5 mb-6 text-left space-y-2", theme.subPanelBg, theme.cardBorder)}>
                         <h4 className={cn("text-xs font-bold uppercase tracking-wider mb-2", theme.subText)}>Puan Sıralaması</h4>
                         {sortedScores.map(([grup, puan], i) => (
-                            <div key={grup} className={cn("flex justify-between items-center p-2.5 rounded-lg border", theme.cardBg, theme.cardBorder)}>
-                                <div className="flex items-center gap-2.5">
-                                    <span className={cn("font-black text-base w-5 text-center", i === 0 ? "text-amber-400" : "opacity-60")}>
+                            <div key={grup} className={cn("flex justify-between items-center gap-2 p-2.5 rounded-lg border", theme.cardBg, theme.cardBorder)}>
+                                <div className="flex items-center gap-2.5 min-w-0 flex-1">
+                                    <span className={cn("font-black text-base w-5 text-center shrink-0", i === 0 ? "text-amber-400" : "opacity-60")}>
                                         {i + 1}
                                     </span>
-                                    <span className="font-bold text-sm sm:text-base">{grup}</span>
+                                    <span className="font-bold text-sm sm:text-base truncate">{grup}</span>
                                 </div>
-                                <span className="font-black text-emerald-400 text-base sm:text-lg">{puan}</span>
+                                <span className="font-black text-emerald-400 text-base sm:text-lg shrink-0">{puan}</span>
                             </div>
                         ))}
                     </div>
@@ -242,14 +242,14 @@ function TornadoBoard({
             {/* Skor Paneli */}
             <div className="shrink-0 mb-3">
                 {teamCount === 1 ? (
-                    <div className="flex items-center justify-between px-2 sm:px-4 py-2">
-                        <div className={cn("px-5 py-2 rounded-xl border shadow-md flex items-center gap-3", theme.subPanelBg, theme.cardBorder)}>
-                            <span className={cn("text-xs font-bold uppercase tracking-wider", theme.subText)}>Puanınız:</span>
-                            <span className="text-2xl sm:text-3xl font-black text-amber-400 tabular-nums">{puanlar[teams[0]] || 0}</span>
+                    <div className="flex flex-wrap items-center justify-between gap-2 px-2 sm:px-4 py-1.5 sm:py-2">
+                        <div className={cn("px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-xl border shadow-md flex items-center gap-2 sm:gap-3", theme.subPanelBg, theme.cardBorder)}>
+                            <span className={cn("text-[11px] sm:text-xs font-bold uppercase tracking-wider", theme.subText)}>Puanınız:</span>
+                            <span className="text-xl sm:text-3xl font-black text-amber-400 tabular-nums">{puanlar[teams[0]] || 0}</span>
                         </div>
                         <div className="flex items-center gap-2">
-                            <span className={cn("text-xs font-medium px-3 py-1.5 rounded-lg border", theme.subPanelBg, theme.cardBorder, theme.subText)}>
-                                {acilanKutular.size} / {KUTU_SAYISI} Kutu Açıldı
+                            <span className={cn("text-[11px] sm:text-xs font-medium px-2.5 sm:px-3 py-1.5 rounded-lg border", theme.subPanelBg, theme.cardBorder, theme.subText)}>
+                                {acilanKutular.size} / {KUTU_SAYISI} Kutu
                             </span>
                             <Button variant="destructive" size="sm" onClick={handleFinishGame} className="h-8 text-xs font-bold rounded-lg">
                                 Bitir
@@ -556,7 +556,7 @@ function TornadoGame() {
 
     if (isLoading) {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950">
+            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950">
                 <Loader2 className="h-12 w-12 animate-spin text-indigo-500" /> 
                 <span className="ml-3 text-white font-bold animate-pulse">Tornado Hazırlanıyor...</span>
             </div>
@@ -565,7 +565,7 @@ function TornadoGame() {
 
     if (error) {
         return (
-            <div className="w-full h-full min-h-screen flex items-center justify-center p-4 bg-slate-950">
+            <div className="w-full h-full min-h-[100dvh] flex items-center justify-center p-4 bg-slate-950">
                 <Alert variant="destructive" className="max-w-lg bg-red-950/50 border-red-500/50 text-red-200">
                     <AlertTitle>Hata!</AlertTitle>
                     <AlertDescription>{error}</AlertDescription>
@@ -588,8 +588,11 @@ function TornadoGame() {
             score={currentScore}
             backUrl={exitLink}
             isFinished={isFinished}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden relative flex flex-col p-2 sm:p-4"
+            fitToScreen={gameState === 'playing'}
+            contentClassName={cn(
+                "w-full h-full min-h-0 relative flex flex-col p-2 sm:p-4",
+                gameState === 'playing' ? "overflow-hidden" : "overflow-y-auto"
+            )}
         >
             <TornadoBoard
                 gameState={gameState}
@@ -646,7 +649,7 @@ function TornadoGame() {
 
 export default function StudentTornadoOyunPage() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-purple-500" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-purple-500" /></div>}>
             <TornadoGame/>
         </Suspense>
     );

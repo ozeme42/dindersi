@@ -378,13 +378,13 @@ function KavramYarismaGame() {
         );
     }
 
-    if (gameState === 'loading') return <div className="h-screen w-screen flex items-center justify-center bg-slate-950"><Loader2 className="w-16 h-16 animate-spin text-indigo-500" /></div>;
-    if (error) return <div className="h-screen w-screen flex flex-col items-center justify-center bg-slate-950 text-white"><p className="text-2xl mb-4">{error}</p><Button onClick={() => router.back()}>Geri Dön</Button></div>;
+    if (gameState === 'loading') return <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950"><Loader2 className="w-16 h-16 animate-spin text-indigo-500" /></div>;
+    if (error) return <div className="min-h-[100dvh] w-full flex flex-col items-center justify-center bg-slate-950 text-white p-4 text-center"><p className="text-xl sm:text-2xl mb-4">{error}</p><Button onClick={() => router.back()}>Geri Dön</Button></div>;
 
     // --- MOD SEÇİMİ ---
     if (gameState === 'mode-select') {
         return (
-            <div className="h-screen w-screen bg-slate-950 flex flex-col items-center justify-center p-4 relative overflow-hidden">
+            <div className="min-h-[100dvh] w-full bg-slate-950 flex flex-col items-center justify-center p-4 py-8 relative overflow-x-hidden overflow-y-auto">
                 <div className="absolute inset-0 grid grid-cols-2 opacity-20 pointer-events-none">
                     <div className="bg-gradient-to-br from-indigo-500 to-transparent"></div>
                     <div className="bg-gradient-to-bl from-rose-500 to-transparent"></div>
@@ -460,7 +460,7 @@ function KavramYarismaGame() {
         }
 
         return (
-             <div className="flex h-screen items-center justify-center p-4 bg-slate-950">
+             <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950 overflow-y-auto overflow-x-hidden">
                  <Card className="w-full max-w-lg text-center bg-slate-900 border-white/10 overflow-hidden shadow-2xl animate-in zoom-in-95">
                     <div className="bg-gradient-to-r from-indigo-600 via-purple-600 to-rose-600 p-1"></div>
                     <CardHeader className="pb-2">
@@ -528,7 +528,7 @@ function KavramYarismaGame() {
 
     const GlobalStyles = () => (
         <style jsx global>{`
-            body { touch-action: manipulation; user-select: none; overflow: hidden; font-family: 'Segoe UI', sans-serif; }
+            body { touch-action: manipulation; user-select: none; overflow-x: hidden; font-family: 'Segoe UI', sans-serif; }
             .player-zone { transition: background-color 0.3s; }
             .shake { animation: shake 0.5s; }
             @keyframes shake {
@@ -549,24 +549,24 @@ function KavramYarismaGame() {
     );
 
     return (
-        <div className="h-screen w-screen bg-slate-900 text-white flex relative overflow-hidden">
+        <div className="min-h-[100dvh] md:h-[100dvh] w-full bg-slate-900 text-white flex flex-col md:flex-row relative overflow-x-hidden overflow-y-auto md:overflow-hidden">
             <GlobalStyles />
             
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-[100]">
                 <Confetti active={showConfetti} config={{ elementCount: 150, spread: 360 }} />
             </div>
 
-            <button onClick={() => setGameState('mode-select')} className="absolute top-3 left-3 z-50 p-2 bg-black/20 hover:bg-black/40 rounded-full backdrop-blur-sm transition-colors border border-white/10 group">
-                <ArrowLeft className="w-5 h-5 text-white/70 group-hover:text-white" />
+            <button onClick={() => setGameState('mode-select')} className="fixed md:absolute top-3 left-3 z-50 p-2 bg-black/40 hover:bg-black/60 rounded-full backdrop-blur-sm transition-colors border border-white/15 group">
+                <ArrowLeft className="w-5 h-5 text-white/80 group-hover:text-white" />
             </button>
 
             {/* --- TEK KİŞİLİK MOD (OPTIMIZED LAYOUT) --- */}
             {gameMode === 'single' && (
-                 <div id="p1-zone" className="w-full h-full bg-slate-900 flex flex-col relative overflow-y-auto md:overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-br from-indigo-900/30 to-purple-900/30 pointer-events-none fixed"></div>
+                 <div id="p1-zone" className="w-full min-h-[100dvh] md:h-full bg-slate-900 flex flex-col relative overflow-y-auto md:overflow-hidden">
+                    <div className="fixed inset-0 bg-gradient-to-br from-indigo-900/30 to-purple-900/30 pointer-events-none"></div>
 
                     {/* Header */}
-                    <div className="p-3 md:p-6 bg-slate-800/80 backdrop-blur flex justify-between items-center shadow-lg z-10 border-b border-white/10 shrink-0 sticky top-0">
+                    <div className="p-3 pl-14 md:p-6 bg-slate-800/80 backdrop-blur flex flex-wrap justify-between items-center gap-2 shadow-lg z-10 border-b border-white/10 shrink-0 sticky top-0">
                         
                         <div className="flex items-center gap-2 md:gap-3">
                             <div className="bg-indigo-500/20 p-1.5 md:p-2 rounded-lg hidden md:block"><User className="w-5 h-5 md:w-6 md:h-6 text-indigo-400" /></div>
@@ -632,14 +632,14 @@ function KavramYarismaGame() {
                     </div>
                     
                     {leftLocked && (
-                        <div className="absolute inset-0 bg-slate-950/80 backdrop-blur-sm flex flex-col items-center justify-center z-40 animate-fade-in fixed">
+                        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm flex flex-col items-center justify-center z-40 animate-fade-in">
                             <Lock className="w-16 h-16 md:w-24 md:h-24 text-rose-500 mb-4 animate-pulse" />
                             <span className="text-2xl md:text-3xl font-bold text-rose-400">YANLIŞ CEVAP!</span>
                         </div>
                     )}
 
                     {showNextButton && (
-                        <div className="absolute inset-0 bg-emerald-900/40 backdrop-blur-[2px] flex flex-col items-center justify-center z-40 animate-fade-in pointer-events-none fixed">
+                        <div className="fixed inset-0 bg-emerald-900/40 backdrop-blur-[2px] flex flex-col items-center justify-center z-40 animate-fade-in pointer-events-none">
                             <CheckCircle2 className="w-24 h-24 md:w-32 md:h-32 text-emerald-400 mb-4 drop-shadow-[0_0_20px_rgba(52,211,153,0.5)]" />
                             <span className="text-4xl md:text-5xl font-black text-white drop-shadow-md">DOĞRU!</span>
                         </div>
@@ -647,24 +647,24 @@ function KavramYarismaGame() {
                  </div>
             )}
 
-            {/* --- TAKIMLI MOD --- */}
+            {/* --- TAKIMLI MOD (MOBİLDE ÜST/ALT, MASAÜSTÜNDE SOL/SAĞ) --- */}
             {gameMode === 'team' && (
                 <>
-                    {/* SOL (MAVİ) */}
-                    <div id="p1-zone" className="flex-1 bg-blue-950/50 border-r-2 border-white/10 flex flex-col relative overflow-hidden">
-                        <div className="p-3 bg-blue-900/80 backdrop-blur flex justify-between items-center shadow-lg z-10 border-b border-white/5">
+                    {/* SOL / ÜST (MAVİ) */}
+                    <div id="p1-zone" className="flex-1 min-h-0 bg-blue-950/50 border-b-2 md:border-b-0 md:border-r-2 border-white/10 flex flex-col relative overflow-hidden">
+                        <div className="p-2.5 pl-14 md:p-3 bg-blue-900/80 backdrop-blur flex justify-between items-center shadow-lg z-10 border-b border-white/5 shrink-0">
                             <div className="flex items-center gap-2">
-                                <User className="w-5 h-5 text-blue-300" />
-                                <span className="text-sm md:text-2xl font-bold text-blue-100 hidden md:inline">MAVİ</span>
+                                <User className="w-4 h-4 md:w-5 md:h-5 text-blue-300" />
+                                <span className="text-xs sm:text-sm md:text-2xl font-bold text-blue-100">MAVİ</span>
                             </div>
-                            <span className="text-2xl md:text-5xl font-black text-white drop-shadow-lg">{scoreLeft}</span>
+                            <span className="text-xl sm:text-2xl md:text-5xl font-black text-white drop-shadow-lg">{scoreLeft}</span>
                         </div>
                         
-                        <div className="flex-1 flex flex-col justify-center p-2 md:p-8 gap-2 md:gap-6 relative z-0">
-                            <div className="bg-white/5 p-2 md:p-6 rounded-xl md:rounded-2xl min-h-[100px] md:min-h-[180px] flex items-center justify-center backdrop-blur-sm border border-white/10 shadow-xl">
-                                <p className="text-sm md:text-3xl font-semibold text-center text-blue-50 leading-snug">{currentQ?.definition}</p>
+                        <div className="flex-1 flex flex-col justify-center p-2.5 md:p-8 gap-2 md:gap-6 relative z-0">
+                            <div className="bg-white/5 p-2.5 md:p-6 rounded-xl md:rounded-2xl min-h-[72px] md:min-h-[180px] flex items-center justify-center backdrop-blur-sm border border-white/10 shadow-xl">
+                                <p className="text-sm sm:text-base md:text-3xl font-semibold text-center text-blue-50 leading-snug">{currentQ?.definition}</p>
                             </div>
-                            <div className="grid grid-cols-2 gap-2 md:gap-4 h-40 md:h-64">
+                            <div className="grid grid-cols-2 gap-2 md:gap-4 min-h-[110px] md:h-64">
                                 {currentQ?.options.map(opt => <OptionButton key={`left-${opt}`} player="left" option={opt} />)}
                             </div>
                         </div>
@@ -682,21 +682,21 @@ function KavramYarismaGame() {
                         )}
                     </div>
 
-                    {/* SAĞ (KIRMIZI) */}
-                    <div id="p2-zone" className="flex-1 bg-red-950/50 flex flex-col relative overflow-hidden">
-                        <div className="p-3 bg-red-900/80 backdrop-blur flex justify-between items-center shadow-lg z-10 border-b border-white/5">
+                    {/* SAĞ / ALT (KIRMIZI) */}
+                    <div id="p2-zone" className="flex-1 min-h-0 bg-red-950/50 flex flex-col relative overflow-hidden">
+                        <div className="p-2.5 md:p-3 bg-red-900/80 backdrop-blur flex justify-between items-center shadow-lg z-10 border-b border-white/5 shrink-0">
                             <div className="flex items-center gap-2">
-                                <User className="w-5 h-5 text-red-300" />
-                                <span className="text-sm md:text-2xl font-bold text-red-100 hidden md:inline">KIRMIZI</span>
+                                <User className="w-4 h-4 md:w-5 md:h-5 text-red-300" />
+                                <span className="text-xs sm:text-sm md:text-2xl font-bold text-red-100">KIRMIZI</span>
                             </div>
-                            <span className="text-2xl md:text-5xl font-black text-white drop-shadow-lg">{scoreRight}</span>
+                            <span className="text-xl sm:text-2xl md:text-5xl font-black text-white drop-shadow-lg">{scoreRight}</span>
                         </div>
 
-                        <div className="flex-1 flex flex-col justify-center p-2 md:p-8 gap-2 md:gap-6 relative z-0">
-                            <div className="bg-white/5 p-2 md:p-6 rounded-xl md:rounded-2xl min-h-[100px] md:min-h-[180px] flex items-center justify-center backdrop-blur-sm border border-white/10 shadow-xl">
-                                <p className="text-sm md:text-3xl font-semibold text-center text-red-50 leading-snug">{currentQ?.definition}</p>
+                        <div className="flex-1 flex flex-col justify-center p-2.5 md:p-8 gap-2 md:gap-6 relative z-0">
+                            <div className="bg-white/5 p-2.5 md:p-6 rounded-xl md:rounded-2xl min-h-[72px] md:min-h-[180px] flex items-center justify-center backdrop-blur-sm border border-white/10 shadow-xl">
+                                <p className="text-sm sm:text-base md:text-3xl font-semibold text-center text-red-50 leading-snug">{currentQ?.definition}</p>
                             </div>
-                            <div className="grid grid-cols-2 gap-2 md:gap-4 h-40 md:h-64">
+                            <div className="grid grid-cols-2 gap-2 md:gap-4 min-h-[110px] md:h-64">
                                 {currentQ?.options.map(opt => <OptionButton key={`right-${opt}`} player="right" option={opt} />)}
                             </div>
                         </div>
@@ -717,18 +717,18 @@ function KavramYarismaGame() {
             )}
 
             {/* MERKEZİ BUTON / SAYAÇ */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[60]">
+            <div className="fixed md:absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[60]">
                 {showNextButton ? (
                     <Button 
                         onClick={nextQuestion} 
-                        className="h-16 w-16 md:h-24 md:w-24 rounded-full bg-white text-slate-900 hover:bg-slate-200 border-4 border-slate-700 shadow-[0_0_30px_rgba(255,255,255,0.3)] pointer-events-auto animate-in zoom-in-50 duration-300 flex items-center justify-center"
+                        className="h-14 w-14 sm:h-16 sm:w-16 md:h-24 md:w-24 rounded-full bg-white text-slate-900 hover:bg-slate-200 border-4 border-slate-700 shadow-[0_0_30px_rgba(255,255,255,0.3)] pointer-events-auto animate-in zoom-in-50 duration-300 flex items-center justify-center"
                     >
                         <ArrowRight className="h-6 w-6 md:h-10 md:w-10" />
                     </Button>
                 ) : (
                     gameMode === 'team' && (
                         <div className={cn(
-                            "bg-slate-900 text-slate-100 font-black text-2xl md:text-4xl w-14 h-14 md:w-24 md:h-24 rounded-full flex items-center justify-center border-4 border-slate-700 shadow-2xl transform transition-all",
+                            "bg-slate-900 text-slate-100 font-black text-xl sm:text-2xl md:text-4xl w-12 h-12 sm:w-14 sm:h-14 md:w-24 md:h-24 rounded-full flex items-center justify-center border-4 border-slate-700 shadow-2xl transform transition-all",
                             timeLeft <= 5 ? 'border-red-500 text-red-500 animate-pulse bg-red-950/30' : ''
                         )}>
                             {timeLeft}
@@ -743,7 +743,7 @@ function KavramYarismaGame() {
 
 export default function KavramDuellosuOyunPage() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-900"><Loader2 className="w-16 h-16 animate-spin text-indigo-500" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-900"><Loader2 className="w-16 h-16 animate-spin text-indigo-500" /></div>}>
             <KavramYarismaGame />
         </Suspense>
     )

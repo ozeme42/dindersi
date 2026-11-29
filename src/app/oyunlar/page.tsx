@@ -135,8 +135,8 @@ const GameCard = ({ activity, index }: { activity: typeof activityTypes[0], inde
 
                 {/* Rozet (POPÜLER/YENİ) */}
                 {activity.badge && (
-                    <div className="absolute -top-3 -right-3 rotate-12 group-hover:rotate-6 transition-transform z-20">
-                        <div className="bg-yellow-400 text-yellow-900 text-[10px] sm:text-xs font-black px-3 py-1.5 rounded-2xl shadow-lg border-2 border-yellow-200">
+                    <div className="absolute top-2 right-2 sm:-top-3 sm:-right-3 sm:rotate-12 group-hover:rotate-6 transition-transform z-20">
+                        <div className="bg-yellow-400 text-yellow-900 text-[10px] sm:text-xs font-black px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl sm:rounded-2xl shadow-lg border-2 border-yellow-200">
                             {activity.badge}
                         </div>
                     </div>
@@ -164,10 +164,10 @@ export default function StudentActivitiesPage() {
   });
 
   return (
-    <div className="min-h-screen bg-[#050314] text-slate-100 relative overflow-hidden flex flex-col font-sans selection:bg-cyan-500/30">
+    <div className="min-h-[100dvh] bg-[#050314] text-slate-100 relative overflow-x-hidden flex flex-col font-sans selection:bg-cyan-500/30">
         <AnimatedBackground />
         
-        <div className="w-full max-w-7xl mx-auto p-4 sm:p-6 md:p-8 pb-24 md:pb-12 relative z-10">
+        <div className="w-full max-w-7xl mx-auto p-3 sm:p-6 md:p-8 pb-24 md:pb-12 relative z-10">
             {/* HERO BANNER */}
             <div className="relative rounded-3xl overflow-hidden border border-white/10 bg-gradient-to-br from-white/[0.07] via-white/[0.03] to-transparent backdrop-blur-2xl p-6 md:p-8 mb-8 shadow-2xl">
                 <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent" />
@@ -226,11 +226,11 @@ export default function StudentActivitiesPage() {
             {/* FILTER & SEARCH BAR */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 mb-8">
                 {/* Kategori Filtre Butonları */}
-                <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 pb-1">
                     <button
                         onClick={() => setActiveFilter('all')}
                         className={cn(
-                            "px-4 py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all duration-200 shrink-0",
+                            "px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all duration-200 shrink-0",
                             activeFilter === 'all'
                                 ? "bg-cyan-500 text-slate-950 font-black shadow-[0_0_15px_rgba(6,182,212,0.4)]"
                                 : "bg-[#0e0c26]/80 text-slate-400 hover:text-white border border-white/10"
@@ -241,7 +241,7 @@ export default function StudentActivitiesPage() {
                     <button
                         onClick={() => setActiveFilter('popular')}
                         className={cn(
-                            "px-4 py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all duration-200 shrink-0 flex items-center gap-1.5",
+                            "px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all duration-200 shrink-0 flex items-center gap-1.5",
                             activeFilter === 'popular'
                                 ? "bg-yellow-500 text-slate-950 font-black shadow-[0_0_15px_rgba(234,179,8,0.4)]"
                                 : "bg-[#0e0c26]/80 text-slate-400 hover:text-white border border-white/10"
@@ -253,7 +253,7 @@ export default function StudentActivitiesPage() {
                     <button
                         onClick={() => setActiveFilter('new')}
                         className={cn(
-                            "px-4 py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all duration-200 shrink-0 flex items-center gap-1.5",
+                            "px-3 py-2 sm:px-4 sm:py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all duration-200 shrink-0 flex items-center gap-1.5",
                             activeFilter === 'new'
                                 ? "bg-purple-500 text-white font-black shadow-[0_0_15px_rgba(168,85,247,0.4)]"
                                 : "bg-[#0e0c26]/80 text-slate-400 hover:text-white border border-white/10"
@@ -265,7 +265,7 @@ export default function StudentActivitiesPage() {
                 </div>
 
                 {/* Arama Inputu */}
-                <div className="relative min-w-[240px] sm:w-72">
+                <div className="relative w-full sm:w-72">
                     <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none" />
                     <input
                         type="text"

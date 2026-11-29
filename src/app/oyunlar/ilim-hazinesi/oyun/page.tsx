@@ -63,7 +63,10 @@ function IlimHazinesiBoard({
     const wheelRef = useRef<HTMLDivElement>(null);
 
     const getLetterPosition = (index: number, total: number) => {
-        const radius = total <= 7 ? 105 : total <= 10 ? 116 : Math.min(138, 108 + (total - 7) * 4);
+        const isSmallScreen = typeof window !== 'undefined' && window.innerWidth < 640;
+        const radius = isSmallScreen
+            ? (total <= 7 ? 96 : Math.min(108, 96 + (total - 7) * 3))
+            : (total <= 7 ? 105 : total <= 10 ? 116 : Math.min(138, 108 + (total - 7) * 4));
         const angle = (index * (360 / total)) - 90;
         const radian = (angle * Math.PI) / 180;
         const x = radius * Math.cos(radian);
@@ -73,7 +76,7 @@ function IlimHazinesiBoard({
 
     return (
         <div 
-            className="w-full h-full flex flex-col items-center justify-between min-h-0 overflow-hidden relative select-none touch-none p-2 sm:p-4"
+            className="w-full h-full flex flex-col items-center justify-between min-h-0 overflow-y-auto overflow-x-hidden relative select-none p-2 sm:p-4"
             onMouseMove={handleMove}
             onMouseUp={handleEnd}
             onTouchMove={handleMove}
@@ -141,7 +144,7 @@ function IlimHazinesiBoard({
             <div 
                 ref={wheelRef}
                 className={cn(
-                    "relative w-[270px] h-[270px] sm:w-[320px] sm:h-[320px] rounded-full border-2 shadow-2xl flex items-center justify-center shrink-0 mb-2",
+                    "relative w-[270px] h-[270px] sm:w-[320px] sm:h-[320px] rounded-full border-2 shadow-2xl flex items-center justify-center shrink-0 mb-2 touch-none",
                     theme.cardBg,
                     theme.cardBorder
                 )}
@@ -196,7 +199,7 @@ function IlimHazinesiBoard({
             {/* DOĞRU BİLDİNİZ MODALI */}
             {showInfo && (
                 <div className="absolute inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-md animate-in fade-in duration-200">
-                    <div className={cn("relative p-6 sm:p-8 rounded-2xl border-2 shadow-2xl max-w-lg w-full text-center animate-in zoom-in-95 duration-200", theme.cardBg, theme.cardBorder, theme.cardText)}>
+                    <div className={cn("relative p-5 sm:p-8 rounded-2xl border-2 shadow-2xl max-w-lg w-full max-h-[85dvh] overflow-y-auto text-center animate-in zoom-in-95 duration-200", theme.cardBg, theme.cardBorder, theme.cardText)}>
                         <div className="w-16 h-16 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-4 border border-emerald-500/40">
                             <Sparkles className="w-8 h-8 text-emerald-400" />
                         </div>
@@ -321,8 +324,10 @@ function GameComponent() {
 
     const handleMove = (e: React.MouseEvent | React.TouchEvent) => {
         if (!isTouching) return;
-        const clientX = 'touches' in e ? (e as React.TouchEvent).touches[0].clientX : (e as React.MouseEvent).clientX;
-        const clientY = 'touches' in e ? (e as React.TouchEvent).touches[0].clientY : (e as React.MouseEvent).clientY;
+        const point = 'touches' in e ? (e as React.TouchEvent).touches[0] : (e as React.MouseEvent);
+        if (!point) return;
+        const clientX = point.clientX;
+        const clientY = point.clientY;
         const element = document.elementFromPoint(clientX, clientY);
         if (element && (element as HTMLElement).dataset.index) {
             const index = parseInt((element as HTMLElement).dataset.index as string);
@@ -436,11 +441,11 @@ function GameComponent() {
 
     const currentWordString = currentSelection.map(idx => shuffledLetters[idx]).join("");
 
-    if (isLoading) return <div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-14 w-14 animate-spin text-fuchsia-500" /></div>;
+    if (isLoading) return <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-14 w-14 animate-spin text-fuchsia-500" /></div>;
 
     if (error) {
         return (
-            <div className="flex h-screen w-full items-center justify-center p-4 bg-slate-950">
+            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950">
                  <Alert variant="destructive" className="max-w-lg bg-slate-900 border-red-500/30 text-center">
                     <AlertTriangle className="h-10 w-10 text-red-500 mx-auto mb-4" />
                     <AlertTitle className="text-xl text-white font-bold mb-2">Hata</AlertTitle>
@@ -464,8 +469,8 @@ function GameComponent() {
             totalQuestions={levels.length}
             backUrl={backUrl}
             isFinished={isFinished}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden relative flex flex-col p-2 sm:p-4"
+            fitToScreen={!isFinished}
+            contentClassName={cn("w-full min-h-0 relative flex flex-col p-2 sm:p-4", isFinished ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             {isFinished ? (
                 <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
@@ -511,7 +516,7 @@ function GameComponent() {
 
 export default function IlimHazinesiPage() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-14 w-14 animate-spin text-fuchsia-500" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-14 w-14 animate-spin text-fuchsia-500" /></div>}>
             <GameComponent />
         </Suspense>
     );

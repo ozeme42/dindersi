@@ -108,7 +108,8 @@ function OpenEndedGameBoard({
                         ) : (
                             <div className={cn("text-xs font-bold opacity-60 flex items-center gap-1", theme.subText)}>
                                 <Pencil className="h-3.5 w-3.5" />
-                                <span>Enter tuşuna basarak gönderebilirsiniz</span>
+                                <span className="hidden sm:inline">Enter tuşuna basarak gönderebilirsiniz</span>
+                                <span className="sm:hidden">Aşağıdaki butonla gönderebilirsiniz</span>
                             </div>
                         )}
                     </div>
@@ -321,8 +322,8 @@ const OpenEndedGame = () => {
             score={score}
             backUrl={backUrl}
             isFinished={gameState === 'finished'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-y-auto custom-scrollbar p-2 sm:p-4 flex flex-col justify-center items-center"
+            fitToScreen={gameState !== 'finished'}
+            contentClassName="w-full h-full min-h-0 overflow-y-auto custom-scrollbar p-2 sm:p-4 pb-8 flex flex-col justify-start sm:justify-center items-center"
         >
             {gameState === 'finished' ? (
                 <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
@@ -354,7 +355,7 @@ const OpenEndedGame = () => {
 
 const OpenEndedGamePage = () => {
     return (
-        <Suspense fallback={<div className="flex h-screen w-full items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-indigo-500" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-indigo-500" /></div>}>
             <OpenEndedGame />
         </Suspense>
     );

@@ -458,18 +458,18 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       }}
     >
       {/* Oyun Üst Başlık & Kontrol Çubuğu */}
-      <div className="flex flex-wrap items-center justify-between gap-2 px-3 sm:px-4 py-2.5 sm:py-3 bg-gradient-to-r from-slate-900/90 via-slate-800/80 to-slate-900/90 border-b border-white/10 select-none">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-3 sm:px-4 py-2 sm:py-3 bg-gradient-to-r from-slate-900/90 via-slate-800/80 to-slate-900/90 border-b border-white/10 select-none shrink-0 z-30">
         {/* Sol: Oyun Bilgisi */}
-        <div className="flex items-center gap-3">
-          <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500/20 to-orange-500/20 border border-amber-500/30 text-2xl shadow-inner">
+        <div className="flex items-center gap-2 sm:gap-3 min-w-0 w-full sm:w-auto sm:flex-initial">
+          <div className="flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-amber-500/20 to-orange-500/20 border border-amber-500/30 text-lg sm:text-2xl shadow-inner shrink-0">
             {currentInfo.icon}
           </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <span className="font-bold text-white text-base md:text-lg tracking-wide">
+          <div className="min-w-0 flex-1 overflow-hidden">
+            <div className="flex items-center gap-2 min-w-0">
+              <span className="font-bold text-white text-sm sm:text-base md:text-lg tracking-wide truncate">
                 {currentInfo.name}
               </span>
-              <Badge variant="outline" className="text-xs bg-amber-500/10 text-amber-400 border-amber-500/30 font-medium">
+              <Badge variant="outline" className="text-[11px] sm:text-xs bg-amber-500/10 text-amber-400 border-amber-500/30 font-medium shrink-0">
                 {questionCount} Soru
               </Badge>
               <Badge variant="outline" className="text-xs bg-emerald-500/10 text-emerald-400 border-emerald-500/30 font-medium hidden sm:flex items-center gap-1" title="Zaman baskısı yok, saniyeler ileriye doğru sayar">
@@ -534,7 +534,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         </div>
 
         {/* Sağ: Eylem Butonları */}
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center justify-between sm:justify-end gap-1.5 sm:gap-2 w-full sm:w-auto">
           {/* Mod Seçici: Tek Kişi (Varsayılan) vs Takımlı */}
           <div className="flex items-center bg-slate-950/80 p-0.5 rounded-xl border border-white/10 text-xs">
             <button
@@ -611,9 +611,11 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         </div>
       </div>
 
+      {/* Oyun Gövdesi (Açılır Menü + Iframe) */}
+      <div className="relative flex-1 w-full min-h-0 flex flex-col bg-slate-950 overflow-hidden">
       {/* ══ TÜM OYUNLAR AÇILIR MENÜSÜ (DRAWER / OVERLAY) ══ */}
       {showAllTemplates && (
-        <div className="p-3 sm:p-4 bg-slate-900/98 border-b border-indigo-500/30 shadow-2xl backdrop-blur-md animate-in fade-in-50 duration-200 z-20">
+        <div className="absolute inset-0 p-3 sm:p-4 bg-slate-900/95 border-t border-indigo-500/30 shadow-2xl backdrop-blur-md animate-in fade-in-50 duration-200 z-40 overflow-y-auto">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-2 mb-3">
             <div className="flex items-center justify-between sm:justify-start gap-2 min-w-0">
               <div className="flex items-center gap-2 min-w-0">
@@ -707,6 +709,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
           onLoad={sendDataToIframe}
           title={step.title || 'Oyun Atölyesi'}
         />
+      </div>
       </div>
     </div>
   );

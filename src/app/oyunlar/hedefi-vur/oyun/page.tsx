@@ -150,10 +150,10 @@ function HedefiVurBoard({
             {/* ATIŞ POLİGONU / HEDEF ALANI */}
             <div 
                 ref={rangeRef}
-                className="flex-1 w-full min-h-0 relative flex items-center justify-center p-2 sm:p-4 overflow-hidden"
+                className="flex-1 w-full min-h-0 relative flex items-center justify-center p-2 sm:p-4 overflow-y-auto overflow-x-hidden"
             >
                 {/* 4 HEDEF TAHTASI GALERİSİ */}
-                <div className="w-full max-w-4xl h-full max-h-[460px] grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 items-center justify-center relative z-20">
+                <div className="w-full max-w-4xl sm:h-full sm:max-h-[460px] grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-4 items-center justify-center relative z-20 my-auto">
                     {options.map((opt, idx) => {
                         const targetTheme = TARGET_THEMES[idx % TARGET_THEMES.length];
                         const floatClass = `float-target-${idx}`;
@@ -162,7 +162,7 @@ function HedefiVurBoard({
                             <div 
                                 key={opt.id}
                                 className={cn(
-                                    "flex flex-col items-center justify-center cursor-pointer transition-all duration-200 group relative",
+                                    "flex flex-col items-center justify-center cursor-pointer transition-all duration-200 group relative min-w-0",
                                     floatClass,
                                     opt.isHit && "opacity-40 pointer-events-none scale-95",
                                     opt.isWrong && "animate-shake"
@@ -171,25 +171,25 @@ function HedefiVurBoard({
                             >
                                 {/* HEDEF TAHTASI (BULLSEYE) */}
                                 <div className={cn(
-                                    "relative w-28 h-28 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full border-4 flex items-center justify-center transition-transform duration-200 group-hover:scale-105 group-active:scale-95 shadow-2xl backdrop-blur-md bg-slate-950/70",
+                                    "relative w-20 h-20 sm:w-36 sm:h-36 md:w-40 md:h-40 rounded-full border-4 flex items-center justify-center transition-transform duration-200 group-hover:scale-105 group-active:scale-95 shadow-2xl backdrop-blur-md bg-slate-950/70",
                                     targetTheme.ring,
                                     targetTheme.glow
                                 )}>
                                     {/* Dış Halka Çizgileri */}
-                                    <div className="absolute inset-2 rounded-full border-2 border-white/20 pointer-events-none" />
-                                    <div className="absolute inset-5 rounded-full border-2 border-white/30 pointer-events-none" />
+                                    <div className="absolute inset-1.5 sm:inset-2 rounded-full border-2 border-white/20 pointer-events-none" />
+                                    <div className="absolute inset-4 sm:inset-5 rounded-full border-2 border-white/30 pointer-events-none" />
                                     
                                     {/* Merkez Bullseye Çekirdeği */}
                                     <div className={cn(
-                                        "w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br flex items-center justify-center shadow-inner relative",
+                                        "w-9 h-9 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br flex items-center justify-center shadow-inner relative",
                                         targetTheme.center
                                     )}>
-                                        <Crosshair className="w-6 h-6 sm:w-8 sm:h-8 text-white/90 animate-pulse" />
+                                        <Crosshair className="w-5 h-5 sm:w-8 sm:h-8 text-white/90 animate-pulse" />
                                     </div>
 
                                     {/* Şık Harf Rozeti ([A], [B], [C], [D]) */}
                                     <div className={cn(
-                                        "absolute -top-2 -left-2 sm:top-0 sm:left-0 w-8 h-8 rounded-full font-black text-sm flex items-center justify-center shadow-lg border-2 border-white/50",
+                                        "absolute -top-1.5 -left-1.5 sm:top-0 sm:left-0 w-7 h-7 sm:w-8 sm:h-8 rounded-full font-black text-xs sm:text-sm flex items-center justify-center shadow-lg border-2 border-white/50",
                                         targetTheme.badge
                                     )}>
                                         {opt.letter}
@@ -198,26 +198,26 @@ function HedefiVurBoard({
                                     {/* Vuruldu Efekti */}
                                     {opt.isHit && (
                                         <div className="absolute inset-0 rounded-full bg-emerald-500/40 backdrop-blur-xs flex items-center justify-center">
-                                            <span className="text-white text-3xl font-black drop-shadow-md">✓</span>
+                                            <span className="text-white text-2xl sm:text-3xl font-black drop-shadow-md">✓</span>
                                         </div>
                                     )}
 
                                     {opt.isWrong && (
                                         <div className="absolute inset-0 rounded-full bg-rose-600/60 backdrop-blur-xs flex items-center justify-center">
-                                            <span className="text-white text-3xl font-black drop-shadow-md">✕</span>
+                                            <span className="text-white text-2xl sm:text-3xl font-black drop-shadow-md">✕</span>
                                         </div>
                                     )}
                                 </div>
 
                                 {/* HEDEF METİN LEVHASI */}
                                 <div className={cn(
-                                    "mt-2 sm:mt-3 px-3 py-1.5 sm:py-2 rounded-xl border-2 text-center max-w-full shadow-lg transition-all backdrop-blur-md",
+                                    "mt-1.5 sm:mt-3 px-2.5 sm:px-3 py-1 sm:py-2 rounded-xl border-2 text-center w-full max-w-full shadow-lg transition-all backdrop-blur-md",
                                     opt.isWrong 
                                         ? "border-rose-500 bg-rose-950/80 text-rose-300 line-through opacity-70"
                                         : cn(theme.cardBg, theme.cardBorder, "group-hover:border-cyan-400")
                                 )}>
                                     <span className={cn(
-                                        "font-black text-xs sm:text-sm md:text-base leading-tight block truncate",
+                                        "font-black text-[11px] sm:text-sm md:text-base leading-tight block line-clamp-2 break-words",
                                         theme.cardText
                                     )}>
                                         {opt.text}
@@ -242,7 +242,7 @@ function HedefiVurBoard({
             </div>
 
             {/* DOKUNMATİK VE KLAVYE DESTEKLİ HIZLI ATİŞ BUTONLARI */}
-            <div className="relative z-40 p-2 sm:p-3 bg-black/80 backdrop-blur-md border-t border-white/10 flex items-stretch gap-2 max-w-4xl mx-auto w-full">
+            <div className="relative z-40 p-2 sm:p-3 bg-black/80 backdrop-blur-md border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-2 max-w-4xl mx-auto w-full shrink-0">
                 {options.map((opt) => (
                     <button
                         key={opt.id}
@@ -250,16 +250,16 @@ function HedefiVurBoard({
                         disabled={opt.isHit || opt.isWrong}
                         onClick={() => onShoot(opt)}
                         className={cn(
-                            "flex-1 py-2 sm:py-3 px-2 sm:px-3 rounded-xl border-2 font-black transition-all active:scale-95 shadow-md flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 text-center min-w-0 cursor-pointer",
+                            "py-2 sm:py-3 px-2 sm:px-3 rounded-xl border-2 font-black transition-all active:scale-95 shadow-md flex items-center justify-center gap-1.5 sm:gap-2 text-center min-w-0 cursor-pointer min-h-[44px]",
                             opt.isWrong
                                 ? "opacity-30 border-rose-900 bg-rose-950/20 text-rose-400 line-through cursor-not-allowed"
                                 : cn(theme.buttonIdle, theme.cardBorder, "hover:border-cyan-400 hover:text-cyan-300")
                         )}
                     >
-                        <span className="text-[10px] sm:text-xs font-black uppercase px-2 py-0.5 rounded-md bg-white/10 shrink-0">
-                            [{opt.letter}]
+                        <span className="text-[10px] sm:text-xs font-black uppercase px-1.5 sm:px-2 py-0.5 rounded-md bg-white/10 shrink-0">
+                            {opt.letter}
                         </span>
-                        <span className="font-extrabold text-xs sm:text-sm truncate max-w-full">
+                        <span className="font-extrabold text-xs sm:text-sm line-clamp-2 break-words text-left leading-tight">
                             {opt.text}
                         </span>
                     </button>
@@ -512,7 +512,7 @@ function HitTheTargetGame() {
 
     if (gameState === 'loading') {
         return (
-            <div className="flex h-screen w-full items-center justify-center bg-slate-950 text-white">
+            <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950 text-white">
                 <Loader2 className="h-14 w-14 animate-spin text-rose-500" />
             </div>
         );
@@ -520,7 +520,7 @@ function HitTheTargetGame() {
 
     if (gameState === 'error') {
         return (
-            <div className="flex h-screen w-full items-center justify-center p-4 bg-slate-950 text-white">
+            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950 text-white">
                 <div className="text-center space-y-4 max-w-sm bg-slate-900 border border-red-500/30 p-8 rounded-3xl">
                     <p className="text-red-400 font-bold">{error}</p>
                     <button onClick={() => router.push(backUrl)} className="w-full py-3 bg-slate-800 hover:bg-slate-700 font-bold rounded-xl">Geri Dön</button>
@@ -536,8 +536,8 @@ function HitTheTargetGame() {
                 title="Hedefi Vur"
                 subtitle={topicName}
                 backUrl={backUrl}
-                fitToScreen={true}
-                contentClassName="w-full h-full min-h-0 overflow-hidden relative flex flex-col items-center justify-center p-4"
+                fitToScreen={false}
+                contentClassName="w-full min-h-0 overflow-y-auto relative flex flex-col items-center justify-center p-4"
             >
                 <div className="w-full max-w-md p-6 sm:p-8 rounded-3xl border-2 shadow-2xl backdrop-blur-xl flex flex-col items-center text-center gap-6 bg-slate-900/90 border-rose-500/40">
                     <div className="w-18 h-18 rounded-full flex items-center justify-center bg-rose-500/20 text-rose-400 border border-rose-400/40">
@@ -583,8 +583,11 @@ function HitTheTargetGame() {
             score={score}
             backUrl={backUrl}
             isFinished={gameState === 'finished'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden relative select-none touch-none p-0 flex flex-col"
+            fitToScreen={gameState === 'playing'}
+            contentClassName={cn(
+                "w-full h-full min-h-0 relative select-none p-0 flex flex-col",
+                gameState === 'finished' ? "overflow-y-auto" : "overflow-hidden"
+            )}
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 120, spread: 360 }} />
@@ -630,7 +633,7 @@ function HitTheTargetGame() {
 
 export default function HitTheTargetPage() {
     return (
-        <Suspense fallback={<div className="flex h-screen w-full items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-rose-500" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-rose-500" /></div>}>
             <HitTheTargetGame />
         </Suspense>
     );

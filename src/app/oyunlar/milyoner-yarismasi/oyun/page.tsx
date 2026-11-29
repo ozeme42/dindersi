@@ -71,9 +71,9 @@ function MilyonerBoard({
     if (!currentQ) return null;
 
     return (
-        <div className="w-full h-full min-h-0 flex flex-col lg:flex-row gap-2 sm:gap-3 overflow-hidden">
+        <div className="w-full h-full min-h-0 flex flex-col lg:flex-row gap-2 sm:gap-3 overflow-y-auto lg:overflow-hidden">
             {/* SOL / ANA ALAN (Jokerler + Soru + Seçenekler) */}
-            <div className="flex-1 flex flex-col justify-between h-full min-h-0 overflow-hidden">
+            <div className="flex-1 flex flex-col justify-between min-h-0 lg:h-full overflow-y-auto lg:overflow-hidden">
                 
                 {/* ÜST BAR: Jokerler & Çekil */}
                 <div className="flex items-center justify-between gap-2 p-1 sm:p-2 flex-shrink-0">
@@ -151,9 +151,9 @@ function MilyonerBoard({
                 </div>
 
                 {/* ORTA: SORU KARTI */}
-                <div className="flex-1 flex items-center justify-center p-2 sm:p-4 min-h-0 overflow-hidden">
+                <div className="flex-1 flex items-center justify-center p-1.5 sm:p-4 min-h-[120px] sm:min-h-0 overflow-hidden">
                     <div className={cn(
-                        "w-full h-full max-h-[260px] p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl border-2 backdrop-blur-xl flex flex-col items-center justify-center text-center relative transition-all duration-300 shadow-xl overflow-y-auto custom-scrollbar",
+                        "w-full h-full max-h-[220px] sm:max-h-[260px] p-3.5 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl border-2 backdrop-blur-xl flex flex-col items-center justify-center text-center relative transition-all duration-300 shadow-xl overflow-y-auto custom-scrollbar",
                         theme.cardBg,
                         theme.cardBorder,
                         theme.cardShadow
@@ -201,7 +201,7 @@ function MilyonerBoard({
                                 onClick={() => handleOptionSelect(opt)}
                                 disabled={revealState !== 'none'}
                                 className={cn(
-                                    "px-3 py-3 sm:px-4 sm:py-3.5 md:py-4 rounded-xl sm:rounded-2xl border-2 font-bold text-left flex items-center gap-2.5 sm:gap-3.5 transition-all duration-200 outline-none shadow-md cursor-pointer",
+                                    "px-3 py-2.5 sm:px-4 sm:py-3.5 md:py-4 rounded-xl sm:rounded-2xl border-2 font-bold text-left flex items-center gap-2.5 sm:gap-3.5 transition-all duration-200 outline-none shadow-md cursor-pointer",
                                     revealState === 'none' && "hover:scale-[1.01] active:scale-95",
                                     statusStyle
                                 )}
@@ -212,7 +212,7 @@ function MilyonerBoard({
                                 )}>
                                     {String.fromCharCode(65 + idx)}
                                 </div>
-                                <span className="flex-1 text-xs sm:text-sm md:text-base leading-tight font-black break-words line-clamp-2">
+                                <span className="flex-1 text-xs sm:text-sm md:text-base leading-tight font-black break-words line-clamp-3 sm:line-clamp-2">
                                     {opt}
                                 </span>
                             </button>
@@ -518,7 +518,7 @@ function MilyonerGame() {
 
     if (isLoading || userLoading) {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950 text-white">
+            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950 text-white">
                 <Loader2 className="h-12 w-12 animate-spin text-indigo-400" />
             </div>
         );
@@ -526,7 +526,7 @@ function MilyonerGame() {
     
     if (error) {
         return (
-            <div className="flex h-screen w-full items-center justify-center p-4 bg-slate-950 text-white">
+            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950 text-white">
                 <div className="text-center space-y-4 max-w-md bg-slate-900 p-8 rounded-3xl border border-red-500/30">
                     <AlertTriangle className="h-14 w-14 text-red-400 mx-auto" />
                     <h3 className="text-xl font-bold">Oyun Başlatılamadı</h3>
@@ -557,8 +557,8 @@ function MilyonerGame() {
             score={currentPrize}
             backUrl={backUrl}
             isFinished={gameState !== 'playing'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden p-1.5 sm:p-3 flex flex-col"
+            fitToScreen={gameState === 'playing'}
+            contentClassName={cn("w-full min-h-0 p-1.5 sm:p-3 flex flex-col", gameState !== 'playing' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={confettiConfig} />
@@ -640,7 +640,7 @@ function MilyonerGame() {
 
 function MilyonerOyunPage() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-indigo-400"/></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-indigo-400"/></div>}>
             <MilyonerGame />
         </Suspense>
     );

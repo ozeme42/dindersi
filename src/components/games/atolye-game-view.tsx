@@ -118,7 +118,7 @@ function AtolyeGameViewContent({
             {topicTitle ? (
               <Badge
                 variant="outline"
-                className="bg-amber-500/10 text-amber-300 border-amber-500/30 text-xs font-semibold px-2.5 py-0.5 rounded-lg max-w-[220px] sm:max-w-[320px] md:max-w-none truncate shrink-0"
+                className="bg-amber-500/10 text-amber-300 border-amber-500/30 text-[11px] sm:text-xs font-semibold px-2 sm:px-2.5 py-0.5 rounded-lg max-w-[130px] sm:max-w-[320px] md:max-w-none truncate shrink"
                 title={topicTitle}
               >
                 <BookOpen className="w-3 h-3 mr-1 inline shrink-0" />
@@ -221,7 +221,7 @@ export function AtolyeGameView(props: AtolyeGameViewProps) {
   return (
     <Suspense
       fallback={
-        <div className="flex h-screen w-full items-center justify-center bg-slate-950">
+        <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950">
           <Loader2 className="h-12 w-12 animate-spin text-amber-500" />
         </div>
       }

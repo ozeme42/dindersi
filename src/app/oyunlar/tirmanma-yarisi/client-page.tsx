@@ -208,14 +208,14 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
                         </CardHeader>
                          <CardContent className="space-y-6 pt-4">
                              <div className="space-y-2 text-sm text-slate-300">
-                                 <div className="flex justify-between border-b border-white/5 pb-2"><span>Sınıf:</span> <span className="text-white font-medium">{selection.className}</span></div>
-                                 <div className="flex justify-between border-b border-white/5 pb-2"><span>Ders:</span> <span className="text-white font-medium">{selection.courseName}</span></div>
-                                 <div className="flex justify-between border-b border-white/5 pb-2"><span>Ünite:</span> <span className="text-white font-medium">{selection.unitName}</span></div>
-                                 <div className="flex justify-between"><span>Konu:</span> <span className="text-white font-medium">{selection.topicName}</span></div>
+                                 <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Sınıf:</span> <span className="text-white font-medium text-right truncate">{selection.className}</span></div>
+                                 <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Ders:</span> <span className="text-white font-medium text-right truncate">{selection.courseName}</span></div>
+                                 <div className="flex justify-between gap-4 border-b border-white/5 pb-2"><span className="shrink-0">Ünite:</span> <span className="text-white font-medium text-right truncate">{selection.unitName}</span></div>
+                                 <div className="flex justify-between gap-4"><span className="shrink-0">Konu:</span> <span className="text-white font-medium text-right truncate">{selection.topicName}</span></div>
                              </div>
                         </CardContent>
                         <CardFooter>
-                            <Button asChild className="w-full h-16 text-xl font-bold bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-500 hover:to-orange-500 shadow-[0_0_20px_rgba(220,38,38,0.4)]">
+                            <Button asChild className="w-full h-14 sm:h-16 text-lg sm:text-xl font-bold bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-500 hover:to-orange-500 shadow-[0_0_20px_rgba(220,38,38,0.4)]">
                                 <Link href={getGameUrl()}>
                                     <Swords className="mr-3 h-6 w-6"/> Yarışı Başlat
                                 </Link>
@@ -229,7 +229,7 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden flex flex-col">
+    <div className="min-h-[100dvh] bg-slate-950 font-sans text-slate-100 p-3 sm:p-6 md:p-8 pb-[max(2rem,env(safe-area-inset-bottom))] relative overflow-x-hidden flex flex-col">
         
         <div className="fixed inset-0 pointer-events-none z-0">
             <div className="absolute top-[-20%] left-[-10%] w-[800px] h-[800px] bg-red-900/10 rounded-full blur-[150px]" />

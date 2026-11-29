@@ -61,7 +61,7 @@ function TrueFalseStage({
         <div className="w-full h-full min-h-0 min-w-0 max-w-4xl mx-auto flex flex-col justify-between overflow-hidden gap-2 sm:gap-3">
             
             {/* ÜST BİLGİ KOKPİTİ: CANLI SERİ & KOMBO ROZETLERİ */}
-            <div className="flex items-center justify-between gap-2 px-1 flex-shrink-0">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-1 flex-shrink-0">
                 {/* Sol: Seri Sayacı & Çarpan */}
                 <div className={cn(
                     "flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 rounded-xl sm:rounded-2xl font-black text-xs sm:text-sm border transition-all duration-300 shadow-md",
@@ -120,14 +120,14 @@ function TrueFalseStage({
             )}>
                 {/* Süre & Puan Değişim Bildirimi */}
                 {feedback === 'correct' && (
-                    <div className="absolute top-2 sm:top-3 bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-black px-4 py-1.5 rounded-full text-xs sm:text-sm flex items-center gap-1.5 shadow-lg shadow-emerald-500/40 animate-in zoom-in-75 duration-200 z-20">
+                    <div className="relative mb-2 sm:mb-0 sm:absolute sm:top-3 bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-black px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm flex items-center gap-1.5 shadow-lg shadow-emerald-500/40 animate-in zoom-in-75 duration-200 z-20">
                         <PlusCircle className="w-4 h-4" />
                         <span>+{lastPointsEarned} Puan!</span>
                         <span className="text-emerald-200">+{lastTimeBonus}s Süre</span>
                     </div>
                 )}
                 {feedback === 'wrong' && (
-                    <div className="absolute top-2 sm:top-3 bg-gradient-to-r from-rose-600 to-red-700 text-white font-black px-4 py-1.5 rounded-full text-xs sm:text-sm flex items-center gap-1.5 shadow-lg shadow-rose-500/40 animate-in zoom-in-75 duration-200 z-20">
+                    <div className="relative mb-2 sm:mb-0 sm:absolute sm:top-3 bg-gradient-to-r from-rose-600 to-red-700 text-white font-black px-3.5 sm:px-4 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm flex items-center gap-1.5 shadow-lg shadow-rose-500/40 animate-in zoom-in-75 duration-200 z-20">
                         <MinusCircle className="w-4 h-4" />
                         <span>💔 Seri Kırıldı! -5s Cezası</span>
                     </div>
@@ -155,7 +155,7 @@ function TrueFalseStage({
             </div>
 
             {/* DEVA 3D DOĞRU / YANLIŞ BUTONLARI (SERİ TEMPOSU) */}
-            <div className="grid grid-cols-2 gap-3 sm:gap-5 w-full flex-shrink-0 h-20 sm:h-28 md:h-32">
+            <div className="grid grid-cols-2 gap-3 sm:gap-5 w-full flex-shrink-0 h-16 sm:h-28 md:h-32">
                 {/* DOĞRU BUTONU */}
                 <button
                     type="button"
@@ -403,7 +403,7 @@ function TrueFalseChainGame() {
 
     if (gameState === 'loading') {
         return (
-            <div className="flex h-screen w-full items-center justify-center bg-slate-950">
+            <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950">
                 <Loader2 className="h-12 w-12 animate-spin text-emerald-500" />
             </div>
         );
@@ -411,7 +411,7 @@ function TrueFalseChainGame() {
 
     if (gameState === 'error') {
         return (
-            <div className="flex h-screen w-full items-center justify-center p-4 bg-slate-950">
+            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950">
                 <div className="text-center space-y-4 max-w-md bg-slate-900/90 p-8 rounded-3xl border border-white/10 shadow-2xl">
                     <Ghost className="h-16 w-16 text-rose-500 mx-auto" />
                     <h3 className="text-2xl font-black text-white">Oyun Başlatılamadı</h3>
@@ -441,8 +441,8 @@ function TrueFalseChainGame() {
             timeLeft={timeLeft}
             backUrl={isMission ? '/student/gorevler' : backUrl}
             isFinished={gameState === 'finished'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden p-1.5 sm:p-2.5 md:p-3"
+            fitToScreen={gameState !== 'finished'}
+            contentClassName={cn("w-full min-h-0 p-1.5 sm:p-2.5 md:p-3", gameState === 'finished' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 120, spread: 90 }} />
@@ -481,7 +481,7 @@ function TrueFalseChainGame() {
 export default function Page() {
     return (
         <Suspense fallback={
-            <div className="flex h-screen w-full items-center justify-center bg-slate-950">
+            <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950">
                 <Loader2 className="h-12 w-12 animate-spin text-emerald-500" />
             </div>
         }>

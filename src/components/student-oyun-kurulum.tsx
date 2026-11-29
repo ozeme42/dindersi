@@ -118,12 +118,12 @@ export function StudentOyunKurulum({
     }, [courses, activeCourseId]);
 
     if (loading || isLoadingData) {
-        return <div className="flex h-screen w-full bg-[#09071a] items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-cyan-500" /></div>;
+        return <div className="flex min-h-[100dvh] w-full bg-[#09071a] items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-cyan-500" /></div>;
     }
 
     if (!courses || courses.length === 0) {
         return (
-            <div className="flex h-screen w-full bg-[#09071a] items-center justify-center flex-col gap-4">
+            <div className="flex min-h-[100dvh] w-full bg-[#09071a] items-center justify-center flex-col gap-4 p-4 text-center">
                 <IconComponent className="w-16 h-16 text-slate-500 opacity-50" />
                 <h2 className="text-xl font-bold text-slate-400">Sınıfınıza ait konu bulunamadı.</h2>
                 <Link href="/student" className="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-semibold border border-white/15 transition-colors">
@@ -134,7 +134,7 @@ export function StudentOyunKurulum({
     }
 
     return (
-        <div className="min-h-screen bg-[#09071a] w-full pb-20 md:pb-8 pt-4 md:pt-6">
+        <div className="min-h-[100dvh] bg-[#09071a] w-full pb-16 md:pb-8 pt-4 md:pt-6 overflow-x-hidden">
             <div className="max-w-lg md:max-w-5xl mx-auto px-3 md:px-8">
                 
                 <style jsx global>{`
@@ -143,15 +143,15 @@ export function StudentOyunKurulum({
                 
                 {/* SAYFA BAŞLIĞI */}
             <div className="flex items-center gap-3 md:gap-4 mb-4 md:mb-8">
-                <button onClick={() => router.push('/student')} className="p-2 md:p-3 bg-white/5 hover:bg-white/10 rounded-xl border border-white/10 transition-all group shrink-0 mr-1 md:mr-2">
+                <button onClick={() => router.push('/student')} className="p-2.5 md:p-3 bg-white/5 hover:bg-white/10 rounded-xl border border-white/10 transition-all group shrink-0">
                     <ArrowLeft className="h-5 w-5 md:h-6 md:w-6 text-slate-400 group-hover:text-white transition-colors" />
                 </button>
                 <div className="w-10 h-10 md:w-14 md:h-14 rounded-xl md:rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/20 shrink-0">
                     <IconComponent className="w-5 h-5 md:w-7 md:h-7 text-white drop-shadow-md" />
                 </div>
-                <div>
-                    <h1 className="text-lg md:text-3xl font-black text-white tracking-tight leading-tight">{title}</h1>
-                    <p className="text-cyan-200/80 font-medium text-[10px] md:text-sm leading-tight">Konu seç ve oynamaya başla!</p>
+                <div className="min-w-0 flex-1">
+                    <h1 className="text-lg md:text-3xl font-black text-white tracking-tight leading-tight truncate">{title}</h1>
+                    <p className="text-cyan-200/80 font-medium text-[11px] md:text-sm leading-tight truncate">Konu seç ve oynamaya başla!</p>
                 </div>
             </div>
 
@@ -236,7 +236,7 @@ export function StudentOyunKurulum({
                                                             : "bg-gradient-to-r from-purple-900/40 to-indigo-900/40 border-purple-500/30 hover:shadow-md hover:-translate-y-0.5 md:hover:-translate-y-1 hover:from-purple-800/50 hover:to-indigo-800/50 hover:border-purple-400/50"
                                                     )}
                                                 >
-                                                    <div className="flex-1 pr-2 md:pr-3 flex items-center gap-2.5 md:gap-3">
+                                                    <div className="flex-1 min-w-0 pr-2 md:pr-3 flex items-center gap-2.5 md:gap-3">
                                                         <div className={cn("w-8 h-8 md:w-10 md:h-10 rounded-lg border flex items-center justify-center shrink-0 transition-colors", 
                                                             isKarmaLimitReached 
                                                                 ? "bg-black/60 border-white/10" 
@@ -244,7 +244,7 @@ export function StudentOyunKurulum({
                                                         )}>
                                                             <Layers className={cn("w-4 h-4 md:w-5 md:h-5", isKarmaLimitReached ? "text-slate-500" : "text-purple-300")} />
                                                         </div>
-                                                        <h4 className={cn("text-xs md:text-[15px] font-black tracking-wide transition-colors", 
+                                                        <h4 className={cn("text-xs md:text-[15px] font-black tracking-wide break-words min-w-0 transition-colors", 
                                                             isKarmaLimitReached ? "text-slate-400" : "text-purple-200 group-hover/card:text-white"
                                                         )}>
                                                             Tüm Ünite Konuları (Karma)
@@ -311,7 +311,7 @@ export function StudentOyunKurulum({
                                                             : cn("bg-white/5", theme.topicBorder, theme.topicHoverBg, theme.topicHoverBorder, "hover:shadow-md hover:-translate-y-0.5 md:hover:-translate-y-1")
                                                     )}
                                                 >
-                                                    <div className="flex-1 pr-2 md:pr-3 flex items-center gap-2.5 md:gap-3">
+                                                    <div className="flex-1 min-w-0 pr-2 md:pr-3 flex items-center gap-2.5 md:gap-3">
                                                         <div className={cn("w-8 h-8 md:w-10 md:h-10 rounded-lg border flex items-center justify-center shrink-0 transition-colors", 
                                                             limitReached 
                                                                 ? "bg-black/60 border-white/10" 
@@ -319,7 +319,7 @@ export function StudentOyunKurulum({
                                                         )}>
                                                             <Play className={cn("w-4 h-4 md:w-5 md:h-5 ml-0.5", limitReached ? "text-slate-500" : theme.topicText)} />
                                                         </div>
-                                                        <h4 className={cn("text-xs md:text-[15px] font-bold leading-tight transition-colors", 
+                                                        <h4 className={cn("text-xs md:text-[15px] font-bold leading-tight break-words min-w-0 transition-colors", 
                                                             limitReached ? "text-slate-400" : "text-slate-200 group-hover/card:text-white"
                                                         )}>
                                                             {topic.title}

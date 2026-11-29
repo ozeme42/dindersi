@@ -491,7 +491,7 @@ function SaatliBombaContent() {
     const renderStage = () => {
     if (gameState === 'error') {
         return (
-            <div className="w-full h-full flex items-center justify-center p-4">
+            <div className="w-full min-h-full flex items-center justify-center p-4">
                 <div className="w-full max-w-md bg-slate-900/95 border-2 border-rose-500/40 rounded-3xl p-6 sm:p-8 text-center text-white shadow-2xl space-y-4">
                     <div className="mx-auto w-14 h-14 rounded-2xl bg-rose-500/20 border border-rose-500/40 flex items-center justify-center">
                         <Bomb className="w-7 h-7 text-rose-400" />
@@ -516,8 +516,8 @@ function SaatliBombaContent() {
     // =========================================================================
     if (gameState === 'start') {
         return (
-            <div className="w-full h-full flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
-                <div className="w-full max-w-xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-4 border-amber-500/50 rounded-3xl p-5 sm:p-8 shadow-2xl text-center relative overflow-hidden backdrop-blur-xl my-auto">
+            <div className="w-full min-h-full flex items-start sm:items-center justify-center p-2.5 sm:p-6 overflow-y-auto">
+                <div className="w-full max-w-xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-4 border-amber-500/50 rounded-3xl p-4 sm:p-8 shadow-2xl text-center relative overflow-hidden backdrop-blur-xl my-auto">
                     {/* Tehlike Şeritleri */}
                     <div className="absolute top-0 left-0 right-0 h-3 bg-[repeating-linear-gradient(45deg,#f59e0b,#f59e0b_12px,#0f172a_12px,#0f172a_24px)]" />
 
@@ -533,7 +533,7 @@ function SaatliBombaContent() {
                     </div>
 
                     {/* MOD SEÇİMİ: DÜELLO vs TAKIMLI vs BİREYSEL */}
-                    <div className="grid grid-cols-3 gap-1.5 p-1.5 bg-slate-950/80 rounded-2xl border border-slate-800 mb-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 p-1.5 bg-slate-950/80 rounded-2xl border border-slate-800 mb-4">
                         <button
                             type="button"
                             onClick={() => setGameMode('duel')}
@@ -675,8 +675,8 @@ function SaatliBombaContent() {
             const p1Won = p1Score > p2Score;
 
             return (
-                <div className="w-full h-full flex items-center justify-center p-3 sm:p-6">
-                    <div className="w-full max-w-xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-4 border-cyan-500/60 rounded-3xl p-6 sm:p-8 shadow-2xl text-center backdrop-blur-xl animate-in zoom-in-75 duration-300">
+                <div className="w-full min-h-full flex items-start sm:items-center justify-center p-2.5 sm:p-6 overflow-y-auto">
+                    <div className="w-full max-w-xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-4 border-cyan-500/60 rounded-3xl p-5 sm:p-8 shadow-2xl text-center backdrop-blur-xl animate-in zoom-in-75 duration-300 my-auto">
                         <div className="mx-auto w-20 h-20 rounded-full bg-cyan-500/20 border-2 border-cyan-400 flex items-center justify-center mb-3 shadow-[0_0_30px_rgba(6,182,212,0.5)] animate-bounce">
                             <Trophy className="w-12 h-12 text-cyan-400" />
                         </div>
@@ -702,7 +702,7 @@ function SaatliBombaContent() {
                             </div>
                         </div>
 
-                        <div className="flex items-center gap-3">
+                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
                             <button
                                 type="button"
                                 onClick={startGame}
@@ -735,8 +735,8 @@ function SaatliBombaContent() {
             const winningTeam = activeTeamsWithScores[0];
 
             return (
-                <div className="w-full h-full flex items-center justify-center p-3 sm:p-6">
-                    <div className="w-full max-w-xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-4 border-amber-500/60 rounded-3xl p-6 sm:p-8 shadow-2xl text-center backdrop-blur-xl animate-in zoom-in-75 duration-300">
+                <div className="w-full min-h-full flex items-start sm:items-center justify-center p-2.5 sm:p-6 overflow-y-auto">
+                    <div className="w-full max-w-xl bg-gradient-to-b from-slate-900 via-slate-900/95 to-slate-950 border-4 border-amber-500/60 rounded-3xl p-5 sm:p-8 shadow-2xl text-center backdrop-blur-xl animate-in zoom-in-75 duration-300 my-auto">
                         <div className="mx-auto w-20 h-20 rounded-full bg-amber-500/20 border-2 border-amber-400 flex items-center justify-center mb-3 shadow-[0_0_30px_rgba(245,158,11,0.5)] animate-bounce">
                             <Trophy className="w-12 h-12 text-amber-400" />
                         </div>
@@ -768,7 +768,7 @@ function SaatliBombaContent() {
                             ))}
                         </div>
 
-                        <div className="flex items-center gap-3">
+                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
                             <button
                                 type="button"
                                 onClick={startGame}
@@ -849,7 +849,7 @@ function SaatliBombaContent() {
 
             {/* ═══ BOMBA KASASI ═══ */}
             <div className={cn(
-                "w-full flex-1 flex flex-col justify-between bg-slate-950 border-4 sm:border-[6px] border-slate-800 rounded-3xl sm:rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.8)] relative overflow-hidden p-2.5 sm:p-4 transition-colors duration-500",
+                "w-full flex-1 min-h-0 flex flex-col justify-between bg-slate-950 border-4 sm:border-[6px] border-slate-800 rounded-3xl sm:rounded-[2.5rem] shadow-[0_20px_50px_rgba(0,0,0,0.8)] relative overflow-y-auto overflow-x-hidden p-2.5 sm:p-4 transition-colors duration-500",
                 gameState === 'defused' && "border-emerald-500/80 shadow-[0_0_40px_rgba(16,185,129,0.4)]",
                 gameState === 'exploded' && "border-red-600 shadow-[0_0_50px_rgba(239,68,68,0.7)] bg-red-950/20"
             )}>
@@ -929,7 +929,7 @@ function SaatliBombaContent() {
                             <span className="w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse" />
                         </div>
                     ) : gameMode === 'team' ? (
-                        <div className="flex items-center gap-1.5">
+                        <div className="flex flex-wrap items-center gap-1.5 max-w-full">
                             {DEFAULT_TEAMS.slice(0, teamCount).map((t, idx) => (
                                 <div 
                                     key={t.id}
@@ -1016,7 +1016,7 @@ function SaatliBombaContent() {
                        DÜELLO ALANI: SOL (1. OYUNCU) vs SAĞ (2. OYUNCU)
                        Aynı sorular ama FARKLI sıralamayla seçenekler!
                        ══════════════════════════════════════════════════════════ */
-                    <div className="grid grid-cols-2 gap-3 sm:gap-6 pt-1 flex-1">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-6 pt-1 flex-1">
                         {/* 🔴 SOL: 1. OYUNCU KASASI */}
                         <div className={cn(
                             "flex flex-col justify-between p-2 sm:p-3.5 rounded-2xl sm:rounded-3xl border-2 sm:border-3 transition-all",
@@ -1024,9 +1024,9 @@ function SaatliBombaContent() {
                             p1Status === 'defused' && "border-emerald-400 ring-4 ring-emerald-400/80 shadow-[0_0_35px_rgba(16,185,129,0.5)]",
                             p1Status === 'exploded' && "border-red-600 opacity-60 grayscale"
                         )}>
-                            <div className="flex items-center justify-between px-2 mb-2">
+                            <div className="flex items-center justify-between px-1.5 sm:px-2 mb-1.5 sm:mb-2">
                                 <div className="flex items-center gap-1.5 text-xs sm:text-sm font-black text-red-400">
-                                    <span>🔴 1. OYUNCU (SOL)</span>
+                                    <span>🔴 1. OYUNCU</span>
                                 </div>
                                 <span className={cn(
                                     "text-[11px] font-bold px-2 py-0.5 rounded-md",
@@ -1051,7 +1051,7 @@ function SaatliBombaContent() {
                                             disabled={gameState !== 'playing' || p1Status !== 'idle'}
                                             onClick={() => handleDuelWireCut('p1', optIdx, optText)}
                                             className={cn(
-                                                "group relative w-full min-h-[3.6rem] sm:min-h-[4.4rem] py-1.5 sm:py-2 px-2.5 sm:px-4 rounded-xl sm:rounded-2xl flex items-center justify-between transition-all duration-150 cursor-pointer border-2 shadow-md active:scale-[0.98]",
+                                                "group relative w-full min-h-[3rem] sm:min-h-[4.4rem] py-1.5 sm:py-2 px-2 sm:px-4 rounded-xl sm:rounded-2xl flex items-center justify-between transition-all duration-150 cursor-pointer border-2 shadow-md active:scale-[0.98]",
                                                 style.bg,
                                                 style.border,
                                                 style.glow,
@@ -1101,7 +1101,7 @@ function SaatliBombaContent() {
                                     {p2Status === 'defused' ? "İMHA ETTİ! 🛡️" : p2Status === 'exploded' ? "PATLADI! 💥" : "HAZIR"}
                                 </span>
                                 <div className="flex items-center gap-1.5 text-xs sm:text-sm font-black text-blue-400">
-                                    <span>🔵 2. OYUNCU (SAĞ)</span>
+                                    <span>🔵 2. OYUNCU</span>
                                 </div>
                             </div>
 
@@ -1120,7 +1120,7 @@ function SaatliBombaContent() {
                                             disabled={gameState !== 'playing' || p2Status !== 'idle'}
                                             onClick={() => handleDuelWireCut('p2', optIdx, optText)}
                                             className={cn(
-                                                "group relative w-full min-h-[3.6rem] sm:min-h-[4.4rem] py-1.5 sm:py-2 px-2.5 sm:px-4 rounded-xl sm:rounded-2xl flex items-center justify-between transition-all duration-150 cursor-pointer border-2 shadow-md active:scale-[0.98]",
+                                                "group relative w-full min-h-[3rem] sm:min-h-[4.4rem] py-1.5 sm:py-2 px-2 sm:px-4 rounded-xl sm:rounded-2xl flex items-center justify-between transition-all duration-150 cursor-pointer border-2 shadow-md active:scale-[0.98]",
                                                 style.bg,
                                                 style.border,
                                                 style.glow,
@@ -1252,8 +1252,8 @@ function SaatliBombaContent() {
             backUrl={backUrl}
             isFinished={gameState === 'gameover'}
             showTimer={false}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 flex flex-col items-center justify-center p-1 sm:p-2.5 overflow-hidden"
+            fitToScreen={gameState !== 'gameover' && gameState !== 'start' && gameState !== 'error'}
+            contentClassName={cn("w-full min-h-0 flex flex-col items-center justify-start sm:justify-center p-1 sm:p-2.5", (gameState === 'gameover' || gameState === 'start' || gameState === 'error') ? "flex-1 overflow-y-auto" : "h-full overflow-y-auto sm:overflow-hidden")}
         >
             {renderStage()}
         </WordwallShell>
@@ -1263,7 +1263,7 @@ function SaatliBombaContent() {
 export default function SaatliBombaOyunPage() {
     return (
         <Suspense fallback={
-            <div className="w-screen h-screen flex flex-col items-center justify-center bg-slate-950 text-white gap-3">
+            <div className="w-full min-h-[100dvh] flex flex-col items-center justify-center bg-slate-950 text-white gap-3">
                 <Bomb className="w-12 h-12 text-red-500 animate-spin" />
                 <span className="text-lg font-bold">Saatli Bomba Açılıyor...</span>
             </div>

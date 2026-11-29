@@ -226,15 +226,15 @@ function CompetitionComponent() {
                             <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Sıralama</h4>
                             <div className="space-y-2">
                                 {sortedCompetitors.map((c, i) => (
-                                    <div key={c.name} className="flex justify-between items-center p-3 rounded-lg bg-slate-900 border border-white/5 hover:bg-white/5 transition-colors">
-                                        <div className="flex items-center gap-3">
+                                    <div key={c.name} className="flex justify-between items-center gap-2 p-3 rounded-lg bg-slate-900 border border-white/5 hover:bg-white/5 transition-colors">
+                                        <div className="flex items-center gap-3 min-w-0 flex-1">
                                             <span className={cn(
-                                                "font-black text-lg w-6 text-center",
+                                                "font-black text-lg w-6 text-center shrink-0",
                                                 i === 0 ? "text-yellow-400" : i === 1 ? "text-slate-300" : i === 2 ? "text-orange-400" : "text-slate-600"
                                             )}>{i + 1}</span>
-                                            <span className="font-medium text-white">{c.name}</span>
+                                            <span className="font-medium text-white truncate">{c.name}</span>
                                         </div>
-                                        <span className="font-bold text-emerald-400">{c.score}</span>
+                                        <span className="font-bold text-emerald-400 shrink-0">{c.score}</span>
                                     </div>
                                 ))}
                             </div>
@@ -283,12 +283,12 @@ function CompetitionComponent() {
                 </div>
                 
                 {/* Oyuncular Grid (Top) */}
-                <div className="mb-5 sm:mb-8 overflow-x-auto pt-2 pb-4 px-1 custom-scrollbar">
-                     <div className="flex sm:grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4 min-w-max sm:min-w-0">
+                <div className="mb-5 sm:mb-8 pt-2 pb-2 px-1">
+                     <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-2.5 sm:gap-4">
                         {sortedCompetitors.map((player) => {
                             const isActive = player.name === competitors[activeCompetitorIndex]?.name;
                             return (
-                                <div key={player.name} className="w-40 sm:w-auto">
+                                <div key={player.name} className="w-full min-w-0">
                                     <TeamScoreCard 
                                         competitor={player}
                                         isActive={isActive}

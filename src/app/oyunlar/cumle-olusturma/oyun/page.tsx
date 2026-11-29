@@ -36,7 +36,7 @@ const WordButton = ({
             onClick={onClick}
             disabled={disabled}
             className={cn(
-                "relative group px-6 py-4 md:px-8 md:py-5 rounded-2xl font-black text-xl md:text-3xl transition-all duration-200 border-b-[6px] md:border-b-[8px] active:border-b-0 active:translate-y-2 outline-none select-none touch-manipulation",
+                "relative group px-3.5 py-2.5 sm:px-6 sm:py-4 md:px-8 md:py-5 rounded-xl sm:rounded-2xl font-black text-base sm:text-xl md:text-3xl transition-all duration-200 border-b-[4px] sm:border-b-[6px] md:border-b-[8px] active:border-b-0 active:translate-y-1 sm:active:translate-y-2 outline-none select-none touch-manipulation max-w-full break-words",
                 isShaking && "animate-shake bg-red-500 border-red-700 !text-white",
                 !isShaking && colorClass,
                 disabled && "opacity-0 pointer-events-none scale-0 overflow-hidden w-0 h-0 p-0 m-0 border-0"
@@ -256,10 +256,10 @@ function SentenceClickGame() {
         setSentences(prev => [...prev].sort(() => Math.random() - 0.5));
     }
 
-    if (isLoading) return <div className="flex h-screen w-full items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-cyan-400" /><span className="ml-4 text-xl text-white font-bold animate-pulse">Hazırlanıyor...</span></div>;
+    if (isLoading) return <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-cyan-400" /><span className="ml-4 text-xl text-white font-bold animate-pulse">Hazırlanıyor...</span></div>;
     
     if (error) return (
-        <div className="flex h-screen w-full items-center justify-center bg-slate-950 text-red-400 p-8 text-center">
+        <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950 text-red-400 p-8 text-center">
             <div>
                 <h2 className="text-2xl font-bold mb-4">Hata</h2>
                 <p>{error}</p>
@@ -293,7 +293,7 @@ function SentenceClickGame() {
     const progressPercentage = ((currentSentenceIndex) / sentences.length) * 100;
 
     return (
-        <div ref={mainContentRef} className="flex flex-col min-h-screen bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-black text-white p-4 md:p-6 overflow-hidden relative selection:bg-cyan-500/30">
+        <div ref={mainContentRef} className="flex flex-col min-h-[100dvh] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-black text-white p-3 sm:p-4 md:p-6 overflow-x-hidden overflow-y-auto relative selection:bg-cyan-500/30">
             <div className="fixed inset-0 pointer-events-none z-0 opacity-30">
                 <div className="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-cyan-500/20 rounded-full blur-[120px] animate-pulse" />
                 <div className="absolute bottom-[-10%] right-[-10%] w-[600px] h-[600px] bg-purple-500/20 rounded-full blur-[120px] animate-pulse delay-1000" />
@@ -339,7 +339,7 @@ function SentenceClickGame() {
                                 <Trophy className="h-5 w-5 text-yellow-400" />
                                 <span className="font-black text-xl text-yellow-400 tabular-nums">{score}</span>
                             </div>
-                            <div className="text-lg font-bold bg-slate-800/80 px-3 py-1.5 rounded-xl border border-white/10 text-slate-300 hidden sm:block">
+                            <div className="text-xs sm:text-lg font-bold bg-slate-800/80 px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-xl border border-white/10 text-slate-300">
                                 {currentSentenceIndex + 1}/{sentences.length}
                             </div>
                             <FullscreenToggle elementRef={mainContentRef} className="bg-slate-800 border-white/10 text-slate-300 hover:text-white h-10 w-10 rounded-xl" />
@@ -363,7 +363,7 @@ function SentenceClickGame() {
                         )}
 
                         {placedWords.map((word, index) => (
-                            <div key={index} className="px-4 py-2 md:px-6 md:py-3 bg-white text-slate-900 rounded-xl font-bold text-xl md:text-3xl shadow-lg animate-in zoom-in duration-300 border-b-4 border-slate-300">
+                            <div key={index} className="px-3 py-1.5 sm:px-4 sm:py-2 md:px-6 md:py-3 bg-white text-slate-900 rounded-xl font-bold text-base sm:text-xl md:text-3xl shadow-lg animate-in zoom-in duration-300 border-b-4 border-slate-300 break-words max-w-full">
                                 {word}
                             </div>
                         ))}
@@ -422,5 +422,5 @@ function SentenceClickGame() {
 }
 
 export default function Page() {
-    return <Suspense fallback={<div className="flex h-screen w-full items-center justify-center bg-slate-900"><Loader2 className="h-16 w-16 animate-spin text-white" /></div>}><SentenceClickGame /></Suspense>;
+    return <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-900"><Loader2 className="h-16 w-16 animate-spin text-white" /></div>}><SentenceClickGame /></Suspense>;
 }

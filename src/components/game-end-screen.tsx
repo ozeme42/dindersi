@@ -162,7 +162,7 @@ export function GameEndScreen({
     }
 
     return (
-        <div className="min-h-screen w-full bg-slate-50 flex items-center justify-center p-3 md:p-6 pb-24 md:pb-6 relative overflow-hidden font-sans">
+        <div className="min-h-[100dvh] w-full bg-slate-50 flex items-center justify-center p-3 sm:p-4 md:p-6 pb-10 md:pb-6 relative overflow-x-hidden overflow-y-auto font-sans">
             <Confetti active={showConfetti} config={{ angle: 90, spread: 360, startVelocity: 40, elementCount: 80 }} />
             
             {/* Arka Plan Deseni */}

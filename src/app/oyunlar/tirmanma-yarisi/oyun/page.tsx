@@ -164,6 +164,19 @@ const GAME_STYLES = `
       .sp11_char { width: 34px; height: 48px; }
       .sp11_flag { font-size: 18px; top: -25px; }
   }
+  @media (max-width: 767px) {
+      #p_game { overflow-y: auto !important; display: flex !important; justify-content: flex-start !important; }
+      #sp11_play_area { flex-direction: column; height: auto; min-height: 100%; align-items: stretch; gap: 8px; padding: 8px; overflow-y: auto; }
+      #sp11_stage { order: -1; flex: none; width: 100%; height: 112px; padding-top: 18px; background: rgba(15,23,42,0.28); border-radius: 14px; border: 1px solid rgba(255,255,255,0.2); }
+      .sp11_col { width: 100%; flex: none; height: auto; padding: 0; }
+      .sp11_ctrl { width: 100%; max-width: none; height: auto; }
+      .head_p1, .head_p2 { min-height: 62px; padding: 10px 12px; border-radius: 12px; }
+      .sp11_q { font-size: 0.92rem; line-height: 1.3; }
+      .sp11_options { grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+      .sp11_lane { width: 64px; margin: 0 12px; }
+      .sp11_char { width: 32px; height: 44px; }
+      .sp11_flag { font-size: 16px; top: -20px; }
+  }
 `;
 
 function ClimbingDuelBoard({
@@ -301,8 +314,8 @@ function ClimbingDuelBoard({
                                 <div id="c1" className={cn("sp11_char", scores.p1 >= 100 && "winner")} 
                                      style={{ 
                                          bottom: `${Math.min(scores.p1, 95) * 0.9}%`, 
-                                         left: scores.p1 > 0 ? '50%' : '-60px',
-                                         transform: scores.p1 > 0 ? 'translateX(-50%)' : 'translateX(0)' 
+                                         left: '50%',
+                                         transform: 'translateX(-50%)' 
                                      }}>
                                     <svg viewBox="0 0 100 130">
                                         <g display={scores.p1 > 0 && scores.p1 < 100 ? "block" : "none"}>
@@ -337,8 +350,8 @@ function ClimbingDuelBoard({
                                 <div id="c2" className={cn("sp11_char", scores.p2 >= 100 && "winner")} 
                                      style={{ 
                                          bottom: `${Math.min(scores.p2, 95) * 0.9}%`, 
-                                         left: scores.p2 > 0 ? '50%' : '140px',
-                                         transform: scores.p2 > 0 ? 'translateX(-50%)' : 'translateX(0)' 
+                                         left: '50%',
+                                         transform: 'translateX(-50%)' 
                                      }}>
                                     <svg viewBox="0 0 100 130">
                                          <g display={scores.p2 > 0 && scores.p2 < 100 ? "block" : "none"}>
@@ -623,9 +636,9 @@ function ClimbingDuelGameContent() {
         setConfetti(newConfetti);
     };
 
-    if (isLoading) return <div className="h-screen w-full flex items-center justify-center bg-slate-900 text-white flex-col gap-4"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /><span>Oyun Yükleniyor...</span></div>;
+    if (isLoading) return <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-900 text-white flex-col gap-4"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /><span>Oyun Yükleniyor...</span></div>;
     if (error) return (
-        <div className="h-screen w-full flex items-center justify-center p-8 bg-red-950 text-red-100 text-center text-xl flex-col gap-4">
+        <div className="min-h-[100dvh] w-full flex items-center justify-center p-6 sm:p-8 bg-red-950 text-red-100 text-center text-lg sm:text-xl flex-col gap-4">
             <div className="max-w-md font-semibold">{error}</div>
             <div className="flex items-center gap-3">
                 <Button onClick={() => window.location.reload()} className="bg-white text-slate-900 hover:bg-slate-200">
@@ -674,7 +687,7 @@ function ClimbingDuelGameContent() {
 
 export default function SmartboardClimbingDuelPage() {
     return (
-        <Suspense fallback={<div className="h-screen w-full flex items-center justify-center bg-slate-900"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /></div>}>
+        <Suspense fallback={<div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-900"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /></div>}>
             <ClimbingDuelGameContent />
         </Suspense>
     );

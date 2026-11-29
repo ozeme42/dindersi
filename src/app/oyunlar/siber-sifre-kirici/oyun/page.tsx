@@ -56,7 +56,7 @@ function SiberBoard({
 
     if (gameState === 'home') {
         return (
-            <div className="w-full h-full flex items-center justify-center p-4">
+            <div className="w-full min-h-full overflow-y-auto flex items-center justify-center p-3 sm:p-4">
                 <div className={cn("w-full max-w-lg p-6 sm:p-8 rounded-2xl border-2 shadow-2xl backdrop-blur-xl text-center", theme.cardBg, theme.cardBorder, theme.cardText)}>
                     <div className="mx-auto w-16 h-16 rounded-full border-2 flex items-center justify-center mb-4 bg-emerald-500/10 border-emerald-500/30">
                         <TerminalSquare className="w-8 h-8 text-emerald-400 animate-pulse" />
@@ -78,20 +78,20 @@ function SiberBoard({
     }
 
     return (
-        <div className={cn("w-full h-full flex flex-col min-h-0 overflow-hidden relative select-none p-2 sm:p-4 gap-4", glitch && "animate-pulse")}>
+        <div className={cn("w-full h-full flex flex-col min-h-0 overflow-y-auto overflow-x-hidden lg:overflow-hidden relative select-none p-1.5 sm:p-4 gap-2.5 sm:gap-4", glitch && "animate-pulse")}>
             {/* ŞİFRE KUTULARI (HEDEF KELİME) */}
-            <div className={cn("flex-shrink-0 py-4 sm:py-6 px-4 rounded-2xl border-2 shadow-md flex flex-col items-center justify-center text-center", theme.cardBg, theme.cardBorder)}>
-                <span className={cn("text-xs font-bold uppercase tracking-widest mb-3", theme.subText)}>
+            <div className={cn("flex-shrink-0 py-3 sm:py-6 px-3 sm:px-4 rounded-2xl border-2 shadow-md flex flex-col items-center justify-center text-center", theme.cardBg, theme.cardBorder)}>
+                <span className={cn("text-[11px] sm:text-xs font-bold uppercase tracking-widest mb-2 sm:mb-3", theme.subText)}>
                     &gt; HEDEF DEŞİFRE MATRİKSİ ({revealedIndices.size} / {secretWord.length} Harf)
                 </span>
-                <div className="flex flex-wrap gap-2 sm:gap-3 justify-center">
+                <div className="flex flex-wrap gap-1.5 sm:gap-3 justify-center">
                     {secretWord.split('').map((char, idx) => {
                         const isRevealed = revealedIndices.has(idx);
                         return (
                             <div 
                                 key={idx} 
                                 className={cn(
-                                    "w-10 h-14 sm:w-14 sm:h-18 md:w-16 md:h-20 flex items-center justify-center rounded-xl border-2 text-2xl sm:text-4xl md:text-5xl font-black transition-all duration-300 shadow-md",
+                                    "w-8 h-11 sm:w-14 sm:h-18 md:w-16 md:h-20 flex items-center justify-center rounded-xl border-2 text-lg sm:text-4xl md:text-5xl font-black transition-all duration-300 shadow-md",
                                     isRevealed 
                                         ? "border-emerald-400 bg-emerald-950/60 text-emerald-300 shadow-[0_0_15px_rgba(16,185,129,0.3)] scale-105" 
                                         : cn(theme.subPanelBg, theme.cardBorder, "opacity-50")
@@ -119,28 +119,28 @@ function SiberBoard({
                 </div>
 
                 {/* Sağ Panel: Aktif Soru & Seçenekler */}
-                <div className="flex-1 p-4 sm:p-6 flex flex-col justify-between overflow-y-auto">
-                    <div className="flex items-start gap-3 mb-4">
-                        <span className="text-emerald-400 font-bold text-lg">&gt;</span>
-                        <p className={cn("text-base sm:text-xl font-bold leading-relaxed", theme.cardText)}>
+                <div className="flex-1 p-3 sm:p-6 flex flex-col justify-between overflow-y-auto">
+                    <div className="flex items-start gap-2.5 sm:gap-3 mb-3 sm:mb-4">
+                        <span className="text-emerald-400 font-bold text-base sm:text-lg">&gt;</span>
+                        <p className={cn("text-sm sm:text-xl font-bold leading-relaxed break-words", theme.cardText)}>
                             {currentQ?.text}
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 mt-auto">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3 mt-auto">
                         {options.map((opt, idx) => (
                             <button 
                                 key={idx}
                                 onClick={() => handleAnswer(opt)}
                                 className={cn(
-                                    "text-left p-3.5 sm:p-4 rounded-xl border-2 transition-all flex items-center gap-3 font-bold text-sm sm:text-base group cursor-pointer shadow-sm active:translate-y-1 hover:scale-[1.02]",
+                                    "text-left p-3 sm:p-4 rounded-xl border-2 transition-all flex items-center gap-2.5 sm:gap-3 font-bold text-sm sm:text-base group cursor-pointer shadow-sm active:translate-y-1 hover:scale-[1.02]",
                                     theme.buttonIdle,
                                     theme.cardText,
                                     theme.cardBorder
                                 )}
                             >
-                                <span className="opacity-60 text-xs font-mono">[{idx + 1}]</span>
-                                <span className="flex-1 leading-snug">{opt}</span>
+                                <span className="opacity-60 text-xs font-mono shrink-0">[{idx + 1}]</span>
+                                <span className="flex-1 leading-snug break-words">{opt}</span>
                             </button>
                         ))}
                     </div>
@@ -337,7 +337,7 @@ function SiberSifreKiriciContent() {
 
     if (gameState === 'loading') {
         return (
-            <div className="h-screen w-full flex items-center justify-center bg-slate-950 font-mono">
+            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 font-mono">
                 <div className="text-emerald-400 flex flex-col items-center">
                     <Loader2 className="w-12 h-12 animate-spin mb-4" />
                     <p>{"> SİSTEME BAĞLANILIYOR..."}</p>
@@ -348,7 +348,7 @@ function SiberSifreKiriciContent() {
 
     if (gameState === 'error') {
         return (
-            <div className="h-screen w-full flex items-center justify-center bg-slate-950 font-mono p-4">
+            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 font-mono p-4">
                 <div className="text-rose-400 flex flex-col items-center max-w-md text-center">
                     <ShieldAlert className="w-12 h-12 mb-4" />
                     <p className="mb-4">{error}</p>
@@ -369,8 +369,8 @@ function SiberSifreKiriciContent() {
             maxTime={90}
             backUrl={backUrl}
             isFinished={isFinished}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden relative flex flex-col p-2 sm:p-4"
+            fitToScreen={!isFinished}
+            contentClassName={cn("w-full min-h-0 relative flex flex-col p-2 sm:p-4", isFinished ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             {isFinished ? (
                 <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
@@ -402,7 +402,7 @@ function SiberSifreKiriciContent() {
 
 export default function SiberSifreKiriciPage() {
     return (
-        <Suspense fallback={<div className="h-screen w-full bg-slate-950 flex items-center justify-center"><Loader2 className="w-12 h-12 text-emerald-400 animate-spin" /></div>}>
+        <Suspense fallback={<div className="min-h-[100dvh] w-full bg-slate-950 flex items-center justify-center"><Loader2 className="w-12 h-12 text-emerald-400 animate-spin" /></div>}>
             <SiberSifreKiriciContent />
         </Suspense>
     );

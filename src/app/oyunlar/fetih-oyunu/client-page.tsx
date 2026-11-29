@@ -276,7 +276,7 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                           </div>
                         </CardHeader>
                         <CardContent className="p-0 flex-grow overflow-hidden">
-                           <ScrollArea className="h-[400px] p-2">
+                           <ScrollArea className="h-[280px] sm:h-[400px] p-2">
                                <div className="space-y-1">
                                {unassignedStudents.map(student => (
                                    <div key={student.uid} className="flex items-center gap-2 p-2 rounded-lg hover:bg-white/5 group border border-transparent hover:border-white/5 transition-all">
@@ -300,7 +300,7 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                     {/* Sağ: Takımlar */}
                     <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4 auto-rows-min">
                         {teams.map((team, index) => (
-                            <Card key={team.id} className="bg-slate-900/40 border-white/5 flex flex-col overflow-hidden h-[400px]">
+                            <Card key={team.id} className="bg-slate-900/40 border-white/5 flex flex-col overflow-hidden h-[300px] sm:h-[400px]">
                                 <CardHeader className={`py-3 border-b border-white/5 ${team.color === 'blue' ? 'bg-blue-500/10' : 'bg-red-500/10'}`}>
                                     <div className="flex items-center gap-2">
                                         <Input 
@@ -318,7 +318,7 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                                             <div key={player.uid} className="flex items-center gap-2 p-2 rounded-lg bg-slate-950/30 hover:bg-slate-950/50 border border-white/5 group">
                                                 <Avatar className="h-7 w-7 border border-white/10"><AvatarImage src={player.avatar || ''} /><AvatarFallback className="bg-slate-900 text-[10px] text-slate-500">{player.displayName?.charAt(0)}</AvatarFallback></Avatar>
                                                 <span className="flex-1 font-medium truncate text-sm text-slate-300">{player.displayName}</span>
-                                                <Button size="icon" variant="ghost" className="h-6 w-6 opacity-0 group-hover:opacity-100 transition-opacity text-slate-500 hover:text-red-400" onClick={() => unassignStudent(player, team.id)}><Trash2 className="h-3 w-3"/></Button>
+                                                <Button size="icon" variant="ghost" className="h-8 w-8 sm:h-6 sm:w-6 opacity-85 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity text-slate-500 hover:text-red-400 shrink-0" onClick={() => unassignStudent(player, team.id)}><Trash2 className="h-3.5 w-3.5 sm:h-3 sm:w-3"/></Button>
                                             </div>
                                         ))}
                                         {team.players.length === 0 && <p className="text-center text-xs text-slate-600 p-8 border-2 border-dashed border-slate-800 rounded-xl m-2">Öğrenci sürükleyin veya ekleyin.</p>}
@@ -354,20 +354,20 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                   <h3 className="text-white font-bold mb-4 flex items-center gap-2 text-lg border-b border-white/5 pb-2">
                      <Users className="w-5 h-5 text-emerald-400" /> Takımlar
                   </h3>
-                  <div className="grid grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                      {teams.map((team, i) => (
-                         <div key={team.id} className="bg-slate-950/50 p-4 rounded-xl border border-white/5 flex justify-between items-center">
-                             <span className={cn("font-bold text-lg", team.color === 'blue' ? 'text-blue-400' : 'text-red-400')}>{team.name}</span>
-                             <span className="text-sm font-bold text-slate-400 bg-white/5 px-3 py-1 rounded-lg">{team.players.length} Oyuncu</span>
+                         <div key={team.id} className="bg-slate-950/50 p-4 rounded-xl border border-white/5 flex justify-between items-center gap-2 min-w-0">
+                             <span className={cn("font-bold text-base sm:text-lg truncate min-w-0", team.color === 'blue' ? 'text-blue-400' : 'text-red-400')}>{team.name}</span>
+                             <span className="text-xs sm:text-sm font-bold text-slate-400 bg-white/5 px-3 py-1 rounded-lg shrink-0">{team.players.length} Oyuncu</span>
                          </div>
                      ))}
                   </div>
               </div>
 
               <div className="pt-4 flex justify-center">
-                  <Button asChild size="lg" className="w-full md:w-2/3 h-20 text-2xl font-black bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-[0_0_40px_rgba(16,185,129,0.3)] rounded-2xl transition-all hover:scale-105 active:scale-95 group">
+                  <Button asChild size="lg" className="w-full md:w-2/3 h-14 sm:h-20 text-lg sm:text-2xl font-black bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-[0_0_40px_rgba(16,185,129,0.3)] rounded-2xl transition-all hover:scale-105 active:scale-95 group">
                     <Link href={getGameUrl()}>
-                        <Map className="mr-4 h-8 w-8 group-hover:rotate-12 transition-transform" /> FETİH BAŞLASIN
+                        <Map className="mr-3 sm:mr-4 h-6 w-6 sm:h-8 sm:w-8 group-hover:rotate-12 transition-transform" /> FETİH BAŞLASIN
                     </Link>
                   </Button>
              </div>
@@ -379,7 +379,7 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col items-center p-4 sm:p-6 md:p-8 relative overflow-hidden font-sans">
+    <div className="min-h-[100dvh] bg-slate-950 text-slate-100 flex flex-col items-center p-3 sm:p-6 md:p-8 pb-[max(2rem,env(safe-area-inset-bottom))] relative overflow-x-hidden font-sans">
       
        {/* Arka Plan Efektleri */}
        <div className="fixed inset-0 pointer-events-none z-0">
@@ -387,21 +387,21 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
           <div className="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-blue-900/20 rounded-full blur-[120px]" />
       </div>
 
-      <div className="relative z-10 w-full max-w-6xl space-y-8 flex flex-col h-full flex-grow">
+      <div className="relative z-10 w-full max-w-6xl space-y-6 sm:space-y-8 flex flex-col h-full flex-grow">
         
         {/* Başlık Alanı */}
-        <div className="text-center space-y-4 py-4">
-            <div className="inline-flex items-center justify-center p-4 bg-emerald-500/10 rounded-full mb-2 border border-emerald-500/20 shadow-lg shadow-emerald-500/10">
-                <GitBranch className="h-10 w-10 text-emerald-400"/>
+        <div className="text-center space-y-2 sm:space-y-4 py-2 sm:py-4">
+            <div className="inline-flex items-center justify-center p-3 sm:p-4 bg-emerald-500/10 rounded-full mb-1 sm:mb-2 border border-emerald-500/20 shadow-lg shadow-emerald-500/10">
+                <GitBranch className="h-8 w-8 sm:h-10 sm:w-10 text-emerald-400"/>
             </div>
-            <h1 className="text-4xl md:text-6xl font-black text-white drop-shadow-xl tracking-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-black text-white drop-shadow-xl tracking-tight">
                 FETİH OYUNU
             </h1>
-            <p className="text-slate-400 text-lg font-medium">Bölgeleri ele geçir ve haritaya hükmet.</p>
+            <p className="text-slate-400 text-sm sm:text-lg font-medium">Bölgeleri ele geçir ve haritaya hükmet.</p>
         </div>
 
         {/* Stepper */}
-        <div className="flex justify-center items-center px-4 w-full">
+        <div className="flex justify-center items-center px-1 sm:px-4 w-full">
             <div className="relative flex items-center justify-between w-full max-w-4xl">
                 <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
                 <div 
@@ -414,19 +414,19 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                     const isActive = currentStep === step.id;
                     
                     return (
-                        <div key={step.id} className="flex flex-col items-center gap-3 group cursor-default">
+                        <div key={step.id} className="relative flex flex-col items-center gap-3 group cursor-default">
                             <div className={cn(
-                                "w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-lg",
+                                "w-9 h-9 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-lg",
                                 isActive 
                                     ? "bg-slate-900 border-emerald-500 text-emerald-400 scale-110 shadow-emerald-500/50" 
                                     : isCompleted 
                                         ? "bg-blue-600 border-blue-600 text-white scale-100" 
                                         : "bg-slate-900 border-slate-800 text-slate-600"
                             )}>
-                                {isCompleted ? <Check className="w-6 h-6 stroke-[3]" /> : step.icon}
+                                {isCompleted ? <Check className="w-4 h-4 sm:w-6 sm:h-6 stroke-[3]" /> : step.icon}
                             </div>
                             <span className={cn(
-                                "text-xs md:text-sm font-bold transition-colors duration-300 absolute -bottom-8 whitespace-nowrap uppercase tracking-wider",
+                                "hidden sm:block text-xs md:text-sm font-bold transition-colors duration-300 absolute -bottom-8 whitespace-nowrap uppercase tracking-wider",
                                 isActive ? "text-emerald-400" : isCompleted ? "text-blue-500" : "text-slate-600"
                             )}>
                                 {step.name}
@@ -438,11 +438,11 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
         </div>
 
         {/* Ana İçerik Kartı */}
-        <div className="mt-8 flex-grow flex flex-col">
-             <div className="bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-[2.5rem] shadow-2xl overflow-hidden flex flex-col flex-grow min-h-[500px]">
-                <div className="p-6 md:p-8 border-b border-white/5 bg-slate-900/50 flex items-center justify-between">
-                     <h2 className="text-2xl font-bold text-white flex items-center gap-3">
-                        <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-lg">
+        <div className="mt-2 sm:mt-8 flex-grow flex flex-col">
+             <div className="bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-3xl sm:rounded-[2.5rem] shadow-2xl overflow-hidden flex flex-col flex-grow min-h-[340px] sm:min-h-[500px]">
+                <div className="p-4 sm:p-6 md:p-8 border-b border-white/5 bg-slate-900/50 flex items-center justify-between">
+                     <h2 className="text-lg sm:text-2xl font-bold text-white flex items-center gap-2.5 sm:gap-3">
+                        <span className="flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-sm sm:text-lg shrink-0">
                             {currentStep}
                         </span>
                         {steps.find(s => s.id === currentStep)?.name}
@@ -450,24 +450,24 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                      {isLoading && <Loader2 className="h-6 w-6 animate-spin text-emerald-500" />}
                 </div>
 
-                <div className="flex-grow p-6 md:p-10 flex items-center justify-center bg-slate-950/30 overflow-y-auto">
+                <div className="flex-grow p-4 sm:p-6 md:p-10 flex items-center justify-center bg-slate-950/30 overflow-y-auto">
                      {renderContent()}
                 </div>
 
-                <div className="p-6 md:p-8 border-t border-white/5 bg-slate-900/50 flex justify-between items-center">
+                <div className="p-4 sm:p-6 md:p-8 border-t border-white/5 bg-slate-900/50 flex justify-between items-center gap-2">
                     {currentStep === 1 ? (
-                        <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10 h-14 px-8 rounded-xl text-lg">
+                        <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10 h-11 sm:h-14 px-4 sm:px-8 rounded-xl text-sm sm:text-lg shrink-0">
                             <Link href="/teacher/smartboard">
-                                <ArrowLeft className="mr-2 h-5 w-5" /> Menüye Dön
+                                <ArrowLeft className="mr-1.5 sm:mr-2 h-4 w-4 sm:h-5 sm:w-5" /> Menüye Dön
                             </Link>
                         </Button>
                     ) : (
                         <Button 
                             variant="outline" 
                             onClick={handleBack}
-                            className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-14 px-8 rounded-xl text-lg bg-transparent"
+                            className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-11 sm:h-14 px-4 sm:px-8 rounded-xl text-sm sm:text-lg bg-transparent shrink-0"
                         >
-                            <ArrowLeft className="mr-2 h-5 w-5" /> Geri
+                            <ArrowLeft className="mr-1.5 sm:mr-2 h-4 w-4 sm:h-5 sm:w-5" /> Geri
                         </Button>
                     )}
                     
@@ -480,9 +480,9 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                                 (currentStep === 3 && !selection.unitId) ||
                                 (currentStep === 4 && !selection.topicId)
                             }
-                            className="bg-emerald-600 hover:bg-emerald-500 text-white h-14 px-8 rounded-xl text-lg shadow-lg shadow-emerald-900/20 transition-all hover:scale-105 disabled:opacity-50 disabled:hover:scale-100"
+                            className="bg-emerald-600 hover:bg-emerald-500 text-white h-11 sm:h-14 px-5 sm:px-8 rounded-xl text-sm sm:text-lg shadow-lg shadow-emerald-900/20 transition-all hover:scale-105 disabled:opacity-50 disabled:hover:scale-100 shrink-0"
                         >
-                            İleri <ArrowRight className="ml-2 h-5 w-5" />
+                            İleri <ArrowRight className="ml-1.5 sm:ml-2 h-4 w-4 sm:h-5 sm:w-5" />
                         </Button>
                     )}
                 </div>

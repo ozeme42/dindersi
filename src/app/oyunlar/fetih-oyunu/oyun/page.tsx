@@ -69,7 +69,7 @@ const TerritoryNode = ({
                         onClick={onClick}
                         disabled={!canAttack}
                         className={cn(
-                            "relative w-full h-full min-h-[3.5rem] md:min-h-[4.2rem] rounded-xl border-2 transition-all duration-300 flex items-center justify-center group overflow-hidden shadow-sm",
+                            "relative w-full h-full min-h-[2.9rem] sm:min-h-[3.5rem] md:min-h-[4.2rem] rounded-xl border-2 transition-all duration-300 flex items-center justify-center group overflow-hidden shadow-sm",
                             baseColor,
                             activeState,
                             territory.isBase && "border-4"
@@ -77,19 +77,19 @@ const TerritoryNode = ({
                     >
                         {/* İkonlar */}
                         {territory.isBase ? (
-                            <Castle className={cn("w-7 h-7 md:w-9 md:h-9 z-10 drop-shadow-md", ownerTeam ? "text-white" : "opacity-40")} />
+                            <Castle className={cn("w-6 h-6 sm:w-7 sm:h-7 md:w-9 md:h-9 z-10 drop-shadow-md", ownerTeam ? "text-white" : "opacity-40")} />
                         ) : territory.ownerId ? (
-                            <ShieldAlert className="w-5 h-5 md:w-7 md:h-7 z-10 text-white/90" />
+                            <ShieldAlert className="w-4 h-4 sm:w-5 sm:h-5 md:w-7 md:h-7 z-10 text-white/90" />
                         ) : (
                             <span className={cn("font-black text-xs md:text-sm transition-colors", canAttack ? "text-amber-400" : "opacity-60")}>
                                 {territory.id + 1}
                             </span>
                         )}
 
-                        {/* Saldırı Efekti (Hover) */}
+                        {/* Saldırı Efekti */}
                         {canAttack && (
-                            <div className="absolute inset-0 bg-amber-400/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                                <Swords className="w-6 h-6 text-amber-300 animate-bounce" />
+                            <div className="absolute inset-0 bg-amber-400/15 sm:bg-amber-400/20 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity flex items-end justify-end p-1 sm:items-center sm:justify-center pointer-events-none">
+                                <Swords className="w-3.5 h-3.5 sm:w-6 sm:h-6 text-amber-300 animate-pulse sm:animate-bounce" />
                             </div>
                         )}
                     </button>
@@ -108,29 +108,29 @@ const TeamHUD = ({ team, isActive }: { team: Team, isActive: boolean }) => {
     const isBlue = team.color === 'blue';
     return (
         <div className={cn(
-            "flex items-center gap-3 px-4 py-2 sm:px-6 sm:py-2.5 rounded-2xl border-2 transition-all duration-300 shadow-md",
+            "flex items-center gap-2 sm:gap-3 px-2.5 py-1.5 sm:px-6 sm:py-2.5 rounded-2xl border-2 transition-all duration-300 shadow-md min-w-0 flex-1 sm:flex-initial",
             isActive 
-                ? (isBlue ? "bg-blue-950/80 border-blue-500 ring-2 ring-blue-400 scale-105" : "bg-red-950/80 border-red-500 ring-2 ring-red-400 scale-105")
+                ? (isBlue ? "bg-blue-950/80 border-blue-500 ring-2 ring-blue-400 sm:scale-105" : "bg-red-950/80 border-red-500 ring-2 ring-red-400 sm:scale-105")
                 : cn(theme.subPanelBg, theme.cardBorder, "opacity-75")
         )}>
             <div className={cn(
-                "w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center border-2 shadow-sm",
+                "w-8 h-8 sm:w-11 sm:h-11 shrink-0 rounded-full flex items-center justify-center border-2 shadow-sm",
                 isBlue ? "bg-blue-600 border-blue-300" : "bg-red-600 border-red-300"
             )}>
-                {team.id === 1 ? <Swords className="text-white w-5 h-5" /> : <Skull className="text-white w-5 h-5" />}
+                {team.id === 1 ? <Swords className="text-white w-4 h-4 sm:w-5 sm:h-5" /> : <Skull className="text-white w-4 h-4 sm:w-5 sm:h-5" />}
             </div>
-            <div>
-                <h3 className={cn("font-black uppercase tracking-wider text-xs sm:text-sm", isBlue ? "text-blue-400" : "text-red-400")}>
+            <div className="min-w-0 flex-1">
+                <h3 className={cn("font-black uppercase tracking-wider text-[11px] sm:text-sm truncate", isBlue ? "text-blue-400" : "text-red-400")}>
                     {team.name}
                 </h3>
                 <div className="flex items-baseline gap-1">
-                    <span className="text-xl sm:text-2xl font-black">{team.score}</span>
-                    <span className={cn("text-[10px] sm:text-xs font-bold", theme.subText)}>BÖLGE</span>
+                    <span className="text-lg sm:text-2xl font-black">{team.score}</span>
+                    <span className={cn("text-[9px] sm:text-xs font-bold", theme.subText)}>BÖLGE</span>
                 </div>
             </div>
             {isActive && (
-                <div className="ml-1 sm:ml-2 animate-ping">
-                    <div className={cn("w-2.5 h-2.5 rounded-full", isBlue ? "bg-blue-400" : "bg-red-400")} />
+                <div className="ml-0.5 sm:ml-2 animate-ping shrink-0">
+                    <div className={cn("w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full", isBlue ? "bg-blue-400" : "bg-red-400")} />
                 </div>
             )}
         </div>
@@ -161,7 +161,7 @@ function FetihGameBoard({
 
     if (gameState === 'finished' && winner) {
         return (
-            <div className="w-full h-full flex items-center justify-center p-4">
+            <div className="w-full min-h-full flex items-center justify-center p-2 sm:p-4 overflow-y-auto">
                 <div className={cn("w-full max-w-lg p-6 sm:p-8 rounded-2xl border-2 shadow-2xl backdrop-blur-xl text-center", theme.cardBg, theme.cardBorder, theme.cardText)}>
                     <Trophy className="w-20 h-20 text-amber-400 mx-auto mb-3 animate-bounce" />
                     <h2 className="text-3xl font-black uppercase tracking-wider mb-2">FETİH TAMAMLANDI!</h2>
@@ -199,26 +199,26 @@ function FetihGameBoard({
     return (
         <div className="w-full h-full flex flex-col min-h-0 overflow-hidden relative select-none">
             {/* Üst HUD */}
-            <div className="shrink-0 mb-3 flex items-center justify-between gap-4 px-2">
-                <div className="flex items-center gap-3 sm:gap-6">
+            <div className="shrink-0 mb-2 sm:mb-3 flex flex-wrap items-center justify-between gap-2 px-1 sm:px-2">
+                <div className="flex items-center gap-2 sm:gap-6 w-full sm:w-auto">
                     {teams.map(team => (
                         <TeamHUD key={team.id} team={team} isActive={activeTeamId === team.id} />
                     ))}
                 </div>
 
-                <div className={cn("hidden sm:flex items-center gap-2 px-4 py-2 rounded-xl border text-xs font-bold", theme.subPanelBg, theme.cardBorder)}>
-                    <ShieldAlert className="w-4 h-4 text-amber-400" />
+                <div className={cn("flex items-center justify-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl border text-xs font-bold w-full sm:w-auto", theme.subPanelBg, theme.cardBorder)}>
+                    <ShieldAlert className="w-4 h-4 text-amber-400 shrink-0" />
                     <span>Sıra:</span>
-                    <span className={cn("uppercase tracking-wider font-black", activeTeam?.color === 'blue' ? "text-blue-400" : "text-red-400")}>
+                    <span className={cn("uppercase tracking-wider font-black truncate", activeTeam?.color === 'blue' ? "text-blue-400" : "text-red-400")}>
                         {activeTeam?.name}
                     </span>
                 </div>
             </div>
 
             {/* Harita Grid */}
-            <div className={cn("flex-1 min-h-0 overflow-y-auto p-3 sm:p-5 rounded-2xl border-2 shadow-inner flex items-center justify-center", theme.cardBg, theme.cardBorder)}>
+            <div className={cn("flex-1 min-h-0 overflow-y-auto p-2 sm:p-5 rounded-2xl border-2 shadow-inner flex items-center justify-center", theme.cardBg, theme.cardBorder)}>
                 <div 
-                    className="w-full h-full max-w-5xl max-h-full grid gap-2 sm:gap-3"
+                    className="w-full h-full max-w-5xl max-h-full grid gap-1.5 sm:gap-3"
                     style={{ 
                         gridTemplateColumns: `repeat(${GRID_COLS}, minmax(0, 1fr))`,
                         gridTemplateRows: `repeat(${GRID_ROWS}, minmax(0, 1fr))`
@@ -422,7 +422,7 @@ function FetihGameComponent() {
 
     if (isLoading) {
         return (
-            <div className="h-screen w-full bg-slate-950 flex flex-col p-6 gap-4 items-center justify-center">
+            <div className="min-h-[100dvh] w-full bg-slate-950 flex flex-col p-6 gap-4 items-center justify-center">
                 <Loader2 className="w-14 h-14 text-emerald-500 animate-spin" />
                 <p className="text-emerald-400 font-bold animate-pulse">Fetih Alanı Hazırlanıyor...</p>
             </div>
@@ -431,7 +431,7 @@ function FetihGameComponent() {
 
     if (error) {
         return (
-            <div className="h-screen w-full flex items-center justify-center bg-slate-950 p-4">
+            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 p-4">
                 <Alert variant="destructive" className="max-w-md bg-red-950/50 border-red-900 text-white">
                     <AlertTitle>Hata Oluştu</AlertTitle>
                     <AlertDescription>{error}</AlertDescription>
@@ -452,8 +452,8 @@ function FetihGameComponent() {
             score={currentScore}
             backUrl={backUrl}
             isFinished={gameState === 'finished'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden relative flex flex-col p-2 sm:p-4"
+            fitToScreen={gameState === 'playing'}
+            contentClassName={cn("w-full min-h-0 relative flex flex-col p-2 sm:p-4", gameState === 'finished' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             <FetihGameBoard
                 teams={teams}
@@ -485,7 +485,7 @@ function FetihGameComponent() {
 
 export default function FetihOyunPage() {
     return (
-        <Suspense fallback={<div className="h-screen w-full bg-slate-950 flex items-center justify-center"><Loader2 className="w-14 h-14 text-emerald-500 animate-spin" /></div>}>
+        <Suspense fallback={<div className="min-h-[100dvh] w-full bg-slate-950 flex items-center justify-center"><Loader2 className="w-14 h-14 text-emerald-500 animate-spin" /></div>}>
             <FetihGameComponent />
         </Suspense>
     );

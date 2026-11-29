@@ -85,9 +85,7 @@ function AnagramWallBoard({
         } else {
             if (totalCards <= 4) return { cols: 2, rows: 2 };
             if (totalCards <= 6) return { cols: 2, rows: 3 };
-            if (totalCards <= 8) return { cols: 2, rows: 4 };
-            if (totalCards <= 10) return { cols: 2, rows: 5 };
-            if (totalCards <= 12) return { cols: 3, rows: 4 };
+            if (totalCards <= 12) return { cols: 2, rows: Math.ceil(totalCards / 2) };
             return { cols: 3, rows: Math.ceil(totalCards / 3) };
         }
     };
@@ -97,19 +95,21 @@ function AnagramWallBoard({
     const gridInlineStyle: React.CSSProperties = {
         display: 'grid',
         gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))`,
-        gridTemplateRows: `repeat(${rows}, minmax(0, 1fr))`,
-        gap: isLandscape ? 'clamp(6px, 1vw, 14px)' : '6px',
+        gridTemplateRows: isLandscape ? `repeat(${rows}, minmax(0, 1fr))` : undefined,
+        gridAutoRows: isLandscape ? undefined : 'minmax(78px, auto)',
+        gap: isLandscape ? 'clamp(6px, 1vw, 14px)' : '8px',
         width: '100%',
-        height: '100%',
+        height: isLandscape ? '100%' : 'auto',
         minHeight: 0,
         minWidth: 0,
     };
 
     return (
         <div className="w-full h-full min-h-0 min-w-0 flex-1 flex flex-col justify-between overflow-hidden">
-            {/* ANAGRAM DUVARI PANOSU (TAM EKRAN - SIFIR KAYDIRMA) */}
+            {/* ANAGRAM DUVARI PANOSU */}
             <div className={cn(
-                "w-full h-full min-h-0 min-w-0 rounded-2xl sm:rounded-3xl p-2 sm:p-3 md:p-4 border-2 backdrop-blur-xl shadow-2xl transition-all flex flex-col justify-between overflow-hidden",
+                "w-full h-full min-h-0 min-w-0 rounded-2xl sm:rounded-3xl p-2 sm:p-3 md:p-4 border-2 backdrop-blur-xl shadow-2xl transition-all flex flex-col",
+                isLandscape ? "justify-between overflow-hidden" : "justify-start overflow-y-auto",
                 theme.cardBg,
                 theme.cardBorder,
                 theme.cardShadow
@@ -163,13 +163,15 @@ function AnagramWallBoard({
                                 {/* Kelime Metni */}
                                 <span 
                                     style={{
-                                        fontSize: card.original.length > 14
-                                            ? 'clamp(11px, 1.25vw, 18px)'
-                                            : card.original.length > 10
-                                            ? 'clamp(12px, 1.5vw, 22px)' 
-                                            : card.original.length > 7
-                                            ? 'clamp(14px, 1.85vw, 26px)'
-                                            : 'clamp(16px, 2.3vw, 34px)',
+                                        fontSize: isLandscape
+                                            ? (card.original.length > 14
+                                                ? 'clamp(11px, 1.25vw, 18px)'
+                                                : card.original.length > 10
+                                                ? 'clamp(12px, 1.5vw, 22px)' 
+                                                : card.original.length > 7
+                                                ? 'clamp(14px, 1.85vw, 26px)'
+                                                : 'clamp(16px, 2.3vw, 34px)')
+                                            : (card.original.length > 12 ? 'clamp(12px, 3.2vw, 18px)' : 'clamp(14px, 3.8vw, 22px)'),
                                         lineHeight: 1.2
                                     }}
                                     className={cn("font-black tracking-wider break-words text-center leading-tight px-1 relative z-10", theme.isDark && "drop-shadow")}
@@ -179,7 +181,8 @@ function AnagramWallBoard({
 
                                 {!card.isSolved && (
                                     <span className={cn("text-[9px] sm:text-[11px] font-bold uppercase tracking-wider mt-1", theme.subText)}>
-                                        Çözmek için dokun
+                                        <span className="sm:hidden">Dokun</span>
+                                        <span className="hidden sm:inline">Çözmek için dokun</span>
                                     </span>
                                 )}
                             </button>
@@ -328,7 +331,7 @@ function AnagramWallComponent() {
 
     if (gameState === 'loading') {
         return (
-            <div className="h-screen w-screen flex items-center justify-center bg-slate-950">
+            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950">
                 <Loader2 className="w-14 h-14 animate-spin text-purple-500" />
             </div>
         );
@@ -336,7 +339,7 @@ function AnagramWallComponent() {
 
     if (gameState === 'error') {
         return (
-            <div className="h-screen w-screen bg-slate-950 flex flex-col items-center justify-center p-4 text-center">
+            <div className="min-h-[100dvh] w-full bg-slate-950 flex flex-col items-center justify-center p-4 text-center">
                 <div className="bg-slate-900/90 p-8 rounded-3xl border border-white/10 shadow-2xl max-w-md">
                     <div className="bg-red-500/10 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-5 text-red-500">
                         <AlertTriangle className="w-10 h-10" />
@@ -365,8 +368,11 @@ function AnagramWallComponent() {
             backUrl={backUrl}
             isFinished={gameState === 'finished'}
             toolbarExtra={<AnagramToolbarExtra onReset={resetGame} onReveal={revealAll} />}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden p-1.5 sm:p-2.5 md:p-3"
+            fitToScreen={gameState !== 'finished'}
+            contentClassName={cn(
+                "w-full h-full min-h-0 p-1.5 sm:p-2.5 md:p-3",
+                gameState === 'finished' ? "overflow-y-auto" : "overflow-hidden"
+            )}
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 140, spread: 120 }} />
@@ -394,7 +400,7 @@ function AnagramWallComponent() {
 export default function AnagramGamePage() {
     return (
         <Suspense fallback={
-            <div className="flex h-screen items-center justify-center bg-slate-950">
+            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950">
                 <Loader2 className="w-14 h-14 animate-spin text-purple-500" />
             </div>
         }>

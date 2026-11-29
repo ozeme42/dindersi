@@ -19,7 +19,7 @@ function CarkifelekPage() {
 
 export default function CarkifelekSuspense() {
     return (
-        <Suspense fallback={<div className="flex h-screen w-full items-center justify-center bg-[#0f172a]"><Loader2 className="h-12 w-12 animate-spin text-white" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-[#0f172a]"><Loader2 className="h-12 w-12 animate-spin text-white" /></div>}>
             <CarkifelekPage />
         </Suspense>
     );

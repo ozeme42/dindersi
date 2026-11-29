@@ -111,18 +111,18 @@ function DoğruYolBoard({
     // Lobi Ekranı
     if (gameState === 'home') {
         return (
-            <div className="w-full h-full flex flex-col items-center justify-center p-4 my-auto">
+            <div className="w-full min-h-full flex flex-col items-center justify-center p-3 sm:p-4 my-auto overflow-y-auto">
                 <div className={cn(
-                    "w-full max-w-xl p-6 sm:p-8 rounded-3xl border-2 shadow-2xl backdrop-blur-xl flex flex-col items-center text-center gap-6",
+                    "w-full max-w-xl p-5 sm:p-8 rounded-3xl border-2 shadow-2xl backdrop-blur-xl flex flex-col items-center text-center gap-5 sm:gap-6",
                     theme.cardBg,
                     theme.cardBorder
                 )}>
-                    <div className="w-16 h-16 rounded-full flex items-center justify-center bg-cyan-500/20 text-cyan-400 border border-cyan-400/40">
-                        <Rocket className="w-8 h-8 animate-bounce" />
+                    <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center bg-cyan-500/20 text-cyan-400 border border-cyan-400/40">
+                        <Rocket className="w-7 h-7 sm:w-8 sm:h-8 animate-bounce" />
                     </div>
 
                     <div>
-                        <h1 className={cn("text-3xl sm:text-4xl font-black uppercase tracking-tight", theme.cardText)}>
+                        <h1 className={cn("text-2xl sm:text-4xl font-black uppercase tracking-tight", theme.cardText)}>
                             Doğru Kapı
                         </h1>
                         <p className={cn("text-sm sm:text-base font-medium mt-2 max-w-md mx-auto", theme.subText)}>
@@ -185,18 +185,18 @@ function DoğruYolBoard({
         const isTie = p1Scores === p2Scores && p1Lives === p2Lives;
 
         return (
-            <div className="w-full max-w-lg mx-auto my-auto p-4 flex flex-col items-center justify-center">
+            <div className="w-full max-w-lg mx-auto my-auto p-3 sm:p-4 flex flex-col items-center justify-center overflow-y-auto">
                 <div className={cn(
-                    "w-full text-center border-2 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl flex flex-col items-center gap-6",
+                    "w-full text-center border-2 p-5 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl flex flex-col items-center gap-5 sm:gap-6",
                     theme.cardBg,
                     theme.cardBorder
                 )}>
-                    <Trophy className="w-16 h-16 text-amber-400 animate-bounce" />
-                    <h2 className={cn("text-3xl font-black uppercase tracking-tight", theme.cardText)}>
+                    <Trophy className="w-14 h-14 sm:w-16 sm:h-16 text-amber-400 animate-bounce" />
+                    <h2 className={cn("text-2xl sm:text-3xl font-black uppercase tracking-tight", theme.cardText)}>
                         DÜELLO BİTTİ!
                     </h2>
                     
-                    <div className="text-xl font-black">
+                    <div className="text-lg sm:text-xl font-black">
                         {isTie ? (
                             <span className="text-amber-400">DOSTLUK KAZANDI! (BERABERE)</span>
                         ) : isP1Win ? (
@@ -206,21 +206,21 @@ function DoğruYolBoard({
                         )}
                     </div>
 
-                    <div className="grid grid-cols-2 gap-4 w-full">
-                        <div className={cn("p-4 rounded-2xl border-2 text-center", isP1Win && !isTie ? "border-cyan-400 bg-cyan-950/50 text-cyan-300 ring-2 ring-cyan-400" : theme.subPanelBg)}>
+                    <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full">
+                        <div className={cn("p-3 sm:p-4 rounded-2xl border-2 text-center", isP1Win && !isTie ? "border-cyan-400 bg-cyan-950/50 text-cyan-300 ring-2 ring-cyan-400" : theme.subPanelBg)}>
                             <span className="text-xs font-black uppercase block text-cyan-400">Sol Takım</span>
-                            <span className="text-3xl font-black block my-1">{p1Scores} P</span>
+                            <span className="text-2xl sm:text-3xl font-black block my-1">{p1Scores} P</span>
                             <span className="text-xs font-bold opacity-75">{p1Lives} Can Kaldı</span>
                         </div>
 
-                        <div className={cn("p-4 rounded-2xl border-2 text-center", !isP1Win && !isTie ? "border-orange-400 bg-orange-950/50 text-orange-300 ring-2 ring-orange-400" : theme.subPanelBg)}>
+                        <div className={cn("p-3 sm:p-4 rounded-2xl border-2 text-center", !isP1Win && !isTie ? "border-orange-400 bg-orange-950/50 text-orange-300 ring-2 ring-orange-400" : theme.subPanelBg)}>
                             <span className="text-xs font-black uppercase block text-orange-400">Sağ Takım</span>
-                            <span className="text-3xl font-black block my-1">{p2Scores} P</span>
+                            <span className="text-2xl sm:text-3xl font-black block my-1">{p2Scores} P</span>
                             <span className="text-xs font-bold opacity-75">{p2Lives} Can Kaldı</span>
                         </div>
                     </div>
 
-                    <div className="flex gap-3 w-full">
+                    <div className="flex flex-col sm:flex-row gap-3 w-full">
                         <Button 
                             onClick={() => startGame('duel')} 
                             className="flex-1 h-12 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl shadow-md"
@@ -264,14 +264,14 @@ function DoğruYolBoard({
         } else {
             // Son %25'lik kısımda veya 'Hemen Geç' basıldığında araca doğru hızla geçer
             const p = (progress - 0.75) / 0.25;
-            approachTop = 34 + p * 34;       // %34'ten %68'e iner
-            approachScale = 0.95 + p * 0.15; // 0.95'ten 1.10'a büyür
+            approachTop = 34 + p * 26;       // %34'ten %60'a iner (araç & alt kontrol çubuğunu ezmez)
+            approachScale = 0.95 + p * 0.12; // 0.95'ten 1.07'ye büyür
         }
 
         return (
             <div className={cn(
                 "relative flex-1 h-full min-h-0 overflow-hidden flex flex-col justify-between select-none touch-none",
-                gameMode === 'duel' && (isPlayer1 ? "border-r-2 border-dashed border-white/20" : "")
+                gameMode === 'duel' && (isPlayer1 ? "border-b-2 sm:border-b-0 sm:border-r-2 border-dashed border-white/20" : "")
             )}>
                 {/* 3D Perspektif Yol Zemini */}
                 <div className="absolute inset-0 z-0 bg-gradient-to-b from-slate-950 via-slate-900 to-black overflow-hidden pointer-events-none">
@@ -416,7 +416,7 @@ function DoğruYolBoard({
                 )}
 
                 {/* DOKUNMATİK VE OKUNABİLİR ŞERİT KONTROLLERİ */}
-                <div className="relative z-40 p-2 sm:p-3 bg-black/80 backdrop-blur-md border-t border-white/10 flex items-stretch gap-2">
+                <div className="relative z-40 p-1.5 sm:p-3 bg-black/80 backdrop-blur-md border-t border-white/10 flex items-stretch gap-1.5 sm:gap-2">
                     <button
                         type="button"
                         onClick={() => {
@@ -428,21 +428,24 @@ function DoğruYolBoard({
                             }
                         }}
                         className={cn(
-                            "flex-1 py-2 sm:py-3 px-2 sm:px-3 rounded-xl border-2 font-black transition-all active:scale-95 shadow-md flex flex-col items-center justify-center gap-1 text-center min-w-0",
+                            "flex-1 py-2 sm:py-3 px-1.5 sm:px-3 rounded-xl border-2 font-black transition-all active:scale-95 shadow-md flex flex-col items-center justify-center gap-0.5 sm:gap-1 text-center min-w-0",
                             lane === 0 
                                 ? (isPlayer1 ? "bg-cyan-600 border-cyan-300 text-white shadow-[0_0_15px_rgba(6,182,212,0.6)] ring-2 ring-cyan-400" : "bg-orange-600 border-orange-300 text-white shadow-[0_0_15px_rgba(249,115,22,0.6)] ring-2 ring-orange-400")
                                 : cn(theme.buttonIdle, theme.cardBorder, "opacity-75 hover:opacity-100")
                         )}
                     >
                         <span className={cn(
-                            "text-[10px] sm:text-xs font-black uppercase px-2 py-0.5 rounded-md",
+                            "text-[9px] sm:text-xs font-black uppercase px-1.5 sm:px-2 py-0.5 rounded-md",
                             lane === 0 ? "bg-black/40 text-white" : "bg-slate-800/80 text-slate-300"
                         )}>
-                            {isPlayer1
-                                ? (lane === 0 ? "✓ [A] SOL ŞERİT" : "◀ [A] SOL ŞERİT")
-                                : (lane === 0 ? "✓ [←] SOL ŞERİT" : "◀ [←] SOL ŞERİT")}
+                            <span className="sm:hidden">{lane === 0 ? "✓ SOL" : "◀ SOL"}</span>
+                            <span className="hidden sm:inline">
+                                {isPlayer1
+                                    ? (lane === 0 ? "✓ [A] SOL ŞERİT" : "◀ [A] SOL ŞERİT")
+                                    : (lane === 0 ? "✓ [←] SOL ŞERİT" : "◀ [←] SOL ŞERİT")}
+                            </span>
                         </span>
-                        <span className="font-extrabold text-xs sm:text-sm md:text-base leading-tight truncate w-full px-1">
+                        <span className="font-extrabold text-[11px] sm:text-sm md:text-base leading-tight line-clamp-2 break-words w-full px-0.5">
                             {currentGate.leftOption}
                         </span>
                     </button>
@@ -450,11 +453,12 @@ function DoğruYolBoard({
                     <button
                         type="button"
                         onClick={() => triggerGatePass()}
-                        className="px-3 sm:px-4 py-2 sm:py-3 rounded-xl bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 font-black text-xs sm:text-sm flex flex-col items-center justify-center gap-0.5 shadow-lg active:scale-95 transition-transform shrink-0 border border-yellow-300"
+                        className="px-2.5 sm:px-4 py-2 sm:py-3 rounded-xl bg-gradient-to-r from-amber-500 via-yellow-500 to-amber-500 hover:from-amber-400 hover:to-yellow-400 text-slate-950 font-black text-xs sm:text-sm flex flex-col items-center justify-center gap-0.5 shadow-lg active:scale-95 transition-transform shrink-0 border border-yellow-300"
                         title="Seçili şeritle hemen geç (Boşluk / Enter)"
                     >
                         <Zap className="w-4 h-4 fill-slate-950" />
-                        <span className="font-black text-[11px] sm:text-xs whitespace-nowrap">KAPIYA GİR</span>
+                        <span className="font-black text-[10px] sm:text-xs whitespace-nowrap sm:hidden">GEÇ</span>
+                        <span className="font-black text-[11px] sm:text-xs whitespace-nowrap hidden sm:inline">KAPIYA GİR</span>
                     </button>
 
                     <button
@@ -468,21 +472,24 @@ function DoğruYolBoard({
                             }
                         }}
                         className={cn(
-                            "flex-1 py-2 sm:py-3 px-2 sm:px-3 rounded-xl border-2 font-black transition-all active:scale-95 shadow-md flex flex-col items-center justify-center gap-1 text-center min-w-0",
+                            "flex-1 py-2 sm:py-3 px-1.5 sm:px-3 rounded-xl border-2 font-black transition-all active:scale-95 shadow-md flex flex-col items-center justify-center gap-0.5 sm:gap-1 text-center min-w-0",
                             lane === 1 
                                 ? (isPlayer1 ? "bg-cyan-600 border-cyan-300 text-white shadow-[0_0_15px_rgba(6,182,212,0.6)] ring-2 ring-cyan-400" : "bg-orange-600 border-orange-300 text-white shadow-[0_0_15px_rgba(249,115,22,0.6)] ring-2 ring-orange-400")
                                 : cn(theme.buttonIdle, theme.cardBorder, "opacity-75 hover:opacity-100")
                         )}
                     >
                         <span className={cn(
-                            "text-[10px] sm:text-xs font-black uppercase px-2 py-0.5 rounded-md",
+                            "text-[9px] sm:text-xs font-black uppercase px-1.5 sm:px-2 py-0.5 rounded-md",
                             lane === 1 ? "bg-black/40 text-white" : "bg-slate-800/80 text-slate-300"
                         )}>
-                            {isPlayer1
-                                ? (lane === 1 ? "SAĞ ŞERİT [D] ✓" : "SAĞ ŞERİT [D] ▶")
-                                : (lane === 1 ? "SAĞ ŞERİT [→] ✓" : "SAĞ ŞERİT [→] ▶")}
+                            <span className="sm:hidden">{lane === 1 ? "SAĞ ✓" : "SAĞ ▶"}</span>
+                            <span className="hidden sm:inline">
+                                {isPlayer1
+                                    ? (lane === 1 ? "SAĞ ŞERİT [D] ✓" : "SAĞ ŞERİT [D] ▶")
+                                    : (lane === 1 ? "SAĞ ŞERİT [→] ✓" : "SAĞ ŞERİT [→] ▶")}
+                            </span>
                         </span>
-                        <span className="font-extrabold text-xs sm:text-sm md:text-base leading-tight truncate w-full px-1">
+                        <span className="font-extrabold text-[11px] sm:text-sm md:text-base leading-tight line-clamp-2 break-words w-full px-0.5">
                             {currentGate.rightOption}
                         </span>
                     </button>
@@ -498,14 +505,14 @@ function DoğruYolBoard({
             <style jsx global>{RUNNER_STYLES}</style>
 
             {/* SABİT VE OKUNABİLİR ÜST SORU VİTRİNİ */}
-            <div className="shrink-0 p-2 sm:p-3 z-30">
+            <div className="shrink-0 p-1.5 sm:p-3 z-30">
                 <div className={cn(
-                    "w-full max-w-4xl mx-auto p-3 sm:p-4 rounded-2xl border-2 shadow-xl backdrop-blur-md relative overflow-hidden transition-all duration-300",
+                    "w-full max-w-4xl mx-auto p-2.5 sm:p-4 rounded-2xl border-2 shadow-xl backdrop-blur-md relative overflow-hidden transition-all duration-300",
                     theme.cardBg,
                     theme.cardBorder
                 )}>
                     {/* Üst Bilgi Barı: Soru No + Geri Sayım Sayacı + Hemen Geç */}
-                    <div className="flex items-center justify-between gap-2 mb-2">
+                    <div className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 mb-1.5 sm:mb-2">
                         <div className="flex items-center gap-2">
                             <span className={cn("text-xs font-black uppercase tracking-wider px-2.5 py-1 rounded-lg border", theme.subPanelBg, theme.cardBorder, theme.subText)}>
                                 Soru {questionIndex + 1} / {totalQuestions}
@@ -566,8 +573,11 @@ function DoğruYolBoard({
                 </div>
             </div>
 
-            {/* PİST ALANI (SOLO VEYA ÇİFT KULVARLI DÜELLO) */}
-            <div className="flex-1 w-full min-h-0 flex overflow-hidden relative">
+            {/* PİST ALANI (SOLO VEYA ÇİFT KULVARLI DÜELLO - MOBİLDE ALT ALTA) */}
+            <div className={cn(
+                "flex-1 w-full min-h-0 flex overflow-hidden relative",
+                gameMode === 'duel' ? "flex-col sm:flex-row" : ""
+            )}>
                 {renderTrack(1)}
                 {gameMode === 'duel' && renderTrack(2)}
             </div>
@@ -821,7 +831,7 @@ function GameContent() {
 
     if (gameState === 'loading') {
         return (
-            <div className="h-screen w-full flex items-center justify-center bg-slate-950 text-white">
+            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 text-white">
                 <Loader2 className="w-14 h-14 animate-spin text-cyan-400" />
             </div>
         );
@@ -829,7 +839,7 @@ function GameContent() {
     
     if (gameState === 'error') {
         return (
-            <div className="flex items-center justify-center h-screen bg-slate-950 text-white text-center p-4">
+            <div className="flex items-center justify-center min-h-[100dvh] bg-slate-950 text-white text-center p-4">
                 <div className="bg-slate-900 border border-red-500/30 p-8 rounded-3xl max-w-sm">
                     <p className="text-red-400 font-bold mb-4">{error}</p>
                     <Button onClick={() => router.push(backUrl)} className="w-full bg-slate-800 hover:bg-slate-700">
@@ -852,8 +862,11 @@ function GameContent() {
             maxLives={gameMode === 'solo' ? 5 : 3}
             backUrl={backUrl}
             isFinished={isFinished}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden relative select-none touch-none p-0 flex flex-col"
+            fitToScreen={gameState === 'playing'}
+            contentClassName={cn(
+                "w-full h-full min-h-0 relative select-none p-0 flex flex-col",
+                gameState === 'playing' ? "overflow-hidden" : "overflow-y-auto"
+            )}
         >
             {isSoloGameOver ? (
                 <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
@@ -898,7 +911,7 @@ function GameContent() {
 
 export default function DogruYolKosucusuPage() {
     return (
-        <Suspense fallback={<div className="h-screen w-full flex items-center justify-center bg-slate-950"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /></div>}>
+        <Suspense fallback={<div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /></div>}>
             <GameContent />
         </Suspense>
     );

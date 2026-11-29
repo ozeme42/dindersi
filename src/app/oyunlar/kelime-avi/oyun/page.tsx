@@ -235,7 +235,7 @@ const WordList = ({
     );
 
     const MobileView = (
-        <div className="lg:hidden w-full flex-shrink-0 z-20 px-2 mt-1 space-y-1">
+        <div className="lg:hidden relative w-full flex-shrink-0 z-20 px-2 mt-1 space-y-1">
             <button 
                 type="button"
                 onClick={() => setIsOpen(!isOpen)}
@@ -303,25 +303,27 @@ const WordList = ({
             </div>
             
             {isOpen && (
-                <div className={cn("absolute top-24 left-2 right-2 border-2 shadow-2xl p-3 animate-in slide-in-from-top-2 z-50 rounded-2xl max-h-[50vh] flex flex-col backdrop-blur-xl", theme.cardBg, theme.cardBorder, theme.cardShadow)}>
-                    <div className="grid grid-cols-2 gap-2 overflow-y-auto custom-scrollbar flex-grow pb-2">
-                        {words.map(word => {
-                            const isFound = foundWords.has(word);
-                            return (
-                                <div 
-                                    key={word} 
-                                    style={{ fontSize: `clamp(0.9rem, calc(${fontSize} * 1rem), 1.4rem)` }}
-                                    className={cn(
-                                        "transition-all duration-300 font-black p-2 rounded-xl border-2 text-center truncate uppercase shadow-xs",
-                                        isFound 
-                                            ? "bg-emerald-500/25 border-emerald-500/50 text-emerald-400 line-through opacity-75" 
-                                            : theme.themePillIdle
-                                    )}
-                                >
-                                    {word.toLocaleUpperCase('tr-TR')}
-                                </div>
-                            );
-                        })}
+                <div className={cn("absolute top-12 left-2 right-2 border-2 shadow-2xl p-3 animate-in slide-in-from-top-2 z-50 rounded-2xl max-h-[55dvh] flex flex-col overflow-hidden backdrop-blur-xl", theme.cardBg, theme.cardBorder, theme.cardShadow)}>
+                    <div className="min-h-0 flex-1 overflow-y-auto custom-scrollbar pr-0.5 pb-1">
+                        <div className="grid grid-cols-2 gap-2 auto-rows-max">
+                            {words.map(word => {
+                                const isFound = foundWords.has(word);
+                                return (
+                                    <div 
+                                        key={word} 
+                                        style={{ fontSize: `clamp(0.85rem, calc(${fontSize} * 0.9rem), 1.25rem)` }}
+                                        className={cn(
+                                            "transition-all duration-300 font-black px-2 py-2.5 min-h-[40px] flex items-center justify-center rounded-xl border-2 text-center truncate uppercase shadow-xs",
+                                            isFound 
+                                                ? "bg-emerald-500/25 border-emerald-500/50 text-emerald-400 line-through opacity-75" 
+                                                : theme.themePillIdle
+                                        )}
+                                    >
+                                        <span className="truncate w-full">{word.toLocaleUpperCase('tr-TR')}</span>
+                                    </div>
+                                );
+                            })}
+                        </div>
                     </div>
                 </div>
             )}
@@ -339,15 +341,13 @@ const Grid = ({ grid, onSelectCell, selection, foundPaths, fontSize, gridScale }
         <div className="flex items-center justify-center w-full h-full overflow-hidden p-1 sm:p-2 relative select-none">
             <div 
                 className={cn(
-                    "relative aspect-square border-2 rounded-2xl lg:rounded-3xl shadow-2xl overflow-hidden p-1.5 sm:p-2.5 transition-transform duration-200 ease-out origin-center backdrop-blur-xl max-h-full max-w-full flex items-center justify-center",
+                    "relative aspect-square w-full max-w-[min(94vw,56dvh)] sm:max-w-[min(88vw,68dvh)] lg:max-w-full lg:w-auto lg:h-full border-2 rounded-2xl lg:rounded-3xl shadow-2xl overflow-hidden p-1 sm:p-2.5 transition-transform duration-200 ease-out origin-center backdrop-blur-xl max-h-full flex items-center justify-center",
                     theme.cardBg,
                     theme.cardBorder,
                     theme.cardShadow
                 )}
                 style={{ 
-                    height: '100%', 
-                    maxHeight: isFullscreen ? 'calc(100vh - 42px)' : 'calc(100vh - 90px)',
-                    width: 'auto',
+                    maxHeight: isFullscreen ? 'calc(100dvh - 42px)' : 'calc(100dvh - 180px)',
                     aspectRatio: '1 / 1',
                     transform: `scale(${gridScale})` 
                 }}
@@ -391,7 +391,7 @@ const Grid = ({ grid, onSelectCell, selection, foundPaths, fontSize, gridScale }
                                             : cn(theme.themePillIdle, "hover:scale-105 active:scale-95 hover:brightness-110")
                                 )} 
                                 style={{ 
-                                    fontSize: `calc(${fontSize} * clamp(1.15rem, ${gridSize <= 11 ? '4.6vmin' : '3.6vmin'}, 3.4rem))` 
+                                    fontSize: `calc(${fontSize} * clamp(0.72rem, ${gridSize <= 11 ? '4.2vmin' : '3.2vmin'}, 3.2rem))` 
                                 }}
                             >
                                 <span className="leading-none drop-shadow-xs">{letter}</span>
@@ -607,8 +607,8 @@ function WordSearchGame() {
             score={score}
             backUrl={backUrl}
             isFinished={gameState === 'finished'}
-            fitToScreen={true}
-            contentClassName="w-full h-full min-h-0 overflow-hidden p-0.5 sm:p-1.5 flex flex-col"
+            fitToScreen={gameState !== 'finished'}
+            contentClassName={cn("w-full min-h-0 p-0.5 sm:p-1.5 flex flex-col", gameState === 'finished' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
         >
             {gameState === 'finished' ? (
                 <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
@@ -653,7 +653,7 @@ function WordSearchGame() {
 
 export default function Page() {
     return (
-        <Suspense fallback={<div className="flex h-screen w-full items-center justify-center bg-slate-50"><Loader2 className="h-12 w-12 animate-spin text-indigo-500" /></div>}>
+        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-50"><Loader2 className="h-12 w-12 animate-spin text-indigo-500" /></div>}>
             <WordSearchGame />
         </Suspense>
     );
