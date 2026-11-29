@@ -565,8 +565,9 @@ const readDataForTopic = async (
     topicIdToFetch: string,
     context?: { courseId?: string; unitId?: string }
 ): Promise<(ActivityItem | Question)[]> => {
-    if (STATIC_TOPIC_CACHE.has(topicIdToFetch)) {
-        return STATIC_TOPIC_CACHE.get(topicIdToFetch)!;
+    const cachedSingle = getStaticTopicCached(topicIdToFetch);
+    if (cachedSingle) {
+        return cachedSingle;
     }
 
     const questionPath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicIdToFetch}.json`);
@@ -594,7 +595,7 @@ const readDataForTopic = async (
         ...dbQuestions,
     ];
 
-    STATIC_TOPIC_CACHE.set(topicIdToFetch, allCombined);
+    setStaticTopicCached(topicIdToFetch, allCombined);
     return allCombined;
 };
 
@@ -658,8 +659,9 @@ export async function getStaticGameData(params: {
 
     if (isEffectiveUnit) {
         const unitCacheKey = `unit_${unitId}`;
-        if (STATIC_TOPIC_CACHE.has(unitCacheKey)) {
-            return STATIC_TOPIC_CACHE.get(unitCacheKey)!;
+        const cachedUnit = getStaticTopicCached(unitCacheKey);
+        if (cachedUnit) {
+            return cachedUnit;
         }
 
         const topicIds = new Set<string>();
@@ -712,14 +714,15 @@ export async function getStaticGameData(params: {
             }
         }
 
-        STATIC_TOPIC_CACHE.set(unitCacheKey, deduplicatedUnitItems);
+        setStaticTopicCached(unitCacheKey, deduplicatedUnitItems);
         return deduplicatedUnitItems;
     }
 
     if (isEffectiveCourse) {
         const courseCacheKey = `course_${courseId}`;
-        if (STATIC_TOPIC_CACHE.has(courseCacheKey)) {
-            return STATIC_TOPIC_CACHE.get(courseCacheKey)!;
+        const cachedCourse = getStaticTopicCached(courseCacheKey);
+        if (cachedCourse) {
+            return cachedCourse;
         }
 
         const topicRefs: { topicId: string; unitId: string }[] = [];
@@ -777,7 +780,7 @@ export async function getStaticGameData(params: {
             }
         }
 
-        STATIC_TOPIC_CACHE.set(courseCacheKey, deduplicatedCourseItems);
+        setStaticTopicCached(courseCacheKey, deduplicatedCourseItems);
         return deduplicatedCourseItems;
     }
 

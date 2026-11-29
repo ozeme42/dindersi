@@ -111,85 +111,101 @@ const WordList = ({
 }) => {
     const { theme } = useWordwall();
     const [isOpen, setIsOpen] = useState(false);
-    
-    // Akıllı tahta için büyük, net ve orantılı yazı boyutu
+
+    const firstColumnWords = words.slice(0, 10);
+    const secondColumnWords = words.length > 10 ? words.slice(10) : [];
+    const hasSecondColumn = secondColumnWords.length > 0;
+    const isDense = words.length >= 8;
+
+    // İlk sütunda 10 kavrama kadar dikeyde ekrana sığacak, okunaklı ve hafif büyük boyut
     const dynamicStyle = {
-        fontSize: `clamp(1rem, calc(${fontSize} * 1.2rem), 1.75rem)`,
-        lineHeight: '1.25'
+        fontSize: isDense
+            ? `clamp(0.9rem, min(calc(${fontSize} * 0.9rem), 2.0dvh), 1.38rem)`
+            : `clamp(1.0rem, min(calc(${fontSize} * 1.0rem), 2.3dvh), 1.5rem)`,
+        lineHeight: '1.2'
+    };
+
+    const renderWordPill = (word: string) => {
+        const isFound = foundWords.has(word);
+        return (
+            <div 
+                key={word} 
+                style={dynamicStyle}
+                title={word.toLocaleUpperCase('tr-TR')}
+                className={cn(
+                    "transition-all duration-300 font-black rounded-lg xl:rounded-xl border flex items-center justify-between uppercase tracking-tight shadow-sm select-none min-w-0",
+                    isDense ? "px-2 py-1.5" : "px-2.5 py-2",
+                    isFound 
+                        ? "bg-emerald-500/25 border-emerald-500/50 text-emerald-400 line-through opacity-75 shadow-inner" 
+                        : cn(theme.themePillIdle, "hover:scale-[1.02] border-white/20")
+                )}
+            >
+                <span className="truncate pr-1">{word.toLocaleUpperCase('tr-TR')}</span>
+                {isFound && (
+                    <span className="bg-emerald-500 text-white rounded-full w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-[10px] xl:text-xs font-black flex-shrink-0 shadow-xs">
+                        ✓
+                    </span>
+                )}
+            </div>
+        );
     };
 
     const DesktopView = (
         <div className={cn(
-            "hidden lg:flex flex-shrink-0 border-2 backdrop-blur-md rounded-2xl h-full max-h-full overflow-hidden flex-col transition-all duration-300 shadow-2xl",
+            "hidden lg:flex flex-shrink-0 border-2 backdrop-blur-md rounded-2xl h-full max-h-full min-h-0 overflow-hidden flex-col transition-all duration-300 shadow-2xl",
             theme.cardBg,
             theme.cardBorder,
             theme.cardShadow,
-            words.length > 10 ? "w-[340px] xl:w-[420px]" : "w-64 xl:w-76"
+            hasSecondColumn ? "w-[305px] xl:w-[370px] 2xl:w-[420px]" : "w-[235px] xl:w-[270px] 2xl:w-[300px]"
         )}>
-            <h3 className={cn("font-black text-sm sm:text-base md:text-lg p-3 sm:p-3.5 flex items-center justify-between border-b flex-shrink-0", theme.subPanelBg, theme.cardDivider, theme.accentText)}>
-                <span className="flex items-center gap-2">
-                    <Search className="h-5 w-5"/> Kelimeler
+            <h3 className={cn("font-black text-sm xl:text-base px-3 py-2 xl:px-3.5 xl:py-2.5 flex items-center justify-between border-b flex-shrink-0", theme.subPanelBg, theme.cardDivider, theme.accentText)}>
+                <span className="flex items-center gap-1.5">
+                    <Search className="h-4 w-4 xl:h-5 xl:w-5"/> Kelimeler
                 </span>
-                <span className="bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 px-2.5 py-0.5 rounded-full text-xs sm:text-sm font-black">
+                <span className="bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 px-2 py-0.5 rounded-full text-xs font-black">
                     {foundWords.size} / {words.length}
                 </span>
             </h3>
             
-            <div className="flex-grow overflow-y-auto p-3 sm:p-4 custom-scrollbar">
-                <div className={cn("grid gap-2 sm:gap-2.5", words.length > 10 ? "grid-cols-2" : "grid-cols-1")}>
-                    {words.map(word => {
-                        const isFound = foundWords.has(word);
-                        return (
-                            <div 
-                                key={word} 
-                                style={dynamicStyle}
-                                className={cn(
-                                    "transition-all duration-300 font-black p-2.5 sm:p-3 rounded-xl border-2 flex items-center justify-between uppercase tracking-tight shadow-sm select-none",
-                                    isFound 
-                                        ? "bg-emerald-500/25 border-emerald-500/50 text-emerald-400 line-through opacity-75 shadow-inner" 
-                                        : cn(theme.themePillIdle, "hover:scale-[1.02] border-white/20")
-                                )}
-                            >
-                                <span className="truncate pr-1">{word.toLocaleUpperCase('tr-TR')}</span>
-                                {isFound && (
-                                    <span className="bg-emerald-500 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs font-black flex-shrink-0 shadow-xs">
-                                        ✓
-                                    </span>
-                                )}
-                            </div>
-                        );
-                    })}
+            <div className="flex-1 min-h-0 overflow-y-auto p-2 xl:p-2.5 custom-scrollbar">
+                <div className={cn("grid gap-1.5 xl:gap-2 items-start", hasSecondColumn ? "grid-cols-2" : "grid-cols-1")}>
+                    <div className="flex flex-col gap-1.5 min-w-0">
+                        {firstColumnWords.map(renderWordPill)}
+                    </div>
+                    {hasSecondColumn && (
+                        <div className="flex flex-col gap-1.5 min-w-0">
+                            {secondColumnWords.map(renderWordPill)}
+                        </div>
+                    )}
                 </div>
             </div>
 
-            {/* ALT KISIM: KELİMELERİN ALTINDA BÜYÜTME & ÖLÇEK ARAÇLARI (BULMACA ÜZERİNDE ASLA ÇIKMAZ) */}
-            <div className={cn("p-2.5 sm:p-3 border-t flex-shrink-0 space-y-2 select-none", theme.subPanelBg, theme.cardDivider)}>
-                {/* Oynanış İpucu */}
-                <div className={cn("flex items-center gap-2 text-xs font-black leading-snug", theme.subText)}>
-                    <MousePointerClick className="h-4 w-4 flex-shrink-0 text-amber-400" />
+            {/* ALT KISIM: KELİMELERİN ALTINDA BÜYÜTME & ÖLÇEK ARAÇLARI */}
+            <div className={cn("p-2 xl:p-2.5 border-t flex-shrink-0 space-y-1.5 select-none", theme.subPanelBg, theme.cardDivider)}>
+                <div className={cn("flex items-center gap-1.5 text-[11px] font-black leading-tight", theme.subText)}>
+                    <MousePointerClick className="h-3.5 w-3.5 flex-shrink-0 text-amber-400" />
                     <span>İlk ve son harfe dokunarak seçin.</span>
                 </div>
 
-                {/* Büyütme Araçları (Kelimelerin Altında) */}
-                <div className="flex items-center justify-between gap-1.5 pt-1.5 border-t border-white/10">
+                <div className="flex flex-wrap items-center justify-between gap-1 pt-1 border-t border-white/10">
                     {/* Yazı Boyutu (A- / A+) */}
-                    <div className="flex items-center gap-1 bg-black/25 rounded-xl px-2 py-1 border border-white/10 shadow-xs">
-                        <span className="text-[11px] font-black opacity-80 mr-0.5">Yazı:</span>
+                    <div className="flex items-center gap-0.5 bg-black/25 rounded-lg px-1.5 py-0.5 border border-white/10 shadow-xs">
+                        <span className="text-[10px] font-black opacity-80 mr-0.5">Yazı:</span>
                         <button
                             type="button"
                             onClick={() => setFontSize((s: number) => Math.max(0.7, s - 0.1))}
-                            className="w-7 h-7 rounded-lg hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-xs cursor-pointer transition-all"
+                            className="w-6 h-6 rounded hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer transition-all"
                             title="Yazıyı Küçült"
                         >
                             A-
                         </button>
-                        <span className="text-xs font-black min-w-8 text-center text-amber-300">
+                        <span className="text-[11px] font-black min-w-7 text-center text-amber-300">
                             %{Math.round(fontSize * 100)}
                         </span>
                         <button
                             type="button"
                             onClick={() => setFontSize((s: number) => Math.min(2.5, s + 0.1))}
-                            className="w-7 h-7 rounded-lg hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-xs cursor-pointer transition-all"
+                            className="w-6 h-6 rounded hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer transition-all"
                             title="Yazıyı Büyüt"
                         >
                             A+
@@ -197,23 +213,23 @@ const WordList = ({
                     </div>
 
                     {/* Izgara Ölçeği (- / +) */}
-                    <div className="flex items-center gap-1 bg-black/25 rounded-xl px-2 py-1 border border-white/10 shadow-xs">
-                        <span className="text-[11px] font-black opacity-80 mr-0.5">Izgara:</span>
+                    <div className="flex items-center gap-0.5 bg-black/25 rounded-lg px-1.5 py-0.5 border border-white/10 shadow-xs">
+                        <span className="text-[10px] font-black opacity-80 mr-0.5">Izgara:</span>
                         <button
                             type="button"
                             onClick={() => setGridScale((s: number) => Math.max(0.7, s - 0.1))}
-                            className="w-7 h-7 rounded-lg hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-xs cursor-pointer transition-all"
+                            className="w-6 h-6 rounded hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer transition-all"
                             title="Izgarayı Küçült"
                         >
                             <Minus className="h-3 w-3" />
                         </button>
-                        <span className="text-xs font-black min-w-8 text-center text-sky-300">
+                        <span className="text-[11px] font-black min-w-7 text-center text-sky-300">
                             %{Math.round(gridScale * 100)}
                         </span>
                         <button
                             type="button"
                             onClick={() => setGridScale((s: number) => Math.min(1.5, s + 0.1))}
-                            className="w-7 h-7 rounded-lg hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-xs cursor-pointer transition-all"
+                            className="w-6 h-6 rounded hover:bg-white/20 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer transition-all"
                             title="Izgarayı Büyüt"
                         >
                             <Plus className="h-3 w-3" />
@@ -311,7 +327,7 @@ const WordList = ({
                                 return (
                                     <div 
                                         key={word} 
-                                        style={{ fontSize: `clamp(0.85rem, calc(${fontSize} * 0.9rem), 1.25rem)` }}
+                                        style={{ fontSize: `clamp(0.92rem, calc(${fontSize} * 0.96rem), 1.35rem)` }}
                                         className={cn(
                                             "transition-all duration-300 font-black px-2 py-2.5 min-h-[40px] flex items-center justify-center rounded-xl border-2 text-center truncate uppercase shadow-xs",
                                             isFound 
@@ -334,27 +350,63 @@ const WordList = ({
 };
 
 const Grid = ({ grid, onSelectCell, selection, foundPaths, fontSize, gridScale }: any) => {
-    const { theme, isFullscreen } = useWordwall();
+    const { theme } = useWordwall();
     const gridSize = grid.length || 14;
+    const stageRef = useRef<HTMLDivElement>(null);
+    const [stageSize, setStageSize] = useState<{ width: number; height: number } | null>(null);
+
+    useEffect(() => {
+        const el = stageRef.current;
+        if (!el) return;
+
+        const updateSize = () => {
+            const w = el.clientWidth;
+            const h = el.clientHeight;
+            if (w > 0 && h > 0) {
+                setStageSize(prev => (prev && prev.width === w && prev.height === h) ? prev : { width: w, height: h });
+            }
+        };
+
+        updateSize();
+        const observer = new ResizeObserver(updateSize);
+        observer.observe(el);
+        return () => observer.disconnect();
+    }, []);
+
+    const maxSquare = stageSize
+        ? Math.max(160, Math.floor(Math.min(stageSize.width - 8, stageSize.height - 8)))
+        : null;
+    const squarePx = maxSquare !== null
+        ? Math.min(maxSquare, Math.max(140, Math.floor(maxSquare * 0.96 * gridScale)))
+        : null;
+    const cellGapPx = squarePx && (squarePx / gridSize < 26 || gridScale > 1.1) ? 2 : (gridSize >= 13 ? 3 : 4);
+    const estimatedCellPx = squarePx
+        ? Math.max(14, (squarePx - 14 - (gridSize - 1) * cellGapPx) / gridSize)
+        : 32;
+    const dynamicCellFontPx = Math.max(
+        10,
+        Math.min(
+            estimatedCellPx * 0.72,
+            estimatedCellPx * 0.56 * (fontSize / 1.25) * (gridScale > 1 ? Math.min(1.12, gridScale) : 1)
+        )
+    );
 
     return (
-        <div className="flex items-center justify-center w-full h-full overflow-hidden p-1 sm:p-2 relative select-none">
+        <div ref={stageRef} className="flex items-center justify-center w-full h-full min-w-0 min-h-0 overflow-hidden p-1 relative select-none">
             <div 
                 className={cn(
-                    "relative aspect-square w-full max-w-[min(94vw,56dvh)] sm:max-w-[min(88vw,68dvh)] lg:max-w-full lg:w-auto lg:h-full border-2 rounded-2xl lg:rounded-3xl shadow-2xl overflow-hidden p-1 sm:p-2.5 transition-transform duration-200 ease-out origin-center backdrop-blur-xl max-h-full flex items-center justify-center",
+                    "relative border-2 rounded-2xl lg:rounded-3xl shadow-2xl overflow-hidden p-1 sm:p-2 transition-all duration-150 ease-out backdrop-blur-xl flex items-center justify-center",
+                    !squarePx && "aspect-square w-full max-w-[min(92vw,54dvh)] lg:max-w-[min(60vw,74dvh)] max-h-full",
                     theme.cardBg,
                     theme.cardBorder,
                     theme.cardShadow
                 )}
-                style={{ 
-                    maxHeight: isFullscreen ? 'calc(100dvh - 42px)' : 'calc(100dvh - 180px)',
-                    aspectRatio: '1 / 1',
-                    transform: `scale(${gridScale})` 
-                }}
+                style={squarePx ? { width: `${squarePx}px`, height: `${squarePx}px` } : { aspectRatio: '1 / 1' }}
             >
                 <div 
-                    className="grid gap-1 sm:gap-1.5 h-full w-full select-none" 
+                    className="grid h-full w-full select-none" 
                     style={{ 
+                        gap: `${cellGapPx}px`,
                         gridTemplateColumns: `repeat(${gridSize}, minmax(0, 1fr))`, 
                         gridTemplateRows: `repeat(${gridSize}, minmax(0, 1fr))` 
                     }}
@@ -383,15 +435,17 @@ const Grid = ({ grid, onSelectCell, selection, foundPaths, fontSize, gridScale }
                                 type="button"
                                 onClick={() => onSelectCell({ r, c })} 
                                 className={cn(
-                                    "flex items-center justify-center rounded-lg sm:rounded-xl font-black transition-all duration-150 touch-manipulation active:scale-90 border-[2px] cursor-pointer shadow-xs",
+                                    "flex items-center justify-center rounded-md sm:rounded-lg font-black transition-all duration-150 touch-manipulation active:scale-90 border cursor-pointer shadow-xs min-w-0 min-h-0",
                                     isSelected 
-                                        ? "bg-amber-400 text-slate-950 border-amber-300 scale-105 z-10 shadow-lg ring-4 ring-yellow-300 animate-pulse font-black" 
+                                        ? "bg-amber-400 text-slate-950 border-amber-300 scale-105 z-10 shadow-lg ring-2 sm:ring-4 ring-yellow-300 animate-pulse font-black" 
                                         : isFound 
                                             ? cn(foundColorClass, "text-white scale-100 border-white/30 shadow-md font-black") 
                                             : cn(theme.themePillIdle, "hover:scale-105 active:scale-95 hover:brightness-110")
                                 )} 
                                 style={{ 
-                                    fontSize: `calc(${fontSize} * clamp(0.72rem, ${gridSize <= 11 ? '4.2vmin' : '3.2vmin'}, 3.2rem))` 
+                                    fontSize: squarePx
+                                        ? `${dynamicCellFontPx.toFixed(1)}px`
+                                        : `calc(${fontSize} * clamp(0.72rem, ${gridSize <= 11 ? '3.8vmin' : '2.8vmin'}, 2.8rem))`
                                 }}
                             >
                                 <span className="leading-none drop-shadow-xs">{letter}</span>
@@ -631,8 +685,8 @@ function WordSearchGame() {
                     />
                 </div>
             ) : (
-                <div className="w-full h-full min-h-0 flex flex-col lg:flex-row items-stretch justify-center gap-2 sm:gap-4 lg:gap-6 max-w-[1700px] mx-auto overflow-hidden">
-                    <div className="flex-none w-full lg:w-auto lg:h-full">
+                <div className="w-full h-full min-h-0 min-w-0 flex flex-col lg:flex-row items-stretch justify-center gap-2 sm:gap-3 lg:gap-5 max-w-[1700px] mx-auto overflow-hidden">
+                    <div className="flex-none w-full lg:w-auto lg:h-full min-h-0">
                         <WordList 
                             words={wordsToFind} 
                             foundWords={foundWords} 
@@ -642,7 +696,7 @@ function WordSearchGame() {
                             setGridScale={setGridScale} 
                         />
                     </div>
-                    <div className="flex-1 w-full h-full min-h-0 flex items-center justify-center overflow-hidden">
+                    <div className="flex-1 min-w-0 min-h-0 w-full lg:h-full flex items-center justify-center overflow-hidden">
                         <Grid grid={grid} onSelectCell={handleSelectCell} selection={selection} foundPaths={foundPaths} fontSize={fontSize} gridScale={gridScale} />
                     </div>
                 </div>
