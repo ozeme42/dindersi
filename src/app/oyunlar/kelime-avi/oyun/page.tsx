@@ -117,11 +117,11 @@ const WordList = ({
     const hasSecondColumn = secondColumnWords.length > 0;
     const isDense = words.length >= 8;
 
-    // Masaüstünde daha büyük kelimeler
+    // Kelime pill font boyutu — A-/A+ butonuyla doğrudan ölçeklenir
     const dynamicStyle = {
         fontSize: isDense
-            ? `clamp(0.9rem, min(calc(${fontSize} * 1.1rem), 2.6dvh), 1.75rem)`
-            : `clamp(1.0rem, min(calc(${fontSize} * 1.2rem), 2.9dvh), 2.0rem)`,
+            ? `clamp(0.85rem, calc(${fontSize} * 1.1rem), 2.4rem)`
+            : `clamp(0.95rem, calc(${fontSize} * 1.3rem), 2.8rem)`,
         lineHeight: '1.2'
     };
 
