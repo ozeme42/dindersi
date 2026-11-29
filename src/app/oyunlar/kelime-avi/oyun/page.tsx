@@ -140,7 +140,7 @@ const WordList = ({
                         : cn(theme.themePillIdle, "hover:scale-[1.02] border-white/20")
                 )}
             >
-                <span className="truncate pr-1">{word.toLocaleUpperCase('tr-TR')}</span>
+                <span className="break-all leading-tight flex-1 min-w-0">{word.toLocaleUpperCase('tr-TR')}</span>
                 {isFound && (
                     <span className="bg-emerald-500 text-white rounded-full w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-[10px] xl:text-xs font-black flex-shrink-0 shadow-xs">
                         ✓
@@ -156,7 +156,7 @@ const WordList = ({
             theme.cardBg,
             theme.cardBorder,
             theme.cardShadow,
-            hasSecondColumn ? "w-[305px] xl:w-[370px] 2xl:w-[420px]" : "w-[235px] xl:w-[270px] 2xl:w-[300px]"
+            hasSecondColumn ? "w-[420px] xl:w-[500px] 2xl:w-[560px]" : "w-[320px] xl:w-[390px] 2xl:w-[440px]"
         )}>
             <h3 className={cn("font-black text-sm xl:text-base px-3 py-2 xl:px-3.5 xl:py-2.5 flex items-center justify-between border-b flex-shrink-0", theme.subPanelBg, theme.cardDivider, theme.accentText)}>
                 <span className="flex items-center gap-1.5">
