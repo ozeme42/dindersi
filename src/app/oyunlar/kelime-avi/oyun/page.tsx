@@ -117,11 +117,11 @@ const WordList = ({
     const hasSecondColumn = secondColumnWords.length > 0;
     const isDense = words.length >= 8;
 
-    // İlk sütunda 10 kavrama kadar dikeyde ekrana sığacak, okunaklı ve hafif büyük boyut
+    // Masaüstünde daha büyük kelimeler
     const dynamicStyle = {
         fontSize: isDense
-            ? `clamp(0.9rem, min(calc(${fontSize} * 0.9rem), 2.0dvh), 1.38rem)`
-            : `clamp(1.0rem, min(calc(${fontSize} * 1.0rem), 2.3dvh), 1.5rem)`,
+            ? `clamp(0.9rem, min(calc(${fontSize} * 1.1rem), 2.6dvh), 1.75rem)`
+            : `clamp(1.0rem, min(calc(${fontSize} * 1.2rem), 2.9dvh), 2.0rem)`,
         lineHeight: '1.2'
     };
 
@@ -484,7 +484,7 @@ function WordSearchGame() {
                 if (!isNaN(parsed) && parsed >= 0.7 && parsed <= 2.5) return parsed;
             }
         }
-        return 1.25; // Akıllı tahta için varsayılan büyük font (%125)
+        return 1.5; // Masaüstü için varsayılan büyük font (%150)
     }); 
 
     const [gridScale, setGridScaleState] = useState<number>(() => {
