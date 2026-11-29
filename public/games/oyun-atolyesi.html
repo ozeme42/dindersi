@@ -2387,7 +2387,7 @@ body.sb-bulmaca .bm-h.hata{background:#ffd3d3;color:#a3121a;animation:salla .35s
 body.sb-bulmaca .bm-h.goster{color:#c8323a;background:#fff4f4}
 body.sb-bulmaca .bm-h.yazildi span{display:inline-block;animation:bm-yaz .25s cubic-bezier(.34,1.56,.64,1)}
 @keyframes bm-yaz{from{transform:scale(.3) translateY(30%);opacity:0}}
-body.sb-bulmaca .bm-h.yeni-cozum{animation:bm-cevir .5s ease-in-out backwards;animation-delay:calc(var(--s,0) * 60ms)}
+body.sb-bulmaca .bm-h.yeni-cozum{animation:bm-cevir .3s ease-in-out backwards}
 @keyframes bm-cevir{0%{transform:perspective(300px) rotateX(0);background:#ffe08a}50%{transform:perspective(300px) rotateX(90deg);background:#ffe08a}100%{transform:perspective(300px) rotateX(0)}}
 body.sb-bulmaca .bm-klavye{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:5px;width:100%;max-width:900px}
 body.sb-bulmaca .bm-klavye .aa-tus{font-size:clamp(.9rem,1.5vw,1.4rem);padding:clamp(5px,.8vw,10px) 0;background:linear-gradient(#ffffff,#e9e3d3);border-radius:9px;box-shadow:0 4px 0 #8f8774,0 6px 8px rgba(0,0,0,.25);transition:transform .08s}
@@ -10274,7 +10274,9 @@ const SABLON = {
       localStorage.setItem('ka_font_scale', kaFs);
       const pct = Math.round(kaFs * 100);
       const fv = $('#kaFontVal'); if (fv) fv.textContent = pct + '%';
-      const kaTbl = $('#kaTablo'); if (kaTbl) kaTbl.style.setProperty('--ka-fs', kaFs);
+      // Tüm kagit'i zoom ile ölçeklendir (hem hücreler hem harfler büyür)
+      const kagit = document.querySelector('.ka-kagit');
+      if (kagit) kagit.style.zoom = kaFs;
       const liEl = $('#kaListe');
       if (liEl) liEl.style.fontSize = `clamp(.9rem,calc(${kaFs} * 1.6vw),3rem)`;
     };
