@@ -588,10 +588,10 @@ function WordSearchGame() {
         }
     }, [foundWords, wordsToFind, soundEnabled]);
 
-    const theme = WORDWALL_THEMES.gameshow;
+    const theme = WORDWALL_THEMES.chalkboard;
     const ctxValue = {
         theme,
-        themeId: 'gameshow' as const,
+        themeId: 'chalkboard' as const,
         setThemeId: () => {},
         soundEnabled,
         toggleSound,
@@ -603,11 +603,11 @@ function WordSearchGame() {
         <WordwallContext.Provider value={ctxValue}>
             <div
                 ref={containerRef}
-                className="flex flex-col w-full h-[100dvh] bg-slate-950 text-slate-100 overflow-hidden select-none"
+                className="flex flex-col w-full h-[100dvh] text-slate-100 overflow-hidden select-none" style={{background: 'radial-gradient(ellipse at top, #1c3a2b 0%, #183124 50%, #0f2018 100%)'}}
             >
 
                 {/* ═══ ANA İÇERİK ═══ */}
-                <main className="flex-1 relative overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 flex flex-col min-h-0">
+                <main className="flex-1 relative overflow-hidden flex flex-col min-h-0" style={{background: 'transparent'}}>
                     {gameState === 'loading' ? (
                         <div className="flex flex-col items-center justify-center flex-1 gap-4 text-center p-6">
                             <div className="relative">
