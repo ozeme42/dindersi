@@ -2375,7 +2375,7 @@ body.sb-bulmaca .bm-kagit-ust i{flex:1}
 body.sb-bulmaca .bm-kagit-ust span:last-child{color:#6b6458;font-weight:700}
 body.sb-bulmaca .bm-tablo{--w:10;--h:8;display:grid;grid-template-columns:repeat(var(--w),1fr);gap:0;width:min(100%,calc((100vh - 290px) * var(--w) / var(--h)));max-width:100%;flex:none}
 body.sb-bulmaca .bm-bos{aspect-ratio:1}
-body.sb-bulmaca .bm-h{position:relative;aspect-ratio:1;border:2px solid #2b2b2b;margin:-1px;border-radius:2px;background:#fff;color:#1d1d1d;font-family:var(--baslik);font-weight:800;font-size:clamp(1.2rem,calc(min(100vw * .5, (100vh - 290px) * var(--w) / var(--h)) / var(--w) * .78),3.4rem);display:grid;place-items:center;cursor:pointer;padding:0;transition:background .2s}
+body.sb-bulmaca .bm-h{position:relative;aspect-ratio:1;border:2px solid #2b2b2b;margin:-1px;border-radius:2px;background:#fff;color:#1d1d1d;font-family:var(--baslik);font-weight:800;font-size:clamp(1.4rem,calc(min(100vw * .5, (100vh - 290px) * var(--w) / var(--h)) / var(--w) * .88),4.5rem);display:grid;place-items:center;cursor:pointer;padding:0;transition:background .2s}
 body.sb-bulmaca .bm-h i{position:absolute;top:1px;left:3px;font-style:normal;font-family:var(--govde);font-size:max(9px,.36em);font-weight:800;color:#555;line-height:1}
 body.sb-bulmaca .bm-h.aktif{background:#d6eaff}
 body.sb-bulmaca .bm-h.imlec{background:#ffe08a;z-index:1;box-shadow:0 0 0 3px #f0a500}
@@ -10436,7 +10436,7 @@ const SABLON = {
   id: "bulmaca", muzik: "sakin", ad: "Bulmaca", tur: "kelime", renk: "#1e5aa8", varsayilanSure: 30, turAdi: "Bulmaca", harfKlavye: true, enAz: 2,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1e5aa8"/><g fill="#fff"><rect x="5" y="12" width="5.5" height="5.5" rx="1"/><rect x="11" y="12" width="5.5" height="5.5" rx="1"/><rect x="17" y="12" width="5.5" height="5.5" rx="1"/><rect x="23" y="12" width="5.5" height="5.5" rx="1" fill="#ffd166"/><rect x="11" y="6" width="5.5" height="5.5" rx="1"/><rect x="11" y="18" width="5.5" height="5.5" rx="1"/><rect x="11" y="24" width="5.5" height="5.5" rx="1" fill="#ffd166"/></g></svg>`,
   aciklama: "İpuçlarından kelimeleri bulup çapraz bulmacayı doldur.",
-  varsayilanAyar: { cift: 8, joker: "evet" },
+  varsayilanAyar: { cift: 10, joker: "evet" },
   sureNotu: "Bir bulmacanın süresi, içindeki kelimelerin süreleri toplanarak bulunur (ör. 8 kelime × 30 sn = 4 dakika).",
   girisBilgi: d => [`${ic("copy")} Bulmacada en fazla ${d.ayar.cift} kelime`],
   nasil: [
