@@ -747,6 +747,15 @@ input:focus,select:focus,textarea:focus{border-color:#2f6b45}
 #app .ust-dugme .btn.ust-btn span{display:block}
 #app .ust-dugme .btn.ev-btn{background:linear-gradient(#fff,#e8f1ee);color:#0f5c68;border-color:#fff;box-shadow:inset 0 1px 0 #fff,0 3px 0 rgba(0,0,0,.35)}
 #app .ust-dugme .btn.ev-btn:hover{background:#fff}
+.ust-menu-wrap{position:relative}
+.ust-menu-dropdown{display:none;position:absolute;right:0;top:calc(100% + 6px);min-width:160px;background:rgba(10,18,15,.97);border:1px solid rgba(255,255,255,.18);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.7);padding:6px;z-index:999;flex-direction:column;gap:4px}
+.ust-menu-dropdown.acik{display:flex}
+.btn.ust-menu-item{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;border:none;background:transparent;color:#f4ecd8;font-size:.82rem;font-weight:800;cursor:pointer;width:100%;text-align:left;transition:background .15s}
+.btn.ust-menu-item:hover{background:rgba(255,255,255,.12)}
+.btn.ust-menu-item .ic{width:18px;height:18px;flex-shrink:0}
+.btn.ust-menu-item.duraklat-btn{color:#ffd166}
+.btn.ust-menu-item.cikis-btn{color:#ff6b70}
+.btn.ust-menu-item.ev-btn{color:#5dd3e0}
 #app .ust-dugme .btn.duraklat-btn{background:linear-gradient(#ffe08a,#f5bd3d);border-color:#ffe9a8;color:#3a2a05;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 3px 0 #a87510}
 #app .ust-dugme .btn.cikis-btn{background:linear-gradient(#f26a6e,#d5363b);border-color:#f58d90;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 3px 0 #8e1f24}
 @media (max-width:900px){#app .oyun-ust{flex-wrap:wrap}#app .ust-dugme .btn.ust-btn{min-width:54px}}
@@ -2538,6 +2547,7 @@ const ICON = {
   save: '<path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/>',
   file: '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/>',
   x: '<path d="M6 6l12 12M18 6L6 18"/>',
+  menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
   guc: '<path d="M12 3v8"/><path d="M6.6 6.6a7.5 7.5 0 1 0 10.8 0"/>',
   check: '<path d="M5 12l5 5 9-10"/>',
   home: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',
@@ -3413,13 +3423,18 @@ function oyunCercevesi() {
       <div class="sure-kutu" id="sureKutu"><div class="sure-cubuk"><i id="sureCubuk"></i></div><span id="sureYazi">${ileriSay ? "0 sn" : (q ? soruSure(q) : "")}</span></div>
       <div class="skor" id="skor">${skorHTML()}</div>
       <div class="ust-dugme">
-        ${evVar() ? `<button class="btn ust-btn ev-btn" data-act="anaSayfaSor" title="Ana sayfaya dön">${ic("home")}<span>Ana sayfa</span></button>` : ""}
-        <button class="btn ust-btn" data-act="ses" id="sesBtn" aria-label="Ses efektleri" title="Ses efektlerini aç / kapat">${ic(SES.on ? "sound" : "mute")}<span>Ses</span></button>
-        ${muzikBtnHTML("btn ust-btn", "<span>Müzik</span>")}
-        <button class="btn ust-btn takim-gecis-btn" data-act="takimKur" title="Takımlarla Oyna / Takımları Ayarla">${ic("users")}<span>${cok ? "Takımlar" : "Takımlı Oyna"}</span></button>
-        <button class="btn ust-btn" data-act="tamEkran" aria-label="Tam ekran" title="Tam ekran">${ic("full")}<span>Tam ekran</span></button>
-        <button class="btn ust-btn duraklat-btn" data-act="durdur">${ic("pause")}<span>Duraklat</span></button>
-        <button class="btn ust-btn cikis-btn" data-act="cikisSor">${ic("x")}<span>Çıkış</span></button>
+        ${muzikBtnHTML("btn ust-btn", "")}
+        <button class="btn ust-btn" data-act="tamEkran" aria-label="Tam ekran" title="Tam ekran">${ic("full")}</button>
+        <div class="ust-menu-wrap">
+          <button class="btn ust-btn ust-menu-btn" id="ustMenuBtn" title="Menü">${ic("menu")}</button>
+          <div class="ust-menu-dropdown" id="ustMenu">
+            ${evVar() ? `<button class="btn ust-menu-item ev-btn" data-act="anaSayfaSor">${ic("home")}<span>Ana sayfa</span></button>` : ""}
+            <button class="btn ust-menu-item" data-act="ses" id="sesBtn">${ic(SES.on ? "sound" : "mute")}<span>Ses</span></button>
+            <button class="btn ust-menu-item takim-gecis-btn" data-act="takimKur">${ic("users")}<span>${cok ? "Takımlar" : "Takımlı Oyna"}</span></button>
+            <button class="btn ust-menu-item duraklat-btn" data-act="durdur">${ic("pause")}<span>Duraklat</span></button>
+            <button class="btn ust-menu-item cikis-btn" data-act="cikisSor">${ic("x")}<span>Çıkış</span></button>
+          </div>
+        </div>
       </div>
     </header>
     ${cok ? `<div class="sira-serit"><span class="sira-cip" style="--tr:${aktifTakim().renk}">Sıra: ${esc(aktifTakim().ad)}</span></div>` : ""}
@@ -3427,6 +3442,14 @@ function oyunCercevesi() {
     <div class="katman" id="katman"></div>
   </div>`;
 }
+function ustMenuKur() {
+  const btn = #ustMenuBtn;
+  const menu = #ustMenu;
+  if (!btn || !menu) return;
+  btn.onclick = e => { e.stopPropagation(); menu.classList.toggle('acik'); };
+  document.addEventListener('click', e => { if (!e.target.closest('.ust-menu-wrap')) menu.classList.remove('acik'); }, { capture: true });
+}
+
 const ilerlemeYazi = () => SABLON.ilerleme ? SABLON.ilerleme(OY.g) : `${turAdi()} ${Math.min(OY.g.qi + 1, OY.g.sorular.length)} / ${OY.g.sorular.length}`;
 function skorHTML() {
   const G = OY.g, cv = canVar();
@@ -3444,6 +3467,7 @@ function turGiris() {
   if (SABLON.soruSec && !G.secildi) { G.durum = "secim"; oyunCercevesi(); $("#sureKutu").classList.add("gizli"); return SABLON.soruSec(G, i => { G.secildi = true; G.qi = i; turGiris(); }); }
   G.secildi = false; G.durum = "giris";
   oyunCercevesi();
+  ustMenuKur();
   if (SABLON.sureYok && SABLON.sureYok(OY.data.ayar)) $("#sureKutu").classList.add("gizli");
   SABLON.turKur(soru());
   girisPerde();
