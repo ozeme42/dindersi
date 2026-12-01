@@ -7,11 +7,12 @@ import {
     FileCog, FileQuestion, ClipboardList, ClipboardCheck, Scale, BarChart3, 
     ImageIcon, Settings, Trophy, DollarSign,  
     Gamepad2, LayoutGrid, Library, ArrowRight, LogOut, MonitorPlay,
-    CheckCircle2, Layers, Sparkles, Zap,
-    LogIn, UserPlus, Download, Youtube, Quote,
-    MoreHorizontal, FileText, Globe, LayoutTemplate, Columns,
+    CheckCircle2, Layers, Sparkles, Search, X, ChevronDown,
+    LogIn, UserPlus, Download, Youtube,
+    MoreHorizontal, Globe, LayoutTemplate, Columns,
     Volume2, GraduationCap
 } from 'lucide-react';
+import { getCourseDisplayInfo, sortCoursesByPriority } from '@/lib/course-order';
 import { useAuth } from '@/context/auth-context';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
@@ -54,19 +55,6 @@ type PublicCourse = { id: string; title: string; units: PublicUnit[] };
 export type PublicClass = { name: string; courses: PublicCourse[] };
 
 // --- YARDIMCI FONKSİYONLAR ---
-const getCourseDisplayInfo = (name: string) => {
-    if (!name) return { full: "", short: "" };
-    const lowerName = name.toLocaleLowerCase('tr');
-    
-    if (lowerName.includes('dkab') || lowerName === 'din' || lowerName.includes('din kültürü')) {
-        return { full: "Din Kültürü ve Ahlak Bilgisi", short: "DKAB" };
-    }
-    if (lowerName.includes('siyer') || lowerName.includes('peygamber') || lowerName === 'siyer-i nebi') {
-        return { full: "Peygamberimizin Hayatı", short: "SİYER" };
-    }
-    return { full: name, short: name };
-};
-
 const formatGroupName = (name: string) => {
     if (!isNaN(parseInt(name))) {
         return `${name}. Sınıf`;
@@ -326,6 +314,9 @@ const ManagementButton = ({ href, title, icon, gradient, onClick }: any) => {
 const LoggedOutPage = ({ classGroups }: { classGroups: PublicClass[] }) => {
     const [activeTab, setActiveTab] = useState<string>(classGroups && classGroups.length > 0 ? classGroups[0].name : "");
     const [activeCourseId, setActiveCourseId] = useState<string>("");
+    const [selectedUnitId, setSelectedUnitId] = useState<string>("all");
+    const [searchQuery, setSearchQuery] = useState<string>("");
+    const [collapsedUnits, setCollapsedUnits] = useState<Record<string, boolean>>({});
     const [elifbaSectionId, setElifbaSectionId] = useState<'section1' | 'section2' | 'section3' | 'section4'>('section1');
     const [isPracticeDialogOpen, setIsPracticeDialogOpen] = useState<boolean>(false);
     const [selectedPracticeStageId, setSelectedPracticeStageId] = useState<string>('cuz1');
@@ -356,11 +347,14 @@ const LoggedOutPage = ({ classGroups }: { classGroups: PublicClass[] }) => {
 
     const sortedCourses = useMemo(() => {
         if (!activeClassData || !activeClassData.courses) return [];
-        return [...activeClassData.courses].sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr'));
+        return sortCoursesByPriority(activeClassData.courses);
     }, [activeClassData]);
 
     useEffect(() => {
         if (activeTab === 'elifba') return;
+        setSelectedUnitId('all');
+        setSearchQuery('');
+        setCollapsedUnits({});
         if (sortedCourses.length > 0) {
             setActiveCourseId(sortedCourses[0].id);
         } else {
@@ -371,8 +365,38 @@ const LoggedOutPage = ({ classGroups }: { classGroups: PublicClass[] }) => {
     const activeCourseData = useMemo(() => {
         if (activeTab === 'elifba') return null;
         if (!activeClassData) return null;
-        return activeClassData.courses.find(c => c.id === activeCourseId);
-    }, [activeClassData, activeCourseId, activeTab]);
+        return activeClassData.courses.find(c => c.id === activeCourseId) || sortedCourses[0] || null;
+    }, [activeClassData, activeCourseId, activeTab, sortedCourses]);
+
+    const allSortedUnits = useMemo(() => {
+        if (!activeCourseData?.units) return [];
+        return [...activeCourseData.units].sort((a: PublicUnit, b: PublicUnit) =>
+            (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
+        );
+    }, [activeCourseData]);
+
+    const normalizedQuery = searchQuery.trim().toLocaleLowerCase('tr');
+
+    const visibleUnits = useMemo(() => {
+        const base =
+            selectedUnitId === 'all' || normalizedQuery
+                ? allSortedUnits
+                : allSortedUnits.filter((u) => u.id === selectedUnitId);
+
+        if (!normalizedQuery) return base;
+
+        return base
+            .map((unit) => {
+                const unitMatch = (unit.title || '').toLocaleLowerCase('tr').includes(normalizedQuery);
+                const matchingTopics = (unit.topics || []).filter((t) =>
+                    (t.title || '').toLocaleLowerCase('tr').includes(normalizedQuery)
+                );
+                if (unitMatch) return unit;
+                if (matchingTopics.length > 0) return { ...unit, topics: matchingTopics };
+                return null;
+            })
+            .filter((u): u is PublicUnit => u !== null);
+    }, [allSortedUnits, selectedUnitId, normalizedQuery]);
 
     const elifbaStages = useMemo(() => {
         return DIYANET_ELIFBA_STAGES.filter(s => s.section === elifbaSectionId);
@@ -382,580 +406,611 @@ const LoggedOutPage = ({ classGroups }: { classGroups: PublicClass[] }) => {
         return DIYANET_SECTIONS.find(s => s.id === elifbaSectionId) || DIYANET_SECTIONS[0];
     }, [elifbaSectionId]);
 
-    const getResponsiveGridConfig = (unitCount: number) => {
-        const count = Math.max(1, unitCount);
-
-        // 1 Ünite: Ortalanmış, geniş kart
-        if (count === 1) {
-            return {
-                wrapper: "w-full max-w-md mx-auto flex justify-center px-2 sm:px-4",
-                grid: "grid-cols-1 w-full",
-                style: {
-                    gridTemplateColumns: "1fr",
-                },
-                unitCount: 1,
-            };
-        }
-
-        // 2 Ünite: 2 kolonlu tek satır
-        if (count === 2) {
-            return {
-                wrapper: "w-full max-w-4xl mx-auto px-2 sm:px-4",
-                grid: "grid w-full items-start gap-4 sm:gap-5",
-                style: {
-                    gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
-                },
-                unitCount: 2,
-            };
-        }
-
-        // 3 Ünite: 3 kolonlu tek satır
-        if (count === 3) {
-            return {
-                wrapper: "w-full max-w-6xl mx-auto px-2 sm:px-4",
-                grid: "grid w-full items-start gap-3 sm:gap-4 xl:gap-5",
-                style: {
-                    gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
-                },
-                unitCount: 3,
-            };
-        }
-
-        // 4 veya daha fazla ünite (5, 6 vb.): KESİNLİKLE VE DİNAMİK OLARAK TEK SATIR (alta kaymaz)
-        // Masaüstü ve akıllı tahtada tüm üniteler tek satıra tam sığar (alta kaymaz).
-        // Küçük/mobil ekranlarda ise kart yapısı bozulmadan tek satırda akıcı yatay kaydırma sağlanır.
-        const cardMin = count === 4 ? '230px' : '200px';
-        const totalMinWidth = count > 4 ? `${count * 200}px` : 'auto';
-
-        return {
-            wrapper: "w-full max-w-full mx-auto overflow-x-auto pb-4 pt-1 px-1 units-scrollbar",
-            grid: "grid w-full items-start gap-2.5 sm:gap-3 lg:gap-4 xl:gap-5 min-w-0",
-            style: {
-                gridTemplateColumns: `repeat(${count}, minmax(${cardMin}, 1fr))`,
-                minWidth: totalMinWidth,
-            },
-            unitCount: count,
-        };
+    const toggleUnitCollapse = (unitId: string) => {
+        setCollapsedUnits((prev) => ({ ...prev, [unitId]: !prev[unitId] }));
     };
 
-    const gridConfig = useMemo(() => {
-        if (activeTab === 'elifba') {
-            return getResponsiveGridConfig(elifbaStages.length);
-        }
-        const count = activeCourseData?.units?.length || 0;
-        return getResponsiveGridConfig(count);
-    }, [activeTab, elifbaStages.length, activeCourseData]);
+    const activeCourseFull = getCourseDisplayInfo(activeCourseData?.title || '').full;
+    const activeCourseShort = getCourseDisplayInfo(activeCourseData?.title || '').short || 'Ders';
 
     return (
-        <div className="flex flex-col min-h-screen bg-[#f8fafc] font-sans text-slate-900 relative selection:bg-emerald-100">
-             <MagnificentLightBackground />
+        <div className="flex flex-col min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] font-sans text-slate-900 relative selection:bg-emerald-100 overflow-x-clip">
+            {/* Ferah Pastel Arka Plan Işıkları */}
+            <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+                <div className="absolute -top-36 left-1/3 w-[520px] h-[360px] bg-emerald-200/35 rounded-full blur-[110px]" />
+                <div className="absolute top-1/3 -right-28 w-[380px] h-[380px] bg-sky-200/35 rounded-full blur-[110px]" />
+                <div className="absolute bottom-0 -left-24 w-[360px] h-[320px] bg-indigo-200/30 rounded-full blur-[100px]" />
+            </div>
 
-             <main className="flex-1 w-full max-w-[1920px] mx-auto p-3 sm:p-5 md:p-6 lg:p-8 space-y-5 relative z-10 pb-20">
-                
-                {/* --- HEADER --- */}
-                <div className="flex flex-col lg:flex-row items-center justify-between gap-6 pb-4 border-b border-slate-200/60 animate-in fade-in slide-in-from-top-4 duration-700 relative z-30">
-                    <div className="flex items-center gap-4">
-                         <div className="relative h-14 w-14 overflow-hidden rounded-2xl shadow-sm border border-slate-100 bg-white group">
-                             <Image 
-                                src="/logo.png" 
-                                alt="Din Dersi Atölyesi Logo" 
+            {/* ════════ YAPIŞKAN ÜST BAR ════════ */}
+            <header className="sticky top-0 z-40 w-full bg-white/85 backdrop-blur-2xl border-b border-slate-200/80 shadow-[0_2px_12px_-4px_rgba(15,23,42,0.06)]">
+                <div className="w-full max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2">
+                    <Link href="/" className="flex items-center gap-2.5 sm:gap-3 min-w-0 group">
+                        <div className="relative h-9 w-9 sm:h-11 sm:w-11 overflow-hidden rounded-xl sm:rounded-2xl shadow-sm border-2 border-slate-200/80 bg-white shrink-0">
+                            <Image
+                                src="/logo.png"
+                                alt="Din Dersi Atölyesi Logo"
                                 fill
                                 priority
-                                className="object-cover group-hover:scale-110 transition-transform duration-500"
-                             />
-                         </div>
-                         <div className="flex flex-col -gap-0.5">
-                             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tighter leading-none drop-shadow-sm select-none">
-                                 <span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-700">
-                                     Din Dersi Atölyesi
-                                 </span>
-                             </h1>
-                             <p className="text-[11px] font-semibold text-slate-600 uppercase tracking-widest mt-1 select-none">
-                                 Dijital Öğrenme Platformu
-                             </p>
-                         </div>
-                    </div>
-                    
-                    <div className="flex flex-col sm:flex-row items-center gap-4 lg:gap-6 relative z-20">
-                        <div className="flex flex-wrap justify-center gap-2">
-                            {[
-                                { icon: BookOpen, title: "Özetler", color: "text-amber-600", bg: "bg-amber-50" },
-                                { icon: Gamepad2, title: "Oyunlar", color: "text-indigo-600", bg: "bg-indigo-50" },
-                                { icon: Sparkles, title: "Etkinlikler", color: "text-emerald-600", bg: "bg-emerald-50" },
-                                { 
-                                    icon: GraduationCap, 
-                                    title: "Elifba & Kur'an", 
-                                    color: "text-teal-600", 
-                                    bg: "bg-teal-50",
-                                    onClick: () => {
-                                        setActiveTab('elifba');
-                                        setElifbaSectionId('section1');
-                                    }
-                                }
-                            ].map((item, i) => (
-                                item.onClick ? (
-                                    <button 
-                                        key={i} 
-                                        onClick={item.onClick}
-                                        className={cn(
-                                            "flex items-center gap-2 px-3 py-1.5 rounded-full border border-teal-200 shadow-sm transition-all select-none hover:shadow-md hover:scale-105 active:scale-95 cursor-pointer", 
-                                            item.bg, 
-                                            activeTab === 'elifba' && "ring-2 ring-teal-500 bg-teal-100 font-extrabold"
-                                        )}
-                                    >
-                                        <item.icon className={cn("h-4 w-4", item.color)} />
-                                        <span className="text-xs font-bold text-teal-800">{item.title}</span>
-                                    </button>
-                                ) : (
-                                    <div key={i} className={cn("flex items-center gap-2 px-3 py-1.5 rounded-full border border-white shadow-sm transition-all select-none", item.bg)}>
-                                        <item.icon className={cn("h-4 w-4", item.color)} />
-                                        <span className="text-xs font-bold text-slate-700">{item.title}</span>
-                                    </div>
-                                )
-                            ))}
+                                className="object-cover group-hover:scale-105 transition-transform duration-300"
+                            />
                         </div>
-
-                        <div className="hidden sm:block w-px h-6 bg-slate-200" />
-
-                        <div className="flex items-center gap-3">
-                            <Link href="/login" className="flex items-center gap-2 px-4 py-2 rounded-xl text-slate-600 font-semibold text-sm hover:text-emerald-700 hover:bg-emerald-50 transition-colors focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:outline-none">
-                                <LogIn className="w-4 h-4" />
-                                <span>Giriş</span>
-                            </Link>
-                            <Link href="/register" className="flex items-center gap-2 px-5 py-2 rounded-xl bg-emerald-600 text-white font-semibold text-sm shadow-md hover:bg-emerald-700 transition-colors focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:outline-none">
-                                <UserPlus className="w-4 h-4" />
-                                <span>Kayıt Ol</span>
-                            </Link>
+                        <div className="min-w-0">
+                            <h1 className="text-sm sm:text-xl font-headline font-black tracking-tight leading-tight truncate bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-700">
+                                Din Dersi Atölyesi
+                            </h1>
+                            <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest hidden sm:block leading-tight">
+                                Dijital Öğrenme Platformu
+                            </p>
                         </div>
+                    </Link>
+
+                    <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+                        <Link
+                            href="/login"
+                            className="inline-flex items-center gap-1.5 px-3 sm:px-4 h-9 sm:h-10 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 font-extrabold text-xs sm:text-sm transition-all active:translate-y-[1px]"
+                        >
+                            <LogIn className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-600 shrink-0" />
+                            <span>Giriş</span>
+                        </Link>
+                        <Link
+                            href="/register"
+                            className="inline-flex items-center gap-1.5 px-3 sm:px-4 h-9 sm:h-10 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:brightness-105 border-2 border-emerald-600 border-b-[3px] border-b-emerald-800 text-white font-extrabold text-xs sm:text-sm shadow-sm transition-all active:translate-y-[1px]"
+                        >
+                            <UserPlus className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+                            <span>Kayıt Ol</span>
+                        </Link>
                     </div>
                 </div>
+            </header>
+
+            <main className="flex-1 w-full max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-4 sm:pt-6 pb-16 space-y-4 sm:space-y-6 relative z-10">
+                {/* ════════ KOMPAKT PREMİUM VİTRİN (HERO) ════════ */}
+                <section className="relative rounded-3xl overflow-hidden border-2 border-emerald-300/40 border-b-[5px] border-b-indigo-950/50 bg-gradient-to-br from-emerald-600 via-teal-600 to-indigo-700 p-4 sm:p-6 shadow-[0_14px_34px_-12px_rgba(16,185,129,0.38)] text-white">
+                    <div className="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-white/10 blur-2xl pointer-events-none" />
+                    <div className="absolute -left-10 -bottom-14 w-56 h-56 rounded-full bg-sky-300/15 blur-2xl pointer-events-none" />
+                    <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 sm:gap-6">
+                        <div className="space-y-1.5 sm:space-y-2 max-w-2xl">
+                            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-emerald-50">
+                                <Sparkles className="w-3 h-3 text-amber-300" />
+                                <span>5–8. Sınıf &amp; Diyanet Elifba</span>
+                            </div>
+                            <h2 className="text-lg sm:text-2xl lg:text-3xl font-headline font-black tracking-tight leading-snug">
+                                Konu Özetleri, Eğitsel Oyunlar ve Adım Adım Kur&apos;an Tek Yerde
+                            </h2>
+                            <p className="text-emerald-50/90 text-xs sm:text-sm font-medium leading-relaxed">
+                                Aşağıdan sınıfını ve dersini seçerek hemen özetlere ulaşabilir veya etkileşimli oyunlara katılabilirsin.
+                            </p>
+                        </div>
+
+                        {/* Hızlı Aksiyon Kısayolları (Mobilde 2x2, Masaüstünde 4'lü) */}
+                        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4 gap-2 sm:gap-2.5 shrink-0">
+                            <Link
+                                href="/oyunlar"
+                                className="flex items-center gap-2 p-2.5 sm:px-3.5 sm:py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/25 transition-all active:scale-95"
+                            >
+                                <div className="w-8 h-8 rounded-xl bg-amber-400 text-amber-950 flex items-center justify-center shrink-0 shadow-xs">
+                                    <Gamepad2 className="w-4 h-4" />
+                                </div>
+                                <div className="min-w-0">
+                                    <span className="text-xs font-black text-white block truncate leading-tight">Oyunlar</span>
+                                    <span className="text-[10px] font-semibold text-emerald-100 block truncate">25+ Etkinlik</span>
+                                </div>
+                            </Link>
+
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    setActiveTab('elifba');
+                                    setElifbaSectionId('section1');
+                                }}
+                                className={cn(
+                                    "flex items-center gap-2 p-2.5 sm:px-3.5 sm:py-2.5 rounded-2xl text-left backdrop-blur-md border transition-all active:scale-95",
+                                    activeTab === 'elifba'
+                                        ? "bg-white text-emerald-800 border-white shadow-md"
+                                        : "bg-white/15 hover:bg-white/25 text-white border-white/25"
+                                )}
+                            >
+                                <div className={cn("w-8 h-8 rounded-xl flex items-center justify-center shrink-0 shadow-xs", activeTab === 'elifba' ? "bg-emerald-500 text-white" : "bg-sky-400 text-sky-950")}>
+                                    <GraduationCap className="w-4 h-4" />
+                                </div>
+                                <div className="min-w-0">
+                                    <span className="text-xs font-black block truncate leading-tight">Elifba</span>
+                                    <span className={cn("text-[10px] font-semibold block truncate", activeTab === 'elifba' ? "text-emerald-600" : "text-emerald-100")}>30 Adım</span>
+                                </div>
+                            </button>
+
+                            <Link
+                                href="/login"
+                                className="flex items-center gap-2 p-2.5 sm:px-3.5 sm:py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/25 transition-all active:scale-95"
+                            >
+                                <div className="w-8 h-8 rounded-xl bg-white text-indigo-700 flex items-center justify-center shrink-0 shadow-xs">
+                                    <LogIn className="w-4 h-4" />
+                                </div>
+                                <div className="min-w-0">
+                                    <span className="text-xs font-black text-white block truncate leading-tight">Öğrenci</span>
+                                    <span className="text-[10px] font-semibold text-emerald-100 block truncate">Panele Gir</span>
+                                </div>
+                            </Link>
+
+                            <Link
+                                href="/extra"
+                                className="flex items-center gap-2 p-2.5 sm:px-3.5 sm:py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/25 transition-all active:scale-95"
+                            >
+                                <div className="w-8 h-8 rounded-xl bg-violet-400 text-violet-950 flex items-center justify-center shrink-0 shadow-xs">
+                                    <BookOpen className="w-4 h-4" />
+                                </div>
+                                <div className="min-w-0">
+                                    <span className="text-xs font-black text-white block truncate leading-tight">Diğer</span>
+                                    <span className="text-[10px] font-semibold text-emerald-100 block truncate">Kaynaklar</span>
+                                </div>
+                            </Link>
+                        </div>
+                    </div>
+                </section>
 
                 {(!classGroups || classGroups.length === 0) ? (
-                    <div className="text-center py-20 bg-white/50 rounded-3xl border-2 border-dashed border-slate-200 mt-8">
-                        <div className="w-16 h-16 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                            <BookOpen className="h-8 w-8 text-slate-300" />
+                    <div className="text-center py-16 bg-white rounded-3xl border-2 border-dashed border-slate-300">
+                        <div className="w-14 h-14 bg-slate-100 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                            <BookOpen className="h-7 w-7 text-slate-400" />
                         </div>
-                        <p className="text-slate-600 font-semibold text-lg">Henüz içerik eklenmemiş.</p>
-                        <p className="text-slate-400 text-sm mt-1">Daha sonra tekrar kontrol edin.</p>
+                        <p className="text-slate-800 font-extrabold text-base">Henüz içerik eklenmemiş.</p>
+                        <p className="text-slate-500 text-xs sm:text-sm mt-1">Daha sonra tekrar kontrol edin.</p>
                     </div>
                 ) : (
                     <>
-                        {/* --- FİLTRELEME MENÜSÜ --- */}
-                        <div className="sticky top-4 z-50 flex justify-center animate-in fade-in slide-in-from-top-8 duration-500 px-2 sm:px-0 pt-2">
-                            <div className="md:hidden w-full flex flex-col gap-3 p-3 bg-white/95 backdrop-blur-md border border-slate-200 rounded-3xl shadow-lg">
-                                {/* Mobil Sınıf Selector */}
-                                <div className="flex items-center gap-2 p-1.5 relative border-2 border-indigo-500 shadow-sm shadow-indigo-100 bg-white rounded-2xl">
-                                    <div className="flex flex-col items-center justify-center pl-2 pr-3 border-r border-indigo-100">
-                                        <Layers className="w-4 h-4 text-indigo-500" />
-                                        <span className="text-[9px] font-bold text-indigo-600 uppercase mt-0.5">Sınıf</span>
-                                    </div>
-                                    <div className="flex items-center gap-2 overflow-x-auto no-scrollbar flex-1">
-                                        {classGroups.map((group) => {
-                                            const isActive = activeTab === group.name;
-                                            return (
-                                                <button key={group.name} onClick={() => setActiveTab(group.name)} className={cn("flex-shrink-0 px-4 py-2 rounded-xl font-bold text-xs transition-colors focus-visible:outline-none", isActive ? "bg-indigo-600 text-white shadow-md border-2 border-indigo-600" : "bg-slate-50 text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 border-2 border-transparent")}>
-                                                    {formatGroupName(group.name)}
-                                                </button>
-                                            );
-                                        })}
-                                        <button 
-                                            onClick={() => setActiveTab('elifba')} 
-                                            className={cn("flex-shrink-0 px-4 py-2 rounded-xl font-bold text-xs transition-colors focus-visible:outline-none flex items-center gap-1.5", 
-                                                activeTab === 'elifba' 
-                                                    ? "bg-emerald-600 text-white shadow-md border-2 border-emerald-600" 
-                                                    : "bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border-2 border-emerald-200"
+                        {/* ════════ BİRLEŞİK DOKUNSAL FİLTRE KARTI ════════ */}
+                        <section className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 p-3 sm:p-4 shadow-sm space-y-3">
+                            {/* 1. Satır: Sınıf + Elifba Seçimi */}
+                            <div className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar pb-0.5 sm:flex-wrap">
+                                {classGroups.map((group) => {
+                                    const isActive = activeTab === group.name;
+                                    return (
+                                        <button
+                                            key={group.name}
+                                            type="button"
+                                            onClick={() => setActiveTab(group.name)}
+                                            className={cn(
+                                                "flex-shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-xl sm:rounded-2xl font-extrabold text-xs sm:text-sm transition-all duration-150 border-2 border-b-[3px] sm:border-b-[4px] whitespace-nowrap active:translate-y-[1px]",
+                                                isActive
+                                                    ? "bg-gradient-to-r from-indigo-500 to-blue-600 border-indigo-600 border-b-blue-800 text-white shadow-sm"
+                                                    : "bg-slate-50 text-slate-600 hover:bg-slate-100 hover:text-slate-900 border-slate-200 border-b-slate-300"
                                             )}
                                         >
-                                            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                                            <span>Elifba & Kur'an</span>
+                                            <Layers className="w-3.5 h-3.5 shrink-0" />
+                                            <span>{formatGroupName(group.name)}</span>
                                         </button>
-                                    </div>
-                                    <div className="absolute right-0 top-0 bottom-0 w-8 bg-gradient-to-l from-white to-transparent pointer-events-none rounded-r-2xl" />
-                                </div>
-
-                                {/* Mobil Ders / Bölüm Selector */}
-                                <div className="flex items-center gap-2 p-1.5 relative border-2 border-emerald-500 shadow-sm shadow-emerald-100 bg-white rounded-2xl">
-                                    <div className="flex flex-col items-center justify-center pl-2 pr-3 border-r border-emerald-100">
-                                        <Library className="w-4 h-4 text-emerald-500" />
-                                        <span className="text-[9px] font-bold text-emerald-600 uppercase mt-0.5">{activeTab === 'elifba' ? 'Bölüm' : 'Ders'}</span>
-                                    </div>
-                                    <div className="flex items-center gap-2 overflow-x-auto no-scrollbar flex-1">
-                                        {activeTab === 'elifba' ? (
-                                            DIYANET_SECTIONS.map((sec) => {
-                                                const isSecActive = elifbaSectionId === sec.id;
-                                                return (
-                                                    <button 
-                                                        key={sec.id} 
-                                                        onClick={() => setElifbaSectionId(sec.id)} 
-                                                        className={cn("flex-shrink-0 px-4 py-2 rounded-xl font-bold text-xs transition-colors focus-visible:outline-none whitespace-nowrap", 
-                                                            isSecActive 
-                                                                ? "bg-emerald-50 text-emerald-700 shadow-sm border-2 border-emerald-500 font-extrabold" 
-                                                                : "bg-slate-50 text-slate-500 hover:bg-emerald-50 border-2 border-transparent"
-                                                        )}
-                                                    >
-                                                        {sec.number}. Bölüm ({sec.stepRange[0]}-{sec.stepRange[1]})
-                                                    </button>
-                                                );
-                                            })
-                                        ) : (
-                                            sortedCourses.map((course) => {
-                                                const isCourseActive = activeCourseId === course.id;
-                                                const { short } = getCourseDisplayInfo(course.title);
-                                                return (
-                                                    <button key={course.id} onClick={() => setActiveCourseId(course.id)} className={cn("flex-shrink-0 px-4 py-2 rounded-xl font-bold text-xs transition-colors focus-visible:outline-none", isCourseActive ? "bg-emerald-50 text-emerald-700 shadow-sm border-2 border-emerald-500" : "bg-slate-50 text-slate-500 hover:bg-emerald-50 border-2 border-transparent")}>
-                                                        {short}
-                                                    </button>
-                                                );
-                                            })
-                                        )}
-                                    </div>
-                                    <div className="absolute right-0 top-0 bottom-0 w-8 bg-gradient-to-l from-white to-transparent pointer-events-none rounded-r-2xl" />
-                                </div>
+                                    );
+                                })}
+                                <button
+                                    type="button"
+                                    onClick={() => setActiveTab('elifba')}
+                                    className={cn(
+                                        "flex-shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-xl sm:rounded-2xl font-extrabold text-xs sm:text-sm transition-all duration-150 border-2 border-b-[3px] sm:border-b-[4px] whitespace-nowrap active:translate-y-[1px]",
+                                        activeTab === 'elifba'
+                                            ? "bg-gradient-to-r from-emerald-500 to-teal-600 border-emerald-600 border-b-emerald-800 text-white shadow-sm"
+                                            : "bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border-emerald-200 border-b-emerald-300"
+                                    )}
+                                >
+                                    <Sparkles className="w-3.5 h-3.5 shrink-0 text-amber-300" />
+                                    <span>Elifba &amp; Kur&apos;an</span>
+                                </button>
                             </div>
 
-                            {/* Masaüstü Filtre Menüsü */}
-                            <div className="hidden md:flex flex-row items-center gap-4">
-                                <div className="flex items-center gap-2 p-1.5 pr-2 bg-white border-2 border-indigo-500 rounded-2xl shadow-md shadow-indigo-100/50 hover:shadow-lg hover:shadow-indigo-200/50 transition-shadow">
-                                    <div className="flex flex-col items-center justify-center px-4 border-r border-indigo-100">
-                                        <span className="text-[10px] font-bold text-indigo-600 uppercase">Sınıf</span>
-                                    </div>
-                                    <div className="flex items-center gap-1">
-                                        {classGroups.map((group) => {
-                                            const isActive = activeTab === group.name;
-                                            return (
-                                                <button key={group.name} onClick={() => setActiveTab(group.name)} className={cn("px-5 py-2.5 rounded-xl font-semibold text-sm transition-colors focus-visible:outline-none", isActive ? "bg-indigo-600 text-white shadow-md border-2 border-indigo-600" : "text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 border-2 border-transparent")}>
-                                                    {formatGroupName(group.name)}
-                                                </button>
-                                            );
-                                        })}
-                                        <button 
-                                            onClick={() => setActiveTab('elifba')} 
-                                            className={cn("flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm transition-colors focus-visible:outline-none", 
-                                                activeTab === 'elifba' 
-                                                    ? "bg-emerald-600 text-white shadow-md border-2 border-emerald-600" 
-                                                    : "text-emerald-700 hover:bg-emerald-50 border-2 border-transparent"
-                                            )}
-                                        >
-                                            <Sparkles className="w-4 h-4 text-amber-300 animate-pulse" />
-                                            <span>Elifba & Kur'an</span>
-                                        </button>
-                                    </div>
-                                </div>
+                            {/* 2. Satır: Ders (Din Kültürü -> Siyer -> Kur'an) veya Elifba Bölüm Sekmeleri */}
+                            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 pt-1 border-t border-slate-100">
+                                {activeTab === 'elifba' ? (
+                                    DIYANET_SECTIONS.map((sec) => {
+                                        const isSecActive = elifbaSectionId === sec.id;
+                                        return (
+                                            <button
+                                                key={sec.id}
+                                                type="button"
+                                                onClick={() => setElifbaSectionId(sec.id)}
+                                                className={cn(
+                                                    "inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-xl sm:rounded-2xl font-extrabold text-[11px] sm:text-sm transition-all border-2 whitespace-nowrap",
+                                                    isSecActive
+                                                        ? "bg-emerald-50 border-emerald-400 text-emerald-800 shadow-xs"
+                                                        : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
+                                                )}
+                                            >
+                                                <span>{sec.number}. Bölüm ({sec.stepRange[0]}-{sec.stepRange[1]})</span>
+                                            </button>
+                                        );
+                                    })
+                                ) : (
+                                    sortedCourses.map((course) => {
+                                        const isCourseActive = activeCourseData?.id === course.id;
+                                        const { short, full } = getCourseDisplayInfo(course.title);
+                                        return (
+                                            <button
+                                                key={course.id}
+                                                type="button"
+                                                onClick={() => {
+                                                    setActiveCourseId(course.id);
+                                                    setSelectedUnitId('all');
+                                                    setSearchQuery('');
+                                                    setCollapsedUnits({});
+                                                }}
+                                                title={full || course.title}
+                                                className={cn(
+                                                    "inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-xl sm:rounded-2xl font-extrabold text-[11px] sm:text-sm transition-all border-2 whitespace-nowrap",
+                                                    isCourseActive
+                                                        ? "bg-sky-50 border-sky-400 text-sky-800 shadow-xs"
+                                                        : "bg-white border-slate-200 text-slate-600 hover:bg-slate-50"
+                                                )}
+                                            >
+                                                <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                                                <span className="md:hidden">{short}</span>
+                                                <span className="hidden md:inline">{full}</span>
+                                            </button>
+                                        );
+                                    })
+                                )}
+                            </div>
 
-                                <div className="flex items-center gap-2 p-1.5 pr-2 bg-white border-2 border-emerald-500 rounded-2xl shadow-md shadow-emerald-100/50 hover:shadow-lg hover:shadow-emerald-200/50 transition-shadow">
-                                    <div className="flex flex-col items-center justify-center px-4 border-r border-emerald-100">
-                                        <span className="text-[10px] font-bold text-emerald-600 uppercase">{activeTab === 'elifba' ? 'Bölüm' : 'Ders'}</span>
-                                    </div>
-                                    <div className="flex items-center gap-1">
-                                        {activeTab === 'elifba' ? (
-                                            DIYANET_SECTIONS.map((sec) => {
-                                                const isSecActive = elifbaSectionId === sec.id;
-                                                return (
-                                                    <button 
-                                                        key={sec.id} 
-                                                        onClick={() => setElifbaSectionId(sec.id)} 
-                                                        className={cn("flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-colors focus-visible:outline-none", 
-                                                            isSecActive 
-                                                                ? "bg-emerald-50 text-emerald-700 border-2 border-emerald-500 shadow-sm font-bold" 
-                                                                : "text-slate-500 hover:bg-emerald-50 border-2 border-transparent"
-                                                        )}
-                                                    >
-                                                        {isSecActive && <CheckCircle2 className="w-4 h-4 text-emerald-600" />}
-                                                        <span>{sec.title}</span>
-                                                    </button>
-                                                );
-                                            })
-                                        ) : (
-                                            sortedCourses.map((course) => {
-                                                const isCourseActive = activeCourseId === course.id;
-                                                const { full } = getCourseDisplayInfo(course.title);
-                                                return (
-                                                    <button key={course.id} onClick={() => setActiveCourseId(course.id)} className={cn("flex-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-colors focus-visible:outline-none", isCourseActive ? "bg-emerald-50 text-emerald-700 border-2 border-emerald-500 shadow-sm" : "text-slate-500 hover:bg-emerald-50 border-2 border-transparent")}>
-                                                        {isCourseActive && <CheckCircle2 className="w-4 h-4" />}
-                                                        <span>{full}</span>
-                                                    </button>
-                                                )
-                                            })
+                            {/* 3. Satır: Konu Arama + Hızlı Ünite Atlama Hapları */}
+                            {activeTab !== 'elifba' && allSortedUnits.length > 0 && (
+                                <div className="space-y-2.5 pt-1 border-t border-slate-100">
+                                    <div className="relative flex items-center bg-slate-50 border-2 border-slate-200 focus-within:border-sky-400 focus-within:bg-white rounded-2xl px-3.5 py-2 transition-colors">
+                                        <Search className="h-4 w-4 text-slate-400 mr-2.5 shrink-0" />
+                                        <input
+                                            type="text"
+                                            value={searchQuery}
+                                            onChange={(e) => setSearchQuery(e.target.value)}
+                                            placeholder={`${activeCourseShort} içinde ünite veya konu ara...`}
+                                            className="bg-transparent border-none outline-none w-full text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400"
+                                        />
+                                        {searchQuery && (
+                                            <button
+                                                type="button"
+                                                onClick={() => setSearchQuery('')}
+                                                aria-label="Aramayı temizle"
+                                                className="ml-1.5 p-1 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-200 transition-colors"
+                                            >
+                                                <X className="h-3.5 w-3.5" />
+                                            </button>
                                         )}
                                     </div>
-                                </div>
-                            </div>
-                        </div>
 
-                        {/* --- İÇERİK GRID ALANI --- */}
+                                    {!normalizedQuery && allSortedUnits.length > 1 && (
+                                        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+                                            <button
+                                                type="button"
+                                                onClick={() => setSelectedUnitId('all')}
+                                                className={cn(
+                                                    "flex-shrink-0 px-3 py-1.5 rounded-xl font-extrabold text-[11px] sm:text-xs border-2 transition-all whitespace-nowrap",
+                                                    selectedUnitId === 'all'
+                                                        ? "bg-sky-50 border-sky-400 text-sky-700"
+                                                        : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
+                                                )}
+                                            >
+                                                Tümü ({allSortedUnits.length})
+                                            </button>
+                                            {allSortedUnits.map((unit, idx) => {
+                                                const isSelected = selectedUnitId === unit.id;
+                                                return (
+                                                    <button
+                                                        key={unit.id}
+                                                        type="button"
+                                                        onClick={() => {
+                                                            setSelectedUnitId(unit.id);
+                                                            setCollapsedUnits((prev) => ({ ...prev, [unit.id]: false }));
+                                                        }}
+                                                        className={cn(
+                                                            "flex-shrink-0 px-3 py-1.5 rounded-xl font-extrabold text-[11px] sm:text-xs border-2 transition-all whitespace-nowrap",
+                                                            isSelected
+                                                                ? "bg-indigo-50 border-indigo-400 text-indigo-700"
+                                                                : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100"
+                                                        )}
+                                                    >
+                                                        {idx + 1}. Ünite
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
+                                    )}
+                                </div>
+                            )}
+                        </section>
+
+                        {/* ════════ İÇERİK ALANI ════════ */}
                         {activeTab === 'elifba' ? (
-                            <div className="w-full flex flex-col items-center">
-                                {/* Bölüm Tanıtım / Bilgi Banner'ı */}
-                                <div className="w-full max-w-7xl mx-auto mb-6 p-5 sm:p-7 rounded-[2rem] bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-700 text-white shadow-lg border border-emerald-400/20 relative overflow-hidden">
-                                    <div className="absolute -right-10 -bottom-10 w-64 h-64 bg-white/10 rounded-full blur-2xl pointer-events-none" />
-                                    <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
-                                        <div className="flex items-start sm:items-center gap-4">
-                                            <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center text-white border border-white/30 shrink-0 shadow-inner">
-                                                <GraduationCap className="w-7 h-7 text-amber-300" />
+                            <div className="space-y-4 sm:space-y-5">
+                                {/* Bölüm Tanıtım Kartı */}
+                                <div className="p-4 sm:p-6 rounded-3xl bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-700 text-white shadow-md border-2 border-emerald-400/25 border-b-[5px] border-b-indigo-950/50 relative overflow-hidden">
+                                    <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 relative z-10">
+                                        <div className="flex items-start sm:items-center gap-3.5">
+                                            <div className="w-11 h-11 sm:w-13 sm:h-13 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center border border-white/30 shrink-0">
+                                                <GraduationCap className="w-6 h-6 text-amber-300" />
                                             </div>
                                             <div>
-                                                <div className="flex items-center gap-2 mb-1">
-                                                    <span className="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-amber-400 text-amber-950">
-                                                        Evde Kur'an Öğreniyorum
+                                                <div className="flex flex-wrap items-center gap-2 mb-1">
+                                                    <span className="px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-400 text-amber-950">
+                                                        Evde Kur&apos;an Öğreniyorum
                                                     </span>
-                                                    <span className="text-emerald-100 text-xs font-semibold">
-                                                        Diyanet 30 Adım Müfredatı
+                                                    <span className="text-emerald-100 text-[11px] font-bold">
+                                                        Diyanet 30 Adım
                                                     </span>
                                                 </div>
-                                                <h2 className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight leading-tight">
+                                                <h3 className="text-lg sm:text-2xl font-headline font-black leading-tight">
                                                     {currentElifbaSection.title}
-                                                </h2>
-                                                <p className="text-emerald-50/90 text-xs sm:text-sm font-medium mt-1 max-w-2xl leading-relaxed">
-                                                    {currentElifbaSection.subtitle} — Her harfi ve kelimeyi sesli dinleyin, evde kendi hızınızda tekrar edin.
+                                                </h3>
+                                                <p className="text-emerald-50/90 text-xs sm:text-sm font-medium mt-0.5">
+                                                    {currentElifbaSection.subtitle}
                                                 </p>
                                             </div>
                                         </div>
 
-                                        <div className="flex flex-wrap items-center gap-2.5 shrink-0 w-full md:w-auto justify-end">
-                                            <Link 
-                                                href="/elifba/macera" 
-                                                className="w-full sm:w-auto px-4 py-3 rounded-xl bg-gradient-to-r from-sky-400 via-sky-300 to-blue-400 hover:from-sky-300 hover:to-blue-300 text-slate-950 font-black text-xs sm:text-sm shadow-md transition-all flex items-center justify-center gap-2 hover:shadow-lg active:scale-95"
+                                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 w-full md:w-auto shrink-0">
+                                            <Link
+                                                href="/elifba/macera"
+                                                className="px-3.5 py-2.5 rounded-2xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-black text-xs sm:text-sm shadow-sm flex items-center justify-center gap-1.5 transition-all active:scale-95"
                                             >
-                                                <span>🗺️ Büyük Elifba Macerası</span>
+                                                <span>🗺️ Elifba Macerası</span>
                                             </Link>
-
-                                            <button 
+                                            <button
                                                 type="button"
                                                 onClick={() => {
                                                     setSelectedPracticeStageId(elifbaStages[0]?.id || 'cuz1');
                                                     setIsPracticeDialogOpen(true);
                                                 }}
-                                                className="w-full sm:w-auto px-4 py-3 rounded-xl bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 hover:from-amber-300 hover:to-yellow-300 text-slate-950 font-black text-xs sm:text-sm shadow-md transition-all flex items-center justify-center gap-2 hover:shadow-lg active:scale-95 cursor-pointer"
+                                                className="px-3.5 py-2.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm shadow-sm flex items-center justify-center gap-1.5 transition-all active:scale-95"
                                             >
-                                                <Gamepad2 className="w-4 h-4 text-slate-950" />
-                                                <span>🎮 Adım Çalışması</span>
+                                                <Gamepad2 className="w-4 h-4" />
+                                                <span>Adım Çalışması</span>
                                             </button>
-
-                                            <Link 
-                                                href="/elifba" 
-                                                className="w-full sm:w-auto px-4 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs sm:text-sm backdrop-blur-sm border border-white/20 transition-all flex items-center justify-center gap-2 active:scale-95"
+                                            <Link
+                                                href="/elifba"
+                                                className="px-3.5 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-bold text-xs sm:text-sm border border-white/25 flex items-center justify-center gap-1.5 transition-all"
                                             >
                                                 <Volume2 className="w-4 h-4 text-emerald-200" />
-                                                <span>Tüm Elifba Portalı</span>
+                                                <span>Elifba Portalı</span>
                                             </Link>
                                         </div>
                                     </div>
                                 </div>
 
-                                {/* Elifba Kartları Grid */}
-                                <div className={cn("transition-all duration-500", gridConfig.wrapper)}>
-                                    <div 
-                                        className={cn("animate-in zoom-in-95 duration-500 items-start", gridConfig.grid)}
-                                        style={gridConfig.style}
-                                    >
-                                        {elifbaStages.map((stage, index) => {
-                                            const theme = getUnitTheme(index);
-                                            const cleanTitle = stage.title.replace(/^Adım \d+:\s*/, '');
-                                            const isDualar = stage.id === 'dualar';
-                                            const isQuran = stage.id === 'cuz';
-
-                                            return (
-                                                <div 
-                                                    key={stage.id} 
-                                                    className="bg-white rounded-[2rem] border border-slate-200 shadow-md overflow-hidden flex flex-col hover:shadow-xl transition-all duration-300 hover:-translate-y-1 relative z-10 group"
-                                                >
-                                                    {/* Başlık */}
-                                                    <div className={cn("relative p-5 sm:p-6 bg-gradient-to-br", theme.headerFrom, theme.headerTo)}>
-                                                        <div className="flex items-center justify-between mb-2.5">
-                                                            <div className="px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-widest bg-white/20 text-white backdrop-blur-sm shadow-sm flex items-center gap-1.5">
-                                                                <span>ADIM {stage.stepNumber}</span>
-                                                            </div>
-                                                            <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-black/20 text-white/95 backdrop-blur-sm">
-                                                                {stage.itemCount > 0 ? `${stage.itemCount} Sesli Örnek` : 'Sure & Cüz'}
-                                                            </span>
-                                                        </div>
-                                                        <h3 className="text-lg sm:text-xl font-black text-white leading-snug drop-shadow-md">
-                                                            {cleanTitle}
-                                                        </h3>
-                                                    </div>
-
-                                                    {/* Açıklama */}
-                                                    <div className="px-5 pt-4 pb-2">
-                                                        <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed min-h-[2.5rem]">
-                                                            {stage.description}
-                                                        </p>
-                                                    </div>
-
-                                                    {/* 🎮 OYUNLA ÇALIŞ & PEKİŞTİR (EGZERSİZ + SORU ARENASI) */}
-                                                    {!isQuran && (
-                                                        <div className="px-4 pt-2 pb-1 relative z-10">
-                                                            <button
-                                                                type="button"
-                                                                onClick={() => {
-                                                                    setSelectedPracticeStageId(stage.id);
-                                                                    setIsPracticeDialogOpen(true);
-                                                                }}
-                                                                className="w-full py-2.5 px-4 rounded-xl font-black text-xs sm:text-sm bg-gradient-to-r from-amber-500 via-orange-500 to-rose-600 hover:from-amber-400 hover:to-rose-500 text-white shadow-md shadow-amber-900/20 flex items-center justify-between transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 cursor-pointer active:scale-95 group/btn"
-                                                            >
-                                                                <div className="flex items-center gap-2.5">
-                                                                    <div className="p-1.5 rounded-lg bg-white/20 text-white transition-transform group-hover/btn:scale-110">
-                                                                        <Gamepad2 className="w-4 h-4 text-amber-100" />
-                                                                    </div>
-                                                                    <div className="flex flex-col text-left">
-                                                                        <span className="font-extrabold text-white leading-tight">Oyunla Çalış &amp; Pekiştir</span>
-                                                                        <span className="text-[10px] text-amber-100/90 font-medium leading-tight">Önce sesli egzersiz, sonra test 🌟</span>
-                                                                    </div>
-                                                                </div>
-                                                                <Sparkles className="w-4 h-4 text-amber-200 transition-transform group-hover/btn:rotate-12" />
-                                                            </button>
-                                                        </div>
-                                                    )}
-
-                                                    {/* Sesli Çalış Butonu */}
-                                                    <div className="px-4 pt-2 pb-1 relative z-10">
-                                                        <Link 
-                                                            href={
-                                                                isDualar 
-                                                                    ? "/elifba?tab=dua&mode=single" 
-                                                                    : isQuran 
-                                                                        ? "/elifba?tab=classic" 
-                                                                        : `/elifba?unit=${stage.id}&mode=single`
-                                                            } 
-                                                            className={cn(
-                                                                "group/ozet flex items-center justify-between w-full py-3 px-4 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2",
-                                                                theme.ozetBg, theme.ozetBorder, theme.ozetText, theme.ozetHoverBg, theme.ozetHoverBorder
-                                                            )}
-                                                        >
-                                                            <div className="flex items-center gap-2.5">
-                                                                <div className={cn("p-1.5 rounded-lg transition-transform group-hover/ozet:scale-110", theme.ozetIconBg, theme.ozetIconText)}>
-                                                                    <Volume2 className="w-4 h-4" />
-                                                                </div>
-                                                                <div className="flex flex-col text-left">
-                                                                    <span className="font-extrabold">Sesli Çalış & Dinle</span>
-                                                                    <span className="text-[10px] opacity-75 font-medium">Tek tek sesli tekrar</span>
-                                                                </div>
-                                                            </div>
-                                                            <ArrowRight className="w-4 h-4 transition-transform group-hover/ozet:translate-x-1" />
-                                                        </Link>
-                                                    </div>
-
-                                                    {/* Liste / Pano Butonu */}
-                                                    <div className="p-4 pt-1 flex flex-col gap-2 relative z-10">
-                                                        <Link 
-                                                            href={
-                                                                isDualar 
-                                                                    ? "/elifba?tab=dua&mode=grid" 
-                                                                    : isQuran 
-                                                                        ? "/elifba?tab=classic" 
-                                                                        : `/elifba?unit=${stage.id}&mode=grid`
-                                                            } 
-                                                            className={cn(
-                                                                "group/card flex items-center justify-between p-3 rounded-xl bg-white transition-all duration-300 shadow-sm focus-visible:outline-none focus-visible:ring-2",
-                                                                theme.topicBorder, 
-                                                                "hover:shadow-md hover:-translate-y-0.5", theme.topicHoverBg, theme.topicHoverBorder
-                                                            )}
-                                                        >
-                                                            <div className="flex items-center gap-2.5">
-                                                                <LayoutGrid className={cn("w-4 h-4", theme.topicText)} />
-                                                                <span className={cn("text-xs sm:text-sm font-semibold", theme.topicText)}>
-                                                                    {isDualar ? "Tüm Namaz Duaları" : isQuran ? "Kur'an Okuma Portalı" : "Tüm Harf & Kelime Panosu"}
-                                                                </span>
-                                                            </div>
-                                                            <div className={cn("flex-shrink-0 p-1.5 rounded-lg bg-white border border-slate-200 text-slate-400 transition-colors duration-300 group-hover/card:text-white", theme.topicIconHoverAccent)}>
-                                                                <ArrowRight className="h-3.5 w-3.5" />
-                                                            </div>
-                                                        </Link>
-                                                    </div>
-                                                </div>
-                                            );
-                                        })}
-                                    </div>
-                                </div>
-                            </div>
-                        ) : (
-                            <div className={cn("mt-2 transition-all duration-500", gridConfig.wrapper)}>
-                                <div 
-                                    className={cn("animate-in zoom-in-95 duration-500 items-start", gridConfig.grid)}
-                                    style={gridConfig.style}
-                                >
-                                    {activeCourseData && (activeCourseData.units || []).sort((a: PublicUnit, b: PublicUnit) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })).map((unit, index) => {
+                                {/* Elifba Adım Kartları (Responsive Grid — Mobilde Tam Uyumlu) */}
+                                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 items-start">
+                                    {elifbaStages.map((stage, index) => {
                                         const theme = getUnitTheme(index);
-                                        const { full: courseFullName } = getCourseDisplayInfo(activeCourseData.title);
-                                        
+                                        const cleanTitle = stage.title.replace(/^Adım \d+:\s*/, '');
+                                        const isDualar = stage.id === 'dualar';
+                                        const isQuran = stage.id === 'cuz';
+
                                         return (
-                                            <div 
-                                                key={unit.id} 
-                                                className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 overflow-hidden flex flex-col relative z-10 min-w-0"
+                                            <div
+                                                key={stage.id}
+                                                className="bg-white rounded-3xl border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-sm overflow-hidden flex flex-col transition-all duration-200"
                                             >
-                                                <div className={cn("relative p-4 sm:p-5 bg-gradient-to-br", theme.headerFrom, theme.headerTo)}>
-                                                    <div className="flex items-center justify-between mb-2">
-                                                        <div className="px-2.5 py-0.5 rounded-lg text-[10px] font-black uppercase tracking-wider bg-white/20 text-white backdrop-blur-sm shadow-xs">
-                                                            {index + 1}. ÜNİTE
-                                                        </div>
+                                                <div className={cn("relative p-4 sm:p-5 bg-gradient-to-br text-white", theme.headerFrom, theme.headerTo)}>
+                                                    <div className="flex items-center justify-between mb-1.5">
+                                                        <span className="px-2.5 py-0.5 rounded-lg text-[10px] font-black uppercase tracking-wider bg-white/25 text-white border border-white/30">
+                                                            ADIM {stage.stepNumber}
+                                                        </span>
+                                                        <span className="text-[11px] font-bold text-white/90">
+                                                            {stage.itemCount > 0 ? `${stage.itemCount} Sesli Örnek` : 'Sure & Cüz'}
+                                                        </span>
                                                     </div>
-                                                    <h3 className="text-base sm:text-lg xl:text-xl font-bold text-white leading-snug drop-shadow-md min-h-[2.8rem] sm:min-h-[3.2rem] flex items-center line-clamp-2">
-                                                        {unit.title}
-                                                    </h3>
+                                                    <h4 className="text-base sm:text-lg font-headline font-black leading-snug">
+                                                        {cleanTitle}
+                                                    </h4>
                                                 </div>
 
-                                                {unit.hasUnitOzet && (
-                                                    <div className="px-3 pt-3 pb-1 relative z-10">
-                                                        <Link 
-                                                            href={`/ozetler/${activeCourseData.id}/${unit.id}`} 
-                                                            className={cn(
-                                                                "group/ozet flex items-center justify-center gap-2 w-full py-2.5 px-3 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 shadow-xs hover:shadow-md hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2",
-                                                                theme.ozetBg, theme.ozetBorder, theme.ozetText, theme.ozetHoverBg, theme.ozetHoverBorder
-                                                            )}
-                                                        >
-                                                            <div className={cn("p-1 rounded-lg transition-transform group-hover/ozet:scale-110", theme.ozetIconBg, theme.ozetIconText)}>
-                                                                <BookOpen className="w-4 h-4" />
-                                                            </div>
-                                                            <span>Ünite Özeti</span>
-                                                        </Link>
-                                                    </div>
-                                                )}
+                                                <div className="p-3 sm:p-4 flex flex-col gap-2 bg-[#f9fbff]">
+                                                    <p className="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed px-0.5">
+                                                        {stage.description}
+                                                    </p>
 
-                                                <div className="p-3 sm:p-3.5 flex flex-col gap-2 relative z-10">
-                                                    {unit.topics.length > 0 ? (
-                                                        unit.topics.sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })).map((topic) => (
-                                                            <Link 
-                                                                key={topic.id} 
-                                                                href={`/konu/${activeCourseData.id}/${unit.id}/${topic.id}?courseName=${encodeURIComponent(courseFullName)}&unitName=${encodeURIComponent(unit.title)}&topicName=${encodeURIComponent(topic.title)}`} 
-                                                                className={cn(
-                                                                    "group/card flex items-center justify-between p-2.5 sm:p-3 rounded-xl bg-white transition-all duration-300 shadow-xs focus-visible:outline-none focus-visible:ring-2",
-                                                                    theme.topicBorder, 
-                                                                    "hover:shadow-md hover:-translate-y-0.5", theme.topicHoverBg, theme.topicHoverBorder
-                                                                )}
-                                                            >
-                                                                <div className="flex-1 pr-2 min-w-0">
-                                                                    <h4 className={cn("text-xs sm:text-[13px] font-semibold leading-snug transition-colors line-clamp-2", theme.topicText)}>
-                                                                        {topic.title}
-                                                                    </h4>
-                                                                </div>
-                                                                <div className={cn("flex-shrink-0 p-1.5 rounded-lg bg-white border border-slate-200 text-slate-400 transition-colors duration-300 group-hover/card:text-white", theme.topicIconHoverAccent)}>
-                                                                    <ArrowRight className="h-3.5 w-3.5" />
-                                                                </div>
-                                                            </Link>
-                                                        ))
-                                                    ) : (
-                                                        <div className="py-6 rounded-xl border-2 border-dashed border-slate-100 bg-slate-50/50 text-slate-400 text-xs font-medium text-center">
-                                                            Bu üniteye henüz konu eklenmemiş.
-                                                        </div>
+                                                    {!isQuran && (
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => {
+                                                                setSelectedPracticeStageId(stage.id);
+                                                                setIsPracticeDialogOpen(true);
+                                                            }}
+                                                            className="w-full py-2.5 px-3.5 rounded-2xl font-extrabold text-xs sm:text-sm bg-gradient-to-r from-amber-400 to-orange-500 hover:brightness-105 border-2 border-orange-500 border-b-[3px] border-b-orange-700 text-white shadow-xs flex items-center justify-between transition-all active:translate-y-[1px]"
+                                                        >
+                                                            <span className="flex items-center gap-2">
+                                                                <Gamepad2 className="w-4 h-4 shrink-0" />
+                                                                <span>Oyunla Çalış &amp; Pekiştir</span>
+                                                            </span>
+                                                            <Sparkles className="w-4 h-4 shrink-0" />
+                                                        </button>
                                                     )}
+
+                                                    <Link
+                                                        href={
+                                                            isDualar
+                                                                ? "/elifba?tab=dua&mode=single"
+                                                                : isQuran
+                                                                    ? "/elifba?tab=classic"
+                                                                    : `/elifba?unit=${stage.id}&mode=single`
+                                                        }
+                                                        className={cn(
+                                                            "group/ozet flex items-center justify-between w-full py-2.5 px-3.5 rounded-2xl font-bold text-xs sm:text-sm transition-all",
+                                                            theme.ozetBg, theme.ozetBorder, theme.ozetText, theme.ozetHoverBg
+                                                        )}
+                                                    >
+                                                        <span className="flex items-center gap-2">
+                                                            <Volume2 className="w-4 h-4 shrink-0" />
+                                                            <span>Sesli Çalış &amp; Dinle</span>
+                                                        </span>
+                                                        <ArrowRight className="w-4 h-4 shrink-0" />
+                                                    </Link>
+
+                                                    <Link
+                                                        href={
+                                                            isDualar
+                                                                ? "/elifba?tab=dua&mode=grid"
+                                                                : isQuran
+                                                                    ? "/elifba?tab=classic"
+                                                                    : `/elifba?unit=${stage.id}&mode=grid`
+                                                        }
+                                                        className="group/card flex items-center justify-between p-2.5 px-3.5 rounded-2xl bg-white border-2 border-slate-200/80 border-b-[3px] border-b-slate-300/70 hover:bg-slate-50 transition-all"
+                                                    >
+                                                        <span className="flex items-center gap-2 text-xs sm:text-sm font-bold text-slate-700">
+                                                            <LayoutGrid className="w-4 h-4 text-slate-500 shrink-0" />
+                                                            <span>{isDualar ? "Tüm Namaz Duaları" : isQuran ? "Kur'an Okuma Portalı" : "Harf & Kelime Panosu"}</span>
+                                                        </span>
+                                                        <ArrowRight className="w-4 h-4 text-slate-400 group-hover/card:text-slate-700 shrink-0" />
+                                                    </Link>
                                                 </div>
                                             </div>
                                         );
                                     })}
                                 </div>
                             </div>
+                        ) : visibleUnits.length === 0 ? (
+                            <div className="py-12 px-4 text-center rounded-3xl border-2 border-dashed border-slate-300 bg-white space-y-2">
+                                <Search className="h-10 w-10 text-sky-400 mx-auto" />
+                                <p className="text-slate-800 font-extrabold text-sm sm:text-base">
+                                    Aramanızla eşleşen ünite veya konu bulunamadı.
+                                </p>
+                                {searchQuery && (
+                                    <button
+                                        type="button"
+                                        onClick={() => setSearchQuery('')}
+                                        className="px-4 py-1.5 rounded-xl bg-sky-50 text-sky-700 border border-sky-200 text-xs font-extrabold hover:bg-sky-100 transition-colors"
+                                    >
+                                        Aramayı Temizle
+                                    </button>
+                                )}
+                            </div>
+                        ) : (
+                            <div
+                                className={cn(
+                                    "grid gap-4 sm:gap-5 items-start",
+                                    visibleUnits.length === 1
+                                        ? "grid-cols-1 max-w-2xl mx-auto"
+                                        : visibleUnits.length === 2
+                                            ? "grid-cols-1 md:grid-cols-2 max-w-5xl mx-auto"
+                                            : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+                                )}
+                            >
+                                {visibleUnits.map((unit) => {
+                                    const originalIdx = allSortedUnits.findIndex((u) => u.id === unit.id);
+                                    const displayIdx = originalIdx >= 0 ? originalIdx : 0;
+                                    const theme = getUnitTheme(displayIdx);
+                                    const sortedTopics = [...(unit.topics || [])].sort((a, b) =>
+                                        (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
+                                    );
+                                    const isCollapsed = !normalizedQuery && selectedUnitId === 'all' && !!collapsedUnits[unit.id];
+
+                                    return (
+                                        <div
+                                            key={unit.id}
+                                            className="bg-white rounded-3xl border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-sm overflow-hidden flex flex-col transition-all duration-200"
+                                        >
+                                            <button
+                                                type="button"
+                                                onClick={() => {
+                                                    if (selectedUnitId === 'all' && !normalizedQuery) {
+                                                        toggleUnitCollapse(unit.id);
+                                                    }
+                                                }}
+                                                className={cn(
+                                                    "relative p-4 sm:p-5 bg-gradient-to-br text-white text-left w-full",
+                                                    theme.headerFrom,
+                                                    theme.headerTo
+                                                )}
+                                            >
+                                                <div className="flex items-center justify-between mb-1.5 gap-2">
+                                                    <span className="px-2.5 py-0.5 rounded-lg text-[10px] font-black uppercase tracking-wider bg-white/25 text-white border border-white/30">
+                                                        {displayIdx + 1}. ÜNİTE
+                                                    </span>
+                                                    <div className="flex items-center gap-1.5">
+                                                        <span className="text-[11px] font-bold text-white/90">
+                                                            {sortedTopics.length} Konu
+                                                        </span>
+                                                        {selectedUnitId === 'all' && !normalizedQuery && (
+                                                            <ChevronDown
+                                                                className={cn(
+                                                                    "w-4 h-4 text-white/90 transition-transform duration-200",
+                                                                    isCollapsed && "-rotate-90"
+                                                                )}
+                                                            />
+                                                        )}
+                                                    </div>
+                                                </div>
+                                                <h3 className="text-base sm:text-lg font-headline font-black text-white leading-snug">
+                                                    {unit.title}
+                                                </h3>
+                                            </button>
+
+                                            {!isCollapsed && (
+                                                <div className="p-2.5 sm:p-3.5 flex flex-col gap-2 bg-[#f9fbff]">
+                                                    {unit.hasUnitOzet && !normalizedQuery && activeCourseData && (
+                                                        <Link
+                                                            href={`/ozetler/${activeCourseData.id}/${unit.id}`}
+                                                            className={cn(
+                                                                "group/ozet flex items-center justify-between p-3 rounded-2xl border-2 transition-all active:translate-y-[1px] min-h-[52px]",
+                                                                theme.ozetBg, theme.ozetBorder, theme.ozetText, theme.ozetHoverBg
+                                                            )}
+                                                        >
+                                                            <div className="flex items-center gap-2.5 min-w-0">
+                                                                <div className={cn("w-9 h-9 rounded-xl flex items-center justify-center shrink-0 shadow-xs", theme.ozetIconBg, theme.ozetIconText)}>
+                                                                    <BookOpen className="w-4 h-4" />
+                                                                </div>
+                                                                <span className="text-xs sm:text-sm font-black truncate">Ünite Özeti</span>
+                                                            </div>
+                                                            <ArrowRight className="w-4 h-4 shrink-0" />
+                                                        </Link>
+                                                    )}
+
+                                                    {sortedTopics.length > 0 && activeCourseData ? (
+                                                        sortedTopics.map((topic) => (
+                                                            <Link
+                                                                key={topic.id}
+                                                                href={`/konu/${activeCourseData.id}/${unit.id}/${topic.id}?courseName=${encodeURIComponent(activeCourseFull)}&unitName=${encodeURIComponent(unit.title)}&topicName=${encodeURIComponent(topic.title)}`}
+                                                                className="group/card flex items-center justify-between p-3 rounded-2xl bg-white border-2 border-slate-200/80 border-b-[3px] border-b-slate-300/70 hover:bg-slate-50 transition-all active:translate-y-[1px] min-h-[52px]"
+                                                            >
+                                                                <div className="flex-1 pr-2 min-w-0">
+                                                                    <h4 className="text-xs sm:text-sm font-bold leading-snug text-slate-800 group-hover/card:text-slate-950 break-words">
+                                                                        {topic.title}
+                                                                    </h4>
+                                                                    <div className="flex items-center gap-1.5 mt-0.5">
+                                                                        {topic.hasOzetContent && (
+                                                                            <span className="text-[10px] font-extrabold text-sky-600 bg-sky-50 border border-sky-200/80 px-1.5 rounded-md">
+                                                                                Özet
+                                                                            </span>
+                                                                        )}
+                                                                        {topic.hasYazilacaklarContent && (
+                                                                            <span className="text-[10px] font-bold text-slate-500">
+                                                                                Not &amp; Etkinlik
+                                                                            </span>
+                                                                        )}
+                                                                    </div>
+                                                                </div>
+                                                                <div className={cn("flex-shrink-0 w-8 h-8 rounded-xl bg-slate-50 border border-slate-200 text-slate-400 flex items-center justify-center transition-colors group-hover/card:text-white", theme.topicIconHoverAccent)}>
+                                                                    <ArrowRight className="h-4 w-4" />
+                                                                </div>
+                                                            </Link>
+                                                        ))
+                                                    ) : (
+                                                        <div className="py-5 rounded-2xl border-2 border-dashed border-slate-200 bg-white text-slate-400 text-xs font-semibold text-center">
+                                                            Bu üniteye henüz konu eklenmemiş.
+                                                        </div>
+                                                    )}
+                                                </div>
+                                            )}
+                                        </div>
+                                    );
+                                })}
+                            </div>
                         )}
                     </>
                 )}
 
-                {/* --- GÜNÜN İLHAMI --- */}
-                <div className="mt-12 pt-8 border-t border-slate-200/60 max-w-[110rem] mx-auto w-full relative z-10 px-2 sm:px-0">
+                {/* ════════ GÜNÜN İLHAMI ════════ */}
+                <div className="pt-4 sm:pt-6 border-t border-slate-200/70 w-full relative z-10">
                     <DailyInspiration />
                 </div>
-
-             </main>
+            </main>
 
             {/* ══ ELİFBA İNTERAKTİF ADIM ÇALIŞMA & OYUN MODALI ══ */}
-            <ElifbaStepPracticeDialog 
+            <ElifbaStepPracticeDialog
                 open={isPracticeDialogOpen}
                 onOpenChange={setIsPracticeDialogOpen}
                 initialStageId={selectedPracticeStageId}
@@ -971,7 +1026,13 @@ export function PageContent({ classGroups }: { classGroups: PublicClass[] }) {
     const { user, loading } = useAuth();
     const router = useRouter();
 
-    if (loading) return <div className="flex h-screen items-center justify-center bg-slate-50"><Loader2 className="h-10 w-10 animate-spin text-emerald-500" /></div>;
+    if (loading) {
+        return (
+            <div className="flex min-h-[100dvh] items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]">
+                <Loader2 className="h-10 w-10 animate-spin text-emerald-600" />
+            </div>
+        );
+    }
     
     if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') return <LoggedOutPage classGroups={classGroups || []} />;
     

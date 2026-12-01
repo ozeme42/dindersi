@@ -39,8 +39,11 @@ export default function Home() {
 
   if (loading || (dataLoading && !user)) {
     return (
-      <div className="flex h-screen items-center justify-center bg-slate-950">
-        <Loader2 className="h-12 w-12 animate-spin text-white" />
+      <div className="flex min-h-[100dvh] items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]">
+        <div className="flex flex-col items-center gap-3">
+          <Loader2 className="h-10 w-10 animate-spin text-emerald-600" />
+          <p className="text-xs font-extrabold uppercase tracking-widest text-slate-500">Yükleniyor</p>
+        </div>
       </div>
     );
   }
