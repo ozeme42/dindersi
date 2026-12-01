@@ -1,6 +1,5 @@
 
 import type { ShopItem } from './types';
-import Link from 'next/link';
 
 // 1. LUCIDE İKONLARI
 import { 
@@ -129,9 +128,9 @@ const MysticBookBadge = () => (
 
 // This is the specific one requested to link to profile
 const DigitalFingerprintBadge = () => (
-    <Link href="/student/page" className="relative w-full h-full flex items-center justify-center transition-transform hover:scale-110">
+    <div className="relative w-full h-full flex items-center justify-center transition-transform hover:scale-110">
         <Fingerprint className="w-full h-full text-blue-400 drop-shadow-[0_0_10px_rgba(96,165,250,0.7)]" />
-    </Link>
+    </div>
 );
 
 const CyberSkullBadge = () => (

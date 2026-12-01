@@ -58,9 +58,16 @@ function ItemCard({ item, user, onPurchase, onEquip }: {
       <div className="relative h-36 bg-gradient-to-br from-sky-50 via-indigo-50/70 to-amber-50/40 flex items-center justify-center border-b border-slate-100 shrink-0 overflow-hidden">
          <div className="relative z-10 transition-transform duration-300 group-hover:scale-110">
             {item.type === 'avatarFrame' ? (
-                <div className="w-20 h-20 rounded-full bg-white border-4 border-white relative overflow-hidden shadow-md">
-                     <div className="absolute inset-0" style={{ background: item.assetUrl }} />
-                     <div className="w-full h-full bg-white/35" />
+                <div className="w-20 h-20 rounded-full bg-slate-900 p-[5px] relative overflow-hidden shadow-md">
+                     <div
+                         className="absolute inset-0 rounded-full"
+                         style={{ background: item.assetUrl, backgroundSize: 'cover', backgroundPosition: 'center' }}
+                     />
+                     <div className="relative z-10 w-full h-full rounded-full bg-white p-[2px] flex items-center justify-center">
+                         <div className="w-full h-full rounded-full bg-gradient-to-br from-sky-100 to-indigo-100 flex items-center justify-center text-indigo-700 font-black text-xl">
+                             {(user.displayName?.charAt(0) || '?').toUpperCase()}
+                         </div>
+                     </div>
                 </div>
             ) : (
                 BadgeIcon ? (

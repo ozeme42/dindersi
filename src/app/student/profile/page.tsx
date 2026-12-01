@@ -357,14 +357,23 @@ function ProfilePage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
                   {/* Sol Kolon: Ana Profil Kartı */}
                   <Card className="lg:col-span-7 overflow-visible bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-sm rounded-3xl relative mt-14 sm:mt-16 group hover:border-sky-300 transition-all duration-300">
-                     <div className="absolute -top-14 sm:-top-16 left-1/2 -translate-x-1/2 w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-sky-400 via-indigo-500 to-emerald-400 shadow-lg z-20 group-hover:scale-105 transition-transform duration-300">
-                          <div className="w-full h-full rounded-full bg-white p-1">
-                             <UserAvatar user={user} className="w-full h-full text-3xl sm:text-4xl rounded-full" />
-                          </div>
-                          <div className="absolute bottom-0 right-0 bg-white rounded-full p-1.5 sm:p-2 border-2 border-emerald-200 shadow-md">
-                             <ShieldCheck className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-500" />
-                          </div>
-                     </div>
+                     {user?.equippedFrameUrl ? (
+                         <div className="absolute -top-14 sm:-top-16 left-1/2 -translate-x-1/2 w-28 h-28 sm:w-32 sm:h-32 rounded-full shadow-lg z-20 group-hover:scale-105 transition-transform duration-300">
+                              <UserAvatar user={user} frameSize="lg" className="w-full h-full text-3xl sm:text-4xl" />
+                              <div className="absolute bottom-0 right-0 z-30 bg-white rounded-full p-1.5 sm:p-2 border-2 border-emerald-200 shadow-md">
+                                 <ShieldCheck className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-500" />
+                              </div>
+                         </div>
+                     ) : (
+                         <div className="absolute -top-14 sm:-top-16 left-1/2 -translate-x-1/2 w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-sky-400 via-indigo-500 to-emerald-400 shadow-lg z-20 group-hover:scale-105 transition-transform duration-300">
+                              <div className="w-full h-full rounded-full bg-white p-1">
+                                 <UserAvatar user={user} className="w-full h-full text-3xl sm:text-4xl rounded-full" />
+                              </div>
+                              <div className="absolute bottom-0 right-0 bg-white rounded-full p-1.5 sm:p-2 border-2 border-emerald-200 shadow-md">
+                                 <ShieldCheck className="h-4 w-4 sm:h-5 sm:w-5 text-emerald-500" />
+                              </div>
+                         </div>
+                     )}
 
                      <CardContent className="pt-20 pb-6 sm:pb-8 px-4 sm:px-6 flex flex-col items-center text-center">
                          <div className="w-full">

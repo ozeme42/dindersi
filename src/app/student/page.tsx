@@ -46,6 +46,7 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { UserAvatar } from '@/components/user-avatar';
 import { Skeleton } from '@/components/ui/skeleton';
+import { SHOP_ITEMS } from '@/lib/shop-config';
 
 // ===================== GÜNLÜK LİDERLİK =====================
 function HardestWorkersToday() {
@@ -183,6 +184,13 @@ function HardestWorkersToday() {
                 ) : dailyTop.length > 0 ? (
                     dailyTop.map((student, i) => {
                         const style = medalStyles[i] || medalStyles[2];
+                        const studentBadge = student.equippedBadgeId
+                            ? SHOP_ITEMS.find(
+                                  (b) =>
+                                      b.type === 'avatarBadge' &&
+                                      b.id === student.equippedBadgeId
+                              )
+                            : null;
                         return (
                             <div
                                 key={student.uid || i}
@@ -202,17 +210,29 @@ function HardestWorkersToday() {
                                     </span>
                                     <UserAvatar
                                         user={student}
+                                        frameSize="sm"
                                         className={cn(
-                                            'w-9 h-9 border-2 shrink-0',
+                                            'w-10 h-10 border-2 shrink-0',
                                             i === 0 ? 'border-amber-400' : 'border-slate-200'
                                         )}
                                     />
                                     <div className="min-w-0">
-                                        <p className="font-bold text-slate-900 text-sm truncate">
-                                            {student.displayName}
-                                        </p>
-                                        <p className="text-slate-400 text-[11px] font-semibold">
+                                        <div className="flex items-center gap-1.5 min-w-0">
+                                            <p className="font-bold text-slate-900 text-sm truncate">
+                                                {student.displayName}
+                                            </p>
+                                            {studentBadge?.component && (
+                                                <span
+                                                    title={studentBadge.name}
+                                                    className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-slate-900 p-0.5 shrink-0 shadow-xs"
+                                                >
+                                                    <studentBadge.component />
+                                                </span>
+                                            )}
+                                        </div>
+                                        <p className="text-slate-400 text-[11px] font-semibold truncate">
                                             {student.class || 'Bugün aktif'}
+                                            {studentBadge ? ` · ${studentBadge.name}` : ''}
                                         </p>
                                     </div>
                                 </div>
@@ -498,6 +518,17 @@ function PageContent() {
     const elifbaCompleted = isDiyanetElifba ? elifbaData?.completedCount || 0 : 0;
     const elifbaStars = isDiyanetElifba ? elifbaData?.totalStars || 0 : 0;
 
+    const equippedBadge = user?.equippedBadgeId
+        ? SHOP_ITEMS.find(
+              (item) => item.type === 'avatarBadge' && item.id === user.equippedBadgeId
+          )
+        : null;
+    const equippedFrame = user?.equippedFrameUrl
+        ? SHOP_ITEMS.find(
+              (item) => item.type === 'avatarFrame' && item.assetUrl === user.equippedFrameUrl
+          )
+        : null;
+
     return (
         <div className="min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 font-sans overflow-x-hidden">
             {/* Ferah Pastel Arka Plan Işıkları */}
@@ -516,15 +547,23 @@ function PageContent() {
                         className="flex items-center gap-2.5 sm:gap-3 min-w-0 group"
                     >
                         <div className="relative shrink-0">
-                            <div className="p-[2px] rounded-full bg-gradient-to-br from-sky-400 via-indigo-500 to-emerald-400 shadow-sm group-hover:scale-105 transition-transform">
-                                <div className="rounded-full bg-white p-[1.5px]">
-                                    <UserAvatar
-                                        user={user}
-                                        className="w-8 h-8 sm:w-9 sm:h-9"
-                                    />
+                            {user?.equippedFrameUrl ? (
+                                <UserAvatar
+                                    user={user}
+                                    frameSize="md"
+                                    className="w-10 h-10 sm:w-11 sm:h-11 group-hover:scale-105 transition-transform"
+                                />
+                            ) : (
+                                <div className="p-[2px] rounded-full bg-gradient-to-br from-sky-400 via-indigo-500 to-emerald-400 shadow-sm group-hover:scale-105 transition-transform">
+                                    <div className="rounded-full bg-white p-[1.5px]">
+                                        <UserAvatar
+                                            user={user}
+                                            className="w-8 h-8 sm:w-9 sm:h-9"
+                                        />
+                                    </div>
                                 </div>
-                            </div>
-                            <span className="absolute -bottom-1 -right-1 bg-indigo-600 text-white text-[9px] font-black px-1.5 py-0.5 rounded-full border-2 border-white leading-none tabular-nums shadow-sm">
+                            )}
+                            <span className="absolute -bottom-0.5 -right-0.5 z-20 bg-indigo-600 text-white text-[9px] font-black px-1.5 py-0.5 rounded-full border-2 border-white leading-none tabular-nums shadow-sm">
                                 {level}
                             </span>
                         </div>
@@ -769,6 +808,33 @@ function PageContent() {
                                 );
                             })}
                         </Link>
+
+                        {(equippedBadge || equippedFrame) && (
+                            <Link
+                                href="/student/shop"
+                                className="flex flex-wrap items-center gap-1.5 sm:gap-2 pt-0.5"
+                            >
+                                {equippedBadge && (
+                                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-slate-900 text-white text-[11px] font-bold shadow-xs hover:bg-slate-800 transition-colors">
+                                        {equippedBadge.component && (
+                                            <span className="w-4 h-4 flex items-center justify-center shrink-0">
+                                                <equippedBadge.component />
+                                            </span>
+                                        )}
+                                        <span className="truncate max-w-[160px]">{equippedBadge.name}</span>
+                                    </span>
+                                )}
+                                {equippedFrame && (
+                                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-indigo-50 hover:bg-indigo-100/80 border border-indigo-200 text-indigo-800 text-[11px] font-bold transition-colors">
+                                        <span
+                                            className="w-3.5 h-3.5 rounded-full shrink-0 border border-white shadow-xs"
+                                            style={{ background: equippedFrame.assetUrl }}
+                                        />
+                                        <span className="truncate max-w-[160px]">{equippedFrame.name}</span>
+                                    </span>
+                                )}
+                            </Link>
+                        )}
                     </div>
                 </section>
 
