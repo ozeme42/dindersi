@@ -580,9 +580,9 @@ function PageContent() {
                 {/* ── OYUNCU GELİŞİM BENTO KARTI ── */}
                 <section className="rounded-3xl border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 bg-white shadow-[0_14px_34px_-14px_rgba(37,99,235,0.14)] overflow-hidden">
                     <div className="p-3.5 sm:p-5 space-y-3.5">
-                        <div className="grid grid-cols-1 md:grid-cols-12 gap-3.5 sm:gap-5 items-center">
+                        <div className="grid grid-cols-1 md:grid-cols-12 gap-2.5 sm:gap-4 items-center">
                             {/* Sol: Seviye Halkası */}
-                            <div className="md:col-span-6 flex items-center gap-3.5 min-w-0">
+                            <div className="md:col-span-7 flex items-center gap-3.5 min-w-0">
                                 <div className="relative w-14 h-14 shrink-0 flex items-center justify-center">
                                     <svg
                                         className="w-14 h-14 -rotate-90"
@@ -648,51 +648,44 @@ function PageContent() {
                                 </div>
                             </div>
 
-                            {/* Sağ: Günlük Hedef */}
+                            {/* Sağ: Minimal Günlük Hedef */}
                             <div
                                 className={cn(
-                                    'md:col-span-6 rounded-2xl border-2 p-3 sm:p-3.5 flex items-center justify-between gap-3 transition-colors',
+                                    'md:col-span-5 rounded-xl border px-2.5 py-1.5 sm:px-3 sm:py-2 flex items-center justify-between gap-2.5 transition-colors',
                                     isGoalReached
-                                        ? 'bg-gradient-to-r from-emerald-50 to-teal-50 border-emerald-300'
-                                        : 'bg-gradient-to-r from-sky-50/90 to-indigo-50/70 border-sky-200/90'
+                                        ? 'bg-emerald-50/90 border-emerald-200'
+                                        : 'bg-sky-50/70 border-sky-200/80'
                                 )}
                             >
-                                <div className="flex items-center gap-3 min-w-0 flex-1">
-                                    <div
+                                <div className="flex items-center gap-2 min-w-0 flex-1">
+                                    <span
                                         className={cn(
-                                            'w-10 h-10 rounded-xl border-2 flex items-center justify-center shrink-0 bg-white shadow-sm',
+                                            'w-6 h-6 rounded-lg flex items-center justify-center shrink-0 bg-white border',
                                             isGoalReached
-                                                ? 'border-emerald-200 text-emerald-500'
-                                                : 'border-sky-200 text-sky-500'
+                                                ? 'border-emerald-200 text-emerald-600'
+                                                : 'border-sky-200 text-sky-600'
                                         )}
                                     >
                                         {isGoalReached ? (
-                                            <CheckCircle2 className="w-5 h-5" />
+                                            <CheckCircle2 className="w-3.5 h-3.5" />
                                         ) : (
-                                            <Target className="w-5 h-5" />
+                                            <Target className="w-3.5 h-3.5" />
                                         )}
-                                    </div>
-                                    <div className="min-w-0 flex-1 space-y-1.5">
-                                        <div className="flex items-center justify-between gap-2">
-                                            <span className="text-xs sm:text-sm font-extrabold text-slate-800 truncate">
+                                    </span>
+
+                                    <div className="min-w-0 flex-1 space-y-1">
+                                        <div className="flex items-center justify-between gap-2 text-[11px] leading-none">
+                                            <span className="font-bold text-slate-600 truncate">
                                                 Günlük Hedef
                                             </span>
-                                            <span className="text-xs font-extrabold tabular-nums shrink-0">
-                                                <span
-                                                    className={
-                                                        isGoalReached
-                                                            ? 'text-emerald-600'
-                                                            : 'text-sky-700'
-                                                    }
-                                                >
+                                            <span className="font-extrabold tabular-nums shrink-0">
+                                                <span className={isGoalReached ? 'text-emerald-600' : 'text-sky-700'}>
                                                     {stats.todayScore}
                                                 </span>
-                                                <span className="text-slate-400">
-                                                    /{dailyGoal} XP
-                                                </span>
+                                                <span className="text-slate-400">/{dailyGoal} XP</span>
                                             </span>
                                         </div>
-                                        <div className="h-2.5 w-full bg-white rounded-full overflow-hidden border border-sky-200/80 p-0.5">
+                                        <div className="h-1.5 w-full bg-white/90 rounded-full overflow-hidden border border-sky-200/60">
                                             <div
                                                 className={cn(
                                                     'h-full rounded-full transition-all duration-700',
@@ -701,7 +694,7 @@ function PageContent() {
                                                         : 'bg-gradient-to-r from-sky-400 to-indigo-500'
                                                 )}
                                                 style={{
-                                                    width: `${Math.max(progressToDailyGoal, stats.todayScore > 0 ? 6 : 0)}%`,
+                                                    width: `${Math.max(progressToDailyGoal, stats.todayScore > 0 ? 5 : 0)}%`,
                                                 }}
                                             />
                                         </div>
@@ -712,11 +705,11 @@ function PageContent() {
                                     <Button
                                         asChild
                                         size="sm"
-                                        className="h-9 px-3 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:brightness-105 text-white font-extrabold text-xs border-0 border-b-[3px] border-b-orange-700 shrink-0 shadow-sm"
+                                        className="h-7 px-2.5 rounded-lg bg-gradient-to-r from-amber-400 to-orange-500 hover:brightness-105 text-white font-extrabold text-[11px] border-0 border-b-2 border-b-orange-700 shrink-0 shadow-xs"
                                     >
                                         <Link href="/student/wheel">
-                                            <Gift className="w-3.5 h-3.5 mr-1.5" />
-                                            Çark!
+                                            <Gift className="w-3 h-3 mr-1" />
+                                            Çark
                                         </Link>
                                     </Button>
                                 )}
