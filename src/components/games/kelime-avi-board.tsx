@@ -805,13 +805,13 @@ export function KelimeAviBoard({
         )}
       </div>
 
-      {/* ═══ ANA OYUN SAHNESİ: KÂĞIT BULMACA + HEMEN YANINDA KELİMELER ═══ */}
+      {/* ═══ ANA OYUN SAHNESİ: BULMACA SOL/ORTA ALANDA + KELİMELER SAĞ KENARA YASLI ═══ */}
       <div
         ref={arenaRef}
-        className="flex-1 min-h-0 w-full flex flex-col lg:flex-row items-center justify-center gap-3 lg:gap-5 p-2 sm:p-3 lg:p-4 max-w-[1680px] mx-auto overflow-hidden"
+        className="flex-1 min-h-0 w-full flex flex-col lg:flex-row items-center lg:items-stretch justify-center gap-3 lg:gap-4 p-2 sm:p-3 overflow-hidden"
       >
-        {/* Sol: Kâğıt Tablo (Tam kendi ölçüsünde; arada gereksiz boşluk bırakmaz) */}
-        <div className="flex-none flex items-center justify-center relative">
+        {/* Sol/Orta: Kâğıt Tablo (Kalan alanın tamamında ortalanır) */}
+        <div className="flex-none lg:flex-1 min-w-0 min-h-0 flex items-center justify-center relative">
           <div
             className={cn(
               'relative rounded-2xl lg:rounded-3xl bg-gradient-to-b from-[#fffdf7] to-[#f4ead2] border-[3px] border-[#d9cbb0] shadow-[0_16px_38px_rgba(0,0,0,0.48),0_3px_0_#bfae87,inset_0_1px_0_#ffffff] p-2 sm:p-3 transition-all duration-150 flex items-center justify-center',
@@ -900,11 +900,11 @@ export function KelimeAviBoard({
           </div>
         </div>
 
-        {/* Sağ: Masaüstü Kelime Paneli (Kelime uzunluğuna göre genişler, harfler alta sarkmaz) */}
+        {/* Sağ: Sağ Kenara Yaslı Masaüstü Kelime Paneli (Kelime içeriğine göre sola doğru genişler) */}
         {!isPuzzleFocused && (
           <div
             ref={panelRef}
-            className="hidden lg:flex flex-shrink-0 flex-col w-max min-w-[300px] max-w-[46vw] h-full max-h-full min-h-0 rounded-2xl bg-[#0d211c]/88 backdrop-blur-md border border-white/15 shadow-2xl overflow-hidden transition-all"
+            className="hidden lg:flex flex-shrink-0 flex-col w-fit min-w-[270px] max-w-[48vw] h-full max-h-full min-h-0 rounded-2xl bg-[#0d211c]/88 backdrop-blur-md border border-white/15 shadow-2xl overflow-hidden transition-all"
           >
             <div className="px-3.5 py-2.5 bg-black/25 border-b border-white/10 flex items-center justify-between gap-4 shrink-0">
               <span className="flex items-center gap-2 font-black text-sm xl:text-base text-amber-300">
@@ -917,17 +917,12 @@ export function KelimeAviBoard({
             </div>
 
             <div className="flex-1 min-h-0 overflow-y-auto overflow-x-auto p-2.5 xl:p-3">
-              <div
-                className={cn(
-                  'grid gap-2 items-start',
-                  hasSecondColumn ? 'grid-cols-2' : 'grid-cols-1'
-                )}
-              >
-                <div className="flex flex-col gap-2 min-w-max">
+              <div className="flex gap-2 items-start w-max min-w-full">
+                <div className="flex flex-col gap-2 min-w-max flex-1">
                   {firstColumnWords.map(renderWordPill)}
                 </div>
                 {hasSecondColumn && (
-                  <div className="flex flex-col gap-2 min-w-max">
+                  <div className="flex flex-col gap-2 min-w-max flex-1">
                     {secondColumnWords.map(renderWordPill)}
                   </div>
                 )}
