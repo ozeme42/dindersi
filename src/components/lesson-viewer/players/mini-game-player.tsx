@@ -21,6 +21,8 @@ import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { getUnitOrTopicGameQuestionsAction } from '@/lib/quiz-actions';
+import { filterStudioWordList, shuffleArray } from '@/lib/studio-game-helpers';
+import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
 
 interface MiniGamePlayerProps {
   step: MiniGameStep;
@@ -144,6 +146,13 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
     color: 'from-emerald-600 to-teal-700',
     category: 'kavram'
   },
+  'bizim-kelime-avi': {
+    name: 'Kelime Avı (Özel)',
+    icon: '🔎',
+    desc: 'Yazı/ızgara büyütmeli, dokun-seç hızlı kelime avı!',
+    color: 'from-emerald-500 to-green-700',
+    category: 'kavram'
+  },
   'bulmaca': {
     name: 'Çapraz Bulmaca',
     icon: '🧩',
@@ -160,7 +169,7 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
   }
 };
 
-const KELIME_SABLONLARI = ['eslesen-ciftler', 'eslestir', 'adam-asmaca', 'anagram', 'kelime-avi', 'bulmaca'];
+const KELIME_SABLONLARI = ['eslesen-ciftler', 'eslestir', 'adam-asmaca', 'anagram', 'kelime-avi', 'bizim-kelime-avi', 'bulmaca'];
 
 export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({ 
   step, 
@@ -348,6 +357,17 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       sorular: formattedQuestions
     };
   }, [step, activeTemplate, gameMode, isStudent, user?.role, isMockQuestions, autoQuestions]);
+
+  const bizimKelimeAviWords = useMemo(() => {
+    if (activeTemplate !== 'bizim-kelime-avi') return [];
+    const rawList = (gameData.sorular || []).map((q: any) => String(q.cevap || q.q || ''));
+    const filtered = filterStudioWordList(rawList, {
+      removeSpaces: true,
+      minLength: 2,
+      maxLength: 14,
+    });
+    return shuffleArray(filtered);
+  }, [activeTemplate, gameData.sorular, gameKey]);
 
   // Iframe URL'si hash verisiyle
   const iframeSrc = useMemo(() => {
@@ -683,17 +703,37 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         </div>
       )}
 
-      {/* Oyun Alanı: Iframe */}
-      <div className="relative flex-1 w-full h-full bg-slate-950 overflow-hidden">
-        <iframe
-          key={`${activeTemplate}-${gameKey}`}
-          ref={iframeRef}
-          src={iframeSrc}
-          className="w-full h-full border-0 select-none"
-          allow="autoplay; fullscreen; clipboard-write; encrypted-media"
-          onLoad={sendDataToIframe}
-          title={step.title || 'Oyun Atölyesi'}
-        />
+      {/* Oyun Alanı: Bizim Kelime Avı veya Iframe */}
+      <div className="relative flex-1 w-full h-full min-h-0 flex flex-col bg-slate-950 overflow-hidden">
+        {activeTemplate === 'bizim-kelime-avi' ? (
+          bizimKelimeAviWords.length >= 2 ? (
+            <KelimeAviBoard
+              key={`bizim-ka-${gameKey}`}
+              words={bizimKelimeAviWords}
+              title={topicTitle || step.title || 'Kelime Avı'}
+              gameMode={gameMode}
+              onRequestNewRound={() => setGameKey((k) => k + 1)}
+            />
+          ) : (
+            <div className="flex flex-col items-center justify-center flex-1 gap-3 p-6 text-center bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)] text-white">
+              <span className="text-4xl">🔎</span>
+              <h3 className="text-lg font-black">Uygun Kavram Bulunamadı</h3>
+              <p className="text-sm text-emerald-200/80 max-w-md">
+                Kelime Avı (Özel) için en az 2 adet kısa kavram (2–14 harf) gereklidir. Diğer test oyunlarını seçebilirsiniz.
+              </p>
+            </div>
+          )
+        ) : (
+          <iframe
+            key={`${activeTemplate}-${gameKey}`}
+            ref={iframeRef}
+            src={iframeSrc}
+            className="w-full h-full border-0 select-none"
+            allow="autoplay; fullscreen; clipboard-write; encrypted-media"
+            onLoad={sendDataToIframe}
+            title={step.title || 'Oyun Atölyesi'}
+          />
+        )}
       </div>
       </div>
     </div>
