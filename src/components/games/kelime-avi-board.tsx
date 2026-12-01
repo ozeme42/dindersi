@@ -15,6 +15,10 @@ import {
   Clock,
   Sparkles,
   Users,
+  Maximize2,
+  Minimize2,
+  Expand,
+  Shrink,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { playSound } from '@/lib/audio-service';
@@ -154,9 +158,17 @@ export function KelimeAviBoard({
   const [soundOn, setSoundOn] = useState(true);
   const [isMobileListOpen, setIsMobileListOpen] = useState(false);
   const [wrongFlash, setWrongFlash] = useState(false);
+  const [isBoardFullscreen, setIsBoardFullscreen] = useState(false);
+  const [isPuzzleFocused, setIsPuzzleFocused] = useState(false);
 
-  const stageRef = useRef<HTMLDivElement>(null);
-  const [stageSize, setStageSize] = useState<{ width: number; height: number } | null>(null);
+  const boardRootRef = useRef<HTMLDivElement>(null);
+  const arenaRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const [layoutMetrics, setLayoutMetrics] = useState<{
+    arenaW: number;
+    arenaH: number;
+    panelW: number;
+  } | null>(null);
 
   const [fontSize, setFontSizeState] = useState<number>(() => {
     if (typeof window !== 'undefined') {
@@ -221,7 +233,6 @@ export function KelimeAviBoard({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wordsKey, roundNonce]);
 
-  // Reset game state whenever wordsKey or roundNonce changes
   useEffect(() => {
     setSelection([]);
     setFoundWords(new Set());
@@ -234,7 +245,6 @@ export function KelimeAviBoard({
     setIsMobileListOpen(false);
   }, [wordsKey, roundNonce]);
 
-  // Forward timer (no pressure)
   useEffect(() => {
     if (isFinished || wordsToFind.length === 0) return;
     const t = setInterval(() => {
@@ -243,24 +253,61 @@ export function KelimeAviBoard({
     return () => clearInterval(t);
   }, [isFinished, wordsToFind.length]);
 
-  // Stage size observer for crisp square grid
+  // Listen to native fullscreen changes on boardRootRef
   useEffect(() => {
-    const el = stageRef.current;
-    if (!el) return;
-    const updateSize = () => {
-      const w = el.clientWidth;
-      const h = el.clientHeight;
-      if (w > 0 && h > 0) {
-        setStageSize((prev) =>
-          prev && prev.width === w && prev.height === h ? prev : { width: w, height: h }
+    const onFsChange = () => {
+      if (!document.fullscreenElement) {
+        setIsBoardFullscreen(false);
+      } else if (document.fullscreenElement === boardRootRef.current) {
+        setIsBoardFullscreen(true);
+      }
+    };
+    document.addEventListener('fullscreenchange', onFsChange);
+    return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, []);
+
+  const toggleBoardFullscreen = async () => {
+    if (isBoardFullscreen) {
+      if (typeof document !== 'undefined' && document.fullscreenElement === boardRootRef.current) {
+        try {
+          await document.exitFullscreen();
+        } catch {}
+      }
+      setIsBoardFullscreen(false);
+      return;
+    }
+    try {
+      if (boardRootRef.current?.requestFullscreen) {
+        await boardRootRef.current.requestFullscreen();
+      }
+    } catch {}
+    setIsBoardFullscreen(true);
+  };
+
+  // Measure arena + word panel so puzzle square and word panel sit tightly together with zero wasted gap
+  useEffect(() => {
+    const arenaEl = arenaRef.current;
+    if (!arenaEl) return;
+
+    const updateMetrics = () => {
+      const arenaW = arenaEl.clientWidth;
+      const arenaH = arenaEl.clientHeight;
+      const panelW = !isPuzzleFocused && panelRef.current ? panelRef.current.offsetWidth : 0;
+      if (arenaW > 0 && arenaH > 0) {
+        setLayoutMetrics((prev) =>
+          prev && prev.arenaW === arenaW && prev.arenaH === arenaH && prev.panelW === panelW
+            ? prev
+            : { arenaW, arenaH, panelW }
         );
       }
     };
-    updateSize();
-    const observer = new ResizeObserver(updateSize);
-    observer.observe(el);
+
+    updateMetrics();
+    const observer = new ResizeObserver(updateMetrics);
+    observer.observe(arenaEl);
+    if (panelRef.current) observer.observe(panelRef.current);
     return () => observer.disconnect();
-  }, [isFinished]);
+  }, [isFinished, isPuzzleFocused, fontSize, wordsToFind.length]);
 
   const triggerRestart = useCallback(() => {
     if (onRequestNewRound) {
@@ -354,12 +401,18 @@ export function KelimeAviBoard({
   };
 
   const gridSize = grid.length || 12;
-  const maxSquare = stageSize
-    ? Math.max(180, Math.floor(Math.min(stageSize.width - 12, stageSize.height - 12)))
-    : null;
+  const maxSquare = useMemo(() => {
+    if (!layoutMetrics) return null;
+    const { arenaW, arenaH, panelW } = layoutMetrics;
+    const horizontalReserve = panelW > 0 ? panelW + 44 : 20;
+    const availW = Math.max(180, arenaW - horizontalReserve);
+    const availH = Math.max(180, arenaH - 20);
+    return Math.floor(Math.min(availW, availH));
+  }, [layoutMetrics]);
+
   const squarePx =
     maxSquare !== null
-      ? Math.min(maxSquare, Math.max(150, Math.floor(maxSquare * 0.96 * gridScale)))
+      ? Math.min(maxSquare, Math.max(150, Math.floor(maxSquare * 0.98 * gridScale)))
       : null;
   const cellGapPx = squarePx && (squarePx / gridSize < 28 || gridScale > 1.15) ? 2 : 3;
   const estimatedCellPx = squarePx
@@ -368,12 +421,12 @@ export function KelimeAviBoard({
   const dynamicCellFontPx = Math.max(
     11,
     Math.min(
-      estimatedCellPx * 0.74,
-      estimatedCellPx * 0.56 * (fontSize / 1.25) * (gridScale > 1 ? Math.min(1.12, gridScale) : 1)
+      estimatedCellPx * 0.75,
+      estimatedCellPx * 0.57 * (fontSize / 1.25) * (gridScale > 1 ? Math.min(1.12, gridScale) : 1)
     )
   );
 
-  // Word list layout sizing
+  // Word list columns (1 column up to 8 words, 2 columns if > 8 words)
   const firstColumnWords = wordsToFind.slice(0, 8);
   const secondColumnWords = wordsToFind.length > 8 ? wordsToFind.slice(8) : [];
   const hasSecondColumn = secondColumnWords.length > 0;
@@ -381,8 +434,8 @@ export function KelimeAviBoard({
 
   const pillFontStyle = {
     fontSize: isDense
-      ? `clamp(0.8rem, calc(${fontSize} * 0.95rem), 1.95rem)`
-      : `clamp(0.9rem, calc(${fontSize} * 1.1rem), 2.2rem)`,
+      ? `clamp(0.82rem, calc(${fontSize} * 0.92rem), 1.85rem)`
+      : `clamp(0.9rem, calc(${fontSize} * 1.05rem), 2.1rem)`,
     lineHeight: '1.2',
   };
 
@@ -418,16 +471,16 @@ export function KelimeAviBoard({
         style={pillFontStyle}
         title={word}
         className={cn(
-          'transition-all duration-200 font-black rounded-xl border flex items-center justify-between gap-2 uppercase tracking-tight select-none min-w-0',
-          isDense ? 'px-2.5 py-1.5' : 'px-3 py-2',
+          'transition-all duration-200 font-black rounded-xl border flex items-center justify-between gap-2 uppercase tracking-tight select-none whitespace-nowrap',
+          isDense ? 'px-3 py-1.5' : 'px-3.5 py-2',
           isFound
             ? cn(hl.pill, 'line-through opacity-85 shadow-none')
-            : 'bg-gradient-to-b from-[#fffef8] to-[#f3ead4] text-[#1d2a30] border-[#d6c7a5] shadow-[0_3px_0_#bfaE87] hover:-translate-y-0.5'
+            : 'bg-gradient-to-b from-[#fffef8] to-[#f3ead4] text-[#1d2a30] border-[#d6c7a5] shadow-[0_3px_0_#bfae87] hover:-translate-y-0.5'
         )}
       >
-        <span className="flex items-center gap-1.5 min-w-0 flex-1">
+        <span className="flex items-center gap-1.5 whitespace-nowrap">
           {isFound && <span className={cn('w-2 h-2 rounded-full shrink-0', hl.dot)} />}
-          <span className="break-all leading-tight">{word}</span>
+          <span>{word}</span>
         </span>
         {isFound && (
           <span className="bg-emerald-500 text-white rounded-full w-4 h-4 xl:w-5 xl:h-5 flex items-center justify-center text-[10px] xl:text-xs font-black shrink-0 shadow-xs">
@@ -441,7 +494,10 @@ export function KelimeAviBoard({
   if (isFinished) {
     if (renderEndScreen) {
       return (
-        <div className="w-full h-full flex-1 flex items-center justify-center p-4 overflow-y-auto bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)]">
+        <div
+          ref={boardRootRef}
+          className="w-full h-full flex-1 flex items-center justify-center p-4 overflow-y-auto bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)]"
+        >
           {renderEndScreen({
             score,
             isAllFound: foundWords.size === wordsToFind.length,
@@ -462,7 +518,10 @@ export function KelimeAviBoard({
         : 'Harika İş Çıkardın!';
 
     return (
-      <div className="w-full h-full flex-1 flex items-center justify-center p-4 overflow-y-auto bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)]">
+      <div
+        ref={boardRootRef}
+        className="w-full h-full flex-1 flex items-center justify-center p-4 overflow-y-auto bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)]"
+      >
         <div className="w-full max-w-md rounded-3xl bg-gradient-to-b from-[#fffdf7] to-[#f4ead2] text-[#1d2a30] border-2 border-[#d9cbb0] shadow-[0_24px_60px_rgba(0,0,0,0.6),0_4px_0_#c6b793] p-6 sm:p-8 text-center space-y-5 animate-in zoom-in-95 duration-200">
           <div className="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white flex items-center justify-center shadow-lg">
             <Trophy className="w-9 h-9" />
@@ -514,9 +573,15 @@ export function KelimeAviBoard({
   }
 
   return (
-    <div className="w-full h-full flex-1 flex flex-col min-h-0 overflow-hidden bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)] text-[#f4ecd8] select-none relative">
-      {/* ═══ OYUN İÇİ ÜST DURUM ÇUBUĞU (oyun-atolyesi.html oyun-ust stili) ═══ */}
-      <div className="relative z-20 flex items-center justify-between gap-3 px-3 sm:px-4 py-1.5 bg-[#080e0b]/65 backdrop-blur-md border-b border-white/10 shadow-md shrink-0">
+    <div
+      ref={boardRootRef}
+      className={cn(
+        'w-full h-full flex-1 flex flex-col min-h-0 overflow-hidden bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)] text-[#f4ecd8] select-none',
+        isBoardFullscreen ? 'fixed inset-0 z-50' : 'relative'
+      )}
+    >
+      {/* ═══ OYUN İÇİ ÜST DURUM ÇUBUĞU ═══ */}
+      <div className="relative z-20 flex items-center justify-between gap-2 sm:gap-3 px-3 sm:px-4 py-1.5 bg-[#080e0b]/65 backdrop-blur-md border-b border-white/10 shadow-md shrink-0">
         {/* Sol: Başlık + İlerleme Rozeti */}
         <div className="flex items-center gap-2 min-w-0">
           <span className="font-black text-sm sm:text-base text-white tracking-tight truncate hidden sm:inline">
@@ -588,7 +653,7 @@ export function KelimeAviBoard({
           )}
         </div>
 
-        {/* Sağ: Ses + Yeniden Karıştır */}
+        {/* Sağ: Ses + Karıştır + Bulmacayı Genişlet + Tam Ekran */}
         <div className="flex items-center gap-1 p-1 rounded-xl bg-black/30 border border-white/10 shrink-0">
           <button
             type="button"
@@ -612,7 +677,43 @@ export function KelimeAviBoard({
             title="Kelimeleri Yeniden Yerleştir"
           >
             <RotateCcw className="w-3.5 h-3.5 text-amber-300" />
-            <span className="hidden md:inline">Karıştır</span>
+            <span className="hidden xl:inline">Karıştır</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setIsPuzzleFocused((f) => !f)}
+            className={cn(
+              'hidden lg:flex h-8 px-2.5 rounded-lg items-center gap-1.5 text-xs font-extrabold border transition-all cursor-pointer',
+              isPuzzleFocused
+                ? 'bg-amber-500/25 border-amber-400 text-amber-200'
+                : 'bg-white/10 hover:bg-white/20 border-white/15 text-white'
+            )}
+            title={isPuzzleFocused ? 'Kelime Listesini Göster' : 'Sadece Bulmacayı Büyüt'}
+          >
+            {isPuzzleFocused ? <Shrink className="w-3.5 h-3.5" /> : <Expand className="w-3.5 h-3.5" />}
+            <span className="hidden xl:inline">{isPuzzleFocused ? 'Listeyi Aç' : 'Genişlet'}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={toggleBoardFullscreen}
+            className={cn(
+              'h-8 px-2.5 rounded-lg flex items-center gap-1.5 text-xs font-extrabold border transition-all cursor-pointer',
+              isBoardFullscreen
+                ? 'bg-emerald-600 border-emerald-400 text-white'
+                : 'bg-white/10 hover:bg-white/20 border-white/15 text-white'
+            )}
+            title={isBoardFullscreen ? 'Bulmaca Tam Ekrandan Çık' : 'Bulmaca Alanını Tam Ekran Yap'}
+          >
+            {isBoardFullscreen ? (
+              <Minimize2 className="w-3.5 h-3.5" />
+            ) : (
+              <Maximize2 className="w-3.5 h-3.5 text-emerald-300" />
+            )}
+            <span className="hidden md:inline">
+              {isBoardFullscreen ? 'Çık' : 'Tam Ekran'}
+            </span>
           </button>
         </div>
       </div>
@@ -681,21 +782,21 @@ export function KelimeAviBoard({
 
         {isMobileListOpen && (
           <div className="absolute left-2 right-2 top-12 rounded-2xl bg-[#0b1c17]/95 backdrop-blur-xl border border-white/20 shadow-2xl p-2.5 max-h-[52dvh] overflow-y-auto z-40">
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+            <div className="flex flex-wrap justify-center gap-1.5">
               {wordsToFind.map((word) => {
                 const isFound = foundWords.has(word);
                 return (
                   <div
                     key={word}
-                    style={{ fontSize: `clamp(0.68rem, calc(${fontSize} * 0.72rem), 1rem)` }}
+                    style={{ fontSize: `clamp(0.72rem, calc(${fontSize} * 0.78rem), 1.15rem)` }}
                     className={cn(
-                      'font-black px-2 py-1.5 rounded-lg border text-center uppercase leading-tight flex items-center justify-center gap-1',
+                      'font-black px-2.5 py-1.5 rounded-lg border text-center uppercase leading-tight flex items-center justify-center gap-1 whitespace-nowrap',
                       isFound
                         ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300 line-through'
                         : 'bg-gradient-to-b from-[#fffef8] to-[#f3ead4] text-[#1d2a30] border-[#d6c7a5]'
                     )}
                   >
-                    <span className="break-all">{word}</span>
+                    <span>{word}</span>
                   </div>
                 );
               })}
@@ -704,17 +805,17 @@ export function KelimeAviBoard({
         )}
       </div>
 
-      {/* ═══ ANA OYUN SAHNESİ: KÂĞIT BULMACA + SAĞDA KELİME KARTLARI ═══ */}
-      <div className="flex-1 min-h-0 w-full flex flex-col lg:flex-row items-stretch justify-center gap-3 lg:gap-5 p-2 sm:p-3 lg:p-4 max-w-[1640px] mx-auto overflow-hidden">
-        {/* Sol/Orta: Kâğıt Tablo */}
-        <div
-          ref={stageRef}
-          className="flex-1 min-w-0 min-h-0 flex items-center justify-center overflow-hidden p-1 relative"
-        >
+      {/* ═══ ANA OYUN SAHNESİ: KÂĞIT BULMACA + HEMEN YANINDA KELİMELER ═══ */}
+      <div
+        ref={arenaRef}
+        className="flex-1 min-h-0 w-full flex flex-col lg:flex-row items-center justify-center gap-3 lg:gap-5 p-2 sm:p-3 lg:p-4 max-w-[1680px] mx-auto overflow-hidden"
+      >
+        {/* Sol: Kâğıt Tablo (Tam kendi ölçüsünde; arada gereksiz boşluk bırakmaz) */}
+        <div className="flex-none flex items-center justify-center relative">
           <div
             className={cn(
-              'relative rounded-2xl lg:rounded-3xl bg-gradient-to-b from-[#fffdf7] to-[#f4ead2] border-[3px] border-[#d9cbb0] shadow-[0_16px_38px_rgba(0,0,0,0.48),0_3px_0_#bfaE87,inset_0_1px_0_#ffffff] p-2 sm:p-3 transition-all duration-150 flex items-center justify-center',
-              !squarePx && 'aspect-square w-full max-w-[min(92vw,60dvh)] lg:max-w-[min(60vw,74dvh)] max-h-full',
+              'relative rounded-2xl lg:rounded-3xl bg-gradient-to-b from-[#fffdf7] to-[#f4ead2] border-[3px] border-[#d9cbb0] shadow-[0_16px_38px_rgba(0,0,0,0.48),0_3px_0_#bfae87,inset_0_1px_0_#ffffff] p-2 sm:p-3 transition-all duration-150 flex items-center justify-center',
+              !squarePx && 'aspect-square w-[min(92vw,60dvh)] lg:w-[min(56vw,74dvh)]',
               wrongFlash && 'ring-4 ring-rose-500/70'
             )}
             style={
@@ -723,7 +824,6 @@ export function KelimeAviBoard({
                 : { aspectRatio: '1 / 1' }
             }
           >
-            {/* Grid + SVG Highlighter Wrapper */}
             <div className="relative h-full w-full">
               {/* SVG Highlighter Capsule Layer */}
               <svg
@@ -800,111 +900,109 @@ export function KelimeAviBoard({
           </div>
         </div>
 
-        {/* Sağ: Masaüstü Kelime Paneli */}
-        <div
-          className={cn(
-            'hidden lg:flex flex-shrink-0 flex-col h-full max-h-full min-h-0 rounded-2xl bg-[#0d211c]/88 backdrop-blur-md border border-white/15 shadow-2xl overflow-hidden transition-all',
-            hasSecondColumn
-              ? 'w-[390px] xl:w-[460px] 2xl:w-[520px]'
-              : 'w-[295px] xl:w-[350px] 2xl:w-[400px]'
-          )}
-        >
-          <div className="px-3.5 py-2.5 bg-black/25 border-b border-white/10 flex items-center justify-between shrink-0">
-            <span className="flex items-center gap-2 font-black text-sm xl:text-base text-amber-300">
-              <Search className="w-4 h-4 xl:w-5 xl:h-5" />
-              <span>Kelimeler</span>
-            </span>
-            <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 px-2.5 py-0.5 rounded-full text-xs font-black">
-              {foundWords.size} / {wordsToFind.length}
-            </span>
-          </div>
-
-          <div className="flex-1 min-h-0 overflow-y-auto p-2.5 xl:p-3">
-            <div
-              className={cn(
-                'grid gap-2 items-start',
-                hasSecondColumn ? 'grid-cols-2' : 'grid-cols-1'
-              )}
-            >
-              <div className="flex flex-col gap-2 min-w-0">
-                {firstColumnWords.map(renderWordPill)}
-              </div>
-              {hasSecondColumn && (
-                <div className="flex flex-col gap-2 min-w-0">
-                  {secondColumnWords.map(renderWordPill)}
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Alt Kontroller: Yazı & Izgara Boyutu */}
-          <div className="p-2.5 border-t border-white/10 bg-black/30 shrink-0 space-y-2">
-            <div className="flex items-center gap-1.5 text-[11px] font-bold text-emerald-200/80">
-              <MousePointerClick className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-              <span>İlk ve son harfe dokunarak seçin.</span>
+        {/* Sağ: Masaüstü Kelime Paneli (Kelime uzunluğuna göre genişler, harfler alta sarkmaz) */}
+        {!isPuzzleFocused && (
+          <div
+            ref={panelRef}
+            className="hidden lg:flex flex-shrink-0 flex-col w-max min-w-[300px] max-w-[46vw] h-full max-h-full min-h-0 rounded-2xl bg-[#0d211c]/88 backdrop-blur-md border border-white/15 shadow-2xl overflow-hidden transition-all"
+          >
+            <div className="px-3.5 py-2.5 bg-black/25 border-b border-white/10 flex items-center justify-between gap-4 shrink-0">
+              <span className="flex items-center gap-2 font-black text-sm xl:text-base text-amber-300">
+                <Search className="w-4 h-4 xl:w-5 xl:h-5" />
+                <span>Kelimeler</span>
+              </span>
+              <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 px-2.5 py-0.5 rounded-full text-xs font-black">
+                {foundWords.size} / {wordsToFind.length}
+              </span>
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-1.5 pt-1.5 border-t border-white/10">
-              <div className="flex items-center gap-0.5 bg-black/35 rounded-lg px-1.5 py-1 border border-white/10">
-                <span className="text-[10px] font-extrabold text-slate-300 mr-1">Yazı:</span>
-                <button
-                  type="button"
-                  onClick={() => setFontSize((s) => Math.max(0.7, s - 0.1))}
-                  className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer"
-                  title="Yazıyı Küçült"
-                >
-                  A-
-                </button>
-                <span className="text-[11px] font-black min-w-8 text-center text-amber-300">
-                  %{Math.round(fontSize * 100)}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setFontSize((s) => Math.min(2.5, s + 0.1))}
-                  className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer"
-                  title="Yazıyı Büyüt"
-                >
-                  A+
-                </button>
-              </div>
-
-              <div className="flex items-center gap-0.5 bg-black/35 rounded-lg px-1.5 py-1 border border-white/10">
-                <span className="text-[10px] font-extrabold text-slate-300 mr-1">Izgara:</span>
-                <button
-                  type="button"
-                  onClick={() => setGridScale((s) => Math.max(0.7, s - 0.1))}
-                  className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center cursor-pointer"
-                  title="Izgarayı Küçült"
-                >
-                  <Minus className="w-3 h-3" />
-                </button>
-                <span className="text-[11px] font-black min-w-8 text-center text-sky-300">
-                  %{Math.round(gridScale * 100)}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setGridScale((s) => Math.min(1.5, s + 0.1))}
-                  className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center cursor-pointer"
-                  title="Izgarayı Büyüt"
-                >
-                  <Plus className="w-3 h-3" />
-                </button>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => {
-                  setFontSize(1.35);
-                  setGridScale(1.0);
-                }}
-                className="w-7 h-7 rounded-lg bg-black/35 hover:bg-white/15 active:scale-95 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer"
-                title="Varsayılan Boyutlara Dön"
+            <div className="flex-1 min-h-0 overflow-y-auto overflow-x-auto p-2.5 xl:p-3">
+              <div
+                className={cn(
+                  'grid gap-2 items-start',
+                  hasSecondColumn ? 'grid-cols-2' : 'grid-cols-1'
+                )}
               >
-                <RotateCcw className="w-3.5 h-3.5" />
-              </button>
+                <div className="flex flex-col gap-2 min-w-max">
+                  {firstColumnWords.map(renderWordPill)}
+                </div>
+                {hasSecondColumn && (
+                  <div className="flex flex-col gap-2 min-w-max">
+                    {secondColumnWords.map(renderWordPill)}
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {/* Alt Kontroller: Yazı & Izgara Boyutu */}
+            <div className="p-2.5 border-t border-white/10 bg-black/30 shrink-0 space-y-2">
+              <div className="flex items-center gap-1.5 text-[11px] font-bold text-emerald-200/80 whitespace-nowrap">
+                <MousePointerClick className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                <span>İlk ve son harfe dokunarak seçin.</span>
+              </div>
+
+              <div className="flex items-center justify-between gap-1.5 pt-1.5 border-t border-white/10">
+                <div className="flex items-center gap-0.5 bg-black/35 rounded-lg px-1.5 py-1 border border-white/10">
+                  <span className="text-[10px] font-extrabold text-slate-300 mr-1">Yazı:</span>
+                  <button
+                    type="button"
+                    onClick={() => setFontSize((s) => Math.max(0.7, s - 0.1))}
+                    className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer"
+                    title="Yazıyı Küçült"
+                  >
+                    A-
+                  </button>
+                  <span className="text-[11px] font-black min-w-8 text-center text-amber-300">
+                    %{Math.round(fontSize * 100)}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setFontSize((s) => Math.min(2.5, s + 0.1))}
+                    className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer"
+                    title="Yazıyı Büyüt"
+                  >
+                    A+
+                  </button>
+                </div>
+
+                <div className="flex items-center gap-0.5 bg-black/35 rounded-lg px-1.5 py-1 border border-white/10">
+                  <span className="text-[10px] font-extrabold text-slate-300 mr-1">Izgara:</span>
+                  <button
+                    type="button"
+                    onClick={() => setGridScale((s) => Math.max(0.7, s - 0.1))}
+                    className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center cursor-pointer"
+                    title="Izgarayı Küçült"
+                  >
+                    <Minus className="w-3 h-3" />
+                  </button>
+                  <span className="text-[11px] font-black min-w-8 text-center text-sky-300">
+                    %{Math.round(gridScale * 100)}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setGridScale((s) => Math.min(1.5, s + 0.1))}
+                    className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center cursor-pointer"
+                    title="Izgarayı Büyüt"
+                  >
+                    <Plus className="w-3 h-3" />
+                  </button>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setFontSize(1.35);
+                    setGridScale(1.0);
+                  }}
+                  className="w-7 h-7 rounded-lg bg-black/35 hover:bg-white/15 active:scale-95 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer"
+                  title="Varsayılan Boyutlara Dön"
+                >
+                  <RotateCcw className="w-3.5 h-3.5" />
+                </button>
+              </div>
             </div>
           </div>
-        </div>
+        )}
       </div>
     </div>
   );
