@@ -23,7 +23,7 @@ export default function StudentLayout({
 
     return (
         <AuthGuard role="student">
-            <div className="min-h-[100dvh] bg-[#f2f7ff] text-slate-900 flex flex-col overflow-x-hidden">
+            <div className="min-h-[100dvh] bg-[#f2f7ff] text-slate-900 flex flex-col overflow-x-clip">
                 {!isDistractionFree && <StudentSidebar />}
                 <div className={cn(
                     "flex-1 flex flex-col min-w-0 w-full transition-all duration-200",
