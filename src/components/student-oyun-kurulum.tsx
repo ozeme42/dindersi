@@ -1,58 +1,69 @@
 'use client';
 
 import React, { useState, useEffect, useMemo } from 'react';
-import { Loader2, ArrowRight, Layers, Gamepad2, Play, ArrowLeft } from 'lucide-react';
+import {
+    Loader2,
+    Layers,
+    Gamepad2,
+    Play,
+    ArrowLeft,
+    BookOpen,
+    Search,
+    X,
+    Zap,
+} from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { getCurriculumForSelection, EnrichedCourse } from '@/components/actions/get-curriculum-for-selection';
 import { getUserGamePlayCounts } from '@/app/student/actions';
+import { getCourseDisplayInfo, sortCoursesByPriority } from '@/lib/course-order';
 
-// --- YARDIMCI FONKSİYONLAR ---
-const getCourseDisplayInfo = (name: string) => {
-    if (!name) return { full: "", short: "" };
-    const lowerName = name.toLocaleLowerCase('tr');
-    
-    if (lowerName.includes('dkab') || lowerName === 'din' || lowerName.includes('din kültürü')) {
-        return { full: "Din Kültürü ve Ahlak Bilgisi", short: "DKAB" };
-    }
-    if (lowerName.includes('siyer') || lowerName.includes('peygamber') || lowerName === 'siyer-i nebi') {
-        return { full: "Peygamberimizin Hayatı", short: "SİYER" };
-    }
-    return { full: name, short: name };
-};
+const UNIT_THEMES = [
+    {
+        headerFrom: 'from-emerald-500',
+        headerTo: 'to-teal-600',
+        topicText: 'text-emerald-600',
+        topicIconBg: 'bg-emerald-50 border-emerald-200',
+        topicHover: 'hover:bg-emerald-50/70 hover:border-emerald-300',
+        arrowBg: 'bg-emerald-50 border-emerald-200 text-emerald-600 group-hover/card:bg-emerald-500 group-hover/card:border-emerald-500 group-hover/card:text-white',
+    },
+    {
+        headerFrom: 'from-indigo-500',
+        headerTo: 'to-blue-600',
+        topicText: 'text-indigo-600',
+        topicIconBg: 'bg-indigo-50 border-indigo-200',
+        topicHover: 'hover:bg-indigo-50/70 hover:border-indigo-300',
+        arrowBg: 'bg-indigo-50 border-indigo-200 text-indigo-600 group-hover/card:bg-indigo-500 group-hover/card:border-indigo-500 group-hover/card:text-white',
+    },
+    {
+        headerFrom: 'from-amber-400',
+        headerTo: 'to-orange-500',
+        topicText: 'text-amber-600',
+        topicIconBg: 'bg-amber-50 border-amber-200',
+        topicHover: 'hover:bg-amber-50/70 hover:border-amber-300',
+        arrowBg: 'bg-amber-50 border-amber-200 text-amber-600 group-hover/card:bg-amber-500 group-hover/card:border-amber-500 group-hover/card:text-white',
+    },
+    {
+        headerFrom: 'from-violet-500',
+        headerTo: 'to-purple-600',
+        topicText: 'text-violet-600',
+        topicIconBg: 'bg-violet-50 border-violet-200',
+        topicHover: 'hover:bg-violet-50/70 hover:border-violet-300',
+        arrowBg: 'bg-violet-50 border-violet-200 text-violet-600 group-hover/card:bg-violet-500 group-hover/card:border-violet-500 group-hover/card:text-white',
+    },
+    {
+        headerFrom: 'from-cyan-500',
+        headerTo: 'to-sky-600',
+        topicText: 'text-cyan-600',
+        topicIconBg: 'bg-cyan-50 border-cyan-200',
+        topicHover: 'hover:bg-cyan-50/70 hover:border-cyan-300',
+        arrowBg: 'bg-cyan-50 border-cyan-200 text-cyan-600 group-hover/card:bg-cyan-500 group-hover/card:border-cyan-500 group-hover/card:text-white',
+    },
+];
 
-const getUnitTheme = (index: number) => {
-    const themes = [
-        { 
-            name: 'emerald',
-            headerFrom: 'from-emerald-950/80', headerTo: 'to-teal-900/40',
-            topicBorder: 'border-white/5', topicText: 'text-emerald-300', topicHoverBg: 'hover:bg-emerald-500/10', topicHoverBorder: 'hover:border-emerald-500/40', topicIconHoverAccent: 'group-hover/card:bg-emerald-500 group-hover/card:border-emerald-400 group-hover/card:text-white group-hover/card:shadow-[0_0_15px_rgba(16,185,129,0.5)]'
-        },
-        { 
-            name: 'indigo',
-            headerFrom: 'from-indigo-950/80', headerTo: 'to-blue-900/40',
-            topicBorder: 'border-white/5', topicText: 'text-indigo-300', topicHoverBg: 'hover:bg-indigo-500/10', topicHoverBorder: 'hover:border-indigo-500/40', topicIconHoverAccent: 'group-hover/card:bg-indigo-500 group-hover/card:border-indigo-400 group-hover/card:text-white group-hover/card:shadow-[0_0_15px_rgba(99,102,241,0.5)]'
-        },
-        { 
-            name: 'amber',
-            headerFrom: 'from-amber-950/80', headerTo: 'to-orange-900/40',
-            topicBorder: 'border-white/5', topicText: 'text-amber-300', topicHoverBg: 'hover:bg-amber-500/10', topicHoverBorder: 'hover:border-amber-500/40', topicIconHoverAccent: 'group-hover/card:bg-amber-500 group-hover/card:border-amber-400 group-hover/card:text-white group-hover/card:shadow-[0_0_15px_rgba(245,158,11,0.5)]'
-        },
-        { 
-            name: 'violet',
-            headerFrom: 'from-violet-950/80', headerTo: 'to-purple-900/40',
-            topicBorder: 'border-white/5', topicText: 'text-violet-300', topicHoverBg: 'hover:bg-violet-500/10', topicHoverBorder: 'hover:border-violet-500/40', topicIconHoverAccent: 'group-hover/card:bg-violet-500 group-hover/card:border-violet-400 group-hover/card:text-white group-hover/card:shadow-[0_0_15px_rgba(139,92,246,0.5)]'
-        },
-        { 
-            name: 'cyan',
-            headerFrom: 'from-cyan-950/80', headerTo: 'to-sky-900/40',
-            topicBorder: 'border-white/5', topicText: 'text-cyan-300', topicHoverBg: 'hover:bg-cyan-500/10', topicHoverBorder: 'hover:border-cyan-500/40', topicIconHoverAccent: 'group-hover/card:bg-cyan-500 group-hover/card:border-cyan-400 group-hover/card:text-white group-hover/card:shadow-[0_0_15px_rgba(6,182,212,0.5)]'
-        },
-    ];
-    return themes[index % themes.length];
-};
+const getUnitTheme = (index: number) => UNIT_THEMES[index % UNIT_THEMES.length];
 
 type StudentOyunKurulumProps = {
     pageTitle?: string;
@@ -64,301 +75,481 @@ type StudentOyunKurulumProps = {
     studentClassId?: string | null;
 };
 
-export function StudentOyunKurulum({ 
-    pageTitle: initialPageTitle, gameName, gamePath, pageIcon: PageIconProp, gameIcon, isStatic = false, studentClassId 
+export function StudentOyunKurulum({
+    pageTitle: initialPageTitle,
+    gameName,
+    gamePath,
+    pageIcon: PageIconProp,
+    gameIcon,
+    isStatic = false,
+    studentClassId,
 }: StudentOyunKurulumProps) {
     const { user, loading } = useAuth();
     const [courses, setCourses] = useState<EnrichedCourse[]>([]);
     const [activeCourseId, setActiveCourseId] = useState<string | null>(null);
+    const [searchQuery, setSearchQuery] = useState('');
     const [isLoadingData, setIsLoadingData] = useState(true);
     const [playCounts, setPlayCounts] = useState<Record<string, number>>({});
     const router = useRouter();
 
-    const title = initialPageTitle || gameName || "Oyun";
-    const finalGamePath = gamePath || "";
+    const title = initialPageTitle || gameName || 'Oyun';
+    const finalGamePath = (gamePath || '').replace(/^\/+/, '');
     const IconComponent = PageIconProp || gameIcon || Gamepad2;
+
+    const studentGradeLabel = useMemo(() => {
+        if (studentClassId) {
+            return /^\d+$/.test(studentClassId) ? `${studentClassId}. Sınıf` : studentClassId;
+        }
+        if (user?.class) {
+            const gradeMatch = user.class.match(/\d+/);
+            if (gradeMatch) return `${gradeMatch[0]}. Sınıf`;
+            return user.class.split(' - ')[0].trim();
+        }
+        return '7. Sınıf';
+    }, [studentClassId, user?.class]);
 
     useEffect(() => {
         const fetchData = async () => {
             if (loading) return;
             setIsLoadingData(true);
             try {
-                let studentClassStr = studentClassId || '7'; // Fallback
+                let studentClassStr = studentClassId || '7';
                 if (!studentClassId && user?.class) {
-                    studentClassStr = user.class.split(' - ')[0].trim();
+                    const gradeMatch = user.class.match(/\d+/);
+                    studentClassStr = gradeMatch ? gradeMatch[0] : user.class.split(' - ')[0].trim();
                 }
 
-                // Oyunlar için dataType 'games'
                 const { classGroups, error } = await getCurriculumForSelection('games', isStatic);
                 if (!error && classGroups) {
-                    const myClassGroup = classGroups.find(g => String(g.name).includes(studentClassStr)) || classGroups[0];
+                    const myClassGroup =
+                        classGroups.find(
+                            (g) => String(g.name) === studentClassStr || String(g.name).includes(studentClassStr)
+                        ) || classGroups[0];
+
                     if (myClassGroup && myClassGroup.courses.length > 0) {
-                        setCourses(myClassGroup.courses);
-                        setActiveCourseId(myClassGroup.courses[0].id);
+                        const orderedCourses = sortCoursesByPriority(myClassGroup.courses);
+                        setCourses(orderedCourses);
+                        setActiveCourseId(orderedCourses[0].id);
+                    } else {
+                        setCourses([]);
                     }
+                } else {
+                    setCourses([]);
                 }
-                
-                // Oyun oynanma sayılarını çek
+
                 if (user?.uid) {
                     const counts = await getUserGamePlayCounts(user.uid, title, finalGamePath);
                     setPlayCounts(counts);
                 }
             } catch (err) {
                 console.error(err);
+                setCourses([]);
             } finally {
                 setIsLoadingData(false);
             }
         };
 
         fetchData();
-    }, [user, loading, studentClassId, isStatic]);
+    }, [user, loading, studentClassId, isStatic, title, finalGamePath]);
 
     const activeCourseData = useMemo(() => {
-        return courses.find(c => c.id === activeCourseId) || courses[0];
+        return courses.find((c) => c.id === activeCourseId) || courses[0];
     }, [courses, activeCourseId]);
 
+    const normalizedQuery = searchQuery.trim().toLocaleLowerCase('tr');
+
+    const sortedUnits = useMemo(() => {
+        const rawUnits = [...(activeCourseData?.units || [])].sort((a, b) =>
+            (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
+        );
+
+        if (!normalizedQuery) return rawUnits;
+
+        return rawUnits
+            .map((unit) => {
+                const unitMatches = (unit.title || '').toLocaleLowerCase('tr').includes(normalizedQuery);
+                const matchingTopics = (unit.topics || []).filter((t) =>
+                    (t.title || '').toLocaleLowerCase('tr').includes(normalizedQuery)
+                );
+                if (unitMatches) return unit;
+                if (matchingTopics.length > 0) return { ...unit, topics: matchingTopics };
+                return null;
+            })
+            .filter((u): u is NonNullable<typeof u> => u !== null);
+    }, [activeCourseData, normalizedQuery]);
+
+    const handleBack = () => {
+        if (typeof window !== 'undefined' && document.referrer.includes(window.location.origin) && window.history.length > 1) {
+            router.back();
+        } else {
+            router.push('/oyunlar');
+        }
+    };
+
     if (loading || isLoadingData) {
-        return <div className="flex min-h-[100dvh] w-full bg-[#09071a] items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-cyan-500" /></div>;
+        return (
+            <div className="flex min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] items-center justify-center">
+                <div className="flex flex-col items-center gap-3">
+                    <Loader2 className="h-10 w-10 animate-spin text-sky-500" />
+                    <p className="text-sm font-bold text-slate-500">Ders ve konular hazırlanıyor...</p>
+                </div>
+            </div>
+        );
     }
 
     if (!courses || courses.length === 0) {
         return (
-            <div className="flex min-h-[100dvh] w-full bg-[#09071a] items-center justify-center flex-col gap-4 p-4 text-center">
-                <IconComponent className="w-16 h-16 text-slate-500 opacity-50" />
-                <h2 className="text-xl font-bold text-slate-400">Sınıfınıza ait konu bulunamadı.</h2>
-                <Link href="/student" className="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-semibold border border-white/15 transition-colors">
-                    Öğrenci Paneline Dön
+            <div className="flex min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] items-center justify-center flex-col gap-4 p-4 text-center">
+                <div className="w-16 h-16 rounded-2xl bg-white border-2 border-slate-200 border-b-[4px] flex items-center justify-center shadow-sm">
+                    <IconComponent className="w-8 h-8 text-slate-400" />
+                </div>
+                <div className="space-y-1">
+                    <h2 className="text-lg font-headline font-black text-slate-900">Sınıfınıza ait konu bulunamadı</h2>
+                    <p className="text-xs sm:text-sm font-semibold text-slate-500">Etkinlikler sayfasına dönüp başka bir etkinlik seçebilirsiniz.</p>
+                </div>
+                <Link
+                    href="/oyunlar"
+                    className="px-5 py-2.5 rounded-2xl bg-sky-500 hover:bg-sky-600 text-white text-sm font-extrabold border-2 border-sky-600 border-b-[4px] border-b-sky-800 transition-all shadow-sm"
+                >
+                    Etkinliklere Dön
                 </Link>
             </div>
         );
     }
 
     return (
-        <div className="min-h-[100dvh] bg-[#09071a] w-full pb-16 md:pb-8 pt-4 md:pt-6 overflow-x-hidden">
-            <div className="max-w-lg md:max-w-5xl mx-auto px-3 md:px-8">
-                
-                <style jsx global>{`
-                    body { background-color: #09071a; }
-                `}</style>
-                
-                {/* SAYFA BAŞLIĞI */}
-            <div className="flex items-center gap-3 md:gap-4 mb-4 md:mb-8">
-                <button onClick={() => router.push('/student')} className="p-2.5 md:p-3 bg-white/5 hover:bg-white/10 rounded-xl border border-white/10 transition-all group shrink-0">
-                    <ArrowLeft className="h-5 w-5 md:h-6 md:w-6 text-slate-400 group-hover:text-white transition-colors" />
-                </button>
-                <div className="w-10 h-10 md:w-14 md:h-14 rounded-xl md:rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/20 shrink-0">
-                    <IconComponent className="w-5 h-5 md:w-7 md:h-7 text-white drop-shadow-md" />
-                </div>
-                <div className="min-w-0 flex-1">
-                    <h1 className="text-lg md:text-3xl font-black text-white tracking-tight leading-tight truncate">{title}</h1>
-                    <p className="text-cyan-200/80 font-medium text-[11px] md:text-sm leading-tight truncate">Konu seç ve oynamaya başla!</p>
-                </div>
+        <div className="min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 w-full pb-28 md:pb-12 font-sans overflow-x-hidden relative">
+            {/* Ferah Pastel Arka Plan Işıkları */}
+            <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+                <div className="absolute -top-36 left-1/3 w-[520px] h-[360px] bg-sky-200/45 rounded-full blur-[110px]" />
+                <div className="absolute top-1/3 -right-28 w-[380px] h-[380px] bg-violet-200/35 rounded-full blur-[110px]" />
+                <div className="absolute bottom-0 -left-24 w-[360px] h-[320px] bg-emerald-200/30 rounded-full blur-[100px]" />
             </div>
 
-            {/* DERS SEÇİM TABS */}
-            {courses.length > 1 && (
-                <div className="flex items-center gap-2 overflow-x-auto no-scrollbar mb-4 md:mb-8 pb-1 md:pb-2">
-                    {courses.map((course) => {
-                        const isCourseActive = activeCourseId === course.id;
-                        const { short } = getCourseDisplayInfo(course.title);
-                        return (
-                            <button 
-                                key={course.id} 
-                                onClick={() => setActiveCourseId(course.id)} 
-                                className={cn(
-                                    "flex-shrink-0 px-4 py-2 md:px-5 md:py-3 rounded-xl md:rounded-2xl font-bold text-xs md:text-sm transition-all duration-300 focus-visible:outline-none", 
-                                    isCourseActive 
-                                        ? "bg-gradient-to-r from-cyan-500 to-blue-500 text-white shadow-[0_0_15px_rgba(6,182,212,0.3)] scale-105 border border-cyan-400/50" 
-                                        : "bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white border border-white/5"
-                                )}
-                            >
-                                {short}
-                            </button>
-                        );
-                    })}
-                </div>
-            )}
+            {/* ════════ STICKY ÜST BAR ════════ */}
+            <header className="sticky top-0 z-40 w-full bg-white/85 backdrop-blur-2xl border-b border-slate-200/80 shadow-[0_2px_12px_-4px_rgba(15,23,42,0.06)]">
+                <div className="w-full max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                        <button
+                            type="button"
+                            onClick={handleBack}
+                            aria-label="Geri Dön"
+                            className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 flex items-center justify-center shrink-0 transition-all active:translate-y-[1px]"
+                        >
+                            <ArrowLeft className="h-4 w-4 sm:h-5 sm:w-5" />
+                        </button>
+                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center shadow-sm shadow-sky-500/25 shrink-0 text-white">
+                            <IconComponent className="w-4 h-4 sm:w-5 sm:h-5" />
+                        </div>
+                        <div className="min-w-0">
+                            <h1 className="font-headline font-black text-sm sm:text-lg text-slate-900 truncate leading-tight">
+                                {title}
+                            </h1>
+                            <p className="text-[11px] font-semibold text-slate-500 truncate hidden sm:block">
+                                Ders ve konu seç, hemen oynamaya başla!
+                            </p>
+                        </div>
+                    </div>
 
-            {/* ÜNİTELER VE KONULAR (GRID) */}
-            <div className="grid md:grid-cols-2 gap-4 md:gap-8 animate-in zoom-in-95 duration-500 items-start">
-                {activeCourseData && (activeCourseData.units || []).sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })).map((unit, index) => {
-                    const theme = getUnitTheme(index);
-                    
-                    return (
-                        <div key={unit.id} className="bg-white/5 backdrop-blur-md rounded-2xl md:rounded-[2rem] border border-white/10 shadow-sm md:shadow-md overflow-hidden flex flex-col hover:shadow-lg md:hover:shadow-[0_10px_30px_rgba(0,0,0,0.5)] transition-all duration-300 relative z-10">
-                            {/* ÜNİTE BAŞLIĞI */}
-                            <div className={cn("relative p-3 md:p-6 bg-gradient-to-br border-b border-white/10", theme.headerFrom, theme.headerTo)}>
-                                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent" />
-                                <div className="flex items-center justify-between mb-1.5 md:mb-3">
-                                    <div className="px-2 py-0.5 md:px-3 md:py-1 rounded-md md:rounded-lg text-[9px] md:text-[10px] font-bold uppercase tracking-widest bg-white/20 text-white backdrop-blur-sm shadow-sm">
-                                        {index + 1}. ÜNİTE
+                    <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                        <span className="inline-flex items-center px-2.5 h-8 sm:h-9 rounded-xl bg-sky-50 border-2 border-sky-200/80 text-sky-700 font-extrabold text-[11px] sm:text-xs shadow-sm whitespace-nowrap">
+                            {studentGradeLabel}
+                        </span>
+                        {typeof (user as any)?.score === 'number' && (
+                            <Link
+                                href="/student/shop"
+                                title="Toplam XP"
+                                className="flex items-center gap-1 bg-amber-50 hover:bg-amber-100/80 border-2 border-amber-200/90 rounded-xl px-2.5 h-8 sm:h-9 transition-colors shadow-sm"
+                            >
+                                <Zap className="h-3.5 w-3.5 text-amber-500 fill-amber-400 shrink-0" />
+                                <span className="font-black text-amber-800 text-xs sm:text-sm tabular-nums leading-none">
+                                    {((user as any).score as number).toLocaleString()}
+                                </span>
+                            </Link>
+                        )}
+                    </div>
+                </div>
+            </header>
+
+            {/* ════════ ANA İÇERİK ════════ */}
+            <main className="w-full max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-4 sm:pt-5 space-y-4 sm:space-y-5 relative z-10">
+                {/* DERS SEÇİMİ + ARAMA KARTI */}
+                <section className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 p-3 sm:p-4 shadow-sm space-y-3">
+                    {/* Ders Sekmeleri (Her zaman: 1. Din Kültürü, 2. Siyer, 3. Kur'an-ı Kerim, diğerleri) */}
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                        {courses.map((course) => {
+                            const isCourseActive = activeCourseData?.id === course.id;
+                            const { short, full } = getCourseDisplayInfo(course.title);
+                            return (
+                                <button
+                                    key={course.id}
+                                    type="button"
+                                    onClick={() => {
+                                        setActiveCourseId(course.id);
+                                        setSearchQuery('');
+                                    }}
+                                    title={full || course.title}
+                                    className={cn(
+                                        'inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-xl sm:rounded-2xl font-extrabold text-[11px] sm:text-sm transition-all duration-150 border-2 border-b-[3px] sm:border-b-[4px] whitespace-nowrap focus-visible:outline-none active:translate-y-[1px]',
+                                        isCourseActive
+                                            ? 'bg-gradient-to-r from-sky-500 to-blue-600 border-sky-600 border-b-blue-800 text-white shadow-sm'
+                                            : 'bg-white text-slate-600 hover:bg-slate-50 hover:text-slate-900 border-slate-200 border-b-slate-300'
+                                    )}
+                                >
+                                    <BookOpen className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+                                    <span>{short}</span>
+                                </button>
+                            );
+                        })}
+                    </div>
+
+                    {/* Konu / Ünite Arama + Seçili Ders Bilgisi */}
+                    <div className="flex items-center gap-2">
+                        <div className="relative flex-1 flex items-center bg-slate-50 border-2 border-slate-200 focus-within:border-sky-400 focus-within:bg-white rounded-2xl px-3.5 py-2 transition-colors">
+                            <Search className="h-4 w-4 text-slate-400 mr-2.5 shrink-0" />
+                            <input
+                                type="text"
+                                value={searchQuery}
+                                onChange={(e) => setSearchQuery(e.target.value)}
+                                placeholder={`${getCourseDisplayInfo(activeCourseData?.title).short || 'Ders'} içinde ünite veya konu ara...`}
+                                className="bg-transparent border-none outline-none w-full text-xs sm:text-sm font-semibold text-slate-900 placeholder-slate-400"
+                            />
+                            {searchQuery && (
+                                <button
+                                    type="button"
+                                    onClick={() => setSearchQuery('')}
+                                    aria-label="Aramayı temizle"
+                                    className="ml-1.5 p-1 rounded-full text-slate-400 hover:text-slate-700 hover:bg-slate-200 transition-colors"
+                                >
+                                    <X className="h-3.5 w-3.5" />
+                                </button>
+                            )}
+                        </div>
+                    </div>
+                </section>
+
+                {/* ÜNİTELER VE KONULAR */}
+                {sortedUnits.length === 0 ? (
+                    <div className="py-12 px-4 text-center rounded-3xl border-2 border-dashed border-slate-300 bg-white">
+                        <Layers className="h-10 w-10 text-sky-400 mx-auto mb-2.5" />
+                        <p className="text-slate-800 font-extrabold text-sm sm:text-base">Aramanızla eşleşen ünite veya konu bulunamadı.</p>
+                    </div>
+                ) : (
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 items-start">
+                        {sortedUnits.map((unit, index) => {
+                            const theme = getUnitTheme(index);
+                            const sortedTopics = [...(unit.topics || [])].sort((a, b) =>
+                                (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
+                            );
+
+                            const otherUnitTitles = (activeCourseData?.units || [])
+                                .filter((u) => u.id !== unit.id)
+                                .map((u) => u.title)
+                                .filter(Boolean);
+
+                            const karmaCount = Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
+                                const isKarmaContext = contextStr.includes('Karma') || contextStr.includes('Genel');
+                                if (!isKarmaContext) return acc;
+                                const matchesThisUnit = contextStr.includes(unit.title) || contextStr.includes(unit.id);
+                                const mentionsOtherUnit = otherUnitTitles.some((t) => contextStr.includes(t));
+                                if (matchesThisUnit || !mentionsOtherUnit) {
+                                    return acc + c;
+                                }
+                                return acc;
+                            }, 0);
+                            const isKarmaLimitReached = karmaCount >= 10;
+
+                            return (
+                                <div
+                                    key={unit.id}
+                                    className="bg-white rounded-3xl border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-sm overflow-hidden flex flex-col transition-all duration-200"
+                                >
+                                    {/* ÜNİTE BAŞLIĞI */}
+                                    <div className={cn('relative p-4 sm:p-5 bg-gradient-to-br text-white', theme.headerFrom, theme.headerTo)}>
+                                        <div className="flex items-center justify-between mb-1.5">
+                                            <span className="px-2.5 py-0.5 rounded-lg text-[10px] font-black uppercase tracking-wider bg-white/25 text-white border border-white/30">
+                                                {index + 1}. ÜNİTE
+                                            </span>
+                                            <span className="text-[11px] font-bold text-white/90">
+                                                {sortedTopics.length} Konu
+                                            </span>
+                                        </div>
+                                        <h3 className="text-base sm:text-lg font-headline font-black text-white leading-snug">
+                                            {unit.title}
+                                        </h3>
+                                    </div>
+
+                                    {/* KONULAR LİSTESİ */}
+                                    <div className="p-3 sm:p-3.5 flex flex-col gap-2 bg-[#f9fbff]">
+                                        {sortedTopics.length > 0 ? (
+                                            <>
+                                                {/* KARMA: TÜM ÜNİTE KONULARI */}
+                                                {!normalizedQuery && (
+                                                    <Link
+                                                        href={`/oyunlar/${finalGamePath}/oyun?${new URLSearchParams({
+                                                            gameName: title,
+                                                            gamePath: finalGamePath,
+                                                            classId: activeCourseData?.classId || '',
+                                                            className: activeCourseData?.className || '',
+                                                            courseId: activeCourseData?.id || '',
+                                                            courseName: activeCourseData?.title || '',
+                                                            unitId: unit.id,
+                                                            unitName: unit.title,
+                                                            topicId: 'all',
+                                                            topicName: 'Karma',
+                                                            isStatic: String(isStatic),
+                                                        }).toString()}`}
+                                                        className={cn(
+                                                            'group/card flex items-center justify-between p-2.5 sm:p-3 rounded-2xl border-2 border-b-[3px] transition-all duration-200 active:translate-y-[1px]',
+                                                            isKarmaLimitReached
+                                                                ? 'bg-slate-100 border-slate-200 border-b-slate-300 opacity-75 hover:opacity-100'
+                                                                : 'bg-violet-50/90 border-violet-200 border-b-violet-300 hover:bg-violet-100/80'
+                                                        )}
+                                                    >
+                                                        <div className="flex-1 min-w-0 pr-2 flex items-center gap-2.5">
+                                                            <div
+                                                                className={cn(
+                                                                    'w-9 h-9 rounded-xl flex items-center justify-center shrink-0 shadow-sm',
+                                                                    isKarmaLimitReached
+                                                                        ? 'bg-slate-300 text-slate-600'
+                                                                        : 'bg-violet-500 text-white'
+                                                                )}
+                                                            >
+                                                                <Layers className="w-4 h-4" />
+                                                            </div>
+                                                            <h4
+                                                                className={cn(
+                                                                    'text-xs sm:text-sm font-black tracking-tight break-words min-w-0',
+                                                                    isKarmaLimitReached ? 'text-slate-600' : 'text-violet-950'
+                                                                )}
+                                                            >
+                                                                Tüm Ünite Konuları (Karma)
+                                                            </h4>
+                                                        </div>
+                                                        <div className="flex items-center gap-1.5 shrink-0">
+                                                            {finalGamePath !== 'milyoner-yarismasi' && (
+                                                                <span
+                                                                    className={cn(
+                                                                        'px-2 py-1 rounded-lg text-[10px] sm:text-xs font-black border tabular-nums',
+                                                                        isKarmaLimitReached
+                                                                            ? 'bg-rose-50 text-rose-600 border-rose-200'
+                                                                            : 'bg-white text-violet-700 border-violet-200'
+                                                                    )}
+                                                                >
+                                                                    {karmaCount}/10
+                                                                </span>
+                                                            )}
+                                                            <div
+                                                                className={cn(
+                                                                    'w-8 h-8 rounded-xl border flex items-center justify-center transition-colors',
+                                                                    isKarmaLimitReached
+                                                                        ? 'bg-white border-slate-200 text-slate-400'
+                                                                        : 'bg-white border-violet-200 text-violet-600 group-hover/card:bg-violet-500 group-hover/card:border-violet-500 group-hover/card:text-white'
+                                                                )}
+                                                            >
+                                                                <Play className="h-4 w-4 ml-0.5" />
+                                                            </div>
+                                                        </div>
+                                                    </Link>
+                                                )}
+
+                                                {/* BİREYSEL KONULAR */}
+                                                {sortedTopics.map((topic) => {
+                                                    const count = Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
+                                                        if (contextStr.includes(topic.title)) {
+                                                            return acc + c;
+                                                        }
+                                                        return acc;
+                                                    }, 0);
+                                                    const limitReached = count >= 10;
+
+                                                    const params = new URLSearchParams({
+                                                        gameName: title,
+                                                        gamePath: finalGamePath,
+                                                        classId: activeCourseData?.classId || '',
+                                                        className: activeCourseData?.className || '',
+                                                        courseId: activeCourseData?.id || '',
+                                                        courseName: activeCourseData?.title || '',
+                                                        unitId: unit.id,
+                                                        unitName: unit.title,
+                                                        topicId: topic.id,
+                                                        topicName: topic.title,
+                                                        isStatic: String(isStatic),
+                                                    });
+                                                    const finalUrl = `/oyunlar/${finalGamePath}/oyun?${params.toString()}`;
+
+                                                    return (
+                                                        <Link
+                                                            key={topic.id}
+                                                            href={finalUrl}
+                                                            className={cn(
+                                                                'group/card flex items-center justify-between p-2.5 sm:p-3 rounded-2xl border-2 border-b-[3px] transition-all duration-200 active:translate-y-[1px]',
+                                                                limitReached
+                                                                    ? 'bg-slate-100 border-slate-200 border-b-slate-300 opacity-75 hover:opacity-100'
+                                                                    : cn('bg-white border-slate-200/80 border-b-slate-300/70', theme.topicHover)
+                                                            )}
+                                                        >
+                                                            <div className="flex-1 min-w-0 pr-2 flex items-center gap-2.5">
+                                                                <div
+                                                                    className={cn(
+                                                                        'w-9 h-9 rounded-xl border flex items-center justify-center shrink-0',
+                                                                        limitReached
+                                                                            ? 'bg-slate-200 border-slate-300 text-slate-500'
+                                                                            : theme.topicIconBg
+                                                                    )}
+                                                                >
+                                                                    <Play className={cn('w-4 h-4 ml-0.5', limitReached ? 'text-slate-500' : theme.topicText)} />
+                                                                </div>
+                                                                <h4
+                                                                    className={cn(
+                                                                        'text-xs sm:text-sm font-bold leading-snug break-words min-w-0',
+                                                                        limitReached ? 'text-slate-500' : 'text-slate-800 group-hover/card:text-slate-950'
+                                                                    )}
+                                                                >
+                                                                    {topic.title}
+                                                                </h4>
+                                                            </div>
+
+                                                            <div className="flex items-center gap-1.5 shrink-0">
+                                                                {finalGamePath !== 'milyoner-yarismasi' && (
+                                                                    <span
+                                                                        className={cn(
+                                                                            'px-2 py-1 rounded-lg text-[10px] sm:text-xs font-black border tabular-nums',
+                                                                            limitReached
+                                                                                ? 'bg-rose-50 text-rose-600 border-rose-200'
+                                                                                : 'bg-slate-50 text-slate-500 border-slate-200'
+                                                                        )}
+                                                                    >
+                                                                        {count}/10
+                                                                    </span>
+                                                                )}
+                                                                <div
+                                                                    className={cn(
+                                                                        'w-8 h-8 rounded-xl border flex items-center justify-center transition-colors',
+                                                                        limitReached
+                                                                            ? 'bg-white border-slate-200 text-slate-400'
+                                                                            : theme.arrowBg
+                                                                    )}
+                                                                >
+                                                                    <Gamepad2 className="h-4 w-4" />
+                                                                </div>
+                                                            </div>
+                                                        </Link>
+                                                    );
+                                                })}
+                                            </>
+                                        ) : (
+                                            <div className="py-5 rounded-2xl border-2 border-dashed border-slate-200 bg-white text-slate-400 text-xs font-semibold text-center">
+                                                Bu üniteye henüz konu eklenmemiş.
+                                            </div>
+                                        )}
                                     </div>
                                 </div>
-                                <h3 className="text-base md:text-2xl font-bold text-white leading-snug drop-shadow-md">
-                                    {unit.title}
-                                </h3>
-                            </div>
-
-                            {/* KONULAR LİSTESİ */}
-                            <div className="p-2 md:p-4 flex flex-col gap-2 md:gap-3 relative z-10 bg-black/20">
-                                {unit.topics && unit.topics.length > 0 ? (
-                                    <>
-                                        {/* KARMA: TÜM ÜNİTE KONULARI SEÇENEĞİ */}
-                                        {(() => {
-                                            const otherUnitTitles = activeCourseData.units
-                                                .filter((u) => u.id !== unit.id)
-                                                .map((u) => u.title)
-                                                .filter(Boolean);
-                                            const karmaCount = Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
-                                                const isKarmaContext = contextStr.includes('Karma') || contextStr.includes('Genel');
-                                                if (!isKarmaContext) return acc;
-                                                const matchesThisUnit = contextStr.includes(unit.title) || contextStr.includes(unit.id);
-                                                const mentionsOtherUnit = otherUnitTitles.some((t) => contextStr.includes(t));
-                                                if (matchesThisUnit || !mentionsOtherUnit) {
-                                                    return acc + c;
-                                                }
-                                                return acc;
-                                            }, 0);
-                                            const isKarmaLimitReached = karmaCount >= 10;
-                                            
-                                            return (
-                                                <Link 
-                                                    href={`/oyunlar/${finalGamePath}/oyun?${new URLSearchParams({ 
-                                                        gameName: title, gamePath: finalGamePath, classId: activeCourseData.classId || "", 
-                                                        className: activeCourseData.className || "", courseId: activeCourseData.id, 
-                                                        courseName: activeCourseData.title, unitId: unit.id, unitName: unit.title, 
-                                                        topicId: 'all', topicName: 'Karma', isStatic: String(isStatic) 
-                                                    }).toString()}`} 
-                                                    className={cn(
-                                                        "group/card flex items-center justify-between p-2.5 md:p-4 rounded-xl transition-all duration-300 shadow-sm focus-visible:outline-none focus-visible:ring-2 border backdrop-blur-sm",
-                                                        isKarmaLimitReached 
-                                                            ? "bg-black/40 border-white/5 opacity-70 hover:opacity-100" 
-                                                            : "bg-gradient-to-r from-purple-900/40 to-indigo-900/40 border-purple-500/30 hover:shadow-md hover:-translate-y-0.5 md:hover:-translate-y-1 hover:from-purple-800/50 hover:to-indigo-800/50 hover:border-purple-400/50"
-                                                    )}
-                                                >
-                                                    <div className="flex-1 min-w-0 pr-2 md:pr-3 flex items-center gap-2.5 md:gap-3">
-                                                        <div className={cn("w-8 h-8 md:w-10 md:h-10 rounded-lg border flex items-center justify-center shrink-0 transition-colors", 
-                                                            isKarmaLimitReached 
-                                                                ? "bg-black/60 border-white/10" 
-                                                                : "bg-black/40 border-purple-500/20 group-hover/card:bg-purple-500/30"
-                                                        )}>
-                                                            <Layers className={cn("w-4 h-4 md:w-5 md:h-5", isKarmaLimitReached ? "text-slate-500" : "text-purple-300")} />
-                                                        </div>
-                                                        <h4 className={cn("text-xs md:text-[15px] font-black tracking-wide break-words min-w-0 transition-colors", 
-                                                            isKarmaLimitReached ? "text-slate-400" : "text-purple-200 group-hover/card:text-white"
-                                                        )}>
-                                                            Tüm Ünite Konuları (Karma)
-                                                        </h4>
-                                                    </div>
-                                                    <div className="flex items-center gap-2">
-                                                        {finalGamePath !== 'milyoner-yarismasi' && (
-                                                            <div className={cn("px-2 py-1 md:px-2.5 md:py-1 rounded-md md:rounded-lg text-[10px] md:text-xs font-black border flex items-center justify-center gap-1 min-w-[3rem]",
-                                                                isKarmaLimitReached 
-                                                                    ? "bg-rose-950/40 text-rose-400 border-rose-900/50" 
-                                                                    : "bg-purple-500/20 text-purple-300 border-purple-500/30"
-                                                            )}>
-                                                                {karmaCount}/10
-                                                            </div>
-                                                        )}
-                                                        <div className={cn("flex-shrink-0 p-1.5 md:p-2.5 rounded-lg md:rounded-xl border transition-colors duration-300", 
-                                                            isKarmaLimitReached
-                                                                ? "bg-white/5 border-white/10 text-slate-500 group-hover/card:text-white"
-                                                                : "bg-purple-500/20 border-purple-500/30 text-purple-300 group-hover/card:bg-purple-500 group-hover/card:text-white"
-                                                        )}>
-                                                            <Play className="h-4 w-4 md:h-5 md:w-5 ml-0.5" />
-                                                        </div>
-                                                    </div>
-                                                </Link>
-                                            );
-                                        })()}
-
-                                        {/* BİREYSEL KONULAR */}
-                                        {unit.topics.sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })).map((topic) => {
-                                            
-                                            // Toplam play count hesapla
-                                            const count = Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
-                                                if (contextStr.includes(topic.title)) {
-                                                    return acc + c;
-                                                }
-                                                return acc;
-                                            }, 0);
-                                            const limitReached = count >= 10;
-                                            
-                                            // OYUN İÇİN URL OLUŞTURMA
-                                            const params = new URLSearchParams({ 
-                                                gameName: title, 
-                                                gamePath: finalGamePath, 
-                                                classId: activeCourseData.classId || "", 
-                                                className: activeCourseData.className || "", 
-                                                courseId: activeCourseData.id, 
-                                                courseName: activeCourseData.title, 
-                                                unitId: unit.id, 
-                                                unitName: unit.title, 
-                                                topicId: topic.id, 
-                                                topicName: topic.title, 
-                                                isStatic: String(isStatic) 
-                                            });
-                                            const finalUrl = `/oyunlar/${finalGamePath}/oyun?${params.toString()}`;
-
-                                            return (
-                                                <Link 
-                                                    key={topic.id} 
-                                                    href={finalUrl} 
-                                                    className={cn(
-                                                        "group/card flex items-center justify-between p-2.5 md:p-4 rounded-xl transition-all duration-300 shadow-sm focus-visible:outline-none focus-visible:ring-2 border backdrop-blur-sm",
-                                                        limitReached 
-                                                            ? "bg-black/40 border-white/5 opacity-70 hover:opacity-100" 
-                                                            : cn("bg-white/5", theme.topicBorder, theme.topicHoverBg, theme.topicHoverBorder, "hover:shadow-md hover:-translate-y-0.5 md:hover:-translate-y-1")
-                                                    )}
-                                                >
-                                                    <div className="flex-1 min-w-0 pr-2 md:pr-3 flex items-center gap-2.5 md:gap-3">
-                                                        <div className={cn("w-8 h-8 md:w-10 md:h-10 rounded-lg border flex items-center justify-center shrink-0 transition-colors", 
-                                                            limitReached 
-                                                                ? "bg-black/60 border-white/10" 
-                                                                : cn("bg-black/30 border-white/10 group-hover/card:bg-cyan-500/20 group-hover/card:border-cyan-500/50")
-                                                        )}>
-                                                            <Play className={cn("w-4 h-4 md:w-5 md:h-5 ml-0.5", limitReached ? "text-slate-500" : theme.topicText)} />
-                                                        </div>
-                                                        <h4 className={cn("text-xs md:text-[15px] font-bold leading-tight break-words min-w-0 transition-colors", 
-                                                            limitReached ? "text-slate-400" : "text-slate-200 group-hover/card:text-white"
-                                                        )}>
-                                                            {topic.title}
-                                                        </h4>
-                                                    </div>
-                                                    
-                                                    <div className="flex items-center gap-2">
-                                                        {finalGamePath !== 'milyoner-yarismasi' && (
-                                                            <div className={cn("px-2 py-1 md:px-2.5 md:py-1 rounded-md md:rounded-lg text-[10px] md:text-xs font-black border flex items-center justify-center gap-1 min-w-[3rem]",
-                                                                limitReached 
-                                                                    ? "bg-rose-950/40 text-rose-400 border-rose-900/50" 
-                                                                    : "bg-black/40 text-slate-400 border-white/10"
-                                                            )}>
-                                                                {count}/10
-                                                            </div>
-                                                        )}
-                                                        <div className={cn("flex-shrink-0 p-1.5 md:p-2.5 rounded-lg md:rounded-xl border transition-colors duration-300", 
-                                                            limitReached
-                                                                ? "bg-white/5 border-white/10 text-slate-500 group-hover/card:text-white"
-                                                                : cn("bg-cyan-500/10 border-cyan-500/20 text-cyan-400 group-hover/card:bg-cyan-500 group-hover/card:text-white", theme.topicIconHoverAccent)
-                                                        )}>
-                                                            <Gamepad2 className="h-4 w-4 md:h-5 md:w-5" />
-                                                        </div>
-                                                    </div>
-                                                </Link>
-                                            );
-                                        })}
-                                    </>
-                                ) : (
-                                    <div className="py-4 md:py-6 rounded-xl border border-dashed border-white/20 bg-white/5 text-slate-400 text-xs md:text-sm font-medium text-center">
-                                        Bu üniteye henüz konu eklenmemiş.
-                                    </div>
-                                )}
-                            </div>
-                        </div>
-                    );
-                })}
-            </div>
-        </div>
+                            );
+                        })}
+                    </div>
+                )}
+            </main>
         </div>
     );
 }

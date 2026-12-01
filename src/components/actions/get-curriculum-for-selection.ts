@@ -2,6 +2,7 @@
 
 import { getAdminDb } from "@/lib/firebase-admin";
 import type { Topic, SchoolClass, Course, Unit, UserProfile, ActivityItem } from "@/lib/types";
+import { sortCoursesByPriority } from "@/lib/course-order";
 import { unstable_noStore as noStore } from 'next/cache';
 import fs from 'fs/promises';
 import path from 'path';
@@ -137,7 +138,12 @@ export async function getCurriculumForSelection(
                 })).filter(group => group.courses.length > 0);
             }
 
-            return { classGroups };
+            const sortedClassGroups = classGroups.map(group => ({
+                ...group,
+                courses: sortCoursesByPriority(group.courses || []),
+            }));
+
+            return { classGroups: sortedClassGroups };
         }
 
         const db = getAdminDb();
@@ -230,7 +236,7 @@ export async function getCurriculumForSelection(
 
         const classGroups: ClassGroup[] = Object.keys(groupedByClass).map(name => ({
             name,
-            courses: groupedByClass[name]
+            courses: sortCoursesByPriority(groupedByClass[name])
         }));
         
         classGroups.sort((a,b) => {

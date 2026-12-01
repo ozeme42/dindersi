@@ -12,6 +12,7 @@ import { useAuth } from "@/context/auth-context";
 import { getCurriculumForSelection } from '@/components/actions/get-curriculum-for-selection';
 import type { Course, Unit, Topic } from "@/lib/types";
 import { StudentOyunKurulum } from "@/components/student-oyun-kurulum";
+import { getCourseDisplayInfo, sortCoursesByPriority } from "@/lib/course-order";
 
 // Firebase Bağlantıları
 import { db } from '@/lib/firebase';
@@ -128,7 +129,16 @@ type OyunKurulumProps = {
 }
 
 export function OyunKurulum(props: OyunKurulumProps) {
-    const { user } = useAuth();
+    const { user, loading } = useAuth();
+    const resolvedVariant = props.variant ?? (props.dataType === 'games' ? 'student-light' : 'default');
+
+    if (loading) {
+        return (
+            <div className={cn("flex min-h-[100dvh] w-full items-center justify-center", resolvedVariant === 'student-light' ? "bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]" : "bg-[#0f172a]")}>
+                <Loader2 className={cn("h-10 w-10 animate-spin", resolvedVariant === 'student-light' ? "text-sky-500" : "text-cyan-400")} />
+            </div>
+        );
+    }
     
     // Öğrenci ise yeni kurulumu göster
     if (user?.role === 'student' && props.dataType === 'games') {
@@ -150,15 +160,17 @@ export function OyunKurulum(props: OyunKurulumProps) {
 
 function GeneralOyunKurulum({ 
     pageTitle: initialPageTitle, gameName, gamePath, pageIcon: PageIconProp, gameIcon,
-    targetPath, dataType, isStatic = false, studentClassId, variant = 'default'
+    targetPath, dataType, isStatic = false, studentClassId, variant
 }: OyunKurulumProps) {
-    const isLight = variant === 'student-light';
+    const resolvedVariant = variant ?? (dataType === 'games' ? 'student-light' : 'default');
+    const isLight = resolvedVariant === 'student-light';
     const { user } = useAuth();
     const router = useRouter();
     const searchParams = useSearchParams();
     const [currentStep, setCurrentStep] = useState(1);
     const [isLoading, setIsLoading] = useState(true);
     const [isRedirecting, setIsRedirecting] = useState(false); 
+    const [selectedClassFilter, setSelectedClassFilter] = useState<string>('all');
 
 
     // Firestore'dan gelecek sınıf bilgisi state'i
@@ -228,7 +240,9 @@ function GeneralOyunKurulum({
       if (user?.role === 'student' && targetPath?.startsWith('student')) {
           return '/student';
       }
-      // direct home
+      if (dataType === 'games') {
+          return '/oyunlar';
+      }
       return '/'; 
     };
     
@@ -237,6 +251,9 @@ function GeneralOyunKurulum({
           setCurrentStep(currentStep - 1); 
           setSearchQuery(""); 
       } 
+      else if (dataType === 'games' && typeof window !== 'undefined' && document.referrer.includes(window.location.origin) && window.history.length > 1) {
+          router.back();
+      }
       else { 
           router.push(getBackUrl()); 
       }
@@ -277,7 +294,7 @@ function GeneralOyunKurulum({
               });
           }
 
-          setCourses(allCourses);
+          setCourses(sortCoursesByPriority(allCourses));
       } catch (error) { console.error(error); } 
       finally { setIsLoading(false); }
     }, [user?.uid, dataType, isStatic, isRedirecting, isClassFetching, dbUserClass, studentClassId]);
@@ -344,7 +361,16 @@ function GeneralOyunKurulum({
   
     const filterItems = (items: any[]) => {
         if (!searchQuery) return items;
-        return items.filter(item => (item.title || item.name).toLowerCase().includes(searchQuery.toLowerCase()) || (item.className && item.className.toLowerCase().includes(searchQuery.toLowerCase())));
+        const q = searchQuery.toLocaleLowerCase('tr');
+        return items.filter(item => {
+            const rawTitle = (item.title || item.name || '');
+            const displayFull = getCourseDisplayInfo(rawTitle).full;
+            return (
+                rawTitle.toLocaleLowerCase('tr').includes(q) ||
+                displayFull.toLocaleLowerCase('tr').includes(q) ||
+                (item.className && String(item.className).toLocaleLowerCase('tr').includes(q))
+            );
+        });
     };
   
     const renderStepContent = () => {
@@ -353,17 +379,76 @@ function GeneralOyunKurulum({
         const gridClasses = "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4 pb-6";
         
         switch(currentStep) {
-            case 1:
-                const finalFilteredCourses = filterItems(courses);
+            case 1: {
+                const availableClasses = Array.from(
+                    new Set(courses.map((c: any) => String(c.className || '').trim()).filter(Boolean))
+                ).sort((a, b) => a.localeCompare(b, 'tr', { numeric: true }));
+
+                const classFilteredCourses =
+                    selectedClassFilter === 'all'
+                        ? courses
+                        : courses.filter((c: any) => String(c.className || '').trim() === selectedClassFilter);
+
+                const finalFilteredCourses = sortCoursesByPriority(filterItems(classFilteredCourses));
 
                 return (
                     <>
                         <SearchInput value={searchQuery} onChange={setSearchQuery} isLight={isLight} />
 
+                        {availableClasses.length > 1 && (
+                            <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-2 justify-start sm:justify-center">
+                                <button
+                                    type="button"
+                                    onClick={() => setSelectedClassFilter('all')}
+                                    className={cn(
+                                        "flex-shrink-0 px-3.5 py-1.5 rounded-xl font-extrabold text-xs transition-all border-2 border-b-[3px]",
+                                        selectedClassFilter === 'all'
+                                            ? "bg-sky-500 border-sky-600 border-b-blue-800 text-white shadow-sm"
+                                            : (isLight ? "bg-white border-slate-200 border-b-slate-300 text-slate-600 hover:bg-slate-50" : "bg-white/5 border-white/10 text-slate-300 hover:bg-white/10")
+                                    )}
+                                >
+                                    Tümü
+                                </button>
+                                {availableClasses.map((cls) => {
+                                    const label = /^\d+$/.test(cls) ? `${cls}. Sınıf` : cls;
+                                    const active = selectedClassFilter === cls;
+                                    return (
+                                        <button
+                                            key={cls}
+                                            type="button"
+                                            onClick={() => setSelectedClassFilter(cls)}
+                                            className={cn(
+                                                "flex-shrink-0 px-3.5 py-1.5 rounded-xl font-extrabold text-xs transition-all border-2 border-b-[3px]",
+                                                active
+                                                    ? "bg-sky-500 border-sky-600 border-b-blue-800 text-white shadow-sm"
+                                                    : (isLight ? "bg-white border-slate-200 border-b-slate-300 text-slate-600 hover:bg-slate-50" : "bg-white/5 border-white/10 text-slate-300 hover:bg-white/10")
+                                            )}
+                                        >
+                                            {label}
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        )}
+
                         <div className={gridClasses}>
-                            {finalFilteredCourses.length > 0 ? finalFilteredCourses.map((course, idx) => (
-                                <SelectionCard key={course.id} isLight={isLight} title={course.title} subtitle={course.className} icon={(course as any).icon || Book} color={(course as any).color || getGradient(idx)} onClick={() => handleSelectCourse(course as EnrichedCourse)} delay={idx * 50} />
-                            )) : (
+                            {finalFilteredCourses.length > 0 ? finalFilteredCourses.map((course, idx) => {
+                                const displayInfo = getCourseDisplayInfo(course.title);
+                                const rawClass = String((course as any).className || '').trim();
+                                const classBadge = rawClass && /^\d+$/.test(rawClass) ? `${rawClass}. Sınıf` : rawClass;
+                                return (
+                                    <SelectionCard
+                                        key={course.id}
+                                        isLight={isLight}
+                                        title={displayInfo.full || course.title}
+                                        subtitle={classBadge}
+                                        icon={(course as any).icon || Book}
+                                        color={(course as any).color || getGradient(idx)}
+                                        onClick={() => handleSelectCourse(course as EnrichedCourse)}
+                                        delay={idx * 40}
+                                    />
+                                );
+                            }) : (
                                 <div className={cn("col-span-full flex flex-col items-center justify-center py-10 space-y-2", isLight ? "text-slate-500" : "text-slate-400")}>
                                   <Book className="h-12 w-12 opacity-50 mb-2" />
                                   <p className={cn("text-lg font-bold", isLight ? "text-slate-900" : "text-white")}>Ders Bulunamadı</p>
@@ -373,6 +458,7 @@ function GeneralOyunKurulum({
                         </div>
                     </>
                 );
+            }
             case 2:
               const filteredUnits = filterItems(units);
               return (
@@ -455,7 +541,10 @@ function GeneralOyunKurulum({
   
           <GlassPanel isLight={isLight} className="max-w-5xl mx-auto min-h-[400px] md:min-h-[520px] flex flex-col">
               <div className={cn("p-3.5 sm:p-4 md:p-5 border-b flex justify-between items-center", isLight ? "border-slate-100 bg-slate-50/70" : "border-white/5 bg-black/20")}>
-                  <h2 className={cn("text-base md:text-xl font-headline font-black flex items-center gap-2", isLight ? "text-slate-900" : "text-white")}>Seçim Ekranı</h2>
+                  <h2 className={cn("text-base md:text-xl font-headline font-black flex items-center gap-2", isLight ? "text-slate-900" : "text-white")}>
+                      <PageIcon className={cn("h-5 w-5", isLight ? "text-sky-600" : "text-cyan-400")} />
+                      {currentStep === 1 ? "Ders Seçimi" : currentStep === 2 ? `${getCourseDisplayInfo(selection.courseName).short || selection.courseName} · Ünite Seçimi` : `${selection.unitName} · Konu Seçimi`}
+                  </h2>
               </div>
               <div className="flex-grow p-3.5 sm:p-5 md:p-7 overflow-y-auto">{renderStepContent()}</div>
           </GlassPanel>
