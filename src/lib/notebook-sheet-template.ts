@@ -270,17 +270,55 @@ export const NOTEBOOK_SHEET_CSS = `
     }
 
     @media (max-width: 768px) {
+      .notebook-sheet, .fasikul-page {
+        padding: 14px 12px 36px 12px !important;
+      }
       .header, .fasikul-header {
         grid-template-columns: 1fr !important;
         justify-items: center !important;
         text-align: center !important;
-        gap: 14px !important;
+        gap: 12px !important;
+        padding-bottom: 16px;
+        margin-bottom: 16px;
       }
       .badge-grade, .title-area, .quote-box {
         grid-column: 1 !important;
         justify-self: center !important;
         text-align: center !important;
         max-width: 100% !important;
+        width: auto !important;
+      }
+      .title-banner, .unit-banner {
+        font-size: clamp(22px, 6vw, 28px) !important;
+        padding: 6px 14px !important;
+        word-break: break-word !important;
+      }
+      .subtitle-banner {
+        font-size: 14.5px !important;
+        padding: 3px 12px !important;
+      }
+      .box, .card-box {
+        padding: 14px 14px 16px !important;
+        margin-bottom: 14px !important;
+        border-radius: 18px !important;
+      }
+      .box-title, .card-title {
+        font-size: clamp(20px, 5.5vw, 24px) !important;
+        padding-right: 40px !important;
+        flex-wrap: wrap !important;
+      }
+      .concept-badge, .c-tag {
+        white-space: normal !important;
+        max-width: 100% !important;
+      }
+      .list-item {
+        font-size: 16px !important;
+      }
+      .footer, .fasikul-footer {
+        flex-direction: column !important;
+        text-align: center !important;
+        font-size: 14px !important;
+        gap: 6px !important;
       }
     }
 
@@ -330,8 +368,10 @@ export const NOTEBOOK_SHEET_CSS = `
       font-weight: 700;
       display: inline-flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 12px;
+      padding-right: 40px;
       letter-spacing: 0.5px;
     }
 
@@ -474,7 +514,7 @@ export const NOTEBOOK_SHEET_CSS = `
     /* ══ ALT KUTU (Yeşil Blok - En Çok Karıştırılanlar ve Kritik Noktalar) ══ */
     .traps-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
       gap: 12px;
     }
     .trap-card {
@@ -1301,6 +1341,9 @@ export const NOTEBOOK_SHEET_JS = `
             currentIndex: currentIdx,
             sections: sectionsData
           }, '*');
+          if (window.__USE_EXTERNAL_FOCUS_MODAL) {
+            return;
+          }
         }
       } catch (err) {}
 
@@ -1549,7 +1592,11 @@ export function injectBrandStamp(html: string): string {
 /**
  * Prepares summary HTML for rendering inside an iframe with full styling and interactivity.
  */
-export function prepareNotebookSheetForIframe(htmlContent: string, zoomLevel: number = 1.0): string {
+export function prepareNotebookSheetForIframe(
+  htmlContent: string,
+  zoomLevel: number = 1.0,
+  options?: { useExternalFocusModal?: boolean }
+): string {
   if (!htmlContent) return '';
 
   // Modern Fasikül (A4 Eğitim Fasikülü & Akıllı Tahta Sunum Sistemi) veya kendi stilleri olan dökümanları koru
@@ -1586,14 +1633,20 @@ export function prepareNotebookSheetForIframe(htmlContent: string, zoomLevel: nu
   cleaned = cleaned.replace(/<button[^>]*class=["'][^"']*sb-zoom-trigger-btn[^"']*["'][^>]*>[\s\S]*?<\/button>/gi, '');
 
   // Dominant Fullscreen override CSS to guarantee full-viewport immersion and 0 void margins
-  const dominantFullscreenStyle = `
-<style id="iframeSmartboardDominantStyles">
+  const externalFlagScript = options?.useExternalFocusModal
+    ? '<script>window.__USE_EXTERNAL_FOCUS_MODAL = true;</script>\n'
+    : '';
+  const dominantFullscreenStyle = `${externalFlagScript}<style id="iframeSmartboardDominantStyles">
 body {
   zoom: ${zoomLevel};
   transform-origin: top center;
   padding: 0 !important;
   margin: 0 !important;
   width: 100% !important;
+  overflow-x: hidden !important;
+}
+.toolbar {
+  display: none !important;
 }
 .notebook-sheet, .fasikul-page {
   width: 100% !important;
@@ -1602,7 +1655,63 @@ body {
   border: none !important;
   border-radius: 0 !important;
   box-shadow: none !important;
-  padding: 24px 32px 48px 32px !important;
+  padding: 20px 28px 40px 28px !important;
+}
+@media (max-width: 640px) {
+  .notebook-sheet, .fasikul-page {
+    padding: 14px 12px 32px 12px !important;
+  }
+}
+@media (max-width: 768px) {
+  .smartboard-toolbar {
+    padding: 8px 10px !important;
+    gap: 6px !important;
+  }
+  .sb-brand-tag {
+    display: none !important;
+  }
+  .sb-title {
+    max-width: 150px !important;
+    font-size: 16px !important;
+  }
+  .sb-label {
+    display: none !important;
+  }
+  .smartboard-card-wrap {
+    padding: 14px 14px !important;
+    border-radius: 16px !important;
+    font-size: calc(16px * var(--sb-scale, 1.0)) !important;
+  }
+  .smartboard-card-wrap .box-title {
+    font-size: calc(22px * var(--sb-scale, 1.0)) !important;
+    margin-bottom: 10px !important;
+  }
+  .smartboard-card-wrap .concepts-grid {
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto !important;
+    height: auto !important;
+    gap: 10px !important;
+  }
+  .smartboard-card-wrap .columns-2,
+  .smartboard-card-wrap .grid-2 {
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+    gap: 12px !important;
+  }
+  .smartboard-card-wrap .traps-grid {
+    grid-template-columns: 1fr !important;
+    height: auto !important;
+  }
+  .smartboard-card-wrap .concept-card p,
+  .smartboard-card-wrap .concept-card span,
+  .smartboard-card-wrap .list-item,
+  .smartboard-card-wrap .trap-card {
+    font-size: calc(16px * var(--sb-scale, 1.0)) !important;
+  }
+  .smartboard-card-wrap .concept-badge,
+  .smartboard-card-wrap .c-tag {
+    font-size: calc(17px * var(--sb-scale, 1.0)) !important;
+  }
 }
 #smartboardFocusOverlay {
   display: none;

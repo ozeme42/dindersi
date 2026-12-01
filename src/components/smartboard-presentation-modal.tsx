@@ -34,7 +34,7 @@ export function SmartboardPresentationModal({
     useEffect(() => {
         if (isOpen) {
             setCurrentIndex(initialIndex >= 0 && initialIndex < sections.length ? initialIndex : 0);
-            setScale(1.35);
+            setScale(typeof window !== 'undefined' && window.innerWidth < 640 ? 1.0 : 1.35);
             document.body.style.overflow = 'hidden';
         } else {
             document.body.style.overflow = '';
@@ -253,8 +253,8 @@ export function SmartboardPresentationModal({
                 onClick={(e) => e.stopPropagation()}
             >
                 {/* Section Info */}
-                <div className="flex items-center gap-3">
-                    <span className="bg-sky-600 text-white font-bold text-xs px-2.5 py-1 rounded-xl border border-sky-400/50 flex items-center gap-1.5 shadow-sm">
+                <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+                    <span className="hidden sm:inline-flex bg-sky-600 text-white font-bold text-xs px-2.5 py-1 rounded-xl border border-sky-400/50 items-center gap-1.5 shadow-sm shrink-0">
                         <span>🕌</span>
                         <span>DinDersi Atölyesi</span>
                     </span>

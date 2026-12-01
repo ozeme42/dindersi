@@ -228,9 +228,11 @@ export function SketchnoteNotesViewer({
     useEffect(() => {
         if (typeof window !== 'undefined') {
             if (window.innerWidth >= 1024) {
-                setFontSize(1.35);
+                setFontSize(1.25);
             } else if (window.innerWidth >= 768) {
-                setFontSize(1.2);
+                setFontSize(1.15);
+            } else {
+                setFontSize(1.02);
             }
         }
     }, []);
@@ -437,10 +439,10 @@ export function SketchnoteNotesViewer({
                     </div>
 
                     {/* Ana Başlık Kapsülü (Caveat Fontlu, Mavi Çerçeveli, Solid Gölgeli) */}
-                    <div className="relative inline-block max-w-3xl">
+                    <div className="relative inline-block max-w-full sm:max-w-3xl px-1">
                         {/* Washi Bant Süsü */}
                         <div className="washi-tape" />
-                        <h1 className="font-caveat font-extrabold text-3xl sm:text-4xl md:text-5xl text-[#0f172a] bg-[#e0f2fe] border-[2.5px] border-[#0284c7] px-6 sm:px-10 py-2 sm:py-3 rounded-2xl shadow-[3.5px_3.5px_0_#0284c7] leading-tight tracking-tight">
+                        <h1 className="font-caveat font-extrabold text-2xl sm:text-4xl md:text-5xl text-[#0f172a] bg-[#e0f2fe] border-[2.5px] border-[#0284c7] px-4 sm:px-10 py-2 sm:py-3 rounded-2xl shadow-[3.5px_3.5px_0_#0284c7] leading-tight tracking-tight break-words">
                             ✏️ {topicTitle}
                         </h1>
                     </div>
@@ -522,7 +524,7 @@ export function SketchnoteNotesViewer({
                                                 {/* Fosforlu Kalemle Boyanmış Kavram Etiketi */}
                                                 <div className="inline-flex items-center gap-1.5 flex-1 min-w-0">
                                                     <span className={cn(
-                                                        "font-caveat font-extrabold text-xl sm:text-2xl px-2.5 py-0.5 rounded-lg border uppercase tracking-wide shadow-xs transform -rotate-1 transition-transform group-hover:rotate-0 truncate",
+                                                        "font-caveat font-extrabold text-lg sm:text-2xl px-2.5 py-0.5 rounded-lg border uppercase tracking-wide shadow-xs transform -rotate-1 transition-transform group-hover:rotate-0 break-words max-w-full",
                                                         pal.tagBg,
                                                         pal.tagText,
                                                         pal.tagBorder
@@ -715,7 +717,7 @@ export function SketchnoteNotesViewer({
 
             {/* ══ 4. YÜZER SKETCHNOTE ARAÇ ÇUBUĞU (PUNTO & PDF & TAM EKRAN) ══ */}
             {showToolbar && (
-                <div className="fixed bottom-6 right-6 z-40 flex items-center gap-2 p-1.5 rounded-2xl bg-white/95 border-[2px] border-[#1e293b] shadow-[3.5px_3.5px_0_#1e293b] backdrop-blur-md">
+                <div className="fixed bottom-4 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:bottom-6 sm:right-6 z-40 flex items-center gap-1.5 sm:gap-2 p-1.5 rounded-2xl bg-white/95 border-[2px] border-[#1e293b] shadow-[3.5px_3.5px_0_#1e293b] backdrop-blur-md max-w-[calc(100vw-24px)]">
                     {/* Punto Küçült */}
                     <Button 
                         variant="ghost" 
@@ -806,8 +808,8 @@ export function SketchnoteNotesViewer({
                         <div className="w-full bg-[#0f172a] border-2 border-[#334155] rounded-2xl p-2.5 sm:px-5 sm:py-2.5 flex items-center justify-between gap-3 shadow-[0_10px_30px_rgba(0,0,0,0.6)] flex-shrink-0 flex-wrap">
                             
                             {/* Sol: Logo + Sayaç + Başlık */}
-                            <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-                                <span className="bg-[#0284c7] text-white font-bold text-xs sm:text-sm px-3 py-1 rounded-xl border border-[#38bdf8] flex items-center gap-1.5 flex-shrink-0">
+                            <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+                                <span className="hidden sm:inline-flex bg-[#0284c7] text-white font-bold text-xs sm:text-sm px-3 py-1 rounded-xl border border-[#38bdf8] items-center gap-1.5 flex-shrink-0">
                                     🕌 DinDersi Atölyesi
                                 </span>
                                 

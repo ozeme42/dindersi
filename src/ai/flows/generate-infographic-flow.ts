@@ -54,7 +54,8 @@ GÖRSEL TASARIM & YAPI (HİÇBİR KONUYU VE KAVRAMI ATLAMA):
    - Olayları, kıssaları, kişileri ve tarihleri asla atlama.
 8. Kutu 3 (.box.box-green - Yeşil Çerçeve): "⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️" (.traps-grid içinde .trap-card)
 ⚠️ KESİNLİKLE YASAK: Özette hiçbir yerde "sınav", "sınavda çıkar", "sınavda kesin çıkar" kelimeleri yer almayacaktır.
-9. .footer: "🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu"
+9. Mobil ve Masaüstü Uyumluluk: Hiçbir öğede sabit piksel genişliği (width: 800px gibi) veya taşmaya yol açan tablo kullanma; yalnızca .concepts-grid, .columns-2 ve .traps-grid yapılarını kullan.
+10. .footer: "🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu"
 
 Çıktı SADECE geçerli HTML kodu olmalı, açıklama veya markdown backtick olmamalıdır.
 `;
