@@ -49,6 +49,18 @@ import {
 } from './actions';
 import { saveSystemAiConfigAction, getSystemAiConfigAction, testGeminiConnectionAction } from '@/ai/ai-config-service';
 import { loadPdf, extractTextFromPageRange } from '@/lib/pdf-text-extractor';
+import {
+    savePdfBook,
+    getPdfBook,
+    listPdfBooks,
+    updatePdfBookOffset,
+    deletePdfBook,
+    extractPdfToc,
+    detectTopicPageRanges,
+    type PdfTocEntry,
+    type PdfBookMeta,
+    type DetectedTopicRange,
+} from '@/lib/pdf-book-store';
 import { NOTEBOOK_SHEET_JS, HEADER_BALANCE_INJECTION, prepareNotebookSheetForIframe } from '@/lib/notebook-sheet-template';
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
 import { InstagramCarouselModal } from '@/components/teacher/instagram-carousel-modal';
@@ -364,13 +376,23 @@ export default function OzetlerManagementPage() {
 
     // PDF Assistant State
     const [isPdfAssistantOpen, setIsPdfAssistantOpen] = useState<boolean>(false);
+    const [pdfModalMode, setPdfModalMode] = useState<'single' | 'batch'>('single');
     const [pdfDoc, setPdfDoc] = useState<any>(null);
+    const [pdfLoadedCourseId, setPdfLoadedCourseId] = useState<string>('');
     const [pdfFileName, setPdfFileName] = useState<string>('');
     const [pdfTotalPages, setPdfTotalPages] = useState<number>(0);
+    const [pdfPageOffset, setPdfPageOffset] = useState<number>(0);
+    const [pdfUseBookPage, setPdfUseBookPage] = useState<boolean>(false);
+    const [pdfToc, setPdfToc] = useState<PdfTocEntry[]>([]);
+    const [savedBooks, setSavedBooks] = useState<PdfBookMeta[]>([]);
     const [pdfStartPage, setPdfStartPage] = useState<number | string>(1);
     const [pdfEndPage, setPdfEndPage] = useState<number | string>(1);
     const [isExtractingPdf, setIsExtractingPdf] = useState<boolean>(false);
+    const [isDetectingPages, setIsDetectingPages] = useState<boolean>(false);
     const [pdfExtractProgress, setPdfExtractProgress] = useState<string>('');
+    const [batchUnitId, setBatchUnitId] = useState<string>('');
+    const [batchPdfRows, setBatchPdfRows] = useState<Array<DetectedTopicRange & { selected: boolean; existingWords: number; item: OzetItem }>>([]);
+    const [isBatchExtractingPdf, setIsBatchExtractingPdf] = useState<boolean>(false);
     const pdfFileInputRef = useRef<HTMLInputElement>(null);
 
     // Summary Editor Modal State (HTML Editörü)
@@ -740,46 +762,278 @@ export default function OzetlerManagementPage() {
         }
     };
 
-    // PDF File Load Handler
+    // Kayıtlı PDF Kitaplarını Listele & Seçili Derse Ait Kitabı Otomatik Yükle
+    const refreshSavedBooksList = async () => {
+        const list = await listPdfBooks();
+        setSavedBooks(list);
+    };
+
+    useEffect(() => {
+        refreshSavedBooksList();
+    }, []);
+
+    useEffect(() => {
+        if (!selectedCourseId || pdfLoadedCourseId === selectedCourseId) return;
+        let active = true;
+        getPdfBook(selectedCourseId).then(async (book) => {
+            if (!active) return;
+            if (!book) {
+                setPdfDoc(null);
+                setPdfFileName('');
+                setPdfTotalPages(0);
+                setPdfPageOffset(0);
+                setPdfToc([]);
+                setPdfLoadedCourseId(selectedCourseId);
+                return;
+            }
+            try {
+                const { pdfDoc: loadedDoc, numPages } = await loadPdf(book.buffer.slice(0));
+                if (!active) return;
+                setPdfDoc(loadedDoc);
+                setPdfFileName(book.fileName);
+                setPdfTotalPages(numPages);
+                setPdfPageOffset(book.pageOffset || 0);
+                setPdfToc(book.toc || []);
+                setPdfLoadedCourseId(selectedCourseId);
+            } catch (err) {
+                console.warn('Kayıtlı PDF otomatik yüklenemedi:', err);
+            }
+        });
+        return () => { active = false; };
+    }, [selectedCourseId, pdfLoadedCourseId]);
+
+    // Seçili konu için PDF içinden başlangıç-bitiş sayfalarını otomatik öner
+    const autoSuggestPagesForTopic = async (
+        docObj: any,
+        tocEntries: PdfTocEntry[],
+        targetItem: OzetItem,
+        offsetVal: number,
+        silent = false
+    ) => {
+        if (!docObj || !targetItem) return;
+        const unit = courseUnits.find((u) => u.id === targetItem.unitId);
+        const unitTopics = unit?.topics || [];
+        if (unitTopics.length === 0) return;
+
+        setIsDetectingPages(true);
+        if (!silent) setPdfExtractProgress('Konunun sayfa aralığı aranıyor...');
+        try {
+            const ranges = await detectTopicPageRanges({
+                pdfDoc: docObj,
+                toc: tocEntries,
+                topics: unitTopics.map((t) => ({ id: t.id, title: t.title })),
+                pageOffset: offsetVal,
+                onProgress: (msg) => {
+                    if (!silent) setPdfExtractProgress(msg);
+                },
+            });
+            const match = ranges.find((r) => r.topicId === targetItem.id);
+            if (match) {
+                const dispStart = pdfUseBookPage ? Math.max(1, match.startPage - offsetVal) : match.startPage;
+                const dispEnd = pdfUseBookPage ? Math.max(dispStart, match.endPage - offsetVal) : match.endPage;
+                setPdfStartPage(dispStart);
+                setPdfEndPage(dispEnd);
+                if (!silent && match.confidence !== 'fallback') {
+                    toast({
+                        title: 'Sayfalar Bulundu 🎯',
+                        description: `"${targetItem.title}" için ${match.startPage}–${match.endPage} arası önerildi.`,
+                    });
+                }
+            }
+        } catch (err) {
+            console.warn('Sayfa önerme uyarısı:', err);
+        } finally {
+            setIsDetectingPages(false);
+            if (!silent) setPdfExtractProgress('');
+        }
+    };
+
+    // Ünitedeki tüm konuları PDF'te tarayıp toplu aktarım tablosunu doldur
+    const handleScanUnitForBatchPdf = async (
+        targetUnitId: string,
+        docOverride?: any,
+        tocOverride?: PdfTocEntry[],
+        offsetOverride?: number
+    ) => {
+        const docObj = docOverride || pdfDoc;
+        const tocList = tocOverride || pdfToc;
+        const offsetVal = offsetOverride !== undefined ? offsetOverride : pdfPageOffset;
+        if (!docObj) return;
+
+        const targetUnit = courseUnits.find((u) => u.id === targetUnitId) || courseUnits[0];
+        if (!targetUnit || targetUnit.topics.length === 0) {
+            setBatchPdfRows([]);
+            return;
+        }
+
+        setBatchUnitId(targetUnit.id);
+        setIsDetectingPages(true);
+        setPdfExtractProgress('Ünite konuları PDF ile eşleştiriliyor...');
+        try {
+            const ranges = await detectTopicPageRanges({
+                pdfDoc: docObj,
+                toc: tocList,
+                topics: targetUnit.topics.map((t) => ({ id: t.id, title: t.title })),
+                pageOffset: offsetVal,
+                onProgress: (msg) => setPdfExtractProgress(msg),
+            });
+
+            const rows = ranges.map((r) => {
+                const item = targetUnit.topics.find((t) => t.id === r.topicId)!;
+                const existingWords = item?.sourceWordCount || 0;
+                return {
+                    ...r,
+                    existingWords,
+                    selected: existingWords === 0, // Kaynak metni boş olanları otomatik seç
+                    item,
+                };
+            });
+            setBatchPdfRows(rows);
+        } catch (err: any) {
+            toast({ title: 'Tarama Hatası', description: err.message || 'Konular eşleştirilemedi.', variant: 'destructive' });
+        } finally {
+            setIsDetectingPages(false);
+            setPdfExtractProgress('');
+        }
+    };
+
+    // PDF File Load Handler (Tarayıcıya kalıcı kaydeder)
     const handlePdfFileSelect = async (e: React.ChangeEvent<HTMLInputElement>) => {
         const file = e.target.files?.[0];
         if (!file) return;
+        e.target.value = '';
 
         try {
-            setPdfExtractProgress('PDF taranıyor...');
-            const { pdfDoc: loadedDoc, numPages } = await loadPdf(file);
+            setPdfExtractProgress('PDF yükleniyor ve içindekiler taranıyor...');
+            const buf = await file.arrayBuffer();
+            const { pdfDoc: loadedDoc, numPages } = await loadPdf(buf.slice(0));
+            const toc = await extractPdfToc(loadedDoc);
+
+            const targetCourseKey = selectedCourseId || 'genel-kitap';
+            await savePdfBook({
+                courseId: targetCourseKey,
+                fileName: file.name,
+                numPages,
+                pageOffset: pdfPageOffset || 0,
+                buffer: buf,
+                toc,
+                updatedAt: Date.now(),
+            });
+            await refreshSavedBooksList();
+
             setPdfDoc(loadedDoc);
+            setPdfLoadedCourseId(targetCourseKey);
             setPdfFileName(file.name);
             setPdfTotalPages(numPages);
+            setPdfToc(toc);
             setPdfStartPage(1);
             setPdfEndPage(Math.min(numPages, 4));
             setPdfExtractProgress('');
             setIsPdfAssistantOpen(true);
+
             toast({
-                title: "PDF Yüklendi 📄",
-                description: `${file.name} başarıyla açıldı (${numPages} sayfa).`
+                title: 'PDF Kalıcı Olarak Yüklendi 📗',
+                description: `${file.name} (${numPages} sayfa) tarayıcı kütüphanesine kaydedildi. Bir daha yüklemenize gerek yok!`,
             });
+
+            if (pdfModalMode === 'batch') {
+                const uId = batchUnitId || activeSelectedItem?.unitId || courseUnits[0]?.id;
+                if (uId) await handleScanUnitForBatchPdf(uId, loadedDoc, toc, pdfPageOffset || 0);
+            } else if (activeSelectedItem) {
+                await autoSuggestPagesForTopic(loadedDoc, toc, activeSelectedItem, pdfPageOffset || 0, true);
+            }
         } catch (err: any) {
-            console.error("PDF load error:", err);
+            console.error('PDF load error:', err);
+            setPdfExtractProgress('');
             toast({
-                title: "PDF Açılamadı",
-                description: err.message || "PDF dosyası işlenirken hata oluştu.",
-                variant: "destructive"
+                title: 'PDF Açılamadı',
+                description: err.message || 'PDF dosyası işlenirken hata oluştu.',
+                variant: 'destructive',
             });
         }
     };
 
-    // Extract Text from PDF Page Range Handler
-    const handleExtractFromPdf = async () => {
-        if (!pdfDoc) return;
-        const start = Number(pdfStartPage);
-        const end = Number(pdfEndPage);
+    const handleLoadSavedBook = async (bookCourseId: string) => {
+        try {
+            setPdfExtractProgress('Kayıtlı kitap açılıyor...');
+            const book = await getPdfBook(bookCourseId);
+            if (!book) {
+                toast({ title: 'Bulunamadı', description: 'Kayıtlı PDF bulunamadı.', variant: 'destructive' });
+                return;
+            }
+            const { pdfDoc: loadedDoc, numPages } = await loadPdf(book.buffer.slice(0));
+            setPdfDoc(loadedDoc);
+            setPdfLoadedCourseId(selectedCourseId || book.courseId);
+            setPdfFileName(book.fileName);
+            setPdfTotalPages(numPages);
+            setPdfPageOffset(book.pageOffset || 0);
+            setPdfToc(book.toc || []);
+            setPdfExtractProgress('');
+            toast({ title: 'Kitap Hazır 📗', description: `${book.fileName} (${numPages} sayfa)` });
 
-        if (!start || !end || start < 1 || end > pdfTotalPages || start > end) {
+            if (pdfModalMode === 'batch') {
+                const uId = batchUnitId || activeSelectedItem?.unitId || courseUnits[0]?.id;
+                if (uId) await handleScanUnitForBatchPdf(uId, loadedDoc, book.toc || [], book.pageOffset || 0);
+            } else if (activeSelectedItem) {
+                await autoSuggestPagesForTopic(loadedDoc, book.toc || [], activeSelectedItem, book.pageOffset || 0, true);
+            }
+        } catch (err: any) {
+            setPdfExtractProgress('');
+            toast({ title: 'Hata', description: err.message || 'Kitap yüklenemedi.', variant: 'destructive' });
+        }
+    };
+
+    const handleDeleteSavedBook = async (bookCourseId: string) => {
+        await deletePdfBook(bookCourseId);
+        await refreshSavedBooksList();
+        if (pdfLoadedCourseId === bookCourseId || selectedCourseId === bookCourseId) {
+            setPdfDoc(null);
+            setPdfFileName('');
+            setPdfTotalPages(0);
+            setPdfToc([]);
+        }
+        toast({ title: 'Kitap Kütüphaneden Kaldırıldı' });
+    };
+
+    const handlePageOffsetChange = async (nextOffset: number) => {
+        setPdfPageOffset(nextOffset);
+        const key = selectedCourseId || pdfLoadedCourseId;
+        if (key) {
+            await updatePdfBookOffset(key, nextOffset);
+            await refreshSavedBooksList();
+        }
+    };
+
+    // PDF Asistanını Akıllı Aç (PDF yüklüyse doğrudan açar, yoksa kütüphane/seçim ekranını açar)
+    const openPdfAssistant = (mode: 'single' | 'batch' = 'single', targetUnitId?: string) => {
+        setPdfModalMode(mode);
+        const resolvedUnitId = targetUnitId || activeSelectedItem?.unitId || courseUnits[0]?.id || '';
+        if (resolvedUnitId) setBatchUnitId(resolvedUnitId);
+        setIsPdfAssistantOpen(true);
+
+        if (pdfDoc) {
+            if (mode === 'batch' && resolvedUnitId) {
+                handleScanUnitForBatchPdf(resolvedUnitId);
+            } else if (mode === 'single' && activeSelectedItem) {
+                autoSuggestPagesForTopic(pdfDoc, pdfToc, activeSelectedItem, pdfPageOffset, true);
+            }
+        }
+    };
+
+    // Tek Konu: Metni Çıkar (isteğe bağlı doğrudan kaydet)
+    const handleExtractFromPdf = async (saveImmediately = false) => {
+        if (!pdfDoc) return;
+        const rawStart = Number(pdfStartPage);
+        const rawEnd = Number(pdfEndPage);
+        const offset = pdfUseBookPage ? pdfPageOffset : 0;
+        const start = rawStart + offset;
+        const end = rawEnd + offset;
+
+        if (!rawStart || !rawEnd || start < 1 || end > pdfTotalPages || start > end) {
             toast({
-                title: "Geçersiz Sayfa Aralığı",
-                description: `Lütfen 1 ile ${pdfTotalPages} arasında geçerli bir sayfa aralığı girin.`,
-                variant: "destructive"
+                title: 'Geçersiz Sayfa Aralığı',
+                description: `PDF sayfası 1 ile ${pdfTotalPages} arasında olmalıdır (Şu anki aralık: ${start}–${end}).`,
+                variant: 'destructive',
             });
             return;
         }
@@ -794,23 +1048,121 @@ export default function OzetlerManagementPage() {
 
             if (result && result.fullText) {
                 setSourceEditText(result.fullText);
+
+                if (saveImmediately && activeSelectedItem) {
+                    setPdfExtractProgress('Konuya kaydediliyor...');
+                    const saveRes = await saveItemSourceText(
+                        activeSelectedItem.courseId,
+                        activeSelectedItem.unitId,
+                        activeSelectedItem.topicId,
+                        result.fullText
+                    );
+                    if (saveRes.success) {
+                        const updatedItem = {
+                            ...activeSelectedItem,
+                            sourceText: result.fullText.trim(),
+                            sourceWordCount: saveRes.wordCount,
+                        };
+                        setActiveSelectedItem(updatedItem);
+                        setItems((prev) => prev.map((i) => (i.id === activeSelectedItem.id ? updatedItem : i)));
+                        setIsEditingSource(false);
+                        setIsPdfAssistantOpen(false);
+                        toast({
+                            title: 'Çıkarıldı ve Kaydedildi! ⚡',
+                            description: `${result.pages.length} sayfadan ${saveRes.wordCount} kelime doğrudan kaydedildi.`,
+                        });
+                        return;
+                    }
+                }
+
                 setIsEditingSource(true);
                 setIsPdfAssistantOpen(false);
                 toast({
-                    title: "Metin Aktarıldı! 🎉",
-                    description: `${result.pages.length} sayfadan toplam ${result.totalWords} kelime başarıyla aktarıldı.`
+                    title: 'Metin Aktarıldı! 🎉',
+                    description: `${result.pages.length} sayfadan toplam ${result.totalWords} kelime başarıyla aktarıldı.`,
                 });
             } else {
                 toast({
-                    title: "Metin Bulunamadı",
-                    description: "Seçilen sayfalardan okunabilir metin çıkarılamadı.",
-                    variant: "destructive"
+                    title: 'Metin Bulunamadı',
+                    description: 'Seçilen sayfalardan okunabilir metin çıkarılamadı.',
+                    variant: 'destructive',
                 });
             }
         } catch (err: any) {
-            toast({ title: "Hata", description: err.message || "Metin çıkarılırken hata oluştu.", variant: "destructive" });
+            toast({ title: 'Hata', description: err.message || 'Metin çıkarılırken hata oluştu.', variant: 'destructive' });
         } finally {
             setIsExtractingPdf(false);
+            setPdfExtractProgress('');
+        }
+    };
+
+    // Toplu: Seçili Ünitedeki İşaretli Tüm Konuları Çıkar & Kaydet
+    const handleBatchExtractAndSavePdf = async () => {
+        if (!pdfDoc) return;
+        const selectedRows = batchPdfRows.filter((r) => r.selected);
+        if (selectedRows.length === 0) {
+            toast({ title: 'Konu Seçilmedi', description: 'Lütfen en az bir konu işaretleyin.', variant: 'destructive' });
+            return;
+        }
+
+        setIsBatchExtractingPdf(true);
+        let savedCount = 0;
+
+        try {
+            const updatedItemsMap = new Map<string, { text: string; wordCount: number }>();
+
+            for (let i = 0; i < selectedRows.length; i++) {
+                const row = selectedRows[i];
+                const start = Math.max(1, Math.min(pdfTotalPages, Number(row.startPage) || 1));
+                const end = Math.max(start, Math.min(pdfTotalPages, Number(row.endPage) || start));
+
+                setPdfExtractProgress(`${i + 1}/${selectedRows.length}: "${row.title}" (${start}–${end}) çıkarılıyor...`);
+                const result = await extractTextFromPageRange(pdfDoc, start, end);
+                if (!result?.fullText?.trim()) continue;
+
+                setPdfExtractProgress(`${i + 1}/${selectedRows.length}: "${row.title}" kaydediliyor...`);
+                const saveRes = await saveItemSourceText(
+                    row.item.courseId,
+                    row.item.unitId,
+                    row.item.topicId,
+                    result.fullText
+                );
+                if (saveRes.success) {
+                    savedCount++;
+                    updatedItemsMap.set(row.item.id, {
+                        text: result.fullText.trim(),
+                        wordCount: saveRes.wordCount,
+                    });
+                }
+            }
+
+            if (updatedItemsMap.size > 0) {
+                setItems((prev) =>
+                    prev.map((item) => {
+                        const upd = updatedItemsMap.get(item.id);
+                        return upd ? { ...item, sourceText: upd.text, sourceWordCount: upd.wordCount } : item;
+                    })
+                );
+                if (activeSelectedItem && updatedItemsMap.has(activeSelectedItem.id)) {
+                    const upd = updatedItemsMap.get(activeSelectedItem.id)!;
+                    setActiveSelectedItem({
+                        ...activeSelectedItem,
+                        sourceText: upd.text,
+                        sourceWordCount: upd.wordCount,
+                    });
+                    setSourceEditText(upd.text);
+                }
+            }
+
+            setIsPdfAssistantOpen(false);
+            toast({
+                title: 'Toplu Aktarım Tamamlandı! ⚡',
+                description: `${savedCount}/${selectedRows.length} konunun kaynak metni PDF'ten çıkarılıp kaydedildi.`,
+            });
+        } catch (err: any) {
+            toast({ title: 'Toplu Aktarım Hatası', description: err.message || 'İşlem sırasında hata oluştu.', variant: 'destructive' });
+        } finally {
+            setIsBatchExtractingPdf(false);
             setPdfExtractProgress('');
         }
     };
@@ -1611,8 +1963,27 @@ export default function OzetlerManagementPage() {
                             </div>
                         </div>
 
-                        {/* Hızlı Özet İstatistiği */}
-                        <div className="flex items-center gap-2 text-xs text-slate-400">
+                        {/* Hızlı Özet İstatistiği & Kalıcı Kitap PDF Kısayolu */}
+                        <div className="flex items-center gap-2 text-xs text-slate-400 flex-wrap">
+                            <button
+                                type="button"
+                                onClick={() => openPdfAssistant('batch')}
+                                className={cn(
+                                    "px-3 py-1.5 rounded-xl border font-bold flex items-center gap-1.5 transition-all cursor-pointer",
+                                    pdfDoc
+                                        ? "bg-emerald-950/60 border-emerald-500/40 text-emerald-300 hover:bg-emerald-900/60"
+                                        : "bg-slate-950/70 border-white/10 text-slate-300 hover:bg-white/10 hover:text-white"
+                                )}
+                                title="Bu ders için kayıtlı ders kitabı PDF'ini yönetin veya toplu metin aktarın"
+                            >
+                                <FileUp className={cn("w-3.5 h-3.5", pdfDoc ? "text-emerald-400" : "text-slate-400")} />
+                                {pdfDoc ? (
+                                    <span className="truncate max-w-[180px]">📗 {pdfFileName}</span>
+                                ) : (
+                                    <span>Ders Kitabı PDF Yükle</span>
+                                )}
+                            </button>
+
                             <span className="bg-slate-950/60 px-3 py-1.5 rounded-xl border border-white/8 font-medium">
                                 <strong className="text-emerald-400 font-bold">{stats.topicWithOzet}</strong>/{stats.topicTotal} Konu Özeti Hazır
                             </span>
@@ -1834,6 +2205,18 @@ export default function OzetlerManagementPage() {
                                                         Ünite Özeti Stüdyosu
                                                     </Button>
                                                 )}
+
+                                                {/* PDF'ten Ünite Konularını Toplu Doldur */}
+                                                <Button
+                                                    size="sm"
+                                                    variant="outline"
+                                                    onClick={() => openPdfAssistant('batch', unit.id)}
+                                                    className="border-emerald-500/40 text-emerald-300 hover:bg-emerald-950/60 hover:text-white bg-slate-900 text-xs font-bold h-8 px-3 rounded-xl cursor-pointer"
+                                                    title="Bu ünitedeki tüm konuların kaynak metinlerini tek seferde PDF'ten çıkar ve kaydet"
+                                                >
+                                                    <FileUp className="h-3.5 w-3.5 mr-1 text-emerald-400" />
+                                                    PDF'ten Doldur
+                                                </Button>
 
                                                 {/* Toplu AI Özetle Butonu */}
                                                 <Button
@@ -2142,12 +2525,12 @@ export default function OzetlerManagementPage() {
                                         <Button
                                             size="sm"
                                             variant="outline"
-                                            onClick={() => pdfFileInputRef.current?.click()}
+                                            onClick={() => openPdfAssistant('single', activeSelectedItem?.unitId)}
                                             className="border-emerald-500/30 bg-emerald-950/40 text-emerald-300 hover:bg-emerald-900/50 hover:text-white rounded-xl text-xs h-8 cursor-pointer"
-                                            title="MEB Ders Kitabı PDF'inden sayfa aralığı seçerek metin aktarın"
+                                            title={pdfDoc ? `${pdfFileName} kitabından doğrudan sayfa seçin` : "MEB Ders Kitabı PDF'inden sayfa aralığı seçerek metin aktarın"}
                                         >
                                             <FileUp className="w-3.5 h-3.5 mr-1 text-emerald-400" />
-                                            PDF'ten Metin Aktar
+                                            {pdfDoc ? "PDF'ten Aktar (Hazır)" : "PDF'ten Metin Aktar"}
                                         </Button>
 
                                         <Button
@@ -2264,11 +2647,11 @@ export default function OzetlerManagementPage() {
                                                         </Button>
                                                         <Button
                                                             variant="outline"
-                                                            onClick={() => pdfFileInputRef.current?.click()}
+                                                            onClick={() => openPdfAssistant('single', activeSelectedItem?.unitId)}
                                                             className="border-white/10 text-slate-300 hover:text-white rounded-xl cursor-pointer"
                                                         >
                                                             <FileUp className="w-4 h-4 mr-2 text-emerald-400" />
-                                                            PDF'ten Çıkar
+                                                            {pdfDoc ? "Kayıtlı PDF'ten Çıkar" : "PDF'ten Çıkar"}
                                                         </Button>
                                                     </div>
                                                 </div>
@@ -2660,80 +3043,399 @@ export default function OzetlerManagementPage() {
                 </DialogContent>
             </Dialog>
 
-            {/* ══ PDF ASİSTANI MODALI ══ */}
+            {/* ══ AKILLI PDF ASİSTANI MODALI (KALICI KİTAP + TEK TIK KAYIT + TOPLU AKTARIM) ══ */}
             <Dialog open={isPdfAssistantOpen} onOpenChange={setIsPdfAssistantOpen}>
-                <DialogContent className="max-w-md bg-slate-900 border-white/10 text-slate-100 rounded-3xl p-6 shadow-2xl">
-                    <DialogHeader className="space-y-2">
-                        <DialogTitle className="text-lg font-black text-white flex items-center gap-2">
-                            <FileUp className="w-5 h-5 text-emerald-400" />
-                            <span>PDF Sayfa Aralığı Aktarıcı</span>
-                        </DialogTitle>
+                <DialogContent className="max-w-3xl max-h-[90vh] flex flex-col bg-slate-900 border-white/10 text-slate-100 rounded-3xl p-0 overflow-hidden shadow-2xl">
+                    <DialogHeader className="p-5 pb-3 border-b border-white/10 bg-slate-950/60 space-y-2 shrink-0">
+                        <div className="flex items-center justify-between gap-2 flex-wrap">
+                            <DialogTitle className="text-lg font-black text-white flex items-center gap-2">
+                                <FileUp className="w-5 h-5 text-emerald-400" />
+                                <span>Akıllı PDF Kitap Aktarıcı</span>
+                            </DialogTitle>
+
+                            {/* Mod Seçici: Tek Konu vs Toplu Ünite */}
+                            {pdfDoc && (
+                                <div className="flex items-center bg-slate-950 p-1 rounded-xl border border-white/10 text-xs">
+                                    {activeSelectedItem && (
+                                        <button
+                                            type="button"
+                                            onClick={() => {
+                                                setPdfModalMode('single');
+                                                autoSuggestPagesForTopic(pdfDoc, pdfToc, activeSelectedItem, pdfPageOffset, true);
+                                            }}
+                                            className={cn(
+                                                "px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer",
+                                                pdfModalMode === 'single' ? "bg-emerald-600 text-white shadow-sm" : "text-slate-400 hover:text-white"
+                                            )}
+                                        >
+                                            Seçili Konu
+                                        </button>
+                                    )}
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            setPdfModalMode('batch');
+                                            const uId = batchUnitId || activeSelectedItem?.unitId || courseUnits[0]?.id;
+                                            if (uId) handleScanUnitForBatchPdf(uId);
+                                        }}
+                                        className={cn(
+                                            "px-3 py-1.5 rounded-lg font-bold transition-all cursor-pointer",
+                                            pdfModalMode === 'batch' ? "bg-amber-500 text-slate-950 shadow-sm" : "text-slate-400 hover:text-white"
+                                        )}
+                                    >
+                                        ⚡ Ünite Toplu Aktarım
+                                    </button>
+                                </div>
+                            )}
+                        </div>
                         <DialogDescription className="text-xs text-slate-400">
-                            <strong>{pdfFileName}</strong> dosyasından istediğiniz sayfa aralığındaki metinleri Türkçe tire birleştirme ve iki sütun düzenine uyumlu şekilde aktarın.
+                            Kitap PDF'ini bir kez yükleyin; tarayıcıda saklanır. İsterseniz seçili konuyu tek tıkla kaydedin, isterseniz ünitedeki tüm konuları otomatik eşleştirip toplu aktarın.
                         </DialogDescription>
                     </DialogHeader>
 
-                    <div className="space-y-4 py-3">
-                        <div className="p-3.5 rounded-2xl bg-slate-950 border border-white/10 flex items-center justify-between text-xs">
-                            <span className="text-slate-400">Toplam Sayfa Sayısı:</span>
-                            <span className="font-mono font-bold text-white text-sm">{pdfTotalPages} Sayfa</span>
+                    <div className="flex-1 overflow-y-auto p-5 space-y-4">
+                        {/* Aktif Kitap & Kütüphane Barı */}
+                        <div className="p-3.5 rounded-2xl bg-slate-950/80 border border-white/10 space-y-3">
+                            <div className="flex items-center justify-between gap-2 flex-wrap">
+                                <div className="min-w-0">
+                                    {pdfDoc ? (
+                                        <div className="flex items-center gap-2 flex-wrap">
+                                            <span className="text-xs font-black text-emerald-400">📗 Yüklü Kitap:</span>
+                                            <span className="text-xs font-bold text-white truncate max-w-[260px]" title={pdfFileName}>{pdfFileName}</span>
+                                            <Badge variant="outline" className="bg-white/5 border-white/10 text-slate-300 text-[10px] font-mono">
+                                                {pdfTotalPages} Sayfa
+                                            </Badge>
+                                        </div>
+                                    ) : (
+                                        <span className="text-xs font-bold text-amber-300">Henüz bu ders için PDF seçilmedi</span>
+                                    )}
+                                </div>
+
+                                <Button
+                                    type="button"
+                                    size="sm"
+                                    variant="outline"
+                                    onClick={() => pdfFileInputRef.current?.click()}
+                                    className="h-8 px-3 rounded-xl border-emerald-500/30 bg-emerald-950/40 text-emerald-300 hover:bg-emerald-900/60 hover:text-white text-xs font-bold cursor-pointer"
+                                >
+                                    <FileUp className="w-3.5 h-3.5 mr-1.5" />
+                                    {pdfDoc ? "Farklı PDF Yükle" : "Bilgisayardan PDF Seç"}
+                                </Button>
+                            </div>
+
+                            {/* Tarayıcıda Kayıtlı Diğer Kitaplar */}
+                            {savedBooks.length > 0 && (
+                                <div className="pt-2 border-t border-white/10 space-y-1.5">
+                                    <span className="text-[11px] font-bold text-slate-400 block">Tarayıcıda Kayıtlı Kitaplar (Tek tıkla aç):</span>
+                                    <div className="flex flex-wrap gap-1.5">
+                                        {savedBooks.map((book) => {
+                                            const isCurrent = book.fileName === pdfFileName && pdfDoc;
+                                            return (
+                                                <div
+                                                    key={book.courseId}
+                                                    className={cn(
+                                                        "flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold",
+                                                        isCurrent ? "bg-emerald-500/15 border-emerald-400/40 text-emerald-200" : "bg-white/5 border-white/10 text-slate-300"
+                                                    )}
+                                                >
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => handleLoadSavedBook(book.courseId)}
+                                                        className="hover:text-white truncate max-w-[200px] cursor-pointer text-left"
+                                                        title={`${book.fileName} (${book.numPages} sayfa)`}
+                                                    >
+                                                        📄 {book.fileName} ({book.numPages} sf)
+                                                    </button>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => handleDeleteSavedBook(book.courseId)}
+                                                        className="text-slate-500 hover:text-rose-400 ml-1 cursor-pointer"
+                                                        title="Kayıtlı kitabı sil"
+                                                    >
+                                                        <X className="w-3 h-3" />
+                                                    </button>
+                                                </div>
+                                            );
+                                        })}
+                                    </div>
+                                </div>
+                            )}
                         </div>
 
-                        <div className="grid grid-cols-2 gap-3">
-                            <div className="space-y-1.5">
-                                <label className="text-xs font-bold text-slate-300">Başlangıç Sayfası</label>
-                                <Input
-                                    type="number"
-                                    min={1}
-                                    max={pdfTotalPages}
-                                    value={pdfStartPage}
-                                    onChange={(e) => setPdfStartPage(e.target.value)}
-                                    className="bg-slate-950 border-white/10 text-white rounded-xl h-10 text-center font-mono font-bold"
-                                />
+                        {/* Sayfa Farkı (+Offset) Ayarı */}
+                        {pdfDoc && (
+                            <div className="p-3 rounded-2xl bg-slate-950/60 border border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs">
+                                <div className="flex items-center gap-2">
+                                    <span className="font-bold text-slate-300">Sayfa Numarası Modu:</span>
+                                    <button
+                                        type="button"
+                                        onClick={() => setPdfUseBookPage(false)}
+                                        className={cn("px-2.5 py-1 rounded-lg font-bold border cursor-pointer", !pdfUseBookPage ? "bg-cyan-600/30 border-cyan-400/50 text-cyan-200" : "bg-white/5 border-white/10 text-slate-400")}
+                                    >
+                                        PDF Sayfası
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => setPdfUseBookPage(true)}
+                                        className={cn("px-2.5 py-1 rounded-lg font-bold border cursor-pointer", pdfUseBookPage ? "bg-cyan-600/30 border-cyan-400/50 text-cyan-200" : "bg-white/5 border-white/10 text-slate-400")}
+                                    >
+                                        Kitap Sayfası (+Fark)
+                                    </button>
+                                </div>
+
+                                <div className="flex items-center gap-2">
+                                    <span className="text-slate-400 font-semibold" title="Kitaptaki sayfa 1, PDF'te kaç sayfa ilerideyse onu yazın (ör: +4)">
+                                        Kitap → PDF Farkı:
+                                    </span>
+                                    <Input
+                                        type="number"
+                                        value={pdfPageOffset}
+                                        onChange={(e) => handlePageOffsetChange(parseInt(e.target.value || '0', 10) || 0)}
+                                        className="w-20 h-8 bg-slate-900 border-white/15 text-center font-mono font-bold text-amber-300 rounded-lg text-xs"
+                                    />
+                                </div>
                             </div>
-                            <div className="space-y-1.5">
-                                <label className="text-xs font-bold text-slate-300">Bitiş Sayfası</label>
-                                <Input
-                                    type="number"
-                                    min={1}
-                                    max={pdfTotalPages}
-                                    value={pdfEndPage}
-                                    onChange={(e) => setPdfEndPage(e.target.value)}
-                                    className="bg-slate-950 border-white/10 text-white rounded-xl h-10 text-center font-mono font-bold"
-                                />
+                        )}
+
+                        {/* MOD A: TEK KONU AKTARIMI */}
+                        {pdfDoc && pdfModalMode === 'single' && (
+                            <div className="space-y-4">
+                                {activeSelectedItem && (
+                                    <div className="flex items-center justify-between gap-2 p-3 rounded-xl bg-emerald-950/25 border border-emerald-500/20 text-xs">
+                                        <span className="font-bold text-emerald-200 truncate">
+                                            Hedef: {activeSelectedItem.title}
+                                        </span>
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="outline"
+                                            disabled={isDetectingPages}
+                                            onClick={() => autoSuggestPagesForTopic(pdfDoc, pdfToc, activeSelectedItem, pdfPageOffset, false)}
+                                            className="h-7 px-2.5 rounded-lg border-emerald-400/40 bg-emerald-500/15 text-emerald-200 hover:bg-emerald-500/30 text-[11px] font-bold shrink-0 cursor-pointer"
+                                        >
+                                            <Search className="w-3 h-3 mr-1" />
+                                            {isDetectingPages ? "Aranıyor..." : "Sayfayı Otomatik Bul"}
+                                        </Button>
+                                    </div>
+                                )}
+
+                                <div className="grid grid-cols-2 gap-3">
+                                    <div className="space-y-1.5">
+                                        <label className="text-xs font-bold text-slate-300">
+                                            Başlangıç ({pdfUseBookPage ? `Kitap + ${pdfPageOffset}` : 'PDF'}) Sayfası
+                                        </label>
+                                        <Input
+                                            type="number"
+                                            min={1}
+                                            max={pdfTotalPages}
+                                            value={pdfStartPage}
+                                            onChange={(e) => setPdfStartPage(e.target.value)}
+                                            className="bg-slate-950 border-white/10 text-white rounded-xl h-10 text-center font-mono font-bold"
+                                        />
+                                    </div>
+                                    <div className="space-y-1.5">
+                                        <label className="text-xs font-bold text-slate-300">
+                                            Bitiş ({pdfUseBookPage ? `Kitap + ${pdfPageOffset}` : 'PDF'}) Sayfası
+                                        </label>
+                                        <Input
+                                            type="number"
+                                            min={1}
+                                            max={pdfTotalPages}
+                                            value={pdfEndPage}
+                                            onChange={(e) => setPdfEndPage(e.target.value)}
+                                            className="bg-slate-950 border-white/10 text-white rounded-xl h-10 text-center font-mono font-bold"
+                                        />
+                                    </div>
+                                </div>
                             </div>
-                        </div>
+                        )}
+
+                        {/* MOD B: ÜNİTE TOPLU AKTARIM TABLOSU */}
+                        {pdfDoc && pdfModalMode === 'batch' && (
+                            <div className="space-y-3">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                    <select
+                                        value={batchUnitId}
+                                        onChange={(e) => {
+                                            setBatchUnitId(e.target.value);
+                                            handleScanUnitForBatchPdf(e.target.value);
+                                        }}
+                                        className="flex-1 min-w-[200px] h-9 px-3 rounded-xl bg-slate-950 border border-white/15 text-xs font-bold text-white outline-none"
+                                    >
+                                        {courseUnits.map((u) => (
+                                            <option key={u.id} value={u.id}>
+                                                {u.title} ({u.topics.length} Konu)
+                                            </option>
+                                        ))}
+                                    </select>
+
+                                    <Button
+                                        type="button"
+                                        size="sm"
+                                        variant="outline"
+                                        disabled={isDetectingPages}
+                                        onClick={() => batchUnitId && handleScanUnitForBatchPdf(batchUnitId)}
+                                        className="h-9 px-3 rounded-xl border-amber-500/40 bg-amber-950/30 text-amber-300 hover:bg-amber-900/40 text-xs font-bold cursor-pointer"
+                                    >
+                                        <Search className="w-3.5 h-3.5 mr-1.5" />
+                                        {isDetectingPages ? "Taranıyor..." : "Sayfaları Yeniden Tara"}
+                                    </Button>
+                                </div>
+
+                                {batchPdfRows.length > 0 && (
+                                    <div className="rounded-2xl border border-white/10 bg-slate-950/70 overflow-hidden">
+                                        <div className="px-3 py-2 bg-white/[0.03] border-b border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                                            <span>Konuları işaretleyip PDF sayfa aralıklarını kontrol edin:</span>
+                                            <div className="flex items-center gap-2">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setBatchPdfRows((rows) => rows.map((r) => ({ ...r, selected: true })))}
+                                                    className="text-cyan-300 hover:underline font-bold cursor-pointer"
+                                                >
+                                                    Tümünü Seç
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setBatchPdfRows((rows) => rows.map((r) => ({ ...r, selected: r.existingWords === 0 })))}
+                                                    className="text-emerald-300 hover:underline font-bold cursor-pointer"
+                                                >
+                                                    Sadece Boşlar
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <div className="max-h-[300px] overflow-y-auto divide-y divide-white/5">
+                                            {batchPdfRows.map((row, idx) => (
+                                                <div key={row.topicId} className="px-3 py-2 flex items-center gap-2.5 text-xs hover:bg-white/[0.02]">
+                                                    <input
+                                                        type="checkbox"
+                                                        checked={row.selected}
+                                                        onChange={(e) => {
+                                                            const checked = e.target.checked;
+                                                            setBatchPdfRows((prev) =>
+                                                                prev.map((r, i) => (i === idx ? { ...r, selected: checked } : r))
+                                                            );
+                                                        }}
+                                                        className="w-4 h-4 accent-emerald-500 cursor-pointer shrink-0"
+                                                    />
+                                                    <div className="flex-1 min-w-0">
+                                                        <div className="font-bold text-white truncate" title={row.title}>{row.title}</div>
+                                                        <div className="flex items-center gap-1.5 mt-0.5 text-[10px]">
+                                                            <span className={cn(
+                                                                "px-1.5 py-0.2 rounded font-bold",
+                                                                row.existingWords > 0 ? "bg-emerald-500/15 text-emerald-300" : "bg-amber-500/15 text-amber-300"
+                                                            )}>
+                                                                {row.existingWords > 0 ? `${row.existingWords} kelime mevcut` : 'Kaynak yok'}
+                                                            </span>
+                                                            <span className="text-slate-500">
+                                                                • {row.confidence === 'outline' ? 'Yer imi' : row.confidence === 'toc' ? 'İçindekiler' : row.confidence === 'heading' ? 'Başlıktan bulundu' : 'Tahmini'}
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                    <div className="flex items-center gap-1 shrink-0">
+                                                        <Input
+                                                            type="number"
+                                                            min={1}
+                                                            max={pdfTotalPages}
+                                                            value={row.startPage}
+                                                            onChange={(e) => {
+                                                                const val = parseInt(e.target.value || '1', 10) || 1;
+                                                                setBatchPdfRows((prev) =>
+                                                                    prev.map((r, i) => (i === idx ? { ...r, startPage: val } : r))
+                                                                );
+                                                            }}
+                                                            className="w-16 h-8 bg-slate-900 border-white/15 text-center font-mono font-bold text-xs rounded-lg"
+                                                        />
+                                                        <span className="text-slate-500">–</span>
+                                                        <Input
+                                                            type="number"
+                                                            min={1}
+                                                            max={pdfTotalPages}
+                                                            value={row.endPage}
+                                                            onChange={(e) => {
+                                                                const val = parseInt(e.target.value || '1', 10) || 1;
+                                                                setBatchPdfRows((prev) =>
+                                                                    prev.map((r, i) => (i === idx ? { ...r, endPage: val } : r))
+                                                                );
+                                                            }}
+                                                            className="w-16 h-8 bg-slate-900 border-white/15 text-center font-mono font-bold text-xs rounded-lg"
+                                                        />
+                                                    </div>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+                            </div>
+                        )}
 
                         {pdfExtractProgress && (
                             <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-xs text-emerald-300 flex items-center gap-2">
-                                <Loader2 className="w-4 h-4 animate-spin text-emerald-400" />
+                                <Loader2 className="w-4 h-4 animate-spin text-emerald-400 shrink-0" />
                                 <span>{pdfExtractProgress}</span>
                             </div>
                         )}
                     </div>
 
-                    <DialogFooter className="flex items-center justify-between gap-2 pt-2">
-                        <Button 
-                            variant="ghost" 
+                    <DialogFooter className="p-4 border-t border-white/10 bg-slate-950/60 flex items-center justify-between gap-2 flex-wrap shrink-0">
+                        <Button
+                            variant="ghost"
                             onClick={() => setIsPdfAssistantOpen(false)}
                             className="text-slate-400 hover:text-white rounded-xl"
                         >
-                            İptal
+                            Kapat
                         </Button>
-                        <Button
-                            onClick={handleExtractFromPdf}
-                            disabled={isExtractingPdf}
-                            className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl px-5 shadow-lg shadow-emerald-950/50"
-                        >
-                            {isExtractingPdf ? (
-                                <>
-                                    <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-                                    Aktarılıyor...
-                                </>
-                            ) : (
-                                "Metinleri Aktar"
-                            )}
-                        </Button>
+
+                        {pdfDoc && pdfModalMode === 'single' && (
+                            <div className="flex items-center gap-2 flex-wrap">
+                                <Button
+                                    variant="outline"
+                                    onClick={() => handleExtractFromPdf(false)}
+                                    disabled={isExtractingPdf}
+                                    className="border-white/15 bg-white/5 hover:bg-white/10 text-white font-bold rounded-xl px-4 cursor-pointer"
+                                >
+                                    Editöre Aktar
+                                </Button>
+                                {activeSelectedItem && (
+                                    <Button
+                                        onClick={() => handleExtractFromPdf(true)}
+                                        disabled={isExtractingPdf}
+                                        className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl px-5 shadow-lg shadow-emerald-950/50 cursor-pointer"
+                                    >
+                                        {isExtractingPdf ? (
+                                            <>
+                                                <Loader2 className="w-4 h-4 mr-2 animate-spin" />
+                                                Kaydediliyor...
+                                            </>
+                                        ) : (
+                                            <>
+                                                <Zap className="w-4 h-4 mr-1.5" />
+                                                Çıkar ve Kaydet (Tek Tık)
+                                            </>
+                                        )}
+                                    </Button>
+                                )}
+                            </div>
+                        )}
+
+                        {pdfDoc && pdfModalMode === 'batch' && (
+                            <Button
+                                onClick={handleBatchExtractAndSavePdf}
+                                disabled={isBatchExtractingPdf || batchPdfRows.filter((r) => r.selected).length === 0}
+                                className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black rounded-xl px-5 shadow-lg cursor-pointer"
+                            >
+                                {isBatchExtractingPdf ? (
+                                    <>
+                                        <Loader2 className="w-4 h-4 mr-2 animate-spin" />
+                                        Toplu Kaydediliyor...
+                                    </>
+                                ) : (
+                                    <>
+                                        <Zap className="w-4 h-4 mr-1.5" />
+                                        Seçili Konuları Çıkar & Kaydet ({batchPdfRows.filter((r) => r.selected).length})
+                                    </>
+                                )}
+                            </Button>
+                        )}
                     </DialogFooter>
                 </DialogContent>
             </Dialog>
