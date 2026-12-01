@@ -52,7 +52,8 @@ import Link from 'next/link';
 import type { YazilacaklarContent } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
 import { db } from '@/lib/firebase';
-import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
+import { doc, getDoc } from 'firebase/firestore';
+import { loadTopicNotesAndDefinitions } from '@/lib/topic-notes-loader';
 import { WordwallTab } from '@/components/wordwall';
 import { SketchnoteNotesViewer } from '@/components/sketchnote-notes-viewer';
 import {
@@ -400,64 +401,16 @@ const NotesTab = ({
 
         const fetchData = async () => {
             try {
-                try {
-                    const staticRes = await fetch(`/curriculum/yazilacaklar/${topicId}.json?v=${Date.now()}`);
-                    if (staticRes.ok) {
-                        const data = await staticRes.json();
-                        if (
-                            data &&
-                            ((data.notes && data.notes.length > 0) ||
-                                (data.conceptDefinitions && data.conceptDefinitions.length > 0))
-                        ) {
-                            if (isMounted) {
-                                setContent({
-                                    conceptDefinitions: data.conceptDefinitions || [],
-                                    notes: data.notes || [],
-                                });
-                            }
-                            return;
-                        }
-                    }
-                } catch (staticErr) {
-                    console.warn('Static yazilacaklar fetch warning:', staticErr);
-                }
-
-                const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                const topicSnap = await getDoc(topicRef);
+                const { conceptDefinitions, notes } = await loadTopicNotesAndDefinitions({
+                    courseId,
+                    unitId,
+                    topicId,
+                });
                 if (!isMounted) return;
-
-                if (topicSnap.exists()) {
-                    const topicData = topicSnap.data();
-                    const q = query(
-                        collection(db, 'activityItems'),
-                        where('topicId', '==', topicId),
-                        where('type', '==', 'definition')
-                    );
-                    const querySnapshot = await getDocs(q);
-                    if (!isMounted) return;
-
-                    const definitions = querySnapshot.docs
-                        .map((d) => {
-                            const item = d.data();
-                            return {
-                                concept: item.content?.term || '',
-                                definition: item.content?.definition || '',
-                            };
-                        })
-                        .filter((item) => item.concept && item.definition);
-
-                    if (isMounted) {
-                        setContent({
-                            conceptDefinitions:
-                                definitions.length > 0
-                                    ? definitions
-                                    : topicData.writingContent?.conceptDefinitions || [],
-                            notes: topicData.writingContent?.notes || [],
-                        });
-                    }
-                } else if (isMounted) {
-                    setContent({ conceptDefinitions: [], notes: [] });
-                }
+                setContent({
+                    conceptDefinitions,
+                    notes,
+                });
             } catch (e) {
                 console.error(e);
                 if (isMounted) setContent({ conceptDefinitions: [], notes: [] });
