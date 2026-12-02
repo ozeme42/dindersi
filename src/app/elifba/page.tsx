@@ -2,30 +2,32 @@
 
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import Link from 'next/link';
-import { 
-    ELIFBA_UNITS, 
-    CUZ_LESSONS, 
-    NAMAZ_DUALARI, 
-    ELIFBA_CATEGORY_META, 
-    ElifbaUnit 
+import {
+    ELIFBA_UNITS,
+    CUZ_LESSONS,
+    NAMAZ_DUALARI,
+    ELIFBA_CATEGORY_META,
+    ElifbaUnit,
 } from '@/lib/elifba-data';
 import { getStageItemMeta } from '@/lib/elifba-curriculum';
-import { 
-    BookOpen, 
-    Volume2, 
-    Play, 
-    Pause, 
-    ChevronLeft, 
-    ChevronRight, 
-    Maximize2, 
-    Minimize2, 
-    Sparkles, 
-    ExternalLink, 
-    Info, 
-    ListFilter, 
-    CheckCircle2, 
+import {
+    BookOpen,
+    Volume2,
+    Play,
+    Pause,
+    ChevronLeft,
+    ChevronRight,
+    ChevronDown,
+    ChevronUp,
+    Maximize2,
+    Minimize2,
+    Sparkles,
+    ExternalLink,
+    Info,
+    ListFilter,
+    CheckCircle2,
     GraduationCap,
-    Home,
+    ArrowLeft,
     LayoutGrid,
     SquareChevronRight,
     FastForward,
@@ -34,177 +36,101 @@ import {
     ZoomIn,
     ZoomOut,
     Printer,
-    Gamepad2
+    Gamepad2,
+    Search,
+    X,
+    Compass,
+    Gauge,
+    Check,
 } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { useAuth } from '@/context/auth-context';
 import { QuranWorksheetPrintDialog } from '@/components/quran-worksheet-print-dialog';
 import { ElifbaStepPracticeDialog } from '@/components/elifba-step-practice-dialog';
 
-// 8 Canlı Renk Teması Paleti (Fiziksel Kart / Tahta Uyumlu)
-const CARD_COLOR_THEMES = [
+// Yumuşak Pastel & Akıllı Tahta Uyumlu Kart Aksan Paleti
+const CARD_ACCENTS = [
     {
-        id: 'emerald',
-        name: 'Zümrüt',
-        border: 'border-emerald-400 hover:border-emerald-500',
-        activeRing: 'ring-4 ring-emerald-400 shadow-[0_0_35px_rgba(16,185,129,0.55)] border-emerald-500',
-        headerGradient: 'bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-500 text-white',
-        footerBg: 'bg-emerald-50/90 border-emerald-100 text-emerald-950',
-        badge: 'bg-emerald-100 text-emerald-800 border-emerald-300',
-        accentText: 'text-emerald-600 dark:text-emerald-400',
-        btnBg: 'bg-emerald-600 hover:bg-emerald-500 text-white shadow-emerald-900/30',
-        glow: 'shadow-emerald-500/15'
+        pill: 'bg-sky-100 text-sky-800 border-sky-200',
+        activeBorder: 'border-sky-500 ring-4 ring-sky-400/35 bg-sky-50/40',
+        footerBg: 'bg-sky-50/70 border-sky-100',
+        btnBg: 'bg-sky-600 hover:bg-sky-700 text-white',
     },
     {
-        id: 'cyan',
-        name: 'Safir',
-        border: 'border-cyan-400 hover:border-cyan-500',
-        activeRing: 'ring-4 ring-cyan-400 shadow-[0_0_35px_rgba(6,182,212,0.55)] border-cyan-500',
-        headerGradient: 'bg-gradient-to-r from-cyan-600 via-sky-500 to-blue-500 text-white',
-        footerBg: 'bg-cyan-50/90 border-cyan-100 text-cyan-950',
-        badge: 'bg-cyan-100 text-cyan-800 border-cyan-300',
-        accentText: 'text-cyan-600 dark:text-cyan-400',
-        btnBg: 'bg-cyan-600 hover:bg-cyan-500 text-white shadow-cyan-900/30',
-        glow: 'shadow-cyan-500/15'
+        pill: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+        activeBorder: 'border-emerald-500 ring-4 ring-emerald-400/35 bg-emerald-50/40',
+        footerBg: 'bg-emerald-50/70 border-emerald-100',
+        btnBg: 'bg-emerald-600 hover:bg-emerald-700 text-white',
     },
     {
-        id: 'amber',
-        name: 'Altın',
-        border: 'border-amber-400 hover:border-amber-500',
-        activeRing: 'ring-4 ring-amber-400 shadow-[0_0_35px_rgba(245,158,11,0.55)] border-amber-500',
-        headerGradient: 'bg-gradient-to-r from-amber-600 via-amber-500 to-orange-500 text-white',
-        footerBg: 'bg-amber-50/90 border-amber-100 text-amber-950',
-        badge: 'bg-amber-100 text-amber-800 border-amber-300',
-        accentText: 'text-amber-600 dark:text-amber-400',
-        btnBg: 'bg-amber-600 hover:bg-amber-500 text-white shadow-amber-900/30',
-        glow: 'shadow-amber-500/15'
+        pill: 'bg-indigo-100 text-indigo-800 border-indigo-200',
+        activeBorder: 'border-indigo-500 ring-4 ring-indigo-400/35 bg-indigo-50/40',
+        footerBg: 'bg-indigo-50/70 border-indigo-100',
+        btnBg: 'bg-indigo-600 hover:bg-indigo-700 text-white',
     },
     {
-        id: 'violet',
-        name: 'Ametist',
-        border: 'border-violet-400 hover:border-violet-500',
-        activeRing: 'ring-4 ring-violet-400 shadow-[0_0_35px_rgba(139,92,246,0.55)] border-violet-500',
-        headerGradient: 'bg-gradient-to-r from-violet-600 via-purple-500 to-fuchsia-500 text-white',
-        footerBg: 'bg-violet-50/90 border-violet-100 text-violet-950',
-        badge: 'bg-violet-100 text-violet-800 border-violet-300',
-        accentText: 'text-violet-600 dark:text-violet-400',
-        btnBg: 'bg-violet-600 hover:bg-violet-500 text-white shadow-violet-900/30',
-        glow: 'shadow-violet-500/15'
+        pill: 'bg-amber-100 text-amber-800 border-amber-200',
+        activeBorder: 'border-amber-500 ring-4 ring-amber-400/35 bg-amber-50/40',
+        footerBg: 'bg-amber-50/70 border-amber-100',
+        btnBg: 'bg-amber-600 hover:bg-amber-700 text-white',
     },
     {
-        id: 'rose',
-        name: 'Yakut',
-        border: 'border-rose-400 hover:border-rose-500',
-        activeRing: 'ring-4 ring-rose-400 shadow-[0_0_35px_rgba(244,63,94,0.55)] border-rose-500',
-        headerGradient: 'bg-gradient-to-r from-rose-600 via-pink-500 to-red-500 text-white',
-        footerBg: 'bg-rose-50/90 border-rose-100 text-rose-950',
-        badge: 'bg-rose-100 text-rose-800 border-rose-300',
-        accentText: 'text-rose-600 dark:text-rose-400',
-        btnBg: 'bg-rose-600 hover:bg-rose-500 text-white shadow-rose-900/30',
-        glow: 'shadow-rose-500/15'
+        pill: 'bg-violet-100 text-violet-800 border-violet-200',
+        activeBorder: 'border-violet-500 ring-4 ring-violet-400/35 bg-violet-50/40',
+        footerBg: 'bg-violet-50/70 border-violet-100',
+        btnBg: 'bg-violet-600 hover:bg-violet-700 text-white',
     },
     {
-        id: 'indigo',
-        name: 'Gece Mavisi',
-        border: 'border-indigo-400 hover:border-indigo-500',
-        activeRing: 'ring-4 ring-indigo-400 shadow-[0_0_35px_rgba(99,102,241,0.55)] border-indigo-500',
-        headerGradient: 'bg-gradient-to-r from-indigo-600 via-blue-600 to-sky-500 text-white',
-        footerBg: 'bg-indigo-50/90 border-indigo-100 text-indigo-950',
-        badge: 'bg-indigo-100 text-indigo-800 border-indigo-300',
-        accentText: 'text-indigo-600 dark:text-indigo-400',
-        btnBg: 'bg-indigo-600 hover:bg-indigo-500 text-white shadow-indigo-900/30',
-        glow: 'shadow-indigo-500/15'
+        pill: 'bg-rose-100 text-rose-800 border-rose-200',
+        activeBorder: 'border-rose-500 ring-4 ring-rose-400/35 bg-rose-50/40',
+        footerBg: 'bg-rose-50/70 border-rose-100',
+        btnBg: 'bg-rose-600 hover:bg-rose-700 text-white',
     },
-    {
-        id: 'teal',
-        name: 'Turkuaz',
-        border: 'border-teal-400 hover:border-teal-500',
-        activeRing: 'ring-4 ring-teal-400 shadow-[0_0_35px_rgba(20,184,166,0.55)] border-teal-500',
-        headerGradient: 'bg-gradient-to-r from-teal-600 via-emerald-500 to-green-500 text-white',
-        footerBg: 'bg-teal-50/90 border-teal-100 text-teal-950',
-        badge: 'bg-teal-100 text-teal-800 border-teal-300',
-        accentText: 'text-teal-600 dark:text-teal-400',
-        btnBg: 'bg-teal-600 hover:bg-teal-500 text-white shadow-teal-900/30',
-        glow: 'shadow-teal-500/15'
-    },
-    {
-        id: 'orange',
-        name: 'Mercan',
-        border: 'border-orange-400 hover:border-orange-500',
-        activeRing: 'ring-4 ring-orange-400 shadow-[0_0_35px_rgba(249,115,22,0.55)] border-orange-500',
-        headerGradient: 'bg-gradient-to-r from-orange-600 via-amber-500 to-yellow-500 text-white',
-        footerBg: 'bg-orange-50/90 border-orange-100 text-orange-950',
-        badge: 'bg-orange-100 text-orange-800 border-orange-300',
-        accentText: 'text-orange-600 dark:text-orange-400',
-        btnBg: 'bg-orange-600 hover:bg-orange-500 text-white shadow-orange-900/30',
-        glow: 'shadow-orange-500/15'
-    }
 ];
 
-
-// 1. Ders: 29 Harfin Otantik İsimleri, Arapça Karakterleri ve Mahreçleri
-const CUZ1_LETTER_META: Record<number, { name: string; arabic: string; desc: string }> = {
-    1: { name: 'Elif', arabic: 'ا', desc: 'Boğaz sonu - "E" sesi gibidir' },
-    2: { name: 'Be', arabic: 'ب', desc: 'Alt ve üst dudak - "B" sesi gibidir' },
-    3: { name: 'Te', arabic: 'ت', desc: 'Dil ucu ile ön diş dipleri - "T" sesi gibidir' },
-    4: { name: 'Se (Peltek)', arabic: 'ث', desc: 'Dil ucu ile ön diş uçları - Peltek "S"' },
-    5: { name: 'Cim', arabic: 'ج', desc: 'Dil ortası ve üst damak - "C" sesi' },
-    6: { name: 'Ha', arabic: 'ح', desc: 'Boğaz ortası - Hırıltısız temiz "H"' },
-    7: { name: 'Hı', arabic: 'خ', desc: 'Boğazın ağza en yakın kısmı - Hırıltılı "H"' },
-    8: { name: 'Dal', arabic: 'د', desc: 'Dil ucu ile üst ön diş dipleri - "D" sesi' },
-    9: { name: 'Zel (Peltek)', arabic: 'ذ', desc: 'Dil ucu ile ön diş uçları - Peltek "Z"' },
-    10: { name: 'Ra', arabic: 'ر', desc: 'Dil ucu ile ön damak - "R" sesi' },
-    11: { name: 'Ze', arabic: 'ز', desc: 'Dil ucu ile alt dişler - Keskin "Z" sesi' },
-    12: { name: 'Sin', arabic: 'س', desc: 'Dil ucu ile alt dişler - Keskin "S" sesi' },
-    13: { name: 'Şın', arabic: 'ش', desc: 'Dil ortası ve üst damak - Yumuşak "Ş" sesi' },
-    14: { name: 'Sad', arabic: 'ص', desc: 'Dil ucu ile alt ön dişler - Kalın "S" sesi (Sa)' },
-    15: { name: 'Dad', arabic: 'ض', desc: 'Dil kenarı ve üst azı dişler - Kalın harf' },
-    16: { name: 'Tı', arabic: 'ط', desc: 'Dil ucu ile üst diş dipleri - Kalın "T" sesi (Ta)' },
-    17: { name: 'Zı (Peltek)', arabic: 'ظ', desc: 'Dil ucu ve ön diş uçları - Kalın Peltek "Z"' },
-    18: { name: 'Ayn', arabic: 'ع', desc: 'Boğaz ortası sıkılarak çıkarılan boğaz harfi' },
-    19: { name: 'Gayn', arabic: 'غ', desc: 'Boğazın ağza en yakın kısmı - Yumuşak "G"' },
-    20: { name: 'Fe', arabic: 'ف', desc: 'Üst ön dişler ve alt dudak - "F" sesi' },
-    21: { name: 'Kaf', arabic: 'ق', desc: 'Dil kökü ve küçük dil - Kalın "K" sesi (Ka)' },
-    22: { name: 'Kef', arabic: 'ك', desc: 'Dil kökü önü - İnce "K" sesi (Ke)' },
-    23: { name: 'Lam', arabic: 'ل', desc: 'Dil ucu ve üst damak - "L" sesi' },
-    24: { name: 'Mim', arabic: 'م', desc: 'Alt ve üst dudak kapanarak - "M" sesi' },
-    25: { name: 'Nun', arabic: 'ن', desc: 'Dil ucu ve iki üst ön diş eti - "N" sesi' },
-    26: { name: 'Vav', arabic: 'و', desc: 'Dudaklar ileri uzatılarak - "V" sesi' },
-    27: { name: 'He', arabic: 'ه', desc: 'Boğaz sonu / Göğüs - Hafif "H" sesi' },
-    28: { name: 'Lamelif', arabic: 'لا', desc: 'Lam (ل) ve Elif (ا) harflerinin birleşimi' },
-    29: { name: 'Ye', arabic: 'ى', desc: 'Dil ortası ve üst damak - "Y" sesi' },
-};
+const LISTENED_STORAGE_KEY = 'elifba-listened-progress-v1';
 
 export default function ElifbaPortalPage() {
+    const { user } = useAuth();
+    const isTeacher = user?.role === 'teacher' || user?.role === 'superadmin';
+
     // Aktif Sekme: 'cuz' (28 Ders), 'dua' (8 Dua), 'classic' (Orijinal HTML)
     const [activeTab, setActiveTab] = useState<'cuz' | 'dua' | 'classic'>('cuz');
-    
+
     // Görünüm Modu: 'grid' (Tüm Liste) veya 'single' (Tek Tek Sırayla Okuma)
     const [viewMode, setViewMode] = useState<'grid' | 'single'>('grid');
-    
+
     // Tekli Mod Harf Boyutu: 'normal' | 'large' | 'huge' | 'max'
-    // Büyük (%210) kullanıcının tam ekranda en beğendiği, taşmayan ideal boyuttur.
     const [sizePreset, setSizePreset] = useState<'normal' | 'large' | 'huge' | 'max'>('large');
-    const [fineTune, setFineTune] = useState<number>(0); // -2 ile +2 arası ince ayar adımı
-    
-    // Arka Plan Teması: 'dark' (Akıllı Tahta / Koyu Stüdyo) veya 'light' (Aydınlık Ferah Sınıf)
-    const [ambianceTheme, setAmbianceTheme] = useState<'dark' | 'light'>('dark');
-    
+    const [fineTune, setFineTune] = useState<number>(0);
+
+    // Arka Plan Teması: Site genel temasıyla uyumlu olarak varsayılan 'light', Akıllı Tahta için opsiyonel 'dark'
+    const [ambianceTheme, setAmbianceTheme] = useState<'dark' | 'light'>('light');
+    const isDark = ambianceTheme === 'dark';
+
     // Seçili Ders / Dua
     const [selectedUnitId, setSelectedUnitId] = useState<string>('cuz1');
     const [selectedItemIndex, setSelectedItemIndex] = useState<number>(0);
-    
-    // Filtre
+
+    // Filtre & Arama & Tüm Dersler Paneli
     const [categoryFilter, setCategoryFilter] = useState<string>('all');
-    
+    const [lessonSearch, setLessonSearch] = useState<string>('');
+    const [showAllUnitsPanel, setShowAllUnitsPanel] = useState<boolean>(false);
+    const [showAllNotes, setShowAllNotes] = useState<boolean>(false);
+
     // Ses ve Oynatma Durumu
     const [isPlayingAll, setIsPlayingAll] = useState<boolean>(false);
     const [currentlyPlayingAudio, setCurrentlyPlayingAudio] = useState<string | null>(null);
     const [isAutoAdvance, setIsAutoAdvance] = useState<boolean>(false);
-    const [autoDelay, setAutoDelay] = useState<number>(1800);
-    
-    // Tam Ekran Durumu
+    const [autoDelay] = useState<number>(1700);
+    const [playbackRate, setPlaybackRate] = useState<number>(1);
+
+    // Dinlenen Öğe Takibi (localStorage)
+    const [listenedMap, setListenedMap] = useState<Record<string, number[]>>({});
+
+    // Tam Ekran & Modallar
     const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
     const [isWorksheetPrintOpen, setIsWorksheetPrintOpen] = useState<boolean>(false);
     const [isPracticeOpen, setIsPracticeOpen] = useState<boolean>(false);
@@ -212,12 +138,46 @@ export default function ElifbaPortalPage() {
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const autoTimerRef = useRef<NodeJS.Timeout | null>(null);
 
+    // Dinlenen öğe geçmişini yükle
+    useEffect(() => {
+        try {
+            const raw = localStorage.getItem(LISTENED_STORAGE_KEY);
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && typeof parsed === 'object') {
+                    setListenedMap(parsed);
+                }
+            }
+        } catch {
+            // Depolama erişim hatası sessizce geçilir
+        }
+    }, []);
+
+    const markItemListened = useCallback((unitId: string, itemIdx: number) => {
+        setListenedMap((prev) => {
+            const existing = prev[unitId] || [];
+            if (existing.includes(itemIdx)) return prev;
+            const next = { ...prev, [unitId]: [...existing, itemIdx] };
+            try {
+                localStorage.setItem(LISTENED_STORAGE_KEY, JSON.stringify(next));
+            } catch {
+                // Depolama kotası aşımı yok sayılır
+            }
+            return next;
+        });
+    }, []);
+
     // Mevcut Ünite
     const currentUnit: ElifbaUnit = useMemo(() => {
-        return ELIFBA_UNITS.find(u => u.id === selectedUnitId) || CUZ_LESSONS[0];
+        return ELIFBA_UNITS.find((u) => u.id === selectedUnitId) || CUZ_LESSONS[0];
     }, [selectedUnitId]);
 
-    // URL parametreleri ile doğrudan ders ve mod açma (ör. ?unit=cuz5&mode=single)
+    // Ünite değiştiğinde not açılımını sıfırla
+    useEffect(() => {
+        setShowAllNotes(false);
+    }, [currentUnit.id]);
+
+    // URL parametreleri ile doğrudan ders ve mod açma (?unit=cuz5&mode=single)
     useEffect(() => {
         if (typeof window === 'undefined') return;
         const params = new URLSearchParams(window.location.search);
@@ -234,7 +194,7 @@ export default function ElifbaPortalPage() {
 
         if (unitParam) {
             setSelectedUnitId(unitParam);
-            const isDua = NAMAZ_DUALARI.some(d => d.id === unitParam);
+            const isDua = NAMAZ_DUALARI.some((d) => d.id === unitParam);
             if (isDua) {
                 setActiveTab('dua');
             } else if (unitParam === 'classic') {
@@ -249,17 +209,27 @@ export default function ElifbaPortalPage() {
         if (modeParam === 'single' || modeParam === 'grid') {
             setViewMode(modeParam);
         }
-        if (itemParam && !isNaN(parseInt(itemParam))) {
-            setSelectedItemIndex(Math.max(0, parseInt(itemParam)));
+        if (itemParam && !isNaN(parseInt(itemParam, 10))) {
+            setSelectedItemIndex(Math.max(0, parseInt(itemParam, 10)));
         }
     }, []);
 
     // Filtrelenmiş Üniteler
     const filteredUnits = useMemo(() => {
         const pool = activeTab === 'dua' ? NAMAZ_DUALARI : CUZ_LESSONS;
-        if (categoryFilter === 'all') return pool;
-        return pool.filter(u => u.category === categoryFilter);
-    }, [activeTab, categoryFilter]);
+        const normalized = lessonSearch.trim().toLocaleLowerCase('tr');
+
+        return pool.filter((u) => {
+            const matchesCategory = categoryFilter === 'all' || u.category === categoryFilter;
+            if (!matchesCategory) return false;
+            if (!normalized) return true;
+            return (
+                u.title.toLocaleLowerCase('tr').includes(normalized) ||
+                u.description.toLocaleLowerCase('tr').includes(normalized) ||
+                String(u.number).includes(normalized)
+            );
+        });
+    }, [activeTab, categoryFilter, lessonSearch]);
 
     // Geçerli aktif öğe
     const currentItem = useMemo(() => {
@@ -268,67 +238,38 @@ export default function ElifbaPortalPage() {
         return currentUnit.items[idx];
     }, [currentUnit, selectedItemIndex]);
 
-    // Tekli harf (cuz1) ve Kelimeler (cuz2+) için ekrandan ASLA taşmayan, görüntüyü bozmayan güvenli çarpan
+    const currentListenedCount = (listenedMap[currentUnit.id] || []).length;
+
+    // Tekli harf (cuz1) ve Kelimeler (cuz2+) için taşmayan güvenli çarpan
     const isSingleLetter = currentUnit.id === 'cuz1';
     const effectiveScale = useMemo(() => {
         if (isFullscreen) {
-            // TAM EKRAN MODU:
-            // Ekran alanı tüm monitörü kapladığı için görsel tuvali zaten geniştir (~880px yükseklik).
-            // Kullanıcı uyarısı: "bozulacaksa çok büyütmeye gerek yok, tam ekranda harf bozuluyor/taşıyor".
-            // Bu nedenle aşırı büyütüp pikselleştirmek yerine net, berrak, tüm noktaları ve kuyrukları ekranda tam görünen güvenli oranlar:
             if (isSingleLetter) {
-                const base = {
-                    normal: 0.98, // Standart berrak ve rahat nefes alan görünüm (%98)
-                    large: 1.10,  // Kullanıcı için ideal büyük, net ve zarif boyut (%110)
-                    huge: 1.18,   // Devasa tahta sunum boyutu (%118 - sıfır taşma)
-                    max: 1.25,    // Maksimum güvenli sınır (%125 - tüm harf noktaları ve kuyrukları içeride)
-                }[sizePreset];
-                const tuned = base + fineTune * 0.04;
-                return Math.min(Math.max(tuned, 0.85), 1.26);
-            } else {
-                const base = {
-                    normal: 0.82,
-                    large: 0.92,
-                    huge: 1.02,
-                    max: 1.12,
-                }[sizePreset];
-                const tuned = base + fineTune * 0.03;
-                return Math.min(Math.max(tuned, 0.70), 1.15);
+                const base = { normal: 0.98, large: 1.1, huge: 1.18, max: 1.25 }[sizePreset];
+                return Math.min(Math.max(base + fineTune * 0.04, 0.85), 1.26);
             }
-        } else {
-            // NORMAL / PENCERE MODU:
-            // Kullanıcının "diğeri iyi" diyerek beğendiği mevcut ölçekler eksiksiz korunur:
-            if (isSingleLetter) {
-                const base = {
-                    normal: 1.70, // Standart rahat okuma
-                    large: 2.10,  // Kullanıcının pencere modunda beğendiği ideal boyut
-                    huge: 2.30,   // Devasa boyut
-                    max: 2.45,    // Ekranı dolduran maksimum sınır
-                }[sizePreset];
-                const tuned = base + fineTune * 0.08;
-                return Math.min(Math.max(tuned, 1.30), 2.48);
-            } else {
-                const base = {
-                    normal: 0.95,
-                    large: 1.10,
-                    huge: 1.22,
-                    max: 1.35,
-                }[sizePreset];
-                const tuned = base + fineTune * 0.05;
-                return Math.min(Math.max(tuned, 0.80), 1.40);
-            }
+            const base = { normal: 0.82, large: 0.92, huge: 1.02, max: 1.12 }[sizePreset];
+            return Math.min(Math.max(base + fineTune * 0.03, 0.7), 1.15);
         }
+
+        if (isSingleLetter) {
+            const base = { normal: 1.55, large: 1.9, huge: 2.15, max: 2.35 }[sizePreset];
+            return Math.min(Math.max(base + fineTune * 0.08, 1.2), 2.4);
+        }
+        const base = { normal: 0.92, large: 1.05, huge: 1.18, max: 1.3 }[sizePreset];
+        return Math.min(Math.max(base + fineTune * 0.05, 0.78), 1.35);
     }, [isFullscreen, isSingleLetter, sizePreset, fineTune]);
 
-    // Tema rengi
-    const getItemTheme = useCallback((index: number) => {
-        return CARD_COLOR_THEMES[index % CARD_COLOR_THEMES.length];
+    const getItemAccent = useCallback((index: number) => {
+        return CARD_ACCENTS[index % CARD_ACCENTS.length];
     }, []);
 
     // Sekme değişimi
     const handleTabChange = (tab: 'cuz' | 'dua' | 'classic') => {
         setActiveTab(tab);
         setCategoryFilter('all');
+        setLessonSearch('');
+        setShowAllUnitsPanel(false);
         setIsPlayingAll(false);
         setIsAutoAdvance(false);
         if (tab === 'cuz') {
@@ -340,33 +281,47 @@ export default function ElifbaPortalPage() {
         }
     };
 
-    // Ses Çalma Fonksiyonu
-    const playAudio = useCallback((audioUrl: string, itemIdx?: number, onEndCallback?: () => void) => {
-        if (!audioUrl) return;
-
-        if (audioRef.current) {
-            audioRef.current.pause();
-            audioRef.current.currentTime = 0;
-        }
-
-        const audio = new Audio(audioUrl);
-        audioRef.current = audio;
-        setCurrentlyPlayingAudio(audioUrl);
-        if (itemIdx !== undefined) {
-            setSelectedItemIndex(itemIdx);
-        }
-
-        audio.play().catch(e => {
-            console.warn("Ses çalma hatası:", e);
-        });
-
-        audio.onended = () => {
-            setCurrentlyPlayingAudio(null);
-            if (onEndCallback) {
-                onEndCallback();
-            }
-        };
+    const selectUnit = useCallback((unitId: string) => {
+        setSelectedUnitId(unitId);
+        setSelectedItemIndex(0);
+        setIsPlayingAll(false);
+        setIsAutoAdvance(false);
+        setShowAllUnitsPanel(false);
     }, []);
+
+    // Ses Çalma Fonksiyonu
+    const playAudio = useCallback(
+        (audioUrl: string, itemIdx?: number, onEndCallback?: () => void) => {
+            if (!audioUrl) return;
+
+            if (audioRef.current) {
+                audioRef.current.pause();
+                audioRef.current.currentTime = 0;
+            }
+
+            const audio = new Audio(audioUrl);
+            audio.playbackRate = playbackRate;
+            audioRef.current = audio;
+            setCurrentlyPlayingAudio(audioUrl);
+
+            if (itemIdx !== undefined) {
+                setSelectedItemIndex(itemIdx);
+                markItemListened(currentUnit.id, itemIdx);
+            }
+
+            audio.play().catch((e) => {
+                console.warn('Ses çalma hatası:', e);
+            });
+
+            audio.onended = () => {
+                setCurrentlyPlayingAudio(null);
+                if (onEndCallback) {
+                    onEndCallback();
+                }
+            };
+        },
+        [playbackRate, currentUnit.id, markItemListened]
+    );
 
     // Tek Tek Okuma Modunda Önceki / Sonraki Harfe Geçiş
     const handleNextItem = useCallback(() => {
@@ -385,7 +340,7 @@ export default function ElifbaPortalPage() {
         if (prevItem) playAudio(prevItem.audio, prevIdx);
     }, [currentUnit.items, selectedItemIndex, playAudio]);
 
-    // Otomatik İlerleme
+    // Otomatik İlerleme (Tek Tek Okuma Modu)
     useEffect(() => {
         if (!isAutoAdvance || viewMode !== 'single') {
             if (autoTimerRef.current) clearTimeout(autoTimerRef.current);
@@ -398,7 +353,7 @@ export default function ElifbaPortalPage() {
             if (!isAutoAdvance) return;
             autoTimerRef.current = setTimeout(() => {
                 if (selectedItemIndex < currentUnit.items.length - 1) {
-                    setSelectedItemIndex(prev => prev + 1);
+                    setSelectedItemIndex((prev) => prev + 1);
                 } else {
                     setIsAutoAdvance(false);
                 }
@@ -408,9 +363,9 @@ export default function ElifbaPortalPage() {
         return () => {
             if (autoTimerRef.current) clearTimeout(autoTimerRef.current);
         };
-    }, [isAutoAdvance, viewMode, selectedItemIndex, currentUnit.items.length, autoDelay]);
+    }, [isAutoAdvance, viewMode, selectedItemIndex, currentUnit.items.length, autoDelay, currentItem, playAudio]);
 
-    // Izgara Modu Otomatik Çalma
+    // Izgara Modu Sırayla Otomatik Çalma
     useEffect(() => {
         if (!isPlayingAll || viewMode === 'single') {
             return;
@@ -430,8 +385,10 @@ export default function ElifbaPortalPage() {
             const item = currentUnit.items[currentIndex];
             setSelectedItemIndex(currentIndex);
             setCurrentlyPlayingAudio(item.audio);
+            markItemListened(currentUnit.id, currentIndex);
 
             const audio = new Audio(item.audio);
+            audio.playbackRate = playbackRate;
             audioRef.current = audio;
 
             audio.play().catch(() => {
@@ -458,7 +415,7 @@ export default function ElifbaPortalPage() {
                 audioRef.current.currentTime = 0;
             }
         };
-    }, [isPlayingAll, viewMode, currentUnit]);
+    }, [isPlayingAll, viewMode, currentUnit, playbackRate, markItemListened]);
 
     // Tam Ekran Aç / Kapa
     const toggleFullscreen = useCallback(() => {
@@ -474,9 +431,10 @@ export default function ElifbaPortalPage() {
     useEffect(() => {
         const handleFullscreenChange = () => {
             const isDocFs = !!document.fullscreenElement;
-            const isWinFs = typeof window !== 'undefined' && (
-                window.innerHeight === window.screen.height && window.innerWidth === window.screen.width
-            );
+            const isWinFs =
+                typeof window !== 'undefined' &&
+                window.innerHeight === window.screen.height &&
+                window.innerWidth === window.screen.width;
             setIsFullscreen(isDocFs || isWinFs);
             setFineTune(0);
         };
@@ -508,18 +466,18 @@ export default function ElifbaPortalPage() {
                 toggleFullscreen();
             } else if (e.key === 'm' || e.key === 'M') {
                 e.preventDefault();
-                setViewMode(prev => prev === 'grid' ? 'single' : 'grid');
+                setViewMode((prev) => (prev === 'grid' ? 'single' : 'grid'));
             } else if (e.key === 'o' || e.key === 'O' || e.key === 'a' || e.key === 'A') {
                 e.preventDefault();
                 if (viewMode === 'single') {
-                    setIsAutoAdvance(prev => !prev);
+                    setIsAutoAdvance((prev) => !prev);
                 }
             } else if (e.key === '+' || e.key === '=') {
                 e.preventDefault();
-                setFineTune(prev => Math.min(prev + 1, 2));
+                setFineTune((prev) => Math.min(prev + 1, 2));
             } else if (e.key === '-' || e.key === '_') {
                 e.preventDefault();
-                setFineTune(prev => Math.max(prev - 1, -2));
+                setFineTune((prev) => Math.max(prev - 1, -2));
             } else if (e.key === '0') {
                 e.preventDefault();
                 setSizePreset('large');
@@ -534,390 +492,546 @@ export default function ElifbaPortalPage() {
     // Sonraki / Önceki Ders
     const currentUnitIndex = useMemo(() => {
         const list = activeTab === 'dua' ? NAMAZ_DUALARI : CUZ_LESSONS;
-        return list.findIndex(u => u.id === currentUnit.id);
+        return list.findIndex((u) => u.id === currentUnit.id);
     }, [activeTab, currentUnit.id]);
 
     const handlePrevUnit = () => {
         const list = activeTab === 'dua' ? NAMAZ_DUALARI : CUZ_LESSONS;
         if (currentUnitIndex > 0) {
-            setSelectedUnitId(list[currentUnitIndex - 1].id);
-            setSelectedItemIndex(0);
-            setIsPlayingAll(false);
-            setIsAutoAdvance(false);
+            selectUnit(list[currentUnitIndex - 1].id);
         }
     };
 
     const handleNextUnit = () => {
         const list = activeTab === 'dua' ? NAMAZ_DUALARI : CUZ_LESSONS;
         if (currentUnitIndex < list.length - 1) {
-            setSelectedUnitId(list[currentUnitIndex + 1].id);
-            setSelectedItemIndex(0);
-            setIsPlayingAll(false);
-            setIsAutoAdvance(false);
+            selectUnit(list[currentUnitIndex + 1].id);
         }
     };
 
-    const currentSingleTheme = getItemTheme(selectedItemIndex);
+    const cyclePlaybackRate = () => {
+        setPlaybackRate((prev) => (prev === 1 ? 0.8 : prev === 0.8 ? 1.2 : 1));
+    };
+
+    const currentSingleAccent = getItemAccent(selectedItemIndex);
+    const notesToShow = showAllNotes ? currentUnit.notes || [] : (currentUnit.notes || []).slice(0, 4);
 
     return (
-        <div className={cn(
-            "min-h-[100dvh] flex flex-col transition-colors duration-300 overflow-x-hidden",
-            ambianceTheme === 'dark' 
-                ? "bg-gradient-to-b from-[#0b1220] via-[#101b30] to-[#090e18] text-slate-100" 
-                : "bg-gradient-to-b from-slate-100 via-amber-50/40 to-sky-50/50 text-slate-800"
-        )}>
-            
-            {/* ÜST BAŞLIK BAR */}
-            <header className={cn(
-                "sticky top-0 z-40 backdrop-blur-xl border-b px-3 sm:px-8 py-3 transition-colors",
-                ambianceTheme === 'dark' 
-                    ? "bg-[#0b1220]/90 border-white/10" 
-                    : "bg-white/90 border-slate-200 shadow-sm"
-            )}>
-                <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 sm:gap-4">
-                    
-                    {/* Sol: Geri & Başlık */}
-                    <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-                        <Link href="/" className="shrink-0">
-                            <Button variant="ghost" size="icon" className={cn(
-                                "h-9 w-9 rounded-xl border transition-colors",
-                                ambianceTheme === 'dark' ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-300 hover:bg-slate-100 text-slate-700"
-                            )}>
-                                <Home className="w-4 h-4" />
-                            </Button>
-                        </Link>
+        <div
+            className={cn(
+                'min-h-[100dvh] flex flex-col font-sans overflow-x-hidden relative transition-colors duration-300',
+                isDark
+                    ? 'bg-gradient-to-b from-[#0b1220] via-[#101b30] to-[#090e18] text-slate-100'
+                    : 'bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900'
+            )}
+        >
+            {/* Ferah Pastel Arka Plan Işıkları */}
+            {!isDark && (
+                <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+                    <div className="absolute -top-36 left-1/3 w-[520px] h-[360px] bg-sky-200/45 rounded-full blur-[110px]" />
+                    <div className="absolute top-1/3 -right-28 w-[380px] h-[380px] bg-violet-200/35 rounded-full blur-[110px]" />
+                    <div className="absolute bottom-0 -left-24 w-[360px] h-[320px] bg-emerald-200/30 rounded-full blur-[100px]" />
+                </div>
+            )}
 
-                        <div className="flex flex-col min-w-0">
-                            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                                <span className={cn(
-                                    "font-black text-base sm:text-lg md:text-xl tracking-tight text-transparent bg-clip-text",
-                                    ambianceTheme === 'dark'
-                                        ? "bg-gradient-to-r from-amber-300 via-emerald-300 to-cyan-400"
-                                        : "bg-gradient-to-r from-teal-700 via-emerald-600 to-blue-700"
-                                )}>
-                                    İnteraktif Elifba & Dualar
+            {/* ════════ STICKY ÜST BAR ════════ */}
+            <header
+                className={cn(
+                    'sticky top-0 z-40 w-full backdrop-blur-2xl border-b transition-colors',
+                    isDark
+                        ? 'bg-[#0b1220]/90 border-white/10'
+                        : 'bg-white/85 border-slate-200/80 shadow-[0_2px_12px_-4px_rgba(15,23,42,0.06)]'
+                )}
+            >
+                <div className="w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
+                    {/* Sol: Geri + İkon + Başlık */}
+                    <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+                        <Link
+                            href="/"
+                            aria-label="Ana Sayfaya Dön"
+                            className={cn(
+                                'w-9 h-9 sm:w-10 sm:h-10 rounded-xl border-2 border-b-[3px] flex items-center justify-center shrink-0 transition-all active:translate-y-[1px]',
+                                isDark
+                                    ? 'bg-slate-900 border-white/15 border-b-black text-slate-200 hover:bg-slate-800'
+                                    : 'bg-white border-slate-200 border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+                            )}
+                        >
+                            <ArrowLeft className="h-4 w-4 sm:h-5 sm:w-5" />
+                        </Link>
+                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center shadow-sm shadow-sky-500/25 shrink-0 text-white">
+                            <BookOpen className="w-4 h-4 sm:w-5 sm:h-5" />
+                        </div>
+                        <div className="min-w-0">
+                            <div className="flex items-center gap-1.5">
+                                <h1 className={cn('font-headline font-black text-sm sm:text-lg truncate leading-tight', isDark ? 'text-white' : 'text-slate-900')}>
+                                    İnteraktif Elifba &amp; Dualar
+                                </h1>
+                                <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-lg text-[10px] font-black bg-emerald-100 text-emerald-700 border border-emerald-200">
+                                    36 Adım
                                 </span>
-                                <Badge className="bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 border-emerald-500/30 text-[10px] font-black px-2 py-0.5 shrink-0">
-                                    36 Ünite
-                                </Badge>
                             </div>
-                            <span className="text-[11px] sm:text-xs text-slate-400 dark:text-slate-400">
-                                Akıllı Tahta Uyumlu • Renkli Sesli Kur'an Öğrenimi
-                            </span>
+                            <p className={cn('text-[11px] font-semibold truncate', isDark ? 'text-slate-400' : 'text-slate-500')}>
+                                28 Cüz Dersi • 8 Namaz Duası • Sesli Okuma
+                            </p>
                         </div>
                     </div>
 
-                    {/* Orta: Ana Sekmeler */}
-                    <div className={cn(
-                        "flex flex-wrap items-center justify-center gap-1 p-1 rounded-2xl border shadow-inner transition-colors w-full sm:w-auto max-w-full",
-                        ambianceTheme === 'dark' ? "bg-slate-900/90 border-white/10" : "bg-slate-200/80 border-slate-300"
-                    )}>
+                    {/* Orta: Kompakt Sekme Seçici */}
+                    <div
+                        className={cn(
+                            'flex items-center gap-1 p-1 rounded-2xl border-2 order-3 lg:order-2 w-full lg:w-auto justify-center',
+                            isDark ? 'bg-slate-900 border-white/10' : 'bg-slate-100/90 border-slate-200'
+                        )}
+                    >
                         <button
                             type="button"
                             onClick={() => handleTabChange('cuz')}
                             className={cn(
-                                "px-2.5 sm:px-4 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 sm:gap-2 cursor-pointer",
+                                'flex-1 lg:flex-none justify-center px-3 sm:px-4 py-1.5 rounded-xl text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap',
                                 activeTab === 'cuz'
-                                    ? "bg-gradient-to-r from-teal-600 to-emerald-600 text-white shadow-lg shadow-emerald-950/40"
-                                    : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                                    ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-sm'
+                                    : isDark
+                                    ? 'text-slate-400 hover:text-white'
+                                    : 'text-slate-600 hover:text-slate-900'
                             )}
                         >
-                            <BookOpen className="w-3.5 h-3.5 shrink-0" /> Elifba Cüzü (28 Ders)
+                            <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                            <span>Elifba (28)</span>
                         </button>
                         <button
                             type="button"
                             onClick={() => handleTabChange('dua')}
                             className={cn(
-                                "px-2.5 sm:px-4 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 sm:gap-2 cursor-pointer",
+                                'flex-1 lg:flex-none justify-center px-3 sm:px-4 py-1.5 rounded-xl text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap',
                                 activeTab === 'dua'
-                                    ? "bg-gradient-to-r from-rose-600 to-pink-600 text-white shadow-lg shadow-rose-950/40"
-                                    : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                                    ? 'bg-gradient-to-r from-rose-500 to-pink-600 text-white shadow-sm'
+                                    : isDark
+                                    ? 'text-slate-400 hover:text-white'
+                                    : 'text-slate-600 hover:text-slate-900'
                             )}
                         >
-                            <Sparkles className="w-3.5 h-3.5 shrink-0" /> Namaz Duaları (8 Dua)
+                            <Sparkles className="w-3.5 h-3.5 shrink-0" />
+                            <span>Dualar (8)</span>
                         </button>
                         <button
                             type="button"
                             onClick={() => handleTabChange('classic')}
                             className={cn(
-                                "px-2.5 sm:px-3.5 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer",
+                                'flex-1 lg:flex-none justify-center px-3 sm:px-3.5 py-1.5 rounded-xl text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap',
                                 activeTab === 'classic'
-                                    ? "bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-indigo-950/40"
-                                    : "text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                                    ? 'bg-slate-800 text-white shadow-sm'
+                                    : isDark
+                                    ? 'text-slate-400 hover:text-white'
+                                    : 'text-slate-600 hover:text-slate-900'
                             )}
-                            title="Orijinal Web Sürümü"
+                            title="Klasik Etkileşimli Sürüm"
                         >
-                            <ExternalLink className="w-3 h-3 shrink-0" /> Klasik Sürüm
+                            <ExternalLink className="w-3 h-3 shrink-0" />
+                            <span>Klasik</span>
                         </button>
                     </div>
 
-                    {/* Sağ: Tema Değiştirici & Öğretmen Takip */}
-                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 w-full lg:w-auto max-w-full">
-                        {/* Aydınlık / Koyu Zemin Ambiansı */}
-                        <Button
-                            variant="ghost"
-                            size="icon"
-                            onClick={() => setAmbianceTheme(prev => prev === 'dark' ? 'light' : 'dark')}
-                            className={cn(
-                                "h-9 w-9 rounded-xl border transition-colors shrink-0",
-                                ambianceTheme === 'dark' ? "border-white/10 hover:bg-white/10 text-amber-300" : "border-slate-300 hover:bg-slate-200 text-slate-700"
-                            )}
-                            title={ambianceTheme === 'dark' ? "Aydınlık Sınıf Temasına Geç" : "Koyu Akıllı Tahta Temasına Geç"}
+                    {/* Sağ: Macera + Tema + Öğretmen Takip */}
+                    <div className="flex items-center gap-1.5 sm:gap-2 order-2 lg:order-3 shrink-0">
+                        <Link
+                            href="/elifba/macera"
+                            className="inline-flex items-center gap-1.5 h-9 px-3 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 font-black text-xs border-2 border-amber-500 border-b-[3px] border-b-amber-700 shadow-sm transition-all active:translate-y-[1px] whitespace-nowrap"
+                            title="19 Aşamalı Elifba Macerası"
                         >
-                            {ambianceTheme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-                        </Button>
+                            <Compass className="w-3.5 h-3.5 shrink-0" />
+                            <span className="hidden sm:inline">Elifba Macerası</span>
+                            <span className="sm:hidden">Macera</span>
+                        </Link>
 
-                        {/* 🗺️ Büyük Elifba Macerası - Aşamalı Yolculuk */}
-                        <Link href="/elifba/macera">
-                            <Button 
-                                size="sm" 
-                                className="bg-gradient-to-r from-amber-400 via-orange-400 to-amber-500 hover:from-amber-300 hover:to-orange-300 text-slate-950 font-black h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md shadow-orange-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95 whitespace-normal"
-                                title="Büyük Elifba Macerası: 19 Aşamalı Harita Yolculuğu ve Rozetler"
+                        {isTeacher && (
+                            <Link
+                                href="/teacher/quran-tracker"
+                                className="inline-flex items-center gap-1.5 h-9 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs border-2 border-emerald-700 border-b-[3px] border-b-emerald-900 shadow-sm transition-all active:translate-y-[1px] whitespace-nowrap"
                             >
-                                <span>🗺️ Büyük Elifba Macerası</span>
-                            </Button>
-                        </Link>
+                                <GraduationCap className="w-3.5 h-3.5 shrink-0" />
+                                <span className="hidden md:inline">Takip Tablosu</span>
+                            </Link>
+                        )}
 
-                        {/* 🎮 Oyunla Çalış & Pekiştir Butonu */}
-                        <Button 
-                            size="sm" 
-                            onClick={() => setIsPracticeOpen(true)}
-                            className="bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 hover:from-emerald-400 hover:to-indigo-500 text-white font-black h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md shadow-emerald-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95 whitespace-normal"
-                            title="Bu adımı interaktif egzersiz ve oyunla çalış, sınıfta okumaya hazırlan"
+                        <button
+                            type="button"
+                            onClick={() => setAmbianceTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
+                            className={cn(
+                                'w-9 h-9 rounded-xl border-2 border-b-[3px] flex items-center justify-center transition-all cursor-pointer active:translate-y-[1px]',
+                                isDark
+                                    ? 'bg-slate-900 border-white/15 border-b-black text-amber-300 hover:bg-slate-800'
+                                    : 'bg-white border-slate-200 border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+                            )}
+                            title={isDark ? 'Aydınlık Tema' : 'Akıllı Tahta Koyu Modu'}
+                            aria-label={isDark ? 'Aydınlık Tema' : 'Akıllı Tahta Koyu Modu'}
                         >
-                            <Gamepad2 className="w-4 h-4 text-amber-300 shrink-0" />
-                            <span>Oyunla Çalış &amp; Pekiştir</span>
-                        </Button>
-
-                        {/* Kur'an & Elifba Adım Çalışma Kağıdı Yazdır Butonu */}
-                        <Button 
-                            size="sm" 
-                            onClick={() => setIsWorksheetPrintOpen(true)}
-                            className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md shadow-amber-950/20 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95 whitespace-normal"
-                            title="Bu adımı veya çoklu adımları A4 çalışma yaprağı olarak yazdır"
-                        >
-                            <Printer className="w-4 h-4 shrink-0" />
-                            <span>Çalışma Kağıdı Yazdır</span>
-                        </Button>
-
-                        <Link href="/teacher/quran-tracker">
-                            <Button size="sm" className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold h-auto min-h-9 py-1.5 px-2.5 sm:px-3.5 rounded-xl text-xs shadow-md whitespace-normal">
-                                <GraduationCap className="w-4 h-4 mr-1.5 shrink-0" />
-                                Öğretmen Takip Tablosu
-                            </Button>
-                        </Link>
+                            {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+                        </button>
                     </div>
-
                 </div>
             </header>
 
-            {/* KLASİK SÜRÜM MODU (IFRAME İLE ORİJİNAL WEB UYGULAMASI) */}
+            {/* ════════ KLASİK SÜRÜM MODU ════════ */}
             {activeTab === 'classic' ? (
-                <div className="flex-1 flex flex-col p-4 sm:p-6 max-w-7xl mx-auto w-full">
-                    <div className={cn(
-                        "p-3 rounded-2xl border flex items-center justify-between mb-4",
-                        ambianceTheme === 'dark' ? "bg-slate-900/80 border-white/10" : "bg-white border-slate-300"
-                    )}>
-                        <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-300">
-                            <Info className="w-4 h-4 text-cyan-500" />
-                            <span>Orijinal web yazılımı yükleniyor. Tüm ses ve harfler orijinal formatında sunulmaktadır.</span>
+                <main className="flex-1 flex flex-col p-3.5 sm:p-6 max-w-7xl mx-auto w-full relative z-10 gap-3">
+                    <div
+                        className={cn(
+                            'p-3 sm:p-4 rounded-2xl border-2 flex flex-wrap items-center justify-between gap-2 shadow-sm',
+                            isDark ? 'bg-slate-900/80 border-white/10 text-slate-300' : 'bg-white border-slate-200 text-slate-600'
+                        )}
+                    >
+                        <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+                            <Info className="w-4 h-4 text-sky-500 shrink-0" />
+                            <span>Klasik web sürümü orijinal formatında sunulmaktadır.</span>
                         </div>
-                        <a 
-                            href="/elifba/elifba.htm" 
-                            target="_blank" 
+                        <a
+                            href="/elifba/elifba.htm"
+                            target="_blank"
                             rel="noreferrer"
-                            className="text-xs font-bold text-cyan-600 dark:text-cyan-400 hover:underline flex items-center gap-1"
+                            className="text-xs font-extrabold text-sky-600 hover:underline flex items-center gap-1"
                         >
                             Yeni Sekmede Aç <ExternalLink className="w-3.5 h-3.5" />
                         </a>
                     </div>
-                    <div className="flex-1 rounded-3xl overflow-hidden border border-slate-300 dark:border-white/10 shadow-2xl bg-white min-h-[75vh]">
-                        <iframe 
-                            src="/elifba/elifba.htm" 
+                    <div
+                        className={cn(
+                            'flex-1 rounded-3xl overflow-hidden border-2 shadow-sm bg-white min-h-[75vh]',
+                            isDark ? 'border-white/10' : 'border-slate-200'
+                        )}
+                    >
+                        <iframe
+                            src="/elifba/elifba.htm"
                             title="Orijinal Elifba Web Uygulaması"
                             className="w-full h-full border-none min-h-[75vh]"
                         />
                     </div>
-                </div>
+                </main>
             ) : (
-                /* MODERN İNTERAKTİF ELİFBA & DUALAR PORTALI */
-                <main className={cn(
-                    "flex-1 flex flex-col max-w-[1750px] mx-auto w-full transition-all",
-                    viewMode === 'single'
-                        ? "p-2 sm:p-3 h-[calc(100vh-4.25rem)] min-h-[500px] overflow-hidden justify-between"
-                        : "p-3 sm:p-6 gap-5"
-                )}>
-                    
-                    {/* ÜNİTE LİSTESİ VE KATEGORİ FİLTRESİ (YALNIZCA IZGARA MODUNDA GÖSTERİLİR) */}
+                /* ════════ MODERN İNTERAKTİF ELİFBA & DUALAR PORTALI ════════ */
+                <main
+                    className={cn(
+                        'flex-1 flex flex-col mx-auto w-full relative z-10 transition-all',
+                        viewMode === 'single'
+                            ? 'max-w-7xl px-2.5 sm:px-6 py-2.5 sm:py-3 h-[calc(100dvh-4.25rem)] min-h-[480px] overflow-hidden justify-between'
+                            : 'max-w-7xl px-3.5 sm:px-6 lg:px-8 pt-4 sm:pt-5 pb-12 gap-4 sm:gap-5'
+                    )}
+                >
+                    {/* 1. ÜNİTE / DERS SEÇİM KARTI (IZGARA MODU) */}
                     {viewMode === 'grid' && (
-                    <div className={cn(
-                        "p-3 rounded-2xl border shadow-lg flex flex-col gap-2.5 backdrop-blur-md transition-colors",
-                        ambianceTheme === 'dark' ? "bg-slate-900/70 border-white/10" : "bg-white/80 border-slate-200"
-                    )}>
-                        
-                        {/* Kategori Butonları (Yalnızca Cüz Derslerinde) */}
-                        {activeTab === 'cuz' && (
-                            <div className="flex items-center gap-1.5 overflow-x-auto custom-scrollbar pb-1 text-xs">
-                                <span className="font-bold text-[11px] shrink-0 mr-1 flex items-center gap-1 text-slate-400">
-                                    <ListFilter className="w-3 h-3 text-amber-500" /> Konular:
-                                </span>
-                                <button
-                                    onClick={() => setCategoryFilter('all')}
-                                    className={cn(
-                                        "px-3 py-1 rounded-xl font-bold transition-all shrink-0 cursor-pointer text-xs",
-                                        categoryFilter === 'all' 
-                                            ? "bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-md shadow-cyan-950/40" 
-                                            : ambianceTheme === 'dark'
-                                                ? "bg-slate-950 border border-white/10 text-slate-400 hover:text-white"
-                                                : "bg-slate-100 border border-slate-300 text-slate-600 hover:text-slate-900"
-                                    )}
-                                >
-                                    Tümü (28)
-                                </button>
-                                {Object.entries(ELIFBA_CATEGORY_META).filter(([cat]) => cat !== 'dualar').map(([cat, meta]) => (
-                                    <button
-                                        key={cat}
-                                        onClick={() => setCategoryFilter(cat)}
-                                        className={cn(
-                                            "px-3 py-1 rounded-xl font-bold transition-all shrink-0 cursor-pointer text-xs",
-                                            categoryFilter === cat 
-                                                ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-950/40" 
-                                                : ambianceTheme === 'dark'
-                                                    ? "bg-slate-950 border border-white/10 text-slate-400 hover:text-white"
-                                                    : "bg-slate-100 border border-slate-300 text-slate-600 hover:text-slate-900"
-                                        )}
-                                    >
-                                        {meta.label}
-                                    </button>
-                                ))}
-                            </div>
-                        )}
+                        <section
+                            className={cn(
+                                'rounded-3xl border-2 border-b-[5px] p-3.5 sm:p-4 shadow-sm space-y-3',
+                                isDark
+                                    ? 'bg-slate-900/80 border-white/10 border-b-black/60'
+                                    : 'bg-white border-slate-200/90 border-b-slate-300/80'
+                            )}
+                        >
+                            {/* Üst Satır: Kategori Filtreleri (Elifba) + Arama + Tüm Dersler Aç/Kapa */}
+                            <div className="flex flex-col md:flex-row md:items-center justify-between gap-2.5">
+                                {activeTab === 'cuz' ? (
+                                    <div className="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 no-scrollbar">
+                                        <button
+                                            type="button"
+                                            onClick={() => setCategoryFilter('all')}
+                                            className={cn(
+                                                'px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all shrink-0 cursor-pointer border-2 border-b-[3px]',
+                                                categoryFilter === 'all'
+                                                    ? 'bg-gradient-to-r from-sky-500 to-blue-600 border-sky-600 border-b-blue-800 text-white shadow-sm'
+                                                    : isDark
+                                                    ? 'bg-slate-950 border-white/10 text-slate-400 hover:text-white'
+                                                    : 'bg-white border-slate-200 border-b-slate-300 text-slate-600 hover:bg-slate-50'
+                                            )}
+                                        >
+                                            Tümü (28)
+                                        </button>
+                                        {Object.entries(ELIFBA_CATEGORY_META)
+                                            .filter(([cat]) => cat !== 'dualar')
+                                            .map(([cat, meta]) => (
+                                                <button
+                                                    key={cat}
+                                                    type="button"
+                                                    onClick={() => setCategoryFilter(cat)}
+                                                    className={cn(
+                                                        'px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all shrink-0 cursor-pointer border-2 border-b-[3px]',
+                                                        categoryFilter === cat
+                                                            ? 'bg-gradient-to-r from-emerald-500 to-teal-600 border-emerald-600 border-b-teal-800 text-white shadow-sm'
+                                                            : isDark
+                                                            ? 'bg-slate-950 border-white/10 text-slate-400 hover:text-white'
+                                                            : 'bg-white border-slate-200 border-b-slate-300 text-slate-600 hover:bg-slate-50'
+                                                    )}
+                                                >
+                                                    {meta.label}
+                                                </button>
+                                            ))}
+                                    </div>
+                                ) : (
+                                    <div className="flex items-center gap-2 text-xs sm:text-sm font-black text-rose-600">
+                                        <Sparkles className="w-4 h-4" />
+                                        <span>Namaz Duaları ve Sureler (8 Bölüm)</span>
+                                    </div>
+                                )}
 
-                        {/* Yatay Ünite Şeridi */}
-                        <div className="flex items-center gap-2 overflow-x-auto custom-scrollbar pb-1">
-                            {filteredUnits.map((u) => {
-                                const isCurrent = u.id === currentUnit.id;
-                                return (
-                                    <button
-                                        key={u.id}
-                                        type="button"
-                                        onClick={() => {
-                                            setSelectedUnitId(u.id);
-                                            setSelectedItemIndex(0);
-                                            setIsPlayingAll(false);
-                                            setIsAutoAdvance(false);
-                                        }}
+                                <div className="flex items-center gap-2">
+                                    <div
                                         className={cn(
-                                            "px-3.5 py-2 rounded-2xl flex items-center gap-2 text-xs font-black transition-all relative shrink-0 border cursor-pointer select-none",
-                                            isCurrent
-                                                ? activeTab === 'dua'
-                                                    ? "bg-gradient-to-r from-rose-600 to-pink-600 text-white border-rose-400 shadow-lg scale-105 z-10"
-                                                    : "bg-gradient-to-r from-teal-600 to-emerald-600 text-white border-teal-300 shadow-lg scale-105 z-10"
-                                                : ambianceTheme === 'dark'
-                                                    ? "bg-slate-950/80 border-white/10 text-slate-400 hover:border-white/30 hover:text-white"
-                                                    : "bg-white border-slate-300 text-slate-700 hover:border-slate-400 hover:text-slate-900"
+                                            'relative flex-1 sm:w-56 flex items-center rounded-xl border-2 px-3 py-1.5 transition-colors',
+                                            isDark
+                                                ? 'bg-slate-950 border-white/10 focus-within:border-sky-500'
+                                                : 'bg-slate-50 border-slate-200 focus-within:border-sky-400 focus-within:bg-white'
                                         )}
                                     >
-                                        <span className="font-mono text-[10px] opacity-80">#{u.number}</span>
-                                        <span className="truncate max-w-[170px]">{u.title.replace(/^Ders \d+:\s*/, '')}</span>
-                                        <Badge variant="outline" className="text-[9px] px-1 py-0 border-white/30 bg-black/10">
-                                            {u.itemCount}
-                                        </Badge>
+                                        <Search className="w-3.5 h-3.5 text-slate-400 mr-2 shrink-0" />
+                                        <input
+                                            type="text"
+                                            value={lessonSearch}
+                                            onChange={(e) => setLessonSearch(e.target.value)}
+                                            placeholder={activeTab === 'dua' ? 'Dua ara...' : 'Ders ara (cezm, med...)'}
+                                            className={cn(
+                                                'bg-transparent border-none outline-none w-full text-xs font-semibold',
+                                                isDark ? 'text-white placeholder-slate-500' : 'text-slate-900 placeholder-slate-400'
+                                            )}
+                                        />
+                                        {lessonSearch && (
+                                            <button
+                                                type="button"
+                                                onClick={() => setLessonSearch('')}
+                                                aria-label="Aramayı temizle"
+                                                className="ml-1 text-slate-400 hover:text-slate-700 cursor-pointer"
+                                            >
+                                                <X className="w-3.5 h-3.5" />
+                                            </button>
+                                        )}
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        onClick={() => setShowAllUnitsPanel((prev) => !prev)}
+                                        className={cn(
+                                            'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold border-2 border-b-[3px] shrink-0 transition-all cursor-pointer',
+                                            showAllUnitsPanel
+                                                ? 'bg-slate-900 border-slate-900 border-b-slate-950 text-white'
+                                                : isDark
+                                                ? 'bg-slate-950 border-white/15 border-b-black text-slate-200 hover:bg-slate-800'
+                                                : 'bg-white border-slate-200 border-b-slate-300 text-slate-700 hover:bg-slate-50'
+                                        )}
+                                    >
+                                        <LayoutGrid className="w-3.5 h-3.5" />
+                                        <span>{showAllUnitsPanel ? 'Listeyi Gizle' : `Tüm Liste (${filteredUnits.length})`}</span>
+                                        {showAllUnitsPanel ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
                                     </button>
-                                );
-                            })}
-                        </div>
-                    </div>
+                                </div>
+                            </div>
+
+                            {/* Genişletilebilir Tüm Dersler Grid Seçici veya Kompakt Yatay Şerit */}
+                            {showAllUnitsPanel ? (
+                                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 pt-1 max-h-72 overflow-y-auto pr-1">
+                                    {filteredUnits.map((u) => {
+                                        const isCurrent = u.id === currentUnit.id;
+                                        const listened = (listenedMap[u.id] || []).length;
+                                        return (
+                                            <button
+                                                key={u.id}
+                                                type="button"
+                                                onClick={() => selectUnit(u.id)}
+                                                className={cn(
+                                                    'flex items-center justify-between p-2.5 rounded-2xl border-2 text-left transition-all cursor-pointer',
+                                                    isCurrent
+                                                        ? activeTab === 'dua'
+                                                            ? 'bg-rose-50 border-rose-400 text-rose-950 shadow-sm'
+                                                            : 'bg-sky-50 border-sky-400 text-sky-950 shadow-sm'
+                                                        : isDark
+                                                        ? 'bg-slate-950/70 border-white/10 text-slate-300 hover:border-white/25'
+                                                        : 'bg-slate-50/70 border-slate-200 text-slate-700 hover:bg-white hover:border-slate-300'
+                                                )}
+                                            >
+                                                <div className="min-w-0 pr-2">
+                                                    <div className="text-[10px] font-black uppercase tracking-wider opacity-65">
+                                                        {activeTab === 'dua' ? `${u.number}. Dua` : `${u.number}. Ders`}
+                                                    </div>
+                                                    <div className="text-xs font-extrabold truncate">
+                                                        {u.title.replace(/^Ders \d+:\s*/, '')}
+                                                    </div>
+                                                </div>
+                                                <div className="flex items-center gap-1 shrink-0">
+                                                    {listened > 0 && (
+                                                        <span className="px-1.5 py-0.5 rounded-md text-[10px] font-black bg-emerald-100 text-emerald-700">
+                                                            {listened}/{u.itemCount}
+                                                        </span>
+                                                    )}
+                                                    <span className="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-white/80 text-slate-600 border border-slate-200">
+                                                        {u.itemCount}
+                                                    </span>
+                                                </div>
+                                            </button>
+                                        );
+                                    })}
+                                </div>
+                            ) : (
+                                <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+                                    {filteredUnits.length === 0 ? (
+                                        <p className="text-xs font-semibold text-slate-500 py-1">
+                                            Aramanızla eşleşen ders bulunamadı.
+                                        </p>
+                                    ) : (
+                                        filteredUnits.map((u) => {
+                                            const isCurrent = u.id === currentUnit.id;
+                                            const unitDone = (listenedMap[u.id] || []).length >= u.itemCount && u.itemCount > 0;
+                                            return (
+                                                <button
+                                                    key={u.id}
+                                                    type="button"
+                                                    onClick={() => selectUnit(u.id)}
+                                                    className={cn(
+                                                        'px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-extrabold transition-all shrink-0 border-2 cursor-pointer select-none',
+                                                        isCurrent
+                                                            ? activeTab === 'dua'
+                                                                ? 'bg-gradient-to-r from-rose-500 to-pink-600 text-white border-rose-600 shadow-sm'
+                                                                : 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white border-sky-600 shadow-sm'
+                                                            : isDark
+                                                            ? 'bg-slate-950/80 border-white/10 text-slate-300 hover:border-white/30 hover:text-white'
+                                                            : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-white hover:border-slate-300'
+                                                    )}
+                                                >
+                                                    <span className="font-mono text-[10px] opacity-80">#{u.number}</span>
+                                                    <span className="truncate max-w-[155px]">{u.title.replace(/^Ders \d+:\s*/, '')}</span>
+                                                    {unitDone && <Check className="w-3 h-3 text-emerald-400 shrink-0" />}
+                                                    <span
+                                                        className={cn(
+                                                            'text-[10px] px-1.5 py-0.2 rounded-md font-bold',
+                                                            isCurrent
+                                                                ? 'bg-white/20 text-white'
+                                                                : isDark
+                                                                ? 'bg-white/10 text-slate-300'
+                                                                : 'bg-white text-slate-500 border border-slate-200'
+                                                        )}
+                                                    >
+                                                        {u.itemCount}
+                                                    </span>
+                                                </button>
+                                            );
+                                        })
+                                    )}
+                                </div>
+                            )}
+                        </section>
                     )}
 
-                    {/* AKTİF DERS OYNATICI SAHNESİ (AKILLI TAHTA ÇALIŞMA MASASI) */}
-                    <div 
+                    {/* 2. AKTİF DERS OYNATICI SAHNESİ */}
+                    <section
                         ref={playerContainerRef}
                         className={cn(
-                            "transition-all duration-300 backdrop-blur-xl relative flex flex-col justify-between",
+                            'transition-all duration-300 relative flex flex-col justify-between',
                             viewMode === 'single'
-                                ? "flex-1 min-h-0 h-full p-2 sm:p-3.5 rounded-2xl sm:rounded-3xl border-2 shadow-2xl overflow-hidden gap-2"
-                                : "rounded-[2.5rem] border p-4 sm:p-6 shadow-2xl gap-4 border-b-8",
-                            ambianceTheme === 'dark' 
-                                ? (isFullscreen ? "bg-[#0f172a] border-white/15" : "bg-[#0f172a]/95 border-white/15 border-b-amber-900/60 shadow-black/60")
-                                : (isFullscreen ? "bg-slate-100 border-slate-300" : "bg-white/95 border-slate-300 border-b-amber-600/40 shadow-slate-400/30"),
-                            isFullscreen && "fixed inset-0 z-50 rounded-none max-w-none max-h-none h-screen w-screen p-2 sm:p-4 overflow-hidden"
+                                ? 'flex-1 min-h-0 h-full p-2.5 sm:p-4 rounded-3xl border-2 border-b-[5px] shadow-md overflow-hidden gap-2.5'
+                                : 'rounded-3xl border-2 border-b-[5px] p-3.5 sm:p-5 shadow-sm gap-4',
+                            isDark
+                                ? isFullscreen
+                                    ? 'bg-[#0f172a] border-white/15'
+                                    : 'bg-[#0f172a]/95 border-white/15 border-b-black/70'
+                                : isFullscreen
+                                ? 'bg-[#f4f8ff] border-slate-200'
+                                : 'bg-white border-slate-200/90 border-b-slate-300/80',
+                            isFullscreen && 'fixed inset-0 z-50 rounded-none max-w-none max-h-none h-[100dvh] w-screen p-3 sm:p-5 overflow-hidden'
                         )}
                     >
-                        {/* 1. IZGARA MODU ÜST BAŞLIĞI VE KONTROLLERİ */}
+                        {/* IZGARA MODU ÜST BAŞLIK VE KONTROLLER */}
                         {viewMode === 'grid' && (
-                            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-black/10 dark:border-white/10 pb-3 shrink-0">
-                                {/* Sol: Ders Başlığı ve Gezinme */}
-                                <div className="flex items-center gap-3">
-                                    <Button
-                                        variant="outline"
-                                        size="sm"
-                                        onClick={handlePrevUnit}
-                                        disabled={currentUnitIndex <= 0}
-                                        className={cn(
-                                            "h-8 px-2.5 rounded-xl border text-xs font-bold disabled:opacity-30",
-                                            ambianceTheme === 'dark' ? "border-white/15 bg-white/5 text-slate-200" : "border-slate-300 bg-slate-50 text-slate-700"
-                                        )}
-                                        title="Önceki Ders"
-                                    >
-                                        <ChevronLeft className="w-4 h-4 mr-1" /> Önceki Ders
-                                    </Button>
+                            <div
+                                className={cn(
+                                    'flex flex-col xl:flex-row xl:items-center justify-between gap-3 border-b pb-3.5 shrink-0',
+                                    isDark ? 'border-white/10' : 'border-slate-100'
+                                )}
+                            >
+                                {/* Sol: Önceki/Sonraki + Ders Başlığı */}
+                                <div className="flex items-start sm:items-center gap-2.5 min-w-0">
+                                    <div className="flex items-center gap-1 shrink-0">
+                                        <Button
+                                            variant="outline"
+                                            size="sm"
+                                            onClick={handlePrevUnit}
+                                            disabled={currentUnitIndex <= 0}
+                                            className={cn(
+                                                'h-9 w-9 p-0 rounded-xl border-2 border-b-[3px] disabled:opacity-35',
+                                                isDark
+                                                    ? 'border-white/15 bg-white/5 text-slate-200 hover:bg-white/10'
+                                                    : 'border-slate-200 border-b-slate-300 bg-white text-slate-700 hover:bg-slate-50'
+                                            )}
+                                            title="Önceki Ders"
+                                            aria-label="Önceki Ders"
+                                        >
+                                            <ChevronLeft className="w-4 h-4" />
+                                        </Button>
+                                        <Button
+                                            variant="outline"
+                                            size="sm"
+                                            onClick={handleNextUnit}
+                                            disabled={currentUnitIndex >= (activeTab === 'dua' ? NAMAZ_DUALARI.length - 1 : CUZ_LESSONS.length - 1)}
+                                            className={cn(
+                                                'h-9 w-9 p-0 rounded-xl border-2 border-b-[3px] disabled:opacity-35',
+                                                isDark
+                                                    ? 'border-white/15 bg-white/5 text-slate-200 hover:bg-white/10'
+                                                    : 'border-slate-200 border-b-slate-300 bg-white text-slate-700 hover:bg-slate-50'
+                                            )}
+                                            title="Sonraki Ders"
+                                            aria-label="Sonraki Ders"
+                                        >
+                                            <ChevronRight className="w-4 h-4" />
+                                        </Button>
+                                    </div>
 
-                                    <div>
-                                        <div className="flex items-center gap-2">
-                                            <h2 className={cn(
-                                                "text-base sm:text-xl font-black",
-                                                ambianceTheme === 'dark' ? "text-white" : "text-slate-900"
-                                            )}>
+                                    <div className="min-w-0 flex-1">
+                                        <div className="flex flex-wrap items-center gap-2">
+                                            <h2 className={cn('text-base sm:text-xl font-headline font-black truncate', isDark ? 'text-white' : 'text-slate-900')}>
                                                 {currentUnit.title}
                                             </h2>
-                                            <Badge className={cn("text-[10px] font-black px-2 py-0.5", currentUnit.type === 'dua' ? "bg-rose-500/20 text-rose-600 dark:text-rose-300 border-rose-500/30" : "bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 border-emerald-500/30")}>
+                                            <Badge
+                                                className={cn(
+                                                    'text-[11px] font-extrabold px-2 py-0.5 rounded-lg border',
+                                                    currentUnit.type === 'dua'
+                                                        ? 'bg-rose-50 text-rose-700 border-rose-200'
+                                                        : 'bg-sky-50 text-sky-700 border-sky-200'
+                                                )}
+                                            >
                                                 {currentUnit.itemCount} Öğe
                                             </Badge>
+                                            {currentListenedCount > 0 && (
+                                                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                                    <CheckCircle2 className="w-3 h-3" />
+                                                    {currentListenedCount}/{currentUnit.itemCount} Dinlendi
+                                                </span>
+                                            )}
                                         </div>
-                                        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-1 max-w-2xl font-medium">
+                                        <p className={cn('text-xs mt-0.5 line-clamp-2 max-w-2xl font-medium', isDark ? 'text-slate-400' : 'text-slate-500')}>
                                             {currentUnit.description}
                                         </p>
                                     </div>
-
-                                    <Button
-                                        variant="outline"
-                                        size="sm"
-                                        onClick={handleNextUnit}
-                                        disabled={currentUnitIndex >= (activeTab === 'dua' ? NAMAZ_DUALARI.length - 1 : CUZ_LESSONS.length - 1)}
-                                        className={cn(
-                                            "h-8 px-2.5 rounded-xl border text-xs font-bold disabled:opacity-30",
-                                            ambianceTheme === 'dark' ? "border-white/15 bg-white/5 text-slate-200" : "border-slate-300 bg-slate-50 text-slate-700"
-                                        )}
-                                        title="Sonraki Ders"
-                                    >
-                                        Sonraki Ders <ChevronRight className="w-4 h-4 ml-1" />
-                                    </Button>
                                 </div>
 
-                                {/* Sağ: Görünüm Modu Seçici & Kontroller */}
-                                <div className="flex items-center flex-wrap gap-2">
+                                {/* Sağ: Ana Eylem Butonları */}
+                                <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0">
                                     <button
                                         type="button"
-                                        onClick={() => {
-                                            setViewMode('single');
-                                            setIsPlayingAll(false);
-                                            if (currentItem) playAudio(currentItem.audio, selectedItemIndex);
-                                        }}
-                                        className="px-3.5 py-1.5 rounded-xl text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-md shadow-amber-950/40 hover:scale-105"
-                                        title="Harfleri Tek Tek Ekranda Sırayla Oku [M]"
+                                        onClick={cyclePlaybackRate}
+                                        className={cn(
+                                            'h-9 px-2.5 rounded-xl border-2 border-b-[3px] text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer transition-all active:translate-y-[1px]',
+                                            isDark
+                                                ? 'bg-slate-800 border-white/15 border-b-black text-slate-200'
+                                                : 'bg-white border-slate-200 border-b-slate-300 text-slate-700 hover:bg-slate-50'
+                                        )}
+                                        title="Ses Okuma Hızını Değiştir"
                                     >
-                                        <SquareChevronRight className="w-3.5 h-3.5" /> Tek Tek Sırayla Oku
+                                        <Gauge className="w-3.5 h-3.5 text-sky-500" />
+                                        <span>{playbackRate}x</span>
                                     </button>
 
                                     <Button
                                         size="sm"
-                                        onClick={() => setIsPlayingAll(prev => !prev)}
+                                        onClick={() => setIsPlayingAll((prev) => !prev)}
                                         className={cn(
-                                            "h-9 px-4 font-bold text-xs rounded-xl transition-all shadow-md cursor-pointer",
+                                            'h-9 px-3.5 font-extrabold text-xs rounded-xl border-2 border-b-[3px] transition-all cursor-pointer active:translate-y-[1px]',
                                             isPlayingAll
-                                                ? "bg-amber-500 hover:bg-amber-400 text-black shadow-amber-950/50 animate-pulse"
-                                                : "bg-emerald-600 hover:bg-emerald-500 text-white shadow-emerald-950/40"
+                                                ? 'bg-amber-400 hover:bg-amber-500 border-amber-500 border-b-amber-700 text-slate-950 animate-pulse'
+                                                : 'bg-emerald-600 hover:bg-emerald-700 border-emerald-700 border-b-emerald-900 text-white'
                                         )}
                                     >
                                         {isPlayingAll ? (
@@ -926,38 +1040,49 @@ export default function ElifbaPortalPage() {
                                             </>
                                         ) : (
                                             <>
-                                                <Play className="w-3.5 h-3.5 mr-1.5 fill-current" /> Sırayla Dinle (Tümü)
+                                                <Play className="w-3.5 h-3.5 mr-1.5 fill-current" /> Sırayla Dinle
                                             </>
                                         )}
                                     </Button>
 
-                                    {/* 🎮 Bu Adımı Oyunla Çalış & Pekiştir */}
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            setViewMode('single');
+                                            setIsPlayingAll(false);
+                                            if (currentItem) playAudio(currentItem.audio, selectedItemIndex);
+                                        }}
+                                        className="h-9 px-3.5 rounded-xl text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white border-2 border-sky-600 border-b-[3px] border-b-blue-800 active:translate-y-[1px]"
+                                        title="Büyük kartta tek tek oku [M]"
+                                    >
+                                        <SquareChevronRight className="w-3.5 h-3.5" />
+                                        <span>Tek Tek Oku</span>
+                                    </button>
+
                                     <Button
                                         size="sm"
                                         onClick={() => setIsPracticeOpen(true)}
-                                        className="h-9 px-3 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 hover:from-emerald-400 hover:to-indigo-500 text-white text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer shadow-md shadow-emerald-950/20 hover:scale-105 active:scale-95"
-                                        title="Bu adımı interaktif sesli egzersiz ve oyunla çalış, sınıfa hazırlan"
+                                        className="h-9 px-3.5 rounded-xl bg-violet-600 hover:bg-violet-700 border-2 border-violet-700 border-b-[3px] border-b-violet-900 text-white text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer active:translate-y-[1px]"
+                                        title="Bu adımı oyun ve alıştırma ile pekiştir"
                                     >
-                                        <Gamepad2 className="w-3.5 h-3.5 text-amber-300" />
-                                        <span className="hidden sm:inline">Oyunla Çalış &amp; Pekiştir</span>
-                                        <span className="sm:hidden">Oyunla Çalış</span>
+                                        <Gamepad2 className="w-3.5 h-3.5 shrink-0" />
+                                        <span>Oyunla Pekiştir</span>
                                     </Button>
 
-                                    {/* Bu Adımı / Dersi Yazdır Butonu */}
                                     <Button
                                         size="sm"
                                         variant="outline"
                                         onClick={() => setIsWorksheetPrintOpen(true)}
                                         className={cn(
-                                            "h-9 px-3 rounded-xl border text-xs font-black transition-all flex items-center gap-1.5 cursor-pointer shadow-sm hover:scale-105 active:scale-95",
-                                            ambianceTheme === 'dark'
-                                                ? "border-amber-400/40 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300"
-                                                : "border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-900"
+                                            'h-9 px-3 rounded-xl border-2 border-b-[3px] text-xs font-extrabold transition-all flex items-center gap-1.5 cursor-pointer active:translate-y-[1px]',
+                                            isDark
+                                                ? 'border-amber-400/40 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300'
+                                                : 'border-amber-300 border-b-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-900'
                                         )}
-                                        title="Bu Dersi veya Çoklu Dersleri A4 Çalışma Kağıdı Olarak Yazdır"
+                                        title="A4 Çalışma Kağıdı Yazdır"
                                     >
                                         <Printer className="w-3.5 h-3.5" />
-                                        <span className="hidden sm:inline">Adımı Yazdır</span>
+                                        <span className="hidden sm:inline">Yazdır</span>
                                     </Button>
 
                                     <Button
@@ -965,10 +1090,13 @@ export default function ElifbaPortalPage() {
                                         size="icon"
                                         onClick={toggleFullscreen}
                                         className={cn(
-                                            "h-9 w-9 rounded-xl border transition-colors",
-                                            ambianceTheme === 'dark' ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-300 hover:bg-slate-100 text-slate-700"
+                                            'h-9 w-9 rounded-xl border-2 border-b-[3px] transition-colors',
+                                            isDark
+                                                ? 'border-white/15 bg-white/5 hover:bg-white/10 text-slate-300'
+                                                : 'border-slate-200 border-b-slate-300 bg-white hover:bg-slate-50 text-slate-700'
                                         )}
                                         title="Tam Ekran / Akıllı Tahta Modu [F]"
+                                        aria-label="Tam Ekran Modu"
                                     >
                                         {isFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
                                     </Button>
@@ -976,28 +1104,35 @@ export default function ElifbaPortalPage() {
                             </div>
                         )}
 
-                        {/* DUA ÖZEL BÖLÜMÜ: OKUNUŞ VE ANLAM KARTLARI (YALNIZCA IZGARADA GÖSTERİLİR) */}
+                        {/* DUA ÖZEL BÖLÜMÜ: OKUNUŞ VE ANLAM KARTLARI */}
                         {viewMode === 'grid' && currentUnit.type === 'dua' && (currentUnit.meaning || currentUnit.pronunciation) && (
-                            <div className={cn(
-                                "grid grid-cols-1 md:grid-cols-2 gap-4 p-4 rounded-3xl border shadow-inner transition-colors",
-                                ambianceTheme === 'dark' ? "bg-slate-950/80 border-white/10" : "bg-amber-50/70 border-amber-200"
-                            )}>
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 shrink-0">
                                 {currentUnit.pronunciation && (
-                                    <div className="space-y-1">
-                                        <span className="text-[11px] font-bold text-rose-600 dark:text-rose-300 uppercase tracking-wider flex items-center gap-1.5">
-                                            <Sparkles className="w-3 h-3 text-rose-500" /> Türkçe Okunuşu:
+                                    <div
+                                        className={cn(
+                                            'p-3.5 rounded-2xl border-2 space-y-1',
+                                            isDark ? 'bg-slate-950/70 border-white/10' : 'bg-rose-50/60 border-rose-200/80'
+                                        )}
+                                    >
+                                        <span className="text-[11px] font-black text-rose-600 uppercase tracking-wider flex items-center gap-1.5">
+                                            <Sparkles className="w-3.5 h-3.5" /> Türkçe Okunuşu
                                         </span>
-                                        <p className="text-xs sm:text-sm font-semibold leading-relaxed italic p-3 rounded-2xl bg-white/70 dark:bg-white/5 border border-slate-200 dark:border-white/5">
+                                        <p className={cn('text-xs sm:text-sm font-semibold leading-relaxed italic', isDark ? 'text-slate-200' : 'text-slate-800')}>
                                             {currentUnit.pronunciation}
                                         </p>
                                     </div>
                                 )}
                                 {currentUnit.meaning && (
-                                    <div className="space-y-1">
-                                        <span className="text-[11px] font-bold text-emerald-600 dark:text-emerald-300 uppercase tracking-wider flex items-center gap-1.5">
-                                            <CheckCircle2 className="w-3 h-3 text-emerald-500" /> Türkçe Anlamı:
+                                    <div
+                                        className={cn(
+                                            'p-3.5 rounded-2xl border-2 space-y-1',
+                                            isDark ? 'bg-slate-950/70 border-white/10' : 'bg-emerald-50/60 border-emerald-200/80'
+                                        )}
+                                    >
+                                        <span className="text-[11px] font-black text-emerald-700 uppercase tracking-wider flex items-center gap-1.5">
+                                            <CheckCircle2 className="w-3.5 h-3.5" /> Türkçe Anlamı
                                         </span>
-                                        <p className="text-xs sm:text-sm leading-relaxed p-3 rounded-2xl bg-white/70 dark:bg-white/5 border border-slate-200 dark:border-white/5 text-slate-700 dark:text-slate-300">
+                                        <p className={cn('text-xs sm:text-sm leading-relaxed font-medium', isDark ? 'text-slate-300' : 'text-slate-700')}>
                                             {currentUnit.meaning}
                                         </p>
                                     </div>
@@ -1006,146 +1141,155 @@ export default function ElifbaPortalPage() {
                         )}
 
                         {/* ──────────────────────────────────────────────────────────── */}
-                        {/* 1. TEK TEK SIRAYLA OKUMA MODU (DEV ODAK HARF SAHNESİ) */}
-                        {/* ──────────────────────────────────────────────────────────── */}
+                        {/* 1. TEK TEK ODAK OKUMA MODU                                   */}
                         {/* ──────────────────────────────────────────────────────────── */}
                         {viewMode === 'single' && currentItem && (
-                            <div className="flex-1 min-h-0 w-full flex flex-col justify-between gap-2 select-none">
-                                
-                                {/* TEKLİ MOD KOMPAKT ÜST KONTROL ÇUBUĞU (TEK SIRADA HER ŞEY) */}
-                                <div className={cn(
-                                    "w-full max-w-5xl xl:max-w-6xl mx-auto px-3 py-1.5 rounded-xl border flex flex-wrap items-center justify-between gap-2 shrink-0 shadow-sm",
-                                    ambianceTheme === 'dark' ? "bg-slate-900/90 border-white/10" : "bg-white border-slate-200"
-                                )}>
-                                    {/* Sol: Ders Seçici & Harf Sayacı */}
-                                    <div className="flex items-center gap-1.5 sm:gap-2">
+                            <div className="flex-1 min-h-0 w-full flex flex-col justify-between gap-2.5 select-none">
+                                {/* Üst Kontrol Çubuğu */}
+                                <div
+                                    className={cn(
+                                        'w-full max-w-5xl mx-auto px-3 py-2 rounded-2xl border-2 flex flex-wrap items-center justify-between gap-2 shrink-0 shadow-sm',
+                                        isDark ? 'bg-slate-900/90 border-white/10' : 'bg-slate-50/90 border-slate-200'
+                                    )}
+                                >
+                                    {/* Sol: Ders Gezintisi & Sayaç */}
+                                    <div className="flex items-center gap-1.5">
                                         <Button
                                             variant="outline"
                                             size="sm"
                                             onClick={handlePrevUnit}
                                             disabled={currentUnitIndex <= 0}
-                                            className="h-7 px-2 rounded-lg text-xs font-bold border-slate-300 dark:border-white/15"
+                                            className={cn(
+                                                'h-8 w-8 p-0 rounded-xl border-2',
+                                                isDark ? 'border-white/15 bg-white/5 text-slate-200' : 'border-slate-200 bg-white text-slate-700'
+                                            )}
                                             title="Önceki Ders"
                                         >
-                                            <ChevronLeft className="w-3.5 h-3.5" />
+                                            <ChevronLeft className="w-4 h-4" />
                                         </Button>
 
-                                        <span className="font-black text-xs sm:text-sm text-slate-900 dark:text-white truncate max-w-[130px] sm:max-w-[220px]">
+                                        <span className={cn('font-black text-xs sm:text-sm truncate max-w-[130px] sm:max-w-[220px]', isDark ? 'text-white' : 'text-slate-900')}>
                                             {currentUnit.shortTitle || currentUnit.title}
                                         </span>
 
-                                        <Badge className="bg-amber-500/20 text-amber-700 dark:text-amber-300 border-amber-500/30 text-[11px] font-mono font-black px-2 py-0">
+                                        <span className="px-2 py-0.5 rounded-lg text-[11px] font-mono font-black bg-amber-100 text-amber-800 border border-amber-200">
                                             {selectedItemIndex + 1} / {currentUnit.items.length}
-                                        </Badge>
+                                        </span>
 
                                         <Button
                                             variant="outline"
                                             size="sm"
                                             onClick={handleNextUnit}
                                             disabled={currentUnitIndex >= (activeTab === 'dua' ? NAMAZ_DUALARI.length - 1 : CUZ_LESSONS.length - 1)}
-                                            className="h-7 px-2 rounded-lg text-xs font-bold border-slate-300 dark:border-white/15"
+                                            className={cn(
+                                                'h-8 w-8 p-0 rounded-xl border-2',
+                                                isDark ? 'border-white/15 bg-white/5 text-slate-200' : 'border-slate-200 bg-white text-slate-700'
+                                            )}
                                             title="Sonraki Ders"
                                         >
-                                            <ChevronRight className="w-3.5 h-3.5" />
+                                            <ChevronRight className="w-4 h-4" />
                                         </Button>
                                     </div>
 
-                                    {/* Orta: Kompakt Harf Boyutu & Zoom */}
-                                    <div className="flex items-center gap-1 bg-black/10 dark:bg-white/10 p-0.5 rounded-xl border border-slate-300 dark:border-white/10 text-[11px]">
-                                        <span className="text-slate-400 px-1 font-bold hidden md:inline text-[10px]">Boyut:</span>
-                                        <button
-                                            type="button"
-                                            onClick={() => { setSizePreset('normal'); setFineTune(0); }}
-                                            className={cn(
-                                                "px-2 py-0.5 rounded-lg font-bold transition-all cursor-pointer text-xs",
-                                                sizePreset === 'normal' && fineTune === 0 ? "bg-amber-500 text-slate-900 shadow-sm" : "hover:text-white text-slate-400"
-                                            )}
-                                            title="Normal Boyut"
-                                        >
-                                            Normal
-                                        </button>
-                                        <button
-                                            type="button"
-                                            onClick={() => { setSizePreset('large'); setFineTune(0); }}
-                                            className={cn(
-                                                "px-2.5 py-0.5 rounded-lg font-bold transition-all cursor-pointer text-xs",
-                                                sizePreset === 'large' && fineTune === 0 ? "bg-amber-500 text-slate-900 shadow-sm" : "hover:text-white text-slate-400"
-                                            )}
-                                            title="Büyük Boyut (Tam Ekrana İdeal)"
-                                        >
-                                            Büyük
-                                        </button>
-                                        <button
-                                            type="button"
-                                            onClick={() => { setSizePreset('huge'); setFineTune(0); }}
-                                            className={cn(
-                                                "px-2.5 py-0.5 rounded-lg font-bold transition-all cursor-pointer text-xs",
-                                                sizePreset === 'huge' && fineTune === 0 ? "bg-emerald-500 text-white shadow-sm" : "hover:text-white text-slate-400"
-                                            )}
-                                            title="Devasa Boyut (Taşmaz)"
-                                        >
-                                            Devasa
-                                        </button>
-                                        <button
-                                            type="button"
-                                            onClick={() => { setSizePreset('max'); setFineTune(0); }}
-                                            className={cn(
-                                                "px-2 py-0.5 rounded-lg font-bold transition-all cursor-pointer text-xs",
-                                                sizePreset === 'max' && fineTune === 0 ? "bg-rose-500 text-white shadow-sm" : "hover:text-white text-slate-400"
-                                            )}
-                                            title="Maksimum (Ekranı Doldurur, Sıfır Taşma)"
-                                        >
-                                            Maksimum
-                                        </button>
+                                    {/* Orta: Harf Boyutu Ayarları */}
+                                    <div
+                                        className={cn(
+                                            'flex items-center gap-1 p-1 rounded-xl border',
+                                            isDark ? 'bg-slate-950 border-white/10' : 'bg-white border-slate-200'
+                                        )}
+                                    >
+                                        {(
+                                            [
+                                                { id: 'normal', label: 'Normal' },
+                                                { id: 'large', label: 'Büyük' },
+                                                { id: 'huge', label: 'Devasa' },
+                                                { id: 'max', label: 'Max' },
+                                            ] as const
+                                        ).map((preset) => {
+                                            const active = sizePreset === preset.id && fineTune === 0;
+                                            return (
+                                                <button
+                                                    key={preset.id}
+                                                    type="button"
+                                                    onClick={() => {
+                                                        setSizePreset(preset.id);
+                                                        setFineTune(0);
+                                                    }}
+                                                    className={cn(
+                                                        'px-2 py-1 rounded-lg font-extrabold transition-all cursor-pointer text-[11px]',
+                                                        active
+                                                            ? 'bg-sky-600 text-white shadow-sm'
+                                                            : isDark
+                                                            ? 'text-slate-400 hover:text-white'
+                                                            : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                                                    )}
+                                                >
+                                                    {preset.label}
+                                                </button>
+                                            );
+                                        })}
 
-                                        {/* +/- İnce Ayar */}
-                                        <div className="flex items-center border-l border-slate-300 dark:border-white/20 pl-1 ml-0.5 gap-0.5">
+                                        <div className={cn('hidden sm:flex items-center border-l pl-1 ml-0.5 gap-0.5', isDark ? 'border-white/15' : 'border-slate-200')}>
                                             <button
                                                 type="button"
-                                                onClick={() => setFineTune(prev => Math.max(prev - 1, -2))}
-                                                className="p-1 rounded hover:bg-white/20 text-slate-400 hover:text-white transition-colors cursor-pointer"
+                                                onClick={() => setFineTune((prev) => Math.max(prev - 1, -2))}
+                                                className={cn('p-1 rounded transition-colors cursor-pointer', isDark ? 'text-slate-400 hover:text-white' : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900')}
                                                 title="Küçült [-]"
                                             >
-                                                <ZoomOut className="w-3 h-3" />
+                                                <ZoomOut className="w-3.5 h-3.5" />
                                             </button>
-                                            <span className="font-mono text-[10px] font-black text-amber-500 dark:text-amber-400 min-w-[34px] text-center">
+                                            <span className="font-mono text-[10px] font-black text-sky-600 min-w-[34px] text-center">
                                                 %{Math.round(effectiveScale * 100)}
                                             </span>
                                             <button
                                                 type="button"
-                                                onClick={() => setFineTune(prev => Math.min(prev + 1, 2))}
-                                                className="p-1 rounded hover:bg-white/20 text-slate-400 hover:text-white transition-colors cursor-pointer"
+                                                onClick={() => setFineTune((prev) => Math.min(prev + 1, 2))}
+                                                className={cn('p-1 rounded transition-colors cursor-pointer', isDark ? 'text-slate-400 hover:text-white' : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900')}
                                                 title="Büyüt [+]"
                                             >
-                                                <ZoomIn className="w-3 h-3" />
+                                                <ZoomIn className="w-3.5 h-3.5" />
                                             </button>
                                         </div>
                                     </div>
 
-                                    {/* Sağ: Otomatik Oku, Izgaraya Dön & Tam Ekran */}
+                                    {/* Sağ: Oto Oku, Hız, Izgara & Tam Ekran */}
                                     <div className="flex items-center gap-1.5">
+                                        <button
+                                            type="button"
+                                            onClick={cyclePlaybackRate}
+                                            className={cn(
+                                                'h-8 px-2 rounded-xl border text-xs font-extrabold cursor-pointer',
+                                                isDark ? 'bg-white/10 border-white/15 text-slate-200' : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-100'
+                                            )}
+                                            title="Ses Hızı"
+                                        >
+                                            {playbackRate}x
+                                        </button>
+
                                         <Button
                                             size="sm"
-                                            onClick={() => setIsAutoAdvance(prev => !prev)}
+                                            onClick={() => setIsAutoAdvance((prev) => !prev)}
                                             className={cn(
-                                                "h-7 px-2.5 rounded-lg font-bold text-xs transition-all shadow-sm cursor-pointer",
+                                                'h-8 px-2.5 rounded-xl font-extrabold text-xs transition-all cursor-pointer border-2',
                                                 isAutoAdvance
-                                                    ? "bg-amber-500 hover:bg-amber-400 text-black animate-pulse"
-                                                    : "bg-slate-200 dark:bg-white/10 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-white/10"
+                                                    ? 'bg-amber-400 hover:bg-amber-500 border-amber-500 text-slate-950 animate-pulse'
+                                                    : isDark
+                                                    ? 'bg-white/10 border-white/15 text-slate-200'
+                                                    : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-100'
                                             )}
-                                            title="Ses bittiğinde otomatik sonraki harfe geçer [O]"
+                                            title="Ses bittiğinde sonraki öğeye otomatik geçer [O]"
                                         >
-                                            <FastForward className="w-3 h-3 mr-1" />
-                                            {isAutoAdvance ? "Oto: Açık" : "Oto Oku"}
+                                            <FastForward className="w-3.5 h-3.5 mr-1" />
+                                            {isAutoAdvance ? 'Oto: Açık' : 'Oto Oku'}
                                         </Button>
 
                                         <Button
                                             size="sm"
                                             onClick={() => setViewMode('grid')}
-                                            className="h-7 px-2.5 rounded-lg text-xs font-bold bg-cyan-600 hover:bg-cyan-500 text-white shadow-sm cursor-pointer"
-                                            title="Tüm Harfleri Izgara Modunda Gör [M]"
+                                            className="h-8 px-3 rounded-xl text-xs font-extrabold bg-slate-800 hover:bg-slate-900 text-white cursor-pointer"
+                                            title="Izgara Moduna Dön [M]"
                                         >
-                                            <LayoutGrid className="w-3 h-3 mr-1" /> Izgara
+                                            <LayoutGrid className="w-3.5 h-3.5 mr-1" /> Izgara
                                         </Button>
 
                                         <Button
@@ -1153,119 +1297,101 @@ export default function ElifbaPortalPage() {
                                             size="icon"
                                             onClick={toggleFullscreen}
                                             className={cn(
-                                                "h-7 w-7 rounded-lg border transition-colors",
-                                                ambianceTheme === 'dark' ? "border-white/10 text-slate-300 hover:bg-white/10" : "border-slate-300 text-slate-700 hover:bg-slate-100"
+                                                'h-8 w-8 rounded-xl border transition-colors',
+                                                isDark ? 'border-white/15 text-slate-300 hover:bg-white/10' : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-100'
                                             )}
-                                            title="Tam Ekran / Akıllı Tahta [F]"
+                                            title="Tam Ekran [F]"
                                         >
                                             {isFullscreen ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
                                         </Button>
                                     </div>
                                 </div>
 
-                                {/* MERKEZ DEVASA HARF KARTI (TÜM DERİNLİĞİ KULLANIR, EKRANA TAM SIĞAR) */}
-                                <div 
+                                {/* MERKEZ DEVASA ODAK KARTI */}
+                                <div
                                     onClick={() => playAudio(currentItem.audio, selectedItemIndex)}
                                     className={cn(
-                                        "flex-1 min-h-0 w-full max-w-5xl xl:max-w-6xl mx-auto rounded-2xl sm:rounded-3xl border-2 flex flex-col justify-between transition-all duration-200 shadow-xl relative select-none cursor-pointer bg-white border-b-6",
-                                        currentSingleTheme.border,
+                                        'flex-1 min-h-0 w-full max-w-5xl mx-auto rounded-3xl border-2 border-b-[5px] flex flex-col justify-between transition-all duration-200 shadow-sm relative select-none cursor-pointer bg-white overflow-hidden',
                                         currentlyPlayingAudio === currentItem.audio
-                                            ? currentSingleTheme.activeRing
-                                            : `shadow-lg ${currentSingleTheme.glow}`
+                                            ? currentSingleAccent.activeBorder
+                                            : 'border-slate-200 border-b-slate-300'
                                     )}
                                 >
-                                    {/* Kart Üst İnce Şerit (28px - Sıfır İsraf) */}
-                                    <div className={cn(
-                                        "w-full h-7 sm:h-8 px-4 flex items-center justify-between shadow-sm shrink-0",
-                                        currentSingleTheme.headerGradient
-                                    )}>
-                                        <span className="text-xs font-black tracking-wide">
-                                            #{currentItem.index} • {(() => {
+                                    {/* Üst İnce Bilgi Çubuğu */}
+                                    <div className={cn('w-full h-9 px-4 flex items-center justify-between shrink-0 border-b', currentSingleAccent.footerBg)}>
+                                        <span className="text-xs font-black tracking-wide text-slate-800 truncate">
+                                            #{currentItem.index} •{' '}
+                                            {(() => {
                                                 const meta = getStageItemMeta(currentUnit.id, currentItem.index);
-                                                return meta?.arabic ? `${meta.name} (${meta.arabic})` : (meta?.name || currentItem.alt || `Harf ${currentItem.index}`);
+                                                return meta?.arabic
+                                                    ? `${meta.name} (${meta.arabic})`
+                                                    : meta?.name || currentItem.alt || `Öğe ${currentItem.index}`;
                                             })()}
                                         </span>
 
                                         {currentlyPlayingAudio === currentItem.audio ? (
-                                            <div className="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/25 text-white font-black text-[11px] animate-pulse">
-                                                <div className="flex items-end gap-0.5 h-3">
-                                                    <span className="w-0.5 bg-white rounded-full animate-bounce h-1.5" />
-                                                    <span className="w-0.5 bg-white rounded-full animate-bounce h-3" />
-                                                    <span className="w-0.5 bg-white rounded-full animate-bounce h-2" />
-                                                </div>
-                                                <span>Dinleniyor...</span>
-                                            </div>
+                                            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-sky-600 text-white font-black text-[11px] animate-pulse">
+                                                <Volume2 className="w-3 h-3" /> Dinleniyor...
+                                            </span>
                                         ) : (
-                                            <span className="text-[11px] font-bold text-white/90 group-hover:text-white flex items-center gap-1">
-                                                <Volume2 className="w-3.5 h-3.5" /> Dokun & Dinle
+                                            <span className="text-[11px] font-bold text-slate-600 flex items-center gap-1">
+                                                <Volume2 className="w-3.5 h-3.5 text-sky-600" /> Dokun &amp; Dinle
                                             </span>
                                         )}
                                     </div>
 
-                                    {/* ORTA HARF TUVALİ: TÜM EKRAN YÜKSEKLİĞİNİ DOLDURAN HARF ALANI */}
-                                    <div className="flex-1 min-h-0 w-full flex items-center justify-center p-1 sm:p-3 relative overflow-hidden bg-white">
-                                        
-                                        {/* Sol Floating Önceki Harf Butonu */}
+                                    {/* Orta Harf / Kelime Tuvali */}
+                                    <div className="flex-1 min-h-0 w-full flex items-center justify-center p-3 relative overflow-hidden bg-white">
                                         <button
                                             type="button"
                                             onClick={(e) => {
                                                 e.stopPropagation();
                                                 handlePrevItem();
                                             }}
-                                            className="absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 z-20 w-9 h-14 sm:w-11 sm:h-20 rounded-2xl bg-black/10 hover:bg-black/25 active:scale-95 text-slate-800 flex items-center justify-center backdrop-blur-md border border-black/10 shadow-md transition-all cursor-pointer group"
-                                            title="Önceki Harf [←]"
+                                            className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-14 sm:w-12 sm:h-20 rounded-2xl bg-slate-100/90 hover:bg-slate-200 active:scale-95 text-slate-700 flex items-center justify-center border-2 border-slate-200 shadow-sm transition-all cursor-pointer"
+                                            title="Önceki [←]"
+                                            aria-label="Önceki Öğe"
                                         >
-                                            <ChevronLeft className="w-6 h-6 sm:w-8 sm:h-8 text-amber-600 group-hover:scale-110 transition-transform" />
+                                            <ChevronLeft className="w-6 h-6 sm:w-7 sm:h-7" />
                                         </button>
 
-                                        {/* Arka plandaki yumuşak radial ışık */}
-                                        <div className="absolute inset-0 bg-radial from-amber-100/30 via-transparent to-transparent pointer-events-none" />
-
-                                        {/* DEVASA ARAPÇA HAT ÇİZİMİ */}
                                         <img
                                             src={currentItem.img}
                                             alt={currentItem.alt}
                                             style={{
                                                 transform: `scale(${effectiveScale})`,
                                                 transformOrigin: 'center center',
-                                                filter: isFullscreen 
-                                                    ? 'contrast(1.10) brightness(0.98)' 
-                                                    : 'contrast(1.15) brightness(0.96)',
-                                                imageRendering: isFullscreen ? 'auto' : '-webkit-optimize-contrast'
                                             }}
-                                            className="h-full max-h-full w-auto max-w-full object-contain pointer-events-none transition-transform duration-200 drop-shadow-sm select-none"
+                                            className="h-full max-h-full w-auto max-w-full object-contain pointer-events-none transition-transform duration-200 select-none"
                                         />
 
-                                        {/* Sağ Floating Sonraki Harf Butonu */}
                                         <button
                                             type="button"
                                             onClick={(e) => {
                                                 e.stopPropagation();
                                                 handleNextItem();
                                             }}
-                                            className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 z-20 w-9 h-14 sm:w-11 sm:h-20 rounded-2xl bg-black/10 hover:bg-black/25 active:scale-95 text-slate-800 flex items-center justify-center backdrop-blur-md border border-black/10 shadow-md transition-all cursor-pointer group"
-                                            title="Sonraki Harf [→]"
+                                            className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-14 sm:w-12 sm:h-20 rounded-2xl bg-slate-100/90 hover:bg-slate-200 active:scale-95 text-slate-700 flex items-center justify-center border-2 border-slate-200 shadow-sm transition-all cursor-pointer"
+                                            title="Sonraki [→]"
+                                            aria-label="Sonraki Öğe"
                                         >
-                                            <ChevronRight className="w-6 h-6 sm:w-8 sm:h-8 text-emerald-600 group-hover:scale-110 transition-transform" />
+                                            <ChevronRight className="w-6 h-6 sm:w-7 sm:h-7" />
                                         </button>
                                     </div>
 
-                                    {/* Kart Alt İnce Şerit (Mahreç Açıklaması & Ses Çalma) */}
-                                    <div className={cn(
-                                        "w-full h-10 sm:h-12 px-4 sm:px-6 flex items-center justify-between shrink-0 border-t border-slate-200 shadow-inner",
-                                        currentSingleTheme.footerBg
-                                    )}>
+                                    {/* Alt Bilgi & Ses Çal Çubuğu */}
+                                    <div className={cn('w-full min-h-12 px-3 sm:px-5 py-2 flex items-center justify-between gap-2 shrink-0 border-t', currentSingleAccent.footerBg)}>
                                         {(() => {
                                             const meta = getStageItemMeta(currentUnit.id, currentItem.index);
                                             return (
-                                                <div className="flex items-center gap-2 truncate">
-                                                    <span className="text-[11px] text-slate-500 font-bold uppercase hidden sm:inline">Mahreç:</span>
-                                                    <span className="text-base sm:text-xl font-black text-slate-900 tracking-wide">
-                                                        {meta?.name || currentItem.alt || `Harf ${currentItem.index}`}
+                                                <div className="flex items-center gap-2 min-w-0">
+                                                    <span className="text-sm sm:text-lg font-black text-slate-900 truncate">
+                                                        {meta?.name || currentItem.alt || `Öğe ${currentItem.index}`}
                                                     </span>
                                                     {(meta?.arabic || meta?.desc) && (
-                                                        <span className="text-xs font-semibold text-slate-600 bg-slate-100 px-2 py-0.5 rounded-md border border-slate-200 truncate max-w-[200px] sm:max-w-md">
-                                                            {meta.arabic ? `${meta.arabic} • ` : ''}{meta.desc || currentUnit.title}
+                                                        <span className="text-xs font-semibold text-slate-600 bg-white px-2 py-0.5 rounded-lg border border-slate-200 truncate max-w-[160px] sm:max-w-md hidden xs:inline-block sm:inline-block">
+                                                            {meta.arabic ? `${meta.arabic} • ` : ''}
+                                                            {meta.desc || currentUnit.title}
                                                         </span>
                                                     )}
                                                 </div>
@@ -1279,41 +1405,43 @@ export default function ElifbaPortalPage() {
                                                 playAudio(currentItem.audio, selectedItemIndex);
                                             }}
                                             className={cn(
-                                                "h-7 sm:h-8 px-3 rounded-xl font-black text-xs transition-all shadow flex items-center gap-1.5 cursor-pointer hover:scale-105 active:scale-95 shrink-0",
-                                                currentSingleTheme.btnBg
+                                                'h-8 px-3.5 rounded-xl font-extrabold text-xs transition-all shadow-sm flex items-center gap-1.5 cursor-pointer active:scale-95 shrink-0',
+                                                currentSingleAccent.btnBg
                                             )}
                                         >
                                             <Volume2 className="w-3.5 h-3.5" />
-                                            <span>Sesi Çal [Boşluk]</span>
+                                            <span>Sesi Çal</span>
                                         </Button>
                                     </div>
                                 </div>
 
-                                {/* KOMPAKT HIZLI ATLAMA ŞERİDİ (MINI CAROUSEL - YALNIZCA 32px) */}
-                                <div className={cn(
-                                    "w-full max-w-5xl xl:max-w-6xl mx-auto h-8 sm:h-9 px-2 rounded-xl border overflow-x-auto custom-scrollbar flex items-center gap-1.5 shadow-inner shrink-0",
-                                    ambianceTheme === 'dark' ? "bg-black/40 border-white/10" : "bg-slate-200/70 border-slate-300"
-                                )}>
-                                    <span className="text-[10px] font-bold text-slate-400 shrink-0 flex items-center gap-1">
-                                        <ListFilter className="w-3 h-3 text-amber-500" /> Hızlı:
+                                {/* Hızlı Atlama Şeridi */}
+                                <div
+                                    className={cn(
+                                        'w-full max-w-5xl mx-auto h-10 px-2.5 rounded-2xl border overflow-x-auto no-scrollbar flex items-center gap-1.5 shrink-0',
+                                        isDark ? 'bg-slate-900/90 border-white/10' : 'bg-white border-slate-200'
+                                    )}
+                                >
+                                    <span className="text-[11px] font-bold text-slate-400 shrink-0 flex items-center gap-1 mr-1">
+                                        <ListFilter className="w-3 h-3 text-sky-500" /> Hızlı:
                                     </span>
                                     {currentUnit.items.map((it, idx) => {
                                         const isCurrent = selectedItemIndex === idx;
-                                        const theme = getItemTheme(idx);
                                         return (
                                             <button
                                                 key={idx}
+                                                type="button"
                                                 onClick={() => {
                                                     setSelectedItemIndex(idx);
                                                     playAudio(it.audio, idx);
                                                 }}
                                                 className={cn(
-                                                    "h-6 min-w-[34px] px-1.5 rounded-lg flex items-center justify-center border transition-all text-[11px] font-bold shrink-0 cursor-pointer",
+                                                    'h-7 min-w-[34px] px-2 rounded-lg flex items-center justify-center border transition-all text-xs font-extrabold shrink-0 cursor-pointer',
                                                     isCurrent
-                                                        ? `${theme.activeRing} bg-white text-slate-900 font-black shadow-sm scale-105`
-                                                        : ambianceTheme === 'dark'
-                                                            ? "bg-white/10 border-white/10 text-slate-300 hover:bg-white/20 hover:text-white"
-                                                            : "bg-white border-slate-300 text-slate-700 hover:bg-slate-100"
+                                                        ? 'bg-sky-600 border-sky-600 text-white shadow-sm'
+                                                        : isDark
+                                                        ? 'bg-white/10 border-white/10 text-slate-300 hover:bg-white/20'
+                                                        : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100'
                                                 )}
                                                 title={it.alt}
                                             >
@@ -1322,42 +1450,30 @@ export default function ElifbaPortalPage() {
                                         );
                                     })}
                                 </div>
-
-                                {/* EN ALT TEK SATIR KISAYOL REHBERİ (YALNIZCA 18px) */}
-                                <div className="w-full max-w-5xl xl:max-w-6xl mx-auto flex items-center justify-between text-[10px] text-slate-400 shrink-0 px-1 font-medium">
-                                    <div className="flex items-center gap-1.5 sm:gap-2">
-                                        <span>[Boşluk]: Çal</span>
-                                        <span>•</span>
-                                        <span>[←/→]: Geçiş</span>
-                                        <span>•</span>
-                                        <span>[+/-]: Boyut</span>
-                                        <span>•</span>
-                                        <span>[0]: Sıfırla</span>
-                                        <span>•</span>
-                                        <span>[M]: Izgara</span>
-                                        <span>•</span>
-                                        <span>[F]: Tam Ekran</span>
-                                    </div>
-                                    <span className="hidden sm:inline">Ders {currentUnit.number}: {currentUnit.title} ({currentUnit.itemCount} içerik)</span>
-                                </div>
-
                             </div>
                         )}
 
                         {/* ──────────────────────────────────────────────────────────── */}
-                        {/* 2. CANLI & RENKLİ IZGARA MODU (FİZİKSEL RENKLİ ÇALIŞMA KARTLARI) */}
+                        {/* 2. IZGARA ÇALIŞMA KARTLARI MODU                              */}
                         {/* ──────────────────────────────────────────────────────────── */}
                         {viewMode === 'grid' && (
-                            <div className={cn(
-                                "grid gap-3 sm:gap-4 overflow-y-auto custom-scrollbar flex-1 w-full p-1",
-                                currentUnit.type === 'dua'
-                                    ? "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"
-                                    : "grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7 2xl:grid-cols-8"
-                            )}>
+                            <div
+                                className={cn(
+                                    'grid gap-2.5 sm:gap-3.5 w-full',
+                                    currentUnit.type === 'dua'
+                                        ? 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3'
+                                        : 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7'
+                                )}
+                            >
                                 {currentUnit.items.map((item, idx) => {
                                     const isSelected = selectedItemIndex === idx;
                                     const isCurrentAudio = currentlyPlayingAudio === item.audio;
-                                    const theme = getItemTheme(idx);
+                                    const isListened = (listenedMap[currentUnit.id] || []).includes(idx);
+                                    const accent = getItemAccent(idx);
+                                    const meta = getStageItemMeta(currentUnit.id, item.index);
+                                    const label = meta?.arabic
+                                        ? `${meta.name} (${meta.arabic})`
+                                        : meta?.name || item.alt || `Öğe ${item.index}`;
 
                                     return (
                                         <div
@@ -1368,64 +1484,35 @@ export default function ElifbaPortalPage() {
                                                 setViewMode('single');
                                             }}
                                             className={cn(
-                                                "border-2 rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-200 select-none hover:scale-[1.05] active:scale-95 shadow-md hover:shadow-xl group cursor-pointer bg-white border-b-4",
-                                                isFullscreen
-                                                    ? "min-h-[190px] sm:min-h-[230px] md:min-h-[260px]"
-                                                    : "min-h-[145px] sm:min-h-[175px]",
-                                                theme.border,
+                                                'rounded-2xl border-2 border-b-[4px] overflow-hidden flex flex-col justify-between transition-all duration-150 select-none bg-white group cursor-pointer active:translate-y-[1px]',
+                                                isFullscreen ? 'min-h-[185px] sm:min-h-[225px]' : 'min-h-[145px] sm:min-h-[168px]',
                                                 isCurrentAudio
-                                                    ? `${theme.activeRing} scale-105 z-10 animate-pulse`
+                                                    ? `${accent.activeBorder} scale-[1.03] z-10 shadow-md`
                                                     : isSelected
-                                                    ? "border-slate-800 ring-2 ring-slate-800/40 shadow-xl"
-                                                    : theme.glow
+                                                    ? 'border-sky-400 border-b-sky-500 shadow-sm'
+                                                    : 'border-slate-200/90 border-b-slate-300/80 hover:border-sky-300 hover:-translate-y-0.5 shadow-sm'
                                             )}
                                         >
-                                            {/* Kart Üst Şeridi (Canlı Gradyan) */}
-                                            <div className={cn(
-                                                "w-full px-3 py-1 flex items-center justify-between text-[11px] font-black shadow-sm",
-                                                theme.headerGradient
-                                            )}>
-                                                <span className="font-mono">#{item.index}</span>
-                                                {isCurrentAudio ? (
-                                                    <span className="flex items-center gap-1 text-[10px] animate-pulse">
-                                                        <Volume2 className="w-3 h-3" /> Çalıyor
-                                                    </span>
-                                                ) : (
-                                                    <span className="text-[10px] opacity-75 group-hover:opacity-100">
-                                                        {currentUnit.type === 'dua' ? 'Dua' : 'Harf'}
-                                                    </span>
-                                                )}
-                                            </div>
+                                            {/* Üst Minimal Şerit */}
+                                            <div className="px-2.5 pt-2 pb-1 flex items-center justify-between gap-1">
+                                                <span className={cn('px-2 py-0.5 rounded-lg text-[10px] font-black border', accent.pill)}>
+                                                    #{item.index}
+                                                </span>
 
-                                            {/* GÖRSEL ALANI (KART BEYAZI İLE BÜTÜNLEŞİK, KESİK KUTU YOK, BÜYÜK VE NET) */}
-                                            <div className={cn(
-                                                "w-full flex items-center justify-center p-3 my-auto min-h-0 bg-white transition-transform group-hover:scale-110",
-                                                isFullscreen ? "h-28 sm:h-36 md:h-44" : "h-18 sm:h-24"
-                                            )}>
-                                                <img
-                                                    src={item.img}
-                                                    alt={item.alt}
-                                                    className={cn(
-                                                        "max-h-full max-w-full object-contain pointer-events-none drop-shadow-sm",
-                                                        currentUnit.id === 'cuz1' ? "scale-115 sm:scale-125" : "scale-100 sm:scale-105"
-                                                    )}
-                                                />
-                                            </div>
-
-                                            {/* Kart Alt Şeridi: Okunuş & Ses Rozeti */}
-                                            <div className={cn(
-                                                "w-full px-2.5 py-1.5 flex items-center justify-between border-t border-slate-100 text-[10px] font-bold",
-                                                theme.footerBg
-                                            )}>
-                                                {(() => {
-                                                    const m = getStageItemMeta(currentUnit.id, item.index);
-                                                    return (
-                                                        <span className="truncate max-w-[100px] font-black text-slate-800">
-                                                            {m?.arabic ? `${m.name} (${m.arabic})` : (m?.name || item.alt || `Öğe ${item.index}`)}
-                                                        </span>
-                                                    );
-                                                })()}
                                                 <div className="flex items-center gap-1">
+                                                    {isCurrentAudio ? (
+                                                        <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md bg-sky-600 text-white text-[10px] font-extrabold animate-pulse">
+                                                            <Volume2 className="w-2.5 h-2.5" /> Çalıyor
+                                                        </span>
+                                                    ) : isListened ? (
+                                                        <span
+                                                            className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center"
+                                                            title="Dinlendi"
+                                                        >
+                                                            <Check className="w-3 h-3" />
+                                                        </span>
+                                                    ) : null}
+
                                                     <button
                                                         type="button"
                                                         onClick={(e) => {
@@ -1434,18 +1521,43 @@ export default function ElifbaPortalPage() {
                                                             setViewMode('single');
                                                             playAudio(item.audio, idx);
                                                         }}
-                                                        className="p-1 rounded-md bg-white hover:bg-slate-200 text-slate-600 transition-colors shadow-sm"
-                                                        title="Büyüt ve Tekli Okumaya Geç"
+                                                        className="w-6 h-6 rounded-lg bg-slate-100 hover:bg-sky-100 text-slate-500 hover:text-sky-700 flex items-center justify-center transition-colors"
+                                                        title="Büyüt ve Tek Tek Oku"
+                                                        aria-label={`${label} büyüt`}
                                                     >
                                                         <Maximize2 className="w-3 h-3" />
                                                     </button>
-                                                    <span className={cn(
-                                                        "p-1 rounded-md transition-colors shadow-sm",
-                                                        isCurrentAudio ? "bg-slate-900 text-white font-bold" : "bg-white text-slate-700"
-                                                    )}>
-                                                        <Volume2 className="w-3 h-3" />
-                                                    </span>
                                                 </div>
+                                            </div>
+
+                                            {/* Harf / Dua Görseli */}
+                                            <div
+                                                className={cn(
+                                                    'w-full flex items-center justify-center px-3 py-2 my-auto min-h-0 bg-white transition-transform group-hover:scale-105',
+                                                    isFullscreen ? 'h-28 sm:h-36' : 'h-20 sm:h-24'
+                                                )}
+                                            >
+                                                <img
+                                                    src={item.img}
+                                                    alt={item.alt}
+                                                    className={cn(
+                                                        'max-h-full max-w-full object-contain pointer-events-none',
+                                                        currentUnit.id === 'cuz1' ? 'scale-115 sm:scale-125' : 'scale-100'
+                                                    )}
+                                                />
+                                            </div>
+
+                                            {/* Alt İsim & Ses Çal Çubuğu */}
+                                            <div className={cn('w-full px-2.5 py-1.5 flex items-center justify-between gap-1 border-t text-[11px]', accent.footerBg)}>
+                                                <span className="truncate font-extrabold text-slate-800">{label}</span>
+                                                <span
+                                                    className={cn(
+                                                        'w-6 h-6 rounded-lg flex items-center justify-center shrink-0 transition-colors',
+                                                        isCurrentAudio ? 'bg-sky-600 text-white' : 'bg-white text-slate-600 border border-slate-200'
+                                                    )}
+                                                >
+                                                    <Volume2 className="w-3 h-3" />
+                                                </span>
                                             </div>
                                         </div>
                                     );
@@ -1453,55 +1565,75 @@ export default function ElifbaPortalPage() {
                             </div>
                         )}
 
-                        {/* ALT KLAVYE VE KULLANIM REHBERİ */}
-                        <div className="flex flex-wrap items-center justify-between text-xs text-slate-500 dark:text-slate-400 border-t border-black/10 dark:border-white/10 pt-2 shrink-0 gap-2 font-medium">
-                            <div className="flex items-center flex-wrap gap-2 sm:gap-3 text-[11px] sm:text-xs">
-                                <span>[Boşluk]: Sesi Çal</span>
+                        {/* Alt İpucu Satırı */}
+                        <div
+                            className={cn(
+                                'hidden sm:flex flex-wrap items-center justify-between text-[11px] border-t pt-2.5 shrink-0 gap-2 font-semibold',
+                                isDark ? 'border-white/10 text-slate-400' : 'border-slate-100 text-slate-400'
+                            )}
+                        >
+                            <div className="flex items-center flex-wrap gap-2">
+                                <span>[Boşluk]: Dinle</span>
                                 <span>•</span>
                                 <span>[←/→]: Önceki/Sonraki</span>
                                 <span>•</span>
-                                <span>[+/-]: Harfi Büyüt/Küçült (%160-%750)</span>
-                                <span>•</span>
-                                <span>[0]: Boyutu Sıfırla</span>
-                                <span>•</span>
-                                <span>[M]: Mod Değiştir</span>
-                                <span>•</span>
-                                <span>[O]: Otomatik İlerleme</span>
+                                <span>[M]: Izgara/Tekli Geçiş</span>
                                 <span>•</span>
                                 <span>[F]: Tam Ekran</span>
                             </div>
-
-                            <div className="text-[11px]">
-                                Toplam {currentUnit.itemCount} içerik • İstediğiniz harfe tıklayın veya Tek Tek Sırayla Okuma moduna geçin
-                            </div>
+                            <span>
+                                {currentUnit.itemCount} içerik • Kartlara tıklayarak dinleyebilirsiniz
+                            </span>
                         </div>
+                    </section>
 
-                    </div>
-
-                    {/* DERS AÇIKLAMA VE KAİDELER KARTLARI (YALNIZCA IZGARA MODUNDA) */}
+                    {/* 3. DERS AÇIKLAMA VE KAİDELER KARTI (IZGARA MODU) */}
                     {viewMode === 'grid' && currentUnit.notes && currentUnit.notes.length > 0 && (
-                        <div className={cn(
-                            "p-5 rounded-3xl border shadow-lg space-y-3 backdrop-blur-md transition-colors",
-                            ambianceTheme === 'dark' ? "bg-slate-900/70 border-white/10" : "bg-white/80 border-slate-200"
-                        )}>
-                            <div className="flex items-center gap-2 text-sm font-black text-amber-600 dark:text-amber-300 border-b border-black/10 dark:border-white/10 pb-2">
-                                <Info className="w-4 h-4 text-amber-500" />
-                                <span>{currentUnit.title} - Açıklamalar ve Kaideler</span>
+                        <section
+                            className={cn(
+                                'p-4 sm:p-5 rounded-3xl border-2 border-b-[5px] shadow-sm space-y-3',
+                                isDark
+                                    ? 'bg-slate-900/80 border-white/10 border-b-black/60'
+                                    : 'bg-white border-slate-200/90 border-b-slate-300/80'
+                            )}
+                        >
+                            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-white/10 pb-2.5">
+                                <div className="flex items-center gap-2 text-sm font-black text-sky-700 dark:text-sky-300">
+                                    <Info className="w-4 h-4 text-sky-500" />
+                                    <span>{currentUnit.title} — Kaideler ve Açıklamalar</span>
+                                </div>
+                                {currentUnit.notes.length > 4 && (
+                                    <button
+                                        type="button"
+                                        onClick={() => setShowAllNotes((prev) => !prev)}
+                                        className="text-xs font-extrabold text-sky-600 hover:text-sky-700 inline-flex items-center gap-1 cursor-pointer"
+                                    >
+                                        <span>{showAllNotes ? 'Daha Az Göster' : `Tüm Notları Gör (${currentUnit.notes.length})`}</span>
+                                        {showAllNotes ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+                                    </button>
+                                )}
                             </div>
-                            <div className="space-y-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
-                                {currentUnit.notes.map((note, idx) => (
-                                    <p key={idx} className="bg-black/5 dark:bg-white/5 p-3 rounded-2xl border border-black/5 dark:border-white/5">
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs sm:text-sm leading-relaxed font-medium">
+                                {notesToShow.map((note, idx) => (
+                                    <p
+                                        key={idx}
+                                        className={cn(
+                                            'p-3 rounded-2xl border',
+                                            isDark
+                                                ? 'bg-white/5 border-white/10 text-slate-300'
+                                                : 'bg-slate-50/80 border-slate-200/80 text-slate-700'
+                                        )}
+                                    >
                                         {note}
                                     </p>
                                 ))}
                             </div>
-                        </div>
+                        </section>
                     )}
-
                 </main>
             )}
 
-            {/* KUR'AN & ELİFBA ADIM ÇALIŞMA KAĞIDI YAZDIRMA MODALI */}
+            {/* ÇALIŞMA KAĞIDI YAZDIRMA MODALI */}
             <QuranWorksheetPrintDialog
                 isOpen={isWorksheetPrintOpen}
                 onClose={() => setIsWorksheetPrintOpen(false)}
@@ -1509,14 +1641,13 @@ export default function ElifbaPortalPage() {
                 ambianceTheme={ambianceTheme}
             />
 
-            {/* ══ ELİFBA İNTERAKTİF ADIM ÇALIŞMA & OYUN MODALI ══ */}
-            <ElifbaStepPracticeDialog 
+            {/* ELİFBA İNTERAKTİF OYUN & ALIŞTIRMA MODALI */}
+            <ElifbaStepPracticeDialog
                 open={isPracticeOpen}
                 onOpenChange={setIsPracticeOpen}
                 initialStageId={selectedUnitId}
                 onSelectNextStage={(nextId) => setSelectedUnitId(nextId)}
             />
-
         </div>
     );
 }
