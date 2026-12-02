@@ -120,14 +120,16 @@ export function HookQuestionPlayer({
     const questionText = step.question || '';
     const qLen = questionText.length;
 
-    // Canlı Font Büyütme/Küçültme Seviyesi (0: Normal, 1: Büyük, 2: Çok Büyük [Varsayılan], 3: Dev Tahta)
-    const calcLevelFromScale = (scale?: string) =>
-        scale === 'huge' || scale === 'xl' ? 3 : scale === 'lg' ? 2 : scale === 'xs' || scale === 'sm' ? 1 : 2;
+    // Canlı Font Büyütme/Küçültme Seviyesi (Öğrencide konforlu okuma, akıllı tahtada Dev Tahta)
+    const calcLevelFromScale = (scale?: string) => {
+        if (!isTeacher && (!scale || scale === 'normal')) return 0;
+        return scale === 'huge' || scale === 'xl' ? 3 : scale === 'lg' ? 2 : scale === 'xs' || scale === 'sm' ? 1 : 2;
+    };
     const [fontLevel, setFontLevel] = useState<number>(calcLevelFromScale(fontSizeScale));
 
     useEffect(() => {
         setFontLevel(calcLevelFromScale(fontSizeScale));
-    }, [fontSizeScale]);
+    }, [fontSizeScale, isTeacher]);
 
     useEffect(() => {
         setShowThoughtStarter(false);
@@ -156,7 +158,7 @@ export function HookQuestionPlayer({
         if (qLen > 120) {
             // Çok uzun sorular (120+ karakter)
             switch (fontLevel) {
-                case 0: return "text-xl sm:text-2xl md:text-3xl lg:text-4xl";
+                case 0: return "text-lg sm:text-xl md:text-2xl lg:text-[26px] leading-snug";
                 case 1: return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl";
                 case 2: return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl";
                 case 3: return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl";

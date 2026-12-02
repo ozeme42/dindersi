@@ -5,7 +5,7 @@ import { useParams, useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { useTheme } from "@/context/theme-provider";
 import { LessonContentViewer } from "@/components/lesson-content-viewer";
-import { BookOpen, Loader2, ArrowLeft, ChevronLeft, GraduationCap, Sun, Moon } from "lucide-react";
+import { BookOpen, Loader2, ArrowLeft, ChevronLeft, GraduationCap, Sun, Moon, Sparkles, Play, FileText, ChevronRight } from "lucide-react";
 import type { Course, Topic, Unit, UserProgress, LessonStep } from "@/lib/types";
 import { useAuth } from "@/context/auth-context";
 import { Button } from "@/components/ui/button";
@@ -51,19 +51,22 @@ function PageContent() {
     const startTopicIdFromUrl = useMemo(() => searchParams.get('topicId'), [searchParams]);
     const isTeacher = user?.role === 'teacher' || user?.role === 'superadmin';
 
-    // Persist theme
+    // Persist student lesson theme (isolated from teacher smartboard dark default)
     useEffect(() => {
-        const saved = localStorage.getItem('sb-theme') as Theme | null;
-        if (saved) {
+        const saved = localStorage.getItem('student-lesson-theme') as Theme | null;
+        if (saved === 'dark' || saved === 'light') {
             setTheme(saved);
             setGlobalTheme(saved);
+        } else {
+            setTheme('light');
+            setGlobalTheme('light');
         }
     }, [setGlobalTheme]);
     const toggleTheme = () => {
         const next: Theme = theme === 'dark' ? 'light' : 'dark';
         setTheme(next);
         setGlobalTheme(next);
-        localStorage.setItem('sb-theme', next);
+        localStorage.setItem('student-lesson-theme', next);
     };
 
     const allTopicsInOrder = useMemo(() => {
@@ -265,15 +268,9 @@ function PageContent() {
         (completedTopics[topicId]?.completionCount || 0) > 0, [completedTopics]);
 
     const isTopicUnlocked = useCallback((topicId: string): boolean => {
-        if (isTeacher) return true;
-        if (allTopicsInOrder.length === 0) return false;
-        const topicIndex = allTopicsInOrder.findIndex(t => t.id === topicId);
-        if (topicIndex === -1) return false;
-        if (topicIndex === 0) return true;
-        const previousTopic = allTopicsInOrder[topicIndex - 1];
-        if (!previousTopic) return true;
-        return isTopicCompleted(previousTopic.id);
-    }, [allTopicsInOrder, isTopicCompleted, isTeacher]);
+        if (!topicId) return false;
+        return true;
+    }, []);
 
     useEffect(() => {
         if (isLoading || allTopicsInOrder.length === 0 || activeContent) return;
@@ -287,13 +284,15 @@ function PageContent() {
             const initialTopic = allTopicsInOrder.find(t => t.id === startTopicIdFromUrl);
             if (initialTopic) { preloadContent(initialTopic); return; }
         }
-        const firstUncompletedUnlockedTopic = allTopicsInOrder.find(t => isTopicUnlocked(t.id) && !isTopicCompleted(t.id));
-        const targetTopic = firstUncompletedUnlockedTopic || allTopicsInOrder[allTopicsInOrder.length - 1];
+        const unitTopics = allTopicsInOrder.filter(t => t.unitId === unitIdFromUrl);
+        const searchPool = unitTopics.length > 0 ? unitTopics : allTopicsInOrder;
+        const firstUncompletedTopic = searchPool.find(t => !isTopicCompleted(t.id));
+        const targetTopic = firstUncompletedTopic || searchPool[0] || allTopicsInOrder[0];
         if (targetTopic) {
             const uId = (targetTopic as any).unitId || unitIdFromUrl;
             fetchStepsForContent(targetTopic.id, uId).then(steps => setActiveContent({ ...targetTopic, steps }));
         }
-    }, [isLoading, allTopicsInOrder, activeContent, isTopicUnlocked, isTopicCompleted, startTopicIdFromUrl, unitIdFromUrl]);
+    }, [isLoading, allTopicsInOrder, activeContent, isTopicCompleted, startTopicIdFromUrl, unitIdFromUrl]);
 
     const activeContentData = useMemo(() => {
         if (!course || !activeContent) return null;
@@ -417,48 +416,70 @@ function PageContent() {
     }, [activeContentData]);
 
     // --- TEMA TOKENLERİ ---
-    const bgColor = theme === 'dark' ? 'bg-[#09071a]' : 'bg-[#f2f7ff]';
-    const sidebarBg = theme === 'dark' ? 'bg-[#0d0b22]/90 border-white/8' : 'bg-white border-slate-200';
-    const headerBg = theme === 'dark' ? 'bg-[#09071a]/60 border-white/8' : 'bg-white/90 border-slate-100';
+    const bgColor = theme === 'dark' ? 'bg-[#09071a]' : 'bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]';
+    const sidebarBg = theme === 'dark' ? 'bg-[#0d0b22]/90 border-white/8' : 'bg-white/95 border-slate-200/90';
+    const headerBg = theme === 'dark' ? 'bg-[#09071a]/60 border-white/8' : 'bg-white/90 border-slate-200/80';
     const titleColor = theme === 'dark' ? 'text-white' : 'text-slate-900';
-    const subColor = theme === 'dark' ? 'text-slate-500' : 'text-slate-400';
-    const backBtnCls = theme === 'dark' ? 'bg-white/5 border-white/10 text-slate-400 hover:text-white hover:bg-white/10' : 'bg-slate-100 border-slate-200 text-slate-500 hover:text-slate-900 hover:bg-slate-200';
-    const mainBg = theme === 'dark' ? 'bg-slate-950/30' : 'bg-white';
-    const mobileHeaderBg = theme === 'dark' ? 'bg-[#09071a]/80 border-white/8' : 'bg-white/95 border-slate-200';
-    const mobileBackBtn = theme === 'dark' ? 'bg-white/5 border-white/10 text-indigo-300 hover:text-white hover:bg-indigo-500/15' : 'bg-indigo-50 border-indigo-200 text-indigo-600 hover:bg-indigo-100';
-    const themeToggleCls = theme === 'dark' ? 'bg-white/5 border-white/10 text-slate-400 hover:text-white hover:bg-white/10' : 'bg-slate-100 border-slate-200 text-slate-500 hover:bg-slate-200';
+    const subColor = theme === 'dark' ? 'text-slate-400' : 'text-slate-500';
+    const backBtnCls = theme === 'dark' ? 'bg-white/5 border-white/10 text-slate-300 hover:text-white hover:bg-white/10' : 'bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:text-slate-900 hover:bg-slate-50';
+    const mainBg = theme === 'dark' ? 'bg-slate-950/30' : 'bg-transparent';
+    const mobileHeaderBg = theme === 'dark' ? 'bg-[#09071a]/80 border-white/8' : 'bg-white/90 border-slate-200/80';
+    const mobileBackBtn = theme === 'dark' ? 'bg-white/5 border-white/10 text-indigo-300 hover:text-white hover:bg-indigo-500/15' : 'bg-emerald-50 border-2 border-emerald-200 border-b-[3px] border-b-emerald-300 text-emerald-700 hover:bg-emerald-100';
+    const themeToggleCls = theme === 'dark' ? 'bg-white/5 border-white/10 text-amber-300 hover:bg-white/10' : 'bg-amber-50 border-2 border-amber-200 text-amber-600 hover:bg-amber-100';
+
+    const activeUnitObj = useMemo(() => {
+        if (!course) return null;
+        return course.units?.find(u => u.id === (activeContentData?.unitId || unitIdFromUrl)) || null;
+    }, [course, activeContentData?.unitId, unitIdFromUrl]);
+
+    const konuUrl = useMemo(() => {
+        if (!course || !activeContentData || activeContentData.type !== 'topic') return null;
+        const params = new URLSearchParams({
+            courseName: course.title || 'Ders',
+            unitName: activeContentData.unitTitle || 'Ünite',
+            topicName: activeContentData.data.title || 'Konu',
+        });
+        return `/konu/${course.id}/${activeContentData.unitId}/${activeContentData.data.id}?${params.toString()}`;
+    }, [course, activeContentData]);
 
     if (isLoading) {
         return (
-            <div className={cn("flex h-screen items-center justify-center", bgColor)}>
-                <div className={cn("fixed inset-0 pointer-events-none", theme === 'dark' && 'block')}>
-                    {theme === 'dark' && <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-indigo-900/30 rounded-full blur-[130px]" />}
-                </div>
-                <div className="relative flex flex-col items-center gap-5">
-                    <div className="relative w-20 h-20">
-                        <div className="absolute inset-0 rounded-2xl bg-indigo-600/20 blur-xl animate-pulse" />
-                        <div className="relative w-20 h-20 rounded-2xl bg-gradient-to-br from-indigo-900/60 to-purple-900/60 border border-indigo-500/30 flex items-center justify-center shadow-2xl">
-                            <BookOpen className="h-9 w-9 text-indigo-400" />
-                        </div>
+            <div className={cn("flex h-[100dvh] items-center justify-center", bgColor)}>
+                <div className="relative flex flex-col items-center gap-4 p-6">
+                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-emerald-500/20 animate-pulse">
+                        <BookOpen className="h-8 w-8 text-white" />
                     </div>
-                    <p className="text-indigo-300/60 font-black text-xs tracking-[0.3em] uppercase animate-pulse">Ders Yükleniyor</p>
+                    <p className={cn("font-extrabold text-xs tracking-[0.2em] uppercase", subColor)}>Ders Yükleniyor...</p>
                 </div>
             </div>
         );
     }
 
     if (!course) {
-        return <div className={cn("flex h-screen items-center justify-center font-bold", bgColor, theme === 'dark' ? 'text-slate-500' : 'text-slate-400')}>Ders bulunamadı.</div>;
+        return (
+            <div className={cn("flex flex-col gap-4 h-[100dvh] items-center justify-center p-6 text-center", bgColor)}>
+                <p className={cn("font-bold text-base", titleColor)}>Ders bulunamadı.</p>
+                <Button asChild className="rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-extrabold">
+                    <Link href="/student">Öğrenci Paneline Dön</Link>
+                </Button>
+            </div>
+        );
     }
 
     return (
-        <div className={cn("flex flex-col h-[100dvh] overflow-hidden relative selection:bg-indigo-500/30 transition-colors duration-300", bgColor)}>
-            {/* Arka plan efekti — sadece dark modda */}
-            {theme === 'dark' && (
+        <div className={cn("flex flex-col h-[100dvh] overflow-hidden relative selection:bg-emerald-500/20 transition-colors duration-300", bgColor)}>
+            {/* Ferah Pastel Arka Plan Efekti (Light) / Nebula (Dark) */}
+            {theme === 'dark' ? (
                 <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
                     <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-indigo-900/30 rounded-full blur-[150px]" />
                     <div className="absolute top-1/2 -right-20 w-[400px] h-[400px] bg-violet-900/20 rounded-full blur-[120px]" />
                     <div className="absolute bottom-0 -left-20 w-[350px] h-[350px] bg-cyan-900/15 rounded-full blur-[110px]" />
+                </div>
+            ) : (
+                <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+                    <div className="absolute -top-36 left-1/3 w-[520px] h-[360px] bg-emerald-200/30 rounded-full blur-[110px]" />
+                    <div className="absolute top-1/3 -right-28 w-[380px] h-[380px] bg-sky-200/30 rounded-full blur-[110px]" />
+                    <div className="absolute bottom-0 -left-24 w-[360px] h-[320px] bg-indigo-200/25 rounded-full blur-[100px]" />
                 </div>
             )}
 
@@ -472,31 +493,73 @@ function PageContent() {
                     view === 'content' ? 'hidden md:flex h-full' : 'flex h-full w-full',
                     isFullscreen && 'hidden'
                 )}>
-                    {/* Sidebar header — ders adı burada TEK bir kez gösteriliyor */}
-                    <div className={cn("relative p-4 border-b flex items-center gap-3 shrink-0", headerBg)}>
-                        {theme === 'dark' && <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-indigo-500/30 to-transparent" />}
-                        <Button asChild variant="ghost" size="sm" className={cn("h-9 px-3 rounded-xl border transition-all shrink-0 gap-1.5", backBtnCls)}>
-                            <Link href="/student/soru-bankasi">
+                    {/* Sidebar üst başlık */}
+                    <div className={cn("relative p-3.5 sm:p-4 border-b flex items-center gap-2.5 shrink-0", headerBg)}>
+                        <Button asChild variant="ghost" size="sm" className={cn("h-9 px-3 rounded-xl transition-all shrink-0 gap-1.5", backBtnCls)}>
+                            <Link href="/student">
                                 <ArrowLeft className="w-4 h-4" />
-                                <span className="font-black text-xs hidden sm:inline">Geri</span>
+                                <span className="font-extrabold text-xs">Panel</span>
                             </Link>
                         </Button>
                         <div className="flex-1 min-w-0">
-                            <p className={cn("text-[9px] font-black uppercase tracking-[0.2em] leading-none mb-0.5", subColor)}>Ders</p>
-                            <h2 className={cn("font-black text-sm truncate leading-none flex items-center gap-1.5", titleColor)}>
-                                <BookOpen className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
-                                {course.title}
+                            <p className={cn("text-[9px] font-black uppercase tracking-[0.18em] leading-none mb-0.5", subColor)}>Ders Haritası</p>
+                            <h2 className={cn("font-black text-sm truncate leading-tight flex items-center gap-1.5", titleColor)}>
+                                <BookOpen className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
+                                <span className="truncate">{course.title}</span>
                             </h2>
                         </div>
-                        {/* Tema toggle — sidebar'da */}
-                        <button onClick={toggleTheme} className={cn("w-8 h-8 rounded-xl border transition-all flex items-center justify-center shrink-0", themeToggleCls)}>
-                            {theme === 'dark' ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
+                        <button
+                            type="button"
+                            onClick={toggleTheme}
+                            aria-label={theme === 'dark' ? 'Açık temaya geç' : 'Gece temasına geç'}
+                            title={theme === 'dark' ? 'Açık Mod' : 'Gece Modu'}
+                            className={cn("w-9 h-9 rounded-xl transition-all flex items-center justify-center shrink-0 cursor-pointer", themeToggleCls)}
+                        >
+                            {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
                         </button>
                     </div>
+
+                    {/* Mobil Hızlı Başlat Kartı (sadece mobil harita ekranında görünür) */}
+                    {activeContentData && (
+                        <div className="md:hidden p-3 pb-1 shrink-0">
+                            <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-emerald-600 via-teal-600 to-indigo-700 p-4 text-white shadow-md border-2 border-emerald-300/40">
+                                <div className="flex items-start justify-between gap-2 mb-2">
+                                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/15 border border-white/25 text-[10px] font-extrabold uppercase tracking-wider">
+                                        <Sparkles className="w-3 h-3 text-amber-300" />
+                                        {activeUnitObj?.title || 'Aktif Ünite'}
+                                    </span>
+                                </div>
+                                <h3 className="font-black text-base leading-snug mb-3 line-clamp-2">
+                                    {activeContentData.data.title}
+                                </h3>
+                                <div className="flex items-center gap-2">
+                                    <button
+                                        type="button"
+                                        onClick={() => setView('content')}
+                                        className="flex-1 h-10 rounded-xl bg-white text-emerald-700 font-black text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.98] transition-transform cursor-pointer"
+                                    >
+                                        <Play className="w-4 h-4 fill-emerald-600" />
+                                        <span>Derse Devam Et</span>
+                                        <ChevronRight className="w-4 h-4" />
+                                    </button>
+                                    {konuUrl && (
+                                        <Link
+                                            href={konuUrl}
+                                            className="h-10 px-3 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-extrabold text-xs flex items-center gap-1.5 shrink-0"
+                                        >
+                                            <FileText className="w-3.5 h-3.5" />
+                                            <span>Özet</span>
+                                        </Link>
+                                    )}
+                                </div>
+                            </div>
+                        </div>
+                    )}
 
                     <MemoizedSidebar
                         course={course}
                         activeTopic={activeContentData?.type === 'topic' ? activeContent : null}
+                        activeUnitId={activeUnitObj?.id || unitIdFromUrl}
                         onSelectTopic={(topic) => handleSelectContent(topic)}
                         onSelectUnitFlow={(unit) => handleSelectContent(unit)}
                         isTopicUnlocked={isTopicUnlocked}
@@ -514,31 +577,87 @@ function PageContent() {
                     theme === 'dark' ? 'backdrop-blur-sm' : '',
                     view === 'map' ? 'hidden md:flex' : 'flex'
                 )}>
+                    {/* MASAÜSTÜ BAĞLAM BARI */}
+                    {!isFullscreen && activeContentData && (
+                        <div className={cn("hidden md:flex items-center justify-between gap-3 px-5 py-2.5 border-b backdrop-blur-xl z-20 shrink-0", headerBg)}>
+                            <div className="flex items-center gap-2 min-w-0">
+                                <span className={cn(
+                                    "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-[11px] font-extrabold shrink-0 border",
+                                    theme === 'dark'
+                                        ? "bg-emerald-500/15 border-emerald-500/30 text-emerald-300"
+                                        : "bg-emerald-50 border-emerald-200 text-emerald-700"
+                                )}>
+                                    <GraduationCap className="w-3.5 h-3.5" />
+                                    <span className="truncate max-w-[200px]">{activeContentData.unitTitle || 'Ünite'}</span>
+                                </span>
+                                <h1 className={cn("font-black text-sm truncate", titleColor)}>
+                                    {activeContentData.data.title}
+                                </h1>
+                            </div>
+                            <div className="flex items-center gap-2 shrink-0">
+                                {konuUrl && (
+                                    <Link
+                                        href={konuUrl}
+                                        className={cn(
+                                            "inline-flex items-center gap-1.5 h-9 px-3 rounded-xl font-extrabold text-xs border transition-all",
+                                            theme === 'dark'
+                                                ? "bg-white/5 border-white/15 text-slate-200 hover:bg-white/10"
+                                                : "bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50"
+                                        )}
+                                    >
+                                        <FileText className="w-3.5 h-3.5 text-indigo-500" />
+                                        <span>Özet &amp; Notlar</span>
+                                    </Link>
+                                )}
+                                <FullscreenToggle
+                                    elementRef={mainContentRef}
+                                    className={cn("h-9 w-9 rounded-xl transition-colors", backBtnCls)}
+                                />
+                            </div>
+                        </div>
+                    )}
+
                     {/* MOBİL BAŞLIK — sadece mobilde, sadece content view'da */}
                     {!isFullscreen && view === 'content' && (
                         <div className={cn("md:hidden relative flex items-center justify-between gap-2 px-3 py-2.5 backdrop-blur-2xl border-b z-20 shrink-0", mobileHeaderBg)}>
-                            {theme === 'dark' && <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-indigo-500/30 to-transparent" />}
                             <Button
                                 variant="ghost"
                                 size="sm"
                                 onClick={() => setView('map')}
-                                className={cn("h-9 px-2.5 sm:px-3 rounded-xl border gap-1 font-black text-xs shrink-0", mobileBackBtn)}
+                                className={cn("h-9 px-2.5 rounded-xl gap-1 font-black text-xs shrink-0 cursor-pointer", mobileBackBtn)}
                             >
                                 <ChevronLeft className="h-4 w-4" />
-                                Dersler
+                                Konular
                             </Button>
 
                             <div className="flex items-center justify-center gap-1.5 min-w-0 flex-1 overflow-hidden px-1">
-                                <GraduationCap className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
+                                <GraduationCap className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
                                 <p className={cn("font-black text-xs truncate", titleColor)}>
                                     {activeContentData?.data.title}
                                 </p>
                             </div>
 
                             <div className="flex items-center gap-1.5 shrink-0">
+                                {konuUrl && (
+                                    <Link
+                                        href={konuUrl}
+                                        aria-label="Konu Özeti"
+                                        className={cn("h-9 w-9 rounded-xl flex items-center justify-center transition-colors", backBtnCls)}
+                                    >
+                                        <FileText className="w-4 h-4 text-indigo-500" />
+                                    </Link>
+                                )}
+                                <button
+                                    type="button"
+                                    onClick={toggleTheme}
+                                    aria-label="Tema Değiştir"
+                                    className={cn("h-9 w-9 rounded-xl flex items-center justify-center transition-colors cursor-pointer", themeToggleCls)}
+                                >
+                                    {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+                                </button>
                                 <FullscreenToggle
                                     elementRef={mainContentRef}
-                                    className={cn("h-9 w-9 rounded-xl border transition-colors", backBtnCls)}
+                                    className={cn("h-9 w-9 rounded-xl transition-colors", backBtnCls)}
                                 />
                             </div>
                         </div>
@@ -560,6 +679,7 @@ function PageContent() {
                                     onMultiAnswer={handleLocalMultiAnswer}
                                     onAllTfAnswered={handleLocalAllTfAnswered}
                                     isTeacherMode={false}
+                                    presentationTheme={theme === 'dark' ? 'cosmic-dark' : 'clean-light'}
                                 />
                             </div>
                         ) : (

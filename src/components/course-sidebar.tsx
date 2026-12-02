@@ -10,6 +10,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 interface CourseSidebarProps {
     course: Course;
     activeTopic: Topic | null;
+    activeUnitId?: string;
     onSelectTopic: (topic: Topic) => void;
     onSelectUnitFlow?: (unit: Unit) => void;
     isTopicUnlocked: (topicId: string) => boolean;
@@ -22,6 +23,7 @@ interface CourseSidebarProps {
 export function CourseSidebar({
     course,
     activeTopic,
+    activeUnitId,
     onSelectTopic,
     onSelectUnitFlow,
     isTopicUnlocked,
@@ -33,7 +35,7 @@ export function CourseSidebar({
 
     useEffect(() => {
         if (activeRef.current) {
-            activeRef.current.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            activeRef.current.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
     }, [activeTopic]);
 
@@ -47,6 +49,16 @@ export function CourseSidebar({
     const totalProgress = calculateTotalProgress(course, isTopicCompleted);
     const allTopics = course.units?.flatMap(u => u.topics || []) || [];
     const completedCount = allTopics.filter(t => isTopicCompleted(t.id)).length;
+    const hasLockedTopics = allTopics.some(t => !isTopicUnlocked(t.id) && !isTopicCompleted(t.id));
+
+    const milestoneLabel =
+        totalProgress >= 100
+            ? '🏆 Harika! Tümünü Bitirdin'
+            : totalProgress >= 50
+                ? '🔥 Yarıyı Geçtin!'
+                : totalProgress > 0
+                    ? '⚡ Güzel İlerleme'
+                    : '🚀 Öğrenmeye Hazır';
 
     // --- TEMA RENKLERİ ---
     const isDark = theme === 'dark';
@@ -105,33 +117,40 @@ export function CourseSidebar({
                 {isDark && <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-indigo-500/30 to-transparent" />}
 
                 {/* İlerleme bar */}
-                <div className="flex items-center justify-between mb-2">
-                    <div className="flex items-center gap-1.5">
-                        <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
-                        <span className="text-[10px] font-black text-slate-400 uppercase tracking-[0.15em]">Ders İlerlemesi</span>
+                <div className="flex items-center justify-between mb-2 gap-2">
+                    <div className="flex items-center gap-1.5 min-w-0">
+                        <Sparkles className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
+                        <span className="text-[10px] font-black uppercase tracking-[0.12em] text-slate-500 truncate">{milestoneLabel}</span>
                     </div>
-                    <span className={cn("text-[10px] font-black tabular-nums", textColor)}>
+                    <span className={cn("text-xs font-black tabular-nums shrink-0", textColor)}>
                         {completedCount}<span className={subColor}>/{allTopics.length}</span>
                     </span>
                 </div>
-                <div className={cn("h-2 w-full rounded-full overflow-hidden border", progressBarBg)}>
+                <div className={cn("h-2.5 w-full rounded-full overflow-hidden border", progressBarBg)}>
                     <div
-                        className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 shadow-[0_0_10px_rgba(168,85,247,0.5)] transition-all duration-1000 ease-out"
+                        className="h-full rounded-full bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-500 transition-all duration-1000 ease-out"
                         style={{ width: `${totalProgress}%` }}
                     />
                 </div>
-                <div className="flex items-center gap-3 mt-2.5">
-                    <span className="flex items-center gap-1 text-[9px] font-bold text-slate-500">
-                        <div className="w-1.5 h-1.5 rounded-full bg-indigo-400 shadow-[0_0_4px_rgba(129,140,248,0.8)]" />
-                        Aktif
-                    </span>
-                    <span className="flex items-center gap-1 text-[9px] font-bold text-slate-500">
-                        <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_4px_rgba(52,211,153,0.8)]" />
-                        Bitti
-                    </span>
-                    <span className="flex items-center gap-1 text-[9px] font-bold text-slate-500">
-                        <div className="w-1.5 h-1.5 rounded-full bg-slate-400" />
-                        Kilitli
+                <div className="flex items-center justify-between gap-2 mt-2.5">
+                    <div className="flex items-center gap-3">
+                        <span className="flex items-center gap-1 text-[10px] font-bold text-slate-500">
+                            <span className="w-2 h-2 rounded-full bg-indigo-500" />
+                            Aktif
+                        </span>
+                        <span className="flex items-center gap-1 text-[10px] font-bold text-slate-500">
+                            <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                            Tamamlandı
+                        </span>
+                        {hasLockedTopics && (
+                            <span className="flex items-center gap-1 text-[10px] font-bold text-slate-500">
+                                <span className="w-2 h-2 rounded-full bg-slate-400" />
+                                Kilitli
+                            </span>
+                        )}
+                    </div>
+                    <span className={cn("text-[10px] font-extrabold tabular-nums", isDark ? "text-emerald-400" : "text-emerald-700")}>
+                        %{totalProgress}
                     </span>
                 </div>
             </div>
@@ -139,13 +158,13 @@ export function CourseSidebar({
             {/* ══ KONU LİSTESİ ══ */}
             <div className="overflow-y-auto flex-grow" style={{ scrollbarWidth: 'thin', scrollbarColor: 'rgba(99,102,241,0.2) transparent' }}>
                 <div className="p-3 pb-24 space-y-2">
-                    <Accordion type="multiple" defaultValue={sortedUnits.map(u => u.id)}>
+                    <Accordion type="multiple" defaultValue={activeUnitId ? [activeUnitId] : sortedUnits.map(u => u.id)}>
                         {sortedUnits.map((unit, unitIndex) => {
                             const sortedTopics = (unit.topics || []).sort((a, b) =>
                                 (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
                             );
-                            const unitCompleted = sortedTopics.every(t => isTopicCompleted(t.id));
-                            const unitStarted = sortedTopics.some(t => isTopicCompleted(t.id));
+                            const unitCompleted = sortedTopics.length > 0 && sortedTopics.every(t => isTopicCompleted(t.id));
+                            const unitStarted = sortedTopics.some(t => isTopicCompleted(t.id)) || unit.id === activeUnitId;
 
                             return (
                                 <AccordionItem key={unit.id} value={unit.id} className="border-none mb-2">

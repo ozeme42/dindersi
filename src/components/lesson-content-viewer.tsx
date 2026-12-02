@@ -762,55 +762,63 @@ export function LessonContentViewer({
     if (isFinished) {
         return (
             <div className={cn(
-                "h-full flex flex-col items-center justify-center p-6 gap-6 relative overflow-hidden",
-                isTeacher 
-                    ? "bg-gradient-to-br from-indigo-50/80 via-purple-50/70 to-pink-50/70 text-slate-900" 
+                "h-full flex flex-col items-center justify-center p-5 sm:p-6 gap-6 relative overflow-hidden",
+                isLightBoard
+                    ? "bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-emerald-50/70 text-slate-900"
                     : "bg-[#09071a] text-white"
             )}>
                 {/* Arka plan efektleri */}
                 <div className="absolute inset-0 pointer-events-none">
-                    <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-emerald-500/10 rounded-full blur-[140px]" />
-                    <div className="absolute bottom-0 right-0 w-[300px] h-[300px] bg-indigo-500/15 rounded-full blur-[120px]" />
+                    <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-emerald-400/15 rounded-full blur-[140px]" />
+                    <div className="absolute bottom-0 right-0 w-[300px] h-[300px] bg-indigo-400/15 rounded-full blur-[120px]" />
                 </div>
-                <div className="relative flex flex-col items-center gap-6 max-w-md w-full text-center z-10">
+                <div className="relative flex flex-col items-center gap-5 max-w-md w-full text-center z-10">
                     {/* Tamamlandı ikonu */}
                     <div className="relative">
                         <div className="absolute inset-0 bg-emerald-500/30 blur-2xl rounded-full animate-pulse" />
-                        <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-emerald-500 to-teal-600 border-2 border-emerald-400 flex items-center justify-center shadow-xl shadow-emerald-500/30">
+                        <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-emerald-500 to-teal-600 border-2 border-emerald-400 flex items-center justify-center shadow-xl shadow-emerald-500/30 rotate-3">
                             <PartyPopper className="h-12 w-12 sm:h-14 sm:w-14 text-white" />
                         </div>
                     </div>
                     <div className="text-center">
-                        <p className="text-emerald-400 text-xs font-black uppercase tracking-[0.3em] mb-2">Tebrikler!</p>
-                        <h1 className={cn("text-3xl sm:text-4xl md:text-5xl font-black leading-tight", isTeacher ? "text-slate-900" : "text-white")}>Ders Tamamlandı!</h1>
+                        <p className={cn("text-xs font-black uppercase tracking-[0.3em] mb-1.5", isLightBoard ? "text-emerald-600" : "text-emerald-400")}>Harika İş!</p>
+                        <h1 className={cn("text-3xl sm:text-4xl font-black leading-tight", isLightBoard ? "text-slate-900" : "text-white")}>Ders Tamamlandı!</h1>
                     </div>
                     {/* Puan kartı */}
                     <div className={cn(
                         "relative rounded-3xl overflow-hidden border-2 shadow-xl w-full",
-                        isTeacher ? "border-amber-300 bg-white/95 shadow-amber-100/60" : "border-amber-500/40 bg-amber-950/20 backdrop-blur-xl shadow-black/50"
+                        isLightBoard ? "border-amber-300 border-b-[4px] border-b-amber-400 bg-white shadow-amber-100/70" : "border-amber-500/40 bg-amber-950/20 backdrop-blur-xl shadow-black/50"
                     )}>
                         <div className="relative px-8 py-5 flex flex-col items-center gap-1">
                             <div className="flex items-center gap-2 mb-1">
-                                <Trophy className="w-5 h-5 text-amber-400" />
-                                <span className="text-amber-400 text-xs font-black uppercase tracking-widest">Toplam Puan</span>
+                                <Trophy className="w-5 h-5 text-amber-500" />
+                                <span className={cn("text-xs font-black uppercase tracking-widest", isLightBoard ? "text-amber-700" : "text-amber-400")}>Toplam Puan</span>
                             </div>
-                            <span className={cn("text-4xl sm:text-5xl font-black tabular-nums", isTeacher ? "text-slate-900" : "text-amber-200")}>{internalProgress.score}</span>
+                            <span className={cn("text-4xl sm:text-5xl font-black tabular-nums", isLightBoard ? "text-slate-900" : "text-amber-200")}>{internalProgress.score}</span>
                         </div>
                     </div>
-                    {/* Ünite Tamamlama Ödülü */}
-                    <div className="relative overflow-hidden border-2 border-emerald-500/40 bg-emerald-950/30 backdrop-blur-xl rounded-2xl px-6 py-3 shadow-md flex items-center justify-center gap-2 w-full">
-                        <Sparkles className="w-5 h-5 text-emerald-400" />
-                        <span className="text-emerald-300 font-black text-xs sm:text-sm tracking-widest uppercase">Ünite Tamamlama Ödülü: +10.000 XP</span>
+                    {/* Başarı Rozeti */}
+                    <div className={cn(
+                        "relative overflow-hidden border-2 rounded-2xl px-5 py-3 shadow-sm flex items-center justify-center gap-2 w-full",
+                        isLightBoard
+                            ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+                            : "border-emerald-500/40 bg-emerald-950/30 backdrop-blur-xl text-emerald-300"
+                    )}>
+                        <Sparkles className={cn("w-5 h-5", isLightBoard ? "text-emerald-600" : "text-emerald-400")} />
+                        <span className="font-black text-xs sm:text-sm tracking-wide uppercase">Adımların Tamamlandı · Tebrikler!</span>
                     </div>
                     <Button
                         onClick={() => onTopicComplete(topic!.id, internalProgress.score)}
-                        className="w-full relative h-13 sm:h-14 px-8 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-black text-base sm:text-lg border-0 shadow-xl shadow-emerald-500/30 active:scale-[0.97] transition-all duration-200 overflow-hidden cursor-pointer"
+                        className="w-full relative h-13 sm:h-14 px-8 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-500 to-teal-600 hover:brightness-105 text-white font-black text-base sm:text-lg border-2 border-emerald-600 border-b-[4px] border-b-emerald-800 shadow-lg shadow-emerald-500/25 active:translate-y-[1px] transition-all duration-200 overflow-hidden cursor-pointer"
                     >
-                        <span className="relative">{completeButtonText || 'Bitir & Devam Et'}</span>
+                        <span className="relative">{completeButtonText || 'Bitir & Sıradaki Konuya Geç'}</span>
                     </Button>
-                    <a href="/student/soru-bankasi" className="px-6 py-2 rounded-xl font-bold text-slate-400 hover:text-white hover:bg-white/5 transition-all flex items-center justify-center gap-2 text-sm">
+                    <a href={isTeacher ? "/" : "/student"} className={cn(
+                        "px-6 py-2 rounded-xl font-bold transition-all flex items-center justify-center gap-2 text-sm",
+                        isLightBoard ? "text-slate-600 hover:text-slate-900 hover:bg-slate-200/70" : "text-slate-400 hover:text-white hover:bg-white/5"
+                    )}>
                         <ArrowLeft className="w-4 h-4" />
-                        Soru Bankasına Dön
+                        {isTeacher ? "Ana Sayfaya Dön" : "Öğrenci Paneline Dön"}
                     </a>
                 </div>
             </div>
@@ -819,11 +827,23 @@ export function LessonContentViewer({
       
     if (steps.length === 0) {
         return (
-            <div className="flex h-full items-center justify-center p-8 text-center">
-                <div className="max-w-md p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl space-y-4">
-                    <BookOpen className="h-16 w-16 mx-auto text-indigo-400 opacity-60" />
-                    <h3 className="text-xl font-bold text-white">İçerik Hazırlanıyor</h3>
-                    <p className="text-sm text-slate-400">Bu ders konusunun akış adımları yakında eklenecektir.</p>
+            <div className={cn(
+                "flex h-full items-center justify-center p-6 sm:p-8 text-center",
+                isLightBoard ? "bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]" : "bg-[#09071a]"
+            )}>
+                <div className={cn(
+                    "max-w-md w-full p-7 sm:p-8 rounded-3xl border-2 space-y-4 shadow-sm",
+                    isLightBoard
+                        ? "border-slate-200 border-b-[4px] border-b-slate-300 bg-white text-slate-900"
+                        : "border-white/10 bg-white/5 backdrop-blur-xl text-white"
+                )}>
+                    <div className={cn("w-16 h-16 rounded-2xl mx-auto flex items-center justify-center", isLightBoard ? "bg-indigo-50 text-indigo-600 border border-indigo-200" : "bg-indigo-500/15 text-indigo-400")}>
+                        <BookOpen className="h-8 w-8" />
+                    </div>
+                    <h3 className={cn("text-xl font-black", isLightBoard ? "text-slate-900" : "text-white")}>İçerik Hazırlanıyor</h3>
+                    <p className={cn("text-sm leading-relaxed", isLightBoard ? "text-slate-600" : "text-slate-400")}>
+                        Bu ders konusunun etkileşimli akış adımları yakında eklenecektir. Bu sırada sol menüden diğer konuları veya konu özetlerini inceleyebilirsin.
+                    </p>
                 </div>
             </div>
         );
@@ -850,29 +870,61 @@ export function LessonContentViewer({
     return (
       <div className={cn(
           "h-full w-full flex flex-col overflow-hidden relative select-none",
-          isTeacher ? (isLightBoard ? "bg-transparent text-slate-950 presentation-mode" : "bg-transparent text-slate-100 presentation-mode") : "bg-[#09071a] text-white",
+          isTeacher
+              ? (isLightBoard ? "bg-transparent text-slate-950 presentation-mode" : "bg-transparent text-slate-100 presentation-mode")
+              : (isLightBoard ? "bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900" : "bg-[#09071a] text-white"),
           (isPerfMode || animationSpeed === 'off') && "perf-mode"
       )}>
         
         {isTeacher && <DrawingCanvas stepIndex={currentStepIndex} presentationTheme={presentationTheme} />}
 
-        {/* ══ ÖĞRENCİ MODU ÜST BARI (MODERN MOBİL İLERLEME BARI) ══ */}
+        {/* ══ ÖĞRENCİ MODU ÜST BARI (MODERN MOBİL İLERLEME BARI & ADIM SEÇİCİ) ══ */}
         {!isTeacher && (
-            <div className="w-full flex-shrink-0 z-30 px-3 py-2 sm:px-6 sm:py-2.5 bg-slate-950/80 backdrop-blur-xl border-b border-white/10">
-                <div className="max-w-3xl mx-auto flex items-center justify-between gap-3">
+            <div className={cn(
+                "w-full flex-shrink-0 z-30 px-3 py-2 sm:px-6 sm:py-2.5 backdrop-blur-xl border-b transition-colors",
+                isLightBoard
+                    ? "bg-white/95 border-slate-200/90 text-slate-900 shadow-[0_2px_10px_-4px_rgba(15,23,42,0.06)]"
+                    : "bg-slate-950/80 border-white/10 text-white"
+            )}>
+                <div className="max-w-4xl mx-auto flex items-center justify-between gap-2 sm:gap-3">
                     <div className="flex items-center gap-2 min-w-0">
-                        <span className="text-[11px] sm:text-xs font-black uppercase tracking-wider text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 px-2.5 py-1 rounded-lg flex-shrink-0">
-                            Adım {currentStepIndex + 1} / {steps.length}
-                        </span>
-                        <span className="text-xs sm:text-sm font-bold text-slate-300 truncate hidden sm:inline">
-                            {currentStep?.title || topic?.title}
+                        <Select
+                            value={currentStepIndex.toString()}
+                            onValueChange={(val) => {
+                                const idx = parseInt(val, 10);
+                                if (!isNaN(idx)) setCurrentStepIndex(idx);
+                            }}
+                        >
+                            <SelectTrigger className={cn(
+                                "h-8 px-2.5 py-0 rounded-xl border text-[11px] sm:text-xs font-black tracking-wide focus:ring-0 focus:ring-offset-0 w-auto max-w-[155px] sm:max-w-[260px] gap-1.5 cursor-pointer transition-all",
+                                isLightBoard
+                                    ? "bg-indigo-50 hover:bg-indigo-100 border-indigo-200 text-indigo-700"
+                                    : "bg-indigo-500/15 hover:bg-indigo-500/25 border-indigo-500/30 text-indigo-300"
+                            )}>
+                                <span className="truncate">
+                                    Adım {currentStepIndex + 1}/{steps.length}
+                                </span>
+                            </SelectTrigger>
+                            <SelectContent className={cn(
+                                "border-2 shadow-xl max-h-72 rounded-2xl w-[min(calc(100vw-24px),360px)] max-w-[calc(100vw-24px)]",
+                                isLightBoard ? "bg-white border-slate-200 text-slate-900" : "bg-slate-950 border-white/15 text-white"
+                            )}>
+                                {steps.map((s, idx) => (
+                                    <SelectItem key={idx} value={idx.toString()} className="text-xs font-bold py-2 cursor-pointer whitespace-normal leading-snug">
+                                        {idx + 1}. {getStepTypeBadge(s.type)}{s.title ? ` — ${s.title}` : ''}
+                                    </SelectItem>
+                                ))}
+                            </SelectContent>
+                        </Select>
+                        <span className={cn("text-xs sm:text-sm font-bold truncate hidden md:inline", isLightBoard ? "text-slate-600" : "text-slate-300")}>
+                            {currentStep?.title || getStepTypeBadge(currentStep?.type)}
                         </span>
                     </div>
 
-                    <div className="flex-1 max-w-xs mx-2">
-                        <div className="w-full h-2 rounded-full bg-white/10 overflow-hidden relative">
+                    <div className="flex-1 max-w-xs mx-1 sm:mx-2">
+                        <div className={cn("w-full h-2.5 rounded-full overflow-hidden relative", isLightBoard ? "bg-slate-200/80" : "bg-white/10")}>
                             <motion.div 
-                                className="h-full rounded-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 shadow-[0_0_10px_rgba(168,85,247,0.5)]"
+                                className="h-full rounded-full bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-500"
                                 initial={{ width: 0 }}
                                 animate={{ width: `${Math.round(((currentStepIndex + 1) / steps.length) * 100)}%` }}
                                 transition={{ duration: 0.3 }}
@@ -880,8 +932,13 @@ export function LessonContentViewer({
                         </div>
                     </div>
 
-                    <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 flex-shrink-0">
-                        <Sparkles className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
+                    <div className={cn(
+                        "flex items-center gap-1.5 px-2.5 py-1 rounded-xl border flex-shrink-0",
+                        isLightBoard
+                            ? "bg-amber-50 border-amber-200 text-amber-800 shadow-xs"
+                            : "bg-amber-500/10 border-amber-500/30 text-amber-300"
+                    )}>
+                        <Sparkles className={cn("w-3.5 h-3.5 animate-pulse", isLightBoard ? "text-amber-500" : "text-amber-400")} />
                         <span className="text-xs font-black tabular-nums">{internalProgress.score} XP</span>
                     </div>
                 </div>
@@ -1477,21 +1534,25 @@ export function LessonContentViewer({
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             className={cn(
-                                "flex items-center justify-between px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-bold backdrop-blur-md shadow-md",
+                                "flex items-center justify-between px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-bold backdrop-blur-md shadow-sm",
                                 internalProgress.answers[currentStepIndex].isCorrect !== false
-                                    ? "bg-emerald-500/15 border-emerald-500/40 text-emerald-300 shadow-[0_0_15px_rgba(16,185,129,0.15)]"
-                                    : "bg-rose-500/15 border-rose-500/40 text-rose-300 shadow-[0_0_15px_rgba(244,63,94,0.15)]"
+                                    ? (isLightBoard
+                                        ? "bg-emerald-50 border-emerald-300 text-emerald-800"
+                                        : "bg-emerald-500/15 border-emerald-500/40 text-emerald-300 shadow-[0_0_15px_rgba(16,185,129,0.15)]")
+                                    : (isLightBoard
+                                        ? "bg-rose-50 border-rose-300 text-rose-800"
+                                        : "bg-rose-500/15 border-rose-500/40 text-rose-300 shadow-[0_0_15px_rgba(244,63,94,0.15)]")
                             )}
                         >
                             <div className="flex items-center gap-2">
                                 {internalProgress.answers[currentStepIndex].isCorrect !== false ? (
                                     <>
-                                        <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+                                        <CheckCircle2 className={cn("w-4 h-4 flex-shrink-0", isLightBoard ? "text-emerald-600" : "text-emerald-400")} />
                                         <span>Harika! Doğru cevap 🎉 (+250 XP)</span>
                                     </>
                                 ) : (
                                     <>
-                                        <XCircle className="w-4 h-4 text-rose-400 flex-shrink-0" />
+                                        <XCircle className={cn("w-4 h-4 flex-shrink-0", isLightBoard ? "text-rose-600" : "text-rose-400")} />
                                         <span>Farklı bir cevap seçtin, inceleyip devam et!</span>
                                     </>
                                 )}
