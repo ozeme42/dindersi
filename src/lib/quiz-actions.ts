@@ -887,6 +887,7 @@ export async function getUnitOrTopicGameQuestionsAction(params: {
         term: string;
         definition: string;
     }>;
+    sentences?: string[];
     error?: string;
 }> {
     try {
@@ -961,7 +962,8 @@ export async function getUnitOrTopicGameQuestionsAction(params: {
 
         return {
             questions: mcqQuestions,
-            conceptPairs
+            conceptPairs,
+            sentences: studioData.sentences || []
         };
     } catch (e: any) {
         console.error("Error in getUnitOrTopicGameQuestionsAction:", e);

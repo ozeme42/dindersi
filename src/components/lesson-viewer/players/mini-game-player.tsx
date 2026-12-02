@@ -3,18 +3,19 @@
 import React, { useState, useRef, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import { MiniGameStep } from '@/lib/types';
-import { 
-  Maximize2, 
-  Minimize2, 
-  RotateCcw, 
-  Gamepad2, 
+import {
+  Maximize2,
+  Minimize2,
+  RotateCcw,
+  Gamepad2,
   ChevronDown,
   ChevronUp,
   X,
   User,
   Users,
   ArrowLeft,
-  BookOpen
+  BookOpen,
+  ListTodo,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -23,6 +24,7 @@ import { useAuth } from '@/context/auth-context';
 import { getUnitOrTopicGameQuestionsAction } from '@/lib/quiz-actions';
 import { filterStudioWordList, shuffleArray } from '@/lib/studio-game-helpers';
 import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
+import type { AtolyeCompletedPayload } from '@/lib/mission-steps';
 
 interface MiniGamePlayerProps {
   step: MiniGameStep;
@@ -35,6 +37,9 @@ interface MiniGamePlayerProps {
   presentationTheme?: string;
   backUrl?: string;
   topicTitle?: string;
+  isMission?: boolean;
+  missionGoalText?: string;
+  onGameCompleted?: (payload: AtolyeCompletedPayload) => void;
 }
 
 const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; color: string; category?: 'soru' | 'kavram' }> = {
@@ -139,6 +144,13 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
     color: 'from-amber-600 to-orange-700',
     category: 'kavram'
   },
+  'cumle-kurma': {
+    name: 'Cümle Kurma',
+    icon: '📝',
+    desc: 'Karışık kelimeleri doğru sırayla dizerek cümleyi kur!',
+    color: 'from-orange-500 to-amber-600',
+    category: 'kavram'
+  },
   'kelime-avi': {
     name: 'Kelime Avı',
     icon: '🔍',
@@ -181,7 +193,10 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   topicId,
   presentationTheme,
   backUrl,
-  topicTitle
+  topicTitle,
+  isMission = false,
+  missionGoalText,
+  onGameCompleted,
 }) => {
   const { user } = useAuth();
   const isStudent = user?.role === 'student' || (typeof window !== 'undefined' && window.location.pathname.startsWith('/student'));
@@ -192,6 +207,8 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   const [gameKey, setGameKey] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
+  const onGameCompletedRef = useRef(onGameCompleted);
+  onGameCompletedRef.current = onGameCompleted;
 
   // Soruların taslak / placeholder olup olmadığını kontrol et
   const isMockQuestions = useMemo(() => {
@@ -212,10 +229,22 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       ? topicId 
       : undefined;
 
-    if (isMockQuestions && (unitId || effectiveTopicId || courseId)) {
+    if ((isMockQuestions || (activeTemplate === 'cumle-kurma' && !isStandalone)) && (unitId || effectiveTopicId || courseId)) {
       getUnitOrTopicGameQuestionsAction({ courseId, unitId, topicId: effectiveTopicId, sablon: activeTemplate })
         .then(res => {
           if (isCancelled) return;
+          if (activeTemplate === 'cumle-kurma') {
+            const validSentences = (res.sentences || [])
+              .map(s => String(s || '').trim())
+              .filter(s => s.split(/\s+/).length >= 3 && s.length <= 160);
+            setAutoQuestions(validSentences.map((s, idx) => ({
+              id: `evb-s-${idx + 1}`,
+              question: s,
+              options: [s],
+              correctAnswerIndex: 0
+            })));
+            return;
+          }
           const isKelime = KELIME_SABLONLARI.includes(activeTemplate);
           if (isKelime) {
             if (res.conceptPairs && res.conceptPairs.length > 0) {
@@ -244,7 +273,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         .catch(err => console.warn('Otomatik ünite soru çekme uyarısı:', err));
     }
     return () => { isCancelled = true; };
-  }, [isMockQuestions, unitId, topicId, courseId, activeTemplate]);
+  }, [isMockQuestions, isStandalone, unitId, topicId, courseId, activeTemplate]);
 
   // Template değiştiğinde veya adım değiştiğinde güncelle
   useEffect(() => {
@@ -257,6 +286,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   const [filterCategory, setFilterCategory] = useState<'all' | 'kavram' | 'soru'>('all');
   const [gameMode, setGameMode] = useState<'solo' | 'takim'>('solo');
   const [isHeaderHidden, setIsHeaderHidden] = useState(false);
+  const effectiveGameMode = isMission ? 'solo' : gameMode;
 
   const handleSelectTemplate = (templateKey: string) => {
     setActiveTemplate(templateKey);
@@ -277,15 +307,29 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
 
   // Oyun Atölyesi motorunun beklediği veri formatı
   const gameData = useMemo(() => {
-    const rawQuestions = (!isMockQuestions && step.questions && step.questions.length > 0)
-      ? step.questions
-      : (autoQuestions || []);
+    const isCumle = activeTemplate === 'cumle-kurma';
+    const rawQuestions = (isCumle && !isStandalone && autoQuestions !== null)
+      ? autoQuestions
+      : (!isMockQuestions && step.questions && step.questions.length > 0)
+        ? step.questions
+        : (autoQuestions || []);
     const isKelime = KELIME_SABLONLARI.includes(activeTemplate);
     const isDy = activeTemplate === 'dogru-yanlis';
 
     let formattedQuestions;
 
-    if (isKelime) {
+    if (isCumle) {
+      formattedQuestions = rawQuestions
+        .map((q, idx) => {
+          const text = String(q.question || (q.options && q.options[0]) || '').trim();
+          return {
+            id: q.id || `ck-${idx + 1}`,
+            cumle: text,
+            sure: step.timeLimit || 45,
+          };
+        })
+        .filter((q) => q.cumle.split(/\s+/).filter(Boolean).length >= 3);
+    } else if (isKelime) {
       // 🧠 Anahtar Kavram Oyunları Formatı: { id, cevap: 'Kavram', ipucu: 'Tanım' }
       formattedQuestions = rawQuestions.map((q, idx) => {
         let correctOpt = (q.options && q.options[q.correctAnswerIndex ?? 0]) || 'Kavram';
@@ -333,7 +377,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
 
     return {
       sablon: activeTemplate,
-      mod: gameMode, // Varsayılan: 'solo' (istenirse 'takim' yapılabilir)
+      mod: effectiveGameMode, // Varsayılan: 'solo' (istenirse 'takim' yapılabilir)
       otomatikBasla: true,
       bilgi: {
         oyunAdi: step.title || 'İnteraktif Sınıf Etkinliği',
@@ -348,15 +392,23 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         varsayilanSure: step.timeLimit || 30,
         soruKaristir: true,
         ileriSay: true, // Saniyeleri ileriye doğru sayar (zaman baskısı yok)
-        surpriz: gameMode === 'takim' ? 'evet' : 'hayir', // Tek kişide sorusuz hediye çıkmasın, her kutu soru olsun
+        surpriz: effectiveGameMode === 'takim' ? 'evet' : 'hayir', // Tek kişide sorusuz hediye çıkmasın, her kutu soru olsun
         ipucuGoster: 'evet', // Karışık Harfler ve Adam Asmaca'da kavramın tanımını/sorusunu üstte göster
         joker: 'hayir', // Harf yerleştir ve ipucu butonları kapalı
         ogrenciMi: isStudent, // Öğrenci için tahtaya öğrenci kaldırma uyarısı çıkmaz
+        gorevModu: Boolean(isMission),
+        soruSay: isMission
+          ? (activeTemplate === 'eslestir' || activeTemplate === 'eslesen-ciftler'
+              ? 10
+              : activeTemplate === 'cumle-kurma'
+                ? 6
+                : 8)
+          : 0,
         rol: user?.role || ''
       },
       sorular: formattedQuestions
     };
-  }, [step, activeTemplate, gameMode, isStudent, user?.role, isMockQuestions, autoQuestions]);
+  }, [step, activeTemplate, gameMode, isMission, isStudent, user?.role, isMockQuestions, autoQuestions]);
 
   const bizimKelimeAviWords = useMemo(() => {
     if (activeTemplate !== 'bizim-kelime-avi') return [];
@@ -398,6 +450,8 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
     const handleMessage = (e: MessageEvent) => {
       if (e.data && e.data.type === 'GAME_BRIDGE_READY') {
         sendDataToIframe();
+      } else if (e.data && e.data.type === 'ATOLYE_GAME_COMPLETED') {
+        onGameCompletedRef.current?.(e.data as AtolyeCompletedPayload);
       }
     };
     window.addEventListener('message', handleMessage);
@@ -508,6 +562,21 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
               <Badge variant="outline" className="hidden sm:inline-flex text-[11px] bg-amber-500/10 text-amber-300 border-amber-500/25 font-semibold px-1.5 py-0 h-5 shrink-0">
                 {questionCount} Soru
               </Badge>
+              {isMission && (
+                <Badge
+                  variant="outline"
+                  className="inline-flex items-center gap-1 bg-emerald-500/15 text-emerald-300 border-emerald-500/40 text-[11px] font-black px-2 py-0 h-5 shrink-0"
+                  title={missionGoalText || 'Görev Modu'}
+                >
+                  <ListTodo className="w-3 h-3 text-emerald-400 shrink-0" />
+                  <span>GÖREV MODU</span>
+                </Badge>
+              )}
+              {isMission && missionGoalText && (
+                <span className="hidden xl:inline text-[11px] font-bold text-emerald-200/80 truncate max-w-[220px]">
+                  • {missionGoalText}
+                </span>
+              )}
               {topicTitle && (
                 <Badge
                   variant="outline"
@@ -523,53 +592,57 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
 
           {/* Sağ: Oyun Değiştir + Mod + Yenile + Tam Ekran + Gizle */}
           <div className="flex items-center gap-1.5 shrink-0">
-            <button
-              type="button"
-              onClick={() => setShowAllTemplates(!showAllTemplates)}
-              className={cn(
-                "flex items-center gap-1.5 h-8 px-2.5 rounded-lg text-xs font-bold transition-all border cursor-pointer",
-                showAllTemplates
-                  ? "bg-indigo-600 text-white border-indigo-400 shadow-sm"
-                  : "bg-amber-500/15 text-amber-300 border-amber-500/35 hover:bg-amber-500/25"
-              )}
-              title="Diğer Oyun Şablonlarına Geç"
-            >
-              <Gamepad2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-              <span className="hidden sm:inline">Oyun Seç ({Object.keys(TEMPLATE_INFO).length})</span>
-              <span className="sm:hidden">Oyun</span>
-              <ChevronDown className={cn("w-3 h-3 transition-transform", showAllTemplates && "rotate-180")} />
-            </button>
+            {!isMission && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => setShowAllTemplates(!showAllTemplates)}
+                  className={cn(
+                    "flex items-center gap-1.5 h-8 px-2.5 rounded-lg text-xs font-bold transition-all border cursor-pointer",
+                    showAllTemplates
+                      ? "bg-indigo-600 text-white border-indigo-400 shadow-sm"
+                      : "bg-amber-500/15 text-amber-300 border-amber-500/35 hover:bg-amber-500/25"
+                  )}
+                  title="Diğer Oyun Şablonlarına Geç"
+                >
+                  <Gamepad2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                  <span className="hidden sm:inline">Oyun Seç ({Object.keys(TEMPLATE_INFO).length})</span>
+                  <span className="sm:hidden">Oyun</span>
+                  <ChevronDown className={cn("w-3 h-3 transition-transform", showAllTemplates && "rotate-180")} />
+                </button>
 
-            <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-white/10 text-xs h-8">
-              <button
-                type="button"
-                onClick={() => handleModeChange('solo')}
-                className={cn(
-                  "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
-                  gameMode === 'solo'
-                    ? "bg-amber-500 text-slate-950 shadow-xs"
-                    : "text-slate-400 hover:text-white"
-                )}
-                title="Tek Kişilik Oyun Modu"
-              >
-                <User className="w-3.5 h-3.5" />
-                <span className="hidden md:inline">Tek</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => handleModeChange('takim')}
-                className={cn(
-                  "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
-                  gameMode === 'takim'
-                    ? "bg-indigo-600 text-white shadow-xs"
-                    : "text-slate-400 hover:text-white"
-                )}
-                title="Takımlı Oyun Modu"
-              >
-                <Users className="w-3.5 h-3.5" />
-                <span className="hidden md:inline">Takım</span>
-              </button>
-            </div>
+                <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-white/10 text-xs h-8">
+                  <button
+                    type="button"
+                    onClick={() => handleModeChange('solo')}
+                    className={cn(
+                      "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
+                      gameMode === 'solo'
+                        ? "bg-amber-500 text-slate-950 shadow-xs"
+                        : "text-slate-400 hover:text-white"
+                    )}
+                    title="Tek Kişilik Oyun Modu"
+                  >
+                    <User className="w-3.5 h-3.5" />
+                    <span className="hidden md:inline">Tek</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleModeChange('takim')}
+                    className={cn(
+                      "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
+                      gameMode === 'takim'
+                        ? "bg-indigo-600 text-white shadow-xs"
+                        : "text-slate-400 hover:text-white"
+                    )}
+                    title="Takımlı Oyun Modu"
+                  >
+                    <Users className="w-3.5 h-3.5" />
+                    <span className="hidden md:inline">Takım</span>
+                  </button>
+                </div>
+              </>
+            )}
 
             <button
               type="button"
@@ -711,8 +784,21 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
               key={`bizim-ka-${gameKey}`}
               words={bizimKelimeAviWords}
               title={topicTitle || step.title || 'Kelime Avı'}
-              gameMode={gameMode}
+              gameMode={effectiveGameMode}
               onRequestNewRound={() => setGameKey((k) => k + 1)}
+              onComplete={(res) => {
+                onGameCompletedRef.current?.({
+                  sablon: 'bizim-kelime-avi',
+                  isTeam: effectiveGameMode === 'takim',
+                  score: res.score,
+                  correctCount: res.foundCount,
+                  wrongCount: 0,
+                  playedCount: res.foundCount,
+                  totalCount: res.totalCount,
+                  livesRemaining: 99,
+                  outOfLives: false,
+                });
+              }}
             />
           ) : (
             <div className="flex flex-col items-center justify-center flex-1 gap-3 p-6 text-center bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)] text-white">

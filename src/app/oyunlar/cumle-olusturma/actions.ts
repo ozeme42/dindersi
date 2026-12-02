@@ -15,7 +15,7 @@ import {
   getCountFromServer,
 } from 'firebase/firestore';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
-import { prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
+import { shuffleArray } from '@/lib/studio-game-helpers';
 
 export type ScrambledSentenceData = {
     correctSentence: string;
@@ -33,6 +33,7 @@ export async function getCumleOlusturmaAction(
         const studio = await getRegisteredStudioItemsForGame({ courseId, unitId, topicId: effectiveTopicId });
         const extractedSentences: string[] = [];
 
+        // Yalnızca Etkinlik Veri Bankası'nda kayıtlı Cümleler (type === 'sentence') kullanılır.
         for (const rawSentence of studio.sentences) {
             const txt = String(rawSentence || '').trim();
             if (txt.split(/\s+/).length >= 3 && txt.length <= 160) {
@@ -40,22 +41,13 @@ export async function getCumleOlusturmaAction(
             }
         }
 
-        const pairs = prepareStudioDefinitionPairs(studio.conceptDefinitions, {
-            minTermLength: 2,
-            maxTermLength: 40,
-            cleanClue: false,
-        });
-        for (const p of pairs) {
-            const s = `${p.term}, ${p.definition}`;
-            if (s.split(/\s+/).length >= 3 && s.length <= 150) {
-                extractedSentences.push(s);
-            }
-        }
-
         const uniqueSentences = [...new Set(extractedSentences)];
 
         if (uniqueSentences.length < 1) {
-            return { error: "Cümle Oluşturma oynamak için bu konuda Kavram ve Notlar Stüdyosu'na kayıtlı uygun cümle veya tanım bulunamadı.", data: null };
+            return {
+                error: "Cümle Kurma oynamak için bu konuda Etkinlik Veri Bankası'nda kayıtlı en az 3 kelimelik cümle bulunamadı.",
+                data: null
+            };
         }
 
         const gameData: ScrambledSentenceData[] = shuffleArray(uniqueSentences)

@@ -1,18 +1,23 @@
 'use client';
 
-import React, { useState, useEffect, useRef, Suspense } from 'react';
-import { useSearchParams } from 'next/navigation';
-import Link from 'next/link';
-import { ArrowLeft, RotateCcw, Loader2, Sparkles, Gamepad2, AlertCircle, BookOpen } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
+import React, { useState, useEffect, useRef, useMemo, useCallback, Suspense } from 'react';
+import { useSearchParams, useRouter } from 'next/navigation';
+import { Gamepad2, Target, ListTodo } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
+import { useToast } from '@/hooks/use-toast';
 import { getGameBackUrl } from '@/lib/game-navigation';
+import { isStudentGameUser } from '@/lib/game-role';
 import { getGameTopicQuestions } from '@/app/oyunlar/actions/get-game-topic-questions';
+import { submitAtolyeGameScoreAction } from '@/app/oyunlar/actions/submit-atolye-score';
 import { MiniGamePlayer } from '@/components/lesson-viewer/players/mini-game-player';
 import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
+import { GameEndScreen } from '@/components/game-end-screen';
+import {
+  evaluateAtolyeMissionResult,
+  getMissionStepBySlug,
+  type AtolyeCompletedPayload,
+} from '@/lib/mission-steps';
 import type { MiniGameQuestion } from '@/lib/types';
-import { cn } from '@/lib/utils';
 
 export interface AtolyeGameViewProps {
   initialTemplate: string;
@@ -39,20 +44,32 @@ function AtolyeGameViewContent({
   fetchQuestions
 }: AtolyeGameViewProps) {
   const searchParams = useSearchParams();
+  const router = useRouter();
   const { user } = useAuth();
+  const { toast } = useToast();
 
   const courseId = searchParams.get('courseId') || undefined;
   const unitId = searchParams.get('unitId') || undefined;
   const topicId = searchParams.get('topicId') || undefined;
+  const courseName = searchParams.get('courseName') || '';
+  const topicNameParam = searchParams.get('topicName') || '';
+  const isMission = searchParams.get('mode') === 'mission';
+  const isStudent = isStudentGameUser(user);
 
   const backUrl = getGameBackUrl({ user, searchParams });
+  const missionStepInfo = useMemo(() => getMissionStepBySlug(gamePath), [gamePath]);
 
   const [questions, setQuestions] = useState<MiniGameQuestion[]>([]);
   const [topicTitle, setTopicTitle] = useState<string>('');
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
   const [refreshKey, setRefreshKey] = useState<number>(0);
+  const [playNonce, setPlayNonce] = useState<number>(0);
   const [hasStarted, setHasStarted] = useState<boolean>(false);
+
+  const [completedPayload, setCompletedPayload] = useState<AtolyeCompletedPayload | null>(null);
+  const [isSaving, setIsSaving] = useState<boolean>(false);
+  const [isScoreSaved, setIsScoreSaved] = useState<boolean>(false);
 
   const fetchQuestionsRef = useRef(fetchQuestions);
   fetchQuestionsRef.current = fetchQuestions;
@@ -61,6 +78,8 @@ function AtolyeGameViewContent({
     let active = true;
     setLoading(true);
     setError(null);
+    setCompletedPayload(null);
+    setIsScoreSaved(false);
 
     const promise = fetchQuestionsRef.current
       ? fetchQuestionsRef.current({
@@ -96,6 +115,120 @@ function AtolyeGameViewContent({
     };
   }, [courseId, unitId, topicId, refreshKey, searchParams]);
 
+  const handleGameCompleted = useCallback((payload: AtolyeCompletedPayload) => {
+    // Öğretmen/misafir serbest modda oyun-atolyesi'nin kendi podyum/tekrar ekranı kalır;
+    // Öğrenci (görev modu dahil) bireysel sonuçları için GameEndScreen açılır.
+    if (!isMission && (!isStudent || payload.isTeam)) {
+      return;
+    }
+
+    if (typeof document !== 'undefined' && document.fullscreenElement) {
+      document.exitFullscreen().catch(() => {});
+    }
+
+    setCompletedPayload(payload);
+    setIsScoreSaved(false);
+  }, [isMission, isStudent]);
+
+  const handleRestartGame = useCallback(() => {
+    setCompletedPayload(null);
+    setIsScoreSaved(false);
+    setPlayNonce((n) => n + 1);
+  }, []);
+
+  const missionEvaluation = useMemo(() => {
+    if (!completedPayload) return { passed: false, message: '' };
+    return evaluateAtolyeMissionResult({ gamePath, payload: completedPayload });
+  }, [completedPayload, gamePath]);
+
+  const displayScore = useMemo(() => {
+    if (!completedPayload) return 0;
+    const raw = Math.max(0, Math.round(completedPayload.score || 0));
+    const cap = gamePath === 'cumle-olusturma' ? 250 : 300;
+    return Math.min(raw, cap);
+  }, [completedPayload, gamePath]);
+
+  const gameContext = `${gameTitle} - ${courseName || defaultSubtitle} > ${topicNameParam || topicTitle || 'Genel'}`;
+
+  const handleSaveScore = useCallback(async () => {
+    if (!completedPayload || isSaving || isScoreSaved) return;
+    if (!user) {
+      router.push(backUrl);
+      return;
+    }
+
+    setIsSaving(true);
+    try {
+      const targetContext = isMission && topicId ? topicId : gameContext;
+      const result = await submitAtolyeGameScoreAction(
+        user.uid,
+        displayScore,
+        targetContext,
+        gamePath,
+        isMission
+          ? { isMission: true, completed: missionEvaluation.passed }
+          : undefined
+      );
+
+      if (!result.success) {
+        toast({
+          title: 'Hata',
+          description: result.error || 'Puan kaydedilemedi.',
+          variant: 'destructive',
+        });
+        return;
+      }
+
+      if (isMission) {
+        if (missionEvaluation.passed) {
+          toast({
+            title: 'Görev Başarılı!',
+            description: result.limitReached
+              ? 'Etkinlik XP limitine ulaşıldı; görev tamamlandı.'
+              : `${result.awardedPoints ?? displayScore} XP kaydedildi ve sonraki adımın kilidi açıldı.`,
+            className: 'bg-green-600 text-white',
+          });
+        } else {
+          toast({
+            title: 'Puan Kaydedildi',
+            description: 'Ancak görev şartı henüz tamamlanmadı.',
+            className: 'bg-yellow-600 text-white',
+          });
+        }
+      } else {
+        toast({
+          title: 'Başarılı!',
+          description: `${result.awardedPoints ?? displayScore} XP profiline kaydedildi.`,
+        });
+      }
+
+      setIsScoreSaved(true);
+    } catch (err) {
+      console.error('Atolye skor kayıt hatası:', err);
+      toast({
+        title: 'Hata',
+        description: 'Puan kaydedilirken bir hata oluştu.',
+        variant: 'destructive',
+      });
+    } finally {
+      setIsSaving(false);
+    }
+  }, [
+    completedPayload,
+    isSaving,
+    isScoreSaved,
+    user,
+    router,
+    backUrl,
+    isMission,
+    topicId,
+    gameContext,
+    displayScore,
+    gamePath,
+    missionEvaluation.passed,
+    toast,
+  ]);
+
   if (loading) {
     return <GameStatusScreen variant="loading" message="Etkinlik hazırlanıyor..." backUrl={backUrl} />;
   }
@@ -112,19 +245,63 @@ function AtolyeGameViewContent({
   }
 
   if (!hasStarted) {
+    const startQuestionCount = isMission
+      ? Math.min(
+          questions.length,
+          initialTemplate === 'eslestir' || initialTemplate === 'eslesen-ciftler'
+            ? 10
+            : initialTemplate === 'cumle-kurma'
+              ? 6
+              : 8
+        )
+      : questions.length;
+
     return (
       <GameStartScreen
         title={gameTitle}
-        subtitle={topicTitle || defaultSubtitle}
-        description="Konu kavramları ve sorular hazırlandı. Etkinliği başlatmak için aşağıdaki butona dokunun."
-        icon={<Gamepad2 className="w-8 h-8" />}
+        subtitle={topicTitle || topicNameParam || defaultSubtitle}
+        description={
+          isMission && missionStepInfo
+            ? `Görev Yolculuğu adımı: ${missionStepInfo.thresholdRule}.`
+            : 'Konu kavramları ve sorular hazırlandı. Etkinliği başlatmak için aşağıdaki butona dokunun.'
+        }
+        icon={isMission ? <ListTodo className="w-8 h-8" /> : <Gamepad2 className="w-8 h-8" />}
+        accentGradient={isMission ? 'from-violet-500 to-purple-600' : 'from-sky-500 to-indigo-600'}
         backUrl={backUrl}
-        stats={[
-          { label: 'İçerik', value: `${questions.length} Soru` },
-          { label: 'Mod', value: 'Etkileşimli' },
-        ]}
-        primaryActionLabel="Oyuna Başla"
+        isMission={isMission}
+        stats={
+          isMission && missionStepInfo
+            ? [
+                { label: 'İçerik', value: `${startQuestionCount} Öğe` },
+                { label: 'Hedef', value: missionStepInfo.thresholdRule, icon: <Target className="w-4 h-4" /> },
+              ]
+            : [
+                { label: 'İçerik', value: `${questions.length} Soru` },
+                { label: 'Mod', value: 'Etkileşimli' },
+              ]
+        }
+        primaryActionLabel={isMission ? 'Görevi Başlat' : 'Oyuna Başla'}
         onStart={() => setHasStarted(true)}
+      />
+    );
+  }
+
+  if (completedPayload) {
+    return (
+      <GameEndScreen
+        score={displayScore}
+        onSave={user ? handleSaveScore : undefined}
+        isSaving={isSaving}
+        scoreSaved={isScoreSaved}
+        onRestart={handleRestartGame}
+        backUrl={backUrl}
+        isSuccess={isMission ? missionEvaluation.passed : !completedPayload.outOfLives && completedPayload.correctCount > 0}
+        isMission={isMission}
+        customMessage={
+          isMission
+            ? missionEvaluation.message
+            : `Toplam ${completedPayload.totalCount} bölümden ${completedPayload.correctCount} tanesini başarıyla tamamladın!`
+        }
       />
     );
   }
@@ -133,6 +310,7 @@ function AtolyeGameViewContent({
     <div className="flex flex-col w-full h-[100dvh] bg-slate-950 text-slate-100 overflow-hidden select-none">
       <main className="flex-1 w-full relative overflow-hidden bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 flex flex-col">
         <MiniGamePlayer
+          key={`atolye-${gamePath}-${playNonce}`}
           step={{
             id: `game-${gamePath}`,
             type: 'miniGame',
@@ -143,8 +321,11 @@ function AtolyeGameViewContent({
           }}
           isSmartboard={true}
           isStandalone={true}
+          isMission={isMission}
+          missionGoalText={missionStepInfo?.thresholdRule}
+          onGameCompleted={handleGameCompleted}
           backUrl={backUrl}
-          topicTitle={topicTitle || defaultSubtitle}
+          topicTitle={topicTitle || topicNameParam || defaultSubtitle}
           className="flex-1 w-full rounded-none border-0"
         />
       </main>

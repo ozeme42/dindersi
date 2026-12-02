@@ -1,4 +1,5 @@
 import type { ReadonlyURLSearchParams } from 'next/navigation';
+import { buildMissionsReturnUrl } from '@/lib/mission-steps';
 
 /**
  * Öğretmenler için Din Dersi Atölyesi (Etkinlik Merkezi) hedef URL'ini
@@ -56,9 +57,9 @@ export function getGameBackUrl({
         return decodeURIComponent(returnUrl);
     }
 
-    // 1. Görev modundaysa öğrenci görevlerine döner
+    // 1. Görev modundaysa öğrenci görevlerine (açık konu/kurs korunarak) döner
     if (isMission) {
-        return '/student/gorevler';
+        return buildMissionsReturnUrl(searchParams);
     }
 
     // 2. Yalnızca sınıf ortamında akıllı tahtada aktif sınıf dersi yürüten öğretmen için (classId zorunlu)

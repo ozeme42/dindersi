@@ -26,7 +26,6 @@ import {
     Save,
     Loader2,
     Sparkles,
-    Search,
     BookOpen,
     Sun,
     Moon,
@@ -48,9 +47,8 @@ import {
     Plus,
     Minus
 } from "lucide-react";
-import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
-import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { SmartboardStudentBar, SmartboardStudentRosterOverlay } from "./components/smartboard-student-bar";
 import { cn } from "@/lib/utils";
 import { useToast } from "@/hooks/use-toast";
 import type { UserProfile } from "@/lib/types";
@@ -289,8 +287,7 @@ export function BookReadingTester({
         }
     };
 
-    // Öğrenci Arama Popover
-    const [studentSearch, setStudentSearch] = useState<string>('');
+    // Tam Ekran Uyumlu Öğrenci Listesi Overlay
     const [isStudentPickerOpen, setIsStudentPickerOpen] = useState<boolean>(false);
 
     // Tam Ekran Kontrolü
@@ -581,21 +578,28 @@ export function BookReadingTester({
         }
     };
 
-    // Filtrelenmiş Öğrenci Listesi
-    const filteredStudents = useMemo(() => {
-        if (!studentSearch.trim()) return allStudents;
-        const q = studentSearch.toLocaleLowerCase('tr');
-        return allStudents.filter(s =>
-            (s.displayName || '').toLocaleLowerCase('tr').includes(q) ||
-            (s.studentNumber || '').includes(q)
-        );
-    }, [allStudents, studentSearch]);
+    const handlePickRandomStudent = useCallback(() => {
+        if (allStudents.length <= 1) return;
+        const candidates = allStudents.filter(s => s.uid !== student?.uid);
+        if (candidates.length === 0) return;
+        const picked = candidates[Math.floor(Math.random() * candidates.length)];
+        onSelectStudent(picked);
+        toast({
+            title: "Kura Çekildi 🎲",
+            description: `Sıradaki öğrenci: ${picked.displayName}`
+        });
+    }, [allStudents, student?.uid, onSelectStudent, toast]);
 
     // Klavye Kısayolları (Ok tuşları ile cetvel veya öğrenci değiştirme)
     useEffect(() => {
         if (!isOpen) return;
 
         const handleKeyDown = (e: KeyboardEvent) => {
+            if (e.key === 'Escape' && isStudentPickerOpen) {
+                e.stopPropagation();
+                setIsStudentPickerOpen(false);
+                return;
+            }
             if (document.activeElement?.tagName === 'INPUT' || document.activeElement?.tagName === 'TEXTAREA') {
                 return;
             }
@@ -615,9 +619,9 @@ export function BookReadingTester({
             }
         };
 
-        window.addEventListener('keydown', handleKeyDown);
-        return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [isOpen, showRuler, currentStudentIndex, allStudents]);
+        window.addEventListener('keydown', handleKeyDown, true);
+        return () => window.removeEventListener('keydown', handleKeyDown, true);
+    }, [isOpen, showRuler, isStudentPickerOpen, currentStudentIndex, allStudents]);
 
     if (!student) return null;
 
@@ -626,11 +630,11 @@ export function BookReadingTester({
             <DialogContent
                 ref={modalRef}
                 className={cn(
-                    "p-0 overflow-hidden flex flex-col shadow-2xl transition-all duration-300 select-none",
+                    "p-0 gap-0 overflow-hidden flex flex-col shadow-2xl transition-all duration-300 select-none [&>button:last-child]:hidden",
                     isLightUI ? "bg-[#f8fafc] text-slate-900" : "bg-[#0a0f1d] text-slate-100",
                     isFullscreen
                         ? "fixed inset-0 w-screen h-screen max-w-none max-h-none rounded-none border-none z-[100]"
-                        : cn("w-[98vw] max-w-[1720px] h-[96vh] rounded-[2rem] border", isLightUI ? "border-slate-200" : "border-white/15")
+                        : cn("w-[98vw] max-w-[1720px] h-[96vh] max-h-[96vh] rounded-[2rem] border", isLightUI ? "border-slate-200" : "border-white/15")
                 )}
             >
                 <DialogHeader className="sr-only">
@@ -641,110 +645,18 @@ export function BookReadingTester({
                 </DialogHeader>
 
                 {/* ════════════════════════════════════════════════════════════ */}
-                {/* 1. ÜST HEADER                                                */}
+                {/* 1. ÜST HEADER & AKILLI TAHTA ÖĞRENCİ SPOTLIGHT ÇUBUĞU        */}
                 {/* ════════════════════════════════════════════════════════════ */}
                 <div className={cn(
-                    "relative z-20 shrink-0 border-b backdrop-blur-2xl px-3 sm:px-5 py-2.5 flex items-center justify-between gap-3",
-                    isLightUI ? "border-slate-200 bg-white/95 shadow-xs" : "border-white/10 bg-white/6"
+                    "relative z-20 shrink-0 backdrop-blur-2xl",
+                    isLightUI ? "bg-white/95 shadow-xs" : "bg-white/6"
                 )}>
-                    
-                    {/* SOL: Öğrenci Seçici */}
-                    <div className="flex items-center gap-2 min-w-0">
-                        <Popover open={isStudentPickerOpen} onOpenChange={setIsStudentPickerOpen}>
-                            <PopoverTrigger asChild>
-                                <Button
-                                    variant="outline"
-                                    size="sm"
-                                    className={cn(
-                                        "font-bold h-9 px-3 rounded-2xl flex items-center gap-2 max-w-[240px] truncate",
-                                        isLightUI
-                                            ? "bg-slate-100 hover:bg-slate-200/80 border-slate-200 text-slate-800 shadow-xs"
-                                            : "bg-white/10 hover:bg-white/15 border-white/15 text-white"
-                                    )}
-                                >
-                                    <div className="w-5 h-5 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-[10px] font-black text-slate-950 shrink-0">
-                                        {currentStudentIndex + 1}
-                                    </div>
-                                    <span className="truncate text-xs">{student.displayName}</span>
-                                </Button>
-                            </PopoverTrigger>
-                            <PopoverContent className={cn(
-                                "w-72 p-2 rounded-2xl shadow-2xl z-[120]",
-                                isLightUI ? "bg-white border-slate-200 text-slate-900" : "bg-[#0c1427] border-white/15 text-white"
-                            )} align="start">
-                                <div className={cn("flex items-center gap-2 px-2 pb-2 border-b mb-1", isLightUI ? "border-slate-100" : "border-white/10")}>
-                                    <Search className="w-4 h-4 text-slate-400" />
-                                    <Input
-                                        value={studentSearch}
-                                        onChange={e => setStudentSearch(e.target.value)}
-                                        placeholder="Öğrenci ara..."
-                                        className={cn("h-8 text-xs rounded-xl", isLightUI ? "bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400" : "bg-white/5 border-white/10 text-white")}
-                                        autoFocus
-                                    />
-                                </div>
-                                <div className="max-h-60 overflow-y-auto space-y-0.5 pr-1">
-                                    {filteredStudents.map((s, idx) => {
-                                        const isSelected = s.uid === student.uid;
-                                        return (
-                                            <button
-                                                key={s.uid}
-                                                type="button"
-                                                onClick={() => {
-                                                    onSelectStudent(s);
-                                                    setIsStudentPickerOpen(false);
-                                                }}
-                                                className={cn(
-                                                    "w-full text-left px-2.5 py-1.5 rounded-xl text-xs flex items-center justify-between transition-all",
-                                                    isSelected
-                                                        ? isLightUI ? "bg-emerald-50 text-emerald-700 font-bold" : "bg-emerald-500/20 text-emerald-300 font-bold"
-                                                        : isLightUI ? "hover:bg-slate-100 text-slate-700" : "hover:bg-white/5 text-slate-300"
-                                                )}
-                                            >
-                                                <span className="truncate">{s.displayName}</span>
-                                                <span className={cn("text-[10px] font-mono", isLightUI ? "text-slate-400" : "text-slate-500")}>#{idx + 1}</span>
-                                            </button>
-                                        );
-                                    })}
-                                </div>
-                            </PopoverContent>
-                        </Popover>
-
-                        <div className="flex items-center gap-1">
-                            <Button
-                                variant="ghost"
-                                size="icon"
-                                onClick={handlePrevStudent}
-                                disabled={currentStudentIndex <= 0}
-                                className={cn(
-                                    "h-8 w-8 rounded-xl border disabled:opacity-30",
-                                    isLightUI
-                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-600 border-slate-200"
-                                        : "bg-white/5 hover:bg-white/15 text-slate-300 border-white/10"
-                                )}
-                                title="Önceki Öğrenci [Alt + ←]"
-                            >
-                                <ChevronLeft className="w-4 h-4" />
-                            </Button>
-                            <Button
-                                variant="ghost"
-                                size="icon"
-                                onClick={handleNextStudent}
-                                disabled={currentStudentIndex >= allStudents.length - 1}
-                                className={cn(
-                                    "h-8 w-8 rounded-xl border disabled:opacity-30",
-                                    isLightUI
-                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-600 border-slate-200"
-                                        : "bg-white/5 hover:bg-white/15 text-slate-300 border-white/10"
-                                )}
-                                title="Sonraki Öğrenci [Alt + →]"
-                            >
-                                <ChevronRight className="w-4 h-4" />
-                            </Button>
-                        </div>
-                    </div>
-
-                    {/* ORTA: Sınıf & Sayfa Seçici */}
-                    <div className="flex items-center gap-2">
+                    <div className={cn(
+                        "px-3 sm:px-5 py-2 border-b flex items-center justify-between gap-2 flex-wrap",
+                        isLightUI ? "border-slate-200/80" : "border-white/10"
+                    )}>
+                        {/* SOL: Sınıf & Sayfa Seçici */}
+                        <div className="flex items-center gap-2 flex-wrap min-w-0">
                         {/* Sınıf Seçimi */}
                         <div className={cn("flex items-center p-0.5 rounded-xl border", isLightUI ? "bg-slate-100 border-slate-200" : "bg-white/8 border-white/12")}>
                             {[5, 6, 7, 8].map(g => (
@@ -880,6 +792,20 @@ export function BookReadingTester({
                             <X className="w-4 h-4" />
                         </Button>
                     </div>
+                    </div>
+
+                    {/* 2. AKILLI TAHTA ÖĞRENCİ SPOTLIGHT & HIZLI DEĞİŞTİRME ÇUBUĞU */}
+                    <SmartboardStudentBar
+                        student={student}
+                        allStudents={allStudents}
+                        currentStudentIndex={currentStudentIndex}
+                        onPrevStudent={handlePrevStudent}
+                        onNextStudent={handleNextStudent}
+                        onOpenPicker={() => setIsStudentPickerOpen(true)}
+                        onPickRandom={handlePickRandomStudent}
+                        isLight={isLightUI}
+                        subtitle={`${currentPage.grade}. Sınıf · ${currentPage.pageNumber}. Sayfa: ${currentPage.title}`}
+                    />
                 </div>
 
                 {/* ════════════════════════════════════════════════════════════ */}
@@ -1780,6 +1706,18 @@ export function BookReadingTester({
                         </div>
                     </div>
                 </div>
+
+                {/* TAM EKRAN UYUMLU ÖĞRENCİ SEÇİCİ OVERLAY */}
+                <SmartboardStudentRosterOverlay
+                    isOpen={isStudentPickerOpen}
+                    onClose={() => setIsStudentPickerOpen(false)}
+                    allStudents={allStudents}
+                    currentStudentUid={student.uid}
+                    onSelectStudent={onSelectStudent}
+                    onPickRandom={handlePickRandomStudent}
+                    isLight={isLightUI}
+                    className={className}
+                />
             </DialogContent>
         </Dialog>
     );

@@ -2863,6 +2863,7 @@ export default function QuranTrackerPage() {
                     studentNo: s.studentNumber,
                     branch: s.class || (selectedBranch !== 'all' ? selectedBranch : '')
                 }))}
+                progressMap={progressMap}
                 currentClass={{
                     name: className || currentClass?.name || '',
                     branch: selectedBranch !== 'all' ? selectedBranch : ''

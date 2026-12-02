@@ -6,13 +6,20 @@ import { Button } from "@/components/ui/button";
 import {
     Loader2, PartyPopper, Repeat, Save, CheckCircle2,
     Home, Trophy, Star, XOctagon, Crown,
-    Gamepad2, Layers, LayoutDashboard, ListTodo, Sparkles
+    Gamepad2, Layers, LayoutDashboard, ListTodo, Sparkles, ArrowRight, Gift
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAuth } from "@/context/auth-context";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import Confetti from "react-dom-confetti";
 import { getGameRoleMode } from "@/lib/game-role";
+import {
+    buildMissionGameUrl,
+    buildMissionsReturnUrl,
+    getMissionStepIndex,
+    getNextMissionStep,
+    MISSION_STEPS,
+} from "@/lib/mission-steps";
 
 export interface GameEndTeamResult {
     name: string;
@@ -73,6 +80,7 @@ export function GameEndScreen({
     const isPassed = isSuccess !== undefined ? isSuccess : (score >= threshold);
 
     const [showConfetti, setShowConfetti] = useState(false);
+    const [isAdvancing, setIsAdvancing] = useState(false);
 
     // --- AKILLI ROTA ÇÖZÜMLEME ---
     const pathParts = pathname ? pathname.split('/').filter(Boolean) : [];
@@ -93,8 +101,24 @@ export function GameEndScreen({
     const topicSelectionUrl = cameFromOyunlarPicker ? `/oyunlar/${gameSlug}` : resolvedHomeBackUrl;
     const allGamesUrl = '/oyunlar';
     const studentHubUrl = '/student';
-    const missionsUrl = '/student/gorevler';
+    const missionsUrl = buildMissionsReturnUrl(searchParams);
+    const currentMissionIdx = isMissionMode ? getMissionStepIndex(gameSlug) : -1;
+    const nextMissionStep = isMissionMode ? getNextMissionStep(gameSlug) : null;
+    const nextMissionGameUrl = nextMissionStep ? buildMissionGameUrl(nextMissionStep.type, searchParams) : null;
     const teacherHubUrl = '/teacher';
+
+    const saveAndNavigate = async (targetUrl: string) => {
+        if (isAdvancing || isSaving) return;
+        setIsAdvancing(true);
+        try {
+            if (isMissionMode && isPassed && !scoreSaved && onSave) {
+                await onSave();
+            }
+            router.push(targetUrl);
+        } finally {
+            setIsAdvancing(false);
+        }
+    };
 
     const teacherActivitiesUrl = (() => {
         const params = new URLSearchParams();
@@ -210,7 +234,9 @@ export function GameEndScreen({
                                         : "bg-rose-50 text-rose-800 border-rose-200/80"
                                 )}>
                                     <ListTodo className="w-3.5 h-3.5" />
-                                    GÖREV MODU
+                                    {currentMissionIdx >= 0
+                                        ? `GÖREV MODU • ADIM ${currentMissionIdx + 1}/${MISSION_STEPS.length}`
+                                        : 'GÖREV MODU'}
                                 </span>
                             ) : (
                                 <span className="px-3.5 py-1 rounded-full text-[11px] font-black tracking-wider bg-sky-50 text-sky-700 border border-sky-200/80 flex items-center gap-1.5 shadow-sm">
@@ -473,8 +499,9 @@ export function GameEndScreen({
                                     ) : (
                                         <Button
                                             onClick={onSave}
-                                            disabled={isSaving}
-                                            className="w-full h-12 text-base font-black rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white border-2 border-emerald-700 border-b-[4px] border-b-emerald-900 shadow-sm transition-all cursor-pointer"
+                                            disabled={isSaving || isAdvancing}
+                                            variant="outline"
+                                            className="w-full h-10 text-xs sm:text-sm font-extrabold rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-2 border-emerald-300 border-b-[3px] border-b-emerald-400 transition-all cursor-pointer"
                                         >
                                             {isSaving ? (
                                                 <>
@@ -483,24 +510,65 @@ export function GameEndScreen({
                                                 </>
                                             ) : (
                                                 <>
-                                                    <Save className="mr-2 h-4 w-4" />
-                                                    Görev Puanını Kaydet (+{score} XP)
+                                                    <Save className="mr-2 h-4 w-4 text-emerald-600" />
+                                                    Sadece Puanı Kaydet (+{score} XP)
+                                                </>
+                                            )}
+                                        </Button>
+                                    )}
+
+                                    {nextMissionStep && nextMissionGameUrl ? (
+                                        <Button
+                                            onClick={() => saveAndNavigate(nextMissionGameUrl)}
+                                            disabled={isSaving || isAdvancing}
+                                            className="w-full h-12 text-sm sm:text-base font-black rounded-2xl bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 hover:brightness-105 text-white border-2 border-purple-700 border-b-[4px] border-b-purple-950 shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+                                        >
+                                            {isAdvancing || isSaving ? (
+                                                <>
+                                                    <Loader2 className="h-4 w-4 animate-spin" />
+                                                    <span>Kaydediliyor &amp; Geçiliyor...</span>
+                                                </>
+                                            ) : (
+                                                <>
+                                                    <span>Sonraki Adıma Geç: {nextMissionStep.label}</span>
+                                                    <ArrowRight className="h-4 w-4 shrink-0" />
+                                                </>
+                                            )}
+                                        </Button>
+                                    ) : (
+                                        <Button
+                                            onClick={() => saveAndNavigate(missionsUrl)}
+                                            disabled={isSaving || isAdvancing}
+                                            className="w-full h-12 text-sm sm:text-base font-black rounded-2xl bg-gradient-to-r from-amber-400 to-orange-500 hover:brightness-105 text-white border-2 border-orange-600 border-b-[4px] border-b-orange-800 shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+                                        >
+                                            {isAdvancing || isSaving ? (
+                                                <>
+                                                    <Loader2 className="h-4 w-4 animate-spin" />
+                                                    <span>Kaydediliyor...</span>
+                                                </>
+                                            ) : (
+                                                <>
+                                                    <Gift className="h-4 w-4 shrink-0" />
+                                                    <span>Tüm Adımlar Bitti! Ödülü Al</span>
+                                                    <ArrowRight className="h-4 w-4 shrink-0" />
                                                 </>
                                             )}
                                         </Button>
                                     )}
 
                                     <Button
-                                        onClick={() => router.push(missionsUrl)}
-                                        className="w-full h-11 text-sm font-black rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white border-2 border-sky-600 border-b-[4px] border-b-blue-800 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
+                                        onClick={() => saveAndNavigate(missionsUrl)}
+                                        disabled={isSaving || isAdvancing}
+                                        className="w-full h-10 text-xs sm:text-sm font-extrabold rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white border-2 border-sky-600 border-b-[3px] border-b-blue-800 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
                                     >
                                         <ListTodo className="h-4 w-4" />
-                                        Görevlerime Dön
+                                        Görev Yolculuğuna Dön
                                     </Button>
 
                                     <div className="grid grid-cols-2 gap-2">
                                         <Button
                                             onClick={handleRestartAction}
+                                            disabled={isAdvancing}
                                             variant="outline"
                                             className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                                         >
@@ -508,7 +576,8 @@ export function GameEndScreen({
                                             Tekrar Oyna
                                         </Button>
                                         <Button
-                                            onClick={() => router.push(studentHubUrl)}
+                                            onClick={() => saveAndNavigate(studentHubUrl)}
+                                            disabled={isAdvancing}
                                             variant="outline"
                                             className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                                         >

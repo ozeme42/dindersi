@@ -3,17 +3,7 @@
 
 import { unstable_noStore as noStore } from 'next/cache';
 import type { Anagram } from '@/lib/types';
-import { db } from "@/lib/firebase";
-import {
-  collection,
-  query,
-  where,
-  getCountFromServer,
-  writeBatch,
-  doc,
-  serverTimestamp,
-  increment,
-} from 'firebase/firestore';
+import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import {
   cleanStudioTermForWordGame,
@@ -115,50 +105,18 @@ export async function getConceptHuntAction({
 export async function submitConceptHuntScoreAction(
     userId: string | null, 
     score: number, 
-    context: string
-): Promise<{ success: boolean; error?: string }> {
-    if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true' || !userId || score <= 0) {
-        return { success: true };
-    }
-    
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Kavram Avı'),
-            where('context', '==', context)
-        );
-        
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= 10) {
-            return { 
-                success: false, 
-                error: `Bu etkinlikten daha fazla puan kazanamazsınız. Lütfen farklı bir konu seçin.` 
-            };
-        }
-
-        const batch = writeBatch(db);
-        
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Kavram Avı',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Server Action Error (submitConceptHuntScoreAction):", error);
-        return { success: false, error: "Skor kaydedilirken sunucu hatası oluştu." };
-    }
+    context: string,
+    mission?: GameMissionOptions
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Kavram Avı',
+        matchGameTypes: ['Kavram Avı', 'kavram-avi'],
+        missionGameType: 'kavram-avi',
+        maxScore: 300,
+        maxAttempts: 10,
+        ...mission,
+    });
 }

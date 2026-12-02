@@ -467,7 +467,7 @@ function HitTheTargetGame() {
     const finalScoreToSave = score;
 
     const handleSaveAndExit = async () => {
-        if (!user || score <= 0 || isSaving || isScoreSaved) {
+        if (!user || (!isMission && score <= 0) || isSaving || isScoreSaved) {
             router.push(backUrl);
             return;
         }

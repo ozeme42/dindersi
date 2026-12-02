@@ -247,36 +247,38 @@ function WordSearchGame() {
 
           {/* Sağ: Mod + Yenile + Tam Ekran + Gizle */}
           <div className="flex items-center gap-1.5 shrink-0">
-            <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-white/10 text-xs h-8">
-              <button
-                type="button"
-                onClick={() => setGameMode('solo')}
-                className={cn(
-                  'flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer',
-                  gameMode === 'solo'
-                    ? 'bg-amber-500 text-slate-950 shadow-xs'
-                    : 'text-slate-400 hover:text-white'
-                )}
-                title="Tek Kişilik Oyun Modu"
-              >
-                <User className="w-3.5 h-3.5" />
-                <span className="hidden md:inline">Tek</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => setGameMode('takim')}
-                className={cn(
-                  'flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer',
-                  gameMode === 'takim'
-                    ? 'bg-indigo-600 text-white shadow-xs'
-                    : 'text-slate-400 hover:text-white'
-                )}
-                title="Takımlı Oyun Modu"
-              >
-                <Users className="w-3.5 h-3.5" />
-                <span className="hidden md:inline">Takım</span>
-              </button>
-            </div>
+            {!isMission && (
+              <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-white/10 text-xs h-8">
+                <button
+                  type="button"
+                  onClick={() => setGameMode('solo')}
+                  className={cn(
+                    'flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer',
+                    gameMode === 'solo'
+                      ? 'bg-amber-500 text-slate-950 shadow-xs'
+                      : 'text-slate-400 hover:text-white'
+                  )}
+                  title="Tek Kişilik Oyun Modu"
+                >
+                  <User className="w-3.5 h-3.5" />
+                  <span className="hidden md:inline">Tek</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setGameMode('takim')}
+                  className={cn(
+                    'flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer',
+                    gameMode === 'takim'
+                      ? 'bg-indigo-600 text-white shadow-xs'
+                      : 'text-slate-400 hover:text-white'
+                  )}
+                  title="Takımlı Oyun Modu"
+                >
+                  <Users className="w-3.5 h-3.5" />
+                  <span className="hidden md:inline">Takım</span>
+                </button>
+              </div>
+            )}
 
             <button
               type="button"

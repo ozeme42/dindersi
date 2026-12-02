@@ -1,7 +1,7 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
-import { useRouter } from 'next/navigation';
+import { useState, useEffect, useCallback, useRef, Suspense } from 'react';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -18,6 +18,7 @@ import { db } from '@/lib/firebase';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { useToast } from '@/hooks/use-toast';
 import Confetti from 'react-dom-confetti';
+import { MISSION_STEPS as SHARED_MISSION_STEPS } from '@/lib/mission-steps';
 
 // --- SABİTLER ---
 const TOPIC_REWARD = 10000;
@@ -56,24 +57,36 @@ const MissionBackground = () => (
     </div>
 );
 
-// --- OYUN LİSTESİ ---
-const MISSION_STEPS = [
-    { type: 'kelime-avi', label: 'Kelime Avı', desc: 'Gizli kelimeleri bul.', icon: <Search className="w-5 h-5"/>, color: 'text-emerald-600', border: 'border-emerald-200', bg: 'bg-emerald-50' },
-    { type: 'eslestirme', label: 'Eşleştirme', desc: 'Kartları eşleştir.', icon: <Puzzle className="w-5 h-5"/>, color: 'text-sky-600', border: 'border-sky-200', bg: 'bg-sky-50' },
-    { type: 'cumle-olusturma', label: 'Cümle Ustası', desc: 'Kelimeleri sırala.', icon: <SortAsc className="w-5 h-5"/>, color: 'text-orange-600', border: 'border-orange-200', bg: 'bg-orange-50' },
-    { type: 'kavram-avi', label: 'Kavram Avı', desc: 'Doğru kavramı vur.', icon: <Target className="w-5 h-5"/>, color: 'text-rose-600', border: 'border-rose-200', bg: 'bg-rose-50' },
-    { type: 'adam-asmaca', label: 'Adam Asmaca', desc: 'Soruların yarısını bil.', icon: <Skull className="w-5 h-5"/>, color: 'text-slate-700', border: 'border-slate-200', bg: 'bg-slate-100' },
-    { type: 'hedefi-vur', label: 'Hedefi Vur', desc: '%50 başarı sağla.', icon: <CrosshairIcon className="w-5 h-5" />, color: 'text-red-600', border: 'border-red-200', bg: 'bg-red-50' },
-    { type: 'ilim-hazinesi', label: 'İlim Hazinesi', desc: 'Tüm sandıkları aç.', icon: <TreasureIcon />, color: 'text-amber-600', border: 'border-amber-200', bg: 'bg-amber-50' },
-    { type: 'bil-bakalim', label: 'Bil Bakalım', desc: 'Tanımları bil.', icon: <Lightbulb className="w-5 h-5"/>, color: 'text-yellow-600', border: 'border-yellow-200', bg: 'bg-yellow-50' },
-    { type: 'dogru-yanlis-zinciri', label: 'D/Y Zinciri', desc: '%70 başarı sağla.', icon: <Link2 className="w-5 h-5"/>, color: 'text-cyan-600', border: 'border-cyan-200', bg: 'bg-cyan-50' },
-    { type: 'milyoner-yarismasi', label: 'Milyoner', desc: '1000 puanı geç.', icon: <Trophy className="w-5 h-5"/>, color: 'text-violet-600', border: 'border-violet-200', bg: 'bg-violet-50' },
-];
+// --- OYUN LİSTESİ (Görünüm + Paylaşılan Sıra) ---
+const MISSION_STEP_STYLES: Record<string, { icon: React.ReactNode; color: string; border: string; bg: string }> = {
+    'kelime-avi': { icon: <Search className="w-5 h-5"/>, color: 'text-emerald-600', border: 'border-emerald-200', bg: 'bg-emerald-50' },
+    'eslestirme': { icon: <Puzzle className="w-5 h-5"/>, color: 'text-sky-600', border: 'border-sky-200', bg: 'bg-sky-50' },
+    'cumle-olusturma': { icon: <SortAsc className="w-5 h-5"/>, color: 'text-orange-600', border: 'border-orange-200', bg: 'bg-orange-50' },
+    'kavram-avi': { icon: <Target className="w-5 h-5"/>, color: 'text-rose-600', border: 'border-rose-200', bg: 'bg-rose-50' },
+    'adam-asmaca': { icon: <Skull className="w-5 h-5"/>, color: 'text-slate-700', border: 'border-slate-200', bg: 'bg-slate-100' },
+    'hedefi-vur': { icon: <CrosshairIcon className="w-5 h-5" />, color: 'text-red-600', border: 'border-red-200', bg: 'bg-red-50' },
+    'ilim-hazinesi': { icon: <TreasureIcon />, color: 'text-amber-600', border: 'border-amber-200', bg: 'bg-amber-50' },
+    'bil-bakalim': { icon: <Lightbulb className="w-5 h-5"/>, color: 'text-yellow-600', border: 'border-yellow-200', bg: 'bg-yellow-50' },
+    'dogru-yanlis-zinciri': { icon: <Link2 className="w-5 h-5"/>, color: 'text-cyan-600', border: 'border-cyan-200', bg: 'bg-cyan-50' },
+    'milyoner-yarismasi': { icon: <Trophy className="w-5 h-5"/>, color: 'text-violet-600', border: 'border-violet-200', bg: 'bg-violet-50' },
+};
 
-export default function StudentMissionsPage() {
+const MISSION_STEPS = SHARED_MISSION_STEPS.map(step => ({
+    ...step,
+    ...(MISSION_STEP_STYLES[step.type] || {
+        icon: <Gamepad2 className="w-5 h-5" />,
+        color: 'text-violet-600',
+        border: 'border-violet-200',
+        bg: 'bg-violet-50',
+    }),
+}));
+
+function StudentMissionsContent() {
   const { user } = useAuth();
   const { toast } = useToast();
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const restoredSelectionRef = useRef<string | null>(null);
 
   const [courses, setCourses] = useState<(Course & { units: any[] })[]>([]);
   const [activeCourse, setActiveCourse] = useState<(Course & { units: any[] }) | null>(null);
@@ -165,7 +178,7 @@ export default function StudentMissionsPage() {
     return () => { isMounted = false; };
   }, [refreshData]);
 
-  const handleTopicClick = async (topic: Topic) => {
+  const handleTopicClick = useCallback(async (topic: Topic) => {
       setSelectedTopic(topic);
       setGameData({});
       setRewardClaimed(false);
@@ -254,7 +267,32 @@ export default function StudentMissionsPage() {
 
           } catch (e) { console.error(e); }
       }
-  }
+  }, [user]);
+
+  useEffect(() => {
+    const courseIdParam = searchParams.get('courseId');
+    const topicIdParam = searchParams.get('topicId');
+    const restoreKey = `${courseIdParam || ''}:${topicIdParam || ''}`;
+    if (!courseIdParam && !topicIdParam) return;
+    if (courses.length === 0 || restoredSelectionRef.current === restoreKey) return;
+
+    const matchedCourse = courseIdParam
+      ? courses.find(c => c.id === courseIdParam)
+      : courses.find(c => (c.units || []).some((u: any) => (u.topics || []).some((t: any) => t?.id === topicIdParam)));
+
+    if (!matchedCourse) return;
+    restoredSelectionRef.current = restoreKey;
+    setActiveCourse(matchedCourse);
+
+    if (topicIdParam) {
+      const matchedTopic = (matchedCourse.units || [])
+        .flatMap((u: any) => u.topics || [])
+        .find((t: any) => t?.id === topicIdParam);
+      if (matchedTopic) {
+        void handleTopicClick(matchedTopic);
+      }
+    }
+  }, [courses, searchParams, handleTopicClick]);
 
   const handleStartGame = (gameType: string) => {
     if (!activeCourse || !selectedTopic) return;
@@ -734,5 +772,21 @@ export default function StudentMissionsPage() {
         )}
       </div>
     </div>
+  );
+}
+
+export default function StudentMissionsPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-[100dvh] flex items-center justify-center bg-[#f2f7ff]">
+          <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 flex items-center justify-center shadow-lg">
+            <Loader2 className="animate-spin h-6 w-6 text-white" />
+          </div>
+        </div>
+      }
+    >
+      <StudentMissionsContent />
+    </Suspense>
   );
 }

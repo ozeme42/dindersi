@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo, useCallback } from 'react';
+import React, { useState, useMemo, useCallback, useEffect } from 'react';
 import {
     Dialog,
     DialogContent,
@@ -13,7 +13,6 @@ import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Switch } from '@/components/ui/switch';
-import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/components/ui/tabs';
 import {
     Select,
     SelectContent,
@@ -23,45 +22,52 @@ import {
 } from '@/components/ui/select';
 import {
     Printer,
-    BookOpen,
-    Sparkles,
     CheckSquare,
     Square,
-    CheckCircle2,
     Layers,
     Settings2,
     Eye,
-    X,
     ChevronLeft,
     ChevronRight,
-    Copy,
-    FileText,
-    Filter,
-    Check,
-    RotateCcw,
-    Download,
     User,
-    CheckCheck
+    Users,
+    FileText,
+    Sparkles,
+    Shuffle,
+    CalendarDays,
+    GraduationCap,
+    Search,
+    Target,
+    Palette
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import {
+    ALL_ELIFBA_STAGES,
     DIYANET_ELIFBA_STAGES,
-    DIYANET_SECTIONS,
-    ElifbaStage,
-    getStageItemMeta
+    DIYANET_SECTIONS
 } from '@/lib/elifba-curriculum';
+import type { QuranStudentProgress } from '@/app/teacher/quran-tracker/actions';
 import {
-    ELIFBA_UNITS,
-    ElifbaUnit,
-    CUZ_LESSONS,
-    NAMAZ_DUALARI
-} from '@/lib/elifba-data';
+    buildWorksheetPages,
+    getStudentActiveStageId,
+    renderWorksheetPrintHtml,
+    type ColumnDensity,
+    type PageOrientation,
+    type PrintColorMode,
+    type RepetitionCount,
+    type WorksheetBuildConfig,
+    type WorksheetItemFilter,
+    type WorksheetPreset,
+    type WorksheetScope,
+    type WorksheetStudent
+} from './quran-worksheet-builder';
 
 export interface QuranWorksheetPrintDialogProps {
     isOpen: boolean;
     onClose: () => void;
     initialStepId?: string;
-    students?: { uid: string; displayName?: string; studentNo?: string; branch?: string }[];
+    students?: WorksheetStudent[];
+    progressMap?: Record<string, QuranStudentProgress>;
     currentClass?: { name: string; branch?: string };
     ambianceTheme?: 'dark' | 'light';
 }
@@ -71,73 +77,196 @@ export function QuranWorksheetPrintDialog({
     onClose,
     initialStepId = 'cuz1',
     students = [],
+    progressMap = {},
     currentClass,
-    ambianceTheme = 'dark'
+    ambianceTheme = 'light'
 }: QuranWorksheetPrintDialogProps) {
-    // 1. Mod Seçimi: 'single' (Tek Adım) veya 'multi' (Çoklu Adımlar)
+    const isLight = ambianceTheme !== 'dark';
+
+    // 1. Yazdırma Hedefi: Boş Şablon | Tek Öğrenci | Toplu Sınıf
+    const [scope, setScope] = useState<WorksheetScope>('blank');
     const [mode, setMode] = useState<'single' | 'multi'>('single');
-
-    // 2. Tekli Adım Seçimi (cuz1 - cuz30 veya dua1 - dua8)
     const [singleStepId, setSingleStepId] = useState<string>(initialStepId);
-
-    // 3. Çoklu Adım Seçimi (Seçilen Aşama ID Listesi)
     const [selectedStepIds, setSelectedStepIds] = useState<string[]>([initialStepId]);
 
-    // 4. Öğrenci Seçimi (Opsiyonel: Boş / Genel veya Bireysel)
-    const [selectedStudentUid, setSelectedStudentUid] = useState<string>('blank');
+    // 2. Öğrenci & Sınıf Paketi Seçimleri
+    const [selectedStudentUid, setSelectedStudentUid] = useState<string>(students[0]?.uid || '');
+    const [batchStudentUids, setBatchStudentUids] = useState<string[]>([]);
+    const [batchStudentSearch, setBatchStudentSearch] = useState<string>('');
+    const [matchStudentCurrentStep, setMatchStudentCurrentStep] = useState<boolean>(true);
 
-    // 5. Özelleştirme Ayarları
-    const [schoolTitle, setSchoolTitle] = useState<string>('KUR\'AN-I KERİM VE ELİFBA DERSİ');
+    // Öğrenci listesi güncellendiğinde varsayılan seçimleri ayarla
+    useEffect(() => {
+        if (students.length > 0 && (!selectedStudentUid || !students.some(s => s.uid === selectedStudentUid))) {
+            setSelectedStudentUid(students[0].uid);
+        }
+    }, [students, selectedStudentUid]);
+
+    // 3. Telafi, Karıştırma & Şablon Ayarları
+    const [preset, setPreset] = useState<WorksheetPreset>('reading');
+    const [itemFilter, setItemFilter] = useState<WorksheetItemFilter>('all');
+    const [highlightStruggled, setHighlightStruggled] = useState<boolean>(true);
+    const [shuffleItems, setShuffleItems] = useState<boolean>(false);
+    const [orientation, setOrientation] = useState<PageOrientation>('landscape');
+    const [fitSinglePage, setFitSinglePage] = useState<boolean>(true);
+    const [printColorMode, setPrintColorMode] = useState<PrintColorMode>('bw');
+    const [columnDensity, setColumnDensity] = useState<ColumnDensity>('auto');
+    const [repetitionCount, setRepetitionCount] = useState<RepetitionCount>(3);
+
+    // 4. İçerik Anahtarları
+    const [schoolTitle, setSchoolTitle] = useState<string>("KUR'AN-I KERİM VE ELİFBA DERSİ");
     const [showPronunciationHints, setShowPronunciationHints] = useState<boolean>(true);
-    const [showRepetitionBoxes, setShowRepetitionBoxes] = useState<boolean>(true);
+    const [showPracticeLines, setShowPracticeLines] = useState<boolean>(false);
     const [showRuleBox, setShowRuleBox] = useState<boolean>(true);
+    const [showDuaText, setShowDuaText] = useState<boolean>(true);
     const [showEvaluationRubric, setShowEvaluationRubric] = useState<boolean>(true);
+    const [showParentWeeklyTracker, setShowParentWeeklyTracker] = useState<boolean>(false);
     const [pageBreakPerStep, setPageBreakPerStep] = useState<boolean>(true);
     const [customNote, setCustomNote] = useState<string>('');
 
-    // 6. Önizlemede aktif gösterilen sayfa indeksi (çoklu modda sayfa sayfa gezmek için)
+    // 5. Önizleme Sayfası
     const [previewPageIndex, setPreviewPageIndex] = useState<number>(0);
 
-    // Seçili öğrenci nesnesi
-    const currentStudent = useMemo(() => {
-        if (selectedStudentUid === 'blank') return null;
-        return students.find(s => s.uid === selectedStudentUid) || null;
-    }, [selectedStudentUid, students]);
-
-    // Yazdırılacak adımlar listesi
-    const targetStages: ElifbaStage[] = useMemo(() => {
-        if (mode === 'single') {
-            const found = DIYANET_ELIFBA_STAGES.find(s => s.id === singleStepId);
-            if (found) return [found];
-            // Eğer doğrudan ELIFBA_UNITS içindeyse
-            const unit = ELIFBA_UNITS.find(u => u.id === singleStepId);
-            if (unit) {
-                return [{
-                    id: unit.id,
-                    stepNumber: unit.number,
-                    section: 'section4',
-                    sectionTitle: unit.type === 'dua' ? 'Namaz Duaları' : 'Elifba Dersi',
-                    title: unit.title,
-                    shortTitle: unit.shortTitle,
-                    category: unit.category as any,
-                    badgeColor: unit.badgeColor,
-                    description: unit.description,
-                    itemCount: unit.itemCount,
-                    imgExt: '',
-                    audioExt: '',
-                    folder: 'dosyalar',
-                    subFolder: '',
-                    items: unit.items.map(i => i.alt || String(i.index))
-                }];
-            }
-            return [DIYANET_ELIFBA_STAGES[0]];
+    const applyPreset = (nextPreset: WorksheetPreset) => {
+        setPreset(nextPreset);
+        if (nextPreset === 'reading') {
+            setShowPronunciationHints(true);
+            setShowPracticeLines(false);
+            setShowRuleBox(true);
+            setShowParentWeeklyTracker(false);
+            setRepetitionCount(3);
+            setShuffleItems(false);
+        } else if (nextPreset === 'homework') {
+            setShowPronunciationHints(true);
+            setShowPracticeLines(false);
+            setShowRuleBox(true);
+            setShowParentWeeklyTracker(true);
+            setRepetitionCount(5);
+            setShuffleItems(false);
         } else {
-            // Çoklu modda seçilen adımların sırayla listesi
-            return DIYANET_ELIFBA_STAGES.filter(s => selectedStepIds.includes(s.id));
+            setShowPronunciationHints(false);
+            setShowRuleBox(false);
+            setShowParentWeeklyTracker(false);
+            setRepetitionCount(0);
+            setShuffleItems(true);
         }
-    }, [mode, singleStepId, selectedStepIds]);
+    };
 
-    // Çoklu modda bölüm kısayolları
+    const singleStudent = useMemo(
+        () => students.find(s => s.uid === selectedStudentUid) || null,
+        [students, selectedStudentUid]
+    );
+
+    const singleStudentActiveStageId = useMemo(
+        () => (singleStudent ? getStudentActiveStageId(progressMap[singleStudent.uid]) : 'cuz1'),
+        [singleStudent, progressMap]
+    );
+
+    const singleStudentStageStats = useMemo(() => {
+        if (!singleStudent) return null;
+        const stageRec = progressMap[singleStudent.uid]?.stages?.[singleStepId];
+        if (!stageRec?.itemStatuses) return null;
+        let correct = 0;
+        let help = 0;
+        let wrong = 0;
+        Object.values(stageRec.itemStatuses).forEach(v => {
+            if (v === '+') correct++;
+            else if (v === 'o') help++;
+            else if (v === '-') wrong++;
+        });
+        return { correct, help, wrong, score: stageRec.score };
+    }, [singleStudent, progressMap, singleStepId]);
+
+    const classNameLabel = useMemo(() => {
+        if (!currentClass?.name) return '';
+        return currentClass.branch && currentClass.branch !== 'all'
+            ? `${currentClass.name} / ${currentClass.branch}`
+            : currentClass.name;
+    }, [currentClass]);
+
+    const filteredBatchStudents = useMemo(() => {
+        const q = batchStudentSearch.trim().toLocaleLowerCase('tr');
+        if (!q) return students;
+        return students.filter(
+            s =>
+                (s.displayName || '').toLocaleLowerCase('tr').includes(q) ||
+                (s.studentNo || '').toLocaleLowerCase('tr').includes(q)
+        );
+    }, [students, batchStudentSearch]);
+
+    const config: WorksheetBuildConfig = useMemo(
+        () => ({
+            scope,
+            mode,
+            singleStepId,
+            selectedStepIds,
+            selectedStudentUid,
+            batchStudentUids,
+            matchStudentCurrentStep,
+            itemFilter,
+            highlightStruggled,
+            shuffleItems,
+            preset,
+            printColorMode,
+            orientation,
+            fitSinglePage,
+            columnDensity,
+            repetitionCount,
+            showPronunciationHints,
+            showPracticeLines,
+            showRuleBox,
+            showDuaText,
+            showEvaluationRubric,
+            showParentWeeklyTracker,
+            pageBreakPerStep,
+            schoolTitle,
+            customNote,
+            classNameLabel
+        }),
+        [
+            scope,
+            mode,
+            singleStepId,
+            selectedStepIds,
+            selectedStudentUid,
+            batchStudentUids,
+            matchStudentCurrentStep,
+            itemFilter,
+            highlightStruggled,
+            shuffleItems,
+            preset,
+            printColorMode,
+            orientation,
+            fitSinglePage,
+            columnDensity,
+            repetitionCount,
+            showPronunciationHints,
+            showPracticeLines,
+            showRuleBox,
+            showDuaText,
+            showEvaluationRubric,
+            showParentWeeklyTracker,
+            pageBreakPerStep,
+            schoolTitle,
+            customNote,
+            classNameLabel
+        ]
+    );
+
+    const worksheetPages = useMemo(
+        () => buildWorksheetPages(config, students, progressMap),
+        [config, students, progressMap]
+    );
+
+    useEffect(() => {
+        if (previewPageIndex >= worksheetPages.length && worksheetPages.length > 0) {
+            setPreviewPageIndex(worksheetPages.length - 1);
+        }
+    }, [worksheetPages.length, previewPageIndex]);
+
+    const previewPage = worksheetPages[Math.min(previewPageIndex, Math.max(0, worksheetPages.length - 1))] || null;
+
+    // Adım seçim yardımcıları
     const handleSelectSection = (sectionId: string) => {
         const section = DIYANET_SECTIONS.find(s => s.id === sectionId);
         if (!section) return;
@@ -145,969 +274,898 @@ export function QuranWorksheetPrintDialog({
         const sectionStages = DIYANET_ELIFBA_STAGES
             .filter(s => s.stepNumber >= start && s.stepNumber <= end)
             .map(s => s.id);
-        
-        setSelectedStepIds(prev => {
-            const set = new Set([...prev, ...sectionStages]);
-            return Array.from(set);
-        });
-    };
-
-    const handleSelectAll = () => {
-        setSelectedStepIds(DIYANET_ELIFBA_STAGES.map(s => s.id));
-    };
-
-    const handleClearAll = () => {
-        setSelectedStepIds([]);
+        setSelectedStepIds(prev => Array.from(new Set([...prev, ...sectionStages])));
     };
 
     const toggleStepSelection = (id: string) => {
-        setSelectedStepIds(prev => {
-            if (prev.includes(id)) {
-                return prev.filter(x => x !== id);
-            } else {
-                return [...prev, id];
+        setSelectedStepIds(prev => (prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]));
+    };
+
+    const toggleBatchStudent = (uid: string) => {
+        setBatchStudentUids(prev => {
+            if (prev.length === 0) {
+                // İlk tıkta tümü seçili varsayılırsa sadece bu öğrenciyi çıkar veya sadece bunu seç
+                return [uid];
             }
+            return prev.includes(uid) ? prev.filter(x => x !== uid) : [...prev, uid];
         });
     };
 
-    // Tekli modda adım gezici (Önceki / Sonraki)
     const handlePrevSingleStep = () => {
-        const currentIndex = DIYANET_ELIFBA_STAGES.findIndex(s => s.id === singleStepId);
-        if (currentIndex > 0) {
-            setSingleStepId(DIYANET_ELIFBA_STAGES[currentIndex - 1].id);
-        }
+        const currentIndex = ALL_ELIFBA_STAGES.findIndex(s => s.id === singleStepId);
+        if (currentIndex > 0) setSingleStepId(ALL_ELIFBA_STAGES[currentIndex - 1].id);
     };
 
     const handleNextSingleStep = () => {
-        const currentIndex = DIYANET_ELIFBA_STAGES.findIndex(s => s.id === singleStepId);
-        if (currentIndex < DIYANET_ELIFBA_STAGES.length - 1) {
-            setSingleStepId(DIYANET_ELIFBA_STAGES[currentIndex + 1].id);
+        const currentIndex = ALL_ELIFBA_STAGES.findIndex(s => s.id === singleStepId);
+        if (currentIndex >= 0 && currentIndex < ALL_ELIFBA_STAGES.length - 1) {
+            setSingleStepId(ALL_ELIFBA_STAGES[currentIndex + 1].id);
         }
     };
 
-    // Bir aşamanın öğelerini derleyen yardımcı
-    const getStageItems = useCallback((stageId: string) => {
-        if (stageId === 'dualar') {
-            const dualarUnits = ELIFBA_UNITS.filter(u => u.type === 'dua');
-            return dualarUnits.flatMap(u => u.items.map(i => ({
-                ...i,
-                duaTitle: u.shortTitle || u.title,
-                meaning: u.meaning,
-                pronunciation: u.pronunciation
-            })));
-        }
-        const unit = ELIFBA_UNITS.find(u => u.id === stageId) || CUZ_LESSONS.find(u => u.id === stageId);
-        if (unit && unit.items && unit.items.length > 0) {
-            return unit.items;
-        }
-        // Fallback: 1'den itemCount'a kadar index
-        const stage = DIYANET_ELIFBA_STAGES.find(s => s.id === stageId);
-        const count = stage?.itemCount || 28;
-        return Array.from({ length: count }, (_, idx) => ({
-            index: idx + 1,
-            audio: `/elifba/dosyalar/${idx + 1}.mp3`,
-            img: `/elifba/dosyalar/${idx + 1}.png`,
-            alt: `Öğe ${idx + 1}`
-        }));
-    }, []);
-
-    // YAZDIRMA MOTORU (A4 Kusursuz Baskı Penceresi Oluşturucu)
+    // Baskı Motoru (Pop-up veya Iframe Yedekli)
     const handlePrint = useCallback(() => {
-        if (targetStages.length === 0) return;
+        if (worksheetPages.length === 0) return;
 
+        const html = renderWorksheetPrintHtml(worksheetPages, config, window.location.origin);
         const printWindow = window.open('', '_blank');
-        if (!printWindow) {
-            alert('Lütfen tarayıcınızın açılır pencere (pop-up) engelleyicisini kaldırınız.');
+
+        if (printWindow) {
+            printWindow.document.open();
+            printWindow.document.write(html);
+            printWindow.document.close();
             return;
         }
 
-        const origin = window.location.origin;
-        const studentName = currentStudent?.displayName || '...................................................';
-        const studentClass = currentClass?.name ? `${currentClass.name} ${currentClass.branch || ''}` : '...............';
-        const studentNo = currentStudent?.studentNo || '..........';
-        const dateStr = new Date().toLocaleDateString('tr-TR');
+        // Pop-up engelleyici aktifse gizli iframe üzerinden yazdır
+        const iframe = document.createElement('iframe');
+        iframe.style.position = 'fixed';
+        iframe.style.right = '0';
+        iframe.style.bottom = '0';
+        iframe.style.width = '0';
+        iframe.style.height = '0';
+        iframe.style.border = '0';
+        document.body.appendChild(iframe);
 
-        // Her sayfa için HTML üretimi
-        const pagesHtml = targetStages.map((stage, pageIdx) => {
-            const items = getStageItems(stage.id);
-            const isDuaStage = stage.id === 'dualar';
-            const isCuzStage = stage.id === 'cuz';
-            const isLastPage = pageIdx === targetStages.length - 1;
+        const doc = iframe.contentWindow?.document;
+        if (doc) {
+            doc.open();
+            doc.write(html);
+            doc.close();
+            setTimeout(() => {
+                iframe.contentWindow?.focus();
+                iframe.contentWindow?.print();
+                setTimeout(() => {
+                    if (document.body.contains(iframe)) document.body.removeChild(iframe);
+                }, 4000);
+            }, 600);
+        }
+    }, [worksheetPages, config]);
 
-            // Kart Sütun Sayısı
-            let colCount = 7;
-            if (items.length <= 14) colCount = 4;
-            else if (items.length <= 20) colCount = 5;
-            else if (items.length <= 28) colCount = 7;
-            else colCount = 7;
+    const panelCardClass = isLight
+        ? 'p-3.5 rounded-2xl border border-slate-200 bg-white shadow-xs space-y-2.5'
+        : 'p-3.5 rounded-2xl border border-white/10 bg-white/5 space-y-2.5';
 
-            // Kural açıklaması
-            const unit = ELIFBA_UNITS.find(u => u.id === stage.id);
-            const ruleText = unit?.description || stage.description || '';
+    const labelMutedClass = isLight
+        ? 'text-xs font-black uppercase tracking-wider text-slate-600 flex items-center gap-1.5'
+        : 'text-xs font-black uppercase tracking-wider text-slate-300 flex items-center gap-1.5';
 
-            // Kartlar HTML
-            let cardsHtml = '';
-            if (isCuzStage) {
-                // 30 Cüz Okuma Çizelgesi Tablosu
-                cardsHtml = `
-                    <div style="grid-column: 1 / -1; width: 100%;">
-                        <table style="width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 6px; border: 1.5px solid #0f172a;">
-                            <thead>
-                                <tr style="background: #f1f5f9; border-bottom: 1.5px solid #0f172a;">
-                                    <th style="padding: 6px; border: 1px solid #cbd5e1; width: 45px; text-align: center;">Cüz</th>
-                                    <th style="padding: 6px; border: 1px solid #cbd5e1; text-align: left;">Sûre ve Sayfa Aralığı</th>
-                                    <th style="padding: 6px; border: 1px solid #cbd5e1; width: 85px; text-align: center;">1. Okuma</th>
-                                    <th style="padding: 6px; border: 1px solid #cbd5e1; width: 85px; text-align: center;">2. Okuma</th>
-                                    <th style="padding: 6px; border: 1px solid #cbd5e1; width: 85px; text-align: center;">3. Okuma</th>
-                                    <th style="padding: 6px; border: 1px solid #cbd5e1; width: 90px; text-align: center;">Öğretmen İmzası</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                ${Array.from({ length: 30 }, (_, i) => {
-                                    const juzNum = i + 1;
-                                    const startPage = (juzNum - 1) * 20 + 2;
-                                    const endPage = juzNum * 20 + 1;
-                                    return `
-                                        <tr style="border-bottom: 1px solid #e2e8f0; height: 26px;">
-                                            <td style="padding: 4px; border: 1px solid #cbd5e1; text-align: center; font-weight: 800;">${juzNum}. Cüz</td>
-                                            <td style="padding: 4px 8px; border: 1px solid #cbd5e1;">Sayfa ${startPage} - ${endPage}</td>
-                                            <td style="padding: 4px; border: 1px solid #cbd5e1; text-align: center;"><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #0f172a; border-radius: 3px;"></span></td>
-                                            <td style="padding: 4px; border: 1px solid #cbd5e1; text-align: center;"><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #0f172a; border-radius: 3px;"></span></td>
-                                            <td style="padding: 4px; border: 1px solid #cbd5e1; text-align: center;"><span style="display: inline-block; width: 14px; height: 14px; border: 1.5px solid #0f172a; border-radius: 3px;"></span></td>
-                                            <td style="padding: 4px; border: 1px solid #cbd5e1; text-align: center;"></td>
-                                        </tr>
-                                    `;
-                                }).join('')}
-                            </tbody>
-                        </table>
-                    </div>
-                `;
-            } else {
-                cardsHtml = items.map((item, idx) => {
-                    const m = getStageItemMeta(stage.id, item.index);
-                    const itemName = m?.name || item.alt || `Öğe #${item.index}`;
-                    const arabicChar = m?.arabic || '';
-                    const imgSrc = item.img ? (item.img.startsWith('http') ? item.img : `${origin}${item.img}`) : '';
+    const titleTextClass = isLight ? 'text-xs font-bold text-slate-800' : 'text-xs font-bold text-slate-200';
+    const descTextClass = isLight ? 'text-[10.5px] text-slate-500' : 'text-[10.5px] text-slate-400';
 
-                    return `
-                        <div class="practice-card">
-                            <div class="card-top">
-                                <span class="card-num">#${item.index}</span>
-                                ${showRepetitionBoxes ? `
-                                    <div class="repetition-boxes">
-                                        <span class="chk-item">1<i class="chk-sq"></i></span>
-                                        <span class="chk-item">2<i class="chk-sq"></i></span>
-                                        <span class="chk-item">3<i class="chk-sq"></i></span>
-                                    </div>
-                                ` : ''}
-                            </div>
-                            
-                            <div class="card-img-container">
-                                ${imgSrc ? `
-                                    <img src="${imgSrc}" alt="${itemName}" class="card-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-                                    <div class="card-arabic-fallback" style="display: none;">${arabicChar}</div>
-                                ` : `
-                                    <div class="card-arabic-fallback">${arabicChar}</div>
-                                `}
-                            </div>
-
-                            ${showPronunciationHints ? `
-                                <div class="card-bottom">
-                                    <span class="card-name">${itemName}</span>
-                                </div>
-                            ` : ''}
-                        </div>
-                    `;
-                }).join('');
-            }
-
-            return `
-                <div class="worksheet-page ${!isLastPage && pageBreakPerStep ? 'page-break' : ''}">
-                    
-                    <!-- 1. ÜST BAŞLIK & MEB BİLGİ ALANI -->
-                    <div class="header-box">
-                        <div class="header-left">
-                            <div class="ministry-title">T.C. MİLLÎ EĞİTİM BAKANLIĞI</div>
-                            <div class="lesson-title">${schoolTitle}</div>
-                            <div class="sheet-title">KUR'AN-I KERİM &amp; ELİFBA ÇALIŞMA YAPRAĞI</div>
-                        </div>
-                        <div class="header-right">
-                            <div class="step-badge">ADIM ${stage.stepNumber}</div>
-                            <div class="step-section">${stage.sectionTitle || 'Elifba & Kur\'an'}</div>
-                            <div class="step-category-name">${stage.category.toUpperCase()}</div>
-                        </div>
-                    </div>
-
-                    <!-- 2. ÖĞRENCİ BİLGİLERİ ŞERİDİ -->
-                    <div class="student-info-strip">
-                        <div class="info-item">
-                            <span class="info-label">Öğrenci Adı Soyadı:</span>
-                            <span class="info-value">${studentName}</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Sınıf / Şube:</span>
-                            <span class="info-value">${studentClass}</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">No:</span>
-                            <span class="info-value">${studentNo}</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Tarih:</span>
-                            <span class="info-value">${dateStr}</span>
-                        </div>
-                    </div>
-
-                    <!-- 3. ADIM BAŞLIĞI VE KURAL / YÖNERGE KUTUSU -->
-                    <div class="step-title-box">
-                        <div class="step-title-row">
-                            <h2 class="step-title-heading">${stage.title}</h2>
-                            <span class="step-item-count">${items.length} Çalışma Alıştırması</span>
-                        </div>
-                        ${showRuleBox && ruleText ? `
-                            <div class="instruction-box">
-                                <div class="instruction-icon-tag">📖 YÖNERGE &amp; OKUMA KURALI</div>
-                                <p class="instruction-desc">${ruleText}</p>
-                                <p class="instruction-tip">Aşağıdaki harf ve kelimeleri <b>sağdan sola doğru</b> mahreçlerine dikkat ederek okuyunuz. Her birini 3 kez doğru okuduktan sonra kutucukları işaretleyiniz.</p>
-                            </div>
-                        ` : ''}
-                    </div>
-
-                    <!-- 4. HARF & KELİME ÇALIŞMA IZGARASI (SAĞDAN SOLA ARAPÇA DÜZENİ) -->
-                    <div class="practice-grid grid-cols-${colCount}">
-                        ${cardsHtml}
-                    </div>
-
-                    <!-- 5. ÖĞRETMEN DEĞERLENDİRME & İMZA BÖLÜMÜ -->
-                    ${showEvaluationRubric ? `
-                        <div class="footer-box">
-                            <div class="rubric-box">
-                                <span class="rubric-title">Öğretmen Değerlendirmesi:</span>
-                                <div class="rubric-options">
-                                    <span class="rubric-opt"><i class="sq"></i> Pekiyi (100)</span>
-                                    <span class="rubric-opt"><i class="sq"></i> İyi (85)</span>
-                                    <span class="rubric-opt"><i class="sq"></i> Orta (70)</span>
-                                    <span class="rubric-opt"><i class="sq"></i> Tekrar Edilsin</span>
-                                </div>
-                                <div class="rubric-notes">
-                                    <span>Puan: ________ / 100</span>
-                                    ${customNote ? `<span style="margin-left: 14px;">Not: ${customNote}</span>` : ''}
-                                </div>
-                            </div>
-                            <div class="signature-box">
-                                <div class="sign-item">
-                                    <span>Öğretmen İmzası</span>
-                                    <div class="sign-line"></div>
-                                </div>
-                                <div class="sign-item">
-                                    <span>Veli İmzası</span>
-                                    <div class="sign-line"></div>
-                                </div>
-                            </div>
-                        </div>
-                    ` : ''}
-
-                </div>
-            `;
-        }).join('');
-
-        // Baskı Penceresi İçeriği
-        printWindow.document.write(`
-            <!DOCTYPE html>
-            <html lang="tr">
-            <head>
-                <meta charset="utf-8" />
-                <title>Kur'an-ı Kerim &amp; Elifba Çalışma Yaprakları</title>
-                <link rel="preconnect" href="https://fonts.googleapis.com">
-                <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-                <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-                <style>
-                    @page {
-                        size: A4 portrait;
-                        margin: 8mm 10mm 10mm 10mm;
-                    }
-                    * {
-                        box-sizing: border-box;
-                    }
-                    body {
-                        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-                        color: #0f172a;
-                        background: #ffffff;
-                        margin: 0;
-                        padding: 0;
-                        -webkit-print-color-adjust: exact !important;
-                        print-color-adjust: exact !important;
-                    }
-                    .page-break {
-                        page-break-after: always;
-                        break-after: page;
-                    }
-                    .worksheet-page {
-                        min-height: 275mm;
-                        display: flex;
-                        flex-direction: column;
-                        justify-content: space-between;
-                        padding: 2mm 0;
-                    }
-
-                    /* 1. ÜST BAŞLIK */
-                    .header-box {
-                        border-bottom: 2px solid #0f172a;
-                        padding-bottom: 8px;
-                        display: flex;
-                        justify-content: space-between;
-                        align-items: center;
-                    }
-                    .ministry-title {
-                        font-size: 10px;
-                        font-weight: 800;
-                        letter-spacing: 1.5px;
-                        color: #047857;
-                    }
-                    .lesson-title {
-                        font-size: 14px;
-                        font-weight: 900;
-                        color: #0f172a;
-                        margin-top: 1px;
-                    }
-                    .sheet-title {
-                        font-size: 11px;
-                        font-weight: 700;
-                        color: #475569;
-                    }
-                    .header-right {
-                        text-align: right;
-                    }
-                    .step-badge {
-                        display: inline-block;
-                        background: #0f172a;
-                        color: #ffffff;
-                        font-size: 12px;
-                        font-weight: 900;
-                        padding: 3px 10px;
-                        border-radius: 6px;
-                        letter-spacing: 0.5px;
-                    }
-                    .step-section {
-                        font-size: 10px;
-                        font-weight: 700;
-                        color: #047857;
-                        margin-top: 2px;
-                    }
-                    .step-category-name {
-                        font-size: 9px;
-                        font-weight: 600;
-                        color: #64748b;
-                    }
-
-                    /* 2. ÖĞRENCİ BİLGİ ŞERİDİ */
-                    .student-info-strip {
-                        display: flex;
-                        align-items: center;
-                        justify-content: space-between;
-                        background: #f8fafc;
-                        border: 1px solid #cbd5e1;
-                        border-radius: 6px;
-                        padding: 6px 12px;
-                        margin-top: 8px;
-                        font-size: 11px;
-                    }
-                    .info-item {
-                        display: flex;
-                        align-items: center;
-                        gap: 4px;
-                    }
-                    .info-label {
-                        font-weight: 700;
-                        color: #475569;
-                    }
-                    .info-value {
-                        font-weight: 800;
-                        color: #0f172a;
-                    }
-
-                    /* 3. ADIM BAŞLIĞI & YÖNERGE KUTUSU */
-                    .step-title-box {
-                        margin-top: 8px;
-                    }
-                    .step-title-row {
-                        display: flex;
-                        align-items: center;
-                        justify-content: space-between;
-                    }
-                    .step-title-heading {
-                        font-size: 14px;
-                        font-weight: 900;
-                        margin: 0;
-                        color: #0f172a;
-                    }
-                    .step-item-count {
-                        font-size: 10px;
-                        font-weight: 700;
-                        background: #e2e8f0;
-                        padding: 2px 8px;
-                        border-radius: 4px;
-                        color: #334155;
-                    }
-                    .instruction-box {
-                        background: #f1f5f9;
-                        border: 1px solid #cbd5e1;
-                        border-left: 4px solid #059669;
-                        border-radius: 6px;
-                        padding: 6px 10px;
-                        margin-top: 6px;
-                    }
-                    .instruction-icon-tag {
-                        font-size: 9px;
-                        font-weight: 800;
-                        color: #047857;
-                        letter-spacing: 0.5px;
-                    }
-                    .instruction-desc {
-                        font-size: 10px;
-                        color: #1e293b;
-                        margin: 2px 0 0 0;
-                        line-height: 1.35;
-                    }
-                    .instruction-tip {
-                        font-size: 9.5px;
-                        color: #475569;
-                        margin: 2px 0 0 0;
-                        font-style: italic;
-                    }
-
-                    /* 4. ÇALIŞMA IZGARASI - SAĞDAN SOLA (RTL) ARAPÇA KUTULARI */
-                    .practice-grid {
-                        display: grid;
-                        gap: 6px;
-                        margin-top: 8px;
-                        direction: rtl; /* Arapça sağdan sola okuma sırası */
-                    }
-                    .grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
-                    .grid-cols-5 { grid-template-columns: repeat(5, 1fr); }
-                    .grid-cols-6 { grid-template-columns: repeat(6, 1fr); }
-                    .grid-cols-7 { grid-template-columns: repeat(7, 1fr); }
-
-                    .practice-card {
-                        direction: ltr; /* Kart içi elemanlar sol-sağ */
-                        border: 1.5px solid #0f172a;
-                        border-radius: 8px;
-                        background: #ffffff;
-                        display: flex;
-                        flex-direction: column;
-                        justify-content: space-between;
-                        padding: 4px;
-                        min-height: 48mm;
-                        page-break-inside: avoid;
-                    }
-                    .card-top {
-                        display: flex;
-                        align-items: center;
-                        justify-content: space-between;
-                        font-size: 9px;
-                        border-bottom: 1px dashed #cbd5e1;
-                        padding-bottom: 2px;
-                    }
-                    .card-num {
-                        font-weight: 800;
-                        color: #64748b;
-                    }
-                    .repetition-boxes {
-                        display: flex;
-                        align-items: center;
-                        gap: 3px;
-                    }
-                    .chk-item {
-                        display: inline-flex;
-                        align-items: center;
-                        gap: 1.5px;
-                        font-size: 8.5px;
-                        font-weight: 700;
-                        color: #475569;
-                    }
-                    .chk-sq {
-                        display: inline-block;
-                        width: 10px;
-                        height: 10px;
-                        border: 1px solid #0f172a;
-                        border-radius: 2px;
-                    }
-                    .card-img-container {
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        height: 28mm;
-                        padding: 2px;
-                        overflow: hidden;
-                    }
-                    .card-img {
-                        max-height: 100%;
-                        max-width: 100%;
-                        object-fit: contain;
-                    }
-                    .card-arabic-fallback {
-                        font-family: 'Amiri', 'Traditional Arabic', serif;
-                        font-size: 32px;
-                        font-weight: 700;
-                        color: #0f172a;
-                        line-height: 1;
-                        text-align: center;
-                    }
-                    .card-bottom {
-                        border-top: 1px solid #e2e8f0;
-                        padding-top: 3px;
-                        text-align: center;
-                    }
-                    .card-name {
-                        font-size: 9px;
-                        font-weight: 800;
-                        color: #0f172a;
-                        white-space: nowrap;
-                        overflow: hidden;
-                        text-overflow: ellipsis;
-                        display: block;
-                    }
-
-                    /* 5. ALT DEĞERLENDİRME & İMZA ALANI */
-                    .footer-box {
-                        border-top: 1.5px solid #0f172a;
-                        padding-top: 8px;
-                        margin-top: 8px;
-                        display: flex;
-                        justify-content: space-between;
-                        align-items: flex-end;
-                        font-size: 10.5px;
-                    }
-                    .rubric-box {
-                        flex: 1;
-                    }
-                    .rubric-title {
-                        font-weight: 800;
-                        color: #0f172a;
-                        display: block;
-                        margin-bottom: 3px;
-                    }
-                    .rubric-options {
-                        display: flex;
-                        gap: 10px;
-                        margin-bottom: 4px;
-                    }
-                    .rubric-opt {
-                        display: flex;
-                        align-items: center;
-                        gap: 3px;
-                        font-weight: 600;
-                    }
-                    .sq {
-                        display: inline-block;
-                        width: 11px;
-                        height: 11px;
-                        border: 1.5px solid #0f172a;
-                        border-radius: 2px;
-                    }
-                    .rubric-notes {
-                        font-weight: 700;
-                        color: #475569;
-                    }
-                    .signature-box {
-                        display: flex;
-                        gap: 24px;
-                        text-align: center;
-                    }
-                    .sign-item span {
-                        font-weight: 700;
-                        font-size: 10px;
-                        color: #475569;
-                        display: block;
-                    }
-                    .sign-line {
-                        width: 80px;
-                        border-bottom: 1px dotted #0f172a;
-                        margin-top: 24px;
-                    }
-                </style>
-            </head>
-            <body>
-                ${pagesHtml}
-                <script>
-                    window.onload = function() {
-                        setTimeout(function() {
-                            window.focus();
-                            window.print();
-                        }, 400);
-                    };
-                </script>
-            </body>
-            </html>
-        `);
-        printWindow.document.close();
-    }, [
-        targetStages,
-        getStageItems,
-        currentStudent,
-        currentClass,
-        schoolTitle,
-        showPronunciationHints,
-        showRepetitionBoxes,
-        showRuleBox,
-        showEvaluationRubric,
-        pageBreakPerStep,
-        customNote
-    ]);
-
-    // Canlı önizleme için seçili aşama
-    const previewStage: ElifbaStage = useMemo(() => {
-        if (targetStages.length === 0) return DIYANET_ELIFBA_STAGES[0];
-        const safeIdx = Math.min(previewPageIndex, targetStages.length - 1);
-        return targetStages[safeIdx] || targetStages[0];
-    }, [targetStages, previewPageIndex]);
-
-    const previewItems = useMemo(() => {
-        return getStageItems(previewStage.id);
-    }, [previewStage, getStageItems]);
+    const previewColor = printColorMode === 'color';
+    const previewHints = preset === 'quiz' ? false : showPronunciationHints;
+    const previewTracker = showParentWeeklyTracker || preset === 'homework';
 
     return (
         <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
             <DialogContent
                 className={cn(
-                    "max-w-6xl w-[96vw] h-[92vh] max-h-[95vh] p-0 overflow-hidden flex flex-col rounded-3xl border shadow-2xl transition-all",
-                    ambianceTheme === 'dark'
-                        ? "bg-[#0b1222] border-white/15 text-slate-100"
-                        : "bg-white border-slate-200 text-slate-900"
+                    'max-w-7xl w-[97vw] h-[94vh] max-h-[94vh] p-0 gap-0 overflow-hidden flex flex-col rounded-3xl border shadow-2xl transition-all',
+                    isLight ? 'bg-slate-50 border-slate-200 text-slate-900' : 'bg-[#0b1222] border-white/15 text-slate-100'
                 )}
             >
-                {/* ──────────────────────────────────────────────────────────── */}
-                {/* ÜST DİYALOG BAŞLIK ŞERİDİ */}
-                {/* ──────────────────────────────────────────────────────────── */}
-                <DialogHeader className={cn(
-                    "px-6 py-4 border-b flex flex-row items-center justify-between gap-4 shrink-0",
-                    ambianceTheme === 'dark' ? "border-white/10 bg-white/5" : "border-slate-200 bg-slate-50/80"
-                )}>
-                    <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-500 via-orange-500 to-rose-600 text-white flex items-center justify-center shadow-lg shadow-amber-900/40">
+                {/* 1. ÜST BAŞLIK ŞERİDİ */}
+                <DialogHeader
+                    className={cn(
+                        'px-5 py-3.5 border-b flex flex-row items-center justify-between gap-3 flex-wrap shrink-0',
+                        isLight ? 'border-slate-200 bg-white' : 'border-white/10 bg-white/5'
+                    )}
+                >
+                    <div className="flex items-center gap-3 pr-8">
+                        <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-500 via-orange-500 to-rose-600 text-white flex items-center justify-center shadow-md shrink-0">
                             <Printer className="w-5 h-5" />
                         </div>
                         <div>
-                            <DialogTitle className="text-base sm:text-lg font-black tracking-tight flex items-center gap-2">
-                                <span>Kur'an &amp; Elifba Adım Çalışma Kağıdı Yazdır</span>
-                                <Badge className="bg-amber-500/20 text-amber-600 dark:text-amber-400 border-amber-500/30 text-[10px] font-bold">
-                                    A4 Baskı ve PDF
+                            <DialogTitle className="text-base sm:text-lg font-black tracking-tight flex items-center gap-2 flex-wrap">
+                                <span>Kur&apos;an &amp; Elifba Çalışma Kağıdı Stüdyosu</span>
+                                <Badge
+                                    className={cn(
+                                        'text-[10px] font-black border',
+                                        isLight
+                                            ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                            : 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30'
+                                    )}
+                                >
+                                    A4 Baskı &amp; PDF
                                 </Badge>
                             </DialogTitle>
-                            <DialogDescription className="text-xs text-slate-400 mt-0.5">
-                                Öğrencilerin evde ve derste çalışması için tekli veya çoklu adımları çalışma yaprağı olarak yazdırın.
+                            <DialogDescription className={cn('text-xs mt-0.5', isLight ? 'text-slate-600' : 'text-slate-400')}>
+                                Boş dağıtım kağıdı, öğrenciye özel telafi çalışma yaprağı veya tüm sınıfa toplu çıktı oluşturun.
                             </DialogDescription>
                         </div>
                     </div>
 
-                    {/* Sağ: Yazdır Butonu + Kapat */}
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2 mr-8">
                         <Button
                             onClick={handlePrint}
-                            disabled={targetStages.length === 0}
-                            className="h-10 px-5 rounded-2xl font-black text-xs bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-600 hover:from-emerald-500 hover:to-indigo-500 text-white shadow-lg shadow-emerald-900/40 flex items-center gap-2 cursor-pointer transition-all hover:scale-105 active:scale-95"
+                            disabled={worksheetPages.length === 0}
+                            className="h-10 px-5 rounded-2xl font-black text-xs sm:text-sm bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-600 hover:from-emerald-500 hover:to-indigo-500 text-white shadow-lg flex items-center gap-2 cursor-pointer transition-all hover:scale-[1.02] active:scale-95"
                         >
                             <Printer className="w-4 h-4" />
-                            <span>Yazdır / PDF Olarak Kaydet</span>
-                            <Badge className="bg-white/20 text-white font-mono text-[10px] px-1.5 py-0">
-                                {targetStages.length} Sayfa
+                            <span>Yazdır / PDF İndir</span>
+                            <Badge className="bg-white/25 text-white font-mono text-[11px] px-2 py-0 border-0">
+                                {worksheetPages.length} Sayfa
                             </Badge>
                         </Button>
                     </div>
                 </DialogHeader>
 
-                {/* ──────────────────────────────────────────────────────────── */}
-                {/* İKİLİ PANEEL: SOL AYARLAR & ADIM SEÇİMİ | SAĞ CANLI A4 ÖNİZLEME */}
-                {/* ──────────────────────────────────────────────────────────── */}
+                {/* 2. İKİLİ PANEL: SOL AYARLAR (5) | SAĞ CANLI A4 ÖNİZLEME (7) */}
                 <div className="flex-1 min-h-0 grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
-                    
-                    {/* SOL PANEL: ADIM SEÇİMİ & ÇALIŞMA KAĞIDI AYARLARI (4/12 veya 5/12) */}
-                    <div className={cn(
-                        "lg:col-span-5 p-4 sm:p-5 overflow-y-auto custom-scrollbar border-r flex flex-col gap-4 shrink-0",
-                        ambianceTheme === 'dark' ? "border-white/10 bg-[#070d18]" : "border-slate-200 bg-slate-50/50"
-                    )}>
-                        
-                        {/* 1. TEK ADIM vs ÇOKLU ADIM MOD SEÇİCİ */}
-                        <div className="space-y-1.5">
-                            <Label className="text-xs font-black uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                                <Layers className="w-3.5 h-3.5 text-amber-500" />
-                                <span>Yazdırma Kapsamı:</span>
+                    {/* SOL PANEL */}
+                    <div
+                        className={cn(
+                            'lg:col-span-5 p-4 overflow-y-auto custom-scrollbar border-r flex flex-col gap-3.5',
+                            isLight ? 'border-slate-200 bg-slate-100/70' : 'border-white/10 bg-[#070d18]'
+                        )}
+                    >
+                        {/* A. ÇIKTI HEDEFİ */}
+                        <div className={panelCardClass}>
+                            <Label className={labelMutedClass}>
+                                <Users className="w-3.5 h-3.5 text-indigo-500" />
+                                <span>Kime Yazdırılacak?</span>
                             </Label>
-                            
-                            <Tabs value={mode} onValueChange={(v: any) => setMode(v)} className="w-full">
-                                <TabsList className="grid grid-cols-2 w-full p-1 rounded-2xl bg-black/20 dark:bg-white/5 border border-slate-300 dark:border-white/10">
-                                    <TabsTrigger
-                                        value="single"
-                                        className="text-xs font-black rounded-xl data-[state=active]:bg-gradient-to-r data-[state=active]:from-amber-500 data-[state=active]:to-orange-500 data-[state=active]:text-white"
-                                    >
-                                        📄 Tek Adım Yazdır
-                                    </TabsTrigger>
-                                    <TabsTrigger
-                                        value="multi"
-                                        className="text-xs font-black rounded-xl data-[state=active]:bg-gradient-to-r data-[state=active]:from-violet-600 data-[state=active]:to-indigo-600 data-[state=active]:text-white"
-                                    >
-                                        📑 Çoklu Adım / Paket
-                                    </TabsTrigger>
-                                </TabsList>
-                            </Tabs>
-                        </div>
-
-                        {/* 2. ADIM SEÇİCİ (MODA GÖRE) */}
-                        {mode === 'single' ? (
-                            <div className="p-3.5 rounded-2xl border space-y-2.5 bg-white/5 dark:bg-white/5 border-slate-300 dark:border-white/10">
-                                <div className="flex items-center justify-between">
-                                    <span className="text-xs font-bold text-slate-300">Yazdırılacak Adım:</span>
-                                    <div className="flex items-center gap-1">
-                                        <Button
-                                            size="sm"
-                                            variant="ghost"
-                                            onClick={handlePrevSingleStep}
-                                            disabled={DIYANET_ELIFBA_STAGES.findIndex(s => s.id === singleStepId) <= 0}
-                                            className="h-7 w-7 p-0 rounded-lg text-slate-400"
-                                            title="Önceki Adım"
+                            <div className="grid grid-cols-3 gap-1.5">
+                                {([
+                                    { id: 'blank', label: 'Boş Şablon', sub: 'Fotokopi', icon: FileText },
+                                    { id: 'single_student', label: 'Tek Öğrenci', sub: 'Kişiye Özel', icon: User },
+                                    { id: 'class_batch', label: 'Tüm Sınıf', sub: `${students.length} Kişi`, icon: Users }
+                                ] as const).map(opt => {
+                                    const Icon = opt.icon;
+                                    const active = scope === opt.id;
+                                    const disabled = opt.id !== 'blank' && students.length === 0;
+                                    return (
+                                        <button
+                                            key={opt.id}
+                                            type="button"
+                                            disabled={disabled}
+                                            onClick={() => {
+                                                setScope(opt.id);
+                                                setPreviewPageIndex(0);
+                                            }}
+                                            className={cn(
+                                                'p-2 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-0.5 disabled:opacity-40 disabled:cursor-not-allowed',
+                                                active
+                                                    ? 'bg-gradient-to-br from-indigo-600 to-violet-600 border-indigo-500 text-white shadow-sm'
+                                                    : isLight
+                                                      ? 'bg-slate-50 border-slate-200 hover:border-indigo-300 text-slate-800'
+                                                      : 'bg-white/5 border-white/10 hover:border-white/25 text-slate-200'
+                                            )}
                                         >
-                                            <ChevronLeft className="w-4 h-4" />
-                                        </Button>
-                                        <Button
-                                            size="sm"
-                                            variant="ghost"
-                                            onClick={handleNextSingleStep}
-                                            disabled={DIYANET_ELIFBA_STAGES.findIndex(s => s.id === singleStepId) >= DIYANET_ELIFBA_STAGES.length - 1}
-                                            className="h-7 w-7 p-0 rounded-lg text-slate-400"
-                                            title="Sonraki Adım"
-                                        >
-                                            <ChevronRight className="w-4 h-4" />
-                                        </Button>
-                                    </div>
-                                </div>
-
-                                <Select value={singleStepId} onValueChange={setSingleStepId}>
-                                    <SelectTrigger className="w-full text-xs font-black h-9 bg-white dark:bg-slate-900 border-slate-300 dark:border-white/20">
-                                        <SelectValue placeholder="Adım seçiniz" />
-                                    </SelectTrigger>
-                                    <SelectContent className="max-h-72 bg-white dark:bg-slate-900 border-slate-300 dark:border-white/20">
-                                        {DIYANET_SECTIONS.map(sec => {
-                                            const secStages = DIYANET_ELIFBA_STAGES.filter(
-                                                s => s.stepNumber >= sec.stepRange[0] && s.stepNumber <= sec.stepRange[1]
-                                            );
-                                            return (
-                                                <div key={sec.id} className="p-1">
-                                                    <div className="text-[10px] font-black uppercase text-amber-500 px-2 py-1">
-                                                        {sec.title}
-                                                    </div>
-                                                    {secStages.map(st => (
-                                                        <SelectItem key={st.id} value={st.id} className="text-xs font-bold cursor-pointer">
-                                                            {st.title} ({st.itemCount} alıştırma)
-                                                        </SelectItem>
-                                                    ))}
-                                                </div>
-                                            );
-                                        })}
-                                    </SelectContent>
-                                </Select>
-
-                                <div className="text-[11px] text-slate-400 leading-snug line-clamp-2">
-                                    {DIYANET_ELIFBA_STAGES.find(s => s.id === singleStepId)?.description}
-                                </div>
+                                            <div className="flex items-center gap-1.5 font-black text-xs">
+                                                <Icon className="w-3.5 h-3.5 shrink-0" />
+                                                <span className="truncate">{opt.label}</span>
+                                            </div>
+                                            <span className={cn('text-[10px] font-semibold', active ? 'text-indigo-100' : 'text-slate-500')}>
+                                                {opt.sub}
+                                            </span>
+                                        </button>
+                                    );
+                                })}
                             </div>
-                        ) : (
-                            <div className="p-3.5 rounded-2xl border space-y-2.5 bg-white/5 dark:bg-white/5 border-slate-300 dark:border-white/10">
-                                <div className="flex items-center justify-between">
-                                    <span className="text-xs font-bold text-slate-300">
-                                        Adımları Seçin ({selectedStepIds.length} / {DIYANET_ELIFBA_STAGES.length})
-                                    </span>
+
+                            {/* Tek Öğrenci Seçimi + Kaldığı Adım & Telafi Özeti */}
+                            {scope === 'single_student' && students.length > 0 && (
+                                <div className="space-y-2 pt-1.5 border-t border-slate-200 dark:border-white/10">
                                     <div className="flex items-center gap-1.5">
-                                        <button
-                                            type="button"
-                                            onClick={handleSelectAll}
-                                            className="text-[10px] font-bold text-emerald-400 hover:underline cursor-pointer"
-                                        >
-                                            Tümü
-                                        </button>
-                                        <span className="text-slate-600">•</span>
-                                        <button
-                                            type="button"
-                                            onClick={handleClearAll}
-                                            className="text-[10px] font-bold text-rose-400 hover:underline cursor-pointer"
-                                        >
-                                            Temizle
-                                        </button>
-                                    </div>
-                                </div>
-
-                                {/* Bölüm Kısayolları */}
-                                <div className="grid grid-cols-2 gap-1.5 text-[10px]">
-                                    {DIYANET_SECTIONS.map(sec => (
-                                        <button
-                                            key={sec.id}
-                                            type="button"
-                                            onClick={() => handleSelectSection(sec.id)}
-                                            className="p-1.5 rounded-xl border border-slate-300 dark:border-white/10 bg-white/5 hover:bg-white/10 text-left font-bold truncate cursor-pointer transition-colors"
-                                            title={sec.title}
-                                        >
-                                            + {sec.title.split(':')[0]} ({sec.stepRange[0]}-{sec.stepRange[1]})
-                                        </button>
-                                    ))}
-                                </div>
-
-                                {/* Adım Onay Kutuları Listesi */}
-                                <div className="max-h-52 overflow-y-auto custom-scrollbar space-y-1 pr-1 border-t border-slate-300 dark:border-white/10 pt-2">
-                                    {DIYANET_ELIFBA_STAGES.map(st => {
-                                        const isChecked = selectedStepIds.includes(st.id);
-                                        return (
-                                            <div
-                                                key={st.id}
-                                                onClick={() => toggleStepSelection(st.id)}
+                                        <Select value={selectedStudentUid} onValueChange={setSelectedStudentUid}>
+                                            <SelectTrigger
                                                 className={cn(
-                                                    "flex items-center justify-between p-1.5 rounded-xl border text-xs cursor-pointer select-none transition-all",
-                                                    isChecked
-                                                        ? "bg-amber-500/20 border-amber-500/40 text-amber-200 font-bold"
-                                                        : "bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-white"
+                                                    'flex-1 text-xs font-bold h-9 rounded-xl',
+                                                    isLight ? 'bg-white border-slate-300 text-slate-900' : 'bg-slate-900 border-white/20 text-white'
                                                 )}
                                             >
-                                                <div className="flex items-center gap-2 truncate">
-                                                    {isChecked ? (
-                                                        <CheckSquare className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-                                                    ) : (
-                                                        <Square className="w-3.5 h-3.5 text-slate-500 shrink-0" />
-                                                    )}
-                                                    <span className="truncate">{st.shortTitle}</span>
-                                                </div>
-                                                <span className="text-[10px] opacity-70 shrink-0 font-mono">
-                                                    {st.itemCount} öğe
-                                                </span>
-                                            </div>
-                                        );
-                                    })}
-                                </div>
-                            </div>
-                        )}
+                                                <SelectValue placeholder="Öğrenci Seçiniz" />
+                                            </SelectTrigger>
+                                            <SelectContent
+                                                className={cn(
+                                                    'max-h-72',
+                                                    isLight ? 'bg-white border-slate-200 text-slate-900' : 'bg-slate-900 border-white/20 text-white'
+                                                )}
+                                            >
+                                                {students.map(s => (
+                                                    <SelectItem key={s.uid} value={s.uid} className="text-xs font-semibold">
+                                                        {s.displayName || 'İsimsiz Öğrenci'} {s.studentNo ? `(No: ${s.studentNo})` : ''}
+                                                    </SelectItem>
+                                                ))}
+                                            </SelectContent>
+                                        </Select>
 
-                        {/* 3. ÖĞRENCİ SEÇİMİ (İSİM DOLDURMA VEYA BOŞ DAĞITIM) */}
-                        <div className="space-y-1.5">
-                            <Label className="text-xs font-black uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                                <User className="w-3.5 h-3.5 text-cyan-400" />
-                                <span>Öğrenci Bilgisi:</span>
-                            </Label>
-                            <Select value={selectedStudentUid} onValueChange={setSelectedStudentUid}>
-                                <SelectTrigger className="w-full text-xs font-bold h-9 bg-white dark:bg-slate-900 border-slate-300 dark:border-white/20">
-                                    <SelectValue placeholder="Öğrenci Seçiniz" />
-                                </SelectTrigger>
-                                <SelectContent className="bg-white dark:bg-slate-900 border-slate-300 dark:border-white/20">
-                                    <SelectItem value="blank" className="text-xs font-bold">
-                                        📝 Boş Dağıtım Kağıdı (Ad / Soyad Çizgili)
-                                    </SelectItem>
-                                    {students.map(s => (
-                                        <SelectItem key={s.uid} value={s.uid} className="text-xs font-semibold">
-                                            {s.displayName || 'İsimsiz Öğrenci'} {s.studentNo ? `(#${s.studentNo})` : ''}
-                                        </SelectItem>
-                                    ))}
-                                </SelectContent>
-                            </Select>
-                        </div>
-
-                        {/* 4. ÇALIŞMA KAĞIDI ÖZELLEŞTİRME ANAHTARLARI */}
-                        <div className="p-3.5 rounded-2xl border space-y-3 bg-white/5 dark:bg-white/5 border-slate-300 dark:border-white/10">
-                            <span className="text-xs font-black uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                                <Settings2 className="w-3.5 h-3.5 text-purple-400" />
-                                <span>Görünüm ve İçerik Ayarları:</span>
-                            </span>
-
-                            {/* Başlık Girişi */}
-                            <div className="space-y-1">
-                                <Label className="text-[11px] font-bold text-slate-300">Sayfa Üst Başlığı:</Label>
-                                <Input
-                                    value={schoolTitle}
-                                    onChange={(e) => setSchoolTitle(e.target.value)}
-                                    placeholder="Okul veya Ders Adı"
-                                    className="h-8 text-xs font-bold bg-white dark:bg-slate-900 border-slate-300 dark:border-white/20"
-                                />
-                            </div>
-
-                            {/* Okunuş İpuçları Aç/Kapat */}
-                            <div className="flex items-center justify-between">
-                                <div className="space-y-0.5">
-                                    <Label className="text-xs font-bold text-slate-200">Okunuş İpuçları (Türkçe)</Label>
-                                    <p className="text-[10px] text-slate-400">Harf ve kelime isimlerini kartın altında göster</p>
-                                </div>
-                                <Switch checked={showPronunciationHints} onCheckedChange={setShowPronunciationHints} />
-                            </div>
-
-                            {/* 3x Tekrar Kutuları */}
-                            <div className="flex items-center justify-between">
-                                <div className="space-y-0.5">
-                                    <Label className="text-xs font-bold text-slate-200">3x Tekrar Kutuları</Label>
-                                    <p className="text-[10px] text-slate-400">Her harfe [ 1 ] [ 2 ] [ 3 ] çalışma onay kutusu ekle</p>
-                                </div>
-                                <Switch checked={showRepetitionBoxes} onCheckedChange={setShowRepetitionBoxes} />
-                            </div>
-
-                            {/* Kural & Yönerge Kutusu */}
-                            <div className="flex items-center justify-between">
-                                <div className="space-y-0.5">
-                                    <Label className="text-xs font-bold text-slate-200">Kural &amp; Yönerge Kutusu</Label>
-                                    <p className="text-[10px] text-slate-400">Adımın kural açıklamasını sayfa üstünde göster</p>
-                                </div>
-                                <Switch checked={showRuleBox} onCheckedChange={setShowRuleBox} />
-                            </div>
-
-                            {/* Değerlendirme & İmza */}
-                            <div className="flex items-center justify-between">
-                                <div className="space-y-0.5">
-                                    <Label className="text-xs font-bold text-slate-200">Öğretmen Değerlendirmesi &amp; İmza</Label>
-                                    <p className="text-[10px] text-slate-400">Alt bölüme puan, değerlendirme ve veli imza alanı ekle</p>
-                                </div>
-                                <Switch checked={showEvaluationRubric} onCheckedChange={setShowEvaluationRubric} />
-                            </div>
-
-                            {/* Çoklu modda sayfa sonu */}
-                            {mode === 'multi' && (
-                                <div className="flex items-center justify-between border-t border-slate-300 dark:border-white/10 pt-2">
-                                    <div className="space-y-0.5">
-                                        <Label className="text-xs font-bold text-slate-200">Ayrı A4 Sayfaları (Sayfa Sonu)</Label>
-                                        <p className="text-[10px] text-slate-400">Her adımı bağımsız temiz bir A4 sayfasında başlat</p>
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="outline"
+                                            onClick={() => {
+                                                setMode('single');
+                                                setSingleStepId(singleStudentActiveStageId);
+                                            }}
+                                            className={cn(
+                                                'h-9 px-2.5 rounded-xl text-[11px] font-black shrink-0 cursor-pointer',
+                                                isLight
+                                                    ? 'bg-emerald-50 border-emerald-300 text-emerald-800 hover:bg-emerald-100'
+                                                    : 'bg-emerald-500/15 border-emerald-500/30 text-emerald-300'
+                                            )}
+                                            title="Bu öğrencinin kaldığı adımı otomatik seç"
+                                        >
+                                            <Target className="w-3.5 h-3.5 mr-1" />
+                                            Kaldığı Adım
+                                        </Button>
                                     </div>
-                                    <Switch checked={pageBreakPerStep} onCheckedChange={setPageBreakPerStep} />
+
+                                    {singleStudentStageStats && (
+                                        <div
+                                            className={cn(
+                                                'p-2 rounded-xl border text-[11px] flex items-center justify-between flex-wrap gap-2',
+                                                isLight ? 'bg-slate-50 border-slate-200' : 'bg-white/5 border-white/10'
+                                            )}
+                                        >
+                                            <div className="flex items-center gap-2 font-bold">
+                                                <span className="text-emerald-600">✓ {singleStudentStageStats.correct}</span>
+                                                <span className="text-amber-600">? {singleStudentStageStats.help}</span>
+                                                <span className="text-rose-600">✗ {singleStudentStageStats.wrong}</span>
+                                            </div>
+                                            {singleStudentStageStats.help + singleStudentStageStats.wrong > 0 && (
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setItemFilter(prev => (prev === 'struggled' ? 'all' : 'struggled'))}
+                                                    className={cn(
+                                                        'px-2 py-0.5 rounded-lg text-[10px] font-black cursor-pointer border transition-all',
+                                                        itemFilter === 'struggled'
+                                                            ? 'bg-rose-600 border-rose-500 text-white'
+                                                            : isLight
+                                                              ? 'bg-rose-50 border-rose-200 text-rose-700 hover:bg-rose-100'
+                                                              : 'bg-rose-500/20 border-rose-400/30 text-rose-200'
+                                                    )}
+                                                >
+                                                    {itemFilter === 'struggled'
+                                                        ? '✓ Telafi Aktif (Sadece Takıldıkları)'
+                                                        : `🎯 Sadece Takıldıkları (${singleStudentStageStats.help + singleStudentStageStats.wrong})`}
+                                                </button>
+                                            )}
+                                        </div>
+                                    )}
+                                </div>
+                            )}
+
+                            {/* Toplu Sınıf Paketi Kontrolleri */}
+                            {scope === 'class_batch' && students.length > 0 && (
+                                <div className="space-y-2.5 pt-2 border-t border-slate-200 dark:border-white/10">
+                                    <div
+                                        className={cn(
+                                            'flex items-center justify-between p-2 rounded-xl border',
+                                            isLight ? 'bg-emerald-50/70 border-emerald-200' : 'bg-emerald-500/10 border-emerald-500/25'
+                                        )}
+                                    >
+                                        <div className="space-y-0.5 pr-2">
+                                            <Label className={titleTextClass}>Her Öğrenciye Kendi Kaldığı Adımı</Label>
+                                            <p className={descTextClass}>
+                                                Açıkken her öğrenci için ilerleme tablosundaki aktif adımı otomatik basılır
+                                            </p>
+                                        </div>
+                                        <Switch checked={matchStudentCurrentStep} onCheckedChange={setMatchStudentCurrentStep} />
+                                    </div>
+
+                                    <div className="space-y-1.5">
+                                        <div className="flex items-center justify-between text-[11px]">
+                                            <span className={titleTextClass}>
+                                                Öğrenci Filtresi ({batchStudentUids.length === 0 ? `Tümü (${students.length})` : `${batchStudentUids.length} Seçili`})
+                                            </span>
+                                            {batchStudentUids.length > 0 && (
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setBatchStudentUids([])}
+                                                    className="text-indigo-600 dark:text-indigo-400 font-bold hover:underline cursor-pointer"
+                                                >
+                                                    Tümünü Dahil Et
+                                                </button>
+                                            )}
+                                        </div>
+                                        <div className="relative">
+                                            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
+                                            <Input
+                                                value={batchStudentSearch}
+                                                onChange={e => setBatchStudentSearch(e.target.value)}
+                                                placeholder="Sınıf içinde öğrenci ara..."
+                                                className={cn(
+                                                    'h-8 pl-8 text-xs rounded-xl',
+                                                    isLight ? 'bg-slate-50 border-slate-300 text-slate-900' : 'bg-slate-900 border-white/15 text-white'
+                                                )}
+                                            />
+                                        </div>
+                                        <div className="max-h-32 overflow-y-auto custom-scrollbar grid grid-cols-1 sm:grid-cols-2 gap-1 pr-1">
+                                            {filteredBatchStudents.map(s => {
+                                                const activeAll = batchStudentUids.length === 0;
+                                                const checked = activeAll || batchStudentUids.includes(s.uid);
+                                                return (
+                                                    <button
+                                                        key={s.uid}
+                                                        type="button"
+                                                        onClick={() => toggleBatchStudent(s.uid)}
+                                                        className={cn(
+                                                            'px-2 py-1 rounded-lg border text-[11px] font-semibold flex items-center gap-1.5 text-left truncate cursor-pointer',
+                                                            checked
+                                                                ? isLight
+                                                                    ? 'bg-indigo-50 border-indigo-200 text-indigo-900'
+                                                                    : 'bg-indigo-500/20 border-indigo-500/35 text-indigo-200'
+                                                                : isLight
+                                                                  ? 'bg-white border-slate-200 text-slate-500'
+                                                                  : 'bg-white/5 border-white/10 text-slate-400'
+                                                        )}
+                                                    >
+                                                        {checked ? (
+                                                            <CheckSquare className="w-3 h-3 shrink-0 text-indigo-500" />
+                                                        ) : (
+                                                            <Square className="w-3 h-3 shrink-0 opacity-40" />
+                                                        )}
+                                                        <span className="truncate">{s.displayName}</span>
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
+                                    </div>
                                 </div>
                             )}
                         </div>
 
-                    </div>
+                        {/* B. ŞABLON KİPİ SEÇİCİSİ */}
+                        <div className={panelCardClass}>
+                            <Label className={labelMutedClass}>
+                                <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                                <span>Çalışma Kağıdı Modu</span>
+                            </Label>
+                            <div className="grid grid-cols-3 gap-1.5">
+                                {([
+                                    { id: 'reading', label: 'Okuma Kartı', desc: 'Ders & tekrar' },
+                                    { id: 'homework', label: 'Ev Ödevi', desc: 'Haftalık veli çizelgesi' },
+                                    { id: 'quiz', label: 'Okuma Sınavı', desc: 'Karışık & ipuçsuz' }
+                                ] as const).map(item => {
+                                    const active = preset === item.id;
+                                    return (
+                                        <button
+                                            key={item.id}
+                                            type="button"
+                                            onClick={() => applyPreset(item.id)}
+                                            className={cn(
+                                                'p-2 rounded-xl border-2 text-left transition-all cursor-pointer',
+                                                active
+                                                    ? 'bg-gradient-to-br from-amber-500 to-orange-500 border-amber-400 text-white shadow-sm'
+                                                    : isLight
+                                                      ? 'bg-slate-50 border-slate-200 hover:border-amber-300 text-slate-800'
+                                                      : 'bg-white/5 border-white/10 hover:border-white/25 text-slate-200'
+                                            )}
+                                        >
+                                            <div className="font-black text-xs">{item.label}</div>
+                                            <div className={cn('text-[10px]', active ? 'text-amber-50' : 'text-slate-500')}>
+                                                {item.desc}
+                                            </div>
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        </div>
 
-                    {/* SAĞ PANEL: CANLI A4 BASKI ÖNİZLEMESİ (7/12) */}
-                    <div className="lg:col-span-7 flex flex-col min-h-0 bg-slate-900/60 p-3 sm:p-5 overflow-hidden">
-                        
-                        {/* Önizleme Üst Kontrol Çubuğu */}
-                        <div className="flex items-center justify-between pb-3 border-b border-white/10 shrink-0">
-                            <div className="flex items-center gap-2">
-                                <Eye className="w-4 h-4 text-emerald-400" />
-                                <span className="text-xs font-black text-white">Canlı A4 Baskı Önizlemesi</span>
-                                <Badge className="bg-white/10 text-slate-300 font-mono text-[10px]">
-                                    A4 Dikey (Portrait)
-                                </Badge>
+                        {/* C. ADIM SEÇİMİ (Toplu Kişisel Mod Kapalıysa) */}
+                        {!(scope === 'class_batch' && matchStudentCurrentStep) && (
+                            <div className={panelCardClass}>
+                                <div className="flex items-center justify-between gap-2">
+                                    <Label className={labelMutedClass}>
+                                        <Layers className="w-3.5 h-3.5 text-emerald-500" />
+                                        <span>Adım / Konu Seçimi</span>
+                                    </Label>
+                                    <div
+                                        className={cn(
+                                            'flex items-center p-0.5 rounded-xl border text-[11px] font-bold',
+                                            isLight ? 'bg-slate-100 border-slate-200' : 'bg-white/5 border-white/10'
+                                        )}
+                                    >
+                                        <button
+                                            type="button"
+                                            onClick={() => setMode('single')}
+                                            className={cn(
+                                                'px-2.5 py-1 rounded-lg cursor-pointer transition-all',
+                                                mode === 'single' ? 'bg-emerald-600 text-white' : isLight ? 'text-slate-600' : 'text-slate-400'
+                                            )}
+                                        >
+                                            Tek Adım
+                                        </button>
+                                        <button
+                                            type="button"
+                                            onClick={() => setMode('multi')}
+                                            className={cn(
+                                                'px-2.5 py-1 rounded-lg cursor-pointer transition-all',
+                                                mode === 'multi' ? 'bg-indigo-600 text-white' : isLight ? 'text-slate-600' : 'text-slate-400'
+                                            )}
+                                        >
+                                            Çoklu Paket
+                                        </button>
+                                    </div>
+                                </div>
+
+                                {mode === 'single' ? (
+                                    <div className="space-y-2">
+                                        <div className="flex items-center gap-1.5">
+                                            <Button
+                                                size="icon"
+                                                variant="outline"
+                                                onClick={handlePrevSingleStep}
+                                                disabled={ALL_ELIFBA_STAGES.findIndex(s => s.id === singleStepId) <= 0}
+                                                className={cn(
+                                                    'h-9 w-9 rounded-xl shrink-0 cursor-pointer',
+                                                    isLight ? 'border-slate-300 bg-white' : 'border-white/15 bg-white/5'
+                                                )}
+                                                title="Önceki Adım"
+                                            >
+                                                <ChevronLeft className="w-4 h-4" />
+                                            </Button>
+
+                                            <Select value={singleStepId} onValueChange={setSingleStepId}>
+                                                <SelectTrigger
+                                                    className={cn(
+                                                        'flex-1 text-xs font-black h-9 rounded-xl',
+                                                        isLight ? 'bg-white border-slate-300 text-slate-900' : 'bg-slate-900 border-white/20 text-white'
+                                                    )}
+                                                >
+                                                    <SelectValue placeholder="Adım seçiniz" />
+                                                </SelectTrigger>
+                                                <SelectContent
+                                                    className={cn(
+                                                        'max-h-72',
+                                                        isLight ? 'bg-white border-slate-200 text-slate-900' : 'bg-slate-900 border-white/20 text-white'
+                                                    )}
+                                                >
+                                                    {DIYANET_SECTIONS.map(sec => {
+                                                        const secStages = DIYANET_ELIFBA_STAGES.filter(
+                                                            s => s.stepNumber >= sec.stepRange[0] && s.stepNumber <= sec.stepRange[1]
+                                                        );
+                                                        return (
+                                                            <div key={sec.id} className="p-1">
+                                                                <div className="text-[10px] font-black uppercase text-emerald-600 dark:text-emerald-400 px-2 py-1">
+                                                                    {sec.title}
+                                                                </div>
+                                                                {secStages.map(st => (
+                                                                    <SelectItem key={st.id} value={st.id} className="text-xs font-bold cursor-pointer">
+                                                                        {st.title} ({st.itemCount})
+                                                                    </SelectItem>
+                                                                ))}
+                                                            </div>
+                                                        );
+                                                    })}
+                                                    <div className="p-1 border-t border-slate-200 dark:border-white/10">
+                                                        <div className="text-[10px] font-black uppercase text-rose-600 px-2 py-1">
+                                                            🤲 Tekil Namaz Duaları
+                                                        </div>
+                                                        {ALL_ELIFBA_STAGES.filter(s => s.category === 'dualar' && s.id !== 'dualar').map(st => (
+                                                            <SelectItem key={st.id} value={st.id} className="text-xs font-bold cursor-pointer">
+                                                                {st.title}
+                                                            </SelectItem>
+                                                        ))}
+                                                    </div>
+                                                </SelectContent>
+                                            </Select>
+
+                                            <Button
+                                                size="icon"
+                                                variant="outline"
+                                                onClick={handleNextSingleStep}
+                                                disabled={
+                                                    ALL_ELIFBA_STAGES.findIndex(s => s.id === singleStepId) >= ALL_ELIFBA_STAGES.length - 1
+                                                }
+                                                className={cn(
+                                                    'h-9 w-9 rounded-xl shrink-0 cursor-pointer',
+                                                    isLight ? 'border-slate-300 bg-white' : 'border-white/15 bg-white/5'
+                                                )}
+                                                title="Sonraki Adım"
+                                            >
+                                                <ChevronRight className="w-4 h-4" />
+                                            </Button>
+                                        </div>
+                                    </div>
+                                ) : (
+                                    <div className="space-y-2">
+                                        <div className="flex items-center justify-between text-xs">
+                                            <span className={titleTextClass}>
+                                                Seçili: {selectedStepIds.length} / {DIYANET_ELIFBA_STAGES.length}
+                                            </span>
+                                            <div className="flex items-center gap-2 text-[11px] font-bold">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setSelectedStepIds(DIYANET_ELIFBA_STAGES.map(s => s.id))}
+                                                    className="text-emerald-600 hover:underline cursor-pointer"
+                                                >
+                                                    Tümü
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setSelectedStepIds([])}
+                                                    className="text-rose-600 hover:underline cursor-pointer"
+                                                >
+                                                    Temizle
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div className="grid grid-cols-2 gap-1.5 text-[10px]">
+                                            {DIYANET_SECTIONS.map(sec => (
+                                                <button
+                                                    key={sec.id}
+                                                    type="button"
+                                                    onClick={() => handleSelectSection(sec.id)}
+                                                    className={cn(
+                                                        'p-1.5 rounded-xl border text-left font-bold truncate cursor-pointer transition-colors',
+                                                        isLight
+                                                            ? 'bg-slate-50 border-slate-200 hover:bg-slate-100 text-slate-800'
+                                                            : 'bg-white/5 border-white/10 hover:bg-white/10 text-slate-200'
+                                                    )}
+                                                >
+                                                    + {sec.title.split(':')[0]} ({sec.stepRange[0]}-{sec.stepRange[1]})
+                                                </button>
+                                            ))}
+                                        </div>
+
+                                        <div className="max-h-44 overflow-y-auto custom-scrollbar space-y-1 pr-1 border-t border-slate-200 dark:border-white/10 pt-2">
+                                            {DIYANET_ELIFBA_STAGES.map(st => {
+                                                const isChecked = selectedStepIds.includes(st.id);
+                                                return (
+                                                    <div
+                                                        key={st.id}
+                                                        onClick={() => toggleStepSelection(st.id)}
+                                                        className={cn(
+                                                            'flex items-center justify-between p-1.5 rounded-xl border text-xs cursor-pointer select-none transition-all',
+                                                            isChecked
+                                                                ? isLight
+                                                                    ? 'bg-amber-50 border-amber-300 text-amber-950 font-bold'
+                                                                    : 'bg-amber-500/20 border-amber-500/40 text-amber-200 font-bold'
+                                                                : isLight
+                                                                  ? 'bg-slate-50 border-transparent text-slate-600 hover:bg-slate-100'
+                                                                  : 'bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-white'
+                                                        )}
+                                                    >
+                                                        <div className="flex items-center gap-2 truncate">
+                                                            {isChecked ? (
+                                                                <CheckSquare className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                                                            ) : (
+                                                                <Square className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                                                            )}
+                                                            <span className="truncate">{st.shortTitle}</span>
+                                                        </div>
+                                                        <span className="text-[10px] opacity-70 shrink-0 font-mono">{st.itemCount}</span>
+                                                    </div>
+                                                );
+                                            })}
+                                        </div>
+                                    </div>
+                                )}
+                            </div>
+                        )}
+
+                        {/* D. BASKI DÜZENİ & İÇERİK ÖZELLEŞTİRME */}
+                        <div className={panelCardClass}>
+                            <Label className={labelMutedClass}>
+                                <Settings2 className="w-3.5 h-3.5 text-purple-500" />
+                                <span>Sayfa Düzeni &amp; İçerik Ayarları</span>
+                            </Label>
+
+                            <div className="space-y-1">
+                                <Label className={descTextClass}>Sayfa Yönü (Kelime Büyüklüğü İçin Yatay Önerilir)</Label>
+                                <div className={cn('grid grid-cols-2 p-0.5 rounded-xl border text-[11px] font-bold', isLight ? 'bg-slate-100 border-slate-200' : 'bg-white/5 border-white/10')}>
+                                    <button
+                                        type="button"
+                                        onClick={() => setOrientation('landscape')}
+                                        className={cn(
+                                            'py-1.5 rounded-lg cursor-pointer transition-all',
+                                            orientation === 'landscape'
+                                                ? 'bg-emerald-600 text-white font-black shadow-xs'
+                                                : isLight ? 'text-slate-600' : 'text-slate-400'
+                                        )}
+                                    >
+                                        📄 Yatay A4 (Büyük Kelime)
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => setOrientation('portrait')}
+                                        className={cn(
+                                            'py-1.5 rounded-lg cursor-pointer transition-all',
+                                            orientation === 'portrait'
+                                                ? 'bg-slate-900 text-white font-black shadow-xs'
+                                                : isLight ? 'text-slate-600' : 'text-slate-400'
+                                        )}
+                                    >
+                                        📃 Dikey A4
+                                    </button>
+                                </div>
                             </div>
 
-                            {/* Çoklu mod sayfa gezici */}
-                            {targetStages.length > 1 && (
-                                <div className="flex items-center gap-1.5 bg-black/40 px-2 py-1 rounded-xl border border-white/10 text-xs">
+                            <div className="flex items-center justify-between gap-2 pt-0.5">
+                                <div>
+                                    <Label className={titleTextClass}>Her Adım 1 Sayfaya Tam Sığsın</Label>
+                                    <p className={descTextClass}>Uzun adımları ve 30 Cüz takip sayfasını taşmadan tek sayfaya sığdırır</p>
+                                </div>
+                                <Switch checked={fitSinglePage} onCheckedChange={setFitSinglePage} />
+                            </div>
+
+                            <div className="grid grid-cols-2 gap-2">
+                                <div className="space-y-1">
+                                    <Label className={descTextClass}>Baskı Rengi</Label>
+                                    <div className={cn('grid grid-cols-2 p-0.5 rounded-xl border text-[11px] font-bold', isLight ? 'bg-slate-100 border-slate-200' : 'bg-white/5 border-white/10')}>
+                                        <button
+                                            type="button"
+                                            onClick={() => setPrintColorMode('bw')}
+                                            className={cn(
+                                                'py-1 rounded-lg cursor-pointer',
+                                                printColorMode === 'bw' ? 'bg-slate-900 text-white' : isLight ? 'text-slate-600' : 'text-slate-400'
+                                            )}
+                                        >
+                                            Siyah-Beyaz
+                                        </button>
+                                        <button
+                                            type="button"
+                                            onClick={() => setPrintColorMode('color')}
+                                            className={cn(
+                                                'py-1 rounded-lg cursor-pointer flex items-center justify-center gap-1',
+                                                printColorMode === 'color' ? 'bg-emerald-600 text-white' : isLight ? 'text-slate-600' : 'text-slate-400'
+                                            )}
+                                        >
+                                            <Palette className="w-3 h-3" /> Renkli
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div className="space-y-1">
+                                    <Label className={descTextClass}>Tekrar Kutusu</Label>
+                                    <div className={cn('grid grid-cols-4 p-0.5 rounded-xl border text-[11px] font-bold', isLight ? 'bg-slate-100 border-slate-200' : 'bg-white/5 border-white/10')}>
+                                        {([0, 3, 5, 7] as RepetitionCount[]).map(cnt => (
+                                            <button
+                                                key={cnt}
+                                                type="button"
+                                                onClick={() => setRepetitionCount(cnt)}
+                                                className={cn(
+                                                    'py-1 rounded-lg cursor-pointer',
+                                                    repetitionCount === cnt ? 'bg-indigo-600 text-white' : isLight ? 'text-slate-600' : 'text-slate-400'
+                                                )}
+                                            >
+                                                {cnt === 0 ? 'Yok' : `${cnt}x`}
+                                            </button>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div className="space-y-1">
+                                <Label className={descTextClass}>Kutu Boyutu / Sütun Sayısı</Label>
+                                <div className={cn('grid grid-cols-3 sm:grid-cols-6 p-0.5 rounded-xl border text-[11px] font-bold gap-0.5', isLight ? 'bg-slate-100 border-slate-200' : 'bg-white/5 border-white/10')}>
+                                    {([
+                                        { v: 'auto' as ColumnDensity, l: 'Oto' },
+                                        { v: 3 as ColumnDensity, l: 'Dev (3)' },
+                                        { v: 4 as ColumnDensity, l: 'Büyük (4)' },
+                                        { v: 5 as ColumnDensity, l: 'Orta (5)' },
+                                        { v: 6 as ColumnDensity, l: '6 Sütun' },
+                                        { v: 8 as ColumnDensity, l: '8 Sütun' }
+                                    ]).map(opt => (
+                                        <button
+                                            key={String(opt.v)}
+                                            type="button"
+                                            onClick={() => setColumnDensity(opt.v)}
+                                            className={cn(
+                                                'py-1 rounded-lg cursor-pointer',
+                                                columnDensity === opt.v ? 'bg-amber-500 text-slate-950 font-black' : isLight ? 'text-slate-600' : 'text-slate-400'
+                                            )}
+                                        >
+                                            {opt.l}
+                                        </button>
+                                    ))}
+                                </div>
+                            </div>
+
+                            <div className="space-y-1">
+                                <Label className={titleTextClass}>Sayfa Üst Başlığı</Label>
+                                <Input
+                                    value={schoolTitle}
+                                    onChange={(e) => setSchoolTitle(e.target.value)}
+                                    placeholder="Okul veya Ders Adı"
+                                    className={cn(
+                                        'h-8 text-xs font-bold',
+                                        isLight ? 'bg-white border-slate-300 text-slate-900' : 'bg-slate-900 border-white/20 text-white'
+                                    )}
+                                />
+                            </div>
+
+                            <div className="space-y-1">
+                                <Label className={titleTextClass}>Öğretmen Notu / Ödev Açıklaması (İsteğe Bağlı)</Label>
+                                <Input
+                                    value={customNote}
+                                    onChange={(e) => setCustomNote(e.target.value)}
+                                    placeholder="Örn: Cuma gününe kadar her gün 10 dk sesli tekrar ediniz."
+                                    className={cn(
+                                        'h-8 text-xs',
+                                        isLight ? 'bg-white border-slate-300 text-slate-900' : 'bg-slate-900 border-white/20 text-white'
+                                    )}
+                                />
+                            </div>
+
+                            <div className="space-y-2.5 pt-1 border-t border-slate-200 dark:border-white/10">
+                                <div className="flex items-center justify-between gap-2">
+                                    <div>
+                                        <Label className={titleTextClass}>Karışık Sıra (Ezber Boz)</Label>
+                                        <p className={descTextClass}>Kartların yerini karıştırarak gerçek okuma ölçümü yap</p>
+                                    </div>
+                                    <Switch checked={shuffleItems} onCheckedChange={setShuffleItems} />
+                                </div>
+
+                                {scope !== 'blank' && (
+                                    <div className="flex items-center justify-between gap-2">
+                                        <div>
+                                            <Label className={titleTextClass}>Takılan Harfleri Vurgula</Label>
+                                            <p className={descTextClass}>Canlı testte Tekrar/Yardım alan öğeleri belirgin çerçevele</p>
+                                        </div>
+                                        <Switch checked={highlightStruggled} onCheckedChange={setHighlightStruggled} />
+                                    </div>
+                                )}
+
+                                {scope !== 'blank' && (
+                                    <div className="flex items-center justify-between gap-2">
+                                        <div>
+                                            <Label className={titleTextClass}>Yalnızca Takıldıklarını Yazdır (Telafi)</Label>
+                                            <p className={descTextClass}>Varsa sadece hata/yardım aldığı öğelerden kağıt üretir</p>
+                                        </div>
+                                        <Switch
+                                            checked={itemFilter === 'struggled'}
+                                            onCheckedChange={(checked) => setItemFilter(checked ? 'struggled' : 'all')}
+                                        />
+                                    </div>
+                                )}
+
+                                <div className="flex items-center justify-between gap-2">
+                                    <div>
+                                        <Label className={titleTextClass}>Okunuş İpuçları (Türkçe Adı)</Label>
+                                        <p className={descTextClass}>Harf/kelime isimlerini kutunun altında göster</p>
+                                    </div>
+                                    <Switch
+                                        checked={preset === 'quiz' ? false : showPronunciationHints}
+                                        disabled={preset === 'quiz'}
+                                        onCheckedChange={setShowPronunciationHints}
+                                    />
+                                </div>
+
+                                <div className="flex items-center justify-between gap-2">
+                                    <div>
+                                        <Label className={titleTextClass}>Yazma / Çalışma Satırı</Label>
+                                        <p className={descTextClass}>Kutu altına öğrencinin adını/okunuşunu yazacağı çizgi ekler</p>
+                                    </div>
+                                    <Switch checked={showPracticeLines} onCheckedChange={setShowPracticeLines} />
+                                </div>
+
+                                <div className="flex items-center justify-between gap-2">
+                                    <div>
+                                        <Label className={titleTextClass}>Haftalık Veli Takip Çizelgesi</Label>
+                                        <p className={descTextClass}>Pazartesi–Pazar günlük ev okuma onay tablosu ekler</p>
+                                    </div>
+                                    <Switch checked={previewTracker} onCheckedChange={setShowParentWeeklyTracker} />
+                                </div>
+
+                                <div className="flex items-center justify-between gap-2">
+                                    <div>
+                                        <Label className={titleTextClass}>Yönerge &amp; Kural Kutusu</Label>
+                                        <p className={descTextClass}>Adımın kısa kural özetini üstte göster</p>
+                                    </div>
+                                    <Switch checked={showRuleBox} onCheckedChange={setShowRuleBox} />
+                                </div>
+
+                                <div className="flex items-center justify-between gap-2">
+                                    <div>
+                                        <Label className={titleTextClass}>Dua Okunuşu &amp; Meal Kutusu</Label>
+                                        <p className={descTextClass}>Namaz duası çıktılarında Latin okunuşu ve anlamı ekler</p>
+                                    </div>
+                                    <Switch checked={showDuaText} onCheckedChange={setShowDuaText} />
+                                </div>
+
+                                <div className="flex items-center justify-between gap-2">
+                                    <div>
+                                        <Label className={titleTextClass}>Öğretmen Değerlendirmesi &amp; İmza</Label>
+                                        <p className={descTextClass}>Puan kutusu ve öğretmen/veli imza çizgileri</p>
+                                    </div>
+                                    <Switch checked={showEvaluationRubric} onCheckedChange={setShowEvaluationRubric} />
+                                </div>
+
+                                {worksheetPages.length > 1 && (
+                                    <div className="flex items-center justify-between gap-2 pt-1.5 border-t border-slate-200 dark:border-white/10">
+                                        <div>
+                                            <Label className={titleTextClass}>Her Sayfayı Ayrı A4 Başlat</Label>
+                                            <p className={descTextClass}>Adım/öğrenci başına temiz A4 sayfa sonu uygula</p>
+                                        </div>
+                                        <Switch checked={pageBreakPerStep} onCheckedChange={setPageBreakPerStep} />
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* SAĞ PANEL: BİREBİR CANLI A4 ÖNİZLEME (7) */}
+                    <div
+                        className={cn(
+                            'lg:col-span-7 flex flex-col min-h-0 p-3 sm:p-5 overflow-hidden',
+                            isLight ? 'bg-slate-200/75' : 'bg-slate-900/70'
+                        )}
+                    >
+                        {/* Önizleme Üst Bar */}
+                        <div
+                            className={cn(
+                                'flex items-center justify-between pb-2.5 border-b shrink-0 flex-wrap gap-2',
+                                isLight ? 'border-slate-300/80' : 'border-white/10'
+                            )}
+                        >
+                            <div className="flex items-center gap-2 flex-wrap">
+                                <Eye className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+                                <span className={cn('text-xs font-black', isLight ? 'text-slate-900' : 'text-white')}>
+                                    Canlı A4 Baskı Önizlemesi
+                                </span>
+                                <Badge
+                                    className={cn(
+                                        'font-mono text-[10px] border-0',
+                                        orientation === 'landscape'
+                                            ? 'bg-emerald-600 text-white'
+                                            : isLight ? 'bg-slate-300 text-slate-800' : 'bg-white/15 text-slate-200'
+                                    )}
+                                >
+                                    {orientation === 'landscape' ? 'Yatay A4 (297×210)' : 'Dikey A4 (210×297)'}
+                                </Badge>
+                                {previewPage?.isRemedialFiltered && (
+                                    <Badge className="bg-rose-600 text-white text-[10px] font-black border-0">
+                                        Telafi Filtresi Aktif
+                                    </Badge>
+                                )}
+                                {shuffleItems && (
+                                    <Badge className="bg-indigo-600 text-white text-[10px] font-black border-0 flex items-center gap-1">
+                                        <Shuffle className="w-2.5 h-2.5" /> Karışık
+                                    </Badge>
+                                )}
+                            </div>
+
+                            {worksheetPages.length > 1 && (
+                                <div
+                                    className={cn(
+                                        'flex items-center gap-1.5 px-2 py-1 rounded-xl border text-xs',
+                                        isLight ? 'bg-white border-slate-300 text-slate-800' : 'bg-black/40 border-white/10 text-white'
+                                    )}
+                                >
                                     <Button
                                         size="sm"
                                         variant="ghost"
                                         onClick={() => setPreviewPageIndex(prev => Math.max(0, prev - 1))}
                                         disabled={previewPageIndex <= 0}
-                                        className="h-6 w-6 p-0 rounded text-slate-300"
+                                        className="h-6 w-6 p-0 rounded cursor-pointer"
                                     >
                                         <ChevronLeft className="w-3.5 h-3.5" />
                                     </Button>
-                                    <span className="font-bold text-[11px] text-amber-300">
-                                        Sayfa {previewPageIndex + 1} / {targetStages.length}
+                                    <span className="font-bold text-[11px] font-mono">
+                                        Sayfa {previewPageIndex + 1} / {worksheetPages.length}
                                     </span>
                                     <Button
                                         size="sm"
                                         variant="ghost"
-                                        onClick={() => setPreviewPageIndex(prev => Math.min(targetStages.length - 1, prev + 1))}
-                                        disabled={previewPageIndex >= targetStages.length - 1}
-                                        className="h-6 w-6 p-0 rounded text-slate-300"
+                                        onClick={() => setPreviewPageIndex(prev => Math.min(worksheetPages.length - 1, prev + 1))}
+                                        disabled={previewPageIndex >= worksheetPages.length - 1}
+                                        className="h-6 w-6 p-0 rounded cursor-pointer"
                                     >
                                         <ChevronRight className="w-3.5 h-3.5" />
                                     </Button>
@@ -1115,176 +1173,359 @@ export function QuranWorksheetPrintDialog({
                             )}
                         </div>
 
-                        {/* ÖNİZLEME KAĞIDI ALANI (A4 MOCKUP) */}
+                        {/* ÖNİZLEME A4 SAYFA TUVALİ */}
                         <div className="flex-1 min-h-0 overflow-y-auto custom-scrollbar p-2 sm:p-4 flex justify-center items-start">
-                            <div className="w-full max-w-[620px] bg-white text-slate-900 rounded-lg shadow-2xl border border-slate-300 p-5 sm:p-6 flex flex-col justify-between gap-3 text-left select-none transition-all">
-                                
-                                {/* 1. ÜST BAŞLIK */}
-                                <div className="border-b-2 border-slate-900 pb-2 flex justify-between items-center">
-                                    <div>
-                                        <div className="text-[9px] font-extrabold text-emerald-700 tracking-wider">
-                                            T.C. MİLLÎ EĞİTİM BAKANLIĞI
-                                        </div>
-                                        <div className="text-xs font-black text-slate-900">
-                                            {schoolTitle}
-                                        </div>
-                                        <div className="text-[10px] font-bold text-slate-500">
-                                            KUR'AN-I KERİM &amp; ELİFBA ÇALIŞMA YAPRAĞI
-                                        </div>
-                                    </div>
-                                    <div className="text-right">
-                                        <span className="bg-slate-900 text-white font-black text-[10px] px-2 py-0.5 rounded">
-                                            ADIM {previewStage.stepNumber}
-                                        </span>
-                                        <div className="text-[9px] font-bold text-emerald-700 mt-0.5">
-                                            {previewStage.sectionTitle.split(':')[0]}
-                                        </div>
-                                    </div>
+                            {!previewPage ? (
+                                <div className="text-center py-16 text-xs text-slate-500 font-bold">
+                                    Önizleme için en az 1 adım veya öğrenci seçiniz.
                                 </div>
-
-                                {/* 2. ÖĞRENCİ BİLGİ ŞERİDİ */}
-                                <div className="flex items-center justify-between bg-slate-100 border border-slate-300 rounded px-2.5 py-1 text-[10px]">
-                                    <div>
-                                        <span className="font-bold text-slate-600">Adı Soyadı: </span>
-                                        <span className="font-extrabold text-slate-900">
-                                            {currentStudent?.displayName || '...........................................'}
-                                        </span>
-                                    </div>
-                                    <div>
-                                        <span className="font-bold text-slate-600">Sınıf: </span>
-                                        <span className="font-extrabold text-slate-900">
-                                            {currentClass?.name || '.......'}
-                                        </span>
-                                    </div>
-                                    <div>
-                                        <span className="font-bold text-slate-600">Tarih: </span>
-                                        <span className="font-extrabold text-slate-900">
-                                            {new Date().toLocaleDateString('tr-TR')}
-                                        </span>
-                                    </div>
-                                </div>
-
-                                {/* 3. ADIM BAŞLIĞI & YÖNERGE */}
-                                <div className="space-y-1">
-                                    <div className="flex items-center justify-between">
-                                        <h3 className="font-black text-xs text-slate-900">
-                                            {previewStage.title}
-                                        </h3>
-                                        <span className="text-[9px] font-bold bg-slate-200 text-slate-700 px-1.5 py-0.2 rounded">
-                                            {previewItems.length} Alıştırma
-                                        </span>
-                                    </div>
-
-                                    {showRuleBox && (
-                                        <div className="bg-slate-50 border border-slate-300 border-l-4 border-l-emerald-600 rounded p-1.5 text-[9.5px] leading-snug">
-                                            <span className="font-extrabold text-emerald-700 block text-[9px]">
-                                                📖 YÖNERGE &amp; OKUMA KURALI:
+                            ) : (
+                                <div
+                                    className={cn(
+                                        'w-full bg-white text-slate-900 rounded-lg shadow-2xl border border-slate-300 p-4 sm:p-5 flex flex-col gap-2 text-left select-none transition-all',
+                                        orientation === 'landscape' ? 'max-w-[920px]' : 'max-w-[650px]'
+                                    )}
+                                >
+                                    {/* 1. Başlık */}
+                                    <div className="border-b-2 border-slate-900 pb-2 flex justify-between items-center gap-2">
+                                        <div className="min-w-0">
+                                            <div
+                                                className={cn(
+                                                    'text-[9px] font-extrabold tracking-wider',
+                                                    previewColor ? 'text-emerald-700' : 'text-slate-800'
+                                                )}
+                                            >
+                                                T.C. MİLLÎ EĞİTİM BAKANLIĞI •{' '}
+                                                {previewPage.isRemedialFiltered
+                                                    ? 'KİŞİYE ÖZEL TELAFİ KAĞIDI'
+                                                    : preset === 'quiz'
+                                                      ? 'OKUMA SINAVI / YOKLAMA'
+                                                      : preset === 'homework'
+                                                        ? 'EV ÖDEVİ & VELİ TAKİP'
+                                                        : 'ÇALIŞMA YAPRAĞI'}
+                                            </div>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900 truncate">{schoolTitle}</div>
+                                            <div className="text-[10px] font-bold text-slate-600 truncate">
+                                                {previewPage.stage.title}
+                                                {previewPage.isRemedialFiltered
+                                                    ? ` (${previewPage.items.length}/${previewPage.totalStageItems} Öncelikli Öğe)`
+                                                    : ''}
+                                            </div>
+                                        </div>
+                                        <div className="text-right shrink-0">
+                                            <span
+                                                className={cn(
+                                                    'text-white font-black text-[10px] px-2 py-0.5 rounded inline-block',
+                                                    previewColor ? 'bg-emerald-700' : 'bg-slate-900'
+                                                )}
+                                            >
+                                                ADIM {previewPage.stage.stepNumber}
                                             </span>
-                                            <p className="text-slate-800 font-medium">
-                                                {ELIFBA_UNITS.find(u => u.id === previewStage.id)?.description || previewStage.description}
-                                            </p>
+                                            <div className={cn('text-[9px] font-bold mt-0.5', previewColor ? 'text-emerald-700' : 'text-slate-600')}>
+                                                {previewPage.stage.sectionTitle.split(':')[0]}
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    {/* 2. Öğrenci Bilgi Şeridi */}
+                                    <div
+                                        className={cn(
+                                            'flex flex-wrap items-center justify-between gap-2 border border-slate-300 rounded px-2.5 py-1 text-[10px]',
+                                            previewColor ? 'bg-emerald-50/60' : 'bg-slate-100'
+                                        )}
+                                    >
+                                        <div>
+                                            <span className="font-bold text-slate-600">Öğrenci: </span>
+                                            <span className="font-extrabold text-slate-900">
+                                                {previewPage.student?.displayName || '........................................'}
+                                            </span>
+                                        </div>
+                                        <div>
+                                            <span className="font-bold text-slate-600">Sınıf: </span>
+                                            <span className="font-extrabold text-slate-900">{classNameLabel || '.......'}</span>
+                                        </div>
+                                        <div>
+                                            <span className="font-bold text-slate-600">No: </span>
+                                            <span className="font-extrabold text-slate-900">{previewPage.student?.studentNo || '.....'}</span>
+                                        </div>
+                                        <div>
+                                            <span className="font-bold text-slate-600">Tarih: </span>
+                                            <span className="font-extrabold text-slate-900">{new Date().toLocaleDateString('tr-TR')}</span>
+                                        </div>
+                                    </div>
+
+                                    {/* 3. Yönerge */}
+                                    {showRuleBox && previewPage.ruleText && (
+                                        <div
+                                            className={cn(
+                                                'border border-slate-300 border-l-4 rounded p-1.5 text-[9.5px] leading-snug',
+                                                previewColor ? 'bg-emerald-50/40 border-l-emerald-600' : 'bg-slate-50 border-l-slate-900'
+                                            )}
+                                        >
+                                            <span
+                                                className={cn(
+                                                    'font-extrabold block text-[9px]',
+                                                    previewColor ? 'text-emerald-700' : 'text-slate-900'
+                                                )}
+                                            >
+                                                📖 YÖNERGE &amp; OKUMA KURALI
+                                            </span>
+                                            <p className="text-slate-800 font-medium line-clamp-2">{previewPage.ruleText}</p>
+                                        </div>
+                                    )}
+
+                                    {/* 4. Çalışma Alanı: 30 Cüz Tablosu veya Arapça Kartlar */}
+                                    {previewPage.isCuzStage ? (
+                                        orientation === 'landscape' ? (
+                                            <div className="space-y-1">
+                                                <div className="grid grid-cols-2 gap-2">
+                                                    {[0, 15].map(startIdx => (
+                                                        <table key={startIdx} className="w-full border-collapse text-[8px] border border-slate-900">
+                                                            <thead>
+                                                                <tr className="bg-slate-100 border-b border-slate-900">
+                                                                    <th className="p-0.5 border border-slate-300 text-center w-11">Cüz</th>
+                                                                    <th className="p-0.5 border border-slate-300 text-left">Sayfa</th>
+                                                                    <th className="p-0.5 border border-slate-300 text-center w-8">1</th>
+                                                                    <th className="p-0.5 border border-slate-300 text-center w-8">2</th>
+                                                                    <th className="p-0.5 border border-slate-300 text-center w-8">3</th>
+                                                                    <th className="p-0.5 border border-slate-300 text-center w-11">İmza</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                {Array.from({ length: 15 }, (_, offset) => {
+                                                                    const idx = startIdx + offset;
+                                                                    return (
+                                                                        <tr key={idx} className="border-b border-slate-200">
+                                                                            <td className="px-1 py-[1.5px] border border-slate-300 text-center font-bold">{idx + 1}.</td>
+                                                                            <td className="px-1 py-[1.5px] border border-slate-300">
+                                                                                {idx * 20 + 2}–{idx * 20 + 21}
+                                                                            </td>
+                                                                            <td className="py-[1.5px] border border-slate-300 text-center">☐</td>
+                                                                            <td className="py-[1.5px] border border-slate-300 text-center">☐</td>
+                                                                            <td className="py-[1.5px] border border-slate-300 text-center">☐</td>
+                                                                            <td className="py-[1.5px] border border-slate-300" />
+                                                                        </tr>
+                                                                    );
+                                                                })}
+                                                            </tbody>
+                                                        </table>
+                                                    ))}
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <table className="w-full border-collapse text-[9px] border border-slate-900">
+                                                <thead>
+                                                    <tr className="bg-slate-100 border-b border-slate-900">
+                                                        <th className="p-1 border border-slate-300 text-center w-12">Cüz</th>
+                                                        <th className="p-1 border border-slate-300 text-left">Sayfa Aralığı</th>
+                                                        <th className="p-1 border border-slate-300 text-center w-14">1. Oku</th>
+                                                        <th className="p-1 border border-slate-300 text-center w-14">2. Oku</th>
+                                                        <th className="p-1 border border-slate-300 text-center w-14">3. Oku</th>
+                                                        <th className="p-1 border border-slate-300 text-center w-16">İmza</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    {Array.from({ length: 10 }, (_, i) => (
+                                                        <tr key={i} className="border-b border-slate-200">
+                                                            <td className="p-0.5 border border-slate-300 text-center font-bold">{i + 1}. Cüz</td>
+                                                            <td className="p-0.5 border border-slate-300">
+                                                                Sayfa {i * 20 + 2} – {i * 20 + 21}
+                                                            </td>
+                                                            <td className="p-0.5 border border-slate-300 text-center">☐</td>
+                                                            <td className="p-0.5 border border-slate-300 text-center">☐</td>
+                                                            <td className="p-0.5 border border-slate-300 text-center">☐</td>
+                                                            <td className="p-0.5 border border-slate-300" />
+                                                        </tr>
+                                                    ))}
+                                                    <tr>
+                                                        <td colSpan={6} className="p-1 text-center text-[8.5px] text-slate-500 italic">
+                                                            ... (Çıktıda 1–30. Cüzlerin tamamı listelenir)
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        )
+                                    ) : (
+                                        <div
+                                            className="grid gap-1.5"
+                                            style={{
+                                                direction: 'rtl',
+                                                gridTemplateColumns: `repeat(${previewPage.colCount}, minmax(0, 1fr))`,
+                                                ...(fitSinglePage && orientation === 'landscape'
+                                                    ? {
+                                                          gridTemplateRows: `repeat(${Math.max(1, Math.ceil(previewPage.items.length / previewPage.colCount))}, minmax(0, 1fr))`
+                                                      }
+                                                    : {})
+                                            }}
+                                        >
+                                            {previewPage.items.map(item => {
+                                                const isWrong = highlightStruggled && item.status === '-';
+                                                const isHelp = highlightStruggled && item.status === 'o';
+                                                const isDenseLandscape = fitSinglePage && orientation === 'landscape' && previewPage.colCount >= 6;
+                                                return (
+                                                    <div
+                                                        key={item.index}
+                                                        style={{ direction: 'ltr' }}
+                                                        className={cn(
+                                                            'border-[1.5px] rounded-md p-1 flex flex-col justify-between items-center overflow-hidden',
+                                                            isDenseLandscape ? 'min-h-[44px]' : 'min-h-[54px]',
+                                                            isWrong
+                                                                ? previewColor
+                                                                    ? 'border-rose-600 bg-rose-50/70 border-2'
+                                                                    : 'border-slate-900 bg-slate-200/70 border-2'
+                                                                : isHelp
+                                                                  ? previewColor
+                                                                      ? 'border-amber-500 bg-amber-50/70 border-2'
+                                                                      : 'border-slate-700 bg-slate-100 border-2'
+                                                                  : 'border-slate-900 bg-white'
+                                                        )}
+                                                    >
+                                                        <div className="w-full flex items-center justify-between gap-1 text-[7.5px] border-b border-slate-200 pb-0.5">
+                                                            <span className="font-extrabold text-slate-500">#{item.index}</span>
+                                                            {isWrong || isHelp ? (
+                                                                <span
+                                                                    className={cn(
+                                                                        'px-1 rounded text-[7px] font-black uppercase',
+                                                                        isWrong
+                                                                            ? previewColor
+                                                                                ? 'bg-rose-100 text-rose-800'
+                                                                                : 'bg-slate-900 text-white'
+                                                                            : previewColor
+                                                                              ? 'bg-amber-100 text-amber-800'
+                                                                              : 'bg-slate-700 text-white'
+                                                                    )}
+                                                                >
+                                                                    {isWrong ? 'Tekrar' : 'Yardım'}
+                                                                </span>
+                                                            ) : (
+                                                                repetitionCount > 0 && (
+                                                                    <div className="flex items-center gap-0.5 flex-wrap justify-end">
+                                                                        {Array.from({ length: repetitionCount }, (_, n) => (
+                                                                            <span key={n} className="inline-flex items-center">
+                                                                                <i className="inline-block w-2 h-2 border border-slate-900 rounded-[1px]" />
+                                                                            </span>
+                                                                        ))}
+                                                                    </div>
+                                                                )
+                                                            )}
+                                                        </div>
+
+                                                        <div
+                                                            className={cn(
+                                                                'w-full flex items-center justify-center my-auto p-0.5',
+                                                                orientation === 'landscape'
+                                                                    ? previewPage.colCount <= 4
+                                                                        ? 'h-16 sm:h-20'
+                                                                        : 'h-12 sm:h-14'
+                                                                    : 'h-10'
+                                                            )}
+                                                        >
+                                                            {item.img ? (
+                                                                <img
+                                                                    src={item.img}
+                                                                    alt={item.name}
+                                                                    className="w-full h-full max-h-full max-w-full object-contain pointer-events-none"
+                                                                />
+                                                            ) : (
+                                                                <span className="text-2xl font-bold font-serif">{item.arabic}</span>
+                                                            )}
+                                                        </div>
+
+                                                        {showPracticeLines ? (
+                                                            <div className="w-full border-t border-dotted border-slate-400 h-3 mt-0.5" />
+                                                        ) : previewHints ? (
+                                                            <div className="w-full border-t border-slate-200 pt-0.5 text-center">
+                                                                <span className="text-[7.5px] font-black text-slate-800 truncate block">
+                                                                    {item.name}
+                                                                </span>
+                                                            </div>
+                                                        ) : preset === 'quiz' ? (
+                                                            <div className="w-full border-t border-slate-200 pt-0.5 text-center">
+                                                                <span className="text-[7px] text-slate-400 font-semibold block">
+                                                                    Okunuşu: .......
+                                                                </span>
+                                                            </div>
+                                                        ) : null}
+                                                    </div>
+                                                );
+                                            })}
+                                        </div>
+                                    )}
+
+                                    {/* Dua Metni */}
+                                    {showDuaText && (previewPage.duaPronunciation || previewPage.duaMeaning) && (
+                                        <div className="border border-slate-300 rounded p-2 bg-slate-50 text-[9px] leading-snug space-y-1">
+                                            {previewPage.duaPronunciation && (
+                                                <div>
+                                                    <strong className="text-slate-800">Okunuşu: </strong>
+                                                    <span className="text-slate-700">{previewPage.duaPronunciation}</span>
+                                                </div>
+                                            )}
+                                            {previewPage.duaMeaning && (
+                                                <div>
+                                                    <strong className="text-slate-800">Anlamı: </strong>
+                                                    <span className="text-slate-700">{previewPage.duaMeaning}</span>
+                                                </div>
+                                            )}
+                                        </div>
+                                    )}
+
+                                    {/* Haftalık Ev Ödevi Takip Çizelgesi */}
+                                    {previewTracker && (
+                                        <div
+                                            className={cn(
+                                                'border-[1.5px] border-slate-900 rounded p-1.5 space-y-1',
+                                                previewColor ? 'bg-emerald-50/40' : 'bg-slate-50'
+                                            )}
+                                        >
+                                            <div className="text-[8.5px] font-black flex items-center gap-1 text-slate-800">
+                                                <CalendarDays className="w-3 h-3" />
+                                                <span>HAFTALIK EV OKUMA &amp; VELİ TAKİP ÇİZELGESİ</span>
+                                            </div>
+                                            <div className="grid grid-cols-7 gap-1 text-center">
+                                                {['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'].map(d => (
+                                                    <div key={d} className="bg-white border border-slate-300 rounded p-0.5 text-[7.5px]">
+                                                        <div className="font-black text-slate-800">{d}</div>
+                                                        <div className="text-slate-500">☐</div>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    )}
+
+                                    {/* Alt Değerlendirme & İmza */}
+                                    {showEvaluationRubric && (
+                                        <div className="border-t-2 border-slate-900 pt-1.5 flex justify-between items-end gap-2 text-[9px]">
+                                            <div className="space-y-0.5">
+                                                <span className="font-extrabold text-slate-900 block">Öğretmen Değerlendirmesi:</span>
+                                                <div className="flex flex-wrap gap-2 text-slate-700">
+                                                    <span>☐ Pekiyi (100)</span>
+                                                    <span>☐ İyi (85)</span>
+                                                    <span>☐ Orta (70)</span>
+                                                    <span>☐ Tekrar</span>
+                                                </div>
+                                                <div className="font-bold text-slate-600">
+                                                    Puan: _____ / 100
+                                                    {customNote.trim() ? ` • Not: ${customNote.trim()}` : ''}
+                                                </div>
+                                            </div>
+                                            <div className="flex gap-4 text-center shrink-0">
+                                                <div>
+                                                    <span className="font-bold text-slate-600">Öğretmen</span>
+                                                    <div className="w-14 border-b border-dotted border-slate-900 mt-3" />
+                                                </div>
+                                                <div>
+                                                    <span className="font-bold text-slate-600">Veli</span>
+                                                    <div className="w-14 border-b border-dotted border-slate-900 mt-3" />
+                                                </div>
+                                            </div>
                                         </div>
                                     )}
                                 </div>
-
-                                {/* 4. KARTLAR IZGARASI (SAĞDAN SOLA ARAPÇA SIRA) */}
-                                <div 
-                                    className="grid gap-1.5 my-1"
-                                    style={{
-                                        direction: 'rtl',
-                                        gridTemplateColumns: previewItems.length <= 14 
-                                            ? 'repeat(4, minmax(0, 1fr))' 
-                                            : previewItems.length <= 20 
-                                            ? 'repeat(5, minmax(0, 1fr))' 
-                                            : 'repeat(7, minmax(0, 1fr))'
-                                    }}
-                                >
-                                    {previewItems.map((item, idx) => {
-                                        const m = getStageItemMeta(previewStage.id, item.index);
-                                        const itemName = m?.name || item.alt || `Öğe ${item.index}`;
-                                        const arabicChar = m?.arabic || '';
-
-                                        return (
-                                            <div
-                                                key={idx}
-                                                style={{ direction: 'ltr' }}
-                                                className="border-2 border-slate-900 rounded-md p-1 bg-white flex flex-col justify-between items-center min-h-[52px]"
-                                            >
-                                                {/* Kart Başı: # ve Tekrar Kutuları */}
-                                                <div className="w-full flex items-center justify-between text-[8px] border-b border-slate-200 pb-0.5">
-                                                    <span className="font-extrabold text-slate-500">#{item.index}</span>
-                                                    {showRepetitionBoxes && (
-                                                        <div className="flex items-center gap-1 text-[7.5px]">
-                                                            <span>1<i className="inline-block w-2 h-2 border border-slate-900 ml-0.5" /></span>
-                                                            <span>2<i className="inline-block w-2 h-2 border border-slate-900 ml-0.5" /></span>
-                                                            <span>3<i className="inline-block w-2 h-2 border border-slate-900 ml-0.5" /></span>
-                                                        </div>
-                                                    )}
-                                                </div>
-
-                                                {/* Resim veya Arapça Karakter */}
-                                                <div className="h-9 w-full flex items-center justify-center my-auto p-0.5">
-                                                    {item.img ? (
-                                                        <img
-                                                            src={item.img}
-                                                            alt={itemName}
-                                                            className="max-h-full max-w-full object-contain pointer-events-none"
-                                                        />
-                                                    ) : (
-                                                        <span className="text-xl font-bold font-serif">{arabicChar}</span>
-                                                    )}
-                                                </div>
-
-                                                {/* Kart Sonu: Türkçe İsim */}
-                                                {showPronunciationHints && (
-                                                    <div className="w-full border-t border-slate-200 pt-0.5 text-center">
-                                                        <span className="text-[7.5px] font-black text-slate-800 truncate block">
-                                                            {itemName}
-                                                        </span>
-                                                    </div>
-                                                )}
-                                            </div>
-                                        );
-                                    })}
-                                </div>
-
-                                {/* 5. ÖĞRETMEN DEĞERLENDİRME & VELİ İMZASI */}
-                                {showEvaluationRubric && (
-                                    <div className="border-t-2 border-slate-900 pt-1.5 flex justify-between items-end text-[9px]">
-                                        <div className="space-y-0.5">
-                                            <span className="font-extrabold text-slate-900 block">
-                                                Öğretmen Değerlendirmesi:
-                                            </span>
-                                            <div className="flex gap-2 text-slate-700">
-                                                <span>[ ] Pekiyi (100)</span>
-                                                <span>[ ] İyi (85)</span>
-                                                <span>[ ] Orta (70)</span>
-                                                <span>[ ] Tekrar Edilsin</span>
-                                            </div>
-                                            <div className="font-bold text-slate-500">
-                                                Puan: _____ / 100
-                                            </div>
-                                        </div>
-                                        <div className="flex gap-4 text-center">
-                                            <div>
-                                                <span className="font-bold text-slate-500">Öğretmen İmzası</span>
-                                                <div className="w-14 border-b border-dotted border-slate-900 mt-3" />
-                                            </div>
-                                            <div>
-                                                <span className="font-bold text-slate-500">Veli İmzası</span>
-                                                <div className="w-14 border-b border-dotted border-slate-900 mt-3" />
-                                            </div>
-                                        </div>
-                                    </div>
-                                )}
-
-                            </div>
+                            )}
                         </div>
-
                     </div>
-
                 </div>
-
             </DialogContent>
         </Dialog>
     );

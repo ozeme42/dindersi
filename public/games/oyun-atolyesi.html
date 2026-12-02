@@ -789,6 +789,16 @@ input:focus,select:focus,textarea:focus{border-color:#2f6b45}
 #app .s-anagram .ag-tas.kullanildi{background:rgba(40,18,4,.35);box-shadow:inset 0 3px 6px rgba(0,0,0,.5);opacity:1;color:transparent;text-shadow:none}
 #app .s-anagram .ag-yuva.hatali{background:linear-gradient(160deg,#ffd0d0,#f2a3a3);box-shadow:0 0 0 3px #e5484d,0 5px 0 #8a2a2a}
 #app .s-anagram .ag-yuva.sabit,#app .s-anagram .ag-yuva.zafer{background:linear-gradient(160deg,#d9ffe9,#8fe3b6);box-shadow:inset 0 2px 0 rgba(255,255,255,.65),0 5px 0 #23855a,0 12px 16px rgba(0,0,0,.4)}
+/* Cümle Kurma: ahşap atölye tezgahı, kelime yuvaları ve ahşap kelime taşları */
+#app .oyun.s-cumle-kurma{background:radial-gradient(ellipse 75% 60% at 50% 42%,rgba(255,214,150,.22),transparent 70%),var(--damar),var(--doku),linear-gradient(#7a4722,#4e2b0d);background-color:#5b3314}
+#app .s-cumle-kurma .ckm-kutu{background:rgba(40,18,4,.42);border:2px solid rgba(255,220,170,.22);box-shadow:inset 0 6px 18px rgba(0,0,0,.45),0 1px 0 rgba(255,220,170,.18)}
+#app .s-cumle-kurma .ckm-yuva{border:0;border-radius:12px;background:rgba(40,18,4,.58);box-shadow:inset 0 4px 8px rgba(0,0,0,.6),inset 0 -1px 0 rgba(255,220,170,.24),0 1px 0 rgba(255,220,170,.2)}
+#app .s-cumle-kurma .ckm-yuva.siradaki{box-shadow:inset 0 4px 8px rgba(0,0,0,.55),0 0 0 3px rgba(255,209,102,.85)}
+#app .s-cumle-kurma .ckm-yuva.dolu,#app .s-cumle-kurma .ckm-tas{background:var(--damar),linear-gradient(160deg,#f6dfae,#e3bf80 60%,#cfa462);background-size:300px 120px,auto;border:0;color:#3a2206;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.65),inset 0 -3px 0 rgba(120,72,20,.35),0 5px 0 #8a5a22,0 12px 16px rgba(0,0,0,.45);text-shadow:0 1px 0 rgba(255,255,255,.5)}
+#app .s-cumle-kurma .ckm-tas:active:not([disabled]){box-shadow:inset 0 2px 0 rgba(255,255,255,.65),0 2px 0 #8a5a22}
+#app .s-cumle-kurma .ckm-tas.kullanildi{background:rgba(40,18,4,.35);box-shadow:inset 0 3px 6px rgba(0,0,0,.5);opacity:.28;color:transparent;text-shadow:none}
+#app .s-cumle-kurma .ckm-yuva.zafer{background:linear-gradient(160deg,#d9ffe9,#8fe3b6);color:#0b4228;box-shadow:inset 0 2px 0 rgba(255,255,255,.65),0 5px 0 #23855a,0 12px 16px rgba(0,0,0,.4)}
 /* Eşleştir: yeşil yazı tahtası, kâğıt kartlar */
 #app .oyun.s-eslestir{background:radial-gradient(ellipse 80% 65% at 50% 40%,rgba(255,255,255,.1),transparent 70%),var(--doku-acik),var(--doku),linear-gradient(#24544a,#15362f);background-color:#1b4239}
 #app .s-eslestir .es-kart{border:0;background:linear-gradient(#fffef8,#f4ecd6);box-shadow:inset 0 1px 0 #fff,0 1px 0 #cdbf9c,0 6px 10px -2px rgba(0,0,0,.45),0 14px 22px -8px rgba(0,0,0,.4);border-radius:10px}
@@ -2264,6 +2274,34 @@ body.sb-anagram .ucan.ag-tas{border-radius:14px;width:auto;height:auto;z-index:6
 body.sb-anagram .ag-tas:active{transform:translateY(3px);box-shadow:0 3px 0 #a3471a}
 body.sb-anagram .ag-tas.kullanildi{opacity:.18;box-shadow:none;cursor:default}
 
+/* cumle-kurma */
+body.sb-cumle-kurma .s-cumle-kurma{background:#4a1d0a}
+body.sb-cumle-kurma .ckm-ekran{--ckm-scale:1;flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(14px,2.8vh,28px);justify-content:center;max-width:1540px;width:100%;margin:0 auto;padding:4px 0}
+body.sb-cumle-kurma .ckm-ust{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+body.sb-cumle-kurma .ckm-ust-sag{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+body.sb-cumle-kurma .ckm-ipucu-rozet{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:rgba(255,250,240,.14);border:1px solid rgba(255,230,180,.28);color:#fff6dc;font-weight:800;font-size:clamp(.95rem,1.45vw,1.15rem)}
+body.sb-cumle-kurma .ckm-sayac{padding:7px 15px;border-radius:999px;background:rgba(0,0,0,.35);border:1px solid rgba(255,230,180,.24);color:#ffd166;font-family:var(--baslik);font-weight:800;font-size:clamp(.95rem,1.45vw,1.2rem)}
+body.sb-cumle-kurma .ckm-olcek{display:inline-flex;align-items:center;gap:4px;padding:4px 6px;border-radius:999px;background:rgba(0,0,0,.35);border:1px solid rgba(255,230,180,.22)}
+body.sb-cumle-kurma .ckm-olcek button{border:0;border-radius:999px;background:rgba(255,250,240,.14);color:#fff6dc;font-family:var(--baslik);font-weight:800;font-size:.9rem;padding:4px 10px;cursor:pointer;transition:background .15s,transform .15s}
+body.sb-cumle-kurma .ckm-olcek button:hover{background:rgba(255,209,102,.32);color:#fff}
+body.sb-cumle-kurma .ckm-olcek button:active{transform:scale(.94)}
+body.sb-cumle-kurma .ckm-olcek span{font-family:var(--baslik);font-weight:800;font-size:.85rem;color:#ffd166;min-width:44px;text-align:center}
+body.sb-cumle-kurma .ckm-kutu{border-radius:26px;padding:clamp(18px,3vh,34px) clamp(16px,2.5vw,32px);min-height:clamp(155px,24vh,250px);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:center;gap:clamp(10px,1.4vw,18px);overflow:auto}
+body.sb-cumle-kurma .ckm-yuva{min-width:clamp(92px,9.5vw,152px);min-height:clamp(58px,8vh,88px);padding:clamp(10px,1.5vh,18px) clamp(16px,2vw,28px);border-radius:16px;font-family:var(--baslik);font-weight:800;font-size:calc(clamp(1.45rem,2.75vw,2.5rem) * var(--ckm-scale,1));line-height:1.2;color:rgba(255,240,210,.55);display:inline-flex;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere;transition:transform .2s,box-shadow .2s}
+body.sb-cumle-kurma .ckm-yuva.dolu{color:#3a2206}
+body.sb-cumle-kurma .ckm-yuva.bekle{color:transparent}
+body.sb-cumle-kurma .ckm-yuva.indi{animation:ag-indi .38s cubic-bezier(.34,1.56,.64,1)}
+body.sb-cumle-kurma .ckm-yuva.zafer{animation:ag-zafer .55s cubic-bezier(.34,1.56,.64,1) both}
+body.sb-cumle-kurma .ckm-taslar{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(12px,1.6vw,22px);padding:8px 0}
+body.sb-cumle-kurma .ckm-tas{border:0;border-radius:18px;padding:clamp(12px,1.8vh,22px) clamp(20px,2.4vw,34px);font-family:var(--baslik);font-weight:800;font-size:calc(clamp(1.55rem,2.95vw,2.75rem) * var(--ckm-scale,1));line-height:1.2;cursor:pointer;transition:transform .18s cubic-bezier(.34,1.56,.64,1),box-shadow .18s;max-width:100%;overflow-wrap:anywhere}
+body.sb-cumle-kurma .ckm-ekran.uzun .ckm-yuva{min-width:clamp(74px,7.5vw,120px);min-height:clamp(48px,6.5vh,72px);padding:clamp(8px,1.2vh,14px) clamp(12px,1.5vw,22px);font-size:calc(clamp(1.2rem,2.1vw,1.95rem) * var(--ckm-scale,1))}
+body.sb-cumle-kurma .ckm-ekran.uzun .ckm-tas{padding:clamp(10px,1.4vh,16px) clamp(15px,1.8vw,24px);font-size:calc(clamp(1.25rem,2.25vw,2.1rem) * var(--ckm-scale,1))}
+body.sb-cumle-kurma .ckm-tas:hover:not([disabled]){transform:translateY(-4px) rotate(-1deg)}
+body.sb-cumle-kurma .ckm-tas:active:not([disabled]){transform:translateY(3px)}
+body.sb-cumle-kurma .ckm-tas.kullanildi{pointer-events:none;cursor:default}
+body.sb-cumle-kurma .ucan.ckm-tas{border-radius:16px;width:auto;height:auto;z-index:60}
+@media (max-width:700px){body.sb-cumle-kurma .ckm-yuva,body.sb-cumle-kurma .ckm-ekran.uzun .ckm-yuva{min-width:60px;min-height:42px;font-size:calc(1.05rem * var(--ckm-scale,1));padding:7px 11px}body.sb-cumle-kurma .ckm-tas,body.sb-cumle-kurma .ckm-ekran.uzun .ckm-tas{font-size:calc(1.08rem * var(--ckm-scale,1));padding:9px 14px}}
+
 
 /* eslestir */
 body.sb-eslestir .s-eslestir{background:#0b3b3c}
@@ -2488,6 +2526,18 @@ body.sb-bulmaca .bm-kagit{transform:none}}
   body.sb-penalti .pt-harf{width:1.5em;height:1.5em;font-size:.82em}
 }
 
+/* ---------- Rastgele Oyun Sahne Temaları (Tüm Oyunlar) ---------- */
+body #app .oyun[data-oyun-tema]{transition:background .55s ease}
+body #app .oyun[data-oyun-tema="ceviz"]{background:radial-gradient(ellipse 75% 60% at 50% 42%,rgba(255,214,150,.22),transparent 70%),var(--damar),var(--doku),linear-gradient(#7a4722,#4e2b0d);background-color:#5b3314}
+body #app .oyun[data-oyun-tema="yesil"]{background:radial-gradient(ellipse 80% 65% at 50% 40%,rgba(255,255,255,.11),transparent 70%),var(--doku-acik),var(--doku),linear-gradient(#24544a,#14342d);background-color:#1b4239}
+body #app .oyun[data-oyun-tema="gece"]{background:radial-gradient(ellipse 70% 55% at 50% 35%,rgba(140,185,255,.22),transparent 72%),var(--doku),linear-gradient(#1d3573,#0d173d);background-color:#132357}
+body #app .oyun[data-oyun-tema="bordo"]{background:radial-gradient(ellipse 75% 65% at 50% 45%,rgba(255,170,200,.2),transparent 72%),var(--doku),linear-gradient(#6d1740,#3a0921);background-color:#521033}
+body #app .oyun[data-oyun-tema="mor"]{background:radial-gradient(ellipse 65% 60% at 50% 45%,rgba(210,180,255,.24),transparent 70%),var(--doku),linear-gradient(#4a2c78,#22123d);background-color:#321c56}
+body #app .oyun[data-oyun-tema="turkuaz"]{background:radial-gradient(ellipse 75% 60% at 50% 40%,rgba(120,235,245,.2),transparent 70%),var(--doku-acik),var(--doku),linear-gradient(#0d5b66,#072e35);background-color:#0a424b}
+body #app .oyun[data-oyun-tema="zeytin"]{background:radial-gradient(ellipse 75% 60% at 50% 42%,rgba(210,245,150,.18),transparent 70%),var(--doku-acik),var(--doku),linear-gradient(#395728,#1c2f12);background-color:#2a421c}
+body #app .oyun[data-oyun-tema="antrasit"]{background:radial-gradient(ellipse 70% 58% at 50% 42%,rgba(255,209,102,.18),transparent 70%),var(--doku),linear-gradient(#273245,#121824);background-color:#1b2331}
+body #app .oyun[data-oyun-tema="kiremit"]{background:radial-gradient(ellipse 75% 60% at 50% 42%,rgba(255,180,120,.22),transparent 70%),var(--doku),linear-gradient(#6e2d1d,#3c150c);background-color:#532014}
+body #app .oyun[data-oyun-tema="safir"]{background:radial-gradient(ellipse 75% 60% at 50% 40%,rgba(145,210,255,.22),transparent 70%),var(--doku-acik),var(--doku),linear-gradient(#1b467a,#0d2445);background-color:#133560}
 
 </style>
 </head>
@@ -2813,7 +2863,13 @@ function boslukAc(liste) {
       out.push({ soru, cevap: p.b, yanlislar: [...new Set([...celdiriciler(q), ...shuffle(tum.filter(k => k !== p.b))])].filter(k => k !== p.b), img: q.img, sure: q.sure }); }); });
   return out;
 }
-const sorunlar = q => (q.tip && q.tip !== "coktan" && "opts" in q) ? tipSorunlari(q) : ("celdirici" in q) ? boslukSorunlari(q) : ("dy" in q) ? dySorunlari(q) : ("cevap" in q) ? kelimeSorunlari(q) : soruSorunlari(q);
+function cumleSorunlari(q) {
+  const p = [];
+  const words = String(q.cumle || q.q || "").trim().split(/\s+/).filter(Boolean);
+  if (words.length < 3) p.push("Cümle en az 3 kelime olmalı");
+  return p;
+}
+const sorunlar = q => (q.tip && q.tip !== "coktan" && "opts" in q) ? tipSorunlari(q) : ("celdirici" in q) ? boslukSorunlari(q) : ("dy" in q) ? dySorunlari(q) : ("cumle" in q) ? cumleSorunlari(q) : ("cevap" in q) ? kelimeSorunlari(q) : soruSorunlari(q);
 function dySorunlari(q) {
   const p = [];
   if (!String(q.q || "").trim() && !q.img) p.push("Cümle boş");
@@ -3434,6 +3490,7 @@ const ustDugmeHTML = (opts = {}) => {
       <button class="btn ust-btn ust-menu-btn" data-act="ustMenu" id="ustMenuBtn" aria-expanded="false" aria-haspopup="true" title="Menü">${ic("menu")}<span>Menü</span></button>
       <div class="ust-menu-dropdown" id="ustMenu" role="menu">
         <button class="btn ust-menu-item" data-act="ses" id="sesBtn" role="menuitem">${ic(SES.on ? "sound" : "mute")}<span>Ses Efektleri</span><em class="ust-menu-durum ${SES.on ? "on" : ""}">${SES.on ? "Açık" : "Kapalı"}</em></button>
+        <button class="btn ust-menu-item" data-act="temaYenile" role="menuitem">${ic("tema")}<span>Temayı Değiştir</span></button>
         ${takim ? `<button class="btn ust-menu-item takim-gecis-btn" data-act="takimKur" role="menuitem">${ic("users")}<span>${cok ? "Takımları Ayarla" : "Takımlı Oyna"}</span></button>` : ""}
         ${durdurAct ? `<button class="btn ust-menu-item duraklat-btn" data-act="${durdurAct}" role="menuitem">${ic("pause")}<span>Duraklat</span></button>` : ""}
         ${(evVar() || cikisAct) ? `<div class="ust-menu-ayrac"></div>` : ""}
@@ -3443,16 +3500,30 @@ const ustDugmeHTML = (opts = {}) => {
     </div>
   </div>`;
 };
+const SAHNE_TEMALARI = ["ceviz", "yesil", "gece", "bordo", "mor", "turkuaz", "zeytin", "antrasit", "kiremit", "safir"];
+function rastgeleOyunTemasi() {
+  const havuz = SAHNE_TEMALARI.filter(t => t !== OY.sonTema);
+  const secilen = havuz[Math.floor(Math.random() * havuz.length)] || SAHNE_TEMALARI[0];
+  OY.sonTema = secilen;
+  return secilen;
+}
+GACT_EK.temaYenile = () => {
+  const oyunEl = $("#app .oyun");
+  if (!oyunEl) return;
+  oyunEl.setAttribute("data-oyun-tema", rastgeleOyunTemasi());
+  SES.cal("tus");
+};
 function oyunCercevesi() {
   const G = OY.g, q = soru(), cok = G.takimlar.length > 1;
   const ileriSay = (OY.data && OY.data.ayar && OY.data.ayar.ileriSay !== false);
+  const sahneTema = rastgeleOyunTemasi();
   SES.muzikBaslat(muzikAdi());
-  $("#app").innerHTML = `<div class="oyun s-${SABLON.id}" style="--vurgu:${SABLON.renk}">
+  $("#app").innerHTML = `<div class="oyun s-${SABLON.id}" data-oyun-tema="${sahneTema}" style="--vurgu:${SABLON.renk}">
     <header class="oyun-ust">
       <div class="oyun-baslik"><b>${esc(OY.data.bilgi.oyunAdi || SABLON.ad)}</b><span id="ilerleme">${ilerlemeYazi()}</span></div>
       <div class="sure-kutu" id="sureKutu"><div class="sure-cubuk"><i id="sureCubuk"></i></div><span id="sureYazi">${ileriSay ? "0 sn" : (q ? soruSure(q) : "")}</span></div>
       <div class="skor" id="skor">${skorHTML()}</div>
-      ${ustDugmeHTML({ takim: true, durdurAct: "durdur", cikisAct: "cikisSor", evAct: "anaSayfaSor", cok })}
+      ${ustDugmeHTML({ takim: !(OY.data && OY.data.ayar && OY.data.ayar.gorevModu), durdurAct: "durdur", cikisAct: "cikisSor", evAct: "anaSayfaSor", cok })}
     </header>
     ${cok ? `<div class="sira-serit"><span class="sira-cip" style="--tr:${aktifTakim().renk}">Sıra: ${esc(aktifTakim().ad)}</span></div>` : ""}
     <div class="govde" id="govde"></div>
@@ -3622,6 +3693,22 @@ function sonucEkrani() {
   const G = OY.g, cok = G.takimlar.length > 1, sira = [...G.takimlar].sort((a, b) => b.puan - a.puan), tek = G.takimlar[0];
   const yanlis = SABLON.tekrarHTML ? G.kayit.filter((k, i, A) => k.sonuc !== "dogru" && k.sonuc !== "atlandi" && A.findIndex(x => x.q === k.q || (x.q.id && x.q.id === k.q.id && x.sonuc !== "dogru" && x.sonuc !== "atlandi")) === i) : [];
   SES.muzikDur(); SES.cal(cok || tek.can > 0 ? "bitti" : "kaybet");
+  try {
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: "ATOLYE_GAME_COMPLETED",
+        sablon: (SABLON && SABLON.id) || (OY.data && OY.data.sablon) || "",
+        isTeam: cok,
+        score: tek ? (tek.puan || 0) : 0,
+        correctCount: tek ? (tek.dogru || 0) : 0,
+        wrongCount: tek ? (tek.yanlis || 0) : 0,
+        playedCount: G.kayit ? G.kayit.length : 0,
+        totalCount: G.sorular ? G.sorular.length : 0,
+        livesRemaining: tek ? (Number.isFinite(tek.can) ? tek.can : 99) : 99,
+        outOfLives: Boolean(!cok && tek && canVar() && tek.can <= 0),
+      }, "*");
+    }
+  } catch(_) {}
   $("#app").innerHTML = `<main class="giris" style="--vurgu:${SABLON.renk}"><div class="giris-kart genis">
     ${cok ? `<h2>Kazanan: <span style="color:${sira[0].renk}">${esc(sira[0].ad)}</span>${sira[1] && sira[1].puan === sira[0].puan ? " (berabere)" : ""}</h2>
       <div class="podyum">${sira.map((t, i) => `<div class="pod-satir" style="--tr:${t.renk}"><span class="pod-sira">${i + 1}</span><span class="pod-ad">${esc(t.ad)}</span>
@@ -9707,7 +9794,7 @@ const SABLON = {
   id: "adam-asmaca", ad: "Adam Asmaca", tur: "kelime", renk: "#2f7be8", varsayilanSure: 60, harfKlavye: true, ipucuIstege: true,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2f7be8"/><ellipse cx="11" cy="11" rx="5" ry="6" fill="#ff6b6b"/><ellipse cx="21" cy="10" rx="5" ry="6" fill="#ffd166"/><path d="M11 17l5 8M21 16l-5 9" stroke="#fff" stroke-width="1.5"/><rect x="6" y="26" width="5" height="2" rx="1" fill="#fff"/><rect x="13" y="26" width="5" height="2" rx="1" fill="#fff"/><rect x="20" y="26" width="5" height="2" rx="1" fill="#fff"/></svg>`,
   aciklama: "Gizli kelimeyi harf harf bul; ipucu isteğe bağlı. Balon, roket, penguen ya da robot teması.",
-  varsayilanAyar: { hak: 6, joker: "evet", ilkHarf: "hayir", tema: "balon", ipucuGoster: "evet" },
+  varsayilanAyar: { hak: 6, joker: "evet", ilkHarf: "hayir", tema: "karisik", ipucuGoster: "evet" },
   sureNotu: "Kelime tahmini daha uzun sürdüğü için 45-90 saniye önerilir.",
   girisBilgi: d => [`${ic("help")} ${d.ayar.hak} yanlış tahmin hakkı`, `${ic("image")} Tema: ${d.ayar.tema === "karisik" ? "Her kelimede farklı" : (AA_TEMA[d.ayar.tema] || AA_TEMA.balon).ad}`],
   nasil: [
@@ -9927,6 +10014,147 @@ const SABLON = {
   tekrarHTML: kelimeTekrar
 };
 
+return SABLON;
+})();
+/* ===== Şablon: cumle-kurma ===== */
+SABLON_KAYIT["cumle-kurma"] = (() => {
+function ckmKaristir(kelimeler) {
+  const idx = kelimeler.map((_, i) => i);
+  let s = shuffle(idx);
+  for (let k = 0; k < 8 && kelimeler.length > 1 && s.every((x, j) => kelimeler[x] === kelimeler[j]); k++) {
+    s = shuffle(idx);
+  }
+  return s.map((origIdx, id) => ({ id, kelime: kelimeler[origIdx], yer: -1 }));
+}
+function ckmCiz() {
+  const G = OY.g;
+  const kutu = $("#ckmKutu"), taslar = $("#ckmTaslar"), sayac = $("#ckmSayac");
+  if (!kutu || !taslar) return;
+  kutu.innerHTML = G.hedef.map((w, i) => {
+    const tas = G.taslar.find(x => x.yer === i);
+    const cls = ["ckm-yuva", tas ? "dolu" : (i === G.yerlesen ? "siradaki" : ""), G.tamam ? "zafer" : ""].filter(Boolean).join(" ");
+    return `<div class="${cls}" data-i="${i}">${tas ? esc(tas.kelime) : `${i + 1}`}</div>`;
+  }).join("");
+  taslar.innerHTML = G.taslar.map(x => `<button type="button" class="ckm-tas ${x.yer >= 0 ? "kullanildi" : ""}" data-act="ckmTas" data-id="${x.id}" ${x.yer >= 0 ? "disabled" : ""}>${esc(x.kelime)}</button>`).join("");
+  if (sayac) sayac.textContent = `${G.yerlesen} / ${G.hedef.length} kelime`;
+}
+function ckmYerlestir(tas) {
+  const G = OY.g;
+  if (!G || G.durum !== "oyun" || !tas || tas.yer >= 0 || G.tamam) return;
+  const bos = G.yerlesen;
+  if (bos >= G.hedef.length) return;
+  const dogruKelime = G.hedef[bos];
+  if (tas.kelime !== dogruKelime) {
+    G.yanlisSayisi = (G.yanlisSayisi || 0) + 1;
+    SES.cal("yanlis");
+    const el = $(`.ckm-tas[data-id="${tas.id}"]`);
+    if (el) {
+      el.classList.add("salla");
+      el.style.background = "#e5484d";
+      el.style.color = "#ffffff";
+      setTimeout(() => {
+        el.classList.remove("salla");
+        el.style.background = "";
+        el.style.color = "";
+      }, 420);
+    }
+    const hedefEl = $(`.ckm-yuva[data-i="${bos}"]`);
+    if (hedefEl) {
+      hedefEl.classList.add("salla");
+      setTimeout(() => hedefEl.classList.remove("salla"), 400);
+    }
+    return;
+  }
+
+  const kaynak = $(`.ckm-tas[data-id="${tas.id}"]`)?.getBoundingClientRect();
+  tas.yer = bos;
+  G.yerlesen = bos + 1;
+  SES.cal("tus");
+  ckmCiz();
+
+  const hedefEl = $(`.ckm-yuva[data-i="${bos}"]`);
+  const bitirKontrol = () => {
+    if (G.yerlesen >= G.hedef.length && !G.tamam) {
+      G.tamam = true;
+      ckmCiz();
+      const puan = Math.max(40, 100 + hizBonusu() - (G.yanlisSayisi || 0) * 5);
+      $$(".ckm-yuva").forEach((e, k) => { e.style.animationDelay = k * 45 + "ms"; });
+      setTimeout(() => turBitti({
+        dogru: true,
+        puan,
+        not: G.yanlisSayisi ? `${G.yanlisSayisi} hatalı dokunuş (−${G.yanlisSayisi * 5})` : "Hiç hata yapmadan!"
+      }), 580);
+    }
+  };
+
+  if (kaynak && hedefEl) {
+    hedefEl.classList.add("bekle");
+    ucur(kaynak, hedefEl, esc(tas.kelime), "ckm-tas", 260, () => {
+      const h2 = $(`.ckm-yuva[data-i="${bos}"]`);
+      if (h2) { h2.classList.remove("bekle"); yaylan(h2, "indi"); }
+      bitirKontrol();
+    });
+  } else {
+    bitirKontrol();
+  }
+}
+const SABLON = {
+  id: "cumle-kurma", ad: "Cümle Kurma", tur: "kelime", renk: "#d97706", varsayilanSure: 45, turAdi: "Cümle", enAz: 1,
+  simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#d97706"/><rect x="4" y="8" width="10" height="6" rx="2" fill="#fff"/><rect x="16" y="8" width="12" height="6" rx="2" fill="#ffd166"/><rect x="4" y="18" width="14" height="6" rx="2" fill="#ffd166"/><rect x="20" y="18" width="8" height="6" rx="2" fill="#fff"/></svg>`,
+  aciklama: "Karışık verilen kelimelere doğru sırayla dokunarak cümleyi kur.",
+  varsayilanAyar: {},
+  nasil: [
+    "Karışık kelime taşları altta, cümle yuvaları üstte görünür.",
+    "Altın çerçeveli sıradaki boş yuvaya gelecek doğru kelimeye dokunun.",
+    "Tüm kelimeler doğru sırayla yerleştirildiğinde sonraki cümleye geçersiniz."
+  ],
+  turKur: q => {
+    const G = OY.g;
+    const kelimeler = String(q.cumle || q.q || "").trim().split(/\s+/).filter(Boolean);
+    G.hedef = kelimeler;
+    G.taslar = ckmKaristir(kelimeler);
+    G.yerlesen = 0;
+    G.yanlisSayisi = 0;
+    G.tamam = false;
+    const kayitliOlcek = Math.min(1.45, Math.max(0.75, +store.get("lb_ckm_olcek", 1) || 1));
+    $("#govde").innerHTML = `<div class="ckm-ekran ${kelimeler.length > 11 ? "uzun" : ""}" id="ckmEkran" style="--ckm-scale:${kayitliOlcek}">
+      <div class="ckm-ust">
+        <span class="ckm-ipucu-rozet">${ic("play")} Kelimelere doğru sırayla dokun</span>
+        <div class="ckm-ust-sag">
+          <div class="ckm-olcek" title="Kelime Boyutunu Ayarla">
+            <button type="button" data-act="ckmBoyut" data-d="-0.1" aria-label="Küçült">A-</button>
+            <span id="ckmOlcekYazi">%${Math.round(kayitliOlcek * 100)}</span>
+            <button type="button" data-act="ckmBoyut" data-d="0.1" aria-label="Büyüt">A+</button>
+          </div>
+          <span class="ckm-sayac" id="ckmSayac">0 / ${kelimeler.length} kelime</span>
+        </div>
+      </div>
+      <div class="ckm-kutu" id="ckmKutu"></div>
+      <div class="ckm-taslar" id="ckmTaslar"></div>
+    </div>`;
+    ckmCiz();
+  },
+  girisPerdeHTML: q => {
+    const n = String(q.cumle || q.q || "").trim().split(/\s+/).filter(Boolean).length;
+    return `<p class="perde-soru">${n} kelimelik cümleyi doğru sırayla kur</p>`;
+  },
+  act: {
+    ckmTas: el => ckmYerlestir(OY.g.taslar.find(x => x.id === +el.dataset.id)),
+    ckmBoyut: el => {
+      const e = $("#ckmEkran");
+      if (!e) return;
+      const mevcut = +store.get("lb_ckm_olcek", 1) || 1;
+      const yeni = Math.round(Math.min(1.45, Math.max(0.75, mevcut + (+el.dataset.d || 0))) * 100) / 100;
+      store.set("lb_ckm_olcek", yeni);
+      e.style.setProperty("--ckm-scale", String(yeni));
+      const y = $("#ckmOlcekYazi");
+      if (y) y.textContent = `%${Math.round(yeni * 100)}`;
+    }
+  },
+  cevapHTML: q => `<p class="sonuc-dogru">Doğru cümle: <b>${esc(String(q.cumle || q.q || ""))}</b></p>`,
+  tekrarHTML: q => `<p class="dogru-cvp"><b>${esc(String(q.cumle || q.q || ""))}</b></p>`,
+  bitisBasligi: "Tebrikler, bütün cümleleri tamamladın!"
+};
 return SABLON;
 })();
 /* ===== Şablon: eslestir ===== */
