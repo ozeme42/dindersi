@@ -15,6 +15,7 @@ import {
 } from 'firebase/firestore';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
+import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export async function getBilBakalimAction(
     { topicId, courseId, unitId }: { topicId?: string; courseId?: string, unitId?: string }
@@ -61,46 +62,16 @@ export async function getBilBakalimAction(
 export async function submitBilBakalimScoreAction(
     userId: string | null, 
     score: number, 
-    context: string
-): Promise<{ success: boolean; error?: string }> {
-    if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true' || !userId || score <= 0) {
-        return { success: true };
-    }
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Bil Bakalım'),
-            where('context', '==', context)
-        );
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= 10) {
-            return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-        }
-
-        const batch = writeBatch(db);
-
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Bil Bakalım',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Error submitting Bil Bakalım score:", error);
-        return { success: false, error: "Skor kaydedilirken bir hata oluştu." };
-    }
+    context: string,
+    mission?: GameMissionOptions
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Bil Bakalım',
+        missionGameType: 'bil-bakalim',
+        maxScore: 250,
+        ...mission,
+    });
 }

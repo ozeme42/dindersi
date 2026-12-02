@@ -7,6 +7,7 @@ import type { ActivityItem } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { pickStudioDistractors, prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
+import { submitStandardGameScore, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export type DogruYolQuestion = {
     q: string;
@@ -56,43 +57,17 @@ export async function getDogruYolKosucusuAction(
 }
 
 
-export async function submitDogruYolKosucusuScoreAction(userId: string | null, score: number, context: string): Promise<{ success: boolean; error?: string }> {
-    if (!userId || score <= 0) {
-        return { success: true };
-    }
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', 'in', ['Doğru Kapı', 'Doğru Yol Koşucusu']),
-            where('context', '==', context)
-        );
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        if (attemptsSnapshot.data().count >= 10) {
-            return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-        }
-
-        const batch = writeBatch(db);
-        
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Doğru Kapı',
-            context: context,
-            attemptNumber: attemptsSnapshot.data().count + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Error submitting score:", error);
-        return { success: false, error: "Skor kaydedilirken bir hata oluştu." };
-    }
+export async function submitDogruYolKosucusuScoreAction(
+    userId: string | null,
+    score: number,
+    context: string
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Doğru Kapı',
+        matchGameTypes: ['Doğru Kapı', 'Doğru Yol Koşucusu'],
+        maxScore: 300,
+    });
 }

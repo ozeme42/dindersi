@@ -6,6 +6,7 @@ import { collection, query, where, getDocs } from "firebase/firestore";
 import type { Question, GetQuizInput } from "@/lib/types";
 import { getQuestionsFromBank, getStaticGameData, getUnitOrTopicGameQuestionsAction } from "@/lib/quiz-actions";
 import { unstable_noStore as noStore } from 'next/cache';
+import { submitStandardGameScore, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export type CarkifelekQuestions = {
     easy: Question[];
@@ -76,6 +77,16 @@ export async function getCarkifelekQuestions(params: GetQuizInput): Promise<{ qu
     }
 }
 
-export async function submitCarkifelekScoreAction(userId: string | null, score: number, context: string): Promise<{ success: boolean; error?: string }> {
-    return { success: true };
+export async function submitCarkifelekScoreAction(
+    userId: string | null,
+    score: number,
+    context: string
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Çarkıfelek',
+        maxScore: 250,
+    });
 }

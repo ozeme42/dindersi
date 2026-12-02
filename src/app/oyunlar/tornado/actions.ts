@@ -18,6 +18,7 @@ import { getQuestionsFromBank } from "@/lib/quiz-actions";
 import { isDefinitionValidAndClean } from '@/lib/quiz-validation';
 import type { Question } from '@/lib/types';
 import { unstable_noStore as noStore } from 'next/cache';
+import { submitStandardGameScore, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export async function getTornadoGameQuestions(
     { courseId, unitId, topicId, questionCount = 30 }: { courseId?: string; unitId?: string; topicId?: string; questionCount?: number; }
@@ -79,45 +80,16 @@ export async function getTornadoGameQuestions(
 }
 
 
-export async function submitTornadoScoreAction(userId: string | null, score: number, context: string): Promise<{ success: boolean; error?: string }> {
-    if (!userId || score <= 0) {
-        return { success: true };
-    }
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Tornado'),
-            where('context', '==', context)
-        );
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= 10) {
-            return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-        }
-
-        const batch = writeBatch(db);
-        
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Tornado',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Error submitting Tornado score:", error);
-        return { success: false, error: "Skor kaydedilirken bir hata oluştu." };
-    }
+export async function submitTornadoScoreAction(
+    userId: string | null,
+    score: number,
+    context: string
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Tornado',
+        maxScore: 300,
+    });
 }

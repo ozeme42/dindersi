@@ -12,8 +12,6 @@ import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
-import { db } from '@/lib/firebase';
-import { collection, serverTimestamp, writeBatch, doc, increment } from 'firebase/firestore';
 import { getGameBackUrl } from '@/lib/game-navigation';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
 
@@ -354,7 +352,7 @@ function GameComponent() {
 
         if (formedWord === targetWord) {
             playSound('correct');
-            const wordScore = targetWord.length * 5;
+            const wordScore = Math.min(35, Math.max(10, targetWord.length * 3));
             setScore(prev => prev + wordScore);
             setTimeout(() => setShowInfo(true), 300);
         } else {
@@ -375,28 +373,20 @@ function GameComponent() {
         setIsSaving(true);
         try {
             if (isMission && topicId) {
-                const batch = writeBatch(db);
-
-                const eventRef = doc(collection(db, 'scoreEvents'));
-                batch.set(eventRef, {
-                    userId: user.uid,
-                    points: score,
-                    context: topicId,
-                    gameType: 'ilim-hazinesi',
-                    timestamp: serverTimestamp(),
+                const result = await submitIlimHazinesiScoreAction(user.uid, score, topicId, {
                     isMission: true,
-                    completed: isSuccess
+                    completed: isSuccess,
                 });
 
-                const userRef = doc(db, 'users', user.uid);
-                batch.update(userRef, {
-                    score: increment(score)
-                });
-
-                await batch.commit();
-
-                if (isSuccess) {
-                    toast({ title: "Görev Başarılı!", description: "Tebrikler, tüm hazineleri topladın ve puanın kaydedildi." });
+                if (!result.success) {
+                    toast({ title: "Hata", description: result.error || "Puan kaydedilemedi.", variant: "destructive" });
+                } else if (isSuccess) {
+                    toast({
+                        title: "Görev Başarılı!",
+                        description: result.limitReached
+                            ? "Etkinlik XP limitine ulaşıldı; görev tamamlandı."
+                            : "Tebrikler, tüm hazineleri topladın ve puanın kaydedildi.",
+                    });
                 } else {
                     toast({ title: "Puan Kaydedildi", description: "Ancak görev tamamlanmadı." });
                 }

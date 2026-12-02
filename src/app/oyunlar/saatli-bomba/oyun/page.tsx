@@ -384,8 +384,9 @@ function SaatliBombaContent() {
                 });
             } catch (e) {}
 
-            const timeBonus = timeLeft * 5;
-            const earnedPoints = 100 + timeBonus + (streak * 20);
+            const timeBonus = Math.round(timeLeft * 0.5);
+            const streakBonus = Math.min(streak * 2, 10);
+            const earnedPoints = 10 + timeBonus + streakBonus;
 
             if (gameMode === 'solo') {
                 setScore(prev => prev + earnedPoints);

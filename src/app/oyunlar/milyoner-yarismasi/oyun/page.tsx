@@ -11,8 +11,6 @@ import { checkAndAwardMillionaireBadge, getMillionaireQuestions, checkGamePlayLi
 import type { Question } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { db } from '@/lib/firebase';
-import { collection, serverTimestamp, writeBatch, doc, increment } from 'firebase/firestore';
 import { GameEndScreen } from '@/components/game-end-screen';
 import { useToast } from '@/hooks/use-toast';
 import { getGameBackUrl } from '@/lib/game-navigation';
@@ -369,27 +367,17 @@ function MilyonerGame() {
             }
 
             if (isMission && topicId) {
-                const batch = writeBatch(db);
-                const eventRef = doc(collection(db, 'scoreEvents'));
-                batch.set(eventRef, {
-                    userId: user.uid,
-                    points: finalPrize,
-                    context: topicId,
-                    gameType: 'milyoner-yarismasi',
-                    timestamp: serverTimestamp(),
+                const result = await addScore(user.uid, finalPrize, topicId, {
                     isMission: true,
-                    completed: isSuccess
+                    completed: isSuccess,
                 });
 
-                const userRef = doc(db, 'users', user.uid);
-                batch.update(userRef, {
-                    score: increment(finalPrize)
-                });
-
-                await batch.commit();
-
-                if (isSuccess) {
-                    toast({ title: "Görev Başarılı!", description: `Tebrikler! Konuyu tamamladın ve ${finalPrize} puan eklendi.`, className: "bg-green-600 text-white" });
+                if (!result.success) {
+                    toast({ title: 'Hata', description: result.error || "Puan kaydedilemedi.", variant: 'destructive' });
+                } else if (isSuccess) {
+                    const awarded = result.awardedPoints ?? finalPrize;
+                    toast({ title: "Görev Başarılı!", description: result.limitReached ? "Etkinlik XP limitine ulaşıldı; görev tamamlandı!" : `Tebrikler! Konuyu tamamladın ve ${awarded} puan eklendi.`, className: "bg-green-600 text-white" });
+                    await checkAndAwardMillionaireBadge(user.uid);
                 } else {
                     toast({ title: "Puan Kaydedildi (Görev Tamamlanmadı)", description: "Büyük ödülü (1.000 puan) kazanmalısın.", variant: "destructive" });
                 }

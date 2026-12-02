@@ -15,8 +15,6 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
-import { db } from '@/lib/firebase';
-import { collection, serverTimestamp, writeBatch, doc, increment } from 'firebase/firestore';
 import Confetti from 'react-dom-confetti';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
 import { getGameBackUrl } from '@/lib/game-navigation';
@@ -24,9 +22,8 @@ import { getGameBackUrl } from '@/lib/game-navigation';
 const INITIAL_TIME = 20;
 
 function getStreakMultiplier(streak: number): number {
-    if (streak >= 8) return 3;
-    if (streak >= 5) return 2;
-    if (streak >= 3) return 1.5;
+    if (streak >= 8) return 2;
+    if (streak >= 4) return 1.5;
     return 1;
 }
 
@@ -346,27 +343,16 @@ function TrueFalseChainGame() {
         setIsSaving(true);
         try {
             if (isMission && topicId) {
-                const batch = writeBatch(db);
-                const eventRef = doc(collection(db, 'scoreEvents'));
-                batch.set(eventRef, {
-                    userId: user.uid,
-                    points: score,
-                    context: topicId,
-                    gameType: 'dogru-yanlis-zinciri',
-                    timestamp: serverTimestamp(),
+                const result = await submitDogruYanlisZinciriScoreAction(user.uid, score, topicId, {
                     isMission: true,
                     completed: isThresholdPassed,
                 });
 
-                const userRef = doc(db, 'users', user.uid);
-                batch.update(userRef, {
-                    score: increment(score),
-                });
-
-                await batch.commit();
-
-                if (isThresholdPassed) {
-                    toast({ title: "Görev Başarılı!", description: `Tebrikler! ${maxStreak} seri ve %70 barajını (${correctCount}/${questions.length} doğru) geçtin, ${score} puan kazandın.`, className: "bg-green-600 text-white" });
+                if (!result.success) {
+                    toast({ title: 'Hata', description: result.error || "Puan kaydedilemedi.", variant: 'destructive' });
+                } else if (isThresholdPassed) {
+                    const awarded = result.awardedPoints ?? score;
+                    toast({ title: "Görev Başarılı!", description: result.limitReached ? `Tebrikler! %70 barajını geçtin (etkinlik XP limitine ulaşıldı).` : `Tebrikler! ${maxStreak} seri ve %70 barajını (${correctCount}/${questions.length} doğru) geçtin, ${awarded} puan kazandın.`, className: "bg-green-600 text-white" });
                 } else {
                     toast({ title: "Puan Kaydedildi (Görev Tamamlanmadı)", description: `Görevi geçmek için en az ${minRequiredCorrect} doğru cevap vermelisin.`, variant: "destructive" });
                 }

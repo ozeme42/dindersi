@@ -292,12 +292,12 @@ function SiberSifreKiriciContent() {
                     return next;
                 });
                 
-                setScore(s => s + 5);
+                setScore(s => s + 10);
                 setHackedText(prev => [...prev, `> DECRYPTED SECTOR ${randomIdx} [OK]`].slice(-15));
                 
                 if (unrevealed.length === 1) {
-                    const timeBonus = timeLeft * 5;
-                    setScore(s => s + 5 + timeBonus);
+                    const timeBonus = Math.min(60, timeLeft);
+                    setScore(s => s + 10 + timeBonus);
                     setHackedText(prev => [...prev, `> TIME BONUS: +${timeBonus}`].slice(-15));
                     setTimeout(() => setGameState('gameover'), 500);
                     return;

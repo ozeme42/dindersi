@@ -82,6 +82,7 @@ const SLICES: WheelSlice[] = [
 
 const TOTAL_SLICES = SLICES.length;
 const SLICE_DEGREE = 360 / TOTAL_SLICES;
+const MAX_SOLO_TURNS = 10;
 
 const wheelStyles = `
   .wheel-wrapper {
@@ -229,6 +230,8 @@ function CarkifelekBoard({
     selectedOption,
     handleAnswer,
     score,
+    soloTurnCount,
+    onFinishSoloGame,
     showConfetti,
     backUrl,
     handleSaveAndExit,
@@ -470,18 +473,38 @@ function CarkifelekBoard({
 
                 {/* ÇEVİR BUTONU */}
                 {gameState === 'idle' && (
-                    <div className="mt-3 sm:mt-5 animate-in slide-in-from-bottom-3 duration-300 z-30">
-                        <button
-                            type="button"
-                            onClick={spinWheel}
-                            className={cn(
-                                "px-8 sm:px-12 py-3 sm:py-4 rounded-full font-black text-base sm:text-xl border-2 shadow-xl transition-all cursor-pointer active:scale-95 flex items-center gap-2.5",
-                                theme.buttonSelected
+                    <div className="mt-3 sm:mt-5 animate-in slide-in-from-bottom-3 duration-300 z-30 flex flex-col items-center gap-2">
+                        {gameMode === 'single' && (
+                            <span className={cn("text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full border", theme.subPanelBg, theme.cardBorder)}>
+                                Tur {Math.min(soloTurnCount + 1, MAX_SOLO_TURNS)} / {MAX_SOLO_TURNS}
+                            </span>
+                        )}
+                        <div className="flex flex-wrap items-center justify-center gap-2.5">
+                            <button
+                                type="button"
+                                onClick={spinWheel}
+                                className={cn(
+                                    "px-8 sm:px-12 py-3 sm:py-4 rounded-full font-black text-base sm:text-xl border-2 shadow-xl transition-all cursor-pointer active:scale-95 flex items-center gap-2.5",
+                                    theme.buttonSelected
+                                )}
+                            >
+                                <Zap className="w-5 h-5" />
+                                <span>{gameMode === 'team' ? `${currentTeamTurn + 1}. Takım Çevir!` : "Çarkı Çevir!"}</span>
+                            </button>
+                            {gameMode === 'single' && soloTurnCount > 0 && (
+                                <button
+                                    type="button"
+                                    onClick={onFinishSoloGame}
+                                    className={cn(
+                                        "px-5 py-3 sm:py-4 rounded-full font-black text-sm border-2 shadow-lg transition-all cursor-pointer active:scale-95 flex items-center gap-1.5",
+                                        theme.buttonIdle
+                                    )}
+                                >
+                                    <Trophy className="w-4 h-4 text-amber-400" />
+                                    <span>Bitir ve Kaydet</span>
+                                </button>
                             )}
-                        >
-                            <Zap className="w-5 h-5" />
-                            <span>{gameMode === 'team' ? `${currentTeamTurn + 1}. Takım Çevir!` : "Çarkı Çevir!"}</span>
-                        </button>
+                        </div>
                     </div>
                 )}
             </div>
@@ -715,6 +738,7 @@ function CarkifelekGameClient() {
     const router = useRouter();
 
     const [score, setScore] = useState(0);
+    const [soloTurnCount, setSoloTurnCount] = useState(0);
     const [rotation, setRotation] = useState(0);
     const [gameState, setGameState] = useState<'loading' | 'setup' | 'idle' | 'spinning' | 'result' | 'question' | 'feedback' | 'finished' | 'sabotage_select' | 'error'>('loading');
     
@@ -824,6 +848,8 @@ function CarkifelekGameClient() {
         setStreak(new Array(count).fill(0));
         setCurrentTeamTurn(0);
         setScore(0);
+        setSoloTurnCount(0);
+        setIsScoreSaved(false);
         setGameState('idle');
     };
 
@@ -833,8 +859,16 @@ function CarkifelekGameClient() {
         setSelectedOption(null);
         if (gameMode === 'team') {
             setCurrentTeamTurn((prev) => (prev + 1) % teamCount);
+            setGameState('idle');
+            return;
         }
-        setGameState('idle');
+        const nextSoloTurn = soloTurnCount + 1;
+        setSoloTurnCount(nextSoloTurn);
+        if (nextSoloTurn >= MAX_SOLO_TURNS) {
+            setGameState('finished');
+        } else {
+            setGameState('idle');
+        }
     };
 
     const spinWheel = () => {
@@ -1022,8 +1056,9 @@ function CarkifelekGameClient() {
         setIsSaving(true);
         const result = await submitCarkifelekScoreAction(user.uid, score, gameContext);
         if (result.success) {
+            const awarded = result.awardedPoints ?? score;
             setIsScoreSaved(true);
-            toast({ title: 'Tebrikler!', description: `${score} puan kazandın!` });
+            toast({ title: 'Tebrikler!', description: `${awarded} puan kazandın!` });
             router.push(backUrl);
         } else {
             toast({ title: 'Hata', description: result.error, variant: 'destructive' });
@@ -1100,6 +1135,8 @@ function CarkifelekGameClient() {
                 selectedOption={selectedOption}
                 handleAnswer={handleAnswer}
                 score={score}
+                soloTurnCount={soloTurnCount}
+                onFinishSoloGame={() => setGameState('finished')}
                 showConfetti={showConfetti}
                 backUrl={backUrl}
                 handleSaveAndExit={handleSaveAndExit}

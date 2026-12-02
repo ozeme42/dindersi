@@ -8,8 +8,6 @@ import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { playSound } from '@/lib/audio-service';
 import { useToast } from '@/hooks/use-toast';
-import { db } from '@/lib/firebase';
-import { collection, serverTimestamp, writeBatch, doc, increment } from 'firebase/firestore';
 import { GameEndScreen } from '@/components/game-end-screen';
 import Confetti from 'react-dom-confetti';
 import { getGameBackUrl } from '@/lib/game-navigation';
@@ -475,25 +473,21 @@ function HitTheTargetGame() {
         setIsSaving(true);
         try {
             if (isMission && topicId) {
-                const batch = writeBatch(db);
-                const eventRef = doc(collection(db, 'scoreEvents'));
-                batch.set(eventRef, {
-                    userId: user.uid,
-                    points: finalScoreToSave,
-                    context: topicId,
-                    gameType: 'Hedefi Vur',
-                    timestamp: serverTimestamp(),
+                const result = await submitHitTheTargetScoreAction(user.uid, finalScoreToSave, topicId, {
                     isMission: true,
                     completed: isThresholdPassed,
                 });
-
-                const userRef = doc(db, 'users', user.uid);
-                batch.update(userRef, {
-                    score: increment(finalScoreToSave),
-                });
-
-                await batch.commit();
-                toast({ title: isThresholdPassed ? "Görev Başarılı!" : "Skor Kaydedildi", description: `${finalScoreToSave} XP kaydedildi.` });
+                if (!result.success) {
+                    toast({ title: 'Hata', description: result.error, variant: 'destructive' });
+                } else {
+                    const awarded = result.awardedPoints ?? finalScoreToSave;
+                    toast({
+                        title: isThresholdPassed ? "Görev Başarılı!" : "Skor Kaydedildi",
+                        description: result.limitReached
+                            ? "Günlük/etkinlik XP limitine ulaşıldı; görev tamamlanma durumu kaydedildi."
+                            : `${awarded} XP kaydedildi.`,
+                    });
+                }
             } else {
                 const result = await submitHitTheTargetScoreAction(user.uid, finalScoreToSave, gameContext);
                 if (result.success) {

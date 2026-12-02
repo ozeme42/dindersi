@@ -16,6 +16,7 @@ import {
 } from 'firebase/firestore';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { filterStudioWordList, shuffleArray } from '@/lib/studio-game-helpers';
+import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export async function getKelimeAviAction(
     { topicId, courseId, unitId }: { topicId?: string; courseId?: string, unitId?: string }
@@ -56,50 +57,16 @@ export async function getKelimeAviAction(
 export async function submitKelimeAviScoreAction(
     userId: string | null, 
     score: number, 
-    context: string
-): Promise<{ success: boolean; error?: string }> {
-    if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true' || !userId || score <= 0) {
-        return { success: true };
-    }
-    
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Kelime Avı'),
-            where('context', '==', context)
-        );
-        
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= 10) {
-            return { 
-                success: false, 
-                error: `Bu etkinlikten daha fazla puan kazanamazsınız. Lütfen farklı bir konu seçin.` 
-            };
-        }
-
-        const batch = writeBatch(db);
-        
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Kelime Avı',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Server Action Error (submitKelimeAviScoreAction):", error);
-        return { success: false, error: "Skor kaydedilirken sunucu hatası oluştu." };
-    }
+    context: string,
+    mission?: GameMissionOptions
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Kelime Avı',
+        missionGameType: 'kelime-avi',
+        maxScore: 200,
+        ...mission,
+    });
 }

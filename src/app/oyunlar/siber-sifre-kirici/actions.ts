@@ -6,6 +6,7 @@ import type { Question, GetQuizInput } from "@/lib/types";
 import { getQuestionsFromBank, getRegisteredStudioItemsForGame } from "@/lib/quiz-actions";
 import { filterStudioWordList, prepareStudioDefinitionPairs } from '@/lib/studio-game-helpers';
 import { unstable_noStore as noStore } from 'next/cache';
+import { submitStandardGameScore, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export async function getSiberSifreKiriciAction(
     params: GetQuizInput
@@ -77,43 +78,16 @@ export async function getSiberSifreKiriciAction(
     }
 }
 
-export async function submitSiberSifreKiriciScoreAction(userId: string, points: number, context: string) {
-    if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true' || !userId || points <= 0) {
-        return { success: true };
-    }
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Siber Şifre Kırıcı'),
-            where('context', '==', context)
-        );
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= 10) {
-            return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-        }
-
-        const batch = writeBatch(db);
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(points) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: points,
-            timestamp: serverTimestamp(),
-            gameType: 'Siber Şifre Kırıcı',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-        return { success: true };
-    } catch (error: any) {
-        console.error("Skor kaydetme hatası:", error);
-        return { success: false, error: error.message };
-    }
+export async function submitSiberSifreKiriciScoreAction(
+    userId: string | null,
+    points: number,
+    context: string
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score: points,
+        context,
+        gameType: 'Siber Şifre Kırıcı',
+        maxScore: 250,
+    });
 }

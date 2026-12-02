@@ -11,8 +11,6 @@ import { useToast } from '@/hooks/use-toast';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
-import { db } from '@/lib/firebase';
-import { collection, serverTimestamp, writeBatch, doc, increment } from 'firebase/firestore';
 import Confetti from 'react-dom-confetti';
 import Link from 'next/link';
 import { getGameBackUrl } from '@/lib/game-navigation';
@@ -202,39 +200,32 @@ function SentenceClickGame() {
         setIsSaving(true);
         try {
             if (isMission && topicId) {
-                // --- GÖREV MODU KAYDI (LİDERLİK TABLOSU DÜZELTİLDİ) ---
-                const batch = writeBatch(db);
-
-                // 1. Etkinlik Kaydı (scoreEvents)
-                const eventRef = doc(collection(db, 'scoreEvents'));
-                batch.set(eventRef, {
-                    userId: user.uid,
-                    points: score, // Kazanılan puanı kaydediyoruz (başarısız olsa bile)
-                    context: topicId,
-                    gameType: 'cumle-olusturma',
-                    timestamp: serverTimestamp(),
+                const result = await submitCumleOlusturmaScoreAction(user.uid, score, topicId, {
                     isMission: true,
-                    completed: isAllSentencesCompleted // Sadece hepsi bittiyse TRUE
+                    completed: isAllSentencesCompleted,
                 });
 
-                // 2. Kullanıcı Profilini Güncelleme (users -> score)
-                const userRef = doc(db, 'users', user.uid);
-                batch.update(userRef, {
-                    score: increment(score)
-                });
-
-                // Batch İşlemini Uygula
-                await batch.commit();
-
-                if (isAllSentencesCompleted) {
-                    toast({ title: "Görev Başarılı!", description: "Harika iş çıkardın ve puanın kaydedildi!", className: "bg-green-600 text-white" });
+                if (!result.success) {
+                    toast({ title: "Hata", description: result.error || "Puan kaydedilemedi.", variant: "destructive" });
+                } else if (isAllSentencesCompleted) {
+                    toast({
+                        title: "Görev Başarılı!",
+                        description: result.limitReached
+                            ? "Etkinlik XP limitine ulaşıldı; görev tamamlandı."
+                            : "Harika iş çıkardın ve puanın kaydedildi!",
+                        className: "bg-green-600 text-white",
+                    });
                 } else {
                     toast({ title: "Puan Kaydedildi", description: "Ancak görev tamamlanmadı.", className: "bg-yellow-600 text-white" });
                 }
             } else {
                 // --- NORMAL MOD KAYDI ---
-                await submitCumleOlusturmaScoreAction(user.uid, score, gameContext);
-                toast({ title: 'Kaydedildi!', description: 'Puanın başarıyla işlendi.' });
+                const result = await submitCumleOlusturmaScoreAction(user.uid, score, gameContext);
+                if (result.success) {
+                    toast({ title: 'Kaydedildi!', description: 'Puanın başarıyla işlendi.' });
+                } else {
+                    toast({ title: 'Hata', description: result.error, variant: 'destructive' });
+                }
             }
             
             setIsScoreSaved(true);

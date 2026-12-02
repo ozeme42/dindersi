@@ -241,7 +241,7 @@ const OpenEndedGame = () => {
         
         if (correct) {
             playSound('correct');
-            setScore(prev => prev + 25);
+            setScore(prev => prev + 15);
         } else {
             playSound('incorrect');
         }

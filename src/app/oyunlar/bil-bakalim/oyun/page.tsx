@@ -15,8 +15,6 @@ import { cn } from '@/lib/utils';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
-import { db } from '@/lib/firebase';
-import { collection, serverTimestamp, writeBatch, doc, increment } from 'firebase/firestore';
 import Confetti from 'react-dom-confetti';
 import { getGameBackUrl } from '@/lib/game-navigation';
 
@@ -197,27 +195,21 @@ function BilBakalimInnerGame() {
         setIsSaving(true);
         try {
             if (isMission && topicId) {
-                const batch = writeBatch(db);
-                const eventRef = doc(collection(db, 'scoreEvents'));
-                batch.set(eventRef, {
-                    userId: user.uid,
-                    points: score,
-                    context: topicId,
-                    gameType: 'bil-bakalim',
-                    timestamp: serverTimestamp(),
+                const result = await submitBilBakalimScoreAction(user.uid, score, topicId, {
                     isMission: true,
-                    completed: isAllSolved
+                    completed: isAllSolved,
                 });
 
-                const userRef = doc(db, 'users', user.uid);
-                batch.update(userRef, {
-                    score: increment(score)
-                });
-
-                await batch.commit();
-
-                if (isAllSolved) {
-                    toast({ title: "Görev Başarılı!", description: "Tüm kavramları doğru eşleştirip eledin ve puanın eklendi.", className: "bg-green-600 text-white" });
+                if (!result.success) {
+                    toast({ title: "Hata", description: result.error, variant: "destructive" });
+                } else if (isAllSolved) {
+                    toast({
+                        title: "Görev Başarılı!",
+                        description: result.limitReached
+                            ? "Günlük/etkinlik XP limitine ulaşıldı; görev tamamlandı."
+                            : "Tüm kavramları doğru eşleştirip eledin ve puanın eklendi.",
+                        className: "bg-green-600 text-white",
+                    });
                 } else {
                     toast({ title: "Puan Kaydedildi", description: "Tüm kartları tamamlamalısın.", className: "bg-yellow-600 text-white" });
                 }

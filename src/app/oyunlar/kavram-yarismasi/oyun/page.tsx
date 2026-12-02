@@ -72,7 +72,7 @@ function KavramYarismaGame() {
         const tripledQuestions = baseQs.flatMap(q => [q, q, q]);
 
         // 2. Rastgele Karıştır
-        let shuffled = [...tripledQuestions].sort(() => Math.random() - 0.5);
+        let shuffled = [...tripledQuestions].sort(() => Math.random() - 0.5).slice(0, 15);
 
         // 3. ARDIŞIK AYNI SORUYU ENGELLEME
         for (let i = 1; i < shuffled.length; i++) {

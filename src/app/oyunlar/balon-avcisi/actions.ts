@@ -6,6 +6,7 @@ import type { ActivityItem } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { pickStudioDistractors, prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
+import { submitStandardGameScore, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export type BalloonHunterQuestion = {
     q: string; // The definition
@@ -49,7 +50,7 @@ export async function getBalloonHunterDataAction(
             };
         }
 
-        return { questions: JSON.parse(JSON.stringify(shuffleArray(gameQuestions))) };
+        return { questions: JSON.parse(JSON.stringify(shuffleArray(gameQuestions).slice(0, 20))) };
 
     } catch (error: any) {
         console.error("Error getting Balloon Hunter data:", error);
@@ -57,45 +58,16 @@ export async function getBalloonHunterDataAction(
     }
 }
 
-export async function submitBalloonHunterScoreAction(userId: string | null, score: number, context: string): Promise<{ success: boolean; error?: string }> {
-    if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true' || !userId || score <= 0) {
-        return { success: true };
-    }
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Balon Avcısı'),
-            where('context', '==', context)
-        );
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= 10) {
-            return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-        }
-
-        const batch = writeBatch(db);
-        
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Balon Avcısı',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Error submitting Balloon Hunter score:", error);
-        return { success: false, error: "Skor kaydedilirken bir hata oluştu." };
-    }
+export async function submitBalloonHunterScoreAction(
+    userId: string | null,
+    score: number,
+    context: string
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Balon Avcısı',
+        maxScore: 250,
+    });
 }

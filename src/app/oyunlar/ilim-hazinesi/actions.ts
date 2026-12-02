@@ -19,6 +19,7 @@ import { unstable_noStore as noStore } from 'next/cache';
 import { cleanForAnagram } from '@/lib/utils';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
+import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export type IlimHazinesiLevel = {
     letters: string[];
@@ -61,7 +62,7 @@ export async function getIlimHazinesiAction(
         }
 
         const shuffled = shuffleArray(validItems);
-        const gameLevels: IlimHazinesiLevel[] = shuffled.slice(0, 20).map(item => {
+        const gameLevels: IlimHazinesiLevel[] = shuffled.slice(0, 10).map(item => {
             const mainWord = cleanForAnagram(item.term);
             const letters = shuffleArray(mainWord.replace(/\s/g, '').split(''));
             return {
@@ -79,45 +80,20 @@ export async function getIlimHazinesiAction(
     }
 }
 
-export async function submitIlimHazinesiScoreAction(userId: string | null, score: number, context: string): Promise<{ success: boolean; error?: string }> {
-    if (!userId || score <= 0) {
-        return { success: true };
-    }
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'İlim Hazinesi'),
-            where('context', '==', context)
-        );
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= MAX_ATTEMPTS_PER_CONTEXT) {
-            return { success: false, error: "Puan limiti aşıldı. Bu etkinlikten daha fazla puan kazanamazsınız." };
-        }
-
-        const batch = writeBatch(db);
-
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'İlim Hazinesi',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Error submitting Ilim Hazinesi score:", error);
-        return { success: false, error: "Skor kaydedilirken bir hata oluştu." };
-    }
+export async function submitIlimHazinesiScoreAction(
+    userId: string | null,
+    score: number,
+    context: string,
+    mission?: GameMissionOptions
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'İlim Hazinesi',
+        missionGameType: 'ilim-hazinesi',
+        maxScore: 300,
+        maxAttempts: MAX_ATTEMPTS_PER_CONTEXT,
+        ...mission,
+    });
 }

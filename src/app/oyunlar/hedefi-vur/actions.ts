@@ -18,6 +18,7 @@ import {
 import { unstable_noStore as noStore } from 'next/cache';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { pickStudioDistractors, prepareStudioDefinitionPairs, shuffleArray } from '@/lib/studio-game-helpers';
+import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export type HitTheTargetRound = {
     definition: string;
@@ -78,48 +79,18 @@ export async function getHitTheTargetAction(
 export async function submitHitTheTargetScoreAction(
     userId: string | null,
     score: number,
-    context: string
-): Promise<{ success: boolean; error?: string }> {
-    if (!userId || score <= 0) return { success: true };
-
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', 'in', ['Hedefi Vur', 'hedefi-vur']),
-            where('context', '==', context)
-        );
-
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= MAX_ATTEMPTS_PER_CONTEXT) {
-            return {
-                success: false,
-                error: `Bu etkinlikten daha fazla puan kazanamazsınız. Lütfen farklı bir konu seçin.`
-            };
-        }
-
-        const batch = writeBatch(db);
-
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Hedefi Vur',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Server Action Error (submitHitTheTargetScoreAction):", error);
-        return { success: false, error: "Skor kaydedilirken sunucu hatası oluştu." };
-    }
+    context: string,
+    mission?: GameMissionOptions
+): Promise<SubmitGameScoreResult> {
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Hedefi Vur',
+        matchGameTypes: ['Hedefi Vur', 'hedefi-vur'],
+        missionGameType: 'hedefi-vur',
+        maxScore: 200,
+        maxAttempts: MAX_ATTEMPTS_PER_CONTEXT,
+        ...mission,
+    });
 }

@@ -75,50 +75,17 @@ export async function getCumleOlusturmaAction(
 export async function submitCumleOlusturmaScoreAction(
     userId: string | null, 
     score: number, 
-    context: string
-): Promise<{ success: boolean; error?: string }> {
-     if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true' || !userId || score <= 0) {
-        return { success: true };
-    }
-    
-    try {
-        const attemptsQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', userId),
-            where('gameType', '==', 'Cümle Oluşturma'),
-            where('context', '==', context)
-        );
-        
-        const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-        const attemptCount = attemptsSnapshot.data().count;
-
-        if (attemptCount >= 10) {
-            return { 
-                success: false, 
-                error: `Bu etkinlikten daha fazla puan kazanamazsınız. Lütfen farklı bir konu seçin.` 
-            };
-        }
-
-        const batch = writeBatch(db);
-        
-        const userRef = doc(db, 'users', userId);
-        batch.update(userRef, { score: increment(score) });
-
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-            userId: userId,
-            points: score,
-            timestamp: serverTimestamp(),
-            gameType: 'Cümle Oluşturma',
-            context: context,
-            attemptNumber: attemptCount + 1,
-        });
-
-        await batch.commit();
-
-        return { success: true };
-    } catch (error: any) {
-        console.error("Server Action Error (submitCumleOlusturmaScoreAction):", error);
-        return { success: false, error: "Skor kaydedilirken sunucu hatası oluştu." };
-    }
+    context: string,
+    mission?: { isMission?: boolean; completed?: boolean }
+): Promise<{ success: boolean; awardedPoints?: number; limitReached?: boolean; error?: string }> {
+    const { submitStandardGameScore } = await import('@/lib/game-score-server');
+    return submitStandardGameScore({
+        userId,
+        score,
+        context,
+        gameType: 'Cümle Oluşturma',
+        missionGameType: 'cumle-olusturma',
+        maxScore: 250,
+        ...mission,
+    });
 }

@@ -25,8 +25,6 @@ import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { GameEndScreen } from '@/components/game-end-screen';
 import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
-import { db } from '@/lib/firebase';
-import { collection, serverTimestamp, writeBatch, doc, increment } from 'firebase/firestore';
 import { getGameBackUrl } from '@/lib/game-navigation';
 
 function WordSearchGame() {
@@ -107,29 +105,19 @@ function WordSearchGame() {
     setIsSaving(true);
     try {
       if (isMission && topicId) {
-        const batch = writeBatch(db);
-        const eventRef = doc(collection(db, 'scoreEvents'));
-        batch.set(eventRef, {
-          userId: user.uid,
-          points: score,
-          context: topicId,
-          gameType: 'kelime-avi',
-          timestamp: serverTimestamp(),
+        const result = await submitKelimeAviScoreAction(user.uid, score, topicId, {
           isMission: true,
           completed: isAllWordsFound,
         });
 
-        const userRef = doc(db, 'users', user.uid);
-        batch.update(userRef, {
-          score: increment(score),
-        });
-
-        await batch.commit();
-
-        if (isAllWordsFound) {
+        if (!result.success) {
+          toast({ title: 'Hata', description: result.error || 'Puan kaydedilemedi.', variant: 'destructive' });
+        } else if (isAllWordsFound) {
           toast({
             title: 'Görev Başarılı!',
-            description: 'Tüm kelimeleri buldun ve puanın kaydedildi.',
+            description: result.limitReached
+              ? 'Etkinlik XP limitine ulaşıldı; görev tamamlandı.'
+              : 'Tüm kelimeleri buldun ve puanın kaydedildi.',
             className: 'bg-green-600 text-white',
           });
         } else {
@@ -140,7 +128,10 @@ function WordSearchGame() {
           });
         }
       } else {
-        await submitKelimeAviScoreAction(user.uid, score, gameContext);
+        const result = await submitKelimeAviScoreAction(user.uid, score, gameContext);
+        if (!result.success) {
+          toast({ title: 'Hata', description: result.error, variant: 'destructive' });
+        }
       }
       setIsScoreSaved(true);
     } catch (err) {

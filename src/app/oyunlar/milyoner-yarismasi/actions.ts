@@ -5,6 +5,7 @@ import { doc, runTransaction, arrayUnion, updateDoc, collection, query, where, g
 import { unstable_noStore as noStore } from 'next/cache';
 import { getQuestionsFromBank } from '@/lib/quiz-actions';
 import type { Question } from '@/lib/types';
+import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 const MAX_ATTEMPTS_PER_CONTEXT = 10; // Veritabanı spam koruması için üst limit
 const POINT_EARN_LIMIT = 2; // Puan kazanma limiti
@@ -33,56 +34,23 @@ export async function checkGamePlayLimitAction(userId: string, context: string):
   }
 }
 
-export async function addScore(userId: string, score: number, context: string): Promise<{ success: boolean; error?: string }> {
+export async function addScore(
+  userId: string | null,
+  score: number,
+  context: string,
+  mission?: GameMissionOptions
+): Promise<SubmitGameScoreResult> {
   noStore();
-  if (!userId || score <= 0) {
-    return { success: true };
-  }
-
-  const userRef = doc(db, 'users', userId);
-  const scoreEventsRef = collection(db, 'scoreEvents');
-
-  try {
-    // Spam/Hard limit kontrolü
-    const attemptsQuery = query(
-      scoreEventsRef,
-      where('userId', '==', userId),
-      where('gameType', '==', 'milyoner-yarismasi'),
-      where('context', '==', context) 
-    );
-    const attemptsSnapshot = await getCountFromServer(attemptsQuery);
-    const attemptCount = attemptsSnapshot.data().count;
-
-    // Milyoner yarışmasında puan limiti yoktur (kullanıcı talebi)
-    // Sadece spam kontrolü veya ek kurallar eklenebilir.
-
-    await runTransaction(db, async (transaction) => {
-      const userDoc = await transaction.get(userRef);
-      if (!userDoc.exists()) {
-        throw new Error("Kullanıcı bulunamadı.");
-      }
-      const newScore = (userDoc.data().score || 0) + score;
-      transaction.update(userRef, { score: newScore });
-
-      const newScoreEventRef = doc(scoreEventsRef);
-      transaction.set(newScoreEventRef, {
-          userId: userId,
-          points: score,
-          gameType: 'milyoner-yarismasi', // Page.tsx ile uyumlu olması için ID güncellendi
-          context: context, 
-          timestamp: serverTimestamp(),
-          attemptNumber: attemptCount + 1,
-      });
-    });
-
-    return { success: true };
-  } catch (error: any) {
-    console.error("Error adding score:", error);
-    if (error.code === 'failed-precondition') {
-        return { success: false, error: `Veritabanı indeksi eksik. Lütfen konsolu kontrol edin.`};
-    }
-    return { success: false, error: "Puan eklenirken bir hata oluştu." };
-  }
+  return submitStandardGameScore({
+    userId,
+    score,
+    context,
+    gameType: 'milyoner-yarismasi',
+    missionGameType: 'milyoner-yarismasi',
+    maxScore: 1000,
+    maxAttempts: MAX_ATTEMPTS_PER_CONTEXT,
+    ...mission,
+  });
 }
 
 export async function checkAndAwardMillionaireBadge(userId: string): Promise<{ success: boolean; error?: string }> {
