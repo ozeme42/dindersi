@@ -13,6 +13,7 @@ import { useAuth } from "@/context/auth-context";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import Confetti from "react-dom-confetti";
 import { getGameRoleMode } from "@/lib/game-role";
+import { useToast } from "@/hooks/use-toast";
 import {
     buildMissionGameUrl,
     buildMissionsReturnUrl,
@@ -62,7 +63,8 @@ export function GameEndScreen({
     teamResults,
 }: GameEndScreenProps) {
     const handleRestartAction = onPlayAgain || onRestart;
-    const { user } = useAuth();
+    const { user, loading: authLoading } = useAuth();
+    const { toast } = useToast();
     const router = useRouter();
     const searchParams = useSearchParams();
     const pathname = usePathname();
@@ -73,8 +75,8 @@ export function GameEndScreen({
     const isGuest = roleMode === 'guest';
 
     const mode = searchParams?.get('mode');
-    const isMissionMode = isStudent && (isMission ?? (mode === 'mission'));
     const hasTeamResults = Boolean(teamResults && teamResults.length > 0);
+    const isMissionMode = !hasTeamResults && Boolean(isMission ?? (mode === 'mission'));
 
     const threshold = successThreshold ?? passThreshold ?? 50;
     const isPassed = isSuccess !== undefined ? isSuccess : (score >= threshold);
@@ -108,11 +110,18 @@ export function GameEndScreen({
     const teacherHubUrl = '/teacher';
 
     const saveAndNavigate = async (targetUrl: string) => {
-        if (isAdvancing || isSaving) return;
+        if (isAdvancing || isSaving || authLoading) return;
         setIsAdvancing(true);
         try {
-            if (isMissionMode && isPassed && !scoreSaved && onSave) {
+            if (isStudent && isMissionMode && isPassed && !scoreSaved && onSave) {
                 await onSave();
+            }
+            if (!isStudent && targetUrl.startsWith('/student')) {
+                toast({
+                    title: 'Öğrenci Oturumu Gerekli',
+                    description: 'Bölüm ödülünü almak ve görev ilerlemesini kaydetmek için öğrenci hesabıyla giriş yapmalısınız.',
+                });
+                return;
             }
             router.push(targetUrl);
         } finally {
@@ -131,17 +140,15 @@ export function GameEndScreen({
         return qs ? `/teacher/activities?${qs}` : '/teacher/activities';
     })();
 
-    const hasCurriculumParams = Boolean(
-        searchParams?.get('classId') &&
-        (searchParams?.get('courseId') || searchParams?.get('topicId'))
-    );
-    const guestAllGamesUrl = hasCurriculumParams ? teacherActivitiesUrl : allGamesUrl;
+    const guestAllGamesUrl = allGamesUrl;
 
     useEffect(() => {
-        if (hasTeamResults || isTeacher || isGuest) {
+        if (hasTeamResults) {
             setShowConfetti(true);
         } else if (isMissionMode) {
             if (isPassed) setShowConfetti(true);
+        } else if (isTeacher || isGuest) {
+            setShowConfetti(true);
         } else if (isPassed && score > 0) {
             setShowConfetti(true);
         }
@@ -165,40 +172,42 @@ export function GameEndScreen({
     if (!title) {
         if (hasTeamResults) {
             title = 'Yarışma Tamamlandı!';
+        } else if (isMissionMode) {
+            title = isPassed ? 'GÖREV BAŞARILI! 🏆' : 'GÖREV BAŞARISIZ';
         } else if (isTeacher) {
             title = 'Etkinlik Tamamlandı';
         } else if (isGuest) {
             title = 'Oyun Tamamlandı!';
-        } else if (!isMissionMode) {
-            title = isPassed ? 'Tebrikler!' : 'Oyun Tamamlandı';
         } else {
-            title = isPassed ? 'GÖREV BAŞARILI! 🏆' : 'GÖREV BAŞARISIZ';
+            title = isPassed ? 'Tebrikler!' : 'Oyun Tamamlandı';
         }
     }
 
     if (!message) {
         if (hasTeamResults) {
             message = 'Tüm takımlar veya oyuncular harika bir mücadele sergiledi.';
+        } else if (isMissionMode) {
+            if (threshold === 1000) {
+                message = isPassed
+                    ? 'Tebrikler! 1.000 XP barajını aşarak Milyoner görevini başarıyla tamamladın.'
+                    : 'Maalesef 1.000 XP barajına ulaşamadın. Görevi tamamlamak için büyük ödüle ulaşmalısın.';
+            } else {
+                message = isPassed
+                    ? `Tebrikler! %${threshold} başarı barajını aşarak görevi tamamladın.`
+                    : `Maalesef barajın altında kaldın. Görevi geçmek için en az %${threshold} başarı sağlamalısın.`;
+            }
         } else if (isTeacher) {
             message = 'Sınıf etkinliği tamamlandı. İsterseniz aynı konuyu tekrar edebilir veya yeni bir konu seçebilirsiniz.';
         } else if (isGuest) {
             message = 'Alıştırmayı tamamladın. Dilersen tekrar oynayabilir veya başka bir konu seçebilirsin.';
-        } else if (!isMissionMode) {
+        } else {
             message = isPassed
                 ? 'Harika bir iş çıkardın, konu hakkındaki bilgilerin gayet iyi görünüyor.'
                 : 'Biraz daha pratik yaparak daha yüksek puanlar alabilirsin.';
-        } else if (threshold === 1000) {
-            message = isPassed
-                ? 'Tebrikler! 1.000 XP barajını aşarak Milyoner görevini başarıyla tamamladın.'
-                : 'Maalesef 1.000 XP barajına ulaşamadın. Görevi tamamlamak için büyük ödüle ulaşmalısın.';
-        } else {
-            message = isPassed
-                ? `Tebrikler! %${threshold} başarı barajını aşarak görevi tamamladın.`
-                : `Maalesef barajın altında kaldın. Görevi geçmek için en az %${threshold} başarı sağlamalısın.`;
         }
     }
 
-    const showSuccessVisual = hasTeamResults || isTeacher || isGuest || isPassed;
+    const showSuccessVisual = hasTeamResults || (isMissionMode ? isPassed : (isTeacher || isGuest || isPassed));
 
     return (
         <div className="min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] flex items-center justify-center p-3 sm:p-5 md:p-6 pb-10 md:pb-6 relative overflow-x-hidden overflow-y-auto font-sans">
@@ -219,14 +228,9 @@ export function GameEndScreen({
                 <Card className="w-full bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-xl shadow-slate-200/60 overflow-hidden rounded-3xl">
 
                     {/* Üst Rol Rozeti (Öğretmende puan/XP rozeti gösterilmez) */}
-                    {(isGuest || isStudent) && (
+                    {(isMissionMode || isGuest || isStudent) && (
                         <div className="flex justify-center pt-5 pb-1">
-                            {isGuest ? (
-                                <span className="px-3.5 py-1 rounded-full text-[11px] font-black tracking-wider bg-slate-100 text-slate-600 border border-slate-200 flex items-center gap-1.5">
-                                    <Gamepad2 className="w-3.5 h-3.5 text-slate-500" />
-                                    SERBEST OYUN
-                                </span>
-                            ) : isMissionMode ? (
+                            {isMissionMode ? (
                                 <span className={cn(
                                     "px-3.5 py-1 rounded-full text-[11px] font-black tracking-wider border flex items-center gap-1.5 shadow-sm",
                                     isPassed
@@ -238,6 +242,11 @@ export function GameEndScreen({
                                         ? `GÖREV MODU • ADIM ${currentMissionIdx + 1}/${MISSION_STEPS.length}`
                                         : 'GÖREV MODU'}
                                 </span>
+                            ) : isGuest ? (
+                                <span className="px-3.5 py-1 rounded-full text-[11px] font-black tracking-wider bg-slate-100 text-slate-600 border border-slate-200 flex items-center gap-1.5">
+                                    <Gamepad2 className="w-3.5 h-3.5 text-slate-500" />
+                                    SERBEST OYUN
+                                </span>
                             ) : (
                                 <span className="px-3.5 py-1 rounded-full text-[11px] font-black tracking-wider bg-sky-50 text-sky-700 border border-sky-200/80 flex items-center gap-1.5 shadow-sm">
                                     <Star className="w-3.5 h-3.5 text-sky-500 fill-sky-400" />
@@ -248,7 +257,7 @@ export function GameEndScreen({
                     )}
 
                     {/* Durum İkonu ve Başlık */}
-                    <div className={cn("flex flex-col items-center text-center px-6 pb-4", (isGuest || isStudent) ? "pt-3" : "pt-6")}>
+                    <div className={cn("flex flex-col items-center text-center px-6 pb-4", (isMissionMode || isGuest || isStudent) ? "pt-3" : "pt-6")}>
                         <div className="relative mb-4 group">
                             <div className={cn(
                                 "absolute inset-0 blur-2xl rounded-full opacity-25 transition-colors duration-500",
@@ -319,8 +328,8 @@ export function GameEndScreen({
                         </div>
                     )}
 
-                    {/* SKOR KARTI: SADECE ÖĞRENCİ BİREYSEL/GÖREV MODUNDA GÖRÜNÜR (Ziyaretçi & Öğretmende YOK) */}
-                    {isStudent && !hasTeamResults && (
+                    {/* SKOR KARTI: ÖĞRENCİ BİREYSEL VEYA GÖREV MODUNDA GÖRÜNÜR (Ziyaretçi & Öğretmen serbest modunda YOK) */}
+                    {(isStudent || isMissionMode) && !hasTeamResults && (
                         <div className="px-6 pb-4">
                             <div className="bg-slate-50/90 border-2 border-slate-100 rounded-2xl p-4 flex flex-col items-center justify-center relative">
                                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-0.5">
@@ -347,7 +356,7 @@ export function GameEndScreen({
                                         {isMissionMode ? (isPassed ? "GÖREV BAŞARILI" : "GÖREV BAŞARISIZ") : (isPassed ? "BAŞARILI" : "TEKRAR DENE")}
                                     </div>
 
-                                    {score > 0 && (
+                                    {isStudent && score > 0 && (
                                         <div className="text-xs font-black px-2.5 py-0.5 rounded-full bg-sky-100/80 text-sky-700 border border-sky-200 flex items-center gap-1">
                                             <Sparkles className="w-3 h-3 text-sky-500" />
                                             +{score} XP
@@ -359,7 +368,7 @@ export function GameEndScreen({
                     )}
 
                     {/* 1. DURUM: ZİYARETÇİ / MİSAFİR (SADECE OYNAR — Puan/XP/Kayıt CTA yok) */}
-                    {isGuest && (
+                    {!isMissionMode && isGuest && (
                         <div className="p-6 pt-3 space-y-2.5 bg-slate-50/60 border-t border-slate-100">
                             <Button
                                 onClick={handleRestartAction}
@@ -387,7 +396,7 @@ export function GameEndScreen({
                                             className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                                         >
                                             <Gamepad2 className="h-3.5 w-3.5 text-slate-500" />
-                                            {hasCurriculumParams ? 'Din Dersi Atölyesi' : 'Tüm Oyunlar'}
+                                            Tüm Oyunlar
                                         </Button>
                                     </div>
 
@@ -408,7 +417,7 @@ export function GameEndScreen({
                                         className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                                     >
                                         <Gamepad2 className="h-3.5 w-3.5 text-slate-500" />
-                                        {hasCurriculumParams ? 'Din Dersi Atölyesi' : 'Tüm Oyunlar'}
+                                        Tüm Oyunlar
                                     </Button>
 
                                     <Button
@@ -424,8 +433,8 @@ export function GameEndScreen({
                         </div>
                     )}
 
-                    {/* 2. DURUM: ÖĞRENCİ GÖREV MODU */}
-                    {isStudent && isMissionMode && (
+                    {/* 2. DURUM: GÖREV MODU */}
+                    {isMissionMode && (
                         <div className="p-6 pt-3 space-y-2.5 bg-slate-50/60 border-t border-slate-100">
                             {!isPassed && (
                                 <>
@@ -437,7 +446,7 @@ export function GameEndScreen({
                                         Görevi Tekrar Dene
                                     </Button>
 
-                                    {score > 0 && (
+                                    {isStudent && score > 0 && (
                                         <Button
                                             onClick={onSave}
                                             disabled={isSaving || scoreSaved}
@@ -470,7 +479,7 @@ export function GameEndScreen({
 
                                     <div className="grid grid-cols-2 gap-2 pt-1">
                                         <Button
-                                            onClick={() => router.push(missionsUrl)}
+                                            onClick={() => saveAndNavigate(missionsUrl)}
                                             variant="outline"
                                             className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                                         >
@@ -478,12 +487,12 @@ export function GameEndScreen({
                                             Görevlerime Dön
                                         </Button>
                                         <Button
-                                            onClick={() => router.push(studentHubUrl)}
+                                            onClick={() => router.push(isStudent ? studentHubUrl : allGamesUrl)}
                                             variant="outline"
                                             className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                                         >
-                                            <LayoutDashboard className="h-3.5 w-3.5 text-slate-500" />
-                                            Öğrenci Paneli
+                                            {isStudent ? <LayoutDashboard className="h-3.5 w-3.5 text-slate-500" /> : <Gamepad2 className="h-3.5 w-3.5 text-slate-500" />}
+                                            {isStudent ? 'Öğrenci Paneli' : 'Tüm Oyunlar'}
                                         </Button>
                                     </div>
                                 </>
@@ -491,30 +500,32 @@ export function GameEndScreen({
 
                             {isPassed && (
                                 <>
-                                    {scoreSaved ? (
-                                        <div className="w-full h-11 rounded-2xl bg-emerald-50 border-2 border-emerald-200 text-emerald-700 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm">
-                                            <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                                            Görev Puanı Başarıyla Kaydedildi! 🎉
-                                        </div>
-                                    ) : (
-                                        <Button
-                                            onClick={onSave}
-                                            disabled={isSaving || isAdvancing}
-                                            variant="outline"
-                                            className="w-full h-10 text-xs sm:text-sm font-extrabold rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-2 border-emerald-300 border-b-[3px] border-b-emerald-400 transition-all cursor-pointer"
-                                        >
-                                            {isSaving ? (
-                                                <>
-                                                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                                                    Kaydediliyor...
-                                                </>
-                                            ) : (
-                                                <>
-                                                    <Save className="mr-2 h-4 w-4 text-emerald-600" />
-                                                    Sadece Puanı Kaydet (+{score} XP)
-                                                </>
-                                            )}
-                                        </Button>
+                                    {isStudent && (
+                                        scoreSaved ? (
+                                            <div className="w-full h-11 rounded-2xl bg-emerald-50 border-2 border-emerald-200 text-emerald-700 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm">
+                                                <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                                                Görev Puanı Başarıyla Kaydedildi! 🎉
+                                            </div>
+                                        ) : (
+                                            <Button
+                                                onClick={onSave}
+                                                disabled={isSaving || isAdvancing}
+                                                variant="outline"
+                                                className="w-full h-10 text-xs sm:text-sm font-extrabold rounded-2xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border-2 border-emerald-300 border-b-[3px] border-b-emerald-400 transition-all cursor-pointer"
+                                            >
+                                                {isSaving ? (
+                                                    <>
+                                                        <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                                                        Kaydediliyor...
+                                                    </>
+                                                ) : (
+                                                    <>
+                                                        <Save className="mr-2 h-4 w-4 text-emerald-600" />
+                                                        Sadece Puanı Kaydet (+{score} XP)
+                                                    </>
+                                                )}
+                                            </Button>
+                                        )
                                     )}
 
                                     {nextMissionStep && nextMissionGameUrl ? (
@@ -526,7 +537,7 @@ export function GameEndScreen({
                                             {isAdvancing || isSaving ? (
                                                 <>
                                                     <Loader2 className="h-4 w-4 animate-spin" />
-                                                    <span>Kaydediliyor &amp; Geçiliyor...</span>
+                                                    <span>{isStudent ? 'Kaydediliyor & Geçiliyor...' : 'Geçiliyor...'}</span>
                                                 </>
                                             ) : (
                                                 <>
@@ -544,7 +555,7 @@ export function GameEndScreen({
                                             {isAdvancing || isSaving ? (
                                                 <>
                                                     <Loader2 className="h-4 w-4 animate-spin" />
-                                                    <span>Kaydediliyor...</span>
+                                                    <span>{isStudent ? 'Kaydediliyor...' : 'Yönlendiriliyor...'}</span>
                                                 </>
                                             ) : (
                                                 <>
@@ -576,13 +587,13 @@ export function GameEndScreen({
                                             Tekrar Oyna
                                         </Button>
                                         <Button
-                                            onClick={() => saveAndNavigate(studentHubUrl)}
+                                            onClick={() => router.push(isStudent ? studentHubUrl : allGamesUrl)}
                                             disabled={isAdvancing}
                                             variant="outline"
                                             className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                                         >
-                                            <LayoutDashboard className="h-3.5 w-3.5 text-slate-500" />
-                                            Öğrenci Paneli
+                                            {isStudent ? <LayoutDashboard className="h-3.5 w-3.5 text-slate-500" /> : <Gamepad2 className="h-3.5 w-3.5 text-slate-500" />}
+                                            {isStudent ? 'Öğrenci Paneli' : 'Tüm Oyunlar'}
                                         </Button>
                                     </div>
                                 </>
@@ -664,7 +675,7 @@ export function GameEndScreen({
                     )}
 
                     {/* 4. DURUM: ÖĞRETMEN MODU (PUAN / XP / KAYIT YOK) */}
-                    {isTeacher && (
+                    {!isMissionMode && isTeacher && (
                         <div className="p-6 pt-3 space-y-2.5 bg-slate-50/60 border-t border-slate-100">
                             <div className="grid grid-cols-2 gap-2">
                                 <Button

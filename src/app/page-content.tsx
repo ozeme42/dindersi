@@ -182,20 +182,26 @@ export const SiteFooter = () => {
   );
 }
 
-const LoggedInDashboard = ({ user }: { user: any }) => {
+const LoggedInDashboard = ({ user, classGroups }: { user: any; classGroups: PublicClass[] }) => {
     const router = useRouter();
+    const isTeacherOrAdmin = user?.role === 'teacher' || user?.role === 'superadmin';
+    const isStudent = user?.role === 'student';
 
     useEffect(() => {
-        if (user.role === 'student' && process.env.NEXT_PUBLIC_STATIC_BUILD !== 'true') {
+        if (isStudent && process.env.NEXT_PUBLIC_STATIC_BUILD !== 'true') {
             router.replace('/student');
         }
-    }, [user, router]);
+    }, [isStudent, router]);
 
-    if (user.role === 'student' && process.env.NEXT_PUBLIC_STATIC_BUILD !== 'true') {
+    if (isStudent && process.env.NEXT_PUBLIC_STATIC_BUILD !== 'true') {
         return null;
     }
 
-    return <TeacherDashboardView user={user} />;
+    if (isTeacherOrAdmin) {
+        return <TeacherDashboardView user={user} />;
+    }
+
+    return <LoggedOutPage classGroups={classGroups} />;
 };
 
 // --- ANA SAYFA (LOGGED OUT) ---
@@ -925,7 +931,7 @@ export function PageContent({ classGroups }: { classGroups: PublicClass[] }) {
     if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') return <LoggedOutPage classGroups={classGroups || []} />;
     
     if (user) {
-        return <LoggedInDashboard user={user} />;
+        return <LoggedInDashboard user={user} classGroups={classGroups || []} />;
     }
     
     return <LoggedOutPage classGroups={classGroups || []} />;

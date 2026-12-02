@@ -16,11 +16,41 @@ const ATOLYE_GAME_CONFIG: Record<
     maxScore: 250,
     matchGameTypes: ['Cümle Oluşturma', 'cumle-olusturma', 'Cümle Ustası'],
   },
+  'hedefi-vur': {
+    gameType: 'Hedefi Vur',
+    missionGameType: 'hedefi-vur',
+    maxScore: 200,
+    matchGameTypes: ['Hedefi Vur', 'hedefi-vur'],
+  },
+  'ilim-hazinesi': {
+    gameType: 'İlim Hazinesi',
+    missionGameType: 'ilim-hazinesi',
+    maxScore: 300,
+    matchGameTypes: ['İlim Hazinesi', 'ilim-hazinesi', 'ilim'],
+  },
   eslestirme: {
     gameType: 'Eşleştirme',
     missionGameType: 'eslestirme',
     maxScore: 300,
     matchGameTypes: ['Eşleştirme', 'eslestirme', 'Kavram Eşleştirme'],
+  },
+  'bil-bakalim': {
+    gameType: 'Bil Bakalım',
+    missionGameType: 'bil-bakalim',
+    maxScore: 250,
+    matchGameTypes: ['Bil Bakalım', 'bil-bakalim'],
+  },
+  'dogru-yanlis-zinciri': {
+    gameType: 'Doğru/Yanlış Zinciri',
+    missionGameType: 'dogru-yanlis-zinciri',
+    maxScore: 300,
+    matchGameTypes: ['Doğru/Yanlış Zinciri', 'dogru-yanlis-zinciri'],
+  },
+  'milyoner-yarismasi': {
+    gameType: 'milyoner-yarismasi',
+    missionGameType: 'milyoner-yarismasi',
+    maxScore: 1000,
+    matchGameTypes: ['milyoner-yarismasi', 'Milyoner Yarışması', 'Milyoner'],
   },
   'kavram-avi': {
     gameType: 'Kavram Avı',

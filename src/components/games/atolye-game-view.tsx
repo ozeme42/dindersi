@@ -9,6 +9,7 @@ import { getGameBackUrl } from '@/lib/game-navigation';
 import { isStudentGameUser } from '@/lib/game-role';
 import { getGameTopicQuestions } from '@/app/oyunlar/actions/get-game-topic-questions';
 import { submitAtolyeGameScoreAction } from '@/app/oyunlar/actions/submit-atolye-score';
+import { checkAndAwardMillionaireBadge } from '@/app/oyunlar/milyoner-yarismasi/actions';
 import { MiniGamePlayer } from '@/components/lesson-viewer/players/mini-game-player';
 import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { GameEndScreen } from '@/components/game-end-screen';
@@ -144,7 +145,14 @@ function AtolyeGameViewContent({
   const displayScore = useMemo(() => {
     if (!completedPayload) return 0;
     const raw = Math.max(0, Math.round(completedPayload.score || 0));
-    const cap = gamePath === 'cumle-olusturma' ? 250 : 300;
+    const cap =
+      gamePath === 'milyoner-yarismasi'
+        ? 1000
+        : gamePath === 'cumle-olusturma' || gamePath === 'bil-bakalim'
+          ? 250
+          : gamePath === 'hedefi-vur'
+            ? 200
+            : 300;
     return Math.min(raw, cap);
   }, [completedPayload, gamePath]);
 
@@ -202,6 +210,12 @@ function AtolyeGameViewContent({
         });
       }
 
+      if (gamePath === 'milyoner-yarismasi' && displayScore >= 1000) {
+        checkAndAwardMillionaireBadge(user.uid).catch((e) =>
+          console.warn('Milyoner rozeti verme uyarısı:', e)
+        );
+      }
+
       setIsScoreSaved(true);
     } catch (err) {
       console.error('Atolye skor kayıt hatası:', err);
@@ -248,11 +262,13 @@ function AtolyeGameViewContent({
     const startQuestionCount = isMission
       ? Math.min(
           questions.length,
-          initialTemplate === 'eslestir' || initialTemplate === 'eslesen-ciftler'
-            ? 10
-            : initialTemplate === 'cumle-kurma'
-              ? 6
-              : 8
+          initialTemplate === 'dogru-yanlis-zinciri'
+            ? 20
+            : initialTemplate === 'eslestir' || initialTemplate === 'eslesen-ciftler' || initialTemplate === 'hedefi-vur' || initialTemplate === 'bil-bakalim' || initialTemplate === 'milyoner'
+              ? 10
+              : initialTemplate === 'cumle-kurma'
+                ? 6
+                : 8
         )
       : questions.length;
 
@@ -290,17 +306,26 @@ function AtolyeGameViewContent({
     return (
       <GameEndScreen
         score={displayScore}
-        onSave={user ? handleSaveScore : undefined}
+        onSave={user && isStudent ? handleSaveScore : undefined}
         isSaving={isSaving}
         scoreSaved={isScoreSaved}
         onRestart={handleRestartGame}
         backUrl={backUrl}
-        isSuccess={isMission ? missionEvaluation.passed : !completedPayload.outOfLives && completedPayload.correctCount > 0}
+        isSuccess={
+          isMission
+            ? missionEvaluation.passed
+            : gamePath === 'milyoner-yarismasi'
+              ? displayScore > 0
+              : !completedPayload.outOfLives && completedPayload.correctCount > 0
+        }
+        successThreshold={gamePath === 'milyoner-yarismasi' ? 1000 : undefined}
         isMission={isMission}
         customMessage={
           isMission
             ? missionEvaluation.message
-            : `Toplam ${completedPayload.totalCount} bölümden ${completedPayload.correctCount} tanesini başarıyla tamamladın!`
+            : gamePath === 'milyoner-yarismasi'
+              ? `10 basamaklı yarışmada ${completedPayload.correctCount} soruyu doğru bilerek ${displayScore} XP kazandın!`
+              : `Toplam ${completedPayload.totalCount} bölümden ${completedPayload.correctCount} tanesini başarıyla tamamladın!`
         }
       />
     );

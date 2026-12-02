@@ -46,9 +46,6 @@ const serializeFirebaseData = (data: any): any => {
 const TreasureIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m19 6.8-.7-2.4a2 2 0 0 0-2.4-1.3l-8.2 2.3c-1.1.4-1.8 1.5-1.5 2.6l.6 2.1"/><path d="M5 16a2 2 0 0 1-1.3-2.4l1.4-4.8a2 2 0 0 1 2.4-1.3l12 3.4a2 2 0 0 1 1.3 2.4l-1.4 4.8a2 2 0 0 1-2.4 1.3L5 16z"/><path d="m10 13-1 3.5"/><path d="m13 14 1 3.5"/></svg>
 );
-const CrosshairIcon = (props: any) => (
-    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg>
-);
 
 const MissionBackground = () => (
     <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
@@ -64,7 +61,6 @@ const MISSION_STEP_STYLES: Record<string, { icon: React.ReactNode; color: string
     'cumle-olusturma': { icon: <SortAsc className="w-5 h-5"/>, color: 'text-orange-600', border: 'border-orange-200', bg: 'bg-orange-50' },
     'kavram-avi': { icon: <Target className="w-5 h-5"/>, color: 'text-rose-600', border: 'border-rose-200', bg: 'bg-rose-50' },
     'adam-asmaca': { icon: <Skull className="w-5 h-5"/>, color: 'text-slate-700', border: 'border-slate-200', bg: 'bg-slate-100' },
-    'hedefi-vur': { icon: <CrosshairIcon className="w-5 h-5" />, color: 'text-red-600', border: 'border-red-200', bg: 'bg-red-50' },
     'ilim-hazinesi': { icon: <TreasureIcon />, color: 'text-amber-600', border: 'border-amber-200', bg: 'bg-amber-50' },
     'bil-bakalim': { icon: <Lightbulb className="w-5 h-5"/>, color: 'text-yellow-600', border: 'border-yellow-200', bg: 'bg-yellow-50' },
     'dogru-yanlis-zinciri': { icon: <Link2 className="w-5 h-5"/>, color: 'text-cyan-600', border: 'border-cyan-200', bg: 'bg-cyan-50' },
@@ -683,7 +679,7 @@ function StudentMissionsContent() {
                             Görev Yolculuğu
                         </h2>
                         <p className="text-purple-50/90 text-xs sm:text-sm max-w-xl font-semibold mt-1">
-                            Dersini seç, 10 eğlenceli mini oyunu sırayla tamamla ve bölüm başı {TOPIC_REWARD.toLocaleString()} XP kazan!
+                            Dersini seç, {MISSION_STEPS.length} eğlenceli mini oyunu sırayla tamamla ve bölüm başı {TOPIC_REWARD.toLocaleString()} XP kazan!
                         </p>
                     </div>
                 </div>

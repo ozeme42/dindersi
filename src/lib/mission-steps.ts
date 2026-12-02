@@ -39,12 +39,6 @@ export const MISSION_STEPS: MissionStepConfig[] = [
     thresholdRule: 'Soruların en az %50’sini bil',
   },
   {
-    type: 'hedefi-vur',
-    label: 'Hedefi Vur',
-    desc: '%50 başarı sağla.',
-    thresholdRule: 'En az %50 isabet sağla',
-  },
-  {
     type: 'ilim-hazinesi',
     label: 'İlim Hazinesi',
     desc: 'Tüm sandıkları aç.',
@@ -168,6 +162,28 @@ export function evaluateAtolyeMissionResult({
     };
   }
 
+  // İlim Hazinesi: tüm sandıklar açılmalıdır.
+  if (normalizedPath === 'ilim-hazinesi' || payload.sablon === 'ilim-hazinesi') {
+    const passed = total > 0 && correct >= total;
+    return {
+      passed,
+      message: passed
+        ? `Tebrikler! Tüm ilim sandıklarını (${correct}/${total}) açarak görevi başarıyla tamamladın.`
+        : `Tüm sandıklar açılmadı (${correct}/${total} sandık açıldı). Görevi geçmek için tüm hazineleri bulmalısın.`,
+    };
+  }
+
+  // Bil Bakalım: tüm kavram kartları eşleştirilmelidir.
+  if (normalizedPath === 'bil-bakalim' || payload.sablon === 'bil-bakalim') {
+    const passed = total > 0 && correct >= total;
+    return {
+      passed,
+      message: passed
+        ? `Tebrikler! Tüm kavram kartlarını (${correct}/${total}) doğru eşleştirerek görevi tamamladın.`
+        : `Tüm kavram kartları eşleştirilmedi (${correct}/${total} tur tamamlandı). Görevi geçmek için tüm tahtayı temizlemelisin.`,
+    };
+  }
+
   // Eşleştirme ve Hafıza Kartları gibi tur bazlı eşleştirme oyunlarında tüm turlar tamamlanmalıdır.
   if (normalizedPath === 'eslestirme' || normalizedPath === 'hafiza-kartlari' || payload.sablon === 'eslestir' || payload.sablon === 'eslesen-ciftler') {
     const passed = total > 0 && correct >= total;
@@ -176,6 +192,31 @@ export function evaluateAtolyeMissionResult({
       message: passed
         ? `Tebrikler! Tüm eşleştirme turlarını (${correct}/${total}) tamamlayarak görevi başardın.`
         : `Eşleştirmelerin tamamı bitmedi (${correct}/${total} tur tamamlandı). Görevi geçmek için tüm eşleştirmeleri tamamlamalısın.`,
+    };
+  }
+
+  // Seri (Doğru / Yanlış) Zinciri: En az %70 doğruluk oranı
+  if (normalizedPath === 'dogru-yanlis-zinciri' || payload.sablon === 'dogru-yanlis-zinciri') {
+    const minRequired = Math.max(1, Math.ceil(total * 0.7));
+    const passed = total > 0 && correct >= minRequired;
+    const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+    return {
+      passed,
+      message: passed
+        ? `Tebrikler! ${total} sorudan ${correct} tanesini (%${pct}) doğru bilerek %70 barajını geçtin.`
+        : `${total} sorudan ${correct} tanesini (%${pct}) doğru bildin. Görevi geçmek için en az ${minRequired} doğru (%70) yapmalısın.`,
+    };
+  }
+
+  // Milyoner Yarışması: 1.000 XP büyük ödüle ulaşılmalıdır.
+  if (normalizedPath === 'milyoner-yarismasi' || payload.sablon === 'milyoner') {
+    const earned = Math.max(0, Math.round(payload.score || 0));
+    const passed = earned >= 1000 || (total > 0 && correct >= total);
+    return {
+      passed,
+      message: passed
+        ? 'Tebrikler! 1.000 XP barajını aşarak Milyoner görevini başarıyla tamamladın.'
+        : `Maalesef ${earned} XP aldın. Görevi tamamlamak için 1.000 XP barajına (büyük ödüle) ulaşmalısın.`,
     };
   }
 

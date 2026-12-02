@@ -293,6 +293,17 @@ export function TeacherDashboardView({ user }: { user: { displayName?: string | 
     const [activeCategory, setActiveCategory] = useState<'all' | 'classroom' | 'content' | 'admin'>('all');
 
     const isSuperadmin = user?.role === 'superadmin';
+    const isAuthorizedTeacher = user?.role === 'teacher' || isSuperadmin;
+
+    React.useEffect(() => {
+        if (!isAuthorizedTeacher && process.env.NEXT_PUBLIC_STATIC_BUILD !== 'true') {
+            router.replace(user?.role === 'student' ? '/student' : '/');
+        }
+    }, [isAuthorizedTeacher, user?.role, router]);
+
+    if (!isAuthorizedTeacher && process.env.NEXT_PUBLIC_STATIC_BUILD !== 'true') {
+        return null;
+    }
 
     const visibleTools = useMemo(() => {
         const normalized = searchQuery.trim().toLocaleLowerCase('tr');

@@ -21,6 +21,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
+import { getGameRoleMode } from '@/lib/game-role';
 import { getUnitOrTopicGameQuestionsAction } from '@/lib/quiz-actions';
 import { filterStudioWordList, shuffleArray } from '@/lib/studio-game-helpers';
 import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
@@ -107,11 +108,25 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
     color: 'from-cyan-500 to-blue-600',
     category: 'soru'
   },
+  'dogru-yanlis-zinciri': {
+    name: 'Seri (Doğru / Yanlış)',
+    icon: '🔥',
+    desc: '20 saniyelik sürede seriyi koru, süre ve çarpan kazan!',
+    color: 'from-rose-500 to-orange-600',
+    category: 'soru'
+  },
   'yarisma': {
     name: 'Bilgi Yarışması',
     icon: '🏆',
     desc: 'Sınıf içi takımlı veya bireysel yarışma!',
     color: 'from-violet-600 to-purple-800',
+    category: 'soru'
+  },
+  'hedefi-vur': {
+    name: 'Hedefi Vur',
+    icon: '🎯',
+    desc: 'Tanıma uyan doğru hedef tahtasını vur!',
+    color: 'from-rose-500 to-amber-500',
     category: 'soru'
   },
 
@@ -128,6 +143,13 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
     icon: '🔗',
     desc: 'Sol taraftaki kavramları sağdaki tanımlarla eşleştir!',
     color: 'from-teal-500 to-emerald-600',
+    category: 'kavram'
+  },
+  'bil-bakalim': {
+    name: 'Bil Bakalım',
+    icon: '🎯',
+    desc: 'Tanıma uyan kavram kartını bul ve tahtayı temizle!',
+    color: 'from-emerald-500 to-teal-600',
     category: 'kavram'
   },
   'adam-asmaca': {
@@ -178,10 +200,17 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
     desc: 'Akıllı tahtada pacman tarzı kavram labirenti!',
     color: 'from-purple-600 to-indigo-800',
     category: 'kavram'
+  },
+  'ilim-hazinesi': {
+    name: 'İlim Hazinesi',
+    icon: '💎',
+    desc: 'Harf çarkını birleştir, kavram sandığını aç!',
+    color: 'from-amber-500 to-orange-600',
+    category: 'kavram'
   }
 };
 
-const KELIME_SABLONLARI = ['eslesen-ciftler', 'eslestir', 'adam-asmaca', 'anagram', 'kelime-avi', 'bizim-kelime-avi', 'bulmaca'];
+const KELIME_SABLONLARI = ['eslesen-ciftler', 'eslestir', 'bil-bakalim', 'adam-asmaca', 'anagram', 'kelime-avi', 'bizim-kelime-avi', 'bulmaca', 'ilim-hazinesi'];
 
 export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({ 
   step, 
@@ -200,6 +229,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
 }) => {
   const { user } = useAuth();
   const isStudent = user?.role === 'student' || (typeof window !== 'undefined' && window.location.pathname.startsWith('/student'));
+  const isGuest = getGameRoleMode(user) === 'guest' && !isStudent;
   const isLightMode = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -314,7 +344,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         ? step.questions
         : (autoQuestions || []);
     const isKelime = KELIME_SABLONLARI.includes(activeTemplate);
-    const isDy = activeTemplate === 'dogru-yanlis';
+    const isDy = activeTemplate === 'dogru-yanlis' || activeTemplate === 'dogru-yanlis-zinciri';
 
     let formattedQuestions;
 
@@ -390,25 +420,28 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       },
       ayar: {
         varsayilanSure: step.timeLimit || 30,
-        soruKaristir: true,
+        soruKaristir: activeTemplate !== 'milyoner',
         ileriSay: true, // Saniyeleri ileriye doğru sayar (zaman baskısı yok)
         surpriz: effectiveGameMode === 'takim' ? 'evet' : 'hayir', // Tek kişide sorusuz hediye çıkmasın, her kutu soru olsun
         ipucuGoster: 'evet', // Karışık Harfler ve Adam Asmaca'da kavramın tanımını/sorusunu üstte göster
-        joker: 'hayir', // Harf yerleştir ve ipucu butonları kapalı
+        joker: activeTemplate === 'ilim-hazinesi' && isGuest ? 'evet' : 'hayir', // İlim Hazinesi ipucu yalnızca ziyaretçiye açık
+        odulTipi: activeTemplate === 'milyoner' ? 'xp' : undefined,
         ogrenciMi: isStudent, // Öğrenci için tahtaya öğrenci kaldırma uyarısı çıkmaz
         gorevModu: Boolean(isMission),
         soruSay: isMission
-          ? (activeTemplate === 'eslestir' || activeTemplate === 'eslesen-ciftler'
+          ? (activeTemplate === 'eslestir' || activeTemplate === 'eslesen-ciftler' || activeTemplate === 'hedefi-vur' || activeTemplate === 'bil-bakalim' || activeTemplate === 'milyoner'
               ? 10
               : activeTemplate === 'cumle-kurma'
                 ? 6
-                : 8)
+                : activeTemplate === 'dogru-yanlis-zinciri'
+                  ? 20
+                  : 8)
           : 0,
         rol: user?.role || ''
       },
       sorular: formattedQuestions
     };
-  }, [step, activeTemplate, gameMode, isMission, isStudent, user?.role, isMockQuestions, autoQuestions]);
+  }, [step, activeTemplate, gameMode, isMission, isStudent, isGuest, user?.role, isMockQuestions, autoQuestions]);
 
   const bizimKelimeAviWords = useMemo(() => {
     if (activeTemplate !== 'bizim-kelime-avi') return [];
