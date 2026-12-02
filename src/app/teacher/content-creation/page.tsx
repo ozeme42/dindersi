@@ -84,6 +84,7 @@ import type { SchoolClass, Course, Unit, Topic, LessonStep } from '@/lib/types';
 import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
+import { TeacherShell } from '@/components/teacher-shell';
 
 type EnrichedTopic = Topic & { questionCount?: number; steps?: any[] };
 type EnrichedUnit = Unit & { topics: EnrichedTopic[]; questionCount?: number; hasFlowContent?: boolean };
@@ -527,90 +528,62 @@ export default function ContentCreationPage() {
     };
 
     return (
-        <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-3 sm:p-5 md:p-8 relative overflow-hidden">
-            {/* Kozmik Arka Plan Efektleri */}
-            <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-10%] left-[-10%] w-[750px] h-[750px] bg-purple-900/10 rounded-full blur-[160px]" />
-                <div className="absolute top-[20%] right-[-10%] w-[650px] h-[650px] bg-indigo-900/10 rounded-full blur-[150px]" />
-                <div className="absolute bottom-[-10%] left-[30%] w-[600px] h-[600px] bg-cyan-900/10 rounded-full blur-[160px]" />
-            </div>
+        <TeacherShell
+            title="İçerik & Müfredat Yönetimi"
+            subtitle="Sınıf, ders, ünite ve konu sunumlarını tek ekrandan düzenleyin ve yayınlayın."
+            badge="Stüdyo"
+            icon={<Layers className="h-6 w-6 text-purple-600" />}
+            rightActions={
+                <div className="flex items-center gap-2 flex-wrap">
+                    <Button
+                        size="sm"
+                        variant="outline"
+                        onClick={() => fetchCurriculum(true)}
+                        disabled={isRefreshing}
+                        className="border-slate-200 text-slate-700 hover:bg-white bg-white rounded-xl text-xs font-bold"
+                    >
+                        <RefreshCw className={cn("h-3.5 w-3.5 mr-1.5", isRefreshing && "animate-spin text-indigo-600")} />
+                        Yenile
+                    </Button>
 
-            <div className="max-w-7xl mx-auto relative z-10 space-y-6">
-                
-                {/* ══ ÜST BAŞLIK & HIZLI İŞLEM BUTONLARI ══ */}
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 py-2 border-b border-white/8 pb-5">
-                    <div className="flex items-center gap-3.5">
-                        <Link
-                            href="/teacher"
-                            className="p-2.5 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 text-slate-400 hover:text-white transition-all shadow-md group"
-                            title="Öğretmen Paneline Dön"
-                        >
-                            <ArrowLeft className="h-5 w-5 group-hover:-translate-x-0.5 transition-transform" />
-                        </Link>
-                        <div>
-                            <div className="flex items-center gap-2">
-                                <h1 className="text-2xl md:text-3xl font-black text-white tracking-tight uppercase">
-                                    İçerik & Müfredat Yönetimi
-                                </h1>
-                                <Badge variant="outline" className="bg-purple-950/60 border-purple-500/30 text-purple-300 text-[11px] font-bold px-2 py-0.5">
-                                    Stüdyo
-                                </Badge>
-                            </div>
-                            <p className="text-xs md:text-sm text-slate-400 mt-0.5">
-                                Sınıf, ders, ünite ve konu sunumlarını tek ekrandan düzenleyin ve yayınlayın.
-                            </p>
-                        </div>
-                    </div>
+                    <Button
+                        size="sm"
+                        variant="outline"
+                        onClick={() => openDialog('add', 'Sınıf')}
+                        className="border-slate-200 text-slate-700 hover:bg-white bg-white rounded-xl text-xs font-bold"
+                    >
+                        <Plus className="h-3.5 w-3.5 mr-1 text-indigo-600" />
+                        Yeni Sınıf
+                    </Button>
 
-                    <div className="flex items-center gap-2 flex-wrap self-start md:self-center">
+                    {selectedClassId && (
                         <Button
                             size="sm"
                             variant="outline"
-                            onClick={() => fetchCurriculum(true)}
-                            disabled={isRefreshing}
-                            className="border-white/10 text-slate-300 hover:text-white hover:bg-white/10 bg-slate-900/60 h-9 rounded-xl text-xs font-bold"
+                            onClick={() => openDialog('add', 'Ders', undefined, selectedClassId)}
+                            className="border-slate-200 text-slate-700 hover:bg-white bg-white rounded-xl text-xs font-bold"
                         >
-                            <RefreshCw className={cn("h-3.5 w-3.5 mr-1.5", isRefreshing && "animate-spin text-cyan-400")} />
-                            Yenile
+                            <Plus className="h-3.5 w-3.5 mr-1 text-purple-600" />
+                            Yeni Ders
                         </Button>
+                    )}
 
+                    {selectedCourse && (
                         <Button
                             size="sm"
-                            variant="outline"
-                            onClick={() => openDialog('add', 'Sınıf')}
-                            className="border-white/10 text-slate-300 hover:text-white hover:bg-white/10 bg-slate-900/60 h-9 rounded-xl text-xs font-bold"
+                            onClick={() => openDialog('add', 'Ünite', undefined, selectedCourse.id)}
+                            className="bg-purple-600 hover:bg-purple-500 text-white font-bold px-4 rounded-xl text-xs shadow-sm"
                         >
-                            <Plus className="h-3.5 w-3.5 mr-1 text-cyan-400" />
-                            Yeni Sınıf
+                            <PlusCircle className="h-4 w-4 mr-1.5" />
+                            Yeni Ünite Ekle
                         </Button>
-
-                        {selectedClassId && (
-                            <Button
-                                size="sm"
-                                variant="outline"
-                                onClick={() => openDialog('add', 'Ders', undefined, selectedClassId)}
-                                className="border-white/10 text-slate-300 hover:text-white hover:bg-white/10 bg-slate-900/60 h-9 rounded-xl text-xs font-bold"
-                            >
-                                <Plus className="h-3.5 w-3.5 mr-1 text-purple-400" />
-                                Yeni Ders
-                            </Button>
-                        )}
-
-                        {selectedCourse && (
-                            <Button
-                                size="sm"
-                                onClick={() => openDialog('add', 'Ünite', undefined, selectedCourse.id)}
-                                className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold h-9 px-4 rounded-xl text-xs shadow-lg shadow-purple-950/50"
-                            >
-                                <PlusCircle className="h-4 w-4 mr-1.5" />
-                                Yeni Ünite Ekle
-                            </Button>
-                        )}
-                    </div>
+                    )}
                 </div>
-
-                {/* ══ SEÇİM KOKPİTİ: SINIF VE DERS SEÇİCİ (AKTİVİTELER & YAZILACAKLAR STİLİ) ══ */}
-                <div className="rounded-2xl border border-white/10 bg-slate-900/80 backdrop-blur-2xl p-4 shadow-2xl space-y-3.5">
+            }
+        >
+            <div className="space-y-6">
+                {/* ══ SEÇİM KOKPİTİ: SINIF VE DERS SEÇİCİ ══ */}
+                <div className="rounded-2xl border border-slate-200 bg-white/95 p-4 shadow-sm space-y-3.5">
                     {/* 1. SATIR: SINIF SEÇİMİ */}
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                         <div className="flex items-center gap-2 flex-wrap">
@@ -629,7 +602,7 @@ export default function ContentCreationPage() {
                                                 onClick={() => handleSelectClass(schoolClass)}
                                                 className={cn(
                                                     "h-9 px-4 rounded-lg text-xs font-black transition-all flex items-center gap-1.5 border cursor-pointer",
-                                                    isSelected ? theme.active : theme.idle
+                                                    isSelected ? "bg-indigo-600 text-white border-indigo-600 shadow-sm" : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                                                 )}
                                             >
                                                 <span>{schoolClass.name}</span>
@@ -638,20 +611,20 @@ export default function ContentCreationPage() {
 
                                             {/* Sınıf düzenleme menüsü */}
                                             {isSelected && schoolClass.id !== 'general' && (
-                                                <div className="ml-1 opacity-60 hover:opacity-100 transition-opacity">
+                                                <div className="ml-1 opacity-70 hover:opacity-100 transition-opacity">
                                                     <DropdownMenu>
                                                         <DropdownMenuTrigger asChild>
-                                                            <button className="p-1 rounded-md hover:bg-white/10 text-slate-400 hover:text-white">
+                                                            <button className="p-1 rounded-md hover:bg-slate-100 text-slate-500 hover:text-slate-900">
                                                                 <MoreVertical className="h-3.5 w-3.5" />
                                                             </button>
                                                         </DropdownMenuTrigger>
-                                                        <DropdownMenuContent className="bg-slate-950 border-white/15 text-white">
+                                                        <DropdownMenuContent className="bg-white border-slate-200 text-slate-900">
                                                             <DropdownMenuItem onClick={() => openDialog('edit', 'Sınıf', schoolClass)} className="cursor-pointer">
-                                                                <FilePenLine className="h-3.5 w-3.5 mr-2 text-indigo-400" /> Sınıfı Düzenle
+                                                                <FilePenLine className="h-3.5 w-3.5 mr-2 text-indigo-600" /> Sınıfı Düzenle
                                                             </DropdownMenuItem>
                                                             <DropdownMenuItem
                                                                 onClick={() => openDeleteDialog('Sınıf', { id: schoolClass.id, name: schoolClass.name, path: `classes/${schoolClass.id}` })}
-                                                                className="text-red-400 focus:text-red-300 cursor-pointer"
+                                                                className="text-rose-600 focus:text-rose-700 cursor-pointer"
                                                             >
                                                                 <Trash2 className="h-3.5 w-3.5 mr-2" /> Sınıfı Sil
                                                             </DropdownMenuItem>
@@ -847,33 +820,33 @@ export default function ContentCreationPage() {
                                         key={unit.id}
                                         value={unit.id}
                                         className={cn(
-                                            "rounded-2xl border bg-slate-900/70 backdrop-blur-xl overflow-hidden shadow-xl transition-all duration-300",
-                                            isUnitPublished ? "border-white/10" : "border-amber-500/20 opacity-70"
+                                            "rounded-2xl border bg-white/95 overflow-hidden shadow-sm transition-all duration-300",
+                                            isUnitPublished ? "border-slate-200" : "border-amber-300 bg-amber-50/40"
                                         )}
                                     >
                                         {/* ── ÜNİTE BAŞLIK ÇUBUĞU ── */}
-                                        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 px-4 sm:px-5 py-3.5 bg-slate-900/90 border-b border-white/5">
+                                        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 px-4 sm:px-5 py-3.5 bg-slate-50/90 border-b border-slate-100">
                                             {/* Sol: Akordiyon Açma Tetikleyicisi & Ünite Adı */}
                                             <AccordionTrigger className="flex-1 py-1 hover:no-underline text-left cursor-pointer [&[data-state=open]>div>svg]:rotate-180">
                                                 <div className="flex items-center gap-3 w-full pr-3">
-                                                    <div className="p-2 rounded-xl bg-purple-500/20 border border-purple-500/30 text-purple-400 flex-shrink-0">
+                                                    <div className="p-2 rounded-xl bg-purple-50 border border-purple-200 text-purple-600 flex-shrink-0">
                                                         <BookOpen className="h-4 w-4" />
                                                     </div>
                                                     <div className="flex-1 min-w-0">
                                                         <div className="flex items-center gap-2 flex-wrap">
-                                                            <span className="text-base sm:text-lg font-black text-white truncate">
+                                                            <span className="text-base sm:text-lg font-black text-slate-900 truncate">
                                                                 {unit.title}
                                                             </span>
-                                                            <Badge variant="outline" className="bg-black/30 text-purple-300 border-purple-500/25 text-[10px] px-2 py-0">
+                                                            <Badge variant="outline" className="bg-purple-50 text-purple-700 border-purple-200 text-[10px] px-2 py-0">
                                                                 {unit.topics?.length || 0} Konu
                                                             </Badge>
                                                             {unit.hasFlowContent && (
-                                                                <Badge variant="outline" className="bg-amber-950/60 text-amber-300 border-amber-500/30 text-[10px] px-2 py-0">
+                                                                <Badge variant="outline" className="bg-amber-50 text-amber-700 border-amber-200 text-[10px] px-2 py-0">
                                                                     Ünite Akışı
                                                                 </Badge>
                                                             )}
                                                             {!isUnitPublished && (
-                                                                <Badge variant="outline" className="bg-rose-950/60 text-rose-300 border-rose-500/30 text-[10px] px-2 py-0">
+                                                                <Badge variant="outline" className="bg-rose-50 text-rose-700 border-rose-200 text-[10px] px-2 py-0">
                                                                     Gizli
                                                                 </Badge>
                                                             )}
@@ -882,85 +855,78 @@ export default function ContentCreationPage() {
                                                 </div>
                                             </AccordionTrigger>
 
-                                            {/* Sağ: Ünite İşlem Butonları (StopPropagation ile akordiyonu tetiklemez) */}
+                                            {/* Sağ: Ünite İşlem Butonları */}
                                             <div
                                                 className="flex items-center gap-1.5 flex-wrap flex-shrink-0 self-end lg:self-center"
                                                 onClick={(e) => e.stopPropagation()}
                                             >
-                                                {/* Yeni Konu Ekle Butonu */}
                                                 <Button
                                                     size="sm"
                                                     onClick={() => openDialog('add', 'Konu', undefined, unit.id, selectedCourse.id)}
-                                                    className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs h-8 px-3 rounded-xl shadow-md shadow-indigo-950/40 cursor-pointer"
+                                                    className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs h-8 px-3 rounded-xl shadow-sm cursor-pointer"
                                                 >
                                                     <Plus className="h-3.5 w-3.5 mr-1" /> Konu Ekle
                                                 </Button>
 
-                                                {/* Bu Üniteye Toplu Konu Ekle Butonu */}
                                                 <Button
                                                     size="sm"
                                                     variant="outline"
                                                     onClick={() => openBulkAddDialog('Konu', unit.id, unit.title, selectedCourse.id)}
-                                                    className="border-teal-500/30 text-teal-300 hover:bg-teal-600/20 hover:text-white bg-teal-950/30 text-xs font-bold h-8 px-2.5 rounded-xl cursor-pointer"
+                                                    className="border-teal-200 text-teal-700 hover:bg-teal-50 bg-white text-xs font-bold h-8 px-2.5 rounded-xl cursor-pointer"
                                                     title="Bu üniteye toplu konu ekle"
                                                 >
-                                                    <ListTodo className="h-3.5 w-3.5 mr-1 text-teal-400" /> Toplu Konu
+                                                    <ListTodo className="h-3.5 w-3.5 mr-1 text-teal-600" /> Toplu Konu
                                                 </Button>
 
-                                                {/* Ünite Akışı / Sunumu Düzenle */}
                                                 <Button
                                                     size="sm"
                                                     variant="outline"
                                                     onClick={() => router.push(`/teacher/content-creation/edit-unit/${unit.id}?courseId=${selectedCourse.id}`)}
-                                                    className="border-purple-500/30 text-purple-300 hover:bg-purple-600/20 hover:text-white bg-purple-950/30 text-xs font-bold h-8 px-3 rounded-xl cursor-pointer"
+                                                    className="border-purple-200 text-purple-700 hover:bg-purple-50 bg-white text-xs font-bold h-8 px-3 rounded-xl cursor-pointer"
                                                     title="Ünite Akışı ve Özetini Düzenle"
                                                 >
-                                                    <Workflow className="h-3.5 w-3.5 mr-1 text-purple-400" /> Ünite Akışı
+                                                    <Workflow className="h-3.5 w-3.5 mr-1 text-purple-600" /> Ünite Akışı
                                                 </Button>
 
-                                                {/* Varsa Ünite Özeti Görüntüle */}
                                                 {unit.htmlContent && (
                                                     <Button
                                                         size="icon"
                                                         variant="ghost"
                                                         asChild
-                                                        className="h-8 w-8 text-rose-300 hover:text-white hover:bg-rose-950/40 rounded-xl"
+                                                        className="h-8 w-8 text-rose-600 hover:bg-rose-50 rounded-xl"
                                                         title="Ünite Özeti"
                                                     >
                                                         <Link href={`/teacher/smartboard/ozetler/goruntule/${selectedCourse.id}/${unit.id}`} target="_blank">
-                                                            <FileText className="h-3.5 w-3.5 text-rose-400" />
+                                                            <FileText className="h-3.5 w-3.5 text-rose-600" />
                                                         </Link>
                                                     </Button>
                                                 )}
 
-                                                {/* Ünite Yayınla/Gizle */}
                                                 <Button
                                                     size="icon"
                                                     variant="ghost"
                                                     onClick={() => handleTogglePublish(unitPath, isUnitPublished)}
-                                                    className="h-8 w-8 text-slate-400 hover:text-white hover:bg-white/5 rounded-xl cursor-pointer"
+                                                    className="h-8 w-8 text-slate-500 hover:text-slate-900 hover:bg-slate-100 rounded-xl cursor-pointer"
                                                     title={isUnitPublished ? "Üniteyi Gizle" : "Üniteyi Yayınla"}
                                                 >
-                                                    {isUnitPublished ? <Eye className="h-3.5 w-3.5" /> : <EyeOff className="h-3.5 w-3.5 text-amber-400" />}
+                                                    {isUnitPublished ? <Eye className="h-3.5 w-3.5" /> : <EyeOff className="h-3.5 w-3.5 text-amber-600" />}
                                                 </Button>
 
-                                                {/* Ünite Düzenle */}
                                                 <Button
                                                     size="icon"
                                                     variant="ghost"
                                                     onClick={() => openDialog('edit', 'Ünite', unit, selectedCourse.id)}
-                                                    className="h-8 w-8 text-slate-400 hover:text-white hover:bg-white/5 rounded-xl cursor-pointer"
+                                                    className="h-8 w-8 text-slate-500 hover:text-slate-900 hover:bg-slate-100 rounded-xl cursor-pointer"
                                                     title="Üniteyi Düzenle"
                                                 >
                                                     <FilePenLine className="h-3.5 w-3.5" />
                                                 </Button>
 
-                                                {/* Ünite Sil */}
                                                 <Button
                                                     size="icon"
                                                     variant="ghost"
                                                     onClick={() => openDeleteDialog('Ünite', { id: unit.id, name: unit.title, path: unitPath })}
-                                                    className="h-8 w-8 text-red-400 hover:text-red-300 hover:bg-red-950/30 rounded-xl cursor-pointer"
+                                                    className="h-8 w-8 text-rose-500 hover:text-rose-700 hover:bg-rose-50 rounded-xl cursor-pointer"
                                                     title="Üniteyi Sil"
                                                 >
                                                     <Trash2 className="h-3.5 w-3.5" />
@@ -969,7 +935,7 @@ export default function ContentCreationPage() {
                                         </div>
 
                                         {/* ── ÜNİTE İÇERİĞİ: KONU KARTLARI IZGARASI ── */}
-                                        <AccordionContent className="p-4 sm:p-5 bg-black/30 border-t border-white/5">
+                                        <AccordionContent className="p-4 sm:p-5 bg-slate-50/50 border-t border-slate-100">
                                             {unit.topics && unit.topics.length > 0 ? (
                                                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
                                                     {unit.topics.map((topic, topicIdx) => {
@@ -982,10 +948,10 @@ export default function ContentCreationPage() {
                                                             <div
                                                                 key={topic.id}
                                                                 className={cn(
-                                                                    "group relative rounded-2xl border transition-all duration-300 p-4 flex flex-col justify-between shadow-lg hover:-translate-y-0.5",
+                                                                    "group relative rounded-2xl border transition-all duration-200 p-4 flex flex-col justify-between shadow-sm hover:-translate-y-0.5",
                                                                     isTopicPublished
-                                                                        ? "bg-slate-900/60 hover:bg-slate-900 border-white/10 hover:border-indigo-500/50 hover:shadow-indigo-500/10"
-                                                                        : "bg-slate-950/40 border-dashed border-amber-500/30 opacity-75 hover:opacity-100"
+                                                                        ? "bg-white hover:border-indigo-300 border-slate-200"
+                                                                        : "bg-slate-50 border-dashed border-amber-300 opacity-80 hover:opacity-100"
                                                                 )}
                                                             >
                                                                 {/* Kart Üst Bilgisi */}
@@ -996,12 +962,12 @@ export default function ContentCreationPage() {
                                                                         </span>
                                                                         <div className="flex items-center gap-1.5">
                                                                             {stepCount > 0 && (
-                                                                                <span className="text-[10px] font-bold text-indigo-300 bg-indigo-950/60 border border-indigo-500/30 px-2 py-0.5 rounded-md">
+                                                                                <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2 py-0.5 rounded-md">
                                                                                     {stepCount} Slayt
                                                                                 </span>
                                                                             )}
                                                                             {!isTopicPublished && (
-                                                                                <span className="text-[10px] font-bold text-amber-300 bg-amber-950/60 border border-amber-500/30 px-1.5 py-0.5 rounded-md">
+                                                                                <span className="text-[10px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-1.5 py-0.5 rounded-md">
                                                                                     Gizli
                                                                                 </span>
                                                                             )}
@@ -1013,43 +979,41 @@ export default function ContentCreationPage() {
                                                                         href={editUrl}
                                                                         className="block group/link"
                                                                     >
-                                                                        <h3 className="text-sm sm:text-base font-bold text-white group-hover/link:text-indigo-300 transition-colors line-clamp-2 min-h-[44px]">
+                                                                        <h3 className="text-sm sm:text-base font-bold text-slate-900 group-hover/link:text-indigo-600 transition-colors line-clamp-2 min-h-[44px]">
                                                                             {topic.title}
                                                                         </h3>
                                                                     </Link>
                                                                 </div>
 
                                                                 {/* Kart Alt Çubuğu & Aksiyonlar */}
-                                                                <div className="pt-3 mt-3 border-t border-white/5 flex items-center justify-between gap-2">
-                                                                    {/* Birincil Aksiyon: Sunum & Ders Stüdyosu */}
+                                                                <div className="pt-3 mt-3 border-t border-slate-100 flex items-center justify-between gap-2">
                                                                     <Button
                                                                         size="sm"
                                                                         asChild
-                                                                        className="bg-indigo-600/30 hover:bg-indigo-600 border border-indigo-500/40 hover:border-indigo-500 text-white font-bold text-xs h-8 px-3 rounded-xl flex-1 transition-all cursor-pointer"
+                                                                        className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs h-8 px-3 rounded-xl flex-1 transition-all cursor-pointer"
                                                                     >
                                                                         <Link href={editUrl}>
-                                                                            <Sparkles className="h-3 w-3 mr-1 text-yellow-300" />
+                                                                            <Sparkles className="h-3 w-3 mr-1 text-amber-200" />
                                                                             Stüdyo
                                                                         </Link>
                                                                     </Button>
 
-                                                                    {/* Hızlı İkon Butonları */}
                                                                     <div className="flex items-center gap-1">
                                                                         <Button
                                                                             size="icon"
                                                                             variant="ghost"
                                                                             onClick={() => handleTogglePublish(topicPath, isTopicPublished)}
-                                                                            className="h-8 w-8 text-slate-400 hover:text-white hover:bg-white/5 rounded-xl cursor-pointer"
+                                                                            className="h-8 w-8 text-slate-500 hover:text-slate-900 hover:bg-slate-100 rounded-xl cursor-pointer"
                                                                             title={isTopicPublished ? "Gizle" : "Yayınla"}
                                                                         >
-                                                                            {isTopicPublished ? <Eye className="h-3.5 w-3.5" /> : <EyeOff className="h-3.5 w-3.5 text-amber-400" />}
+                                                                            {isTopicPublished ? <Eye className="h-3.5 w-3.5" /> : <EyeOff className="h-3.5 w-3.5 text-amber-600" />}
                                                                         </Button>
 
                                                                         <Button
                                                                             size="icon"
                                                                             variant="ghost"
                                                                             onClick={() => openDialog('edit', 'Konu', topic, unit.id, selectedCourse.id)}
-                                                                            className="h-8 w-8 text-slate-400 hover:text-white hover:bg-white/5 rounded-xl cursor-pointer"
+                                                                            className="h-8 w-8 text-slate-500 hover:text-slate-900 hover:bg-slate-100 rounded-xl cursor-pointer"
                                                                             title="Konu Bilgilerini Düzenle"
                                                                         >
                                                                             <FilePenLine className="h-3.5 w-3.5" />
@@ -1059,7 +1023,7 @@ export default function ContentCreationPage() {
                                                                             size="icon"
                                                                             variant="ghost"
                                                                             onClick={() => openDeleteDialog('Konu', { id: topic.id, name: topic.title, path: topicPath })}
-                                                                            className="h-8 w-8 text-red-400 hover:text-red-300 hover:bg-red-950/30 rounded-xl cursor-pointer"
+                                                                            className="h-8 w-8 text-rose-500 hover:text-rose-700 hover:bg-rose-50 rounded-xl cursor-pointer"
                                                                             title="Konuyu Sil"
                                                                         >
                                                                             <Trash2 className="h-3.5 w-3.5" />
@@ -1071,10 +1035,9 @@ export default function ContentCreationPage() {
                                                     })}
                                                 </div>
                                             ) : (
-                                                /* Konu Bulunmuyor Boş Durumu */
-                                                <div className="flex flex-col sm:flex-row items-center justify-between gap-3 p-4 rounded-xl border border-dashed border-white/10 bg-black/20 text-center sm:text-left">
+                                                <div className="flex flex-col sm:flex-row items-center justify-between gap-3 p-4 rounded-xl border border-dashed border-slate-300 bg-white text-center sm:text-left">
                                                     <div>
-                                                        <p className="text-xs font-bold text-slate-300">Bu ünitede henüz konu bulunmuyor.</p>
+                                                        <p className="text-xs font-bold text-slate-700">Bu ünitede henüz konu bulunmuyor.</p>
                                                         <p className="text-[11px] text-slate-500">Konu ekleyerek sunum slaytlarınızı oluşturun.</p>
                                                     </div>
                                                     <Button
@@ -1288,6 +1251,6 @@ export default function ContentCreationPage() {
                 onStepsGenerated={() => {}}
                 generationType={'anlatim'}
             />
-        </div>
+        </TeacherShell>
     );
 }

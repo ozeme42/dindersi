@@ -45,6 +45,7 @@ import { type ScaleTemplate } from '@/lib/scale-templates';
 // Types and Utils
 import type { EvaluationScale, SchoolClass, Course, Unit } from '@/lib/types';
 import { cn } from '@/lib/utils';
+import { TeacherShell } from '@/components/teacher-shell';
 
 export const dynamic = 'force-dynamic';
 
@@ -65,10 +66,10 @@ function ErrorWithLink({ message }: { message: string }) {
     const parts = message.split(urlRegex);
 
     return (
-        <Alert variant="destructive" className="whitespace-pre-wrap">
+        <Alert variant="destructive" className="whitespace-pre-wrap bg-rose-50 border-rose-200 text-rose-800">
             <AlertTriangle className="h-4 w-4" />
             <AlertTitle>Hata!</AlertTitle>
-            <AlertDescription className="text-red-200">
+            <AlertDescription className="text-rose-700">
                 {parts.map((part, index) => 
                     urlRegex.test(part) ? 
                     <a key={index} href={part} target="_blank" rel="noopener noreferrer" className="underline font-bold break-all">{part}</a> : 
@@ -82,29 +83,29 @@ function ErrorWithLink({ message }: { message: string }) {
 // --- ŞUBE BAŞARI SIRALAMASI KARTI ---
 function BranchLeaderboardCard({ branchScores, isLoading }: { branchScores: BranchScore[], isLoading: boolean }) {
     return (
-        <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-xl overflow-hidden">
-            <CardHeader className="bg-indigo-500/10 border-b border-white/5">
-                <CardTitle className="text-white flex items-center gap-2 text-lg">
-                    <Trophy className="h-5 w-5 text-yellow-400"/> Şube Başarı Ligi
+        <Card className="bg-white/95 border-slate-200 shadow-sm overflow-hidden rounded-2xl">
+            <CardHeader className="bg-indigo-50/70 border-b border-indigo-100">
+                <CardTitle className="text-slate-900 flex items-center gap-2 text-lg">
+                    <Trophy className="h-5 w-5 text-amber-500"/> Şube Başarı Ligi
                 </CardTitle>
-                <CardDescription className="text-slate-400 text-xs">Kontrol listesi bazlı genel şube başarıları.</CardDescription>
+                <CardDescription className="text-slate-500 text-xs">Kontrol listesi bazlı genel şube başarıları.</CardDescription>
             </CardHeader>
             <CardContent className="p-0">
                 {isLoading ? (
-                    <div className="p-8 flex justify-center"><Loader2 className="h-6 w-6 animate-spin text-indigo-400"/></div>
+                    <div className="p-8 flex justify-center"><Loader2 className="h-6 w-6 animate-spin text-indigo-600"/></div>
                 ) : branchScores.length > 0 ? (
-                    <div className="divide-y divide-white/5">
+                    <div className="divide-y divide-slate-100">
                         {branchScores.map((branch, index) => (
-                            <div key={branch.branchName} className="p-4 flex items-center gap-4 hover:bg-white/5 transition-colors">
-                                <div className="w-8 h-8 rounded-full flex items-center justify-center bg-slate-800 border border-white/10 text-xs font-black text-slate-400">
+                            <div key={branch.branchName} className="p-4 flex items-center gap-4 hover:bg-slate-50 transition-colors">
+                                <div className="w-8 h-8 rounded-full flex items-center justify-center bg-slate-100 border border-slate-200 text-xs font-black text-slate-600">
                                     {index + 1}
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between mb-1">
-                                        <span className="font-bold text-slate-200 text-sm truncate">{branch.branchName}</span>
-                                        <span className="font-black text-emerald-400 text-sm">%{branch.averageSuccess}</span>
+                                        <span className="font-bold text-slate-800 text-sm truncate">{branch.branchName}</span>
+                                        <span className="font-black text-emerald-600 text-sm">%{branch.averageSuccess}</span>
                                     </div>
-                                    <Progress value={branch.averageSuccess} className="h-1.5 bg-slate-800" indicatorClassName="bg-emerald-500" />
+                                    <Progress value={branch.averageSuccess} className="h-1.5 bg-slate-200" indicatorClassName="bg-emerald-500" />
                                 </div>
                             </div>
                         ))}
@@ -170,7 +171,7 @@ function TemplateManagerDialog({
             ...editingTemplate,
             columns: [
                 ...(editingTemplate.columns || []),
-                { id: `col_${Date.now()}`, name: `Kriter ${editingTemplate.columns?.length || 0 + 1}`, type: editingTemplate.type === 'points' ? 'number' : 'status' }
+                { id: `col_${Date.now()}`, name: `Kriter ${(editingTemplate.columns?.length || 0) + 1}`, type: editingTemplate.type === 'points' ? 'number' : 'status' }
             ]
         });
     };
@@ -227,27 +228,27 @@ function TemplateManagerDialog({
 
     return (
         <Dialog open={isOpen} onOpenChange={onOpenChange}>
-            <DialogContent className="max-w-4xl bg-slate-950 border-white/10 text-white h-[85vh] flex flex-col p-0 overflow-hidden">
-                <DialogHeader className="p-6 border-b border-white/5 bg-slate-900/50">
-                    <DialogTitle className="text-2xl font-black flex items-center gap-3">
-                        <Settings className="w-6 h-6 text-indigo-400" />
+            <DialogContent className="max-w-4xl bg-white border-slate-200 text-slate-900 h-[85vh] flex flex-col p-0 overflow-hidden">
+                <DialogHeader className="p-6 border-b border-slate-200 bg-slate-50/80">
+                    <DialogTitle className="text-2xl font-black flex items-center gap-3 text-slate-900">
+                        <Settings className="w-6 h-6 text-indigo-600" />
                         Şablon Yönetimi
                     </DialogTitle>
-                    <DialogDescription className="text-slate-400">
+                    <DialogDescription className="text-slate-500">
                         Hazır ölçek listesini buradan düzenleyebilir veya yeni şablonlar ekleyebilirsiniz.
                     </DialogDescription>
                 </DialogHeader>
 
                 <div className="flex-1 overflow-hidden flex flex-col md:flex-row">
                     {/* SOL: LİSTE */}
-                    <div className="w-full md:w-80 border-r border-white/5 flex flex-col bg-slate-900/30">
-                        <div className="p-4 border-b border-white/5 flex justify-between items-center">
+                    <div className="w-full md:w-80 border-b md:border-b-0 md:border-r border-slate-200 flex flex-col bg-slate-50/50">
+                        <div className="p-4 border-b border-slate-200 flex justify-between items-center">
                             <span className="text-xs font-bold text-slate-500 uppercase tracking-widest">Kayıtlı Şablonlar</span>
-                            <Button size="icon" variant="ghost" onClick={handleAdd} className="h-7 w-7 bg-indigo-600/20 text-indigo-400 hover:bg-indigo-600 hover:text-white">
+                            <Button size="icon" variant="ghost" onClick={handleAdd} className="h-7 w-7 bg-indigo-50 text-indigo-600 hover:bg-indigo-600 hover:text-white">
                                 <Plus className="w-4 h-4" />
                             </Button>
                         </div>
-                        <ScrollArea className="flex-1">
+                        <ScrollArea className="flex-1 max-h-48 md:max-h-none">
                             <div className="p-2 space-y-1">
                                 {templates.map(t => (
                                     <button
@@ -256,12 +257,12 @@ function TemplateManagerDialog({
                                         className={cn(
                                             "w-full text-left p-3 rounded-xl transition-all border",
                                             editingTemplate?.id === t.id 
-                                                ? "bg-indigo-600/20 border-indigo-500/50 text-white" 
-                                                : "bg-transparent border-transparent text-slate-400 hover:bg-white/5 hover:text-slate-200"
+                                                ? "bg-indigo-50 border-indigo-200 text-indigo-900" 
+                                                : "bg-transparent border-transparent text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                                         )}
                                     >
                                         <p className="font-bold text-sm truncate">{t.name}</p>
-                                        <p className="text-[10px] opacity-60 uppercase">{t.type === 'points' ? 'Puanlı' : 'Kontrol'}</p>
+                                        <p className="text-[10px] opacity-70 uppercase">{t.type === 'points' ? 'Puanlı' : 'Kontrol'}</p>
                                     </button>
                                 ))}
                             </div>
@@ -269,21 +270,21 @@ function TemplateManagerDialog({
                     </div>
 
                     {/* SAĞ: EDİTÖR */}
-                    <div className="flex-1 overflow-y-auto p-6 bg-slate-950">
+                    <div className="flex-1 overflow-y-auto p-6 bg-white">
                         {editingTemplate ? (
                             <div className="space-y-6 animate-in fade-in duration-300">
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                     <div className="space-y-2">
-                                        <Label className="text-slate-400 text-xs uppercase font-bold">Şablon Adı</Label>
+                                        <Label className="text-slate-600 text-xs uppercase font-bold">Şablon Adı</Label>
                                         <Input 
                                             value={editingTemplate.name} 
                                             onChange={e => setEditingTemplate({...editingTemplate, name: e.target.value})} 
-                                            className="bg-slate-900 border-white/10 text-white h-11"
+                                            className="bg-white border-slate-200 text-slate-900 h-11"
                                             placeholder="Örn: Namaz Takibi"
                                         />
                                     </div>
                                     <div className="space-y-2">
-                                        <Label className="text-slate-400 text-xs uppercase font-bold">Ölçek Tipi</Label>
+                                        <Label className="text-slate-600 text-xs uppercase font-bold">Ölçek Tipi</Label>
                                         <Select 
                                             value={editingTemplate.type} 
                                             onValueChange={(v: any) => {
@@ -291,8 +292,8 @@ function TemplateManagerDialog({
                                                 setEditingTemplate({...editingTemplate, type: v, columns: newCols as any});
                                             }}
                                         >
-                                            <SelectTrigger className="bg-slate-900 border-white/10 text-white h-11"><SelectValue /></SelectTrigger>
-                                            <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                            <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11"><SelectValue /></SelectTrigger>
+                                            <SelectContent className="bg-white border-slate-200 text-slate-900">
                                                 <SelectItem value="checklist">Kontrol Listesi</SelectItem>
                                                 <SelectItem value="points">Puanlı Ölçek</SelectItem>
                                                 <SelectItem value="tally">Çetele</SelectItem>
@@ -302,24 +303,24 @@ function TemplateManagerDialog({
                                 </div>
 
                                 <div className="space-y-2">
-                                    <Label className="text-slate-400 text-xs uppercase font-bold">Açıklama</Label>
+                                    <Label className="text-slate-600 text-xs uppercase font-bold">Açıklama</Label>
                                     <Input 
                                         value={editingTemplate.description} 
                                         onChange={e => setEditingTemplate({...editingTemplate, description: e.target.value})} 
-                                        className="bg-slate-900 border-white/10 text-white h-11"
+                                        className="bg-white border-slate-200 text-slate-900 h-11"
                                         placeholder="Kısa açıklama..."
                                     />
                                 </div>
 
-                                <div className="space-y-4 pt-4 border-t border-white/5">
+                                <div className="space-y-4 pt-4 border-t border-slate-100">
                                     <div className="flex flex-wrap items-center justify-between gap-2">
                                         <div className="flex items-center gap-2">
-                                            <Label className="text-indigo-400 font-black uppercase tracking-wider text-xs">Sütunlar (Kriterler)</Label>
-                                            <Badge variant="outline" className="bg-indigo-950/40 text-indigo-300 border-indigo-500/30 text-[10px] px-2 py-0.5">
+                                            <Label className="text-indigo-700 font-black uppercase tracking-wider text-xs">Sütunlar (Kriterler)</Label>
+                                            <Badge variant="outline" className="bg-indigo-50 text-indigo-700 border-indigo-200 text-[10px] px-2 py-0.5">
                                                 {editingTemplate.columns?.length || 0} Kriter
                                             </Badge>
                                         </div>
-                                        <div className="flex items-center gap-2">
+                                        <div className="flex flex-wrap items-center gap-2">
                                             <Button 
                                                 size="sm" 
                                                 variant="outline" 
@@ -328,13 +329,13 @@ function TemplateManagerDialog({
                                                     "h-8 text-xs font-bold transition-all",
                                                     isBulkCriteriaOpen 
                                                         ? "bg-emerald-600 text-white border-emerald-500 hover:bg-emerald-500" 
-                                                        : "border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/10"
+                                                        : "border-emerald-200 text-emerald-700 bg-emerald-50/70 hover:bg-emerald-100"
                                                 )}
                                             >
                                                 <ListPlus className="w-3.5 h-3.5 mr-1.5" /> 
                                                 {isBulkCriteriaOpen ? "Paneli Kapat" : "Toplu Kriter Ekle"}
                                             </Button>
-                                            <Button size="sm" variant="outline" onClick={addColumn} className="border-indigo-500/30 text-indigo-400 hover:bg-indigo-500/10 h-8 text-xs font-bold">
+                                            <Button size="sm" variant="outline" onClick={addColumn} className="border-indigo-200 text-indigo-700 bg-indigo-50/70 hover:bg-indigo-100 h-8 text-xs font-bold">
                                                 <Plus className="w-3 h-3 mr-1" /> Tek Kriter
                                             </Button>
                                             {(editingTemplate.columns?.length || 0) > 0 && (
@@ -342,7 +343,7 @@ function TemplateManagerDialog({
                                                     size="sm" 
                                                     variant="ghost" 
                                                     onClick={() => setEditingTemplate({ ...editingTemplate, columns: [] })} 
-                                                    className="h-8 text-xs text-slate-500 hover:text-red-400 hover:bg-red-500/10 px-2"
+                                                    className="h-8 text-xs text-slate-500 hover:text-rose-600 hover:bg-rose-50 px-2"
                                                     title="Tüm Kriterleri Temizle"
                                                 >
                                                     <Trash2 className="w-3.5 h-3.5" />
@@ -353,17 +354,17 @@ function TemplateManagerDialog({
 
                                     {/* TOPLU KRİTER EKLEME PANELİ */}
                                     {isBulkCriteriaOpen && (
-                                        <div className="p-4 rounded-2xl bg-gradient-to-br from-emerald-950/30 via-slate-900 to-slate-900 border-2 border-emerald-500/30 space-y-3 animate-in fade-in slide-in-from-top-2 duration-200">
+                                        <div className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-3 animate-in fade-in slide-in-from-top-2 duration-200">
                                             <div className="flex items-center justify-between">
                                                 <div className="flex items-center gap-2">
-                                                    <span className="p-1 rounded-lg bg-emerald-500/20 text-emerald-400">
+                                                    <span className="p-1 rounded-lg bg-emerald-100 text-emerald-700">
                                                         <ListPlus className="w-4 h-4" />
                                                     </span>
-                                                    <span className="text-xs font-bold text-emerald-300">Toplu Kriter Girişi</span>
+                                                    <span className="text-xs font-bold text-emerald-800">Toplu Kriter Girişi</span>
                                                 </div>
-                                                <span className="text-xs font-bold text-slate-400">
+                                                <span className="text-xs font-bold text-slate-500">
                                                     {detectedCriteria.length > 0 ? (
-                                                        <span className="text-emerald-400 font-black">{detectedCriteria.length} kriter algılandı</span>
+                                                        <span className="text-emerald-700 font-black">{detectedCriteria.length} kriter algılandı</span>
                                                     ) : (
                                                         "Kriter yazın veya yapıştırın"
                                                     )}
@@ -375,16 +376,16 @@ function TemplateManagerDialog({
                                                 onChange={(e) => setBulkCriteriaText(e.target.value)}
                                                 placeholder={"Her satıra bir kriter gelecek şekilde yapıştırın:\nÖrn:\nDerse zamanında ve hazırlıklı gelme\nDers araç gereçlerini getirme\nÖdev ve görevleri eksiksiz yapma\nEtkinliklere aktif katılım sağlama"}
                                                 rows={6}
-                                                className="bg-slate-950/80 border-white/10 text-white text-xs placeholder:text-slate-600 focus-visible:ring-emerald-500/40 leading-relaxed font-mono"
+                                                className="bg-white border-slate-200 text-slate-900 text-xs placeholder:text-slate-400 focus-visible:ring-emerald-500/40 leading-relaxed font-mono"
                                             />
 
                                             <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-                                                <label className="flex items-center gap-2 text-xs text-slate-300 cursor-pointer select-none">
+                                                <label className="flex items-center gap-2 text-xs text-slate-700 cursor-pointer select-none">
                                                     <input 
                                                         type="checkbox"
                                                         checked={replaceExistingCriteria}
                                                         onChange={(e) => setReplaceExistingCriteria(e.target.checked)}
-                                                        className="rounded border-white/20 bg-slate-950 text-emerald-500 focus:ring-emerald-500/20 h-4 w-4"
+                                                        className="rounded border-slate-300 text-emerald-600 focus:ring-emerald-500/20 h-4 w-4"
                                                     />
                                                     <span>Mevcut kriterleri temizle (üzerine yaz)</span>
                                                 </label>
@@ -394,7 +395,7 @@ function TemplateManagerDialog({
                                                         size="sm" 
                                                         variant="ghost" 
                                                         onClick={() => { setBulkCriteriaText(''); setIsBulkCriteriaOpen(false); }}
-                                                        className="h-8 text-xs text-slate-400 hover:text-white"
+                                                        className="h-8 text-xs text-slate-600 hover:text-slate-900"
                                                     >
                                                         Vazgeç
                                                     </Button>
@@ -402,7 +403,7 @@ function TemplateManagerDialog({
                                                         size="sm" 
                                                         onClick={handleApplyBulkCriteria}
                                                         disabled={detectedCriteria.length === 0}
-                                                        className="h-8 px-4 text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg shadow-emerald-900/30 disabled:opacity-40"
+                                                        className="h-8 px-4 text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm disabled:opacity-40"
                                                     >
                                                         <Check className="w-3.5 h-3.5 mr-1" />
                                                         Kriterleri Ekle ({detectedCriteria.length})
@@ -414,13 +415,13 @@ function TemplateManagerDialog({
                                     
                                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                                         {editingTemplate.columns?.map((col, idx) => (
-                                            <div key={col.id} className="flex items-center gap-1.5 bg-slate-900 p-2 rounded-xl border border-white/5 hover:border-white/20 transition-all group">
+                                            <div key={col.id} className="flex items-center gap-1.5 bg-slate-50 p-2 rounded-xl border border-slate-200 hover:border-indigo-300 transition-all group">
                                                 <div className="flex flex-col -space-y-1 shrink-0">
                                                     <button
                                                         type="button"
                                                         onClick={() => moveColumn(idx, 'up')}
                                                         disabled={idx === 0}
-                                                        className="p-1 text-slate-400 hover:text-white disabled:opacity-20 disabled:hover:text-slate-400 cursor-pointer disabled:cursor-not-allowed transition-colors"
+                                                        className="p-1 text-slate-500 hover:text-slate-900 disabled:opacity-20 cursor-pointer disabled:cursor-not-allowed transition-colors"
                                                         title="Yukarı Taşı"
                                                     >
                                                         <ChevronUp className="w-3.5 h-3.5" />
@@ -429,22 +430,22 @@ function TemplateManagerDialog({
                                                         type="button"
                                                         onClick={() => moveColumn(idx, 'down')}
                                                         disabled={idx === (editingTemplate.columns?.length || 0) - 1}
-                                                        className="p-1 text-slate-400 hover:text-white disabled:opacity-20 disabled:hover:text-slate-400 cursor-pointer disabled:cursor-not-allowed transition-colors"
+                                                        className="p-1 text-slate-500 hover:text-slate-900 disabled:opacity-20 cursor-pointer disabled:cursor-not-allowed transition-colors"
                                                         title="Aşağı Taşı"
                                                     >
                                                         <ChevronDown className="w-3.5 h-3.5" />
                                                     </button>
                                                 </div>
-                                                <div className="bg-white/5 w-6 h-6 rounded flex items-center justify-center text-[10px] font-bold text-slate-400 shrink-0">
+                                                <div className="bg-white border border-slate-200 w-6 h-6 rounded flex items-center justify-center text-[10px] font-bold text-slate-600 shrink-0">
                                                     {idx + 1}
                                                 </div>
                                                 <Input 
                                                     value={col.name} 
                                                     onChange={e => handleColumnChange(col.id, e.target.value)} 
-                                                    className="bg-transparent border-0 h-8 text-sm focus-visible:ring-0 p-1 flex-1 min-w-0"
+                                                    className="bg-transparent border-0 h-8 text-sm focus-visible:ring-0 p-1 flex-1 min-w-0 text-slate-900"
                                                     placeholder="Sütun adı..."
                                                 />
-                                                <Button size="icon" variant="ghost" onClick={() => removeColumn(col.id)} className="h-7 w-7 text-slate-500 hover:text-red-400 shrink-0">
+                                                <Button size="icon" variant="ghost" onClick={() => removeColumn(col.id)} className="h-7 w-7 text-slate-400 hover:text-rose-600 shrink-0">
                                                     <Trash2 className="w-3.5 h-3.5" />
                                                 </Button>
                                             </div>
@@ -452,21 +453,21 @@ function TemplateManagerDialog({
                                     </div>
                                 </div>
 
-                                <div className="pt-8 flex items-center justify-between border-t border-white/5">
+                                <div className="pt-8 flex items-center justify-between border-t border-slate-100">
                                     <AlertDialog>
                                         <AlertDialogTrigger asChild>
-                                            <Button variant="ghost" className="text-red-500 hover:bg-red-500/10 h-10 px-4">
+                                            <Button variant="ghost" className="text-rose-600 hover:bg-rose-50 h-10 px-4">
                                                 <Trash2 className="w-4 h-4 mr-2" /> Şablonu Sil
                                             </Button>
                                         </AlertDialogTrigger>
-                                        <AlertDialogContent className="bg-slate-900 border-white/10 text-white">
+                                        <AlertDialogContent className="bg-white border-slate-200 text-slate-900">
                                             <AlertDialogHeader>
                                                 <RadixAlertDialogTitle>Emin misiniz?</RadixAlertDialogTitle>
-                                                <AlertDialogDescription className="text-slate-400">Bu şablon kalıcı olarak silinecektir.</AlertDialogDescription>
+                                                <AlertDialogDescription className="text-slate-600">Bu şablon kalıcı olarak silinecektir.</AlertDialogDescription>
                                             </AlertDialogHeader>
                                             <AlertDialogFooter>
-                                                <AlertDialogCancel className="bg-transparent text-slate-400">İptal</AlertDialogCancel>
-                                                <AlertDialogAction onClick={() => { onDelete(editingTemplate.id!); setEditingTemplate(null); }} className="bg-red-600 hover:bg-red-500">Evet, Sil</AlertDialogAction>
+                                                <AlertDialogCancel>İptal</AlertDialogCancel>
+                                                <AlertDialogAction onClick={() => { onDelete(editingTemplate.id!); setEditingTemplate(null); }} className="bg-red-600 hover:bg-red-500 text-white">Evet, Sil</AlertDialogAction>
                                             </AlertDialogFooter>
                                         </AlertDialogContent>
                                     </AlertDialog>
@@ -479,9 +480,9 @@ function TemplateManagerDialog({
                             </div>
                         ) : (
                             <div className="h-full flex flex-col items-center justify-center text-center text-slate-500 space-y-4">
-                                <Settings className="w-16 h-16 opacity-10" />
+                                <Settings className="w-16 h-16 opacity-20" />
                                 <p className="text-lg">Düzenlemek için bir şablon seçin veya yeni bir tane oluşturun.</p>
-                                <Button variant="outline" onClick={handleAdd} className="border-white/10 text-slate-300">
+                                <Button variant="outline" onClick={handleAdd} className="border-slate-200 text-slate-700">
                                     <PlusCircle className="mr-2 h-4 w-4" /> Yeni Şablon Ekle
                                 </Button>
                             </div>
@@ -489,8 +490,8 @@ function TemplateManagerDialog({
                     </div>
                 </div>
 
-                <DialogFooter className="p-4 bg-slate-900 border-t border-white/5">
-                    <DialogClose asChild><Button variant="ghost" className="text-slate-400">Kapat</Button></DialogClose>
+                <DialogFooter className="p-4 bg-slate-50 border-t border-slate-200">
+                    <DialogClose asChild><Button variant="outline" className="text-slate-700">Kapat</Button></DialogClose>
                 </DialogFooter>
             </DialogContent>
         </Dialog>
@@ -537,10 +538,7 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                 setFormColumns(JSON.parse(JSON.stringify(template.columns || [])));
             }
         } else {
-            // Şablon kullanılmadığında varsayılan tek sütun
-            setFormColumns(prev => prev.length > 0 ? prev : [
-                { id: `col_${Date.now()}`, name: 'Kriter 1', type: scaleType === 'points' ? 'number' : 'status' }
-            ]);
+            setFormColumns([{ id: `col_${Date.now()}`, name: 'Kriter 1', type: scaleType === 'points' ? 'number' : 'status' }]);
         }
     }, [selectedTemplateId, setValue, templates]);
 
@@ -608,19 +606,20 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
         const generatedName = `${data.name} (${selectedClass.name} - ${selectedBranch})`;
         onSave({ ...data, generatedName, courseId: selectedCourseId, columns: finalColumns });
         reset();
+        setFormColumns([{ id: `col_${Date.now()}`, name: 'Kriter 1', type: 'status' }]);
     };
 
     return (
-        <form onSubmit={handleSubmit(onSubmit)} className="p-4 space-y-6 rounded-xl bg-slate-950/30 border border-white/5 shadow-inner">
+        <form onSubmit={handleSubmit(onSubmit)} className="p-4 space-y-6 rounded-xl bg-slate-50/80 border border-slate-200">
             
             <div className="space-y-4">
                 <div className="space-y-1">
                     <div className="flex items-center justify-between mb-1">
-                        <Label className="text-indigo-400 text-xs font-bold uppercase flex items-center gap-2">
+                        <Label className="text-indigo-700 text-xs font-bold uppercase flex items-center gap-2">
                             <Sparkles className="w-3 h-3"/> Hazır Şablon Seç (Önerilen)
                         </Label>
                         {isSuperAdmin && (
-                            <Button type="button" variant="ghost" size="sm" onClick={onManageTemplates} className="h-6 text-[10px] text-slate-500 hover:text-indigo-400 hover:bg-indigo-500/10">
+                            <Button type="button" variant="ghost" size="sm" onClick={onManageTemplates} className="h-6 text-[10px] text-slate-600 hover:text-indigo-700 hover:bg-indigo-50">
                                 <Settings className="w-3 h-3 mr-1" /> Şablonları Yönet
                             </Button>
                         )}
@@ -630,10 +629,10 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                         control={control}
                         render={({ field }) => (
                             <Select onValueChange={field.onChange} value={field.value}>
-                                <SelectTrigger className="bg-slate-900 border-white/10 text-white h-12">
+                                <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-12">
                                     <SelectValue placeholder="Bir şablon seçin veya kendiniz oluşturun" />
                                 </SelectTrigger>
-                                <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                <SelectContent className="bg-white border-slate-200 text-slate-900">
                                     <SelectItem value="none">Şablon Kullanma (Boş Ölçek)</SelectItem>
                                     {templates.map(t => (
                                         <SelectItem key={t.id} value={t.id}>
@@ -651,23 +650,23 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div className="space-y-1">
-                        <Label htmlFor="scale-name" className="text-slate-300">Ölçek Adı</Label>
+                        <Label htmlFor="scale-name" className="text-slate-700">Ölçek Adı</Label>
                         <Controller
                             name="name"
                             control={control}
-                            render={({ field }) => <Input id="scale-name" {...field} placeholder="Örn: Namaz Çetelesi" className="bg-slate-900 border-white/10 text-white h-10" />}
+                            render={({ field }) => <Input id="scale-name" {...field} placeholder="Örn: Namaz Çetelesi" className="bg-white border-slate-200 text-slate-900 h-10" />}
                         />
-                        {errors.name && <p className="text-xs text-red-400">{errors.name.message}</p>}
+                        {errors.name && <p className="text-xs text-rose-600">{errors.name.message}</p>}
                     </div>
                      <div className="space-y-1">
-                        <Label className="text-slate-300">Ölçek Tipi</Label>
+                        <Label className="text-slate-700">Ölçek Tipi</Label>
                         <Controller
                             name="type"
                             control={control}
                             render={({ field }) => (
                                 <Select onValueChange={field.onChange} value={field.value} disabled={selectedTemplateId !== 'none'}>
-                                    <SelectTrigger className="bg-slate-900 border-white/10 text-white h-10"><SelectValue/></SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                    <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-10"><SelectValue/></SelectTrigger>
+                                    <SelectContent className="bg-white border-slate-200 text-slate-900">
                                         <SelectItem value="tally">Çetele (+/-)</SelectItem>
                                         <SelectItem value="checklist">Kontrol Listesi (Başarı Oranlı)</SelectItem>
                                         <SelectItem value="points">Puanlı Ölçek (Sayısal Giriş)</SelectItem>
@@ -679,17 +678,17 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                 </div>
 
                 {/* SÜTUNLAR / KRİTERLER LİSTESİ VE SIRALAMA */}
-                <div className="space-y-3 pt-3 border-t border-white/5">
+                <div className="space-y-3 pt-3 border-t border-slate-200">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                         <div className="flex items-center gap-2">
-                            <Label className="text-indigo-400 text-xs font-bold uppercase flex items-center gap-1.5">
+                            <Label className="text-indigo-700 text-xs font-bold uppercase flex items-center gap-1.5">
                                 <ListChecks className="w-3.5 h-3.5" /> Sütunlar / Kriterler ({formColumns.length})
                             </Label>
                             <span className="text-[10px] text-slate-500 font-medium hidden sm:inline">
                                 (Oklarla sırasını değiştirebilirsiniz)
                             </span>
                         </div>
-                        <div className="flex items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-2">
                             <Button 
                                 type="button"
                                 size="sm" 
@@ -699,7 +698,7 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                                     "h-7 text-xs font-bold transition-all",
                                     isBulkOpen 
                                         ? "bg-emerald-600 text-white border-emerald-500 hover:bg-emerald-500" 
-                                        : "border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/10"
+                                        : "border-emerald-200 text-emerald-700 bg-emerald-50/70 hover:bg-emerald-100"
                                 )}
                             >
                                 <ListPlus className="w-3.5 h-3.5 mr-1" /> 
@@ -710,7 +709,7 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                                 size="sm" 
                                 variant="outline" 
                                 onClick={handleAddColumn} 
-                                className="border-indigo-500/30 text-indigo-400 hover:bg-indigo-500/10 h-7 text-xs font-bold"
+                                className="border-indigo-200 text-indigo-700 bg-indigo-50/70 hover:bg-indigo-100 h-7 text-xs font-bold"
                             >
                                 <Plus className="w-3 h-3 mr-1" /> Tek Sütun
                             </Button>
@@ -720,7 +719,7 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                                     size="sm" 
                                     variant="ghost" 
                                     onClick={() => setFormColumns([])} 
-                                    className="h-7 text-xs text-slate-500 hover:text-red-400 hover:bg-red-500/10 px-2"
+                                    className="h-7 text-xs text-slate-500 hover:text-rose-600 hover:bg-rose-50 px-2"
                                     title="Tüm Kriterleri Temizle"
                                 >
                                     <Trash2 className="w-3 h-3" />
@@ -731,30 +730,30 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
 
                     {/* Toplu Kriter Girişi */}
                     {isBulkOpen && (
-                        <div className="p-3 rounded-xl bg-slate-900 border border-emerald-500/30 space-y-2 animate-in fade-in duration-200">
+                        <div className="p-3 rounded-xl bg-white border border-emerald-200 space-y-2 animate-in fade-in duration-200">
                             <div className="flex items-center justify-between text-xs">
-                                <span className="text-emerald-400 font-bold">Toplu Kriter Girişi (Her satıra bir kriter)</span>
-                                <span className="text-slate-400 font-mono">{detectedCriteria.length} kriter algılandı</span>
+                                <span className="text-emerald-700 font-bold">Toplu Kriter Girişi (Her satıra bir kriter)</span>
+                                <span className="text-slate-500 font-mono">{detectedCriteria.length} kriter algılandı</span>
                             </div>
                             <Textarea
                                 value={bulkText}
                                 onChange={e => setBulkText(e.target.value)}
                                 placeholder="Örn:&#10;Derse zamanında gelme&#10;Ders araç gereçlerini getirme&#10;Etkinliklere aktif katılım"
                                 rows={4}
-                                className="bg-slate-950 border-white/10 text-white text-xs font-mono"
+                                className="bg-slate-50 border-slate-200 text-slate-900 text-xs font-mono"
                             />
                             <div className="flex items-center justify-between pt-1">
-                                <label className="flex items-center gap-2 text-xs text-slate-300 cursor-pointer">
+                                <label className="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
                                     <input
                                         type="checkbox"
                                         checked={replaceExisting}
                                         onChange={e => setReplaceExisting(e.target.checked)}
-                                        className="rounded border-white/20 bg-slate-950 text-emerald-500 h-3.5 w-3.5"
+                                        className="rounded border-slate-300 text-emerald-600 h-3.5 w-3.5"
                                     />
                                     <span>Mevcutları temizle</span>
                                 </label>
                                 <div className="flex gap-2">
-                                    <Button type="button" size="sm" variant="ghost" onClick={() => { setBulkText(''); setIsBulkOpen(false); }} className="h-7 text-xs text-slate-400">Vazgeç</Button>
+                                    <Button type="button" size="sm" variant="ghost" onClick={() => { setBulkText(''); setIsBulkOpen(false); }} className="h-7 text-xs text-slate-600">Vazgeç</Button>
                                     <Button type="button" size="sm" onClick={handleApplyBulk} disabled={detectedCriteria.length === 0} className="h-7 text-xs bg-emerald-600 hover:bg-emerald-500 text-white font-bold">
                                         Ekle ({detectedCriteria.length})
                                     </Button>
@@ -766,13 +765,13 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                     {/* Sütun Listesi Kartları ve Sıralama Butonları */}
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2 max-h-64 overflow-y-auto pr-1">
                         {formColumns.map((col, idx) => (
-                            <div key={col.id} className="flex items-center gap-1.5 bg-slate-900/90 p-2 rounded-xl border border-white/5 hover:border-white/20 transition-all group">
+                            <div key={col.id} className="flex items-center gap-1.5 bg-white p-2 rounded-xl border border-slate-200 hover:border-indigo-300 transition-all group">
                                 <div className="flex flex-col -space-y-1 shrink-0">
                                     <button
                                         type="button"
                                         onClick={() => handleMoveColumn(idx, 'up')}
                                         disabled={idx === 0}
-                                        className="p-1 text-slate-400 hover:text-white disabled:opacity-20 disabled:hover:text-slate-400 cursor-pointer disabled:cursor-not-allowed transition-colors"
+                                        className="p-1 text-slate-500 hover:text-slate-900 disabled:opacity-20 cursor-pointer disabled:cursor-not-allowed transition-colors"
                                         title="Yukarı Taşı"
                                     >
                                         <ChevronUp className="w-3.5 h-3.5" />
@@ -781,19 +780,19 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                                         type="button"
                                         onClick={() => handleMoveColumn(idx, 'down')}
                                         disabled={idx === formColumns.length - 1}
-                                        className="p-1 text-slate-400 hover:text-white disabled:opacity-20 disabled:hover:text-slate-400 cursor-pointer disabled:cursor-not-allowed transition-colors"
+                                        className="p-1 text-slate-500 hover:text-slate-900 disabled:opacity-20 cursor-pointer disabled:cursor-not-allowed transition-colors"
                                         title="Aşağı Taşı"
                                     >
                                         <ChevronDown className="w-3.5 h-3.5" />
                                     </button>
                                 </div>
-                                <div className="bg-white/5 w-6 h-6 rounded flex items-center justify-center text-[10px] font-bold text-slate-400 shrink-0">
+                                <div className="bg-slate-100 w-6 h-6 rounded flex items-center justify-center text-[10px] font-bold text-slate-600 shrink-0">
                                     {idx + 1}
                                 </div>
                                 <Input
                                     value={col.name}
                                     onChange={e => handleColumnNameChange(col.id, e.target.value)}
-                                    className="bg-transparent border-0 h-8 text-sm focus-visible:ring-0 p-1 flex-1 min-w-0 text-white"
+                                    className="bg-transparent border-0 h-8 text-sm focus-visible:ring-0 p-1 flex-1 min-w-0 text-slate-900"
                                     placeholder="Sütun adı..."
                                 />
                                 <Button
@@ -801,7 +800,7 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                                     size="icon"
                                     variant="ghost"
                                     onClick={() => handleRemoveColumn(col.id)}
-                                    className="h-7 w-7 text-slate-500 hover:text-red-400 shrink-0"
+                                    className="h-7 w-7 text-slate-400 hover:text-rose-600 shrink-0"
                                 >
                                     <Trash2 className="w-3.5 h-3.5" />
                                 </Button>
@@ -811,8 +810,8 @@ function CreateScaleForm({ onSave, isSaving, selectedClass, selectedBranch, sele
                 </div>
             </div>
 
-            <div className="flex justify-end pt-4 border-t border-white/5">
-                <Button type="submit" disabled={isSaving || !selectedCourseId || !watch('name') || formColumns.length === 0} className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold shadow-lg shadow-indigo-900/20 px-8 h-11">
+            <div className="flex justify-end pt-4 border-t border-slate-200">
+                <Button type="submit" disabled={isSaving || !selectedCourseId || !watch('name') || formColumns.length === 0} className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold shadow-sm px-8 h-11">
                     {isSaving && <Loader2 className="h-4 w-4 animate-spin mr-2"/>}
                     <Check className="h-4 w-4 mr-2"/> Ölçeği Hemen Oluştur
                 </Button>
@@ -1018,91 +1017,71 @@ export default function ScalesPage() {
     
     if (isLoading) {
         return (
-            <div className="flex justify-center items-center h-full py-20 bg-slate-950">
-                <Loader2 className="h-12 w-12 animate-spin text-indigo-500" />
-            </div>
+            <TeacherShell title="Değerlendirme Ölçekleri" subtitle="Yükleniyor..." icon={<ScaleIcon className="h-6 w-6 text-indigo-600" />}>
+                <div className="flex justify-center items-center h-[50vh]">
+                    <Loader2 className="h-12 w-12 animate-spin text-indigo-600" />
+                </div>
+            </TeacherShell>
         );
     }
     
     return (
-        <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden">
-             {/* Arka Plan */}
-             <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-indigo-900/10 rounded-full blur-[150px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-purple-900/10 rounded-full blur-[150px]" />
-                <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] opacity-[0.03]" />
-            </div>
-
-            <div className="max-w-7xl mx-auto relative z-10 space-y-8">
-                
-                {/* Ana Başlık ve Aksiyonlar */}
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-6">
-                    <div className="flex items-center gap-4">
-                        <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-indigo-500/20 via-purple-500/20 to-pink-500/20 border border-indigo-500/30 text-indigo-400 flex items-center justify-center shadow-xl shadow-indigo-950/50 shrink-0">
-                            <ScaleIcon className="text-indigo-400 h-7 w-7" />
-                        </div>
-                        <div>
-                            <h1 className="text-3xl md:text-4xl font-black text-white tracking-tight flex items-center gap-2">
-                                Değerlendirme Ölçekleri
-                            </h1>
-                            <p className="text-slate-400 text-xs md:text-sm mt-0.5">
-                                Sınıf içi performans takibi, Kur'an harf okuma ve canlı değerlendirme merkezi.
-                            </p>
-                        </div>
-                    </div>
-                     
-                    <div className="flex flex-wrap items-center gap-2.5">
-                        <Button asChild className="bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 hover:from-emerald-500 hover:to-cyan-500 text-white rounded-xl h-10 px-4 text-xs font-black shadow-lg shadow-emerald-950/50 border border-emerald-400/30">
-                            <Link href="/teacher/quran-tracker">
-                                <BookOpen className="mr-2 h-4 w-4" /> Kur'an & Cüz Takibi
-                            </Link>
-                        </Button>
-                        <Button asChild className="bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-500 hover:to-emerald-500 text-white rounded-xl h-10 px-4 text-xs font-black shadow-lg shadow-teal-950/50 border border-teal-400/30">
-                            <Link href="/elifba">
-                                <Sparkles className="mr-2 h-4 w-4 text-amber-300 animate-pulse" /> İnteraktif Elifba & Dualar
-                            </Link>
-                        </Button>
-                        <Button asChild variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900/80 rounded-xl h-10 px-3.5 text-xs font-bold shadow-sm">
-                            <Link href="/"><Home className="mr-2 h-4 w-4"/>Panele Dön</Link>
-                        </Button>
-                        <Button asChild variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900/80 rounded-xl h-10 px-3.5 text-xs font-bold shadow-sm">
-                            <Link href="/teacher/students"><UserCog className="mr-2 h-4 w-4"/>Sanal Öğrenciler</Link>
-                        </Button>
-                        <Button 
-                            onClick={() => setIsCreateAccordionOpen(!isCreateAccordionOpen)} 
-                            className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold shadow-lg shadow-indigo-900/30 rounded-xl h-10 px-4 text-xs transition-all"
-                        >
-                            <PlusCircle className="mr-2 h-4 w-4"/> Yeni Ölçek Oluştur
-                        </Button>
-                    </div>
+        <TeacherShell
+            title="Değerlendirme Ölçekleri"
+            subtitle="Sınıf içi performans takibi, Kur'an harf okuma ve canlı değerlendirme merkezi."
+            icon={<ScaleIcon className="h-6 w-6 text-indigo-600" />}
+            rightActions={
+                <div className="flex flex-wrap items-center gap-2">
+                    <Button asChild size="sm" className="bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl font-bold shadow-sm">
+                        <Link href="/teacher/quran-tracker">
+                            <BookOpen className="mr-1.5 h-4 w-4" /> Kur'an & Cüz Takibi
+                        </Link>
+                    </Button>
+                    <Button asChild size="sm" className="bg-teal-600 hover:bg-teal-500 text-white rounded-xl font-bold shadow-sm">
+                        <Link href="/elifba">
+                            <Sparkles className="mr-1.5 h-4 w-4 text-amber-200" /> İnteraktif Elifba
+                        </Link>
+                    </Button>
+                    <Button asChild size="sm" variant="outline" className="border-slate-200 text-slate-700 hover:bg-slate-50 bg-white rounded-xl font-semibold">
+                        <Link href="/teacher/guest-students"><UserCog className="mr-1.5 h-4 w-4"/>Sanal Öğrenciler</Link>
+                    </Button>
+                    <Button 
+                        size="sm"
+                        onClick={() => setIsCreateAccordionOpen(!isCreateAccordionOpen)} 
+                        className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold shadow-sm rounded-xl"
+                    >
+                        <PlusCircle className="mr-1.5 h-4 w-4"/> Yeni Ölçek Oluştur
+                    </Button>
                 </div>
-                
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            }
+        >
+            <div className="space-y-8">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
                     {/* SOL SÜTUN: Filtreler ve Analizler */}
                     <div className="lg:col-span-1 space-y-6">
                         {/* Filtre Kartı */}
-                        <Card className="bg-slate-900/70 backdrop-blur-xl border border-white/10 shadow-xl overflow-hidden rounded-2xl">
-                            <CardHeader className="bg-gradient-to-r from-indigo-950/40 to-slate-900/40 border-b border-white/5 p-4">
-                                <CardTitle className="text-white flex items-center gap-2 text-base font-black">
-                                    <Filter className="h-4 w-4 text-indigo-400"/> Sınıf ve Şube Filtresi
+                        <Card className="bg-white/95 border-slate-200 shadow-sm overflow-hidden rounded-2xl">
+                            <CardHeader className="bg-indigo-50/70 border-b border-indigo-100 p-4">
+                                <CardTitle className="text-slate-900 flex items-center gap-2 text-base font-black">
+                                    <Filter className="h-4 w-4 text-indigo-600"/> Sınıf ve Şube Filtresi
                                 </CardTitle>
-                                <CardDescription className="text-slate-400 text-xs">Ölçekleri listelemek için seçim yapın</CardDescription>
+                                <CardDescription className="text-slate-500 text-xs">Ölçekleri listelemek için seçim yapın</CardDescription>
                             </CardHeader>
                             <CardContent className="p-4 space-y-3">
                                 <div className="space-y-1.5">
-                                    <Label className="text-slate-300 text-xs font-bold">Sınıf</Label>
+                                    <Label className="text-slate-700 text-xs font-bold">Sınıf</Label>
                                     <Select value={selectedClassId} onValueChange={(value) => { setSelectedClassId(value); setSelectedBranch(''); setSelectedCourseId('') }}>
-                                        <SelectTrigger className="bg-slate-950 border-white/10 text-white h-11 rounded-xl"><SelectValue placeholder="Sınıf Seçin..."/></SelectTrigger>
-                                        <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                        <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11 rounded-xl"><SelectValue placeholder="Sınıf Seçin..."/></SelectTrigger>
+                                        <SelectContent className="bg-white border-slate-200 text-slate-900">
                                             {allClasses.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}
                                         </SelectContent>
                                     </Select>
                                 </div>
                                 <div className="space-y-1.5">
-                                    <Label className="text-slate-300 text-xs font-bold">Şube</Label>
+                                    <Label className="text-slate-700 text-xs font-bold">Şube</Label>
                                     <Select value={selectedBranch} onValueChange={setSelectedBranch} disabled={!selectedClass}>
-                                        <SelectTrigger className="bg-slate-950 border-white/10 text-white h-11 rounded-xl"><SelectValue placeholder="Şube Seçin..." /></SelectTrigger>
-                                        <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                        <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11 rounded-xl"><SelectValue placeholder="Şube Seçin..." /></SelectTrigger>
+                                        <SelectContent className="bg-white border-slate-200 text-slate-900">
                                             <SelectItem value="all">Tüm Şubeler</SelectItem>
                                             {selectedClass?.branches?.map(b => <SelectItem key={b} value={b}>{b}</SelectItem>)}
                                         </SelectContent>
@@ -1112,23 +1091,23 @@ export default function ScalesPage() {
                         </Card>
                         
                         {/* Manuel Ölçek Oluşturma (Accordion) */}
-                        <Card className="bg-slate-900/70 backdrop-blur-xl border border-white/10 shadow-xl overflow-hidden rounded-2xl">
+                        <Card className="bg-white/95 border-slate-200 shadow-sm overflow-hidden rounded-2xl">
                             <Accordion type="single" value={isCreateAccordionOpen ? "create-scale" : ""} onValueChange={(value) => setIsCreateAccordionOpen(value === "create-scale")}>
                                 <AccordionItem value="create-scale" className="border-b-0">
-                                    <AccordionTrigger className="p-4 text-left hover:no-underline bg-white/5 data-[state=open]:bg-white/10">
+                                    <AccordionTrigger className="p-4 text-left hover:no-underline bg-slate-50/70 data-[state=open]:bg-indigo-50/70">
                                         <div className="flex items-center gap-3">
-                                            <PlusCircle className="h-5 w-5 text-indigo-400"/>
-                                            <span className="font-bold text-white text-base">Yeni Özel Ölçek Oluştur</span>
+                                            <PlusCircle className="h-5 w-5 text-indigo-600"/>
+                                            <span className="font-bold text-slate-900 text-base">Yeni Özel Ölçek Oluştur</span>
                                         </div>
                                     </AccordionTrigger>
                                     <AccordionContent className="px-5 pb-6 pt-4 space-y-4">
                                             {selectedBranch && selectedBranch !== 'all' ? (
                                                 <>
                                                     <div className="space-y-1.5">
-                                                        <Label className="text-slate-300 text-xs font-bold">Ders Seçimi</Label>
+                                                        <Label className="text-slate-700 text-xs font-bold">Ders Seçimi</Label>
                                                         <Select onValueChange={setSelectedCourseId} value={selectedCourseId}>
-                                                            <SelectTrigger className="bg-slate-950 border-white/10 text-white h-10 rounded-xl"><SelectValue placeholder="Ders Seçin..."/></SelectTrigger>
-                                                            <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                                            <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-10 rounded-xl"><SelectValue placeholder="Ders Seçin..."/></SelectTrigger>
+                                                            <SelectContent className="bg-white border-slate-200 text-slate-900">
                                                                 {coursesForManualCreation.map(c => <SelectItem key={c.id} value={c.id}>{c.title}</SelectItem>)}
                                                             </SelectContent>
                                                         </Select>
@@ -1145,7 +1124,7 @@ export default function ScalesPage() {
                                                     />}
                                                 </>
                                             ) : (
-                                                <p className="text-muted-foreground text-xs text-center p-4">Lütfen önce bir **Sınıf** ve **Şube** seçin.</p>
+                                                <p className="text-slate-500 text-xs text-center p-4">Lütfen önce bir <strong>Sınıf</strong> ve <strong>Şube</strong> seçin.</p>
                                             )}
                                     </AccordionContent>
                                 </AccordionItem>
@@ -1166,27 +1145,27 @@ export default function ScalesPage() {
                             <>
                                 {/* Ünite Bazlı Kontrol Listeleri */}
                                 <div className="space-y-4">
-                                    <h3 className="text-lg font-black text-white flex items-center gap-2 border-b border-white/10 pb-2.5">
-                                        <ListChecks className="h-5 w-5 text-cyan-400"/> Ünite Bazlı Müfredat Ölçekleri
+                                    <h3 className="text-lg font-black text-slate-900 flex items-center gap-2 border-b border-slate-200 pb-2.5">
+                                        <ListChecks className="h-5 w-5 text-cyan-600"/> Ünite Bazlı Müfredat Ölçekleri
                                     </h3>
                                     
                                     {filteredUnitData.length > 0 && filteredUnitData[0].courses.length > 0 ? (
                                         <Accordion type="multiple" className="w-full space-y-3">
                                             {filteredUnitData[0].courses.map(course => (
-                                                <AccordionItem key={course.id} value={course.id} className="border border-white/10 rounded-2xl bg-slate-900/60 overflow-hidden shadow-lg">
-                                                    <AccordionTrigger className="p-4 text-base font-bold hover:no-underline hover:bg-white/5 transition-colors">
+                                                <AccordionItem key={course.id} value={course.id} className="border border-slate-200 rounded-2xl bg-white/95 overflow-hidden shadow-sm">
+                                                    <AccordionTrigger className="p-4 text-base font-bold text-slate-900 hover:no-underline hover:bg-slate-50 transition-colors">
                                                         <div className="flex items-center gap-3">
-                                                            <BookOpen className="h-5 w-5 text-cyan-400"/> {course.title}
+                                                            <BookOpen className="h-5 w-5 text-cyan-600"/> {course.title}
                                                         </div>
                                                     </AccordionTrigger>
-                                                    <AccordionContent className="p-4 bg-black/20">
+                                                    <AccordionContent className="p-4 bg-slate-50/70">
                                                         {course.units.length > 0 ? (
                                                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                                                 {course.units.map(unit => (
-                                                                    <Button key={unit.id} asChild variant="outline" className="h-20 text-base flex-col gap-1 border-white/10 text-white hover:bg-indigo-950/30 hover:border-indigo-500/40 bg-slate-900/60 transition-all hover:-translate-y-0.5 rounded-xl">
+                                                                    <Button key={unit.id} asChild variant="outline" className="h-20 text-base flex-col gap-1 border-slate-200 text-slate-900 hover:bg-indigo-50 hover:border-indigo-300 bg-white transition-all hover:-translate-y-0.5 rounded-xl">
                                                                         <Link href={`/teacher/scales/${unit.id}?type=unit&courseId=${course.id}&branch=${selectedBranch}`}>
-                                                                            <ListChecks className="h-5 w-5 text-cyan-400"/>
-                                                                            <span className="font-bold text-sm text-slate-100">{unit.title}</span>
+                                                                            <ListChecks className="h-5 w-5 text-cyan-600"/>
+                                                                            <span className="font-bold text-sm text-slate-800">{unit.title}</span>
                                                                         </Link>
                                                                     </Button>
                                                                 ))}
@@ -1196,14 +1175,14 @@ export default function ScalesPage() {
                                                 </AccordionItem>
                                             ))}
                                         </Accordion>
-                                    ) : <p className="text-muted-foreground text-center p-8 text-xs">Bu şube için ders içeriği bulunamadı.</p>}
+                                    ) : <p className="text-slate-500 text-center p-8 text-xs">Bu şube için ders içeriği bulunamadı.</p>}
                                 </div>
 
                                 {/* Özel / Manuel Ölçekler Listesi */}
                                 <div className="space-y-4">
-                                    <div className="flex items-center justify-between border-b border-white/10 pb-2.5">
-                                        <h3 className="text-lg font-black text-white flex items-center gap-2">
-                                            <UserCheck className="h-5 w-5 text-purple-400"/> Özel Ölçekler ({filteredManualScales.length})
+                                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
+                                        <h3 className="text-lg font-black text-slate-900 flex items-center gap-2">
+                                            <UserCheck className="h-5 w-5 text-purple-600"/> Özel Ölçekler ({filteredManualScales.length})
                                         </h3>
                                         <span className="text-xs text-slate-500">Kur'an, Ezber ve Sınıf İçi Listeler</span>
                                     </div>
@@ -1214,51 +1193,51 @@ export default function ScalesPage() {
                                                 const courseName = allCourses.find(c => c.id === scale.courseId)?.title || 'Bilinmeyen Ders';
                                                 const columnCount = scale.columns?.length || 0;
                                                 return (
-                                                    <Card key={scale.id} className="bg-slate-900/80 backdrop-blur-xl border border-white/10 hover:border-indigo-500/50 hover:bg-slate-850 transition-all rounded-2xl shadow-xl flex flex-col justify-between group overflow-hidden">
+                                                    <Card key={scale.id} className="bg-white/95 border-slate-200 hover:border-indigo-300 transition-all rounded-2xl shadow-sm flex flex-col justify-between group overflow-hidden">
                                                         <CardHeader className="p-4 pb-2">
                                                             <div className="flex items-start justify-between gap-2 mb-1">
                                                                 <Badge className={cn(
                                                                     "text-[10px] font-bold px-2 py-0.5 rounded-lg border",
                                                                     scale.type === 'checklist' 
-                                                                        ? "bg-emerald-950/60 text-emerald-300 border-emerald-500/40" 
+                                                                        ? "bg-emerald-50 text-emerald-700 border-emerald-200" 
                                                                         : scale.type === 'points'
-                                                                        ? "bg-cyan-950/60 text-cyan-300 border-cyan-500/40"
-                                                                        : "bg-amber-950/60 text-amber-300 border-amber-500/40"
+                                                                        ? "bg-cyan-50 text-cyan-700 border-cyan-200"
+                                                                        : "bg-amber-50 text-amber-700 border-amber-200"
                                                                 )}>
                                                                     {scale.type === 'checklist' ? 'Kontrol Listesi' : scale.type === 'points' ? 'Puanlı Ölçek' : 'Çetele'}
                                                                 </Badge>
                                                                 {columnCount > 0 && (
-                                                                    <span className="text-[10px] font-mono text-slate-400 bg-white/5 px-2 py-0.5 rounded-md border border-white/5">
+                                                                    <span className="text-[10px] font-mono text-slate-600 bg-slate-100 px-2 py-0.5 rounded-md border border-slate-200">
                                                                         {columnCount} Kriter
                                                                     </span>
                                                                 )}
                                                             </div>
-                                                            <CardTitle className="text-base font-bold text-white group-hover:text-indigo-300 transition-colors pt-1 line-clamp-1">
+                                                            <CardTitle className="text-base font-bold text-slate-900 group-hover:text-indigo-700 transition-colors pt-1 line-clamp-1">
                                                                 {scale.name.split(' (')[0]}
                                                             </CardTitle>
-                                                            <CardDescription className="text-xs text-slate-400 font-medium">
+                                                            <CardDescription className="text-xs text-slate-500 font-medium">
                                                                 {courseName}
                                                             </CardDescription>
                                                         </CardHeader>
-                                                        <CardFooter className="p-3 pt-2 flex items-center gap-2 border-t border-white/5 bg-black/20">
-                                                            <Button asChild size="sm" className="bg-indigo-600 hover:bg-indigo-500 text-white flex-1 text-xs font-bold rounded-xl h-9 shadow-md shadow-indigo-900/30">
+                                                        <CardFooter className="p-3 pt-2 flex items-center gap-2 border-t border-slate-100 bg-slate-50/60">
+                                                            <Button asChild size="sm" className="bg-indigo-600 hover:bg-indigo-500 text-white flex-1 text-xs font-bold rounded-xl h-9 shadow-sm">
                                                                 <Link href={`/teacher/scales/${scale.id}?type=manual`}>
                                                                     Değerlendirme <ChevronRight className="w-3.5 h-3.5 ml-1" />
                                                                 </Link>
                                                             </Button>
                                                             <AlertDialog>
                                                                 <AlertDialogTrigger asChild>
-                                                                    <Button variant="ghost" size="icon" className="text-slate-500 hover:text-red-400 hover:bg-red-500/10 rounded-xl h-9 w-9">
+                                                                    <Button variant="ghost" size="icon" className="text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-xl h-9 w-9">
                                                                         <Trash2 className="h-4 w-4"/>
                                                                     </Button>
                                                                 </AlertDialogTrigger>
-                                                                <AlertDialogContent className="bg-slate-900 border-white/10 text-white rounded-2xl">
+                                                                <AlertDialogContent className="bg-white border-slate-200 text-slate-900 rounded-2xl">
                                                                     <AlertDialogHeader>
-                                                                        <RadixAlertDialogTitle className="text-red-400">Ölçeği Sil</RadixAlertDialogTitle>
-                                                                        <AlertDialogDescription className="text-slate-400">"{scale.name}" ölçeği ve tüm girişleri kalıcı olarak silinecektir.</AlertDialogDescription>
+                                                                        <RadixAlertDialogTitle className="text-rose-600">Ölçeği Sil</RadixAlertDialogTitle>
+                                                                        <AlertDialogDescription className="text-slate-600">"{scale.name}" ölçeği ve tüm girişleri kalıcı olarak silinecektir.</AlertDialogDescription>
                                                                     </AlertDialogHeader>
                                                                     <AlertDialogFooter>
-                                                                        <AlertDialogCancel className="bg-transparent border-white/10 text-slate-300 hover:bg-white/5 hover:text-white rounded-xl">İptal</AlertDialogCancel>
+                                                                        <AlertDialogCancel>İptal</AlertDialogCancel>
                                                                         <AlertDialogAction onClick={() => handleDeleteScale(scale.id)} className="bg-red-600 hover:bg-red-500 text-white border-none rounded-xl">Evet, Sil</AlertDialogAction>
                                                                     </AlertDialogFooter>
                                                                 </AlertDialogContent>
@@ -1268,24 +1247,24 @@ export default function ScalesPage() {
                                                 );
                                             })}
                                         </div>
-                                    ) : <p className="text-muted-foreground text-center p-8 border-2 border-dashed border-slate-800 rounded-2xl text-xs">Bu şube için özel ölçek oluşturulmamış.</p>}
+                                    ) : <p className="text-slate-500 text-center p-8 border-2 border-dashed border-slate-200 rounded-2xl text-xs bg-white/60">Bu şube için özel ölçek oluşturulmamış.</p>}
                                 </div>
                             </>
                         ) : (
-                             <div className="flex flex-col items-center justify-center h-full text-center text-slate-400 bg-slate-900/40 backdrop-blur-xl rounded-3xl p-12 border border-dashed border-white/10 shadow-xl">
-                                 <div className="w-20 h-20 rounded-3xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-5 shadow-inner">
-                                     <FolderOpen className="h-10 w-10 text-indigo-400 animate-bounce duration-1000" />
+                             <div className="flex flex-col items-center justify-center h-full text-center text-slate-600 bg-white/80 rounded-3xl p-10 border border-dashed border-slate-300 shadow-sm">
+                                 <div className="w-20 h-20 rounded-3xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-600 mb-5">
+                                     <FolderOpen className="h-10 w-10 text-indigo-600" />
                                  </div>
-                                 <h3 className="text-2xl font-black text-white">Başlamak İçin Sınıf ve Şube Seçin</h3>
-                                 <p className="mt-2 text-sm text-slate-400 max-w-md leading-relaxed">
+                                 <h3 className="text-2xl font-black text-slate-900">Başlamak İçin Sınıf ve Şube Seçin</h3>
+                                 <p className="mt-2 text-sm text-slate-500 max-w-md leading-relaxed">
                                      Ölçeklerinizi görüntülemek, yeni Kur'an veya ders ölçeği oluşturmak veya canlı değerlendirme başlatmak için soldaki menüden sınıf ve şube belirleyin.
                                  </p>
-                                 <div className="flex flex-wrap items-center justify-center gap-3 mt-6 text-xs text-slate-500">
-                                     <span className="bg-white/5 px-3 py-1 rounded-full border border-white/5 text-slate-300 font-medium">1. Sınıfı Seçin</span>
+                                 <div className="flex flex-wrap items-center justify-center gap-3 mt-6 text-xs text-slate-600">
+                                     <span className="bg-slate-100 px-3 py-1 rounded-full border border-slate-200 font-medium">1. Sınıfı Seçin</span>
                                      <span>→</span>
-                                     <span className="bg-white/5 px-3 py-1 rounded-full border border-white/5 text-slate-300 font-medium">2. Şubeyi Seçin</span>
+                                     <span className="bg-slate-100 px-3 py-1 rounded-full border border-slate-200 font-medium">2. Şubeyi Seçin</span>
                                      <span>→</span>
-                                     <span className="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-3 py-1 rounded-full font-bold">3. Değerlendirin</span>
+                                     <span className="bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full font-bold">3. Değerlendirin</span>
                                  </div>
                              </div>
                         )}
@@ -1301,6 +1280,6 @@ export default function ScalesPage() {
                 onDelete={handleDeleteTemplate}
                 isSaving={isSaving}
             />
-        </div>
+        </TeacherShell>
     );
 }

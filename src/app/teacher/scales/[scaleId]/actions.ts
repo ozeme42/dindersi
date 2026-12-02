@@ -1,8 +1,9 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, getDoc, collection, query, where, getDocs, updateDoc, writeBatch, serverTimestamp, orderBy, Timestamp } from "firebase/firestore";
-import type { EvaluationScale, UserProfile, SchoolClass, ScaleEntry, Course, Unit, Topic, EvaluationScaleColumn } from "@/lib/types";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldValue } from "firebase-admin/firestore";
+import { commitBatchInChunks, requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
+import type { EvaluationScale, UserProfile, ScaleEntry, Course, Unit, Topic, EvaluationScaleColumn } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 
 export type ScaleDetails = {
@@ -19,35 +20,6 @@ export type UnitScaleDetails = {
     entries: { [studentId: string]: ScaleEntry };
 }
 
-// GÜVENLİ SERIALIZER
-const serialize = (data: any): any => {
-    if (data === null || data === undefined) return null;
-    if (Array.isArray(data)) return data.map(serialize);
-    
-    if (data && typeof data === 'object' && typeof data.toDate === 'function') {
-        return data.toDate().toISOString();
-    }
-    
-    if (data instanceof Date) {
-        return data.toISOString();
-    }
-  
-    if (data && typeof data === 'object' && '_seconds' in data && '_nanoseconds' in data) {
-        return new Date(data._seconds * 1000).toISOString();
-    }
-    
-    if (typeof data === 'object') {
-      const newObj: { [key: string]: any } = {};
-      for (const key in data) {
-        if (Object.prototype.hasOwnProperty.call(data, key)) {
-          newObj[key] = serialize(data[key]);
-        }
-      }
-      return newObj;
-    }
-    return data;
-};
-
 /**
  * Ünite bazlı ölçek detaylarını getirir.
  * SADECE 'guest' (sanal) öğrencileri getirir.
@@ -62,34 +34,39 @@ export async function getUnitScaleDetails(
     if (!courseId || !unitId) return { success: false, error: 'Ders veya Ünite ID\'si bulunamadı.' };
 
     try {
-        const courseRef = doc(db, 'courses', courseId);
-        const unitRef = doc(db, `courses/${courseId}/units`, unitId);
-        const [courseSnap, unitSnap] = await Promise.all([getDoc(courseRef), getDoc(unitRef)]);
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
 
-        if (!courseSnap.exists() || !unitSnap.exists()) {
+        const courseRef = adminDb.collection('courses').doc(courseId);
+        const unitRef = courseRef.collection('units').doc(unitId);
+        const [courseSnap, unitSnap] = await Promise.all([courseRef.get(), unitRef.get()]);
+
+        if (!courseSnap.exists || !unitSnap.exists) {
              return { success: false, error: 'Ders veya ünite bulunamadı.' };
         }
         
-        const courseData = { id: courseSnap.id, ...courseSnap.data() } as Course;
-        const unitData = { id: unitSnap.id, ...unitSnap.data() } as Unit;
+        const courseData = { id: courseSnap.id, ...serializeFirestoreData(courseSnap.data()) } as Course;
+        const unitData = { id: unitSnap.id, ...serializeFirestoreData(unitSnap.data()) } as Unit;
 
-        const topicsSnapshot = await getDocs(query(collection(db, `courses/${courseId}/units/${unitId}/topics`)));
-        unitData.topics = topicsSnapshot.docs.map(doc => ({id: doc.id, ...doc.data()}) as Topic)
+        const topicsSnapshot = await unitRef.collection('topics').get();
+        unitData.topics = topicsSnapshot.docs.map(doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) }) as Topic)
             .sort((a, b) => a.title.localeCompare(b.title, 'tr', { numeric: true }));
         
-        // KRİTİK: Sadece 'guest' rolünü çekiyoruz
-        const studentsQuery = query(collection(db, 'users'), where('role', '==', 'guest'));
-        const studentsSnapshot = await getDocs(studentsQuery);
-        let students = studentsSnapshot.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
-        
-        if (teacherSchoolName) {
-            students = students.filter(s => s.schoolName === teacherSchoolName);
+        let studentsQuery: FirebaseFirestore.Query = adminDb.collection('users').where('role', '==', 'guest');
+        const effectiveSchool = caller.role === 'superadmin' ? teacherSchoolName : (caller.schoolName || teacherSchoolName);
+        if (effectiveSchool) {
+            studentsQuery = studentsQuery.where('schoolName', '==', effectiveSchool);
+        } else if (caller.role !== 'superadmin') {
+            studentsQuery = studentsQuery.where('teacherId', '==', caller.uid);
         }
 
+        const studentsSnapshot = await studentsQuery.get();
+        let students = studentsSnapshot.docs.map(doc => ({ uid: doc.id, ...serializeFirestoreData(doc.data()) } as UserProfile));
+
         if (courseData.classId) {
-            const classSnap = await getDoc(doc(db, 'classes', courseData.classId));
-            if (classSnap.exists()) {
-                const className = classSnap.data().name;
+            const classSnap = await adminDb.collection('classes').doc(courseData.classId).get();
+            if (classSnap.exists) {
+                const className = classSnap.data()!.name;
                 if (branchName && branchName !== 'all') {
                     const fullClassName = `${className} - ${branchName}`;
                     const poolClassName = `${fullClassName} (Havuz)`;
@@ -100,11 +77,10 @@ export async function getUnitScaleDetails(
             }
         }
         
-        const entriesRef = collection(db, `evaluationScales/${unitId}/entries`);
-        const entriesSnapshot = await getDocs(entriesRef);
+        const entriesSnapshot = await adminDb.collection('evaluationScales').doc(unitId).collection('entries').get();
         const entries: { [studentId: string]: ScaleEntry } = {};
         entriesSnapshot.forEach(docSnap => {
-            entries[docSnap.id] = docSnap.data() as ScaleEntry;
+            entries[docSnap.id] = serializeFirestoreData(docSnap.data()) as ScaleEntry;
         });
 
         const finalData = { 
@@ -114,7 +90,7 @@ export async function getUnitScaleDetails(
             entries: entries,
         };
 
-        return { success: true, data: serialize(finalData) };
+        return { success: true, data: finalData };
 
     } catch (error) {
         console.error("Error fetching unit scale details:", error);
@@ -131,33 +107,37 @@ export async function getScaleDetails(scaleId: string): Promise<{ success: boole
     if (!scaleId) return { success: false, error: 'Ölçek ID\'si bulunamadı.' };
 
     try {
-        const scaleRef = doc(db, 'evaluationScales', scaleId);
-        const scaleSnap = await getDoc(scaleRef);
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
 
-        if (!scaleSnap.exists()) {
+        const scaleRef = adminDb.collection('evaluationScales').doc(scaleId);
+        const scaleSnap = await scaleRef.get();
+
+        if (!scaleSnap.exists) {
             return { success: false, error: 'Ölçek bulunamadı.' };
         }
 
-        const scaleData = scaleSnap.data();
-        const scale = { id: scaleSnap.id, ...scaleData } as EvaluationScale;
+        const scale = { id: scaleSnap.id, ...serializeFirestoreData(scaleSnap.data()) } as EvaluationScale;
+        if (caller.role !== 'superadmin' && scale.teacherId && scale.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu ölçeği görüntüleme yetkiniz yok.' };
+        }
         
         if (!scale.courseId) return { success: false, error: 'Ölçeğe bağlı ders bilgisi eksik.' };
-        const courseSnap = await getDoc(doc(db, 'courses', scale.courseId));
-        if (!courseSnap.exists()) return { success: false, error: 'Ölçeğe bağlı ders bulunamadı.' };
-        const course = { id: courseSnap.id, ...courseSnap.data() } as Course;
+        const courseSnap = await adminDb.collection('courses').doc(scale.courseId).get();
+        if (!courseSnap.exists) return { success: false, error: 'Ölçeğe bağlı ders bulunamadı.' };
+        const course = { id: courseSnap.id, ...serializeFirestoreData(courseSnap.data()) } as Course;
         
-        // KRİTİK: Sadece 'guest' rolünü çekiyoruz
-        const studentsQuery = query(collection(db, 'users'), where('role', '==', 'guest'));
-        const studentsSnapshot = await getDocs(studentsQuery);
-        let students = studentsSnapshot.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
+        const teacherSnap = await adminDb.collection('users').doc(scale.teacherId).get();
+        const teacherSchool = teacherSnap.exists ? (teacherSnap.data() as UserProfile).schoolName : caller.schoolName;
 
-        const teacherSnap = await getDoc(doc(db, 'users', scale.teacherId));
-        if (teacherSnap.exists()) {
-            const teacherData = teacherSnap.data() as UserProfile;
-            if (teacherData.schoolName) {
-                students = students.filter(s => s.schoolName === teacherData.schoolName);
-            }
+        let studentsQuery: FirebaseFirestore.Query = adminDb.collection('users').where('role', '==', 'guest');
+        if (teacherSchool) {
+            studentsQuery = studentsQuery.where('schoolName', '==', teacherSchool);
+        } else {
+            studentsQuery = studentsQuery.where('teacherId', '==', scale.teacherId);
         }
+        const studentsSnapshot = await studentsQuery.get();
+        let students = studentsSnapshot.docs.map(doc => ({ uid: doc.id, ...serializeFirestoreData(doc.data()) } as UserProfile));
 
         const classMatch = scale.name.match(/\(([^)]+)\)/);
         if (classMatch) {
@@ -171,24 +151,24 @@ export async function getScaleDetails(scaleId: string): Promise<{ success: boole
             }
         }
         
-        const entriesSnapshot = await getDocs(collection(db, `evaluationScales/${scaleId}/entries`));
+        const entriesSnapshot = await scaleRef.collection('entries').get();
         const entries: { [studentId: string]: ScaleEntry } = {};
         entriesSnapshot.forEach(docSnap => {
-            entries[docSnap.id] = docSnap.data() as ScaleEntry;
+            entries[docSnap.id] = serializeFirestoreData(docSnap.data()) as ScaleEntry;
         });
 
         const finalData = { 
-            scale: scale, 
-            students: students,
-            entries: entries,
-            course: course,
+            scale, 
+            students,
+            entries,
+            course,
         };
 
-        return { success: true, data: serialize(finalData) };
+        return { success: true, data: finalData };
 
     } catch (error: any) {
         console.error("Error fetching scale details:", error);
-        return { success: false, error: 'Ölçek detayları alınırken bir hata oluştu.' };
+        return { success: false, error: error?.message || 'Ölçek detayları alınırken bir hata oluştu.' };
     }
 }
 
@@ -198,30 +178,32 @@ export async function saveScaleEntries(scaleId: string, entries: { [studentId: s
     }
 
     try {
-        const batch = writeBatch(db);
-        
-        for (const studentId in entries) {
-            const entryData = entries[studentId];
-            const entryRef = doc(db, `evaluationScales/${scaleId}/entries`, studentId);
-            
-            const cleanedHistory = entryData.history ? JSON.parse(JSON.stringify(entryData.history)) : null;
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
 
-            const dataToSet: any = {
-                ...entryData,
-                lastUpdated: serverTimestamp()
-            };
-            
-            if (cleanedHistory) dataToSet.history = cleanedHistory;
-
-            batch.set(entryRef, dataToSet, { merge: true });
+        const scaleDoc = await adminDb.collection('evaluationScales').doc(scaleId).get();
+        if (scaleDoc.exists && caller.role !== 'superadmin' && scaleDoc.data()?.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu ölçeği kaydetme yetkiniz yok.' };
         }
 
-        await batch.commit();
+        const studentIds = Object.keys(entries);
+        await commitBatchInChunks(adminDb, studentIds, (batch, studentId) => {
+            const entryData = entries[studentId];
+            const entryRef = adminDb.collection('evaluationScales').doc(scaleId).collection('entries').doc(studentId);
+            const cleanedHistory = entryData.history ? JSON.parse(JSON.stringify(entryData.history)) : null;
+            const dataToSet: any = {
+                ...entryData,
+                lastUpdated: FieldValue.serverTimestamp(),
+            };
+            if (cleanedHistory) dataToSet.history = cleanedHistory;
+            batch.set(entryRef, dataToSet, { merge: true });
+        });
+
         return { success: true };
 
     } catch(e: any) {
         console.error("Error saving scale entries:", e);
-        return { success: false, error: "Değerlendirmeler kaydedilirken bir hata oluştu." };
+        return { success: false, error: e?.message || "Değerlendirmeler kaydedilirken bir hata oluştu." };
     }
 }
 
@@ -230,11 +212,18 @@ export async function updateScaleColumns(scaleId: string, columns: EvaluationSca
         return { success: false, error: "Ölçek ID'si belirtilmedi." };
     }
     try {
-        const scaleRef = doc(db, 'evaluationScales', scaleId);
-        await updateDoc(scaleRef, { columns });
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+        const scaleRef = adminDb.collection('evaluationScales').doc(scaleId);
+        const snap = await scaleRef.get();
+        if (!snap.exists) return { success: false, error: 'Ölçek bulunamadı.' };
+        if (caller.role !== 'superadmin' && snap.data()?.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu ölçeği düzenleme yetkiniz yok.' };
+        }
+        await scaleRef.update({ columns });
         return { success: true };
-    } catch (error) {
+    } catch (error: any) {
         console.error("Error updating scale columns:", error);
-        return { success: false, error: "Sütunlar güncellenirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Sütunlar güncellenirken bir hata oluştu." };
     }
 }

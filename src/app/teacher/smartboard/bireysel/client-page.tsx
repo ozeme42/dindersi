@@ -20,6 +20,7 @@ import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMe
 import { ChevronDown } from "lucide-react";
 import { QUESTION_TYPES, DIFFICULTY_LEVELS } from "@/lib/game-config";
 import { useSearchParams } from "next/navigation";
+import { TeacherShell } from "@/components/teacher-shell";
 
 
 const steps = [
@@ -211,7 +212,7 @@ export function SmartboardBireyselClientPage({ gameConfig, gameName, gamePath, g
   const handleSelectUnit = async (unitId: string, unitName: string) => {
     setSelection(prev => ({ ...prev, unitId, unitName, topicId: '', topicName: '' }));
     if (unitId === 'all') {
-      setSelection(prev => ({ ...prev, topicId: 'all', topicName: 'Tüm Üniteler' }));
+      setSelection(prev => ({ ...prev, topicId: 'all', topicName: 'Tüm Konular' }));
       setTopics([]);
     } else {
       const foundUnit = units.find(u => u.id === unitId);
@@ -261,15 +262,16 @@ export function SmartboardBireyselClientPage({ gameConfig, gameName, gamePath, g
         topicName: selection.topicName,
         classId: selection.classId,
         className: selection.className,
-        questionTimer: String(gameConfig?.timePerQuestion || 30),
-        finishScore: String(gameConfig?.finishScore || 100),
+        questionCount: String(gameConfig?.questionCount?.default ?? 20),
+        questionTimer: String(gameConfig?.questionTimer?.default ?? 30),
+        finishScore: String(gameConfig?.finishScore?.default ?? 100),
     });
     // Her oyunun kendi oyun sayfasına yönlendir
     return `/teacher/smartboard/${finalGamePath}/oyun?${params.toString()}`;
   }
 
   const renderContent = () => {
-    if (isLoading && currentStep > 0) return <div className="flex h-64 items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-purple-400"/></div>
+    if (isLoading && currentStep > 0) return <div className="flex h-64 items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-indigo-600"/></div>
     
     const loadingProp = isDataLoading;
 
@@ -285,23 +287,23 @@ export function SmartboardBireyselClientPage({ gameConfig, gameName, gamePath, g
         case 5:
             return (
               <div className="w-full max-w-lg mx-auto">
-                 <Card className="bg-slate-900 border-white/10 overflow-hidden shadow-2xl">
-                    <div className="bg-gradient-to-r from-purple-600 to-indigo-600 p-1"></div>
+                 <Card className="bg-white border-slate-200 overflow-hidden shadow-sm">
+                    <div className="bg-gradient-to-r from-indigo-500 to-purple-600 h-1.5"></div>
                     <CardHeader className="text-center pb-2">
-                         <Trophy className="h-12 w-12 text-yellow-400 mx-auto mb-2 drop-shadow-md"/>
-                         <CardTitle className="text-2xl text-white">Yarışma Özeti</CardTitle>
-                         <CardDescription className="text-slate-400">Her şey hazır, mücadele başlasın!</CardDescription>
+                         <Trophy className="h-12 w-12 text-amber-500 mx-auto mb-2"/>
+                         <CardTitle className="text-2xl text-slate-900">Yarışma Özeti</CardTitle>
+                         <CardDescription className="text-slate-500">Her şey hazır, mücadele başlasın!</CardDescription>
                     </CardHeader>
                      <CardContent className="space-y-6 pt-4">
-                         <div className="space-y-2 text-sm text-slate-300">
-                             <div className="flex justify-between border-b border-white/5 pb-2"><span>Sınıf:</span> <span className="text-white font-medium">{selection.className}</span></div>
-                             <div className="flex justify-between border-b border-white/5 pb-2"><span>Ders:</span> <span className="text-white font-medium">{selection.courseName}</span></div>
-                             <div className="flex justify-between border-b border-white/5 pb-2"><span>Ünite:</span> <span className="text-white font-medium">{selection.unitName}</span></div>
-                             <div className="flex justify-between"><span>Konu:</span> <span className="text-white font-medium">{selection.topicName}</span></div>
+                         <div className="space-y-2 text-sm text-slate-600">
+                             <div className="flex justify-between border-b border-slate-100 pb-2"><span>Sınıf:</span> <span className="text-slate-900 font-semibold">{selection.className}</span></div>
+                             <div className="flex justify-between border-b border-slate-100 pb-2"><span>Ders:</span> <span className="text-slate-900 font-semibold">{selection.courseName}</span></div>
+                             <div className="flex justify-between border-b border-slate-100 pb-2"><span>Ünite:</span> <span className="text-slate-900 font-semibold">{selection.unitName}</span></div>
+                             <div className="flex justify-between"><span>Konu:</span> <span className="text-slate-900 font-semibold">{selection.topicName}</span></div>
                          </div>
                     </CardContent>
                     <CardFooter>
-                        <Button asChild className="w-full h-12 bg-emerald-600 hover:bg-emerald-500 text-lg font-bold">
+                        <Button asChild className="w-full h-12 bg-emerald-600 hover:bg-emerald-500 text-white text-lg font-bold">
                             <Link href={getGameUrl()}>
                                 <PartyPopper className="mr-2 h-5 w-5"/> Yarışmayı Başlat
                             </Link>
@@ -315,85 +317,62 @@ export function SmartboardBireyselClientPage({ gameConfig, gameName, gamePath, g
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden flex flex-col">
-        
-        {/* Arka Plan */}
-        <div className="fixed inset-0 pointer-events-none z-0">
-            <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-purple-900/10 rounded-full blur-[150px]" />
-            <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-indigo-900/10 rounded-full blur-[150px]" />
-        </div>
-
-      <div className="max-w-5xl mx-auto w-full relative z-10 flex-grow flex flex-col">
-        {/* Üst Menü Navigasyonu */}
-        <div className="flex items-center justify-between mb-6 pb-4 border-b border-white/10">
-            <Link
-                href="/teacher/smartboard"
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 hover:text-white border border-white/15 text-xs font-bold transition-all shadow-md group active:scale-95"
-            >
-                <ArrowLeft className="w-4 h-4 text-purple-400 group-hover:-translate-x-1 transition-transform" />
-                <span>Akıllı Tahta Menüsü</span>
-            </Link>
-            <div className="text-xs text-slate-400 font-bold hidden sm:flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-purple-400 animate-pulse" />
-                <span>{finalGameName}</span>
-            </div>
-        </div>
-
-        <div className="text-center mb-8">
-            <div className="inline-flex items-center justify-center p-3 bg-purple-500/10 rounded-full mb-2 border border-purple-500/20 shadow-lg">
-                <GameIcon className="h-8 w-8 text-purple-400"/>
-            </div>
-            <h1 className="text-3xl font-black font-headline text-white tracking-tight uppercase drop-shadow-lg">{finalGameName} Kurulumu</h1>
-            <p className="text-slate-400 mt-1">Yarışmayı başlatmak için adımları takip edin.</p>
-        </div>
-        
+    <TeacherShell
+        title={`${finalGameName} Kurulumu`}
+        subtitle="Yarışmayı başlatmak için adımları takip edin."
+        icon={<GameIcon className="h-6 w-6 text-indigo-600" />}
+        backHref="/teacher/smartboard"
+        backLabel="Akıllı Tahta"
+        maxWidthClass="max-w-5xl"
+    >
+      <div className="flex flex-col space-y-6">
         {/* Stepper */}
-        <div className="flex justify-center items-center mb-8 px-4">
+        <div className="flex justify-center items-center py-2 px-4">
           <div className="relative flex items-center justify-between w-full max-w-4xl">
-              <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
+              <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-200 -z-10 rounded-full"></div>
               <div 
-                  className="absolute top-1/2 left-0 h-1 bg-gradient-to-r from-purple-500 to-indigo-500 -z-10 rounded-full transition-all duration-500 ease-out"
+                  className="absolute top-1/2 left-0 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 -z-10 rounded-full transition-all duration-500 ease-out"
                   style={{ width: `${((currentStep - 1) / (steps.length - 1)) * 100}%` }}
               ></div>
 
               {steps.map((step) => {
-                  if (finalGamePath === 'anlat-bakalim' && step.id === 5) return null; // Anlat bakalım için ayarları atla
+                  if (finalGamePath === 'anlat-bakalim' && step.id === 5) return null;
                   
                   const isCompleted = currentStep > step.id;
                   const isActive = currentStep === step.id;
                   return (
                     <div key={step.id} className="flex flex-col items-center gap-2 group cursor-default">
                         <div className={cn(
-                          "w-10 h-10 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-lg",
+                          "w-10 h-10 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-sm",
                           isActive 
-                              ? "bg-slate-900 border-purple-500 text-purple-400 scale-110 shadow-purple-500/50" 
+                              ? "bg-white border-indigo-600 text-indigo-600 scale-110" 
                               : isCompleted 
                                   ? "bg-indigo-600 border-indigo-600 text-white scale-100" 
-                                  : "bg-slate-900 border-slate-800 text-slate-600"
+                                  : "bg-white border-slate-200 text-slate-400"
                         )}>
                           {isCompleted ? <Check className="w-5 h-5 stroke-[3]" /> : step.icon}
                         </div>
-                        <span className={cn("text-[10px] font-bold uppercase tracking-wider hidden sm:block", isActive ? "text-purple-400" : "text-slate-600")}>{step.name}</span>
+                        <span className={cn("text-[10px] font-bold uppercase tracking-wider hidden sm:block", isActive ? "text-indigo-700" : isCompleted ? "text-emerald-600" : "text-slate-400")}>{step.name}</span>
                     </div>
                   )
               })}
           </div>
         </div>
 
-        <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl flex-grow flex flex-col overflow-hidden">
-          <CardHeader className="border-b border-white/5 pb-4">
-            <CardTitle className="text-xl text-white">{steps.find(s => s.id === currentStep)?.name}</CardTitle>
+        <Card className="bg-white/95 border-slate-200 shadow-sm flex-grow flex flex-col overflow-hidden">
+          <CardHeader className="border-b border-slate-100 bg-slate-50/70 pb-4">
+            <CardTitle className="text-xl text-slate-900">{steps.find(s => s.id === currentStep)?.name}</CardTitle>
           </CardHeader>
-          <CardContent className="flex-grow flex justify-center items-start p-6 overflow-y-auto min-h-[400px]">
+          <CardContent className="flex-grow flex justify-center items-start p-6 overflow-y-auto min-h-[380px]">
              {renderContent()}
           </CardContent>
-          <CardFooter className="flex justify-between p-6 border-t border-white/5 bg-slate-900/50">
+          <CardFooter className="flex justify-between p-5 border-t border-slate-100 bg-slate-50/70">
             {currentStep === 1 ? (
-                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10">
+                <Button asChild variant="outline" className="border-slate-200 text-slate-700 hover:bg-white">
                     <Link href="/teacher/smartboard"><ArrowLeft className="mr-2 h-4 w-4" /> Menüye Dön</Link>
                 </Button>
             ) : (
-                <Button variant="ghost" onClick={handleBack} className="text-slate-400 hover:text-white hover:bg-white/10"><ArrowLeft className="mr-2 h-4 w-4" /> Geri</Button>
+                <Button variant="outline" onClick={handleBack} className="border-slate-200 text-slate-700 hover:bg-white"><ArrowLeft className="mr-2 h-4 w-4" /> Geri</Button>
             )}
 
             {currentStep < steps.length && (
@@ -402,14 +381,14 @@ export function SmartboardBireyselClientPage({ gameConfig, gameName, gamePath, g
                     (currentStep === 2 && !selection.courseId) ||
                     (currentStep === 3 && !selection.unitId) ||
                     (currentStep === 4 && !selection.topicId)
-                } className="bg-purple-600 hover:bg-purple-500 text-white shadow-lg shadow-purple-900/20 px-8">
+                } className="bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm px-8">
                     İleri <ArrowRight className="ml-2 h-4 w-4" />
                 </Button> 
             )}
           </CardFooter>
         </Card>
       </div>
-    </div>
+    </TeacherShell>
   );
 }
 

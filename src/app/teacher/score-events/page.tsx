@@ -24,6 +24,7 @@ import Link from 'next/link';
 import {
     Select, SelectContent, SelectItem, SelectTrigger, SelectValue,
 } from "@/components/ui/select";
+import { TeacherShell } from '@/components/teacher-shell';
 
 type SerializableTimestamp = {
     _seconds: number;
@@ -143,6 +144,7 @@ export default function ScoreEventsPage() {
     const [debouncedSearchTerm, setDebouncedSearchTerm] = useState('');
     const [showOnlyExcessiveAttempts, setShowOnlyExcessiveAttempts] = useState(false);
     const [filterGameType, setFilterGameType] = useState<string>('all');
+    const [isCapped, setIsCapped] = useState(false);
     
     const { toast } = useToast();
     
@@ -173,6 +175,7 @@ export default function ScoreEventsPage() {
     
             if (result.success && result.data) {
                 setEvents(result.data);
+                setIsCapped(!!result.capped);
                 
                 if (result.lastVisible) {
                     setPageCursors(prev => {
@@ -259,74 +262,67 @@ export default function ScoreEventsPage() {
     }, [events]);
 
     return (
-        <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden">
-            <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-purple-900/10 rounded-full blur-[150px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-indigo-900/10 rounded-full blur-[150px]" />
-                <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] opacity-[0.03]" />
-            </div>
-
-            <div className="max-w-7xl mx-auto relative z-10 space-y-8">
-                <div className="flex items-center justify-between">
-                    <h1 className="text-3xl font-bold font-headline flex items-center gap-2">
-                        <DollarSign className="h-8 w-8 text-purple-400"/> Puan Hareketleri
-                    </h1>
-                    <Button asChild variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900">
-                        <Link href="/teacher"><Home className="mr-2 h-4 w-4"/>Panele Dön</Link>
-                    </Button>
-                </div>
-
-                <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl overflow-hidden">
-                    <CardHeader className="border-b border-white/5 pb-4">
+        <TeacherShell
+            title="Puan Hareketleri"
+            subtitle="Sistemdeki tüm etkinlik, test ve oyun puanı kazanma/kaybetme hareketlerini inceleyin."
+            icon={<DollarSign className="h-5 w-5" />}
+        >
+                <Card className="bg-white/95 border border-slate-200 shadow-sm overflow-hidden">
+                    <CardHeader className="border-b border-slate-100 pb-4">
                         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                             <div>
-                                <CardTitle className="text-2xl font-black text-white flex items-center gap-2">
+                                <CardTitle className="text-xl font-bold text-slate-900 flex items-center gap-2">
                                     Puan Kayıtları
+                                    {isCapped && (
+                                        <Badge variant="outline" className="bg-amber-50 text-amber-700 border-amber-200 text-xs">
+                                            Son 500 kayıt içinde filtrelendi
+                                        </Badge>
+                                    )}
                                 </CardTitle>
-                                <CardDescription className="text-slate-400 mt-2">
-                                    Sistemdeki tüm etkinlik, test ve oyun puanı kazanma/kaybetme hareketleri.
+                                <CardDescription className="text-slate-500 mt-1">
+                                    Öğrencilerin kazandığı veya öğretmen tarafından eklenen puan geçmişi.
                                 </CardDescription>
                             </div>
                             {selectedEventIds.size > 0 && (
                                 <AlertDialog>
                                     <AlertDialogTrigger asChild>
-                                        <Button variant="destructive" disabled={isDeleting} className="bg-red-600 hover:bg-red-500 shadow-lg shadow-red-900/20">
+                                        <Button variant="destructive" disabled={isDeleting} className="bg-red-600 hover:bg-red-700">
                                             {isDeleting ? <Loader2 className="mr-2 h-4 w-4 animate-spin"/> : <Trash2 className="mr-2 h-4 w-4" />}
                                             {selectedEventIds.size} Kaydı Sil
                                         </Button>
                                     </AlertDialogTrigger>
-                                    <AlertDialogContent className="bg-slate-900 border-white/10 text-white">
+                                    <AlertDialogContent className="bg-white border-slate-200 text-slate-900">
                                         <AlertDialogHeader>
-                                            <AlertDialogTitle className="text-red-400">Emin misiniz?</AlertDialogTitle>
-                                            <AlertDialogDescription className="text-slate-400">
+                                            <AlertDialogTitle className="text-red-600">Emin misiniz?</AlertDialogTitle>
+                                            <AlertDialogDescription className="text-slate-600">
                                                 Bu işlem geri alınamaz. Seçilen kayıtlar silinecek ve ilgili öğrencilerin puanları otomatik olarak güncellenecektir.
                                             </AlertDialogDescription>
                                         </AlertDialogHeader>
                                         <AlertDialogFooter>
-                                            <AlertDialogCancel className="bg-transparent border-white/10 text-slate-300 hover:bg-white/5 hover:text-white">İptal</AlertDialogCancel>
-                                            <AlertDialogAction onClick={handleDeleteSelected} disabled={isDeleting} className="bg-red-600 hover:bg-red-500 text-white">Evet, Sil</AlertDialogAction>
+                                            <AlertDialogCancel className="border-slate-200 text-slate-700">İptal</AlertDialogCancel>
+                                            <AlertDialogAction onClick={handleDeleteSelected} disabled={isDeleting} className="bg-red-600 hover:bg-red-700 text-white">Evet, Sil</AlertDialogAction>
                                         </AlertDialogFooter>
                                     </AlertDialogContent>
                                 </AlertDialog>
                             )}
                         </div>
-                        <div className="pt-4 flex flex-col sm:flex-row gap-4">
+                        <div className="pt-4 flex flex-col sm:flex-row gap-3">
                             <div className="relative flex-grow">
-                                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
+                                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
                                 <Input 
                                     placeholder="Öğrenci adı, etkinlik veya konu ile ara..."
                                     value={searchTerm}
                                     onChange={(e) => setSearchTerm(e.target.value)}
-                                    className="pl-9 bg-slate-950 border-white/10 text-white focus:border-purple-500/50 placeholder:text-slate-500"
+                                    className="pl-9 bg-white border-slate-200 text-slate-900 placeholder:text-slate-400"
                                 />
                             </div>
                             
                             {/* ETKİNLİK TÜRÜ FİLTRESİ */}
                             <Select value={filterGameType} onValueChange={setFilterGameType}>
-                                <SelectTrigger className="w-[200px] bg-slate-950 border-white/10 text-slate-300">
+                                <SelectTrigger className="w-full sm:w-[220px] bg-white border-slate-200 text-slate-800">
                                     <SelectValue placeholder="Etkinlik Türü" />
                                 </SelectTrigger>
-                                <SelectContent className="bg-slate-900 border-white/10 text-slate-200 max-h-[350px]">
+                                <SelectContent className="bg-white border-slate-200 text-slate-800 max-h-[350px]">
                                     <SelectItem value="all">Tüm Etkinlikler</SelectItem>
                                     <SelectItem value="soru-bankasi">📝 Soru Bankası / Test</SelectItem>
                                     <SelectItem value="milyoner-yarismasi">💰 Kim 1000 Puan İster?</SelectItem>
@@ -362,7 +358,7 @@ export default function ScoreEventsPage() {
 
                             <Button 
                                 variant={showOnlyExcessiveAttempts ? "default" : "outline"}
-                                className={cn("border-white/10 text-slate-300 hover:text-white hover:bg-white/5", showOnlyExcessiveAttempts ? "bg-purple-600 hover:bg-purple-500 text-white" : "bg-slate-950 text-slate-300")}
+                                className={cn("border-slate-200", showOnlyExcessiveAttempts ? "bg-purple-600 hover:bg-purple-700 text-white" : "bg-white text-slate-700 hover:bg-slate-50")}
                                 onClick={() => setShowOnlyExcessiveAttempts(!showOnlyExcessiveAttempts)}
                             >
                                 <X className="h-4 w-4 mr-2"/> Fazla Denemeler (&gt;10)
@@ -371,29 +367,28 @@ export default function ScoreEventsPage() {
                     </CardHeader>
 
                     <CardContent className="p-0">
-                        <div className="border rounded-md overflow-x-auto">
-                            <Table className="text-slate-200">
-                                <TableHeader className="bg-slate-800/90">
-                                    <TableRow className="border-white/5 hover:bg-transparent">
-                                        <TableHead className="w-[50px] border-r border-white/5">
+                        <div className="overflow-x-auto">
+                            <Table className="text-slate-800">
+                                <TableHeader className="bg-slate-50">
+                                    <TableRow className="border-slate-200 hover:bg-transparent">
+                                        <TableHead className="w-[50px] border-r border-slate-100">
                                             <Checkbox
                                                 checked={isAllOnPageSelected}
                                                 onCheckedChange={(checked) => handleSelectAllOnPage(checked as boolean)}
-                                                className="border-white/20 data-[state=checked]:bg-purple-500 data-[state=checked]:border-purple-500"
                                             />
                                         </TableHead>
-                                        <TableHead className="text-slate-300">Öğrenci</TableHead>
-                                        <TableHead className="text-slate-300">Puan</TableHead>
-                                        <TableHead className="text-slate-300">Durum</TableHead>
-                                        <TableHead className="text-slate-300">Etkinlik</TableHead>
-                                        <TableHead className="text-slate-300 min-w-[320px]">Konu / Açıklama</TableHead>
-                                        <TableHead className="text-right text-slate-300">Tarih</TableHead>
+                                        <TableHead className="text-slate-700 font-bold">Öğrenci</TableHead>
+                                        <TableHead className="text-slate-700 font-bold">Puan</TableHead>
+                                        <TableHead className="text-slate-700 font-bold">Durum</TableHead>
+                                        <TableHead className="text-slate-700 font-bold">Etkinlik</TableHead>
+                                        <TableHead className="text-slate-700 font-bold min-w-[280px]">Konu / Açıklama</TableHead>
+                                        <TableHead className="text-right text-slate-700 font-bold">Tarih</TableHead>
                                     </TableRow>
                                 </TableHeader>
                                 <TableBody>
                                     {isLoading ? (
                                         <TableRow>
-                                            <TableCell colSpan={7} className="h-48 text-center text-indigo-400">
+                                            <TableCell colSpan={7} className="h-48 text-center text-indigo-600">
                                                 <Loader2 className="h-8 w-8 animate-spin mx-auto" />
                                                 <span className='mt-2 block'>Kayıtlar yükleniyor...</span>
                                             </TableCell>
@@ -402,65 +397,67 @@ export default function ScoreEventsPage() {
                                         events.map((event) => {
                                             const cfg = GAME_TYPE_CONFIG[event.normalizedGameType] || 
                                                         GAME_TYPE_CONFIG[event.gameType] || 
-                                                        { label: event.gameType || 'Etkinlik', color: 'bg-slate-800 text-slate-300 border-white/10' };
+                                                        { label: event.gameType || 'Etkinlik', color: 'bg-slate-100 text-slate-700 border-slate-200' };
 
                                             return (
-                                                <TableRow key={event.id} data-state={selectedEventIds.has(event.id) && "selected"} className="border-white/5 hover:bg-white/5 transition-colors group">
-                                                    <TableCell className="border-r border-white/5">
+                                                <TableRow key={event.id} data-state={selectedEventIds.has(event.id) && "selected"} className="border-slate-100 hover:bg-indigo-50/40 transition-colors group">
+                                                    <TableCell className="border-r border-slate-100">
                                                         <Checkbox
                                                             checked={selectedEventIds.has(event.id)}
                                                             onCheckedChange={() => handleSelect(event.id)}
-                                                            className="border-white/20 data-[state=checked]:bg-purple-500 data-[state=checked]:border-purple-500"
                                                         />
                                                     </TableCell>
-                                                    <TableCell className="font-medium text-white group-hover:text-purple-400 transition-colors">
-                                                        {event.userName || 'Bilinmeyen Kullanıcı'}
+                                                    <TableCell className="font-medium text-slate-900 whitespace-nowrap">
+                                                        {event.userId ? (
+                                                            <Link href={`/teacher/students/${event.userId}`} className="text-indigo-700 hover:underline font-semibold">
+                                                                {event.userName || 'Bilinmeyen Kullanıcı'}
+                                                            </Link>
+                                                        ) : (
+                                                            event.userName || 'Bilinmeyen Kullanıcı'
+                                                        )}
                                                     </TableCell>
-                                                    <TableCell className={`font-bold text-lg ${event.points >= 0 ? 'text-emerald-400' : 'text-red-400'}`}>
+                                                    <TableCell className={`font-bold text-lg whitespace-nowrap ${event.points >= 0 ? 'text-emerald-600' : 'text-red-600'}`}>
                                                         {event.points > 0 ? `+${event.points}` : event.points}
                                                     </TableCell>
                                                     
-                                                    {/* DURUM */}
                                                     <TableCell>
                                                         {event.completed === true ? (
-                                                            <Badge variant="outline" className="bg-emerald-500/10 text-emerald-400 border-emerald-500/20 hover:bg-emerald-500/20">
+                                                            <Badge variant="outline" className="bg-emerald-50 text-emerald-700 border-emerald-200 whitespace-nowrap">
                                                                 <CheckCircle2 className="w-3 h-3 mr-1" /> Başarılı
                                                             </Badge>
                                                         ) : event.completed === false ? (
-                                                            <Badge variant="outline" className="bg-red-500/10 text-red-400 border-red-500/20 hover:bg-red-500/20">
+                                                            <Badge variant="outline" className="bg-red-50 text-red-700 border-red-200 whitespace-nowrap">
                                                                 <AlertCircle className="w-3 h-3 mr-1" /> Başarısız
                                                             </Badge>
                                                         ) : (
-                                                            <span className="text-slate-600 text-xs">-</span>
+                                                            <span className="text-slate-400 text-xs">-</span>
                                                         )}
                                                     </TableCell>
 
-                                                    {/* ETKİNLİK ROZETİ */}
                                                     <TableCell>
-                                                        <Badge variant="outline" className={cn("font-bold text-xs px-2.5 py-0.5 border shadow-sm", cfg.color)}>
+                                                        <Badge variant="outline" className="font-bold text-xs px-2.5 py-0.5 bg-indigo-50 text-indigo-700 border-indigo-200 whitespace-nowrap">
                                                             {cfg.label}
                                                         </Badge>
                                                     </TableCell>
                                                     
-                                                    {/* KONU / AÇIKLAMA */}
                                                     <TableCell className="py-3">
                                                         <div className="flex flex-col">
-                                                            <span className="font-semibold text-sm text-white leading-snug">
+                                                            <span className="font-semibold text-sm text-slate-900 leading-snug">
                                                                 {event.displayTitle}
                                                                 {event.attemptNumber && event.attemptNumber > 1 && (
                                                                     <span className={cn(
                                                                         "text-xs ml-2 font-semibold px-1.5 py-0.5 rounded border inline-block",
                                                                         event.attemptNumber > 10 
-                                                                            ? "bg-red-950/80 text-red-300 border-red-500/40 animate-pulse" 
-                                                                            : "bg-slate-800/80 text-slate-400 border-white/10"
+                                                                            ? "bg-red-50 text-red-700 border-red-200" 
+                                                                            : "bg-slate-100 text-slate-600 border-slate-200"
                                                                     )}>
                                                                         {event.attemptNumber}. deneme
                                                                     </span>
                                                                 )}
                                                             </span>
                                                             {event.displaySub && (
-                                                                <span className="text-[11px] text-slate-400 mt-0.5 flex items-center gap-1 font-medium">
-                                                                    <BookOpen className="w-3 h-3 text-purple-400 flex-shrink-0" />
+                                                                <span className="text-[11px] text-slate-500 mt-0.5 flex items-center gap-1 font-medium">
+                                                                    <BookOpen className="w-3 h-3 text-purple-600 flex-shrink-0" />
                                                                     {event.displaySub}
                                                                 </span>
                                                             )}
@@ -475,28 +472,25 @@ export default function ScoreEventsPage() {
                                         })
                                     ) : (
                                         <TableRow>
-                                            <TableCell colSpan={7} className="h-24 text-center text-slate-500 italic">
-                                                Hiç puan hareketi bulunamadı.
-                                            </TableCell>
+                                            <TableCell colSpan={7} className="h-24 text-center text-slate-500 italic">Hiç puan hareketi bulunamadı.</TableCell>
                                         </TableRow>
                                     )}
                                 </TableBody>
                             </Table>
                         </div>
                     </CardContent>
-                    <CardFooter className="flex justify-end p-4 border-t border-white/5 bg-slate-800/50">
+                    <CardFooter className="flex justify-end p-4 border-t border-slate-100 bg-slate-50/70">
                         <div className="flex items-center gap-2">
                             <Button variant="outline" size="sm" onClick={handlePrevPage} disabled={currentPageIndex === 0 || isLoading}>
                                 <ArrowLeft className="mr-2 h-4 w-4"/> Önceki
                             </Button>
-                            <span className="text-sm font-bold text-slate-400">Sayfa {currentPageIndex + 1}</span>
+                            <span className="text-sm font-bold text-slate-600">Sayfa {currentPageIndex + 1}</span>
                             <Button variant="outline" size="sm" onClick={handleNextPage} disabled={isLastPage || isLoading}>
                                 Sonraki <ArrowRight className="ml-2 h-4 w-4"/>
                             </Button>
                         </div>
                     </CardFooter>
                 </Card>
-            </div>
-        </div>
+        </TeacherShell>
     );
 }

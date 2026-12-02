@@ -1,9 +1,9 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, query, where, getDocs, doc, getDoc, documentId, orderBy, Timestamp, writeBatch, serverTimestamp, increment } from "firebase/firestore";
-import type { Assignment, UserProfile, ScoreEvent, Question } from "@/lib/types";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
+import type { Assignment, UserProfile, ScoreEvent } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 
 export type StudentProgress = {
@@ -21,92 +21,75 @@ export async function getAssignmentDetails(assignmentId: string): Promise<{ succ
     if (!assignmentId) return { success: false, error: 'Ödev ID\'si bulunamadı.' };
 
     try {
-        const assignmentRef = doc(db, 'assignments', assignmentId);
-        const assignmentSnap = await getDoc(assignmentRef);
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
 
-        if (!assignmentSnap.exists()) {
+        const assignmentSnap = await adminDb.collection('assignments').doc(assignmentId).get();
+
+        if (!assignmentSnap.exists) {
             return { success: false, error: 'Ödev bulunamadı.' };
         }
 
-        const assignmentData = assignmentSnap.data();
-        const assignment: Assignment = { 
+        const rawAssignment = assignmentSnap.data()!;
+        if (caller.role !== 'superadmin' && rawAssignment.teacherId && rawAssignment.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu ödevin detaylarını görüntüleme yetkiniz yok.' };
+        }
+
+        const assignment = { 
             id: assignmentSnap.id, 
-            ...assignmentData,
-            createdAt: (assignmentData.createdAt as Timestamp)?.toDate().toISOString(),
-            startDate: assignmentData.startDate ? (assignmentData.startDate as Timestamp).toDate().toISOString() : undefined,
-            dueDate: assignmentData.dueDate ? (assignmentData.dueDate as Timestamp).toDate().toISOString() : undefined,
+            ...serializeFirestoreData(rawAssignment),
         } as Assignment;
 
         let studentIds: string[] = [];
 
-        // If assignedTo is populated, use it. Otherwise, fetch all students for a general exam.
         if (assignment.assignedTo && assignment.assignedTo.length > 0) {
             studentIds = assignment.assignedTo;
         } else {
-             const allStudentsSnap = await getDocs(query(collection(db, 'users'), where('role', '==', 'student')));
-             studentIds = allStudentsSnap.docs.map(doc => doc.id);
+            let studentQuery: FirebaseFirestore.Query = adminDb.collection('users').where('role', '==', 'student');
+            if (caller.role !== 'superadmin' && caller.schoolName) {
+                studentQuery = studentQuery.where('schoolName', '==', caller.schoolName);
+            }
+            const allStudentsSnap = await studentQuery.get();
+            studentIds = allStudentsSnap.docs.map(doc => doc.id);
         }
 
         if (studentIds.length === 0) {
             return { success: true, data: { assignment, studentProgress: [] } };
         }
 
-        // Chunk student fetching to avoid 'in' query limits
+        // Hoist scoreEvents query once outside the student loop!
+        const context = `Deneme ID: ${assignment.id}`;
+        const scoreEventsSnapshot = await adminDb
+            .collection('scoreEvents')
+            .where("context", "==", context)
+            .where("gameType", "==", "Deneme")
+            .get();
+
+        const eventsByStudent = new Map<string, ScoreEvent>();
+        scoreEventsSnapshot.forEach(doc => {
+            const event = { id: doc.id, ...serializeFirestoreData(doc.data()) } as ScoreEvent;
+            eventsByStudent.set(event.userId, event);
+        });
+
         const studentProgress: StudentProgress[] = [];
-        const studentChunks: string[][] = [];
-        for (let i = 0; i < studentIds.length; i += 30) {
-            studentChunks.push(studentIds.slice(i, i + 30));
-        }
-
-        for (const chunk of studentChunks) {
+        for (let i = 0; i < studentIds.length; i += 100) {
+            const chunk = studentIds.slice(i, i + 100);
             if (chunk.length === 0) continue;
-            const studentsSnapshot = await getDocs(query(collection(db, 'users'), where(documentId(), 'in', chunk)));
-            const students = studentsSnapshot.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
-            
-            const context = `Deneme ID: ${assignment.id}`;
-            const eventsByStudent = new Map<string, ScoreEvent>();
-
-            // Get all events for this assignment context first
-            const scoreEventsQuery = query(
-                collection(db, 'scoreEvents'),
-                where("context", "==", context),
-                where("gameType", "==", "Deneme")
-            );
-            
-            const scoreEventsSnapshot = await getDocs(scoreEventsQuery);
-
-            // Filter by student chunk client-side
-            scoreEventsSnapshot.forEach(doc => {
-                const eventData = doc.data();
-                if (chunk.includes(eventData.userId)) {
-                    const event = { 
-                        id: doc.id, 
-                        ...eventData,
-                        timestamp: (eventData.timestamp as Timestamp)?.toDate().toISOString()
-                    } as ScoreEvent;
-                    eventsByStudent.set(event.userId, event);
-                }
-            });
-
-            const progressChunk = students.map(student => {
-                const event = eventsByStudent.get(student.uid) || null;
-                return {
-                    student: student,
-                    scoreEvent: event
-                };
-            }); 
-            studentProgress.push(...progressChunk);
+            const studentSnaps = await adminDb.getAll(...chunk.map(uid => adminDb.collection('users').doc(uid)));
+            for (const snap of studentSnaps) {
+                if (!snap.exists) continue;
+                const student = { uid: snap.id, ...serializeFirestoreData(snap.data()) } as UserProfile;
+                studentProgress.push({
+                    student,
+                    scoreEvent: eventsByStudent.get(student.uid) || null,
+                });
+            }
         }
 
-        return { success: true, data: JSON.parse(JSON.stringify({ assignment, studentProgress })) };
+        return { success: true, data: { assignment, studentProgress } };
 
     } catch (error: any) {
         console.error("Error fetching assignment details:", error);
-         if (error.code === 'failed-precondition') {
-             const urlRegex = /(https?:\/\/[^\s]+)/g;
-             const url = error.message.match(urlRegex)?.[0] || '#';
-             return { success: false, error: `Veritabanı indeksi eksik. Lütfen bu hatayı gidermek için <a href="${url}" target="_blank" rel="noopener noreferrer" class="underline font-bold">bu linke tıklayarak</a> gerekli indeksi oluşturun.` };
-        }
-        return { success: false, error: 'Ödev detayları alınırken bir hata oluştu.' };
+        return { success: false, error: error?.message || 'Ödev detayları alınırken bir hata oluştu.' };
     }
 }

@@ -66,6 +66,7 @@ import { saveQuestion, updateQuestionDifficulty, deleteBulkQuestions, saveBulkQu
 import { Checkbox } from "@/components/ui/checkbox";
 import { QuestionEditorDialog } from "@/components/question-editor-dialog";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { TeacherShell } from "@/components/teacher-shell";
 
 
 type EnrichedCourse = Course & { units: (Unit & { topics: Topic[] })[] };
@@ -91,60 +92,57 @@ function QuestionCard({ question, index, onEdit, onDifficultyChange, onSelect, i
     isSelected: boolean
 }) {
     const difficultyColors = {
-        'Kolay': 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30 hover:bg-emerald-500/20',
-        'Orta': 'bg-yellow-500/10 text-yellow-400 border-yellow-500/30 hover:bg-yellow-500/20',
-        'Zor': 'bg-red-500/10 text-red-400 border-red-500/30 hover:bg-red-500/20',
+        'Kolay': 'bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-100',
+        'Orta': 'bg-amber-50 text-amber-700 border-amber-200 hover:bg-amber-100',
+        'Zor': 'bg-rose-50 text-rose-700 border-rose-200 hover:bg-rose-100',
     };
     
     return (
         <Card className={cn(
-            "flex flex-col hover:shadow-lg transition-all duration-300 bg-slate-900/40 backdrop-blur-sm border-white/5 hover:border-white/10 group relative overflow-hidden", 
-            isSelected && "ring-2 ring-indigo-500 ring-offset-2 ring-offset-slate-950 bg-indigo-900/10"
+            "flex flex-col hover:shadow-md transition-all duration-200 bg-white/95 border-slate-200 hover:border-indigo-200 group relative overflow-hidden", 
+            isSelected && "ring-2 ring-indigo-500 ring-offset-2 ring-offset-white bg-indigo-50/40"
         )}>
-             {/* Glow Effect */}
-             <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
-
-            <CardHeader className="flex flex-row items-start gap-4 pb-2 relative z-10">
+            <CardHeader className="flex flex-row items-start gap-3 pb-2 relative z-10">
                  <Checkbox
                     checked={isSelected}
                     onCheckedChange={() => onSelect(question.id)}
                     aria-label={`Select question ${index + 1}`}
-                    className="mt-1 border-white/20 data-[state=checked]:bg-indigo-500 data-[state=checked]:border-indigo-500"
+                    className="mt-1 border-slate-300 data-[state=checked]:bg-indigo-600 data-[state=checked]:border-indigo-600"
                 />
                 <div className="flex-1 space-y-1">
-                    <div className="flex items-start gap-3">
-                       <span className="font-black text-indigo-400 text-lg">#{index + 1}</span>
-                       <p className="text-base font-medium text-slate-200 line-clamp-3 leading-relaxed">{question.text}</p>
+                    <div className="flex items-start gap-2.5">
+                       <span className="font-black text-indigo-600 text-base">#{index + 1}</span>
+                       <p className="text-sm font-semibold text-slate-800 line-clamp-3 leading-relaxed">{question.text}</p>
                     </div>
                 </div>
             </CardHeader>
-            <CardContent className="py-2 px-4 ml-11 relative z-10">
-                 <div className="p-3 bg-emerald-950/30 border-l-4 border-emerald-500 rounded-r-lg">
-                    <p className="text-[10px] font-bold uppercase tracking-wider text-emerald-500 mb-1">Doğru Cevap</p>
-                    <p className="text-sm font-medium text-emerald-100">{question.correctAnswer}</p>
+            <CardContent className="py-2 px-4 ml-8 relative z-10">
+                 <div className="p-2.5 bg-emerald-50/80 border-l-4 border-emerald-500 rounded-r-lg">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 mb-0.5">Doğru Cevap</p>
+                    <p className="text-sm font-medium text-emerald-950">{question.correctAnswer}</p>
                 </div>
             </CardContent>
-            <CardFooter className="flex justify-between items-center bg-black/20 p-3 mt-auto border-t border-white/5 relative z-10">
-                 <div className="flex items-center gap-2">
-                    <Badge variant="secondary" className="bg-slate-800 text-slate-300 border-white/10">{question.type}</Badge>
+            <CardFooter className="flex flex-wrap justify-between items-center gap-2 bg-slate-50/80 p-3 mt-auto border-t border-slate-100 relative z-10">
+                 <div className="flex flex-wrap items-center gap-1.5">
+                    <Badge variant="secondary" className="bg-slate-100 text-slate-700 border border-slate-200">{question.type}</Badge>
                     <DropdownMenu>
                         <DropdownMenuTrigger asChild>
                             <Badge variant="outline" className={cn("cursor-pointer font-bold border", difficultyColors[question.difficulty || 'Orta'])}>
                                 {question.difficulty || 'Orta'}
                             </Badge>
                         </DropdownMenuTrigger>
-                        <DropdownMenuContent className="bg-slate-900 border-white/10 text-white">
+                        <DropdownMenuContent className="bg-white border-slate-200 text-slate-900">
                             <DropdownMenuLabel>Zorluğu Değiştir</DropdownMenuLabel>
                             {difficultyOptions.map(difficulty => (
-                                <DropdownMenuItem key={difficulty} onClick={() => onDifficultyChange(question.id, difficulty)} className="focus:bg-white/10 focus:text-white cursor-pointer">
+                                <DropdownMenuItem key={difficulty} onClick={() => onDifficultyChange(question.id, difficulty)} className="cursor-pointer">
                                     {difficulty}
                                 </DropdownMenuItem>
                             ))}
                         </DropdownMenuContent>
                     </DropdownMenu>
                  </div>
-                <Button size="sm" variant="ghost" onClick={onEdit} className="text-slate-400 hover:text-white hover:bg-white/10 h-8">
-                    <FilePenLine className="mr-2 h-3.5 w-3.5" /> Düzenle
+                <Button size="sm" variant="outline" onClick={onEdit} className="text-slate-700 border-slate-200 hover:bg-slate-100 h-8">
+                    <FilePenLine className="mr-1.5 h-3.5 w-3.5" /> Düzenle
                 </Button>
             </CardFooter>
         </Card>
@@ -686,7 +684,7 @@ export default function ExamQuestionBankPage() {
 }, [currentStep, selection, selectionNames, allData.courses, topicSourceText, isSourceTextLoading]);
 
   const renderContent = () => {
-      if(isLoading) return <div className="flex justify-center items-center h-full"><Loader2 className="h-12 w-12 animate-spin text-purple-500" /></div>;
+      if(isLoading) return <div className="flex justify-center items-center h-full"><Loader2 className="h-12 w-12 animate-spin text-indigo-600" /></div>;
 
       switch(currentStep) {
           case 1: return <SelectionGrid items={classesWithCounts} onSelect={(id, name) => handleSelect('class', id, name)} titleKey="name" isLoading={isLoading} countKey="questionCount" countLabel="Soru"/>
@@ -697,31 +695,31 @@ export default function ExamQuestionBankPage() {
               if (isQuestionsLoading) {
                   return (
                       <div className="flex flex-col justify-center items-center h-64 gap-4">
-                          <Loader2 className="h-12 w-12 animate-spin text-indigo-500" />
-                          <p className="text-sm text-slate-400 font-medium">Sınav soruları veritabanından getiriliyor...</p>
+                          <Loader2 className="h-12 w-12 animate-spin text-indigo-600" />
+                          <p className="text-sm text-slate-500 font-medium">Sınav soruları veritabanından getiriliyor...</p>
                       </div>
                   );
               }
               return (
               <div>
-                   <div className="flex flex-col xl:flex-row items-center gap-4 mb-6 p-4 rounded-2xl bg-slate-900/60 backdrop-blur-md border border-white/5 shadow-lg">
+                   <div className="flex flex-col xl:flex-row items-center gap-4 mb-6 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
                       <div className="relative flex-grow w-full">
-                         <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
+                         <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
                          <Input 
                              placeholder="Sorularda ara..."
                              value={searchTerm}
                              onChange={(e) => setSearchTerm(e.target.value)}
-                             className="pl-10 bg-slate-950 border-white/10 text-white focus:border-indigo-500/50 h-10 w-full"
+                             className="pl-10 bg-white border-slate-200 text-slate-900 focus:border-indigo-400 h-10 w-full"
                          />
                       </div>
                       <div className="flex flex-wrap gap-2 w-full xl:w-auto">
                         <DropdownMenu>
                             <DropdownMenuTrigger asChild>
-                                <Button variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-950">
-                                    <Filter className="mr-2 h-4 w-4 text-indigo-400"/> Zorluk <ChevronDown className="ml-2 h-4 w-4 opacity-50" />
+                                <Button variant="outline" className="border-slate-200 text-slate-700 hover:bg-slate-50 bg-white">
+                                    <Filter className="mr-2 h-4 w-4 text-indigo-600"/> Zorluk <ChevronDown className="ml-2 h-4 w-4 opacity-50" />
                                 </Button>
                             </DropdownMenuTrigger>
-                            <DropdownMenuContent className="bg-slate-900 border-white/10 text-white">
+                            <DropdownMenuContent className="bg-white border-slate-200 text-slate-900">
                                 {difficultyOptions.map(option => (
                                     <DropdownMenuCheckboxItem
                                         key={option}
@@ -732,7 +730,7 @@ export default function ExamQuestionBankPage() {
                                                 ? setSelectedDifficulties([...selectedDifficulties, option])
                                                 : setSelectedDifficulties(selectedDifficulties.filter(item => item !== option))
                                         }}
-                                        className="focus:bg-white/10 focus:text-white cursor-pointer"
+                                        className="cursor-pointer"
                                     >
                                         {option}
                                     </DropdownMenuCheckboxItem>
@@ -742,11 +740,11 @@ export default function ExamQuestionBankPage() {
 
                         <DropdownMenu>
                             <DropdownMenuTrigger asChild>
-                                <Button variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-950">
-                                    <ListTodo className="mr-2 h-4 w-4 text-purple-400"/> Soru Tipi <ChevronDown className="ml-2 h-4 w-4 opacity-50" />
+                                <Button variant="outline" className="border-slate-200 text-slate-700 hover:bg-slate-50 bg-white">
+                                    <ListTodo className="mr-2 h-4 w-4 text-purple-600"/> Soru Tipi <ChevronDown className="ml-2 h-4 w-4 opacity-50" />
                                 </Button>
                             </DropdownMenuTrigger>
-                            <DropdownMenuContent className="bg-slate-900 border-white/10 text-white">
+                            <DropdownMenuContent className="bg-white border-slate-200 text-slate-900">
                                 {questionTypeOptions.map(option => (
                                     <DropdownMenuCheckboxItem
                                         key={option}
@@ -757,7 +755,7 @@ export default function ExamQuestionBankPage() {
                                                 ? setSelectedQuestionTypes([...selectedQuestionTypes, option])
                                                 : setSelectedQuestionTypes(selectedQuestionTypes.filter(item => item !== option))
                                         }}
-                                        className="focus:bg-white/10 focus:text-white cursor-pointer"
+                                        className="cursor-pointer"
                                     >
                                         {option}
                                     </DropdownMenuCheckboxItem>
@@ -766,10 +764,10 @@ export default function ExamQuestionBankPage() {
                         </DropdownMenu>
 
                         <Select value={String(itemsPerPage)} onValueChange={(value) => { setItemsPerPage(Number(value)); setCurrentPage(1); }}>
-                          <SelectTrigger className="w-[140px] bg-slate-950 border-white/10 text-slate-300">
+                          <SelectTrigger className="w-[140px] bg-white border-slate-200 text-slate-700">
                               <SelectValue />
                           </SelectTrigger>
-                          <SelectContent className="bg-slate-900 border-white/10 text-white">
+                          <SelectContent className="bg-white border-slate-200 text-slate-900">
                               <SelectItem value="15">Sayfa: 15</SelectItem>
                               <SelectItem value="25">Sayfa: 25</SelectItem>
                               <SelectItem value="50">Sayfa: 50</SelectItem>
@@ -779,31 +777,31 @@ export default function ExamQuestionBankPage() {
                 </div>
 
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-                      <div className="flex items-center gap-3 bg-slate-900/40 p-2 rounded-lg border border-white/5">
-                          <Checkbox id="select-all" checked={paginatedQuestions.length > 0 && paginatedQuestions.every(q => selectedQuestions.has(q.id))} onCheckedChange={handleSelectAllOnPage} disabled={paginatedQuestions.length === 0} className="border-white/20 data-[state=checked]:bg-indigo-500 data-[state=checked]:border-indigo-500"/>
-                          <Label htmlFor="select-all" className="text-sm font-medium text-slate-300 cursor-pointer">Tümünü Seç ({paginatedQuestions.length})</Label>
+                      <div className="flex items-center gap-3 bg-white px-3 py-2 rounded-xl border border-slate-200">
+                          <Checkbox id="select-all" checked={paginatedQuestions.length > 0 && paginatedQuestions.every(q => selectedQuestions.has(q.id))} onCheckedChange={handleSelectAllOnPage} disabled={paginatedQuestions.length === 0} className="border-slate-300 data-[state=checked]:bg-indigo-600 data-[state=checked]:border-indigo-600"/>
+                          <Label htmlFor="select-all" className="text-sm font-medium text-slate-700 cursor-pointer">Tümünü Seç ({paginatedQuestions.length})</Label>
                       </div>
 
                       {selectedQuestions.size > 0 && (
                           <div className="flex items-center gap-3 animate-in fade-in slide-in-from-right-5 duration-300">
-                              <Badge variant="secondary" className="bg-indigo-500/20 text-indigo-300 hover:bg-indigo-500/30 border-indigo-500/30 px-3 py-1.5 text-sm">
+                              <Badge variant="secondary" className="bg-indigo-50 text-indigo-700 border border-indigo-200 px-3 py-1.5 text-sm">
                                 {selectedQuestions.size} Seçildi
                               </Badge>
                               <AlertDialog>
                                   <AlertDialogTrigger asChild>
-                                      <Button variant="destructive" size="sm" disabled={isDeleting} className="bg-red-600 hover:bg-red-500 shadow-lg shadow-red-900/20">
+                                      <Button variant="destructive" size="sm" disabled={isDeleting} className="bg-red-600 hover:bg-red-500 shadow-sm">
                                           <Trash2 className="mr-2 h-4 w-4" /> Sil
                                       </Button>
                                   </AlertDialogTrigger>
-                                  <AlertDialogContent className="bg-slate-900 border-white/10 text-white">
+                                  <AlertDialogContent className="bg-white border-slate-200 text-slate-900">
                                       <AlertDialogHeader>
-                                          <AlertDialogTitle className="text-red-400">Emin misiniz?</AlertDialogTitle>
-                                          <AlertDialogDescription className="text-slate-400">
+                                          <AlertDialogTitle className="text-rose-600">Emin misiniz?</AlertDialogTitle>
+                                          <AlertDialogDescription className="text-slate-600">
                                               Bu işlem geri alınamaz. Seçilen {selectedQuestions.size} soru kalıcı olarak silinecektir.
                                           </AlertDialogDescription>
                                       </AlertDialogHeader>
                                       <AlertDialogFooter>
-                                          <AlertDialogCancel className="bg-transparent border-white/10 text-slate-300 hover:bg-white/5 hover:text-white">İptal</AlertDialogCancel>
+                                          <AlertDialogCancel>İptal</AlertDialogCancel>
                                           <AlertDialogAction onClick={handleBulkDelete} className="bg-red-600 hover:bg-red-500 text-white border-none" disabled={isDeleting}>{isDeleting && <Loader2 className="mr-2 h-4 w-4 animate-spin"/>} Evet, Sil</AlertDialogAction>
                                       </AlertDialogFooter>
                                   </AlertDialogContent>
@@ -814,16 +812,16 @@ export default function ExamQuestionBankPage() {
 
 
                 <div className="flex flex-wrap items-center justify-end gap-2 mb-6">
-                    <Button variant={sortBy === 'text' ? 'secondary' : 'ghost'} onClick={() => setSortBy('text')} size="sm" className={cn("h-9 border", sortBy === 'text' ? "bg-indigo-500/20 text-indigo-300 border-indigo-500/30" : "border-transparent text-slate-400 hover:text-white hover:bg-white/5")}>
+                    <Button variant={sortBy === 'text' ? 'secondary' : 'outline'} onClick={() => setSortBy('text')} size="sm" className={cn("h-9", sortBy === 'text' ? "bg-indigo-50 text-indigo-700 border-indigo-200" : "border-slate-200 text-slate-600 bg-white")}>
                         <ArrowDownAZ className="mr-2 h-4 w-4"/> A-Z
                     </Button>
-                    <Button variant={sortBy === 'createdAt' ? 'secondary' : 'ghost'} onClick={() => setSortBy('createdAt')} size="sm" className={cn("h-9 border", sortBy === 'createdAt' ? "bg-indigo-500/20 text-indigo-300 border-indigo-500/30" : "border-transparent text-slate-400 hover:text-white hover:bg-white/5")}>
+                    <Button variant={sortBy === 'createdAt' ? 'secondary' : 'outline'} onClick={() => setSortBy('createdAt')} size="sm" className={cn("h-9", sortBy === 'createdAt' ? "bg-indigo-50 text-indigo-700 border-indigo-200" : "border-slate-200 text-slate-600 bg-white")}>
                         <CalendarClock className="mr-2 h-4 w-4"/> Tarih
                     </Button>
-                    <div className="w-px h-6 bg-white/10 mx-2 hidden sm:block"></div>
-                    <Button size="sm" className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white border-0 shadow-lg shadow-purple-900/20" onClick={() => setIsAIGenOpen(true)}><Sparkles className="h-4 w-4 mr-2" /> AI Üretim</Button>
-                    <Button size="sm" className="bg-slate-800 hover:bg-slate-700 text-white border border-white/10" onClick={() => setIsBulkOpen(true)}><Upload className="h-4 w-4 mr-2" /> Toplu Ekle</Button>
-                    <Button size="sm" className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-lg shadow-emerald-900/20" onClick={() => handleOpenDialog(null)}><PlusCircle className="h-4 w-4 mr-2" /> Yeni Ekle</Button>
+                    <div className="w-px h-6 bg-slate-200 mx-1 hidden sm:block"></div>
+                    <Button size="sm" className="bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm" onClick={() => setIsAIGenOpen(true)}><Sparkles className="h-4 w-4 mr-2" /> AI Üretim</Button>
+                    <Button size="sm" variant="outline" className="bg-white hover:bg-slate-50 text-slate-700 border-slate-200" onClick={() => setIsBulkOpen(true)}><Upload className="h-4 w-4 mr-2" /> Toplu Ekle</Button>
+                    <Button size="sm" className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold shadow-sm" onClick={() => handleOpenDialog(null)}><PlusCircle className="h-4 w-4 mr-2" /> Yeni Ekle</Button>
                 </div>
 
                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
@@ -843,7 +841,7 @@ export default function ExamQuestionBankPage() {
                           )
                       })
                       ) : (
-                      <div className="col-span-full flex flex-col items-center justify-center py-20 text-slate-500 border-2 border-dashed border-slate-800 rounded-3xl bg-slate-900/50">
+                      <div className="col-span-full flex flex-col items-center justify-center py-20 text-slate-500 border-2 border-dashed border-slate-200 rounded-3xl bg-slate-50/70">
                             <Search className="h-12 w-12 mb-4 opacity-20" />
                             <p className="text-lg font-medium">Bu filtrelerle eşleşen soru bulunamadı.</p>
                       </div>
@@ -852,7 +850,7 @@ export default function ExamQuestionBankPage() {
                   
                   {/* Pagination */}
                   {totalPages > 1 && (
-                      <div className="flex justify-between items-center mt-8 pt-6 border-t border-white/5">
+                      <div className="flex flex-wrap justify-between items-center gap-3 mt-8 pt-6 border-t border-slate-200">
                           <span className="text-sm text-slate-500 font-medium">
                               Toplam {filteredQuestions.length} soru
                           </span>
@@ -862,11 +860,11 @@ export default function ExamQuestionBankPage() {
                               size="sm"
                               onClick={() => setCurrentPage(p => p - 1)}
                               disabled={currentPage === 1}
-                              className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-950"
+                              className="border-slate-200 text-slate-700 hover:bg-slate-50 bg-white"
                               >
                               Önceki
                               </Button>
-                              <span className="text-sm font-bold text-white px-4 bg-slate-900 py-1.5 rounded-lg border border-white/10">
+                              <span className="text-sm font-bold text-slate-800 px-4 bg-white py-1.5 rounded-lg border border-slate-200">
                               {currentPage} / {totalPages}
                               </span>
                               <Button
@@ -874,7 +872,7 @@ export default function ExamQuestionBankPage() {
                               size="sm"
                               onClick={() => setCurrentPage(p => p + 1)}
                               disabled={currentPage >= totalPages}
-                              className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-950"
+                              className="border-slate-200 text-slate-700 hover:bg-slate-50 bg-white"
                               >
                               Sonraki
                               </Button>
@@ -888,71 +886,40 @@ export default function ExamQuestionBankPage() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden">
-      
-       {/* Arka Plan */}
-       <div className="fixed inset-0 pointer-events-none z-0">
-          <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-indigo-900/10 rounded-full blur-[150px]" />
-          <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-emerald-900/10 rounded-full blur-[150px]" />
-      </div>
-
-      <div className="max-w-7xl mx-auto relative z-10 space-y-8">
-        
-        {/* Top Navigation */}
-        <div className="flex items-center justify-between gap-4 flex-wrap">
-            <Button asChild variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/10 bg-slate-900/60 backdrop-blur-md rounded-xl h-11 px-5 shadow-lg">
-                <Link href="/">
-                    <Home className="mr-2 h-5 w-5 text-indigo-400" /> Ana Sayfaya Dön
-                </Link>
-            </Button>
-            <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/5 rounded-xl h-11 px-5">
-                <Link href="/teacher">
-                    <ArrowLeft className="mr-2 h-5 w-5" /> Öğretmen Paneli
-                </Link>
-            </Button>
-        </div>
-
-        {/* Header */}
-        <div className="text-center space-y-4 py-6">
-            <div className="inline-flex items-center justify-center p-4 bg-slate-900 border border-white/10 rounded-full shadow-2xl mb-2">
-                <FilePenLine className="h-10 w-10 text-indigo-400" />
-            </div>
-            <h1 className="text-4xl md:text-5xl font-black text-white tracking-tight uppercase drop-shadow-lg">
-                Soru Bankası Sihirbazı
-            </h1>
-            <p className="text-slate-400 text-lg max-w-2xl mx-auto font-medium">
-                Oyunlarda ve etkinliklerde kullanılacak soruları yönetin.
-            </p>
-        </div>
-        
+    <TeacherShell
+        title="Soru Bankası Sihirbazı"
+        subtitle="Sınavlarda, oyunlarda ve etkinliklerde kullanılacak soruları yönetin."
+        icon={<FilePenLine className="h-6 w-6 text-indigo-600" />}
+    >
+      <div className="space-y-8">
         {/* Stepper */}
-        <div className="flex justify-center items-center px-4 w-full mb-8">
-            <div className="relative flex items-center justify-between w-full max-w-3xl">
-                <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
+        <div className="flex justify-center items-center px-2 sm:px-4 w-full pb-6 overflow-x-auto">
+            <div className="relative flex items-center justify-between w-full max-w-3xl min-w-[320px]">
+                <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-200 -z-10 rounded-full"></div>
                 <div 
                     className="absolute top-1/2 left-0 h-1 bg-gradient-to-r from-indigo-500 to-emerald-500 -z-10 rounded-full transition-all duration-500 ease-out"
                     style={{ width: `${((currentStep - 1) / (steps.length - 1)) * 100}%` }}
                 ></div>
 
-                {steps.map((step, index) => {
+                {steps.map((step) => {
                     const isCompleted = currentStep > step.id;
                     const isActive = currentStep === step.id;
                     
                     return (
-                        <div key={step.id} className="flex flex-col items-center gap-3 group cursor-default">
+                        <div key={step.id} className="flex flex-col items-center gap-2 group cursor-default relative">
                             <div className={cn(
-                                "w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-lg",
+                                "w-10 h-10 sm:w-12 sm:h-12 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-sm",
                                 isActive 
-                                    ? "bg-slate-900 border-indigo-500 text-indigo-400 scale-110 shadow-indigo-500/50" 
+                                    ? "bg-white border-indigo-600 text-indigo-600 scale-110 shadow-md" 
                                     : isCompleted 
                                         ? "bg-emerald-600 border-emerald-600 text-white scale-100" 
-                                        : "bg-slate-900 border-slate-800 text-slate-600"
+                                        : "bg-white border-slate-200 text-slate-400"
                             )}>
-                                {isCompleted ? <Check className="w-6 h-6 stroke-[3]" /> : step.icon}
+                                {isCompleted ? <Check className="w-5 h-5 stroke-[3]" /> : step.icon}
                             </div>
                             <span className={cn(
-                                "text-xs md:text-sm font-bold transition-colors duration-300 absolute -bottom-8 whitespace-nowrap uppercase tracking-wider",
-                                isActive ? "text-indigo-400" : isCompleted ? "text-emerald-500" : "text-slate-600"
+                                "text-[11px] sm:text-xs font-bold transition-colors duration-300 absolute -bottom-7 whitespace-nowrap uppercase tracking-wider",
+                                isActive ? "text-indigo-700" : isCompleted ? "text-emerald-600" : "text-slate-400"
                             )}>
                                 {step.name}
                             </span>
@@ -963,45 +930,45 @@ export default function ExamQuestionBankPage() {
         </div>
 
         {/* Content Card */}
-        <div className="mt-12">
-            <div className="bg-slate-900/60 backdrop-blur-xl border border-white/10 rounded-[2.5rem] shadow-2xl overflow-hidden min-h-[500px] flex flex-col">
-                <div className="p-6 md:p-8 border-b border-white/5 bg-slate-900/50 flex items-center justify-between">
-                     <h2 className="text-2xl font-bold text-white flex items-center gap-3">
-                        <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-indigo-500/20 text-indigo-400 border border-indigo-500/30 text-lg">
+        <div className="mt-8">
+            <div className="bg-white/95 border border-slate-200 rounded-3xl shadow-sm overflow-hidden min-h-[480px] flex flex-col">
+                <div className="p-5 md:p-6 border-b border-slate-100 bg-slate-50/70 flex flex-wrap items-center justify-between gap-3">
+                     <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex flex-wrap items-center gap-3">
+                        <span className="flex items-center justify-center w-9 h-9 rounded-xl bg-indigo-50 text-indigo-600 border border-indigo-200 text-base">
                             {currentStep}
                         </span>
                         {steps.find(s => s.id === currentStep)?.name}
                         {currentStep === 5 && selectionNames.topicName && (
-                            <span className="text-sm font-normal text-indigo-300 ml-2">
+                            <span className="text-xs sm:text-sm font-medium text-indigo-600">
                                 ({selectionNames.className} &gt; {selectionNames.courseName} &gt; {selectionNames.topicName})
                             </span>
                         )}
                      </h2>
-                     {(isLoading || (isQuestionsLoading && currentStep === 5)) && <Loader2 className="h-6 w-6 animate-spin text-indigo-500" />}
+                     {(isLoading || (isQuestionsLoading && currentStep === 5)) && <Loader2 className="h-6 w-6 animate-spin text-indigo-600" />}
                 </div>
 
-                <div className="flex-grow p-6 md:p-10 bg-black/20">
+                <div className="flex-grow p-5 md:p-8 bg-white">
                     {renderContent()}
                 </div>
                 
-                <div className="p-6 md:p-8 border-t border-white/5 bg-slate-900/50 flex justify-between items-center">
+                <div className="p-5 md:p-6 border-t border-slate-100 bg-slate-50/70 flex flex-wrap justify-between items-center gap-3">
                     {currentStep === 1 ? (
                         <Button 
                             asChild 
                             variant="outline" 
-                            className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-12 px-6 rounded-xl text-lg bg-transparent"
+                            className="border-slate-200 text-slate-700 hover:bg-white h-11 px-5 rounded-xl bg-white"
                         >
-                            <Link href="/">
-                                <Home className="mr-2 h-5 w-5 text-indigo-400" /> Ana Sayfa
+                            <Link href="/teacher">
+                                <ArrowLeft className="mr-2 h-4 w-4 text-indigo-600" /> Öğretmen Paneli
                             </Link>
                         </Button>
                     ) : (
                         <Button 
                             variant="outline" 
                             onClick={handleBack}
-                            className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-12 px-6 rounded-xl text-lg bg-transparent"
+                            className="border-slate-200 text-slate-700 hover:bg-white h-11 px-5 rounded-xl bg-white"
                         >
-                            <ArrowLeft className="mr-2 h-5 w-5" /> Geri
+                            <ArrowLeft className="mr-2 h-4 w-4" /> Geri
                         </Button>
                     )}
                     {currentStep < steps.length && (
@@ -1013,9 +980,9 @@ export default function ExamQuestionBankPage() {
                                 (currentStep === 3 && !selection.unitId) ||
                                 (currentStep === 4 && !selection.topicId)
                             }
-                            className="bg-indigo-600 hover:bg-indigo-500 text-white h-12 px-8 rounded-xl text-lg shadow-lg shadow-indigo-900/20 transition-all hover:scale-105 disabled:opacity-50 disabled:hover:scale-100"
+                            className="bg-indigo-600 hover:bg-indigo-500 text-white h-11 px-7 rounded-xl shadow-sm transition-all disabled:opacity-50"
                         >
-                            İleri <ArrowRight className="ml-2 h-5 w-5" />
+                            İleri <ArrowRight className="ml-2 h-4 w-4" />
                         </Button>
                     )}
                 </div>
@@ -1038,6 +1005,6 @@ export default function ExamQuestionBankPage() {
         context={currentStep === 5 ? { selection, selectionNames } : null}
         onSave={saveBulkQuestions}
       />
-    </div>
+    </TeacherShell>
   )
 }

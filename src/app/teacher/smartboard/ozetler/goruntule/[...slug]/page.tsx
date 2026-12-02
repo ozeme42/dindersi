@@ -192,7 +192,13 @@ function OzetDisplayPage() {
                     
                     {!isFullscreen && (
                         <Button variant="outline" asChild size="sm" className="hidden md:flex border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-9">
-                            <Link href={`/teacher/content-creation/edit?courseId=${courseId}&unitId=${unitId}&topicId=${topicId}`}>
+                            <Link
+                                href={
+                                    topicId
+                                        ? `/teacher/content-creation/edit?courseId=${courseId}&unitId=${unitId}&topicId=${topicId}`
+                                        : `/teacher/content-creation/edit-unit/${unitId}?courseId=${courseId}`
+                                }
+                            >
                                 Düzenle
                             </Link>
                         </Button>

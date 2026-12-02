@@ -1,7 +1,8 @@
 'use client';
 
-import { useState, useEffect, useMemo, useCallback } from "react";
+import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import Link from "next/link";
+import { TeacherShell } from "@/components/teacher-shell";
 import {
     Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter,
 } from "@/components/ui/card";
@@ -237,6 +238,8 @@ export default function ExamQuestionBankPage() {
         courses: [],
     });
     const [topicCounts, setTopicCounts] = useState<Record<string, number>>({});
+    const topicCountsRef = useRef<Record<string, number>>({});
+    topicCountsRef.current = topicCounts;
 
     // Cockpit Selections
     const [selectedGrade, setSelectedGrade] = useState<string>('5');
@@ -460,7 +463,7 @@ export default function ExamQuestionBankPage() {
                 console.warn("Firestore query error:", queryErr);
             }
 
-            if (fetchedQuestions.length === 0 && (topicCounts[topicId] || 0) > 0) {
+            if (fetchedQuestions.length === 0 && (topicCountsRef.current[topicId] || 0) > 0) {
                 try {
                     const staticRes = await fetch(`/curriculum/questions/${topicId}.json`);
                     if (staticRes.ok) {
@@ -595,15 +598,19 @@ export default function ExamQuestionBankPage() {
     }, [filteredQuestions, currentPage, itemsPerPage]);
 
     // Question Actions
-    const handleOpenEditor = (question: Partial<Question> | null, index: number = -1) => {
-        if (!selectedCourseObj || !activeUnitObj || !activeTopicObj) return;
+    const handleOpenEditor = (question: Partial<Question> | null, index: number = -1, overrideUnitId?: string, overrideTopicId?: string) => {
+        const targetUnit = overrideUnitId ? sortedUnits.find(u => u.id === overrideUnitId) : activeUnitObj;
+        const targetTopic = overrideTopicId
+            ? targetUnit?.topics?.find(t => t.id === overrideTopicId)
+            : activeTopicObj;
+        if (!selectedCourseObj || !targetUnit || !targetTopic) return;
         const questionContext = {
             classId: selectedCourseObj.classId || '',
             className: selectedCourseObj.className || '',
             courseId: selectedCourseObj.id,
-            unitId: activeUnitObj.id,
-            topicId: activeTopicObj.id,
-            topic: activeTopicObj.title,
+            unitId: targetUnit.id,
+            topicId: targetTopic.id,
+            topic: targetTopic.title,
         };
 
         setEditingState({
@@ -634,10 +641,11 @@ export default function ExamQuestionBankPage() {
                 if (exists) return prev.map(q => q.id === savedQ.id ? savedQ : q);
                 return [savedQ, ...prev];
             });
-            if (selectedTopicId) {
+            const countTopicId = savedQ.topicId || questionToSave.topicId || selectedTopicId;
+            if (countTopicId) {
                 setTopicCounts(prev => ({
                     ...prev,
-                    [selectedTopicId]: (prev[selectedTopicId] || 0) + (questionToSave.id?.startsWith('new-') ? 1 : 0)
+                    [countTopicId]: (prev[countTopicId] || 0) + (questionToSave.id?.startsWith('new-') ? 1 : 0)
                 }));
             }
             setIsSaving(false);
@@ -818,59 +826,21 @@ export default function ExamQuestionBankPage() {
     }, [sortedUnits, searchQuery, filterStatus, topicCounts]);
 
     return (
-        <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden">
-            {/* Ambient Background Glows */}
-            <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-15%] left-[-10%] w-[800px] h-[800px] bg-indigo-900/15 rounded-full blur-[140px]" />
-                <div className="absolute bottom-[-15%] right-[-10%] w-[700px] h-[700px] bg-amber-900/10 rounded-full blur-[140px]" />
-                <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] opacity-[0.02]" />
-            </div>
+        <TeacherShell
+            title="Soru Bankası"
+            subtitle="Ünite ve konu hiyerarşisinde tüm soruları inceleyin, düzenleyin ve yapay zeka ile üretin."
+            badge="İÇERİK YÖNETİMİ MODU"
+            icon={<FilePenLine className="h-6 w-6 text-amber-600" />}
+        >
+            <div className="space-y-6">
 
-            <div className="max-w-7xl mx-auto relative z-10 space-y-6">
-
-                {/* ═══ 1. ÜST BAŞLIK VE KOKPİT ═══ */}
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/5 pb-6">
-                    <div className="flex items-center gap-4">
-                        <div className="p-3 bg-gradient-to-br from-amber-500/20 to-orange-500/20 rounded-2xl border border-amber-500/30 text-amber-400 shadow-xl shadow-amber-950/20">
-                            <FilePenLine className="h-8 w-8" />
-                        </div>
-                        <div>
-                            <div className="flex items-center gap-3">
-                                <h1 className="text-2xl sm:text-3xl font-black text-white tracking-tight uppercase drop-shadow-md">
-                                    Soru Bankası
-                                </h1>
-                                <Badge className="bg-amber-500/20 text-amber-300 border-amber-500/30 font-bold text-xs">
-                                    İÇERİK YÖNETİMİ MODU
-                                </Badge>
-                            </div>
-                            <p className="text-slate-400 text-xs sm:text-sm font-medium mt-0.5">
-                                Ünite ve konu hiyerarşisinde tüm soruları inceleyin, düzenleyin ve yapay zeka ile üretin.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div className="flex items-center gap-2.5 self-start md:self-auto">
-                        <Button asChild variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900/60 rounded-xl text-xs h-10 px-4">
-                            <Link href="/">
-                                <Home className="mr-1.5 h-4 w-4 text-indigo-400" /> Ana Sayfa
-                            </Link>
-                        </Button>
-                        <Button asChild variant="outline" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-900/60 rounded-xl text-xs h-10 px-4">
-                            <Link href="/teacher">
-                                <ArrowLeft className="mr-1.5 h-4 w-4 text-slate-400" /> Panele Dön
-                            </Link>
-                        </Button>
-                    </div>
-                </div>
-
-                {/* ═══ 2. SINIF SEÇİCİ BAR (İçerik Yönetimi Teması) ═══ */}
-                <div className="p-2 rounded-2xl bg-slate-900/70 border border-white/5 backdrop-blur-xl shadow-lg flex items-center gap-2 overflow-x-auto">
-                    <span className="text-xs font-bold text-slate-400 uppercase tracking-wider pl-3 pr-2 hidden sm:inline-flex items-center gap-1.5">
-                        <Users className="w-3.5 h-3.5 text-indigo-400" /> Sınıf:
+                {/* ═══ 2. SINIF SEÇİCİ BAR ═══ */}
+                <div className="p-2.5 rounded-2xl bg-white/95 border border-slate-200 shadow-sm flex items-center gap-2 overflow-x-auto">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider pl-2 pr-1 hidden sm:inline-flex items-center gap-1.5">
+                        <Users className="w-3.5 h-3.5 text-indigo-600" /> Sınıf:
                     </span>
                     {availableGrades.map(grade => {
                         const isSelected = selectedGrade === grade;
-                        const theme = classBadgeThemes[grade] || defaultClassTheme;
                         return (
                             <button
                                 key={grade}
@@ -878,7 +848,9 @@ export default function ExamQuestionBankPage() {
                                 onClick={() => setSelectedGrade(grade)}
                                 className={cn(
                                     "px-4 py-2 rounded-xl text-xs font-black transition-all duration-200 border whitespace-nowrap flex items-center gap-2",
-                                    isSelected ? theme.active : theme.idle
+                                    isSelected
+                                        ? "bg-indigo-600 text-white border-indigo-600 shadow-sm"
+                                        : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-white hover:text-slate-900"
                                 )}
                             >
                                 <span className="w-2 h-2 rounded-full bg-current opacity-70" />
@@ -891,23 +863,24 @@ export default function ExamQuestionBankPage() {
                 {/* ═══ 3. DERS SEÇİCİ BAR ═══ */}
                 {coursesForSelectedGrade.length > 0 && (
                     <div className="flex items-center gap-2 overflow-x-auto pb-1">
-                        <span className="text-xs font-bold text-slate-400 uppercase tracking-wider pr-2 hidden sm:inline-flex items-center gap-1.5">
-                            <Book className="w-3.5 h-3.5 text-purple-400" /> Ders:
+                        <span className="text-xs font-bold text-slate-500 uppercase tracking-wider pr-2 hidden sm:inline-flex items-center gap-1.5">
+                            <Book className="w-3.5 h-3.5 text-purple-600" /> Ders:
                         </span>
-                        {coursesForSelectedGrade.map((course, idx) => {
+                        {coursesForSelectedGrade.map((course) => {
                             const isSelected = selectedCourseId === course.id;
-                            const grad = courseGradients[idx % courseGradients.length];
                             return (
                                 <button
                                     key={course.id}
                                     type="button"
                                     onClick={() => {
                                         setSelectedCourseId(course.id);
-                                        setExpandedUnitIds([]); // Yeni ders seçildiğinde akordiyonlar kapalı başlar
+                                        setExpandedUnitIds([]);
                                     }}
                                     className={cn(
                                         "px-4 py-2 rounded-xl text-xs font-bold transition-all duration-200 border whitespace-nowrap shadow-sm",
-                                        isSelected ? grad.active : grad.idle
+                                        isSelected
+                                            ? "bg-amber-500 text-white border-amber-500"
+                                            : "bg-white text-slate-700 border-slate-200 hover:border-amber-300"
                                     )}
                                 >
                                     {course.title}
@@ -918,33 +891,31 @@ export default function ExamQuestionBankPage() {
                 )}
 
                 {/* ═══ 4. ARAMA, FİLTRE VE İSTATİSTİK ÇUBUĞU ═══ */}
-                <div className="p-4 rounded-2xl bg-slate-900/60 border border-white/5 backdrop-blur-xl shadow-xl flex flex-col md:flex-row items-center justify-between gap-4">
-                    {/* Arama Input */}
+                <div className="p-4 rounded-2xl bg-white/95 border border-slate-200 shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
                     <div className="relative flex-grow w-full md:max-w-md">
-                        <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
+                        <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
                         <Input
                             placeholder="Konu veya ünite başlığında ara..."
                             value={searchQuery}
                             onChange={e => setSearchQuery(e.target.value)}
-                            className="pl-10 bg-slate-950 border-white/10 text-white focus:border-amber-500/50 h-10 w-full text-xs rounded-xl"
+                            className="pl-10 bg-white border-slate-200 text-slate-900 focus:border-amber-400 h-10 w-full text-xs rounded-xl"
                         />
                         {searchQuery && (
                             <button
                                 onClick={() => setSearchQuery('')}
-                                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white"
+                                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700"
                             >
                                 <X className="w-3.5 h-3.5" />
                             </button>
                         )}
                     </div>
 
-                    {/* Filtre ve Akordiyon Aç/Kapa Kontrolleri */}
                     <div className="flex flex-wrap items-center gap-2 w-full md:w-auto justify-between md:justify-end">
                         <Select value={filterStatus} onValueChange={(val: any) => setFilterStatus(val)}>
-                            <SelectTrigger className="w-[170px] bg-slate-950 border-white/10 text-slate-300 text-xs h-10 rounded-xl">
+                            <SelectTrigger className="w-[170px] bg-white border-slate-200 text-slate-700 text-xs h-10 rounded-xl">
                                 <SelectValue placeholder="Durum Filtresi" />
                             </SelectTrigger>
-                            <SelectContent className="bg-slate-900 border-white/10 text-white text-xs">
+                            <SelectContent className="bg-white border-slate-200 text-slate-900 text-xs">
                                 <SelectItem value="all">Tüm Konular</SelectItem>
                                 <SelectItem value="has_questions">Sorusu Olanlar</SelectItem>
                                 <SelectItem value="missing_questions">Sorusu Olmayanlar</SelectItem>
@@ -957,19 +928,18 @@ export default function ExamQuestionBankPage() {
                             variant="outline"
                             size="sm"
                             onClick={handleToggleAllUnits}
-                            className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 bg-slate-950 h-10 px-3.5 rounded-xl text-xs font-bold"
+                            className="border-slate-200 text-slate-700 hover:bg-slate-50 bg-white h-10 px-3.5 rounded-xl text-xs font-bold"
                         >
-                            <Layers className="w-3.5 h-3.5 mr-1.5 text-amber-400" />
+                            <Layers className="w-3.5 h-3.5 mr-1.5 text-amber-500" />
                             {expandedUnitIds.length === sortedUnits.length ? "Tümünü Kapat" : "Tümünü Aç"}
                         </Button>
 
-                        {/* Canlı İstatistik Sayaçları */}
-                        <div className="hidden lg:flex items-center gap-2 pl-2 border-l border-white/10">
-                            <Badge variant="outline" className="bg-slate-950 border-white/10 text-slate-300 text-xs px-2.5 py-1">
-                                <span className="text-amber-400 font-black mr-1">{courseStats.totalQuestions}</span> Soru
+                        <div className="hidden lg:flex items-center gap-2 pl-2 border-l border-slate-200">
+                            <Badge variant="outline" className="bg-amber-50 border-amber-200 text-amber-700 text-xs px-2.5 py-1">
+                                <span className="font-black mr-1">{courseStats.totalQuestions}</span> Soru
                             </Badge>
-                            <Badge variant="outline" className="bg-slate-950 border-white/10 text-slate-300 text-xs px-2.5 py-1">
-                                <span className="text-indigo-400 font-black mr-1">{courseStats.totalTopics}</span> Konu
+                            <Badge variant="outline" className="bg-indigo-50 border-indigo-200 text-indigo-700 text-xs px-2.5 py-1">
+                                <span className="font-black mr-1">{courseStats.totalTopics}</span> Konu
                             </Badge>
                         </div>
                     </div>
@@ -1096,15 +1066,15 @@ export default function ExamQuestionBankPage() {
                                                         >
                                                             <Sparkles className="w-3.5 h-3.5 text-purple-400" />
                                                         </Button>
-                                                        <Button
-                                                            size="sm"
-                                                            variant="outline"
-                                                            onClick={() => {
-                                                                setSelectedUnitId(unit.id);
-                                                                setSelectedTopicId(topic.id);
-                                                                handleOpenEditor(null);
-                                                            }}
-                                                            title="Hızlı Yeni Soru Ekle"
+                                                         <Button
+                                                             size="sm"
+                                                             variant="outline"
+                                                             onClick={() => {
+                                                                 setSelectedUnitId(unit.id);
+                                                                 setSelectedTopicId(topic.id);
+                                                                 handleOpenEditor(null, -1, unit.id, topic.id);
+                                                             }}
+                                                             title="Hızlı Yeni Soru Ekle"
                                                             className="h-8 w-8 p-0 border-white/10 text-emerald-300 hover:text-white hover:bg-emerald-500/20 rounded-xl"
                                                         >
                                                             <PlusCircle className="w-3.5 h-3.5 text-emerald-400" />
@@ -1621,6 +1591,6 @@ export default function ExamQuestionBankPage() {
                 </DialogContent>
             </Dialog>
 
-        </div>
+        </TeacherShell>
     );
 }

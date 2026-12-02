@@ -1,15 +1,17 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, setDoc } from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, sanitizePathSegment } from "@/lib/server-auth";
 import type { LessonStep } from '@/lib/types';
 
 export async function updateUnitContent(courseId: string, unitId: string, data: { title: string, htmlContent?: string, steps?: LessonStep[], sourceText?: string }): Promise<{ success: boolean, error?: string }> {
     try {
+        await requireTeacher();
         if (!courseId || !unitId) {
             throw new Error("Ders veya Ünite ID'si eksik.");
         }
+        const safeUnitId = sanitizePathSegment(unitId);
         
         const dataToUpdate: any = {};
         if (data.title) {
@@ -28,22 +30,13 @@ export async function updateUnitContent(courseId: string, unitId: string, data: 
             dataToUpdate.sourceText = data.sourceText;
         }
 
-        // Prefer Admin SDK inside Server Actions so writes are not rejected by
-        // client-auth Firestore rules (request.auth == null on the server).
-        try {
-            const { getAdminDb } = await import('@/lib/firebase-admin');
-            const adminDb = getAdminDb();
-            await adminDb
-                .collection('courses')
-                .doc(courseId)
-                .collection('units')
-                .doc(unitId)
-                .set(dataToUpdate, { merge: true });
-        } catch (adminErr) {
-            console.warn("Admin SDK write failed in updateUnitContent, falling back to client SDK:", adminErr);
-            const unitRef = doc(db, `courses/${courseId}/units/${unitId}`);
-            await setDoc(unitRef, dataToUpdate, { merge: true });
-        }
+        const adminDb = getAdminDb();
+        await adminDb
+            .collection('courses')
+            .doc(courseId)
+            .collection('units')
+            .doc(safeUnitId)
+            .set(dataToUpdate, { merge: true });
 
         // Statik dosya senkronizasyonu
         try {
@@ -53,13 +46,13 @@ export async function updateUnitContent(courseId: string, unitId: string, data: 
             if (data.steps !== undefined) {
                 const flowsDir = path.join(process.cwd(), 'public', 'curriculum', 'flows');
                 await fs.mkdir(flowsDir, { recursive: true }).catch(() => {});
-                await fs.writeFile(path.join(flowsDir, `${unitId}.json`), JSON.stringify(dataToUpdate.steps, null, 2), 'utf-8');
+                await fs.writeFile(path.join(flowsDir, `${safeUnitId}.json`), JSON.stringify(dataToUpdate.steps, null, 2), 'utf-8').catch(() => {});
             }
 
             if (data.htmlContent !== undefined) {
                 const ozetlerDir = path.join(process.cwd(), 'public', 'curriculum', 'ozetler');
                 await fs.mkdir(ozetlerDir, { recursive: true }).catch(() => {});
-                await fs.writeFile(path.join(ozetlerDir, `${unitId}.html`), data.htmlContent, 'utf-8');
+                await fs.writeFile(path.join(ozetlerDir, `${safeUnitId}.html`), data.htmlContent, 'utf-8').catch(() => {});
             }
 
             if (data.sourceText !== undefined) {
@@ -70,8 +63,8 @@ export async function updateUnitContent(courseId: string, unitId: string, data: 
                     sourceData = JSON.parse(raw);
                 } catch {}
                 if (!sourceData.units) sourceData.units = {};
-                sourceData.units[unitId] = data.sourceText;
-                await fs.writeFile(sourceTextsPath, JSON.stringify(sourceData, null, 2), 'utf-8');
+                sourceData.units[safeUnitId] = data.sourceText;
+                await fs.writeFile(sourceTextsPath, JSON.stringify(sourceData, null, 2), 'utf-8').catch(() => {});
             }
 
             // Manifest dosyasını senkronize et
@@ -139,12 +132,15 @@ export async function getUnitSourceText(
     forceCombineTopics: boolean = false
 ): Promise<{ success: boolean; sourceText: string; topicCount: number; isCombined: boolean; error?: string }> {
     try {
+        await requireTeacher();
         if (!unitId) {
             return { success: false, sourceText: '', topicCount: 0, isCombined: false, error: 'Ünite ID eksik.' };
         }
+        const safeUnitId = sanitizePathSegment(unitId);
 
         const fs = await import('fs/promises');
         const path = await import('path');
+        const adminDb = getAdminDb();
 
         // 1. source-texts.json oku
         const sourceTextsPath = path.join(process.cwd(), 'public', 'curriculum', 'source-texts.json');
@@ -152,18 +148,14 @@ export async function getUnitSourceText(
         try {
             const raw = await fs.readFile(sourceTextsPath, 'utf-8');
             sourceData = JSON.parse(raw);
-        } catch (e) {
-            console.warn("source-texts.json read warning in getUnitSourceText:", e);
-        }
+        } catch {}
 
         // 2. Firestore'dan üniteyi kontrol et
         let firestoreUnitSourceText = '';
-        if (courseId && unitId) {
+        if (courseId && safeUnitId) {
             try {
-                const { getDoc } = await import('firebase/firestore');
-                const unitRef = doc(db, `courses/${courseId}/units/${unitId}`);
-                const unitSnap = await getDoc(unitRef);
-                if (unitSnap.exists()) {
+                const unitSnap = await adminDb.collection('courses').doc(courseId).collection('units').doc(safeUnitId).get();
+                if (unitSnap.exists) {
                     firestoreUnitSourceText = (unitSnap.data() as any)?.sourceText || '';
                 }
             } catch (e) {
@@ -171,7 +163,7 @@ export async function getUnitSourceText(
             }
         }
 
-        const directSourceText = (firestoreUnitSourceText || sourceData.units?.[unitId] || '').trim();
+        const directSourceText = (firestoreUnitSourceText || sourceData.units?.[safeUnitId] || '').trim();
 
         // Eğer kullanıcı özellikle "konulardan birleştir" demediyse ve doğrudan metin varsa onu kullan
         if (!forceCombineTopics && directSourceText) {
@@ -189,16 +181,14 @@ export async function getUnitSourceText(
         try {
             const manifestRaw = await fs.readFile(manifestPath, 'utf-8');
             manifest = JSON.parse(manifestRaw);
-        } catch (e) {
-            console.warn("manifest.json read warning in getUnitSourceText:", e);
-        }
+        } catch {}
 
         let unitTopics: Array<{ id: string; title: string; sourceText?: string }> = [];
         for (const cg of manifest.classGroups || []) {
             for (const c of cg.courses || []) {
                 if (!courseId || c.id === courseId) {
                     for (const u of c.units || []) {
-                        if (u.id === unitId) {
+                        if (u.id === safeUnitId) {
                             unitTopics = u.topics || [];
                             break;
                         }
@@ -209,12 +199,11 @@ export async function getUnitSourceText(
             if (unitTopics.length > 0) break;
         }
 
-        // Eğer manifest'ten bulunamadıysa (kurs filtresi olmadan da tara)
         if (unitTopics.length === 0) {
             for (const cg of manifest.classGroups || []) {
                 for (const c of cg.courses || []) {
                     for (const u of c.units || []) {
-                        if (u.id === unitId) {
+                        if (u.id === safeUnitId) {
                             unitTopics = u.topics || [];
                             break;
                         }
@@ -225,12 +214,9 @@ export async function getUnitSourceText(
             }
         }
 
-        // Eğer hala bulunamadıysa Firestore subcollection'dan çek
-        if (unitTopics.length === 0 && courseId && unitId) {
+        if (unitTopics.length === 0 && courseId && safeUnitId) {
             try {
-                const { collection, getDocs } = await import('firebase/firestore');
-                const topicsCol = collection(db, `courses/${courseId}/units/${unitId}/topics`);
-                const snap = await getDocs(topicsCol);
+                const snap = await adminDb.collection('courses').doc(courseId).collection('units').doc(safeUnitId).collection('topics').get();
                 unitTopics = snap.docs.map(d => ({
                     id: d.id,
                     title: (d.data() as any).title || '',
@@ -241,7 +227,6 @@ export async function getUnitSourceText(
             }
         }
 
-        // Konu kaynak metinlerini birleştir
         const compositeParts: string[] = [];
         let foundTopicCount = 0;
 
@@ -249,12 +234,10 @@ export async function getUnitSourceText(
             const t = unitTopics[idx];
             let tText = (sourceData.topics?.[t.id] || t.sourceText || '').trim();
 
-            if (!tText && courseId && unitId) {
+            if (!tText && courseId && safeUnitId) {
                 try {
-                    const { getDoc } = await import('firebase/firestore');
-                    const tRef = doc(db, `courses/${courseId}/units/${unitId}/topics/${t.id}`);
-                    const tSnap = await getDoc(tRef);
-                    if (tSnap.exists()) {
+                    const tSnap = await adminDb.collection('courses').doc(courseId).collection('units').doc(safeUnitId).collection('topics').doc(t.id).get();
+                    if (tSnap.exists) {
                         tText = ((tSnap.data() as any)?.sourceText || '').trim();
                     }
                 } catch {}
@@ -270,10 +253,9 @@ export async function getUnitSourceText(
         const combinedFromTopics = compositeParts.join('\n\n---\n\n');
 
         if (combinedFromTopics) {
-            // İsteğe bağlı: Yerel dosyaya da kaydet ki sonraki istekler hızlı olsun
             try {
                 if (!sourceData.units) sourceData.units = {};
-                sourceData.units[unitId] = combinedFromTopics;
+                sourceData.units[safeUnitId] = combinedFromTopics;
                 await fs.writeFile(sourceTextsPath, JSON.stringify(sourceData, null, 2), 'utf-8');
             } catch {}
 

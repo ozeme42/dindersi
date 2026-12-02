@@ -40,8 +40,6 @@ import {
     Trash2,
     RotateCcw,
     FilePlus2,
-    Image as ImageIcon,
-    FileText,
     Eye,
     HelpCircle,
     XCircle,
@@ -53,15 +51,6 @@ import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/com
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
-import {
-    Dialog,
-    DialogContent,
-    DialogHeader,
-    DialogTitle,
-    DialogDescription,
-    DialogFooter
-} from '@/components/ui/dialog';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { cn } from '@/lib/utils';
@@ -96,6 +85,11 @@ import { BookReadingTester } from './book-reading-tester';
 import { StudentLetterReportDialog } from './student-letter-report-dialog';
 import { StudentShareReportDialog } from './student-share-report-dialog';
 import { ClassQuranReportDialog } from './class-quran-report-dialog';
+import {
+    BookPageEditorDialog,
+    DeleteBookPageDialog,
+    ResetBookPagesAlertDialog
+} from './components/book-page-dialogs';
 import { QuranWorksheetPrintDialog } from '@/components/quran-worksheet-print-dialog';
 import {
     KURAN_BOOK_PAGES,
@@ -186,9 +180,11 @@ export default function QuranTrackerPage() {
     const [formAyahs, setFormAyahs] = useState<KuranPageAyah[]>([]);
     const [isSavingPage, setIsSavingPage] = useState<boolean>(false);
 
-    // Sayfa Silme Onay Dialog State'i
+    // Sayfa Silme & Sıfırlama Onay Dialog State'leri
     const [pageToDelete, setPageToDelete] = useState<KuranBookPage | null>(null);
     const [isDeletingPage, setIsDeletingPage] = useState<boolean>(false);
+    const [isResetBooksDialogOpen, setIsResetBooksDialogOpen] = useState<boolean>(false);
+    const [isResettingBooks, setIsResettingBooks] = useState<boolean>(false);
 
     // Seçili Sınıfın Sayfaları (Dinamik)
     const currentGradePages = useMemo(() => {
@@ -651,13 +647,18 @@ export default function QuranTrackerPage() {
     };
 
     // Tüm Sayfaları Varsayılana Sıfırla
-    const handleResetPagesToDefault = async () => {
-        if (!window.confirm("Tüm MEB ders kitabı sayfaları varsayılana sıfırlansın mı? Eklediğiniz özel sayfalar kaldırılacaktır.")) return;
+    const handleResetPagesToDefault = () => {
+        setIsResetBooksDialogOpen(true);
+    };
+
+    const handleConfirmResetPagesToDefault = async () => {
+        setIsResettingBooks(true);
         setIsLoadingBookPages(true);
         try {
             const res = await resetCustomQuranBookPages();
             if (res.success) {
                 toast({ title: "Sıfırlandı", description: "Ders kitabı sayfaları MEB varsayılanlarına döndürüldü." });
+                setIsResetBooksDialogOpen(false);
                 await loadBookPages();
             } else {
                 toast({ title: "Hata", description: res.error, variant: "destructive" });
@@ -665,6 +666,7 @@ export default function QuranTrackerPage() {
         } catch (e: any) {
             toast({ title: "Hata", description: e?.message, variant: "destructive" });
         } finally {
+            setIsResettingBooks(false);
             setIsLoadingBookPages(false);
         }
     };
@@ -1694,7 +1696,17 @@ export default function QuranTrackerPage() {
                                         </button>
 
                                         {/* Hızlı Cüz Sayfası Belirle */}
-                                        <Popover>
+                                        <Popover
+                                            open={editingCuzStudentUid === student.uid}
+                                            onOpenChange={(open) => {
+                                                if (open) {
+                                                    setEditingCuzStudentUid(student.uid);
+                                                    setTempCuzPage(cuzPage ? cuzPage.toString() : '');
+                                                } else if (editingCuzStudentUid === student.uid) {
+                                                    setEditingCuzStudentUid(null);
+                                                }
+                                            }}
+                                        >
                                             <PopoverTrigger asChild>
                                                 <button
                                                     type="button"
@@ -1722,8 +1734,9 @@ export default function QuranTrackerPage() {
                                                         type="number"
                                                         min={0}
                                                         max={604}
-                                                        defaultValue={cuzPage || ''}
-                                                        id={`cuz-input-${student.uid}`}
+                                                        value={editingCuzStudentUid === student.uid ? tempCuzPage : (cuzPage ? cuzPage.toString() : '')}
+                                                        onChange={(e) => setTempCuzPage(e.target.value)}
+                                                        onKeyDown={(e) => e.key === 'Enter' && handleSaveCuzPage(student)}
                                                         placeholder="Sayfa No (1-604)"
                                                         className={cn(
                                                             "h-8 text-xs font-bold rounded-xl border",
@@ -1734,10 +1747,7 @@ export default function QuranTrackerPage() {
                                                     />
                                                     <Button
                                                         size="sm"
-                                                        onClick={() => {
-                                                            const el = document.getElementById(`cuz-input-${student.uid}`) as HTMLInputElement;
-                                                            if (el) handleSaveCuzPage(student, parseInt(el.value, 10));
-                                                        }}
+                                                        onClick={() => handleSaveCuzPage(student)}
                                                         className="h-8 px-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold cursor-pointer"
                                                     >
                                                         Kaydet
@@ -2891,291 +2901,51 @@ export default function QuranTrackerPage() {
                 />
             )}
 
-            {/* ──────────────────────────────────────────────────────────── */}
             {/* 7. OKUMA SAYFASI EKLEME / DÜZENLEME MODALI */}
-            {/* ──────────────────────────────────────────────────────────── */}
-            <Dialog open={isPageDialogOpen} onOpenChange={setIsPageDialogOpen}>
-                <DialogContent className={cn(
-                    "max-w-2xl max-h-[90vh] overflow-y-auto custom-scrollbar p-6 rounded-3xl border shadow-2xl",
-                    ambianceTheme === 'dark' ? "bg-slate-950 border-white/15 text-white" : "bg-white border-slate-200 text-slate-900"
-                )}>
-                    <DialogHeader>
-                        <DialogTitle className="text-xl font-black flex items-center gap-2">
-                            <BookOpen className="w-5 h-5 text-purple-500" />
-                            <span>{editingPageId ? 'Okuma Sayfasını Düzenle' : 'Yeni MEB Okuma Sayfası Ekle'}</span>
-                        </DialogTitle>
-                        <DialogDescription className={cn("text-xs", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600 font-medium")}>
-                            MEB Kur&apos;an ders kitabı için sayfa no, sûre adı, açıklama ve âyet metinlerini düzenleyin.
-                        </DialogDescription>
-                    </DialogHeader>
+            <BookPageEditorDialog
+                open={isPageDialogOpen}
+                onOpenChange={setIsPageDialogOpen}
+                ambianceTheme={ambianceTheme}
+                editingPageId={editingPageId}
+                formGrade={formGrade}
+                onFormGradeChange={setFormGrade}
+                formPageNumber={formPageNumber}
+                onFormPageNumberChange={setFormPageNumber}
+                formTitle={formTitle}
+                onFormTitleChange={setFormTitle}
+                formSurahInfo={formSurahInfo}
+                onFormSurahInfoChange={setFormSurahInfo}
+                formDescription={formDescription}
+                onFormDescriptionChange={setFormDescription}
+                formImageSrc={formImageSrc}
+                onFormImageSrcChange={setFormImageSrc}
+                formArabicPreview={formArabicPreview}
+                onFormArabicPreviewChange={setFormArabicPreview}
+                formAyahs={formAyahs}
+                isSavingPage={isSavingPage}
+                onAutoSplitAyahs={handleAutoSplitAyahs}
+                onAddEmptyAyah={handleAddEmptyAyah}
+                onUpdateAyahText={handleUpdateAyahText}
+                onRemoveAyah={handleRemoveAyah}
+                onSavePage={handleSavePage}
+            />
 
-                    <div className="space-y-4 py-3 text-xs">
-                        {/* Sınıf & Sayfa No */}
-                        <div className="grid grid-cols-2 gap-3">
-                            <div className="space-y-1.5">
-                                <label className={cn("font-bold block", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>Sınıf Seviyesi</label>
-                                <Select
-                                    value={formGrade.toString()}
-                                    onValueChange={(v) => setFormGrade(parseInt(v, 10) as 5 | 6 | 7 | 8)}
-                                >
-                                    <SelectTrigger className={cn(
-                                        "h-9 rounded-xl font-bold border",
-                                        ambianceTheme === 'dark' ? "bg-white/8 border-white/15 text-white" : "bg-white border-slate-300 text-slate-900"
-                                    )}>
-                                        <SelectValue placeholder="Sınıf Seç" />
-                                    </SelectTrigger>
-                                    <SelectContent className={ambianceTheme === 'dark' ? "bg-slate-900 border-white/15 text-white" : "bg-white border-slate-200 text-slate-900 shadow-xl"}>
-                                        <SelectItem value="5">5. Sınıf</SelectItem>
-                                        <SelectItem value="6">6. Sınıf</SelectItem>
-                                        <SelectItem value="7">7. Sınıf</SelectItem>
-                                        <SelectItem value="8">8. Sınıf</SelectItem>
-                                    </SelectContent>
-                                </Select>
-                            </div>
+            {/* 8. SAYFA SİLME & SIFIRLAMA ONAY MODALLARI */}
+            <DeleteBookPageDialog
+                pageToDelete={pageToDelete}
+                onClose={() => setPageToDelete(null)}
+                onConfirmDelete={handleConfirmDeletePage}
+                isDeletingPage={isDeletingPage}
+                ambianceTheme={ambianceTheme}
+            />
 
-                            <div className="space-y-1.5">
-                                <label className={cn("font-bold block", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>Kitap Sayfa No</label>
-                                <Input
-                                    type="number"
-                                    min={1}
-                                    max={300}
-                                    value={formPageNumber}
-                                    onChange={(e) => setFormPageNumber(parseInt(e.target.value, 10) || 1)}
-                                    className={cn(
-                                        "h-9 rounded-xl font-bold border",
-                                        ambianceTheme === 'dark' ? "bg-white/8 border-white/15 text-white" : "bg-white border-slate-300 text-slate-900"
-                                    )}
-                                />
-                            </div>
-                        </div>
-
-                        {/* Başlık & Sûre Bilgisi */}
-                        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                            <div className="space-y-1.5">
-                                <label className={cn("font-bold block", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>Sayfa Başlığı</label>
-                                <Input
-                                    value={formTitle}
-                                    onChange={(e) => setFormTitle(e.target.value)}
-                                    placeholder="örn: 5. Sınıf Okuma Sayfası 1 - Fâtiha Sûresi"
-                                    className={cn(
-                                        "h-9 rounded-xl font-medium border",
-                                        ambianceTheme === 'dark' ? "bg-white/8 border-white/15 text-white" : "bg-white border-slate-300 text-slate-900"
-                                    )}
-                                />
-                            </div>
-
-                            <div className="space-y-1.5">
-                                <label className={cn("font-bold block", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>Sûre &amp; Âyet Bilgisi</label>
-                                <Input
-                                    value={formSurahInfo}
-                                    onChange={(e) => setFormSurahInfo(e.target.value)}
-                                    placeholder="örn: Fâtiha Sûresi, 1-7. Âyetler"
-                                    className={cn(
-                                        "h-9 rounded-xl font-medium border",
-                                        ambianceTheme === 'dark' ? "bg-white/8 border-white/15 text-white" : "bg-white border-slate-300 text-slate-900"
-                                    )}
-                                />
-                            </div>
-                        </div>
-
-                        {/* Açıklama */}
-                        <div className="space-y-1.5">
-                            <label className={cn("font-bold block", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>Açıklama / Kazanım Notu</label>
-                            <Input
-                                value={formDescription}
-                                onChange={(e) => setFormDescription(e.target.value)}
-                                placeholder="örn: 5. Sınıf MEB Ders Kitabı Sayfa 14 Okuma Parçası"
-                                className={cn(
-                                    "h-9 rounded-xl font-medium border",
-                                    ambianceTheme === 'dark' ? "bg-white/8 border-white/15 text-white" : "bg-white border-slate-300 text-slate-900"
-                                )}
-                            />
-                        </div>
-
-                        {/* Görsel Yolu / Linki */}
-                        <div className="space-y-1.5">
-                            <div className="flex items-center justify-between">
-                                <label className={cn("font-bold flex items-center gap-1.5", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>
-                                    <ImageIcon className="w-3.5 h-3.5 text-purple-400" />
-                                    <span>Görsel Yolu veya Web Linki</span>
-                                </label>
-                                <span className={cn("text-[10px] font-mono", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>public/kuran/5/sayfa1.jpg veya https://...</span>
-                            </div>
-                            <Input
-                                value={formImageSrc}
-                                onChange={(e) => setFormImageSrc(e.target.value)}
-                                placeholder="/kuran/5/sayfa1.jpg"
-                                className={cn(
-                                    "h-9 rounded-xl font-mono text-xs border",
-                                    ambianceTheme === 'dark' ? "bg-white/8 border-white/15 text-white" : "bg-white border-slate-300 text-slate-900"
-                                )}
-                            />
-                        </div>
-
-                        {/* Arapça Toplu Metin & Âyetlere Otomatik Bölme */}
-                        <div className={cn("space-y-1.5 pt-2 border-t", ambianceTheme === 'dark' ? "border-white/10" : "border-slate-200")}>
-                            <div className="flex items-center justify-between">
-                                <label className={cn("font-bold flex items-center gap-1.5", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>
-                                    <FileText className="w-3.5 h-3.5 text-amber-400" />
-                                    <span>Arapça Metin (Toplu Yapıştırın)</span>
-                                </label>
-                                <Button
-                                    type="button"
-                                    size="sm"
-                                    onClick={handleAutoSplitAyahs}
-                                    className="h-7 px-2.5 rounded-lg font-bold text-[11px] bg-amber-500 hover:bg-amber-600 text-slate-950 cursor-pointer"
-                                    title="Metni satırlara veya âyet sonlarına göre ayırıp aşağıdaki âyet listesine doldurur"
-                                >
-                                    <Sparkles className="w-3 h-3 mr-1" />
-                                    <span>Âyetlere Otomatik Böl</span>
-                                </Button>
-                            </div>
-                            <Textarea
-                                dir="rtl"
-                                rows={3}
-                                value={formArabicPreview}
-                                onChange={(e) => setFormArabicPreview(e.target.value)}
-                                placeholder="بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ..."
-                                className={cn(
-                                    "rounded-xl font-serif text-base leading-loose border",
-                                    ambianceTheme === 'dark' ? "bg-white/8 border-white/15 text-amber-200" : "bg-amber-50/50 border-amber-200 text-amber-950"
-                                )}
-                            />
-                        </div>
-
-                        {/* Âyet Listesi Editörü */}
-                        <div className={cn("space-y-2 pt-2 border-t", ambianceTheme === 'dark' ? "border-white/10" : "border-slate-200")}>
-                            <div className="flex items-center justify-between">
-                                <label className={cn("font-bold", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700")}>
-                                    Okuma Bölümleri &amp; Âyetler ({formAyahs.length})
-                                </label>
-                                <Button
-                                    type="button"
-                                    size="sm"
-                                    variant="outline"
-                                    onClick={handleAddEmptyAyah}
-                                    className={cn(
-                                        "h-7 px-2.5 rounded-lg font-bold text-[11px] border cursor-pointer",
-                                        ambianceTheme === 'dark' ? "border-white/15 text-purple-300 hover:bg-white/10" : "border-purple-300 text-purple-700 hover:bg-purple-50"
-                                    )}
-                                >
-                                    <Plus className="w-3 h-3 mr-1" /> Yeni Satır Ekle
-                                </Button>
-                            </div>
-
-                            <div className="max-h-48 overflow-y-auto custom-scrollbar space-y-2 pr-1">
-                                {formAyahs.length === 0 ? (
-                                    <div className={cn("text-center py-6 text-xs italic", ambianceTheme === 'dark' ? "text-slate-500" : "text-slate-600 font-medium")}>
-                                        Henüz âyet ayrıştırılmadı. Yukarıdaki alana Arapça metni yapıştırıp &quot;Âyetlere Otomatik Böl&quot;e tıklayabilirsiniz.
-                                    </div>
-                                ) : (
-                                    formAyahs.map((ayah, i) => (
-                                        <div key={i} className={cn(
-                                            "flex items-center gap-2 p-2 rounded-xl border",
-                                            ambianceTheme === 'dark' ? "bg-white/5 border-white/10" : "bg-slate-50 border-slate-200"
-                                        )}>
-                                            <Badge className="bg-purple-600/30 text-purple-300 font-mono text-[10px] shrink-0 border-0">
-                                                #{ayah.number}
-                                            </Badge>
-                                            <Input
-                                                dir="rtl"
-                                                value={ayah.arabic}
-                                                onChange={(e) => handleUpdateAyahText(i, e.target.value)}
-                                                className={cn(
-                                                    "h-8 text-sm font-serif flex-1 border",
-                                                    ambianceTheme === 'dark' ? "bg-white/8 border-white/10 text-amber-200" : "bg-white border-slate-300 text-amber-950 font-bold"
-                                                )}
-                                            />
-                                            <Button
-                                                size="icon"
-                                                variant="ghost"
-                                                onClick={() => handleRemoveAyah(i)}
-                                                className="h-8 w-8 text-rose-400 hover:text-rose-300 hover:bg-rose-500/10 cursor-pointer shrink-0"
-                                                title="Bu âyeti kaldır"
-                                            >
-                                                <Trash2 className="w-3.5 h-3.5" />
-                                            </Button>
-                                        </div>
-                                    ))
-                                )}
-                            </div>
-                        </div>
-                    </div>
-
-                    <DialogFooter className={cn("gap-2 sm:gap-0 pt-2 border-t", ambianceTheme === 'dark' ? "border-white/10" : "border-slate-200")}>
-                        <Button
-                            variant="ghost"
-                            onClick={() => setIsPageDialogOpen(false)}
-                            className={cn("rounded-xl font-bold text-xs cursor-pointer", ambianceTheme === 'dark' ? "text-slate-300 hover:text-white hover:bg-white/10" : "text-slate-600 hover:text-slate-900 hover:bg-slate-100")}
-                            disabled={isSavingPage}
-                        >
-                            Vazgeç
-                        </Button>
-                        <Button
-                            onClick={handleSavePage}
-                            disabled={isSavingPage}
-                            className="rounded-xl font-black text-xs bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white shadow-lg cursor-pointer"
-                        >
-                            {isSavingPage ? <Loader2 className="w-4 h-4 animate-spin mr-1.5" /> : <Check className="w-4 h-4 mr-1.5" />}
-                            <span>{editingPageId ? 'Değişiklikleri Kaydet' : 'Sayfayı Ekle'}</span>
-                        </Button>
-                    </DialogFooter>
-                </DialogContent>
-            </Dialog>
-
-            {/* ──────────────────────────────────────────────────────────── */}
-            {/* 8. SAYFA SİLME ONAY MODALI */}
-            {/* ──────────────────────────────────────────────────────────── */}
-            <Dialog open={!!pageToDelete} onOpenChange={(open) => !open && setPageToDelete(null)}>
-                <DialogContent className={cn(
-                    "max-w-md p-6 rounded-3xl border shadow-2xl",
-                    ambianceTheme === 'dark' ? "bg-slate-950 border-white/15 text-white" : "bg-white border-slate-200 text-slate-900"
-                )}>
-                    <DialogHeader>
-                        <DialogTitle className="text-lg font-black flex items-center gap-2 text-rose-500">
-                            <Trash2 className="w-5 h-5" />
-                            <span>Okuma Sayfasını Sil</span>
-                        </DialogTitle>
-                        <DialogDescription className={cn("text-xs pt-1", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600 font-medium")}>
-                            {pageToDelete && (
-                                <>
-                                    <strong className={ambianceTheme === 'dark' ? "text-white" : "text-slate-900"}>
-                                        {pageToDelete.grade}. Sınıf Sayfa {pageToDelete.pageNumber} ({pageToDelete.title})
-                                    </strong>{' '}
-                                    adlı okuma sayfasını kaldırmak istediğinize emin misiniz?
-                                </>
-                            )}
-                        </DialogDescription>
-                    </DialogHeader>
-
-                    <div className={cn(
-                        "p-3 rounded-2xl border text-xs leading-relaxed my-2",
-                        ambianceTheme === 'dark' ? "bg-rose-950/30 border-rose-500/20 text-rose-200" : "bg-rose-50 border-rose-200 text-rose-900 font-medium"
-                    )}>
-                        Bu işlem sayfayı müfredat listesinden kaldırır. Öğrencilerin daha önce bu sayfa için almış olduğu puan kayıtları veritabanında korunmaya devam eder.
-                    </div>
-
-                    <DialogFooter className="gap-2 sm:gap-0">
-                        <Button
-                            variant="ghost"
-                            onClick={() => setPageToDelete(null)}
-                            className={cn("rounded-xl font-bold text-xs cursor-pointer", ambianceTheme === 'dark' ? "text-slate-300 hover:text-white hover:bg-white/10" : "text-slate-600 hover:text-slate-900 hover:bg-slate-100")}
-                            disabled={isDeletingPage}
-                        >
-                            İptal
-                        </Button>
-                        <Button
-                            variant="destructive"
-                            onClick={handleConfirmDeletePage}
-                            disabled={isDeletingPage}
-                            className="rounded-xl font-black text-xs cursor-pointer bg-rose-600 hover:bg-rose-500 text-white"
-                        >
-                            {isDeletingPage ? <Loader2 className="w-4 h-4 animate-spin mr-1.5" /> : <Trash2 className="w-4 h-4 mr-1.5" />}
-                            <span>Sayfayı Sil</span>
-                        </Button>
-                    </DialogFooter>
-                </DialogContent>
-            </Dialog>
+            <ResetBookPagesAlertDialog
+                open={isResetBooksDialogOpen}
+                onOpenChange={setIsResetBooksDialogOpen}
+                onConfirmReset={handleConfirmResetPagesToDefault}
+                isResetting={isResettingBooks}
+                ambianceTheme={ambianceTheme}
+            />
 
         </div>
     );

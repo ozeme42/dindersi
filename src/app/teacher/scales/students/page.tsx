@@ -21,6 +21,7 @@ import { collection, getDocs, query, orderBy } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
 import { cn } from '@/lib/utils';
 import { getStudentAnalysis } from './actions';
+import { TeacherShell } from '@/components/teacher-shell';
 
 // Types
 import type { SchoolClass, StudentAnalysisData } from './actions';
@@ -52,6 +53,7 @@ export default function StudentAnalysisPage() {
     const [searchTerm, setSearchTerm] = useState('');
     
     const [students, setStudents] = useState<StudentAnalysisData[]>([]);
+    const [sortDesc, setSortDesc] = useState(true);
     const [isLoading, setIsLoading] = useState(false);
     const [isPageLoading, setIsPageLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
@@ -103,81 +105,72 @@ export default function StudentAnalysisPage() {
 
     const selectedClass = useMemo(() => allClasses.find(c => c.id === selectedClassId), [allClasses, selectedClassId]);
 
-    // Arama Filtrelemesi
+    // Arama Filtrelemesi ve Sıralama
     const filteredStudents = useMemo(() => {
-        return students.filter(s => 
+        const list = students.filter(s => 
             s.name.toLowerCase().includes(searchTerm.toLowerCase()) || 
             (s.studentNumber && s.studentNumber.includes(searchTerm))
         );
-    }, [students, searchTerm]);
+        return list.sort((a, b) => sortDesc ? b.average - a.average : a.average - b.average);
+    }, [students, searchTerm, sortDesc]);
 
     const getSuccessColor = (score: number, count: number) => {
-        if (count === 0) return 'text-slate-500 bg-slate-700';
-        if (score >= 85) return 'text-emerald-400 bg-emerald-500';
-        if (score >= 70) return 'text-yellow-400 bg-yellow-500';
-        if (score >= 50) return 'text-orange-400 bg-orange-500';
-        return 'text-red-400 bg-red-500';
+        if (count === 0) return 'text-slate-500 bg-slate-400';
+        if (score >= 85) return 'text-emerald-700 bg-emerald-500';
+        if (score >= 70) return 'text-amber-700 bg-amber-500';
+        if (score >= 50) return 'text-orange-700 bg-orange-500';
+        return 'text-red-700 bg-red-500';
     };
 
     if (isPageLoading) {
-        return <div className="min-h-screen bg-slate-950 flex items-center justify-center"><Loader2 className="h-10 w-10 text-emerald-500 animate-spin"/></div>;
+        return (
+            <TeacherShell title="Öğrenci Başarı Analizi" backHref="/teacher/scales" backLabel="Ölçeklere Dön">
+                <div className="flex h-64 items-center justify-center"><Loader2 className="h-10 w-10 text-emerald-600 animate-spin"/></div>
+            </TeacherShell>
+        );
     }
 
     return (
-        <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden">
-            {/* Arka Plan */}
-            <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-emerald-900/10 rounded-full blur-[150px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-blue-900/10 rounded-full blur-[150px]" />
-                <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] opacity-[0.03]" />
-            </div>
-
-            <div className="max-w-7xl mx-auto relative z-10 space-y-6">
-                
-                {/* Header */}
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-6">
-                    <div>
-                        <Link href="/teacher/scales" className="inline-flex items-center text-slate-400 hover:text-white transition-colors mb-2 text-sm">
-                            <ArrowLeft className="h-4 w-4 mr-1" /> Ölçeklere Dön
-                        </Link>
-                        <h1 className="text-3xl md:text-4xl font-black text-white flex items-center gap-3">
-                            <Trophy className="text-emerald-400 h-8 w-8"/> Öğrenci Başarı Analizi
-                        </h1>
-                    </div>
-                </div>
-
+        <TeacherShell
+            title="Öğrenci Başarı Analizi"
+            subtitle="Sınıf ve şube bazında kontrol listesi ortalamalarını inceleyin ve sıralayın."
+            badge={students.length > 0 ? `${filteredStudents.length} Öğrenci` : undefined}
+            icon={<Trophy className="h-5 w-5" />}
+            backHref="/teacher/scales"
+            backLabel="Ölçeklere Dön"
+        >
                 {/* Filtreler */}
-                <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-xl">
+                <Card className="bg-white/95 border border-slate-200 shadow-sm mb-6">
                     <CardContent className="p-6">
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                             <div className="space-y-2">
-                                <Label className="text-slate-300">Sınıf Seçimi</Label>
+                                <Label className="text-slate-700">Sınıf Seçimi</Label>
                                 <Select value={selectedClassId} onValueChange={(value) => { setSelectedClassId(value); setSelectedBranch(''); }}>
-                                    <SelectTrigger className="bg-slate-950 border-white/10 text-white h-12"><SelectValue placeholder="Sınıf Seçin..."/></SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                    <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11"><SelectValue placeholder="Sınıf Seçin..."/></SelectTrigger>
+                                    <SelectContent className="bg-white border-slate-200 text-slate-900">
                                         {allClasses.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}
                                     </SelectContent>
                                 </Select>
                             </div>
                             <div className="space-y-2">
-                                <Label className="text-slate-300">Şube Seçimi</Label>
+                                <Label className="text-slate-700">Şube Seçimi</Label>
                                 <Select value={selectedBranch} onValueChange={setSelectedBranch} disabled={!selectedClass}>
-                                    <SelectTrigger className="bg-slate-950 border-white/10 text-white h-12"><SelectValue placeholder="Şube Seçin..." /></SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                    <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11"><SelectValue placeholder="Şube Seçin..." /></SelectTrigger>
+                                    <SelectContent className="bg-white border-slate-200 text-slate-900">
                                         <SelectItem value="all">Tüm Şubeler</SelectItem>
                                         {selectedClass?.branches?.map(b => <SelectItem key={b} value={b}>{b}</SelectItem>)}
                                     </SelectContent>
                                 </Select>
                             </div>
                             <div className="space-y-2">
-                                <Label className="text-slate-300">Öğrenci Ara</Label>
+                                <Label className="text-slate-700">Öğrenci Ara</Label>
                                 <div className="relative">
-                                    <Search className="absolute left-3 top-3.5 h-5 w-5 text-slate-500" />
+                                    <Search className="absolute left-3 top-3 h-5 w-5 text-slate-400" />
                                     <Input 
                                         placeholder="İsim veya numara..." 
                                         value={searchTerm}
                                         onChange={(e) => setSearchTerm(e.target.value)}
-                                        className="pl-10 bg-slate-950 border-white/10 text-white h-12"
+                                        className="pl-10 bg-white border-slate-200 text-slate-900 h-11"
                                         disabled={!selectedClassId || !selectedBranch}
                                     />
                                 </div>
@@ -186,39 +179,40 @@ export default function StudentAnalysisPage() {
                     </CardContent>
                 </Card>
                 
-                {/* Hata Mesajı */}
-                {error && <ErrorWithLink message={error} />}
+                {error && <div className="mb-6"><ErrorWithLink message={error} /></div>}
 
-                {/* Tablo Alanı */}
-                <Card className="bg-slate-900/80 backdrop-blur-xl border border-white/10 shadow-2xl overflow-hidden min-h-[400px]">
-                    <CardHeader className="bg-black/20 border-b border-white/5 pb-4">
+                <Card className="bg-white/95 border border-slate-200 shadow-sm overflow-hidden min-h-[400px]">
+                    <CardHeader className="bg-slate-50/80 border-b border-slate-100 pb-4">
                         <div className="flex justify-between items-center">
-                            <CardTitle className="text-white flex items-center gap-2">
-                                <User className="h-5 w-5 text-emerald-400"/> Öğrenci Listesi
+                            <CardTitle className="text-slate-900 flex items-center gap-2">
+                                <User className="h-5 w-5 text-emerald-600"/> Öğrenci Listesi
                             </CardTitle>
-                            {students.length > 0 && <Badge variant="secondary" className="bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30">{filteredStudents.length} Öğrenci</Badge>}
+                            {students.length > 0 && <Badge variant="secondary" className="bg-emerald-50 text-emerald-700 border border-emerald-200">{filteredStudents.length} Öğrenci</Badge>}
                         </div>
                     </CardHeader>
                     <CardContent className="p-0">
                         {isLoading ? (
                             <div className="flex flex-col items-center justify-center h-64 text-slate-500">
-                                <Loader2 className="h-10 w-10 animate-spin text-emerald-500 mb-3" />
+                                <Loader2 className="h-10 w-10 animate-spin text-emerald-600 mb-3" />
                                 <p>Veriler işleniyor...</p>
                             </div>
                         ) : selectedClassId && selectedBranch ? (
                             filteredStudents.length > 0 ? (
                                 <div className="overflow-x-auto">
                                     <Table>
-                                        <TableHeader className="bg-slate-950/50">
-                                            <TableRow className="border-white/5 hover:bg-transparent">
-                                                <TableHead className="text-slate-400 font-bold w-16 text-center">Sıra</TableHead>
-                                                <TableHead className="text-slate-400 font-bold w-24">No</TableHead>
-                                                <TableHead className="text-slate-400 font-bold">Öğrenci Adı</TableHead>
-                                                <TableHead className="text-slate-400 font-bold w-24 text-center">Şube</TableHead>
-                                                <TableHead className="text-slate-400 font-bold w-48">Başarı Durumu</TableHead>
-                                                <TableHead className="text-slate-400 font-bold w-32 text-right">
+                                        <TableHeader className="bg-slate-50">
+                                            <TableRow className="border-slate-200 hover:bg-transparent">
+                                                <TableHead className="text-slate-700 font-bold w-16 text-center">Sıra</TableHead>
+                                                <TableHead className="text-slate-700 font-bold w-24">No</TableHead>
+                                                <TableHead className="text-slate-700 font-bold">Öğrenci Adı</TableHead>
+                                                <TableHead className="text-slate-700 font-bold w-24 text-center">Şube</TableHead>
+                                                <TableHead className="text-slate-700 font-bold w-48">Başarı Durumu</TableHead>
+                                                <TableHead
+                                                    onClick={() => setSortDesc(prev => !prev)}
+                                                    className="text-slate-700 font-bold w-32 text-right cursor-pointer select-none hover:text-indigo-700"
+                                                >
                                                     <div className="flex items-center justify-end gap-1">
-                                                        Ortalama <ArrowUpDown className="h-3 w-3 opacity-50" />
+                                                        Ortalama <ArrowUpDown className="h-3.5 w-3.5" />
                                                     </div>
                                                 </TableHead>
                                             </TableRow>
@@ -226,36 +220,35 @@ export default function StudentAnalysisPage() {
                                         <TableBody>
                                             {filteredStudents.map((student, index) => {
                                                 const colorClass = getSuccessColor(student.average, student.completedScales);
-                                                const barColor = colorClass.split(' ')[1];
-                                                const textColor = colorClass.split(' ')[0];
+                                                const [textColor, barColor] = colorClass.split(' ');
 
                                                 return (
-                                                    <TableRow key={student.id} className="border-white/5 hover:bg-white/5 transition-colors group">
-                                                        <TableCell className="text-center font-mono text-slate-500 font-bold group-hover:text-white">
-                                                            {index < 3 ? <Medal className={cn("h-5 w-5 mx-auto", index === 0 ? "text-yellow-400" : index === 1 ? "text-slate-300" : "text-amber-600")} /> : index + 1}
+                                                    <TableRow key={student.id} className="border-slate-100 hover:bg-indigo-50/40 transition-colors group">
+                                                        <TableCell className="text-center font-mono text-slate-600 font-bold">
+                                                            {index < 3 ? <Medal className={cn("h-5 w-5 mx-auto", index === 0 ? "text-yellow-500" : index === 1 ? "text-slate-400" : "text-amber-600")} /> : index + 1}
                                                         </TableCell>
-                                                        <TableCell className="font-mono text-slate-400">{student.studentNumber}</TableCell>
+                                                        <TableCell className="font-mono text-slate-500">{student.studentNumber}</TableCell>
                                                         <TableCell>
                                                             <div className="flex items-center gap-3">
-                                                                <div className="h-8 w-8 rounded-full bg-slate-800 flex items-center justify-center border border-white/10 text-slate-300">
+                                                                <div className="h-8 w-8 rounded-full bg-slate-100 flex items-center justify-center border border-slate-200 text-slate-600">
                                                                     <User className="h-4 w-4" />
                                                                 </div>
                                                                 <div>
-                                                                    <p className="font-bold text-slate-200 group-hover:text-emerald-300 transition-colors">{student.name}</p>
-                                                                    <p className="text-[10px] text-slate-500">{student.completedScales > 0 ? `${student.completedScales} değerlendirme` : 'Henüz not yok'}</p>
+                                                                    <p className="font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">{student.name}</p>
+                                                                    <p className="text-[11px] text-slate-500">{student.completedScales > 0 ? `${student.completedScales} değerlendirme` : 'Henüz not yok'}</p>
                                                                 </div>
                                                             </div>
                                                         </TableCell>
                                                         <TableCell className="text-center">
-                                                            <Badge variant="outline" className="bg-slate-950 border-white/10 text-slate-400">{student.branch}</Badge>
+                                                            <Badge variant="outline" className="bg-slate-50 border-slate-200 text-slate-700">{student.branch}</Badge>
                                                         </TableCell>
                                                         <TableCell>
                                                             <div className="w-full">
-                                                                <Progress value={student.completedScales > 0 ? student.average : 0} className="h-2.5 bg-slate-950" indicatorClassName={student.completedScales > 0 ? barColor.replace('bg-', '') : 'bg-slate-700'} />
+                                                                <Progress value={student.completedScales > 0 ? student.average : 0} className="h-2.5 bg-slate-100" indicatorClassName={student.completedScales > 0 ? barColor : 'bg-slate-300'} />
                                                             </div>
                                                         </TableCell>
                                                         <TableCell className="text-right">
-                                                            <div className={cn("text-xl font-black", student.completedScales > 0 ? textColor : 'text-slate-600')}>
+                                                            <div className={cn("text-xl font-black", student.completedScales > 0 ? textColor : 'text-slate-400')}>
                                                                 {student.completedScales > 0 ? student.average : '-'}
                                                             </div>
                                                         </TableCell>
@@ -267,21 +260,20 @@ export default function StudentAnalysisPage() {
                                 </div>
                             ) : (
                                  <div className="flex flex-col items-center justify-center h-64 text-slate-500">
-                                     <User className="h-12 w-12 mb-4 opacity-50 text-slate-600" />
-                                     <h3 className="text-lg font-bold text-slate-400">Öğrenci Bulunamadı</h3>
+                                     <User className="h-12 w-12 mb-4 opacity-50 text-slate-400" />
+                                     <h3 className="text-lg font-bold text-slate-700">Öğrenci Bulunamadı</h3>
                                      <p className="text-sm">Seçilen kriterlere uygun öğrenci yok.</p>
                                  </div>
                             )
                         ) : (
                             <div className="flex flex-col items-center justify-center h-64 text-slate-500">
-                                <Search className="h-12 w-12 mb-4 opacity-50 text-slate-600" />
-                                <h3 className="text-lg font-bold text-slate-400">Analiz için Seçim Yapın</h3>
+                                <Search className="h-12 w-12 mb-4 opacity-50 text-slate-400" />
+                                <h3 className="text-lg font-bold text-slate-700">Analiz için Seçim Yapın</h3>
                                 <p className="text-sm">Lütfen yukarıdaki filtrelerden bir sınıf ve şube seçin.</p>
                             </div>
                         )}
                     </CardContent>
                 </Card>
-            </div>
-        </div>
+        </TeacherShell>
     );
 }

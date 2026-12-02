@@ -173,8 +173,8 @@ function UnitFlowEditor() {
 
     if (isLoading || !unit) {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950">
-                <Loader2 className="h-16 w-16 animate-spin text-purple-500" />
+            <div className="flex h-screen items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]">
+                <Loader2 className="h-14 w-14 animate-spin text-indigo-600" />
             </div>
         );
     }
@@ -203,18 +203,18 @@ function UnitFlowEditor() {
             >
                 <div className="space-y-4">
                     {/* Ünite Kaynak Metni Alanı */}
-                    <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-xl overflow-hidden rounded-2xl">
+                    <Card className="bg-white/95 border-slate-200 shadow-sm overflow-hidden rounded-2xl">
                         <Accordion type="single" collapsible className="w-full">
                             <AccordionItem value="unit-source-content" className="border-b-0">
-                                <AccordionTrigger className="px-6 py-4 hover:no-underline hover:bg-white/5 transition-colors">
+                                <AccordionTrigger className="px-6 py-4 hover:no-underline hover:bg-slate-50 transition-colors">
                                     <div className="flex items-center justify-between w-full pr-4">
                                         <div className="flex items-center gap-3">
-                                            <div className="p-2 rounded-lg bg-indigo-500/20 text-indigo-400 border border-indigo-500/30">
+                                            <div className="p-2 rounded-lg bg-indigo-50 text-indigo-600 border border-indigo-200">
                                                 <FileText className="h-5 w-5" />
                                             </div>
                                             <div className="flex flex-col items-start text-left">
-                                                <span className="text-lg font-bold text-white">Ünite Kaynak Metni</span>
-                                                <span className="text-xs text-slate-400 font-normal">
+                                                <span className="text-lg font-bold text-slate-900">Ünite Kaynak Metni</span>
+                                                <span className="text-xs text-slate-500 font-normal">
                                                     {sourceText 
                                                         ? `${sourceText.trim().split(/\s+/).filter(Boolean).length} kelime yüklendi. AI tüm akışı bu metinden türetir.` 
                                                         : 'Konu metinlerinden otomatik sentezlenebilir.'}
@@ -222,16 +222,16 @@ function UnitFlowEditor() {
                                             </div>
                                         </div>
                                         {sourceText && (
-                                            <Badge variant="outline" className="hidden sm:inline-flex bg-indigo-950/60 text-indigo-300 border-indigo-500/30 text-xs">
+                                            <Badge variant="outline" className="hidden sm:inline-flex bg-indigo-50 text-indigo-700 border-indigo-200 text-xs">
                                                 {sourceText.trim().split(/\s+/).filter(Boolean).length} kelime
                                             </Badge>
                                         )}
                                     </div>
                                 </AccordionTrigger>
-                                <AccordionContent className="px-6 pb-6 pt-2 space-y-4 bg-slate-950/30">
+                                <AccordionContent className="px-6 pb-6 pt-2 space-y-4 bg-slate-50/60">
                                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                                        <p className="text-xs text-slate-400">
-                                            💡 Bu metin bu üniteye ait tüm konuların kaynak metinlerini kapsar. AI Stüdyosu içerik üretirken bu metni baz alır.
+                                        <p className="text-xs text-slate-600">
+                                            Bu metin bu üniteye ait tüm konuların kaynak metinlerini kapsar. AI Stüdyosu içerik üretirken bu metni baz alır.
                                         </p>
                                         <Button
                                             type="button"
@@ -239,7 +239,7 @@ function UnitFlowEditor() {
                                             variant="outline"
                                             onClick={handleRefreshSourceFromTopics}
                                             disabled={isRefreshingSource}
-                                            className="text-xs font-bold border-indigo-500/30 bg-indigo-950/40 text-indigo-300 hover:bg-indigo-600 hover:text-white rounded-xl h-8 shrink-0 cursor-pointer"
+                                            className="text-xs font-bold border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-600 hover:text-white rounded-xl h-8 shrink-0 cursor-pointer"
                                         >
                                             {isRefreshingSource ? <Loader2 className="w-3.5 h-3.5 mr-1.5 animate-spin" /> : <RefreshCw className="w-3.5 h-3.5 mr-1.5" />}
                                             Konu Metinlerinden Yeniden Çek
@@ -250,7 +250,7 @@ function UnitFlowEditor() {
                                         value={sourceText} 
                                         onChange={(e) => setSourceText(e.target.value)}
                                         placeholder="Ünite kaynak metnini buraya yapıştırın veya 'Konu Metinlerinden Yeniden Çek' butonuna tıklayın..."
-                                        className="min-h-[200px] max-h-[450px] font-sans text-xs bg-slate-950 border-white/10 text-slate-200 focus:border-indigo-500/50 leading-relaxed resize-y"
+                                        className="min-h-[200px] max-h-[450px] font-sans text-xs bg-white border-slate-200 text-slate-900 focus:border-indigo-400 leading-relaxed resize-y"
                                     />
                                 </AccordionContent>
                             </AccordionItem>
@@ -258,28 +258,28 @@ function UnitFlowEditor() {
                     </Card>
 
                     {/* HTML İçerik alanı */}
-                    <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-xl overflow-hidden rounded-2xl">
+                    <Card className="bg-white/95 border-slate-200 shadow-sm overflow-hidden rounded-2xl">
                         <Accordion type="single" collapsible className="w-full" defaultValue="html-content">
                             <AccordionItem value="html-content" className="border-b-0">
-                                <AccordionTrigger className="px-6 py-4 hover:no-underline hover:bg-white/5 transition-colors">
+                                <AccordionTrigger className="px-6 py-4 hover:no-underline hover:bg-slate-50 transition-colors">
                                     <div className="flex items-center gap-3">
-                                        <div className="p-2 rounded-lg bg-rose-500/20 text-rose-400 border border-rose-500/30">
+                                        <div className="p-2 rounded-lg bg-rose-50 text-rose-600 border border-rose-200">
                                             <FileText className="h-5 w-5" />
                                         </div>
                                         <div className="flex flex-col items-start">
-                                            <span className="text-lg font-bold text-white">İnteraktif HTML İçeriği</span>
-                                            <span className="text-xs text-slate-400 font-normal">Ünite geneli için tam sayfa HTML özeti.</span>
+                                            <span className="text-lg font-bold text-slate-900">İnteraktif HTML İçeriği</span>
+                                            <span className="text-xs text-slate-500 font-normal">Ünite geneli için tam sayfa HTML özeti.</span>
                                         </div>
                                     </div>
                                 </AccordionTrigger>
-                                <AccordionContent className="px-6 pb-6 pt-2 space-y-6 bg-slate-950/30">
+                                <AccordionContent className="px-6 pb-6 pt-2 space-y-6 bg-slate-50/60">
                                     <div>
                                         <Textarea 
                                             id="htmlContent"
                                             value={htmlContent} 
                                             onChange={(e) => setHtmlContent(e.target.value)}
                                             placeholder="Konu detay sayfasında gösterilecek tam HTML kodunu buraya yapıştırın..."
-                                            className="min-h-[250px] font-mono text-xs bg-slate-950 border-white/10 text-slate-300 focus:border-indigo-500/50"
+                                            className="min-h-[250px] font-mono text-xs bg-white border-slate-200 text-slate-800 focus:border-indigo-400"
                                         />
                                     </div>
                                 </AccordionContent>
@@ -308,7 +308,7 @@ function UnitFlowEditor() {
 
 export default function EditUnitFlowPage() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-purple-500" /></div>}>
+        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]"><Loader2 className="h-12 w-12 animate-spin text-indigo-600" /></div>}>
             <UnitFlowEditor />
         </Suspense>
     )

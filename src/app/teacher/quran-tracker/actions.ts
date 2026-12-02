@@ -1,8 +1,9 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, query, where, getDocs, doc, getDoc, setDoc, serverTimestamp, writeBatch } from 'firebase/firestore';
-import type { UserProfile, SchoolClass } from "@/lib/types";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldValue } from "firebase-admin/firestore";
+import { commitBatchInChunks, requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
+import type { UserProfile } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import { deduplicateStudents } from "@/lib/utils";
 import { KURAN_BOOK_PAGES, type KuranBookPage } from "@/lib/kuran-ders-kitabi-data";
@@ -84,7 +85,7 @@ const serialize = (data: any): any => {
 /**
  * Belirli bir sınıf ve şube için kayıtlı öğrencileri ve Kur'an takip verilerini getirir.
  */
-export async function getQuranTrackerData(classId: string, branch: string, teacherId?: string): Promise<{
+export async function getQuranTrackerData(classId: string, branch: string, _teacherId?: string): Promise<{
     success: boolean;
     students?: UserProfile[];
     progress?: { [studentUid: string]: QuranStudentProgress };
@@ -97,47 +98,42 @@ export async function getQuranTrackerData(classId: string, branch: string, teach
     }
 
     try {
-        const classDoc = await getDoc(doc(db, "classes", classId));
-        if (!classDoc.exists()) {
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+
+        const classDoc = await adminDb.collection("classes").doc(classId).get();
+        if (!classDoc.exists) {
             return { success: false, error: "Seçilen sınıf bulunamadı." };
         }
-        const className = classDoc.data().name as string;
+        const className = classDoc.data()!.name as string;
 
-        // Öğrencileri çek (role: guest veya student)
-        let studentsQuery;
+        let studentsQuery: FirebaseFirestore.Query;
         if (branch === 'all') {
-            studentsQuery = query(
-                collection(db, 'users'),
-                where('class', '>=', className),
-                where('class', '<', className + '\uf8ff')
-            );
+            studentsQuery = adminDb
+                .collection('users')
+                .where('class', '>=', className)
+                .where('class', '<', className + '\uf8ff');
         } else {
             const fullClassName = `${className} - ${branch}`;
             const poolClassName = `${fullClassName} (Havuz)`;
-            studentsQuery = query(
-                collection(db, 'users'),
-                where('class', 'in', [fullClassName, poolClassName])
-            );
+            studentsQuery = adminDb
+                .collection('users')
+                .where('class', 'in', [fullClassName, poolClassName]);
         }
 
-        const studentsSnap = await getDocs(studentsQuery);
-        // KRİTİK: Sadece sanal öğrencileri (role: 'guest') listeliyoruz
+        const studentsSnap = await studentsQuery.get();
         let rawStudents = studentsSnap.docs
-            .map(d => ({ uid: d.id, ...d.data() }) as UserProfile)
+            .map(d => ({ uid: d.id, ...serializeFirestoreData(d.data()) }) as UserProfile)
             .filter(s => s.role === 'guest');
 
-        // Okul / Öğretmen filtresi (öğretmenle eşleşme)
-        if (teacherId) {
-            const teacherSnap = await getDoc(doc(db, 'users', teacherId));
-            if (teacherSnap.exists()) {
-                const teacherData = teacherSnap.data() as UserProfile;
-                if (teacherData.role !== 'superadmin') {
-                    if (teacherData.schoolName) {
-                        rawStudents = rawStudents.filter(s => s.schoolName === teacherData.schoolName);
-                    } else {
-                        rawStudents = rawStudents.filter(s => s.teacherId === teacherId);
-                    }
-                }
+        if (caller.role !== 'superadmin') {
+            if (caller.schoolName) {
+                const normalizedTeacherSchool = caller.schoolName.trim().toLocaleLowerCase('tr');
+                rawStudents = rawStudents.filter(s =>
+                    s.schoolName && s.schoolName.trim().toLocaleLowerCase('tr') === normalizedTeacherSchool
+                );
+            } else {
+                rawStudents = rawStudents.filter(s => s.teacherId === caller.uid);
             }
         }
 
@@ -147,30 +143,19 @@ export async function getQuranTrackerData(classId: string, branch: string, teach
         const studentIds = students.map(s => s.uid);
         const progressMap: { [studentUid: string]: QuranStudentProgress } = {};
 
-        if (studentIds.length > 0) {
-            // Firestore 'in' sorgusu en fazla 30 eleman alır
-            const chunks: string[][] = [];
-            for (let i = 0; i < studentIds.length; i += 30) {
-                chunks.push(studentIds.slice(i, i + 30));
-            }
-
-            for (const chunk of chunks) {
-                const q = query(
-                    collection(db, 'quran_progress'),
-                    where('studentUid', 'in', chunk)
-                );
-                const snap = await getDocs(q);
-                snap.forEach(d => {
-                    const data = d.data() as QuranStudentProgress;
-                    progressMap[data.studentUid] = { ...data, id: d.id };
-                });
-            }
+        for (let i = 0; i < studentIds.length; i += 30) {
+            const chunk = studentIds.slice(i, i + 30);
+            const snap = await adminDb.collection('quran_progress').where('studentUid', 'in', chunk).get();
+            snap.forEach(d => {
+                const data = serializeFirestoreData(d.data()) as QuranStudentProgress;
+                progressMap[data.studentUid] = { ...data, id: d.id };
+            });
         }
 
         return {
             success: true,
-            students: serialize(students),
-            progress: serialize(progressMap),
+            students,
+            progress: progressMap,
             className
         };
 
@@ -228,9 +213,11 @@ export async function saveStudentQuranProgress(data: {
     }
 
     try {
-        const docRef = doc(db, 'quran_progress', data.studentUid);
-        const existingSnap = await getDoc(docRef);
-        const existingData = existingSnap.exists() ? (existingSnap.data() as QuranStudentProgress) : null;
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const docRef = adminDb.collection('quran_progress').doc(data.studentUid);
+        const existingSnap = await docRef.get();
+        const existingData = existingSnap.exists ? (existingSnap.data() as QuranStudentProgress) : null;
 
         const currentStages: Record<string, any> = { ...(existingData?.stages || {}) };
         const prevStage = currentStages[data.stageId] || {};
@@ -298,7 +285,7 @@ export async function saveStudentQuranProgress(data: {
 
         const sanitizedPayload = cleanUndefined(payload);
 
-        await setDoc(docRef, { ...sanitizedPayload, updatedAt: serverTimestamp() }, { merge: true });
+        await docRef.set({ ...sanitizedPayload, updatedAt: FieldValue.serverTimestamp() }, { merge: true });
 
         return { success: true };
     } catch (error: any) {
@@ -321,13 +308,22 @@ export async function batchUpdateQuranStage(
     }
 
     try {
-        const batch = writeBatch(db);
+        await requireTeacher();
+        const adminDb = getAdminDb();
         const now = new Date().toISOString();
 
-        for (const s of students) {
-            const docRef = doc(db, 'quran_progress', s.uid);
-            const snap = await getDoc(docRef);
-            const prev = snap.exists() ? (snap.data() as QuranStudentProgress) : null;
+        const existingMap = new Map<string, QuranStudentProgress>();
+        for (let i = 0; i < students.length; i += 100) {
+            const chunk = students.slice(i, i + 100);
+            const snaps = await adminDb.getAll(...chunk.map(s => adminDb.collection('quran_progress').doc(s.uid)));
+            snaps.forEach(s => {
+                if (s.exists) existingMap.set(s.id, s.data() as QuranStudentProgress);
+            });
+        }
+
+        await commitBatchInChunks(adminDb, students, (batch, s) => {
+            const docRef = adminDb.collection('quran_progress').doc(s.uid);
+            const prev = existingMap.get(s.uid) || null;
             const stages: Record<string, any> = { ...(prev?.stages || {}) };
             const prevStage = stages[stageId] || {};
 
@@ -359,13 +355,12 @@ export async function batchUpdateQuranStage(
                 currentStageId: stageId,
                 stages,
                 lastAssessedAt: now,
-                updatedAt: serverTimestamp()
+                updatedAt: FieldValue.serverTimestamp()
             });
 
             batch.set(docRef, docData, { merge: true });
-        }
+        });
 
-        await batch.commit();
         return { success: true };
     } catch (error: any) {
         console.error("Batch update error:", error);
@@ -401,9 +396,11 @@ export async function saveStudentBookReadingProgress(data: {
     }
 
     try {
-        const docRef = doc(db, 'quran_progress', data.studentUid);
-        const existingSnap = await getDoc(docRef);
-        const existingData = existingSnap.exists() ? (existingSnap.data() as QuranStudentProgress) : null;
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const docRef = adminDb.collection('quran_progress').doc(data.studentUid);
+        const existingSnap = await docRef.get();
+        const existingData = existingSnap.exists ? (existingSnap.data() as QuranStudentProgress) : null;
 
         const currentBookReadings: Record<string, BookReadingRecord> = { ...(existingData?.bookReadings || {}) };
         
@@ -432,10 +429,10 @@ export async function saveStudentBookReadingProgress(data: {
             branch: data.branch || existingData?.branch || '',
             bookReadings: currentBookReadings,
             lastAssessedAt: now,
-            updatedAt: serverTimestamp()
+            updatedAt: FieldValue.serverTimestamp()
         };
 
-        await setDoc(docRef, cleanUndefined(payload), { merge: true });
+        await docRef.set(cleanUndefined(payload), { merge: true });
         return { success: true };
     } catch (error: any) {
         console.error("Book reading progress save error:", error);
@@ -445,17 +442,17 @@ export async function saveStudentBookReadingProgress(data: {
 
 /**
  * Özel / MEB Ders Kitabı Okuma Sayfalarını Firestore'dan getirir.
- * Firestore'da kayıtlı değilse varsayılan KURAN_BOOK_PAGES listesini döner.
  */
 export async function getCustomQuranBookPages(): Promise<KuranBookPage[]> {
     noStore();
     try {
-        const docRef = doc(db, 'system_settings', 'kuran_book_pages');
-        const snap = await getDoc(docRef);
-        if (snap.exists()) {
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const snap = await adminDb.collection('system_settings').doc('kuran_book_pages').get();
+        if (snap.exists) {
             const data = snap.data();
             if (data?.pages && Array.isArray(data.pages) && data.pages.length > 0) {
-                return serialize(data.pages) as KuranBookPage[];
+                return serializeFirestoreData(data.pages) as KuranBookPage[];
             }
         }
         return KURAN_BOOK_PAGES;
@@ -470,11 +467,13 @@ export async function getCustomQuranBookPages(): Promise<KuranBookPage[]> {
  */
 export async function saveCustomQuranBookPages(pages: KuranBookPage[]): Promise<{ success: boolean; pages?: KuranBookPage[]; error?: string }> {
     try {
-        const docRef = doc(db, 'system_settings', 'kuran_book_pages');
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const docRef = adminDb.collection('system_settings').doc('kuran_book_pages');
         const sanitized = cleanUndefined(pages);
-        await setDoc(docRef, {
+        await docRef.set({
             pages: sanitized,
-            updatedAt: serverTimestamp()
+            updatedAt: FieldValue.serverTimestamp()
         }, { merge: true });
 
         return { success: true, pages: sanitized };
@@ -489,6 +488,7 @@ export async function saveCustomQuranBookPages(pages: KuranBookPage[]): Promise<
  */
 export async function saveCustomQuranBookPage(page: KuranBookPage): Promise<{ success: boolean; pages?: KuranBookPage[]; error?: string }> {
     try {
+        await requireTeacher();
         const currentPages = await getCustomQuranBookPages();
         const existingIndex = currentPages.findIndex(p => p.id === page.id);
 
@@ -512,6 +512,7 @@ export async function saveCustomQuranBookPage(page: KuranBookPage): Promise<{ su
  */
 export async function deleteCustomQuranBookPage(pageId: string): Promise<{ success: boolean; pages?: KuranBookPage[]; error?: string }> {
     try {
+        await requireTeacher();
         const currentPages = await getCustomQuranBookPages();
         const filtered = currentPages.filter(p => p.id !== pageId);
         return await saveCustomQuranBookPages(filtered);
@@ -526,10 +527,11 @@ export async function deleteCustomQuranBookPage(pageId: string): Promise<{ succe
  */
 export async function resetCustomQuranBookPages(): Promise<{ success: boolean; pages: KuranBookPage[]; error?: string }> {
     try {
-        const docRef = doc(db, 'system_settings', 'kuran_book_pages');
-        await setDoc(docRef, {
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        await adminDb.collection('system_settings').doc('kuran_book_pages').set({
             pages: cleanUndefined(KURAN_BOOK_PAGES),
-            updatedAt: serverTimestamp()
+            updatedAt: FieldValue.serverTimestamp()
         });
         return { success: true, pages: KURAN_BOOK_PAGES };
     } catch (err: any) {
@@ -545,7 +547,7 @@ export async function resetCustomQuranBookPages(): Promise<{ success: boolean; p
 export async function getRegisteredStudentsAdventureData(
     classId: string,
     branch: string,
-    teacherId?: string
+    _teacherId?: string
 ): Promise<{
     success: boolean;
     students?: UserProfile[];
@@ -558,47 +560,42 @@ export async function getRegisteredStudentsAdventureData(
     }
 
     try {
-        const classDoc = await getDoc(doc(db, 'classes', classId));
-        if (!classDoc.exists()) {
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+
+        const classDoc = await adminDb.collection('classes').doc(classId).get();
+        if (!classDoc.exists) {
             return { success: false, error: 'Seçilen sınıf bulunamadı.' };
         }
-        const className = classDoc.data().name as string;
+        const className = classDoc.data()!.name as string;
 
-        let studentsQuery;
+        let studentsQuery: FirebaseFirestore.Query;
         if (branch === 'all') {
-            studentsQuery = query(
-                collection(db, 'users'),
-                where('class', '>=', className),
-                where('class', '<', className + '\uf8ff')
-            );
+            studentsQuery = adminDb
+                .collection('users')
+                .where('class', '>=', className)
+                .where('class', '<', className + '\uf8ff');
         } else {
             const fullClassName = `${className} - ${branch}`;
             const poolClassName = `${fullClassName} (Havuz)`;
-            studentsQuery = query(
-                collection(db, 'users'),
-                where('class', 'in', [fullClassName, poolClassName])
-            );
+            studentsQuery = adminDb
+                .collection('users')
+                .where('class', 'in', [fullClassName, poolClassName]);
         }
 
-        const studentsSnap = await getDocs(studentsQuery);
+        const studentsSnap = await studentsQuery.get();
         let rawStudents = studentsSnap.docs
-            .map(d => ({ uid: d.id, ...d.data() }) as UserProfile)
+            .map(d => ({ uid: d.id, ...serializeFirestoreData(d.data()) }) as UserProfile)
             .filter(s => s.role === 'student');
 
-        if (teacherId) {
-            const teacherSnap = await getDoc(doc(db, 'users', teacherId));
-            if (teacherSnap.exists()) {
-                const teacherData = teacherSnap.data() as UserProfile;
-                if (teacherData.role !== 'superadmin') {
-                    if (teacherData.schoolName) {
-                        const targetSchool = teacherData.schoolName.trim().toLocaleLowerCase('tr');
-                        rawStudents = rawStudents.filter(
-                            s => s.schoolName && s.schoolName.trim().toLocaleLowerCase('tr') === targetSchool
-                        );
-                    } else {
-                        rawStudents = rawStudents.filter(s => s.teacherId === teacherId);
-                    }
-                }
+        if (caller.role !== 'superadmin') {
+            if (caller.schoolName) {
+                const targetSchool = caller.schoolName.trim().toLocaleLowerCase('tr');
+                rawStudents = rawStudents.filter(
+                    s => s.schoolName && s.schoolName.trim().toLocaleLowerCase('tr') === targetSchool
+                );
+            } else {
+                rawStudents = rawStudents.filter(s => s.teacherId === caller.uid);
             }
         }
 
@@ -609,7 +606,7 @@ export async function getRegisteredStudentsAdventureData(
 
         return {
             success: true,
-            students: serialize(students),
+            students,
             className
         };
     } catch (error: any) {
@@ -633,9 +630,11 @@ export async function syncAdventureStagesToGuestProgress(data: {
     }
 
     try {
-        const docRef = doc(db, 'quran_progress', data.guestStudent.uid);
-        const snap = await getDoc(docRef);
-        const existingData = snap.exists() ? (snap.data() as QuranStudentProgress) : null;
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const docRef = adminDb.collection('quran_progress').doc(data.guestStudent.uid);
+        const snap = await docRef.get();
+        const existingData = snap.exists ? (snap.data() as QuranStudentProgress) : null;
         const stages: Record<string, any> = { ...(existingData?.stages || {}) };
         const now = new Date().toISOString();
 
@@ -663,10 +662,10 @@ export async function syncAdventureStagesToGuestProgress(data: {
             cuzPage: existingData?.cuzPage,
             teacherNotes: existingData?.teacherNotes,
             lastAssessedAt: now,
-            updatedAt: serverTimestamp()
+            updatedAt: FieldValue.serverTimestamp()
         });
 
-        await setDoc(docRef, payload, { merge: true });
+        await docRef.set(payload, { merge: true });
         return { success: true };
     } catch (error: any) {
         console.error('syncAdventureStagesToGuestProgress error:', error);

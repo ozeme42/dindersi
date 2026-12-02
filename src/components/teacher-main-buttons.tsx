@@ -1,73 +1,117 @@
+'use client';
 
+import React from 'react';
+import Link from 'next/link';
+import { ArrowRight, MonitorPlay, Workflow, Gamepad2, BookCheck } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
-"use client";
-
-import React, { type ReactNode, useState } from "react";
-import Link from "next/link";
-import { ArrowRight, MonitorPlay, Workflow, Gamepad2, FileJson, Shield, Loader2, Scale, Trophy } from 'lucide-react';
-import { cn } from "@/lib/utils";
-import { Button } from "./ui/button";
-import { 
-    AlertDialog, 
-    AlertDialogAction, 
-    AlertDialogCancel, 
-    AlertDialogContent, 
-    AlertDialogDescription, 
-    AlertDialogFooter, 
-    AlertDialogHeader, 
-    AlertDialogTitle, 
-    AlertDialogTrigger 
-} from "./ui/alert-dialog";
-import { archiveAndResetScores } from "@/app/teacher/actions";
-import { useToast } from "@/hooks/use-toast";
-import { useAuth } from "@/context/auth-context";
-import { Input } from "./ui/input";
-import { Label } from "./ui/label";
-
-const FeatureButton = ({ href, title, description, icon, colorClass }: { href: string, title: string, description: string, icon: ReactNode, colorClass: string }) => {
-    return (
-        <Link href={href} className="block group h-full">
-            <div className={cn(
-                "h-full w-full rounded-[2.5rem] p-8 flex flex-col items-center justify-center text-center shadow-2xl transition-all duration-300 transform border-b-8 group-hover:border-b-0 group-hover:translate-y-2 relative overflow-hidden group",
-                colorClass
-            )}>
-                <div className={cn("absolute inset-0 opacity-20 blur-3xl group-hover:opacity-40 transition-opacity", colorClass.includes('bg-') ? colorClass.replace('bg-', 'bg-') : 'bg-primary')}></div>
-                <div className="p-6 rounded-3xl bg-white/10 mb-6 border border-white/20 relative z-10 group-hover:scale-110 transition-transform shadow-lg backdrop-blur-sm">
-                    {React.cloneElement(icon as React.ReactElement, { className: "h-16 w-16 text-white" })}
-                </div>
-                <h3 className="font-black text-4xl mt-2 text-white drop-shadow-md relative z-10 uppercase tracking-tight leading-tight">{title}</h3>
-                <p className="mt-3 text-white/80 text-lg font-medium relative z-10 leading-snug">{description}</p>
-                <div className="flex-grow" />
-                <div className="mt-8 flex items-center text-xl font-bold text-white relative z-10 bg-black/20 px-6 py-3 rounded-full border border-white/10 group-hover:bg-white/20 transition-colors">
-                    BAŞLA <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-2 transition-transform" />
-                </div>
-            </div>
-        </Link>
-    )
+type HeroCardItem = {
+    key: string;
+    href: string;
+    title: string;
+    description: string;
+    badge: string;
+    icon: React.ElementType;
+    gradient: string;
+    softBg: string;
+    border: string;
 };
 
-export function TeacherMainButtons() {
-    const { user } = useAuth();
-    const [isSeasonFinaleDialogOpen, setIsSeasonFinaleDialogOpen] = useState(false);
-    const [isResetting, setIsResetting] = useState(false);
-    const { toast } = useToast();
-    
-    const [seasonName, setSeasonName] = useState(`Sezon Finali - ${new Date().toLocaleDateString('tr-TR')}`);
-    const [confirmationStep, setConfirmationStep] = useState(1);
+const HERO_CARDS: HeroCardItem[] = [
+    {
+        key: 'smartboard',
+        href: '/teacher/smartboard',
+        title: 'Akıllı Tahta',
+        description: 'Sınıfta bireysel, takım veya düello yarışmaları başlatın.',
+        badge: 'Sınıf İçi',
+        icon: MonitorPlay,
+        gradient: 'from-indigo-500 to-blue-600',
+        softBg: 'hover:border-indigo-300',
+        border: 'border-b-indigo-200',
+    },
+    {
+        key: 'activities',
+        href: '/teacher/activities',
+        title: 'Etkinlik Merkezi',
+        description: 'Sınıf ve konuya göre tüm eğitsel oyunları anında açın.',
+        badge: '25+ Oyun',
+        icon: Gamepad2,
+        gradient: 'from-rose-500 to-pink-600',
+        softBg: 'hover:border-rose-300',
+        border: 'border-b-rose-200',
+    },
+    {
+        key: 'dersAkisi',
+        href: '/teacher/ders-akisi',
+        title: 'Ders Akışı',
+        description: 'Konu anlatım adımlarını ve sunum akışlarını yönetin.',
+        badge: 'Sunum & Akış',
+        icon: Workflow,
+        gradient: 'from-teal-500 to-emerald-600',
+        softBg: 'hover:border-teal-300',
+        border: 'border-b-teal-200',
+    },
+    {
+        key: 'quranTracker',
+        href: '/teacher/quran-tracker',
+        title: "Kur'an & Elifba Takip",
+        description: 'Öğrencilerin Elifba, cüz ve okuma ilerlemelerini izleyin.',
+        badge: 'Canlı Takip',
+        icon: BookCheck,
+        gradient: 'from-amber-500 to-orange-500',
+        softBg: 'hover:border-amber-300',
+        border: 'border-b-amber-200',
+    },
+];
 
-    const mainButtons = [
-        { key: 'smartboard', href: '/teacher/smartboard', title: 'Akıllı Tahta', description: 'Sınıfınızla etkileşimli yarışmalar düzenleyin.', icon: <MonitorPlay />, colorClass: 'bg-indigo-600 border-indigo-800 hover:bg-indigo-500' },
-        { key: 'dersAkisi', href: '/teacher/ders-akisi', title: 'Ders Akışı', description: 'Derslerin ve konuların akışını görselleştirin ve yönetin.', icon: <Workflow />, colorClass: 'bg-teal-600 border-teal-800 hover:bg-teal-500' },
-        { key: 'oyunlar', href: '/teacher/activities', title: 'Etkinlikler', description: 'Tüm oyun ve etkinlikleri görüntüleyin.', icon: <Gamepad2 />, colorClass: 'bg-rose-600 border-rose-800 hover:bg-rose-500' },
-    ];
-    
+export function TeacherMainButtons() {
     return (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {mainButtons.map(({ key, ...buttonProps }) =>
-                <div key={key} className="aspect-[4/5] min-h-[380px]">
-                    <FeatureButton {...buttonProps} />
-                </div>
-            )}
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3.5 sm:gap-4">
+            {HERO_CARDS.map((card) => {
+                const Icon = card.icon;
+                return (
+                    <Link
+                        key={card.key}
+                        href={card.href}
+                        className={cn(
+                            'group bg-white rounded-3xl border-2 border-slate-200/90 border-b-[5px] p-5 flex flex-col justify-between gap-4 shadow-sm hover:-translate-y-0.5 active:translate-y-[1px] transition-all duration-150',
+                            card.softBg
+                        )}
+                    >
+                        <div className="space-y-3">
+                            <div className="flex items-center justify-between gap-2">
+                                <div
+                                    className={cn(
+                                        'w-12 h-12 rounded-2xl bg-gradient-to-br text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform',
+                                        card.gradient
+                                    )}
+                                >
+                                    <Icon className="h-6 w-6" />
+                                </div>
+                                <span className="px-2.5 py-1 rounded-xl text-[10px] font-black uppercase tracking-wider bg-slate-100 text-slate-600 border border-slate-200">
+                                    {card.badge}
+                                </span>
+                            </div>
+
+                            <div className="space-y-1">
+                                <h3 className="font-headline font-black text-lg text-slate-900 group-hover:text-sky-700 transition-colors">
+                                    {card.title}
+                                </h3>
+                                <p className="text-xs sm:text-sm font-medium text-slate-500 leading-relaxed">
+                                    {card.description}
+                                </p>
+                            </div>
+                        </div>
+
+                        <div className="flex items-center justify-between pt-2 border-t border-slate-100 text-xs font-black text-sky-600">
+                            <span>Başlat</span>
+                            <span className="w-7 h-7 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center group-hover:bg-sky-600 group-hover:text-white transition-colors">
+                                <ArrowRight className="h-3.5 w-3.5" />
+                            </span>
+                        </div>
+                    </Link>
+                );
+            })}
         </div>
     );
 }

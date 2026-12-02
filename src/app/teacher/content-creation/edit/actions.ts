@@ -1,8 +1,8 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, setDoc } from "firebase/firestore";
-import type { LessonStep, YazilacaklarContent } from "@/lib/types";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, sanitizePathSegment } from "@/lib/server-auth";
+import type { LessonStep } from "@/lib/types";
 import { revalidatePath, revalidateTag } from "next/cache";
 import fs from 'fs/promises';
 import path from 'path';
@@ -25,7 +25,8 @@ export async function updateTopicContent({
     htmlContent?: string;
 }) {
     try {
-        // Firestore works best with plain objects, so we serialize the steps array.
+        await requireTeacher();
+        const safeTopicId = sanitizePathSegment(topicId);
         const plainSteps = JSON.parse(JSON.stringify(steps));
         const updatePayload = {
             steps: plainSteps,
@@ -34,31 +35,21 @@ export async function updateTopicContent({
             itemCount: plainSteps.length,
         };
 
-        // Prefer Admin SDK inside Server Actions so writes are not rejected by
-        // client-auth Firestore rules (request.auth == null on the server).
-        try {
-            const { getAdminDb } = await import('@/lib/firebase-admin');
-            const adminDb = getAdminDb();
-            await adminDb
-                .collection('courses')
-                .doc(courseId)
-                .collection('units')
-                .doc(unitId)
-                .collection('topics')
-                .doc(topicId)
-                .set(updatePayload, { merge: true });
-        } catch (adminErr) {
-            console.warn("Admin SDK write failed in updateTopicContent, falling back to client SDK:", adminErr);
-            const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-            await setDoc(topicRef, updatePayload, { merge: true });
-        }
+        const adminDb = getAdminDb();
+        await adminDb
+            .collection('courses')
+            .doc(courseId)
+            .collection('units')
+            .doc(unitId)
+            .collection('topics')
+            .doc(safeTopicId)
+            .set(updatePayload, { merge: true });
 
-        // Statik dosya sistemine otomatik senkronizasyon (/curriculum/flows/{topicId}.json)
         try {
             const flowsDir = path.join(process.cwd(), 'public', 'curriculum', 'flows');
             await fs.mkdir(flowsDir, { recursive: true }).catch(() => {});
             await fs.writeFile(
-                path.join(flowsDir, `${topicId}.json`),
+                path.join(flowsDir, `${safeTopicId}.json`),
                 JSON.stringify(plainSteps, null, 2),
                 'utf-8'
             );
@@ -66,13 +57,12 @@ export async function updateTopicContent({
             console.warn("Could not sync flow to static file:", flowFsErr);
         }
 
-        // Özet içeriği varsa statik ozetler dosyasına senkronize et (/curriculum/ozetler/{topicId}.html)
         if (htmlContent) {
             try {
                 const ozetlerDir = path.join(process.cwd(), 'public', 'curriculum', 'ozetler');
                 await fs.mkdir(ozetlerDir, { recursive: true }).catch(() => {});
                 await fs.writeFile(
-                    path.join(ozetlerDir, `${topicId}.html`),
+                    path.join(ozetlerDir, `${safeTopicId}.html`),
                     htmlContent,
                     'utf-8'
                 );
@@ -81,7 +71,6 @@ export async function updateTopicContent({
             }
         }
 
-        // Kaynak metin varsa statik source-texts.json dosyasına senkronize et
         if (sourceText) {
             try {
                 const sourceTextsPath = path.join(process.cwd(), 'public', 'curriculum', 'source-texts.json');
@@ -91,7 +80,7 @@ export async function updateTopicContent({
                     sourceData = JSON.parse(raw);
                 } catch {}
                 if (!sourceData.topics) sourceData.topics = {};
-                sourceData.topics[topicId] = sourceText;
+                sourceData.topics[safeTopicId] = sourceText;
                 await fs.writeFile(sourceTextsPath, JSON.stringify(sourceData, null, 2), 'utf-8');
             } catch (srcFsErr) {
                 console.warn("Could not sync source text to static file:", srcFsErr);

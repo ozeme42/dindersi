@@ -38,6 +38,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { cn } from '@/lib/utils';
 import { format } from 'date-fns';
 import { tr } from 'date-fns/locale';
+import { TeacherShell } from '@/components/teacher-shell';
 
 export default function ExtraPagesManagement() {
     const [pages, setPages] = useState<any[]>([]);
@@ -225,63 +226,49 @@ export default function ExtraPagesManagement() {
     const pathParts = currentPath.split('/').filter(Boolean);
 
     return (
-        <div className="min-h-screen bg-[#F4F5F7] font-sans text-slate-900 pb-20 relative">
-            <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-                <div className="absolute top-[-20%] left-[-10%] w-[800px] h-[800px] bg-blue-100/40 rounded-full blur-[120px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[600px] h-[600px] bg-purple-100/40 rounded-full blur-[120px]" />
-            </div>
-
-            <div className="container mx-auto p-4 md:p-8 space-y-6 relative z-10">
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white/70 backdrop-blur-xl p-5 md:p-6 rounded-3xl border border-slate-200/60 shadow-sm">
-                    <div className="flex items-center gap-4">
-                        <Button variant="ghost" size="icon" asChild className="rounded-2xl h-12 w-12 hover:bg-white shadow-sm border border-transparent hover:border-slate-200 transition-all">
-                            <Link href="/teacher"><ArrowLeft className="h-5 w-5 text-slate-600" /></Link>
-                        </Button>
-                        <div>
-                            <div className="flex items-center gap-2">
-                                <HardDrive className="h-5 w-5 text-blue-500" />
-                                <h1 className="text-xl font-bold text-slate-800 tracking-tight">Ekstra Sayfalar</h1>
-                            </div>
-                            <p className="text-slate-500 text-sm mt-0.5">İçerikleri ve bağlantıları yönetin.</p>
-                        </div>
-                    </div>
-                    <div className="flex items-center gap-3">
-                        <Button onClick={() => setIsCategoryDialogOpen(true)} variant="outline" className="rounded-xl gap-2 h-11 bg-white border-slate-200">
-                            <FolderOpen className="h-4 w-4 text-sky-500" /> Klasörler
-                        </Button>
-                        <Button onClick={() => handleOpenDialog()} className="bg-blue-600 hover:bg-blue-700 text-white rounded-xl gap-2 shadow-md h-11 px-5">
-                            <Plus className="h-4 w-4" /> Yeni Ekle
-                        </Button>
-                    </div>
+        <TeacherShell
+            title="Ekstra Sayfalar"
+            subtitle="İçerikleri ve bağlantıları yönetin."
+            icon={<HardDrive className="h-6 w-6 text-indigo-600" />}
+            rightActions={
+                <div className="flex flex-wrap items-center gap-2">
+                    <Button onClick={() => setIsCategoryDialogOpen(true)} size="sm" variant="outline" className="rounded-xl gap-2 bg-white border-slate-200 text-slate-700">
+                        <FolderOpen className="h-4 w-4 text-sky-600" /> Klasörler
+                    </Button>
+                    <Button onClick={() => handleOpenDialog()} size="sm" className="bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl gap-2 shadow-sm">
+                        <Plus className="h-4 w-4" /> Yeni Ekle
+                    </Button>
                 </div>
-
-                <div className="flex items-center gap-4 bg-white/70 backdrop-blur-xl p-3 rounded-2xl border border-slate-200/60 shadow-sm">
+            }
+        >
+            <div className="space-y-6 pb-12">
+                <div className="flex items-center gap-3 bg-white/95 p-3 rounded-2xl border border-slate-200 shadow-sm">
                     <div className="relative flex-1">
                         <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
                         <Input 
                             placeholder="Dosya veya klasör ara..." 
                             value={searchTerm}
                             onChange={(e) => setSearchTerm(e.target.value)}
-                            className="pl-10 bg-white border-slate-200 shadow-sm rounded-xl h-11"
+                            className="pl-10 bg-white border-slate-200 shadow-sm rounded-xl h-10"
                         />
                     </div>
-                    <div className="flex bg-white p-1 rounded-xl border border-slate-200 shadow-sm">
-                        <Button variant="ghost" size="icon" onClick={() => setViewMode('grid')} className={cn("h-9 w-9 rounded-lg transition-all", viewMode === 'grid' ? "bg-blue-50 text-blue-600" : "text-slate-400 hover:text-slate-700")}><LayoutGrid className="h-4 w-4" /></Button>
-                        <Button variant="ghost" size="icon" onClick={() => setViewMode('list')} className={cn("h-9 w-9 rounded-lg transition-all", viewMode === 'list' ? "bg-blue-50 text-blue-600" : "text-slate-400 hover:text-slate-700")}><List className="h-4 w-4" /></Button>
+                    <div className="flex bg-slate-100 p-1 rounded-xl border border-slate-200">
+                        <Button variant="ghost" size="icon" onClick={() => setViewMode('grid')} className={cn("h-8 w-8 rounded-lg transition-all", viewMode === 'grid' ? "bg-white text-indigo-600 shadow-sm" : "text-slate-500 hover:text-slate-900")}><LayoutGrid className="h-4 w-4" /></Button>
+                        <Button variant="ghost" size="icon" onClick={() => setViewMode('list')} className={cn("h-8 w-8 rounded-lg transition-all", viewMode === 'list' ? "bg-white text-indigo-600 shadow-sm" : "text-slate-500 hover:text-slate-900")}><List className="h-4 w-4" /></Button>
                     </div>
                 </div>
 
                 {!searchTerm && (
                     <div className="flex items-center gap-1.5 text-sm font-medium text-slate-600 overflow-x-auto no-scrollbar py-1">
-                        <button onClick={() => setCurrentPath("")} className={cn("flex items-center gap-2 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap", currentPath === "" ? "text-blue-700 bg-blue-100 font-bold shadow-sm" : "bg-white border border-slate-200 hover:bg-slate-50")}><Home className="h-4 w-4" /> Ana Dizin</button>
+                        <button onClick={() => setCurrentPath("")} className={cn("flex items-center gap-2 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap", currentPath === "" ? "text-indigo-700 bg-indigo-50 border border-indigo-200 font-bold shadow-sm" : "bg-white border border-slate-200 hover:bg-slate-50")}><Home className="h-4 w-4" /> Ana Dizin</button>
                         {pathParts.map((part, index) => {
                             const pathToHere = pathParts.slice(0, index + 1).join('/');
                             const isLast = index === pathParts.length - 1;
                             return (
                                 <React.Fragment key={pathToHere}>
                                     <ChevronRight className="h-4 w-4 text-slate-300 flex-shrink-0" />
-                                    <button onClick={() => setCurrentPath(pathToHere)} className={cn("flex items-center gap-2 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap", isLast ? "text-blue-700 bg-blue-100 font-bold shadow-sm" : "bg-white border border-slate-200 hover:bg-slate-50")}>
-                                        <Folder className={cn("h-4 w-4", isLast ? "fill-blue-500 text-blue-500" : "fill-sky-400 text-sky-500")} /> {part}
+                                    <button onClick={() => setCurrentPath(pathToHere)} className={cn("flex items-center gap-2 px-3 py-1.5 rounded-xl transition-all whitespace-nowrap", isLast ? "text-indigo-700 bg-indigo-50 border border-indigo-200 font-bold shadow-sm" : "bg-white border border-slate-200 hover:bg-slate-50")}>
+                                        <Folder className={cn("h-4 w-4", isLast ? "fill-indigo-500 text-indigo-500" : "fill-sky-400 text-sky-500")} /> {part}
                                     </button>
                                 </React.Fragment>
                             );
@@ -290,16 +277,16 @@ export default function ExtraPagesManagement() {
                 )}
 
                 {isLoading ? (
-                    <div className="flex flex-col justify-center items-center py-32 space-y-4">
-                        <Loader2 className="h-10 w-10 animate-spin text-blue-500" />
+                    <div className="flex flex-col justify-center items-center py-28 space-y-4">
+                        <Loader2 className="h-10 w-10 animate-spin text-indigo-600" />
                         <p className="text-slate-500 font-medium">Yükleniyor...</p>
                     </div>
                 ) : (
                     <div className="space-y-8">
                         {!searchTerm && currentFolders.length > 0 && (
-                            <div className={cn(viewMode === 'grid' ? "grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4" : "flex flex-col gap-2")}>
+                            <div className={cn(viewMode === 'grid' ? "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4" : "flex flex-col gap-2")}>
                                 {currentFolders.map(folder => (
-                                    <button key={folder.name} onClick={() => setCurrentPath(folder.fullPath)} className={cn("group flex text-left transition-all bg-white border border-slate-200/60 rounded-2xl overflow-hidden hover:border-blue-300 hover:shadow-lg", viewMode === 'grid' ? "flex-col p-5 items-center text-center" : "flex-row items-center p-3 gap-4")}>
+                                    <button key={folder.name} onClick={() => setCurrentPath(folder.fullPath)} className={cn("group flex text-left transition-all bg-white border border-slate-200 rounded-2xl overflow-hidden hover:border-indigo-300 hover:shadow-md", viewMode === 'grid' ? "flex-col p-5 items-center text-center" : "flex-row items-center p-3 gap-4")}>
                                         <Folder className={cn("fill-sky-400 text-sky-500 transition-transform group-hover:scale-110", viewMode === 'grid' ? "h-12 w-12 mb-3" : "h-8 w-8")} />
                                         <div className="flex-1 min-w-0">
                                             <h4 className="font-bold text-slate-800 truncate text-sm">{folder.name}</h4>
@@ -311,31 +298,31 @@ export default function ExtraPagesManagement() {
                         )}
 
                         {(searchTerm || currentFiles.length > 0) && (
-                            <div className={cn(viewMode === 'grid' ? "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-5" : "flex flex-col gap-3")}>
+                            <div className={cn(viewMode === 'grid' ? "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5" : "flex flex-col gap-3")}>
                                 {currentFiles.map((page) => {
                                     const isLink = page.htmlContent?.startsWith('URL::');
                                     return (
-                                        <Card key={page.id} className={cn("group overflow-hidden rounded-2xl border-slate-200/60 hover:border-blue-300 hover:shadow-xl transition-all duration-300 bg-white flex", viewMode === 'grid' ? "flex-col" : "flex-row items-center p-3")}>
+                                        <Card key={page.id} className={cn("group overflow-hidden rounded-2xl border-slate-200 hover:border-indigo-300 hover:shadow-md transition-all duration-300 bg-white flex", viewMode === 'grid' ? "flex-col" : "flex-row items-center p-3")}>
                                             {viewMode === 'grid' ? (
                                                 <>
                                                     <CardHeader className="pb-3">
                                                         <div className="flex justify-between items-start mb-3">
-                                                            <Badge variant="outline" className={cn("border font-semibold px-2 py-0.5 text-xs rounded-md", page.isPublished ? "bg-emerald-50 text-emerald-600 border-emerald-200" : "bg-slate-50 text-slate-500 border-slate-200")}>
+                                                            <Badge variant="outline" className={cn("border font-semibold px-2 py-0.5 text-xs rounded-md", page.isPublished ? "bg-emerald-50 text-emerald-700 border-emerald-200" : "bg-slate-50 text-slate-500 border-slate-200")}>
                                                                 {page.isPublished ? "Yayında" : "Taslak"}
                                                             </Badge>
                                                             <DropdownMenu>
-                                                                <DropdownMenuTrigger asChild><Button variant="ghost" size="icon" className="h-8 w-8 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity"><MoreVertical className="h-4 w-4 text-slate-500" /></Button></DropdownMenuTrigger>
-                                                                <DropdownMenuContent align="end" className="rounded-xl w-44">
+                                                                <DropdownMenuTrigger asChild><Button variant="ghost" size="icon" className="h-8 w-8 rounded-lg opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity"><MoreVertical className="h-4 w-4 text-slate-500" /></Button></DropdownMenuTrigger>
+                                                                <DropdownMenuContent align="end" className="rounded-xl w-44 bg-white border-slate-200 text-slate-900">
                                                                     <DropdownMenuItem onClick={() => handleOpenDialog(page)} className="gap-2 cursor-pointer"><Edit2 className="h-4 w-4" /> Düzenle</DropdownMenuItem>
                                                                     <DropdownMenuItem onClick={() => { setMovingPage(page); setIsMoveDialogOpen(true); }} className="gap-2 cursor-pointer"><FolderOpen className="h-4 w-4" /> Taşı</DropdownMenuItem>
                                                                     <DropdownMenuItem asChild className="gap-2 cursor-pointer"><Link href={isLink ? page.htmlContent.replace('URL::', '') : `/extra/${page.id}`} target="_blank"><ExternalLink className="h-4 w-4" /> Görüntüle</Link></DropdownMenuItem>
                                                                     <DropdownMenuSeparator />
-                                                                    <DropdownMenuItem onClick={() => handleDelete(page.id)} className="gap-2 cursor-pointer text-red-600 font-semibold"><Trash2 className="h-4 w-4" /> Sil</DropdownMenuItem>
+                                                                    <DropdownMenuItem onClick={() => handleDelete(page.id)} className="gap-2 cursor-pointer text-rose-600 font-semibold"><Trash2 className="h-4 w-4" /> Sil</DropdownMenuItem>
                                                                 </DropdownMenuContent>
                                                             </DropdownMenu>
                                                         </div>
                                                         <div className="flex items-start gap-3">
-                                                            <div className={cn("w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0", isLink ? "bg-fuchsia-50 text-fuchsia-500" : "bg-blue-50 text-blue-500")}>
+                                                            <div className={cn("w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0", isLink ? "bg-fuchsia-50 text-fuchsia-600" : "bg-indigo-50 text-indigo-600")}>
                                                                 {isLink ? <Link2 className="h-5 w-5" /> : <FileText className="h-5 w-5" />}
                                                             </div>
                                                             <div className="min-w-0">
@@ -349,7 +336,7 @@ export default function ExtraPagesManagement() {
                                                 </>
                                             ) : (
                                                 <>
-                                                    <div className={cn("w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4", isLink ? "bg-fuchsia-50 text-fuchsia-500" : "bg-blue-50 text-blue-500")}>
+                                                    <div className={cn("w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 mr-4", isLink ? "bg-fuchsia-50 text-fuchsia-600" : "bg-indigo-50 text-indigo-600")}>
                                                         {isLink ? <Link2 className="h-5 w-5" /> : <FileText className="h-5 w-5" />}
                                                     </div>
                                                     <div className="flex-1 min-w-0">
@@ -357,15 +344,15 @@ export default function ExtraPagesManagement() {
                                                         <p className="text-[10px] text-slate-500 truncate">{page.description || "İçerik açıklaması yok."}</p>
                                                     </div>
                                                     <div className="flex items-center gap-2 ml-4">
-                                                        <Badge variant="outline" className={cn("border font-semibold px-2 py-0.5 text-[10px] rounded-md", page.isPublished ? "bg-emerald-50 text-emerald-600 border-emerald-200" : "bg-slate-50 text-slate-500 border-slate-200")}>{page.isPublished ? "Y" : "T"}</Badge>
+                                                        <Badge variant="outline" className={cn("border font-semibold px-2 py-0.5 text-[10px] rounded-md", page.isPublished ? "bg-emerald-50 text-emerald-700 border-emerald-200" : "bg-slate-50 text-slate-500 border-slate-200")}>{page.isPublished ? "Y" : "T"}</Badge>
                                                         <DropdownMenu>
                                                             <DropdownMenuTrigger asChild><Button variant="ghost" size="icon" className="h-8 w-8 rounded-lg"><MoreVertical className="h-4 w-4 text-slate-500" /></Button></DropdownMenuTrigger>
-                                                            <DropdownMenuContent align="end" className="rounded-xl w-44">
+                                                            <DropdownMenuContent align="end" className="rounded-xl w-44 bg-white border-slate-200 text-slate-900">
                                                                 <DropdownMenuItem onClick={() => handleOpenDialog(page)} className="gap-2 cursor-pointer"><Edit2 className="h-4 w-4" /> Düzenle</DropdownMenuItem>
                                                                 <DropdownMenuItem onClick={() => { setMovingPage(page); setIsMoveDialogOpen(true); }} className="gap-2 cursor-pointer"><FolderOpen className="h-4 w-4" /> Taşı</DropdownMenuItem>
                                                                 <DropdownMenuItem asChild className="gap-2 cursor-pointer"><Link href={isLink ? page.htmlContent.replace('URL::', '') : `/extra/${page.id}`} target="_blank"><ExternalLink className="h-4 w-4" /> Görüntüle</Link></DropdownMenuItem>
                                                                 <DropdownMenuSeparator />
-                                                                <DropdownMenuItem onClick={() => handleDelete(page.id)} className="gap-2 cursor-pointer text-red-600 font-semibold"><Trash2 className="h-4 w-4" /> Sil</DropdownMenuItem>
+                                                                <DropdownMenuItem onClick={() => handleDelete(page.id)} className="gap-2 cursor-pointer text-rose-600 font-semibold"><Trash2 className="h-4 w-4" /> Sil</DropdownMenuItem>
                                                             </DropdownMenuContent>
                                                         </DropdownMenu>
                                                     </div>
@@ -377,7 +364,7 @@ export default function ExtraPagesManagement() {
                             </div>
                         )}
                         {!searchTerm && currentFolders.length === 0 && currentFiles.length === 0 && (
-                            <div className="text-center py-24 bg-white/70 rounded-3xl border border-dashed border-slate-300">
+                            <div className="text-center py-24 bg-white/80 rounded-3xl border border-dashed border-slate-300">
                                 <FolderOpen className="h-8 w-8 text-slate-400 mx-auto mb-4" />
                                 <h3 className="text-lg font-bold text-slate-700">Bu klasör henüz boş.</h3>
                                 {currentPath !== "" && <Button variant="link" onClick={() => { const parts = currentPath.split('/'); parts.pop(); setCurrentPath(parts.join('/')); }}>Geri Dön</Button>}
@@ -392,7 +379,7 @@ export default function ExtraPagesManagement() {
                 <DialogContent className="max-w-4xl w-[95vw] max-h-[95vh] overflow-hidden flex flex-col p-0 rounded-3xl bg-white text-slate-900">
                     <DialogHeader className="p-6 pb-4 border-b border-slate-100">
                         <DialogTitle className="text-xl font-bold flex items-center gap-2">
-                            {editingPage ? <Edit2 className="h-5 w-5 text-blue-500" /> : <Plus className="h-5 w-5 text-blue-500" />}
+                            {editingPage ? <Edit2 className="h-5 w-5 text-indigo-600" /> : <Plus className="h-5 w-5 text-indigo-600" />}
                             {editingPage ? "Kaydı Düzenle" : "Yeni Kayıt Oluştur"}
                         </DialogTitle>
                     </DialogHeader>
@@ -437,14 +424,14 @@ export default function ExtraPagesManagement() {
                         </div>
                         
                         <div className="flex items-center gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
-                            <input type="checkbox" id="isPublished" checked={formData.isPublished} onChange={(e) => setFormData({...formData, isPublished: e.target.checked})} className="h-5 w-5 rounded border-slate-300 text-blue-600" />
+                            <input type="checkbox" id="isPublished" checked={formData.isPublished} onChange={(e) => setFormData({...formData, isPublished: e.target.checked})} className="h-5 w-5 rounded border-slate-300 text-indigo-600" />
                             <label htmlFor="isPublished" className="text-sm font-bold text-slate-700 cursor-pointer">Yayına al (Herkes görebilir)</label>
                         </div>
                     </div>
                     
                     <DialogFooter className="p-4 border-t border-slate-100 bg-slate-50">
                         <Button variant="ghost" onClick={() => setIsDialogOpen(false)} className="rounded-xl font-semibold px-6">İptal</Button>
-                        <Button onClick={handleSave} disabled={isSaving} className="bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-semibold px-8 shadow-md">
+                        <Button onClick={handleSave} disabled={isSaving} className="bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl font-semibold px-8 shadow-sm">
                             {isSaving ? <Loader2 className="h-4 w-4 animate-spin mr-2" /> : <Save className="h-4 w-4 mr-2" />}
                             Kaydet
                         </Button>
@@ -454,13 +441,13 @@ export default function ExtraPagesManagement() {
 
             <Dialog open={isCategoryDialogOpen} onOpenChange={setIsCategoryDialogOpen}>
                 <DialogContent className="max-w-md rounded-3xl bg-white text-slate-900">
-                    <DialogHeader><DialogTitle className="flex items-center gap-2"><FolderOpen className="h-5 w-5 text-blue-500" /> Klasör Listesi</DialogTitle></DialogHeader>
+                    <DialogHeader><DialogTitle className="flex items-center gap-2"><FolderOpen className="h-5 w-5 text-indigo-600" /> Klasör Listesi</DialogTitle></DialogHeader>
                     <ScrollArea className="max-h-[50vh] pr-4">
                         <div className="space-y-2">
                             {allCategories.map(cat => (
                                 <div key={cat} className="group flex items-center justify-between p-2 hover:bg-slate-100 rounded-xl px-3 transition-colors">
                                     <div className="flex items-center gap-3"><Folder className="h-4 w-4 text-sky-500" /><span className="text-sm font-bold text-slate-700">{cat}</span></div>
-                                    {cat !== 'Genel' && <Button size="icon" variant="ghost" className="h-8 w-8 text-slate-400 hover:text-red-600 opacity-0 group-hover:opacity-100" onClick={() => handleCategoryDelete(cat)}><Trash2 className="h-4 w-4" /></Button>}
+                                    {cat !== 'Genel' && <Button size="icon" variant="ghost" className="h-8 w-8 text-slate-400 hover:text-rose-600 opacity-100 md:opacity-0 md:group-hover:opacity-100" onClick={() => handleCategoryDelete(cat)}><Trash2 className="h-4 w-4" /></Button>}
                                 </div>
                             ))}
                         </div>
@@ -470,7 +457,7 @@ export default function ExtraPagesManagement() {
 
             <Dialog open={isMoveDialogOpen} onOpenChange={setIsMoveDialogOpen}>
                 <DialogContent className="max-w-md rounded-3xl bg-white text-slate-900">
-                    <DialogHeader><DialogTitle className="flex items-center gap-2"><Move className="h-5 w-5 text-blue-500" /> Dosyayı Taşı</DialogTitle></DialogHeader>
+                    <DialogHeader><DialogTitle className="flex items-center gap-2"><Move className="h-5 w-5 text-indigo-600" /> Dosyayı Taşı</DialogTitle></DialogHeader>
                     <div className="p-4 space-y-4">
                         <div className="space-y-2">
                             <label className="text-xs font-bold text-slate-600 uppercase">Hedef Klasör</label>
@@ -479,10 +466,10 @@ export default function ExtraPagesManagement() {
                     </div>
                     <DialogFooter className="p-4 pt-0">
                         <Button variant="ghost" onClick={() => setIsMoveDialogOpen(false)}>İptal</Button>
-                        <Button onClick={() => handleMove(movingPage.category)} disabled={isSaving} className="bg-blue-600 text-white rounded-xl px-6">Taşı</Button>
+                        <Button onClick={() => handleMove(movingPage.category)} disabled={isSaving} className="bg-indigo-600 text-white rounded-xl px-6">Taşı</Button>
                     </DialogFooter>
                 </DialogContent>
             </Dialog>
-        </div>
+        </TeacherShell>
     );
 }

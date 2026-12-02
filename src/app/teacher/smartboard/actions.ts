@@ -1,7 +1,8 @@
 'use server';
 
-import { getAdminDb } from "@/lib/firebase-admin";
-import { FieldValue } from "firebase-admin/firestore";
+import { getAdminDb } from '@/lib/firebase-admin';
+import { FieldValue } from 'firebase-admin/firestore';
+import { requireTeacher, commitBatchInChunks } from '@/lib/server-auth';
 
 type ScoreUpdate = {
     userId: string;
@@ -12,31 +13,35 @@ type ScoreUpdate = {
 
 export async function updateMultipleStudentScores(scoreUpdates: ScoreUpdate[]): Promise<{ success: boolean; error?: string }> {
     if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true' || !scoreUpdates || scoreUpdates.length === 0) {
-        return { success: true }; 
+        return { success: true };
     }
 
     try {
+        await requireTeacher();
         const db = getAdminDb();
         if (!db) return { success: true };
-        const batch = db.batch();
-        const scoreEventsRef = db.collection('scoreEvents');
 
-        scoreUpdates.forEach(update => {
-            if (!update.userId) return;
+        const validUpdates = scoreUpdates.filter((u) => Boolean(u.userId));
+        if (validUpdates.length === 0) return { success: true };
+
+        const scoreEventsRef = db.collection('scoreEvents');
+        await commitBatchInChunks(db, validUpdates, (batch, update) => {
             const newEventRef = scoreEventsRef.doc();
             batch.set(newEventRef, {
                 userId: update.userId,
-                points: update.points || 0,
+                points: Number(update.points) || 0,
                 timestamp: FieldValue.serverTimestamp(),
-                gameType: update.gameType, 
+                gameType: update.gameType,
                 context: update.context || 'Akıllı Tahta Yarışması',
             });
         });
 
-        await batch.commit();
         return { success: true };
-    } catch (error: any) {
-        console.error("Error updating multiple scores:", error);
-        return { success: false, error: "Skorlar güncellenirken bir hata oluştu." };
+    } catch (error) {
+        console.error('Error updating multiple scores:', error);
+        return {
+            success: false,
+            error: error instanceof Error ? error.message : 'Skorlar güncellenirken bir hata oluştu.',
+        };
     }
 }

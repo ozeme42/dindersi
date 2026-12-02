@@ -5,6 +5,7 @@ import path from 'path';
 import { getAdminDb } from '@/lib/firebase-admin';
 import type { UserProfile } from '@/lib/types';
 import { revalidatePath } from 'next/cache';
+import { requireTeacher } from '@/lib/server-auth';
 
 import { deduplicateStudents } from '@/lib/utils';
 
@@ -87,6 +88,7 @@ export async function removeLocalGuestStudent(uid: string): Promise<boolean> {
  */
 export async function syncSmartboardDataToFilesAction(): Promise<{ success: boolean; studentCount?: number; classCount?: number; error?: string }> {
     try {
+        await requireTeacher();
         const db = getAdminDb();
         if (!db) {
             return { success: false, error: 'Veritabanı bağlantısı kurulamadı.' };

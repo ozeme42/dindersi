@@ -347,10 +347,10 @@ export default function WheelOfFortunePage() {
                 </div>
             </header>
 
-            <main className="flex-1 flex overflow-hidden z-10 p-3 sm:p-6 gap-4 sm:gap-6">
+            <main className="flex-1 flex flex-col lg:flex-row overflow-y-auto lg:overflow-hidden z-10 p-3 sm:p-6 gap-4 sm:gap-6">
                  {/* Sol Panel: Ayarlar ve Liste */}
                  {!isWheelFullscreen && (
-                     <div className="w-80 md:w-96 flex flex-col gap-4 h-full overflow-y-auto pr-1 custom-scrollbar shrink-0">
+                     <div className="w-full lg:w-80 xl:w-96 flex flex-col gap-4 lg:h-full lg:overflow-y-auto pr-1 custom-scrollbar shrink-0">
                         {/* Ayarlar Kartı */}
                         <div className="bg-slate-900/70 backdrop-blur-xl p-5 rounded-3xl border border-white/10 space-y-4 shadow-xl">
                             <div className="flex items-center gap-2 text-slate-400 font-bold uppercase tracking-wider text-xs">

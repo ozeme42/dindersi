@@ -14,6 +14,7 @@ import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
+import { TeacherShell } from '@/components/teacher-shell';
 
 type EnrichedCourse = Course & { units: (Unit & { topics: Topic[] })[] };
 
@@ -173,10 +174,9 @@ export default function VeriEditoruPage() {
     }, [selection.unitId, filteredUnits]);
     
     const renderContent = () => {
-        if(isDataLoading || isLoading) return <div className="flex h-full w-full items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-purple-400"/></div>;
+        if(isDataLoading || isLoading) return <div className="flex h-full w-full items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-indigo-600"/></div>;
 
         if (isEditorActive && activeDataId && dataType) {
-             // Editor wrapper div eklendi: w-full h-full
              return (
                 <div className="w-full h-full flex flex-col">
                     {dataType === 'ozetler' || dataType === 'flows' ? (
@@ -214,68 +214,53 @@ export default function VeriEditoruPage() {
     };
     
     return (
-         <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden flex flex-col">
-            {/* DEĞİŞİKLİK 1: Container genişliği 
-                Editor aktifse max-w-[98vw], değilse max-w-7xl
-            */}
-            <div className={`mx-auto w-full relative z-10 space-y-4 flex-grow flex flex-col transition-all duration-500 ${isEditorActive ? 'max-w-[98vw]' : 'max-w-7xl space-y-8'}`}>
-                
-                {/* Başlık kısmı editor açıkken biraz daha kompakt olsun diye mb değerini düşürebiliriz */}
-                <div className={`text-center ${isEditorActive ? 'mb-2' : 'mb-8'}`}>
-                  <h1 className="text-3xl font-black font-headline text-white tracking-tight uppercase drop-shadow-lg flex items-center justify-center gap-3">
-                      <FileJson className="h-8 w-8 text-purple-400"/> 
-                      <div>
-                        Veri Editörü
-                        <Badge className="ml-3 bg-pink-500/20 text-pink-300 border-pink-500/30">STATİK DOSYA</Badge>
-                      </div>
-                  </h1>
-                  {!isEditorActive && (
-                      <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-3">
-                          <p className="text-slate-400 text-sm">Uygulamanın statik JSON dosyalarını doğrudan düzenleyin.</p>
-                          <Button
-                              variant="outline"
-                              size="sm"
-                              onClick={handleSync}
-                              disabled={isSyncing}
-                              className="bg-purple-950/40 border-purple-500/30 hover:bg-purple-900/60 text-purple-200 text-xs font-semibold gap-2 transition-all shadow-sm h-8"
-                          >
-                              {isSyncing ? (
-                                  <>
-                                      <Loader2 className="h-3.5 w-3.5 animate-spin text-purple-400" />
-                                      Senkronize Ediliyor...
-                                  </>
-                              ) : (
-                                  <>
-                                      <RefreshCw className="h-3.5 w-3.5 text-purple-400" />
-                                      Firestore &rarr; JSON Senkronize Et (Kota Tasarrufu)
-                                  </>
-                              )}
-                          </Button>
-                      </div>
-                  )}
-                </div>
-                
-                 {/* DEĞİŞİKLİK 2: Card yüksekliği ve padding 
-                    Editor aktifse h-[85vh] (sabit yüksek, scroll içeride), değilse min-h-[70vh]
-                 */}
-                 <Card className={`bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl flex flex-col flex-grow transition-all duration-500 ${isEditorActive ? 'h-[85vh]' : 'min-h-[70vh]'}`}>
-                    <CardHeader className="border-b border-white/5 pb-4 py-3">
-                        <div className="flex items-center justify-between">
-                            <CardTitle className="text-xl text-white truncate max-w-[80%]">
-                                {activeData !== null ? `Düzenleniyor: ${selectionName}` : `Adım ${step}: Seçim Yapın`}
-                            </CardTitle>
-                            <Button variant="ghost" onClick={handleBack} className="text-slate-400 hover:text-white hover:bg-white/10 shrink-0"><ArrowLeft className="mr-2 h-4 w-4" /> Geri</Button>
-                        </div>
-                    </CardHeader>
-                    {/* DEĞİŞİKLİK 3: Content padding 
-                        Editor aktifse p-1 (neredeyse sıfır padding), değilse p-6
-                        items-start yerine flex-col ve w-full kullanarak içeriğin yayılmasını sağladık.
-                    */}
-                    <CardContent className={`flex-grow flex flex-col overflow-y-auto ${isEditorActive ? 'p-1' : 'justify-center items-start p-6'}`}>
-                        {renderContent()}
-                    </CardContent>
-                </Card>
-            </div>
-         </div>
+        <TeacherShell
+            title="Veri Editörü"
+            subtitle="Uygulamanın statik JSON ve HTML içerik dosyalarını doğrudan düzenleyin."
+            badge="STATİK DOSYA"
+            icon={<FileJson className="h-6 w-6 text-purple-600"/>}
+            maxWidthClass={isEditorActive ? 'max-w-[98vw]' : 'max-w-7xl'}
+            rightActions={
+                !isEditorActive ? (
+                    <Button
+                        variant="outline"
+                        size="sm"
+                        onClick={handleSync}
+                        disabled={isSyncing}
+                        className="bg-purple-50 border-purple-200 hover:bg-purple-100 text-purple-700 text-xs font-semibold gap-2"
+                    >
+                        {isSyncing ? (
+                            <>
+                                <Loader2 className="h-3.5 w-3.5 animate-spin text-purple-600" />
+                                Senkronize Ediliyor...
+                            </>
+                        ) : (
+                            <>
+                                <RefreshCw className="h-3.5 w-3.5 text-purple-600" />
+                                Firestore &rarr; JSON Senkronize Et
+                            </>
+                        )}
+                    </Button>
+                ) : undefined
+            }
+        >
+            <Card className={`bg-white/95 border-slate-200 shadow-sm flex flex-col transition-all duration-300 ${isEditorActive ? 'h-[82vh]' : 'min-h-[65vh]'}`}>
+                <CardHeader className="border-b border-slate-100 bg-slate-50/70 py-3">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                        <CardTitle className="text-lg sm:text-xl text-slate-900 truncate max-w-[80%]">
+                            {activeData !== null ? `Düzenleniyor: ${selectionName}` : `Adım ${step}: Seçim Yapın`}
+                        </CardTitle>
+                        {step > 0 || activeData !== null ? (
+                            <Button variant="outline" size="sm" onClick={handleBack} className="border-slate-200 text-slate-700 hover:bg-white shrink-0">
+                                <ArrowLeft className="mr-1.5 h-4 w-4" /> Geri
+                            </Button>
+                        ) : null}
+                    </div>
+                </CardHeader>
+                <CardContent className={`flex-grow flex flex-col overflow-y-auto ${isEditorActive ? 'p-2' : 'justify-center items-start p-6'}`}>
+                    {renderContent()}
+                </CardContent>
+            </Card>
+        </TeacherShell>
     );
 }

@@ -18,6 +18,31 @@ import { tr } from 'date-fns/locale';
 import { cn } from "@/lib/utils";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { TeacherStudentAdventureCard } from "@/components/elifba-macera/teacher-adventure-panel";
+import { TeacherShell } from "@/components/teacher-shell";
+
+const GAME_TYPE_LABELS: Record<string, string> = {
+    'soru-bankasi': 'Soru Bankası',
+    'Soru Bankası': 'Soru Bankası',
+    'test': 'Soru Bankası (Test)',
+    'milyoner-yarismasi': 'Kim 1000 Puan İster?',
+    'kelime-avi': 'Kelime Avı',
+    'ilim-hazinesi': 'İlim Hazinesi',
+    'hedefi-vur': 'Hedefi Vur',
+    'adam-asmaca': 'Adam Asmaca',
+    'kavram-avi': 'Kavram Avı',
+    'cumle-ustasi': 'Cümle Ustası',
+    'eslestirme': 'Eşleştirme',
+    'dogru-yanlis-zinciri': 'Doğru / Yanlış Zinciri',
+    'bil-bakalim': 'Bil Bakalım',
+    'gol-krali': 'Gol Kralı',
+    'yazi-tura': 'Yazı Tura',
+    'kavram-yarismasi': 'Kavram Yarışması',
+    'manual_reward': 'Öğretmen Puanı (+)',
+    'manual_penalty': 'Öğretmen Puanı (-)',
+    'tamamlama': 'Konu Tamamlama',
+    'topic-completion-reward': 'Konu Tamamlama',
+    'Deneme': 'Deneme Sınavı',
+};
 
 
 function ErrorWithLink({ message }: { message: string }) {
@@ -41,11 +66,11 @@ function ErrorWithLink({ message }: { message: string }) {
 
 function RecentActivityList({ recentActivity }: { recentActivity: ScoreEvent[] }) {
     return (
-        <Card>
+        <Card className="bg-white/95 border-slate-200 shadow-sm">
             <CardHeader>
-                <CardTitle className="flex items-center gap-2"><Activity className="h-5 w-5 text-orange-500"/> Son Aktiviteler</CardTitle>
+                <CardTitle className="flex items-center gap-2 text-slate-900"><Activity className="h-5 w-5 text-orange-500"/> Son Aktiviteler</CardTitle>
             </CardHeader>
-            <CardContent>
+            <CardContent className="overflow-x-auto">
                 <Table>
                     <TableHeader>
                         <TableRow>
@@ -59,19 +84,21 @@ function RecentActivityList({ recentActivity }: { recentActivity: ScoreEvent[] }
                         {recentActivity.length > 0 ? (
                             recentActivity.map(event => (
                                 <TableRow key={event.id}>
-                                    <TableCell className="font-medium">{event.gameType}</TableCell>
-                                    <TableCell>{event.context}</TableCell>
-                                    <TableCell className={cn("font-bold", event.points > 0 ? "text-green-600" : "text-red-600")}>
+                                    <TableCell className="font-medium text-slate-900 whitespace-nowrap">
+                                        {GAME_TYPE_LABELS[event.gameType] || event.gameType}
+                                    </TableCell>
+                                    <TableCell className="text-slate-600">{event.context}</TableCell>
+                                    <TableCell className={cn("font-bold whitespace-nowrap", event.points > 0 ? "text-emerald-600" : "text-red-600")}>
                                         {event.points > 0 ? `+${event.points}` : event.points}
                                     </TableCell>
-                                    <TableCell className="text-right text-muted-foreground">
-                                        {formatDistanceToNow(new Date(event.timestamp), { addSuffix: true, locale: tr })}
+                                    <TableCell className="text-right text-slate-500 whitespace-nowrap">
+                                        {event.timestamp ? formatDistanceToNow(new Date(event.timestamp), { addSuffix: true, locale: tr }) : '-'}
                                     </TableCell>
                                 </TableRow>
                             ))
                         ) : (
                             <TableRow>
-                                <TableCell colSpan={4} className="h-24 text-center">
+                                <TableCell colSpan={4} className="h-24 text-center text-slate-500">
                                     Son zamanlarda bir aktivite bulunmuyor.
                                 </TableCell>
                             </TableRow>
@@ -166,46 +193,48 @@ export default function StudentDetailPage() {
 
     if (isLoading) {
         return (
-            <div className="flex h-[calc(100vh-theme(height.16))] items-center justify-center">
-                <Loader2 className="h-8 w-8 animate-spin text-primary" />
-            </div>
+            <TeacherShell title="Öğrenci Detayı" backHref="/teacher/students" backLabel="Tüm Öğrenciler">
+                <div className="flex h-64 items-center justify-center">
+                    <Loader2 className="h-8 w-8 animate-spin text-indigo-600" />
+                </div>
+            </TeacherShell>
         );
     }
 
     if (error || !details) {
         return (
-            <div className="container mx-auto p-8 text-center">
-                 {error && <ErrorWithLink message={error} />}
-                 <Button asChild variant="link" className="mt-4">
-                    <Link href="/teacher/students">Öğrenci Listesine Geri Dön</Link>
-                </Button>
-            </div>
+            <TeacherShell title="Öğrenci Detayı" backHref="/teacher/students" backLabel="Tüm Öğrenciler">
+                <div className="max-w-xl mx-auto py-8 text-center">
+                     {error && <ErrorWithLink message={error} />}
+                     <Button asChild variant="outline" className="mt-4">
+                        <Link href="/teacher/students">Öğrenci Listesine Geri Dön</Link>
+                    </Button>
+                </div>
+            </TeacherShell>
         )
     }
     
     const { profile, recentActivity, coursesProgress, questionBankStats } = details;
 
     return (
-        <div className="container mx-auto p-4 sm:p-6 md:p-8">
-            <div className="flex items-center mb-6">
-                 <Button asChild variant="outline" size="sm">
-                    <Link href="/teacher/students">
-                        <ArrowLeft className="mr-2 h-4 w-4" />
-                        Tüm Öğrenciler
-                    </Link>
-                </Button>
-            </div>
+        <TeacherShell
+            title={profile.displayName}
+            subtitle={profile.class || 'Sınıfsız Öğrenci'}
+            badge={`${profile.score?.toLocaleString() || 0} Puan`}
+            backHref="/teacher/students"
+            backLabel="Tüm Öğrenciler"
+        >
             <div className="grid gap-8 lg:grid-cols-3">
                 <div className="lg:col-span-1 space-y-8">
-                    <Card>
+                    <Card className="bg-white/95 border-slate-200 shadow-sm">
                         <CardContent className="pt-6 flex flex-col items-center gap-4 text-center">
-                            <UserAvatar user={profile} className="h-24 w-24 text-4xl"/>
+                            <UserAvatar user={profile} className="h-24 w-24 text-4xl border-2 border-indigo-100"/>
                             <div className="space-y-1">
-                                <h2 className="text-2xl font-bold">{profile.displayName}</h2>
-                                <p className="text-muted-foreground">{profile.class}</p>
+                                <h2 className="text-2xl font-bold text-slate-900">{profile.displayName}</h2>
+                                <p className="text-slate-500">{profile.class}</p>
                             </div>
-                            <div className="flex items-center gap-2 text-2xl font-bold text-amber-500">
-                                <Star className="h-6 w-6"/>
+                            <div className="flex items-center gap-2 text-2xl font-bold text-amber-600">
+                                <Star className="h-6 w-6 fill-amber-400 text-amber-500"/>
                                 <span>{profile.score?.toLocaleString() || 0} Puan</span>
                             </div>
                         </CardContent>
@@ -227,6 +256,6 @@ export default function StudentDetailPage() {
                    <RecentActivityList recentActivity={recentActivity} />
                 </div>
             </div>
-        </div>
+        </TeacherShell>
     );
 }

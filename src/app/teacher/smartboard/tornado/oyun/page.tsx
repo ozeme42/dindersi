@@ -75,26 +75,33 @@ function TornadoGame() {
     ];
     
      const siraDegistir = useCallback((tekrarOyna = false) => {
-        if (tekrarOyna) {
+        if (tekrarOyna || GRUPLAR.length <= 1) {
             setIsProcessing(false);
-            toast({ title: 'Şanslı Gün!', description: `${GRUPLAR[siraIndeksi]} Grubu bir daha oynuyor!` });
-            return; // Aynı takımda kal
+            if (tekrarOyna) {
+                toast({ title: 'Şanslı Gün!', description: `${GRUPLAR[siraIndeksi]} Grubu bir daha oynuyor!` });
+            } else if (GRUPLAR.length === 1 && cezaliGruplar.has(GRUPLAR[0])) {
+                setCezaliGruplar(new Set());
+                toast({ title: 'Bilgi', description: `Tek takım modunda ${GRUPLAR[0]} Grubu devam ediyor.` });
+            }
+            return;
         }
 
         let sonrakiSira = (siraIndeksi + 1) % GRUPLAR.length;
         let denemeSayisi = 0;
+        const updatedCezali = new Set(cezaliGruplar);
+        let modifiedCezali = false;
 
-        while (cezaliGruplar.has(GRUPLAR[sonrakiSira]) && denemeSayisi < GRUPLAR.length) {
+        while (updatedCezali.has(GRUPLAR[sonrakiSira]) && denemeSayisi < GRUPLAR.length) {
             const cezaliGrup = GRUPLAR[sonrakiSira];
-            // Remove penalty for the skipped turn
-            setCezaliGruplar(prev => {
-                const newSet = new Set(prev);
-                newSet.delete(cezaliGrup);
-                return newSet;
-            });
+            updatedCezali.delete(cezaliGrup);
+            modifiedCezali = true;
             toast({ title: 'Ceza Bitti', description: `${cezaliGrup} Grubu'nun cezası bitti, bir sonraki turda oyuna dönecek.` });
             sonrakiSira = (sonrakiSira + 1) % GRUPLAR.length;
             denemeSayisi++;
+        }
+
+        if (modifiedCezali) {
+            setCezaliGruplar(updatedCezali);
         }
         
         setSiraIndeksi(sonrakiSira);
@@ -197,7 +204,7 @@ function TornadoGame() {
     useEffect(() => {
         const teamCountParam = searchParams.get('teamCount');
         const teamCount = parseInt(teamCountParam || '2', 10);
-        setTakimSayisi(teamCount > 1 ? teamCount : 2);
+        setTakimSayisi(Number.isFinite(teamCount) && teamCount >= 1 ? Math.min(4, teamCount) : 2);
         
         const fetchData = async () => {
             setIsLoading(true);
@@ -413,7 +420,11 @@ function TornadoGame() {
                     isOpen={!!openedQuestion}
                     onClose={() => {
                         setOpenedQuestion(null);
-                        setIsProcessing(false);
+                        if (!answeredQuestionRef.current) {
+                            siraDegistir(false);
+                        } else {
+                            setIsProcessing(false);
+                        }
                     }}
                     questionData={openedQuestion}
                     onAnswer={handleAnswerQuestion}

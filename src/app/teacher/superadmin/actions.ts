@@ -1,11 +1,9 @@
 'use server';
 
 import { getAdminDb, getAdminAuth } from "@/lib/firebase-admin";
-import { Timestamp as AdminTimestamp, FieldValue } from "firebase-admin/firestore"; 
-import { db } from "@/lib/firebase"; 
-import { collection, query, where, getDocs, orderBy, limit, addDoc, deleteDoc, doc, Timestamp as ClientTimestamp, serverTimestamp } from 'firebase/firestore'; 
-import { unstable_noStore as noStore } from 'next/cache';
-import type { UserProfile, SchoolClass, Course, Unit, Topic, LessonStep, School, Announcement } from "@/lib/types";
+import { FieldValue } from "firebase-admin/firestore"; 
+import { commitBatchInChunks, requireSuperadmin, serializeFirestoreData } from "@/lib/server-auth";
+import type { SchoolClass, Course, Unit, Topic, School } from "@/lib/types";
 
 import fs from 'fs/promises';
 import path from 'path';
@@ -13,32 +11,15 @@ import { clearStaticGameCache } from '@/lib/quiz-actions';
 import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
 import { clearQuestionBankCache } from '@/app/student/soru-bankasi/actions';
 
-const serialize = (data: any): any => {
-  if (data === null || data === undefined) return null;
-  if (Array.isArray(data)) return data.map(serialize);
-  if (data && typeof data === 'object' && typeof data.toDate === 'function') return data.toDate().toISOString();
-  if (data && typeof data === 'object' && '_seconds' in data) return new Date(data._seconds * 1000).toISOString();
-  if (data instanceof Date) return data.toISOString();
-  if (typeof data === 'object') {
-    const newObj: { [key: string]: any } = {};
-    for (const key in data) {
-      if (Object.prototype.hasOwnProperty.call(data, key)) {
-        newObj[key] = serialize(data[key]);
-      }
-    }
-    return newObj;
-  }
-  return data;
-};
-
 // ==========================================
 // KULLANICI VE OKUL YÖNETİMİ
 // ==========================================
 
 export async function deleteUserFromFirestore(userId: string) {
-    const db = getAdminDb();
-    const auth = getAdminAuth();
     try {
+        await requireSuperadmin();
+        const db = getAdminDb();
+        const auth = getAdminAuth();
         await db.collection('users').doc(userId).delete();
         try {
             await auth.deleteUser(userId);
@@ -52,17 +33,18 @@ export async function deleteUserFromFirestore(userId: string) {
 }
 
 export async function deleteBulkUsers(userIds: string[]) {
-    const db = getAdminDb();
-    const auth = getAdminAuth();
-    const batch = db.batch();
     try {
-        for (const uid of userIds) {
+        await requireSuperadmin();
+        const db = getAdminDb();
+        const auth = getAdminAuth();
+        await commitBatchInChunks(db, userIds, (batch, uid) => {
             batch.delete(db.collection('users').doc(uid));
+        });
+        for (const uid of userIds) {
             try {
                 await auth.deleteUser(uid);
-            } catch (e) {}
+            } catch {}
         }
-        await batch.commit();
         return { success: true, deletedCount: userIds.length };
     } catch (error: any) {
         return { success: false, error: error.message };
@@ -70,8 +52,9 @@ export async function deleteBulkUsers(userIds: string[]) {
 }
 
 export async function saveSchool(school: Partial<School>) {
-    const db = getAdminDb();
     try {
+        await requireSuperadmin();
+        const db = getAdminDb();
         if (school.id) {
             await db.collection('schools').doc(school.id).update({ name: school.name });
         } else {
@@ -84,8 +67,9 @@ export async function saveSchool(school: Partial<School>) {
 }
 
 export async function deleteSchool(schoolId: string) {
-    const db = getAdminDb();
     try {
+        await requireSuperadmin();
+        const db = getAdminDb();
         await db.collection('schools').doc(schoolId).delete();
         return { success: true };
     } catch (error: any) {
@@ -94,13 +78,12 @@ export async function deleteSchool(schoolId: string) {
 }
 
 export async function bulkUpdateStudentSchool(userIds: string[], schoolId: string, schoolName: string) {
-    const db = getAdminDb();
-    const batch = db.batch();
     try {
-        userIds.forEach(uid => {
+        await requireSuperadmin();
+        const db = getAdminDb();
+        await commitBatchInChunks(db, userIds, (batch, uid) => {
             batch.update(db.collection('users').doc(uid), { schoolId, schoolName });
         });
-        await batch.commit();
         return { success: true, count: userIds.length };
     } catch (error: any) {
         return { success: false, error: error.message };
@@ -112,6 +95,7 @@ export async function bulkUpdateStudentSchool(userIds: string[], schoolId: strin
 // ==========================================
 
 export async function exportAllData(type: string, filters: any) {
+    await requireSuperadmin();
     const db = getAdminDb();
     let collectionName = '';
     switch (type) {
@@ -125,16 +109,9 @@ export async function exportAllData(type: string, filters: any) {
     }
 
     try {
-        let q: FirebaseFirestore.Query = db.collection(collectionName);
-        
-        // Basit filtreleme (Gerekirse genişletilebilir)
-        if (filters.classId && filters.classId !== 'all' && type === 'users') {
-             // User tablosunda classId yok, className üzerinden veya manuel filtreleme gerekir
-        }
-
-        const snap = await q.get();
+        const snap = await db.collection(collectionName).get();
         const data = snap.docs.map(doc => ({ id: doc.id, ...doc.data() }));
-        return serialize(data);
+        return serializeFirestoreData(data);
     } catch (error) {
         console.error("Export error:", error);
         throw error;
@@ -149,24 +126,17 @@ export async function exportStaticAdvanced(
   filters: { classId: string, courseId: string, unitId: string, topicId: string },
   types: string[] 
 ) {
-  const adminDb = getAdminDb();
-  const publicPath = path.join(process.cwd(), 'public');
-  const curriculumPath = path.join(publicPath, 'curriculum');
-  
-  const dirs = ['ozetler', 'yazilacaklar', 'flows', 'questions', 'activityItems'];
-  
   try {
-      await fs.mkdir(curriculumPath, { recursive: true });
-      for (const d of dirs) {
-        await fs.mkdir(path.join(curriculumPath, d), { recursive: true });
-      }
-  } catch (e) {
-      console.error("Klasör oluşturma hatası:", e);
-  }
-
-  const allDocsToWrite: { path: string, content: string }[] = [];
-
-  try {
+    await requireSuperadmin();
+    const adminDb = getAdminDb();
+    const publicPath = path.join(process.cwd(), 'public');
+    const curriculumPath = path.join(publicPath, 'curriculum');
+    const dirs = ['ozetler', 'yazilacaklar', 'flows', 'questions', 'activityItems'];
+    await fs.mkdir(curriculumPath, { recursive: true });
+    for (const d of dirs) {
+      await fs.mkdir(path.join(curriculumPath, d), { recursive: true });
+    }
+    const allDocsToWrite: { path: string, content: string }[] = [];
     const [classesSnap, coursesSnap, unitsSnap, topicsSnap] = await Promise.all([
       adminDb.collection('classes').orderBy('createdAt', 'asc').get(),
       adminDb.collection('courses').get(),
@@ -286,7 +256,7 @@ export async function exportStaticAdvanced(
            snap.docs.forEach(d => {
               const data = d.data();
               if(!itemsByTopic[data.topicId]) itemsByTopic[data.topicId] = [];
-              itemsByTopic[data.topicId].push(serialize({ id: d.id, ...data }));
+              itemsByTopic[data.topicId].push(serializeFirestoreData({ id: d.id, ...data }));
            });
 
            for (const tId of chunk) {

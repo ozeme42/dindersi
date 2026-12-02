@@ -2,8 +2,9 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, writeBatch, collection, addDoc, updateDoc, deleteDoc, serverTimestamp } from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldValue } from "firebase-admin/firestore";
+import { commitBatchInChunks, requireTeacher } from "@/lib/server-auth";
 import type { Question } from "@/lib/types";
 import { z } from "zod";
 import { generateQuestions } from "@/ai/flows/generate-questions-flow";
@@ -13,21 +14,23 @@ import type { GenerateQuestionsInput } from "@/ai/flows/generate-questions-flow"
 export async function saveQuestion(questionToSave: Question): Promise<{ success: boolean; error?: string; question?: Question }> {
     const { id, ...questionData } = questionToSave;
     try {
+        await requireTeacher();
+        const adminDb = getAdminDb();
         if (id && id.startsWith('new-')) {
-            const newDocRef = await addDoc(collection(db, "questions"), {
+            const newDocRef = await adminDb.collection("questions").add({
                 ...questionData,
-                createdAt: serverTimestamp(),
+                createdAt: FieldValue.serverTimestamp(),
             });
             return { success: true, question: { ...questionData, id: newDocRef.id } };
         } else if (id) {
-            await updateDoc(doc(db, "questions", id), questionData);
+            await adminDb.collection("questions").doc(id).update(questionData);
             return { success: true, question: questionToSave };
         } else {
             return { success: false, error: "Geçersiz Soru ID'si" };
         }
     } catch (error: any) {
         console.error("Error saving question:", error);
-        return { success: false, error: "Soru kaydedilirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Soru kaydedilirken bir hata oluştu." };
     }
 }
 
@@ -37,12 +40,12 @@ export async function updateQuestionDifficulty(questionId: string, difficulty: Q
         return { success: false, error: "Geçersiz parametreler." };
     }
     try {
-        const questionRef = doc(db, "questions", questionId);
-        await updateDoc(questionRef, { difficulty });
+        await requireTeacher();
+        await getAdminDb().collection("questions").doc(questionId).update({ difficulty });
         return { success: true };
-    } catch (error) {
+    } catch (error: any) {
         console.error("Error updating question difficulty:", error);
-        return { success: false, error: "Zorluk seviyesi güncellenirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Zorluk seviyesi güncellenirken bir hata oluştu." };
     }
 }
 
@@ -52,25 +55,17 @@ export async function deleteBulkQuestions(questionIds: string[]): Promise<{ succ
     }
 
     try {
-        const chunks: string[][] = [];
-        for (let i = 0; i < questionIds.length; i += 500) {
-            chunks.push(questionIds.slice(i, i + 500));
-        }
-
-        for (const chunk of chunks) {
-            const batch = writeBatch(db);
-            chunk.forEach(id => {
-                const docRef = doc(db, "questions", id);
-                batch.delete(docRef);
-            });
-            await batch.commit();
-        }
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        await commitBatchInChunks(adminDb, questionIds, (batch, id) => {
+            batch.delete(adminDb.collection("questions").doc(id));
+        });
 
         return { success: true, count: questionIds.length };
 
     } catch (error: any) {
         console.error("Error deleting bulk questions:", error);
-        return { success: false, error: "Sorular silinirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Sorular silinirken bir hata oluştu." };
     }
 }
 
@@ -94,32 +89,31 @@ export async function saveBulkQuestions(input: unknown, context: { classId?: str
     }
     
     try {
-        const batch = writeBatch(db);
-        const questionsCollection = collection(db, "questions");
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const questionsCollection = adminDb.collection("questions");
 
-        validation.data.questions.forEach(question => {
-            const docRef = doc(questionsCollection);
-            const questionData = {
+        await commitBatchInChunks(adminDb, validation.data.questions, (batch, question) => {
+            const docRef = questionsCollection.doc();
+            batch.set(docRef, {
                 ...question,
                 ...context,
                 topic: context.topicName,
-                createdAt: serverTimestamp(),
-            };
-            batch.set(docRef, questionData);
+                createdAt: FieldValue.serverTimestamp(),
+            });
         });
-        
-        await batch.commit();
 
         return { success: true, count: validation.data.questions.length };
 
     } catch (error: any) {
         console.error("Error adding bulk exam questions:", error);
-        return { success: false, error: "Sorular eklenirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Sorular eklenirken bir hata oluştu." };
     }
 }
 
 export async function generateQuestionsWithAI(input: GenerateQuestionsInput) {
     try {
+        await requireTeacher();
         const result = await generateQuestions(input);
         return result;
     } catch (error: any) {
@@ -145,25 +139,24 @@ export async function saveGeneratedQuestions(input: unknown, context: { classId?
     }
 
     try {
-        const batch = writeBatch(db);
-        const questionsCollection = collection(db, "questions");
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const questionsCollection = adminDb.collection("questions");
 
-        questions.forEach(question => {
-            const docRef = doc(questionsCollection);
-            const questionData = {
+        await commitBatchInChunks(adminDb, questions, (batch, question) => {
+            const docRef = questionsCollection.doc();
+            batch.set(docRef, {
                 ...question,
                 ...context,
                 topic: context.topicName,
-                createdAt: serverTimestamp(),
-            };
-            batch.set(docRef, questionData);
+                createdAt: FieldValue.serverTimestamp(),
+            });
         });
 
-        await batch.commit();
         return { success: true, count: questions.length };
 
     } catch (error: any) {
         console.error("Error saving generated questions:", error);
-        return { success: false, error: "Üretilen sorular veritabanına kaydedilirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Üretilen sorular veritabanına kaydedilirken bir hata oluştu." };
     }
 }

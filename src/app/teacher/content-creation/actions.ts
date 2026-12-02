@@ -6,6 +6,7 @@ import fs from 'fs/promises';
 import fsSync from 'fs';
 import path from 'path';
 import { revalidatePath, revalidateTag } from 'next/cache';
+import { commitBatchInChunks, requireTeacher } from "@/lib/server-auth";
 
 import { clearCurriculumSelectionCache } from "@/components/actions/get-curriculum-for-selection";
 import { clearFlowDataCache } from "@/app/teacher/ders-akisi/actions";
@@ -40,7 +41,9 @@ export async function syncCurriculumManifest() {
 
         const gradeToClassMap = new Map<string, any>();
         for (const c of classesList) {
-            const grade = (((c as any).name as string) || '').replace(/[^0-9]/g, '');
+            const rawName = ((c as any).name as string) || '';
+            const numeric = rawName.replace(/[^0-9]/g, '');
+            const grade = numeric || rawName.trim() || c.id;
             if (grade) gradeToClassMap.set(grade, c);
         }
 
@@ -89,9 +92,9 @@ export async function syncCurriculumManifest() {
                     unitTopics.push({
                         id: tDoc.id,
                         title: tData.title || 'İsimsiz Konu',
-                        hasOzetContent: !!(tData.htmlContent || tData.hasOzetContent || existingTopic?.hasOzetContent || ozetFileExists),
-                        hasFlowContent: !!((tData.steps && tData.steps.length > 0) || tData.hasFlowContent || existingTopic?.hasFlowContent || flowFileExists),
-                        hasYazilacaklarContent: !!(tData.sourceText || tData.hasYazilacaklarContent || existingTopic?.hasYazilacaklarContent || yazilacaklarFileExists),
+                        hasOzetContent: !!(tData.htmlContent || tData.hasOzetContent === true || ozetFileExists),
+                        hasFlowContent: !!((tData.steps && tData.steps.length > 0) || tData.hasFlowContent === true || flowFileExists),
+                        hasYazilacaklarContent: !!(tData.sourceText || tData.writingContent?.notes?.length || tData.writingContent?.conceptDefinitions?.length || tData.hasYazilacaklarContent === true || yazilacaklarFileExists),
                         isPublished: tData.isPublished ?? existingTopic?.isPublished ?? true
                     });
                 }
@@ -102,8 +105,8 @@ export async function syncCurriculumManifest() {
                 courseUnits.push({
                     id: uDoc.id,
                     title: uData.title || 'İsimsiz Ünite',
-                    hasUnitOzet: !!(uData.htmlContent || uData.hasUnitOzet || existingUnit?.hasUnitOzet || unitOzetFileExists),
-                    hasFlowContent: !!((uData.steps && uData.steps.length > 0) || uData.hasFlowContent || existingUnit?.hasFlowContent || unitFlowFileExists || unitTopics.some(t => t.hasFlowContent)),
+                    hasUnitOzet: !!(uData.htmlContent || uData.hasUnitOzet === true || unitOzetFileExists),
+                    hasFlowContent: !!((uData.steps && uData.steps.length > 0) || uData.hasFlowContent === true || unitFlowFileExists || unitTopics.some(t => t.hasFlowContent)),
                     topics: unitTopics
                 });
             }
@@ -180,6 +183,7 @@ export async function saveCurriculumItem(
     else if (type.includes('Konu')) normalizedType = 'Konu';
 
     try {
+        await requireTeacher();
         if (mode === 'add') {
             let collectionRef;
             let payload: any = { 
@@ -262,10 +266,10 @@ export async function bulkAddCurriculumItems(
     else if (type.includes('Konu')) normalizedType = 'Konu';
     
     const db = getAdminDb();
-    const batch = db.batch();
 
     try {
-        let collectionRef;
+        await requireTeacher();
+        let collectionRef: FirebaseFirestore.CollectionReference;
         let commonData: any = { 
             createdAt: FieldValue.serverTimestamp(), 
             isPublished: true 
@@ -286,7 +290,7 @@ export async function bulkAddCurriculumItems(
             return { success: false, error: "Toplu ekleme için üst dizin bilgisi yetersiz." };
         }
 
-        names.forEach(name => {
+        await commitBatchInChunks(db, names, (batch, name) => {
             const docRef = collectionRef.doc();
             const itemData = { ...commonData };
             if (normalizedType === 'Sınıf') {
@@ -297,8 +301,6 @@ export async function bulkAddCurriculumItems(
             }
             batch.set(docRef, sanitizeData(itemData));
         });
-
-        await batch.commit();
         await syncCurriculumManifest();
         return { success: true, count: names.length };
     } catch (error: any) {
@@ -310,9 +312,9 @@ export async function bulkAddCurriculumItems(
 export async function deleteCurriculumItem(path: string) {
     if (!path) return { success: false, error: "Silinecek yol belirtilmedi." };
     try {
+        await requireTeacher();
         const db = getAdminDb();
         const docRef = db.doc(path);
-        // Alt koleksiyonları (topics / units) ile birlikte derinlemesine temizle
         await db.recursiveDelete(docRef);
         await syncCurriculumManifest();
         return { success: true };
@@ -325,8 +327,10 @@ export async function deleteCurriculumItem(path: string) {
 export async function togglePublishState(path: string, currentPublishedState: boolean) {
     if (!path) return { success: false, error: "Geçersiz yol." };
     try {
+        await requireTeacher();
         const db = getAdminDb();
         await db.doc(path).update({ isPublished: !currentPublishedState });
+        await syncCurriculumManifest();
         return { success: true };
     } catch (error: any) {
         console.error("Error toggling publish state:", error);

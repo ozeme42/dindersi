@@ -2,7 +2,7 @@
 'use client';
 
 import { createContext, useContext, useState, useEffect, ReactNode, useCallback } from 'react';
-import { onAuthStateChanged, User } from 'firebase/auth';
+import { onIdTokenChanged, User } from 'firebase/auth';
 import { doc, getDoc, DocumentData, Timestamp, onSnapshot } from 'firebase/firestore';
 import { auth, db } from '@/lib/firebase';
 import { Loader2 } from 'lucide-react';
@@ -75,10 +75,26 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
             return;
         }
 
-        const unsubscribe = onAuthStateChanged(auth, (firebaseUser) => {
+        let unsubFromDoc: (() => void) | null = null;
+
+        const unsubscribe = onIdTokenChanged(auth, async (firebaseUser) => {
+            if (unsubFromDoc) {
+                unsubFromDoc();
+                unsubFromDoc = null;
+            }
+
             if (firebaseUser) {
+                try {
+                    const idToken = await firebaseUser.getIdToken();
+                    await fetch('/api/auth/session', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ idToken }),
+                    }).catch(() => {});
+                } catch {}
+
                 const userDocRef = doc(db, 'users', firebaseUser.uid);
-                const unsubFromDoc = onSnapshot(userDocRef, (docSnap) => {
+                unsubFromDoc = onSnapshot(userDocRef, (docSnap) => {
                     if (docSnap.exists()) {
                         const firestoreData = docSnap.data();
                         const serializedData = serializeFirestoreTimestamps(firestoreData);
@@ -97,18 +113,22 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
                     setUser(firebaseUser as AuthUser);
                     setLoading(false);
                 });
-                return () => unsubFromDoc();
             } else {
+                await fetch('/api/auth/session', { method: 'DELETE' }).catch(() => {});
                 setUser(null);
                 setLoading(false);
             }
         });
 
-        return () => unsubscribe();
+        return () => {
+            if (unsubFromDoc) unsubFromDoc();
+            unsubscribe();
+        };
     }, []);
 
     const logout = useCallback(async () => {
         try {
+            await fetch('/api/auth/session', { method: 'DELETE' }).catch(() => {});
             await auth.signOut();
             setUser(null);
         } catch (e) {

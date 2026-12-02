@@ -5,6 +5,7 @@ import { FieldValue } from "firebase-admin/firestore";
 import type { UserProfile, SchoolClass, School } from "@/lib/types";
 import { saveLocalGuestStudent, removeLocalGuestStudent, syncSmartboardDataToFilesAction } from "@/app/teacher/smartboard/sync-actions";
 import { deduplicateStudents } from "@/lib/utils";
+import { commitBatchInChunks, requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
 
 // --- YARDIMCI: DATA TEMİZLEME (Firestore 'undefined' kabul etmez, 'null' ister) ---
 const cleanUndefined = (obj: any): any => {
@@ -48,9 +49,10 @@ function normalizeNameToEmailLocalPart(name: string): string {
 }
 
 // --- VERİ ÇEKME ---
-export async function getStudentData(teacher?: UserProfile): Promise<{ students: UserProfile[], classes: SchoolClass[], schools: School[] }> {
+export async function getStudentData(_teacher?: UserProfile): Promise<{ students: UserProfile[], classes: SchoolClass[], schools: School[] }> {
   const db = getAdminDb();
   try {
+    const caller = await requireTeacher();
     const [classesSnap, schoolsSnap] = await Promise.all([
       db.collection('classes').orderBy('name', 'asc').get(),
       db.collection('schools').orderBy('name', 'asc').get(),
@@ -58,24 +60,24 @@ export async function getStudentData(teacher?: UserProfile): Promise<{ students:
 
     let usersQuery: FirebaseFirestore.Query = db.collection('users');
 
-    if (teacher && teacher.role !== 'superadmin') {
-        if (teacher.schoolName) {
-            usersQuery = usersQuery.where('schoolName', '==', teacher.schoolName);
+    if (caller.role !== 'superadmin') {
+        if (caller.schoolName) {
+            usersQuery = usersQuery.where('schoolName', '==', caller.schoolName);
         } else {
-            usersQuery = usersQuery.where('teacherId', '==', teacher.uid);
+            usersQuery = usersQuery.where('teacherId', '==', caller.uid);
         }
     }
 
     const allUsersSnap = await usersQuery.get();
     
-    let allUsers = allUsersSnap.docs.map(doc => {
-        const serializedData = deepSerialize(doc.data());
-        return { uid: doc.id, ...serializedData } as UserProfile
-    }).filter(user => user.role === 'guest'); 
+    let allUsers = allUsersSnap.docs.map(doc => ({
+        uid: doc.id,
+        ...serializeFirestoreData(doc.data()),
+    } as UserProfile)).filter(user => user.role === 'guest'); 
 
     allUsers = deduplicateStudents(allUsers);
 
-    const classes = classesSnap.docs.map(doc => ({ id: doc.id, ...deepSerialize(doc.data()) } as SchoolClass));
+    const classes = classesSnap.docs.map(doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) } as SchoolClass));
     
     const schoolSet = new Map<string, School>();
     schoolsSnap.docs.forEach(doc => {
@@ -102,9 +104,10 @@ export async function addGuestStudent(
     
     const finalDisplayName = displayName.trim();
     if (!finalDisplayName) return { success: false, error: "İsim boş olamaz." };
-    if (!teacherId) return { success: false, error: "Öğretmen kimliği bulunamadı." };
 
     try {
+        const caller = await requireTeacher();
+        const effectiveTeacherId = caller.role === 'superadmin' ? (teacherId || caller.uid) : caller.uid;
         const db = getAdminDb();
         
         // Mükerrer kontrolü: Aynı sınıfta aynı isimde sanal öğrenci var mı?
@@ -115,21 +118,22 @@ export async function addGuestStudent(
 
         const isDuplicate = existingSnap.docs.some(doc => {
             const d = doc.data();
-            return (d.displayName || '').trim().toLocaleLowerCase('tr-TR') === finalDisplayName.toLocaleLowerCase('tr-TR');
+            return (d.displayName || '').trim().toLocaleLowerCase('tr-TR') === finalDisplayName.toLocaleLowerCase('tr-TR') &&
+                   (caller.role === 'superadmin' || !caller.schoolName || d.schoolName === caller.schoolName);
         });
 
         if (isDuplicate) {
             return { success: false, error: `"${finalDisplayName}" adlı sanal öğrenci "${className}" sınıfında zaten kayıtlı.` };
         }
 
-        let schoolName = "Tanımsız Okul";
-        let schoolId = null;
+        let schoolName = caller.schoolName || "Tanımsız Okul";
+        let schoolId: any = null;
 
-        if (overrideSchoolName && overrideSchoolId) {
+        if (caller.role === 'superadmin' && overrideSchoolName && overrideSchoolId) {
             schoolName = overrideSchoolName;
-            schoolId = overrideSchoolId as any;
+            schoolId = overrideSchoolId;
         } else {
-            const teacherDoc = await db.collection('users').doc(teacherId).get();
+            const teacherDoc = await db.collection('users').doc(effectiveTeacherId).get();
             const teacherData = teacherDoc.data();
             if (teacherData?.schoolName) schoolName = teacherData.schoolName;
             if (teacherData?.schoolId) schoolId = teacherData.schoolId;
@@ -138,17 +142,16 @@ export async function addGuestStudent(
         const docRef = db.collection("users").doc();
         const email = `${normalizeNameToEmailLocalPart(finalDisplayName)}.${docRef.id.substring(0,4)}@guest.degerleroyunu.app`;
 
-        // undefined değerleri temizle
         const rawData = {
             displayName: finalDisplayName,
-            email: email,
+            email,
             role: 'guest',
             class: className,
             score: 0,
             createdAt: FieldValue.serverTimestamp(),
-            teacherId: teacherId,
-            schoolId: schoolId,
-            schoolName: schoolName,
+            teacherId: effectiveTeacherId,
+            schoolId,
+            schoolName,
             ownedItems: [],
         };
 
@@ -184,12 +187,13 @@ export async function bulkAddStudents(
 ): Promise<{ success: boolean; error?: string, successCount?: number }> {
     
     if (!names || names.length === 0) return { success: false, error: "Liste boş." };
-    if (!teacherId) return { success: false, error: "Öğretmen kimliği yok." };
     
     const db = getAdminDb();
-    const batch = db.batch();
     
     try {
+        const caller = await requireTeacher();
+        const effectiveTeacherId = caller.role === 'superadmin' ? (teacherId || caller.uid) : caller.uid;
+
         // Girdi listesindeki mükerrerleri temizle
         const uniqueNames: string[] = [];
         const seenInInput = new Set<string>();
@@ -205,70 +209,65 @@ export async function bulkAddStudents(
 
         if (uniqueNames.length === 0) return { success: false, error: "Geçerli isim bulunamadı." };
 
-        // Firestore'daki mevcut sanal öğrencileri kontrol et (aynı sınıftakiler)
+        let schoolName = caller.schoolName || "Tanımsız Okul";
+        let schoolId: any = null;
+
+        if (caller.role === 'superadmin' && overrideSchoolName && overrideSchoolId) {
+            schoolName = overrideSchoolName;
+            schoolId = overrideSchoolId;
+        } else {
+            const teacherDoc = await db.collection('users').doc(effectiveTeacherId).get();
+            const teacherData = teacherDoc.data();
+            if (teacherData?.schoolName) schoolName = teacherData.schoolName;
+            if (teacherData?.schoolId) schoolId = teacherData.schoolId;
+        }
+
+        // Firestore'daki mevcut sanal öğrencileri kontrol et (aynı okul ve sınıftakiler)
         const existingSnap = await db.collection('users')
             .where('role', '==', 'guest')
             .where('class', '==', className)
             .get();
 
         const existingNames = new Set(
-            existingSnap.docs.map(doc => (doc.data().displayName || '').trim().toLocaleLowerCase('tr-TR'))
+            existingSnap.docs
+                .filter(doc => caller.role === 'superadmin' || !schoolName || doc.data().schoolName === schoolName)
+                .map(doc => (doc.data().displayName || '').trim().toLocaleLowerCase('tr-TR'))
         );
 
-        let schoolName = "Tanımsız Okul";
-        let schoolId = null;
-
-        if (overrideSchoolName && overrideSchoolId) {
-            schoolName = overrideSchoolName;
-            schoolId = overrideSchoolId as any;
-        } else {
-            const teacherDoc = await db.collection('users').doc(teacherId).get();
-            const teacherData = teacherDoc.data();
-            if (teacherData?.schoolName) schoolName = teacherData.schoolName;
-            if (teacherData?.schoolId) schoolId = teacherData.schoolId;
-        }
-
-        let successCount = 0;
+        const toCreate: Array<{ ref: FirebaseFirestore.DocumentReference; data: any }> = [];
         
         for (const cleanName of uniqueNames) {
-            // Zaten mevcut olanı atla (mükerrer olmasın)
             if (existingNames.has(cleanName.toLocaleLowerCase('tr-TR'))) {
                 continue;
             }
 
-            try {
-                const userRef = db.collection('users').doc();
-                const randomSuffix = userRef.id.substring(0, 4);
-                const email = `${normalizeNameToEmailLocalPart(cleanName)}.${randomSuffix}@guest.degerleroyunu.app`;
+            const userRef = db.collection('users').doc();
+            const randomSuffix = userRef.id.substring(0, 4);
+            const email = `${normalizeNameToEmailLocalPart(cleanName)}.${randomSuffix}@guest.degerleroyunu.app`;
 
-                // Firestore'a gidecek ham veri
-                const rawUser = {
-                    displayName: cleanName,
-                    email: email,
-                    role: 'guest', 
-                    class: className,
-                    schoolName: schoolName,
-                    schoolId: schoolId,
-                    score: 0,
-                    createdAt: FieldValue.serverTimestamp(),
-                    ownedItems: [],
-                    teacherId: teacherId,
-                };
+            const rawUser = {
+                displayName: cleanName,
+                email,
+                role: 'guest', 
+                class: className,
+                schoolName,
+                schoolId,
+                score: 0,
+                createdAt: FieldValue.serverTimestamp(),
+                ownedItems: [],
+                teacherId: effectiveTeacherId,
+            };
 
-                const safeUser = cleanUndefined(rawUser);
-
-                batch.set(userRef, safeUser);
-                existingNames.add(cleanName.toLocaleLowerCase('tr-TR'));
-                successCount++;
-            } catch (e) { 
-                console.error(`Satır Hatası (${cleanName}):`, e); 
-            }
+            toCreate.push({ ref: userRef, data: cleanUndefined(rawUser) });
+            existingNames.add(cleanName.toLocaleLowerCase('tr-TR'));
         }
 
-        if (successCount > 0) {
-            await batch.commit();
+        if (toCreate.length > 0) {
+            await commitBatchInChunks(db, toCreate, (batch, item) => {
+                batch.set(item.ref, item.data);
+            });
             syncSmartboardDataToFilesAction().catch(() => {});
-            return { success: true, successCount };
+            return { success: true, successCount: toCreate.length };
         }
         return { success: false, error: "Girdiğiniz isimler bu sınıfta zaten kayıtlı." };
 
@@ -283,32 +282,74 @@ export async function deleteBulkGuestStudents(userIds: string[]): Promise<{ succ
     if (!userIds.length) return { success: false, error: "Seçim yok." };
     const db = getAdminDb();
     const auth = getAdminAuth();
-    const batch = db.batch();
     try {
-        for (const uid of userIds) {
+        const caller = await requireTeacher();
+        const refs = userIds.map(uid => db.collection('users').doc(uid));
+        const snaps = await db.getAll(...refs);
+        const allowedIds = snaps
+            .filter(s => {
+                if (!s.exists) return false;
+                if (caller.role === 'superadmin') return true;
+                const d = s.data();
+                return d?.schoolName === caller.schoolName || d?.teacherId === caller.uid;
+            })
+            .map(s => s.id);
+
+        if (!allowedIds.length) {
+            return { success: false, error: 'Silme yetkiniz olan öğrenci bulunamadı.' };
+        }
+
+        await commitBatchInChunks(db, allowedIds, (batch, uid) => {
             batch.delete(db.collection("users").doc(uid));
+        });
+
+        for (const uid of allowedIds) {
             try { await auth.deleteUser(uid); } catch {}
             removeLocalGuestStudent(uid).catch(() => {});
         }
-        await batch.commit();
         return { success: true };
     } catch(e: any) { return { success: false, error: e.message }; }
 }
 
 export async function updateStudentClass(studentId: string, newClassName: string) {
-    try { await getAdminDb().collection('users').doc(studentId).update({ class: newClassName }); return { success: true }; } catch (e: any) { return { success: false, error: e.message }; }
+    try {
+        const caller = await requireTeacher();
+        const db = getAdminDb();
+        const ref = db.collection('users').doc(studentId);
+        const snap = await ref.get();
+        if (!snap.exists) return { success: false, error: 'Öğrenci bulunamadı.' };
+        const d = snap.data();
+        if (caller.role !== 'superadmin' && d?.schoolName !== caller.schoolName && d?.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu öğrenciyi güncelleme yetkiniz yok.' };
+        }
+        await ref.update({ class: newClassName });
+        return { success: true };
+    } catch (e: any) { return { success: false, error: e.message }; }
 }
 
 export async function bulkUpdateGuestStudents(studentIds: string[], updates: any) {
     if (!studentIds.length) return { success: false, error: "Seçim yok." };
     try {
-        const batch = getAdminDb().batch();
+        const caller = await requireTeacher();
+        const db = getAdminDb();
+        const refs = studentIds.map(id => db.collection('users').doc(id));
+        const snaps = await db.getAll(...refs);
+        const allowedIds = snaps
+            .filter(s => s.exists && (caller.role === 'superadmin' || s.data()?.schoolName === caller.schoolName || s.data()?.teacherId === caller.uid))
+            .map(s => s.id);
+
+        if (!allowedIds.length) return { success: false, error: 'Güncelleme yetkiniz olan öğrenci bulunamadı.' };
+
         const updateData: any = {};
         if (updates.className) updateData.class = updates.className;
-        if (updates.schoolId && updates.schoolName) { updateData.schoolId = updates.schoolId; updateData.schoolName = updates.schoolName; }
+        if (caller.role === 'superadmin' && updates.schoolId && updates.schoolName) {
+            updateData.schoolId = updates.schoolId;
+            updateData.schoolName = updates.schoolName;
+        }
         
-        studentIds.forEach(id => batch.update(getAdminDb().collection("users").doc(id), updateData));
-        await batch.commit();
+        await commitBatchInChunks(db, allowedIds, (batch, id) => {
+            batch.update(db.collection("users").doc(id), updateData);
+        });
         return { success: true };
     } catch (e: any) { return { success: false, error: e.message }; }
 }
@@ -316,15 +357,32 @@ export async function bulkUpdateGuestStudents(studentIds: string[], updates: any
 export async function saveUser(data: any): Promise<{ success: boolean; error?: string }> {
     const { uid, displayName, role, class: className, schoolName, password } = data;
     try {
+        const caller = await requireTeacher();
+        if (caller.role !== 'superadmin' && (role === 'teacher' || role === 'superadmin')) {
+            return { success: false, error: 'Yetkisiz rol ataması.' };
+        }
         const db = getAdminDb();
         const auth = getAdminAuth();
         if(uid) {
-             if(password) await auth.updateUser(uid, { password });
-             await auth.updateUser(uid, { displayName });
+             const ref = db.collection('users').doc(uid);
+             const snap = await ref.get();
+             if (!snap.exists) return { success: false, error: 'Kullanıcı bulunamadı.' };
+             const d = snap.data();
+             if (caller.role !== 'superadmin' && d?.schoolName !== caller.schoolName && d?.teacherId !== caller.uid) {
+                 return { success: false, error: 'Bu kullanıcıyı düzenleme yetkiniz yok.' };
+             }
+             try {
+                 if(password) await auth.updateUser(uid, { password });
+                 await auth.updateUser(uid, { displayName });
+             } catch {}
              
-             // Undefined temizliği
-             const updatePayload = cleanUndefined({ displayName, role, class: className, schoolName });
-             await db.collection('users').doc(uid).update(updatePayload);
+             const updatePayload = cleanUndefined({
+                 displayName,
+                 role,
+                 class: className,
+                 schoolName: caller.role === 'superadmin' ? schoolName : (caller.schoolName || schoolName),
+             });
+             await ref.update(updatePayload);
         }
         return { success: true };
     } catch(e:any) { return { success: false, error: e.message }; }

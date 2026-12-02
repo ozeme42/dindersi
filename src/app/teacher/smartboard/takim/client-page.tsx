@@ -3,14 +3,14 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Link } from "lucide-react"; // Yanlış import düzeltildi
 import { ArrowLeft, ArrowRight, Check, Book, Library, ListTodo, PartyPopper, Loader2, Users, Trophy } from "lucide-react";
-import NextLink from "next/link"; // NextLink olarak adlandırıldı çakışma olmasın diye
+import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { SelectionGrid } from "@/components/selection-grid";
+import { TeacherShell } from "@/components/teacher-shell";
 
 // Adımlar (Ayarlar ve Takım Oluşturma kaldırıldı)
 const steps = [
@@ -215,7 +215,7 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
   // Oyun URL'ini Oluştur (Takım bilgisi yok, sadece konu ve sınıf)
   const getGameUrl = () => {
     const params = new URLSearchParams({
-      classId: selection.classId, // Sınıf bilgisini gönderiyoruz ki havuzu yükleyebilelim
+      classId: selection.classId,
       className: selection.className,
       courseId: selection.courseId,
       courseName: selection.courseName,
@@ -223,11 +223,9 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
       unitName: selection.unitName,
       topicId: selection.topicId,
       topicName: selection.topicName,
-      // Varsayılan ayarlar (Oyun sayfasında değiştirilebilir veya sabit kalabilir)
-      questionCount: "20",
-      questionTimer: "30",
-      finishScore: "100",
-      // Boş takım dizisi gönderiyoruz, oyun sayfasında oluşturulacak
+      questionCount: String(gameConfig?.questionCount?.default ?? 40),
+      questionTimer: String(gameConfig?.questionTimer?.default ?? 30),
+      finishScore: String(gameConfig?.finishScore?.default ?? 150),
       teams: JSON.stringify([]), 
     });
     return `/teacher/smartboard/takim/oyun?${params.toString()}`;
@@ -235,7 +233,7 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
   
   // İçerik Render
   const renderContent = () => {
-    if (isLoading && currentStep > 0) return <div className="flex h-64 items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-purple-400"/></div>
+    if (isLoading && currentStep > 0) return <div className="flex h-64 items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-indigo-600"/></div>
     
     const loadingProp = isDataLoading;
 
@@ -251,26 +249,26 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
         case 5:
             return (
               <div className="w-full max-w-lg mx-auto">
-                 <Card className="bg-slate-900 border-white/10 overflow-hidden shadow-2xl">
-                    <div className="bg-gradient-to-r from-purple-600 to-indigo-600 p-1"></div>
+                 <Card className="bg-white border-slate-200 overflow-hidden shadow-sm">
+                    <div className="bg-gradient-to-r from-indigo-500 to-purple-600 h-1.5"></div>
                     <CardHeader className="text-center pb-2">
-                        <Trophy className="h-12 w-12 text-yellow-400 mx-auto mb-2 drop-shadow-md"/>
-                        <CardTitle className="text-2xl text-white">Yarışma Hazır</CardTitle>
-                        <CardDescription className="text-slate-400">Takımları ve oyuncuları oyun ekranında belirleyeceksiniz.</CardDescription>
+                        <Trophy className="h-12 w-12 text-amber-500 mx-auto mb-2"/>
+                        <CardTitle className="text-2xl text-slate-900">Yarışma Hazır</CardTitle>
+                        <CardDescription className="text-slate-500">Takımları ve oyuncuları oyun ekranında belirleyeceksiniz.</CardDescription>
                     </CardHeader>
                      <CardContent className="space-y-6 pt-4">
-                         <div className="space-y-2 text-sm text-slate-300">
-                             <div className="flex justify-between border-b border-white/5 pb-2"><span>Sınıf:</span> <span className="text-white font-medium">{selection.className}</span></div>
-                             <div className="flex justify-between border-b border-white/5 pb-2"><span>Ders:</span> <span className="text-white font-medium">{selection.courseName}</span></div>
-                             <div className="flex justify-between border-b border-white/5 pb-2"><span>Ünite:</span> <span className="text-white font-medium">{selection.unitName}</span></div>
-                             <div className="flex justify-between"><span>Konu:</span> <span className="text-white font-medium">{selection.topicName}</span></div>
+                         <div className="space-y-2 text-sm text-slate-600">
+                             <div className="flex justify-between border-b border-slate-100 pb-2"><span>Sınıf:</span> <span className="text-slate-900 font-semibold">{selection.className}</span></div>
+                             <div className="flex justify-between border-b border-slate-100 pb-2"><span>Ders:</span> <span className="text-slate-900 font-semibold">{selection.courseName}</span></div>
+                             <div className="flex justify-between border-b border-slate-100 pb-2"><span>Ünite:</span> <span className="text-slate-900 font-semibold">{selection.unitName}</span></div>
+                             <div className="flex justify-between"><span>Konu:</span> <span className="text-slate-900 font-semibold">{selection.topicName}</span></div>
                          </div>
                     </CardContent>
                     <CardFooter>
-                        <Button asChild className="w-full h-12 bg-purple-600 hover:bg-purple-500 text-lg font-bold shadow-lg shadow-purple-900/20">
-                            <NextLink href={getGameUrl()}>
+                        <Button asChild className="w-full h-12 bg-purple-600 hover:bg-purple-500 text-white text-lg font-bold">
+                            <Link href={getGameUrl()}>
                                 <PartyPopper className="mr-2 h-5 w-5"/> Yarışmayı Başlat
-                            </NextLink>
+                            </Link>
                         </Button>
                     </CardFooter>
                  </Card>
@@ -282,38 +280,21 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden flex flex-col">
-        
-        {/* Arka Plan Efekti */}
-        <div className="fixed inset-0 pointer-events-none z-0">
-            <div className="absolute top-[-20%] left-[-10%] w-[800px] h-[800px] bg-purple-900/10 rounded-full blur-[150px]" />
-            <div className="absolute bottom-[-20%] right-[-10%] w-[600px] h-[600px] bg-indigo-900/10 rounded-full blur-[150px]" />
-        </div>
-
-      <div className="max-w-5xl mx-auto w-full relative z-10 flex-grow flex flex-col">
-        {/* Üst Menü Navigasyonu */}
-        <div className="flex items-center justify-between mb-4">
-          <Button asChild variant="ghost" size="sm" className="text-slate-400 hover:text-white hover:bg-white/10">
-            <NextLink href="/teacher/smartboard">
-              <ArrowLeft className="mr-2 h-4 w-4" /> Akıllı Tahta Menüsü
-            </NextLink>
-          </Button>
-          <div className="text-xs text-purple-400 font-bold uppercase tracking-wider">
-            Akıllı Tahta Modu
-          </div>
-        </div>
-
-        <div className="text-center mb-8">
-          <h1 className="text-3xl font-black font-headline text-white tracking-tight uppercase drop-shadow-lg">Takım Yarışması Kurulumu</h1>
-          <p className="text-slate-400 mt-1">Konuyu seç ve yarışmaya başla.</p>
-        </div>
-        
+    <TeacherShell
+        title="Takım Yarışması Kurulumu"
+        subtitle="Konuyu seç ve yarışmaya başla."
+        icon={<Trophy className="h-6 w-6 text-purple-600" />}
+        backHref="/teacher/smartboard"
+        backLabel="Akıllı Tahta"
+        maxWidthClass="max-w-5xl"
+    >
+      <div className="flex flex-col space-y-6">
         {/* Adım Göstergesi (Stepper) */}
-        <div className="flex justify-center items-center mb-8 px-4">
+        <div className="flex justify-center items-center py-2 px-4">
           <div className="relative flex items-center justify-between w-full max-w-4xl">
-              <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-800 -z-10 rounded-full"></div>
+              <div className="absolute top-1/2 left-0 w-full h-1 bg-slate-200 -z-10 rounded-full"></div>
               <div 
-                  className="absolute top-1/2 left-0 h-1 bg-gradient-to-r from-purple-500 to-indigo-500 -z-10 rounded-full transition-all duration-500 ease-out"
+                  className="absolute top-1/2 left-0 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 -z-10 rounded-full transition-all duration-500 ease-out"
                   style={{ width: `${((currentStep - 1) / (steps.length - 1)) * 100}%` }}
               ></div>
 
@@ -323,16 +304,16 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
                   return (
                     <div key={step.id} className="flex flex-col items-center gap-2 group cursor-default">
                         <div className={cn(
-                          "w-10 h-10 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-lg",
+                          "w-10 h-10 rounded-full flex items-center justify-center border-4 transition-all duration-300 z-10 shadow-sm",
                           isActive 
-                              ? "bg-slate-900 border-purple-500 text-purple-400 scale-110 shadow-purple-500/50" 
+                              ? "bg-white border-purple-600 text-purple-600 scale-110" 
                               : isCompleted 
                                   ? "bg-indigo-600 border-indigo-600 text-white scale-100" 
-                                  : "bg-slate-900 border-slate-800 text-slate-600"
+                                  : "bg-white border-slate-200 text-slate-400"
                         )}>
                           {isCompleted ? <Check className="w-5 h-5 stroke-[3]" /> : step.icon}
                         </div>
-                        <span className={cn("text-[10px] font-bold uppercase tracking-wider hidden sm:block", isActive ? "text-purple-400" : "text-slate-600")}>{step.name}</span>
+                        <span className={cn("text-[10px] font-bold uppercase tracking-wider hidden sm:block", isActive ? "text-purple-700" : isCompleted ? "text-emerald-600" : "text-slate-400")}>{step.name}</span>
                     </div>
                   )
               })}
@@ -340,20 +321,20 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
         </div>
 
         {/* Ana Kart */}
-        <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl flex-grow flex flex-col overflow-hidden">
-          <CardHeader className="border-b border-white/5 pb-4">
-            <CardTitle className="text-xl text-white">{steps.find(s => s.id === currentStep)?.name}</CardTitle>
+        <Card className="bg-white/95 border-slate-200 shadow-sm flex-grow flex flex-col overflow-hidden">
+          <CardHeader className="border-b border-slate-100 bg-slate-50/70 pb-4">
+            <CardTitle className="text-xl text-slate-900">{steps.find(s => s.id === currentStep)?.name}</CardTitle>
           </CardHeader>
-          <CardContent className="flex-grow flex justify-center items-start p-6 overflow-y-auto min-h-[400px]">
+          <CardContent className="flex-grow flex justify-center items-start p-6 overflow-y-auto min-h-[380px]">
               {renderContent()}
           </CardContent>
-          <CardFooter className="flex justify-between p-6 border-t border-white/5 bg-slate-900/50">
+          <CardFooter className="flex justify-between p-5 border-t border-slate-100 bg-slate-50/70">
             {currentStep === 1 ? (
-                <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10">
-                    <NextLink href="/teacher/smartboard"><ArrowLeft className="mr-2 h-4 w-4" /> Menüye Dön</NextLink>
+                <Button asChild variant="outline" className="border-slate-200 text-slate-700 hover:bg-white">
+                    <Link href="/teacher/smartboard"><ArrowLeft className="mr-2 h-4 w-4" /> Menüye Dön</Link>
                 </Button>
             ) : (
-                <Button variant="ghost" onClick={handleBack} className="text-slate-400 hover:text-white hover:bg-white/10"><ArrowLeft className="mr-2 h-4 w-4" /> Geri</Button>
+                <Button variant="outline" onClick={handleBack} className="border-slate-200 text-slate-700 hover:bg-white"><ArrowLeft className="mr-2 h-4 w-4" /> Geri</Button>
             )}
 
             {/* İleri Butonu (Sadece Son Adımdan Önce) */}
@@ -363,13 +344,13 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
                     (currentStep === 2 && !selection.courseId) ||
                     (currentStep === 3 && !selection.unitId) ||
                     (currentStep === 4 && !selection.topicId)
-                } className="bg-purple-600 hover:bg-purple-500 text-white shadow-lg shadow-purple-900/20 px-8">
+                } className="bg-purple-600 hover:bg-purple-500 text-white shadow-sm px-8">
                     İleri <ArrowRight className="ml-2 h-4 w-4" />
                 </Button> 
             )}
           </CardFooter>
         </Card>
       </div>
-    </div>
+    </TeacherShell>
   );
 }

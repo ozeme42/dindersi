@@ -170,8 +170,8 @@ export default function InstantFeedbackPage() {
                 <div className="absolute bottom-[-20%] right-[-10%] w-[600px] h-[600px] bg-fuchsia-900/15 rounded-full blur-[150px]" />
             </div>
 
-            <header className="flex-shrink-0 p-4 sm:p-5 flex items-center justify-between z-20 bg-slate-900/60 backdrop-blur-md border-b border-white/10">
-                <div className="flex items-center gap-4">
+            <header className="flex-shrink-0 p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 z-20 bg-slate-900/60 backdrop-blur-md border-b border-white/10">
+                <div className="flex flex-wrap items-center gap-3 sm:gap-4">
                     <Link
                         href="/teacher/smartboard"
                         className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 hover:text-white border border-white/15 text-xs font-bold transition-all shadow-md group active:scale-95"
@@ -185,7 +185,7 @@ export default function InstantFeedbackPage() {
                     </h1>
                 </div>
 
-                <div className="flex items-center gap-3">
+                <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                     {/* Zamanlayıcı */}
                     <div className={cn(
                         "flex items-center gap-2.5 px-4 py-2 rounded-xl border transition-all",
@@ -205,9 +205,9 @@ export default function InstantFeedbackPage() {
                 </div>
             </header>
 
-            <main className="flex-1 flex overflow-hidden z-10 p-4 sm:p-6 gap-4 sm:gap-6">
+            <main className="flex-1 flex flex-col lg:flex-row overflow-y-auto lg:overflow-hidden z-10 p-4 sm:p-6 gap-4 sm:gap-6">
                 {/* Sol Menü: Modlar */}
-                <div className="w-72 sm:w-80 flex flex-col gap-3 overflow-y-auto pr-1 custom-scrollbar shrink-0">
+                <div className="w-full lg:w-72 xl:w-80 flex flex-col gap-3 lg:overflow-y-auto pr-1 custom-scrollbar shrink-0">
                     <ModeButton 
                         active={mode === 'yes_no'} 
                         onClick={() => changeMode('yes_no')} 

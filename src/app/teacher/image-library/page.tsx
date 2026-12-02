@@ -79,6 +79,7 @@ import { saveImageRecord, getImagesAndFolders, createFolder, deleteFolder, moveI
 import { cn, transformGoogleDriveImageUrl, isGoogleDriveUrl } from "@/lib/utils";
 import { Alert, AlertTitle, AlertDescription as AlertDialogAlertDescription } from "@/components/ui/alert";
 import { BulkImageUploadDialog } from '@/components/bulk-image-upload-dialog';
+import { TeacherShell } from '@/components/teacher-shell';
 
 
 function ErrorWithLink({ message }: { message: string }) {
@@ -352,129 +353,119 @@ export default function ImageLibraryPage() {
         }
     };
 
-    const filteredFolders = folders;
+    const filteredFolders = currentFolder ? [] : folders;
     const filteredImages = images.filter(image => 
         currentFolder ? image.folderId === currentFolder.id : !image.folderId
     );
 
   return (
-    <div className="container mx-auto p-4 sm:p-6 md:p-8">
-      <Card>
-        <CardHeader>
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-            <div>
-              <CardTitle className="text-2xl flex items-center gap-2">
-                <ImageIcon className="h-6 w-6 text-primary" />
-                Görsel Arşivi
-              </CardTitle>
-              <CardDescription>
-                Derslerde kullanmak üzere görsellerinizi yükleyin ve yönetin.
-              </CardDescription>
-            </div>
-            <div className="flex gap-2">
-                 <Button variant="ghost" asChild>
-                    <Link href="/teacher"><Home className="mr-2 h-4 w-4"/>Ana Sayfa</Link>
-                 </Button>
-                 <Button variant="outline" onClick={() => setIsFolderCreatorOpen(true)}>
-                    <FolderPlus className="mr-2 h-4 w-4"/> Yeni Klasör
+    <TeacherShell
+        title="Görsel Arşivi"
+        subtitle="Derslerde kullanmak üzere görsellerinizi yükleyin ve yönetin."
+        icon={<ImageIcon className="h-6 w-6 text-indigo-600" />}
+        rightActions={
+            <div className="flex flex-wrap gap-2">
+                <Button variant="outline" size="sm" onClick={() => setIsFolderCreatorOpen(true)} className="bg-white border-slate-200 text-slate-700">
+                    <FolderPlus className="mr-1.5 h-4 w-4"/> Yeni Klasör
                 </Button>
-                <Button variant="outline" onClick={() => setIsBulkUploadOpen(true)}>
-                    <Upload className="mr-2 h-4 w-4"/> Toplu Yükle
+                <Button variant="outline" size="sm" onClick={() => setIsBulkUploadOpen(true)} className="bg-white border-slate-200 text-slate-700">
+                    <Upload className="mr-1.5 h-4 w-4"/> Toplu Yükle
                 </Button>
-                <Button variant="outline" className="border-emerald-500/40 hover:bg-emerald-950/40 text-emerald-400 hover:text-emerald-300" onClick={() => handleOpenDialog(null, 'url')}>
-                    <Link2 className="mr-2 h-4 w-4 text-emerald-400" /> Drive / Link ile Ekle
+                <Button variant="outline" size="sm" className="border-emerald-200 bg-emerald-50 hover:bg-emerald-100 text-emerald-700" onClick={() => handleOpenDialog(null, 'url')}>
+                    <Link2 className="mr-1.5 h-4 w-4 text-emerald-600" /> Drive / Link
                 </Button>
-                <Button onClick={() => handleOpenDialog(null, 'file')}>
-                    <PlusCircle className="mr-2 h-4 w-4" /> Yeni Görsel Yükle
+                <Button size="sm" onClick={() => handleOpenDialog(null, 'file')} className="bg-indigo-600 hover:bg-indigo-500 text-white">
+                    <PlusCircle className="mr-1.5 h-4 w-4" /> Görsel Yükle
                 </Button>
             </div>
-          </div>
-        </CardHeader>
-        <CardContent>
+        }
+    >
+      <Card className="bg-white/95 border-slate-200 shadow-sm">
+        <CardContent className="p-6">
           {isLoading ? (
-            <div className="flex justify-center p-8"><Loader2 className="h-8 w-8 animate-spin" /></div>
+            <div className="flex justify-center p-12"><Loader2 className="h-8 w-8 animate-spin text-indigo-600" /></div>
           ) : fetchError ? (
              <ErrorWithLink message={fetchError} />
           ) : (
             <div className="space-y-8">
                  {/* Klasör Alanı */}
                  <div>
-                    <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
+                    <h3 className="text-lg font-semibold mb-4 flex items-center gap-2 text-slate-900">
                         {currentFolder && (
-                            <Button variant="ghost" size="icon" onClick={() => setCurrentFolder(null)} className="h-8 w-8 text-muted-foreground hover:text-foreground">
-                                <ArrowLeft className="h-5 w-5" />
+                            <Button variant="outline" size="icon" onClick={() => setCurrentFolder(null)} className="h-8 w-8 text-slate-600 border-slate-200 hover:bg-slate-50">
+                                <ArrowLeft className="h-4 w-4" />
                             </Button>
                         )}
                         <FolderIcon className="h-5 w-5 text-amber-500"/>
                         {currentFolder ? `Klasör: ${currentFolder.name}` : 'Klasörler'}
                     </h3>
-                     {filteredFolders.length === 0 && !currentFolder ? (
-                        <p className="text-sm text-muted-foreground">Henüz klasör oluşturulmamış.</p>
-                     ) : (
+                     {!currentFolder && filteredFolders.length === 0 ? (
+                        <p className="text-sm text-slate-500">Henüz klasör oluşturulmamış.</p>
+                     ) : filteredFolders.length > 0 ? (
                         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
                             {filteredFolders.map(folder => (
                                 <div key={folder.id} className="relative group">
                                      <Button 
                                         variant="outline" 
-                                        className="w-full h-24 flex-col gap-2"
+                                        className="w-full h-24 flex-col gap-2 bg-white border-slate-200 hover:border-indigo-300 hover:bg-indigo-50/40"
                                         onClick={() => setCurrentFolder({id: folder.id, name: folder.name})}
                                     >
-                                        <FolderIcon className="h-8 w-8 text-amber-400"/>
-                                        <span className="truncate">{folder.name}</span>
+                                        <FolderIcon className="h-8 w-8 text-amber-500"/>
+                                        <span className="truncate text-slate-800">{folder.name}</span>
                                     </Button>
                                     <AlertDialog>
                                         <AlertDialogTrigger asChild>
-                                             <Button variant="destructive" size="icon" className="absolute top-1 right-1 h-6 w-6 opacity-0 group-hover:opacity-100 transition-opacity">
-                                                <Trash2 className="h-3 w-3"/>
+                                             <Button variant="destructive" size="icon" className="absolute top-1 right-1 h-7 w-7 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity">
+                                                <Trash2 className="h-3.5 w-3.5"/>
                                             </Button>
                                         </AlertDialogTrigger>
-                                        <AlertDialogContent>
+                                        <AlertDialogContent className="bg-white border-slate-200 text-slate-900">
                                              <AlertDialogHeader>
                                                 <AlertDialogTitle>Klasörü Sil</AlertDialogTitle>
-                                                <AlertDialogDescription>"{folder.name}" klasörünü silmek istediğinize emin misiniz? İçindeki görseller ana dizine taşınacaktır.</AlertDialogDescription>
+                                                <AlertDialogDescription className="text-slate-600">"{folder.name}" klasörünü silmek istediğinize emin misiniz? İçindeki görseller ana dizine taşınacaktır.</AlertDialogDescription>
                                             </AlertDialogHeader>
                                             <AlertDialogFooter>
                                                 <AlertDialogCancel>İptal</AlertDialogCancel>
-                                                <AlertDialogAction onClick={() => handleDeleteFolder(folder.id)}>Evet, Sil</AlertDialogAction>
+                                                <AlertDialogAction onClick={() => handleDeleteFolder(folder.id)} className="bg-red-600 hover:bg-red-500 text-white">Evet, Sil</AlertDialogAction>
                                             </AlertDialogFooter>
                                         </AlertDialogContent>
                                     </AlertDialog>
                                 </div>
                             ))}
                         </div>
-                     )}
+                     ) : null}
                  </div>
 
-                 <div className="border-t pt-8">
-                     <h3 className="text-lg font-semibold mb-4 flex items-center gap-2">
-                        <ImageIcon className="h-5 w-5 text-cyan-500"/>
-                        Görseller
+                 <div className="border-t border-slate-200 pt-8">
+                     <h3 className="text-lg font-semibold mb-4 flex items-center gap-2 text-slate-900">
+                        <ImageIcon className="h-5 w-5 text-cyan-600"/>
+                        Görseller ({filteredImages.length})
                     </h3>
                     {filteredImages.length === 0 ? (
-                        <div className="text-center py-16 text-muted-foreground border-2 border-dashed rounded-lg">
-                            <UploadCloud className="mx-auto h-12 w-12"/>
-                            <h3 className="mt-4 text-lg font-semibold">Bu klasörde görsel yok.</h3>
+                        <div className="text-center py-16 text-slate-500 border-2 border-dashed border-slate-200 rounded-2xl bg-slate-50/50">
+                            <UploadCloud className="mx-auto h-12 w-12 text-slate-400"/>
+                            <h3 className="mt-4 text-lg font-semibold text-slate-700">Bu klasörde görsel yok.</h3>
                         </div>
                     ) : (
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
                             {filteredImages.map((image) => (
-                                <Card key={image.id} className="flex flex-col overflow-hidden">
-                                    <div className="relative aspect-video w-full bg-slate-800 cursor-pointer" onClick={() => setFullscreenImage(image)}>
+                                <Card key={image.id} className="flex flex-col overflow-hidden bg-white border-slate-200 shadow-sm">
+                                    <div className="relative aspect-video w-full bg-slate-100 cursor-pointer" onClick={() => setFullscreenImage(image)}>
                                         <Image src={transformGoogleDriveImageUrl(image.url)} alt={image.title || 'Yüklenen görsel'} fill unoptimized className="object-cover" />
                                         <div className="absolute inset-0 bg-black/40 opacity-0 hover:opacity-100 transition-opacity flex items-center justify-center">
                                             <Expand className="h-8 w-8 text-white"/>
                                         </div>
                                     </div>
                                     <CardHeader className="flex-grow">
-                                        <CardTitle className="line-clamp-2 text-base">{image.title}</CardTitle>
+                                        <CardTitle className="line-clamp-2 text-base text-slate-900">{image.title}</CardTitle>
                                     </CardHeader>
-                                    <CardFooter className="flex justify-end gap-1 mt-auto bg-muted/50 p-2">
-                                        <Button variant="ghost" size="sm" onClick={() => handleOpenDialog(image)}><FilePenLine className="mr-2 h-4 w-4"/>Düzenle</Button>
+                                    <CardFooter className="flex justify-end gap-1 mt-auto bg-slate-50 border-t border-slate-100 p-2">
+                                        <Button variant="ghost" size="sm" onClick={() => handleOpenDialog(image)} className="text-slate-700"><FilePenLine className="mr-1.5 h-4 w-4"/>Düzenle</Button>
                                         <DropdownMenu>
                                             <DropdownMenuTrigger asChild>
-                                                <Button variant="ghost" size="icon" className="h-9 w-9 text-muted-foreground"><MoreHorizontal className="h-4 w-4"/></Button>
+                                                <Button variant="ghost" size="icon" className="h-9 w-9 text-slate-500"><MoreHorizontal className="h-4 w-4"/></Button>
                                             </DropdownMenuTrigger>
-                                            <DropdownMenuContent align="end">
+                                            <DropdownMenuContent align="end" className="bg-white border-slate-200 text-slate-900">
                                                 <DropdownMenuItem onClick={() => { setMovingImageId(image.id); setIsMoveDialogOpen(true); }}>
                                                     <Move className="mr-2 h-4 w-4"/> Taşı
                                                 </DropdownMenuItem>
@@ -483,18 +474,18 @@ export default function ImageLibraryPage() {
                                                 <DropdownMenuSeparator />
                                                 <AlertDialog>
                                                     <AlertDialogTrigger asChild>
-                                                        <div className="relative flex cursor-pointer select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none transition-colors focus:bg-destructive/10 data-[disabled]:pointer-events-none data-[disabled]:opacity-50 text-red-500 hover:bg-destructive/10 hover:text-red-400 w-full">
+                                                        <div className="relative flex cursor-pointer select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none transition-colors focus:bg-rose-50 text-rose-600 hover:bg-rose-50 w-full">
                                                             <Trash2 className="mr-2 h-4 w-4" /> Sil
                                                         </div>
                                                     </AlertDialogTrigger>
-                                                    <AlertDialogContent>
+                                                    <AlertDialogContent className="bg-white border-slate-200 text-slate-900">
                                                         <AlertDialogHeader>
                                                             <AlertDialogTitle>Emin misiniz?</AlertDialogTitle>
-                                                            <AlertDialogDescription>"{image.title}" başlıklı görseli silmek istediğinizden emin misiniz?</AlertDialogDescription>
+                                                            <AlertDialogDescription className="text-slate-600">"{image.title}" başlıklı görseli silmek istediğinizden emin misiniz?</AlertDialogDescription>
                                                         </AlertDialogHeader>
                                                         <AlertDialogFooter>
                                                             <AlertDialogCancel>İptal</AlertDialogCancel>
-                                                            <AlertDialogAction onClick={() => handleDeleteImage(image.id)}>Evet, Sil</AlertDialogAction>
+                                                            <AlertDialogAction onClick={() => handleDeleteImage(image.id)} className="bg-red-600 hover:bg-red-500 text-white">Evet, Sil</AlertDialogAction>
                                                         </AlertDialogFooter>
                                                     </AlertDialogContent>
                                                 </AlertDialog>
@@ -513,23 +504,23 @@ export default function ImageLibraryPage() {
       
       {/* Dialogs */}
       <Dialog open={isEditorOpen} onOpenChange={setIsEditorOpen}>
-        <DialogContent className="bg-slate-900 border-white/10 text-white max-w-lg">
+        <DialogContent className="bg-white border-slate-200 text-slate-900 max-w-lg">
             <DialogHeader>
               <DialogTitle>
                 {editingImage?.id ? "Görseli Düzenle" : "Yeni Görsel Ekle"}
               </DialogTitle>
-              <DialogDescription>
+              <DialogDescription className="text-slate-500">
                 Bilgisayarınızdan dosya yükleyin veya Google Drive / doğrudan görsel bağlantısı ekleyin.
               </DialogDescription>
             </DialogHeader>
 
-            <div className="flex rounded-xl bg-slate-950 p-1 border border-white/10 gap-1 my-1">
+            <div className="flex rounded-xl bg-slate-100 p-1 border border-slate-200 gap-1 my-1">
               <button
                 type="button"
                 onClick={() => setUploadMode('file')}
                 className={cn(
                   "flex-1 py-1.5 text-xs font-bold rounded-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer",
-                  uploadMode === 'file' ? "bg-indigo-600 text-white shadow" : "text-slate-400 hover:text-white"
+                  uploadMode === 'file' ? "bg-indigo-600 text-white shadow" : "text-slate-600 hover:text-slate-900"
                 )}
               >
                 <Upload className="w-3.5 h-3.5" /> Bilgisayardan Yükle
@@ -539,7 +530,7 @@ export default function ImageLibraryPage() {
                 onClick={() => setUploadMode('url')}
                 className={cn(
                   "flex-1 py-1.5 text-xs font-bold rounded-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer",
-                  uploadMode === 'url' ? "bg-indigo-600 text-white shadow" : "text-slate-400 hover:text-white"
+                  uploadMode === 'url' ? "bg-indigo-600 text-white shadow" : "text-slate-600 hover:text-slate-900"
                 )}
               >
                 <Link2 className="w-3.5 h-3.5" /> Google Drive / Web Linki
@@ -557,7 +548,7 @@ export default function ImageLibraryPage() {
                   }
                   placeholder="Görsel başlığı girin..."
                   required
-                  className="bg-slate-800 border-white/20"
+                  className="bg-white border-slate-200"
                 />
               </div>
 
@@ -570,7 +561,7 @@ export default function ImageLibraryPage() {
                     accept="image/png, image/jpeg, image/gif, image/webp"
                     onChange={(e) => setFile(e.target.files?.[0] || null)}
                     required={!editingImage?.id}
-                    className="bg-slate-800 border-white/20 file:text-white"
+                    className="bg-white border-slate-200"
                   />
                 </div>
               ) : (
@@ -579,7 +570,7 @@ export default function ImageLibraryPage() {
                     <div className="flex items-center justify-between">
                       <Label htmlFor="image-url">Google Drive veya Görsel URL Bağlantısı</Label>
                       {isGoogleDriveUrl(urlInput) && (
-                        <span className="text-[11px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded-full flex items-center gap-1">
+                        <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full flex items-center gap-1">
                           ✓ Drive Görseli Aktif
                         </span>
                       )}
@@ -593,27 +584,27 @@ export default function ImageLibraryPage() {
                         setUrlPreviewError(false);
                       }}
                       placeholder="Google Drive paylaşım linki veya https://... yapıştırın"
-                      className="bg-slate-800 border-white/20 text-xs font-mono"
+                      className="bg-white border-slate-200 text-xs font-mono"
                     />
                   </div>
 
-                  <div className="p-3 bg-gradient-to-r from-blue-950/40 to-indigo-950/40 border border-blue-500/30 rounded-xl text-xs space-y-1">
-                    <div className="flex items-center gap-1.5 font-bold text-blue-300">
-                      <Info className="w-4 h-4 text-blue-400 flex-shrink-0" />
+                  <div className="p-3 bg-blue-50 border border-blue-200 rounded-xl text-xs space-y-1">
+                    <div className="flex items-center gap-1.5 font-bold text-blue-800">
+                      <Info className="w-4 h-4 text-blue-600 flex-shrink-0" />
                       <span>Google Drive ile Görsel Ekleme:</span>
                     </div>
-                    <p className="text-slate-300 leading-relaxed pl-5">
+                    <p className="text-slate-700 leading-relaxed pl-5">
                       Drive'daki görsele sağ tıklayıp <strong>"Paylaş" ➔ "Bağlantıyı Kopyala"</strong> diyerek linki doğrudan yapıştırabilirsiniz. Sistem otomatik olarak doğrudan görsel formatına dönüştürür.
                     </p>
-                    <p className="text-amber-300/90 font-medium pl-5 text-[11px]">
+                    <p className="text-amber-700 font-medium pl-5 text-[11px]">
                       ⚠️ <strong>Önemli:</strong> Drive dosya erişimini mutlaka <em>"Bağlantıya sahip olan herkes: Görüntüleyen"</em> olarak ayarlayın.
                     </p>
                   </div>
 
                   {urlInput && (
                     <div className="space-y-1.5">
-                      <Label className="text-xs font-semibold text-slate-400">Canlı Önizleme</Label>
-                      <div className="relative aspect-video max-h-48 rounded-xl overflow-hidden border border-white/10 bg-slate-950 flex items-center justify-center">
+                      <Label className="text-xs font-semibold text-slate-600">Canlı Önizleme</Label>
+                      <div className="relative aspect-video max-h-48 rounded-xl overflow-hidden border border-slate-200 bg-slate-50 flex items-center justify-center">
                         {!urlPreviewError ? (
                           <img
                             src={transformGoogleDriveImageUrl(urlInput)}
@@ -623,9 +614,9 @@ export default function ImageLibraryPage() {
                           />
                         ) : (
                           <div className="p-4 text-center flex flex-col items-center gap-1">
-                            <AlertTriangle className="w-6 h-6 text-amber-400" />
-                            <p className="text-xs font-bold text-amber-300">Görsel Yüklenemedi</p>
-                            <p className="text-[11px] text-slate-400">
+                            <AlertTriangle className="w-6 h-6 text-amber-500" />
+                            <p className="text-xs font-bold text-amber-700">Görsel Yüklenemedi</p>
+                            <p className="text-[11px] text-slate-500">
                               Lütfen Google Drive dosya izinlerini ("Bağlantıya sahip olan herkes") kontrol edin.
                             </p>
                           </div>
@@ -639,12 +630,13 @@ export default function ImageLibraryPage() {
 
             <DialogFooter>
               <DialogClose asChild>
-                <Button type="button" variant="ghost">
+                <Button type="button" variant="outline">
                   İptal
                 </Button>
               </DialogClose>
               <Button 
                 onClick={handleSaveImage} 
+                className="bg-indigo-600 hover:bg-indigo-500 text-white"
                 disabled={
                   isSaving || 
                   !editingImage?.title || 
@@ -659,26 +651,26 @@ export default function ImageLibraryPage() {
       </Dialog>
       
        <Dialog open={isFolderCreatorOpen} onOpenChange={setIsFolderCreatorOpen}>
-            <DialogContent className="bg-slate-900 border-white/10 text-white">
+            <DialogContent className="bg-white border-slate-200 text-slate-900">
                 <DialogHeader>
                     <DialogTitle>Yeni Klasör Oluştur</DialogTitle>
-                    <DialogDescription>Görsellerinizi düzenlemek için yeni bir klasör oluşturun.</DialogDescription>
+                    <DialogDescription className="text-slate-500">Görsellerinizi düzenlemek için yeni bir klasör oluşturun.</DialogDescription>
                 </DialogHeader>
-                <div className="py-4"><Label htmlFor="folder-name">Klasör Adı</Label><Input id="folder-name" value={newFolderName} onChange={e => setNewFolderName(e.target.value)} /></div>
-                <DialogFooter><DialogClose asChild><Button variant="ghost">İptal</Button></DialogClose><Button onClick={handleCreateFolder} disabled={isSaving || !newFolderName.trim()}>Oluştur</Button></DialogFooter>
+                <div className="py-4"><Label htmlFor="folder-name">Klasör Adı</Label><Input id="folder-name" value={newFolderName} onChange={e => setNewFolderName(e.target.value)} className="mt-1.5 bg-white border-slate-200" /></div>
+                <DialogFooter><DialogClose asChild><Button variant="outline">İptal</Button></DialogClose><Button onClick={handleCreateFolder} disabled={isSaving || !newFolderName.trim()} className="bg-indigo-600 hover:bg-indigo-500 text-white">Oluştur</Button></DialogFooter>
             </DialogContent>
         </Dialog>
         
         <Dialog open={isMoveDialogOpen} onOpenChange={setIsMoveDialogOpen}>
-            <DialogContent className="bg-slate-900 border-white/10 text-white">
-                <DialogHeader><DialogTitle>Görseli Taşı</DialogTitle><DialogDescription>Görseli taşımak istediğiniz klasörü seçin.</DialogDescription></DialogHeader>
+            <DialogContent className="bg-white border-slate-200 text-slate-900">
+                <DialogHeader><DialogTitle>Görseli Taşı</DialogTitle><DialogDescription className="text-slate-500">Görseli taşımak istediğiniz klasörü seçin.</DialogDescription></DialogHeader>
                 <div className="py-4 space-y-2">
-                     <Button variant="outline" className="w-full justify-start" onClick={() => handleMoveImage(null)}>
-                        <FolderIcon className="mr-2 h-4 w-4"/> Ana Dizin (Klasörsüz)
+                     <Button variant="outline" className="w-full justify-start border-slate-200" onClick={() => handleMoveImage(null)}>
+                        <FolderIcon className="mr-2 h-4 w-4 text-amber-500"/> Ana Dizin (Klasörsüz)
                     </Button>
                     {folders.map(folder => (
-                        <Button key={folder.id} variant="ghost" className="w-full justify-start" onClick={() => handleMoveImage(folder.id)}>
-                            <FolderIcon className="mr-2 h-4 w-4"/> {folder.name}
+                        <Button key={folder.id} variant="ghost" className="w-full justify-start hover:bg-slate-100" onClick={() => handleMoveImage(folder.id)}>
+                            <FolderIcon className="mr-2 h-4 w-4 text-amber-500"/> {folder.name}
                         </Button>
                     ))}
                 </div>
@@ -686,12 +678,12 @@ export default function ImageLibraryPage() {
         </Dialog>
 
       <Dialog open={!!fullscreenImage} onOpenChange={(open) => !open && setFullscreenImage(null)}>
-        <DialogContent ref={fullscreenRef} className="max-w-7xl w-full h-[90vh] bg-black/80 backdrop-blur-md border-0 p-4">
+        <DialogContent ref={fullscreenRef} className="max-w-7xl w-full h-[90vh] bg-black/90 backdrop-blur-md border-0 p-4">
             {fullscreenImage && (
                 <div className="relative w-full h-full flex flex-col">
                     <DialogHeader className="flex flex-row justify-between items-center mb-2 text-white p-2 bg-black/30 rounded-t-lg">
                       <DialogTitle className="font-bold">{fullscreenImage.title}</DialogTitle>
-                       <DialogDescription>Görsel önizlemesi.</DialogDescription>
+                       <DialogDescription className="sr-only">Görsel önizlemesi.</DialogDescription>
                       <div className="flex items-center gap-2">
                         <Button variant="ghost" size="icon" onClick={() => handleDownload(fullscreenImage!.url, fullscreenImage!.title)}><Download className="h-5 w-5"/></Button>
                         <FullscreenToggle elementRef={fullscreenRef} />
@@ -709,6 +701,6 @@ export default function ImageLibraryPage() {
         onOpenChange={setIsBulkUploadOpen}
         onSave={handleBulkSave}
       />
-    </div>
+    </TeacherShell>
   );
 }

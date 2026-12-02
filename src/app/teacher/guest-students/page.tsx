@@ -41,6 +41,7 @@ import { syncSmartboardDataToFilesAction } from "@/app/teacher/smartboard/sync-a
 
 import type { UserProfile, SchoolClass, School } from "@/lib/types";
 import { deduplicateStudents } from "@/lib/utils";
+import { TeacherShell } from "@/components/teacher-shell";
 
 // --- STUDENT TABLE COMPONENT ---
 function StudentTable({ 
@@ -65,14 +66,14 @@ function StudentTable({
     isSuperAdmin: boolean
 }) {
     if (isLoading) {
-        return <div className="flex justify-center items-center h-48"><Loader2 className="h-12 w-12 animate-spin text-indigo-500" /></div>;
+        return <div className="flex justify-center items-center h-48"><Loader2 className="h-12 w-12 animate-spin text-indigo-600" /></div>;
     }
     
     return (
-        <div className="rounded-2xl border border-white/10 overflow-hidden bg-slate-900/40 backdrop-blur-sm shadow-xl">
+        <div className="rounded-2xl border border-slate-200 overflow-x-auto bg-white shadow-sm">
             <Table>
-                <TableHeader className="bg-slate-900/80">
-                    <TableRow className="border-white/5 hover:bg-transparent">
+                <TableHeader className="bg-slate-50/90">
+                    <TableRow className="border-slate-200 hover:bg-transparent">
                         <TableHead className="w-12 px-4">
                              <Checkbox
                                 checked={students.length > 0 && students.every(s => selectedIds.has(s.uid))}
@@ -82,10 +83,10 @@ function StudentTable({
                                 }}
                             />
                         </TableHead>
-                        <TableHead className="text-slate-300 font-bold">Sanal Öğrenci</TableHead>
-                        {isSuperAdmin && <TableHead className="text-slate-300 font-bold">Okul</TableHead>}
-                        <TableHead className="text-slate-300 font-bold">Sınıf/Şube</TableHead>
-                        <TableHead className="text-right text-slate-300 font-bold">Eylemler</TableHead>
+                        <TableHead className="text-slate-700 font-bold">Sanal Öğrenci</TableHead>
+                        {isSuperAdmin && <TableHead className="text-slate-700 font-bold">Okul</TableHead>}
+                        <TableHead className="text-slate-700 font-bold">Sınıf/Şube</TableHead>
+                        <TableHead className="text-right text-slate-700 font-bold">Eylemler</TableHead>
                     </TableRow>
                 </TableHeader>
                 <TableBody>
@@ -94,7 +95,7 @@ function StudentTable({
                         const studentClass = allClasses.find(c => c.name === currentClassName);
 
                         return (
-                        <TableRow key={student.uid} className="border-white/5 hover:bg-white/5 transition-colors group">
+                        <TableRow key={student.uid} className="border-slate-100 hover:bg-indigo-50/40 transition-colors group">
                              <TableCell className="px-4">
                                 <Checkbox
                                     checked={selectedIds.has(student.uid)}
@@ -103,15 +104,15 @@ function StudentTable({
                             </TableCell>
                             <TableCell>
                                 <div className="flex items-center gap-3">
-                                    <div className="p-2 bg-slate-800 rounded-full border border-white/10 group-hover:border-purple-400 transition-colors">
-                                        <UserCog className="h-6 w-6 text-purple-400" />
+                                    <div className="p-2 bg-purple-50 rounded-full border border-purple-200 group-hover:border-purple-300 transition-colors">
+                                        <UserCog className="h-5 w-5 text-purple-600" />
                                     </div>
-                                    <span className="font-bold text-white group-hover:text-purple-400 transition-colors">{student.displayName}</span>
+                                    <span className="font-bold text-slate-900 group-hover:text-purple-700 transition-colors">{student.displayName}</span>
                                 </div>
                             </TableCell>
                             {isSuperAdmin && (
                                 <TableCell>
-                                    <span className="text-slate-400 text-sm">{student.schoolName || '-'}</span>
+                                    <span className="text-slate-600 text-sm">{student.schoolName || '-'}</span>
                                 </TableCell>
                             )}
                             <TableCell>
@@ -122,17 +123,17 @@ function StudentTable({
                                              if (newBranch) onClassChange(student.uid, `${currentClassName} - ${newBranch}`);
                                         }}
                                      >
-                                         <SelectTrigger className="w-40 bg-slate-950 border-white/10 text-white h-9 text-xs focus:border-indigo-500/50">
+                                         <SelectTrigger className="w-36 sm:w-40 bg-white border-slate-200 text-slate-900 h-9 text-xs">
                                              <SelectValue />
                                          </SelectTrigger>
-                                         <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                         <SelectContent className="bg-white border-slate-200 text-slate-900">
                                              {studentClass.branches.map(b => (
                                                  <SelectItem key={b} value={b}>{b}</SelectItem>
                                              ))}
                                          </SelectContent>
                                      </Select>
                                 ) : (
-                                     <Badge variant="secondary" className="bg-slate-800 text-slate-400 border-white/10">
+                                     <Badge variant="secondary" className="bg-slate-100 text-slate-700 border-slate-200">
                                         {student.class || 'Sınıfsız'}
                                      </Badge>
                                 )}
@@ -140,31 +141,31 @@ function StudentTable({
                             <TableCell className="text-right">
                                  <DropdownMenu>
                                      <DropdownMenuTrigger asChild>
-                                         <Button size="icon" variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10">
+                                         <Button size="icon" variant="ghost" className="text-slate-500 hover:text-slate-900 hover:bg-slate-100">
                                              <MoreHorizontal className="h-5 w-5" />
                                          </Button>
                                      </DropdownMenuTrigger>
-                                     <DropdownMenuContent align="end" className="bg-slate-900 border-white/10 text-white w-48">
-                                         <DropdownMenuLabel className="text-slate-500 text-xs uppercase tracking-wider">Seçenekler</DropdownMenuLabel>
-                                         <DropdownMenuItem onClick={() => onEdit(student)} className="focus:bg-white/10 focus:text-white cursor-pointer">
-                                             <FilePenLine className="mr-2 h-4 w-4 text-emerald-400" /> Düzenle
+                                     <DropdownMenuContent align="end" className="bg-white border-slate-200 text-slate-800 w-48">
+                                         <DropdownMenuLabel className="text-slate-400 text-xs uppercase tracking-wider">Seçenekler</DropdownMenuLabel>
+                                         <DropdownMenuItem onClick={() => onEdit(student)} className="focus:bg-slate-100 cursor-pointer">
+                                             <FilePenLine className="mr-2 h-4 w-4 text-emerald-600" /> Düzenle
                                          </DropdownMenuItem>
                                          <AlertDialog>
                                              <AlertDialogTrigger asChild>
-                                                 <div className="relative flex cursor-default select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none transition-colors text-red-400 hover:bg-red-500/10 hover:text-red-300 w-full cursor-pointer">
+                                                 <div className="relative flex cursor-pointer select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none transition-colors text-red-600 hover:bg-red-50 hover:text-red-700 w-full">
                                                      <Trash2 className="mr-2 h-4 w-4" /> Sil
                                                  </div>
                                              </AlertDialogTrigger>
-                                             <AlertDialogContent className="bg-slate-900 border-white/10 text-white">
+                                             <AlertDialogContent className="bg-white border-slate-200 text-slate-900">
                                                  <AlertDialogHeader>
-                                                     <AlertDialogTitle className="text-red-400">Emin misiniz?</AlertDialogTitle>
-                                                     <AlertDialogDescription className="text-slate-400">
+                                                     <AlertDialogTitle className="text-red-600">Emin misiniz?</AlertDialogTitle>
+                                                     <AlertDialogDescription className="text-slate-600">
                                                          "{student.displayName}" adlı sanal öğrenci kalıcı olarak silinecektir.
                                                      </AlertDialogDescription>
                                                  </AlertDialogHeader>
                                                  <AlertDialogFooter>
-                                                     <AlertDialogCancel className="bg-transparent border-white/10 text-slate-300 hover:bg-white/5 hover:text-white">İptal</AlertDialogCancel>
-                                                     <AlertDialogAction onClick={() => onDelete(student.uid)} className="bg-red-600 hover:bg-red-500 text-white">
+                                                     <AlertDialogCancel className="border-slate-200 text-slate-700 hover:bg-slate-50">İptal</AlertDialogCancel>
+                                                     <AlertDialogAction onClick={() => onDelete(student.uid)} className="bg-red-600 hover:bg-red-700 text-white">
                                                          Evet, Sil
                                                      </AlertDialogAction>
                                                  </AlertDialogFooter>
@@ -521,56 +522,50 @@ export default function GuestStudentManagementPage() {
         setIsSaving(false);
     };
 
-    if (isLoading) return <div className="flex h-screen w-full items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-indigo-500" /></div>;
+    const handleInlineClassChange = async (studentId: string, newClassName: string) => {
+        const res = await updateStudentClass(studentId, newClassName);
+        if (res.success) {
+            toast({ title: "Güncellendi", description: `Öğrenci şubesi "${newClassName}" olarak kaydedildi.` });
+            await fetchAllData();
+        } else {
+            toast({ title: "Hata", description: res.error || "Şube güncellenemedi.", variant: "destructive" });
+        }
+    };
+
+    if (isLoading) {
+        return (
+            <TeacherShell title={isSuperAdmin ? "Yönetici Sanal Öğrenci Paneli" : "Sanal Öğrenci Yönetimi"} subtitle="Liste yükleniyor...">
+                <div className="flex h-64 w-full items-center justify-center"><Loader2 className="h-12 w-12 animate-spin text-indigo-600" /></div>
+            </TeacherShell>
+        );
+    }
   
     return (
-        <div className="min-h-screen bg-slate-950 font-sans text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden">
-            {/* Arka Plan Efekti */}
-            <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-indigo-900/10 rounded-full blur-[150px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-purple-900/10 rounded-full blur-[150px]" />
-            </div>
-
-            <div className="max-w-7xl mx-auto relative z-10 space-y-8">
-                
-                {/* --- HEADER: GERİ BUTONU EKLENDİ --- */}
-                <div className="flex flex-col md:flex-row items-start md:items-center justify-between border-b border-white/10 pb-8 gap-4">
-                     <div className="flex items-center gap-4">
-                        <Button 
-                            variant="ghost" 
-                            size="icon" 
-                            onClick={() => router.back()} 
-                            className="bg-slate-800/50 hover:bg-slate-800 text-slate-300 hover:text-white border border-white/5 rounded-full h-10 w-10 transition-all"
-                        >
-                            <ArrowLeft className="h-5 w-5" />
-                        </Button>
-                        <h1 className="text-4xl font-black text-white tracking-tight uppercase drop-shadow-md flex items-center gap-3">
-                            <div className="p-2 bg-purple-500/20 rounded-xl border border-purple-500/30">
-                                <UserCog className="h-8 w-8 text-purple-400" />
-                            </div>
-                            {isSuperAdmin ? "Yönetici Sanal Öğrenci Paneli" : "Sanal Öğrenci Yönetimi"}
-                        </h1>
-                     </div>
-                     <Button
-                        onClick={handleSyncToFiles}
-                        disabled={isSyncing}
-                        variant="outline"
-                        className="bg-cyan-500/10 border-cyan-500/30 text-cyan-300 hover:text-cyan-200 hover:bg-cyan-500/20 font-bold h-10 px-4 rounded-xl shadow-lg transition-all"
-                        title="Firestore'daki tüm sanal öğrencileri ve sınıfları yerel JSON dosyasına aktarır"
-                     >
-                        {isSyncing ? <Loader2 className="mr-2 h-4 w-4 animate-spin text-cyan-400" /> : <Database className="mr-2 h-4 w-4 text-cyan-400" />}
-                        {isSyncing ? "Aktarılıyor..." : "Akıllı Tahta Dosyasını Güncelle"}
-                     </Button>
-                </div>
-
-                {/* Sekmeler: Liste ve Ekleme */}
+        <TeacherShell
+            title={isSuperAdmin ? "Yönetici Sanal Öğrenci Paneli" : "Sanal Öğrenci Yönetimi"}
+            subtitle="Akıllı tahta yoklama, ölçekler ve Elifba/Kur'an takibinde kullanılan şube listelerini yönetin."
+            badge={`${filteredStudents.length} Sanal Öğrenci`}
+            icon={<UserCog className="h-5 w-5" />}
+            rightActions={
+                <Button
+                    onClick={handleSyncToFiles}
+                    disabled={isSyncing}
+                    variant="outline"
+                    className="bg-cyan-50 border-cyan-200 text-cyan-800 hover:bg-cyan-100 font-bold h-10 px-4 rounded-xl"
+                    title="Firestore'daki tüm sanal öğrencileri ve sınıfları yerel JSON dosyasına aktarır"
+                >
+                    {isSyncing ? <Loader2 className="mr-2 h-4 w-4 animate-spin text-cyan-600" /> : <Database className="mr-2 h-4 w-4 text-cyan-600" />}
+                    {isSyncing ? "Aktarılıyor..." : "Akıllı Tahta Dosyasını Güncelle"}
+                </Button>
+            }
+        >
                 <Tabs defaultValue="list" className="space-y-6">
-                    <div className="bg-slate-900/40 p-1.5 rounded-xl border border-white/10 inline-flex">
-                        <TabsList className="bg-transparent border-0 p-0 h-auto gap-2">
-                            <TabsTrigger value="list" className="data-[state=active]:bg-indigo-600 data-[state=active]:text-white text-slate-400 px-6 py-2.5 rounded-lg transition-all font-bold">
+                    <div className="bg-white/90 p-1.5 rounded-2xl border border-slate-200 shadow-sm inline-flex flex-wrap">
+                        <TabsList className="bg-transparent border-0 p-0 h-auto flex flex-wrap gap-1.5">
+                            <TabsTrigger value="list" className="data-[state=active]:bg-indigo-600 data-[state=active]:text-white text-slate-600 px-6 py-2.5 rounded-xl transition-all font-bold">
                                 <Users className="mr-2 h-4 w-4"/> Öğrenci Listesi
                             </TabsTrigger>
-                            <TabsTrigger value="add" className="data-[state=active]:bg-emerald-600 data-[state=active]:text-white text-slate-400 px-6 py-2.5 rounded-lg transition-all font-bold">
+                            <TabsTrigger value="add" className="data-[state=active]:bg-emerald-600 data-[state=active]:text-white text-slate-600 px-6 py-2.5 rounded-xl transition-all font-bold">
                                 <UserPlus className="mr-2 h-4 w-4"/> Öğrenci Ekle
                             </TabsTrigger>
                         </TabsList>
@@ -578,14 +573,14 @@ export default function GuestStudentManagementPage() {
 
                     {/* --- TAB 1: LİSTE --- */}
                     <TabsContent value="list" className="space-y-6 outline-none">
-                        <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-xl overflow-hidden">
-                            <CardHeader className="border-b border-white/5 pb-4">
-                                <CardTitle className="text-xl text-white">Filtreleme ve Arama</CardTitle>
+                        <Card className="bg-white/95 border border-slate-200 shadow-sm overflow-hidden">
+                            <CardHeader className="border-b border-slate-100 pb-4">
+                                <CardTitle className="text-xl text-slate-900">Filtreleme ve Arama</CardTitle>
                                 <div className="grid grid-cols-1 md:grid-cols-4 gap-4 pt-4">
                                     {isSuperAdmin && (
                                         <Select value={schoolFilter} onValueChange={setSchoolFilter}>
-                                            <SelectTrigger className="bg-slate-950 border-white/10 text-white h-11"><SelectValue placeholder="Okul Seç..." /></SelectTrigger>
-                                            <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                            <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11"><SelectValue placeholder="Okul Seç..." /></SelectTrigger>
+                                            <SelectContent className="bg-white border-slate-200 text-slate-900">
                                                 <SelectItem value="all">Tüm Okullar</SelectItem>
                                                 {schools.map(s => <SelectItem key={s.id} value={s.id}>{s.name}</SelectItem>)}
                                             </SelectContent>
@@ -593,31 +588,31 @@ export default function GuestStudentManagementPage() {
                                     )}
                                     <div className={isSuperAdmin ? '' : 'md:col-span-1'}>
                                         <Select value={activeClassId} onValueChange={v => { setActiveClassId(v); setActiveBranch('all'); }}>
-                                            <SelectTrigger className="bg-slate-950 border-white/10 text-white h-11"><SelectValue placeholder="Sınıf Seç..." /></SelectTrigger>
-                                            <SelectContent className="bg-slate-900 border-white/10 text-white"><SelectItem value="all">Tüm Sınıflar</SelectItem>{classes.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}</SelectContent>
+                                            <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11"><SelectValue placeholder="Sınıf Seç..." /></SelectTrigger>
+                                            <SelectContent className="bg-white border-slate-200 text-slate-900"><SelectItem value="all">Tüm Sınıflar</SelectItem>{classes.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}</SelectContent>
                                         </Select>
                                     </div>
                                     <div className={isSuperAdmin ? '' : 'md:col-span-1'}>
                                         <Select value={activeBranch} onValueChange={setActiveBranch} disabled={activeClassId === 'all'}>
-                                            <SelectTrigger className="bg-slate-950 border-white/10 text-white h-11"><SelectValue placeholder="Şube Seç..." /></SelectTrigger>
-                                            <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                            <SelectTrigger className="bg-white border-slate-200 text-slate-900 h-11"><SelectValue placeholder="Şube Seç..." /></SelectTrigger>
+                                            <SelectContent className="bg-white border-slate-200 text-slate-900">
                                                 <SelectItem value="all">Tüm Şubeler</SelectItem>
                                                 {classes.find(c => c.id === activeClassId)?.branches?.map(b => <SelectItem key={b} value={b}>{b}</SelectItem>)}
                                             </SelectContent>
                                         </Select>
                                     </div>
                                      <div className="relative md:col-span-2">
-                                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
-                                        <Input placeholder="Öğrenci ara..." value={searchTerm} onChange={e => setSearchTerm(e.target.value)} className="bg-slate-950 border-white/10 text-white h-11 pl-10 placeholder:text-slate-600" />
+                                        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+                                        <Input placeholder="Öğrenci ara..." value={searchTerm} onChange={e => setSearchTerm(e.target.value)} className="bg-white border-slate-200 text-slate-900 h-11 pl-10 placeholder:text-slate-400" />
                                      </div>
                                 </div>
                             </CardHeader>
                             <CardContent className="p-4 space-y-4">
                                 {selectedStudentIds.size > 0 && (
-                                    <div className="bg-slate-800/50 p-3 rounded-xl border border-white/10 flex items-center justify-between animate-in fade-in slide-in-from-top-2">
-                                        <span className="text-sm font-bold text-indigo-300 ml-2">{selectedStudentIds.size} sanal öğrenci seçildi.</span>
-                                        <div className="flex gap-2">
-                                            <Button variant="secondary" size="sm" onClick={() => setIsBulkEditOpen(true)} className="bg-indigo-600/20 text-indigo-300 hover:bg-indigo-600/30 border border-indigo-500/30">
+                                    <div className="bg-indigo-50 p-3 rounded-xl border border-indigo-200 flex flex-wrap items-center justify-between gap-2">
+                                        <span className="text-sm font-bold text-indigo-800 ml-2">{selectedStudentIds.size} sanal öğrenci seçildi.</span>
+                                        <div className="flex flex-wrap gap-2">
+                                            <Button variant="secondary" size="sm" onClick={() => setIsBulkEditOpen(true)} className="bg-white text-indigo-700 hover:bg-indigo-100 border border-indigo-200">
                                                 <PencilRuler className="h-4 w-4 mr-2" /> Toplu Düzenle
                                             </Button>
                                             <AlertDialog>
@@ -627,14 +622,14 @@ export default function GuestStudentManagementPage() {
                                                          <span className="ml-2">Seçilenleri Sil</span>
                                                      </Button>
                                                 </AlertDialogTrigger>
-                                                <AlertDialogContent className="bg-slate-900 border-white/10 text-white">
+                                                <AlertDialogContent className="bg-white border-slate-200 text-slate-900">
                                                     <AlertDialogHeader>
-                                                        <AlertDialogTitle>Emin misiniz?</AlertDialogTitle>
-                                                        <AlertDialogDescription>Seçili {selectedStudentIds.size} sanal öğrenci kalıcı olarak silinecektir.</AlertDialogDescription>
+                                                        <AlertDialogTitle className="text-red-600">Emin misiniz?</AlertDialogTitle>
+                                                        <AlertDialogDescription className="text-slate-600">Seçili {selectedStudentIds.size} sanal öğrenci kalıcı olarak silinecektir.</AlertDialogDescription>
                                                     </AlertDialogHeader>
                                                     <AlertDialogFooter>
-                                                        <AlertDialogCancel className="text-slate-900">İptal</AlertDialogCancel>
-                                                        <AlertDialogAction onClick={handleBulkDelete} disabled={isDeleting} className="bg-red-600 hover:bg-red-500">
+                                                        <AlertDialogCancel>İptal</AlertDialogCancel>
+                                                        <AlertDialogAction onClick={handleBulkDelete} disabled={isDeleting} className="bg-red-600 hover:bg-red-700 text-white">
                                                             {isDeleting ? "Siliniyor..." : "Evet, Sil"}
                                                         </AlertDialogAction>
                                                     </AlertDialogFooter>
@@ -648,7 +643,7 @@ export default function GuestStudentManagementPage() {
                                     isLoading={isLoading} 
                                     onEdit={handleOpenDialog} 
                                     onDelete={handleDeleteUser} 
-                                    onClassChange={updateStudentClass} 
+                                    onClassChange={handleInlineClassChange} 
                                     allClasses={classes} 
                                     selectedIds={selectedStudentIds}
                                     onSelect={handleSelectUser}
@@ -754,25 +749,24 @@ export default function GuestStudentManagementPage() {
                          </div>
                     </TabsContent>
                 </Tabs>
-            </div>
 
             {/* Toplu Düzenleme Dialog */}
              <Dialog open={isBulkEditOpen} onOpenChange={setIsBulkEditOpen}>
-                <DialogContent className="bg-slate-900 border-white/10 text-white">
+                <DialogContent className="bg-white border-slate-200 text-slate-900">
                     <DialogHeader>
                         <DialogTitle>Toplu Düzenleme</DialogTitle>
-                        <DialogDescription className="text-slate-400">
+                        <DialogDescription className="text-slate-500">
                             Seçilen {selectedStudentIds.size} öğrenci için yeni bilgileri giriniz.
                         </DialogDescription>
                     </DialogHeader>
                     
                     <div className="grid gap-6 py-4">
                          {isSuperAdmin && (
-                            <div className="space-y-2 p-4 bg-slate-950/50 rounded-lg border border-white/5">
-                                <Label className="text-indigo-400 font-bold">Okul Değişikliği (Sadece Admin)</Label>
+                            <div className="space-y-2 p-4 bg-indigo-50/70 rounded-lg border border-indigo-200">
+                                <Label className="text-indigo-700 font-bold">Okul Değişikliği (Sadece Admin)</Label>
                                 <Select value={bulkEditSchoolId} onValueChange={setBulkEditSchoolId}>
-                                    <SelectTrigger className="bg-slate-900 border-white/10 h-10"><SelectValue placeholder="Okul Değiştir (Opsiyonel)..." /></SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                    <SelectTrigger className="bg-white border-slate-200 h-10"><SelectValue placeholder="Okul Değiştir (Opsiyonel)..." /></SelectTrigger>
+                                    <SelectContent className="bg-white border-slate-200 text-slate-900">
                                         {schools.map(s => <SelectItem key={s.id} value={s.id}>{s.name}</SelectItem>)}
                                     </SelectContent>
                                 </Select>
@@ -783,8 +777,8 @@ export default function GuestStudentManagementPage() {
                             <div className="space-y-2">
                                 <Label>Yeni Sınıf</Label>
                                 <Select value={bulkEditClassId} onValueChange={(val) => { setBulkEditClassId(val); setBulkEditBranch(""); }}>
-                                    <SelectTrigger className="bg-slate-950 border-white/10"><SelectValue placeholder="Sınıf Seç..." /></SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                    <SelectTrigger className="bg-white border-slate-200"><SelectValue placeholder="Sınıf Seç..." /></SelectTrigger>
+                                    <SelectContent className="bg-white border-slate-200 text-slate-900">
                                         {classes.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}
                                     </SelectContent>
                                 </Select>
@@ -792,8 +786,8 @@ export default function GuestStudentManagementPage() {
                             <div className="space-y-2">
                                 <Label>Yeni Şube</Label>
                                 <Select value={bulkEditBranch} onValueChange={setBulkEditBranch} disabled={!bulkEditClassId}>
-                                    <SelectTrigger className="bg-slate-950 border-white/10"><SelectValue placeholder="Şube..." /></SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
+                                    <SelectTrigger className="bg-white border-slate-200"><SelectValue placeholder="Şube..." /></SelectTrigger>
+                                    <SelectContent className="bg-white border-slate-200 text-slate-900">
                                         {classes.find(c => c.id === bulkEditClassId)?.branches?.map(b => (
                                             <SelectItem key={b} value={b}>{b}</SelectItem>
                                         ))}
@@ -804,7 +798,7 @@ export default function GuestStudentManagementPage() {
                     </div>
 
                     <DialogFooter>
-                        <Button variant="outline" onClick={() => setIsBulkEditOpen(false)} className="border-white/10 hover:bg-white/5 text-slate-300">İptal</Button>
+                        <Button variant="outline" onClick={() => setIsBulkEditOpen(false)} className="border-slate-200 text-slate-700">İptal</Button>
                         <Button onClick={handleBulkEditSubmit} disabled={isSaving} className="bg-indigo-600 hover:bg-indigo-500 text-white">
                              {isSaving ? <Loader2 className="mr-2 h-4 w-4 animate-spin"/> : null} Güncelle
                         </Button>
@@ -824,6 +818,6 @@ export default function GuestStudentManagementPage() {
                       schools={schools}
                   />
              )}
-        </div>
+        </TeacherShell>
     );
 }

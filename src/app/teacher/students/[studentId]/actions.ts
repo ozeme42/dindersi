@@ -2,12 +2,11 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, getDoc, collection, query, where, getDocs, orderBy, limit, Timestamp } from "firebase/firestore";
-import type { UserProfile, StudentDetails, ScoreEvent, Course, Unit, Topic, QuestionBankProgress, QuestionBankStats } from "@/lib/types";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
+import type { UserProfile, StudentDetails, ScoreEvent, Course, QuestionBankStats } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import { getCourseQuestionBankStats } from '@/app/student/soru-bankasi/actions';
-
 
 import fs from 'fs/promises';
 import path from 'path';
@@ -38,45 +37,46 @@ export async function getStudentDetails(studentId: string): Promise<{ data?: Stu
     }
 
     try {
-        // Fetch student profile
-        const studentRef = doc(db, 'users', studentId);
-        const studentSnap = await getDoc(studentRef);
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
 
-        if (!studentSnap.exists()) {
+        const studentSnap = await adminDb.collection('users').doc(studentId).get();
+
+        if (!studentSnap.exists) {
             return { error: "Öğrenci bulunamadı." };
         }
         
-        const profileData = studentSnap.data();
+        const profileData = studentSnap.data()!;
+        if (caller.role !== 'superadmin') {
+            const sameSchool = caller.schoolName && profileData.schoolName &&
+                caller.schoolName.trim().toLocaleLowerCase('tr') === String(profileData.schoolName).trim().toLocaleLowerCase('tr');
+            const sameTeacher = profileData.teacherId === caller.uid;
+            if (!sameSchool && !sameTeacher) {
+                return { error: 'Bu öğrencinin detaylarını görüntüleme yetkiniz yok.' };
+            }
+        }
+
         const serializableProfile = {
-            ...profileData,
+            ...serializeFirestoreData(profileData),
             uid: studentSnap.id,
-            createdAt: (profileData.createdAt as Timestamp)?.toDate()?.toISOString() || null,
         } as UserProfile;
 
-        // Fetch remaining data in parallel
-        const recentActivityQuery = query(
-            collection(db, 'scoreEvents'),
-            where('userId', '==', studentId)
-        );
-
         const [recentActivitySnapshot, coursesSnapshot, progressSnapshot, manifest] = await Promise.all([
-            getDocs(recentActivityQuery).catch((err) => {
+            adminDb.collection('scoreEvents').where('userId', '==', studentId).get().catch((err) => {
                 console.warn("Could not fetch recent activity for student:", err);
                 return null;
             }),
-            getDocs(collection(db, "courses")),
-            getDocs(collection(db, `users/${studentId}/progress`)),
+            adminDb.collection("courses").get(),
+            adminDb.collection(`users/${studentId}/progress`).get(),
             getLoadedManifest(),
         ]);
         
-        // Process recent activity
         const recentActivity: ScoreEvent[] = recentActivitySnapshot 
             ? recentActivitySnapshot.docs.map(doc => {
-                const data = doc.data();
+                const data = serializeFirestoreData(doc.data());
                 return {
                     ...data,
                     id: doc.id,
-                    timestamp: (data.timestamp as Timestamp)?.toDate?.() ? (data.timestamp as Timestamp).toDate().toISOString() : (typeof data.timestamp === 'string' ? data.timestamp : null),
                 } as ScoreEvent;
             }).sort((a, b) => {
                 const tA = a.timestamp ? new Date(a.timestamp).getTime() : 0;
@@ -87,7 +87,6 @@ export async function getStudentDetails(studentId: string): Promise<{ data?: Stu
         
         const allCoursesMap = new Map(coursesSnapshot.docs.map(doc => [doc.id, { id: doc.id, ...doc.data() } as Course]));
 
-        // Build course topic counts from manifest
         const manifestTopicCounts = new Map<string, number>();
         if (manifest?.classGroups) {
             for (const cg of manifest.classGroups) {
@@ -111,11 +110,10 @@ export async function getStudentDetails(studentId: string): Promise<{ data?: Stu
             if (manifestTopicCounts.has(courseId)) {
                 totalTopics = manifestTopicCounts.get(courseId) || 0;
             } else {
-                // Fallback to Firestore
-                const unitsSnap = await getDocs(collection(db, 'courses', courseId, 'units'));
+                const unitsSnap = await adminDb.collection('courses').doc(courseId).collection('units').get();
                 for (const unitDoc of unitsSnap.docs) {
-                    const topicsSnap = await getDocs(collection(db, `courses/${courseId}/units/${unitDoc.id}/topics`));
-                    totalTopics += topicsSnap.size;
+                    const countSnap = await adminDb.collection(`courses/${courseId}/units/${unitDoc.id}/topics`).count().get();
+                    totalTopics += countSnap.data().count;
                 }
             }
 

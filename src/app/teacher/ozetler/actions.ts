@@ -3,6 +3,7 @@
 import fs from 'fs/promises';
 import path from 'path';
 import { getAdminDb } from '@/lib/firebase-admin';
+import { requireTeacher, sanitizePathSegment } from '@/lib/server-auth';
 import { syncCurriculumManifest } from '@/app/teacher/content-creation/actions';
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
@@ -91,7 +92,8 @@ function getTextWordCount(text: string): number {
  */
 export async function loadAllOzetlerData(): Promise<{ success: boolean; items: OzetItem[]; error?: string }> {
     try {
-        await fs.mkdir(OZETLER_DIR, { recursive: true });
+        await requireTeacher();
+        await fs.mkdir(OZETLER_DIR, { recursive: true }).catch(() => {});
 
         // 1. Manifest
         let manifest: any = { classGroups: [] };
@@ -251,7 +253,7 @@ export async function saveOzetContent(
         return { success: false, wordCount: 0, error: "Ders veya ünite ID'si eksik." };
     }
 
-    const targetId = topicId || unitId;
+    const targetId = sanitizePathSegment(topicId || unitId);
     const isTopic = !!topicId;
     const rawTrimmed = (htmlContent || '').trim();
     const structured = parseStructuredSummary(rawTrimmed);
@@ -259,11 +261,12 @@ export async function saveOzetContent(
     const wordCount = structured ? countStructuredSummaryWords(structured) : getHtmlWordCount(trimmedHtml);
 
     try {
-        await fs.mkdir(OZETLER_DIR, { recursive: true });
+        await requireTeacher();
+        await fs.mkdir(OZETLER_DIR, { recursive: true }).catch(() => {});
 
         // 1. Yerel HTML dosyasına kaydet (v2 ise gömülü JSON + A4 yazdırılabilir HTML)
         const targetHtmlPath = path.join(OZETLER_DIR, `${targetId}.html`);
-        await fs.writeFile(targetHtmlPath, trimmedHtml, 'utf-8');
+        await fs.writeFile(targetHtmlPath, trimmedHtml, 'utf-8').catch(() => {});
 
         // JSON dosyasına kaydet (v2 yapılandırılmış veri dahil)
         const targetJsonPath = path.join(OZETLER_DIR, `${targetId}.json`);
@@ -289,9 +292,12 @@ export async function saveOzetContent(
         const syncedYazilacaklar = structured && isTopic && (structured.concepts.length > 0 || structured.notebookNotes.length > 0)
             ? toYazilacaklarData(structured)
             : null;
+        let syncedNotesForFirestore: string[] | null = null;
+        let syncedConceptsForFirestore: Array<{ concept: string; definition: string }> | null = null;
+
         if (syncedYazilacaklar) {
             try {
-                await fs.mkdir(YAZILACAKLAR_DIR, { recursive: true });
+                await fs.mkdir(YAZILACAKLAR_DIR, { recursive: true }).catch(() => {});
                 const yazilacaklarPath = path.join(YAZILACAKLAR_DIR, `${targetId}.json`);
                 let existingYazilacaklar: any = {};
                 try {
@@ -306,53 +312,59 @@ export async function saveOzetContent(
                     ? syncedYazilacaklar.conceptDefinitions
                     : (Array.isArray(existingYazilacaklar.conceptDefinitions) ? existingYazilacaklar.conceptDefinitions : []);
 
+                syncedNotesForFirestore = nextNotes;
+                syncedConceptsForFirestore = nextConcepts;
+
                 await fs.writeFile(yazilacaklarPath, JSON.stringify({
                     ...existingYazilacaklar,
                     notes: nextNotes,
                     conceptDefinitions: nextConcepts,
                     updatedAt: new Date().toISOString()
-                }, null, 2), 'utf-8');
+                }, null, 2), 'utf-8').catch(() => {});
             } catch (ySyncErr) {
                 console.warn('Yazilacaklar auto-sync warning:', ySyncErr);
             }
         }
 
         // 2. Firestore veritabanına kaydet
-        try {
-            const db = getAdminDb();
-            if (db) {
-                if (isTopic) {
-                    const topicPayload: Record<string, any> = {
-                        htmlContent: trimmedHtml,
-                        hasOzetContent: trimmedHtml.length > 0,
-                        summaryVersion: structured ? 2 : 1,
-                        updatedAt: new Date()
-                    };
-                    if (syncedYazilacaklar && syncedYazilacaklar.notes.length > 0) {
-                        topicPayload.writingContent = { notes: syncedYazilacaklar.notes };
-                    }
-                    await db.collection('courses')
-                        .doc(courseId)
-                        .collection('units')
-                        .doc(unitId)
-                        .collection('topics')
-                        .doc(topicId)
-                        .set(topicPayload, { merge: true });
-                } else {
-                    await db.collection('courses')
-                        .doc(courseId)
-                        .collection('units')
-                        .doc(unitId)
-                        .set({
-                            htmlContent: trimmedHtml,
-                            hasUnitOzet: trimmedHtml.length > 0,
-                            summaryVersion: structured ? 2 : 1,
-                            updatedAt: new Date()
-                        }, { merge: true });
-                }
+        const db = getAdminDb();
+        if (isTopic) {
+            const topicRef = db.collection('courses')
+                .doc(courseId)
+                .collection('units')
+                .doc(unitId)
+                .collection('topics')
+                .doc(targetId);
+
+            const topicPayload: Record<string, any> = {
+                htmlContent: trimmedHtml,
+                hasOzetContent: trimmedHtml.length > 0,
+                summaryVersion: structured ? 2 : 1,
+                updatedAt: new Date()
+            };
+            if (syncedNotesForFirestore && syncedNotesForFirestore.length > 0) {
+                const existingSnap = await topicRef.get();
+                const existingConceptDefs = existingSnap.data()?.writingContent?.conceptDefinitions;
+                topicPayload.writingContent = {
+                    notes: syncedNotesForFirestore,
+                    conceptDefinitions:
+                        syncedConceptsForFirestore && syncedConceptsForFirestore.length > 0
+                            ? syncedConceptsForFirestore
+                            : (Array.isArray(existingConceptDefs) ? existingConceptDefs : []),
+                };
             }
-        } catch (dbErr) {
-            console.warn('Firestore update warning (local file saved successfully):', dbErr);
+            await topicRef.set(topicPayload, { merge: true });
+        } else {
+            await db.collection('courses')
+                .doc(courseId)
+                .collection('units')
+                .doc(unitId)
+                .set({
+                    htmlContent: trimmedHtml,
+                    hasUnitOzet: trimmedHtml.length > 0,
+                    summaryVersion: structured ? 2 : 1,
+                    updatedAt: new Date()
+                }, { merge: true });
         }
 
         // 3. Manifest dosyasında bayrağı güncelle
@@ -442,6 +454,7 @@ export async function generateOzetWithAi(params: {
     const { title, type, sourceText, grade, courseTitle, unitTitle, topicTitles, apiKey: customKey, modelName: customModel } = params;
 
     try {
+        await requireTeacher();
         const resolved = await resolveActiveGeminiConfig({ apiKey: customKey, modelName: customModel });
         const cleanKey = (resolved.apiKey || '').trim().replace(/^["']|["']$/g, '');
         const modelName = resolved.modelName || 'gemini-3.6-flash';
@@ -518,6 +531,7 @@ export async function refineOzetWithAi(params: {
     }
 
     try {
+        await requireTeacher();
         const resolved = await resolveActiveGeminiConfig({ apiKey: customKey, modelName: customModel });
         const cleanKey = (resolved.apiKey || '').trim().replace(/^["']|["']$/g, '');
         const modelName = resolved.modelName || 'gemini-3.6-flash';
@@ -612,6 +626,7 @@ export async function batchGenerateUnitTopicSummaries(
     modelName?: string
 ): Promise<{ success: boolean; generatedCount: number; errors: string[] }> {
     try {
+        await requireTeacher();
         const dataRes = await loadAllOzetlerData();
         if (!dataRes.success || !dataRes.items) {
             return { success: false, generatedCount: 0, errors: ['Veriler yüklenemedi.'] };
@@ -676,6 +691,7 @@ export async function saveItemSourceText(
     }
 
     try {
+        await requireTeacher();
         const db = getAdminDb();
         const trimmed = (sourceText || '').trim();
         const wordCount = getTextWordCount(trimmed);
@@ -839,6 +855,7 @@ export async function generateInstagramPostWithAi(params: {
     const { title, htmlContent, sourceText, grade, unitTitle, courseTitle, apiKey: customKey, modelName: customModel } = params;
 
     try {
+        await requireTeacher();
         const resolved = await resolveActiveGeminiConfig({ apiKey: customKey, modelName: customModel });
         const cleanKey = (resolved.apiKey || '').trim().replace(/^["']|["']$/g, '');
         const modelName = resolved.modelName || 'gemini-3.6-flash';

@@ -1,7 +1,7 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, query, where, getDocs, doc, getDoc } from 'firebase/firestore';
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
 import type { SchoolClass, UserProfile, ScaleEntry } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import { deduplicateStudents } from "@/lib/utils";
@@ -25,37 +25,44 @@ export async function getStudentAnalysis(classId: string, branch: string): Promi
     }
 
     try {
-        const classDoc = await getDoc(doc(db, "classes", classId));
-        if (!classDoc.exists()) {
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+
+        const classDoc = await adminDb.collection("classes").doc(classId).get();
+        if (!classDoc.exists) {
             return { success: false, error: "Seçilen sınıf bulunamadı." };
         }
-        const className = classDoc.data().name;
+        const className = classDoc.data()!.name;
 
-        let studentsQuery;
+        let studentsQuery: FirebaseFirestore.Query;
         if (branch === 'all') {
-            studentsQuery = query(
-                collection(db, 'users'),
-                where('class', '>=', className),
-                where('class', '<', className + '\uf8ff')
-            );
+            studentsQuery = adminDb
+                .collection('users')
+                .where('class', '>=', className)
+                .where('class', '<', className + '\uf8ff');
         } else {
             const fullClassName = `${className} - ${branch}`;
             const poolClassName = `${fullClassName} (Havuz)`;
-            studentsQuery = query(
-                collection(db, 'users'),
-                where('class', 'in', [fullClassName, poolClassName])
-            );
+            studentsQuery = adminDb
+                .collection('users')
+                .where('class', 'in', [fullClassName, poolClassName]);
         }
 
-        const studentsSnap = await getDocs(studentsQuery);
+        const studentsSnap = await studentsQuery.get();
         if (studentsSnap.empty) {
             return { success: true, data: [] }; 
         }
 
-        // KRİTİK: Sadece sanal öğrencileri (role: 'guest') alıyoruz ve mükerrerleri eliyoruz
         const rawStudentsData = studentsSnap.docs
-            .map(d => ({uid: d.id, ...d.data()}) as UserProfile)
-            .filter(s => s.role === 'guest');
+            .map(d => ({ uid: d.id, ...serializeFirestoreData(d.data()) }) as UserProfile)
+            .filter(s => {
+                if (s.role !== 'guest') return false;
+                if (caller.role === 'superadmin') return true;
+                if (caller.schoolName && s.schoolName) {
+                    return s.schoolName.trim().toLocaleLowerCase('tr') === caller.schoolName.trim().toLocaleLowerCase('tr');
+                }
+                return s.teacherId === caller.uid;
+            });
 
         const studentsData = deduplicateStudents(rawStudentsData);
 
@@ -64,19 +71,19 @@ export async function getStudentAnalysis(classId: string, branch: string): Promi
 
         const studentEntryMap = new Map<string, ScaleEntry[]>();
 
-        const allScalesSnap = await getDocs(query(collection(db, 'evaluationScales'), where('type', '==', 'checklist')));
-        
-        const studentIdChunks: string[][] = [];
-        for (let i = 0; i < studentIds.length; i += 30) {
-            studentIdChunks.push(studentIds.slice(i, i + 30));
+        let scalesQuery: FirebaseFirestore.Query = adminDb.collection('evaluationScales').where('type', '==', 'checklist');
+        if (caller.role !== 'superadmin') {
+            scalesQuery = scalesQuery.where('teacherId', '==', caller.uid);
         }
+        const allScalesSnap = await scalesQuery.get();
 
-        for(const scaleDoc of allScalesSnap.docs) {
-            for (const chunk of studentIdChunks) {
-                if(chunk.length === 0) continue;
-                const entriesSubCollQuery = query(collection(db, `evaluationScales/${scaleDoc.id}/entries`), where('__name__', 'in', chunk));
-                const entriesSnap = await getDocs(entriesSubCollQuery);
-                entriesSnap.forEach(entryDoc => {
+        for (const scaleDoc of allScalesSnap.docs) {
+            for (let i = 0; i < studentIds.length; i += 100) {
+                const chunk = studentIds.slice(i, i + 100);
+                if (chunk.length === 0) continue;
+                const entrySnaps = await adminDb.getAll(...chunk.map(sid => scaleDoc.ref.collection('entries').doc(sid)));
+                entrySnaps.forEach(entryDoc => {
+                    if (!entryDoc.exists) return;
                     const studentId = entryDoc.id;
                     if (!studentEntryMap.has(studentId)) {
                         studentEntryMap.set(studentId, []);

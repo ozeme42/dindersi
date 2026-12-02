@@ -5,6 +5,7 @@ import path from 'path';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { FieldValue } from 'firebase-admin/firestore';
 import { revalidatePath } from 'next/cache';
+import { requireTeacher, sanitizePathSegment } from '@/lib/server-auth';
 
 export type ExtraPage = {
   id?: string;
@@ -115,8 +116,9 @@ export async function getExtraPages(onlyPublished: boolean = false, includeFullH
 
 export async function getExtraPage(id: string) {
   try {
+    const safeId = sanitizePathSegment(id);
     await ensureDir();
-    const docPath = path.join(EXTRA_PAGES_DIR, `${id}.json`);
+    const docPath = path.join(EXTRA_PAGES_DIR, `${safeId}.json`);
 
     // 1. Önce yerel dosya sisteminden oku (0 Firestore Read)
     try {
@@ -126,7 +128,7 @@ export async function getExtraPage(id: string) {
     } catch {
       // 2. Dosya yoksa Firestore'dan çek ve yerel dosyayı oluştur
       const db = getAdminDb();
-      const doc = await db.collection('extraPages').doc(id).get();
+      const doc = await db.collection('extraPages').doc(safeId).get();
       if (!doc.exists) return { success: false, error: "Döküman bulunamadı." };
       const data = doc.data();
       const page = { 
@@ -152,9 +154,10 @@ export async function getExtraPage(id: string) {
 
 export async function saveExtraPage(id: string | null, data: any) {
   try {
+    await requireTeacher();
     await ensureDir();
     const nowIso = new Date().toISOString();
-    const targetId = id || `page_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`;
+    const targetId = sanitizePathSegment(id || `page_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`);
 
     const pageData: any = {
       id: targetId,
@@ -179,7 +182,7 @@ export async function saveExtraPage(id: string | null, data: any) {
     }
 
     // 1. Yerel tekil dosyayı kaydet
-    await fs.writeFile(path.join(EXTRA_PAGES_DIR, `${targetId}.json`), JSON.stringify(pageData, null, 2), 'utf-8');
+    await fs.writeFile(path.join(EXTRA_PAGES_DIR, `${targetId}.json`), JSON.stringify(pageData, null, 2), 'utf-8').catch(() => {});
 
     // 2. index.json dosyasını güncelle
     try {
@@ -252,31 +255,33 @@ export async function saveExtraPage(id: string | null, data: any) {
 
 export async function deleteExtraPage(id: string) {
   try {
+    await requireTeacher();
+    const safeId = sanitizePathSegment(id);
     await ensureDir();
     // 1. Yerel dosyayı sil
     try {
-      await fs.unlink(path.join(EXTRA_PAGES_DIR, `${id}.json`));
+      await fs.unlink(path.join(EXTRA_PAGES_DIR, `${safeId}.json`));
     } catch {}
 
     // 2. index.json'dan çıkar
     try {
       const rawIndex = await fs.readFile(EXTRA_INDEX_PATH, 'utf-8');
       let indexList = JSON.parse(rawIndex);
-      indexList = indexList.filter((p: any) => p.id !== id);
+      indexList = indexList.filter((p: any) => p.id !== safeId);
       await fs.writeFile(EXTRA_INDEX_PATH, JSON.stringify(indexList, null, 2), 'utf-8');
     } catch {}
 
     // 3. Firestore'dan sil
     try {
       const db = getAdminDb();
-      await db.collection('extraPages').doc(id).delete();
+      await db.collection('extraPages').doc(safeId).delete();
     } catch (fsErr) {
       console.warn('Firestore delete sync warning:', fsErr);
     }
 
     revalidatePath('/extra');
     revalidatePath('/teacher/extra-pages');
-    revalidatePath(`/extra/${id}`);
+    revalidatePath(`/extra/${safeId}`);
     return { success: true };
   } catch (error: any) {
     return { success: false, error: error.message };
@@ -285,11 +290,13 @@ export async function deleteExtraPage(id: string) {
 
 export async function moveExtraPage(id: string, newCategory: string) {
   try {
+    await requireTeacher();
+    const safeId = sanitizePathSegment(id);
     await ensureDir();
     const nowIso = new Date().toISOString();
 
     // 1. Tekil dosyayı güncelle
-    const docPath = path.join(EXTRA_PAGES_DIR, `${id}.json`);
+    const docPath = path.join(EXTRA_PAGES_DIR, `${safeId}.json`);
     try {
       const raw = await fs.readFile(docPath, 'utf-8');
       const page = JSON.parse(raw);
@@ -302,7 +309,7 @@ export async function moveExtraPage(id: string, newCategory: string) {
     try {
       const rawIndex = await fs.readFile(EXTRA_INDEX_PATH, 'utf-8');
       const indexList = JSON.parse(rawIndex);
-      const target = indexList.find((p: any) => p.id === id);
+      const target = indexList.find((p: any) => p.id === safeId);
       if (target) {
         target.category = newCategory;
         target.updatedAt = nowIso;
@@ -313,7 +320,7 @@ export async function moveExtraPage(id: string, newCategory: string) {
     // 3. Firestore'u güncelle
     try {
       const db = getAdminDb();
-      await db.collection('extraPages').doc(id).update({ 
+      await db.collection('extraPages').doc(safeId).update({ 
         category: newCategory,
         updatedAt: FieldValue.serverTimestamp()
       });
@@ -323,7 +330,7 @@ export async function moveExtraPage(id: string, newCategory: string) {
 
     revalidatePath('/extra');
     revalidatePath('/teacher/extra-pages');
-    revalidatePath(`/extra/${id}`);
+    revalidatePath(`/extra/${safeId}`);
     return { success: true };
   } catch (error: any) {
     return { success: false, error: error.message };
@@ -332,6 +339,7 @@ export async function moveExtraPage(id: string, newCategory: string) {
 
 export async function renameExtraPageCategory(oldName: string, newName: string) {
     try {
+        await requireTeacher();
         await ensureDir();
         const nowIso = new Date().toISOString();
 
@@ -393,6 +401,7 @@ export async function renameExtraPageCategory(oldName: string, newName: string) 
 
 export async function deleteExtraPageCategory(categoryName: string) {
     try {
+        await requireTeacher();
         await ensureDir();
         const nowIso = new Date().toISOString();
 

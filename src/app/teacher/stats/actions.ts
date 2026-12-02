@@ -1,11 +1,10 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, getDocs, query, where, orderBy, limit, Timestamp, getCountFromServer } from "firebase/firestore";
-import type { UserProfile, Question, Course, QuestionBankStats, ScoreEvent, QuestionBankProgress, TestResult } from "@/lib/types";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
+import type { UserProfile, Course, QuestionBankStats, TestResult } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
-import { getCourseQuestionBankStats } from '@/app/student/soru-bankasi/actions';
 import fs from 'fs/promises';
 import path from 'path';
 
@@ -29,26 +28,34 @@ async function getLoadedManifest(): Promise<any | null> {
 
 export async function getGeneralStats() {
     noStore();
-    const studentQuery = query(collection(db, "users"), where("role", "==", "student"));
-    const kolayQuery = query(collection(db, "questions"), where("difficulty", "in", ["Kolay", "kolay"]));
-    const ortaQuery = query(collection(db, "questions"), where("difficulty", "in", ["Orta", "orta"]));
-    const zorQuery = query(collection(db, "questions"), where("difficulty", "in", ["Zor", "zor"]));
+    const caller = await requireTeacher();
+    const adminDb = getAdminDb();
+
+    let studentQuery: FirebaseFirestore.Query = adminDb.collection("users").where("role", "==", "student");
+    if (caller.role !== 'superadmin' && caller.schoolName) {
+        studentQuery = studentQuery.where("schoolName", "==", caller.schoolName);
+    }
+
+    const kolayQuery = adminDb.collection("questions").where("difficulty", "in", ["Kolay", "kolay"]);
+    const ortaQuery = adminDb.collection("questions").where("difficulty", "in", ["Orta", "orta"]);
+    const zorQuery = adminDb.collection("questions").where("difficulty", "in", ["Zor", "zor"]);
 
     const [studentSnap, kolaySnap, ortaSnap, zorSnap] = await Promise.all([
-        getDocs(studentQuery),
-        getCountFromServer(kolayQuery).catch(() => null),
-        getCountFromServer(ortaQuery).catch(() => null),
-        getCountFromServer(zorQuery).catch(() => null),
+        studentQuery.get(),
+        kolayQuery.count().get().catch(() => null),
+        ortaQuery.count().get().catch(() => null),
+        zorQuery.count().get().catch(() => null),
     ]);
 
-    const allStudents = studentSnap.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
+    const allStudents = studentSnap.docs.map(doc => ({
+        uid: doc.id,
+        ...serializeFirestoreData(doc.data()),
+    } as UserProfile));
     
-    // Sort and take top 5 students in-memory
     const topStudents = allStudents
         .slice()
         .sort((a, b) => (b.score || 0) - (a.score || 0))
-        .slice(0, 5)
-        .map(s => JSON.parse(JSON.stringify(s)));
+        .slice(0, 5);
 
     const studentsPerClassData = allStudents.reduce((acc, student) => {
         const className = student.class?.split(' - ')[0] || "Belirtilmemiş";
@@ -65,23 +72,15 @@ export async function getGeneralStats() {
 
     const signupsByDayData = allStudents
         .filter(student => {
-            if (student.createdAt && typeof (student.createdAt as any).toDate === 'function') {
-                 const createdAtDate = (student.createdAt as any).toDate();
-                 return createdAtDate instanceof Date && !isNaN(createdAtDate.valueOf()) && createdAtDate > thirtyDaysAgo;
-            } else if (typeof student.createdAt === 'string') {
+            if (typeof student.createdAt === 'string') {
                 const createdAtDate = new Date(student.createdAt);
-                return createdAtDate instanceof Date && !isNaN(createdAtDate.valueOf()) && createdAtDate > thirtyDaysAgo;
+                return !isNaN(createdAtDate.valueOf()) && createdAtDate > thirtyDaysAgo;
             }
             return false;
         })
         .reduce((acc, student) => {
-          let date = '';
-          if(typeof student.createdAt === 'string') {
-              date = student.createdAt.split('T')[0];
-          } else if (student.createdAt && typeof (student.createdAt as any).toDate === 'function') {
-              date = (student.createdAt as any).toDate().toISOString().split('T')[0];
-          }
-          if(date) {
+          const date = typeof student.createdAt === 'string' ? student.createdAt.split('T')[0] : '';
+          if (date) {
             acc[date] = (acc[date] || 0) + 1;
           }
           return acc;
@@ -123,18 +122,31 @@ export type StudentProgressReport = UserProfile & {
 export async function getStudentProgressReports(): Promise<{data?: StudentProgressReport[], error?: string}> {
     noStore();
     try {
-        const [studentsSnap, coursesSnap, scoreEventsSnap] = await Promise.all([
-            getDocs(query(collection(db, 'users'), where("role", "==", "student"))),
-            getDocs(collection(db, 'courses')),
-            getDocs(collection(db, 'scoreEvents'))
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+
+        let studentQuery: FirebaseFirestore.Query = adminDb.collection('users').where("role", "==", "student");
+        if (caller.role !== 'superadmin') {
+            if (caller.schoolName) {
+                studentQuery = studentQuery.where("schoolName", "==", caller.schoolName);
+            } else {
+                studentQuery = studentQuery.where("teacherId", "==", caller.uid);
+            }
+        }
+
+        const [studentsSnap, coursesSnap, manifest] = await Promise.all([
+            studentQuery.get(),
+            adminDb.collection('courses').get(),
+            getLoadedManifest()
         ]);
 
-        const allStudents = studentsSnap.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
+        const allStudents = studentsSnap.docs.map(doc => ({
+            uid: doc.id,
+            ...serializeFirestoreData(doc.data()),
+        } as UserProfile));
         const allCourses = coursesSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as Course));
-        const allScoreEvents = scoreEventsSnap.docs.map(doc => doc.data() as ScoreEvent);
 
         const totalTopicsPerCourse: { [courseId: string]: number } = {};
-        const manifest = await getLoadedManifest();
         if (manifest?.classGroups) {
             for (const cg of manifest.classGroups) {
                 for (const c of cg.courses || []) {
@@ -147,10 +159,10 @@ export async function getStudentProgressReports(): Promise<{data?: StudentProgre
             }
         } else {
             for (const course of allCourses) {
-                const unitsSnap = await getDocs(query(collection(db, `courses/${course.id}/units`)));
+                const unitsSnap = await adminDb.collection(`courses/${course.id}/units`).get();
                 let topicCount = 0;
                 for (const unitDoc of unitsSnap.docs) {
-                    const topicsSnap = await getCountFromServer(collection(db, `courses/${course.id}/units/${unitDoc.id}/topics`));
+                    const topicsSnap = await adminDb.collection(`courses/${course.id}/units/${unitDoc.id}/topics`).count().get();
                     topicCount += topicsSnap.data().count;
                 }
                 totalTopicsPerCourse[course.id] = topicCount;
@@ -159,7 +171,6 @@ export async function getStudentProgressReports(): Promise<{data?: StudentProgre
 
         const studentReports: StudentProgressReport[] = await Promise.all(
             allStudents.map(async student => {
-                let totalTopicsAvailable = 0;
                 let completedTopicsCount = 0;
                 let totalQuestionBankTests = 0;
                 let passedTests = 0;
@@ -167,35 +178,36 @@ export async function getStudentProgressReports(): Promise<{data?: StudentProgre
                 let totalAnsweredQuestions = 0;
 
                 const studentCourses = allCourses.filter(c => !c.isTeacherOnly && (!c.classId || (student.class && c.className === student.class.split(' - ')[0])));
-                totalTopicsAvailable = studentCourses.reduce((sum, course) => sum + (totalTopicsPerCourse[course.id] || 0), 0);
+                const totalTopicsAvailable = studentCourses.reduce((sum, course) => sum + (totalTopicsPerCourse[course.id] || 0), 0);
 
-                const progressCollectionRef = collection(db, `users/${student.uid}/progress`);
-                const progressSnapshot = await getDocs(progressCollectionRef);
+                const [progressSnapshot, qbSnapshot, activityCountSnap] = await Promise.all([
+                    adminDb.collection(`users/${student.uid}/progress`).get(),
+                    adminDb.collection(`users/${student.uid}/questionBankProgress`).get(),
+                    adminDb.collection('scoreEvents').where('userId', '==', student.uid).count().get().catch(() => null),
+                ]);
+
                 progressSnapshot.forEach(doc => {
                     completedTopicsCount += (doc.data().completedTopics || []).length;
                 });
                 
-                const qbProgressRef = collection(db, `users/${student.uid}/questionBankProgress`);
-                const qbSnapshot = await getDocs(qbProgressRef);
-                
-                for(const doc of qbSnapshot.docs) {
+                for (const doc of qbSnapshot.docs) {
                     const data = doc.data();
-                    for(const topicId in data) {
+                    for (const topicId in data) {
                         const topicProgress = data[topicId];
                         const allResults = [
-                            ...Object.values(topicProgress.easy || {}),
-                            ...Object.values(topicProgress.medium || {}),
-                            ...Object.values(topicProgress.hard || {})
+                            ...Object.values(topicProgress?.easy || {}),
+                            ...Object.values(topicProgress?.medium || {}),
+                            ...Object.values(topicProgress?.hard || {})
                         ] as TestResult[];
                         
                         totalQuestionBankTests += allResults.length;
                         passedTests += allResults.filter((r) => r.status === 'passed').length;
-                        totalCorrectAnswers += allResults.reduce((sum, res) => sum + res.correct, 0);
-                        totalAnsweredQuestions += allResults.reduce((sum, res) => sum + res.total, 0);
+                        totalCorrectAnswers += allResults.reduce((sum, res) => sum + (res.correct || 0), 0);
+                        totalAnsweredQuestions += allResults.reduce((sum, res) => sum + (res.total || 0), 0);
                     }
                 }
                 
-                const activityCount = allScoreEvents.filter(e => e.userId === student.uid).length;
+                const activityCount = activityCountSnap ? activityCountSnap.data().count : 0;
 
                 return {
                     ...student,
@@ -213,7 +225,7 @@ export async function getStudentProgressReports(): Promise<{data?: StudentProgre
             })
         );
         
-        return { data: JSON.parse(JSON.stringify(studentReports)) };
+        return { data: studentReports };
 
     } catch (e: any) {
         console.error("Error generating student progress reports:", e);

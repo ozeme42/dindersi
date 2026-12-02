@@ -27,6 +27,8 @@ import { format } from "date-fns"
 import { StudentProgressReport } from "./actions"
 import { Input } from "@/components/ui/input"
 import { Progress } from "@/components/ui/progress"
+import Link from "next/link"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
 type GeneralStatsProps = {
   studentsPerClass: { name: string; students: number }[];
@@ -205,11 +207,22 @@ export function GeneralStatsDashboard({ studentsPerClass, signupsByDay, question
 
 export function StudentProgressReports({ studentReports }: { studentReports: StudentProgressReport[] }) {
     const [searchTerm, setSearchTerm] = useState('');
+    const [classFilter, setClassFilter] = useState<string>('all');
     const [sortColumn, setSortColumn] = useState<keyof StudentProgressReport | null>('score');
     const [sortDirection, setSortDirection] = useState<'asc' | 'desc'>('desc');
 
+    const availableClasses = React.useMemo(() => {
+        const set = new Set<string>();
+        studentReports.forEach(r => { if (r.class) set.add(r.class); });
+        return Array.from(set).sort((a, b) => a.localeCompare(b, 'tr', { numeric: true }));
+    }, [studentReports]);
+
     const filteredAndSortedReports = React.useMemo(() => {
-        let filtered = studentReports;
+        let filtered = [...studentReports];
+
+        if (classFilter !== 'all') {
+            filtered = filtered.filter(report => report.class === classFilter);
+        }
 
         if (searchTerm) {
             const lowercasedFilter = searchTerm.toLowerCase();
@@ -231,7 +244,7 @@ export function StudentProgressReports({ studentReports }: { studentReports: Stu
         }
 
         return filtered;
-    }, [studentReports, searchTerm, sortColumn, sortDirection]);
+    }, [studentReports, searchTerm, classFilter, sortColumn, sortDirection]);
 
     const handleSort = (column: keyof StudentProgressReport) => {
         if (sortColumn === column) {
@@ -243,19 +256,29 @@ export function StudentProgressReports({ studentReports }: { studentReports: Stu
     };
 
     return (
-        <Card>
+        <Card className="bg-white/95 border-slate-200 shadow-sm">
             <CardHeader>
                 <CardTitle>Öğrenci İlerleme Raporları</CardTitle>
                 <CardDescription>Tüm öğrencilerin genel ilerlemesini ve istatistiklerini görüntüleyin.</CardDescription>
-                <div className="pt-4">
+                <div className="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <Input
                         placeholder="Öğrenci adı veya sınıfa göre ara..."
                         value={searchTerm}
                         onChange={(e) => setSearchTerm(e.target.value)}
+                        className="sm:col-span-2 bg-white border-slate-200"
                     />
+                    <Select value={classFilter} onValueChange={setClassFilter}>
+                        <SelectTrigger className="bg-white border-slate-200">
+                            <SelectValue placeholder="Sınıf Filtrele" />
+                        </SelectTrigger>
+                        <SelectContent className="bg-white border-slate-200">
+                            <SelectItem value="all">Tüm Sınıflar</SelectItem>
+                            {availableClasses.map(c => <SelectItem key={c} value={c}>{c}</SelectItem>)}
+                        </SelectContent>
+                    </Select>
                 </div>
             </CardHeader>
-            <CardContent>
+            <CardContent className="overflow-x-auto">
                  <Table>
                     <TableHeader>
                         <TableRow>
@@ -271,24 +294,28 @@ export function StudentProgressReports({ studentReports }: { studentReports: Stu
                     <TableBody>
                         {filteredAndSortedReports.map(student => (
                             <TableRow key={student.uid}>
-                                <TableCell className="font-medium">{student.displayName}</TableCell>
-                                <TableCell>{student.class}</TableCell>
-                                <TableCell className="text-right font-bold text-primary">{student.score}</TableCell>
-                                <TableCell>
+                                <TableCell className="font-medium whitespace-nowrap">
+                                    <Link href={`/teacher/students/${student.uid}`} className="text-indigo-700 hover:underline font-semibold">
+                                        {student.displayName}
+                                    </Link>
+                                </TableCell>
+                                <TableCell className="whitespace-nowrap">{student.class}</TableCell>
+                                <TableCell className="text-right font-bold text-primary whitespace-nowrap">{student.score}</TableCell>
+                                <TableCell className="whitespace-nowrap">
                                     <div className="flex items-center gap-2">
                                         <Progress value={student.lessonProgress} className="w-24 h-2" />
                                         <span>{student.lessonProgress}%</span>
                                     </div>
                                     <span className="text-xs text-muted-foreground">{student.completedTopics}/{student.totalTopics} konu</span>
                                 </TableCell>
-                                <TableCell>
+                                <TableCell className="whitespace-nowrap">
                                      <div className="flex items-center gap-2">
                                         <Progress value={student.questionBankProgress} className="w-24 h-2 [&>div]:bg-purple-500"/>
                                         <span>{student.questionBankProgress}%</span>
                                      </div>
                                      <span className="text-xs text-muted-foreground">{student.passedTests}/{student.totalQuestionBankTests} test</span>
                                 </TableCell>
-                                 <TableCell>
+                                 <TableCell className="whitespace-nowrap">
                                      <div className="flex items-center gap-2">
                                         <Progress value={student.successRate} className="w-24 h-2 [&>div]:bg-amber-500"/>
                                         <span>{student.successRate}%</span>

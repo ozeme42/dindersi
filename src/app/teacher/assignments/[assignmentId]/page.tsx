@@ -42,6 +42,7 @@ import { formatDistanceToNow } from "date-fns";
 import { tr } from 'date-fns/locale';
 import { cn } from "@/lib/utils";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { TeacherShell } from "@/components/teacher-shell";
 
 function ErrorWithLink({ message }: { message: string }) {
     const urlRegex = /(https?:\/\/[^\s]+)/g;
@@ -96,29 +97,38 @@ function AssignmentDetailPage() {
 
     if (isLoading) {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950">
-                <Loader2 className="h-12 w-12 animate-spin text-indigo-500" />
-            </div>
+            <TeacherShell title="Sınav Raporu" backHref="/teacher/exams" backLabel="Denemeler">
+                <div className="flex h-64 items-center justify-center">
+                    <Loader2 className="h-10 w-10 animate-spin text-indigo-600" />
+                </div>
+            </TeacherShell>
         );
     }
 
     if (error || !details) {
         return (
-            <div className="min-h-screen bg-slate-950 p-4 sm:p-6 md:p-8">
-                <div className="max-w-7xl mx-auto">
+            <TeacherShell title="Sınav Raporu" backHref="/teacher/exams" backLabel="Denemeler">
+                <div className="max-w-3xl mx-auto py-8">
                     <ErrorWithLink message={error || "Ödev detayları yüklenemedi."} />
                 </div>
-            </div>
+            </TeacherShell>
         );
     }
 
     const { assignment, studentProgress } = details;
     const totalQuestions = assignment.questionIds?.length || 0;
+    const totalTargetStudents = assignment.assignedTo?.length || studentProgress.length;
+    const attemptedCount = studentProgress.filter(p => p.scoreEvent).length;
+    const participationRate = totalTargetStudents > 0 ? Math.round((attemptedCount / totalTargetStudents) * 100) : 0;
     const sortedThresholds = [...(assignment.rewardThresholds || [])].sort((a, b) => a.rate - b.rate);
 
     const getCorrectAnswers = (scoreEvent: ScoreEvent | null) => {
-        if (!scoreEvent || !scoreEvent.points || totalQuestions === 0) return 0;
-        return Math.round(scoreEvent.points / 100); // 100 puanlık her soru için düzeltildi
+        if (!scoreEvent) return 0;
+        const meta = scoreEvent as any;
+        if (typeof meta.correctCount === 'number') return Math.min(totalQuestions, meta.correctCount);
+        if (!scoreEvent.points || totalQuestions === 0) return 0;
+        const estimated = Math.round(scoreEvent.points / 100);
+        return Math.max(0, Math.min(totalQuestions, estimated));
     };
     
     const sortedProgress = [...studentProgress].sort((a, b) => {
@@ -129,87 +139,74 @@ function AssignmentDetailPage() {
     });
 
     return (
-        <div className="min-h-screen bg-slate-950 text-slate-100 p-4 sm:p-6 md:p-8 relative overflow-hidden font-sans">
-            {/* Arka Plan Efektleri */}
-            <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-indigo-900/10 rounded-full blur-[150px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-purple-900/10 rounded-full blur-[150px]" />
-            </div>
-
-            <div className="max-w-7xl mx-auto relative z-10 space-y-8">
-                <div className="flex items-center justify-between border-b border-white/10 pb-6">
-                    <Button asChild variant="ghost" className="text-slate-400 hover:text-white hover:bg-white/10 rounded-xl">
-                        <Link href="/teacher/exams">
-                            <ArrowLeft className="mr-2 h-4 w-4" />
-                            Denemeler
-                        </Link>
-                    </Button>
-                    <div className="text-right">
-                        <h1 className="text-2xl font-black text-white uppercase tracking-tight">İlerleme Raporu</h1>
-                        <p className="text-indigo-400 text-xs font-bold">Öğrenci Başarı Analizi</p>
-                    </div>
-                </div>
-
+        <TeacherShell
+            title={assignment.title}
+            subtitle={`${assignment.className || 'Tüm Sınıflar'} • ${assignment.courseName || 'Genel'} • ${totalQuestions} Soru`}
+            badge={`%${participationRate} Katılım`}
+            icon={<FileQuestion className="h-5 w-5" />}
+            backHref="/teacher/exams"
+            backLabel="Denemeler"
+        >
                 {/* ÜST BİLGİ VE ÖDÜL KARTI */}
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                    <Card className="lg:col-span-2 bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl overflow-hidden">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+                    <Card className="lg:col-span-2 bg-white/95 border border-slate-200 shadow-sm overflow-hidden">
                         <CardHeader>
                             <div className="flex items-center gap-4">
-                                <div className="p-3 bg-indigo-500/20 rounded-2xl border border-indigo-500/30">
-                                    <FileQuestion className="h-8 w-8 text-indigo-400" />
+                                <div className="p-3 bg-indigo-50 rounded-2xl border border-indigo-200">
+                                    <FileQuestion className="h-7 w-7 text-indigo-600" />
                                 </div>
                                 <div>
-                                    <CardTitle className="text-2xl font-black text-white">{assignment.title}</CardTitle>
-                                    <CardDescription className="text-slate-400 font-medium">
+                                    <CardTitle className="text-xl font-bold text-slate-900">{assignment.title}</CardTitle>
+                                    <CardDescription className="text-slate-500 font-medium">
                                         {assignment.className} • {assignment.courseName} • {totalQuestions} Soru
                                     </CardDescription>
                                 </div>
                             </div>
                         </CardHeader>
-                        <CardContent className="grid grid-cols-2 md:grid-cols-4 gap-4 py-2">
-                             <div className="bg-slate-950/40 p-4 rounded-2xl border border-white/5">
-                                <p className="text-[10px] font-black text-slate-500 uppercase mb-1">Katılım Oranı</p>
-                                <p className="text-xl font-black text-white">%{Math.round((studentProgress.filter(p => p.scoreEvent).length / assignment.assignedTo.length) * 100) || 0}</p>
+                        <CardContent className="grid grid-cols-2 md:grid-cols-4 gap-4 py-4">
+                             <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                                <p className="text-[11px] font-bold text-slate-500 uppercase mb-1">Katılım Oranı</p>
+                                <p className="text-xl font-black text-slate-900">%{participationRate}</p>
                              </div>
-                             <div className="bg-slate-950/40 p-4 rounded-2xl border border-white/5">
-                                <p className="text-[10px] font-black text-slate-500 uppercase mb-1">Sınıf Ort.</p>
-                                <p className="text-xl font-black text-cyan-400">
-                                    {Math.round(studentProgress.reduce((acc, curr) => acc + (curr.scoreEvent?.points || 0), 0) / (studentProgress.filter(p => p.scoreEvent).length || 1))}
+                             <div className="bg-cyan-50/70 p-4 rounded-2xl border border-cyan-200">
+                                <p className="text-[11px] font-bold text-cyan-700 uppercase mb-1">Sınıf Ort.</p>
+                                <p className="text-xl font-black text-cyan-800">
+                                    {attemptedCount > 0 ? Math.round(studentProgress.reduce((acc, curr) => acc + (curr.scoreEvent?.points || 0), 0) / attemptedCount) : 0}
                                 </p>
                              </div>
-                             <div className="bg-slate-950/40 p-4 rounded-2xl border border-white/5">
-                                <p className="text-[10px] font-black text-slate-500 uppercase mb-1">En Yüksek</p>
-                                <p className="text-xl font-black text-emerald-400">{Math.max(...studentProgress.map(p => p.scoreEvent?.points || 0), 0)}</p>
+                             <div className="bg-emerald-50/70 p-4 rounded-2xl border border-emerald-200">
+                                <p className="text-[11px] font-bold text-emerald-700 uppercase mb-1">En Yüksek</p>
+                                <p className="text-xl font-black text-emerald-700">{Math.max(...studentProgress.map(p => p.scoreEvent?.points || 0), 0)}</p>
                              </div>
-                             <div className="bg-slate-950/40 p-4 rounded-2xl border border-white/5">
-                                <p className="text-[10px] font-black text-slate-500 uppercase mb-1">Kişi Sayısı</p>
-                                <p className="text-xl font-black text-indigo-400">{assignment.assignedTo.length}</p>
+                             <div className="bg-indigo-50/70 p-4 rounded-2xl border border-indigo-200">
+                                <p className="text-[11px] font-bold text-indigo-700 uppercase mb-1">Kişi Sayısı</p>
+                                <p className="text-xl font-black text-indigo-700">{totalTargetStudents}</p>
                              </div>
                         </CardContent>
                     </Card>
 
                     {/* ÖDÜL BAREMLERİ KARTI */}
-                    <Card className="bg-slate-900/60 backdrop-blur-xl border border-amber-500/20 shadow-2xl overflow-hidden">
-                        <div className="bg-amber-500/10 p-4 border-b border-amber-500/20 flex items-center gap-2">
-                            <Zap className="h-4 w-4 text-amber-400 fill-amber-400" />
-                            <span className="text-xs font-black text-amber-200 uppercase tracking-widest">Bonus Baremleri</span>
+                    <Card className="bg-white/95 border border-amber-200 shadow-sm overflow-hidden">
+                        <div className="bg-amber-50 p-4 border-b border-amber-200 flex items-center gap-2">
+                            <Zap className="h-4 w-4 text-amber-500 fill-amber-400" />
+                            <span className="text-xs font-bold text-amber-900 uppercase tracking-wider">Bonus Baremleri</span>
                         </div>
                         <CardContent className="p-4">
                             {sortedThresholds.length > 0 ? (
                                 <div className="space-y-3">
                                     {sortedThresholds.map((t, i) => (
-                                        <div key={i} className="flex items-center justify-between p-3 rounded-xl bg-slate-950/50 border border-white/5">
+                                        <div key={i} className="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200">
                                             <div className="flex items-center gap-3">
-                                                <Badge className="bg-amber-500/20 text-amber-400 border-amber-500/30">%{t.rate}</Badge>
-                                                <span className="text-xs font-bold text-slate-300">Başarı</span>
+                                                <Badge className="bg-amber-100 text-amber-800 border-amber-200">%{t.rate}</Badge>
+                                                <span className="text-xs font-bold text-slate-700">Başarı</span>
                                             </div>
-                                            <span className="text-sm font-black text-emerald-400">+{t.points} XP</span>
+                                            <span className="text-sm font-black text-emerald-700">+{t.points} XP</span>
                                         </div>
                                     ))}
                                 </div>
                             ) : (
                                 <div className="h-full flex flex-col items-center justify-center py-8 text-center">
-                                    <Award className="h-8 w-8 text-slate-700 mb-2" />
+                                    <Award className="h-8 w-8 text-slate-300 mb-2" />
                                     <p className="text-xs text-slate-500 font-medium">Ödül tanımlanmamış.</p>
                                 </div>
                             )}
@@ -218,22 +215,22 @@ function AssignmentDetailPage() {
                 </div>
 
                 {/* TABLO KARTI */}
-                <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl overflow-hidden rounded-[2rem]">
-                    <CardHeader className="bg-slate-800/40 border-b border-white/5">
-                        <CardTitle className="text-lg font-black text-white flex items-center gap-2 uppercase tracking-tighter">
-                            <Users className="h-5 w-5 text-indigo-400" /> Öğrenci Sıralaması
+                <Card className="bg-white/95 border border-slate-200 shadow-sm overflow-hidden rounded-3xl">
+                    <CardHeader className="bg-slate-50/80 border-b border-slate-100">
+                        <CardTitle className="text-lg font-bold text-slate-900 flex items-center gap-2">
+                            <Users className="h-5 w-5 text-indigo-600" /> Öğrenci Sıralaması
                         </CardTitle>
                     </CardHeader>
                     <CardContent className="p-0">
                         <div className="overflow-x-auto">
                             <Table>
-                                <TableHeader className="bg-slate-950/50">
-                                    <TableRow className="border-white/5 hover:bg-transparent">
-                                        <TableHead className="w-16 text-slate-400 font-bold uppercase text-center text-[10px]">Sıra</TableHead>
-                                        <TableHead className="text-slate-400 font-bold uppercase text-[10px]">Öğrenci</TableHead>
-                                        <TableHead className="text-slate-400 font-bold uppercase text-[10px]">Son Çözüm</TableHead>
-                                        <TableHead className="text-slate-400 font-bold uppercase text-[10px]">Doğruluk</TableHead>
-                                        <TableHead className="text-right text-slate-400 font-bold uppercase pr-8 text-[10px]">Toplam Puan</TableHead>
+                                <TableHeader className="bg-slate-50">
+                                    <TableRow className="border-slate-200 hover:bg-transparent">
+                                        <TableHead className="w-16 text-slate-600 font-bold uppercase text-center text-[11px]">Sıra</TableHead>
+                                        <TableHead className="text-slate-600 font-bold uppercase text-[11px]">Öğrenci</TableHead>
+                                        <TableHead className="text-slate-600 font-bold uppercase text-[11px]">Son Çözüm</TableHead>
+                                        <TableHead className="text-slate-600 font-bold uppercase text-[11px]">Doğruluk</TableHead>
+                                        <TableHead className="text-right text-slate-600 font-bold uppercase pr-8 text-[11px]">Toplam Puan</TableHead>
                                     </TableRow>
                                 </TableHeader>
                                 <TableBody>
@@ -244,36 +241,36 @@ function AssignmentDetailPage() {
                                             const hasAttempted = !!scoreEvent;
                                             
                                             return (
-                                                <TableRow key={student.uid} className="border-white/5 hover:bg-white/5 transition-colors group">
+                                                <TableRow key={student.uid} className="border-slate-100 hover:bg-indigo-50/40 transition-colors group">
                                                     <TableCell className="text-center">
                                                         {index === 0 ? <Medal className="h-6 w-6 text-yellow-500 mx-auto" /> :
                                                          index === 1 ? <Medal className="h-6 w-6 text-slate-400 mx-auto" /> :
                                                          index === 2 ? <Medal className="h-6 w-6 text-amber-700 mx-auto" /> :
-                                                         <span className="font-black text-slate-600">#{index + 1}</span>}
+                                                         <span className="font-black text-slate-500">#{index + 1}</span>}
                                                     </TableCell>
                                                     <TableCell>
-                                                        <div className="flex items-center gap-3">
-                                                            <UserAvatar user={student} className="h-9 w-9 border border-white/10 group-hover:border-indigo-500 transition-colors"/>
-                                                            <span className="font-bold text-white text-sm">{student.displayName}</span>
-                                                        </div>
+                                                        <Link href={`/teacher/students/${student.uid}`} className="flex items-center gap-3">
+                                                            <UserAvatar user={student} className="h-9 w-9 border border-slate-200 group-hover:border-indigo-400 transition-colors"/>
+                                                            <span className="font-bold text-slate-900 group-hover:text-indigo-700 text-sm">{student.displayName}</span>
+                                                        </Link>
                                                     </TableCell>
-                                                    <TableCell className="text-slate-400 text-xs font-medium">
-                                                        {hasAttempted ? formatDistanceToNow(new Date(scoreEvent.timestamp), { addSuffix: true, locale: tr }) : "-"}
+                                                    <TableCell className="text-slate-500 text-xs font-medium whitespace-nowrap">
+                                                        {hasAttempted && scoreEvent.timestamp ? formatDistanceToNow(new Date(scoreEvent.timestamp), { addSuffix: true, locale: tr }) : "-"}
                                                     </TableCell>
                                                     <TableCell>
                                                         {hasAttempted ? (
                                                             <Badge variant="outline" className={cn(
-                                                                    "font-black text-[10px] px-3 py-1 border-2",
-                                                                    successRate >= 50 ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20' : 'bg-red-500/10 text-red-400 border-red-500/20'
+                                                                    "font-bold text-[11px] px-3 py-1 border whitespace-nowrap",
+                                                                    successRate >= 50 ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-red-50 text-red-700 border-red-200'
                                                                 )}>
                                                                 {correctAnswers}/{totalQuestions} Doğru
                                                             </Badge>
                                                         ) : (
-                                                            <Badge variant="outline" className="bg-slate-800/50 text-slate-500 border-white/5 text-[10px]">GİRMEDİ</Badge>
+                                                            <Badge variant="outline" className="bg-slate-100 text-slate-500 border-slate-200 text-[11px]">GİRMEDİ</Badge>
                                                         )}
                                                     </TableCell>
-                                                    <TableCell className="text-right pr-8">
-                                                        <span className={cn("text-lg font-black", hasAttempted ? "text-cyan-400" : "text-slate-700")}>
+                                                    <TableCell className="text-right pr-8 whitespace-nowrap">
+                                                        <span className={cn("text-lg font-black", hasAttempted ? "text-indigo-700" : "text-slate-400")}>
                                                             {scoreEvent?.points || 0}
                                                         </span>
                                                     </TableCell>
@@ -290,8 +287,7 @@ function AssignmentDetailPage() {
                         </div>
                     </CardContent>
                 </Card>
-            </div>
-        </div>
+        </TeacherShell>
     );
 }
 

@@ -1,6 +1,7 @@
 'use server';
 
 import { getAdminDb } from '@/lib/firebase-admin';
+import { requireTeacher } from '@/lib/server-auth';
 import { syncCurriculumManifest } from '@/app/teacher/content-creation/actions';
 
 import fs from 'fs/promises';
@@ -33,6 +34,7 @@ export async function saveTopicSourceText(courseId: string, unitId: string, topi
     }
 
     try {
+        await requireTeacher();
         const db = getAdminDb();
         const trimmed = (sourceText || '').trim();
         
@@ -68,6 +70,7 @@ export async function clearTopicSourceText(courseId: string, unitId: string, top
     }
 
     try {
+        await requireTeacher();
         const db = getAdminDb();
         await db.collection('courses')
             .doc(courseId)
@@ -110,6 +113,7 @@ export async function cleanAndFormatSourceTextWithAi(
     }
 
     try {
+        await requireTeacher();
         const resolved = await resolveActiveGeminiConfig();
         const apiKey = apiKeyInput?.trim() || resolved.apiKey;
         const modelName = modelNameInput?.trim() || resolved.modelName || 'gemini-3.6-flash';

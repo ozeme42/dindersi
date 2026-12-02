@@ -1,8 +1,8 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, query, where, getDocs, doc, getDoc, serverTimestamp, Timestamp } from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
 import type { Assignment, UserProfile, ScoreEvent } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 
@@ -21,67 +21,78 @@ export async function getAssignmentDetails(assignmentId: string): Promise<{ succ
     if (!assignmentId) return { success: false, error: 'Ödev ID\'si bulunamadı.' };
 
     try {
-        const assignmentRef = doc(db, 'assignments', assignmentId);
-        const assignmentSnap = await getDoc(assignmentRef);
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
 
-        if (!assignmentSnap.exists()) {
+        const assignmentSnap = await adminDb.collection('assignments').doc(assignmentId).get();
+
+        if (!assignmentSnap.exists) {
             return { success: false, error: 'Ödev bulunamadı.' };
         }
-        const assignmentData = assignmentSnap.data();
-        const assignment: Assignment = {
+        const rawData = assignmentSnap.data()!;
+        if (caller.role !== 'superadmin' && rawData.teacherId && rawData.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu ödevin detaylarını görüntüleme yetkiniz yok.' };
+        }
+
+        const assignment = {
             id: assignmentSnap.id,
-            ...assignmentData,
-            createdAt: (assignmentData.createdAt as Timestamp)?.toDate().toISOString(),
-            startDate: (assignmentData.startDate as Timestamp)?.toDate().toISOString(),
-            dueDate: (assignmentData.dueDate as Timestamp)?.toDate().toISOString(),
+            ...serializeFirestoreData(rawData),
         } as Assignment;
 
         if (!assignment.assignedTo || assignment.assignedTo.length === 0) {
             return { success: true, data: { assignment, studentProgress: [] } };
         }
 
-        const studentsSnapshot = await getDocs(query(collection(db, 'users'), where('__name__', 'in', assignment.assignedTo)));
-        const students = studentsSnapshot.docs.map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile));
-        
-        let scoreEventsQuery;
-        if (assignment.assignmentType === 'deneme') {
-            const context = `Deneme ID: ${assignment.id}`;
-            scoreEventsQuery = query(
-                collection(db, 'scoreEvents'),
-                where('userId', 'in', assignment.assignedTo),
-                where('gameType', '==', 'Deneme'),
-                where('context', '==', context)
-            );
-        } else {
-            scoreEventsQuery = query(
-                collection(db, 'scoreEvents'),
-                where('userId', 'in', assignment.assignedTo)
-            );
+        const assignedIds = assignment.assignedTo;
+        const students: UserProfile[] = [];
+        for (let i = 0; i < assignedIds.length; i += 100) {
+            const chunk = assignedIds.slice(i, i + 100);
+            const snaps = await adminDb.getAll(...chunk.map(uid => adminDb.collection('users').doc(uid)));
+            snaps.forEach(s => {
+                if (s.exists) {
+                    students.push({ uid: s.id, ...serializeFirestoreData(s.data()) } as UserProfile);
+                }
+            });
         }
         
-        const scoreEventsSnapshot = await getDocs(scoreEventsQuery);
         const eventsByStudent = new Map<string, ScoreEvent>();
-        scoreEventsSnapshot.forEach(doc => {
-            const event = { id: doc.id, ...doc.data() } as ScoreEvent;
-            // Since a student can only take an exam once, we don't need an array.
-            eventsByStudent.set(event.userId, event);
-        });
+        if (assignment.assignmentType === 'deneme') {
+            const context = `Deneme ID: ${assignment.id}`;
+            const scoreEventsSnap = await adminDb
+                .collection('scoreEvents')
+                .where('gameType', '==', 'Deneme')
+                .where('context', '==', context)
+                .get();
+            const assignedSet = new Set(assignedIds);
+            scoreEventsSnap.forEach(doc => {
+                const event = { id: doc.id, ...serializeFirestoreData(doc.data()) } as ScoreEvent;
+                if (assignedSet.has(event.userId)) {
+                    eventsByStudent.set(event.userId, event);
+                }
+            });
+        } else {
+            for (let i = 0; i < assignedIds.length; i += 30) {
+                const chunk = assignedIds.slice(i, i + 30);
+                const scoreEventsSnap = await adminDb.collection('scoreEvents').where('userId', 'in', chunk).get();
+                scoreEventsSnap.forEach(doc => {
+                    const event = { id: doc.id, ...serializeFirestoreData(doc.data()) } as ScoreEvent;
+                    eventsByStudent.set(event.userId, event);
+                });
+            }
+        }
 
         const studentProgress = students.map(student => {
             const event = eventsByStudent.get(student.uid) || null;
             return {
-                student: student,
-                scoreEvent: event ? {...event, timestamp: (event.timestamp as any).toDate().toISOString()} : null,
+                student,
+                scoreEvent: event,
             };
         });
 
-        return { success: true, data: JSON.parse(JSON.stringify({ assignment, studentProgress })) };
+        return { success: true, data: { assignment, studentProgress } };
 
     } catch (error: any) {
         console.error("Error fetching assignment details:", error);
-         if (error.code === 'failed-precondition') {
-             return { success: false, error: `Veritabanı indeksi eksik. Geliştirici konsolundaki linki kullanarak indeksi oluşturun. Hata: ${error.message}` };
-        }
-        return { success: false, error: 'Ödev detayları alınırken bir hata oluştu.' };
+        return { success: false, error: error?.message || 'Ödev detayları alınırken bir hata oluştu.' };
     }
 }

@@ -4,8 +4,9 @@
 
 import fs from 'fs/promises';
 import path from 'path';
-import { db } from "@/lib/firebase";
-import { doc, writeBatch, collection, addDoc, updateDoc, deleteDoc, serverTimestamp, Timestamp, getDocs, query, where } from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldValue } from "firebase-admin/firestore";
+import { commitBatchInChunks, requireTeacher, sanitizePathSegment, serializeFirestoreData } from "@/lib/server-auth";
 import type { Question } from "@/lib/types";
 import { z } from "zod";
 import { generateQuestions } from "@/ai/flows/generate-questions-flow";
@@ -14,23 +15,19 @@ import type { GenerateQuestionsInput } from "@/ai/flows/generate-questions-flow"
 export async function syncTopicQuestionsFiles(topicId?: string | null) {
     if (!topicId) return;
     try {
-        const qSnap = await getDocs(query(collection(db, "questions"), where("topicId", "==", topicId)));
-        const allQuestions = qSnap.docs.map(d => {
-            const data = d.data();
-            return {
-                ...data,
-                id: d.id,
-                createdAt: (data.createdAt as Timestamp)?.toDate?.()?.toISOString?.() || 
-                    (typeof data.createdAt === 'string' ? data.createdAt : new Date(0).toISOString())
-            };
-        });
+        const safeTopicId = sanitizePathSegment(topicId);
+        const adminDb = getAdminDb();
+        const qSnap = await adminDb.collection("questions").where("topicId", "==", safeTopicId).get();
+        const allQuestions = qSnap.docs.map(d => ({
+            ...serializeFirestoreData(d.data()),
+            id: d.id,
+        }));
         const jsonStr = JSON.stringify(allQuestions, null, 2);
 
         const dir = path.join(process.cwd(), 'public', 'curriculum', 'questions');
         await fs.mkdir(dir, { recursive: true }).catch(() => {});
-        await fs.writeFile(path.join(dir, `${topicId}.json`), jsonStr, 'utf-8').catch(() => {});
+        await fs.writeFile(path.join(dir, `${safeTopicId}.json`), jsonStr, 'utf-8').catch(() => {});
 
-        // question-counts.json dosyasını da güncelle
         try {
             const countsFilePath = path.join(process.cwd(), 'public', 'curriculum', 'question-counts.json');
             let counts: Record<string, number> = {};
@@ -38,7 +35,7 @@ export async function syncTopicQuestionsFiles(topicId?: string | null) {
                 const existing = await fs.readFile(countsFilePath, 'utf-8');
                 counts = JSON.parse(existing);
             } catch {}
-            counts[topicId] = allQuestions.length;
+            counts[safeTopicId] = allQuestions.length;
             await fs.writeFile(countsFilePath, JSON.stringify(counts, null, 2), 'utf-8').catch(() => {});
         } catch {}
     } catch (err) {
@@ -49,16 +46,18 @@ export async function syncTopicQuestionsFiles(topicId?: string | null) {
 export async function saveQuestion(questionToSave: Question): Promise<{ success: boolean; error?: string; question?: Question }> {
     const { id, ...questionData } = questionToSave;
     try {
+        await requireTeacher();
+        const adminDb = getAdminDb();
         let savedQuestion: Question;
         if (id && id.startsWith('new-')) {
-            const newDocRef = await addDoc(collection(db, "questions"), {
+            const newDocRef = await adminDb.collection("questions").add({
                 ...questionData,
-                createdAt: serverTimestamp(),
+                createdAt: FieldValue.serverTimestamp(),
             });
             const createdDate = new Date().toISOString();
             savedQuestion = { ...questionData, id: newDocRef.id, createdAt: createdDate } as Question;
         } else if (id) {
-            await updateDoc(doc(db, "questions", id), questionData);
+            await adminDb.collection("questions").doc(id).update(questionData);
             savedQuestion = { ...questionToSave, createdAt: new Date().toISOString() };
         } else {
             return { success: false, error: "Geçersiz Soru ID'si" };
@@ -71,7 +70,7 @@ export async function saveQuestion(questionToSave: Question): Promise<{ success:
         return { success: true, question: savedQuestion };
     } catch (error: any) {
         console.error("Error saving question:", error);
-        return { success: false, error: "Soru kaydedilirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Soru kaydedilirken bir hata oluştu." };
     }
 }
 
@@ -81,12 +80,22 @@ export async function updateQuestionDifficulty(questionId: string, difficulty: Q
         return { success: false, error: "Geçersiz parametreler." };
     }
     try {
-        const questionRef = doc(db, "questions", questionId);
-        await updateDoc(questionRef, { difficulty });
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const questionRef = adminDb.collection("questions").doc(questionId);
+        const snap = await questionRef.get();
+        if (!snap.exists) {
+            return { success: false, error: "Soru bulunamadı." };
+        }
+        await questionRef.update({ difficulty });
+        const topicId = snap.data()?.topicId;
+        if (topicId) {
+            await syncTopicQuestionsFiles(topicId);
+        }
         return { success: true };
-    } catch (error) {
+    } catch (error: any) {
         console.error("Error updating question difficulty:", error);
-        return { success: false, error: "Zorluk seviyesi güncellenirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Zorluk seviyesi güncellenirken bir hata oluştu." };
     }
 }
 
@@ -96,19 +105,11 @@ export async function deleteBulkQuestions(questionIds: string[], topicId?: strin
     }
 
     try {
-        const chunks: string[][] = [];
-        for (let i = 0; i < questionIds.length; i += 500) {
-            chunks.push(questionIds.slice(i, i + 500));
-        }
-
-        for (const chunk of chunks) {
-            const batch = writeBatch(db);
-            chunk.forEach(id => {
-                const docRef = doc(db, "questions", id);
-                batch.delete(docRef);
-            });
-            await batch.commit();
-        }
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        await commitBatchInChunks(adminDb, questionIds, (batch, id) => {
+            batch.delete(adminDb.collection("questions").doc(id));
+        });
 
         if (topicId) {
             await syncTopicQuestionsFiles(topicId);
@@ -118,7 +119,7 @@ export async function deleteBulkQuestions(questionIds: string[], topicId?: strin
 
     } catch (error: any) {
         console.error("Error deleting bulk questions:", error);
-        return { success: false, error: "Sorular silinirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Sorular silinirken bir hata oluştu." };
     }
 }
 
@@ -142,21 +143,19 @@ export async function saveBulkQuestions(input: unknown, context: { classId?: str
     }
     
     try {
-        const batch = writeBatch(db);
-        const questionsCollection = collection(db, "questions");
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const questionsCollection = adminDb.collection("questions");
 
-        validation.data.questions.forEach(question => {
-            const docRef = doc(questionsCollection);
-            const questionData = {
+        await commitBatchInChunks(adminDb, validation.data.questions, (batch, question) => {
+            const docRef = questionsCollection.doc();
+            batch.set(docRef, {
                 ...question,
                 ...context,
                 topic: context.topicName,
-                createdAt: serverTimestamp(),
-            };
-            batch.set(docRef, questionData);
+                createdAt: FieldValue.serverTimestamp(),
+            });
         });
-        
-        await batch.commit();
 
         if (context.topicId) {
             await syncTopicQuestionsFiles(context.topicId);
@@ -166,12 +165,13 @@ export async function saveBulkQuestions(input: unknown, context: { classId?: str
 
     } catch (error: any) {
         console.error("Error adding bulk questions:", error);
-        return { success: false, error: "Sorular eklenirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Sorular eklenirken bir hata oluştu." };
     }
 }
 
 export async function generateQuestionsWithAI(input: GenerateQuestionsInput) {
     try {
+        await requireTeacher();
         const result = await generateQuestions(input);
         return result;
     } catch (error: any) {
@@ -197,21 +197,19 @@ export async function saveGeneratedQuestions(input: unknown, context: { classId?
     }
 
     try {
-        const batch = writeBatch(db);
-        const questionsCollection = collection(db, "questions");
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const questionsCollection = adminDb.collection("questions");
 
-        questions.forEach(question => {
-            const docRef = doc(questionsCollection);
-            const questionData = {
+        await commitBatchInChunks(adminDb, questions, (batch, question) => {
+            const docRef = questionsCollection.doc();
+            batch.set(docRef, {
                 ...question,
                 ...context,
                 topic: context.topicName,
-                createdAt: serverTimestamp(),
-            };
-            batch.set(docRef, questionData);
+                createdAt: FieldValue.serverTimestamp(),
+            });
         });
-
-        await batch.commit();
 
         if (context.topicId) {
             await syncTopicQuestionsFiles(context.topicId);
@@ -221,6 +219,6 @@ export async function saveGeneratedQuestions(input: unknown, context: { classId?
 
     } catch (error: any) {
         console.error("Error saving generated questions:", error);
-        return { success: false, error: "Üretilen sorular veritabanına kaydedilirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Üretilen sorular veritabanına kaydedilirken bir hata oluştu." };
     }
 }

@@ -19,25 +19,12 @@ import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
 import { WordwallTab } from '@/components/wordwall';
 
-// --- HAREKETLİ VE KOZİK KOYU ARKA PLAN ---
-const CosmicDarkBackground = () => (
-  <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-[#070b14]">
-    {/* Parlayan Renkli Orblar */}
-    <div className="absolute top-[-10%] left-[-10%] w-[650px] h-[650px] bg-cyan-600/15 rounded-full blur-[140px] animate-pulse-slow" />
-    <div className="absolute top-[10%] right-[-10%] w-[600px] h-[600px] bg-purple-600/15 rounded-full blur-[140px] animate-pulse-slow delay-1000" />
-    <div className="absolute bottom-[-10%] left-[30%] w-[550px] h-[550px] bg-indigo-600/15 rounded-full blur-[130px] animate-pulse-slow delay-2000" />
-    <div className="absolute bottom-[20%] right-[10%] w-[450px] h-[450px] bg-emerald-600/10 rounded-full blur-[120px] animate-pulse-slow delay-700" />
-    
-    {/* Şık Arka Plan Izgarası */}
-    <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:3.5rem_3.5rem]" />
-
-    {/* Uçuşan İkon Silüetleri */}
-    <div className="absolute top-28 left-8 opacity-[0.03] rotate-12 text-cyan-300">
-      <Gamepad2 className="w-36 h-36" />
-    </div>
-    <div className="absolute bottom-32 right-12 opacity-[0.03] -rotate-12 text-purple-300">
-      <Trophy className="w-44 h-44" />
-    </div>
+// --- PASTEL ARKA PLAN IŞIKLARI ---
+const PastelAmbientBackground = () => (
+  <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div className="absolute -top-36 left-1/3 w-[520px] h-[360px] bg-sky-200/45 rounded-full blur-[110px]" />
+    <div className="absolute top-1/3 -right-28 w-[380px] h-[380px] bg-indigo-200/35 rounded-full blur-[110px]" />
+    <div className="absolute bottom-0 -left-24 w-[360px] h-[320px] bg-emerald-200/30 rounded-full blur-[100px]" />
   </div>
 );
 
@@ -102,35 +89,34 @@ const colorStyles: Record<string, { bg: string; border: string; glow: string; te
   zinc:    { bg: "from-zinc-700 via-neutral-800 to-zinc-950", border: "border-zinc-500/50 hover:border-zinc-400", glow: "shadow-[0_8px_25px_rgba(113,113,122,0.3)]", text: "text-zinc-300", iconBg: "bg-zinc-600/25 text-zinc-200 border-zinc-500/40" },
 };
 
-// Sınıflara Özel Canlı Neon Renkler
 const classBadgeThemes: Record<string, { active: string; idle: string; border: string }> = {
-  '5': { 
-    active: 'bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-[0_0_20px_rgba(6,182,212,0.5)] border-cyan-300 ring-2 ring-cyan-400/60',
-    idle: 'bg-cyan-950/40 text-cyan-300 border-cyan-500/30 hover:bg-cyan-900/60 hover:border-cyan-400',
-    border: 'border-cyan-500/40'
+  '5': {
+    active: 'bg-gradient-to-r from-sky-500 to-blue-600 text-white border-sky-600 shadow-sm',
+    idle: 'bg-white text-slate-600 border-slate-200 hover:bg-sky-50 hover:text-sky-700 hover:border-sky-300',
+    border: 'border-sky-200'
   },
-  '6': { 
-    active: 'bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow-[0_0_20px_rgba(16,185,129,0.5)] border-emerald-300 ring-2 ring-emerald-400/60',
-    idle: 'bg-emerald-950/40 text-emerald-300 border-emerald-500/30 hover:bg-emerald-900/60 hover:border-emerald-400',
-    border: 'border-emerald-500/40'
+  '6': {
+    active: 'bg-gradient-to-r from-emerald-500 to-teal-600 text-white border-emerald-600 shadow-sm',
+    idle: 'bg-white text-slate-600 border-slate-200 hover:bg-emerald-50 hover:text-emerald-700 hover:border-emerald-300',
+    border: 'border-emerald-200'
   },
-  '7': { 
-    active: 'bg-gradient-to-r from-violet-500 to-purple-600 text-white shadow-[0_0_20px_rgba(139,92,246,0.5)] border-violet-300 ring-2 ring-violet-400/60',
-    idle: 'bg-violet-950/40 text-violet-300 border-violet-500/30 hover:bg-violet-900/60 hover:border-violet-400',
-    border: 'border-violet-500/40'
+  '7': {
+    active: 'bg-gradient-to-r from-violet-500 to-purple-600 text-white border-violet-600 shadow-sm',
+    idle: 'bg-white text-slate-600 border-slate-200 hover:bg-violet-50 hover:text-violet-700 hover:border-violet-300',
+    border: 'border-violet-200'
   },
-  '8': { 
-    active: 'bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-[0_0_20px_rgba(245,158,11,0.5)] border-amber-300 ring-2 ring-amber-400/60',
-    idle: 'bg-amber-950/40 text-amber-300 border-amber-500/30 hover:bg-amber-900/60 hover:border-amber-400',
-    border: 'border-amber-500/40'
+  '8': {
+    active: 'bg-gradient-to-r from-amber-500 to-orange-500 text-white border-amber-600 shadow-sm',
+    idle: 'bg-white text-slate-600 border-slate-200 hover:bg-amber-50 hover:text-amber-700 hover:border-amber-300',
+    border: 'border-amber-200'
   },
 };
 
 const courseGradients = [
-  { active: 'bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-[0_0_15px_rgba(168,85,247,0.4)] border-purple-400', idle: 'bg-purple-950/40 text-purple-200 border-purple-500/30 hover:bg-purple-900/50' },
-  { active: 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white shadow-[0_0_15px_rgba(20,184,166,0.4)] border-teal-400', idle: 'bg-teal-950/40 text-teal-200 border-teal-500/30 hover:bg-teal-900/50' },
-  { active: 'bg-gradient-to-r from-rose-600 to-pink-600 text-white shadow-[0_0_15px_rgba(244,63,94,0.4)] border-rose-400', idle: 'bg-rose-950/40 text-rose-200 border-rose-500/30 hover:bg-rose-900/50' },
-  { active: 'bg-gradient-to-r from-amber-600 to-orange-600 text-white shadow-[0_0_15px_rgba(245,158,11,0.4)] border-amber-400', idle: 'bg-amber-950/40 text-amber-200 border-amber-500/30 hover:bg-amber-900/50' },
+  { active: 'bg-gradient-to-r from-indigo-500 to-blue-600 text-white border-indigo-600 shadow-sm', idle: 'bg-white text-slate-600 border-slate-200 hover:bg-indigo-50 hover:text-indigo-700' },
+  { active: 'bg-gradient-to-r from-teal-500 to-emerald-600 text-white border-teal-600 shadow-sm', idle: 'bg-white text-slate-600 border-slate-200 hover:bg-teal-50 hover:text-teal-700' },
+  { active: 'bg-gradient-to-r from-rose-500 to-pink-600 text-white border-rose-600 shadow-sm', idle: 'bg-white text-slate-600 border-slate-200 hover:bg-rose-50 hover:text-rose-700' },
+  { active: 'bg-gradient-to-r from-amber-500 to-orange-500 text-white border-amber-600 shadow-sm', idle: 'bg-white text-slate-600 border-slate-200 hover:bg-amber-50 hover:text-amber-700' },
 ];
 
 export interface FlatTopicItem {
@@ -379,7 +365,16 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
         const newTopicId = firstTopic ? firstTopic.id : 'all';
         setSelectedTopicId(newTopicId);
         updateUrl(cls.id, firstCourse.id, firstUnit.id, newTopicId, firstCourse.title, firstUnit.title, firstTopic ? firstTopic.title : 'Tüm Konular');
+      } else {
+        setSelectedUnitId('');
+        setSelectedTopicId('all');
+        updateUrl(cls.id, firstCourse.id, '', 'all', firstCourse.title, '', '');
       }
+    } else {
+      setSelectedCourseId('');
+      setSelectedUnitId('');
+      setSelectedTopicId('all');
+      updateUrl(cls.id, '', '', 'all', '', '', '');
     }
   };
 
@@ -392,6 +387,10 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
       const newTopicId = firstTopic ? firstTopic.id : 'all';
       setSelectedTopicId(newTopicId);
       updateUrl(selectedClass?.id || '', crs.id, firstUnit.id, newTopicId, crs.title, firstUnit.title, firstTopic ? firstTopic.title : 'Tüm Konular');
+    } else {
+      setSelectedUnitId('');
+      setSelectedTopicId('all');
+      updateUrl(selectedClass?.id || '', crs.id, '', 'all', crs.title, '', '');
     }
   };
 
@@ -489,101 +488,89 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
   }, [selectedTopicId, selectedTopic, topics]);
 
   return (
-    <div className="min-h-screen pb-20 bg-[#070b14] text-white relative selection:bg-cyan-500 selection:text-white">
-      
-      {/* Hareketli Koyu Kozmik Arka Plan */}
-      <CosmicDarkBackground />
+    <div className="min-h-[100dvh] pb-16 bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 relative overflow-x-clip">
+      <PastelAmbientBackground />
 
-      {/* --- SAĞA VE SOLA YASLI ŞIK STICKY ÜST KONTROL BAR --- */}
-      <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0c1222]/90 backdrop-blur-2xl shadow-[0_10px_35px_rgba(0,0,0,0.5)]">
-        <div className="container mx-auto px-4 sm:px-6 py-3">
-          <div className="flex items-center justify-between gap-4">
-            
-            {/* SOLA YASLI: Geri Dön Butonu, Logo, Başlık ve Hızlı Durum */}
-            <div className="flex items-center gap-2 sm:gap-3">
+      {/* STICKY ÜST BAR */}
+      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/85 backdrop-blur-2xl shadow-[0_2px_12px_-4px_rgba(15,23,42,0.06)]">
+        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2.5">
+            <div className="flex items-center gap-2.5 min-w-0">
               <Link
-                href="/"
-                className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 active:scale-95 text-slate-200 hover:text-white border border-white/15 text-xs font-bold transition-all shadow-md group shrink-0"
-                title="Öğretmen Paneline Geri Dön"
+                href="/teacher"
+                className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 flex items-center justify-center shrink-0 transition-all active:translate-y-[1px]"
+                title="Öğretmen Paneline Dön"
+                aria-label="Öğretmen Paneline Dön"
               >
-                <ArrowLeft className="w-4 h-4 text-cyan-400 group-hover:-translate-x-1 transition-transform" />
-                <span className="hidden sm:inline">Panele Dön</span>
-                <span className="sm:hidden">Geri</span>
+                <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5" />
               </Link>
 
-              <div className="relative group">
-                <div className="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-2xl blur-sm opacity-70 group-hover:opacity-100 transition duration-300" />
-                <div className="relative w-10 h-10 rounded-2xl bg-slate-900 border border-white/20 flex items-center justify-center text-cyan-400">
-                  <Gamepad2 className="w-5 h-5" />
-                </div>
+              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-rose-500 to-pink-600 flex items-center justify-center text-white shadow-sm shrink-0">
+                <Gamepad2 className="w-5 h-5" />
               </div>
 
-              <div>
+              <div className="min-w-0">
                 <div className="flex items-center gap-2">
-                  <span className="text-base sm:text-lg font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-white to-purple-300">
-                    ETKİNLİK MERKEZİ
+                  <span className="text-sm sm:text-lg font-headline font-black text-slate-900 truncate">
+                    Etkinlik Merkezi
                   </span>
-                  <span className="hidden sm:inline-flex items-center gap-1 text-[10px] font-black px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 shadow-[0_0_10px_rgba(6,182,212,0.3)]">
+                  <span className="hidden sm:inline-flex items-center gap-1 text-[10px] font-black px-2 py-0.5 rounded-lg bg-sky-50 text-sky-700 border border-sky-200">
                     {activeMainTab === 'games' ? (
                       <>
-                        <Flame className="w-3 h-3 text-cyan-400" /> {activityTypes.length} OYUN
+                        <Flame className="w-3 h-3 text-sky-500" /> {activityTypes.length} OYUN
                       </>
                     ) : (
                       <>
-                        <Globe className="w-3 h-3 text-sky-400" /> WORDWALL CANLI
+                        <Globe className="w-3 h-3 text-sky-500" /> WORDWALL CANLI
                       </>
                     )}
                   </span>
                 </div>
-                <div className="text-[11px] text-slate-400 flex items-center gap-1.5 font-medium">
-                  <span className="text-cyan-400 font-bold">{selectedClass?.name}</span>
+                <div className="text-[11px] text-slate-500 flex items-center gap-1.5 font-semibold truncate">
+                  <span className="text-sky-700 font-bold">{selectedClass?.name || 'Sınıf'}</span>
                   <span>•</span>
-                  <span className="text-purple-300 font-medium">{selectedCourse?.title}</span>
+                  <span className="truncate">{selectedCourse?.title || 'Ders'}</span>
                 </div>
               </div>
             </div>
 
-            {/* SAĞA YASLI: Önceki/Sonraki Atlama & Hızlı Arama */}
-            <div className="flex items-center gap-2.5">
-              
-              {/* Sıralı Konu Atlama */}
-              <div className="flex items-center gap-1 bg-white/5 p-1 rounded-xl border border-white/10 backdrop-blur-md">
+            <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto justify-between sm:justify-end">
+              <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200">
                 <button
                   onClick={handlePrevTopic}
                   disabled={!prevTopic}
                   title={prevTopic ? `Önceki: ${prevTopic.title}` : 'İlk konu'}
-                  className="h-8 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white hover:bg-white/10 disabled:opacity-30 disabled:pointer-events-none transition-all flex items-center gap-1"
+                  className="h-7 px-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-white disabled:opacity-35 disabled:pointer-events-none transition-all flex items-center gap-1 cursor-pointer"
                 >
-                  <ChevronLeft className="w-4 h-4 text-cyan-400" />
+                  <ChevronLeft className="w-4 h-4 text-sky-600" />
                   <span className="hidden md:inline">Önceki</span>
                 </button>
-                <div className="w-[1px] h-4 bg-white/10" />
+                <div className="w-[1px] h-4 bg-slate-300" />
                 <button
                   onClick={handleNextTopic}
                   disabled={!nextTopic}
                   title={nextTopic ? `Sonraki: ${nextTopic.title}` : 'Son konu'}
-                  className="h-8 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white hover:bg-white/10 disabled:opacity-30 disabled:pointer-events-none transition-all flex items-center gap-1"
+                  className="h-7 px-2 rounded-lg text-xs font-bold text-slate-700 hover:bg-white disabled:opacity-35 disabled:pointer-events-none transition-all flex items-center gap-1 cursor-pointer"
                 >
                   <span className="hidden md:inline">Sonraki</span>
-                  <ChevronRight className="w-4 h-4 text-cyan-400" />
+                  <ChevronRight className="w-4 h-4 text-sky-600" />
                 </button>
               </div>
 
-              {/* Canlı Arama Inputu */}
-              <div className="relative w-44 sm:w-60">
-                <Search className="w-3.5 h-3.5 text-cyan-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <div className="relative flex-1 sm:w-56">
+                <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <Input
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Hızlı konu ara..."
-                  className="pl-8 pr-7 h-8 text-xs rounded-xl bg-slate-900/90 border-white/15 text-white placeholder:text-slate-500 focus-visible:ring-cyan-500 focus-visible:border-cyan-400 shadow-inner"
+                  placeholder="Konu ara..."
+                  className="pl-8 pr-7 h-9 text-xs rounded-xl bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400 focus-visible:ring-sky-400"
                 />
                 {searchQuery && (
                   <button
                     onClick={() => setSearchQuery("")}
-                    className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white"
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 cursor-pointer"
                   >
-                    <X className="w-3 h-3" />
+                    <X className="w-3.5 h-3.5" />
                   </button>
                 )}
               </div>
@@ -592,67 +579,59 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
         </div>
       </header>
 
-      {/* --- ANA İÇERİK ALANI --- */}
-      <main className="container mx-auto px-4 sm:px-6 pt-5 relative z-10 space-y-4">
-
-        {/* --- ARAMA SONUÇLARI PENCERESİ (Yalnızca arama yazıldığında açılır) --- */}
+      {/* ANA İÇERİK */}
+      <main className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-5 relative z-10 space-y-4">
         {searchQuery.trim().length > 0 && (
-          <div className="rounded-2xl border border-cyan-500/40 bg-slate-900/95 backdrop-blur-2xl p-4 shadow-[0_10px_40px_rgba(6,182,212,0.25)] animate-in fade-in-50 duration-200">
-            <div className="flex items-center justify-between mb-3 pb-2 border-b border-white/10">
-              <div className="flex items-center gap-2 text-xs font-bold text-cyan-300">
+          <div className="rounded-3xl border-2 border-sky-200 bg-white p-4 shadow-md animate-in fade-in-50 duration-200">
+            <div className="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+              <div className="flex items-center gap-2 text-xs font-extrabold text-sky-700">
                 <Search className="w-4 h-4" />
-                <span>"{searchQuery}" araması için {searchResults.length} konu bulundu:</span>
+                <span>&ldquo;{searchQuery}&rdquo; için {searchResults.length} konu bulundu</span>
               </div>
-              <button onClick={() => setSearchQuery("")} className="text-xs text-slate-400 hover:text-white px-2 py-0.5 rounded-md hover:bg-white/10">
+              <button onClick={() => setSearchQuery("")} className="text-xs font-bold text-slate-500 hover:text-slate-900 px-2 py-0.5 rounded-lg hover:bg-slate-100 cursor-pointer">
                 Kapat
               </button>
             </div>
 
             {searchResults.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 max-h-64 overflow-y-auto custom-scrollbar pr-1">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 max-h-64 overflow-y-auto pr-1">
                 {searchResults.map((item) => (
                   <button
                     key={`${item.classId}-${item.courseId}-${item.unitId}-${item.topicId}`}
                     onClick={() => handleSelectFromSearch(item)}
-                    className="text-left p-3 rounded-xl border border-white/10 bg-white/5 hover:bg-cyan-500/10 hover:border-cyan-400/60 transition-all flex flex-col gap-1.5 group"
+                    className="text-left p-3 rounded-2xl border-2 border-slate-200 bg-slate-50/70 hover:bg-sky-50 hover:border-sky-300 transition-all flex flex-col gap-1 group cursor-pointer"
                   >
                     <div className="flex items-center gap-1.5">
-                      <span className="text-[10px] font-black bg-cyan-500 text-slate-950 px-2 py-0.5 rounded shadow-xs">
+                      <span className="text-[10px] font-black bg-sky-600 text-white px-2 py-0.5 rounded-md">
                         {item.className}
                       </span>
-                      <span className="text-[11px] font-bold text-slate-400 truncate">
+                      <span className="text-[11px] font-bold text-slate-500 truncate">
                         {item.courseTitle}
                       </span>
                     </div>
-                    <div className="text-xs sm:text-sm font-bold text-white group-hover:text-cyan-300 transition-colors">
+                    <div className="text-xs sm:text-sm font-extrabold text-slate-900 group-hover:text-sky-700 transition-colors">
                       {item.topicTitle}
                     </div>
-                    <div className="text-[10px] text-slate-500 truncate">
-                      {item.unitTitle}
-                    </div>
+                    <div className="text-[10px] text-slate-500 truncate">{item.unitTitle}</div>
                   </button>
                 ))}
               </div>
             ) : (
-              <div className="text-center py-6 text-xs text-slate-400">
+              <div className="text-center py-6 text-xs font-semibold text-slate-500">
                 Aradığınız kavramla eşleşen bir konu bulunamadı.
               </div>
             )}
           </div>
         )}
 
-        {/* --- KOMPAKT, RENKLİ VE SAĞA-SOLA YASLI SEÇİM KOKPİTİ --- */}
-        <div className="rounded-2xl border border-white/10 bg-slate-900/80 backdrop-blur-2xl p-3.5 shadow-2xl space-y-2.5">
-          
-          {/* 1. SATIR: SINIFLAR (SOLDA) & DERSLER (SAĞA AKAN) */}
+        {/* MÜFREDAT SEÇİM KARTI */}
+        <div className="rounded-3xl border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 bg-white p-3.5 sm:p-4 shadow-sm space-y-3">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
-            
-            {/* SOL: Sınıf Seçimi */}
             <div className="flex items-center gap-1.5 flex-wrap">
-              <span className="text-[11px] font-black tracking-wider uppercase text-slate-400 px-1 flex items-center gap-1">
-                <GraduationCap className="w-3.5 h-3.5 text-cyan-400" /> Sınıf:
+              <span className="text-[11px] font-black tracking-wider uppercase text-slate-500 px-1 flex items-center gap-1">
+                <GraduationCap className="w-3.5 h-3.5 text-sky-600" /> Sınıf:
               </span>
-              <div className="flex items-center gap-1.5 bg-black/40 p-1 rounded-xl border border-white/10">
+              <div className="flex flex-wrap items-center gap-1.5 bg-slate-100 p-1 rounded-xl border border-slate-200">
                 {data.map((schoolClass) => {
                   const isSelected = schoolClass.id === selectedClassId;
                   const gradeNum = schoolClass.name.replace(/[^0-9]/g, '');
@@ -709,13 +688,13 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
             )}
           </div>
 
-          {/* 2. SATIR: ÜNİTELER (SAĞA SOLA YASLI YATAY ÇUBUK) */}
+          {/* 2. SATIR: ÜNİTELER */}
           {units.length > 0 && (
-            <div className="flex items-center gap-2 overflow-x-auto custom-scrollbar pt-2 border-t border-white/10">
-              <span className="text-[11px] font-black tracking-wider uppercase text-slate-400 px-1 flex-shrink-0 flex items-center gap-1">
-                <Layers3 className="w-3.5 h-3.5 text-teal-400" /> Ünite:
+            <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pt-2.5 border-t border-slate-100">
+              <span className="text-[11px] font-black tracking-wider uppercase text-slate-500 px-1 flex-shrink-0 flex items-center gap-1">
+                <Layers3 className="w-3.5 h-3.5 text-emerald-600" /> Ünite:
               </span>
-              <div className="flex items-center gap-1.5 overflow-x-auto custom-scrollbar flex-1 py-0.5">
+              <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar flex-1 py-0.5">
                 {units.map((unit) => {
                   const isSelected = unit.id === selectedUnitId;
                   return (
@@ -723,13 +702,13 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
                       key={unit.id}
                       onClick={() => handleSelectUnit(unit)}
                       className={cn(
-                        "h-8 px-3 rounded-lg text-xs font-bold whitespace-nowrap transition-all border flex items-center gap-1.5 flex-shrink-0",
+                        "h-8 px-3 rounded-xl text-xs font-bold whitespace-nowrap transition-all border flex items-center gap-1.5 flex-shrink-0 cursor-pointer",
                         isSelected
-                          ? "bg-gradient-to-r from-teal-500 to-emerald-600 text-white border-teal-300 shadow-[0_0_15px_rgba(20,184,166,0.4)] ring-1 ring-teal-300"
-                          : "bg-slate-950/60 text-slate-300 border-white/10 hover:border-teal-500/50 hover:bg-teal-950/30"
+                          ? "bg-gradient-to-r from-emerald-500 to-teal-600 text-white border-emerald-600 shadow-sm"
+                          : "bg-slate-50 text-slate-700 border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/50"
                       )}
                     >
-                      <span className="truncate max-w-[280px] sm:max-w-[340px]">{unit.title}</span>
+                      <span className="truncate max-w-[260px] sm:max-w-[340px]">{unit.title}</span>
                       {isSelected && <Check className="w-3 h-3 flex-shrink-0" />}
                     </button>
                   );
@@ -738,35 +717,31 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
             </div>
           )}
 
-          {/* 3. SATIR: KONULAR (TÜM ÜNİTE + KONULAR, GEREKİRSE 2. SATIRA SARAR) */}
+          {/* 3. SATIR: KONULAR */}
           {selectedUnit && (
-            <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pt-2 border-t border-white/10">
-              
-              {/* SOLDA: Konu Listesi ve Tüm Ünite Butonu (flex-wrap ile gerekirse 2. satıra geçer) */}
+            <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 pt-2.5 border-t border-slate-100">
               <div className="flex items-center gap-1.5 flex-wrap flex-1 py-0.5">
-                <span className="text-[11px] font-black tracking-wider uppercase text-slate-400 px-1 flex-shrink-0 flex items-center gap-1 self-center">
-                  <Target className="w-3.5 h-3.5 text-amber-400" /> Konu:
+                <span className="text-[11px] font-black tracking-wider uppercase text-slate-500 px-1 flex-shrink-0 flex items-center gap-1 self-center">
+                  <Target className="w-3.5 h-3.5 text-amber-500" /> Konu:
                 </span>
 
-                {/* 1. TÜM ÜNİTE PARLAK BUTONU */}
                 <button
                   onClick={() => {
                     setSelectedTopicId('all');
                     updateUrl(selectedClass?.id || '', selectedCourse?.id || '', selectedUnit.id, 'all', selectedCourse?.title || '', selectedUnit.title, 'Tüm Konular');
                   }}
                   className={cn(
-                    "h-8 px-3 rounded-lg text-xs font-black whitespace-nowrap transition-all flex items-center gap-1.5 border shrink-0",
+                    "h-8 px-3 rounded-xl text-xs font-black whitespace-nowrap transition-all flex items-center gap-1.5 border shrink-0 cursor-pointer",
                     isAllUnitSelected
-                      ? "bg-gradient-to-r from-amber-400 via-orange-500 to-yellow-400 text-slate-950 border-amber-200 shadow-[0_0_20px_rgba(245,158,11,0.6)] ring-2 ring-amber-300"
-                      : "bg-amber-950/40 text-amber-300 border-amber-500/40 hover:bg-amber-900/50 hover:border-amber-400"
+                      ? "bg-amber-400 text-slate-950 border-amber-500 shadow-sm"
+                      : "bg-amber-50 text-amber-800 border-amber-200 hover:bg-amber-100"
                   )}
                 >
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>★ TÜM ÜNİTEYİ OYNA</span>
-                  {isAllUnitSelected && <Check className="w-3.5 h-3.5 ml-0.5 text-slate-950 stroke-[3]" />}
+                  <span>Tüm Ünite (Karma)</span>
+                  {isAllUnitSelected && <Check className="w-3.5 h-3.5 ml-0.5" />}
                 </button>
 
-                {/* 2. TEKİL KONU BUTONLARI */}
                 {topics.map((topic) => {
                   const isSelected = selectedTopicId === topic.id;
                   return (
@@ -774,31 +749,30 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
                       key={topic.id}
                       onClick={() => handleSelectTopic(topic.id, topic.title)}
                       className={cn(
-                        "h-8 px-3 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 border",
+                        "h-8 px-3 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 border cursor-pointer",
                         isSelected
-                          ? "bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white border-cyan-300 shadow-[0_0_15px_rgba(99,102,241,0.5)] ring-1 ring-cyan-300"
-                          : "bg-slate-950/60 text-slate-300 border-white/10 hover:border-indigo-400/50 hover:bg-indigo-950/30"
+                          ? "bg-sky-600 text-white border-sky-600 shadow-sm"
+                          : "bg-slate-50 text-slate-700 border-slate-200 hover:border-sky-300 hover:bg-sky-50/50"
                       )}
                     >
-                      <span className={cn("w-1.5 h-1.5 rounded-full flex-shrink-0", isSelected ? "bg-cyan-300 shadow-[0_0_6px_#67e8f9]" : "bg-slate-500")} />
-                      <span className="truncate max-w-[280px] sm:max-w-[380px]">{topic.title}</span>
-                      {isSelected && <Check className="w-3 h-3 flex-shrink-0 text-cyan-300" />}
+                      <span className={cn("w-1.5 h-1.5 rounded-full flex-shrink-0", isSelected ? "bg-white" : "bg-slate-400")} />
+                      <span className="truncate max-w-[260px] sm:max-w-[360px]">{topic.title}</span>
+                      {isSelected && <Check className="w-3 h-3 flex-shrink-0" />}
                     </button>
                   );
                 })}
               </div>
 
-              {/* SAĞDA: Önceki/Sonraki Butonları */}
               <div className="flex items-center gap-1 flex-shrink-0 self-end sm:self-start pt-0.5">
                 <Button
                   size="sm"
                   variant="outline"
                   onClick={handlePrevTopic}
                   disabled={!prevTopic}
-                  className="h-8 px-2.5 rounded-lg text-xs font-bold bg-white/5 border-white/10 text-slate-300 hover:text-white hover:bg-white/15"
+                  className="h-8 px-2.5 rounded-xl text-xs font-bold bg-white border-slate-200 text-slate-700 hover:bg-slate-50"
                   title={prevTopic ? `Önceki: ${prevTopic.title}` : 'İlk konu'}
                 >
-                  <ChevronLeft className="w-3.5 h-3.5 mr-0.5 text-cyan-400" />
+                  <ChevronLeft className="w-3.5 h-3.5 mr-0.5 text-sky-600" />
                   <span className="hidden sm:inline">Önceki</span>
                 </Button>
                 <Button
@@ -806,187 +780,187 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
                   variant="outline"
                   onClick={handleNextTopic}
                   disabled={!nextTopic}
-                  className="h-8 px-2.5 rounded-lg text-xs font-bold bg-white/5 border-white/10 text-slate-300 hover:text-white hover:bg-white/15"
+                  className="h-8 px-2.5 rounded-xl text-xs font-bold bg-white border-slate-200 text-slate-700 hover:bg-slate-50"
                   title={nextTopic ? `Sonraki: ${nextTopic.title}` : 'Son konu'}
                 >
                   <span className="hidden sm:inline">Sonraki</span>
-                  <ChevronRight className="w-3.5 h-3.5 ml-0.5 text-cyan-400" />
+                  <ChevronRight className="w-3.5 h-3.5 ml-0.5 text-sky-600" />
                 </Button>
               </div>
             </div>
           )}
         </div>
 
-        {/* --- ANA SEKME GEÇİŞİ: DERSİ OYUNLARI vs WORDWALL ETKİNLİKLERİ --- */}
-        <div className="flex items-center gap-2 p-1.5 rounded-2xl bg-slate-900/80 border border-white/10 backdrop-blur-xl shadow-xl">
+        {/* ANA SEKME GEÇİŞİ */}
+        <div className="flex items-center gap-2 p-1.5 rounded-2xl bg-white border-2 border-slate-200 shadow-sm">
           <button
             onClick={() => handleTabSwitch('games')}
             className={cn(
-              "flex-1 flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl font-black text-xs sm:text-sm tracking-wide transition-all border",
+              "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer",
               activeMainTab === 'games'
-                ? "bg-gradient-to-r from-purple-600 via-indigo-600 to-cyan-600 text-white shadow-[0_0_20px_rgba(99,102,241,0.5)] border-cyan-400/40"
-                : "text-slate-400 hover:text-white hover:bg-white/5 border-transparent"
+                ? "bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-sm"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-50"
             )}
           >
-            <Gamepad2 className="w-4 h-4 sm:w-5 sm:h-5 text-cyan-400" />
-            <span>DERSİ OYUNLARI</span>
+            <Gamepad2 className="w-4 h-4 sm:w-5 sm:h-5" />
+            <span>DERS OYUNLARI</span>
             <span className={cn(
               "text-[10px] px-2 py-0.5 rounded-full font-black",
-              activeMainTab === 'games' ? "bg-white/20 text-white" : "bg-white/10 text-slate-400"
+              activeMainTab === 'games' ? "bg-white/20 text-white" : "bg-slate-100 text-slate-600"
             )}>
-              {activityTypes.length} OYUN
+              {activityTypes.length}
             </span>
           </button>
 
           <button
             onClick={() => handleTabSwitch('wordwall')}
             className={cn(
-              "flex-1 flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl font-black text-xs sm:text-sm tracking-wide transition-all border relative overflow-hidden",
+              "flex-1 flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer",
               activeMainTab === 'wordwall'
-                ? "bg-gradient-to-r from-blue-600 via-sky-500 to-indigo-600 text-white shadow-[0_0_20px_rgba(14,165,233,0.5)] border-sky-300/50"
-                : "text-slate-400 hover:text-white hover:bg-white/5 border-transparent"
+                ? "bg-gradient-to-r from-sky-500 to-blue-600 text-white shadow-sm"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-50"
             )}
           >
-            <Globe className="w-4 h-4 sm:w-5 sm:h-5 text-sky-400" />
+            <Globe className="w-4 h-4 sm:w-5 sm:h-5" />
             <span>WORDWALL ETKİNLİKLERİ</span>
-            <span className="text-[10px] px-2 py-0.5 rounded-full font-black bg-amber-400 text-slate-950 shadow-xs animate-pulse">
+            <span className="text-[10px] px-2 py-0.5 rounded-full font-black bg-amber-400 text-slate-950">
               CANLI
             </span>
           </button>
         </div>
 
-        {/* --- SEKME İÇERİKLERİ --- */}
+        {/* SEKME İÇERİKLERİ */}
         {activeMainTab === 'wordwall' ? (
-          <div className="space-y-4 animate-in fade-in-50 duration-200">
-            {/* Wordwall Aktif Konu Bilgi Çubuğu */}
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-900/60 backdrop-blur-xl p-3.5 rounded-2xl border border-white/10 shadow-lg">
-              <div className="flex items-center gap-2.5 flex-wrap text-xs">
-                <span className="text-xs font-black uppercase tracking-wider text-slate-400">
-                  Seçili Konu:
-                </span>
-                <span className="font-black px-2 py-0.5 rounded-md bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+          <div className="space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-white p-3.5 rounded-2xl border-2 border-slate-200 shadow-sm">
+              <div className="flex items-center gap-2 flex-wrap text-xs">
+                <span className="font-black uppercase tracking-wider text-slate-500">Seçili Konu:</span>
+                <span className="font-black px-2 py-0.5 rounded-lg bg-sky-50 text-sky-700 border border-sky-200">
                   {selectedClass?.name}
                 </span>
-                <span className="text-slate-500 font-bold">›</span>
-                <span className="font-bold text-purple-300">{selectedCourse?.title}</span>
-                <span className="text-slate-500 font-bold">›</span>
-                <span className="font-bold text-teal-300">{selectedUnit?.title}</span>
-                <span className="text-slate-500 font-bold">›</span>
-                <span className="font-black text-white">
-                  {effectiveWordwallTopicTitle}
-                </span>
+                <span className="text-slate-400 font-bold">›</span>
+                <span className="font-bold text-indigo-700">{selectedCourse?.title}</span>
+                <span className="text-slate-400 font-bold">›</span>
+                <span className="font-bold text-emerald-700">{selectedUnit?.title}</span>
+                <span className="text-slate-400 font-bold">›</span>
+                <span className="font-black text-slate-900">{effectiveWordwallTopicTitle}</span>
               </div>
 
               {selectedTopicId === 'all' && topics.length > 0 && (
-                <span className="text-[11px] text-amber-300 font-bold inline-flex items-center gap-1 bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/30">
+                <span className="text-[11px] text-amber-800 font-bold inline-flex items-center gap-1 bg-amber-50 px-2.5 py-1 rounded-lg border border-amber-200">
                   <Sparkles className="w-3.5 h-3.5" /> Ünitenin ilk konusunun Wordwall etkinlikleri gösteriliyor
                 </span>
               )}
             </div>
 
-            {/* Wordwall Canlı Etkinlik Bileşeni */}
             <WordwallTab
               topicId={effectiveWordwallTopicId}
               topicName={effectiveWordwallTopicTitle}
               courseName={selectedCourse?.title}
               unitName={selectedUnit?.title}
               grade={gradeKey}
-              darkMode={true}
+              darkMode={false}
             />
           </div>
         ) : (
-          <div className="space-y-4 animate-in fade-in-50 duration-200">
-            {/* Wordwall Hızlı Geçiş Banner'ı */}
+          <div className="space-y-4">
+            {/* Wordwall Geçiş Banner */}
             <button
               onClick={() => handleTabSwitch('wordwall')}
-              className="w-full p-3 sm:p-3.5 rounded-2xl bg-gradient-to-r from-blue-950/60 via-indigo-950/40 to-slate-900/80 border border-sky-500/30 hover:border-sky-400 transition-all flex items-center justify-between text-left group shadow-lg cursor-pointer"
+              className="w-full p-3.5 rounded-2xl bg-white border-2 border-sky-200 hover:border-sky-400 transition-all flex items-center justify-between text-left group shadow-sm cursor-pointer"
             >
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-sky-500 to-indigo-600 flex items-center justify-center text-white shrink-0 shadow-md">
-                  <Globe className="w-5 h-5 group-hover:rotate-12 transition-transform" />
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center text-white shrink-0 shadow-sm">
+                  <Globe className="w-5 h-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <div className="flex items-center gap-2">
-                    <span className="text-xs sm:text-sm font-black text-white group-hover:text-cyan-300 transition-colors">
-                      Orijinal Wordwall Etkinliklerini Canlı Oyna
+                    <span className="text-xs sm:text-sm font-black text-slate-900 group-hover:text-sky-700 transition-colors truncate">
+                      Wordwall Etkinliklerini Canlı Oyna
                     </span>
-                    <span className="text-[9px] font-black px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/40">
-                      Wordwall Kütüphanesi
+                    <span className="text-[9px] font-black px-1.5 py-0.5 rounded bg-sky-50 text-sky-700 border border-sky-200 shrink-0">
+                      Wordwall
                     </span>
                   </div>
-                  <p className="text-[11px] text-slate-400 line-clamp-1">
-                    {effectiveWordwallTopicTitle} için hazırlanmış interaktif Wordwall şablonlarını doğrudan ekranda açın.
+                  <p className="text-[11px] text-slate-500 line-clamp-1">
+                    {effectiveWordwallTopicTitle} için hazırlanmış şablonları doğrudan ekranda açın.
                   </p>
                 </div>
               </div>
-              <div className="flex items-center gap-1.5 text-xs font-bold text-sky-400 group-hover:translate-x-1 transition-transform shrink-0 pr-2">
-                <span>Wordwall'a Geç</span>
+              <div className="flex items-center gap-1 text-xs font-extrabold text-sky-600 shrink-0 pl-2">
+                <span className="hidden sm:inline">Wordwall</span>
                 <ChevronRight className="w-4 h-4" />
               </div>
             </button>
 
-            {/* --- AKTİF KONU BİLGİSİ VE OYUN KATEGORİ SEÇİCİ (SAĞA SOLA YASLI) --- */}
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-900/60 backdrop-blur-xl p-3.5 rounded-2xl border border-white/10 shadow-lg">
-              
-              {/* SOL: Aktif Başlık & Breadcrumb */}
-              <div className="flex items-center gap-2.5 flex-wrap">
-                <span className="text-xs font-black uppercase tracking-wider text-slate-400">
-                  Seçili İçerik:
+            {/* Aktif Konu & Oyun Filtre Barı */}
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 bg-white p-3.5 rounded-2xl border-2 border-slate-200 shadow-sm">
+              <div className="flex items-center gap-2 flex-wrap text-xs">
+                <span className="font-black uppercase tracking-wider text-slate-500">Seçili İçerik:</span>
+                <span className="font-black px-2 py-0.5 rounded-lg bg-sky-50 text-sky-700 border border-sky-200">
+                  {selectedClass?.name}
                 </span>
-                <div className="flex items-center gap-1.5 flex-wrap text-xs">
-                  <span className="font-black px-2 py-0.5 rounded-md bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
-                    {selectedClass?.name}
-                  </span>
-                  <span className="text-slate-500 font-bold">›</span>
-                  <span className="font-bold text-purple-300">{selectedCourse?.title}</span>
-                  <span className="text-slate-500 font-bold">›</span>
-                  <span className="font-black text-white">
-                    {isAllUnitSelected ? (
-                      <span className="text-amber-400 font-black">
-                        {selectedUnit?.title} (Tüm Ünite Modu)
-                      </span>
-                    ) : (
-                      selectedTopic?.title || 'Seçili Konu'
-                    )}
-                  </span>
-                </div>
+                <span className="text-slate-400 font-bold">›</span>
+                <span className="font-bold text-indigo-700">{selectedCourse?.title}</span>
+                <span className="text-slate-400 font-bold">›</span>
+                <span className="font-black text-slate-900">
+                  {isAllUnitSelected ? (
+                    <span className="text-amber-700 font-black">{selectedUnit?.title} (Tüm Ünite)</span>
+                  ) : (
+                    selectedTopic?.title || 'Seçili Konu'
+                  )}
+                </span>
               </div>
 
-              {/* SAĞ: Kategori Filtre Butonları (Tümü / Takım / Bireysel) */}
-              <div className="flex items-center gap-1.5 bg-black/40 p-1 rounded-xl border border-white/10 self-start sm:self-auto">
-                <button
-                  onClick={() => setGameCategory('all')}
-                  className={cn(
-                    "px-3 py-1 rounded-lg text-xs font-black transition-all",
-                    gameCategory === 'all'
-                      ? "bg-white/15 text-white border border-white/20 shadow-xs"
-                      : "text-slate-400 hover:text-white"
+              <div className="flex flex-wrap items-center gap-2">
+                <div className="relative w-full sm:w-44">
+                  <Search className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                  <Input
+                    value={gameFilterQuery}
+                    onChange={(e) => setGameFilterQuery(e.target.value)}
+                    placeholder="Oyun ara..."
+                    className="pl-8 pr-7 h-8 text-xs rounded-xl bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400"
+                  />
+                  {gameFilterQuery && (
+                    <button
+                      type="button"
+                      onClick={() => setGameFilterQuery('')}
+                      className="absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 cursor-pointer"
+                    >
+                      <X className="w-3 h-3" />
+                    </button>
                   )}
-                >
-                  Tümü ({activityTypes.length})
-                </button>
-                <button
-                  onClick={() => setGameCategory('team')}
-                  className={cn(
-                    "px-3 py-1 rounded-lg text-xs font-black transition-all flex items-center gap-1.5",
-                    gameCategory === 'team'
-                      ? "bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black shadow-[0_0_12px_rgba(245,158,11,0.4)]"
-                      : "text-slate-400 hover:text-white"
-                  )}
-                >
-                  <Users className="w-3 h-3" /> Takım ({activityTypes.filter(g => g.isTeam).length})
-                </button>
-                <button
-                  onClick={() => setGameCategory('solo')}
-                  className={cn(
-                    "px-3 py-1 rounded-lg text-xs font-black transition-all flex items-center gap-1.5",
-                    gameCategory === 'solo'
-                      ? "bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-[0_0_12px_rgba(6,182,212,0.4)]"
-                      : "text-slate-400 hover:text-white"
-                  )}
-                >
-                  <Target className="w-3 h-3" /> Bireysel ({activityTypes.filter(g => !g.isTeam).length})
-                </button>
+                </div>
+
+                <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200">
+                  <button
+                    onClick={() => setGameCategory('all')}
+                    className={cn(
+                      "px-2.5 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer",
+                      gameCategory === 'all' ? "bg-white text-slate-900 shadow-xs" : "text-slate-600 hover:text-slate-900"
+                    )}
+                  >
+                    Tümü ({activityTypes.length})
+                  </button>
+                  <button
+                    onClick={() => setGameCategory('team')}
+                    className={cn(
+                      "px-2.5 py-1 rounded-lg text-xs font-extrabold transition-all flex items-center gap-1 cursor-pointer",
+                      gameCategory === 'team' ? "bg-amber-400 text-slate-950 shadow-xs" : "text-slate-600 hover:text-slate-900"
+                    )}
+                  >
+                    <Users className="w-3 h-3" /> Takım
+                  </button>
+                  <button
+                    onClick={() => setGameCategory('solo')}
+                    className={cn(
+                      "px-2.5 py-1 rounded-lg text-xs font-extrabold transition-all flex items-center gap-1 cursor-pointer",
+                      gameCategory === 'solo' ? "bg-sky-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
+                    )}
+                  >
+                    <Target className="w-3 h-3" /> Bireysel
+                  </button>
+                </div>
               </div>
             </div>
 
@@ -1057,10 +1031,10 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
             </div>
 
             {filteredGames.length === 0 && (
-              <div className="text-center py-16">
-                <Gamepad2 className="w-12 h-12 text-slate-600 mx-auto mb-3" />
-                <p className="text-slate-400 font-bold text-sm">Aramanıza uygun oyun bulunamadı.</p>
-                <Button variant="outline" size="sm" onClick={() => { setGameCategory('all'); setGameFilterQuery(""); }} className="mt-3 text-xs bg-white/5 border-white/10 text-white">
+              <div className="text-center py-14 rounded-3xl border-2 border-dashed border-slate-300 bg-white">
+                <Gamepad2 className="w-12 h-12 text-slate-300 mx-auto mb-3" />
+                <p className="text-slate-700 font-extrabold text-sm">Aramanıza uygun oyun bulunamadı.</p>
+                <Button variant="outline" size="sm" onClick={() => { setGameCategory('all'); setGameFilterQuery(""); }} className="mt-3 text-xs border-slate-200 text-slate-700 font-bold">
                   Filtreleri Temizle
                 </Button>
               </div>
@@ -1069,17 +1043,17 @@ export function ActivitiesClientPage({ data }: { data: EnrichedClass[] }) {
         )}
 
         {/* Sayfa Altı Panele Dönüş Barı */}
-        <div className="mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-10 pt-5 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
           <Link
-            href="/"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 hover:text-white border border-white/15 text-xs sm:text-sm font-bold transition-all shadow-lg active:scale-95 group"
+            href="/teacher"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs sm:text-sm font-extrabold transition-all"
           >
-            <ArrowLeft className="w-4 h-4 text-cyan-400 group-hover:-translate-x-1 transition-transform" />
-            <span>Öğretmen Paneline Geri Dön</span>
+            <ArrowLeft className="w-4 h-4 text-sky-600" />
+            <span>Öğretmen Paneline Dön</span>
           </Link>
-          <div className="text-xs text-slate-400 flex items-center gap-2">
+          <div className="text-xs text-slate-500 flex items-center gap-2">
             <span>Aktif Seçim:</span>
-            <Badge variant="outline" className="border-cyan-500/40 text-cyan-300 bg-cyan-950/40 text-[11px]">
+            <Badge variant="outline" className="border-sky-200 text-sky-700 bg-sky-50 text-[11px] font-bold">
               {selectedClass?.name} • {selectedCourse?.title}
             </Badge>
           </div>

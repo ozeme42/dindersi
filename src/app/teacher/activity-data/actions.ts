@@ -2,8 +2,9 @@
 
 'use server';
 
-import { db } from "@/lib/firebase";
-import { doc, updateDoc, deleteDoc, serverTimestamp, writeBatch, collection, addDoc, getDocs, query, where } from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldValue } from "firebase-admin/firestore";
+import { commitBatchInChunks, requireTeacher, sanitizePathSegment, serializeFirestoreData } from "@/lib/server-auth";
 import { z } from "zod";
 import type { AiActivityDataOutput } from "@/ai/flows/generate-activity-data-flow";
 import type { CategorizationGameData, ActivityItem } from "@/lib/types";
@@ -14,18 +15,19 @@ import { clearStaticGameCache } from '@/lib/quiz-actions';
 export async function syncTopicActivityFiles(topicId?: string | null) {
     if (!topicId) return;
     try {
-        const allTopicItemsSnap = await getDocs(query(collection(db, "activityItems"), where("topicId", "==", topicId)));
-        const allItems = allTopicItemsSnap.docs.map(d => ({ id: d.id, ...d.data() }));
+        const safeTopicId = sanitizePathSegment(topicId);
+        const adminDb = getAdminDb();
+        const allTopicItemsSnap = await adminDb.collection("activityItems").where("topicId", "==", safeTopicId).get();
+        const allItems = allTopicItemsSnap.docs.map(d => ({ id: d.id, ...serializeFirestoreData(d.data()) }));
         const jsonStr = JSON.stringify(allItems, null, 2);
         
         const dir1 = path.join(process.cwd(), 'public', 'curriculum', 'activities');
         const dir2 = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
         await fs.mkdir(dir1, { recursive: true }).catch(() => {});
         await fs.mkdir(dir2, { recursive: true }).catch(() => {});
-        await fs.writeFile(path.join(dir1, `${topicId}.json`), jsonStr, 'utf-8').catch(() => {});
-        await fs.writeFile(path.join(dir2, `${topicId}.json`), jsonStr, 'utf-8').catch(() => {});
+        await fs.writeFile(path.join(dir1, `${safeTopicId}.json`), jsonStr, 'utf-8').catch(() => {});
+        await fs.writeFile(path.join(dir2, `${safeTopicId}.json`), jsonStr, 'utf-8').catch(() => {});
 
-        // activity-counts.json dosyasını da güncelle
         try {
             const countsFilePath = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
             let counts: Record<string, number> = {};
@@ -33,7 +35,7 @@ export async function syncTopicActivityFiles(topicId?: string | null) {
                 const existing = await fs.readFile(countsFilePath, 'utf-8');
                 counts = JSON.parse(existing);
             } catch {}
-            counts[topicId] = allItems.length;
+            counts[safeTopicId] = allItems.length;
             await fs.writeFile(countsFilePath, JSON.stringify(counts, null, 2), 'utf-8').catch(() => {});
         } catch {}
     } catch (fsErr) {
@@ -47,9 +49,9 @@ export async function saveGeneratedActivityItems({ courseId, unitId, topicId, co
     }
 
     try {
-        // 1. Fetch existing items for this topic to prevent duplicates
-        const existingItemsQuery = query(collection(db, "activityItems"), where("topicId", "==", topicId));
-        const querySnapshot = await getDocs(existingItemsQuery);
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        const querySnapshot = await adminDb.collection("activityItems").where("topicId", "==", topicId).get();
         
         const existingConcepts = new Set<string>();
         const existingDefinitions = new Set<string>();
@@ -67,7 +69,6 @@ export async function saveGeneratedActivityItems({ courseId, unitId, topicId, co
             }
         });
 
-        // 2. Filter out duplicates from the new content
         const uniqueConcepts = content.concepts?.filter(c => !existingConcepts.has(c.toLowerCase()));
         const uniqueDefinitions = content.conceptDefinitions?.filter(d => {
             const key = `${(d.concept || '').toLowerCase()}|${(d.definition || '').toLowerCase()}`;
@@ -75,58 +76,47 @@ export async function saveGeneratedActivityItems({ courseId, unitId, topicId, co
         });
         const uniqueSentences = content.summarySentences?.filter(s => !existingSentences.has(s.toLowerCase()));
 
-        // 3. Batch write only the unique items
-        const batch = writeBatch(db);
-        const activityItemsCollection = collection(db, "activityItems");
-        let addedCount = 0;
-
+        const itemsToInsert: Array<Record<string, any>> = [];
         uniqueConcepts?.forEach(conceptText => {
-            const docRef = doc(activityItemsCollection);
-            batch.set(docRef, {
+            itemsToInsert.push({
                 type: 'concept',
                 content: { text: conceptText },
                 courseId, unitId, topicId,
-                createdAt: serverTimestamp(),
+                createdAt: FieldValue.serverTimestamp(),
             });
-            addedCount++;
         });
 
         uniqueDefinitions?.forEach(pair => {
-            const docRef = doc(activityItemsCollection);
-            batch.set(docRef, {
+            itemsToInsert.push({
                 type: 'definition',
                 content: { term: pair.concept, definition: pair.definition },
                 courseId, unitId, topicId,
-                createdAt: serverTimestamp(),
+                createdAt: FieldValue.serverTimestamp(),
             });
-            addedCount++;
         });
 
         uniqueSentences?.forEach(sentenceText => {
-            const docRef = doc(activityItemsCollection);
-            batch.set(docRef, {
+            itemsToInsert.push({
                 type: 'sentence',
                 content: { text: sentenceText },
                 courseId, unitId, topicId,
-                createdAt: serverTimestamp(),
+                createdAt: FieldValue.serverTimestamp(),
             });
-            addedCount++;
         });
         
-        if (addedCount > 0) {
-            await batch.commit();
-
-            // Önbelleği temizle ki oyunlar yeni kavramları hemen görsün
+        if (itemsToInsert.length > 0) {
+            const activityItemsCollection = adminDb.collection("activityItems");
+            await commitBatchInChunks(adminDb, itemsToInsert, (batch, data) => {
+                batch.set(activityItemsCollection.doc(), data);
+            });
             await clearStaticGameCache();
-
-            // Dosya sistemine ve sayaca otomatik senkronizasyon
             await syncTopicActivityFiles(topicId);
         }
 
-        return { success: true, count: addedCount };
+        return { success: true, count: itemsToInsert.length };
     } catch (error: any) {
         console.error("Error saving generated activity items:", error);
-        return { success: false, error: "Etkinlik verileri kaydedilirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Etkinlik verileri kaydedilirken bir hata oluştu." };
     }
 }
 
@@ -134,26 +124,26 @@ export async function saveGeneratedActivityItems({ courseId, unitId, topicId, co
 export async function saveActivityItem(item: Partial<ActivityItem>): Promise<{ success: boolean, error?: string, id?: string }> {
     const { id, ...dataToSave } = item;
     try {
-        // Ensure content.categories is an array of strings if it exists
+        await requireTeacher();
+        const adminDb = getAdminDb();
+
         if (dataToSave.content?.categories && Array.isArray(dataToSave.content.categories)) {
             dataToSave.content.categories = dataToSave.content.categories.map((cat: any) => (typeof cat === 'object' ? cat?.value : cat));
         }
 
         let savedId = id;
-        if (id && !id.startsWith('new-')) {
-            const docRef = doc(db, "activityItems", id);
-            await updateDoc(docRef, dataToSave);
+        if (id && !id.startsWith('new-') && !id.startsWith('static-')) {
+            await adminDb.collection("activityItems").doc(id).update(dataToSave);
         } else {
-            const docRef = await addDoc(collection(db, "activityItems"), {
+            const docRef = await adminDb.collection("activityItems").add({
                 ...dataToSave,
-                createdAt: serverTimestamp()
+                createdAt: FieldValue.serverTimestamp()
             });
             savedId = docRef.id;
         }
 
         await clearStaticGameCache();
 
-        // Eğer topicId varsa dosya sistemini ve sayacı da güncelle
         if (dataToSave.topicId) {
             await syncTopicActivityFiles(dataToSave.topicId);
         }
@@ -161,7 +151,7 @@ export async function saveActivityItem(item: Partial<ActivityItem>): Promise<{ s
         return { success: true, id: savedId };
     } catch(error: any) {
         console.error("Error saving activity item:", error);
-        return { success: false, error: "Veri kaydedilirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Veri kaydedilirken bir hata oluştu." };
     }
 }
 
@@ -172,19 +162,11 @@ export async function deleteBulkActivityItems(itemIds: string[], topicId?: strin
     }
 
     try {
-        const chunks: string[][] = [];
-        for (let i = 0; i < itemIds.length; i += 500) {
-            chunks.push(itemIds.slice(i, i + 500));
-        }
-
-        for (const chunk of chunks) {
-            const batch = writeBatch(db);
-            chunk.forEach(id => {
-                const docRef = doc(db, "activityItems", id);
-                batch.delete(docRef);
-            });
-            await batch.commit();
-        }
+        await requireTeacher();
+        const adminDb = getAdminDb();
+        await commitBatchInChunks(adminDb, itemIds, (batch, id) => {
+            batch.delete(adminDb.collection("activityItems").doc(id));
+        });
 
         if (topicId) {
             await syncTopicActivityFiles(topicId);
@@ -195,7 +177,7 @@ export async function deleteBulkActivityItems(itemIds: string[], topicId?: strin
 
     } catch (error: any) {
         console.error("Error deleting bulk activity items:", error);
-        return { success: false, error: "Veriler silinirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Veriler silinirken bir hata oluştu." };
     }
 }
 
@@ -218,12 +200,12 @@ export async function importBulkActivityData(
     }
     
     try {
+        await requireTeacher();
+        const adminDb = getAdminDb();
         const { concepts, conceptDefinitions, summarySentences, categorizationGames } = validation.data;
         const { courseId, unitId, topicId } = context;
 
-        // Fetch existing items to prevent duplicates
-        const existingItemsQuery = query(collection(db, "activityItems"), where("topicId", "==", topicId));
-        const querySnapshot = await getDocs(existingItemsQuery);
+        const querySnapshot = await adminDb.collection("activityItems").where("topicId", "==", topicId).get();
         
         const existingConcepts = new Set<string>();
         const existingDefinitions = new Set<string>();
@@ -244,16 +226,12 @@ export async function importBulkActivityData(
             }
         });
 
-        const batch = writeBatch(db);
-        const activityItemsCollection = collection(db, "activityItems");
-        let totalCount = 0;
+        const itemsToInsert: Array<Record<string, any>> = [];
             
         concepts?.forEach(conceptText => {
             if (!existingConcepts.has(conceptText.toLowerCase())) {
-                const docRef = doc(activityItemsCollection);
-                batch.set(docRef, { type: 'concept', content: { text: conceptText }, courseId, unitId, topicId, createdAt: serverTimestamp() });
-                totalCount++;
-                existingConcepts.add(conceptText.toLowerCase()); // Add to set to prevent duplicates within the same batch
+                itemsToInsert.push({ type: 'concept', content: { text: conceptText }, courseId, unitId, topicId, createdAt: FieldValue.serverTimestamp() });
+                existingConcepts.add(conceptText.toLowerCase());
             }
         });
         
@@ -261,53 +239,46 @@ export async function importBulkActivityData(
             const definitionKey = `${(pair.concept || '').toLowerCase()}|${(pair.definition || '').toLowerCase()}`;
             const conceptText = pair.concept;
             
-            // Add definition if it doesn't exist
             if (!existingDefinitions.has(definitionKey)) {
-                const defDocRef = doc(activityItemsCollection);
-                batch.set(defDocRef, { type: 'definition', content: { term: pair.concept, definition: pair.definition }, courseId, unitId, topicId, createdAt: serverTimestamp() });
-                totalCount++;
+                itemsToInsert.push({ type: 'definition', content: { term: pair.concept, definition: pair.definition }, courseId, unitId, topicId, createdAt: FieldValue.serverTimestamp() });
                 existingDefinitions.add(definitionKey);
             }
 
-            // Also add the concept as a standalone 'concept' item if it doesn't exist
             if (conceptText && !existingConcepts.has(conceptText.toLowerCase())) {
-                const conceptDocRef = doc(activityItemsCollection);
-                batch.set(conceptDocRef, { type: 'concept', content: { text: conceptText }, courseId, unitId, topicId, createdAt: serverTimestamp() });
-                totalCount++;
-                existingConcepts.add(conceptText.toLowerCase()); // Add to set to prevent duplicates within the same batch
+                itemsToInsert.push({ type: 'concept', content: { text: conceptText }, courseId, unitId, topicId, createdAt: FieldValue.serverTimestamp() });
+                existingConcepts.add(conceptText.toLowerCase());
             }
         });
 
         summarySentences?.forEach(sentenceText => {
             if (!existingSentences.has(sentenceText.toLowerCase())) {
-                const docRef = doc(activityItemsCollection);
-                batch.set(docRef, { type: 'sentence', content: { text: sentenceText }, courseId, unitId, topicId, createdAt: serverTimestamp() });
-                totalCount++;
+                itemsToInsert.push({ type: 'sentence', content: { text: sentenceText }, courseId, unitId, topicId, createdAt: FieldValue.serverTimestamp() });
                 existingSentences.add(sentenceText.toLowerCase());
             }
         });
         
         categorizationGames?.forEach(game => {
             if (game.title && !existingCategorizationTitles.has(game.title.toLowerCase())) {
-                const docRef = doc(activityItemsCollection);
-                batch.set(docRef, { type: 'categorization', content: game, courseId, unitId, topicId, createdAt: serverTimestamp() });
-                totalCount++;
+                itemsToInsert.push({ type: 'categorization', content: game, courseId, unitId, topicId, createdAt: FieldValue.serverTimestamp() });
                 existingCategorizationTitles.add(game.title.toLowerCase());
             }
         });
         
-        if (totalCount === 0) {
+        if (itemsToInsert.length === 0) {
             return { success: true, count: 0, error: "Eklenecek yeni ve benzersiz veri bulunamadı. Tüm veriler zaten mevcut." };
         }
 
-        await batch.commit();
+        const activityItemsCollection = adminDb.collection("activityItems");
+        await commitBatchInChunks(adminDb, itemsToInsert, (batch, data) => {
+            batch.set(activityItemsCollection.doc(), data);
+        });
         await syncTopicActivityFiles(topicId);
         await clearStaticGameCache();
 
-        return { success: true, count: totalCount };
+        return { success: true, count: itemsToInsert.length };
 
     } catch (error: any) {
         console.error("Error adding bulk activity data:", error);
-        return { success: false, error: "Veriler eklenirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Veriler eklenirken bir hata oluştu." };
     }
 }

@@ -50,7 +50,7 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
         let notes: string[] = [];
         const targetId = topicId || unitId;
 
-        // 1. Ã–nce statik HTML dosyasÄ±ndan anÄ±nda oku (0ms gecikme)
+        // 1. Önce statik HTML dosyasından anında oku (0ms gecikme)
         try {
             const staticRes = await fetch(`/curriculum/ozetler/${targetId}.html?v=${Date.now()}`);
             if (staticRes.ok) {
@@ -66,7 +66,7 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
             const docSnap = await getDoc(docRef);
             if (docSnap.exists()) {
                 const data = docSnap.data() as Topic;
-                title = data.title || 'Konu Ã–zeti';
+                title = data.title || 'Konu Özeti';
                 if (!htmlContent) htmlContent = data.htmlContent || '';
                 conceptDefinitions = await getDefinitionsForTopic(topicId);
                 notes = data.writingContent?.notes || [];
@@ -76,7 +76,7 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
             const unitSnap = await getDoc(unitRef);
             if (unitSnap.exists()) {
                 const data = unitSnap.data() as Unit;
-                title = data.title || 'Ãœnite Ã–zeti';
+                title = data.title || 'Ünite Özeti';
                 htmlContent = data.htmlContent || '';
 
                 const topicsSnap = await getDocs(query(collection(db, 'courses', courseId, 'units', unitId, 'topics')));
@@ -89,12 +89,12 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
                     
                     const defs = await getDefinitionsForTopic(tData.id);
                     if (defs.length > 0) {
-                        conceptDefinitions.push({ concept: '[BAÅLIK]', definition: tTitle });
+                        conceptDefinitions.push({ concept: '[BAŞLIK]', definition: tTitle });
                         conceptDefinitions = [...conceptDefinitions, ...defs];
                     }
                     
                     if (tData.writingContent?.notes && tData.writingContent.notes.length > 0) {
-                        notes.push(`[BAÅLIK] ${tTitle.toUpperCase()}`);
+                        notes.push(`[BAŞLIK] ${tTitle.toUpperCase()}`);
                         notes = [...notes, ...tData.writingContent.notes];
                     }
                 }
@@ -184,7 +184,7 @@ function UnitOzetDisplayPage() {
             if (fetchedContent) {
                 setContent(fetchedContent);
             } else {
-                setError('Bu iÃ§erik iÃ§in kayÄ±tlÄ± Ã¶zet bulunamadÄ±.');
+                setError('Bu içerik için kayıtlı özet bulunamadı.');
             }
             setIsLoading(false);
         };
@@ -204,11 +204,11 @@ function UnitOzetDisplayPage() {
         return (
             <div className="flex h-screen items-center justify-center text-center p-8 bg-slate-950 text-white">
                  <Alert variant="destructive" className="max-w-md bg-red-950/50 border-red-900 text-red-200">
-                    <AlertTitle>Ä°Ã§erik YÃ¼klenemedi</AlertTitle>
+                    <AlertTitle>İçerik Yüklenemedi</AlertTitle>
                     <AlertDescription>{error}</AlertDescription>
                     <div className="mt-4">
                         <Button asChild variant="outline" className="border-red-800 text-red-300 hover:bg-red-900/50">
-                            <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4"/> Geri DÃ¶n</Link>
+                            <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4"/> Geri Dön</Link>
                         </Button>
                     </div>
                 </Alert>
@@ -233,7 +233,7 @@ function UnitOzetDisplayPage() {
                 <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-purple-900/20 rounded-full blur-[150px]" />
             </div>
 
-            {/* Ãœst MenÃ¼ (Fullscreen deÄŸilken gÃ¶rÃ¼nÃ¼r) */}
+            {/* Üst Menü (Fullscreen değilken görünür) */}
             <header className={cn(
                 "flex-shrink-0 p-4 border-b border-white/10 bg-slate-900/80 backdrop-blur-md z-20 transition-all duration-300",
                 isFullscreen ? "h-0 p-0 overflow-hidden border-0 opacity-0 pointer-events-none" : "h-auto opacity-100 mb-6"
@@ -244,13 +244,13 @@ function UnitOzetDisplayPage() {
                             <BookOpen className="text-white h-6 w-6"/>
                         </div>
                         <h1 className="font-bold text-2xl text-slate-200 tracking-tight uppercase">
-                            {content?.title || 'Ã–zet'}
+                            {content?.title || 'Özet'}
                         </h1>
                     </div>
                     <div className="flex items-center gap-3">
                         <Button variant="outline" asChild size="sm" className="hidden md:flex border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-10">
                             <Link href={`/teacher/content-creation/edit-unit/${unitId}?courseId=${courseId}`}>
-                                <Wand2 className="mr-2 h-4 w-4" /> DÃ¼zenle
+                                <Wand2 className="mr-2 h-4 w-4" /> Düzenle
                             </Link>
                         </Button>
                         <div className="flex items-center bg-slate-800 rounded-lg p-1 border border-white/10 mr-4">
@@ -273,7 +273,7 @@ function UnitOzetDisplayPage() {
                             {hasOzet && (
                                 <TabsTrigger value="ozet" className="flex-1 rounded-full text-base font-bold data-[state=active]:bg-cyan-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[3rem]">
                                     <LayoutTemplate className="w-5 h-5 mr-2" />
-                                    <span>Ã–zet</span>
+                                    <span>Özet</span>
                                 </TabsTrigger>
                             )}
                             {hasKavramlar && (
@@ -303,7 +303,7 @@ function UnitOzetDisplayPage() {
                                 <div className={cn("flex justify-between mb-4 w-full mx-auto", !isFullscreen ? "max-w-[98%]" : "")}>
                                     <div className="text-cyan-400 font-black text-sm flex items-center">
                                         <LayoutTemplate className="w-4 h-4 mr-1.5" />
-                                        EtkileÅŸimli Ã–zet
+                                        Etkileşimli Özet
                                     </div>
                                     <div className="flex items-center gap-2">
                                         <div className="flex items-center bg-slate-800/80 rounded-lg p-1 border border-white/10">
@@ -362,11 +362,11 @@ function UnitOzetDisplayPage() {
                                 <h2 className="text-center font-black text-4xl md:text-5xl text-cyan-400 mb-8 drop-shadow-lg tracking-wide uppercase">
                                     {content.title || 'Kavramlar'}
                                 </h2>
-                                <div className="grid grid-cols-[repeat(auto-fill,minmax(350px,1fr))] gap-6 p-2">
+                                <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,300px),1fr))] gap-6 p-2">
                                     {(() => {
                                         let conceptIndex = 1;
                                         return content.conceptDefinitions.map((item, index) => {
-                                            if (item.concept === '[BAÅLIK]') {
+                                            if (item.concept === '[BAŞLIK]') {
                                                 return (
                                                     <div key={index} className="col-span-full mt-6 mb-1 flex items-center gap-4 w-full">
                                                         <div className="h-px bg-gradient-to-r from-transparent via-cyan-500/50 to-transparent flex-1" />
@@ -417,14 +417,14 @@ function UnitOzetDisplayPage() {
                         <TabsContent value="notlar" className="w-full mt-0 focus:outline-none">
                             <div className="flex flex-col w-full">
                                 <h2 className="text-center font-black text-4xl md:text-5xl text-amber-400 mb-8 drop-shadow-lg tracking-wide uppercase">
-                                    Ã–nemli Notlar
+                                    Önemli Notlar
                                 </h2>
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 p-2">
                                     {(() => {
                                         let noteIndex = 1;
                                         return content.notes.map((note, index) => {
-                                            if (note.startsWith('[BAÅLIK]')) {
-                                                const title = note.replace('[BAÅLIK]', '').trim();
+                                            if (note.startsWith('[BAŞLIK]')) {
+                                                const title = note.replace('[BAŞLIK]', '').trim();
                                                 return (
                                                     <div key={index} className="col-span-full mt-8 mb-2 flex items-center gap-4 w-full">
                                                         <div className="h-px bg-gradient-to-r from-transparent via-amber-500/50 to-transparent flex-1" />

@@ -1,86 +1,57 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { 
-  collection, 
-  query, 
-  where, 
-  getDocs, 
-  doc, 
-  addDoc, 
-  updateDoc, 
-  deleteDoc, 
-  serverTimestamp, 
-  orderBy, 
-  Timestamp,
-  getDoc,
-  writeBatch
-} from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { FieldValue } from "firebase-admin/firestore";
+import { commitBatchInChunks, requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
 import type { ImageAsset, Folder } from "@/lib/types";
 
-// Yardımcı Fonksiyon: Firestore 'undefined' sevmez, her şeyi null'a çevirelim veya temizleyelim.
 const cleanDataForFirestore = (data: any) => {
     const cleaned: any = {};
     Object.keys(data).forEach(key => {
-        if (data[key] === undefined) {
-            cleaned[key] = null;
-        } else {
-            cleaned[key] = data[key];
-        }
+        cleaned[key] = data[key] === undefined ? null : data[key];
     });
     return cleaned;
 };
 
-export async function saveImageRecord(data: Partial<ImageAsset>, teacherId: string): Promise<{ success: boolean; error?: string; }> {
-    console.log("--- saveImageRecord Başladı ---");
-    console.log("Teacher ID:", teacherId);
-    console.log("Gelen Data:", JSON.stringify(data, null, 2));
-
-    if (!teacherId) {
-        console.error("HATA: Teacher ID eksik.");
-        return { success: false, error: 'Kullanıcı kimliği bulunamadı.' };
-    }
+export async function saveImageRecord(data: Partial<ImageAsset>, teacherId?: string): Promise<{ success: boolean; error?: string; }> {
     if (!data.title || !data.url) {
-        console.error("HATA: Başlık veya URL eksik.");
         return { success: false, error: 'Eksik görsel bilgileri.' };
     }
 
     try {
-        // Firestore'a göndermeden önce undefined değerleri temizle
-        const rawData = {
+        const caller = await requireTeacher();
+        const effectiveTeacherId = caller.role === 'superadmin' ? (teacherId || caller.uid) : caller.uid;
+        const adminDb = getAdminDb();
+
+        const dataToSave = cleanDataForFirestore({
             title: data.title,
             url: data.url,
             storagePath: data.storagePath || null,
-            teacherId: teacherId,
+            teacherId: effectiveTeacherId,
             folderId: data.folderId || null,
             folderName: data.folderName || null,
-        };
-
-        const dataToSave = cleanDataForFirestore(rawData);
-        console.log("Firestore'a Yazılacak Temiz Veri:", dataToSave);
+        });
 
         if (data.id) {
-            // Update existing document
-            console.log(`Doküman güncelleniyor: ${data.id}`);
-            const docRef = doc(db, 'imageLibrary', data.id);
-            await updateDoc(docRef, dataToSave);
-            console.log("Güncelleme başarılı.");
+            const docRef = adminDb.collection('imageLibrary').doc(data.id);
+            const snap = await docRef.get();
+            if (!snap.exists) return { success: false, error: 'Görsel bulunamadı.' };
+            if (caller.role !== 'superadmin' && snap.data()?.teacherId !== caller.uid) {
+                return { success: false, error: 'Bu görseli güncelleme yetkiniz yok.' };
+            }
+            await docRef.update(dataToSave);
         } else {
-            // Create new document
-            console.log("Yeni doküman oluşturuluyor...");
-            const docRef = await addDoc(collection(db, 'imageLibrary'), {
+            await adminDb.collection('imageLibrary').add({
                 ...dataToSave,
-                createdAt: serverTimestamp()
+                createdAt: FieldValue.serverTimestamp()
             });
-            console.log(`Yeni doküman oluşturuldu. ID: ${docRef.id}`);
         }
         
         return { success: true };
 
     } catch (e: any) {
-        // BURASI HATAYI GÖRECEĞİMİZ YER
-        console.error("🔥 KRİTİK HATA (saveImageRecord):", e);
-        return { success: false, error: `Veritabanı hatası: ${e.message}` };
+        console.error("saveImageRecord error:", e);
+        return { success: false, error: e?.message || 'Veritabanı hatası oluştu.' };
     }
 }
 
@@ -90,178 +61,149 @@ export async function saveBulkImageRecords(
     folderId: string | null,
     folderName: string | null
 ): Promise<{ success: boolean; count?: number; error?: string }> {
-    if (!teacherId) return { success: false, error: 'Kullanıcı kimliği bulunamadı.' };
     if (urls.length === 0) return { success: true, count: 0 };
 
     try {
-        const batch = writeBatch(db);
-        const imageLibraryCollection = collection(db, 'imageLibrary');
+        const caller = await requireTeacher();
+        const effectiveTeacherId = caller.role === 'superadmin' ? (teacherId || caller.uid) : caller.uid;
+        const adminDb = getAdminDb();
+        const imageLibraryCollection = adminDb.collection('imageLibrary');
         
-        urls.forEach(item => {
-            const docRef = doc(imageLibraryCollection);
-            batch.set(docRef, {
+        await commitBatchInChunks(adminDb, urls, (batch, item) => {
+            batch.set(imageLibraryCollection.doc(), {
                 title: item.title,
                 url: item.url,
                 storagePath: null,
-                teacherId: teacherId,
+                teacherId: effectiveTeacherId,
                 folderId: folderId || null,
                 folderName: folderName || null,
-                createdAt: serverTimestamp()
+                createdAt: FieldValue.serverTimestamp()
             });
         });
 
-        await batch.commit();
         return { success: true, count: urls.length };
 
     } catch (e: any) {
         console.error("Bulk Save Error:", e);
-        return { success: false, error: "Toplu görsel kaydı sırasında bir hata oluştu." };
+        return { success: false, error: e?.message || "Toplu görsel kaydı sırasında bir hata oluştu." };
     }
 }
 
 
-export async function getImagesAndFolders(teacherId: string): Promise<{ success: boolean; images?: ImageAsset[]; folders?: Folder[]; error?: string }> {
-    console.log(`Veriler çekiliyor... TeacherID: ${teacherId}`);
+export async function getImagesAndFolders(teacherId?: string): Promise<{ success: boolean; images?: ImageAsset[]; folders?: Folder[]; error?: string }> {
     try {
-        // DİKKAT: Bu sorgu için Firestore Index gerekebilir.
-        const imageQuery = query(
-            collection(db, 'imageLibrary'),
-            where('teacherId', '==', teacherId),
-            orderBy('createdAt', 'desc')
-        );
-        const folderQuery = query(
-            collection(db, 'imageFolders'),
-            where('teacherId', '==', teacherId),
-            orderBy('name', 'asc')
-        );
+        const caller = await requireTeacher();
+        const effectiveTeacherId = caller.role === 'superadmin' && teacherId ? teacherId : caller.uid;
+        const adminDb = getAdminDb();
 
         const [imageSnapshot, folderSnapshot] = await Promise.all([
-            getDocs(imageQuery),
-            getDocs(folderQuery),
+            adminDb.collection('imageLibrary').where('teacherId', '==', effectiveTeacherId).get(),
+            adminDb.collection('imageFolders').where('teacherId', '==', effectiveTeacherId).get(),
         ]);
 
-        const images = imageSnapshot.docs.map(doc => {
-            const data = doc.data();
-            // Tarih dönüşümünü güvenli yapalım
-            let createdDate = new Date().toISOString();
-            if (data.createdAt && typeof data.createdAt.toDate === 'function') {
-                createdDate = data.createdAt.toDate().toISOString();
-            } else if (data.createdAt) {
-                 createdDate = new Date(data.createdAt).toISOString();
-            }
+        const images = imageSnapshot.docs
+            .map(doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) } as ImageAsset))
+            .sort((a, b) => {
+                const ta = a.createdAt ? new Date(a.createdAt as any).getTime() : 0;
+                const tb = b.createdAt ? new Date(b.createdAt as any).getTime() : 0;
+                return tb - ta;
+            });
 
-            return { 
-                id: doc.id, 
-                ...data,
-                createdAt: createdDate
-            } as ImageAsset
-        });
-
-        const folders = folderSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Folder));
+        const folders = folderSnapshot.docs
+            .map(doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) } as Folder))
+            .sort((a, b) => (a.name || '').localeCompare(b.name || '', 'tr'));
         
-        console.log(`Veri çekme başarılı. Resim sayısı: ${images.length}`);
-        
-        // Seriliazasyon hatasını önlemek için stringify/parse yapıyoruz
         return { 
             success: true, 
-            images: JSON.parse(JSON.stringify(images)), 
-            folders: JSON.parse(JSON.stringify(folders)) 
+            images, 
+            folders, 
         };
 
     } catch (e: any) {
-        console.error("🔥 VERİ ÇEKME HATASI (getImagesAndFolders):", e);
-        
-        // İndeks Hatası Kontrolü
-        if (e.code === 'failed-precondition' || e.message.includes('index')) {
-             const urlRegex = /(https?:\/\/[^\s]+)/g;
-             const url = e.message.match(urlRegex)?.[0];
-             
-             if (url) {
-                 console.log("---------------------------------------------------");
-                 console.log("LÜTFEN BU LİNKE TIKLAYARAK İNDEKS OLUŞTURUN:");
-                 console.log(url);
-                 console.log("---------------------------------------------------");
-             }
-
-             return { 
-                success: false, 
-                error: `Veritabanı indeksi eksik. Terminaldeki linke tıklayın veya <a href="${url || '#'}" target="_blank">buraya tıklayın</a>.`
-            };
-        }
-        return { success: false, error: 'Arşiv içeriği alınamadı: ' + e.message };
+        console.error("getImagesAndFolders error:", e);
+        return { success: false, error: e?.message || 'Arşiv içeriği alınamadı.' };
     }
 }
 
-// ... Diğer fonksiyonlarınız (createFolder, moveImageToFolder, delete vs.) aynı kalabilir ...
-// ... Ancak hata alıyorsanız createFolder için de benzer loglama yapabiliriz ...
-
-export async function createFolder(name: string, teacherId: string): Promise<{ success: boolean, error?: string }> {
+export async function createFolder(name: string, teacherId?: string): Promise<{ success: boolean, error?: string }> {
     if (!name.trim()) return { success: false, error: "Klasör adı boş olamaz."};
     try {
-        await addDoc(collection(db, 'imageFolders'), {
-            name,
-            teacherId,
-            createdAt: serverTimestamp()
+        const caller = await requireTeacher();
+        const effectiveTeacherId = caller.role === 'superadmin' ? (teacherId || caller.uid) : caller.uid;
+        await getAdminDb().collection('imageFolders').add({
+            name: name.trim(),
+            teacherId: effectiveTeacherId,
+            createdAt: FieldValue.serverTimestamp()
         });
         return { success: true };
     } catch (e: any) {
          console.error("Folder Create Error:", e);
-         return { success: false, error: "Klasör oluşturulamadı." };
+         return { success: false, error: e?.message || "Klasör oluşturulamadı." };
     }
 }
 
 export async function moveImageToFolder(imageId: string, folderId: string | null, folderName: string | null): Promise<{ success: boolean; error?: string }> {
     if (!imageId) return { success: false, error: 'Görsel ID\'si eksik.'};
     try {
-        await updateDoc(doc(db, 'imageLibrary', imageId), {
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+        const ref = adminDb.collection('imageLibrary').doc(imageId);
+        const snap = await ref.get();
+        if (!snap.exists) return { success: false, error: 'Görsel bulunamadı.' };
+        if (caller.role !== 'superadmin' && snap.data()?.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu görseli taşıma yetkiniz yok.' };
+        }
+        await ref.update({
             folderId: folderId || null,
             folderName: folderName || null
         });
         return { success: true };
     } catch (e: any) {
         console.error("Move Image Error:", e);
-        return { success: false, error: "Görsel taşınamadı." };
+        return { success: false, error: e?.message || "Görsel taşınamadı." };
     }
 }
 
 export async function deleteFolder(folderId: string): Promise<{ success: boolean; error?: string }> {
     if (!folderId) return { success: false, error: "Klasör ID'si eksik."};
-    const dbBatch = writeBatch(db);
     try {
-        const imagesInFolderQuery = query(collection(db, 'imageLibrary'), where('folderId', '==', folderId));
-        const imagesSnapshot = await getDocs(imagesInFolderQuery);
-        
-        imagesSnapshot.forEach(imageDoc => {
-            dbBatch.update(doc(db, 'imageLibrary', imageDoc.id), { folderId: null, folderName: null });
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+        const folderRef = adminDb.collection('imageFolders').doc(folderId);
+        const folderSnap = await folderRef.get();
+        if (!folderSnap.exists) return { success: false, error: 'Klasör bulunamadı.' };
+        if (caller.role !== 'superadmin' && folderSnap.data()?.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu klasörü silme yetkiniz yok.' };
+        }
+
+        const imagesSnapshot = await adminDb.collection('imageLibrary').where('folderId', '==', folderId).get();
+        await commitBatchInChunks(adminDb, imagesSnapshot.docs, (batch, imageDoc) => {
+            batch.update(imageDoc.ref, { folderId: null, folderName: null });
         });
-        
-        dbBatch.delete(doc(db, 'imageFolders', folderId));
-        await dbBatch.commit();
+        await folderRef.delete();
         return { success: true };
     } catch (e: any) {
         console.error("Delete Folder Error:", e);
-        return { success: false, error: "Klasör silinirken bir hata oluştu." };
+        return { success: false, error: e?.message || "Klasör silinirken bir hata oluştu." };
     }
 }
 
 export async function deleteImage(imageId: string): Promise<{ success: boolean; error?: string }> {
     try {
-        const imageRef = doc(db, 'imageLibrary', imageId);
-        const imageSnap = await getDoc(imageRef);
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+        const imageRef = adminDb.collection('imageLibrary').doc(imageId);
+        const imageSnap = await imageRef.get();
         
-        if (!imageSnap.exists()) return { success: false, error: "Görsel bulunamadı." };
-
-        const storagePath = imageSnap.data()?.storagePath;
-        
-        await deleteDoc(imageRef);
-
-        if (storagePath) {
-            console.log(`Storage silme isteği client'a bırakıldı: ${storagePath}`);
+        if (!imageSnap.exists) return { success: false, error: "Görsel bulunamadı." };
+        if (caller.role !== 'superadmin' && imageSnap.data()?.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu görseli silme yetkiniz yok.' };
         }
         
+        await imageRef.delete();
         return { success: true };
     } catch (e: any) {
         console.error("Error deleting image:", e);
-        return { success: false, error: 'Görsel veritabanından silinemedi.' };
+        return { success: false, error: e?.message || 'Görsel veritabanından silinemedi.' };
     }
 }

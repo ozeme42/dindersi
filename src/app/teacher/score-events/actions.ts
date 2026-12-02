@@ -1,7 +1,8 @@
 'use server';
 
-import { db } from "@/lib/firebase";
-import { collection, getDocs, query, orderBy, doc, Timestamp, runTransaction, limit, startAfter } from "firebase/firestore";
+import { getAdminDb } from "@/lib/firebase-admin";
+import { Timestamp as AdminTimestamp } from "firebase-admin/firestore";
+import { requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
 import type { ScoreEvent } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import fs from 'fs';
@@ -306,33 +307,65 @@ export async function getScoreEvents(params: {
     searchTerm?: string | null,
     showOnlyExcessiveAttempts?: boolean,
     filterGameType?: string
-}): Promise<{ success: boolean; data?: EnrichedScoreEvent[]; error?: string, lastVisible?: SerializableTimestamp | null }> {
+}): Promise<{ success: boolean; data?: EnrichedScoreEvent[]; error?: string, lastVisible?: SerializableTimestamp | null; capped?: boolean }> {
     noStore();
     const { cursor, searchTerm, showOnlyExcessiveAttempts, filterGameType } = params;
     const itemsPerPage = 20;
 
     try {
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
         const { topicMap, topicTitleMap } = getCurriculumIndexes();
 
-        // 1. Kullanıcı İsimlerini Haritala (Performans için tek sorgu)
-        const usersSnapshot = await getDocs(collection(db, 'users'));
-        const usersMap = new Map(usersSnapshot.docs.map(doc => [doc.id, doc.data().displayName]));
+        const isSuperadmin = caller.role === 'superadmin';
+        const allowedUserIds = new Set<string>();
+        const usersMap = new Map<string, string>();
 
-        const collectionRef = collection(db, 'scoreEvents');
+        if (!isSuperadmin) {
+            let scopedQuery: FirebaseFirestore.Query = adminDb.collection('users').select('displayName', 'schoolName', 'teacherId');
+            if (caller.schoolName) {
+                scopedQuery = scopedQuery.where('schoolName', '==', caller.schoolName);
+            } else {
+                scopedQuery = scopedQuery.where('teacherId', '==', caller.uid);
+            }
+            const scopedUsers = await scopedQuery.get();
+            scopedUsers.docs.forEach(d => {
+                allowedUserIds.add(d.id);
+                usersMap.set(d.id, d.data().displayName || 'Bilinmeyen Kullanıcı');
+            });
+            if (allowedUserIds.size === 0) {
+                return { success: true, data: [], lastVisible: null, capped: false };
+            }
+        }
+
+        const hydrateUserNames = async (docs: FirebaseFirestore.QueryDocumentSnapshot[]) => {
+            if (!isSuperadmin) return;
+            const missingIds = Array.from(new Set(docs.map(d => d.data().userId).filter((uid): uid is string => Boolean(uid) && !usersMap.has(uid))));
+            for (let i = 0; i < missingIds.length; i += 100) {
+                const chunk = missingIds.slice(i, i + 100);
+                const snaps = await adminDb.getAll(...chunk.map(uid => adminDb.collection('users').doc(uid)));
+                snaps.forEach(s => {
+                    if (s.exists) usersMap.set(s.id, s.data()?.displayName || 'Bilinmeyen Kullanıcı');
+                });
+            }
+        };
+
+        const collectionRef = adminDb.collection('scoreEvents');
         const hasFilters = (searchTerm && searchTerm.trim() !== '') || 
                            showOnlyExcessiveAttempts || 
                            (filterGameType && filterGameType !== 'all');
 
-        // DURUM 1: HERHANGİ BİR FİLTRE AKTİFSE
-        // Firestore composite index gereksinimini ve hatasını önlemek için sıralı çekip hafızada filtreliyoruz.
         if (hasFilters) {
-            const finalQuery = query(collectionRef, orderBy('timestamp', 'desc'), limit(500));
-            const snapshot = await getDocs(finalQuery);
+            const snapshot = await collectionRef.orderBy('timestamp', 'desc').limit(500).get();
+            const relevantDocs = isSuperadmin
+                ? snapshot.docs
+                : snapshot.docs.filter(d => allowedUserIds.has(d.data().userId));
 
-            let allData: EnrichedScoreEvent[] = snapshot.docs.map(doc => {
-                const data = doc.data();
-                const ts = data.timestamp;
-                const isoTimestamp = (ts && typeof ts.toDate === 'function') ? ts.toDate().toISOString() : (typeof ts === 'string' ? ts : new Date().toISOString());
+            await hydrateUserNames(relevantDocs);
+
+            let allData: EnrichedScoreEvent[] = relevantDocs.map(doc => {
+                const data = serializeFirestoreData(doc.data());
+                const isoTimestamp = typeof data.timestamp === 'string' ? data.timestamp : new Date().toISOString();
                 const { displayTitle, displaySub, normalizedGameType } = resolveEventDetails(data, topicMap, topicTitleMap);
 
                 return {
@@ -346,12 +379,10 @@ export async function getScoreEvents(params: {
                 } as EnrichedScoreEvent;
             });
 
-            // Filtreleme 1: Aşırı Denemeler (>10)
             if (showOnlyExcessiveAttempts) {
                 allData = allData.filter(event => (event.attemptNumber || 0) > 10);
             }
 
-            // Filtreleme 2: Etkinlik / Oyun Türü
             if (filterGameType && filterGameType !== 'all') {
                 allData = allData.filter(event => 
                     event.normalizedGameType === filterGameType || 
@@ -359,7 +390,6 @@ export async function getScoreEvents(params: {
                 );
             }
 
-            // Filtreleme 3: Arama Terimi
             if (searchTerm && searchTerm.trim() !== '') {
                 const lowerTerm = normalizeTr(searchTerm);
                 allData = allData.filter(event => {
@@ -383,26 +413,28 @@ export async function getScoreEvents(params: {
 
             return {
                 success: true,
-                data: JSON.parse(JSON.stringify(allData)),
-                lastVisible: null
+                data: allData,
+                lastVisible: null,
+                capped: snapshot.size >= 500,
             };
-        } 
-        
-        // DURUM 2: FİLTRE YOK (Normal Sayfalama)
-        else {
-            let q = query(collectionRef, orderBy('timestamp', 'desc'));
+        } else {
+            let q: FirebaseFirestore.Query = collectionRef.orderBy('timestamp', 'desc');
             if (cursor && cursor._seconds) {
-                const startAtTimestamp = new Timestamp(cursor._seconds, cursor._nanoseconds);
-                q = query(q, startAfter(startAtTimestamp));
+                const startAtTimestamp = new AdminTimestamp(cursor._seconds, cursor._nanoseconds);
+                q = q.startAfter(startAtTimestamp);
             }
-            const finalQuery = query(q, limit(itemsPerPage));
+            const fetchLimit = isSuperadmin ? itemsPerPage : 100;
+            const snapshot = await q.limit(fetchLimit).get();
+            const relevantDocs = (isSuperadmin
+                ? snapshot.docs
+                : snapshot.docs.filter(d => allowedUserIds.has(d.data().userId))
+            ).slice(0, itemsPerPage);
 
-            const snapshot = await getDocs(finalQuery);
+            await hydrateUserNames(relevantDocs);
             
-            const data = snapshot.docs.map(doc => {
-                const d = doc.data();
-                const ts = d.timestamp;
-                const isoTimestamp = (ts && typeof ts.toDate === 'function') ? ts.toDate().toISOString() : (typeof ts === 'string' ? ts : new Date().toISOString());
+            const data = relevantDocs.map(doc => {
+                const d = serializeFirestoreData(doc.data());
+                const isoTimestamp = typeof d.timestamp === 'string' ? d.timestamp : new Date().toISOString();
                 const { displayTitle, displaySub, normalizedGameType } = resolveEventDetails(d, topicMap, topicTitleMap);
 
                 return {
@@ -416,14 +448,15 @@ export async function getScoreEvents(params: {
                 } as EnrichedScoreEvent;
             });
 
-            const lastDoc = snapshot.docs[snapshot.docs.length - 1];
+            const lastDoc = relevantDocs[relevantDocs.length - 1] || snapshot.docs[snapshot.docs.length - 1];
             const rawLast = lastDoc ? lastDoc.data().timestamp : null;
             const lastVisible = (rawLast && typeof rawLast === 'object' && 'seconds' in rawLast) ? { _seconds: rawLast.seconds, _nanoseconds: rawLast.nanoseconds } : null;
 
             return {
                 success: true,
-                data: JSON.parse(JSON.stringify(data)),
-                lastVisible
+                data,
+                lastVisible,
+                capped: false,
             };
         }
 
@@ -439,34 +472,51 @@ export async function deleteScoreEvents(eventIds: string[]): Promise<{ success: 
     }
 
     try {
-        await runTransaction(db, async (transaction) => {
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+
+        await adminDb.runTransaction(async (transaction) => {
             const pointsToAdjust: Map<string, number> = new Map();
-            const eventRefs = eventIds.map(id => doc(db, 'scoreEvents', id));
-            
-            const eventDocs = await Promise.all(eventRefs.map(ref => transaction.get(ref)));
+            const eventRefs = eventIds.map(id => adminDb.collection('scoreEvents').doc(id));
+            const eventDocs = await transaction.getAll(...eventRefs);
             
             for (const eventDoc of eventDocs) {
-                if (eventDoc.exists()) {
+                if (eventDoc.exists) {
                     const eventData = eventDoc.data() as ScoreEvent;
                     const currentAdjustment = pointsToAdjust.get(eventData.userId) || 0;
                     pointsToAdjust.set(eventData.userId, currentAdjustment + eventData.points);
                 }
             }
             
-            const userRefs = Array.from(pointsToAdjust.keys()).map(userId => doc(db, 'users', userId));
-            const userDocs = await Promise.all(userRefs.map(ref => transaction.get(ref)));
+            const userIds = Array.from(pointsToAdjust.keys());
+            const userDocs = userIds.length > 0
+                ? await transaction.getAll(...userIds.map(uid => adminDb.collection('users').doc(uid)))
+                : [];
             const userDocMap = new Map(userDocs.map(d => [d.id, d]));
 
+            if (caller.role !== 'superadmin') {
+                for (const uDoc of userDocs) {
+                    if (!uDoc.exists) continue;
+                    const uData = uDoc.data();
+                    const sameSchool = caller.schoolName && uData?.schoolName &&
+                        caller.schoolName.trim().toLocaleLowerCase('tr') === String(uData.schoolName).trim().toLocaleLowerCase('tr');
+                    const sameTeacher = uData?.teacherId === caller.uid;
+                    if (!sameSchool && !sameTeacher) {
+                        throw new Error('Başka bir okulun puan kayıtlarını silme yetkiniz yok.');
+                    }
+                }
+            }
+
             for (const eventDoc of eventDocs) {
-                if (eventDoc.exists()) {
+                if (eventDoc.exists) {
                     transaction.delete(eventDoc.ref);
                 }
             }
 
             for (const [userId, points] of pointsToAdjust.entries()) {
                 const userDoc = userDocMap.get(userId);
-                if (userDoc && userDoc.exists()) {
-                    const currentScore = userDoc.data().score || 0;
+                if (userDoc && userDoc.exists) {
+                    const currentScore = userDoc.data()?.score || 0;
                     transaction.update(userDoc.ref, { score: currentScore - points });
                 }
             }
@@ -475,6 +525,6 @@ export async function deleteScoreEvents(eventIds: string[]): Promise<{ success: 
         return { success: true };
     } catch (error: any) {
         console.error("Error deleting score events and adjusting scores:", error);
-        return { success: false, error: "Puan olayları silinirken ve kullanıcı skorları güncellenirken bir hata oluştu." };
+        return { success: false, error: error?.message || "Puan olayları silinirken ve kullanıcı skorları güncellenirken bir hata oluştu." };
     }
 }

@@ -2,6 +2,8 @@
 
 import fs from 'fs/promises';
 import path from 'path';
+import { getAdminDb } from "@/lib/firebase-admin";
+import { requireTeacher, sanitizePathSegment, serializeFirestoreData } from "@/lib/server-auth";
 import { clearStaticGameCache } from '@/lib/quiz-actions';
 import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
 import { clearQuestionBankCache } from '@/app/student/soru-bankasi/actions';
@@ -17,19 +19,21 @@ export async function getStaticData(dataType: string, id: string): Promise<{ suc
         return { success: false, error: "Veri tipi veya ID belirtilmedi." };
     }
 
-    // Map dataType to a file path
-    const relativePath = path.join('public', 'curriculum', dataType, `${id}.json`);
-    const filePath = path.join(process.cwd(), relativePath);
-
     try {
+        await requireTeacher();
+        const safeType = sanitizePathSegment(dataType);
+        const safeId = sanitizePathSegment(id);
+        const relativePath = path.join('public', 'curriculum', safeType, `${safeId}.json`);
+        const filePath = path.join(process.cwd(), relativePath);
+
         await ensureDirExists(filePath);
         const fileContent = await fs.readFile(filePath, 'utf-8');
         return { success: true, data: JSON.parse(fileContent) };
     } catch (error: any) {
         if (error.code === 'ENOENT') {
-            return { success: true, data: dataType.includes('soru') ? [] : {} }; // Return empty array for question lists, empty object otherwise
+            return { success: true, data: dataType.includes('soru') || dataType === 'questions' || dataType === 'activityItems' ? [] : {} };
         }
-        return { success: false, error: 'Dosya okunurken hata oluştu.' };
+        return { success: false, error: error?.message || 'Dosya okunurken hata oluştu.' };
     }
 }
 
@@ -38,68 +42,81 @@ export async function saveStaticData(dataType: string, id: string, data: any): P
         return { success: false, error: "Veri tipi veya ID belirtilmedi." };
     }
 
-    const relativePath = path.join('public', 'curriculum', dataType, `${id}.json`);
-    const filePath = path.join(process.cwd(), relativePath);
-
     try {
+        await requireTeacher();
+        const safeType = sanitizePathSegment(dataType);
+        const safeId = sanitizePathSegment(id);
+        const relativePath = path.join('public', 'curriculum', safeType, `${safeId}.json`);
+        const filePath = path.join(process.cwd(), relativePath);
+
         await ensureDirExists(filePath);
-        const fileContent = JSON.stringify(data, null, 2); // Pretty-print
+        const fileContent = JSON.stringify(data, null, 2);
         await fs.writeFile(filePath, fileContent, 'utf-8');
         clearStaticGameCache();
         clearCurriculumSelectionCache();
         clearQuestionBankCache();
         return { success: true };
     } catch (error: any) {
-        return { success: false, error: 'Dosya yazılırken hata oluştu.' };
+        return { success: false, error: error?.message || 'Dosya yazılırken hata oluştu.' };
     }
 }
 
 export async function getStaticHtmlContent(dataType: string, id: string): Promise<{ success: boolean; data?: string; error?: string }> {
-     if (!dataType || !id) {
+    if (!dataType || !id) {
         return { success: false, error: "Veri tipi veya ID belirtilmedi." };
     }
-    const relativePath = path.join('public', 'curriculum', dataType, `${id}.html`);
-    const filePath = path.join(process.cwd(), relativePath);
 
-     try {
+    try {
+        await requireTeacher();
+        const safeType = sanitizePathSegment(dataType);
+        const safeId = sanitizePathSegment(id);
+        const relativePath = path.join('public', 'curriculum', safeType, `${safeId}.html`);
+        const filePath = path.join(process.cwd(), relativePath);
+
         await ensureDirExists(filePath);
         const fileContent = await fs.readFile(filePath, 'utf-8');
         return { success: true, data: fileContent };
     } catch (error: any) {
         if (error.code === 'ENOENT') {
-            return { success: true, data: '' }; // Return empty string for new/empty files
+            return { success: true, data: '' };
         }
-        return { success: false, error: 'HTML dosyası okunurken hata oluştu.' };
+        return { success: false, error: error?.message || 'HTML dosyası okunurken hata oluştu.' };
     }
 }
 
 export async function saveStaticHtmlContent(dataType: string, id: string, content: string): Promise<{ success: boolean; error?: string }> {
-     if (!dataType || !id) {
+    if (!dataType || !id) {
         return { success: false, error: "Veri tipi veya ID belirtilmedi." };
     }
-    const relativePath = path.join('public', 'curriculum', dataType, `${id}.html`);
-    const filePath = path.join(process.cwd(), relativePath);
 
-     try {
+    try {
+        await requireTeacher();
+        const safeType = sanitizePathSegment(dataType);
+        const safeId = sanitizePathSegment(id);
+        const relativePath = path.join('public', 'curriculum', safeType, `${safeId}.html`);
+        const filePath = path.join(process.cwd(), relativePath);
+
         await ensureDirExists(filePath);
         await fs.writeFile(filePath, content, 'utf-8');
         return { success: true };
     } catch (error: any) {
-        return { success: false, error: 'HTML dosyası yazılırken hata oluştu.' };
+        return { success: false, error: error?.message || 'HTML dosyası yazılırken hata oluştu.' };
     }
 }
 
-import { db } from "@/lib/firebase";
-import { collection, getDocs } from "firebase/firestore";
-
 export async function syncFirestoreToJson(): Promise<{ success: boolean; message?: string; syncedQuestions?: number; syncedActivities?: number; error?: string }> {
     try {
-        // 1. Firestore questions
-        const questionsSnap = await getDocs(collection(db, "questions"));
+        await requireTeacher();
+        const adminDb = getAdminDb();
+
+        const [questionsSnap, activitiesSnap] = await Promise.all([
+            adminDb.collection("questions").get(),
+            adminDb.collection("activityItems").get(),
+        ]);
+
         const questionsByTopic: Record<string, any[]> = {};
-        
         questionsSnap.docs.forEach(doc => {
-            const data: any = { id: doc.id, ...doc.data() };
+            const data: any = { id: doc.id, ...serializeFirestoreData(doc.data()) };
             const topicId = data.topicId;
             if (topicId) {
                 if (!questionsByTopic[topicId]) questionsByTopic[topicId] = [];
@@ -107,12 +124,9 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
             }
         });
 
-        // 2. Firestore activityItems
-        const activitiesSnap = await getDocs(collection(db, "activityItems"));
         const activitiesByTopic: Record<string, any[]> = {};
-
         activitiesSnap.docs.forEach(doc => {
-            const data: any = { id: doc.id, ...doc.data() };
+            const data: any = { id: doc.id, ...serializeFirestoreData(doc.data()) };
             const topicId = data.topicId;
             if (topicId) {
                 if (!activitiesByTopic[topicId]) activitiesByTopic[topicId] = [];
@@ -123,16 +137,16 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
         let totalQuestions = 0;
         let totalActivities = 0;
 
-        // 3. Write questions to public/curriculum/questions/{topicId}.json
         for (const [topicId, newQuestions] of Object.entries(questionsByTopic)) {
-            const filePath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicId}.json`);
+            const safeTopicId = sanitizePathSegment(topicId);
+            const filePath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${safeTopicId}.json`);
             await ensureDirExists(filePath);
 
             let existing: any[] = [];
             try {
                 const content = await fs.readFile(filePath, 'utf-8');
                 existing = JSON.parse(content);
-            } catch (e) {}
+            } catch {}
 
             const existingTexts = new Set(existing.map(q => (q.text || q.questionText || q.id || '').trim().toLowerCase()));
             const merged = [...existing];
@@ -149,23 +163,22 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
             await fs.writeFile(filePath, JSON.stringify(merged, null, 2), 'utf-8');
         }
 
-        // 4. Write activities to public/curriculum/activities/{topicId}.json
         for (const [topicId, newActivities] of Object.entries(activitiesByTopic)) {
-            const filePath = path.join(process.cwd(), 'public', 'curriculum', 'activities', `${topicId}.json`);
-            await ensureDirExists(filePath);
+            const safeTopicId = sanitizePathSegment(topicId);
+            const mergedFolders = ['activityItems', 'activities'];
+            let merged: any[] = [];
 
-            let existing: any[] = [];
+            const primaryPath = path.join(process.cwd(), 'public', 'curriculum', 'activityItems', `${safeTopicId}.json`);
             try {
-                const content = await fs.readFile(filePath, 'utf-8');
-                existing = JSON.parse(content);
-            } catch (e) {}
+                const content = await fs.readFile(primaryPath, 'utf-8');
+                merged = JSON.parse(content);
+            } catch {}
 
-            const existingKeys = new Set(existing.map(a => {
+            const existingKeys = new Set(merged.map(a => {
                 const text = a.content?.text || a.content?.term || a.id || '';
                 return `${a.type || ''}_${text.trim().toLowerCase()}`;
             }));
 
-            const merged = [...existing];
             for (const a of newActivities) {
                 const text = a.content?.text || a.content?.term || a.id || '';
                 const key = `${a.type || ''}_${text.trim().toLowerCase()}`;
@@ -176,7 +189,12 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
                 }
             }
 
-            await fs.writeFile(filePath, JSON.stringify(merged, null, 2), 'utf-8');
+            const jsonStr = JSON.stringify(merged, null, 2);
+            for (const folder of mergedFolders) {
+                const targetPath = path.join(process.cwd(), 'public', 'curriculum', folder, `${safeTopicId}.json`);
+                await ensureDirExists(targetPath);
+                await fs.writeFile(targetPath, jsonStr, 'utf-8');
+            }
         }
 
         clearStaticGameCache();

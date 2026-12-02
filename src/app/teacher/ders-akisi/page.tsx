@@ -37,40 +37,40 @@ type CourseGroup = { title: string; courses: EnrichedCourse[] };
 
 const CARD_ACCENTS = [
   {
-    bar: 'from-cyan-400 via-sky-500 to-blue-600',
-    badge: 'from-cyan-500 to-blue-600 shadow-cyan-500/25',
-    hoverBorder: 'hover:border-cyan-400/50 hover:shadow-cyan-500/15',
-    pill: 'text-cyan-300 bg-cyan-500/10 border-cyan-400/25',
+    bar: 'from-sky-400 to-blue-600',
+    badge: 'from-sky-500 to-blue-600',
+    hoverBorder: 'hover:border-sky-300',
+    pill: 'text-sky-700 bg-sky-50 border-sky-200',
   },
   {
-    bar: 'from-emerald-400 via-teal-500 to-emerald-600',
-    badge: 'from-emerald-500 to-teal-600 shadow-emerald-500/25',
-    hoverBorder: 'hover:border-emerald-400/50 hover:shadow-emerald-500/15',
-    pill: 'text-emerald-300 bg-emerald-500/10 border-emerald-400/25',
+    bar: 'from-emerald-400 to-teal-600',
+    badge: 'from-emerald-500 to-teal-600',
+    hoverBorder: 'hover:border-emerald-300',
+    pill: 'text-emerald-700 bg-emerald-50 border-emerald-200',
   },
   {
-    bar: 'from-violet-400 via-purple-500 to-indigo-600',
-    badge: 'from-violet-500 to-indigo-600 shadow-violet-500/25',
-    hoverBorder: 'hover:border-violet-400/50 hover:shadow-violet-500/15',
-    pill: 'text-violet-300 bg-violet-500/10 border-violet-400/25',
+    bar: 'from-violet-400 to-indigo-600',
+    badge: 'from-violet-500 to-indigo-600',
+    hoverBorder: 'hover:border-violet-300',
+    pill: 'text-violet-700 bg-violet-50 border-violet-200',
   },
   {
-    bar: 'from-amber-400 via-orange-500 to-rose-500',
-    badge: 'from-amber-500 to-orange-600 shadow-amber-500/25',
-    hoverBorder: 'hover:border-amber-400/50 hover:shadow-amber-500/15',
-    pill: 'text-amber-300 bg-amber-500/10 border-amber-400/25',
+    bar: 'from-amber-400 to-orange-500',
+    badge: 'from-amber-500 to-orange-600',
+    hoverBorder: 'hover:border-amber-300',
+    pill: 'text-amber-700 bg-amber-50 border-amber-200',
   },
   {
-    bar: 'from-rose-400 via-pink-500 to-fuchsia-600',
-    badge: 'from-rose-500 to-pink-600 shadow-rose-500/25',
-    hoverBorder: 'hover:border-rose-400/50 hover:shadow-rose-500/15',
-    pill: 'text-rose-300 bg-rose-500/10 border-rose-400/25',
+    bar: 'from-rose-400 to-pink-600',
+    badge: 'from-rose-500 to-pink-600',
+    hoverBorder: 'hover:border-rose-300',
+    pill: 'text-rose-700 bg-rose-50 border-rose-200',
   },
   {
-    bar: 'from-indigo-400 via-blue-500 to-cyan-500',
-    badge: 'from-indigo-500 to-blue-600 shadow-indigo-500/25',
-    hoverBorder: 'hover:border-indigo-400/50 hover:shadow-indigo-500/15',
-    pill: 'text-indigo-300 bg-indigo-500/10 border-indigo-400/25',
+    bar: 'from-indigo-400 to-blue-600',
+    badge: 'from-indigo-500 to-blue-600',
+    hoverBorder: 'hover:border-indigo-300',
+    pill: 'text-indigo-700 bg-indigo-50 border-indigo-200',
   },
 ];
 
@@ -350,187 +350,156 @@ export default function DersAkisiPage() {
     <div
       ref={pageRef}
       className={cn(
-        'min-h-[100dvh] bg-slate-950 font-sans text-slate-100 relative overflow-x-hidden flex flex-col',
+        'min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] font-sans text-slate-900 relative overflow-x-clip flex flex-col',
         isFullscreen && 'fixed inset-0 z-50 overflow-y-auto'
       )}
     >
-      {/* Ambient Arka Plan Işıkları */}
+      {/* Ferah Pastel Arka Plan Işıkları */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        <div className="absolute -top-40 -left-32 w-[620px] h-[620px] bg-indigo-600/15 rounded-full blur-[150px]" />
-        <div className="absolute top-1/4 -right-32 w-[540px] h-[540px] bg-cyan-500/12 rounded-full blur-[150px]" />
-        <div className="absolute -bottom-40 left-1/3 w-[560px] h-[560px] bg-emerald-500/10 rounded-full blur-[160px]" />
+        <div className="absolute -top-36 left-1/3 w-[520px] h-[360px] bg-sky-200/45 rounded-full blur-[110px]" />
+        <div className="absolute top-1/3 -right-28 w-[380px] h-[380px] bg-indigo-200/35 rounded-full blur-[110px]" />
+        <div className="absolute bottom-0 -left-24 w-[360px] h-[320px] bg-emerald-200/30 rounded-full blur-[100px]" />
       </div>
 
-      {/* ═══ ÜST KONTROL & BAŞLIK ÇUBUĞU ═══ */}
-      <header className="sticky top-0 z-30 border-b border-white/10 bg-slate-950/80 backdrop-blur-xl">
-        <div className="max-w-[1520px] mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4 flex flex-wrap items-center justify-between gap-3">
-          {/* Sol: Marka & Başlık */}
-          <div className="flex items-center gap-3 sm:gap-4 min-w-0">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-indigo-500 via-blue-500 to-cyan-500 p-[1px] shadow-lg shadow-cyan-500/20 shrink-0">
-              <div className="w-full h-full rounded-[15px] bg-slate-950/85 flex items-center justify-center">
-                <Workflow className="w-5 h-5 sm:w-6 sm:h-6 text-cyan-300" />
-              </div>
+      {/* ÜST KONTROL ÇUBUĞU */}
+      <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/85 backdrop-blur-2xl shadow-[0_2px_12px_-4px_rgba(15,23,42,0.06)]">
+        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
+          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+            <Button
+              asChild
+              variant="outline"
+              size="icon"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 shrink-0"
+              title="Öğretmen Paneline Dön"
+            >
+              <Link href="/teacher">
+                <Home className="w-4 h-4" />
+              </Link>
+            </Button>
+
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 flex items-center justify-center text-white shadow-sm shrink-0">
+              <Workflow className="w-5 h-5" />
             </div>
+
             <div className="min-w-0">
-              <div className="flex items-center gap-2.5 flex-wrap">
-                <h1 className="text-xl sm:text-2xl md:text-3xl font-black tracking-tight text-white">
+              <div className="flex items-center gap-2">
+                <h1 className="text-base sm:text-xl font-headline font-black text-slate-900 truncate">
                   Ders Akışı
                 </h1>
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-[11px] sm:text-xs font-bold">
+                <span className="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-700 text-[10px] font-black">
                   <Sparkles className="w-3 h-3" />
-                  <span>Akıllı Tahta Modu</span>
+                  <span>Akıllı Tahta</span>
                 </span>
               </div>
-              <p className="text-xs sm:text-sm text-slate-400 hidden sm:block mt-0.5">
+              <p className="text-[11px] font-semibold text-slate-500 hidden sm:block">
                 Sınıf ve ünitenizi seçip sunuma tek dokunuşla başlayın.
               </p>
             </div>
           </div>
 
-          {/* Sağ: Arama + Tam Ekran + Ana Panel */}
-          <div className="flex items-center gap-2 sm:gap-2.5 w-full md:w-auto">
-            {/* Hızlı Arama */}
-            <div className="relative flex-1 md:w-72 lg:w-80">
-              <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <div className="flex items-center gap-2 w-full md:w-auto">
+            <div className="relative flex-1 md:w-72">
+              <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Konu veya ünite ara..."
-                className="w-full h-11 pl-10 pr-9 rounded-xl bg-white/5 hover:bg-white/[0.07] focus:bg-slate-900 border border-white/10 focus:border-cyan-400/60 text-sm font-medium text-white placeholder:text-slate-500 outline-none transition-all"
+                className="w-full h-9 pl-9 pr-8 rounded-xl bg-slate-50 focus:bg-white border-2 border-slate-200 focus:border-sky-400 text-xs sm:text-sm font-semibold text-slate-900 placeholder:text-slate-400 outline-none transition-all"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 cursor-pointer"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-slate-700 cursor-pointer"
                   aria-label="Aramayı temizle"
                 >
-                  <X className="w-4 h-4" />
+                  <X className="w-3.5 h-3.5" />
                 </button>
               )}
             </div>
 
-            {/* Tam Ekran */}
             <button
               type="button"
               onClick={toggleFullscreen}
               className={cn(
-                'h-11 px-3 sm:px-4 rounded-xl border font-bold text-xs sm:text-sm flex items-center gap-2 transition-all shrink-0 cursor-pointer active:scale-95',
+                'h-9 px-3 rounded-xl border-2 border-b-[3px] font-extrabold text-xs flex items-center gap-1.5 transition-all shrink-0 cursor-pointer',
                 isFullscreen
-                  ? 'bg-emerald-600/25 border-emerald-400/50 text-emerald-200 hover:bg-emerald-600/35'
-                  : 'bg-white/5 hover:bg-white/10 border-white/10 text-slate-200 hover:text-white'
+                  ? 'bg-emerald-600 border-emerald-700 text-white'
+                  : 'bg-white hover:bg-slate-50 border-slate-200 border-b-slate-300 text-slate-700'
               )}
               title={isFullscreen ? 'Tam Ekrandan Çık' : 'Akıllı Tahta Tam Ekran'}
             >
-              {isFullscreen ? (
-                <Minimize2 className="w-4 h-4 text-emerald-300" />
-              ) : (
-                <Maximize2 className="w-4 h-4 text-cyan-300" />
-              )}
+              {isFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4 text-sky-600" />}
               <span className="hidden sm:inline">{isFullscreen ? 'Çık' : 'Tam Ekran'}</span>
             </button>
-
-            {/* Ana Panel */}
-            <Button
-              asChild
-              variant="outline"
-              className="h-11 px-3.5 sm:px-4 rounded-xl border-white/10 bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white font-bold text-xs sm:text-sm shrink-0"
-            >
-              <Link href="/teacher">
-                <Home className="w-4 h-4 sm:mr-2 text-indigo-300" />
-                <span className="hidden sm:inline">Ana Panel</span>
-              </Link>
-            </Button>
           </div>
         </div>
       </header>
 
-      {/* ═══ ANA İÇERİK ═══ */}
-      <main className="flex-1 relative z-10 max-w-[1520px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-6 space-y-5">
+      {/* ANA İÇERİK */}
+      <main className="flex-1 relative z-10 max-w-7xl w-full mx-auto px-3.5 sm:px-6 lg:px-8 py-5 space-y-5">
         {isLoading ? (
-          <div className="flex flex-col justify-center items-center h-[55vh] gap-4">
-            <div className="w-16 h-16 rounded-2xl bg-cyan-500/10 border border-cyan-400/25 flex items-center justify-center">
-              <Loader2 className="h-9 w-9 animate-spin text-cyan-400" />
-            </div>
-            <p className="text-sm sm:text-base font-semibold text-slate-400">
-              Müfredat ve ders akışları hazırlanıyor...
-            </p>
+          <div className="flex flex-col justify-center items-center h-[50vh] gap-3">
+            <Loader2 className="h-10 w-10 animate-spin text-sky-500" />
+            <p className="text-sm font-bold text-slate-500">Müfredat ve ders akışları hazırlanıyor...</p>
           </div>
         ) : courseGroups.length === 0 ? (
-          <div className="text-center py-24 px-6 border border-dashed border-white/15 rounded-3xl bg-slate-900/40">
-            <Layers className="h-16 w-16 mx-auto mb-4 text-slate-500 opacity-60" />
-            <p className="text-xl sm:text-2xl font-bold text-slate-300">
-              Gösterilecek ders materyali bulunamadı.
-            </p>
+          <div className="text-center py-20 px-6 border-2 border-dashed border-slate-300 rounded-3xl bg-white">
+            <Layers className="h-14 w-14 mx-auto mb-3 text-slate-300" />
+            <p className="text-lg font-extrabold text-slate-700">Gösterilecek ders materyali bulunamadı.</p>
           </div>
         ) : normalizedQuery ? (
-          /* ═══ ARAMA SONUÇLARI GÖRÜNÜMÜ ═══ */
           <section className="space-y-4">
             <div className="flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <span className="text-sm sm:text-base font-bold text-white">
-                  “{searchQuery}” için {searchResults.length} sonuç
-                </span>
-              </div>
+              <span className="text-sm font-extrabold text-slate-800">
+                &ldquo;{searchQuery}&rdquo; için {searchResults.length} sonuç
+              </span>
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
-                className="text-xs font-bold text-cyan-300 hover:text-cyan-200 px-3 py-1.5 rounded-lg bg-cyan-500/10 border border-cyan-400/25 cursor-pointer"
+                className="text-xs font-extrabold text-sky-700 hover:bg-sky-100 px-3 py-1.5 rounded-xl bg-sky-50 border border-sky-200 cursor-pointer"
               >
                 Tüm Müfredata Dön
               </button>
             </div>
 
             {searchResults.length === 0 ? (
-              <div className="text-center py-16 px-6 rounded-3xl bg-slate-900/50 border border-white/10">
-                <Search className="w-12 h-12 text-slate-500 mx-auto mb-3" />
-                <p className="text-lg font-bold text-slate-300">Eşleşen konu veya ünite bulunamadı</p>
-                <p className="text-sm text-slate-500 mt-1">
-                  Farklı bir anahtar kelime deneyin veya aramayı temizleyin.
-                </p>
+              <div className="text-center py-14 px-6 rounded-3xl bg-white border-2 border-slate-200">
+                <Search className="w-10 h-10 text-slate-300 mx-auto mb-2" />
+                <p className="text-base font-extrabold text-slate-700">Eşleşen konu veya ünite bulunamadı</p>
               </div>
             ) : (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5 sm:gap-4">
-                {searchResults.map((item, idx) => {
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
+                {searchResults.map((item) => {
                   const accent = CARD_ACCENTS[item.accentIdx % CARD_ACCENTS.length];
                   return (
                     <Link
                       key={item.id}
                       href={item.href}
                       className={cn(
-                        'group relative flex flex-col justify-between min-h-[136px] rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-slate-900/95 to-slate-950/95 border border-white/10 shadow-lg transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] overflow-hidden',
+                        'group relative flex flex-col justify-between min-h-[132px] rounded-2xl p-4 bg-white border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 shadow-sm transition-all duration-150 hover:-translate-y-0.5 overflow-hidden',
                         accent.hoverBorder
                       )}
                     >
-                      <div
-                        className={cn(
-                          'absolute top-0 inset-x-0 h-1 bg-gradient-to-r opacity-85 group-hover:opacity-100',
-                          accent.bar
-                        )}
-                      />
-                      <div className="space-y-2.5">
+                      <div className={cn('absolute top-0 inset-x-0 h-1 bg-gradient-to-r', accent.bar)} />
+                      <div className="space-y-2 pt-1">
                         <div className="flex items-center justify-between gap-2">
-                          <span
-                            className={cn(
-                              'px-2.5 py-0.5 rounded-full text-[11px] font-extrabold border',
-                              accent.pill
-                            )}
-                          >
+                          <span className={cn('px-2 py-0.5 rounded-lg text-[10px] font-black border', accent.pill)}>
                             {item.classLabel}
                           </span>
-                          <span className="text-[11px] font-semibold text-slate-400 truncate max-w-[160px]">
+                          <span className="text-[11px] font-semibold text-slate-400 truncate max-w-[150px]">
                             {item.unitTitle}
                           </span>
                         </div>
-                        <h3 className="text-base sm:text-lg font-extrabold text-white leading-snug line-clamp-2 group-hover:text-cyan-200 transition-colors">
+                        <h3 className="text-sm sm:text-base font-extrabold text-slate-900 leading-snug line-clamp-2 group-hover:text-sky-700 transition-colors">
                           {item.title}
                         </h3>
                       </div>
 
-                      <div className="mt-4 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-bold text-slate-400 group-hover:text-white transition-colors">
+                      <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-slate-500">
                         <span className="truncate">{item.courseTitle}</span>
-                        <span className="inline-flex items-center gap-1 text-cyan-300 shrink-0">
+                        <span className="inline-flex items-center gap-1 text-sky-600 shrink-0 font-extrabold">
                           <Play className="w-3.5 h-3.5 fill-current" />
                           <span>Başlat</span>
                         </span>
@@ -542,10 +511,8 @@ export default function DersAkisiPage() {
             )}
           </section>
         ) : (
-          /* ═══ DERS -> SINIF -> ÜNİTE & KONU KARTLARI ═══ */
           <>
-            {/* Ders Seçimi + Sınıf Seçimi Kontrol Paneli */}
-            <section className="rounded-3xl bg-slate-900/70 backdrop-blur-xl border border-white/10 shadow-2xl p-3.5 sm:p-5 space-y-4">
+            <section className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-sm p-3.5 sm:p-5 space-y-3.5">
               {/* 1. Ders Sekmeleri */}
               <div className="flex flex-wrap items-center gap-2">
                 {courseGroups.map((group) => {
@@ -556,18 +523,18 @@ export default function DersAkisiPage() {
                       type="button"
                       onClick={() => handleSelectCourseGroup(group.title)}
                       className={cn(
-                        'min-h-[44px] px-4 sm:px-5 py-2 rounded-2xl text-sm sm:text-base font-extrabold transition-all flex items-center gap-2.5 cursor-pointer active:scale-95',
+                        'px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold transition-all flex items-center gap-2 cursor-pointer border-2 border-b-[3px]',
                         isActive
-                          ? 'bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-600 text-white shadow-lg shadow-cyan-500/20 border border-white/20'
-                          : 'bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white border border-white/10'
+                          ? 'bg-gradient-to-r from-sky-500 to-indigo-600 border-sky-600 border-b-blue-800 text-white shadow-sm'
+                          : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200 border-b-slate-300'
                       )}
                     >
                       <BookOpen className="w-4 h-4 shrink-0" />
                       <span>{group.title}</span>
                       <span
                         className={cn(
-                          'text-xs px-2 py-0.5 rounded-full font-black',
-                          isActive ? 'bg-white/20 text-white' : 'bg-black/30 text-slate-400'
+                          'text-[11px] px-1.5 py-0.5 rounded-md font-black',
+                          isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
                         )}
                       >
                         {group.courses.length}
@@ -577,10 +544,10 @@ export default function DersAkisiPage() {
                 })}
               </div>
 
-              {/* 2. Sınıf Seçimi (Büyük Dokunmatik Kartlar/Haplar) */}
+              {/* 2. Sınıf Seçimi */}
               {activeGroup && (
-                <div className="pt-3 border-t border-white/10 flex flex-wrap items-center gap-2 sm:gap-2.5">
-                  <span className="text-xs font-extrabold uppercase tracking-wider text-slate-400 mr-1 hidden sm:inline">
+                <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center gap-2">
+                  <span className="text-xs font-black uppercase tracking-wider text-slate-400 mr-1 hidden sm:inline">
                     Sınıf:
                   </span>
                   {activeGroup.courses.map((course) => {
@@ -594,18 +561,16 @@ export default function DersAkisiPage() {
                         type="button"
                         onClick={() => handleSelectClassCourse(course.id)}
                         className={cn(
-                          'min-h-[48px] px-3.5 sm:px-4 py-2 rounded-2xl border font-extrabold text-sm sm:text-base flex items-center gap-2.5 transition-all cursor-pointer active:scale-95',
+                          'px-3 py-1.5 rounded-xl border-2 font-extrabold text-xs sm:text-sm flex items-center gap-2 transition-all cursor-pointer',
                           isSelected
-                            ? 'bg-cyan-500/20 border-cyan-400/70 text-white shadow-lg shadow-cyan-500/15 ring-1 ring-cyan-400/30'
-                            : 'bg-slate-950/60 hover:bg-white/10 border-white/10 text-slate-300 hover:text-white'
+                            ? 'bg-sky-50 border-sky-400 text-sky-900 shadow-sm'
+                            : 'bg-slate-50 hover:bg-white border-slate-200 text-slate-700'
                         )}
                       >
                         <span
                           className={cn(
-                            'w-7 h-7 sm:w-8 sm:h-8 rounded-xl flex items-center justify-center text-xs sm:text-sm font-black shrink-0',
-                            isSelected
-                              ? 'bg-gradient-to-br from-cyan-400 to-blue-600 text-slate-950'
-                              : 'bg-white/10 text-slate-300'
+                            'w-6 h-6 rounded-lg flex items-center justify-center text-xs font-black shrink-0',
+                            isSelected ? 'bg-sky-600 text-white' : 'bg-white border border-slate-200 text-slate-600'
                           )}
                         >
                           {rawNum || course.className?.charAt(0) || 'S'}
@@ -613,10 +578,8 @@ export default function DersAkisiPage() {
                         <span>{formatClassLabel(course.className)}</span>
                         <span
                           className={cn(
-                            'text-[11px] font-bold px-2 py-0.5 rounded-full',
-                            isSelected
-                              ? 'bg-cyan-400/20 text-cyan-200'
-                              : 'bg-white/5 text-slate-400'
+                            'text-[10px] font-bold px-1.5 py-0.5 rounded-md',
+                            isSelected ? 'bg-sky-200/70 text-sky-900' : 'bg-white text-slate-500 border border-slate-200'
                           )}
                         >
                           {topicCount}
@@ -627,17 +590,17 @@ export default function DersAkisiPage() {
                 </div>
               )}
 
-              {/* 3. Hızlı Ünite Filtre Şeridi */}
+              {/* 3. Hızlı Ünite Filtresi */}
               {visibleUnits.length > 1 && (
-                <div className="pt-3 border-t border-white/10 flex items-center gap-2 overflow-x-auto pb-1">
+                <div className="pt-3 border-t border-slate-100 flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
                   <button
                     type="button"
                     onClick={() => setSelectedUnitId('all')}
                     className={cn(
-                      'shrink-0 h-9 px-3.5 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer',
+                      'shrink-0 h-8 px-3 rounded-xl text-xs font-extrabold border transition-all cursor-pointer',
                       selectedUnitId === 'all'
-                        ? 'bg-amber-500 text-slate-950 border-amber-400 shadow-sm'
-                        : 'bg-white/5 hover:bg-white/10 text-slate-300 border-white/10'
+                        ? 'bg-amber-400 text-slate-950 border-amber-500 shadow-sm'
+                        : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
                     )}
                   >
                     Tüm Üniteler ({visibleUnits.length})
@@ -650,10 +613,10 @@ export default function DersAkisiPage() {
                         type="button"
                         onClick={() => setSelectedUnitId(unit.id)}
                         className={cn(
-                          'shrink-0 h-9 px-3.5 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer max-w-[260px] truncate',
+                          'shrink-0 h-8 px-3 rounded-xl text-xs font-bold border transition-all cursor-pointer max-w-[240px] truncate',
                           isUnitActive
-                            ? 'bg-amber-500 text-slate-950 border-amber-400 shadow-sm'
-                            : 'bg-white/5 hover:bg-white/10 text-slate-300 border-white/10'
+                            ? 'bg-amber-400 text-slate-950 border-amber-500 shadow-sm font-extrabold'
+                            : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
                         )}
                         title={unit.title}
                       >
@@ -667,15 +630,15 @@ export default function DersAkisiPage() {
 
             {/* Aktif Sınıf Üniteleri & Konu Kartları */}
             {activeCourse && (
-              <div className="space-y-5">
+              <div className="space-y-4">
                 <div className="flex items-center justify-between px-1">
-                  <div className="flex items-center gap-2.5 text-sm sm:text-base font-bold text-slate-300">
-                    <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse" />
+                  <div className="flex items-center gap-2 text-sm font-extrabold text-slate-800">
+                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
                     <span>
                       {activeGroup?.title} — {formatClassLabel(activeCourse.className)}
                     </span>
                   </div>
-                  <span className="text-xs sm:text-sm font-bold text-slate-400">
+                  <span className="text-xs font-bold text-slate-500">
                     {totalFlowTopicsInActiveCourse} hazır içerik
                   </span>
                 </div>
@@ -690,19 +653,18 @@ export default function DersAkisiPage() {
                   return (
                     <section
                       key={unit.id}
-                      className="rounded-3xl bg-slate-900/65 backdrop-blur-xl border border-white/10 shadow-2xl overflow-hidden"
+                      className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-sm overflow-hidden"
                     >
-                      {/* Ünite Başlığı */}
-                      <div className="px-4 sm:px-6 py-4 bg-white/[0.03] border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
-                        <div className="flex items-center gap-3 sm:gap-4 min-w-0">
-                          <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-indigo-500/30 to-cyan-500/30 border border-cyan-400/30 flex items-center justify-center font-black text-base sm:text-lg text-cyan-200 shrink-0">
+                      <div className="px-4 sm:px-6 py-4 bg-slate-50/70 border-b border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                        <div className="flex items-center gap-3 min-w-0">
+                          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 text-white flex items-center justify-center font-black text-base shrink-0 shadow-sm">
                             {unitNum}
                           </div>
                           <div className="min-w-0">
-                            <h2 className="text-lg sm:text-xl md:text-2xl font-extrabold text-white tracking-tight truncate">
+                            <h2 className="text-base sm:text-lg font-headline font-black text-slate-900 truncate">
                               {unit.title}
                             </h2>
-                            <span className="text-xs font-semibold text-slate-400">
+                            <span className="text-xs font-semibold text-slate-500">
                               {flowTopics.length} konu akışı
                               {unit.hasFlowContent ? ' • Ünite genel akışı mevcut' : ''}
                             </span>
@@ -712,7 +674,7 @@ export default function DersAkisiPage() {
                         {unit.hasFlowContent && (
                           <Link
                             href={`/teacher/presentation?courseId=${activeCourse.id}&unitId=${unit.id}&courseName=${encodeURIComponent(activeCourse.title)}&unitName=${encodeURIComponent(unit.title)}`}
-                            className="h-11 px-4 sm:px-5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 font-black text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-amber-500/20 transition-all active:scale-95 shrink-0"
+                            className="h-10 px-4 rounded-xl bg-amber-400 hover:bg-amber-500 border-2 border-amber-500 border-b-[3px] border-b-amber-700 text-slate-950 font-black text-xs sm:text-sm flex items-center gap-1.5 transition-all shrink-0"
                           >
                             <FileText className="w-4 h-4" />
                             <span>Ünite Akışını Başlat</span>
@@ -721,14 +683,12 @@ export default function DersAkisiPage() {
                         )}
                       </div>
 
-                      {/* Konu Kartları Grid */}
-                      <div className="p-4 sm:p-6">
+                      <div className="p-4 sm:p-5">
                         {flowTopics.length > 0 ? (
-                          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5 sm:gap-4">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
                             {flowTopics.map((topic, topicIndex) => {
                               const presentationUrl = `/teacher/presentation?courseId=${activeCourse.id}&unitId=${unit.id}&topicId=${topic.id}&courseName=${encodeURIComponent(activeCourse.title)}&unitName=${encodeURIComponent(unit.title)}`;
-                              const accent =
-                                CARD_ACCENTS[(topicIndex + unitIndex) % CARD_ACCENTS.length];
+                              const accent = CARD_ACCENTS[(topicIndex + unitIndex) % CARD_ACCENTS.length];
                               const topicNum = extractLeadingNumbers(topic.title)[0];
 
                               return (
@@ -736,53 +696,38 @@ export default function DersAkisiPage() {
                                   key={topic.id}
                                   href={presentationUrl}
                                   className={cn(
-                                    'group relative flex flex-col justify-between min-h-[128px] sm:min-h-[140px] rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-slate-800/80 via-slate-900/95 to-slate-950 border border-white/10 shadow-lg transition-all duration-200 hover:-translate-y-1 hover:shadow-2xl active:scale-[0.98] overflow-hidden',
+                                    'group relative flex flex-col justify-between min-h-[126px] rounded-2xl p-4 bg-[#f9fbff] hover:bg-white border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 shadow-sm transition-all duration-150 hover:-translate-y-0.5 overflow-hidden',
                                     accent.hoverBorder
                                   )}
                                 >
-                                  {/* Üst İnce Parlak Şerit */}
-                                  <div
-                                    className={cn(
-                                      'absolute top-0 inset-x-0 h-1 bg-gradient-to-r opacity-75 group-hover:opacity-100 transition-opacity',
-                                      accent.bar
-                                    )}
-                                  />
+                                  <div className={cn('absolute top-0 inset-x-0 h-1 bg-gradient-to-r', accent.bar)} />
 
-                                  <div className="space-y-3">
+                                  <div className="space-y-2.5 pt-1">
                                     <div className="flex items-center justify-between gap-2">
                                       <div
                                         className={cn(
-                                          'w-9 h-9 rounded-xl bg-gradient-to-br flex items-center justify-center text-white font-black text-sm shadow-md group-hover:scale-105 transition-transform',
+                                          'w-8 h-8 rounded-xl bg-gradient-to-br flex items-center justify-center text-white font-black text-xs shadow-sm',
                                           accent.badge
                                         )}
                                       >
-                                        {topicNum ? (
-                                          <span>{topicNum}</span>
-                                        ) : (
-                                          <GraduationCap className="w-4 h-4" />
-                                        )}
+                                        {topicNum ? <span>{topicNum}</span> : <GraduationCap className="w-4 h-4" />}
                                       </div>
 
-                                      <span
-                                        className={cn(
-                                          'inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold border',
-                                          accent.pill
-                                        )}
-                                      >
+                                      <span className={cn('inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[10px] font-black border', accent.pill)}>
                                         <span className="w-1.5 h-1.5 rounded-full bg-current" />
-                                        <span>Sunum Hazır</span>
+                                        <span>Hazır</span>
                                       </span>
                                     </div>
 
-                                    <h3 className="text-base sm:text-lg font-extrabold text-white leading-snug line-clamp-2 group-hover:text-cyan-100 transition-colors">
+                                    <h3 className="text-sm sm:text-base font-extrabold text-slate-900 leading-snug line-clamp-2 group-hover:text-sky-700 transition-colors">
                                       {topic.title}
                                     </h3>
                                   </div>
 
-                                  <div className="mt-4 pt-3 border-t border-white/5 flex items-center justify-between text-xs font-bold text-slate-400 group-hover:text-white transition-colors">
-                                    <span>Ders Sunumunu Aç</span>
-                                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/5 group-hover:bg-white/15 text-cyan-300 transition-all">
-                                      <Play className="w-3.5 h-3.5 fill-current" />
+                                  <div className="mt-3 pt-2.5 border-t border-slate-200/70 flex items-center justify-between text-xs font-bold text-slate-500">
+                                    <span>Sunumu Aç</span>
+                                    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-sky-50 text-sky-700 border border-sky-200 group-hover:bg-sky-600 group-hover:text-white transition-colors font-extrabold">
+                                      <Play className="w-3 h-3 fill-current" />
                                       <span>Başlat</span>
                                     </span>
                                   </div>
@@ -791,7 +736,7 @@ export default function DersAkisiPage() {
                             })}
                           </div>
                         ) : (
-                          <div className="text-sm sm:text-base text-slate-400 italic py-6 text-center rounded-2xl border border-dashed border-white/10 bg-black/20">
+                          <div className="text-sm text-slate-500 font-medium py-6 text-center rounded-2xl border-2 border-dashed border-slate-200 bg-slate-50/50">
                             {unit.hasFlowContent
                               ? 'Bu ünitenin genel ünite akışını yukarıdaki "Ünite Akışını Başlat" butonundan açabilirsiniz.'
                               : 'Bu ünitede henüz konu akışı bulunmuyor.'}

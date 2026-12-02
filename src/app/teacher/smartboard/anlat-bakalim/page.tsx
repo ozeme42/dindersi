@@ -1,20 +1,31 @@
-
 'use client';
 
+import { Suspense } from 'react';
+import { Loader2 } from 'lucide-react';
 import { SmartboardBireyselClientPage } from '../bireysel/client-page';
 import { DEFAULT_GAME_SETTINGS } from '@/lib/game-config';
-import { Megaphone } from 'lucide-react';
 
-export default function AnlatBakalimSetupPage() {
-    // "Anlat Bakalım" için basitleştirilmiş bir config kullanabiliriz.
-    // Örneğin, sadece ders, ünite, konu seçimi yeterli, soru sayısı gibi ayarlar gereksiz.
-    // Ancak esneklik için bireysel yarışma ayarlarını temel alabiliriz.
-    const gameConfig = DEFAULT_GAME_SETTINGS.teacherBireysel;
+function AnlatBakalimSetupPage() {
+    return (
+        <SmartboardBireyselClientPage
+            gameConfig={DEFAULT_GAME_SETTINGS.teacherBireysel}
+            gamePath="anlat-bakalim"
+            gameName="Anlat Bakalım"
+            gameIconName="Megaphone"
+        />
+    );
+}
 
-    return <SmartboardBireyselClientPage 
-        gameConfig={gameConfig} 
-        gamePath="anlat-bakalim"
-        gameName="Anlat Bakalım"
-        gameIconName="Megaphone"
-    />;
+export default function AnlatBakalimSuspense() {
+    return (
+        <Suspense
+            fallback={
+                <div className="flex min-h-[100dvh] w-full items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]">
+                    <Loader2 className="h-10 w-10 animate-spin text-sky-500" />
+                </div>
+            }
+        >
+            <AnlatBakalimSetupPage />
+        </Suspense>
+    );
 }

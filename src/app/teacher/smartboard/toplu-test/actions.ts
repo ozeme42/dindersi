@@ -5,6 +5,8 @@ import path from 'path';
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
 import { getQuestionsFromBank } from '@/lib/quiz-actions';
+import { getAdminDb } from '@/lib/firebase-admin';
+import { requireTeacher, sanitizePathSegment } from '@/lib/server-auth';
 import type { GetQuizInput } from '@/lib/types';
 
 export interface ClassTestQuestion {
@@ -143,6 +145,7 @@ async function ensureTestsDirectory() {
  */
 export async function getClassTests(): Promise<{ success: boolean; tests: ClassTestSummary[]; error?: string }> {
   try {
+    await requireTeacher();
     await ensureTestsDirectory();
     const indexPath = path.join(TESTS_DIR, 'index.json');
     const content = await fs.readFile(indexPath, 'utf-8');
@@ -159,11 +162,21 @@ export async function getClassTests(): Promise<{ success: boolean; tests: ClassT
  */
 export async function getClassTestById(id: string): Promise<{ success: boolean; test?: ClassTest; error?: string }> {
   try {
+    await requireTeacher();
+    const safeId = sanitizePathSegment(id);
     await ensureTestsDirectory();
-    const filePath = path.join(TESTS_DIR, `${id}.json`);
-    const content = await fs.readFile(filePath, 'utf-8');
-    const test: ClassTest = JSON.parse(content);
-    return { success: true, test };
+    const filePath = path.join(TESTS_DIR, `${safeId}.json`);
+    try {
+      const content = await fs.readFile(filePath, 'utf-8');
+      const test: ClassTest = JSON.parse(content);
+      return { success: true, test };
+    } catch {
+      const dbSnap = await getAdminDb().collection('class_tests').doc(safeId).get();
+      if (dbSnap.exists) {
+        return { success: true, test: dbSnap.data() as ClassTest };
+      }
+      throw new Error('Test bulunamadı');
+    }
   } catch (error: any) {
     console.error(`Error in getClassTestById (${id}):`, error);
     return { success: false, error: 'Test bulunamadı veya okunamadı.' };
@@ -175,14 +188,26 @@ export async function getClassTestById(id: string): Promise<{ success: boolean; 
  */
 export async function saveClassTest(test: ClassTest): Promise<{ success: boolean; error?: string }> {
   try {
+    await requireTeacher();
     if (!test.id || !test.title || !test.questions || test.questions.length === 0) {
       return { success: false, error: 'Test başlığı ve en az bir soru zorunludur.' };
     }
 
+    const safeId = sanitizePathSegment(test.id);
     await ensureTestsDirectory();
-    const filePath = path.join(TESTS_DIR, `${test.id}.json`);
-    test.updatedAt = new Date().toISOString();
-    await fs.writeFile(filePath, JSON.stringify(test, null, 2), 'utf-8');
+    const filePath = path.join(TESTS_DIR, `${safeId}.json`);
+    const testPayload: ClassTest = {
+      ...test,
+      id: safeId,
+      createdAt: test.createdAt || new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
+    };
+    await fs.writeFile(filePath, JSON.stringify(testPayload, null, 2), 'utf-8');
+
+    // Cloud Firestore mirror (App Hosting / stateless runtime persistence)
+    await getAdminDb().collection('class_tests').doc(safeId).set(testPayload, { merge: true }).catch((e) => {
+      console.warn('Firestore mirror warning (saveClassTest):', e);
+    });
 
     // index.json güncelle
     const indexPath = path.join(TESTS_DIR, 'index.json');
@@ -193,19 +218,19 @@ export async function saveClassTest(test: ClassTest): Promise<{ success: boolean
     } catch {}
 
     const summary: ClassTestSummary = {
-      id: test.id,
-      title: test.title,
-      description: test.description,
-      className: test.className,
-      courseName: test.courseName,
-      defaultDurationSeconds: test.defaultDurationSeconds,
-      questionCount: test.questions.length,
-      mcqCount: test.questions.filter(q => q.type === 'mcq').length,
-      openEndedCount: test.questions.filter(q => q.type === 'open_ended').length,
-      createdAt: test.createdAt || new Date().toISOString()
+      id: safeId,
+      title: testPayload.title,
+      description: testPayload.description,
+      className: testPayload.className,
+      courseName: testPayload.courseName,
+      defaultDurationSeconds: testPayload.defaultDurationSeconds,
+      questionCount: testPayload.questions.length,
+      mcqCount: testPayload.questions.filter(q => q.type === 'mcq').length,
+      openEndedCount: testPayload.questions.filter(q => q.type === 'open_ended').length,
+      createdAt: testPayload.createdAt
     };
 
-    const existingIndex = index.findIndex(t => t.id === test.id);
+    const existingIndex = index.findIndex(t => t.id === safeId);
     if (existingIndex !== -1) {
       index[existingIndex] = summary;
     } else {
@@ -225,16 +250,21 @@ export async function saveClassTest(test: ClassTest): Promise<{ success: boolean
  */
 export async function deleteClassTest(id: string): Promise<{ success: boolean; error?: string }> {
   try {
+    await requireTeacher();
+    const safeId = sanitizePathSegment(id);
     await ensureTestsDirectory();
-    const filePath = path.join(TESTS_DIR, `${id}.json`);
+    const filePath = path.join(TESTS_DIR, `${safeId}.json`);
     await fs.unlink(filePath).catch(() => {});
+    await getAdminDb().collection('class_tests').doc(safeId).delete().catch((e) => {
+      console.warn('Firestore mirror warning (deleteClassTest):', e);
+    });
 
     const indexPath = path.join(TESTS_DIR, 'index.json');
     let index: ClassTestSummary[] = [];
     try {
       const content = await fs.readFile(indexPath, 'utf-8');
       index = JSON.parse(content);
-      index = index.filter(t => t.id !== id);
+      index = index.filter(t => t.id !== safeId);
       await fs.writeFile(indexPath, JSON.stringify(index, null, 2), 'utf-8');
     } catch {}
 
@@ -303,6 +333,7 @@ export async function generateAiQuestionsForTest(params: {
   difficulty?: 'Kolay' | 'Orta' | 'Zor' | 'Karışık';
 }): Promise<{ success: boolean; questions: ClassTestQuestion[]; error?: string }> {
   try {
+    await requireTeacher();
     const { apiKey, modelName } = await resolveActiveGeminiConfig();
     if (!apiKey) {
       return {
