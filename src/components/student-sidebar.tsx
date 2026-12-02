@@ -16,6 +16,7 @@ import {
     BookOpen,
     Sparkles,
     Zap,
+    BarChart3,
 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { UserAvatar } from '@/components/user-avatar';
@@ -101,6 +102,13 @@ export function StudentSidebar() {
             label: 'Ders Notları',
             accentBg: 'bg-indigo-500 text-white shadow-sm shadow-indigo-500/30',
             accentText: 'bg-indigo-50 text-indigo-600',
+        },
+        {
+            href: '/student/gelisim',
+            icon: BarChart3,
+            label: 'Başarı Tablom',
+            accentBg: 'bg-teal-500 text-white shadow-sm shadow-teal-500/30',
+            accentText: 'bg-teal-50 text-teal-600',
         },
     ];
 

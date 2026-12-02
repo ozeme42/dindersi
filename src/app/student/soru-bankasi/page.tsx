@@ -9,7 +9,7 @@ import { getCourseQuestionBankStats } from '@/app/student/soru-bankasi/actions';
 
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { BookOpen, GraduationCap, PlayCircle, Target, BrainCircuit, Sparkles, ChevronRight, Map, Trophy, ArrowLeft } from "lucide-react";
+import { BookOpen, GraduationCap, PlayCircle, Target, BrainCircuit, Sparkles, ChevronRight, Map, Trophy, ArrowLeft, BarChart3 } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
@@ -324,14 +324,22 @@ export default function SoruBankasiPage() {
 
             <div className="relative z-10 max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-4 sm:pt-6 space-y-5 sm:space-y-6">
                 {/* Üst Geri & Sayfa Başlığı */}
-                <div className="flex items-center gap-3">
-                    <Button asChild variant="outline" size="icon" className="w-10 h-10 rounded-xl bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50 shrink-0 md:hidden">
-                        <Link href="/student"><ArrowLeft className="w-5 h-5" /></Link>
-                    </Button>
-                    <div className="min-w-0 flex-1">
-                        <p className="text-[11px] font-extrabold text-sky-600 uppercase tracking-widest">Soru Bankası</p>
-                        <h1 className="text-xl sm:text-2xl font-headline font-black text-slate-900 truncate">Macera Haritası</h1>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex items-center gap-3 min-w-0 flex-1">
+                        <Button asChild variant="outline" size="icon" className="w-10 h-10 rounded-xl bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50 shrink-0 md:hidden">
+                            <Link href="/student"><ArrowLeft className="w-5 h-5" /></Link>
+                        </Button>
+                        <div className="min-w-0 flex-1">
+                            <p className="text-[11px] font-extrabold text-sky-600 uppercase tracking-widest">Soru Bankası</p>
+                            <h1 className="text-xl sm:text-2xl font-headline font-black text-slate-900 truncate">Macera Haritası</h1>
+                        </div>
                     </div>
+                    <Button asChild variant="outline" className="h-10 px-3.5 rounded-xl bg-white border-2 border-teal-200 border-b-[3px] border-b-teal-300 text-teal-800 hover:bg-teal-50 font-extrabold text-xs shrink-0">
+                        <Link href="/student/gelisim" className="flex items-center gap-1.5">
+                            <BarChart3 className="w-4 h-4 text-teal-600" />
+                            <span>Başarı Tablom</span>
+                        </Link>
+                    </Button>
                 </div>
 
                 {/* Renkli Hero Bento Kartı */}

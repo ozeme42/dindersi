@@ -22,6 +22,7 @@ import {
     CheckCircle2,
     Star,
     Play,
+    BarChart3,
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/context/auth-context';
@@ -780,6 +781,29 @@ function PageContent() {
                         </Link>
                     </div>
                 </section>
+
+                {/* ── KONU BAŞARI & İLERLEME TABLOSU KISAYOLU ── */}
+                <Link href="/student/gelisim" className="block group">
+                    <div className="rounded-3xl border-2 border-teal-200/90 border-b-[4px] border-b-teal-300/90 bg-gradient-to-r from-white via-emerald-50/60 to-sky-50/70 px-4 py-3 sm:px-5 sm:py-3.5 shadow-sm hover:-translate-y-0.5 active:translate-y-[1px] transition-all flex items-center justify-between gap-3">
+                        <div className="flex items-center gap-3 min-w-0">
+                            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                                <BarChart3 className="w-5 h-5" />
+                            </div>
+                            <div className="min-w-0">
+                                <p className="font-headline font-black text-slate-900 text-sm sm:text-base leading-tight truncate">
+                                    Konu İlerleme &amp; Başarı Tablom
+                                </p>
+                                <p className="text-slate-500 text-[11px] sm:text-xs font-semibold truncate mt-0.5">
+                                    Konu çalışma, soru bankası ve oyun durumlarını tek tabloda incele
+                                </p>
+                            </div>
+                        </div>
+                        <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-teal-600 text-white font-extrabold text-xs shrink-0 shadow-xs group-hover:bg-teal-700 transition-colors">
+                            <span className="hidden sm:inline">Tabloyu Aç</span>
+                            <ChevronRight className="w-4 h-4" />
+                        </span>
+                    </div>
+                </Link>
 
                 {/* ── MACERA MODÜLLERİ & LİDERLİK ── */}
                 <div className="lg:grid lg:grid-cols-12 lg:gap-6 space-y-5 lg:space-y-0">
