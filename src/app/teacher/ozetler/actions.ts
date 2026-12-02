@@ -8,7 +8,17 @@ import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
 import { revalidatePath, revalidateTag } from 'next/cache';
 import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
-import { NOTEBOOK_SHEET_CSS, formatNotebookSheetHtml } from '@/lib/notebook-sheet-template';
+import { formatNotebookSheetHtml } from '@/lib/notebook-sheet-template';
+import {
+    countStructuredSummaryWords,
+    parseStructuredSummary,
+    serializeStructuredSummaryToHtml,
+    toYazilacaklarData,
+} from '@/lib/structured-summary';
+import {
+    buildRefineStructuredSummaryPrompt,
+    buildStructuredSummaryPrompt,
+} from '@/ai/flows/structured-summary-prompt';
 
 export interface OzetItem {
     id: string;
@@ -33,6 +43,7 @@ export interface OzetItem {
 }
 
 const OZETLER_DIR = path.join(process.cwd(), 'public', 'curriculum', 'ozetler');
+const YAZILACAKLAR_DIR = path.join(process.cwd(), 'public', 'curriculum', 'yazilacaklar');
 const MANIFEST_PATH = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
 const SOURCE_TEXTS_PATH = path.join(process.cwd(), 'public', 'curriculum', 'source-texts.json');
 
@@ -150,7 +161,10 @@ export async function loadAllOzetlerData(): Promise<{ success: boolean; items: O
                     }
 
                     const unitTrimmed = (unitHtml || '').trim();
-                    const unitWordCount = getHtmlWordCount(unitTrimmed);
+                    const unitStructured = parseStructuredSummary(unitTrimmed);
+                    const unitWordCount = unitStructured
+                        ? countStructuredSummaryWords(unitStructured)
+                        : getHtmlWordCount(unitTrimmed);
 
                     items.push({
                         id: `unit_${unit.id}`,
@@ -187,7 +201,10 @@ export async function loadAllOzetlerData(): Promise<{ success: boolean; items: O
                         }
 
                         const topicTrimmed = (topicHtml || '').trim();
-                        const topicWordCount = getHtmlWordCount(topicTrimmed);
+                        const topicStructured = parseStructuredSummary(topicTrimmed);
+                        const topicWordCount = topicStructured
+                            ? countStructuredSummaryWords(topicStructured)
+                            : getHtmlWordCount(topicTrimmed);
                         const topicSource = (sourceTextsMap.topics[topic.id] || topic.sourceText || '').trim();
 
                         items.push({
@@ -236,41 +253,91 @@ export async function saveOzetContent(
 
     const targetId = topicId || unitId;
     const isTopic = !!topicId;
-    const trimmedHtml = (htmlContent || '').trim();
-    const wordCount = getHtmlWordCount(trimmedHtml);
+    const rawTrimmed = (htmlContent || '').trim();
+    const structured = parseStructuredSummary(rawTrimmed);
+    const trimmedHtml = structured ? serializeStructuredSummaryToHtml(structured) : rawTrimmed;
+    const wordCount = structured ? countStructuredSummaryWords(structured) : getHtmlWordCount(trimmedHtml);
 
     try {
         await fs.mkdir(OZETLER_DIR, { recursive: true });
 
-        // 1. Yerel HTML dosyasına kaydet
+        // 1. Yerel HTML dosyasına kaydet (v2 ise gömülü JSON + A4 yazdırılabilir HTML)
         const targetHtmlPath = path.join(OZETLER_DIR, `${targetId}.html`);
         await fs.writeFile(targetHtmlPath, trimmedHtml, 'utf-8');
 
-        // Opsiyonel JSON dosyası
+        // JSON dosyasına kaydet (v2 yapılandırılmış veri dahil)
         const targetJsonPath = path.join(OZETLER_DIR, `${targetId}.json`);
         try {
-            await fs.writeFile(targetJsonPath, JSON.stringify({
-                htmlContent: trimmedHtml,
-                updatedAt: new Date().toISOString()
-            }, null, 2), 'utf-8');
+            await fs.writeFile(targetJsonPath, JSON.stringify(
+                structured
+                    ? {
+                        version: 2,
+                        summary: structured,
+                        htmlContent: trimmedHtml,
+                        updatedAt: new Date().toISOString()
+                    }
+                    : {
+                        htmlContent: trimmedHtml,
+                        updatedAt: new Date().toISOString()
+                    },
+                null,
+                2
+            ), 'utf-8');
         } catch {}
+
+        // v2 Konu Özetinde kavramlar ve defter notlarını yazilacaklar/{id}.json ile senkronize et
+        const syncedYazilacaklar = structured && isTopic && (structured.concepts.length > 0 || structured.notebookNotes.length > 0)
+            ? toYazilacaklarData(structured)
+            : null;
+        if (syncedYazilacaklar) {
+            try {
+                await fs.mkdir(YAZILACAKLAR_DIR, { recursive: true });
+                const yazilacaklarPath = path.join(YAZILACAKLAR_DIR, `${targetId}.json`);
+                let existingYazilacaklar: any = {};
+                try {
+                    const prevRaw = await fs.readFile(yazilacaklarPath, 'utf-8');
+                    existingYazilacaklar = JSON.parse(prevRaw);
+                } catch {}
+
+                const nextNotes = syncedYazilacaklar.notes.length > 0
+                    ? syncedYazilacaklar.notes
+                    : (Array.isArray(existingYazilacaklar.notes) ? existingYazilacaklar.notes : []);
+                const nextConcepts = syncedYazilacaklar.conceptDefinitions.length > 0
+                    ? syncedYazilacaklar.conceptDefinitions
+                    : (Array.isArray(existingYazilacaklar.conceptDefinitions) ? existingYazilacaklar.conceptDefinitions : []);
+
+                await fs.writeFile(yazilacaklarPath, JSON.stringify({
+                    ...existingYazilacaklar,
+                    notes: nextNotes,
+                    conceptDefinitions: nextConcepts,
+                    updatedAt: new Date().toISOString()
+                }, null, 2), 'utf-8');
+            } catch (ySyncErr) {
+                console.warn('Yazilacaklar auto-sync warning:', ySyncErr);
+            }
+        }
 
         // 2. Firestore veritabanına kaydet
         try {
             const db = getAdminDb();
             if (db) {
                 if (isTopic) {
+                    const topicPayload: Record<string, any> = {
+                        htmlContent: trimmedHtml,
+                        hasOzetContent: trimmedHtml.length > 0,
+                        summaryVersion: structured ? 2 : 1,
+                        updatedAt: new Date()
+                    };
+                    if (syncedYazilacaklar && syncedYazilacaklar.notes.length > 0) {
+                        topicPayload.writingContent = { notes: syncedYazilacaklar.notes };
+                    }
                     await db.collection('courses')
                         .doc(courseId)
                         .collection('units')
                         .doc(unitId)
                         .collection('topics')
                         .doc(topicId)
-                        .set({
-                            htmlContent: trimmedHtml,
-                            hasOzetContent: trimmedHtml.length > 0,
-                            updatedAt: new Date()
-                        }, { merge: true });
+                        .set(topicPayload, { merge: true });
                 } else {
                     await db.collection('courses')
                         .doc(courseId)
@@ -279,6 +346,7 @@ export async function saveOzetContent(
                         .set({
                             htmlContent: trimmedHtml,
                             hasUnitOzet: trimmedHtml.length > 0,
+                            summaryVersion: structured ? 2 : 1,
                             updatedAt: new Date()
                         }, { merge: true });
                 }
@@ -330,6 +398,8 @@ export async function saveOzetContent(
             revalidatePath('/teacher/ozetler');
             revalidatePath('/teacher/smartboard/ozetler');
             revalidatePath('/student/ozetler');
+            revalidatePath('/student/ders-notlari');
+            revalidatePath('/konu');
             revalidatePath('/ozetler');
         } catch {}
 
@@ -387,78 +457,34 @@ export async function generateOzetWithAi(params: {
         const displayTitle = (isUnit ? (unitTitle || title) : title).toUpperCase();
         const displayCourse = courseTitle || 'Din Kültürü ve Ahlak Bilgisi';
 
-        const prompt = `Sen uzman bir pedagojik içerik tasarımcısı, MEB Din Kültürü başyazarı ve web geliştiricisisin. Görevin, sana verilen ders konusunu / metnini öğrencilerin ilgisini çeken, akılda kalıcı, "Sketchnote / Renkli Defter Notu" tarzında, KAPSAMLI, HİÇBİR KONUYU VE KAVRAMI ATLAMAYAN, tek parça ve yazdırılabilir bir HTML infografik ders notuna dönüştürmektir.
-
-HEDEF DERS NOTU: ${title} (${isUnit ? 'Ünite Özeti' : 'Konu Özeti'})
-SINIF: ${displayGrade}
-DERS: ${displayCourse}
-${isUnit && topicTitles && topicTitles.length > 0 ? `ÜNİTEDEKİ KONULAR:\n${topicTitles.map((t, idx) => `${idx + 1}. ${t}`).join('\n')}\n` : ''}
-
-DERS KİTABI KAYNAK METNİ:
-"""
-${sourceText || 'Bu konunun MEB Din Kültürü ve Ahlak Bilgisi ders kitabı kazanımlarını temel al.'}
-"""
-
-📐 KRİTİK PEDAGOJİK VE YAPI DÜZENİ KURALLARI (KESİNLİKLE EKSİKSİZ VE DETAYLI OLACAK):
-
-0. Marka Şeridi (<div class="sheet-brand-bar">):
-- Not kağıdının (<div class="notebook-sheet">) en tepesinde, header'dan hemen önce belirgin marka şeridi yer alacaktır:
-  <div class="sheet-brand-bar">
-    <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
-    <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
-  </div>
-
-1. Başlık Alanı (<header class="header">) - KESİNLİKLE TAM DENGELİ VE SAYFA ORTALI OLMALIDIR:
-- Sol tarafta kompakt sınıf rozeti: <div class="badge-grade">★ ${displayGrade} Din Kültürü</div>
-- Ortada KESİNLİKLE SAYFANIN TAM MERKEZİNE HİZALANMIŞ (tam simetrik, dengeli ve geniş) ana başlık ve alt başlık alanı:
-  <div class="title-area">
-    <div class="title-banner">${displayTitle}</div>
-    <div class="subtitle-banner">✨ Detaylı Konu Özeti, Tüm Anahtar Kavramlar ve Önemli İpuçları</div>
-  </div>
-- Sağ tarafta dengeli 1-2 cümlelik "Altın Kural / Önemli İpucu" kutucuğu:
-  <div class="quote-box"><strong>🌙 Altın Kural / Ayet-Hadis:</strong> "İlgili veciz mesaj"</div>
-- DİKKAT: Konu başlığı (.title-banner) kesinlikle sayfanın tam ortasında simetrik yer alacaktır. BAŞLIK İÇİNE KESİNLİKLE <br> EKLEME, BAŞLIĞI TEK PARÇA YAZ.
-
-2. Kavramlar Kutusu (Sarı Blok - TÜM KAVRAMLAR EKSİKSİZ) (<section class="box box-yellow">):
-- Başlık: <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-exam">Temel Kavramlar 🎯</span></div>
-- ÇOK ÖNEMLİ: ASLA 4 VEYA 6 KAVRAMLA SINIRLAMA! Kaynak metinde geçen BÜTÜN anahtar kavramları, terimleri, şahısları, mekanları, antlaşmaları ve kavram kutularını eksiksiz çıkar! (Örn: Muhammedü'l-Emin, Emin, Cahiliye Dönemi, Hilfülfudul, Kâbe Hakemliği, Hacerülesved, Ahde Vefa, Nebevi Nezaket, Tâhire, Meysere, Ebü'l-Kasım, Haniflik, Tevhit, Hira Mağarası, Kadir Gecesi, Alak Suresi, Nâmûs-ı Ekber, Varaka b. Nevfel, Fetret-i Vahiy, Müddessir, Dârülerkâm, Necaşi, Habeşistan Hicreti, Boykot Yılları, Senetü'l-Hüzn, Taif Seferi, İsrâ ve Mi'rac, Akabe Biatleri, Mus'ab b. Umeyr, Hicret, Sevr Mağarası, Kuba, Muâhât, Ensar, Muhacir, Mescid-i Nebevi, Suffe, Medine Vesikası, Bedir-Uhud-Hendek Savaşları, Hudeybiye, Davet Mektupları, Mekke'nin Fethi, Veda Hutbesi, Ravza-i Mutahhara vb.).
-- <div class="concepts-grid"> içinde HER KAVRAM İÇİN bir <div class="concept-card"> oluştur (15-30 arası kavram olabilir, CSS grid otomatik dengeli dizer).
-- Her kavram kartının üstünde renkli bir rozet (<span class="concept-badge badge-c-yellow/green/cyan/pink/purple/orange">Kavram</span>), altında ise ortaokul öğrencisinin anlayacağı net ve açıklayıcı tanım olsun. Kilit kelimeleri <mark> ile sarı fosforlu vurgula.
-
-3. Konu Başlıkları ve Kapsamlı Detay Alanları (HİÇBİR KONU BAŞLIĞINI ATLAMA):
-- ASLA sadece 4 madde yazıp geçme! Kaynak metindeki TÜM ana başlıkları ve alt başlıkları ayrı ayrı, genişçe ele al.
-- Her ana konu için ayrı renkli kutular (<section class="box box-cyan">, <section class="box box-pink">, <section class="box box-purple">, <section class="box box-orange"> vb.) veya ikili sütunlar (<div class="columns-2">) oluştur.
-- SIRA DÜZENİ: İkili sütunlarda (<div class="columns-2">) maddeleri (<div class="list-item">) doğrudan columns-2 içine koy (araya wrapper div koyma). Böylece CSS Grid otomatik olarak 1 ile 2'yi yan yana, 3 ile 4'ü yan yana, 5 ile 6'yı yan yana, 7 ile 8'i yan yana dizer.
-- Her konu başlığı altında 6 ila 12 numaralı detaylı madde (<div class="list-item"><div class="bullet-num">X</div><div class="list-content"><strong>Alt Başlık / Olay:</strong> Detaylı açıklama... <mark>kilit kelimeler</mark></div></div>) oluştur.
-- Metindeki tüm olaylar (çobanlık, Şam kervanı, Nebevi Nezaket ve Enes b. Malik'in anlattıkları, Cahiliye zulümleri, Hilfülfudul ve Abdullah b. Cüdan evi, Zübeydli tüccar & Ebu Cehil olayı, ahde vefa 3 gün bekleme, Hz. Hatice evliliği ve 7 çocuğu, Kâbe Hakemliğinde hırka ile Hacerülesved'in konması; Hira tefekkürü, 610 Kadir Gecesi ilk vahiy Alak 1-5, Varaka b. Nevfel müjdesi, Fetret-i Vahiy ve Müddessir açık daveti, Dârülerkâm, Habeşistan hicretleri ve Necaşi, 3 yıllık Boykot dönemi, Hüzün Yılı ve Taif taşlanması ile af duası, İsrâ ve Mi'rac 5 vakit namaz, Akabe Biatleri ve Mus'ab b. Umeyr, Hicret ve Sevr Mağarası, Kuba ve Ranuna, Muâhât kardeşliği, Mescid-i Nebevi ve Suffe mektebi, Medine Vesikası ilk anayasa, Bedir-Uhud-Hendek savunma savaşları, Hudeybiye Barışı ve hükümdarlara davet mektupları, Mekke'nin fethi ve genel af, Veda Haccı ve Veda Hutbesi evrensel insan hakları, 8 Haziran 632 vefatı ve Ravza-i Mutahhara) EKSİKSİZ VE DETAYLI YER ALMALIDIR!
-
-4. En Çok Karıştırılanlar ve Kritik Noktalar (Yeşil Blok) (<section class="box box-green">):
-- Başlık: <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
-- Öğrencilerin en çok karıştırdığı en az 4-6 kritik noktayı <div class="traps-grid"> içinde <div class="trap-card"><strong>Tuzak / Dikkat:</strong> Açıklama</div> hap bilgi olarak sun. (İlk hicret yeri Habeşistan vs Medine, Hilfülfudul'un peygamberlik öncesi kurulması, Ensar-Muhacir ayrımı, Hira ve Sevr mağaraları farkı, Uhud Okçular Tepesi ve Hendek taktiği, Veda Hutbesi evrensel ilkeleri).
-
-5. Altbilgi (Footer) (<footer class="footer">):
-- <footer class="footer"><div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div><div>🌱 <em>"İlim rütbesi rütbelerin en yücesidir."</em></div></footer>
-
-⚠️ KESİNLİKLE YASAK: Özette hiçbir yerde "sınav", "sınavda çıkar", "sınavda kesin çıkar", "sınav tüyosu", "sınav tuzakları" gibi sınav odaklı ifadeler ASLA KULLANILMAYACAKTIR! Bunların yerine "Önemli Bilgi", "Kritik Nokta", "Dikkat Edelim", "Temel Kavram", "Altın Kural" gibi pedagojik ifadeler kullanılmalıdır.
-
-🎨 TEKNİK VE CSS KURALLARI:
-- Yazı tipleri: Caveat:wght@700 (başlıklar) ve Patrick Hand (metinler).
-- Not kağıdı: <div class="notebook-sheet" id="summaryCard"> içinde sağa sola tam yaslı, kenarları ferah, akıllı tahtaya tam uyumlu.
-- Buton: <div class="toolbar"><button class="btn" onclick="window.print()">🖨️ Yazdır / PDF Olarak Kaydet</button></div>
-- Çıktı olarak SADECE geçerli, eksiksiz ve tek başına çalışan tek parça HTML kodu ver (asla markdown backtick veya açıklama yazma).
-`;
+        const prompt = buildStructuredSummaryPrompt({
+            title,
+            type,
+            sourceText,
+            grade,
+            courseTitle,
+            unitTitle,
+            topicTitles,
+        });
 
         const generatedRaw = await runGeminiWithFallback({
             apiKey: cleanKey,
             primaryModel: modelName,
-            prompt
+            prompt,
+            generationConfig: {
+                responseMimeType: 'application/json',
+                temperature: 0.35,
+            },
         });
 
-        const formattedHtml = formatNotebookSheetHtml(generatedRaw, {
-            title: isUnit ? (unitTitle || title) : title,
-            grade,
-            courseTitle
-        });
+        const parsedStructured = parseStructuredSummary(generatedRaw);
+        const formattedHtml = parsedStructured
+            ? serializeStructuredSummaryToHtml(parsedStructured)
+            : formatNotebookSheetHtml(generatedRaw, {
+                title: isUnit ? (unitTitle || title) : title,
+                grade,
+                courseTitle
+            });
 
         return { success: true, htmlContent: formattedHtml };
     } catch (err: any) {
@@ -469,7 +495,7 @@ ${sourceText || 'Bu konunun MEB Din Kültürü ve Ahlak Bilgisi ders kitabı kaz
 
 /**
  * AI Summary Refiner / Editor.
- * Modifies an existing Sketchnote/Notebook-Sheet summary based on the teacher's natural language instructions.
+ * Modifies a StructuredSummaryV2 (or legacy HTML) based on the teacher's instructions.
  */
 export async function refineOzetWithAi(params: {
     currentHtml: string;
@@ -503,6 +529,29 @@ export async function refineOzetWithAi(params: {
             };
         }
 
+        const existingStructured = parseStructuredSummary(currentHtml);
+
+        if (existingStructured) {
+            const structuredPrompt = buildRefineStructuredSummaryPrompt({
+                currentSummary: existingStructured,
+                instruction,
+                sourceText,
+            });
+            const refinedRaw = await runGeminiWithFallback({
+                apiKey: cleanKey,
+                primaryModel: modelName,
+                prompt: structuredPrompt,
+                generationConfig: {
+                    responseMimeType: 'application/json',
+                    temperature: 0.3,
+                },
+            });
+            const parsedRefined = parseStructuredSummary(refinedRaw);
+            if (parsedRefined) {
+                return { success: true, htmlContent: serializeStructuredSummaryToHtml(parsedRefined) };
+            }
+        }
+
         const displayGrade = grade ? `${grade}. Sınıf` : 'Ortaokul';
         const displayCourse = courseTitle || 'Din Kültürü ve Ahlak Bilgisi';
 
@@ -529,20 +578,10 @@ ${sourceText.slice(0, 8000)}
 
 🔴 DÜZELTME VE UYGULAMA KURALLARI:
 1. ÖĞRETMENİN İSTEĞİNİ EKSİKSİZ UYGULA:
-   - Öğretmenin belirttiği düzeltmeyi (örn: "Kavramı değiştir", "Maddeleri kısalt", "Ayet mealini ekle", "Dili sadeleştir", "Fosforlu vurguları artır", "Yeni kritik nokta ekle") mevcut HTML dokümanına tam olarak yansıt.
    - İstenmeyen kısımları bozma, mevcut yapıyı ve zengin içeriği koru.
-
-2. "SKETCHNOTE / RENKLİ DEFTER NOTU" TASARIM DİLİNİ VE CLASS'LARINI KORU:
-   - Başlık alanı: .header (kesinlikle tam dengeli ve sayfa ortalı 3 sütunlu grid), .badge-grade (kompakt sınıf rozeti, örn: "★ 5. Sınıf"), .title-area (.title-banner ve .subtitle-banner sayfa merkezinde tam ortalanmış), .quote-box (sağda dengeli kutucuk)
-   - Sarı Kutu (Kavramlar): .box.box-yellow, simetrik .concepts-grid, .concept-card, .concept-badge (badge-c-yellow/green/cyan/pink/purple/orange), <mark> fosforlu vurgular
-   - İki Sütunlu Detay: .columns-2, .box.box-cyan (mavi), .box.box-pink (pembe), .list-item ve .bullet-num (.bullet-num-pink)
-   - Yeşil Kutu (Kritik Noktalar & Dikkat Edilecekler): .box.box-green, .traps-grid, .trap-card
-   - Altbilgi: .footer
-   - Tipografi: Caveat:wght@700 ve Patrick Hand
-
+2. "SKETCHNOTE / RENKLİ DEFTER NOTU" TASARIM DİLİNİ VE CLASS'LARINI KORU.
 3. ÇIKTI FORMATI:
-   - SADECE tam, geçerli ve tek parça HTML kodunu ver (<!DOCTYPE html> ile başlasın veya <div class="notebook-sheet"> ile devam etsin).
-   - Asla markdown backtick (\`\`\`html) veya hiçbir açıklama ekleme.`;
+   - SADECE tam, geçerli ve tek parça HTML kodunu ver (asla markdown backtick veya açıklama ekleme).`;
 
         const generatedRaw = await runGeminiWithFallback({
             apiKey: cleanKey,

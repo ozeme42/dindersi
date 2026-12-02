@@ -1,0 +1,335 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "type": "topic",
+    "header": {
+      "grade": "5. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "3.Kur’an-ı Kerim",
+      "title": "1. Kur’an-ı Kerim’in İç Düzeni",
+      "subtitle": "Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları",
+      "mottoOrQuote": {
+        "label": "Altın Kural",
+        "text": "Doğrusu kitabı biz indirdik, onun koruyucusu elbette biziz.",
+        "source": "Hicr suresi, 9. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Kur’an",
+        "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelir. Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan ve okunmasıyla ibadet edilen Allah’ın kelamıdır.",
+        "highlightKeyword": "Allah'ın Kelamı",
+        "color": "amber"
+      },
+      {
+        "term": "Furkan",
+        "definition": "Doğru ile yanlışı, iyi ile kötüyü birbirinden ayıran demektir. Kur’an-ı Kerim’in güzel isimlerinden biridir.",
+        "highlightKeyword": "Doğru ile Yanlışı Ayıran",
+        "color": "emerald"
+      },
+      {
+        "term": "Nur",
+        "definition": "İnsanlığın yolunu kıyamete kadar aydınlatacak ışık demektir ve Kur’an’ın isimleri arasındadır.",
+        "highlightKeyword": "Aydınlatıcı Işık",
+        "color": "emerald"
+      },
+      {
+        "term": "Şifa",
+        "definition": "Müminlerin kalplerine huzur ve manevi hastalıklara çare olması bakımından Kur’an’ın ismidir.",
+        "highlightKeyword": "Kalplere Huzur",
+        "color": "rose"
+      },
+      {
+        "term": "Zikir",
+        "definition": "İnsana yaratıcısını ve kendini hatırlatan ilahi mesaj anlamında Kur’an’ın isimlerinden biridir.",
+        "highlightKeyword": "Hatırlatıcı",
+        "color": "violet"
+      },
+      {
+        "term": "Kelam",
+        "definition": "Yüce Allah’ın sözü anlamına gelen ve Kur’an-ı Kerim’i niteleyen güzel isimlerden biridir.",
+        "highlightKeyword": "Yüce Allah'ın Sözü",
+        "color": "rose"
+      },
+      {
+        "term": "Ayet",
+        "definition": "Kur’an surelerini oluşturan harf, kelime veya cümlelere verilen isimdir.",
+        "highlightKeyword": "Cümle veya Harf Topluluğu",
+        "color": "amber"
+      },
+      {
+        "term": "Durak",
+        "definition": "Ayetlerin bittiğini gösteren ve içlerinde ayet numaralarının yazılı olduğu küçük yuvarlak işaretlerdir.",
+        "highlightKeyword": "Ayet Numarası İşareti",
+        "color": "emerald"
+      },
+      {
+        "term": "Mekki Ayet",
+        "definition": "Hz. Muhammed’in (sav) peygamberliğinin Mekke döneminde inen ayetlerdir.",
+        "highlightKeyword": "Mekke Dönemi",
+        "color": "amber"
+      },
+      {
+        "term": "Medeni Ayet",
+        "definition": "Hz. Muhammed’in (sav) peygamberliğinin Medine döneminde inen ayetlerdir.",
+        "highlightKeyword": "Medine Dönemi",
+        "color": "rose"
+      },
+      {
+        "term": "Sure",
+        "definition": "Kur’an-ı Kerim’in ayetlerden oluşan bölümlerine verilen isimdir. Toplam 114 sure vardır.",
+        "highlightKeyword": "Ayetler Bölümü",
+        "color": "emerald"
+      },
+      {
+        "term": "Cüz",
+        "definition": "Kur’an-ı Kerim’in yirmi sayfadan oluşan her bir bölümüdür. Toplam 30 cüz bulunur.",
+        "highlightKeyword": "Yirmi Sayfalık Bölüm",
+        "color": "orange"
+      },
+      {
+        "term": "Cüz Gülü",
+        "definition": "Her cüzün başlangıcında sayfanın kenarında yer alan sembollerdir.",
+        "highlightKeyword": "Cüz Başlangıç Sembolü",
+        "color": "amber"
+      },
+      {
+        "term": "Hatim",
+        "definition": "Kur’an-ı Kerim’i baştan sona kadar sırasıyla okumaktır.",
+        "highlightKeyword": "Baştan Sona Okuma",
+        "color": "rose"
+      },
+      {
+        "term": "Hafız",
+        "definition": "Kur’an-ı Kerim’i baştan sona tamamen ezberleyen kişiye denir.",
+        "highlightKeyword": "Ezberleyen Kişi",
+        "color": "sky"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Kur’an-ı Kerim’in Anlamı ve Gönderiliş Amacı",
+        "subtitle": "Son ilahi kitap Kur’an-ı Kerim’in mahiyeti ve özellikleri",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Kur’an Kelimesinin Anlamı",
+            "text": "Kur’an kelimesi 'toplamak, okumak ve bir araya getirmek' anlamlarına gelmektedir.",
+            "highlightWords": [
+              "Toplamak",
+              "Okumak"
+            ]
+          },
+          {
+            "label": "Tanımı ve Niteliği",
+            "text": "Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, nesilden nesile değiştirilmeden nakledilen ve okunmasıyla ibadet edilen Allah’ın kelamıdır.",
+            "highlightWords": [
+              "Hz. Peygamber",
+              "Allah'ın Kelamı"
+            ]
+          },
+          {
+            "label": "İnsanlara Verilen Özellikler",
+            "text": "Yüce Allah insanlara anlamak, düşünmek ve seçim yapabilmek gibi üstün özellikler lütfetmiştir.",
+            "highlightWords": [
+              "Düşünmek",
+              "Seçim Yapabilmek"
+            ]
+          },
+          {
+            "label": "Son İlahi Kitap",
+            "text": "Son peygamber Hz. Muhammed’e (sav) gönderilen Kur’an-ı Kerim, insanlara doğru yolu göstermek için gönderilen son ilahi kitaptır.",
+            "highlightWords": [
+              "Hz. Muhammed",
+              "Son İlahi Kitap"
+            ]
+          },
+          {
+            "label": "Korunmuşluk Garantisi",
+            "text": "Diğer kutsal kitaplar zamanla insanlar tarafından değiştirilmişken, Kur’an-ı Kerim’in korunacağı Allah tarafından güvence altına alınmıştır.",
+            "highlightWords": [
+              "Korunmuşluk",
+              "Güvence"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Kur’an-ı Kerim’in İndirilüş Süreci ve Dili",
+        "subtitle": "Vahyin başlangıcı, süreci ve Peygamberimizin rehberliği",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "İbadet ve Özümseme",
+            "text": "Kur’an-ı Kerim’in okunması ve ezberlenmesi ibadettir; içerdiği hükümler bütün insanlar için geçerlidir.",
+            "highlightWords": [
+              "İbadet",
+              "Hükümler"
+            ]
+          },
+          {
+            "label": "Parça Parça İndiriliş",
+            "text": "Hükümlerin daha iyi kavranıp özümsenmesi için Kur’an parça parça indirilmiştir; tıpkı bir binanın tuğla tuğla inşa edilmesi gibidir.",
+            "highlightWords": [
+              "Parça Parça",
+              "Özümseme"
+            ]
+          },
+          {
+            "label": "İndirilme Süresi",
+            "text": "Kur’an-ı Kerim, 610 yılı ramazan ayında indirilmeye başlanmış ve Cebrail aracılığıyla yirmi üç yılda tamamlanmıştır.",
+            "highlightWords": [
+              "610 Yılı",
+              "Yirmi Üç Yıl"
+            ]
+          },
+          {
+            "label": "Arapça Olmasının Nedeni",
+            "text": "Kur’an-ı Kerim’in dili Arapçadır çünkü Hz. Muhammed’in yaşadığı toplumun dili Arapçaydı; bu durum doğru anlaşılmasını kolaylaştırmıştır.",
+            "highlightWords": [
+              "Arapça",
+              "Doğru Anlaşılma"
+            ]
+          },
+          {
+            "label": "Hz. Muhammed’in Rehberliği",
+            "text": "Hz. Muhammed (sav) Kur’an’ın mesajlarını en iyi anlayan, insanlara açıklayan ve yaşayarak en güzel örneği sunan kişidir.",
+            "highlightWords": [
+              "Rehberlik",
+              "En Güzel Örnek"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Kur’an-ı Kerim’in İç Düzeni (Ayet, Sure ve Cüz)",
+        "subtitle": "Kur’an’ın yapısal kavramları ve bölümleri",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "Ayet ve Durak",
+            "text": "Sureleri oluşturan harf, kelime veya cümlelere ayet denir; ayetler küçük yuvarlak durak işaretleriyle birbirinden ayrılır.",
+            "highlightWords": [
+              "Ayet",
+              "Durak"
+            ]
+          },
+          {
+            "label": "Ayet Uzunlukları ve Özel İsimler",
+            "text": "Ayetlerin uzunlukları değişir; bir harften bir sayfa uzunluğuna kadar olabilir. Bakara suresi 255. ayet Ayetelkürsi adını alır.",
+            "highlightWords": [
+              "Ayetelkkürsi",
+              "Uzunluk"
+            ]
+          },
+          {
+            "label": "Mekki ve Medeni Ayetler",
+            "text": "Mekke’de inen ayetler iman, ahiret ve ahlak konularını; Medine’de inen ayetler ise genellikle aile ve toplumsal konuları ele alır.",
+            "highlightWords": [
+              "Mekki",
+              "Medeni"
+            ]
+          },
+          {
+            "label": "Sure Kavramı ve Sayısı",
+            "text": "Kur’an’da ayetlerden oluşan 114 sure bulunur. İlk sure Fatiha, son sure Nas suresidir. Sureler besmeleyle birbirinden ayrılır.",
+            "highlightWords": [
+              "114 Sure",
+              "Fatiha ve Nas"
+            ]
+          },
+          {
+            "label": "Sure İsimleri ve Örnekler",
+            "text": "Sureler isimlerini bir kelimeden, olaydan ya da canlı isminden alır. Yusuf, Cuma ve bal arısı anlamındaki Nahl suresi buna örnektir.",
+            "highlightWords": [
+              "Sure İsimleri",
+              "Nahl Suresi"
+            ]
+          },
+          {
+            "label": "Cüz ve Cüz Gülü",
+            "text": "Kur’an-ı Kerim yirmişer sayfalık 30 cüze ayrılmıştır. Cüzlerin başında cüz gülü adı verilen semboller bulunur.",
+            "highlightWords": [
+              "30 Cüz",
+              "Cüz Gülü"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Mekki ve Medeni Ayetlerin Karşılaştırılması",
+      "headers": [
+        "Özellik",
+        "Mekki Ayetler / Sureler",
+        "Medeni Ayetler / Sureler"
+      ],
+      "rows": [
+        [
+          "İniş Yeri",
+          "Mekke döneminde inen ayetlerdir.",
+          "Medine döneminde inen ayetlerdir."
+        ],
+        [
+          "Ağırlıklı Konular",
+          "İman esasları, ahiret inancı ve ahlak ilkeleri.",
+          "Aile, ibadetler ve toplumsal ilişkiler."
+        ],
+        [
+          "Üslup Özelliği",
+          "Genellikle kısa ve etkileyici ayetler.",
+          "Genellikle daha uzun ayet ve hüküm cümleleri."
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Ayet ve Sure Ayrımı",
+        "description": "Ayet Kur’an’daki her bir cümle veya ifadeyi belirtirken, sure bu ayetlerden oluşan bölümleri ifade eder."
+      },
+      {
+        "title": "Mekki ve Medeni Kavramı",
+        "description": "Bu kavramlar sadece coğrafi yeri değil, vahyin iniş dönemini (Hicret öncesi veya sonrası) ifade eder."
+      },
+      {
+        "title": "Cüz ve Sure Sayısı",
+        "description": "Kur’an-ı Kerim’de toplam 30 cüz ve 114 sure bulunmaktadır; bu sayıların birbirine karıştırılmaması gerekir."
+      },
+      {
+        "title": "Hatim ve Hafızlık",
+        "description": "Hatim Kur’an’ı baştan sona okumayı, hafızlık ise Kur’an’ı tamamen ezberlemeyi ifade eder."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Kur’an-ı Kerim’in Temel Tanımı",
+        "points": [
+          "Kur’an, Allah tarafından Cebrail aracılığıyla Hz. Muhammed’e gönderilen son ilahi kitaptır.",
+          "Kur’an’ın dili Arapçadır ve hiçbir harfi değiştirilmeden kıyamete kadar korunacaktır."
+        ]
+      },
+      {
+        "groupTitle": "Kur’an’ın İç Düzenine İlişkin Terimler",
+        "points": [
+          "Ayet: Kur’an cümleleridir, ayetleri ayıran işaretlere durak denir.",
+          "Sure: Ayetlerden oluşan bölümlerdir (Toplam 114 sure).",
+          "Cüz: Kur’an’ın yirmi sayfadan oluşan 30 bölümünün her biridir."
+        ]
+      },
+      {
+        "groupTitle": "Önemli İsimler ve Kavramlar",
+        "points": [
+          "Furkan: Doğruyu yanlıştan ayıran.",
+          "Nur: Aydınlatan ışık.",
+          "Hatim: Kur’an’ı baştan sona okumak.",
+          "Hafız: Kur’an’ı ezberleyen kimse."
+        ]
+      }
+    ],
+    "footerQuote": "Kur’an-ı Kerim, insanlığın yolunu aydınlatan en güvenilir hidayet rehberidir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>1. Kur’an-ı Kerim’in İç Düzeni — DinDersi Atölyesi</title>\n  <style>\n    @page { size: A4 portrait; margin: 12mm; }\n    * { box-sizing: border-box; }\n    body {\n      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;\n      color: #0f172a;\n      background: #ffffff;\n      margin: 0;\n      padding: 20px;\n      line-height: 1.55;\n      font-size: 13.5px;\n    }\n    .sheet { max-width: 900px; margin: 0 auto; }\n    .brand { display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; color: #475569; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 6px; margin-bottom: 12px; }\n    header { border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; background: #f8fafc; break-inside: avoid; }\n    .grade { font-size: 11px; font-weight: 800; color: #4338ca; text-transform: uppercase; letter-spacing: 0.04em; }\n    h1 { margin: 4px 0; font-size: 20px; font-weight: 900; color: #0f172a; }\n    .subtitle { margin: 0; font-size: 12.5px; color: #475569; }\n    .quote { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #cbd5e1; font-size: 12px; color: #334155; }\n    h2 { font-size: 14.5px; font-weight: 800; color: #0f172a; border-left: 4px solid #6366f1; padding-left: 8px; margin: 14px 0 8px; break-after: avoid; }\n    .sec-sub { margin: 0 0 8px; font-size: 12px; color: #475569; }\n    .concepts-grid, .items-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }\n    .card, .item-card { border: 1px solid #cbd5e1; border-radius: 10px; padding: 8px 10px; background: #ffffff; break-inside: avoid; page-break-inside: avoid; }\n    .card-green { border-color: #6ee7b7; background: #f0fdf4; }\n    .term { font-weight: 800; font-size: 12.5px; color: #312e81; margin-bottom: 3px; }\n    .card p { margin: 0; font-size: 12px; color: #1e293b; }\n    .item-card { display: flex; gap: 8px; align-items: flex-start; font-size: 12.2px; }\n    .num { flex-shrink: 0; width: 20px; height: 20px; border-radius: 6px; background: #e0e7ff; color: #312e81; font-weight: 800; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; }\n    mark { background: #fef08a; padding: 0 3px; border-radius: 3px; font-weight: 700; }\n    table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 4px; break-inside: avoid; }\n    th, td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; }\n    th { background: #f1f5f9; font-weight: 800; }\n    tr { break-inside: avoid; }\n    footer { margin-top: 14px; padding-top: 8px; border-top: 1px solid #cbd5e1; display: flex; justify-content: space-between; font-size: 11px; color: #64748b; }\n    @media (max-width: 640px) { .concepts-grid, .items-grid { grid-template-columns: 1fr; } body { padding: 12px; } }\n    @media print { body { padding: 0; } .concepts-grid, .items-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }\n  </style>\n</head>\n<body>\n  <div class=\"sheet\">\n    <div class=\"brand\">\n      <span>DinDersi Atölyesi</span>\n      <span>5. Sınıf • Din Kültürü ve Ahlak Bilgisi</span>\n    </div>\n    <header>\n      <div class=\"grade\">5. Sınıf • 3.Kur’an-ı Kerim</div>\n      <h1>1. Kur’an-ı Kerim’in İç Düzeni</h1>\n      <p class=\"subtitle\">Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</p>\n      <div class=\"quote\"><strong>Altın Kural:</strong> Doğrusu kitabı biz indirdik, onun koruyucusu elbette biziz. <em>(Hicr suresi, 9. ayet)</em></div>\n    </header>\n    <section class=\"print-block print-concepts\">\n        <h2>Temel Kavramlar (15)</h2>\n        <div class=\"concepts-grid\">\n          <article class=\"card\">\n                <div class=\"term\">Kur’an</div>\n                <p>Toplamak, okumak ve bir araya getirmek anlamlarına gelir. Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan ve okunmasıyla ibadet edilen Allah’ın kelamıdır.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Furkan</div>\n                <p>Doğru ile yanlışı, iyi ile kötüyü birbirinden ayıran demektir. Kur’an-ı Kerim’in güzel isimlerinden biridir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Nur</div>\n                <p>İnsanlığın yolunu kıyamete kadar aydınlatacak ışık demektir ve Kur’an’ın isimleri arasındadır.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Şifa</div>\n                <p>Müminlerin kalplerine huzur ve manevi hastalıklara çare olması bakımından Kur’an’ın ismidir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Zikir</div>\n                <p>İnsana yaratıcısını ve kendini hatırlatan ilahi mesaj anlamında Kur’an’ın isimlerinden biridir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Kelam</div>\n                <p>Yüce Allah’ın sözü anlamına gelen ve Kur’an-ı Kerim’i niteleyen güzel isimlerden biridir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Ayet</div>\n                <p>Kur’an surelerini oluşturan harf, kelime veya cümlelere verilen isimdir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Durak</div>\n                <p>Ayetlerin bittiğini gösteren ve içlerinde ayet numaralarının yazılı olduğu küçük yuvarlak işaretlerdir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Mekki Ayet</div>\n                <p>Hz. Muhammed’in (sav) peygamberliğinin <mark>Mekke dönemi</mark>nde inen ayetlerdir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Medeni Ayet</div>\n                <p>Hz. Muhammed’in (sav) peygamberliğinin <mark>Medine dönemi</mark>nde inen ayetlerdir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Sure</div>\n                <p>Kur’an-ı Kerim’in ayetlerden oluşan bölümlerine verilen isimdir. Toplam 114 sure vardır.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Cüz</div>\n                <p>Kur’an-ı Kerim’in yirmi sayfadan oluşan her bir bölümüdür. Toplam 30 cüz bulunur.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Cüz Gülü</div>\n                <p>Her cüzün başlangıcında sayfanın kenarında yer alan sembollerdir.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Hatim</div>\n                <p>Kur’an-ı Kerim’i baştan sona kadar sırasıyla okumaktır.</p>\n              </article><article class=\"card\">\n                <div class=\"term\">Hafız</div>\n                <p>Kur’an-ı Kerim’i baştan sona tamamen <mark>ezberleyen kişi</mark>ye denir.</p>\n              </article>\n        </div>\n      </section>\n    <section class=\"print-block\">\n        <h2>1. Kur’an-ı Kerim’in Anlamı ve Gönderiliş Amacı</h2>\n        <p class=\"sec-sub\">Son ilahi kitap Kur’an-ı Kerim’in mahiyeti ve özellikleri</p>\n        <div class=\"items-grid\">\n          <article class=\"item-card\">\n                <span class=\"num\">1</span>\n                <div><strong>Kur’an Kelimesinin Anlamı:</strong> Kur’an kelimesi &#39;<mark>toplamak</mark>, <mark>okumak</mark> ve bir araya getirmek&#39; anlamlarına gelmektedir.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">2</span>\n                <div><strong>Tanımı ve Niteliği:</strong> <mark>Hz. Peygamber</mark>’e vahiy yoluyla gelen, mushaflarda yazılı olan, nesilden nesile değiştirilmeden nakledilen ve okunmasıyla ibadet edilen Allah’ın kelamıdır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">3</span>\n                <div><strong>İnsanlara Verilen Özellikler:</strong> Yüce Allah insanlara anlamak, <mark>düşünmek</mark> ve <mark>seçim yapabilmek</mark> gibi üstün özellikler lütfetmiştir.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">4</span>\n                <div><strong>Son İlahi Kitap:</strong> Son peygamber <mark>Hz. Muhammed</mark>’e (sav) gönderilen Kur’an-ı Kerim, insanlara doğru yolu göstermek için gönderilen son ilahi kitaptır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">5</span>\n                <div><strong>Korunmuşluk Garantisi:</strong> Diğer kutsal kitaplar zamanla insanlar tarafından değiştirilmişken, Kur’an-ı Kerim’in korunacağı Allah tarafından <mark>güvence</mark> altına alınmıştır.</div>\n              </article>\n        </div>\n      </section><section class=\"print-block\">\n        <h2>2. Kur’an-ı Kerim’in İndirilüş Süreci ve Dili</h2>\n        <p class=\"sec-sub\">Vahyin başlangıcı, süreci ve Peygamberimizin rehberliği</p>\n        <div class=\"items-grid\">\n          <article class=\"item-card\">\n                <span class=\"num\">1</span>\n                <div><strong>İbadet ve Özümseme:</strong> Kur’an-ı Kerim’in okunması ve ezberlenmesi ibadettir; içerdiği <mark>hükümler</mark> bütün insanlar için geçerlidir.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">2</span>\n                <div><strong>Parça Parça İndiriliş:</strong> Hükümlerin daha iyi kavranıp özümsenmesi için Kur’an <mark>parça parça</mark> indirilmiştir; tıpkı bir binanın tuğla tuğla inşa edilmesi gibidir.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">3</span>\n                <div><strong>İndirilme Süresi:</strong> Kur’an-ı Kerim, <mark>610 yılı</mark> ramazan ayında indirilmeye başlanmış ve Cebrail aracılığıyla <mark>yirmi üç yıl</mark>da tamamlanmıştır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">4</span>\n                <div><strong>Arapça Olmasının Nedeni:</strong> Kur’an-ı Kerim’in dili <mark>Arapça</mark>dır çünkü Hz. Muhammed’in yaşadığı toplumun dili <mark>Arapça</mark>ydı; bu durum <mark>doğru anlaşılma</mark>sını kolaylaştırmıştır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">5</span>\n                <div><strong>Hz. Muhammed’in Rehberliği:</strong> Hz. Muhammed (sav) Kur’an’ın mesajlarını en iyi anlayan, insanlara açıklayan ve yaşayarak en güzel örneği sunan kişidir.</div>\n              </article>\n        </div>\n      </section><section class=\"print-block\">\n        <h2>3. Kur’an-ı Kerim’in İç Düzeni (Ayet, Sure ve Cüz)</h2>\n        <p class=\"sec-sub\">Kur’an’ın yapısal kavramları ve bölümleri</p>\n        <div class=\"items-grid\">\n          <article class=\"item-card\">\n                <span class=\"num\">1</span>\n                <div><strong>Ayet ve Durak:</strong> Sureleri oluşturan harf, kelime veya cümlelere <mark>ayet</mark> denir; <mark>ayet</mark>ler küçük yuvarlak <mark>durak</mark> işaretleriyle birbirinden ayrılır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">2</span>\n                <div><strong>Ayet Uzunlukları ve Özel İsimler:</strong> Ayetlerin <mark>uzunluk</mark>ları değişir; bir harften bir sayfa uzunluğuna kadar olabilir. Bakara suresi 255. ayet Ayetelkürsi adını alır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">3</span>\n                <div><strong>Mekki ve Medeni Ayetler:</strong> Mekke’de inen ayetler iman, ahiret ve ahlak konularını; Medine’de inen ayetler ise genellikle aile ve toplumsal konuları ele alır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">4</span>\n                <div><strong>Sure Kavramı ve Sayısı:</strong> Kur’an’da ayetlerden oluşan <mark>114 sure</mark> bulunur. İlk sure Fatiha, son sure Nas suresidir. Sureler besmeleyle birbirinden ayrılır.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">5</span>\n                <div><strong>Sure İsimleri ve Örnekler:</strong> Sureler isimlerini bir kelimeden, olaydan ya da canlı isminden alır. Yusuf, Cuma ve bal arısı anlamındaki <mark>Nahl suresi</mark> buna örnektir.</div>\n              </article><article class=\"item-card\">\n                <span class=\"num\">6</span>\n                <div><strong>Cüz ve Cüz Gülü:</strong> Kur’an-ı Kerim yirmişer sayfalık <mark>30 cüz</mark>e ayrılmıştır. Cüzlerin başında <mark>cüz gülü</mark> adı verilen semboller bulunur.</div>\n              </article>\n        </div>\n      </section>\n    <section class=\"print-block\">\n          <h2>Mekki ve Medeni Ayetlerin Karşılaştırılması</h2>\n          <table>\n            <thead><tr><th>Özellik</th><th>Mekki Ayetler / Sureler</th><th>Medeni Ayetler / Sureler</th></tr></thead>\n            <tbody><tr><td>İniş Yeri</td><td>Mekke döneminde inen ayetlerdir.</td><td>Medine döneminde inen ayetlerdir.</td></tr><tr><td>Ağırlıklı Konular</td><td>İman esasları, ahiret inancı ve ahlak ilkeleri.</td><td>Aile, ibadetler ve toplumsal ilişkiler.</td></tr><tr><td>Üslup Özelliği</td><td>Genellikle kısa ve etkileyici ayetler.</td><td>Genellikle daha uzun ayet ve hüküm cümleleri.</td></tr></tbody>\n          </table>\n        </section>\n    <section class=\"print-block\">\n        <h2>Kritik Noktalar & Dikkat Edilecekler</h2>\n        <div class=\"concepts-grid\">\n          <article class=\"card card-green\">\n                <div class=\"term\">Ayet ve Sure Ayrımı</div>\n                <p>Ayet Kur’an’daki her bir cümle veya ifadeyi belirtirken, sure bu ayetlerden oluşan bölümleri ifade eder.</p>\n              </article><article class=\"card card-green\">\n                <div class=\"term\">Mekki ve Medeni Kavramı</div>\n                <p>Bu kavramlar sadece coğrafi yeri değil, vahyin iniş dönemini (Hicret öncesi veya sonrası) ifade eder.</p>\n              </article><article class=\"card card-green\">\n                <div class=\"term\">Cüz ve Sure Sayısı</div>\n                <p>Kur’an-ı Kerim’de toplam 30 cüz ve 114 sure bulunmaktadır; bu sayıların birbirine karıştırılmaması gerekir.</p>\n              </article><article class=\"card card-green\">\n                <div class=\"term\">Hatim ve Hafızlık</div>\n                <p>Hatim Kur’an’ı baştan sona okumayı, hafızlık ise Kur’an’ı tamamen ezberlemeyi ifade eder.</p>\n              </article>\n        </div>\n      </section>\n    <footer>\n      <span>DinDersi Atölyesi | MEB Müfredatına Tam Uyumlu</span>\n      <span>Kur’an-ı Kerim, insanlığın yolunu aydınlatan en güvenilir hidayet rehberidir.</span>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"type\":\"topic\",\"header\":{\"grade\":\"5. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"3.Kur’an-ı Kerim\",\"title\":\"1. Kur’an-ı Kerim’in İç Düzeni\",\"subtitle\":\"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları\",\"mottoOrQuote\":{\"label\":\"Altın Kural\",\"text\":\"Doğrusu kitabı biz indirdik, onun koruyucusu elbette biziz.\",\"source\":\"Hicr suresi, 9. ayet\"}},\"concepts\":[{\"term\":\"Kur’an\",\"definition\":\"Toplamak, okumak ve bir araya getirmek anlamlarına gelir. Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan ve okunmasıyla ibadet edilen Allah’ın kelamıdır.\",\"highlightKeyword\":\"Allah'ın Kelamı\",\"color\":\"amber\"},{\"term\":\"Furkan\",\"definition\":\"Doğru ile yanlışı, iyi ile kötüyü birbirinden ayıran demektir. Kur’an-ı Kerim’in güzel isimlerinden biridir.\",\"highlightKeyword\":\"Doğru ile Yanlışı Ayıran\",\"color\":\"emerald\"},{\"term\":\"Nur\",\"definition\":\"İnsanlığın yolunu kıyamete kadar aydınlatacak ışık demektir ve Kur’an’ın isimleri arasındadır.\",\"highlightKeyword\":\"Aydınlatıcı Işık\",\"color\":\"emerald\"},{\"term\":\"Şifa\",\"definition\":\"Müminlerin kalplerine huzur ve manevi hastalıklara çare olması bakımından Kur’an’ın ismidir.\",\"highlightKeyword\":\"Kalplere Huzur\",\"color\":\"rose\"},{\"term\":\"Zikir\",\"definition\":\"İnsana yaratıcısını ve kendini hatırlatan ilahi mesaj anlamında Kur’an’ın isimlerinden biridir.\",\"highlightKeyword\":\"Hatırlatıcı\",\"color\":\"violet\"},{\"term\":\"Kelam\",\"definition\":\"Yüce Allah’ın sözü anlamına gelen ve Kur’an-ı Kerim’i niteleyen güzel isimlerden biridir.\",\"highlightKeyword\":\"Yüce Allah'ın Sözü\",\"color\":\"rose\"},{\"term\":\"Ayet\",\"definition\":\"Kur’an surelerini oluşturan harf, kelime veya cümlelere verilen isimdir.\",\"highlightKeyword\":\"Cümle veya Harf Topluluğu\",\"color\":\"amber\"},{\"term\":\"Durak\",\"definition\":\"Ayetlerin bittiğini gösteren ve içlerinde ayet numaralarının yazılı olduğu küçük yuvarlak işaretlerdir.\",\"highlightKeyword\":\"Ayet Numarası İşareti\",\"color\":\"emerald\"},{\"term\":\"Mekki Ayet\",\"definition\":\"Hz. Muhammed’in (sav) peygamberliğinin Mekke döneminde inen ayetlerdir.\",\"highlightKeyword\":\"Mekke Dönemi\",\"color\":\"amber\"},{\"term\":\"Medeni Ayet\",\"definition\":\"Hz. Muhammed’in (sav) peygamberliğinin Medine döneminde inen ayetlerdir.\",\"highlightKeyword\":\"Medine Dönemi\",\"color\":\"rose\"},{\"term\":\"Sure\",\"definition\":\"Kur’an-ı Kerim’in ayetlerden oluşan bölümlerine verilen isimdir. Toplam 114 sure vardır.\",\"highlightKeyword\":\"Ayetler Bölümü\",\"color\":\"emerald\"},{\"term\":\"Cüz\",\"definition\":\"Kur’an-ı Kerim’in yirmi sayfadan oluşan her bir bölümüdür. Toplam 30 cüz bulunur.\",\"highlightKeyword\":\"Yirmi Sayfalık Bölüm\",\"color\":\"orange\"},{\"term\":\"Cüz Gülü\",\"definition\":\"Her cüzün başlangıcında sayfanın kenarında yer alan sembollerdir.\",\"highlightKeyword\":\"Cüz Başlangıç Sembolü\",\"color\":\"amber\"},{\"term\":\"Hatim\",\"definition\":\"Kur’an-ı Kerim’i baştan sona kadar sırasıyla okumaktır.\",\"highlightKeyword\":\"Baştan Sona Okuma\",\"color\":\"rose\"},{\"term\":\"Hafız\",\"definition\":\"Kur’an-ı Kerim’i baştan sona tamamen ezberleyen kişiye denir.\",\"highlightKeyword\":\"Ezberleyen Kişi\",\"color\":\"sky\"}],\"sections\":[{\"title\":\"1. Kur’an-ı Kerim’in Anlamı ve Gönderiliş Amacı\",\"subtitle\":\"Son ilahi kitap Kur’an-ı Kerim’in mahiyeti ve özellikleri\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Kur’an Kelimesinin Anlamı\",\"text\":\"Kur’an kelimesi 'toplamak, okumak ve bir araya getirmek' anlamlarına gelmektedir.\",\"highlightWords\":[\"Toplamak\",\"Okumak\"]},{\"label\":\"Tanımı ve Niteliği\",\"text\":\"Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, nesilden nesile değiştirilmeden nakledilen ve okunmasıyla ibadet edilen Allah’ın kelamıdır.\",\"highlightWords\":[\"Hz. Peygamber\",\"Allah'ın Kelamı\"]},{\"label\":\"İnsanlara Verilen Özellikler\",\"text\":\"Yüce Allah insanlara anlamak, düşünmek ve seçim yapabilmek gibi üstün özellikler lütfetmiştir.\",\"highlightWords\":[\"Düşünmek\",\"Seçim Yapabilmek\"]},{\"label\":\"Son İlahi Kitap\",\"text\":\"Son peygamber Hz. Muhammed’e (sav) gönderilen Kur’an-ı Kerim, insanlara doğru yolu göstermek için gönderilen son ilahi kitaptır.\",\"highlightWords\":[\"Hz. Muhammed\",\"Son İlahi Kitap\"]},{\"label\":\"Korunmuşluk Garantisi\",\"text\":\"Diğer kutsal kitaplar zamanla insanlar tarafından değiştirilmişken, Kur’an-ı Kerim’in korunacağı Allah tarafından güvence altına alınmıştır.\",\"highlightWords\":[\"Korunmuşluk\",\"Güvence\"]}]},{\"title\":\"2. Kur’an-ı Kerim’in İndirilüş Süreci ve Dili\",\"subtitle\":\"Vahyin başlangıcı, süreci ve Peygamberimizin rehberliği\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"İbadet ve Özümseme\",\"text\":\"Kur’an-ı Kerim’in okunması ve ezberlenmesi ibadettir; içerdiği hükümler bütün insanlar için geçerlidir.\",\"highlightWords\":[\"İbadet\",\"Hükümler\"]},{\"label\":\"Parça Parça İndiriliş\",\"text\":\"Hükümlerin daha iyi kavranıp özümsenmesi için Kur’an parça parça indirilmiştir; tıpkı bir binanın tuğla tuğla inşa edilmesi gibidir.\",\"highlightWords\":[\"Parça Parça\",\"Özümseme\"]},{\"label\":\"İndirilme Süresi\",\"text\":\"Kur’an-ı Kerim, 610 yılı ramazan ayında indirilmeye başlanmış ve Cebrail aracılığıyla yirmi üç yılda tamamlanmıştır.\",\"highlightWords\":[\"610 Yılı\",\"Yirmi Üç Yıl\"]},{\"label\":\"Arapça Olmasının Nedeni\",\"text\":\"Kur’an-ı Kerim’in dili Arapçadır çünkü Hz. Muhammed’in yaşadığı toplumun dili Arapçaydı; bu durum doğru anlaşılmasını kolaylaştırmıştır.\",\"highlightWords\":[\"Arapça\",\"Doğru Anlaşılma\"]},{\"label\":\"Hz. Muhammed’in Rehberliği\",\"text\":\"Hz. Muhammed (sav) Kur’an’ın mesajlarını en iyi anlayan, insanlara açıklayan ve yaşayarak en güzel örneği sunan kişidir.\",\"highlightWords\":[\"Rehberlik\",\"En Güzel Örnek\"]}]},{\"title\":\"3. Kur’an-ı Kerim’in İç Düzeni (Ayet, Sure ve Cüz)\",\"subtitle\":\"Kur’an’ın yapısal kavramları ve bölümleri\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"Ayet ve Durak\",\"text\":\"Sureleri oluşturan harf, kelime veya cümlelere ayet denir; ayetler küçük yuvarlak durak işaretleriyle birbirinden ayrılır.\",\"highlightWords\":[\"Ayet\",\"Durak\"]},{\"label\":\"Ayet Uzunlukları ve Özel İsimler\",\"text\":\"Ayetlerin uzunlukları değişir; bir harften bir sayfa uzunluğuna kadar olabilir. Bakara suresi 255. ayet Ayetelkürsi adını alır.\",\"highlightWords\":[\"Ayetelkkürsi\",\"Uzunluk\"]},{\"label\":\"Mekki ve Medeni Ayetler\",\"text\":\"Mekke’de inen ayetler iman, ahiret ve ahlak konularını; Medine’de inen ayetler ise genellikle aile ve toplumsal konuları ele alır.\",\"highlightWords\":[\"Mekki\",\"Medeni\"]},{\"label\":\"Sure Kavramı ve Sayısı\",\"text\":\"Kur’an’da ayetlerden oluşan 114 sure bulunur. İlk sure Fatiha, son sure Nas suresidir. Sureler besmeleyle birbirinden ayrılır.\",\"highlightWords\":[\"114 Sure\",\"Fatiha ve Nas\"]},{\"label\":\"Sure İsimleri ve Örnekler\",\"text\":\"Sureler isimlerini bir kelimeden, olaydan ya da canlı isminden alır. Yusuf, Cuma ve bal arısı anlamındaki Nahl suresi buna örnektir.\",\"highlightWords\":[\"Sure İsimleri\",\"Nahl Suresi\"]},{\"label\":\"Cüz ve Cüz Gülü\",\"text\":\"Kur’an-ı Kerim yirmişer sayfalık 30 cüze ayrılmıştır. Cüzlerin başında cüz gülü adı verilen semboller bulunur.\",\"highlightWords\":[\"30 Cüz\",\"Cüz Gülü\"]}]}],\"comparisonTable\":{\"title\":\"Mekki ve Medeni Ayetlerin Karşılaştırılması\",\"headers\":[\"Özellik\",\"Mekki Ayetler / Sureler\",\"Medeni Ayetler / Sureler\"],\"rows\":[[\"İniş Yeri\",\"Mekke döneminde inen ayetlerdir.\",\"Medine döneminde inen ayetlerdir.\"],[\"Ağırlıklı Konular\",\"İman esasları, ahiret inancı ve ahlak ilkeleri.\",\"Aile, ibadetler ve toplumsal ilişkiler.\"],[\"Üslup Özelliği\",\"Genellikle kısa ve etkileyici ayetler.\",\"Genellikle daha uzun ayet ve hüküm cümleleri.\"]]},\"criticalPoints\":[{\"title\":\"Ayet ve Sure Ayrımı\",\"description\":\"Ayet Kur’an’daki her bir cümle veya ifadeyi belirtirken, sure bu ayetlerden oluşan bölümleri ifade eder.\"},{\"title\":\"Mekki ve Medeni Kavramı\",\"description\":\"Bu kavramlar sadece coğrafi yeri değil, vahyin iniş dönemini (Hicret öncesi veya sonrası) ifade eder.\"},{\"title\":\"Cüz ve Sure Sayısı\",\"description\":\"Kur’an-ı Kerim’de toplam 30 cüz ve 114 sure bulunmaktadır; bu sayıların birbirine karıştırılmaması gerekir.\"},{\"title\":\"Hatim ve Hafızlık\",\"description\":\"Hatim Kur’an’ı baştan sona okumayı, hafızlık ise Kur’an’ı tamamen ezberlemeyi ifade eder.\"}],\"notebookNotes\":[{\"groupTitle\":\"Kur’an-ı Kerim’in Temel Tanımı\",\"points\":[\"Kur’an, Allah tarafından Cebrail aracılığıyla Hz. Muhammed’e gönderilen son ilahi kitaptır.\",\"Kur’an’ın dili Arapçadır ve hiçbir harfi değiştirilmeden kıyamete kadar korunacaktır.\"]},{\"groupTitle\":\"Kur’an’ın İç Düzenine İlişkin Terimler\",\"points\":[\"Ayet: Kur’an cümleleridir, ayetleri ayıran işaretlere durak denir.\",\"Sure: Ayetlerden oluşan bölümlerdir (Toplam 114 sure).\",\"Cüz: Kur’an’ın yirmi sayfadan oluşan 30 bölümünün her biridir.\"]},{\"groupTitle\":\"Önemli İsimler ve Kavramlar\",\"points\":[\"Furkan: Doğruyu yanlıştan ayıran.\",\"Nur: Aydınlatan ışık.\",\"Hatim: Kur’an’ı baştan sona okumak.\",\"Hafız: Kur’an’ı ezberleyen kimse.\"]}],\"footerQuote\":\"Kur’an-ı Kerim, insanlığın yolunu aydınlatan en güvenilir hidayet rehberidir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-01T20:43:47.426Z"
+}

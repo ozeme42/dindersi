@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { 
     BookOpen, Pencil, Sparkles, Check, Bookmark, Star, Lightbulb, 
     Download, Maximize2, Minimize2, Plus, Minus, RotateCcw, 
-    CheckCircle2, Loader2, Pin, ChevronLeft, ChevronRight, X, ZoomIn
+    CheckCircle2, Loader2, Pin, ChevronLeft, ChevronRight, X, ZoomIn, Printer
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -289,6 +290,24 @@ export function SketchnoteNotesViewer({
 
     const hasConcepts = conceptDefinitions && conceptDefinitions.length > 0;
     const hasNotes = notes && notes.length > 0;
+    const [showA4PrintSheet, setShowA4PrintSheet] = useState(false);
+
+    useEffect(() => {
+        if (!showA4PrintSheet) return;
+        const onAfterPrint = () => setShowA4PrintSheet(false);
+        window.addEventListener('afterprint', onAfterPrint);
+        const timer = setTimeout(() => {
+            window.print();
+        }, 80);
+        return () => {
+            clearTimeout(timer);
+            window.removeEventListener('afterprint', onAfterPrint);
+        };
+    }, [showA4PrintSheet]);
+
+    const handleA4VectorPrint = () => {
+        setShowA4PrintSheet(true);
+    };
 
     // PDF İndir (Sketchnote & El Yazısı Teması Birebir Korunur)
     const handleDownloadPDF = async () => {
@@ -746,6 +765,17 @@ export function SketchnoteNotesViewer({
 
                     <div className="w-[1.5px] h-6 bg-slate-300 mx-1" />
 
+                    {/* A4 Vektör Yazdır */}
+                    <Button 
+                        variant="ghost" 
+                        size="icon" 
+                        onClick={handleA4VectorPrint}
+                        className="h-9 w-9 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white"
+                        title="A4 Kağıda Temiz Vektör Yazdır"
+                    >
+                        <Printer className="h-4 w-4 stroke-[2.5]" />
+                    </Button>
+
                     {/* PDF İndir */}
                     <Button 
                         variant="ghost" 
@@ -1035,6 +1065,74 @@ export function SketchnoteNotesViewer({
                     </div>
                 );
             })()}
+
+            {showA4PrintSheet &&
+                typeof document !== 'undefined' &&
+                createPortal(
+                    <div className="dindersi-sketchnote-a4-portal hidden print:block">
+                        <style>{`
+                            @page { size: A4 portrait; margin: 12mm 13mm; }
+                            @media print {
+                                body > *:not(.dindersi-sketchnote-a4-portal) { display: none !important; }
+                                html, body { height: auto !important; overflow: visible !important; background: #fff !important; color: #0f172a !important; font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+                                .dindersi-sketchnote-a4-portal { display: block !important; width: 100% !important; background: #fff !important; color: #0f172a !important; }
+                                .sk-a4-card { break-inside: avoid !important; page-break-inside: avoid !important; }
+                                .sk-a4-heading { break-after: avoid !important; page-break-after: avoid !important; }
+                            }
+                        `}</style>
+                        <div className="text-slate-900 text-[10.5pt] leading-[1.45]">
+                            <div className="flex items-center justify-between border-b-2 border-slate-300 pb-1.5 mb-3 text-[8.5pt] font-bold text-slate-600">
+                                <span>DinDersi Atölyesi • Kavramlar ve Defter Notları</span>
+                                <span>{courseName ? `${courseName} ` : ''}{unitName ? `• ${unitName}` : ''}</span>
+                            </div>
+                            <h1 className="text-[16pt] font-black text-slate-950 mb-3">{topicTitle}</h1>
+
+                            {hasConcepts && (activeSection === 'all' || activeSection === 'concepts') && (
+                                <div className="mb-4">
+                                    <h2 className="sk-a4-heading text-[11.5pt] font-black border-l-4 border-sky-600 pl-2 mb-2">
+                                        Kavramlar ve Tanımları ({conceptDefinitions.length})
+                                    </h2>
+                                    <div className="grid grid-cols-2 gap-2">
+                                        {conceptDefinitions.map((c, idx) =>
+                                            c.concept === '[BAŞLIK]' ? (
+                                                <div key={idx} className="col-span-2 font-black text-[10pt] text-indigo-800 border-b border-slate-300 pt-2 pb-1">
+                                                    {c.definition}
+                                                </div>
+                                            ) : (
+                                                <div key={idx} className="sk-a4-card rounded-lg border border-slate-300 px-2.5 py-2 bg-white">
+                                                    <div className="font-extrabold text-[9.8pt] text-sky-900 mb-0.5">{c.concept}</div>
+                                                    <div className="text-[9.2pt] text-slate-800 leading-snug">{c.definition}</div>
+                                                </div>
+                                            )
+                                        )}
+                                    </div>
+                                </div>
+                            )}
+
+                            {hasNotes && (activeSection === 'all' || activeSection === 'notes') && (
+                                <div className="mb-4">
+                                    <h2 className="sk-a4-heading text-[11.5pt] font-black border-l-4 border-amber-500 pl-2 mb-2">
+                                        Defter Notları
+                                    </h2>
+                                    <div className="space-y-1.5">
+                                        {notes.map((n, idx) =>
+                                            n.startsWith('[BAŞLIK]') ? (
+                                                <div key={idx} className="sk-a4-heading font-black text-[10pt] text-amber-900 pt-2 pb-0.5 border-b border-amber-200">
+                                                    {n.replace('[BAŞLIK]', '').trim()}
+                                                </div>
+                                            ) : (
+                                                <div key={idx} className="sk-a4-card rounded-lg border border-slate-300 px-2.5 py-1.5 bg-white text-[9.5pt]">
+                                                    {n}
+                                                </div>
+                                            )
+                                        )}
+                                    </div>
+                                </div>
+                            )}
+                        </div>
+                    </div>,
+                    document.body
+                )}
         </div>
     );
 }

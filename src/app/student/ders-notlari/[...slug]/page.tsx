@@ -14,6 +14,8 @@ import { getAllDefinitionsForTopic, getAllNotesForTopic } from '@/lib/topic-note
 import { ConceptExplanationPlayer } from '@/components/lesson-content-viewer';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
+import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
+import { parseStructuredSummary } from '@/lib/structured-summary';
 
 async function getHtmlContentForTopic(topicId: string, topicData?: any): Promise<string> {
     if (topicData?.htmlContent && typeof topicData.htmlContent === 'string' && topicData.htmlContent.trim()) {
@@ -331,41 +333,63 @@ function DersNotlariDisplayPage() {
 
                     {hasOzet && (
                         <TabsContent value="ozet" className="w-full mt-0 h-full flex-grow flex flex-col data-[state=inactive]:hidden animate-in fade-in zoom-in-95 duration-300 focus:outline-none">
-                            <div
-                                ref={ozetContainerRef}
-                                className={cn(
-                                    "flex flex-col flex-grow transition-all duration-300",
-                                    isFullscreen ? "fixed inset-0 z-[100] bg-[#f2f7ff] p-3 sm:p-4" : "w-full"
-                                )}
-                            >
-                                <div className={cn("flex flex-wrap items-center justify-between gap-2 mb-2.5 w-full mx-auto px-0.5 sm:px-1", !isFullscreen ? "sm:max-w-[98%]" : "")}>
-                                    <div className="text-sky-700 font-extrabold text-xs sm:text-sm flex items-center">
-                                        <LayoutTemplate className="w-4 h-4 mr-1.5 shrink-0 text-sky-500" />
-                                        Etkileşimli Özet
-                                    </div>
-                                    <div className="flex items-center gap-2">
-                                        <div className="flex items-center bg-white rounded-xl p-1 border-2 border-slate-200 shadow-sm">
-                                            <Button variant="ghost" size="icon" aria-label="Küçült" onClick={() => setZoomLevel(z => Math.max(0.6, Number((z - 0.1).toFixed(1))))} className="h-8 w-8 text-slate-700 hover:bg-slate-100 rounded-lg"><Minus className="h-4 w-4"/></Button>
-                                            <button type="button" onClick={() => setZoomLevel(1)} title="Yakınlaştırmayı sıfırla" className="text-[11px] font-extrabold text-slate-600 hover:text-sky-600 px-1.5 tabular-nums min-w-[2.75rem] text-center">{Math.round(zoomLevel * 100)}%</button>
-                                            <Button variant="ghost" size="icon" aria-label="Büyüt" onClick={() => setZoomLevel(z => Math.min(2.2, Number((z + 0.1).toFixed(1))))} className="h-8 w-8 text-slate-700 hover:bg-slate-100 rounded-lg"><Plus className="h-4 w-4"/></Button>
+                            {(() => {
+                                const structuredOzet = parseStructuredSummary(content.htmlContent);
+                                if (structuredOzet) {
+                                    return (
+                                        <div
+                                            ref={ozetContainerRef}
+                                            className={cn(
+                                                "flex flex-col flex-grow transition-all duration-300",
+                                                isFullscreen ? "fixed inset-0 z-[100] bg-[#f2f7ff] p-3 sm:p-5 overflow-y-auto" : "w-full pb-8"
+                                            )}
+                                        >
+                                            <StructuredSummaryViewer
+                                                summary={structuredOzet}
+                                                showToolbar={true}
+                                                enablePrintPortal={true}
+                                            />
                                         </div>
-                                        <div className="[&_button]:!bg-sky-500 [&_button]:!text-white [&_button]:!border-2 [&_button]:!border-sky-600 [&_button]:!h-10 [&_button]:!px-3 [&_button]:!w-auto [&_button]:!rounded-xl [&_button:hover]:!bg-sky-600 shadow-sm">
-                                            <FullscreenToggle elementRef={ozetContainerRef} />
+                                    );
+                                }
+                                return (
+                                    <div
+                                        ref={ozetContainerRef}
+                                        className={cn(
+                                            "flex flex-col flex-grow transition-all duration-300",
+                                            isFullscreen ? "fixed inset-0 z-[100] bg-[#f2f7ff] p-3 sm:p-4" : "w-full"
+                                        )}
+                                    >
+                                        <div className={cn("flex flex-wrap items-center justify-between gap-2 mb-2.5 w-full mx-auto px-0.5 sm:px-1", !isFullscreen ? "sm:max-w-[98%]" : "")}>
+                                            <div className="text-sky-700 font-extrabold text-xs sm:text-sm flex items-center">
+                                                <LayoutTemplate className="w-4 h-4 mr-1.5 shrink-0 text-sky-500" />
+                                                Etkileşimli Özet
+                                            </div>
+                                            <div className="flex items-center gap-2">
+                                                <div className="flex items-center bg-white rounded-xl p-1 border-2 border-slate-200 shadow-sm">
+                                                    <Button variant="ghost" size="icon" aria-label="Küçült" onClick={() => setZoomLevel(z => Math.max(0.6, Number((z - 0.1).toFixed(1))))} className="h-8 w-8 text-slate-700 hover:bg-slate-100 rounded-lg"><Minus className="h-4 w-4"/></Button>
+                                                    <button type="button" onClick={() => setZoomLevel(1)} title="Yakınlaştırmayı sıfırla" className="text-[11px] font-extrabold text-slate-600 hover:text-sky-600 px-1.5 tabular-nums min-w-[2.75rem] text-center">{Math.round(zoomLevel * 100)}%</button>
+                                                    <Button variant="ghost" size="icon" aria-label="Büyüt" onClick={() => setZoomLevel(z => Math.min(2.2, Number((z + 0.1).toFixed(1))))} className="h-8 w-8 text-slate-700 hover:bg-slate-100 rounded-lg"><Plus className="h-4 w-4"/></Button>
+                                                </div>
+                                                <div className="[&_button]:!bg-sky-500 [&_button]:!text-white [&_button]:!border-2 [&_button]:!border-sky-600 [&_button]:!h-10 [&_button]:!px-3 [&_button]:!w-auto [&_button]:!rounded-xl [&_button:hover]:!bg-sky-600 shadow-sm">
+                                                    <FullscreenToggle elementRef={ozetContainerRef} />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div className={cn(
+                                            "mx-auto flex-grow flex flex-col bg-white overflow-hidden",
+                                            !isFullscreen ? "w-full sm:max-w-[98%] rounded-2xl sm:rounded-3xl border-2 border-slate-200 border-b-[5px] border-b-slate-300 shadow-md mb-6 sm:mb-10 min-h-[70dvh] sm:min-h-[75vh]" : "w-full h-full rounded-2xl border border-slate-200 shadow-none"
+                                        )}>
+                                            <iframe
+                                                srcDoc={content.htmlContent + `<style>* { box-sizing: border-box !important; } html, body { max-width: 100% !important; width: 100% !important; overflow-x: hidden !important; margin: 0 !important; } body { zoom: ${zoomLevel}; transform-origin: top center; padding: 12px !important; font-family: sans-serif; overflow-wrap: break-word; } img, video, svg, canvas, iframe { max-width: 100% !important; height: auto !important; } table { display: block; overflow-x: auto; max-width: 100% !important; } @media (max-width: 639px) { [style*="width:"] { max-width: 100% !important; } h1 { font-size: clamp(1.15rem, 5.2vw, 1.75rem) !important; } h2 { font-size: clamp(1.05rem, 4.5vw, 1.45rem) !important; } } @media (min-width: 640px) { body { padding: 20px !important; } }</style>`}
+                                                className="w-full h-full flex-grow border-0 bg-white"
+                                                title={content.title}
+                                                sandbox="allow-scripts allow-same-origin"
+                                            />
                                         </div>
                                     </div>
-                                </div>
-                                <div className={cn(
-                                    "mx-auto flex-grow flex flex-col bg-white overflow-hidden",
-                                    !isFullscreen ? "w-full sm:max-w-[98%] rounded-2xl sm:rounded-3xl border-2 border-slate-200 border-b-[5px] border-b-slate-300 shadow-md mb-6 sm:mb-10 min-h-[70dvh] sm:min-h-[75vh]" : "w-full h-full rounded-2xl border border-slate-200 shadow-none"
-                                )}>
-                                    <iframe
-                                        srcDoc={content.htmlContent + `<style>* { box-sizing: border-box !important; } html, body { max-width: 100% !important; width: 100% !important; overflow-x: hidden !important; margin: 0 !important; } body { zoom: ${zoomLevel}; transform-origin: top center; padding: 12px !important; font-family: sans-serif; overflow-wrap: break-word; } img, video, svg, canvas, iframe { max-width: 100% !important; height: auto !important; } table { display: block; overflow-x: auto; max-width: 100% !important; } @media (max-width: 639px) { [style*="width:"] { max-width: 100% !important; } h1 { font-size: clamp(1.15rem, 5.2vw, 1.75rem) !important; } h2 { font-size: clamp(1.05rem, 4.5vw, 1.45rem) !important; } } @media (min-width: 640px) { body { padding: 20px !important; } }</style>`}
-                                        className="w-full h-full flex-grow border-0 bg-white"
-                                        title={content.title}
-                                        sandbox="allow-scripts allow-same-origin"
-                                    />
-                                </div>
-                            </div>
+                                );
+                            })()}
                         </TabsContent>
                     )}
 

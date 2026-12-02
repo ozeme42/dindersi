@@ -21,6 +21,8 @@ import { NOTEBOOK_SHEET_CSS, NOTEBOOK_SHEET_JS, sanitizeExamWordsFromSummary } f
 import { useToast } from '@/hooks/use-toast';
 import { saveOzetContent } from '@/app/teacher/ozetler/actions';
 import { SummaryVisualEditorToolbar } from '@/components/summary-visual-editor-toolbar';
+import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
+import { parseStructuredSummary, serializeStructuredSummaryToHtml } from '@/lib/structured-summary';
 
 async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
     if (!topicId) return [];
@@ -671,24 +673,53 @@ function OzetDisplayPage() {
 
             <main ref={containerRef} className="flex-1 relative z-10 bg-white w-full overflow-hidden flex flex-col" style={{ minHeight: 'calc(100vh - 53px)' }}>
                 <TabsContent value="ozet" className="m-0 p-0 w-full focus:outline-none overflow-hidden flex flex-col" style={{ height: 'calc(100vh - 53px)' }}>
-                    <SummaryVisualEditorToolbar
-                        iframeRef={iframeRef}
-                        isEditing={isVisualEditing}
-                        onToggleEdit={() => setIsVisualEditing(prev => !prev)}
-                        onSave={handleVisualSave}
-                        onCancel={() => setIsVisualEditing(false)}
-                        isSaving={isSavingVisual}
-                        title={content.title}
-                    />
-                    <iframe 
-                        ref={iframeRef}
-                        srcDoc={getSafeHtmlDocument()} 
-                        style={{ width: '100%', height: isVisualEditing ? 'calc(100vh - 105px)' : 'calc(100vh - 53px)', minHeight: isVisualEditing ? 'calc(100vh - 105px)' : 'calc(100vh - 53px)' }}
-                        className="w-full border-0 bg-white block flex-1" 
-                        allow="fullscreen"
-                        allowFullScreen={true}
-                        sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals"
-                    />
+                    {(() => {
+                        const structuredOzet = parseStructuredSummary(content.htmlContent);
+                        if (structuredOzet) {
+                            return (
+                                <div className="flex-1 overflow-y-auto bg-slate-50 p-3 sm:p-6">
+                                    <StructuredSummaryViewer
+                                        summary={structuredOzet}
+                                        showToolbar={true}
+                                        enablePrintPortal={true}
+                                        isEditing={isVisualEditing}
+                                        onToggleEdit={() => setIsVisualEditing(prev => !prev)}
+                                        onSaveEdit={(updated) => handleVisualSave(serializeStructuredSummaryToHtml(updated))}
+                                        isSaving={isSavingVisual}
+                                        onOpenSmartboardSection={(sections, index) =>
+                                            setSmartboardModal({
+                                                isOpen: true,
+                                                sections,
+                                                currentIndex: index,
+                                            })
+                                        }
+                                    />
+                                </div>
+                            );
+                        }
+                        return (
+                            <>
+                                <SummaryVisualEditorToolbar
+                                    iframeRef={iframeRef}
+                                    isEditing={isVisualEditing}
+                                    onToggleEdit={() => setIsVisualEditing(prev => !prev)}
+                                    onSave={handleVisualSave}
+                                    onCancel={() => setIsVisualEditing(false)}
+                                    isSaving={isSavingVisual}
+                                    title={content.title}
+                                />
+                                <iframe 
+                                    ref={iframeRef}
+                                    srcDoc={getSafeHtmlDocument()} 
+                                    style={{ width: '100%', height: isVisualEditing ? 'calc(100vh - 105px)' : 'calc(100vh - 53px)', minHeight: isVisualEditing ? 'calc(100vh - 105px)' : 'calc(100vh - 53px)' }}
+                                    className="w-full border-0 bg-white block flex-1" 
+                                    allow="fullscreen"
+                                    allowFullScreen={true}
+                                    sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-modals"
+                                />
+                            </>
+                        );
+                    })()}
                 </TabsContent>
                 <TabsContent value="oyun" className="m-0 p-0 w-full focus:outline-none overflow-y-auto" style={{ height: 'calc(100vh - 53px)' }}>
                     <GamesTab 

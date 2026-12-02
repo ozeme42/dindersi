@@ -65,6 +65,8 @@ import { NOTEBOOK_SHEET_JS, HEADER_BALANCE_INJECTION, prepareNotebookSheetForIfr
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
 import { InstagramCarouselModal } from '@/components/teacher/instagram-carousel-modal';
 import { SummaryVisualEditorToolbar, extractCleanHtmlFromIframe } from '@/components/summary-visual-editor-toolbar';
+import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
+import { parseStructuredSummary, serializeStructuredSummaryToHtml } from '@/lib/structured-summary';
 
 // ══ GEMINI MODELLERİ (Güncel ve Doğrulanmış Sürümler) ══
 const FREE_GEMINI_MODELS = [
@@ -2906,58 +2908,93 @@ export default function OzetlerManagementPage() {
                                 </div>
 
                                 <div className="flex-1 w-full h-full overflow-hidden relative flex flex-col">
-                                    <SummaryVisualEditorToolbar
-                                        iframeRef={studioPreviewIframeRef}
-                                        isEditing={isStudioVisualEditing}
-                                        onToggleEdit={() => setIsStudioVisualEditing(prev => !prev)}
-                                        onSave={handleStudioVisualSave}
-                                        onCancel={() => setIsStudioVisualEditing(false)}
-                                        isSaving={isSaving}
-                                        title={activeSelectedItem?.title}
-                                    />
-                                    {activeSelectedItem?.htmlContent ? (
-                                        <iframe
-                                            ref={studioPreviewIframeRef}
-                                            srcDoc={prepareNotebookSheetForIframe(activeSelectedItem.htmlContent, zoomLevel)}
-                                            className="w-full h-full border-0 bg-white flex-1"
-                                            title={activeSelectedItem.title}
-                                            sandbox="allow-scripts allow-same-origin allow-modals"
-                                            allow="fullscreen"
-                                            allowFullScreen
-                                        />
-                                    ) : (
-                                        <div className="flex flex-col items-center justify-center h-full p-8 text-center space-y-4">
-                                            <div className="p-4 rounded-3xl bg-purple-500/10 text-purple-400 border border-purple-500/20">
-                                                <LayoutTemplate className="w-12 h-12" />
-                                            </div>
-                                            <div className="space-y-1 max-w-md">
-                                                <h3 className="text-lg font-black text-white">Bu İçerik İçin Henüz Özet Hazırlanmamış</h3>
-                                                <p className="text-slate-400 text-sm">
-                                                    {activeSelectedItem?.sourceText 
-                                                        ? "Bu konunun ders kitabı kaynak metni hazır. Tek tıkla müfredata %100 sadık interaktif özet üretebilirsiniz."
-                                                        : "Bu konu için interaktif özet hazırlayabilir veya önce kaynak metin ekleyip ardından yapay zeka ile üretebilirsiniz."}
-                                                </p>
-                                            </div>
-                                            <div className="flex items-center gap-3 pt-2 flex-wrap justify-center">
-                                                <Button
-                                                    onClick={() => activeSelectedItem && handleAiGenerate(activeSelectedItem)}
-                                                    disabled={isGeneratingAi}
-                                                    className="bg-gradient-to-r from-purple-600 to-rose-600 hover:from-purple-500 hover:to-rose-500 text-white rounded-xl font-bold shadow-lg shadow-purple-950/50 cursor-pointer"
-                                                >
-                                                    <Sparkles className="w-4 h-4 mr-2" />
-                                                    {isGeneratingAi ? "Üretiliyor..." : (activeSelectedItem?.sourceText ? "Kaynak Metinden AI ile Üret" : "AI ile Otomatik Oluştur")}
-                                                </Button>
-                                                <Button
-                                                    variant="outline"
-                                                    onClick={() => activeSelectedItem && handleOpenEdit(activeSelectedItem)}
-                                                    className="border-white/10 text-slate-300 hover:text-white rounded-xl cursor-pointer"
-                                                >
-                                                    <Plus className="w-4 h-4 mr-2" />
-                                                    Manuel Özet Yaz
-                                                </Button>
-                                            </div>
-                                        </div>
-                                    )}
+                                    {(() => {
+                                        const structuredActive = activeSelectedItem?.htmlContent
+                                            ? parseStructuredSummary(activeSelectedItem.htmlContent)
+                                            : null;
+
+                                        if (structuredActive) {
+                                            return (
+                                                <div className="flex-1 w-full overflow-y-auto bg-slate-100 p-3 sm:p-5">
+                                                    <StructuredSummaryViewer
+                                                        summary={structuredActive}
+                                                        showToolbar={true}
+                                                        enablePrintPortal={true}
+                                                        isEditing={isStudioVisualEditing}
+                                                        onToggleEdit={() => setIsStudioVisualEditing(prev => !prev)}
+                                                        onSaveEdit={(updated) =>
+                                                            handleStudioVisualSave(serializeStructuredSummaryToHtml(updated))
+                                                        }
+                                                        isSaving={isSaving}
+                                                        onOpenSmartboardSection={(sections, index) =>
+                                                            setSmartboardModal({
+                                                                isOpen: true,
+                                                                sections,
+                                                                currentIndex: index,
+                                                            })
+                                                        }
+                                                    />
+                                                </div>
+                                            );
+                                        }
+
+                                        return (
+                                            <>
+                                                <SummaryVisualEditorToolbar
+                                                    iframeRef={studioPreviewIframeRef}
+                                                    isEditing={isStudioVisualEditing}
+                                                    onToggleEdit={() => setIsStudioVisualEditing(prev => !prev)}
+                                                    onSave={handleStudioVisualSave}
+                                                    onCancel={() => setIsStudioVisualEditing(false)}
+                                                    isSaving={isSaving}
+                                                    title={activeSelectedItem?.title}
+                                                />
+                                                {activeSelectedItem?.htmlContent ? (
+                                                    <iframe
+                                                        ref={studioPreviewIframeRef}
+                                                        srcDoc={prepareNotebookSheetForIframe(activeSelectedItem.htmlContent, zoomLevel)}
+                                                        className="w-full h-full border-0 bg-white flex-1"
+                                                        title={activeSelectedItem.title}
+                                                        sandbox="allow-scripts allow-same-origin allow-modals"
+                                                        allow="fullscreen"
+                                                        allowFullScreen
+                                                    />
+                                                ) : (
+                                                    <div className="flex flex-col items-center justify-center h-full p-8 text-center space-y-4">
+                                                        <div className="p-4 rounded-3xl bg-purple-500/10 text-purple-400 border border-purple-500/20">
+                                                            <LayoutTemplate className="w-12 h-12" />
+                                                        </div>
+                                                        <div className="space-y-1 max-w-md">
+                                                            <h3 className="text-lg font-black text-white">Bu İçerik İçin Henüz Özet Hazırlanmamış</h3>
+                                                            <p className="text-slate-400 text-sm">
+                                                                {activeSelectedItem?.sourceText
+                                                                    ? "Bu konunun ders kitabı kaynak metni hazır. Tek tıkla müfredata %100 sadık yapılandırılmış özet ve kavramlar üretebilirsiniz."
+                                                                    : "Bu konu için interaktif özet hazırlayabilir veya önce kaynak metin ekleyip ardından yapay zeka ile üretebilirsiniz."}
+                                                            </p>
+                                                        </div>
+                                                        <div className="flex items-center gap-3 pt-2 flex-wrap justify-center">
+                                                            <Button
+                                                                onClick={() => activeSelectedItem && handleAiGenerate(activeSelectedItem)}
+                                                                disabled={isGeneratingAi}
+                                                                className="bg-gradient-to-r from-purple-600 to-rose-600 hover:from-purple-500 hover:to-rose-500 text-white rounded-xl font-bold shadow-lg shadow-purple-950/50 cursor-pointer"
+                                                            >
+                                                                <Sparkles className="w-4 h-4 mr-2" />
+                                                                {isGeneratingAi ? "Üretiliyor..." : (activeSelectedItem?.sourceText ? "Kaynak Metinden AI ile Üret" : "AI ile Otomatik Oluştur")}
+                                                            </Button>
+                                                            <Button
+                                                                variant="outline"
+                                                                onClick={() => activeSelectedItem && handleOpenEdit(activeSelectedItem)}
+                                                                className="border-white/10 text-slate-300 hover:text-white rounded-xl cursor-pointer"
+                                                            >
+                                                                <Plus className="w-4 h-4 mr-2" />
+                                                                Manuel Özet Yaz
+                                                            </Button>
+                                                        </div>
+                                                    </div>
+                                                )}
+                                            </>
+                                        );
+                                    })()}
                                 </div>
                             </div>
                         )}
@@ -3003,29 +3040,52 @@ export default function OzetlerManagementPage() {
                                         )}
                                     </div>
                                     <div className="flex-1 w-full h-full overflow-hidden relative">
-                                        {activeSelectedItem?.htmlContent ? (
-                                            <iframe
-                                                srcDoc={prepareNotebookSheetForIframe(activeSelectedItem.htmlContent, zoomLevel)}
-                                                className="w-full h-full border-0 bg-white"
-                                                title="Özet Önizleme"
-                                                sandbox="allow-scripts allow-same-origin allow-modals"
-                                            allow="fullscreen"
-                                            allowFullScreen
-                                            />
-                                        ) : (
-                                            <div className="flex flex-col items-center justify-center h-full p-6 text-center space-y-3">
-                                                <p className="text-slate-400 text-sm">Bu içerik için henüz özet üretilmedi.</p>
-                                                <Button
-                                                    size="sm"
-                                                    onClick={() => activeSelectedItem && handleAiGenerate(activeSelectedItem)}
-                                                    disabled={isGeneratingAi}
-                                                    className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs cursor-pointer"
-                                                >
-                                                    <Sparkles className="w-3.5 h-3.5 mr-1.5" />
-                                                    Soldaki Metinden Özet Üret
-                                                </Button>
-                                            </div>
-                                        )}
+                                        {(() => {
+                                            const structuredSplit = activeSelectedItem?.htmlContent
+                                                ? parseStructuredSummary(activeSelectedItem.htmlContent)
+                                                : null;
+                                            if (structuredSplit) {
+                                                return (
+                                                    <div className="w-full h-full overflow-y-auto bg-slate-100 p-3">
+                                                        <StructuredSummaryViewer
+                                                            summary={structuredSplit}
+                                                            showToolbar={true}
+                                                            enablePrintPortal={false}
+                                                            onOpenSmartboardSection={(sections, index) =>
+                                                                setSmartboardModal({
+                                                                    isOpen: true,
+                                                                    sections,
+                                                                    currentIndex: index,
+                                                                })
+                                                            }
+                                                        />
+                                                    </div>
+                                                );
+                                            }
+                                            return activeSelectedItem?.htmlContent ? (
+                                                <iframe
+                                                    srcDoc={prepareNotebookSheetForIframe(activeSelectedItem.htmlContent, zoomLevel)}
+                                                    className="w-full h-full border-0 bg-white"
+                                                    title="Özet Önizleme"
+                                                    sandbox="allow-scripts allow-same-origin allow-modals"
+                                                allow="fullscreen"
+                                                allowFullScreen
+                                                />
+                                            ) : (
+                                                <div className="flex flex-col items-center justify-center h-full p-6 text-center space-y-3">
+                                                    <p className="text-slate-400 text-sm">Bu içerik için henüz özet üretilmedi.</p>
+                                                    <Button
+                                                        size="sm"
+                                                        onClick={() => activeSelectedItem && handleAiGenerate(activeSelectedItem)}
+                                                        disabled={isGeneratingAi}
+                                                        className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs cursor-pointer"
+                                                    >
+                                                        <Sparkles className="w-3.5 h-3.5 mr-1.5" />
+                                                        Soldaki Metinden Özet Üret
+                                                    </Button>
+                                                </div>
+                                            );
+                                        })()}
                                     </div>
                                 </div>
                             </div>
@@ -3548,52 +3608,82 @@ export default function OzetlerManagementPage() {
                     )}
 
                     <div className="flex-1 p-4 overflow-hidden relative flex flex-col bg-slate-950/50">
-                        {editorTab === 'visual' ? (
-                            <div className="w-full h-full rounded-2xl overflow-hidden border border-white/10 bg-white flex flex-col">
-                                <SummaryVisualEditorToolbar
-                                    iframeRef={modalVisualIframeRef}
-                                    isEditing={true}
-                                    onToggleEdit={() => {}}
-                                    onSave={(cleanHtml) => handleSaveEdit(cleanHtml)}
-                                    onCancel={() => setEditingItem(null)}
-                                    isSaving={isSaving}
-                                    title={editingItem?.title}
-                                />
-                                <iframe
-                                    ref={modalVisualIframeRef}
-                                    srcDoc={prepareNotebookSheetForIframe(editText, 1.0)}
-                                    className="w-full flex-1 border-0 bg-white"
-                                    title="Visual Editor"
-                                    sandbox="allow-scripts allow-same-origin allow-modals"
-                                    allow="fullscreen"
-                                    allowFullScreen
-                                />
-                            </div>
-                        ) : editorTab === 'code' ? (
-                            <Textarea
-                                value={editText}
-                                onChange={(e) => setEditText(e.target.value)}
-                                placeholder="Özet HTML kodunu buraya yapıştırın veya yazın..."
-                                className="w-full h-full bg-slate-950 border-white/10 text-slate-100 font-mono text-xs rounded-2xl p-4 resize-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/20 leading-relaxed scrollbar-thin"
-                            />
-                        ) : (
-                            <div className="w-full h-full rounded-2xl overflow-hidden border border-white/10 bg-white">
-                                {editText.trim() ? (
-                                    <iframe
-                                        srcDoc={prepareNotebookSheetForIframe(editText, 1.0)}
-                                        className="w-full h-full border-0 bg-white"
-                                        title="Preview"
-                                        sandbox="allow-scripts allow-same-origin allow-modals"
-                                        allow="fullscreen"
-                                        allowFullScreen
+                        {(() => {
+                            const structuredDraft = parseStructuredSummary(editText);
+                            if (editorTab === 'code') {
+                                return (
+                                    <Textarea
+                                        value={editText}
+                                        onChange={(e) => setEditText(e.target.value)}
+                                        placeholder="Özet HTML veya JSON kodunu buraya yapıştırın veya yazın..."
+                                        className="w-full h-full bg-slate-950 border-white/10 text-slate-100 font-mono text-xs rounded-2xl p-4 resize-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500/20 leading-relaxed scrollbar-thin"
                                     />
-                                ) : (
-                                    <div className="flex items-center justify-center h-full text-slate-400 text-sm">
-                                        Önizlenecek bir HTML içeriği bulunmuyor.
+                                );
+                            }
+
+                            if (structuredDraft) {
+                                return (
+                                    <div className="w-full h-full rounded-2xl overflow-y-auto border border-white/10 bg-slate-100 p-4">
+                                        <StructuredSummaryViewer
+                                            summary={structuredDraft}
+                                            showToolbar={false}
+                                            enablePrintPortal={false}
+                                            isEditing={editorTab === 'visual'}
+                                            isSaving={isSaving}
+                                            onSaveEdit={(updated) => {
+                                                const nextHtml = serializeStructuredSummaryToHtml(updated);
+                                                setEditText(nextHtml);
+                                                handleSaveEdit(nextHtml);
+                                            }}
+                                        />
                                     </div>
-                                )}
-                            </div>
-                        )}
+                                );
+                            }
+
+                            if (editorTab === 'visual') {
+                                return (
+                                    <div className="w-full h-full rounded-2xl overflow-hidden border border-white/10 bg-white flex flex-col">
+                                        <SummaryVisualEditorToolbar
+                                            iframeRef={modalVisualIframeRef}
+                                            isEditing={true}
+                                            onToggleEdit={() => {}}
+                                            onSave={(cleanHtml) => handleSaveEdit(cleanHtml)}
+                                            onCancel={() => setEditingItem(null)}
+                                            isSaving={isSaving}
+                                            title={editingItem?.title}
+                                        />
+                                        <iframe
+                                            ref={modalVisualIframeRef}
+                                            srcDoc={prepareNotebookSheetForIframe(editText, 1.0)}
+                                            className="w-full flex-1 border-0 bg-white"
+                                            title="Visual Editor"
+                                            sandbox="allow-scripts allow-same-origin allow-modals"
+                                            allow="fullscreen"
+                                            allowFullScreen
+                                        />
+                                    </div>
+                                );
+                            }
+
+                            return (
+                                <div className="w-full h-full rounded-2xl overflow-hidden border border-white/10 bg-white">
+                                    {editText.trim() ? (
+                                        <iframe
+                                            srcDoc={prepareNotebookSheetForIframe(editText, 1.0)}
+                                            className="w-full h-full border-0 bg-white"
+                                            title="Preview"
+                                            sandbox="allow-scripts allow-same-origin allow-modals"
+                                            allow="fullscreen"
+                                            allowFullScreen
+                                        />
+                                    ) : (
+                                        <div className="flex items-center justify-center h-full text-slate-400 text-sm">
+                                            Önizlenecek bir özet içeriği bulunmuyor.
+                                        </div>
+                                    )}
+                                </div>
+                            );
+                        })()}
                     </div>
 
                     <DialogFooter className="p-4 border-t border-white/10 bg-slate-950/60 flex items-center justify-between">

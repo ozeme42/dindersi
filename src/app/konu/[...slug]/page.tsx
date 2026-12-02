@@ -56,6 +56,8 @@ import { doc, getDoc } from 'firebase/firestore';
 import { loadTopicNotesAndDefinitions } from '@/lib/topic-notes-loader';
 import { WordwallTab } from '@/components/wordwall';
 import { SketchnoteNotesViewer } from '@/components/sketchnote-notes-viewer';
+import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
+import { parseStructuredSummary, serializeStructuredSummaryToHtml } from '@/lib/structured-summary';
 import {
     SmartboardPresentationModal,
     type SmartboardSectionItem,
@@ -223,16 +225,62 @@ const SummaryTab = ({
         }
     };
 
+    const structuredSummary = useMemo(
+        () => (htmlContent ? parseStructuredSummary(htmlContent) : null),
+        [htmlContent]
+    );
+
     const preparedHtml = useMemo(() => {
-        if (!htmlContent) return '';
+        if (!htmlContent || structuredSummary) return '';
         return prepareNotebookSheetForIframe(htmlContent, zoomLevel, { useExternalFocusModal: true });
-    }, [htmlContent, zoomLevel]);
+    }, [htmlContent, zoomLevel, structuredSummary]);
 
     if (htmlContent === null) {
         return (
             <div className="flex flex-col items-center justify-center py-24 gap-3">
                 <Loader2 className="h-10 w-10 animate-spin text-indigo-500" />
                 <p className="text-xs sm:text-sm font-bold text-slate-500">Konu özeti hazırlanıyor...</p>
+            </div>
+        );
+    }
+
+    if (structuredSummary) {
+        return (
+            <div
+                ref={containerRef}
+                className={cn(
+                    'w-full transition-all duration-300',
+                    isFullscreen
+                        ? 'fixed inset-0 z-[100] h-[100dvh] w-screen overflow-y-auto bg-slate-50 p-3 sm:p-6'
+                        : 'max-w-[1400px] mx-auto px-3 sm:px-6 py-4 sm:py-6 pb-20'
+                )}
+            >
+                <StructuredSummaryViewer
+                    summary={structuredSummary}
+                    showToolbar={true}
+                    enablePrintPortal={true}
+                    isEditing={canEdit ? isVisualEditing : false}
+                    onToggleEdit={canEdit ? () => setIsVisualEditing((prev) => !prev) : undefined}
+                    onSaveEdit={
+                        canEdit
+                            ? (updated) => handleVisualSave(serializeStructuredSummaryToHtml(updated))
+                            : undefined
+                    }
+                    isSaving={isSavingVisual}
+                    onOpenSmartboardSection={(sections, index) =>
+                        setSmartboardModal({
+                            isOpen: true,
+                            sections,
+                            currentIndex: index,
+                        })
+                    }
+                />
+                <SmartboardPresentationModal
+                    isOpen={smartboardModal.isOpen}
+                    onClose={() => setSmartboardModal((prev) => ({ ...prev, isOpen: false }))}
+                    sections={smartboardModal.sections}
+                    initialIndex={smartboardModal.currentIndex}
+                />
             </div>
         );
     }

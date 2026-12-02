@@ -14,6 +14,8 @@ import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { prepareNotebookSheetForIframe } from '@/lib/notebook-sheet-template';
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
+import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
+import { parseStructuredSummary } from '@/lib/structured-summary';
 
 async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
     if (!topicId) return [];
@@ -48,7 +50,7 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
         let notes: string[] = [];
         const targetId = topicId || unitId;
 
-        // 1. Önce statik HTML dosyasından anında oku (0ms gecikme)
+        // 1. Ã–nce statik HTML dosyasÄ±ndan anÄ±nda oku (0ms gecikme)
         try {
             const staticRes = await fetch(`/curriculum/ozetler/${targetId}.html?v=${Date.now()}`);
             if (staticRes.ok) {
@@ -64,7 +66,7 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
             const docSnap = await getDoc(docRef);
             if (docSnap.exists()) {
                 const data = docSnap.data() as Topic;
-                title = data.title || 'Konu Özeti';
+                title = data.title || 'Konu Ã–zeti';
                 if (!htmlContent) htmlContent = data.htmlContent || '';
                 conceptDefinitions = await getDefinitionsForTopic(topicId);
                 notes = data.writingContent?.notes || [];
@@ -74,7 +76,7 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
             const unitSnap = await getDoc(unitRef);
             if (unitSnap.exists()) {
                 const data = unitSnap.data() as Unit;
-                title = data.title || 'Ünite Özeti';
+                title = data.title || 'Ãœnite Ã–zeti';
                 htmlContent = data.htmlContent || '';
 
                 const topicsSnap = await getDocs(query(collection(db, 'courses', courseId, 'units', unitId, 'topics')));
@@ -87,12 +89,12 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
                     
                     const defs = await getDefinitionsForTopic(tData.id);
                     if (defs.length > 0) {
-                        conceptDefinitions.push({ concept: '[BAŞLIK]', definition: tTitle });
+                        conceptDefinitions.push({ concept: '[BAÅLIK]', definition: tTitle });
                         conceptDefinitions = [...conceptDefinitions, ...defs];
                     }
                     
                     if (tData.writingContent?.notes && tData.writingContent.notes.length > 0) {
-                        notes.push(`[BAŞLIK] ${tTitle.toUpperCase()}`);
+                        notes.push(`[BAÅLIK] ${tTitle.toUpperCase()}`);
                         notes = [...notes, ...tData.writingContent.notes];
                     }
                 }
@@ -182,7 +184,7 @@ function UnitOzetDisplayPage() {
             if (fetchedContent) {
                 setContent(fetchedContent);
             } else {
-                setError('Bu içerik için kayıtlı özet bulunamadı.');
+                setError('Bu iÃ§erik iÃ§in kayÄ±tlÄ± Ã¶zet bulunamadÄ±.');
             }
             setIsLoading(false);
         };
@@ -202,11 +204,11 @@ function UnitOzetDisplayPage() {
         return (
             <div className="flex h-screen items-center justify-center text-center p-8 bg-slate-950 text-white">
                  <Alert variant="destructive" className="max-w-md bg-red-950/50 border-red-900 text-red-200">
-                    <AlertTitle>İçerik Yüklenemedi</AlertTitle>
+                    <AlertTitle>Ä°Ã§erik YÃ¼klenemedi</AlertTitle>
                     <AlertDescription>{error}</AlertDescription>
                     <div className="mt-4">
                         <Button asChild variant="outline" className="border-red-800 text-red-300 hover:bg-red-900/50">
-                            <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4"/> Geri Dön</Link>
+                            <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4"/> Geri DÃ¶n</Link>
                         </Button>
                     </div>
                 </Alert>
@@ -231,7 +233,7 @@ function UnitOzetDisplayPage() {
                 <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-purple-900/20 rounded-full blur-[150px]" />
             </div>
 
-            {/* Üst Menü (Fullscreen değilken görünür) */}
+            {/* Ãœst MenÃ¼ (Fullscreen deÄŸilken gÃ¶rÃ¼nÃ¼r) */}
             <header className={cn(
                 "flex-shrink-0 p-4 border-b border-white/10 bg-slate-900/80 backdrop-blur-md z-20 transition-all duration-300",
                 isFullscreen ? "h-0 p-0 overflow-hidden border-0 opacity-0 pointer-events-none" : "h-auto opacity-100 mb-6"
@@ -242,13 +244,13 @@ function UnitOzetDisplayPage() {
                             <BookOpen className="text-white h-6 w-6"/>
                         </div>
                         <h1 className="font-bold text-2xl text-slate-200 tracking-tight uppercase">
-                            {content?.title || 'Özet'}
+                            {content?.title || 'Ã–zet'}
                         </h1>
                     </div>
                     <div className="flex items-center gap-3">
                         <Button variant="outline" asChild size="sm" className="hidden md:flex border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-10">
                             <Link href={`/teacher/content-creation/edit-unit/${unitId}?courseId=${courseId}`}>
-                                <Wand2 className="mr-2 h-4 w-4" /> Düzenle
+                                <Wand2 className="mr-2 h-4 w-4" /> DÃ¼zenle
                             </Link>
                         </Button>
                         <div className="flex items-center bg-slate-800 rounded-lg p-1 border border-white/10 mr-4">
@@ -271,7 +273,7 @@ function UnitOzetDisplayPage() {
                             {hasOzet && (
                                 <TabsTrigger value="ozet" className="flex-1 rounded-full text-base font-bold data-[state=active]:bg-cyan-600 data-[state=active]:text-white text-slate-400 transition-all min-h-[3rem]">
                                     <LayoutTemplate className="w-5 h-5 mr-2" />
-                                    <span>Özet</span>
+                                    <span>Ã–zet</span>
                                 </TabsTrigger>
                             )}
                             {hasKavramlar && (
@@ -301,7 +303,7 @@ function UnitOzetDisplayPage() {
                                 <div className={cn("flex justify-between mb-4 w-full mx-auto", !isFullscreen ? "max-w-[98%]" : "")}>
                                     <div className="text-cyan-400 font-black text-sm flex items-center">
                                         <LayoutTemplate className="w-4 h-4 mr-1.5" />
-                                        Etkileşimli Özet
+                                        EtkileÅŸimli Ã–zet
                                     </div>
                                     <div className="flex items-center gap-2">
                                         <div className="flex items-center bg-slate-800/80 rounded-lg p-1 border border-white/10">
@@ -318,14 +320,37 @@ function UnitOzetDisplayPage() {
                                     "mx-auto flex-grow flex flex-col bg-white overflow-hidden",
                                     !isFullscreen ? "w-full max-w-[98%] rounded-2xl border-4 border-slate-700 shadow-2xl min-h-[75vh]" : "w-full h-full rounded-xl border-0 shadow-none"
                                 )}>
-                                    <iframe
-                                        srcDoc={prepareNotebookSheetForIframe(content.htmlContent, zoomLevel)}
-                                        className="w-full h-full flex-grow border-0 bg-white"
-                                        title={content.title}
-                                        sandbox="allow-scripts allow-same-origin allow-modals"
-                                        allow="fullscreen"
-                                        allowFullScreen
-                                    />
+                                    {(() => {
+                                        const structuredOzet = parseStructuredSummary(content.htmlContent);
+                                        if (structuredOzet) {
+                                            return (
+                                                <div className="flex-1 overflow-y-auto bg-slate-50 p-4">
+                                                    <StructuredSummaryViewer
+                                                        summary={structuredOzet}
+                                                        showToolbar={true}
+                                                        enablePrintPortal={true}
+                                                        onOpenSmartboardSection={(sections, index) =>
+                                                            setSmartboardModal({
+                                                                isOpen: true,
+                                                                sections,
+                                                                currentIndex: index,
+                                                            })
+                                                        }
+                                                    />
+                                                </div>
+                                            );
+                                        }
+                                        return (
+                                            <iframe
+                                                srcDoc={prepareNotebookSheetForIframe(content.htmlContent, zoomLevel)}
+                                                className="w-full h-full flex-grow border-0 bg-white"
+                                                title={content.title}
+                                                sandbox="allow-scripts allow-same-origin allow-modals"
+                                                allow="fullscreen"
+                                                allowFullScreen
+                                            />
+                                        );
+                                    })()}
                                 </div>
                             </div>
                         </TabsContent>
@@ -341,7 +366,7 @@ function UnitOzetDisplayPage() {
                                     {(() => {
                                         let conceptIndex = 1;
                                         return content.conceptDefinitions.map((item, index) => {
-                                            if (item.concept === '[BAŞLIK]') {
+                                            if (item.concept === '[BAÅLIK]') {
                                                 return (
                                                     <div key={index} className="col-span-full mt-6 mb-1 flex items-center gap-4 w-full">
                                                         <div className="h-px bg-gradient-to-r from-transparent via-cyan-500/50 to-transparent flex-1" />
@@ -392,14 +417,14 @@ function UnitOzetDisplayPage() {
                         <TabsContent value="notlar" className="w-full mt-0 focus:outline-none">
                             <div className="flex flex-col w-full">
                                 <h2 className="text-center font-black text-4xl md:text-5xl text-amber-400 mb-8 drop-shadow-lg tracking-wide uppercase">
-                                    Önemli Notlar
+                                    Ã–nemli Notlar
                                 </h2>
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8 p-2">
                                     {(() => {
                                         let noteIndex = 1;
                                         return content.notes.map((note, index) => {
-                                            if (note.startsWith('[BAŞLIK]')) {
-                                                const title = note.replace('[BAŞLIK]', '').trim();
+                                            if (note.startsWith('[BAÅLIK]')) {
+                                                const title = note.replace('[BAÅLIK]', '').trim();
                                                 return (
                                                     <div key={index} className="col-span-full mt-8 mb-2 flex items-center gap-4 w-full">
                                                         <div className="h-px bg-gradient-to-r from-transparent via-amber-500/50 to-transparent flex-1" />

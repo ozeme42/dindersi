@@ -10,6 +10,8 @@ import { cn } from '@/lib/utils';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { prepareNotebookSheetForIframe } from '@/lib/notebook-sheet-template';
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
+import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
+import { parseStructuredSummary } from '@/lib/structured-summary';
 import Link from 'next/link';
 
 function OzetDisplayPage() {
@@ -211,14 +213,37 @@ function OzetDisplayPage() {
                     "w-full h-full overflow-hidden transition-all duration-300",
                     isFullscreen ? "rounded-none" : "rounded-2xl border-4 border-slate-800 shadow-2xl bg-white ring-1 ring-white/10"
                 )}>
-                    <iframe
-                        srcDoc={prepareNotebookSheetForIframe(content.htmlContent, zoomLevel)}
-                        className="w-full h-full border-0 block bg-white"
-                        title={content.title}
-                        sandbox="allow-scripts allow-same-origin allow-modals"
-                        allow="fullscreen"
-                        allowFullScreen
-                    />
+                    {(() => {
+                        const structuredOzet = parseStructuredSummary(content.htmlContent);
+                        if (structuredOzet) {
+                            return (
+                                <div className="w-full h-full overflow-y-auto bg-slate-50 p-4">
+                                    <StructuredSummaryViewer
+                                        summary={structuredOzet}
+                                        showToolbar={true}
+                                        enablePrintPortal={true}
+                                        onOpenSmartboardSection={(sections, index) =>
+                                            setSmartboardModal({
+                                                isOpen: true,
+                                                sections,
+                                                currentIndex: index,
+                                            })
+                                        }
+                                    />
+                                </div>
+                            );
+                        }
+                        return (
+                            <iframe
+                                srcDoc={prepareNotebookSheetForIframe(content.htmlContent, zoomLevel)}
+                                className="w-full h-full border-0 block bg-white"
+                                title={content.title}
+                                sandbox="allow-scripts allow-same-origin allow-modals"
+                                allow="fullscreen"
+                                allowFullScreen
+                            />
+                        );
+                    })()}
                 </div>
             </div>
 

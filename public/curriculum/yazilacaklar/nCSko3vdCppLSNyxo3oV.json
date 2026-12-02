@@ -1,12 +1,79 @@
 {
   "notes": [
-    "Kur'an-ı Kerim, son peygamber Hz. Muhammed'e (sav) indirilen ve Allah (cc) tarafından kıyamete kadar korunacak olan son ilahi kitaptır.",
-    "Kur'an, vahiy meleği Cebrail aracılığıyla 23 yılda tamamlanmıştır ve okunması ile yaşanması ibadettir.",
-    "Kur'an'ın dili Arapçadır ve Hz. Peygamber, Kur'an'ın mesajlarını en iyi anlayan ve açıklayan örnektir.",
-    "Kur'an'ın Furkan, Nur, Şifa, Zikir ve Kelam gibi pek çok güzel ismi bulunmaktadır.",
-    "Kur'an'ın iç düzeni Ayet, Sure ve Cüz gibi temel kavramlarla açıklanır.",
-    "Ayet, sureleri oluşturan harf, kelime veya cümlelerdir; Mekki (iman esasları) ve Medeni (toplumsal konular) olarak ayrılırlar.",
-    "Sure, ayetlerden oluşan bölümlerdir; Kur'an'da 114 sure vardır, en uzunu Bakara, en kısası Kevser'dir.",
-    "Cüz, Kur'an'ın yirmi sayfadan oluşan bölümüdür; toplam 30 cüz, Kur'an'ı okumayı ve ezberlemeyi kolaylaştırır."
-  ]
+    "[BAŞLIK] KUR’AN-I KERİM’İN TEMEL TANIMI",
+    "1. Kur’an, Allah tarafından Cebrail aracılığıyla Hz. Muhammed’e gönderilen son ilahi kitaptır.",
+    "2. Kur’an’ın dili Arapçadır ve hiçbir harfi değiştirilmeden kıyamete kadar korunacaktır.",
+    "[BAŞLIK] KUR’AN’IN İÇ DÜZENİNE İLİŞKİN TERİMLER",
+    "3. Ayet: Kur’an cümleleridir, ayetleri ayıran işaretlere durak denir.",
+    "4. Sure: Ayetlerden oluşan bölümlerdir (Toplam 114 sure).",
+    "5. Cüz: Kur’an’ın yirmi sayfadan oluşan 30 bölümünün her biridir.",
+    "[BAŞLIK] ÖNEMLİ İSİMLER VE KAVRAMLAR",
+    "6. Furkan: Doğruyu yanlıştan ayıran.",
+    "7. Nur: Aydınlatan ışık.",
+    "8. Hatim: Kur’an’ı baştan sona okumak.",
+    "9. Hafız: Kur’an’ı ezberleyen kimse."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Kur’an",
+      "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelir. Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan ve okunmasıyla ibadet edilen Allah’ın kelamıdır."
+    },
+    {
+      "concept": "Furkan",
+      "definition": "Doğru ile yanlışı, iyi ile kötüyü birbirinden ayıran demektir. Kur’an-ı Kerim’in güzel isimlerinden biridir."
+    },
+    {
+      "concept": "Nur",
+      "definition": "İnsanlığın yolunu kıyamete kadar aydınlatacak ışık demektir ve Kur’an’ın isimleri arasındadır."
+    },
+    {
+      "concept": "Şifa",
+      "definition": "Müminlerin kalplerine huzur ve manevi hastalıklara çare olması bakımından Kur’an’ın ismidir."
+    },
+    {
+      "concept": "Zikir",
+      "definition": "İnsana yaratıcısını ve kendini hatırlatan ilahi mesaj anlamında Kur’an’ın isimlerinden biridir."
+    },
+    {
+      "concept": "Kelam",
+      "definition": "Yüce Allah’ın sözü anlamına gelen ve Kur’an-ı Kerim’i niteleyen güzel isimlerden biridir."
+    },
+    {
+      "concept": "Ayet",
+      "definition": "Kur’an surelerini oluşturan harf, kelime veya cümlelere verilen isimdir."
+    },
+    {
+      "concept": "Durak",
+      "definition": "Ayetlerin bittiğini gösteren ve içlerinde ayet numaralarının yazılı olduğu küçük yuvarlak işaretlerdir."
+    },
+    {
+      "concept": "Mekki Ayet",
+      "definition": "Hz. Muhammed’in (sav) peygamberliğinin Mekke döneminde inen ayetlerdir."
+    },
+    {
+      "concept": "Medeni Ayet",
+      "definition": "Hz. Muhammed’in (sav) peygamberliğinin Medine döneminde inen ayetlerdir."
+    },
+    {
+      "concept": "Sure",
+      "definition": "Kur’an-ı Kerim’in ayetlerden oluşan bölümlerine verilen isimdir. Toplam 114 sure vardır."
+    },
+    {
+      "concept": "Cüz",
+      "definition": "Kur’an-ı Kerim’in yirmi sayfadan oluşan her bir bölümüdür. Toplam 30 cüz bulunur."
+    },
+    {
+      "concept": "Cüz Gülü",
+      "definition": "Her cüzün başlangıcında sayfanın kenarında yer alan sembollerdir."
+    },
+    {
+      "concept": "Hatim",
+      "definition": "Kur’an-ı Kerim’i baştan sona kadar sırasıyla okumaktır."
+    },
+    {
+      "concept": "Hafız",
+      "definition": "Kur’an-ı Kerim’i baştan sona tamamen ezberleyen kişiye denir."
+    }
+  ],
+  "updatedAt": "2026-12-01T20:43:47.462Z"
 }
