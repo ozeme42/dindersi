@@ -88,8 +88,9 @@ export function GameEndScreen({
     const isStudentPortalEntry = isStudent && fromParam !== 'home' && fromParam !== 'student';
     const isFromHome = !isClassroomSession && !isMissionMode && !isStudentPortalEntry;
     const resolvedHomeBackUrl = (backUrl && !backUrl.startsWith('/oyunlar')) ? backUrl : '/';
+    const cameFromOyunlarPicker = fromParam === 'oyunlar' && Boolean(gameSlug);
 
-    const topicSelectionUrl = gameSlug ? `/oyunlar/${gameSlug}` : resolvedHomeBackUrl;
+    const topicSelectionUrl = cameFromOyunlarPicker ? `/oyunlar/${gameSlug}` : resolvedHomeBackUrl;
     const allGamesUrl = '/oyunlar';
     const studentHubUrl = '/student';
     const missionsUrl = '/student/gorevler';
@@ -342,34 +343,58 @@ export function GameEndScreen({
                                 Tekrar Oyna
                             </Button>
 
-                            <div className="grid grid-cols-2 gap-2">
-                                <Button
-                                    onClick={() => router.push(topicSelectionUrl)}
-                                    variant="outline"
-                                    className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                                >
-                                    <Layers className="h-3.5 w-3.5 text-slate-500" />
-                                    Konu Değiştir
-                                </Button>
+                            {cameFromOyunlarPicker ? (
+                                <>
+                                    <div className="grid grid-cols-2 gap-2">
+                                        <Button
+                                            onClick={() => router.push(topicSelectionUrl)}
+                                            variant="outline"
+                                            className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                                        >
+                                            <Layers className="h-3.5 w-3.5 text-slate-500" />
+                                            Konu Değiştir
+                                        </Button>
 
-                                <Button
-                                    onClick={() => router.push(guestAllGamesUrl)}
-                                    variant="outline"
-                                    className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                                >
-                                    <Gamepad2 className="h-3.5 w-3.5 text-slate-500" />
-                                    {hasCurriculumParams ? 'Din Dersi Atölyesi' : 'Tüm Oyunlar'}
-                                </Button>
-                            </div>
+                                        <Button
+                                            onClick={() => router.push(guestAllGamesUrl)}
+                                            variant="outline"
+                                            className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                                        >
+                                            <Gamepad2 className="h-3.5 w-3.5 text-slate-500" />
+                                            {hasCurriculumParams ? 'Din Dersi Atölyesi' : 'Tüm Oyunlar'}
+                                        </Button>
+                                    </div>
 
-                            <Button
-                                onClick={() => router.push('/')}
-                                variant="ghost"
-                                className="w-full h-8 text-slate-400 hover:text-slate-700 text-xs font-semibold rounded-xl flex items-center justify-center gap-1 cursor-pointer"
-                            >
-                                <Home className="h-3 w-3" />
-                                Ana Sayfaya Dön
-                            </Button>
+                                    <Button
+                                        onClick={() => router.push('/')}
+                                        variant="ghost"
+                                        className="w-full h-8 text-slate-400 hover:text-slate-700 text-xs font-semibold rounded-xl flex items-center justify-center gap-1 cursor-pointer"
+                                    >
+                                        <Home className="h-3 w-3" />
+                                        Ana Sayfaya Dön
+                                    </Button>
+                                </>
+                            ) : (
+                                <div className="grid grid-cols-2 gap-2">
+                                    <Button
+                                        onClick={() => router.push(guestAllGamesUrl)}
+                                        variant="outline"
+                                        className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                                    >
+                                        <Gamepad2 className="h-3.5 w-3.5 text-slate-500" />
+                                        {hasCurriculumParams ? 'Din Dersi Atölyesi' : 'Tüm Oyunlar'}
+                                    </Button>
+
+                                    <Button
+                                        onClick={() => router.push(resolvedHomeBackUrl)}
+                                        variant="outline"
+                                        className="h-10 bg-white hover:bg-slate-50 text-slate-700 font-bold rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                                    >
+                                        <Home className="h-3.5 w-3.5 text-slate-500" />
+                                        Ana Sayfaya Dön
+                                    </Button>
+                                </div>
+                            )}
                         </div>
                     )}
 
@@ -526,7 +551,7 @@ export function GameEndScreen({
                                 ) : null
                             )}
 
-                            <div className="grid grid-cols-2 gap-2">
+                            <div className={cn("grid gap-2", (isFromHome && !cameFromOyunlarPicker) ? "grid-cols-1" : "grid-cols-2")}>
                                 <Button
                                     onClick={handleRestartAction}
                                     variant="outline"
@@ -536,14 +561,16 @@ export function GameEndScreen({
                                     Tekrar Oyna
                                 </Button>
 
-                                <Button
-                                    onClick={() => router.push(topicSelectionUrl)}
-                                    variant="outline"
-                                    className="h-11 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 font-bold rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-1.5 cursor-pointer"
-                                >
-                                    <Layers className="h-3.5 w-3.5 text-slate-500" />
-                                    Konu Değiştir
-                                </Button>
+                                {!(isFromHome && !cameFromOyunlarPicker) && (
+                                    <Button
+                                        onClick={() => router.push(gameSlug ? `/oyunlar/${gameSlug}` : studentHubUrl)}
+                                        variant="outline"
+                                        className="h-11 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 font-bold rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-1.5 cursor-pointer"
+                                    >
+                                        <Layers className="h-3.5 w-3.5 text-slate-500" />
+                                        Konu Değiştir
+                                    </Button>
+                                )}
                             </div>
 
                             <div className="grid grid-cols-2 gap-2">
@@ -580,12 +607,13 @@ export function GameEndScreen({
                                 </Button>
 
                                 <Button
-                                    onClick={() => router.push(topicSelectionUrl)}
+                                    onClick={() => router.push(teacherActivitiesUrl)}
                                     variant="outline"
                                     className="h-11 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 font-bold rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-1.5 cursor-pointer"
+                                    title="Din Dersi Atölyesi"
                                 >
-                                    <Layers className="h-3.5 w-3.5 text-slate-500" />
-                                    Konu Değiştir
+                                    <Layers className="h-3.5 w-3.5 text-sky-600" />
+                                    Din Dersi Atölyesi
                                 </Button>
                             </div>
 
@@ -599,13 +627,12 @@ export function GameEndScreen({
                                 </Button>
 
                                 <Button
-                                    onClick={() => router.push(teacherActivitiesUrl)}
+                                    onClick={() => router.push('/')}
                                     variant="outline"
                                     className="h-10 bg-white border-2 border-slate-200 text-slate-700 hover:bg-slate-50 font-bold rounded-2xl text-xs flex items-center justify-center gap-1.5 shadow-sm cursor-pointer"
-                                    title="Din Dersi Atölyesi"
                                 >
-                                    <Gamepad2 className="h-3.5 w-3.5 text-sky-600" />
-                                    Tüm Oyunlar
+                                    <Home className="h-3.5 w-3.5 text-slate-500" />
+                                    Ana Sayfaya Dön
                                 </Button>
                             </div>
                         </div>

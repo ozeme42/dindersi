@@ -13,6 +13,7 @@ import { getCurriculumForSelection } from '@/components/actions/get-curriculum-f
 import type { Course, Unit, Topic } from "@/lib/types";
 import { StudentOyunKurulum } from "@/components/student-oyun-kurulum";
 import { getCourseDisplayInfo, sortCoursesByPriority } from "@/lib/course-order";
+import { getTeacherActivitiesUrl } from "@/lib/game-navigation";
 
 // Firebase Bağlantıları
 import { db } from '@/lib/firebase';
@@ -130,27 +131,37 @@ type OyunKurulumProps = {
 
 export function OyunKurulum(props: OyunKurulumProps) {
     const { user, loading } = useAuth();
+    const router = useRouter();
+    const searchParams = useSearchParams();
     const resolvedVariant = props.variant ?? (props.dataType === 'games' ? 'student-light' : 'default');
+    const isTeacher = user?.role === 'teacher' || user?.role === 'superadmin';
 
-    if (loading) {
+    useEffect(() => {
+        if (!loading && props.dataType === 'games' && isTeacher) {
+            router.replace(getTeacherActivitiesUrl(searchParams));
+        }
+    }, [loading, props.dataType, isTeacher, router, searchParams]);
+
+    if (loading || (props.dataType === 'games' && isTeacher)) {
         return (
             <div className={cn("flex min-h-[100dvh] w-full items-center justify-center", resolvedVariant === 'student-light' ? "bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]" : "bg-[#0f172a]")}>
                 <Loader2 className={cn("h-10 w-10 animate-spin", resolvedVariant === 'student-light' ? "text-sky-500" : "text-cyan-400")} />
             </div>
         );
     }
-    
-    // Öğrenci ise yeni kurulumu göster
-    if (user?.role === 'student' && props.dataType === 'games') {
+
+    // Oyunlar için hiçbir rolde (ziyaretçi dahil) 1-2-3 adımlı eski kurulum ekranı kullanılmaz;
+    // Öğretmenler yukarıda Din Dersi Atölyesi'ne yönlendirilir, öğrenci ve ziyaretçiler tek ekranlı görünüme geçer.
+    if (props.dataType === 'games') {
         return (
-            <StudentOyunKurulum 
-                pageTitle={props.pageTitle} 
-                gameName={props.gameName} 
-                gamePath={props.gamePath} 
-                pageIcon={props.pageIcon} 
-                gameIcon={props.gameIcon} 
-                isStatic={props.isStatic} 
-                studentClassId={props.studentClassId} 
+            <StudentOyunKurulum
+                pageTitle={props.pageTitle}
+                gameName={props.gameName}
+                gamePath={props.gamePath}
+                pageIcon={props.pageIcon}
+                gameIcon={props.gameIcon}
+                isStatic={props.isStatic}
+                studentClassId={props.studentClassId}
             />
         );
     }

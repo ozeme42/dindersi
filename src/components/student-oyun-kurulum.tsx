@@ -11,6 +11,7 @@ import {
     Search,
     X,
     Zap,
+    GraduationCap,
 } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -19,6 +20,7 @@ import { useAuth } from '@/context/auth-context';
 import { getCurriculumForSelection, EnrichedCourse } from '@/components/actions/get-curriculum-for-selection';
 import { getUserGamePlayCounts } from '@/app/student/actions';
 import { getCourseDisplayInfo, sortCoursesByPriority } from '@/lib/course-order';
+import { isStudentGameUser } from '@/lib/game-role';
 
 const UNIT_THEMES = [
     {
@@ -85,6 +87,9 @@ export function StudentOyunKurulum({
     studentClassId,
 }: StudentOyunKurulumProps) {
     const { user, loading } = useAuth();
+    const isStudent = isStudentGameUser(user);
+    const [classGroups, setClassGroups] = useState<{ name: string; courses: EnrichedCourse[] }[]>([]);
+    const [selectedClassName, setSelectedClassName] = useState<string>('');
     const [courses, setCourses] = useState<EnrichedCourse[]>([]);
     const [activeCourseId, setActiveCourseId] = useState<string | null>(null);
     const [searchQuery, setSearchQuery] = useState('');
@@ -97,6 +102,11 @@ export function StudentOyunKurulum({
     const IconComponent = PageIconProp || gameIcon || Gamepad2;
 
     const studentGradeLabel = useMemo(() => {
+        if (!isStudent) {
+            return selectedClassName
+                ? (/^\d+$/.test(selectedClassName) ? `${selectedClassName}. Sınıf` : selectedClassName)
+                : '';
+        }
         if (studentClassId) {
             return /^\d+$/.test(studentClassId) ? `${studentClassId}. Sınıf` : studentClassId;
         }
@@ -106,43 +116,59 @@ export function StudentOyunKurulum({
             return user.class.split(' - ')[0].trim();
         }
         return '7. Sınıf';
-    }, [studentClassId, user?.class]);
+    }, [isStudent, selectedClassName, studentClassId, user?.class]);
+
+    const applyClassSelection = (group: { name: string; courses: EnrichedCourse[] } | undefined) => {
+        if (!group) {
+            setCourses([]);
+            setActiveCourseId(null);
+            return;
+        }
+        setSelectedClassName(group.name);
+        const orderedCourses = sortCoursesByPriority(group.courses || []);
+        setCourses(orderedCourses);
+        setActiveCourseId(orderedCourses[0]?.id ?? null);
+        setSearchQuery('');
+    };
 
     useEffect(() => {
         const fetchData = async () => {
             if (loading) return;
             setIsLoadingData(true);
             try {
-                let studentClassStr = studentClassId || '7';
-                if (!studentClassId && user?.class) {
+                let targetClassStr = studentClassId || '7';
+                if (isStudent && !studentClassId && user?.class) {
                     const gradeMatch = user.class.match(/\d+/);
-                    studentClassStr = gradeMatch ? gradeMatch[0] : user.class.split(' - ')[0].trim();
+                    targetClassStr = gradeMatch ? gradeMatch[0] : user.class.split(' - ')[0].trim();
                 }
 
-                const { classGroups, error } = await getCurriculumForSelection('games', isStatic);
-                if (!error && classGroups) {
-                    const myClassGroup =
-                        classGroups.find(
-                            (g) => String(g.name) === studentClassStr || String(g.name).includes(studentClassStr)
-                        ) || classGroups[0];
+                const { classGroups: fetchedGroups, error } = await getCurriculumForSelection('games', isStatic);
+                if (!error && fetchedGroups && fetchedGroups.length > 0) {
+                    const sortedGroups = [...fetchedGroups].sort((a, b) =>
+                        String(a.name).localeCompare(String(b.name), 'tr', { numeric: true })
+                    );
+                    setClassGroups(sortedGroups);
 
-                    if (myClassGroup && myClassGroup.courses.length > 0) {
-                        const orderedCourses = sortCoursesByPriority(myClassGroup.courses);
-                        setCourses(orderedCourses);
-                        setActiveCourseId(orderedCourses[0].id);
-                    } else {
-                        setCourses([]);
-                    }
+                    const initialGroup =
+                        sortedGroups.find(
+                            (g) => String(g.name) === targetClassStr || String(g.name).includes(targetClassStr)
+                        ) || sortedGroups[0];
+
+                    applyClassSelection(initialGroup);
                 } else {
+                    setClassGroups([]);
                     setCourses([]);
                 }
 
-                if (user?.uid) {
+                if (isStudent && user?.uid) {
                     const counts = await getUserGamePlayCounts(user.uid, title, finalGamePath);
                     setPlayCounts(counts);
+                } else {
+                    setPlayCounts({});
                 }
             } catch (err) {
                 console.error(err);
+                setClassGroups([]);
                 setCourses([]);
             } finally {
                 setIsLoadingData(false);
@@ -150,7 +176,7 @@ export function StudentOyunKurulum({
         };
 
         fetchData();
-    }, [user, loading, studentClassId, isStatic, title, finalGamePath]);
+    }, [user, loading, isStudent, studentClassId, isStatic, title, finalGamePath]);
 
     const activeCourseData = useMemo(() => {
         return courses.find((c) => c.id === activeCourseId) || courses[0];
@@ -252,10 +278,12 @@ export function StudentOyunKurulum({
                     </div>
 
                     <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                        <span className="inline-flex items-center px-2.5 h-8 sm:h-9 rounded-xl bg-sky-50 border-2 border-sky-200/80 text-sky-700 font-extrabold text-[11px] sm:text-xs shadow-sm whitespace-nowrap">
-                            {studentGradeLabel}
-                        </span>
-                        {typeof (user as any)?.score === 'number' && (
+                        {studentGradeLabel && (
+                            <span className="inline-flex items-center px-2.5 h-8 sm:h-9 rounded-xl bg-sky-50 border-2 border-sky-200/80 text-sky-700 font-extrabold text-[11px] sm:text-xs shadow-sm whitespace-nowrap">
+                                {studentGradeLabel}
+                            </span>
+                        )}
+                        {isStudent && typeof (user as any)?.score === 'number' && (
                             <Link
                                 href="/student/shop"
                                 title="Toplam XP"
@@ -275,6 +303,31 @@ export function StudentOyunKurulum({
             <main className="w-full max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-4 sm:pt-5 space-y-4 sm:space-y-5 relative z-10">
                 {/* DERS SEÇİMİ + ARAMA KARTI */}
                 <section className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 p-3 sm:p-4 shadow-sm space-y-3">
+                    {/* Ziyaretçiler için tek ekranda Sınıf Seçimi */}
+                    {!isStudent && classGroups.length > 1 && (
+                        <div className="flex flex-wrap items-center gap-1.5 pb-2.5 border-b border-slate-100">
+                            {classGroups.map((group) => {
+                                const isClassActive = selectedClassName === group.name;
+                                const label = /^\d+$/.test(group.name) ? `${group.name}. Sınıf` : group.name;
+                                return (
+                                    <button
+                                        key={group.name}
+                                        type="button"
+                                        onClick={() => applyClassSelection(group)}
+                                        className={cn(
+                                            'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-extrabold text-xs sm:text-sm transition-all duration-150 border-2 border-b-[3px] whitespace-nowrap cursor-pointer active:translate-y-[1px]',
+                                            isClassActive
+                                                ? 'bg-slate-900 border-slate-900 border-b-slate-950 text-white shadow-sm'
+                                                : 'bg-slate-50 text-slate-600 hover:bg-slate-100 hover:text-slate-900 border-slate-200 border-b-slate-300'
+                                        )}
+                                    >
+                                        <GraduationCap className="w-3.5 h-3.5 shrink-0" />
+                                        <span>{label}</span>
+                                    </button>
+                                );
+                            })}
+                        </div>
+                    )}
                     {/* Ders Sekmeleri (Her zaman: 1. Din Kültürü, 2. Siyer, 3. Kur'an-ı Kerim, diğerleri) */}
                     <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                         {courses.map((course) => {
@@ -347,17 +400,19 @@ export function StudentOyunKurulum({
                                 .map((u) => u.title)
                                 .filter(Boolean);
 
-                            const karmaCount = Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
-                                const isKarmaContext = contextStr.includes('Karma') || contextStr.includes('Genel');
-                                if (!isKarmaContext) return acc;
-                                const matchesThisUnit = contextStr.includes(unit.title) || contextStr.includes(unit.id);
-                                const mentionsOtherUnit = otherUnitTitles.some((t) => contextStr.includes(t));
-                                if (matchesThisUnit || !mentionsOtherUnit) {
-                                    return acc + c;
-                                }
-                                return acc;
-                            }, 0);
-                            const isKarmaLimitReached = karmaCount >= 10;
+                            const karmaCount = isStudent
+                                ? Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
+                                    const isKarmaContext = contextStr.includes('Karma') || contextStr.includes('Genel');
+                                    if (!isKarmaContext) return acc;
+                                    const matchesThisUnit = contextStr.includes(unit.title) || contextStr.includes(unit.id);
+                                    const mentionsOtherUnit = otherUnitTitles.some((t) => contextStr.includes(t));
+                                    if (matchesThisUnit || !mentionsOtherUnit) {
+                                        return acc + c;
+                                    }
+                                    return acc;
+                                }, 0)
+                                : 0;
+                            const isKarmaLimitReached = isStudent && karmaCount >= 10;
 
                             return (
                                 <div
@@ -397,6 +452,7 @@ export function StudentOyunKurulum({
                                                             unitName: unit.title,
                                                             topicId: 'all',
                                                             topicName: 'Karma',
+                                                            from: isStudent ? 'student' : 'oyunlar',
                                                             isStatic: String(isStatic),
                                                         }).toString()}`}
                                                         className={cn(
@@ -427,7 +483,7 @@ export function StudentOyunKurulum({
                                                             </h4>
                                                         </div>
                                                         <div className="flex items-center gap-1.5 shrink-0">
-                                                            {finalGamePath !== 'milyoner-yarismasi' && (
+                                                            {isStudent && finalGamePath !== 'milyoner-yarismasi' && (
                                                                 <span
                                                                     className={cn(
                                                                         'px-2 py-1 rounded-lg text-[10px] sm:text-xs font-black border tabular-nums',
@@ -455,13 +511,15 @@ export function StudentOyunKurulum({
 
                                                 {/* BİREYSEL KONULAR */}
                                                 {sortedTopics.map((topic) => {
-                                                    const count = Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
-                                                        if (contextStr.includes(topic.title)) {
-                                                            return acc + c;
-                                                        }
-                                                        return acc;
-                                                    }, 0);
-                                                    const limitReached = count >= 10;
+                                                    const count = isStudent
+                                                        ? Object.entries(playCounts).reduce((acc, [contextStr, c]) => {
+                                                            if (contextStr.includes(topic.title)) {
+                                                                return acc + c;
+                                                            }
+                                                            return acc;
+                                                        }, 0)
+                                                        : 0;
+                                                    const limitReached = isStudent && count >= 10;
 
                                                     const params = new URLSearchParams({
                                                         gameName: title,
@@ -474,6 +532,7 @@ export function StudentOyunKurulum({
                                                         unitName: unit.title,
                                                         topicId: topic.id,
                                                         topicName: topic.title,
+                                                        from: isStudent ? 'student' : 'oyunlar',
                                                         isStatic: String(isStatic),
                                                     });
                                                     const finalUrl = `/oyunlar/${finalGamePath}/oyun?${params.toString()}`;
@@ -511,7 +570,7 @@ export function StudentOyunKurulum({
                                                             </div>
 
                                                             <div className="flex items-center gap-1.5 shrink-0">
-                                                                {finalGamePath !== 'milyoner-yarismasi' && (
+                                                                {isStudent && finalGamePath !== 'milyoner-yarismasi' && (
                                                                     <span
                                                                         className={cn(
                                                                             'px-2 py-1 rounded-lg text-[10px] sm:text-xs font-black border tabular-nums',
