@@ -41,15 +41,20 @@ type WordTile = {
 export function ClozeParagraphPlayer({
     step,
     isFullscreen: propIsFullscreen,
+    isTeacher: propIsTeacher,
     fontSizeScale = 'normal',
     presentationTheme = 'clean-light',
+    onCompleted,
 }: {
     step: ClozeParagraphStep;
     isFullscreen?: boolean;
+    isTeacher?: boolean;
     fontSizeScale?: string;
     presentationTheme?: string;
+    onCompleted?: () => void;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const containerRef = useRef<HTMLDivElement>(null);
 
     // Bağımsız Tam Ekran State'i
@@ -57,7 +62,7 @@ export function ClozeParagraphPlayer({
 
     // Canlı Font Büyütme/Küçültme Seviyesi (0: Normal, 1: Büyük, 2: Çok Büyük, 3: Dev Tahta)
     const initialLevel = fontSizeScale === 'huge' || fontSizeScale === 'xl' ? 3 :
-                         fontSizeScale === 'lg' ? 2 : 1;
+                         fontSizeScale === 'lg' ? 2 : (!isTeacher ? 0 : 1);
     const [fontLevel, setFontLevel] = useState<number>(initialLevel);
 
     useEffect(() => {
@@ -193,6 +198,7 @@ export function ClozeParagraphPlayer({
             // Tüm boşluklar doldu mu?
             if (Object.values(newPlacements).filter(Boolean).length >= blanks.length) {
                 playSound('win');
+                onCompleted?.();
                 import('canvas-confetti').then(m => {
                     m.default({
                         particleCount: 150,
@@ -225,6 +231,7 @@ export function ClozeParagraphPlayer({
         setCheckedResults(nextResults);
         if (allOk) {
             playSound('win');
+            onCompleted?.();
             import('canvas-confetti').then(m => {
                 m.default({ particleCount: 120, spread: 90, origin: { y: 0.6 } });
             }).catch(() => {});
@@ -383,7 +390,7 @@ export function ClozeParagraphPlayer({
                                     initial={{ scale: 0.85 }}
                                     animate={{ scale: 1 }}
                                     className={cn(
-                                        "rounded-2xl font-black shadow-xl border-2 border-b-[6px] inline-flex items-center gap-2",
+                                        "rounded-2xl font-black shadow-xl border-2 border-b-[5px] inline-flex items-center gap-1.5 sm:gap-2 max-w-full whitespace-normal break-words px-3 py-1.5 sm:px-4 sm:py-2",
                                         batchStatus === false
                                             ? "bg-rose-100 text-rose-900 border-rose-500"
                                             : batchStatus === true || !batchMode
@@ -435,7 +442,7 @@ export function ClozeParagraphPlayer({
         <div 
             ref={containerRef}
             className={cn(
-                "relative flex flex-col w-full overflow-hidden select-none transition-all duration-300",
+                "relative flex flex-col w-full overflow-y-auto overflow-x-hidden sm:overflow-hidden select-none transition-all duration-300",
                 isSketchnote
                     ? "bg-[#fffdf7] text-[#1e293b]"
                     : isLightBoard

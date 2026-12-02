@@ -90,16 +90,19 @@ export function HookQuestionPlayer({
     step, 
     isFullscreen: propIsFullscreen, 
     fontSizeScale = 'normal',
+    isTeacher: propIsTeacher,
     presentationTheme = 'clean-light',
     presentationFont = 'playfair'
 }: { 
     step: HookQuestionStep; 
     isFullscreen?: boolean; 
     fontSizeScale?: string;
+    isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
     const isLightPresTheme = presentationTheme === 'clean-light' || isSketchnote || presentationTheme === 'editorial-gold';
     const containerRef = useRef<HTMLDivElement>(null);
@@ -167,20 +170,20 @@ export function HookQuestionPlayer({
         } else if (qLen > 60) {
             // Standart / Orta sorular (60-120 karakter)
             switch (fontLevel) {
-                case 0: return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl";
-                case 1: return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl";
-                case 2: return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl";
-                case 3: return "text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl";
-                default: return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl";
+                case 0: return "text-xl sm:text-3xl md:text-4xl lg:text-5xl";
+                case 1: return "text-2xl sm:text-4xl md:text-5xl lg:text-6xl";
+                case 2: return "text-2xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl";
+                case 3: return "text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl";
+                default: return "text-2xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl";
             }
         } else {
             // Kısa ve çarpıcı sorular (< 60 karakter)
             switch (fontLevel) {
-                case 0: return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl";
-                case 1: return "text-3xl sm:text-5xl md:text-6xl lg:text-7xl";
-                case 2: return "text-4xl sm:text-6xl md:text-7xl lg:text-8xl";
-                case 3: return "text-5xl sm:text-7xl md:text-8xl lg:text-9xl";
-                default: return "text-4xl sm:text-6xl md:text-7xl lg:text-8xl";
+                case 0: return "text-2xl sm:text-4xl md:text-5xl lg:text-6xl";
+                case 1: return "text-2xl sm:text-5xl md:text-6xl lg:text-7xl";
+                case 2: return "text-3xl sm:text-6xl md:text-7xl lg:text-8xl";
+                case 3: return "text-4xl sm:text-7xl md:text-8xl lg:text-9xl";
+                default: return "text-3xl sm:text-6xl md:text-7xl lg:text-8xl";
             }
         }
     };
@@ -263,9 +266,9 @@ export function HookQuestionPlayer({
                         <div className="h-full bg-gradient-to-r from-amber-400 via-orange-500 to-rose-400 w-full" />
                     </div>
 
-                    <div className="flex justify-between items-center gap-2">
+                    <div className="flex flex-wrap justify-between items-center gap-2">
                         {/* Sol: İkon & Başlık */}
-                        <div className="flex items-center gap-2 sm:gap-3 overflow-hidden">
+                        <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 overflow-hidden">
                             <div className={cn(
                                 "p-2 sm:p-2.5 rounded-2xl shrink-0 border",
                                 isLight 
@@ -291,14 +294,14 @@ export function HookQuestionPlayer({
                         </div>
 
                         {/* Sağ: Düşünme Sayacı, Tema, Font Büyütücü ve Tam Ekran Kontrolleri */}
-                        <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 shrink-0">
+                        <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 w-full sm:w-auto shrink-0">
                             {/* Sessiz Düşünme Sayacı (30sn) */}
                             <div className={cn(
                                 "flex items-center gap-1 px-2 py-1 rounded-xl border text-xs font-black transition-all",
                                 isThinkRunning
-                                    ? "bg-emerald-500/20 border-emerald-400 text-emerald-700"
+                                    ? (isLight ? "bg-emerald-50 border-emerald-400 text-emerald-800" : "bg-emerald-500/20 border-emerald-400 text-emerald-300")
                                     : thinkSeconds === 0
-                                        ? "bg-amber-500/20 border-amber-400 text-amber-700"
+                                        ? (isLight ? "bg-amber-100 border-amber-400 text-amber-800" : "bg-amber-500/20 border-amber-400 text-amber-300")
                                         : isLight ? "bg-slate-100 border-slate-300 text-slate-800" : "bg-slate-900/90 border-white/15 text-slate-200"
                             )}>
                                 <button
@@ -432,7 +435,7 @@ export function HookQuestionPlayer({
 
                 {/* ══ 2. ANA SORU KARTI ARENASI ══ */}
                 <div className={cn(
-                    "flex-1 min-h-0 rounded-3xl border-3 sm:border-4 border-dashed p-3 sm:p-5 md:p-6 lg:p-8 flex flex-col justify-center items-center overflow-y-auto scrollbar-thin gap-3 sm:gap-4 my-auto relative transition-all w-full max-w-7xl mx-auto",
+                    "flex-1 min-h-0 rounded-3xl border-[3px] sm:border-4 border-dashed p-3 sm:p-5 md:p-6 lg:p-8 flex flex-col justify-start items-center overflow-y-auto scrollbar-thin gap-3 sm:gap-4 my-auto relative transition-all w-full max-w-7xl mx-auto",
                     isLight 
                         ? "bg-white/95 border-amber-300 shadow-[0_10px_35px_rgba(245,158,11,0.1)] scrollbar-thumb-amber-200" 
                         : "bg-slate-900/50 backdrop-blur-sm border-slate-700 shadow-inner scrollbar-thumb-white/20"
@@ -449,7 +452,7 @@ export function HookQuestionPlayer({
                                 <img 
                                     src="/images/thinking-boy.png" 
                                     alt="Düşünen Çocuk" 
-                                    className="relative z-10 w-auto h-[26vh] sm:h-[34vh] md:h-[40vh] lg:h-[48vh] max-h-[440px] min-h-[160px] object-contain drop-shadow-xl select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
+                                    className="relative z-10 w-auto h-[22vh] sm:h-[34vh] md:h-[40vh] lg:h-[48vh] max-h-[440px] min-h-[110px] sm:min-h-[160px] object-contain drop-shadow-xl select-none pointer-events-none transition-transform duration-300 group-hover:scale-105"
                                 />
                             </div>
                         </div>
@@ -564,20 +567,20 @@ export function HookQuestionPlayer({
 // 📝 1. DEFTERİMİZE YAZALIM (AKILLI TAHTA KAVRAMLAR & NOTLAR PANOSU)
 // ═══════════════════════════════════════════════════════════════════════════
 
-function SmartboardRichText({ text }: { text: string }) {
+function SmartboardRichText({ text, isLight }: { text: string; isLight?: boolean }) {
     if (!text) return null;
 
-    // HTML vurguları (<mark>, <strong>, <b>) varsa koyu akıllı tahta paletiyle render et
+    // HTML vurguları (<mark>, <strong>, <b>) varsa temaya uygun paletle render et
     if (/<[a-z][\s\S]*>/i.test(text)) {
         return <span dangerouslySetInnerHTML={{ __html: text }} />;
     }
 
-    // Baştaki "📌 [Başlık]:" veya "Başlık:" etiketini parlak amber olarak vurgula
+    // Baştaki "📌 [Başlık]:" veya "Başlık:" etiketini vurgula
     const labelMatch = text.match(/^((?:📌\s*)?\[[^\]]+\]\s*:|(?:📌\s*)?[^:\n]{2,38}:)\s*([\s\S]*)$/);
     if (labelMatch) {
         return (
             <>
-                <span className="text-amber-300 font-black mr-1 text-[1.06em]">{labelMatch[1]}</span>
+                <span className={cn("font-black mr-1 text-[1.06em]", isLight ? "text-amber-700" : "text-amber-300")}>{labelMatch[1]}</span>
                 <span>{labelMatch[2]}</span>
             </>
         );
@@ -595,6 +598,15 @@ const SMARTBOARD_CARD_COLORS = [
     'bg-fuchsia-900/45 border-fuchsia-500/60 text-fuchsia-50 hover:bg-fuchsia-900/60',
 ];
 
+const SMARTBOARD_LIGHT_CARD_COLORS = [
+    'bg-indigo-50/90 border-indigo-200 text-slate-900 hover:bg-indigo-100/80',
+    'bg-emerald-50/90 border-emerald-200 text-slate-900 hover:bg-emerald-100/80',
+    'bg-rose-50/90 border-rose-200 text-slate-900 hover:bg-rose-100/80',
+    'bg-amber-50/90 border-amber-200 text-slate-900 hover:bg-amber-100/80',
+    'bg-cyan-50/90 border-cyan-200 text-slate-900 hover:bg-cyan-100/80',
+    'bg-fuchsia-50/90 border-fuchsia-200 text-slate-900 hover:bg-fuchsia-100/80',
+];
+
 const FOCUS_CARD_BORDERS = [
     'bg-indigo-950/95 border-indigo-400',
     'bg-emerald-950/95 border-emerald-400',
@@ -602,6 +614,15 @@ const FOCUS_CARD_BORDERS = [
     'bg-amber-950/95 border-amber-400',
     'bg-cyan-950/95 border-cyan-400',
     'bg-fuchsia-950/95 border-fuchsia-400',
+];
+
+const FOCUS_LIGHT_CARD_BORDERS = [
+    'bg-white border-indigo-300',
+    'bg-white border-emerald-300',
+    'bg-white border-rose-300',
+    'bg-white border-amber-300',
+    'bg-white border-cyan-300',
+    'bg-white border-fuchsia-300',
 ];
 
 const NOTE_BADGE_COLORS = [
@@ -617,6 +638,7 @@ export function NotebookNotePlayer({
     step,
     isFullscreen,
     fontSizeScale = 'normal',
+    isTeacher: propIsTeacher,
     presentationTheme = 'sketchnote',
     presentationFont = 'sketchnote',
     courseName,
@@ -626,12 +648,16 @@ export function NotebookNotePlayer({
     step: NotebookNoteStep;
     isFullscreen?: boolean;
     fontSizeScale?: string;
+    isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
     courseName?: string;
     unitName?: string;
     topicTitle?: string;
 }) {
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
+    const isLightBoard = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold' || presentationTheme === 'sketchnote';
     const conceptDefs = step.conceptDefinitions || [];
     const noteItems = step.notes || [];
     const hasConcepts = conceptDefs.length > 0;
@@ -697,7 +723,7 @@ export function NotebookNotePlayer({
         type: 'concept' | 'note';
         index: number;
     } | null>(null);
-    const [focusScale, setFocusScale] = useState<number>(1.3);
+    const [focusScale, setFocusScale] = useState<number>(isTeacher ? 1.3 : 1.0);
 
     useEffect(() => {
         const s = (step.suggestedMinutes || 3) * 60;
@@ -818,11 +844,17 @@ export function NotebookNotePlayer({
 
     if (!hasConcepts && !hasNotes) {
         return (
-            <div className="w-full h-full bg-slate-950 text-white flex flex-col items-center justify-center p-6 text-center smartboard-clean-font">
-                <div className="p-8 rounded-3xl bg-slate-900/90 border border-white/15 max-w-lg shadow-2xl">
-                    <Pencil className="w-12 h-12 text-amber-400 mx-auto mb-3 animate-bounce" />
-                    <h3 className="text-2xl font-black text-white mb-2">{step.title || topicTitle || 'Defterimize Yazalım'}</h3>
-                    <p className="text-slate-300 font-medium">Bu adım için henüz kayıtlı kavram veya defter notu bulunmuyor.</p>
+            <div className={cn(
+                "w-full h-full flex flex-col items-center justify-center p-6 text-center smartboard-clean-font",
+                isLightBoard ? "bg-slate-50 text-slate-900" : "bg-slate-950 text-white"
+            )}>
+                <div className={cn(
+                    "p-8 rounded-3xl border max-w-lg shadow-2xl",
+                    isLightBoard ? "bg-white border-slate-200" : "bg-slate-900/90 border-white/15"
+                )}>
+                    <Pencil className="w-12 h-12 text-amber-500 mx-auto mb-3 animate-bounce" />
+                    <h3 className={cn("text-2xl font-black mb-2", isLightBoard ? "text-slate-900" : "text-white")}>{step.title || topicTitle || 'Defterimize Yazalım'}</h3>
+                    <p className={cn("font-medium", isLightBoard ? "text-slate-600" : "text-slate-300")}>Bu adım için henüz kayıtlı kavram veya defter notu bulunmuyor.</p>
                 </div>
             </div>
         );
@@ -834,14 +866,19 @@ export function NotebookNotePlayer({
                 if (item.concept === '[BAŞLIK]') {
                     return (
                         <div key={`c-${index}`} className="col-span-full my-1 flex items-center gap-2">
-                            <div className="h-px bg-cyan-500/30 flex-1" />
+                            <div className={cn("h-px flex-1", isLightBoard ? "bg-cyan-300" : "bg-cyan-500/30")} />
                             <span
-                                className="font-black uppercase tracking-wider text-cyan-300 bg-cyan-950/80 border border-cyan-500/40 px-3 py-0.5 rounded-full"
+                                className={cn(
+                                    "font-black uppercase tracking-wider border px-3 py-0.5 rounded-full",
+                                    isLightBoard
+                                        ? "text-cyan-800 bg-cyan-50 border-cyan-300"
+                                        : "text-cyan-300 bg-cyan-950/80 border-cyan-500/40"
+                                )}
                                 style={{ fontSize: `${Math.max(effectiveFontSize * 0.92, 0.85)}rem` }}
                             >
                                 {item.definition}
                             </span>
-                            <div className="h-px bg-cyan-500/30 flex-1" />
+                            <div className={cn("h-px flex-1", isLightBoard ? "bg-cyan-300" : "bg-cyan-500/30")} />
                         </div>
                     );
                 }
@@ -852,32 +889,41 @@ export function NotebookNotePlayer({
                         onClick={() => { playSound('pop'); setFocusState({ type: 'concept', index }); }}
                         className={cn(
                             "relative overflow-hidden rounded-xl border-[1.5px] transition-all duration-200 shadow-lg flex flex-col justify-between p-2.5 sm:p-3 cursor-pointer group",
-                            SMARTBOARD_CARD_COLORS[index % SMARTBOARD_CARD_COLORS.length]
+                            (isLightBoard ? SMARTBOARD_LIGHT_CARD_COLORS : SMARTBOARD_CARD_COLORS)[index % SMARTBOARD_CARD_COLORS.length]
                         )}
                     >
                         {/* Arkaplan Numara Filigranı */}
-                        <div className="absolute -top-1 right-1.5 text-white/15 font-black text-3xl sm:text-4xl leading-none pointer-events-none select-none">
+                        <div className={cn(
+                            "absolute -top-1 right-1.5 font-black text-3xl sm:text-4xl leading-none pointer-events-none select-none",
+                            isLightBoard ? "text-slate-900/10" : "text-white/15"
+                        )}>
                             {index + 1}
                         </div>
 
                         <div className="flex flex-col h-full z-10 relative">
-                            <div className="flex items-start justify-between gap-1 mb-1 border-b border-white/15 pb-1 pr-5">
+                            <div className={cn(
+                                "flex items-start justify-between gap-1 mb-1 border-b pb-1 pr-5",
+                                isLightBoard ? "border-slate-300/60" : "border-white/15"
+                            )}>
                                 <h3
-                                    className="font-black text-white uppercase tracking-tight leading-tight"
+                                    className={cn("font-black uppercase tracking-tight leading-tight break-words", isLightBoard ? "text-slate-900" : "text-white")}
                                     style={{ fontSize: `${Number((effectiveFontSize * 1.15).toFixed(2))}rem` }}
                                 >
                                     {item.concept}
                                 </h3>
                             </div>
                             <p
-                                className="font-medium text-white/95 leading-snug select-text flex-grow"
+                                className={cn("font-medium leading-snug select-text flex-grow break-words", isLightBoard ? "text-slate-700" : "text-white/95")}
                                 style={{ fontSize: `${effectiveFontSize}rem` }}
                             >
-                                <SmartboardRichText text={item.definition} />
+                                <SmartboardRichText text={item.definition} isLight={isLightBoard} />
                             </p>
                         </div>
 
-                        <span className="absolute bottom-1.5 right-1.5 opacity-0 group-hover:opacity-75 transition-opacity text-white/80 pointer-events-none">
+                        <span className={cn(
+                            "absolute bottom-1.5 right-1.5 opacity-0 group-hover:opacity-75 transition-opacity pointer-events-none",
+                            isLightBoard ? "text-slate-600" : "text-white/80"
+                        )}>
                             <Maximize2 className="w-3.5 h-3.5" />
                         </span>
                     </div>
@@ -893,14 +939,19 @@ export function NotebookNotePlayer({
                     const headingText = note.replace('[BAŞLIK]', '').trim();
                     return (
                         <div key={`n-${index}`} className="col-span-full my-1 flex items-center gap-2">
-                            <div className="h-px bg-amber-500/30 flex-1" />
+                            <div className={cn("h-px flex-1", isLightBoard ? "bg-amber-300" : "bg-amber-500/30")} />
                             <span
-                                className="font-black uppercase tracking-wider text-amber-300 bg-amber-950/80 border border-amber-500/40 px-3 py-0.5 rounded-full"
+                                className={cn(
+                                    "font-black uppercase tracking-wider border px-3 py-0.5 rounded-full",
+                                    isLightBoard
+                                        ? "text-amber-800 bg-amber-50 border-amber-300"
+                                        : "text-amber-300 bg-amber-950/80 border-amber-500/40"
+                                )}
                                 style={{ fontSize: `${Math.max(effectiveFontSize * 0.92, 0.85)}rem` }}
                             >
                                 {headingText}
                             </span>
-                            <div className="h-px bg-amber-500/30 flex-1" />
+                            <div className={cn("h-px flex-1", isLightBoard ? "bg-amber-300" : "bg-amber-500/30")} />
                         </div>
                     );
                 }
@@ -913,7 +964,7 @@ export function NotebookNotePlayer({
                         onClick={() => toggleCheckItem(index)}
                         className={cn(
                             "flex items-start gap-2.5 p-2 sm:p-2.5 rounded-xl border-[1.5px] shadow-lg transition-all cursor-pointer group relative overflow-hidden",
-                            SMARTBOARD_CARD_COLORS[index % SMARTBOARD_CARD_COLORS.length],
+                            (isLightBoard ? SMARTBOARD_LIGHT_CARD_COLORS : SMARTBOARD_CARD_COLORS)[index % SMARTBOARD_CARD_COLORS.length],
                             isChecked ? "opacity-50 border-dashed" : ""
                         )}
                     >
@@ -935,12 +986,14 @@ export function NotebookNotePlayer({
 
                         <p
                             className={cn(
-                                "font-medium leading-snug select-text flex-1 pr-5 relative z-10",
-                                isChecked ? "line-through text-white/65" : "text-white/95"
+                                "font-medium leading-snug select-text flex-1 pr-5 relative z-10 break-words",
+                                isChecked
+                                    ? (isLightBoard ? "line-through text-slate-400" : "line-through text-white/65")
+                                    : (isLightBoard ? "text-slate-800" : "text-white/95")
                             )}
                             style={{ fontSize: `${effectiveFontSize}rem` }}
                         >
-                            <SmartboardRichText text={note} />
+                            <SmartboardRichText text={note} isLight={isLightBoard} />
                         </p>
 
                         <button
@@ -950,8 +1003,11 @@ export function NotebookNotePlayer({
                                 playSound('pop');
                                 setFocusState({ type: 'note', index });
                             }}
-                            className="absolute top-1.5 right-1.5 p-1 rounded-md text-white/70 hover:text-white hover:bg-white/15 opacity-45 group-hover:opacity-100 transition-opacity cursor-pointer z-10"
-                            title="Bu Notu Akıllı Tahtada Büyüt"
+                            className={cn(
+                                "absolute top-1.5 right-1.5 p-1 rounded-md opacity-45 group-hover:opacity-100 transition-opacity cursor-pointer z-10",
+                                isLightBoard ? "text-slate-500 hover:text-slate-900 hover:bg-slate-200/70" : "text-white/70 hover:text-white hover:bg-white/15"
+                            )}
+                            title="Bu Notu Büyüt"
                         >
                             <Maximize2 className="w-3.5 h-3.5" />
                         </button>
@@ -964,19 +1020,28 @@ export function NotebookNotePlayer({
     const compactHeaderLabel = topicTitle || step.noteTitle || step.title || 'Defterimize Yazalım';
 
     return (
-        <div className="w-full h-full bg-slate-950 text-white flex flex-col overflow-hidden relative select-none smartboard-clean-font">
+        <div className={cn(
+            "w-full h-full flex flex-col overflow-hidden relative select-none smartboard-clean-font",
+            isLightBoard ? "bg-slate-50 text-slate-900" : "bg-slate-950 text-white"
+        )}>
             {/* Ambient Glow */}
             <div className="absolute inset-0 z-0 pointer-events-none">
-                <div className="absolute top-[-10%] left-[-10%] w-[35%] h-[35%] bg-blue-900/20 rounded-full blur-[120px]" />
-                <div className="absolute bottom-[-10%] right-[-10%] w-[35%] h-[35%] bg-purple-900/20 rounded-full blur-[120px]" />
+                <div className={cn("absolute top-[-10%] left-[-10%] w-[35%] h-[35%] rounded-full blur-[120px]", isLightBoard ? "bg-indigo-200/40" : "bg-blue-900/20")} />
+                <div className={cn("absolute bottom-[-10%] right-[-10%] w-[35%] h-[35%] rounded-full blur-[120px]", isLightBoard ? "bg-purple-200/40" : "bg-purple-900/20")} />
             </div>
 
             {/* ══ ULTRA-KOMPAKT ÜST KONTROL & SEKME BARI (SIFIR BOŞLUK) ══ */}
-            <div className="flex-shrink-0 z-20 px-2 sm:px-3 py-1.5 border-b border-white/10 bg-slate-900/90 backdrop-blur-md flex flex-wrap items-center justify-between gap-2">
+            <div className={cn(
+                "flex-shrink-0 z-20 px-2 sm:px-3 py-1.5 border-b backdrop-blur-md flex flex-wrap items-center justify-between gap-2",
+                isLightBoard ? "border-slate-200 bg-white/95" : "border-white/10 bg-slate-900/90"
+            )}>
                 {/* Sol: Kompakt Başlık */}
                 <div className="hidden lg:flex items-center gap-2 min-w-0 max-w-md">
                     <span
-                        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 font-bold text-cyan-300 truncate leading-tight"
+                        className={cn(
+                            "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-bold truncate leading-tight",
+                            isLightBoard ? "bg-cyan-50 border-cyan-200 text-cyan-800" : "bg-white/5 border-white/10 text-cyan-300"
+                        )}
                         style={{ fontSize: `${Math.min(Math.max(effectiveFontSize * 0.85, 0.85), 1.45)}rem` }}
                     >
                         <span>✏️</span>
@@ -984,17 +1049,20 @@ export function NotebookNotePlayer({
                     </span>
                 </div>
 
-                {/* Orta: KAVRAMLAR / ÖNEMLİ NOTLAR Sekmeleri (smartboard/yazilacaklar/oyun birebir) */}
-                <div className="inline-flex items-center bg-slate-950/90 border border-white/20 p-0.5 sm:p-1 rounded-full shadow-xl gap-1 mx-auto">
+                {/* Orta: KAVRAMLAR / ÖNEMLİ NOTLAR Sekmeleri */}
+                <div className={cn(
+                    "inline-flex flex-wrap items-center justify-center border p-0.5 sm:p-1 rounded-full shadow-sm gap-1 mx-auto",
+                    isLightBoard ? "bg-slate-100 border-slate-200" : "bg-slate-950/90 border-white/20 shadow-xl"
+                )}>
                     {hasConcepts && (
                         <button
                             type="button"
                             onClick={() => { playSound('pop'); setViewMode('concepts'); }}
                             className={cn(
-                                "px-3.5 sm:px-5 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer",
+                                "px-3 sm:px-5 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer",
                                 viewMode === 'concepts'
-                                    ? "bg-cyan-600 text-white shadow-md shadow-cyan-950/60"
-                                    : "text-slate-400 hover:text-white"
+                                    ? "bg-cyan-600 text-white shadow-md"
+                                    : (isLightBoard ? "text-slate-600 hover:text-slate-900" : "text-slate-400 hover:text-white")
                             )}
                         >
                             KAVRAMLAR ({conceptDefs.length})
@@ -1005,10 +1073,10 @@ export function NotebookNotePlayer({
                             type="button"
                             onClick={() => { playSound('pop'); setViewMode('notes'); }}
                             className={cn(
-                                "px-3.5 sm:px-5 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer",
+                                "px-3 sm:px-5 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer",
                                 viewMode === 'notes'
-                                    ? "bg-amber-600 text-white shadow-md shadow-amber-950/60"
-                                    : "text-slate-400 hover:text-white"
+                                    ? "bg-amber-600 text-white shadow-md"
+                                    : (isLightBoard ? "text-slate-600 hover:text-slate-900" : "text-slate-400 hover:text-white")
                             )}
                         >
                             ÖNEMLİ NOTLAR ({noteItems.length})
@@ -1021,8 +1089,8 @@ export function NotebookNotePlayer({
                             className={cn(
                                 "px-3 py-1 sm:py-1.5 rounded-full text-xs sm:text-sm font-black tracking-wide transition-all cursor-pointer hidden xl:inline-flex items-center",
                                 viewMode === 'split'
-                                    ? "bg-indigo-600 text-white shadow-md shadow-indigo-950/60"
-                                    : "text-slate-400 hover:text-white"
+                                    ? "bg-indigo-600 text-white shadow-md"
+                                    : (isLightBoard ? "text-slate-600 hover:text-slate-900" : "text-slate-400 hover:text-white")
                             )}
                             title="Kavramları ve Notları Yan Yana Göster"
                         >
@@ -1032,34 +1100,40 @@ export function NotebookNotePlayer({
                 </div>
 
                 {/* Sağ: Punto & Canlı Yazma Sayacı */}
-                <div className="flex items-center gap-1.5 flex-shrink-0 ml-auto lg:ml-0">
-                    <div className="flex items-center bg-slate-950/90 rounded-xl p-0.5 border border-white/15">
+                <div className="flex flex-wrap items-center gap-1.5 flex-shrink-0 mx-auto sm:ml-auto lg:ml-0">
+                    <div className={cn(
+                        "flex items-center rounded-xl p-0.5 border",
+                        isLightBoard ? "bg-slate-100 border-slate-200" : "bg-slate-950/90 border-white/15"
+                    )}>
                         <Button
                             type="button"
                             variant="ghost"
                             size="icon"
                             onClick={decreaseFontSize}
-                            className="h-7 w-7 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg cursor-pointer"
+                            className={cn("h-7 w-7 rounded-lg cursor-pointer", isLightBoard ? "text-slate-600 hover:text-slate-900 hover:bg-slate-200" : "text-slate-300 hover:text-white hover:bg-white/10")}
                             title="Yazı Boyutunu Küçült"
                         >
                             <Minus className="h-3.5 w-3.5" />
                         </Button>
-                        <span className="text-[10px] font-black text-slate-400 px-1.5 uppercase select-none">Boyut</span>
+                        <span className={cn("text-[10px] font-black px-1.5 uppercase select-none", isLightBoard ? "text-slate-500" : "text-slate-400")}>Boyut</span>
                         <Button
                             type="button"
                             variant="ghost"
                             size="icon"
                             onClick={increaseFontSize}
-                            className="h-7 w-7 text-slate-300 hover:text-white hover:bg-white/10 rounded-lg cursor-pointer"
+                            className={cn("h-7 w-7 rounded-lg cursor-pointer", isLightBoard ? "text-slate-600 hover:text-slate-900 hover:bg-slate-200" : "text-slate-300 hover:text-white hover:bg-white/10")}
                             title="Yazı Boyutunu Büyüt"
                         >
                             <Plus className="h-3.5 w-3.5" />
                         </Button>
                     </div>
 
-                    <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded-xl bg-slate-950/90 border border-white/15">
-                        <Clock className={cn("w-3.5 h-3.5", isTimerRunning ? "text-emerald-400 animate-spin" : "text-slate-400")} />
-                        <span className="font-mono font-black text-xs text-white tabular-nums min-w-[36px] text-center">
+                    <div className={cn(
+                        "inline-flex items-center gap-1 px-2 py-0.5 rounded-xl border",
+                        isLightBoard ? "bg-slate-100 border-slate-200" : "bg-slate-950/90 border-white/15"
+                    )}>
+                        <Clock className={cn("w-3.5 h-3.5", isTimerRunning ? "text-emerald-500 animate-spin" : isLightBoard ? "text-slate-500" : "text-slate-400")} />
+                        <span className={cn("font-mono font-black text-xs tabular-nums min-w-[36px] text-center", isLightBoard ? "text-slate-900" : "text-white")}>
                             {formatTime(timeLeft)}
                         </span>
                         <Button
@@ -1082,7 +1156,7 @@ export function NotebookNotePlayer({
                             variant="ghost"
                             onClick={addExtraMinute}
                             title="+1 Dakika Ekle"
-                            className="h-6 px-1.5 text-[10px] font-bold text-slate-300 hover:text-white hover:bg-white/10 rounded-lg cursor-pointer"
+                            className={cn("h-6 px-1.5 text-[10px] font-bold rounded-lg cursor-pointer", isLightBoard ? "text-slate-600 hover:text-slate-900 hover:bg-slate-200" : "text-slate-300 hover:text-white hover:bg-white/10")}
                         >
                             +1dk
                         </Button>
@@ -1093,7 +1167,7 @@ export function NotebookNotePlayer({
                                 variant="ghost"
                                 onClick={resetTimer}
                                 title="Süreyi Sıfırla"
-                                className="h-6 px-1 text-slate-400 hover:text-white rounded-lg cursor-pointer"
+                                className={cn("h-6 px-1 rounded-lg cursor-pointer", isLightBoard ? "text-slate-500 hover:text-slate-900" : "text-slate-400 hover:text-white")}
                             >
                                 <RotateCcw className="w-3 h-3" />
                             </Button>
@@ -1126,13 +1200,19 @@ export function NotebookNotePlayer({
 
                 return (
                     <div
-                        className="fixed inset-0 z-[200] bg-slate-950/95 backdrop-blur-xl flex flex-col p-3 sm:p-5 text-white select-none overflow-hidden animate-in fade-in zoom-in-95 duration-200 smartboard-clean-font"
+                        className={cn(
+                            "fixed inset-0 z-[200] backdrop-blur-xl flex flex-col p-3 sm:p-5 select-none overflow-hidden animate-in fade-in zoom-in-95 duration-200 smartboard-clean-font",
+                            isLightBoard ? "bg-slate-900/60 text-slate-900" : "bg-slate-950/95 text-white"
+                        )}
                         onClick={(e) => {
                             if (e.target === e.currentTarget) setFocusState(null);
                         }}
                     >
                         {/* Modal Üst Çubuk */}
-                        <div className="w-full bg-slate-900 border border-white/15 rounded-2xl px-4 py-2 flex items-center justify-between gap-3 flex-shrink-0 flex-wrap shadow-2xl">
+                        <div className={cn(
+                            "w-full border rounded-2xl px-3 sm:px-4 py-2 flex items-center justify-between gap-2 sm:gap-3 flex-shrink-0 flex-wrap shadow-2xl",
+                            isLightBoard ? "bg-white border-slate-200 text-slate-900" : "bg-slate-900 border-white/15 text-white"
+                        )}>
                             <div className="flex items-center gap-2.5 min-w-0">
                                 <span className={cn(
                                     "px-3 py-1 rounded-xl text-xs sm:text-sm font-black text-white",
@@ -1140,27 +1220,36 @@ export function NotebookNotePlayer({
                                 )}>
                                     {isConcept ? 'KAVRAM' : 'ÖNEMLİ NOT'} • {currentIndex + 1} / {totalItems}
                                 </span>
-                                <span className="font-bold text-slate-200 text-sm sm:text-base truncate hidden sm:inline">
+                                <span className={cn("font-bold text-sm sm:text-base truncate hidden sm:inline", isLightBoard ? "text-slate-700" : "text-slate-200")}>
                                     {isConcept ? currentConcept?.concept : (topicTitle || 'Defterimize Yazalım')}
                                 </span>
                             </div>
 
                             <div className="flex items-center gap-2 flex-wrap">
-                                <div className="hidden sm:flex items-center gap-1 bg-slate-950 px-2 py-1 rounded-xl border border-white/10 text-xs">
+                                <div className={cn(
+                                    "flex items-center gap-1 px-2 py-1 rounded-xl border text-xs",
+                                    isLightBoard ? "bg-slate-100 border-slate-200" : "bg-slate-950 border-white/10"
+                                )}>
                                     <button
                                         type="button"
                                         onClick={() => setFocusScale(s => Math.max(0.85, Number((s - 0.15).toFixed(2))))}
-                                        className="h-7 px-2 rounded-lg bg-slate-800 hover:bg-cyan-600 text-white font-bold cursor-pointer"
+                                        className={cn(
+                                            "h-7 px-2 rounded-lg font-bold cursor-pointer",
+                                            isLightBoard ? "bg-white hover:bg-cyan-600 hover:text-white text-slate-800 border border-slate-200" : "bg-slate-800 hover:bg-cyan-600 text-white"
+                                        )}
                                     >
                                         A-
                                     </button>
-                                    <span className="font-mono font-bold text-amber-300 w-12 text-center">
+                                    <span className={cn("font-mono font-bold w-11 sm:w-12 text-center", isLightBoard ? "text-amber-700" : "text-amber-300")}>
                                         {Math.round(focusScale * 100)}%
                                     </span>
                                     <button
                                         type="button"
                                         onClick={() => setFocusScale(s => Math.min(2.5, Number((s + 0.15).toFixed(2))))}
-                                        className="h-7 px-2 rounded-lg bg-slate-800 hover:bg-cyan-600 text-white font-bold cursor-pointer"
+                                        className={cn(
+                                            "h-7 px-2 rounded-lg font-bold cursor-pointer",
+                                            isLightBoard ? "bg-white hover:bg-cyan-600 hover:text-white text-slate-800 border border-slate-200" : "bg-slate-800 hover:bg-cyan-600 text-white"
+                                        )}
                                     >
                                         A+
                                     </button>
@@ -1171,7 +1260,10 @@ export function NotebookNotePlayer({
                                         type="button"
                                         disabled={currentIndex === 0}
                                         onClick={() => setFocusState(prev => prev ? { ...prev, index: Math.max(0, prev.index - 1) } : null)}
-                                        className="h-8 px-3 rounded-xl bg-slate-800 hover:bg-cyan-600 disabled:opacity-30 text-white font-bold text-xs sm:text-sm flex items-center gap-1 cursor-pointer"
+                                        className={cn(
+                                            "h-8 px-2.5 sm:px-3 rounded-xl disabled:opacity-30 font-bold text-xs sm:text-sm flex items-center gap-1 cursor-pointer",
+                                            isLightBoard ? "bg-slate-100 hover:bg-cyan-600 hover:text-white text-slate-800" : "bg-slate-800 hover:bg-cyan-600 text-white"
+                                        )}
                                     >
                                         <ChevronLeft className="w-4 h-4" />
                                         <span className="hidden sm:inline">Önceki</span>
@@ -1180,7 +1272,10 @@ export function NotebookNotePlayer({
                                         type="button"
                                         disabled={currentIndex === totalItems - 1}
                                         onClick={() => setFocusState(prev => prev ? { ...prev, index: Math.min(totalItems - 1, prev.index + 1) } : null)}
-                                        className="h-8 px-3 rounded-xl bg-slate-800 hover:bg-cyan-600 disabled:opacity-30 text-white font-bold text-xs sm:text-sm flex items-center gap-1 cursor-pointer"
+                                        className={cn(
+                                            "h-8 px-2.5 sm:px-3 rounded-xl disabled:opacity-30 font-bold text-xs sm:text-sm flex items-center gap-1 cursor-pointer",
+                                            isLightBoard ? "bg-slate-100 hover:bg-cyan-600 hover:text-white text-slate-800" : "bg-slate-800 hover:bg-cyan-600 text-white"
+                                        )}
                                     >
                                         <span className="hidden sm:inline">Sonraki</span>
                                         <ChevronRight className="w-4 h-4" />
@@ -1202,50 +1297,59 @@ export function NotebookNotePlayer({
                         <div className="flex-1 w-full flex items-center justify-center p-2 sm:p-6 overflow-y-auto min-h-0">
                             <div
                                 className={cn(
-                                    "w-full max-w-4xl my-auto p-6 sm:p-10 rounded-3xl border-2 shadow-2xl relative",
-                                    FOCUS_CARD_BORDERS[currentIndex % FOCUS_CARD_BORDERS.length]
+                                    "w-full max-w-4xl my-auto p-4 sm:p-10 rounded-3xl border-2 shadow-2xl relative",
+                                    (isLightBoard ? FOCUS_LIGHT_CARD_BORDERS : FOCUS_CARD_BORDERS)[currentIndex % FOCUS_CARD_BORDERS.length]
                                 )}
                             >
-                                <div className="absolute top-3 right-5 text-white/10 font-black text-7xl leading-none pointer-events-none select-none">
+                                <div className={cn(
+                                    "absolute top-3 right-5 font-black text-5xl sm:text-7xl leading-none pointer-events-none select-none",
+                                    isLightBoard ? "text-slate-900/5" : "text-white/10"
+                                )}>
                                     {currentIndex + 1}
                                 </div>
 
                                 {isConcept && currentConcept && (
                                     <div className="space-y-4 relative z-10">
                                         <h3
-                                            className="font-black text-white uppercase tracking-tight border-b border-white/15 pb-3"
-                                            style={{ fontSize: `calc(30px * ${focusScale})` }}
+                                            className={cn(
+                                                "font-black uppercase tracking-tight border-b pb-3 break-words",
+                                                isLightBoard ? "text-slate-900 border-slate-200" : "text-white border-white/15"
+                                            )}
+                                            style={{ fontSize: isTeacher ? `calc(30px * ${focusScale})` : `calc(clamp(20px, 4.5vw, 28px) * ${focusScale})` }}
                                         >
                                             {currentConcept.concept}
                                         </h3>
                                         <p
-                                            className="font-medium text-slate-100 leading-relaxed select-text"
-                                            style={{ fontSize: `calc(22px * ${focusScale})` }}
+                                            className={cn("font-medium leading-relaxed select-text break-words", isLightBoard ? "text-slate-700" : "text-slate-100")}
+                                            style={{ fontSize: isTeacher ? `calc(22px * ${focusScale})` : `calc(clamp(16px, 3.2vw, 20px) * ${focusScale})` }}
                                         >
-                                            <SmartboardRichText text={currentConcept.definition} />
+                                            <SmartboardRichText text={currentConcept.definition} isLight={isLightBoard} />
                                         </p>
                                     </div>
                                 )}
 
                                 {!isConcept && (
-                                    <div className="flex items-start gap-5 relative z-10">
+                                    <div className="flex items-start gap-3 sm:gap-5 relative z-10">
                                         <div className={cn(
-                                            "flex-shrink-0 flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br text-white font-black text-2xl shadow-lg border",
+                                            "flex-shrink-0 flex items-center justify-center w-10 h-10 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br text-white font-black text-lg sm:text-2xl shadow-lg border",
                                             NOTE_BADGE_COLORS[currentIndex % NOTE_BADGE_COLORS.length]
                                         )}>
                                             {currentIndex + 1}
                                         </div>
                                         <p
-                                            className="font-medium text-slate-100 leading-relaxed select-text flex-1"
-                                            style={{ fontSize: `calc(22px * ${focusScale})` }}
+                                            className={cn("font-medium leading-relaxed select-text flex-1 break-words", isLightBoard ? "text-slate-800" : "text-slate-100")}
+                                            style={{ fontSize: isTeacher ? `calc(22px * ${focusScale})` : `calc(clamp(16px, 3.2vw, 20px) * ${focusScale})` }}
                                         >
-                                            <SmartboardRichText text={currentNote} />
+                                            <SmartboardRichText text={currentNote} isLight={isLightBoard} />
                                         </p>
                                     </div>
                                 )}
 
                                 {/* Hızlı Geçiş Noktaları */}
-                                <div className="flex items-center gap-1.5 flex-wrap pt-6 mt-6 border-t border-white/10">
+                                <div className={cn(
+                                    "flex items-center gap-1.5 flex-wrap pt-6 mt-6 border-t",
+                                    isLightBoard ? "border-slate-200" : "border-white/10"
+                                )}>
                                     {Array.from({ length: totalItems }).map((_, dotIdx) => (
                                         <button
                                             key={dotIdx}
@@ -1255,7 +1359,7 @@ export function NotebookNotePlayer({
                                                 "w-7 h-7 rounded-lg font-bold text-xs flex items-center justify-center transition-all cursor-pointer",
                                                 dotIdx === currentIndex
                                                     ? (isConcept ? "bg-cyan-500 text-white scale-110" : "bg-amber-500 text-white scale-110")
-                                                    : "bg-white/10 hover:bg-white/20 text-slate-300"
+                                                    : (isLightBoard ? "bg-slate-100 hover:bg-slate-200 text-slate-700" : "bg-white/10 hover:bg-white/20 text-slate-300")
                                             )}
                                         >
                                             {dotIdx + 1}
@@ -1279,16 +1383,19 @@ export function ProcessFlowPlayer({
     step,
     isFullscreen,
     fontSizeScale = 'normal',
+    isTeacher: propIsTeacher,
     presentationTheme,
     presentationFont
 }: {
     step: ProcessFlowStep;
     isFullscreen?: boolean;
     fontSizeScale?: string;
+    isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
     const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const [activeStepIndex, setActiveStepIndex] = useState(0);
@@ -1564,16 +1671,19 @@ export function ConceptMatrixPlayer({
     step,
     isFullscreen,
     fontSizeScale = 'normal',
+    isTeacher: propIsTeacher,
     presentationTheme,
     presentationFont
 }: {
     step: ConceptMatrixStep;
     isFullscreen?: boolean;
     fontSizeScale?: string;
+    isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
     const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const [focusedIndex, setFocusedIndex] = useState<number | null>(null);
@@ -1721,14 +1831,20 @@ export function ConceptMatrixPlayer({
                             <button
                                 type="button"
                                 onClick={() => setRevealedQuads(prev => ({ ...prev, [focusedIndex]: true }))}
-                                className="py-10 px-6 rounded-2xl border-2 border-dashed border-amber-400 bg-amber-500/15 hover:bg-amber-500/25 font-black text-xl sm:text-2xl text-amber-400 cursor-pointer"
+                                className={cn(
+                                    "py-10 px-6 rounded-2xl border-2 border-dashed font-black text-lg sm:text-2xl cursor-pointer",
+                                    (isSketchnote || isLightTheme)
+                                        ? "border-amber-500 bg-amber-50 hover:bg-amber-100 text-amber-800"
+                                        : "border-amber-400 bg-amber-500/15 hover:bg-amber-500/25 text-amber-400"
+                                )}
                             >
                                 Sınıfça Tahmin Edin • İçeriği Açmak İçin Dokunun
                             </button>
                         ) : (
                             <div
                                 className={cn(
-                                    "text-2xl sm:text-3xl md:text-4xl font-bold leading-relaxed max-h-[55vh] overflow-y-auto [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1.5 [&_mark]:rounded",
+                                    "font-bold leading-relaxed max-h-[55vh] overflow-y-auto [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1.5 [&_mark]:rounded",
+                                    !isTeacher ? "text-base sm:text-xl md:text-2xl" : "text-2xl sm:text-3xl md:text-4xl",
                                     isSketchnote ? "font-['Patrick_Hand',cursive] text-slate-900" : isLightTheme ? "text-slate-900" : "text-slate-100"
                                 )}
                                 dangerouslySetInnerHTML={{ __html: focusedQuad.content || '' }}
@@ -1736,11 +1852,19 @@ export function ConceptMatrixPlayer({
                         )}
 
                         {quadrants.length > 1 && (
-                            <div className="flex items-center justify-between pt-3 border-t border-white/10">
+                            <div className={cn(
+                                "flex flex-wrap items-center justify-between gap-2 pt-3 border-t",
+                                (isSketchnote || isLightTheme) ? "border-slate-200" : "border-white/10"
+                            )}>
                                 <button
                                     type="button"
                                     onClick={() => setFocusedIndex((focusedIndex - 1 + quadrants.length) % quadrants.length)}
-                                    className="px-4 py-2 rounded-xl font-bold text-sm bg-white/10 hover:bg-white/20 border border-white/15 cursor-pointer"
+                                    className={cn(
+                                        "px-4 py-2 rounded-xl font-bold text-sm border cursor-pointer transition-colors",
+                                        (isSketchnote || isLightTheme)
+                                            ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
+                                            : "bg-white/10 hover:bg-white/20 text-white border-white/15"
+                                    )}
                                 >
                                     ← Önceki Boyut
                                 </button>
@@ -1887,16 +2011,19 @@ export function CategoryTablePlayer({
     step,
     isFullscreen,
     fontSizeScale = 'normal',
+    isTeacher: propIsTeacher,
     presentationTheme,
     presentationFont
 }: {
     step: CategoryTableStep;
     isFullscreen?: boolean;
     fontSizeScale?: string;
+    isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
     const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const categories = step.categories || [];
@@ -2104,7 +2231,7 @@ export function CategoryTablePlayer({
             )}>
                 
                 {/* BAŞLIK */}
-                <div className="flex-1 flex items-center justify-center sm:justify-start gap-2.5 text-center sm:text-left">
+                <div className="flex-1 min-w-0 flex items-center justify-center sm:justify-start gap-2.5 text-center sm:text-left">
                     <div className={cn(
                         "w-8 h-8 md:w-9 md:h-9 rounded-xl flex items-center justify-center font-black shadow-md flex-shrink-0",
                         isSketchnote ? "bg-[#fefce8] border-2 border-[#ca8a04] text-[#854d0e]" : "bg-gradient-to-br from-indigo-500 to-cyan-600 text-white"
@@ -2112,8 +2239,8 @@ export function CategoryTablePlayer({
                         <Layers className="w-4 h-4 md:w-5 md:h-5" />
                     </div>
                     {isSketchnote ? (
-                        <div>
-                            <h2 className="font-['Caveat',cursive] text-2xl md:text-3xl font-bold bg-[#e0f2fe] text-[#0f172a] border-[2px] border-[#0284c7] px-3.5 py-0.5 rounded-xl shadow-[2px_2px_0_#0284c7] leading-tight inline-flex items-center gap-2">
+                        <div className="min-w-0">
+                            <h2 className="font-['Caveat',cursive] text-xl sm:text-2xl md:text-3xl font-bold bg-[#e0f2fe] text-[#0f172a] border-[2px] border-[#0284c7] px-3 sm:px-3.5 py-0.5 rounded-xl shadow-[2px_2px_0_#0284c7] leading-tight inline-flex items-center gap-2 max-w-full break-words">
                                 <span>{step.title || step.tableTitle || '📊 Konu Sınıflandırma Tablosu'}</span>
                             </h2>
                             {step.description && (
@@ -2123,9 +2250,9 @@ export function CategoryTablePlayer({
                             )}
                         </div>
                     ) : (
-                        <div>
+                        <div className="min-w-0">
                             <h2 className={cn(
-                                "font-black text-sm sm:text-base md:text-lg tracking-tight leading-tight flex items-center gap-2",
+                                "font-black text-sm sm:text-base md:text-lg tracking-tight leading-tight flex items-center gap-2 break-words",
                                 isLightTheme ? "text-slate-900" : "text-white"
                             )}>
                                 <span>{step.title || step.tableTitle || '📊 Konu Sınıflandırma Tablosu'}</span>
@@ -2320,6 +2447,7 @@ export function TopicOutlinePlayer({
     allSteps = [],
     onJumpToStep,
     onNextStep,
+    isTeacher: propIsTeacher,
     presentationTheme,
     presentationFont
 }: {
@@ -2330,10 +2458,12 @@ export function TopicOutlinePlayer({
     allSteps?: LessonStep[];
     onJumpToStep?: (index: number) => void;
     onNextStep?: () => void;
+    isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
     const isGame3D = presentationTheme === 'game-3d';
     const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
@@ -2451,6 +2581,7 @@ export function TopicOutlinePlayer({
 
     const handleCardClick = (itemTitle: string, itemIndex: number) => {
         playSound('pop');
+        if (!isTeacher) return;
         const targetIdx = getTargetStepIndex(itemTitle, itemIndex);
         if (targetIdx !== null && onJumpToStep) {
             onJumpToStep(targetIdx);
@@ -2519,8 +2650,9 @@ export function TopicOutlinePlayer({
                                     onClick={() => handleCardClick(title, index)}
                                     title={targetIdx !== null ? `Bölüme Başla: ${title}` : title}
                                     className={cn(
-                                        "group relative flex flex-col justify-between rounded-t-[32px] rounded-b-2xl border-4 border-b-[10px] md:border-b-[14px] transition-all duration-200 cursor-pointer overflow-hidden hover:scale-[1.03] active:scale-95 active:border-b-4",
-                                        isMultiRow ? "p-4 sm:p-5 min-h-[160px]" : "p-6 sm:p-7 min-h-[210px]"
+                                        "group relative flex flex-col justify-between rounded-t-[32px] rounded-b-2xl border-4 border-b-[10px] md:border-b-[14px] transition-all duration-200 overflow-hidden",
+                                        isTeacher ? "cursor-pointer hover:scale-[1.03] active:scale-95 active:border-b-4" : "cursor-default",
+                                        isMultiRow ? "p-3.5 sm:p-5 min-h-[125px] sm:min-h-[160px]" : "p-4 sm:p-7 min-h-[150px] sm:min-h-[210px]"
                                     )}
                                     style={{
                                         background: game3dTheme.bg,
@@ -2577,27 +2709,28 @@ export function TopicOutlinePlayer({
                                 onClick={() => handleCardClick(title, index)}
                                 title={targetIdx !== null ? `Slayta Git: ${title}` : title}
                                 className={cn(
-                                    "group relative flex flex-col justify-between transition-all duration-200 cursor-pointer overflow-hidden",
+                                    "group relative flex flex-col justify-between transition-all duration-200 overflow-hidden",
+                                    isTeacher ? "cursor-pointer" : "cursor-default",
                                     isSketchnote
                                         ? cn(
                                             "rounded-3xl border-[2.5px]",
                                             sketchnoteTheme.bg,
                                             sketchnoteTheme.border,
                                             sketchnoteTheme.shadow,
-                                            "hover:-translate-y-1 hover:-translate-x-0.5"
+                                            isTeacher && "hover:-translate-y-1 hover:-translate-x-0.5"
                                         )
                                         : isLightTheme
                                             ? cn(
                                                 "rounded-2xl sm:rounded-3xl border-[2.5px] sm:border-[3px] border-slate-900 bg-white",
                                                 isMultiRow ? "shadow-[5px_5px_0px_#2563eb]" : "shadow-[8px_8px_0px_#2563eb]",
-                                                "hover:shadow-[12px_12px_0px_#1d4ed8] hover:-translate-y-1 hover:-translate-x-0.5"
+                                                isTeacher && "hover:shadow-[12px_12px_0px_#1d4ed8] hover:-translate-y-1 hover:-translate-x-0.5"
                                             )
                                             : cn(
                                                 "rounded-2xl sm:rounded-3xl border-2 border-white/25 bg-slate-900/95",
                                                 isMultiRow ? "shadow-[5px_5px_0px_#3b82f6]" : "shadow-[8px_8px_0px_#3b82f6]",
-                                                "hover:shadow-[12px_12px_0px_#60a5fa] hover:-translate-y-1 hover:-translate-x-0.5"
+                                                isTeacher && "hover:shadow-[12px_12px_0px_#60a5fa] hover:-translate-y-1 hover:-translate-x-0.5"
                                             ),
-                                    isMultiRow ? "p-4 sm:p-5 md:p-6 min-h-[155px]" : "p-6 sm:p-8 min-h-[195px]"
+                                    isMultiRow ? "p-3.5 sm:p-5 md:p-6 min-h-[120px] sm:min-h-[155px]" : "p-4 sm:p-8 min-h-[145px] sm:min-h-[195px]"
                                 )}
                             >
                                 <div className="flex items-start justify-between w-full shrink-0">
@@ -2650,7 +2783,7 @@ export function TopicOutlinePlayer({
                                         isSketchnote ? "font-['Patrick_Hand',cursive] text-slate-700" :
                                         isLightTheme ? "text-blue-700" : "text-blue-300"
                                     )}>
-                                        {targetIdx !== null ? 'Bölüme Git →' : ''}
+                                        {isTeacher && targetIdx !== null ? 'Bölüme Git →' : ''}
                                     </span>
                                     <div className={cn(
                                         "rounded-full border-[2px] shrink-0 group-hover:scale-125 transition-transform shadow-xs",
@@ -2676,7 +2809,11 @@ export function TopicOutlinePlayer({
                         : "bg-slate-900/90 border-white/15 text-slate-300"
             )}>
                 <span className="w-2 h-2 rounded-full bg-blue-500" />
-                <span>İpucu: Başlıklara tıklayarak doğrudan o konuya geçebilir veya <strong>Boşluk / İleri (→)</strong> ile sırayla ilerleyebilirsiniz.</span>
+                <span>
+                    {isTeacher
+                        ? <>İpucu: Başlıklara tıklayarak doğrudan o konuya geçebilir veya <strong>Boşluk / İleri (→)</strong> ile sırayla ilerleyebilirsiniz.</>
+                        : <>Ders adımlarını sırasıyla takip ederek tüm etkinlikleri ve soruları tamamlayabilirsiniz.</>}
+                </span>
             </div>
         </div>
     );

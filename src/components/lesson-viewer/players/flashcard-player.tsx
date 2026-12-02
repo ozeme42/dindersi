@@ -191,7 +191,7 @@ export const FlashcardItem = ({
 
         text.style.fontSize = '';
         let fs = parseFloat(window.getComputedStyle(text).fontSize);
-        const minFs = 7;
+        const minFs = !isTeacher ? 11 : 7;
         let iterations = 0;
 
         while ((text.scrollHeight > container.clientHeight + 2 || text.scrollWidth > container.clientWidth + 2) && fs > minFs && iterations < 80) {
@@ -199,7 +199,7 @@ export const FlashcardItem = ({
             text.style.fontSize = `${fs}px`;
             iterations++;
         }
-    }, [definition, cardScale, isFlipped]);
+    }, [definition, cardScale, isFlipped, isTeacher]);
 
     const getTermFontSize = (termText: string) => {
         const words = (termText || '').trim().split(/\s+/).filter(Boolean);
@@ -285,19 +285,19 @@ export const FlashcardItem = ({
 
     const scaleStyles = {
         xs: { 
-            height: isTeacher ? "h-[11rem] sm:h-[12rem]" : "h-[9.5rem] sm:h-[10.5rem] md:h-[11.5rem]",
-            minHeight: isTeacher ? "min-h-[10.5rem] sm:min-h-[11.5rem]" : "min-h-[7.5rem] sm:min-h-[8.5rem] md:min-h-[9.5rem]",
-            padding: isTeacher ? "p-3 sm:p-4" : "p-2 sm:p-3"
+            height: isTeacher ? "h-[11rem] sm:h-[12rem]" : "h-[10.5rem] sm:h-[11rem] md:h-[11.5rem]",
+            minHeight: isTeacher ? "min-h-[10.5rem] sm:min-h-[11.5rem]" : "min-h-[9rem] sm:min-h-[9.5rem] md:min-h-[10rem]",
+            padding: isTeacher ? "p-3 sm:p-4" : "p-2.5 sm:p-3"
         },
         sm: { 
-            height: isTeacher ? "h-[13.5rem] sm:h-[15rem]" : "h-[11.5rem] sm:h-[13rem] md:h-[14.5rem]",
-            minHeight: isTeacher ? "min-h-[13rem] sm:min-h-[14rem]" : "min-h-[8.5rem] sm:min-h-[10rem] md:min-h-[11.5rem]",
-            padding: isTeacher ? "p-4 sm:p-5" : "p-2.5 sm:p-3.5"
+            height: isTeacher ? "h-[13.5rem] sm:h-[15rem]" : "h-[12rem] sm:h-[13rem] md:h-[14.5rem]",
+            minHeight: isTeacher ? "min-h-[13rem] sm:min-h-[14rem]" : "min-h-[10.5rem] sm:min-h-[11.5rem] md:min-h-[12.5rem]",
+            padding: isTeacher ? "p-4 sm:p-5" : "p-3 sm:p-3.5"
         },
         md: { 
-            height: isTeacher ? "h-[18rem] sm:h-[20rem]" : "h-[14rem] sm:h-[15.5rem] md:h-[17.5rem]",
-            minHeight: isTeacher ? "min-h-[17.5rem] sm:min-h-[19.5rem]" : "min-h-[11rem] sm:min-h-[12.5rem] md:min-h-[14.5rem]",
-            padding: isTeacher ? "p-5 sm:p-6" : "p-3 sm:p-4"
+            height: isTeacher ? "h-[18rem] sm:h-[20rem]" : "h-[14.5rem] sm:h-[15.5rem] md:h-[17.5rem]",
+            minHeight: isTeacher ? "min-h-[17.5rem] sm:min-h-[19.5rem]" : "min-h-[12rem] sm:min-h-[13.5rem] md:min-h-[14.5rem]",
+            padding: isTeacher ? "p-5 sm:p-6" : "p-3.5 sm:p-4"
         },
         lg: { 
             height: isTeacher ? "h-[22rem] sm:h-[24rem]" : "h-[16.5rem] sm:h-[18.5rem] md:h-[20.5rem]",
@@ -398,7 +398,7 @@ export const FlashcardItem = ({
                         </div>
                     </div>
 
-                    <div ref={defContainerRef} className="my-auto py-1 px-0.5 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-hidden">
+                    <div ref={defContainerRef} className="my-auto py-1 px-0.5 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden">
                         <p ref={defTextRef} className={cn(
                             "tracking-normal sm:tracking-wide break-words whitespace-normal [overflow-wrap:anywhere] [word-break:normal] max-w-full text-center my-auto",
                             isSketchnote ? "font-['Patrick_Hand',cursive] font-bold text-slate-900 drop-shadow-none" : "font-bold text-white drop-shadow-md",
@@ -522,7 +522,7 @@ export function FlashcardPlayer({
     return (
         <div className={cn("w-full p-1.5 sm:p-3 md:p-4 flex flex-col justify-start mx-auto", isTeacher ? "max-w-full" : "max-w-7xl")}>
             <div className={cn(
-                "relative flex items-center justify-between gap-2 sm:gap-3 mb-2.5 sm:mb-3.5 py-2 px-3 sm:py-2.5 sm:px-4 rounded-2xl border shadow-sm transition-colors",
+                "relative flex flex-wrap items-center justify-between gap-2 sm:gap-3 mb-2.5 sm:mb-3.5 py-2 px-3 sm:py-2.5 sm:px-4 rounded-2xl border shadow-sm transition-colors",
                 isSketchnote 
                     ? "bg-[#fefce8] border-[2.5px] border-[#1e293b] shadow-[4px_4px_0_#1e293b]" 
                     : isLightTheme
@@ -568,7 +568,7 @@ export function FlashcardPlayer({
                 ) : (
                     <div className="flex flex-col items-end gap-1 shrink-0">
                         <div className={cn("flex items-center gap-1.5 text-[11px] sm:text-xs font-bold", isSketchnote || isLightTheme ? "text-slate-600" : "text-slate-300")}>
-                            <span>Kart İlerlemesi:</span>
+                            <span className="hidden sm:inline">Kart İlerlemesi:</span>
                             <span className={cn("font-extrabold", isSketchnote || isLightTheme ? "text-indigo-600" : "text-indigo-300")}>{flippedCount} / {totalCards}</span>
                             {allFlipped && (
                                 <span className={cn("flex items-center gap-1 text-[10px] font-black border px-2 py-0.5 rounded-full ml-1", isSketchnote || isLightTheme ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-emerald-300 bg-emerald-500/15 border-emerald-400/30")}>
@@ -619,6 +619,7 @@ export function AnagramFlashcardPlayer({
     onCardFlip, 
     isFullscreen, 
     fontSizeScale = 'normal',
+    isTeacher: propIsTeacher,
     presentationTheme = 'sketchnote',
     presentationFont = 'sketchnote'
 }: { 
@@ -627,10 +628,12 @@ export function AnagramFlashcardPlayer({
     onCardFlip: (cardIndex: number, type: 'anagramFlashcard') => void; 
     isFullscreen: boolean; 
     fontSizeScale?: 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge';
+    isTeacher?: boolean;
     presentationTheme?: string;
     presentationFont?: string;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
     const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
 
@@ -722,8 +725,8 @@ export function AnagramFlashcardPlayer({
             padding: isTeacher ? "p-2.5 sm:p-3" : "p-2 sm:p-3" 
         },
         sm: { 
-            height: isTeacher ? "h-[12rem] sm:h-[13.5rem]" : "h-[9.5rem] sm:h-[11rem] md:h-[12.5rem]",
-            minHeight: isTeacher ? "min-h-[11rem] sm:min-h-[12rem]" : "min-h-[8.5rem] sm:min-h-[10rem] md:min-h-[11.5rem]",
+            height: isTeacher ? "h-[12rem] sm:h-[13.5rem]" : "h-[11rem] sm:h-[12rem] md:h-[13rem]",
+            minHeight: isTeacher ? "min-h-[11rem] sm:min-h-[12rem]" : "min-h-[9.5rem] sm:min-h-[10.5rem] md:min-h-[11.5rem]",
             padding: isTeacher ? "p-3.5 sm:p-4" : "p-2.5 sm:p-3.5" 
         },
         md: { 
@@ -779,7 +782,7 @@ export function AnagramFlashcardPlayer({
     return (
         <div className={cn("w-full p-1.5 sm:p-3 md:p-4 flex flex-col justify-start mx-auto", isTeacher ? "max-w-full" : "max-w-7xl")}>
             <div className={cn(
-                "relative flex items-center justify-between gap-2 sm:gap-3 mb-2.5 sm:mb-3.5 py-2 px-3 sm:py-2.5 sm:px-4 rounded-2xl border shadow-sm transition-colors",
+                "relative flex flex-wrap items-center justify-between gap-2 sm:gap-3 mb-2.5 sm:mb-3.5 py-2 px-3 sm:py-2.5 sm:px-4 rounded-2xl border shadow-sm transition-colors",
                 isSketchnote
                     ? "bg-[#fefce8] border-[2.5px] border-[#1e293b] shadow-[4px_4px_0_#1e293b]"
                     : isLightTheme
@@ -825,7 +828,7 @@ export function AnagramFlashcardPlayer({
                 ) : (
                     <div className="flex flex-col items-end gap-1 shrink-0">
                         <div className={cn("flex items-center gap-1.5 text-[11px] sm:text-xs font-bold", isSketchnote || isLightTheme ? "text-slate-600" : "text-slate-300")}>
-                            <span>Kart İlerlemesi:</span>
+                            <span className="hidden sm:inline">Kart İlerlemesi:</span>
                             <span className={cn("font-extrabold", isSketchnote || isLightTheme ? "text-indigo-600" : "text-indigo-300")}>{flippedCount} / {totalCards}</span>
                             {allFlipped && (
                                 <span className={cn("flex items-center gap-1 text-[10px] font-black border px-2 py-0.5 rounded-full ml-1", isSketchnote || isLightTheme ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-emerald-300 bg-emerald-500/15 border-emerald-400/30")}>
@@ -891,7 +894,7 @@ export function AnagramFlashcardPlayer({
                                         </div>
                                     </div>
 
-                                    <div className="my-auto py-1 px-1 sm:px-2 text-center w-full flex items-center justify-center">
+                                    <div className="my-auto py-1 px-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden">
                                         <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5 sm:gap-x-3 sm:gap-y-1 max-w-full text-center">
                                             {(card.scrambledWord || '').trim().split(/\s+/).filter(Boolean).map((word, wIdx) => (
                                                 <span
@@ -945,7 +948,7 @@ export function AnagramFlashcardPlayer({
                                         </div>
                                     </div>
 
-                                    <div className="my-auto py-1 px-1 sm:px-2 text-center w-full flex items-center justify-center">
+                                    <div className="my-auto py-1 px-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden">
                                         <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5 sm:gap-x-3 sm:gap-y-1 max-w-full text-center">
                                             {(card.correctAnswer || '').trim().split(/\s+/).filter(Boolean).map((word, wIdx) => (
                                                 <span

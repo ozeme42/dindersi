@@ -419,7 +419,7 @@ export function LessonContentViewer({
         // Yayında olmayan bir adım denk gelirse geçiş asla kilitlenmez
         if (currentStep.isPublished === false) return true;
 
-        const isPassiveStep = ['visual', 'iframe', 'conceptMap', 'video', 'conceptExplanation', 'hookQuestion', 'notebookNote', 'processFlow', 'conceptMatrix', 'categoryTable', 'topicOutline', 'summaryOverview', 'miniGame', 'openEndedQuestions', 'clozeParagraph', 'categorySort'].includes(currentStep.type);
+        const isPassiveStep = ['visual', 'iframe', 'conceptMap', 'video', 'conceptExplanation', 'hookQuestion', 'notebookNote', 'processFlow', 'conceptMatrix', 'categoryTable', 'topicOutline', 'summaryOverview', 'miniGame', 'openEndedQuestions'].includes(currentStep.type);
         if (isPassiveStep) return true;
 
         if (['content', 'objectiveList', 'accordion'].includes(currentStep.type)) return true; 
@@ -434,6 +434,11 @@ export function LessonContentViewer({
         }
 
         const answer = internalProgress.answers[currentStepIndex];
+
+        if (currentStep.type === 'clozeParagraph' || currentStep.type === 'categorySort') {
+            if (isTeacher) return true;
+            return !!answer?.completed;
+        }
 
         if (currentStep.type === 'trueFalseList') {
             if (isTeacher) return true;
@@ -458,7 +463,7 @@ export function LessonContentViewer({
             return !!answer?.completed || answer !== undefined;
         }
 
-        const isQuizStep = ['mcq', 'fitb', 'tf'].includes(currentStep.type);
+        const isQuizStep = ['mcq', 'fitb', 'tf', 'anagram'].includes(currentStep.type);
         if (isQuizStep) {
             return answer !== undefined && answer !== null;
         }
@@ -577,6 +582,21 @@ export function LessonContentViewer({
             setInternalProgress(prev => ({ ...prev, answers: newAnswers }));
         }
     }, [currentStepIndex, internalProgress]);
+
+    const handleStepCompleted = useCallback((bonusPoints = 250) => {
+        setInternalProgress(prev => {
+            if (prev.answers?.[currentStepIndex]?.completed) return prev;
+            playSound('win');
+            const newAnswers = { ...prev.answers, [currentStepIndex]: { completed: true, isCorrect: true } };
+            return { score: prev.score + bonusPoints, answers: newAnswers };
+        });
+    }, [currentStepIndex]);
+
+    useEffect(() => {
+        setFlippedCards(new Set());
+        setFlippedAnagramCards(new Set());
+        setExploredCards(new Set());
+    }, [currentStepIndex]);
 
     const handlePrev = () => { 
         if(currentStepIndex > 0) {
@@ -878,7 +898,7 @@ export function LessonContentViewer({
         
         {isTeacher && <DrawingCanvas stepIndex={currentStepIndex} presentationTheme={presentationTheme} />}
 
-        {/* ══ ÖĞRENCİ MODU ÜST BARI (MODERN MOBİL İLERLEME BARI & ADIM SEÇİCİ) ══ */}
+        {/* ══ ÖĞRENCİ MODU ÜST BARI (ADIM ADIM İLERLEME GÖSTERGESİ - ADIM ATLAMA YOK) ══ */}
         {!isTeacher && (
             <div className={cn(
                 "w-full flex-shrink-0 z-30 px-3 py-2 sm:px-6 sm:py-2.5 backdrop-blur-xl border-b transition-colors",
@@ -888,34 +908,14 @@ export function LessonContentViewer({
             )}>
                 <div className="max-w-4xl mx-auto flex items-center justify-between gap-2 sm:gap-3">
                     <div className="flex items-center gap-2 min-w-0">
-                        <Select
-                            value={currentStepIndex.toString()}
-                            onValueChange={(val) => {
-                                const idx = parseInt(val, 10);
-                                if (!isNaN(idx)) setCurrentStepIndex(idx);
-                            }}
-                        >
-                            <SelectTrigger className={cn(
-                                "h-8 px-2.5 py-0 rounded-xl border text-[11px] sm:text-xs font-black tracking-wide focus:ring-0 focus:ring-offset-0 w-auto max-w-[155px] sm:max-w-[260px] gap-1.5 cursor-pointer transition-all",
-                                isLightBoard
-                                    ? "bg-indigo-50 hover:bg-indigo-100 border-indigo-200 text-indigo-700"
-                                    : "bg-indigo-500/15 hover:bg-indigo-500/25 border-indigo-500/30 text-indigo-300"
-                            )}>
-                                <span className="truncate">
-                                    Adım {currentStepIndex + 1}/{steps.length}
-                                </span>
-                            </SelectTrigger>
-                            <SelectContent className={cn(
-                                "border-2 shadow-xl max-h-72 rounded-2xl w-[min(calc(100vw-24px),360px)] max-w-[calc(100vw-24px)]",
-                                isLightBoard ? "bg-white border-slate-200 text-slate-900" : "bg-slate-950 border-white/15 text-white"
-                            )}>
-                                {steps.map((s, idx) => (
-                                    <SelectItem key={idx} value={idx.toString()} className="text-xs font-bold py-2 cursor-pointer whitespace-normal leading-snug">
-                                        {idx + 1}. {getStepTypeBadge(s.type)}{s.title ? ` — ${s.title}` : ''}
-                                    </SelectItem>
-                                ))}
-                            </SelectContent>
-                        </Select>
+                        <span className={cn(
+                            "h-8 px-2.5 inline-flex items-center rounded-xl border text-[11px] sm:text-xs font-black tracking-wide flex-shrink-0 tabular-nums",
+                            isLightBoard
+                                ? "bg-indigo-50 border-indigo-200 text-indigo-700"
+                                : "bg-indigo-500/15 border-indigo-500/30 text-indigo-300"
+                        )}>
+                            Adım {currentStepIndex + 1} / {steps.length}
+                        </span>
                         <span className={cn("text-xs sm:text-sm font-bold truncate hidden md:inline", isLightBoard ? "text-slate-600" : "text-slate-300")}>
                             {currentStep?.title || getStepTypeBadge(currentStep?.type)}
                         </span>
@@ -982,7 +982,7 @@ export function LessonContentViewer({
             onTouchEnd={handleTouchEnd}
             className={cn(
                 "flex-1 relative w-full", 
-                isFullWidthStep ? "overflow-hidden" : `overflow-y-auto scrollbar-thin scrollbar-thumb-indigo-500/20 scrollbar-track-transparent ${isTeacher && isFullscreen && !isImmersiveStep ? 'pb-20' : (isTeacher ? 'pb-24' : 'pb-16')}`
+                (isFullWidthStep && !isMobile) ? "overflow-hidden" : `overflow-y-auto overflow-x-hidden scrollbar-thin scrollbar-thumb-indigo-500/20 scrollbar-track-transparent ${isTeacher && isFullscreen && !isImmersiveStep ? 'pb-20' : (isTeacher ? 'pb-24' : 'pb-16')}`
             )}
         >
              {!isTeacher && !isFullWidthStep && animationSpeed !== 'off' && !isPerfMode && (
@@ -1065,10 +1065,11 @@ export function LessonContentViewer({
                     presentationTheme={presentationTheme}
                     presentationFont={presentationFont}
                     isAutoReadEnabled={isAutoReadEnabled}
-                    onJumpToStep={(stepIdx: number) => {
+                    onStepCompleted={handleStepCompleted}
+                    onJumpToStep={isTeacher ? (stepIdx: number) => {
                         setDirection(stepIdx > currentStepIndex ? 1 : -1);
                         setCurrentStepIndex(stepIdx);
-                    }}
+                    } : undefined}
                   />
                 </motion.div>
                     );
@@ -1601,10 +1602,19 @@ export function LessonContentViewer({
                                 } else if (currentStep?.type === 'matching' || (currentStep as any)?.type === 'conceptMatching') {
                                     buttonLabel = "Tüm Çiftleri Eşleştir";
                                     buttonIcon = <Shuffle className="w-4 h-4" />;
+                                } else if (currentStep?.type === 'clozeParagraph') {
+                                    buttonLabel = "Tüm Boşlukları Tamamla";
+                                    buttonIcon = <HelpCircle className="w-4 h-4" />;
+                                } else if (currentStep?.type === 'categorySort') {
+                                    buttonLabel = "Tüm Kartları Sınıflandır";
+                                    buttonIcon = <Layers className="w-4 h-4" />;
+                                } else if (currentStep?.type === 'sentenceScramble') {
+                                    buttonLabel = "Cümleyi Oluştur";
+                                    buttonIcon = <Lock className="w-4 h-4" />;
                                 } else if (isGame) {
                                     buttonLabel = "Sonraki Adım";
                                     buttonIcon = <ArrowRight className="w-4 h-4 stroke-[2.5]" />;
-                                } else if (isQuizStep) {
+                                } else if (isQuizStep || currentStep?.type === 'anagram') {
                                     buttonLabel = "Cevabını Seç";
                                     buttonIcon = <Lock className="w-4 h-4" />;
                                 } else {

@@ -220,17 +220,21 @@ interface GameCard {
 export function CategorySortingPlayer({
     step,
     isFullscreen: propIsFullscreen,
+    isTeacher: propIsTeacher,
     courseId,
     unitId,
     topicId,
+    onCompleted,
 }: {
     step: CategorySortStep;
     isFullscreen?: boolean;
+    isTeacher?: boolean;
     fontSizeScale?: string;
     presentationTheme?: string;
     courseId?: string;
     unitId?: string;
     topicId?: string;
+    onCompleted?: () => void;
 }) {
     const containerRef = useRef<HTMLDivElement>(null);
     const timerRef = useRef<NodeJS.Timeout | null>(null);
@@ -445,6 +449,7 @@ export function CategorySortingPlayer({
         if (nextOkCount >= rawItems.length && rawItems.length > 0) {
             if (timerRef.current) clearInterval(timerRef.current);
             triggerSound('win');
+            onCompleted?.();
             setTimeout(() => {
                 setOverlay({
                     show: true,
@@ -455,7 +460,7 @@ export function CategorySortingPlayer({
                 });
             }, 500);
         }
-    }, [rawItems.length, triggerSound, score]);
+    }, [rawItems.length, triggerSound, score, onCompleted]);
 
     // Kartı Kategoriye Yerleştirme Fonksiyonu
     const placeCardIntoCategory = useCallback((cardId: string, targetCat: CategorySortCategory) => {
@@ -741,7 +746,7 @@ export function CategorySortingPlayer({
                             <div className="absolute bottom-1.5 left-2 w-2 h-2 rounded-full bg-amber-300 shadow-inner" />
                             <div className="absolute bottom-1.5 right-2 w-2 h-2 rounded-full bg-amber-300 shadow-inner" />
 
-                            <h1 className="text-sm sm:text-xl md:text-2xl lg:text-3xl font-black text-amber-200 tracking-wide filter drop-shadow-[0_3px_5px_rgba(0,0,0,0.9)] truncate">
+                            <h1 className="text-sm sm:text-xl md:text-2xl lg:text-3xl font-black text-amber-200 tracking-wide filter drop-shadow-[0_3px_5px_rgba(0,0,0,0.9)] line-clamp-2">
                                 {titleText}
                             </h1>
                         </div>
@@ -749,7 +754,7 @@ export function CategorySortingPlayer({
                         {/* Alt Dalgalı Kurdele Yönergesi */}
                         <div className="relative -mt-1 z-10 max-w-full sm:max-w-xl">
                             <div
-                                className="px-3 sm:px-5 py-1 rounded-full border-2 border-amber-300/80 shadow-[0_4px_12px_rgba(0,0,0,0.5)] text-amber-950 font-black text-[11px] sm:text-xs md:text-sm tracking-tight truncate max-w-full"
+                                className="px-3 sm:px-5 py-1 rounded-full border-2 border-amber-300/80 shadow-[0_4px_12px_rgba(0,0,0,0.5)] text-amber-950 font-black text-[11px] sm:text-xs md:text-sm tracking-tight line-clamp-2 max-w-full"
                                 style={{
                                     background: 'linear-gradient(180deg, #fffbeb 0%, #fef3c7 40%, #fde68a 100%)',
                                 }}
@@ -985,25 +990,25 @@ export function CategorySortingPlayer({
 
             {/* 🎴 4. ALT HUD: 3D YENİDEN BAŞLA BUTONU, 3D AHŞAP KART TEPSİSİ & HAZİNE SANDIĞI */}
             <footer className="relative z-20 w-full px-3 sm:px-6 pb-3 pt-1">
-                <div className="w-full flex items-center gap-3">
+                <div className="w-full flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-3">
                     {/* SOL: 3D Mor Yeniden Başla Butonu */}
                     <button
                         onClick={startGame}
-                        className="flex-shrink-0 w-24 md:w-28 h-20 md:h-24 rounded-3xl border-3 border-purple-400/90 border-b-[8px] border-b-purple-950 flex flex-col items-center justify-center text-white shadow-2xl hover:scale-105 active:scale-95 active:border-b-3 transition-all"
+                        className="order-2 sm:order-1 flex-shrink-0 w-24 md:w-28 h-16 sm:h-20 md:h-24 rounded-3xl border-[3px] border-purple-400/90 border-b-[8px] border-b-purple-950 flex flex-col items-center justify-center text-white shadow-2xl hover:scale-105 active:scale-95 active:border-b-[3px] transition-all"
                         style={{
                             background: 'linear-gradient(180deg, #a855f7 0%, #7e22ce 100%)',
                             boxShadow: '0 8px 25px rgba(0,0,0,0.7), inset 0 2px 4px rgba(255,255,255,0.4)',
                         }}
                         title="Oyunu Sıfırla"
                     >
-                        <RotateCcw size={26} className="mb-0.5 filter drop-shadow" />
+                        <RotateCcw size={22} className="mb-0.5 filter drop-shadow" />
                         <span className="text-xs md:text-sm font-black tracking-tight leading-none">Yeniden</span>
                         <span className="text-[11px] font-bold text-purple-200 leading-none">Başla</span>
                     </button>
 
                     {/* MERKEZ: 3D Oymalı Ahşap Tepsi & Oynanabilir Kartlar */}
                     <div
-                        className="flex-1 rounded-3xl border-4 border-amber-600/90 border-b-[8px] border-b-amber-950 p-3 shadow-[0_12px_35px_rgba(0,0,0,0.85),inset_0_3px_6px_rgba(255,255,255,0.3)] relative overflow-hidden"
+                        className="order-1 sm:order-2 w-full sm:w-auto sm:flex-1 sm:min-w-0 rounded-3xl border-4 border-amber-600/90 border-b-[8px] border-b-amber-950 p-2.5 sm:p-3 shadow-[0_12px_35px_rgba(0,0,0,0.85),inset_0_3px_6px_rgba(255,255,255,0.3)] relative overflow-hidden"
                         style={{
                             background: 'linear-gradient(180deg, #78350f 0%, #451a03 40%, #1f0b02 100%)',
                         }}
@@ -1013,10 +1018,10 @@ export function CategorySortingPlayer({
                         <div className="absolute top-1 right-2 w-3.5 h-3.5 bg-amber-400/90 rounded shadow" />
 
                         {/* Kartların Dizildiği Yatay Alan */}
-                        <div className="flex items-center gap-3.5 overflow-x-auto custom-scroll py-1.5 min-h-[96px] px-1">
+                        <div className="flex items-center gap-3 overflow-x-auto custom-scroll py-1.5 min-h-[90px] sm:min-h-[96px] px-1">
                             {remainingCards.length === 0 ? (
-                                <div className="w-full py-3 text-center text-amber-200 font-black text-base flex items-center justify-center gap-2">
-                                    <Sparkles size={24} className="text-amber-400 animate-spin" />
+                                <div className="w-full py-3 text-center text-amber-200 font-black text-sm sm:text-base flex items-center justify-center gap-2">
+                                    <Sparkles size={22} className="text-amber-400 animate-spin shrink-0" />
                                     <span>Tebrikler! Tüm kavramlar başarıyla ait oldukları kategorilere yerleştirildi!</span>
                                 </div>
                             ) : (
@@ -1029,7 +1034,7 @@ export function CategorySortingPlayer({
                                             draggable={!isPaused && !overlay.show}
                                             onDragStart={e => handleDragStart(e, card)}
                                             onClick={() => handleCardClick(card)}
-                                            className={`flex-shrink-0 w-52 md:w-64 min-w-[210px] p-3.5 md:p-4 rounded-2xl border-3 border-b-[6px] flex flex-col items-center justify-center text-center cursor-grab active:cursor-grabbing transition-all select-none ${
+                                            className={`flex-shrink-0 w-40 min-w-[155px] sm:w-52 md:w-64 sm:min-w-[210px] p-3 sm:p-4 rounded-2xl border-[3px] border-b-[6px] flex flex-col items-center justify-center text-center cursor-grab active:cursor-grabbing transition-all select-none ${
                                                 isSelected
                                                     ? 'scale-105 -translate-y-2 ring-4 ring-amber-400 shadow-2xl border-amber-400 border-b-amber-600'
                                                     : 'hover:-translate-y-1 hover:shadow-xl border-amber-300 border-b-amber-400'
@@ -1056,7 +1061,7 @@ export function CategorySortingPlayer({
 
                     {/* SAĞ: 3D Işıltılı Hazine Sandığı & Başarı Rozeti */}
                     <div
-                        className="flex-shrink-0 w-24 md:w-28 h-20 md:h-24 rounded-3xl border-3 border-amber-400/90 border-b-[8px] border-b-amber-950 flex flex-col items-center justify-center shadow-2xl relative"
+                        className="order-3 sm:order-3 ml-auto sm:ml-0 flex-shrink-0 w-24 md:w-28 h-16 sm:h-20 md:h-24 rounded-3xl border-[3px] border-amber-400/90 border-b-[8px] border-b-amber-950 flex flex-col items-center justify-center shadow-2xl relative"
                         style={{
                             background: 'linear-gradient(180deg, #b45309 0%, #78350f 100%)',
                             boxShadow: '0 8px 25px rgba(0,0,0,0.7), inset 0 2px 4px rgba(255,255,255,0.4)',

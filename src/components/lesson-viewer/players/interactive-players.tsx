@@ -51,8 +51,8 @@ export function VisualPlayer({ step, isMaximized, onToggleMaximize }: { step: Vi
             className={cn(
                 "relative flex flex-col items-center justify-center bg-white dark:bg-white/5 backdrop-blur-xl rounded-3xl overflow-hidden shadow-2xl border border-slate-200 dark:border-white/10 transition-all duration-500 ease-in-out",
                 isMaximized 
-                    ? "fixed inset-0 z-[40] w-screen h-screen rounded-none border-0 bg-black dark:bg-black" 
-                    : "w-full h-full min-h-[300px] sm:min-h-[420px]"
+                    ? "fixed inset-0 z-[40] w-full h-[100dvh] rounded-none border-0 bg-black dark:bg-black" 
+                    : "w-full h-full min-h-[280px] sm:min-h-[420px]"
             )}
         >
             <div className="absolute top-4 right-4 z-50">
@@ -141,6 +141,7 @@ export function InteractiveTrueFalseList({
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isSketchnote = presentationTheme === 'sketchnote';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold' || presentationTheme === 'warm-paper' || presentationTheme === 'nordic-slate';
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio' || presentationTheme === 'game-3d';
 
     const [classVoteMode, setClassVoteMode] = useState<boolean>(false);
@@ -266,7 +267,7 @@ export function InteractiveTrueFalseList({
                         "font-black tracking-tight",
                         isSketchnote 
                             ? "font-['Caveat',cursive] text-slate-900 text-3xl md:text-5xl" 
-                            : (isTeacher && !isDarkTheme ? "bg-clip-text text-transparent bg-gradient-to-r from-indigo-700 via-purple-700 to-pink-600 text-2xl md:text-4xl" : "bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 text-lg sm:text-2xl")
+                            : (!isDarkTheme ? "bg-clip-text text-transparent bg-gradient-to-r from-indigo-700 via-purple-700 to-pink-600 text-xl sm:text-2xl md:text-3xl" : "bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 via-purple-300 to-pink-300 text-lg sm:text-2xl")
                     )}>{step.title}</h2>
 
                     {isTeacher && (
@@ -332,10 +333,10 @@ export function InteractiveTrueFalseList({
                                 ? (isCorrect 
                                     ? (isSketchnote 
                                         ? "border-[3px] border-[#15803d] bg-[#dcfce7] shadow-[4px_4px_0_#15803d]" 
-                                        : (isTeacher && !isDarkTheme ? "border-2 border-emerald-500 bg-emerald-50 shadow-[0_0_20px_rgba(16,185,129,0.25)]" : "border-emerald-500/60 bg-emerald-950/60 text-white shadow-[0_0_20px_rgba(16,185,129,0.2)]")) 
+                                        : (!isDarkTheme ? "border-2 border-emerald-500 bg-emerald-50 text-emerald-950 shadow-[0_0_20px_rgba(16,185,129,0.2)]" : "border-emerald-500/60 bg-emerald-950/60 text-white shadow-[0_0_20px_rgba(16,185,129,0.2)]")) 
                                     : (isSketchnote 
                                         ? "border-[3px] border-[#991b1b] bg-[#fee2e2] shadow-[4px_4px_0_#991b1b]" 
-                                        : (isTeacher && !isDarkTheme ? "border-2 border-rose-500 bg-rose-50 shadow-[0_0_20px_rgba(244,63,94,0.25)]" : "border-rose-500/60 bg-rose-950/60 text-white shadow-[0_0_20px_rgba(244,63,94,0.2)]")))
+                                        : (!isDarkTheme ? "border-2 border-rose-500 bg-rose-50 text-rose-950 shadow-[0_0_20px_rgba(244,63,94,0.2)]" : "border-rose-500/60 bg-rose-950/60 text-white shadow-[0_0_20px_rgba(244,63,94,0.2)]")))
                                 : (isSketchnote 
                                     ? skTheme.card 
                                     : `${theme.card} border`)
@@ -346,13 +347,13 @@ export function InteractiveTrueFalseList({
                                     isSketchnote 
                                         ? `w-8 h-8 md:w-9 md:h-9 rounded-full ${skTheme.numBg} flex items-center justify-center text-sm md:text-base shadow-[1px_1px_0_#1e293b]` 
                                         : (isTeacher ? (fontSizeScale === 'xl' || fontSizeScale === 'huge' ? "text-3xl md:text-4xl" : "text-2xl md:text-3xl") : "text-base sm:text-lg"), 
-                                    !isSketchnote && (isAnswered ? (isCorrect ? "text-emerald-400" : "text-rose-400") : theme.number)
+                                    !isSketchnote && (isAnswered ? (isCorrect ? "text-emerald-500" : "text-rose-500") : theme.number)
                                 )}>
                                     {index + 1}
                                 </span>
                                 <p className={cn(
-                                    "font-bold leading-snug sm:leading-relaxed", 
-                                    isSketchnote ? "font-['Patrick_Hand',cursive] text-slate-900" : (isTeacher && !isDarkTheme ? "text-slate-800" : "text-slate-100"),
+                                    "font-bold leading-snug sm:leading-relaxed break-words min-w-0", 
+                                    isSketchnote ? "font-['Patrick_Hand',cursive] text-slate-900" : (!isDarkTheme ? "text-slate-800" : "text-slate-100"),
                                     getTfFontSize()
                                 )}>
                                     {q.statement}
@@ -364,9 +365,9 @@ export function InteractiveTrueFalseList({
                                     "mb-3 px-3.5 py-2 rounded-xl border text-left text-xs sm:text-sm md:text-base font-semibold leading-snug",
                                     isSketchnote
                                         ? "bg-white/90 border-[#1e293b]/30 text-slate-800 font-['Patrick_Hand',cursive]"
-                                        : isDarkTheme || !isTeacher
+                                        : isDarkTheme
                                             ? "bg-black/35 border-white/15 text-slate-100"
-                                            : "bg-white/85 border-slate-300 text-slate-800"
+                                            : "bg-white/90 border-slate-300 text-slate-800"
                                 )}>
                                     <span className="font-black mr-1">💡 Açıklama:</span>
                                     {q.explanation}
@@ -387,12 +388,12 @@ export function InteractiveTrueFalseList({
                                                 ? (isSketchnote ? "bg-[#22c55e] border-[2.5px] border-[#15803d] text-white shadow-[3px_3px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-[0_0_15px_rgba(16,185,129,0.4)]") 
                                                 : (isSketchnote ? "bg-[#ef4444] border-[2.5px] border-[#991b1b] text-white shadow-[3px_3px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-[0_0_15px_rgba(244,63,94,0.4)]"))
                                             : isAnswered && userAnswer.answer !== true
-                                                ? (isDarkTheme || !isTeacher ? "bg-white/5 border-white/10 text-slate-400 opacity-40 shadow-none" : "bg-slate-100 border-slate-200 text-slate-400 opacity-40 shadow-none")
-                                                : isTeacher
-                                                    ? (isSketchnote 
-                                                        ? "bg-[#22c55e] hover:bg-[#16a34a] text-white border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b]" 
-                                                        : "bg-emerald-500 hover:bg-emerald-600 text-white shadow-md shadow-emerald-500/25 border-emerald-400")
-                                                    : "bg-emerald-600/30 hover:bg-emerald-600/50 border-emerald-500/40 text-emerald-300"
+                                                ? (isDarkTheme ? "bg-white/5 border-white/10 text-slate-400 opacity-40 shadow-none" : "bg-slate-100 border-slate-200 text-slate-400 opacity-40 shadow-none")
+                                                : isSketchnote 
+                                                    ? "bg-[#22c55e] hover:bg-[#16a34a] text-white border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b]" 
+                                                    : !isDarkTheme
+                                                        ? "bg-emerald-50 hover:bg-emerald-100 border-emerald-400 text-emerald-800 shadow-xs"
+                                                        : "bg-emerald-600/30 hover:bg-emerald-600/50 border-emerald-500/40 text-emerald-300"
                                     )}
                                 >
                                     <CheckCircle className={getTfBtnIconClass()} /> Doğru
@@ -410,12 +411,12 @@ export function InteractiveTrueFalseList({
                                                 ? (isSketchnote ? "bg-[#22c55e] border-[2.5px] border-[#15803d] text-white shadow-[3px_3px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-[0_0_15px_rgba(16,185,129,0.4)]") 
                                                 : (isSketchnote ? "bg-[#ef4444] border-[2.5px] border-[#991b1b] text-white shadow-[3px_3px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-[0_0_15px_rgba(244,63,94,0.4)]"))
                                             : isAnswered && userAnswer.answer !== false
-                                                ? (isDarkTheme || !isTeacher ? "bg-white/5 border-white/10 text-slate-400 opacity-40 shadow-none" : "bg-slate-100 border-slate-200 text-slate-400 opacity-40 shadow-none")
-                                                : isTeacher
-                                                    ? (isSketchnote 
-                                                        ? "bg-[#ef4444] hover:bg-[#dc2626] text-white border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b]" 
-                                                        : "bg-rose-500 hover:bg-rose-600 text-white shadow-md shadow-rose-500/25 border-rose-400")
-                                                    : "bg-rose-600/30 hover:bg-rose-600/50 border-rose-500/40 text-rose-300"
+                                                ? (isDarkTheme ? "bg-white/5 border-white/10 text-slate-400 opacity-40 shadow-none" : "bg-slate-100 border-slate-200 text-slate-400 opacity-40 shadow-none")
+                                                : isSketchnote 
+                                                    ? "bg-[#ef4444] hover:bg-[#dc2626] text-white border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b]" 
+                                                    : !isDarkTheme
+                                                        ? "bg-rose-50 hover:bg-rose-100 border-rose-400 text-rose-800 shadow-xs"
+                                                        : "bg-rose-600/30 hover:bg-rose-600/50 border-rose-500/40 text-rose-300"
                                     )}
                                 >
                                     <XCircle className={getTfBtnIconClass()} /> Yanlış
@@ -615,9 +616,11 @@ export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen }:
 
     if (isFinished) {
         return (
-            <div className="flex flex-col items-center justify-center h-full text-center text-slate-800">
-                <CheckCircle2 className="h-16 w-16 text-emerald-500 mb-4"/>
-                <h3 className="text-2xl font-bold">Tüm kelimeler tamamlandı!</h3>
+            <div className="flex flex-col items-center justify-center h-full text-center p-4">
+                <div className="rounded-3xl bg-white/95 border-2 border-emerald-200 shadow-lg p-6 sm:p-8 text-slate-800 max-w-sm w-full flex flex-col items-center">
+                    <CheckCircle2 className="h-16 w-16 text-emerald-500 mb-4"/>
+                    <h3 className="text-xl sm:text-2xl font-black">Tüm kelimeler tamamlandı!</h3>
+                </div>
             </div>
         );
     }
@@ -662,6 +665,7 @@ export function SentenceScrambleGame({
     onCorrectAndNext, 
     answer, 
     isAnswerRevealed,
+    isTeacher: propIsTeacher,
     fontSizeScale = 'normal',
     isFullscreen = false,
     presentationTheme
@@ -671,11 +675,13 @@ export function SentenceScrambleGame({
     onCorrectAndNext: () => void, 
     answer?: { answer: string, isCorrect: boolean } | null, 
     isAnswerRevealed: boolean,
+    isTeacher?: boolean,
     fontSizeScale?: 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge',
     isFullscreen?: boolean,
     presentationTheme?: string
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio' || presentationTheme === 'game-3d';
 
     type ScrambleWordItem = { id: number; word: string };
@@ -786,7 +792,7 @@ export function SentenceScrambleGame({
     };
 
     const getBankWordClass = () => {
-        if (!isTeacher) return "text-sm h-10 px-4 md:text-3xl md:h-20 md:px-10";
+        if (!isTeacher) return "text-sm min-h-10 h-auto py-2 px-3.5 md:text-2xl md:min-h-16 md:px-8";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') {
             return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl min-h-[5.5rem] md:min-h-[7rem] px-8 sm:px-10 md:px-14 rounded-2xl md:rounded-3xl border-b-[6px] md:border-b-[10px]";
         }
@@ -1035,6 +1041,7 @@ export function DrawingCanvas({ stepIndex, presentationTheme = 'sketchnote' }: {
 
     const isLightBoard = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
     const isSketchnote = presentationTheme === 'sketchnote';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold' || presentationTheme === 'warm-paper' || presentationTheme === 'nordic-slate';
     const isGame3D = presentationTheme === 'game-3d';
 
     return (
@@ -1080,7 +1087,7 @@ export function ConceptMapPlayer({ step, isFullscreen, presentationTheme = 'sket
     const [focusedNodeId, setFocusedNodeId] = useState<string | null>(null);
 
     const isSketchnote = presentationTheme === 'sketchnote';
-    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold' || presentationTheme === 'warm-paper' || presentationTheme === 'nordic-slate';
     const isGame3D = presentationTheme === 'game-3d';
     const isLightCanvas = isSketchnote || isLightTheme;
     
@@ -1183,12 +1190,12 @@ export function ConceptMapPlayer({ step, isFullscreen, presentationTheme = 'sket
                 </span>
             </div>
 
-            <div className="w-full flex-1 flex items-center justify-center pb-2 px-1 sm:px-3 min-h-0">
+            <div className="w-full flex-1 flex items-center justify-center pb-2 px-1 sm:px-3 min-h-0 overflow-x-auto">
                 <div
                     ref={containerRef}
                     onClick={() => setFocusedNodeId(null)}
                     className={cn(
-                        "relative w-full max-w-5xl aspect-[4/3] max-h-[68vh] min-h-[360px] rounded-3xl overflow-hidden transition-colors",
+                        "relative w-full min-w-[600px] sm:min-w-0 max-w-5xl aspect-[4/3] max-h-[68vh] min-h-[360px] rounded-3xl overflow-hidden transition-colors",
                         isSketchnote
                             ? "bg-[#fffdf9] bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:20px_20px] border-[3px] border-[#1e293b] shadow-[6px_6px_0_#1e293b]"
                             : isLightTheme
@@ -1361,6 +1368,7 @@ export function MatchingPlayer({
     presentationFont?: 'sketchnote' | 'outfit' | 'poppins' | 'jakarta' | 'playfair';
 }) {
     const isSketchnote = presentationTheme === 'sketchnote';
+    const isLightTheme = presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold' || presentationTheme === 'warm-paper' || presentationTheme === 'nordic-slate';
     
     // Tüm kavram çiftleri
     const [allPairs, setAllPairs] = useState<{ id: string; concept: string; definition: string }[]>([]);
@@ -1622,13 +1630,13 @@ export function MatchingPlayer({
     };
 
     return (
-        <div className="w-full h-full flex flex-col justify-between overflow-hidden p-1.5 sm:p-3 md:p-4 select-none">
+        <div className="w-full h-full flex flex-col justify-between overflow-y-auto md:overflow-hidden p-1.5 sm:p-3 md:p-4 select-none">
             {/* ══ 1. ÜST BİLGİ & KONTROL ÇUBUĞU (KOMPAKT SABİT BAR) ══ */}
             <div className={cn(
                 "w-full min-h-12 md:min-h-14 py-1.5 flex-shrink-0 flex flex-wrap items-center justify-between gap-2 px-2.5 sm:px-4 rounded-2xl border mb-2 md:mb-3 shadow-md",
                 isSketchnote 
                     ? "bg-[#fefce8] border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b]" 
-                    : (presentationTheme === 'clean-light' || presentationTheme === 'editorial-gold')
+                    : isLightTheme
                         ? "bg-white/95 border-indigo-200 text-slate-900"
                         : "bg-slate-900/90 border-white/10 text-white"
             )}>
@@ -1644,10 +1652,10 @@ export function MatchingPlayer({
 
                     <span className={cn(
                         "px-2 py-0.5 sm:px-3 sm:py-1 rounded-xl text-[11px] sm:text-sm font-bold flex items-center gap-1 sm:gap-1.5",
-                        isSketchnote ? "bg-white text-slate-800 border-2 border-[#1e293b]" : "bg-slate-800 text-slate-200 border border-white/10"
+                        isSketchnote ? "bg-white text-slate-800 border-2 border-[#1e293b]" : isLightTheme ? "bg-emerald-50 text-emerald-800 border border-emerald-200" : "bg-slate-800 text-slate-200 border border-white/10"
                     )}>
                         <span>⭐</span>
-                        <strong className="text-emerald-600 font-black">{matchedIds.size}</strong>
+                        <strong className={cn("font-black", isSketchnote || isLightTheme ? "text-emerald-600" : "text-emerald-400")}>{matchedIds.size}</strong>
                         <span>/{currentRoundPairs.length} <span className="hidden sm:inline">Eşleşti</span></span>
                     </span>
                 </div>
@@ -1657,7 +1665,7 @@ export function MatchingPlayer({
                     <span className="text-lg">🕌</span>
                     <h2 className={cn(
                         "text-base md:text-lg font-bold tracking-tight",
-                        isSketchnote ? "font-['Caveat',cursive] text-2xl text-slate-900 font-extrabold" : "text-white"
+                        isSketchnote ? "font-['Caveat',cursive] text-2xl text-slate-900 font-extrabold" : isLightTheme ? "text-slate-900" : "text-white"
                     )}>
                         {step.title || 'Kavram - Tanım Eşleştirme'}
                     </h2>
@@ -1741,9 +1749,9 @@ export function MatchingPlayer({
                     <p className="text-xs opacity-80">Bu konu için Kavram ve Notlar Stüdyosu&apos;na kavram ve tanım eklendiğinde burada görünecektir.</p>
                 </div>
             ) : (
-                <div className="flex-1 w-full min-h-0 grid grid-cols-2 gap-2 sm:gap-4 md:gap-6 relative">
+                <div className="flex-1 w-full min-h-0 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 md:gap-6 relative pb-6 sm:pb-0">
                     {/* SOL SÜTUN: KAVRAMLAR */}
-                    <div className="flex flex-col h-full gap-2 sm:gap-3 min-h-0">
+                    <div className="flex flex-col sm:h-full gap-2 sm:gap-3 min-h-0">
                         {currentRoundPairs.map((pair, index) => {
                             const isMatched = matchedIds.has(pair.id);
                             const isSelected = selectedConceptId === pair.id;
@@ -1788,10 +1796,10 @@ export function MatchingPlayer({
                                         {/* Kavram Metni (Dev & Okunabilir) */}
                                         <span 
                                             className={cn(
-                                                "leading-tight font-black tracking-tight select-none break-words line-clamp-3 sm:line-clamp-2 min-w-0",
+                                                "leading-tight font-black tracking-tight select-none break-words min-w-0",
                                                 isSketchnote ? "font-['Caveat',cursive] font-extrabold text-slate-900" : "text-white"
                                             )}
-                                            style={{ fontSize: 'clamp(0.8rem, 2.6vw, 2.5rem)' }}
+                                            style={{ fontSize: 'clamp(0.92rem, 2.5vw, 2.2rem)' }}
                                         >
                                             {pair.concept}
                                         </span>
@@ -1811,7 +1819,7 @@ export function MatchingPlayer({
                     </div>
 
                     {/* SAĞ SÜTUN: TANIMLAR */}
-                    <div className="flex flex-col h-full gap-2 sm:gap-3 min-h-0">
+                    <div className="flex flex-col sm:h-full gap-2 sm:gap-3 min-h-0">
                         {shuffledDefs.map((def, index) => {
                             const isMatched = matchedIds.has(def.id);
                             const isSelected = selectedDefId === def.id;
@@ -1856,10 +1864,10 @@ export function MatchingPlayer({
                                         {/* Tanım Metni (Ferah, Akıllı Tahta İçin Okunabilir) */}
                                         <p 
                                             className={cn(
-                                                "leading-snug select-none break-words line-clamp-4 min-w-0",
+                                                "leading-snug select-none break-words min-w-0",
                                                 isSketchnote ? "font-['Patrick_Hand',cursive] font-bold text-slate-800" : "font-semibold text-slate-100"
                                             )}
-                                            style={{ fontSize: 'clamp(0.75rem, 2vw, 1.85rem)' }}
+                                            style={{ fontSize: 'clamp(0.85rem, 1.9vw, 1.75rem)' }}
                                         >
                                             {def.text}
                                         </p>
@@ -1896,13 +1904,13 @@ export function MatchingPlayer({
                                 )}>
                                     {isAllFinished ? "Tüm Eşleştirmeler Tamamlandı!" : `${roundIndex + 1}. Tur Harika Tamamlandı!`}
                                 </h3>
-                                <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-6 font-medium">
+                                <p className={cn("text-sm sm:text-base mb-6 font-medium", isSketchnote ? "text-slate-600" : "text-slate-300")}>
                                     {isAllFinished 
                                         ? "Tüm kavramları doğru eşleştirdiniz. Tebrikler!" 
                                         : `Sırada ${roundIndex + 2}. Tur (${pageSize} Yeni Kavram) var.`}
                                 </p>
 
-                                <div className="flex items-center gap-3">
+                                <div className="flex flex-wrap items-center justify-center gap-3">
                                     {!isAllFinished && (
                                         <button
                                             type="button"

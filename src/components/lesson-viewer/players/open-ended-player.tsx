@@ -148,17 +148,20 @@ function SpiralRingsColumn({ count = 14 }: { count?: number }) {
 export function OpenEndedQuestionsPlayer({
     step,
     isFullscreen: propIsFullscreen,
+    isTeacher: propIsTeacher,
     fontSizeScale = 'normal',
     presentationTheme = 'clean-light',
     presentationFont = 'playfair'
 }: {
     step: OpenEndedQuestionsStep;
     isFullscreen?: boolean;
+    isTeacher?: boolean;
     fontSizeScale?: string;
     presentationTheme?: string;
     presentationFont?: string;
 }) {
-    const isTeacher = useTeacherMode();
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const containerRef = useRef<HTMLDivElement>(null);
 
     // Bağımsız Tam Ekran State'i
@@ -316,10 +319,10 @@ export function OpenEndedQuestionsPlayer({
         <div 
             ref={containerRef}
             className={cn(
-                "relative flex flex-col w-full min-h-full items-stretch justify-start select-none transition-all duration-300 font-sans",
+                "relative flex flex-col w-full min-h-full items-stretch justify-start select-none transition-all duration-300 font-sans overflow-x-hidden",
                 isFullscreen 
-                    ? "fixed inset-0 z-[100] pl-7 sm:pl-9 pr-3 sm:pr-5 py-3 w-full h-full overflow-y-auto" 
-                    : "w-full h-full rounded-2xl md:rounded-3xl pl-7 sm:pl-9 pr-2 sm:pr-4 py-2 overflow-y-auto"
+                    ? "fixed inset-0 z-[100] pl-7 sm:pl-9 pr-3 sm:pr-5 py-3 w-full h-full overflow-y-auto overflow-x-hidden" 
+                    : "w-full h-full rounded-2xl md:rounded-3xl pl-7 sm:pl-9 pr-2 sm:pr-4 py-2 overflow-y-auto overflow-x-hidden"
             )}
             style={{
                 backgroundColor: '#f4f1ea',
@@ -509,7 +512,7 @@ export function OpenEndedQuestionsPlayer({
                 </div>
 
                 {/* Sağ: Tema, Font, Sayaç ve Tam Ekran */}
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2">
                     {/* Canlı Font Ölçekleyici (A- / A+) */}
                     <div className="flex items-center bg-[#F4F1EA] px-1 py-0.5 rounded-xl border border-[#D8C7A5] text-xs font-black shadow-inner">
                         <button

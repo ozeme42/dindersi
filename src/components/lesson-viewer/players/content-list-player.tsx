@@ -819,7 +819,8 @@ export function ContentListPlayer({
                         </div>
 
                         <div className={cn(
-                            "text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-tight py-6 sm:py-10 max-h-[65vh] overflow-y-auto z-20 tracking-tight scrollbar-thin",
+                            "font-black leading-tight py-6 sm:py-10 max-h-[65vh] overflow-y-auto z-20 tracking-tight scrollbar-thin break-words [overflow-wrap:anywhere]",
+                            !isTeacher ? "text-xl sm:text-3xl md:text-4xl lg:text-5xl" : "text-3xl sm:text-5xl md:text-6xl lg:text-7xl",
                             (isSketchnote || isLightBoard) ? "text-slate-900" : "text-white drop-shadow-2xl",
                             isSketchnote && "font-['Patrick_Hand',cursive] [&_mark]:bg-[#fef08a] [&_mark]:text-[#854d0e] [&_strong]:bg-[#fef08a] [&_strong]:text-[#854d0e] [&_strong]:px-1.5 [&_strong]:rounded",
                             isModalMasked && maskClasses,
@@ -968,7 +969,9 @@ export function ContentListPlayer({
                                             "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
                                             game3DView === 'portal'
                                                 ? "bg-amber-400 text-amber-950 border-amber-200 shadow"
-                                                : "bg-white/10 hover:bg-white/20 text-amber-100 border-white/20"
+                                                : (isLightBoard || isSketchnote)
+                                                    ? "bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border-indigo-200"
+                                                    : "bg-white/10 hover:bg-white/20 text-amber-100 border-white/20"
                                         )}
                                         title="3D Portal Kartları ile Sabit Pano arasında geçiş yap"
                                     >
@@ -1099,7 +1102,9 @@ export function ContentListPlayer({
                                             "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
                                             game3DView === 'portal'
                                                 ? "bg-amber-400 text-amber-950 border-amber-200 shadow"
-                                                : "bg-white/10 hover:bg-white/20 text-amber-100 border-white/20"
+                                                : (isLightBoard || isSketchnote)
+                                                    ? "bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border-indigo-200"
+                                                    : "bg-white/10 hover:bg-white/20 text-amber-100 border-white/20"
                                         )}
                                         title="3D Portal Kartları ile Sabit Pano arasında geçiş yap"
                                     >
@@ -1379,14 +1384,14 @@ export function ContentListPlayer({
                                     )}
 
                                     <div className={cn(
-                                        "flex-1 text-center select-text max-w-3xl mx-auto",
+                                        "flex-1 min-w-0 text-center select-text max-w-3xl mx-auto break-words [overflow-wrap:anywhere]",
                                         fontClass,
                                         isSpotQuote && isEditorialGold && "editorial-heading italic",
                                         fontSizeScale === 'xl' || fontSizeScale === 'huge'
-                                            ? "text-3xl sm:text-5xl md:text-6xl leading-tight font-black"
+                                            ? (!isTeacher ? "text-xl sm:text-3xl md:text-4xl leading-snug font-black" : "text-3xl sm:text-5xl md:text-6xl leading-tight font-black")
                                             : fontSizeScale === 'lg'
-                                                ? "text-2xl sm:text-4xl md:text-5xl leading-snug font-black"
-                                                : "text-2xl sm:text-3xl md:text-4xl leading-snug font-black",
+                                                ? (!isTeacher ? "text-lg sm:text-2xl md:text-3xl leading-snug font-black" : "text-2xl sm:text-4xl md:text-5xl leading-snug font-black")
+                                                : (!isTeacher ? "text-base sm:text-xl md:text-2xl leading-snug font-black" : "text-2xl sm:text-3xl md:text-4xl leading-snug font-black"),
                                         isSpotMasked && maskClasses
                                     )}>
                                         {isSpotQuote && (
@@ -1536,7 +1541,11 @@ export function ContentListPlayer({
                                                 {isQuote ? (
                                                     <div className={cn(
                                                         "flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider border",
-                                                        isEditorialGold ? "bg-amber-500/15 text-[#785315] border-[#c8a24a]/50" : "bg-amber-500/20 text-amber-300 border-amber-400/40"
+                                                        isEditorialGold
+                                                            ? "bg-amber-500/15 text-[#785315] border-[#c8a24a]/50"
+                                                            : isLightBoard
+                                                                ? "bg-amber-50 text-amber-800 border-amber-300"
+                                                                : "bg-amber-500/20 text-amber-300 border-amber-400/40"
                                                     )}>
                                                         <QuoteIcon className="w-3 h-3" />
                                                         <span>Alıntı / İlke</span>
@@ -1666,7 +1675,7 @@ export function ContentListPlayer({
                                             </div>
 
                                             <div className={cn(
-                                                "z-10 select-text transition-colors duration-200",
+                                                "z-10 select-text transition-colors duration-200 break-words [overflow-wrap:anywhere]",
                                                 fontClass,
                                                 getSentenceFontSize(isHero),
                                                 isQuote && isEditorialGold && "editorial-heading italic text-center py-2 px-2",

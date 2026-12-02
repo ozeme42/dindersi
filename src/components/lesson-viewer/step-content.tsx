@@ -169,17 +169,16 @@ function McqStepView({
             {/* Soru Kutusu */}
             <div className={cn(
                 "relative rounded-3xl border transition-all text-center overflow-hidden shadow-xl",
-                isTeacher 
-                    ? (isGame3D
-                        ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)] mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
-                        : isSketchnote
-                        ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b] mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
-                        : isEditorialGold
-                        ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)] mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
-                        : isDarkTheme
-                        ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl mb-4 md:mb-6 p-6 sm:p-8 md:p-10"
-                        : "border-2 border-indigo-200 bg-white/95 backdrop-blur-2xl mb-4 md:mb-6 p-6 sm:p-8 md:p-10 shadow-indigo-100/60") 
-                    : "border-white/10 bg-slate-900/80 backdrop-blur-xl mb-3 sm:mb-5 p-4 sm:p-6 shadow-black/40"
+                isGame3D
+                    ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)]"
+                    : isSketchnote
+                    ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b]"
+                    : isEditorialGold
+                    ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)]"
+                    : isDarkTheme
+                    ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl"
+                    : "border-2 border-indigo-200 bg-white/95 text-slate-900 backdrop-blur-2xl shadow-indigo-100/60",
+                isTeacher ? "mb-4 md:mb-6 p-6 sm:p-8 md:p-10" : "mb-3 sm:mb-5 p-4 sm:p-6"
             )}>
                 <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
                 {isTeacher && (
@@ -240,13 +239,16 @@ function McqStepView({
                     </div>
                 )}
                 {!isTeacher && (
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 text-xs font-black uppercase tracking-wider mb-2.5">
+                    <div className={cn(
+                        "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider mb-2.5",
+                        isDarkTheme ? "bg-indigo-500/20 border-indigo-500/30 text-indigo-300" : "bg-indigo-50 border-indigo-200 text-indigo-700"
+                    )}>
                         <HelpCircle className="w-3.5 h-3.5" /> Çoktan Seçmeli Soru
                     </div>
                 )}
                 <h3 className={cn(
                     "font-black leading-relaxed tracking-tight",
-                    isTeacher ? ((isGame3D || isDarkTheme) ? "text-white" : "text-slate-900") : "text-white",
+                    (isGame3D || isDarkTheme) ? "text-white" : "text-slate-900",
                     isSketchnote && "font-['Caveat',cursive]",
                     getMcqQuestionFont()
                 )}>{step.question}</h3>
@@ -288,11 +290,11 @@ function McqStepView({
                                 className={cn(
                                     "w-full h-auto justify-start text-left whitespace-normal rounded-2xl md:rounded-3xl border-2 transition-all duration-300 backdrop-blur-md shadow-md font-bold cursor-pointer",
                                     getMcqOptionFont(),
-                                    !isRevealed && (isTeacher ? colorClass : `${dTheme.bg} ${dTheme.border} text-slate-100 hover:shadow-lg`),
+                                    !isRevealed && colorClass,
                                     isVoted && "ring-4 ring-amber-400 scale-[1.01]",
                                     isRevealed && isCorrect ? (isGame3D ? "bg-emerald-500 border-2 border-emerald-300 border-b-[6px] border-b-emerald-950 text-white shadow-2xl shadow-emerald-500/50" : isSketchnote ? "bg-[#4ade80] border-[2.5px] border-[#15803d] text-emerald-950 shadow-[4px_4px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-xl shadow-emerald-500/30") : "",
                                     isRevealed && isSelected && !isCorrect ? (isGame3D ? "bg-rose-500 border-2 border-rose-300 border-b-[6px] border-b-rose-950 text-white shadow-2xl shadow-rose-500/50" : isSketchnote ? "bg-[#f87171] border-[2.5px] border-[#991b1b] text-rose-950 shadow-[4px_4px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-xl shadow-rose-500/30") : "",
-                                    isRevealed && !isSelected && !isCorrect ? ((isTeacher && !isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
+                                    isRevealed && !isSelected && !isCorrect ? ((!isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
                                 )}
                                 onClick={() => handleOptionClick(option)}
                                 disabled={isRevealed}
@@ -300,11 +302,11 @@ function McqStepView({
                                 <span className={cn(
                                     "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border shadow-sm",
                                     getMcqBadgeSize(),
-                                    !isRevealed ? (isTeacher ? badgeClass : dTheme.badge) : "bg-white/20 text-white border-white/40"
+                                    !isRevealed ? badgeClass : "bg-white/20 text-white border-white/40"
                                 )}>
                                     {String.fromCharCode(65 + index)}
                                 </span>
-                                <span className={cn("flex-1 min-w-0 break-words leading-snug", isSketchnote && "font-['Patrick_Hand',cursive] font-bold text-slate-900")}>{option}</span>
+                                <span className={cn("flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug", isSketchnote && "font-['Patrick_Hand',cursive] font-bold text-slate-900")}>{option}</span>
                                 {isVoted && <span className="px-2.5 py-0.5 rounded-full text-xs font-black bg-amber-400 text-slate-950 ml-2 shrink-0">Seçim</span>}
                                 {isRevealed && isCorrect && <CheckCircle2 className="w-6 h-6 text-emerald-200 flex-shrink-0 ml-2" />}
                                 {isRevealed && isSelected && !isCorrect && <XCircle className="w-6 h-6 text-rose-200 flex-shrink-0 ml-2" />}
@@ -320,7 +322,7 @@ function McqStepView({
                     "mt-4 md:mt-6 p-4 sm:p-5 rounded-2xl border-2 text-left animate-in fade-in slide-in-from-bottom-2 duration-300",
                     isSketchnote
                         ? "bg-[#fefce8] border-[#ca8a04] text-slate-900 font-['Patrick_Hand',cursive] text-lg shadow-[4px_4px_0_#ca8a04]"
-                        : (isGame3D || isDarkTheme || !isTeacher)
+                        : (isGame3D || isDarkTheme)
                             ? "bg-emerald-950/60 border-emerald-400/50 text-emerald-50"
                             : "bg-emerald-50 border-emerald-300 text-emerald-950"
                 )}>
@@ -415,17 +417,16 @@ function TfStepView({
             {/* İfade Kutusu */}
             <div className={cn(
                 "relative rounded-3xl border transition-all text-center overflow-hidden shadow-xl",
-                isTeacher 
-                    ? (isGame3D
-                        ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)] mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
-                        : isSketchnote
-                        ? "border-[3.5px] border-[#1e293b] bg-[#fff7ed] text-slate-900 shadow-[6px_6px_0_#1e293b] mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
-                        : isEditorialGold
-                        ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)] mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
-                        : isDarkTheme
-                        ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-12"
-                        : "border-2 border-purple-200 bg-white/95 backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-12 shadow-purple-100/60") 
-                    : "border-white/10 bg-slate-900/80 backdrop-blur-xl mb-4 sm:mb-6 p-5 sm:p-7 shadow-black/40"
+                isGame3D
+                    ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)]"
+                    : isSketchnote
+                    ? "border-[3.5px] border-[#1e293b] bg-[#fff7ed] text-slate-900 shadow-[6px_6px_0_#1e293b]"
+                    : isEditorialGold
+                    ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)]"
+                    : isDarkTheme
+                    ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl"
+                    : "border-2 border-purple-200 bg-white/95 text-slate-900 backdrop-blur-2xl shadow-purple-100/60",
+                isTeacher ? "mb-6 md:mb-8 p-6 sm:p-8 md:p-12" : "mb-4 sm:mb-6 p-5 sm:p-7"
             )}>
                 <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
                 {isTeacher && (
@@ -485,19 +486,22 @@ function TfStepView({
                     </div>
                 )}
                 {!isTeacher && (
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-500/20 border border-purple-500/30 text-purple-300 text-xs font-black uppercase tracking-wider mb-2.5">
+                    <div className={cn(
+                        "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider mb-2.5",
+                        isDarkTheme ? "bg-purple-500/20 border-purple-500/30 text-purple-300" : "bg-purple-50 border-purple-200 text-purple-700"
+                    )}>
                         <CheckCircle className="w-3.5 h-3.5" /> Doğru mu? Yanlış mı?
                     </div>
                 )}
                 <h3 className={cn(
                     "font-black leading-relaxed tracking-tight",
-                    isTeacher ? ((isGame3D || isDarkTheme) ? "text-white" : "text-slate-900") : "text-white",
+                    (isGame3D || isDarkTheme) ? "text-white" : "text-slate-900",
                     isSketchnote && "font-['Caveat',cursive]",
                     getTfQuestionFont()
                 )}>{step.statement}</h3>
             </div>
 
-            <div className="flex gap-3 sm:gap-6 justify-center flex-wrap">
+            <div className="grid grid-cols-2 sm:flex gap-3 sm:gap-6 justify-center">
                 {["Doğru", "Yanlış"].map((option) => {
                     const isSelected = selectedDisplayOption === option;
                     const isCorrect = option === correctOption;
@@ -508,16 +512,16 @@ function TfStepView({
                             key={option}
                             whileHover={!isRevealed ? { scale: 1.04, y: -2 } : {}}
                             whileTap={!isRevealed ? { scale: 0.95 } : {}}
-                            className={cn(isRevealed && isSelected && !isCorrect && "animate-shake")}
+                            className={cn("w-full sm:w-auto", isRevealed && isSelected && !isCorrect && "animate-shake")}
                         >
                             <Button
                                 className={cn(
-                                    "font-black transition-all duration-300 active:border-b-0 active:translate-y-1 shadow-2xl cursor-pointer",
+                                    "font-black transition-all duration-300 active:border-b-0 active:translate-y-1 shadow-xl cursor-pointer w-full sm:w-auto",
                                     isSketchnote && "font-['Patrick_Hand',cursive] text-2xl md:text-3xl",
                                     getTfButtonSize(),
                                     isVoted && "ring-4 ring-amber-400 scale-[1.03]",
-                                    !isRevealed && isTrue && (isTeacher ? (isGame3D ? "bg-gradient-to-b from-emerald-400 via-emerald-500 to-emerald-600 hover:brightness-110 border-4 border-emerald-200 border-b-[8px] md:border-b-[12px] border-b-emerald-900 text-white shadow-[0_15px_40px_rgba(16,185,129,0.55)]" : isSketchnote ? "bg-[#22c55e] hover:bg-[#16a34a] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : "bg-emerald-500 hover:bg-emerald-600 border-2 border-emerald-400 border-b-emerald-700 text-white shadow-lg shadow-emerald-500/25") : "bg-emerald-950/60 border-2 border-emerald-500/50 text-emerald-300 hover:bg-emerald-900/60 shadow-[0_0_20px_rgba(16,185,129,0.2)]"),
-                                    !isRevealed && !isTrue && (isTeacher ? (isGame3D ? "bg-gradient-to-b from-rose-400 via-rose-500 to-rose-600 hover:brightness-110 border-4 border-rose-200 border-b-[8px] md:border-b-[12px] border-b-rose-900 text-white shadow-[0_15px_40px_rgba(244,63,94,0.55)]" : isSketchnote ? "bg-[#ef4444] hover:bg-[#dc2626] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : "bg-rose-500 hover:bg-rose-600 border-2 border-rose-400 border-b-rose-700 text-white shadow-lg shadow-rose-500/25") : "bg-rose-950/60 border-2 border-rose-500/50 text-rose-300 hover:bg-rose-900/60 shadow-[0_0_20px_rgba(244,63,94,0.2)]"),
+                                    !isRevealed && isTrue && (isGame3D ? "bg-gradient-to-b from-emerald-400 via-emerald-500 to-emerald-600 hover:brightness-110 border-4 border-emerald-200 border-b-[8px] md:border-b-[12px] border-b-emerald-900 text-white shadow-[0_15px_40px_rgba(16,185,129,0.55)]" : isSketchnote ? "bg-[#22c55e] hover:bg-[#16a34a] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : isDarkTheme ? "bg-emerald-950/60 border-2 border-emerald-500/50 text-emerald-300 hover:bg-emerald-900/60" : "bg-emerald-500 hover:bg-emerald-600 border-2 border-emerald-600 border-b-[4px] border-b-emerald-800 text-white shadow-lg shadow-emerald-500/25"),
+                                    !isRevealed && !isTrue && (isGame3D ? "bg-gradient-to-b from-rose-400 via-rose-500 to-rose-600 hover:brightness-110 border-4 border-rose-200 border-b-[8px] md:border-b-[12px] border-b-rose-900 text-white shadow-[0_15px_40px_rgba(244,63,94,0.55)]" : isSketchnote ? "bg-[#ef4444] hover:bg-[#dc2626] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : isDarkTheme ? "bg-rose-950/60 border-2 border-rose-500/50 text-rose-300 hover:bg-rose-900/60" : "bg-rose-500 hover:bg-rose-600 border-2 border-rose-600 border-b-[4px] border-b-rose-800 text-white shadow-lg shadow-rose-500/25"),
                                     isRevealed && isCorrect && (isGame3D ? "bg-emerald-500 border-4 border-emerald-300 text-white shadow-[0_0_40px_rgba(16,185,129,0.8)]" : isSketchnote ? "bg-[#22c55e] border-[3px] border-[#15803d] text-white shadow-[5px_5px_0_#15803d]" : "bg-emerald-500 border-2 border-emerald-400 text-white shadow-[0_0_35px_rgba(16,185,129,0.7)]"),
                                     isRevealed && isSelected && !isCorrect && (isGame3D ? "bg-rose-500 border-4 border-rose-300 text-white shadow-[0_0_40px_rgba(244,63,94,0.8)]" : isSketchnote ? "bg-[#ef4444] border-[3px] border-[#991b1b] text-white shadow-[5px_5px_0_#991b1b]" : "bg-rose-500 border-2 border-rose-400 text-white shadow-[0_0_30px_rgba(244,63,94,0.6)]"),
                                     isRevealed && !isSelected && !isCorrect && "opacity-25 grayscale border-slate-300"
@@ -540,7 +544,7 @@ function TfStepView({
                     "mt-5 md:mt-6 p-4 sm:p-5 rounded-2xl border-2 text-left max-w-4xl mx-auto w-full animate-in fade-in slide-in-from-bottom-2 duration-300",
                     isSketchnote
                         ? "bg-[#fefce8] border-[#ca8a04] text-slate-900 font-['Patrick_Hand',cursive] text-lg shadow-[4px_4px_0_#ca8a04]"
-                        : (isGame3D || isDarkTheme || !isTeacher)
+                        : (isGame3D || isDarkTheme)
                             ? "bg-emerald-950/60 border-emerald-400/50 text-emerald-50"
                             : "bg-emerald-50 border-emerald-300 text-emerald-950"
                 )}>
@@ -652,17 +656,16 @@ function FitbStepView({
         )}>
             <div className={cn(
                 "relative rounded-3xl border transition-all text-center overflow-hidden shadow-xl",
-                isTeacher 
-                    ? (isGame3D
-                        ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85)] mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
-                        : isSketchnote
-                        ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b] mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
-                        : isEditorialGold
-                        ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)] mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
-                        : isDarkTheme
-                        ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-10"
-                        : "border-2 border-amber-200 bg-white/95 backdrop-blur-2xl mb-6 md:mb-8 p-6 sm:p-8 md:p-10 shadow-amber-100/60")
-                    : "border-white/10 bg-slate-900/80 backdrop-blur-xl mb-3 sm:mb-5 p-4 sm:p-6 shadow-black/40"
+                isGame3D
+                    ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85)]"
+                    : isSketchnote
+                    ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b]"
+                    : isEditorialGold
+                    ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)]"
+                    : isDarkTheme
+                    ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl"
+                    : "border-2 border-amber-200 bg-white/95 text-slate-900 backdrop-blur-2xl shadow-amber-100/60",
+                isTeacher ? "mb-6 md:mb-8 p-6 sm:p-8 md:p-10" : "mb-3 sm:mb-5 p-4 sm:p-6"
             )}>
                 <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-500/40 to-transparent" />
                 {isTeacher && (
@@ -716,13 +719,16 @@ function FitbStepView({
                     </div>
                 )}
                 {!isTeacher && (
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs font-black uppercase tracking-wider mb-2.5">
+                    <div className={cn(
+                        "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider mb-2.5",
+                        isDarkTheme ? "bg-amber-500/20 border-amber-500/30 text-amber-300" : "bg-amber-50 border-amber-200 text-amber-800"
+                    )}>
                         <Sparkles className="w-3.5 h-3.5" /> Boşluk Doldurma
                     </div>
                 )}
                 <h3 className={cn(
                     "font-black leading-relaxed tracking-wide",
-                    isTeacher ? ((isGame3D || isDarkTheme) ? "text-white" : "text-slate-900") : "text-white",
+                    (isGame3D || isDarkTheme) ? "text-white" : "text-slate-900",
                     isSketchnote && "font-['Caveat',cursive]",
                     getFitbSentenceFont()
                 )}>
@@ -763,11 +769,11 @@ function FitbStepView({
                                 className={cn(
                                     "w-full h-auto justify-start text-left whitespace-normal rounded-2xl md:rounded-3xl border-2 transition-all duration-300 backdrop-blur-md shadow-md font-bold cursor-pointer",
                                     getFitbOptionFont(),
-                                    !isRevealed && (isTeacher ? colorClass : `${dTheme.bg} ${dTheme.border} text-slate-100 hover:shadow-lg`),
+                                    !isRevealed && colorClass,
                                     isVoted && "ring-4 ring-amber-400 scale-[1.01]",
                                     isRevealed && isCorrect ? (isSketchnote ? "bg-[#4ade80] border-[2.5px] border-[#15803d] text-emerald-950 shadow-[4px_4px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-xl shadow-emerald-500/30") : "",
                                     isRevealed && isSelected && !isCorrect ? (isSketchnote ? "bg-[#f87171] border-[2.5px] border-[#991b1b] text-rose-950 shadow-[4px_4px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-xl shadow-rose-500/30") : "",
-                                    isRevealed && !isSelected && !isCorrect ? ((isTeacher && !isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
+                                    isRevealed && !isSelected && !isCorrect ? ((!isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
                                 )}
                                 onClick={() => handleOptionClick(option)}
                                 disabled={isRevealed}
@@ -775,11 +781,11 @@ function FitbStepView({
                                 <span className={cn(
                                     "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border shadow-sm",
                                     getFitbBadgeSize(),
-                                    !isRevealed ? (isTeacher ? badgeClass : dTheme.badge) : "bg-white/20 text-white border-white/40"
+                                    !isRevealed ? badgeClass : "bg-white/20 text-white border-white/40"
                                 )}>
                                     {String.fromCharCode(65 + index)}
                                 </span>
-                                <span className={cn("flex-1 leading-snug", isSketchnote && "font-['Patrick_Hand',cursive]")}>{option}</span>
+                                <span className={cn("flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug", isSketchnote && "font-['Patrick_Hand',cursive]")}>{option}</span>
                                 {isVoted && <span className="px-2.5 py-0.5 rounded-full text-xs font-black bg-amber-400 text-slate-950 ml-2 shrink-0">Seçim</span>}
                                 {isRevealed && isCorrect && <CheckCircle2 className="w-6 h-6 text-emerald-200 flex-shrink-0 ml-2" />}
                                 {isRevealed && isSelected && !isCorrect && <XCircle className="w-6 h-6 text-rose-200 flex-shrink-0 ml-2" />}
@@ -794,7 +800,7 @@ function FitbStepView({
                     "mt-4 md:mt-6 p-4 sm:p-5 rounded-2xl border-2 text-left animate-in fade-in slide-in-from-bottom-2 duration-300",
                     isSketchnote
                         ? "bg-[#fefce8] border-[#ca8a04] text-slate-900 font-['Patrick_Hand',cursive] text-lg shadow-[4px_4px_0_#ca8a04]"
-                        : (isGame3D || isDarkTheme || !isTeacher)
+                        : (isGame3D || isDarkTheme)
                             ? "bg-emerald-950/60 border-emerald-400/50 text-emerald-50"
                             : "bg-emerald-50 border-emerald-300 text-emerald-950"
                 )}>
@@ -843,6 +849,7 @@ export function StepContent({
     onNextStep,
     onPrevStep,
     onJumpToStep,
+    onStepCompleted,
     currentStepIndex,
     isTeacher: propIsTeacher,
     presentationTheme = 'sketchnote',
@@ -851,14 +858,18 @@ export function StepContent({
 }: any) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
+    const isLight = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold' || presentationTheme === 'warm-paper' || presentationTheme === 'nordic-slate';
 
     const renderContent = () => {
         if(step.isPublished === false && !isTeacher) {
             return (
-                <div className="flex flex-col items-center justify-center h-full text-center p-8 bg-slate-900/60 border border-white/10 rounded-3xl text-white backdrop-blur-xl">
-                    <Lock className="h-16 w-16 text-slate-400 mb-4 animate-pulse" />
-                    <h2 className="text-2xl font-black mb-2">Bu İçerik Henüz Aktif Değil</h2>
-                    <p className="text-slate-400 text-sm mb-6">Bu adım henüz öğretmeniniz tarafından yayınlanmadı.</p>
+                <div className={cn(
+                    "flex flex-col items-center justify-center h-full text-center p-6 sm:p-8 border-2 rounded-3xl",
+                    isLight ? "bg-white border-slate-200 text-slate-900" : "bg-slate-900/60 border-white/10 text-white backdrop-blur-xl"
+                )}>
+                    <Lock className="h-14 w-14 text-slate-400 mb-4 animate-pulse" />
+                    <h2 className="text-xl sm:text-2xl font-black mb-2">Bu İçerik Henüz Aktif Değil</h2>
+                    <p className={cn("text-sm mb-6", isLight ? "text-slate-600" : "text-slate-400")}>Bu adım henüz öğretmeniniz tarafından yayınlanmadı.</p>
                     {onNextStep && (
                         <button
                             type="button"
@@ -883,28 +894,31 @@ export function StepContent({
                         fontSizeScale={fontSizeScale}
                         currentStepIndex={currentStepIndex}
                         allSteps={topic?.steps || []}
-                        onJumpToStep={onJumpToStep}
+                        onJumpToStep={isTeacher ? onJumpToStep : undefined}
                         onNextStep={onNextStep}
+                        isTeacher={isTeacher}
                         presentationTheme={presentationTheme}
                         presentationFont={presentationFont}
                     />
                 );
             case 'hookQuestion':
-                return <HookQuestionPlayer step={step as HookQuestionStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
+                return <HookQuestionPlayer step={step as HookQuestionStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'openEndedQuestions':
-                return <OpenEndedQuestionsPlayer step={step as OpenEndedQuestionsStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
+                return <OpenEndedQuestionsPlayer step={step as OpenEndedQuestionsStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'clozeParagraph':
-                return <ClozeParagraphPlayer step={step as ClozeParagraphStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} presentationTheme={presentationTheme} />;
+                return <ClozeParagraphPlayer step={step as ClozeParagraphStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} onCompleted={() => onStepCompleted?.(250)} />;
             case 'categorySort':
                 return (
                     <CategorySortingPlayer 
                         step={step as CategorySortStep} 
                         isFullscreen={isFullscreen} 
                         fontSizeScale={fontSizeScale} 
+                        isTeacher={isTeacher}
                         presentationTheme={presentationTheme} 
                         courseId={courseId}
                         unitId={unitId}
                         topicId={topic?.id}
+                        onCompleted={() => onStepCompleted?.(250)}
                     />
                 );
             case 'notebookNote':
@@ -913,6 +927,7 @@ export function StepContent({
                         step={step as NotebookNoteStep}
                         isFullscreen={isFullscreen}
                         fontSizeScale={fontSizeScale}
+                        isTeacher={isTeacher}
                         presentationTheme={presentationTheme}
                         presentationFont={presentationFont}
                         courseName={courseTitle}
@@ -921,11 +936,11 @@ export function StepContent({
                     />
                 );
             case 'processFlow':
-                return <ProcessFlowPlayer step={step as ProcessFlowStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
+                return <ProcessFlowPlayer step={step as ProcessFlowStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'conceptMatrix':
-                return <ConceptMatrixPlayer step={step as ConceptMatrixStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
+                return <ConceptMatrixPlayer step={step as ConceptMatrixStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'categoryTable':
-                return <CategoryTablePlayer step={step as CategoryTableStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
+                return <CategoryTablePlayer step={step as CategoryTableStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'conceptExplanation':
                 return (
                     <ConceptExplanationPlayer 
@@ -1019,12 +1034,12 @@ export function StepContent({
                 const activityUrl = `${activityStep.activityType}?${params.toString()}`;
                 return (
                     <div className="absolute inset-0 w-full h-full z-40 bg-slate-950 flex flex-col">
-                        <div className="flex items-center justify-between px-3 sm:px-4 py-2 bg-slate-900/95 border-b border-white/10 backdrop-blur-md z-50">
-                            <div className="flex-1 flex items-center justify-center gap-2 text-center">
-                                <span className="p-1.5 rounded-lg bg-orange-500/20 text-orange-400 border border-orange-500/30">
+                        <div className="flex items-center justify-between gap-2 px-3 sm:px-4 py-2 bg-slate-900/95 border-b border-white/10 backdrop-blur-md z-50">
+                            <div className="flex-1 min-w-0 flex items-center justify-center gap-2 text-center">
+                                <span className="p-1.5 rounded-lg bg-orange-500/20 text-orange-400 border border-orange-500/30 shrink-0">
                                     <Gamepad2 className="w-4 h-4" />
                                 </span>
-                                <span className="font-bold text-xs sm:text-sm text-white text-center">
+                                <span className="font-bold text-xs sm:text-sm text-white truncate">
                                     {activityStep.activityLabel || activityStep.title}
                                 </span>
                             </div>
@@ -1057,7 +1072,7 @@ export function StepContent({
             case 'flashcard':
                 return <FlashcardPlayer step={step as FlashcardStep} flippedCards={flippedCards} onCardFlip={onCardFlip} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'anagramFlashcard':
-                return <AnagramFlashcardPlayer step={step as AnagramFlashcardStep} flippedCards={flippedAnagramCards} onCardFlip={onCardFlip} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
+                return <AnagramFlashcardPlayer step={step as AnagramFlashcardStep} flippedCards={flippedAnagramCards} onCardFlip={onCardFlip} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'trueFalseList':
                  return <InteractiveTrueFalseList step={step as TrueFalseListStep} isFullscreen={isFullscreen || false} answers={stepAnswers || {}} onAnswer={onMultiAnswer} onAllAnswered={onAllTfAnswered} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'conceptMap':
@@ -1066,8 +1081,8 @@ export function StepContent({
                 const videoStep = step as VideoStep;
                 const embedUrl = getEmbedUrl(videoStep.url);
                 return (
-                    <div className="w-full h-full flex flex-col items-center justify-center p-4">
-                        <div className={cn("w-full aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-black", isTeacher ? "max-w-5xl" : "max-w-6xl")}>
+                    <div className="w-full h-full flex flex-col items-center justify-center p-3 sm:p-4">
+                        <div className={cn("w-full aspect-video rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-black", isTeacher ? "max-w-5xl" : "max-w-6xl")}>
                             <iframe 
                                 src={embedUrl} 
                                 title={videoStep.title} 
@@ -1076,7 +1091,16 @@ export function StepContent({
                                 className="w-full h-full"
                             ></iframe>
                         </div>
-                         {videoStep.description && <p className={cn("mt-6 text-center text-slate-400 font-medium max-w-5xl", isTeacher ? "text-3xl text-slate-600" : "text-base sm:text-lg")}>{videoStep.description}</p>}
+                         {videoStep.description && (
+                             <p className={cn(
+                                 "mt-4 sm:mt-6 text-center font-medium max-w-5xl px-2",
+                                 isTeacher
+                                     ? (isLight ? "text-2xl sm:text-3xl text-slate-700" : "text-2xl sm:text-3xl text-slate-300")
+                                     : (isLight ? "text-sm sm:text-base text-slate-700" : "text-sm sm:text-base text-slate-300")
+                             )}>
+                                 {videoStep.description}
+                             </p>
+                         )}
                     </div>
                 );
             }
@@ -1134,7 +1158,7 @@ export function StepContent({
                  );
 
             case 'sentenceScramble': 
-                return <SentenceScrambleGame step={step as SentenceScrambleStep} onAnswer={onAnswer} onCorrectAndNext={onCorrectAndNext} answer={answer} isAnswerRevealed={!!answer} fontSizeScale={fontSizeScale} isFullscreen={isFullscreen} presentationTheme={presentationTheme} />;
+                return <SentenceScrambleGame step={step as SentenceScrambleStep} onAnswer={onAnswer} onCorrectAndNext={onCorrectAndNext} answer={answer} isAnswerRevealed={!!answer} isTeacher={isTeacher} fontSizeScale={fontSizeScale} isFullscreen={isFullscreen} presentationTheme={presentationTheme} />;
             
             case 'matching':
             case 'conceptMatching':
@@ -1169,11 +1193,14 @@ export function StepContent({
             default: 
                 // Bilinmeyen tip gelirse beyaz ekran yerine uyarı basar
                 return (
-                    <div className="flex flex-col items-center justify-center h-full text-center p-8 bg-slate-900/60 border border-white/10 rounded-3xl text-white">
-                        <AlertTriangle className="h-16 w-16 text-amber-400 mb-4" />
-                        <h2 className="text-2xl font-bold mb-2">İçerik Tipi Tanınamadı</h2>
-                        <div className="bg-white/5 p-4 rounded-xl border border-white/10 font-mono text-sm text-slate-300 shadow-sm">
-                             Gelen Tip: <span className="text-rose-400 font-bold">"{step.type}"</span>
+                    <div className={cn(
+                        "flex flex-col items-center justify-center h-full text-center p-6 sm:p-8 border-2 rounded-3xl",
+                        isLight ? "bg-white border-slate-200 text-slate-900" : "bg-slate-900/60 border-white/10 text-white"
+                    )}>
+                        <AlertTriangle className="h-14 w-14 text-amber-500 mb-4" />
+                        <h2 className="text-xl sm:text-2xl font-bold mb-2">İçerik Tipi Tanınamadı</h2>
+                        <div className={cn("p-4 rounded-xl border font-mono text-sm shadow-sm", isLight ? "bg-slate-50 border-slate-200 text-slate-700" : "bg-white/5 border-white/10 text-slate-300")}>
+                             Gelen Tip: <span className="text-rose-500 font-bold">"{step.type}"</span>
                         </div>
                     </div>
                 );

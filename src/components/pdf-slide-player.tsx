@@ -106,8 +106,10 @@ export function PdfSlidePlayer({
     const initialMode = (isCanva || isGoogleSlides) ? 'embed' : 'slide';
     const [viewMode, setViewMode] = useState<'slide' | 'embed'>(initialMode);
 
-    // Ekranı Kapla / Sığdır Modu ('fill' = Sağ, sol, üst, alt tam dolar sıfır siyah boşluk; 'fit' = Orijinal orana sığdır)
-    const [fitMode, setFitMode] = useState<'fill' | 'fit'>('fill');
+    // Ekranı Kapla / Sığdır Modu (Mobilde/dikey ekranda slayt kırpılmasın diye 'fit' varsayılan)
+    const [fitMode, setFitMode] = useState<'fill' | 'fit'>(() =>
+        typeof window !== 'undefined' && window.innerWidth < 768 ? 'fit' : 'fill'
+    );
 
     // Tam Ekran Tespiti (Browser fullscreen veya prop)
     const [isFs, setIsFs] = useState(false);
@@ -508,9 +510,9 @@ export function PdfSlidePlayer({
 
             {/* ══ 3. YÜZEN ÜST BAŞLIK VE AYARLAR BARI (Sadece Tam Ekran DEĞİLKEN görünür) ══ */}
             {!isTrulyFullscreen && (
-                <div className="absolute top-3 left-3 right-3 sm:left-6 sm:right-6 z-30 flex items-center justify-between pointer-events-none animate-in fade-in duration-200">
+                <div className="absolute top-3 left-3 right-3 sm:left-6 sm:right-6 z-30 flex flex-wrap items-center justify-between gap-2 pointer-events-none animate-in fade-in duration-200">
                     {/* Sol Bilgi Kapsülü */}
-                    <div className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto max-w-[52%] sm:max-w-md min-w-0">
+                    <div className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto max-w-[60%] sm:max-w-md min-w-0">
                         <span className="p-1 rounded-lg bg-rose-500/20 text-rose-400 border border-rose-500/30 flex-shrink-0">
                             <FileText className="w-3.5 h-3.5" />
                         </span>
@@ -523,10 +525,10 @@ export function PdfSlidePlayer({
                     </div>
 
                     {/* Sağ Kontrol Araçları */}
-                    <div className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto">
+                    <div className="flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto">
                         {/* Görünüm Modu Değiştirici */}
                         {(isGoogleDrive || isDirectPdf) && (
-                            <div className="hidden sm:flex items-center bg-black/40 border border-white/10 rounded-xl p-0.5 text-xs font-bold mr-1">
+                            <div className="flex items-center bg-black/40 border border-white/10 rounded-xl p-0.5 text-xs font-bold mr-0.5 sm:mr-1">
                                 <button
                                     type="button"
                                     onClick={() => setViewMode('slide')}
@@ -613,14 +615,15 @@ export function PdfSlidePlayer({
 
             {/* ══ 4. YÜZEN & TAŞINABİLİR SLAYT GEÇİŞ DOCK'U (ASIL SLAYT ÇUBUĞU - İSTENDİĞİ YERE TAŞINABİLİR / TEK SİMGE MODU) ══ */}
             {viewMode === 'slide' && numPages > 0 && (
+                <div className={cn(
+                    "absolute inset-x-0 z-30 flex justify-center pointer-events-none px-2",
+                    hasBottomDock ? "bottom-16 sm:bottom-20" : "bottom-4 sm:bottom-6"
+                )}>
                 <motion.div
                     drag
                     dragMomentum={false}
                     dragConstraints={playerWrapperRef}
-                    className={cn(
-                        "absolute left-1/2 -translate-x-1/2 z-30 pointer-events-auto",
-                        hasBottomDock ? "bottom-16 sm:bottom-18" : "bottom-15 sm:bottom-16"
-                    )}
+                    className="pointer-events-auto"
                 >
                     {isSlideBarCollapsed ? (
                         <button
@@ -678,7 +681,7 @@ export function PdfSlidePlayer({
                             <button
                                 type="button"
                                 onClick={goToNextPage}
-                                disabled={currentPage >= numPages}
+                                disabled={currentPage >= numPages && !onNextStep}
                                 className="px-2 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer shrink-0"
                                 title="Sonraki Slayt (Sağ Ok veya Boşluk)"
                             >
@@ -771,6 +774,7 @@ export function PdfSlidePlayer({
                         </div>
                     )}
                 </motion.div>
+                </div>
             )}
 
             {/* ══ 5. TÜM SLAYTLAR GRID SEÇİCİ MODAL ══ */}

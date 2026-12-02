@@ -889,13 +889,18 @@ export function ConceptExplanationPlayer({
     if (!validConcepts || validConcepts.length === 0) {
         return (
             <div className="w-full max-w-2xl mx-auto p-4 sm:p-8 flex flex-col items-center justify-center text-center">
-                <div className="w-full p-6 sm:p-8 rounded-3xl bg-slate-900/80 border border-white/10 backdrop-blur-xl shadow-xl flex flex-col items-center gap-3">
-                    <Sparkles className="w-10 h-10 text-indigo-400 animate-pulse" />
-                    <h2 className="text-xl sm:text-2xl font-black text-white">{title || step?.title || 'Anahtar Kavramlar'}</h2>
+                <div className={cn(
+                    "w-full p-6 sm:p-8 rounded-3xl border backdrop-blur-xl shadow-xl flex flex-col items-center gap-3",
+                    (isSketchnote || isLightTheme)
+                        ? "bg-white border-indigo-200 text-slate-900"
+                        : "bg-slate-900/80 border-white/10 text-white"
+                )}>
+                    <Sparkles className={cn("w-10 h-10 animate-pulse", (isSketchnote || isLightTheme) ? "text-indigo-600" : "text-indigo-400")} />
+                    <h2 className={cn("text-xl sm:text-2xl font-black", (isSketchnote || isLightTheme) ? "text-slate-900" : "text-white")}>{title || step?.title || 'Anahtar Kavramlar'}</h2>
                     {step?.content && (
-                        <div className="text-slate-300 text-sm sm:text-base leading-relaxed mt-2" dangerouslySetInnerHTML={{ __html: step.content }} />
+                        <div className={cn("text-sm sm:text-base leading-relaxed mt-2", (isSketchnote || isLightTheme) ? "text-slate-700" : "text-slate-300")} dangerouslySetInnerHTML={{ __html: step.content }} />
                     )}
-                    <p className="text-xs text-slate-400 mt-1">Bu sayfada incelenecek kavramlar hazırlanıyor.</p>
+                    <p className={cn("text-xs mt-1", (isSketchnote || isLightTheme) ? "text-slate-500" : "text-slate-400")}>Bu sayfada incelenecek kavramlar hazırlanıyor.</p>
                 </div>
             </div>
         );
@@ -1057,7 +1062,12 @@ export function ConceptExplanationPlayer({
                                     #{focusedCardNum} / {totalCards}
                                 </span>
                                 {hideDefinitions && (
-                                    <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-400 border border-amber-400/40">
+                                    <span className={cn(
+                                        "px-2.5 py-1 rounded-full text-xs font-bold border",
+                                        (isSketchnote || isLightTheme)
+                                            ? "bg-amber-100 text-amber-900 border-amber-400"
+                                            : "bg-amber-500/20 text-amber-400 border-amber-400/40"
+                                    )}>
                                         Tahmin Modu
                                     </span>
                                 )}
@@ -1099,10 +1109,10 @@ export function ConceptExplanationPlayer({
                         </div>
 
                         <h2 className={cn(
-                            "font-black uppercase tracking-wide leading-tight mb-6 max-w-full break-words",
-                            isSketchnote ? "font-['Caveat',cursive] text-4xl sm:text-5xl md:text-6xl text-[#0f172a]" :
-                            isLightTheme ? "text-3xl sm:text-4xl md:text-5xl text-indigo-950" :
-                            "text-3xl sm:text-4xl md:text-5xl text-amber-300"
+                            "font-black uppercase tracking-wide leading-tight mb-4 sm:mb-6 max-w-full break-words [overflow-wrap:anywhere]",
+                            isSketchnote ? "font-['Caveat',cursive] text-3xl sm:text-5xl md:text-6xl text-[#0f172a]" :
+                            isLightTheme ? (!isTeacher ? "text-2xl sm:text-3xl md:text-4xl text-indigo-950" : "text-3xl sm:text-4xl md:text-5xl text-indigo-950") :
+                            (!isTeacher ? "text-2xl sm:text-3xl md:text-4xl text-amber-300" : "text-3xl sm:text-4xl md:text-5xl text-amber-300")
                         )}>
                             {focusedEntry.item.concept}
                         </h2>
@@ -1113,7 +1123,7 @@ export function ConceptExplanationPlayer({
                                     type="button"
                                     onClick={() => revealSingleDef(focusedEntry.origIdx)}
                                     className={cn(
-                                        "w-full max-w-2xl py-8 px-6 rounded-3xl border-2 border-dashed font-bold text-xl sm:text-2xl flex flex-col items-center justify-center gap-3 transition-all cursor-pointer",
+                                        "w-full max-w-2xl py-8 px-6 rounded-3xl border-2 border-dashed font-bold text-lg sm:text-2xl flex flex-col items-center justify-center gap-3 transition-all cursor-pointer",
                                         (isSketchnote || isLightTheme)
                                             ? "border-amber-500 bg-amber-50 hover:bg-amber-100 text-amber-900"
                                             : "border-amber-400/60 bg-amber-500/10 hover:bg-amber-500/20 text-amber-200"
@@ -1124,7 +1134,8 @@ export function ConceptExplanationPlayer({
                                 </button>
                             ) : (
                                 <div className={cn(
-                                    "w-full max-w-3xl max-h-[45vh] overflow-y-auto rounded-3xl p-6 sm:p-8 text-xl sm:text-2xl md:text-3xl leading-relaxed font-semibold",
+                                    "w-full max-w-3xl max-h-[45vh] overflow-y-auto rounded-3xl leading-relaxed font-semibold break-words",
+                                    !isTeacher ? "p-4 sm:p-6 text-base sm:text-xl md:text-2xl" : "p-6 sm:p-8 text-xl sm:text-2xl md:text-3xl",
                                     isSketchnote
                                         ? "bg-[#fefce8] border-2 border-[#eab308] text-slate-900 font-['Patrick_Hand',cursive]"
                                         : isLightTheme
@@ -1132,7 +1143,7 @@ export function ConceptExplanationPlayer({
                                             : "bg-black/45 border border-white/15 text-slate-100"
                                 )}>
                                     <p
-                                        className="[&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1 [&_mark]:rounded data-[light=true]:[&_strong]:bg-[#fef08a] data-[light=true]:[&_strong]:text-[#854d0e] data-[light=true]:[&_strong]:px-1.5 data-[light=true]:[&_strong]:rounded"
+                                        className="[&_strong]:text-amber-300 [&_b]:text-amber-300 [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1 [&_mark]:rounded data-[light=true]:[&_strong]:bg-[#fef08a] data-[light=true]:[&_strong]:text-[#854d0e] data-[light=true]:[&_strong]:px-1.5 data-[light=true]:[&_strong]:rounded data-[light=true]:[&_b]:bg-[#fef08a] data-[light=true]:[&_b]:text-[#854d0e] data-[light=true]:[&_b]:px-1.5 data-[light=true]:[&_b]:rounded"
                                         data-light={isSketchnote || isLightTheme}
                                         dangerouslySetInnerHTML={{ __html: focusedEntry.item.definition }}
                                     />
@@ -1141,7 +1152,7 @@ export function ConceptExplanationPlayer({
                         )}
 
                         {navigableVisibleEntries.length > 1 && focusedNavPos !== -1 && (
-                            <div className="mt-8 flex items-center justify-center gap-4">
+                            <div className="mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-2.5 sm:gap-4">
                                 <button
                                     type="button"
                                     onClick={() => {
@@ -1150,13 +1161,13 @@ export function ConceptExplanationPlayer({
                                         setFocusedConceptIdx(navigableVisibleEntries[prevPos].origIdx);
                                     }}
                                     className={cn(
-                                        "px-5 py-3 rounded-2xl font-bold flex items-center gap-2 border cursor-pointer transition-all",
+                                        "px-4 py-2.5 sm:px-5 sm:py-3 rounded-2xl text-sm sm:text-base font-bold flex items-center gap-2 border cursor-pointer transition-all",
                                         (isSketchnote || isLightTheme)
                                             ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
                                             : "bg-white/10 hover:bg-white/20 text-white border-white/20"
                                     )}
                                 >
-                                    <ChevronLeft className="w-5 h-5" />
+                                    <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5" />
                                     <span>Önceki</span>
                                 </button>
                                 <button
@@ -1166,10 +1177,10 @@ export function ConceptExplanationPlayer({
                                         const nextPos = (focusedNavPos + 1) % navigableVisibleEntries.length;
                                         setFocusedConceptIdx(navigableVisibleEntries[nextPos].origIdx);
                                     }}
-                                    className="px-6 py-3 rounded-2xl font-bold flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 cursor-pointer transition-all shadow-lg"
+                                    className="px-4 py-2.5 sm:px-6 sm:py-3 rounded-2xl text-sm sm:text-base font-bold flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 cursor-pointer transition-all shadow-lg"
                                 >
                                     <span>Sonraki Kavram</span>
-                                    <ChevronRight className="w-5 h-5" />
+                                    <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5" />
                                 </button>
                             </div>
                         )}
