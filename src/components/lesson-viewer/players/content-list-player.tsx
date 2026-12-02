@@ -97,6 +97,8 @@ export function ContentListPlayer({
     const modalTargetIndexRef = useRef<number>(0);
     const completedSentencesRef = useRef<Record<number, boolean>>(completedSentences);
     completedSentencesRef.current = completedSentences;
+    const onAnimationStartRef = useRef(onAnimationStart);
+    onAnimationStartRef.current = onAnimationStart;
     const onAnimationEndRef = useRef(onAnimationEnd);
     onAnimationEndRef.current = onAnimationEnd;
 
@@ -296,8 +298,6 @@ export function ContentListPlayer({
 
     // Kart açıldığında çalışan effect: Hem slayt ilk açıldığında (1. kart), hem yeni kartlar açıldığında çalışır
     useEffect(() => {
-        if (!isTeacher) return;
-
         const prev = prevCountRef.current;
         prevCountRef.current = revealedSentencesCount;
 
@@ -313,6 +313,8 @@ export function ContentListPlayer({
                 return next;
             });
         }
+
+        if (!isTeacher) return;
 
         if (revealedSentencesCount > prev) {
             const newIdx = revealedSentencesCount - 1;
@@ -605,10 +607,25 @@ export function ContentListPlayer({
     ];
 
     useEffect(() => {
-        if (isTeacher && visibleSentences.length > 0) {
-            onAnimationStart?.();
+        if (animationSpeed === 'off' || visibleSentences.length === 0) {
+            onAnimationEndRef.current?.();
+            return;
         }
-    }, [visibleSentences.length, isTeacher, onAnimationStart]);
+        const lastIdx = visibleSentences.length - 1;
+        const lastText = (visibleSentences[lastIdx] || '').replace(/<[^>]*>/g, '').trim();
+        const isLastDone = Boolean(completedSentences[lastIdx]) || lastText.length === 0;
+        if (isLastDone) {
+            onAnimationEndRef.current?.();
+        } else {
+            onAnimationStartRef.current?.();
+        }
+    }, [animationSpeed, visibleSentences, completedSentences]);
+
+    useEffect(() => {
+        return () => {
+            onAnimationEndRef.current?.();
+        };
+    }, []);
 
     useEffect(() => {
         if (revealedSentencesCount > 1 && scrollRef.current) {
@@ -1197,7 +1214,7 @@ export function ContentListPlayer({
                                                     html: sentence,
                                                     targetIdx: index,
                                                     speechIdx: index,
-                                                    allowTypewriter: isTeacher && index === visibleSentences.length - 1 && !isSingleCardMode,
+                                                    allowTypewriter: index === visibleSentences.length - 1 && !isSingleCardMode,
                                                     lightBoardMode: false,
                                                 })}
                                             </div>
@@ -1401,7 +1418,7 @@ export function ContentListPlayer({
                                             html: spotSentence,
                                             targetIdx: activeIndex,
                                             speechIdx: activeIndex,
-                                            allowTypewriter: isTeacher && activeIndex === visibleSentences.length - 1,
+                                            allowTypewriter: activeIndex === visibleSentences.length - 1,
                                             lightBoardMode: isLightBoard,
                                         })}
                                     </div>
@@ -1457,7 +1474,7 @@ export function ContentListPlayer({
                         const isHero = index === activeIndex;
                         const isQuote = isQuoteOrRuleHtml(sentence);
                         const shouldSpanFull = effectiveLayout === 'bento' && (isQuote || (isOddBentoTopFull && index === 0));
-                        const shouldAnimate = isTeacher && index === visibleSentences.length - 1; 
+                        const shouldAnimate = index === visibleSentences.length - 1; 
                         const isSentenceMasked = hideKeyTerms && !revealedKeywords[index] && /<(strong|b|mark)\b/i.test(sentence);
                         const actionBtnCls = isSketchnote
                             ? "bg-white/90 hover:bg-white text-[#1e293b] border-[1.5px] border-[#1e293b]/40 shadow-[1.5px_1.5px_0_rgba(30,41,59,0.2)]"

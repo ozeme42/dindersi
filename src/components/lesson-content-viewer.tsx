@@ -422,7 +422,9 @@ export function LessonContentViewer({
         const isPassiveStep = ['visual', 'iframe', 'conceptMap', 'video', 'conceptExplanation', 'hookQuestion', 'notebookNote', 'processFlow', 'conceptMatrix', 'categoryTable', 'topicOutline', 'summaryOverview', 'miniGame', 'openEndedQuestions'].includes(currentStep.type);
         if (isPassiveStep) return true;
 
-        if (['content', 'objectiveList', 'accordion'].includes(currentStep.type)) return true; 
+        if (['content', 'objectiveList', 'accordion'].includes(currentStep.type)) {
+            return !isAnimating;
+        }
 
         const isCardStep = ['flashcard', 'anagramFlashcard'].includes(currentStep.type);
         if (isCardStep) {
@@ -471,7 +473,10 @@ export function LessonContentViewer({
         // Soru veya özel kart/alıştırma olmayan tüm adımlarda geçiş varsayılan olarak açıktır
         return true;
 
-    }, [currentStep, internalProgress.answers, currentStepIndex, exploredCards, isTeacher, isActivityStep, isHtmlSlideStep, isStepCompleted]);
+    }, [currentStep, internalProgress.answers, currentStepIndex, exploredCards, isTeacher, isActivityStep, isHtmlSlideStep, isStepCompleted, isAnimating]);
+
+    const handleAnimationStart = useCallback(() => setIsAnimating(true), []);
+    const handleAnimationEnd = useCallback(() => setIsAnimating(false), []);
 
     const handleNext = useCallback(() => {
         if (!currentStep) return;
@@ -603,6 +608,7 @@ export function LessonContentViewer({
             setDirection(-1);
             setCurrentStepIndex(prev => prev - 1); 
             setRevealedSentencesCount(1);
+            setIsAnimating(false);
         }
     };
 
@@ -1050,8 +1056,8 @@ export function LessonContentViewer({
                     onSlideScrolledToEnd={handleSlideScrolledToEnd}
                     onMultiAnswer={handleLocalMultiAnswer}
                     onAllTfAnswered={handleLocalAllTfAnswered}
-                    onAnimationStart={() => setIsAnimating(true)}
-                    onAnimationEnd={() => setIsAnimating(false)}
+                    onAnimationStart={handleAnimationStart}
+                    onAnimationEnd={handleAnimationEnd}
                     isVisualMaximized={isVisualMaximized}
                     onToggleVisualMaximize={() => setIsVisualMaximized(prev => !prev)}
                     isSingleCardMode={isSingleCardMode}
@@ -1617,6 +1623,17 @@ export function LessonContentViewer({
                                 } else if (isQuizStep || currentStep?.type === 'anagram') {
                                     buttonLabel = "Cevabını Seç";
                                     buttonIcon = <Lock className="w-4 h-4" />;
+                                } else if (['content', 'objectiveList', 'accordion'].includes(currentStep?.type || '')) {
+                                    if (hasUnrevealedItems) {
+                                        buttonLabel = totalItems > 1 ? `Devam Et (${currentCount}/${totalItems})` : "Devam Et";
+                                        buttonIcon = <Sparkles className="w-4 h-4 opacity-60" />;
+                                    } else if (isLastStep) {
+                                        buttonLabel = completeButtonText || "Dersi Tamamla";
+                                        buttonIcon = <PartyPopper className="w-4 h-4 opacity-60" />;
+                                    } else {
+                                        buttonLabel = "Sonraki Adım";
+                                        buttonIcon = <ArrowRight className="w-4 h-4 stroke-[2.5] opacity-60" />;
+                                    }
                                 } else {
                                     buttonLabel = "Sonraki Adım";
                                     buttonIcon = <ArrowRight className="w-4 h-4 stroke-[2.5]" />;

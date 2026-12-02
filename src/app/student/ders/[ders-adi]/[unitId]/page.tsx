@@ -679,6 +679,7 @@ function PageContent() {
                                     onMultiAnswer={handleLocalMultiAnswer}
                                     onAllTfAnswered={handleLocalAllTfAnswered}
                                     isTeacherMode={false}
+                                    animationSpeed="normal"
                                     presentationTheme={theme === 'dark' ? 'cosmic-dark' : 'clean-light'}
                                 />
                             </div>
