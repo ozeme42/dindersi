@@ -122,10 +122,11 @@ export type ElifbaStepPracticeDialogProps = {
 
 type QuizQuestion = {
     id: string;
-    type: 'audio_to_card' | 'card_to_name' | 'true_false';
+    type: 'audio_to_card' | 'true_false';
     targetIndex: number;
     promptText: string;
     audioUrl?: string;
+    correctAudioUrl?: string;
     options: {
         index: number;
         img: string;
@@ -133,7 +134,6 @@ type QuizQuestion = {
         isCorrect: boolean;
     }[];
     tfData?: {
-        displayedName: string;
         isMatch: boolean;
     };
 };
@@ -391,34 +391,30 @@ export function ElifbaStepPracticeDialog({
             if (typeModulo === 2 && otherIndices.length > 0) {
                 const isMatch = Math.random() > 0.5;
                 const wrongItem = resolveStageItem(currentStage.id, otherIndices[0]);
-                const displayedName = isMatch ? targetItem.name : wrongItem.name;
+                const playedAudio = isMatch ? targetItem.audio : (wrongItem.audio || targetItem.audio);
+                const actualMatch = isMatch || !wrongItem.audio;
 
                 return {
                     id: `q-${qNum + 1}`,
                     type: 'true_false' as const,
                     targetIndex: targetIdx,
-                    promptText: 'Görseldeki okunuş ile ses doğru mu eşleşiyor?',
-                    audioUrl: targetItem.audio,
+                    promptText: 'Çalan ses ekrandaki kart ile eşleşiyor mu?',
+                    audioUrl: playedAudio,
+                    correctAudioUrl: targetItem.audio,
                     options: [],
                     tfData: {
-                        displayedName,
-                        isMatch,
+                        isMatch: actualMatch,
                     },
                 };
             }
 
-            const qType = typeModulo === 1 ? ('card_to_name' as const) : ('audio_to_card' as const);
-            const promptText =
-                qType === 'card_to_name'
-                    ? 'Bu görseldeki okunuş aşağıdakilerden hangisidir?'
-                    : 'Dinlediğin ses hangi karta aittir?';
-
             return {
                 id: `q-${qNum + 1}`,
-                type: qType,
+                type: 'audio_to_card' as const,
                 targetIndex: targetIdx,
-                promptText,
+                promptText: 'Dinlediğin ses hangi karta aittir?',
                 audioUrl: targetItem.audio,
+                correctAudioUrl: targetItem.audio,
                 options,
             };
         });
@@ -513,8 +509,9 @@ export function ElifbaStepPracticeDialog({
             nextLives = Math.max(0, lives - 1);
             setLives(nextLives);
             setMistakes((prev) => Array.from(new Set([...prev, currentQuestion.targetIndex])));
-            if (currentQuestion.audioUrl) {
-                setTimeout(() => playStageAudio(currentQuestion.audioUrl), 400);
+            const correctionAudio = currentQuestion.correctAudioUrl || currentQuestion.audioUrl;
+            if (correctionAudio) {
+                setTimeout(() => playStageAudio(correctionAudio), 400);
             }
         }
 
@@ -887,9 +884,7 @@ export function ElifbaStepPracticeDialog({
                                         <Badge className="bg-violet-50 text-violet-700 border-violet-200 text-[10px] font-black uppercase">
                                             {currentQuestion.type === 'audio_to_card'
                                                 ? '🎧 Dinle & Kartı Bul'
-                                                : currentQuestion.type === 'card_to_name'
-                                                ? '👁️ Görseli Tanı'
-                                                : '⚡ Doğru mu / Yanlış mı?'}
+                                                : '⚡ Ses & Kart Eşleşiyor mu?'}
                                         </Badge>
                                         <h4 className="text-base sm:text-lg font-headline font-black text-slate-900 max-w-lg mx-auto">
                                             {currentQuestion.promptText}
@@ -915,33 +910,15 @@ export function ElifbaStepPracticeDialog({
                                         </button>
                                     )}
 
-                                    {/* Tip 2: Görsel Soru */}
-                                    {currentQuestion.type === 'card_to_name' && (
-                                        <div className="p-4 rounded-3xl bg-white border-2 border-slate-200 border-b-[4px] flex items-center justify-center min-w-[170px] min-h-[125px] shadow-sm">
-                                            {(() => {
-                                                const item = resolveStageItem(currentStage.id, currentQuestion.targetIndex);
-                                                return item.img ? (
-                                                    <div className="relative w-40 h-24">
-                                                        <Image src={item.img} alt="Soru Kartı" fill className="object-contain" />
-                                                    </div>
-                                                ) : (
-                                                    <span className="text-4xl font-bold font-arabic text-slate-900">
-                                                        {item.arabic || '؟'}
-                                                    </span>
-                                                );
-                                            })()}
-                                        </div>
-                                    )}
-
-                                    {/* Tip 3: Doğru / Yanlış Gösterimi */}
+                                    {/* Tip 2: Ses + Kart Doğru / Yanlış Eşleştirme */}
                                     {currentQuestion.type === 'true_false' && currentQuestion.tfData && (
-                                        <div className="p-4 sm:p-5 rounded-3xl bg-white border-2 border-slate-200 border-b-[4px] flex flex-col items-center justify-center gap-2.5 min-w-[210px] shadow-sm">
+                                        <div className="p-4 sm:p-5 rounded-3xl bg-white border-2 border-slate-200 border-b-[4px] flex flex-col items-center justify-center gap-3 min-w-[220px] shadow-sm">
                                             {(() => {
                                                 const item = resolveStageItem(currentStage.id, currentQuestion.targetIndex);
                                                 return (
                                                     <>
                                                         {item.img ? (
-                                                            <div className="relative w-36 h-20">
+                                                            <div className="relative w-40 h-24">
                                                                 <Image src={item.img} alt="Soru Kartı" fill className="object-contain" />
                                                             </div>
                                                         ) : (
@@ -949,20 +926,27 @@ export function ElifbaStepPracticeDialog({
                                                                 {item.arabic || '؟'}
                                                             </span>
                                                         )}
-                                                        <div className="flex items-center gap-2 pt-2 border-t border-slate-100">
-                                                            <span className="text-xs font-semibold text-slate-500">Okunuşu:</span>
-                                                            <span className="text-base sm:text-lg font-black text-sky-700">
-                                                                &ldquo;{currentQuestion.tfData.displayedName}&rdquo;
-                                                            </span>
-                                                        </div>
+                                                        <button
+                                                            type="button"
+                                                            onClick={playCurrentQuestionAudio}
+                                                            className={cn(
+                                                                'inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl font-extrabold text-xs border-2 transition-all cursor-pointer',
+                                                                isPlayingAudio
+                                                                    ? 'bg-amber-400 border-amber-500 text-slate-950 animate-pulse'
+                                                                    : 'bg-sky-600 hover:bg-sky-700 border-sky-700 text-white'
+                                                            )}
+                                                        >
+                                                            <Volume2 className="w-3.5 h-3.5" />
+                                                            <span>{isPlayingAudio ? 'Dinleniyor...' : 'Sesi Tekrar Dinle'}</span>
+                                                        </button>
                                                     </>
                                                 );
                                             })()}
                                         </div>
                                     )}
 
-                                    {/* Seçenekler (Tip 1 & Tip 2) */}
-                                    {(currentQuestion.type === 'audio_to_card' || currentQuestion.type === 'card_to_name') && (
+                                    {/* Görsel Seçenekler (Tip 1: Dinle & Kartı Bul) */}
+                                    {currentQuestion.type === 'audio_to_card' && (
                                         <div className="grid grid-cols-2 gap-2.5 sm:gap-3 w-full max-w-lg">
                                             {currentQuestion.options.map((opt) => {
                                                 const isSelected = selectedOptionIndex === opt.index;
@@ -976,7 +960,7 @@ export function ElifbaStepPracticeDialog({
                                                         disabled={selectedOptionIndex !== null}
                                                         onClick={() => handleQuizAnswer(opt.isCorrect, opt.index)}
                                                         className={cn(
-                                                            'p-3 sm:p-4 rounded-2xl border-2 border-b-[4px] transition-all flex flex-col items-center justify-center min-h-[82px] sm:min-h-[92px] cursor-pointer shadow-sm active:translate-y-[1px]',
+                                                            'p-3 sm:p-4 rounded-2xl border-2 border-b-[4px] transition-all flex flex-col items-center justify-center min-h-[82px] sm:min-h-[96px] cursor-pointer shadow-sm active:translate-y-[1px]',
                                                             showStatus && isCorrect
                                                                 ? 'bg-emerald-50 border-emerald-500 border-b-emerald-600 text-emerald-900 font-black ring-2 ring-emerald-400/40'
                                                                 : showStatus && isSelected && !isCorrect
@@ -984,18 +968,12 @@ export function ElifbaStepPracticeDialog({
                                                                 : 'bg-white border-slate-200 border-b-slate-300 text-slate-800 hover:border-sky-300 hover:bg-sky-50/40'
                                                         )}
                                                     >
-                                                        {currentQuestion.type === 'audio_to_card' ? (
-                                                            opt.img ? (
-                                                                <div className="relative w-full max-w-[120px] h-14 sm:h-16 flex items-center justify-center">
-                                                                    <Image src={opt.img} alt={opt.name} fill className="object-contain" />
-                                                                </div>
-                                                            ) : (
-                                                                <span className="text-xl sm:text-2xl font-bold font-arabic">{opt.name}</span>
-                                                            )
+                                                        {opt.img ? (
+                                                            <div className="relative w-full max-w-[130px] h-14 sm:h-16 flex items-center justify-center">
+                                                                <Image src={opt.img} alt={`Seçenek ${opt.index}`} fill className="object-contain" />
+                                                            </div>
                                                         ) : (
-                                                            <span className="text-sm sm:text-base font-black text-center">
-                                                                {opt.name}
-                                                            </span>
+                                                            <span className="text-xl sm:text-2xl font-bold font-arabic">{opt.name}</span>
                                                         )}
                                                     </button>
                                                 );
@@ -1130,8 +1108,14 @@ export function ElifbaStepPracticeDialog({
                                                     onClick={() => playStageAudio(item.audio)}
                                                     className="px-2.5 py-1.5 rounded-xl bg-white border border-amber-300 text-xs font-bold text-slate-800 hover:bg-amber-100 flex items-center gap-1.5 shrink-0 cursor-pointer"
                                                 >
-                                                    <Volume2 className="w-3.5 h-3.5 text-amber-600" />
-                                                    <span>{item.name}</span>
+                                                    <Volume2 className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                                                    {item.img ? (
+                                                        <span className="relative w-10 h-6 inline-block">
+                                                            <Image src={item.img} alt={`Kart #${mIdx}`} fill className="object-contain" />
+                                                        </span>
+                                                    ) : (
+                                                        <span>{item.name}</span>
+                                                    )}
                                                 </button>
                                             );
                                         })}
