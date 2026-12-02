@@ -1001,7 +1001,7 @@ export function LessonContentViewer({
            <div className={cn(
                "relative z-10 w-full flex flex-col justify-start",
                (isTeacher || isFullWidthStep) ? "h-full" : "min-h-full",
-               !isFullWidthStep && (isTeacher ? "py-2 px-3 md:px-6" : "py-3 sm:py-5 px-3 sm:px-6 md:px-8 max-w-4xl mx-auto")
+               !isFullWidthStep && (isTeacher ? "py-2 px-3 md:px-6" : ((['conceptExplanation', 'flashcard', 'anagramFlashcard'].includes(currentStep?.type || '') || (/kavram|anahtar/i.test(currentStep?.title || '') && !/hedef|kazan/i.test(currentStep?.title || ''))) ? "py-3 sm:py-5 px-3 sm:px-6 md:px-8 max-w-5xl mx-auto" : "py-3 sm:py-5 px-3 sm:px-6 md:px-8 max-w-4xl mx-auto"))
            )}>
               <AnimatePresence mode="wait" custom={direction}>
                 {(() => {
