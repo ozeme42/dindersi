@@ -4,55 +4,50 @@ import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react'
 import Link from 'next/link';
 import Image from 'next/image';
 import confetti from 'canvas-confetti';
-import { 
-    Dialog, 
-    DialogContent, 
-    DialogHeader, 
-    DialogTitle 
+import {
+    Dialog,
+    DialogContent,
+    DialogHeader,
+    DialogTitle,
 } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
-import { 
-    DIYANET_ELIFBA_STAGES, 
-    getStageItemAssetUrls, 
+import {
+    DIYANET_ELIFBA_STAGES,
+    getStageItemAssetUrls,
     getStageItemMeta,
     getNextDiyanetStage,
-    ElifbaStage
 } from '@/lib/elifba-curriculum';
-import { 
-    Volume2, 
+import { ELIFBA_UNITS } from '@/lib/elifba-data';
+import {
+    Volume2,
     VolumeX,
-    Play, 
-    Pause, 
-    RotateCcw, 
-    CheckCircle2, 
-    XCircle, 
-    Award, 
-    Sparkles, 
-    Gamepad2, 
-    Star, 
-    Heart, 
-    Trophy, 
-    ArrowRight, 
-    ArrowLeft, 
-    Shuffle, 
-    HelpCircle, 
-    Flame, 
-    BookOpen, 
+    Play,
+    RotateCcw,
+    CheckCircle2,
+    XCircle,
+    Sparkles,
+    Gamepad2,
+    Star,
+    Heart,
+    Trophy,
+    ArrowRight,
+    ArrowLeft,
     GraduationCap,
     Check,
     ChevronRight,
     ChevronLeft,
     Lightbulb,
-    FastForward
+    BookOpen,
+    Compass,
+    Gauge,
 } from 'lucide-react';
 
 // Web Audio API Sentezleyicisi (Sıfır gecikmeli ses efektleri)
 const playToneSound = (type: 'correct' | 'wrong' | 'celebrate' | 'click') => {
     try {
-        const AudioCtx = window.AudioContext || (window as any).webkitAudioContext;
+        const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
         if (!AudioCtx) return;
         const ctx = new AudioCtx();
 
@@ -60,23 +55,17 @@ const playToneSound = (type: 'correct' | 'wrong' | 'celebrate' | 'click') => {
             const osc1 = ctx.createOscillator();
             const osc2 = ctx.createOscillator();
             const gain = ctx.createGain();
-
             osc1.type = 'triangle';
             osc2.type = 'sine';
-
-            osc1.frequency.setValueAtTime(523.25, ctx.currentTime); // C5
-            osc1.frequency.exponentialRampToValueAtTime(783.99, ctx.currentTime + 0.12); // G5
-
-            osc2.frequency.setValueAtTime(659.25, ctx.currentTime + 0.05); // E5
-            osc2.frequency.exponentialRampToValueAtTime(1046.50, ctx.currentTime + 0.22); // C6
-
-            gain.gain.setValueAtTime(0.15, ctx.currentTime);
+            osc1.frequency.setValueAtTime(523.25, ctx.currentTime);
+            osc1.frequency.exponentialRampToValueAtTime(783.99, ctx.currentTime + 0.12);
+            osc2.frequency.setValueAtTime(659.25, ctx.currentTime + 0.05);
+            osc2.frequency.exponentialRampToValueAtTime(1046.5, ctx.currentTime + 0.22);
+            gain.gain.setValueAtTime(0.14, ctx.currentTime);
             gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.32);
-
             osc1.connect(gain);
             osc2.connect(gain);
             gain.connect(ctx.destination);
-
             osc1.start();
             osc2.start(ctx.currentTime + 0.04);
             osc1.stop(ctx.currentTime + 0.32);
@@ -87,22 +76,20 @@ const playToneSound = (type: 'correct' | 'wrong' | 'celebrate' | 'click') => {
             osc.type = 'sawtooth';
             osc.frequency.setValueAtTime(260, ctx.currentTime);
             osc.frequency.exponentialRampToValueAtTime(160, ctx.currentTime + 0.25);
-
-            gain.gain.setValueAtTime(0.12, ctx.currentTime);
+            gain.gain.setValueAtTime(0.11, ctx.currentTime);
             gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.28);
-
             osc.connect(gain);
             gain.connect(ctx.destination);
             osc.start();
             osc.stop(ctx.currentTime + 0.28);
         } else if (type === 'celebrate') {
-            const notes = [523.25, 659.25, 783.99, 1046.50];
+            const notes = [523.25, 659.25, 783.99, 1046.5];
             notes.forEach((freq, idx) => {
                 const osc = ctx.createOscillator();
                 const gain = ctx.createGain();
                 osc.type = 'triangle';
                 osc.frequency.setValueAtTime(freq, ctx.currentTime + idx * 0.1);
-                gain.gain.setValueAtTime(0.15, ctx.currentTime + idx * 0.1);
+                gain.gain.setValueAtTime(0.14, ctx.currentTime + idx * 0.1);
                 gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + idx * 0.1 + 0.3);
                 osc.connect(gain);
                 gain.connect(ctx.destination);
@@ -114,14 +101,14 @@ const playToneSound = (type: 'correct' | 'wrong' | 'celebrate' | 'click') => {
             const gain = ctx.createGain();
             osc.type = 'sine';
             osc.frequency.setValueAtTime(800, ctx.currentTime);
-            gain.gain.setValueAtTime(0.05, ctx.currentTime);
+            gain.gain.setValueAtTime(0.04, ctx.currentTime);
             gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.05);
             osc.connect(gain);
             gain.connect(ctx.destination);
             osc.start();
             osc.stop(ctx.currentTime + 0.05);
         }
-    } catch (e) {
+    } catch {
         // Ses sentezi desteklenmiyorsa sessizce geç
     }
 };
@@ -133,7 +120,6 @@ export type ElifbaStepPracticeDialogProps = {
     onSelectNextStage?: (nextStageId: string) => void;
 };
 
-// Soru Tipi Tanımı
 type QuizQuestion = {
     id: string;
     type: 'audio_to_card' | 'card_to_name' | 'true_false';
@@ -146,33 +132,44 @@ type QuizQuestion = {
         name: string;
         isCorrect: boolean;
     }[];
-    // True/False soruları için
     tfData?: {
         displayedName: string;
         isMatch: boolean;
     };
 };
 
+type ResolvedStage = {
+    id: string;
+    stepNumber: number;
+    title: string;
+    shortTitle: string;
+    sectionTitle: string;
+    itemCount: number;
+    isDua: boolean;
+};
+
 export function ElifbaStepPracticeDialog({
     open,
     onOpenChange,
     initialStageId = 'cuz1',
-    onSelectNextStage
+    onSelectNextStage,
 }: ElifbaStepPracticeDialogProps) {
     const [currentStageId, setCurrentStageId] = useState<string>(initialStageId);
     const [activeTab, setActiveTab] = useState<'exercise' | 'quiz' | 'result'>('exercise');
-    
+
     // Ses Kontrolleri
     const [soundEnabled, setSoundEnabled] = useState<boolean>(true);
     const [isPlayingAudio, setIsPlayingAudio] = useState<boolean>(false);
     const [playbackRate, setPlaybackRate] = useState<number>(1.0);
     const audioRef = useRef<HTMLAudioElement | null>(null);
+    const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const contentScrollRef = useRef<HTMLDivElement | null>(null);
 
     // Egzersiz Modu State'leri
     const [exerciseIndex, setExerciseIndex] = useState<number>(1);
     const [completedItems, setCompletedItems] = useState<Record<number, boolean>>({});
 
-    // Soru Arenası (Quiz) State'leri
+    // Oyun & Test (Quiz) State'leri
     const [questions, setQuestions] = useState<QuizQuestion[]>([]);
     const [currentQuestionIndex, setCurrentQuestionIndex] = useState<number>(0);
     const [score, setScore] = useState<number>(0);
@@ -181,75 +178,172 @@ export function ElifbaStepPracticeDialog({
     const [lives, setLives] = useState<number>(3);
     const [selectedOptionIndex, setSelectedOptionIndex] = useState<number | null>(null);
     const [answerFeedback, setAnswerFeedback] = useState<'correct' | 'wrong' | null>(null);
-    const [mistakes, setMistakes] = useState<number[]>([]); // Yanlış yapılan kart index'leri
+    const [mistakes, setMistakes] = useState<number[]>([]);
 
-    // Aşama Bilgileri
-    const currentStage: ElifbaStage = useMemo(() => {
-        return (
-            DIYANET_ELIFBA_STAGES.find(s => s.id === currentStageId) ||
-            DIYANET_ELIFBA_STAGES.find(s => String(s.stepNumber) === currentStageId) ||
-            DIYANET_ELIFBA_STAGES[0]
-        );
+    useEffect(() => {
+        contentScrollRef.current?.scrollTo({ top: 0 });
+    }, [activeTab, currentQuestionIndex]);
+
+    // Aşama veya Namaz Duası Çözümleme
+    const matchedUnit = useMemo(() => {
+        return ELIFBA_UNITS.find((u) => u.id === currentStageId);
     }, [currentStageId]);
 
-    const nextStage = useMemo(() => {
-        return getNextDiyanetStage(currentStage.id);
-    }, [currentStage.id]);
+    const currentStage: ResolvedStage = useMemo(() => {
+        const diyanetStage =
+            DIYANET_ELIFBA_STAGES.find((s) => s.id === currentStageId) ||
+            DIYANET_ELIFBA_STAGES.find((s) => String(s.stepNumber) === currentStageId);
 
-    // Initial Stage değişince güncelle
+        if (diyanetStage) {
+            return {
+                id: diyanetStage.id,
+                stepNumber: diyanetStage.stepNumber,
+                title: diyanetStage.title,
+                shortTitle: diyanetStage.shortTitle || diyanetStage.sectionTitle,
+                sectionTitle: diyanetStage.sectionTitle,
+                itemCount: diyanetStage.itemCount,
+                isDua: false,
+            };
+        }
+
+        if (matchedUnit) {
+            return {
+                id: matchedUnit.id,
+                stepNumber: matchedUnit.number,
+                title: matchedUnit.title,
+                shortTitle: matchedUnit.shortTitle,
+                sectionTitle: matchedUnit.type === 'dua' ? 'Namaz Duaları' : 'Elifba Cüzü',
+                itemCount: matchedUnit.itemCount,
+                isDua: matchedUnit.type === 'dua',
+            };
+        }
+
+        const fallback = DIYANET_ELIFBA_STAGES[0];
+        return {
+            id: fallback.id,
+            stepNumber: fallback.stepNumber,
+            title: fallback.title,
+            shortTitle: fallback.shortTitle || fallback.sectionTitle,
+            sectionTitle: fallback.sectionTitle,
+            itemCount: fallback.itemCount,
+            isDua: false,
+        };
+    }, [currentStageId, matchedUnit]);
+
+    const nextStage = useMemo(() => {
+        if (currentStage.isDua) {
+            const duaIdx = ELIFBA_UNITS.findIndex((u) => u.id === currentStage.id);
+            const candidate = duaIdx >= 0 ? ELIFBA_UNITS[duaIdx + 1] : undefined;
+            if (candidate && candidate.type === 'dua') {
+                return { id: candidate.id, stepNumber: candidate.number, title: candidate.title, isDua: true };
+            }
+            return null;
+        }
+        const diyanetNext = getNextDiyanetStage(currentStage.id);
+        return diyanetNext ? { id: diyanetNext.id, stepNumber: diyanetNext.stepNumber, title: diyanetNext.title, isDua: false } : null;
+    }, [currentStage.id, currentStage.isDua]);
+
+    // Görsel / Ses / Meta Çözümleyici (Cüz + Dua ortak)
+    const resolveStageItem = useCallback(
+        (stageId: string, itemIdx: number) => {
+            const unit = ELIFBA_UNITS.find((u) => u.id === stageId);
+            const unitItem = unit?.items.find((it) => it.index === itemIdx) || unit?.items[itemIdx - 1];
+            const asset = getStageItemAssetUrls(stageId, itemIdx);
+            const meta = getStageItemMeta(stageId, itemIdx);
+
+            const name =
+                (meta?.name && !meta.name.startsWith('Öğe ') ? meta.name : '') ||
+                (asset?.name && !asset.name.startsWith('Örnek ') ? asset.name : '') ||
+                unitItem?.alt ||
+                (unit?.type === 'dua' ? `${itemIdx}. Bölüm` : `Örnek #${itemIdx}`);
+
+            return {
+                img: unitItem?.img || asset?.img || '',
+                audio: unitItem?.audio || asset?.audio || '',
+                name,
+                arabic: meta?.arabic,
+                desc: meta?.desc,
+            };
+        },
+        []
+    );
+
+    const clearPendingTimersAndAudio = useCallback(() => {
+        if (advanceTimerRef.current) {
+            clearTimeout(advanceTimerRef.current);
+            advanceTimerRef.current = null;
+        }
+        if (audioRef.current) {
+            audioRef.current.pause();
+            audioRef.current.currentTime = 0;
+        }
+        setIsPlayingAudio(false);
+    }, []);
+
+    // Modal kapanınca sesi ve bekleyen zamanlayıcıları durdur
+    useEffect(() => {
+        if (!open) {
+            clearPendingTimersAndAudio();
+        }
+        return () => {
+            clearPendingTimersAndAudio();
+        };
+    }, [open, clearPendingTimersAndAudio]);
+
+    // Initial Stage değişince sıfırla
     useEffect(() => {
         if (initialStageId) {
             setCurrentStageId(initialStageId);
             setExerciseIndex(1);
             setCompletedItems({});
             setActiveTab('exercise');
+            setSelectedOptionIndex(null);
+            setAnswerFeedback(null);
         }
     }, [initialStageId]);
 
-    // Aktif Kart Varlığı (Egzersiz)
-    const currentAsset = useMemo(() => {
-        return getStageItemAssetUrls(currentStage.id, exerciseIndex);
-    }, [currentStage.id, exerciseIndex]);
-
-    const currentMeta = useMemo(() => {
-        return getStageItemMeta(currentStage.id, exerciseIndex);
-    }, [currentStage.id, exerciseIndex]);
+    const currentItem = useMemo(() => {
+        return resolveStageItem(currentStage.id, exerciseIndex);
+    }, [resolveStageItem, currentStage.id, exerciseIndex]);
 
     // Orijinal Sesi Çal
-    const playStageAudio = useCallback((customAudioUrl?: string, customRate?: number) => {
-        if (!soundEnabled) return;
-        const targetUrl = customAudioUrl || currentAsset?.audio;
-        if (!targetUrl) return;
+    const playStageAudio = useCallback(
+        (customAudioUrl?: string, customRate?: number) => {
+            if (!soundEnabled) return;
+            const targetUrl = customAudioUrl || currentItem.audio;
+            if (!targetUrl) return;
 
-        try {
-            if (audioRef.current) {
-                audioRef.current.pause();
-                audioRef.current.currentTime = 0;
+            try {
+                if (audioRef.current) {
+                    audioRef.current.pause();
+                    audioRef.current.currentTime = 0;
+                }
+                const audio = new Audio(targetUrl);
+                audio.playbackRate = customRate ?? playbackRate;
+                audioRef.current = audio;
+
+                setIsPlayingAudio(true);
+                audio.play().catch((e) => console.log('Ses oynatma uyarısı:', e));
+
+                audio.onended = () => setIsPlayingAudio(false);
+                audio.onerror = () => setIsPlayingAudio(false);
+            } catch (e) {
+                console.error('Audio error:', e);
+                setIsPlayingAudio(false);
             }
-            const audio = new Audio(targetUrl);
-            audio.playbackRate = customRate ?? playbackRate;
-            audioRef.current = audio;
-
-            setIsPlayingAudio(true);
-            audio.play().catch(e => console.log("Ses oynatma uyarısı:", e));
-
-            audio.onended = () => setIsPlayingAudio(false);
-            audio.onerror = () => setIsPlayingAudio(false);
-        } catch (e) {
-            console.error("Audio error:", e);
-            setIsPlayingAudio(false);
-        }
-    }, [soundEnabled, currentAsset?.audio, playbackRate]);
+        },
+        [soundEnabled, currentItem.audio, playbackRate]
+    );
 
     // Egzersizde kart değiştikçe sesi otomatik çal
     useEffect(() => {
-        if (open && activeTab === 'exercise' && currentAsset?.audio) {
+        if (open && activeTab === 'exercise' && currentItem.audio) {
             const timer = setTimeout(() => {
-                playStageAudio();
+                playStageAudio(currentItem.audio);
             }, 150);
             return () => clearTimeout(timer);
         }
-    }, [open, activeTab, exerciseIndex, currentAsset?.audio, playStageAudio]);
+    }, [open, activeTab, exerciseIndex, currentItem.audio, playStageAudio]);
 
     // Egzersiz Tamamlama Yüzdesi
     const exercisePercent = useMemo(() => {
@@ -259,91 +353,80 @@ export function ElifbaStepPracticeDialog({
         return Math.round((done / total) * 100);
     }, [currentStage.itemCount, completedItems]);
 
-    // Kartı "Okudum / Tekrar Ettim" Olarak İşaretle
     const handleMarkItemDone = () => {
         if (soundEnabled) playToneSound('click');
-        setCompletedItems(prev => ({ ...prev, [exerciseIndex]: true }));
-        
-        // Eğer son kart değilse bir sonrakine geç
+        setCompletedItems((prev) => ({ ...prev, [exerciseIndex]: true }));
         if (exerciseIndex < currentStage.itemCount) {
-            setExerciseIndex(prev => prev + 1);
+            setExerciseIndex((prev) => prev + 1);
         }
     };
 
-    // Dinamik Soru Üretici (Her oynayışta rastgele ve taze)
+    // Dinamik Soru Üretici
     const generateQuizQuestions = useCallback(() => {
         const totalItems = currentStage.itemCount;
         if (totalItems <= 1) return [];
 
         const indices = Array.from({ length: totalItems }, (_, i) => i + 1);
-        // Karıştır
         const shuffledIndices = [...indices].sort(() => 0.5 - Math.random());
-        // 6 ila 10 soru seç
-        const questionCount = Math.min(Math.max(6, Math.floor(totalItems * 0.5)), 10);
+        const questionCount = Math.min(Math.max(Math.min(6, totalItems), Math.floor(totalItems * 0.5)), 10);
         const selectedTargets = shuffledIndices.slice(0, questionCount);
 
-        const newQuestions: QuizQuestion[] = selectedTargets.map((targetIdx, qNum) => {
-            const targetAsset = getStageItemAssetUrls(currentStage.id, targetIdx);
-            const otherIndices = indices.filter(idx => idx !== targetIdx).sort(() => 0.5 - Math.random());
-            const distractorIndices = otherIndices.slice(0, 3);
-            
-            // Seçenekler
+        return selectedTargets.map((targetIdx, qNum) => {
+            const targetItem = resolveStageItem(currentStage.id, targetIdx);
+            const otherIndices = indices.filter((idx) => idx !== targetIdx).sort(() => 0.5 - Math.random());
+            const distractorIndices = otherIndices.slice(0, Math.min(3, otherIndices.length));
+
             const allOptionIndices = [targetIdx, ...distractorIndices].sort(() => 0.5 - Math.random());
-            const options = allOptionIndices.map(optIdx => {
-                const a = getStageItemAssetUrls(currentStage.id, optIdx);
+            const options = allOptionIndices.map((optIdx) => {
+                const resolved = resolveStageItem(currentStage.id, optIdx);
                 return {
                     index: optIdx,
-                    img: a?.img || '',
-                    name: a?.name || `Örnek ${optIdx}`,
-                    isCorrect: optIdx === targetIdx
+                    img: resolved.img,
+                    name: resolved.name,
+                    isCorrect: optIdx === targetIdx,
                 };
             });
 
-            // Soru Tiplerini Dönüşümlü Ver (Sesli Bulmaca, Harf Tanıma, Doğru/Yanlış)
             const typeModulo = qNum % 3;
-            let qType: QuizQuestion['type'] = 'audio_to_card';
-            let promptText = 'Dinlediğiniz ses hangi harf veya kelimeye aittir?';
-
-            if (typeModulo === 1) {
-                qType = 'card_to_name';
-                promptText = 'Bu görseldeki harf veya kelimenin doğru okunuşu hangisidir?';
-            } else if (typeModulo === 2) {
-                qType = 'true_false';
-                // %50 ihtimalle doğru eşleşme, %50 yanlış eşleşme
+            if (typeModulo === 2 && otherIndices.length > 0) {
                 const isMatch = Math.random() > 0.5;
-                const displayedName = isMatch 
-                    ? (targetAsset?.name || 'Harf')
-                    : (getStageItemAssetUrls(currentStage.id, otherIndices[0])?.name || 'Harf');
+                const wrongItem = resolveStageItem(currentStage.id, otherIndices[0]);
+                const displayedName = isMatch ? targetItem.name : wrongItem.name;
 
                 return {
                     id: `q-${qNum + 1}`,
-                    type: qType,
+                    type: 'true_false' as const,
                     targetIndex: targetIdx,
-                    promptText: `Bu ses ile harfin okunuşu doğru mu eşleşiyor?`,
-                    audioUrl: targetAsset?.audio,
+                    promptText: 'Görseldeki okunuş ile ses doğru mu eşleşiyor?',
+                    audioUrl: targetItem.audio,
                     options: [],
                     tfData: {
                         displayedName,
-                        isMatch: isMatch
-                    }
+                        isMatch,
+                    },
                 };
             }
+
+            const qType = typeModulo === 1 ? ('card_to_name' as const) : ('audio_to_card' as const);
+            const promptText =
+                qType === 'card_to_name'
+                    ? 'Bu görseldeki okunuş aşağıdakilerden hangisidir?'
+                    : 'Dinlediğin ses hangi karta aittir?';
 
             return {
                 id: `q-${qNum + 1}`,
                 type: qType,
                 targetIndex: targetIdx,
                 promptText,
-                audioUrl: targetAsset?.audio,
-                options
+                audioUrl: targetItem.audio,
+                options,
             };
         });
+    }, [currentStage.id, currentStage.itemCount, resolveStageItem]);
 
-        return newQuestions;
-    }, [currentStage.id, currentStage.itemCount]);
-
-    // Sorularla Pekiştirme Modunu Başlat
+    // Oyunu Başlat
     const handleStartQuiz = () => {
+        clearPendingTimersAndAudio();
         const generated = generateQuizQuestions();
         setQuestions(generated);
         setCurrentQuestionIndex(0);
@@ -356,129 +439,93 @@ export function ElifbaStepPracticeDialog({
         setAnswerFeedback(null);
         setActiveTab('quiz');
 
-        // İlk sorunun sesini çal (eğer sesli soruysa)
         if (generated.length > 0 && generated[0].audioUrl) {
-            setTimeout(() => {
+            advanceTimerRef.current = setTimeout(() => {
                 playStageAudio(generated[0].audioUrl);
-            }, 300);
+            }, 250);
         }
     };
 
-    // Mevcut Soru
     const currentQuestion = questions[currentQuestionIndex];
 
-    // Sorunun Sesini Çal
     const playCurrentQuestionAudio = () => {
         if (currentQuestion?.audioUrl) {
             playStageAudio(currentQuestion.audioUrl);
         }
     };
 
-    // Çoktan Seçmeli Seçenek Tıklama
-    const handleSelectOption = (optIndex: number) => {
-        if (selectedOptionIndex !== null || !currentQuestion) return; // Zaten tıklandıysa engelle
-
-        setSelectedOptionIndex(optIndex);
-        const selected = currentQuestion.options.find(o => o.index === optIndex);
-        const isRight = selected?.isCorrect ?? false;
-
-        if (isRight) {
-            if (soundEnabled) playToneSound('correct');
-            setAnswerFeedback('correct');
-            const newStreak = streak + 1;
-            setStreak(newStreak);
-            if (newStreak > maxStreak) setMaxStreak(newStreak);
-            setScore(prev => prev + 100 + (newStreak > 1 ? newStreak * 20 : 0));
-        } else {
-            if (soundEnabled) playToneSound('wrong');
-            setAnswerFeedback('wrong');
-            setStreak(0);
-            setLives(prev => Math.max(0, prev - 1));
-            setMistakes(prev => Array.from(new Set([...prev, currentQuestion.targetIndex])));
-            // Doğru cevabın sesini öğretici olarak dinlet
-            if (currentQuestion.audioUrl) {
-                setTimeout(() => playStageAudio(currentQuestion.audioUrl), 500);
-            }
-        }
-
-        // 1.4 saniye sonra sonraki soruya geç
-        setTimeout(() => {
-            advanceQuestion();
-        }, 1400);
-    };
-
-    // Doğru / Yanlış (True/False) Seçeneği Tıklama
-    const handleSelectTF = (userChoice: boolean) => {
-        if (selectedOptionIndex !== null || !currentQuestion || !currentQuestion.tfData) return;
-
-        const isRight = userChoice === currentQuestion.tfData.isMatch;
-        setSelectedOptionIndex(userChoice ? 1 : 0);
-
-        if (isRight) {
-            if (soundEnabled) playToneSound('correct');
-            setAnswerFeedback('correct');
-            const newStreak = streak + 1;
-            setStreak(newStreak);
-            if (newStreak > maxStreak) setMaxStreak(newStreak);
-            setScore(prev => prev + 100 + (newStreak > 1 ? newStreak * 20 : 0));
-        } else {
-            if (soundEnabled) playToneSound('wrong');
-            setAnswerFeedback('wrong');
-            setStreak(0);
-            setLives(prev => Math.max(0, prev - 1));
-            setMistakes(prev => Array.from(new Set([...prev, currentQuestion.targetIndex])));
-            if (currentQuestion.audioUrl) {
-                setTimeout(() => playStageAudio(currentQuestion.audioUrl), 500);
-            }
-        }
-
-        setTimeout(() => {
-            advanceQuestion();
-        }, 1400);
-    };
-
-    // Sonraki Soruya Geç veya Sonuç Ekranına Ulaş
-    const advanceQuestion = () => {
+    const advanceQuestion = (nextLives: number, nextScore: number) => {
         setSelectedOptionIndex(null);
         setAnswerFeedback(null);
 
-        if (currentQuestionIndex + 1 < questions.length && lives > 0) {
+        if (nextLives <= 0) {
+            // Can bittiğinde sonuç ekranına sıçrama yerine tekrar deneme kartını açık bırak
+            return;
+        }
+
+        if (currentQuestionIndex + 1 < questions.length) {
             const nextIdx = currentQuestionIndex + 1;
             setCurrentQuestionIndex(nextIdx);
             const nextQ = questions[nextIdx];
             if (nextQ?.audioUrl) {
-                setTimeout(() => playStageAudio(nextQ.audioUrl), 200);
+                advanceTimerRef.current = setTimeout(() => playStageAudio(nextQ.audioUrl), 180);
             }
         } else {
-            // Test Bitti -> Sonuç Ekranı
             setActiveTab('result');
             if (soundEnabled) playToneSound('celebrate');
             confetti({
-                particleCount: 150,
-                spread: 80,
-                origin: { y: 0.6 }
+                particleCount: 130,
+                spread: 75,
+                origin: { y: 0.6 },
             });
 
-            // LocalStorage'a ilerlemeyi kaydet
             try {
                 const storageKey = `elifba_practice_${currentStage.id}`;
                 const prevBest = localStorage.getItem(storageKey);
-                const currentFinalScore = score;
-                if (!prevBest || Number(prevBest) < currentFinalScore) {
-                    localStorage.setItem(storageKey, String(currentFinalScore));
+                if (!prevBest || Number(prevBest) < nextScore) {
+                    localStorage.setItem(storageKey, String(nextScore));
                 }
-            } catch {}
+            } catch {
+                // Depolama hatası yok sayılır
+            }
         }
     };
 
-    // Canlar Bittiğinde Yeniden Dene
-    const handleRetryQuiz = () => {
-        handleStartQuiz();
+    const handleQuizAnswer = (isRight: boolean, selectionValue: number) => {
+        if (selectedOptionIndex !== null || !currentQuestion) return;
+
+        setSelectedOptionIndex(selectionValue);
+        let nextScore = score;
+        let nextLives = lives;
+
+        if (isRight) {
+            if (soundEnabled) playToneSound('correct');
+            setAnswerFeedback('correct');
+            const newStreak = streak + 1;
+            setStreak(newStreak);
+            if (newStreak > maxStreak) setMaxStreak(newStreak);
+            nextScore = score + 100 + (newStreak > 1 ? newStreak * 20 : 0);
+            setScore(nextScore);
+        } else {
+            if (soundEnabled) playToneSound('wrong');
+            setAnswerFeedback('wrong');
+            setStreak(0);
+            nextLives = Math.max(0, lives - 1);
+            setLives(nextLives);
+            setMistakes((prev) => Array.from(new Set([...prev, currentQuestion.targetIndex])));
+            if (currentQuestion.audioUrl) {
+                setTimeout(() => playStageAudio(currentQuestion.audioUrl), 400);
+            }
+        }
+
+        advanceTimerRef.current = setTimeout(() => {
+            advanceQuestion(nextLives, nextScore);
+        }, 1250);
     };
 
-    // Sonraki Diyanet Adımına Geç
     const handleGoToNextStage = () => {
         if (!nextStage) return;
+        clearPendingTimersAndAudio();
         setCurrentStageId(nextStage.id);
         setExerciseIndex(1);
         setCompletedItems({});
@@ -486,11 +533,9 @@ export function ElifbaStepPracticeDialog({
         onSelectNextStage?.(nextStage.id);
     };
 
-    // Yıldız Hesabı
     const starsCount = useMemo(() => {
         if (questions.length === 0) return 3;
-        const totalPossibleScore = questions.length * 100;
-        const ratio = score / totalPossibleScore;
+        const ratio = score / (questions.length * 100);
         if (ratio >= 0.8) return 3;
         if (ratio >= 0.5) return 2;
         return 1;
@@ -498,197 +543,185 @@ export function ElifbaStepPracticeDialog({
 
     return (
         <Dialog open={open} onOpenChange={onOpenChange}>
-            <DialogContent className="w-[98vw] sm:w-[96vw] max-w-4xl h-[95dvh] max-h-[95dvh] p-0 rounded-3xl bg-slate-950 text-slate-100 border border-white/15 shadow-2xl overflow-hidden flex flex-col touch-manipulation">
-                
-                {/* ══ 1. ÜST HEADER (Aşama Başlığı, Sekmeler ve Ses Aç/Kapa) ══ */}
-                <DialogHeader className="p-3 sm:p-5 border-b border-white/10 bg-slate-900/90 backdrop-blur-md flex flex-row items-center justify-between gap-2 sm:gap-3 space-y-0 shrink-0">
-                    <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-                        <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-amber-500 via-orange-500 to-rose-600 flex items-center justify-center text-white shadow-md shadow-amber-900/40 shrink-0">
-                            <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 text-amber-100" />
+            <DialogContent className="w-[96vw] sm:w-[94vw] max-w-4xl h-[92dvh] max-h-[92dvh] p-0 rounded-3xl bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 border-2 border-slate-200 shadow-2xl overflow-hidden flex flex-col touch-manipulation">
+                {/* ══ 1. ÜST HEADER ══ */}
+                <DialogHeader className="px-3.5 sm:px-5 py-3 pr-12 sm:pr-14 border-b border-slate-200/80 bg-white/90 backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 space-y-0 shrink-0 text-left">
+                    <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center text-white shadow-sm shrink-0">
+                            <Sparkles className="w-4 h-4 sm:w-5 sm:h-5" />
                         </div>
                         <div className="min-w-0">
-                            <div className="flex items-center gap-1.5 sm:gap-2">
-                                <Badge className="bg-amber-500/20 text-amber-300 border-amber-500/30 text-[9px] sm:text-[10px] font-black uppercase tracking-wider px-1.5 py-0">
-                                    Adım {currentStage.stepNumber}
-                                </Badge>
-                                <span className="text-[10px] sm:text-[11px] text-slate-400 font-medium truncate hidden xs:inline">
+                            <div className="flex items-center gap-1.5">
+                                <span className="inline-flex items-center px-2 py-0.5 rounded-lg text-[10px] font-black bg-sky-50 text-sky-700 border border-sky-200 uppercase tracking-wider">
+                                    {currentStage.isDua ? `Dua ${currentStage.stepNumber}` : `Adım ${currentStage.stepNumber}`}
+                                </span>
+                                <span className="text-[11px] text-slate-500 font-semibold truncate hidden sm:inline">
                                     {currentStage.shortTitle || currentStage.sectionTitle}
                                 </span>
                             </div>
-                            <DialogTitle className="text-xs sm:text-base md:text-lg font-black text-white truncate drop-shadow-sm mt-0.5">
+                            <DialogTitle className="text-sm sm:text-base font-headline font-black text-slate-900 truncate mt-0.5">
                                 {currentStage.title}
                             </DialogTitle>
                         </div>
                     </div>
 
-                    {/* Mod Değiştirici Hap Sekmeler */}
-                    <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-                        <div className="flex items-center p-0.5 sm:p-1 rounded-2xl bg-slate-950 border border-white/10 text-xs">
+                    {/* Sekmeler & Ses Kontrolleri */}
+                    <div className="flex items-center justify-between sm:justify-end gap-1.5 sm:gap-2 shrink-0">
+                        <div className="flex items-center p-1 rounded-2xl bg-slate-100 border-2 border-slate-200 text-xs">
                             <button
                                 type="button"
-                                onClick={() => setActiveTab('exercise')}
+                                onClick={() => {
+                                    clearPendingTimersAndAudio();
+                                    setActiveTab('exercise');
+                                }}
                                 className={cn(
-                                    "px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl font-bold transition-all cursor-pointer flex items-center gap-1 text-[11px] sm:text-xs",
+                                    'px-2.5 sm:px-3 py-1 rounded-xl font-extrabold transition-all cursor-pointer flex items-center gap-1 text-[11px] sm:text-xs',
                                     activeTab === 'exercise'
-                                        ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-sm"
-                                        : "text-slate-400 hover:text-white"
+                                        ? 'bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow-sm'
+                                        : 'text-slate-600 hover:text-slate-900'
                                 )}
                             >
-                                <BookOpen className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-                                <span className="hidden sm:inline">1. Egzersiz</span>
-                                <span className="sm:hidden">Egzersiz</span>
+                                <BookOpen className="w-3.5 h-3.5" />
+                                <span>1. Egzersiz</span>
                             </button>
                             <button
                                 type="button"
                                 onClick={handleStartQuiz}
                                 className={cn(
-                                    "px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl font-bold transition-all cursor-pointer flex items-center gap-1 text-[11px] sm:text-xs",
+                                    'px-2.5 sm:px-3 py-1 rounded-xl font-extrabold transition-all cursor-pointer flex items-center gap-1 text-[11px] sm:text-xs',
                                     activeTab === 'quiz'
-                                        ? "bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-sm"
-                                        : "text-slate-400 hover:text-white"
+                                        ? 'bg-gradient-to-r from-sky-500 to-indigo-600 text-white shadow-sm'
+                                        : 'text-slate-600 hover:text-slate-900'
                                 )}
                             >
-                                <Gamepad2 className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-                                <span className="hidden sm:inline">2. Oyun &amp; Test</span>
-                                <span className="sm:hidden">Oyun</span>
+                                <Gamepad2 className="w-3.5 h-3.5" />
+                                <span>2. Oyun</span>
                             </button>
                             {activeTab === 'result' && (
-                                <button
-                                    type="button"
-                                    className="px-2 sm:px-3 py-1 sm:py-1.5 rounded-xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 text-white shadow-sm flex items-center gap-1 text-[11px] sm:text-xs"
-                                >
-                                    <Trophy className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-                                    <span className="hidden sm:inline">3. Başarı</span>
-                                    <span className="sm:hidden">Başarı</span>
-                                </button>
+                                <span className="px-2.5 sm:px-3 py-1 rounded-xl font-extrabold bg-amber-400 text-slate-950 shadow-sm flex items-center gap-1 text-[11px] sm:text-xs">
+                                    <Trophy className="w-3.5 h-3.5" />
+                                    <span>Sonuç</span>
+                                </span>
                             )}
                         </div>
 
-                        {/* 🗺️ Büyük Macera Haritası */}
-                        <Link 
-                            href="/elifba/macera"
-                            onClick={() => onOpenChange(false)}
-                            className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-black text-xs shadow-sm transition-all active:scale-95"
-                            title="Büyük Elifba Macerası: 19 Aşamalı Harita ve Rozetler"
-                        >
-                            <span>🗺️ Macera</span>
-                        </Link>
-
-                        {/* Ses Aç / Kapat */}
-                        <Button
-                            size="icon"
-                            variant="ghost"
-                            onClick={() => setSoundEnabled(prev => !prev)}
+                        <button
+                            type="button"
+                            onClick={() => setSoundEnabled((prev) => !prev)}
                             className={cn(
-                                "w-8 h-8 sm:w-9 sm:h-9 rounded-xl border transition-all cursor-pointer shrink-0",
-                                soundEnabled 
-                                    ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-300 hover:bg-emerald-500/20" 
-                                    : "bg-rose-500/10 border-rose-500/30 text-rose-300 hover:bg-rose-500/20"
+                                'w-9 h-9 rounded-xl border-2 border-b-[3px] flex items-center justify-center transition-all cursor-pointer shrink-0 active:translate-y-[1px]',
+                                soundEnabled
+                                    ? 'bg-emerald-50 border-emerald-200 border-b-emerald-300 text-emerald-700 hover:bg-emerald-100'
+                                    : 'bg-rose-50 border-rose-200 border-b-rose-300 text-rose-600 hover:bg-rose-100'
                             )}
-                            title={soundEnabled ? "Sesi Kapat" : "Sesi Aç"}
+                            title={soundEnabled ? 'Sesi Kapat' : 'Sesi Aç'}
+                            aria-label={soundEnabled ? 'Sesi Kapat' : 'Sesi Aç'}
                         >
-                            {soundEnabled ? <Volume2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> : <VolumeX className="w-3.5 h-3.5 sm:w-4 sm:h-4" />}
-                        </Button>
+                            {soundEnabled ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
+                        </button>
                     </div>
                 </DialogHeader>
 
-                {/* ══ 2. İÇERİK ALANI (TAB BAZLI) ══ */}
-                <div className="flex-1 overflow-y-auto custom-scrollbar p-3 sm:p-6 flex flex-col justify-between min-h-0">
-                    
+                {/* ══ 2. İÇERİK ALANI ══ */}
+                <div ref={contentScrollRef} className="flex-1 overflow-y-auto p-3.5 sm:p-5 flex flex-col justify-between min-h-0">
                     {/* ───────────────────────────────────────────────────────────── */}
-                    {/* AŞAMA 1: 🎧 SESLİ EGZERSİZ & KEŞİF (ANTRENMAN MODU) */}
+                    {/* AŞAMA 1: SESLİ EGZERSİZ                                      */}
                     {/* ───────────────────────────────────────────────────────────── */}
                     {activeTab === 'exercise' && (
-                        <div className="flex flex-col items-center justify-between h-full space-y-4 max-w-2xl mx-auto w-full">
-                            
-                            {/* İlerleme ve Bilgi Çubuğu */}
-                            <div className="w-full flex items-center justify-between gap-3 text-xs">
+                        <div className="flex flex-col items-center justify-between h-full gap-3.5 max-w-2xl mx-auto w-full">
+                            {/* İlerleme Çubuğu */}
+                            <div className="w-full flex items-center justify-between gap-3 px-3.5 py-2 rounded-2xl bg-white border-2 border-slate-200 text-xs shadow-sm">
                                 <div className="flex items-center gap-2">
-                                    <span className="font-bold text-slate-300">
+                                    <span className="font-extrabold text-slate-700">
                                         Kart {exerciseIndex} / {currentStage.itemCount}
                                     </span>
                                     {completedItems[exerciseIndex] && (
-                                        <Badge className="bg-emerald-500/20 text-emerald-300 border-emerald-500/30 text-[10px] font-bold">
+                                        <Badge className="bg-emerald-100 text-emerald-700 border-emerald-200 text-[10px] font-black">
                                             ✓ Çalışıldı
                                         </Badge>
                                     )}
                                 </div>
                                 <div className="flex items-center gap-2">
-                                    <span className="text-[11px] text-slate-400 font-mono">
+                                    <span className="text-[11px] text-slate-500 font-bold tabular-nums">
                                         %{exercisePercent} Hazır
                                     </span>
-                                    <div className="w-24 sm:w-32 h-2 rounded-full bg-white/10 overflow-hidden">
-                                        <div 
-                                            className="h-full bg-gradient-to-r from-emerald-500 to-teal-400 transition-all duration-300"
+                                    <div className="w-24 sm:w-32 h-2.5 rounded-full bg-slate-100 border border-slate-200 overflow-hidden">
+                                        <div
+                                            className="h-full bg-gradient-to-r from-emerald-500 to-teal-500 transition-all duration-300"
                                             style={{ width: `${exercisePercent}%` }}
                                         />
                                     </div>
                                 </div>
                             </div>
 
-                            {/* Büyük İnteraktif Harf / Kelime Kartı */}
-                            <div 
+                            {/* Ana Beyaz Dokunsal Kart */}
+                            <div
                                 onClick={() => playStageAudio()}
                                 className={cn(
-                                    "w-full p-6 sm:p-8 rounded-3xl border-2 transition-all duration-300 flex flex-col items-center justify-center cursor-pointer relative group overflow-hidden shadow-2xl",
-                                    isPlayingAudio 
-                                        ? "border-amber-400 bg-gradient-to-b from-amber-500/15 via-slate-900 to-slate-950 shadow-amber-500/20 scale-[1.01]" 
-                                        : "border-white/15 bg-gradient-to-b from-slate-900 to-slate-950 hover:border-emerald-400/60 hover:shadow-emerald-500/15"
+                                    'w-full p-5 sm:p-6 rounded-3xl border-2 border-b-[5px] transition-all duration-200 flex flex-col items-center justify-center cursor-pointer relative group bg-white shadow-sm',
+                                    isPlayingAudio
+                                        ? 'border-sky-500 border-b-sky-600 ring-4 ring-sky-400/30 bg-sky-50/30'
+                                        : 'border-slate-200 border-b-slate-300 hover:border-sky-300'
                                 )}
                             >
-                                {/* Kart Köşesi Numara */}
-                                <div className="absolute top-4 left-4 w-7 h-7 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center text-xs font-mono font-bold text-slate-300">
-                                    {exerciseIndex}
+                                <div className="absolute top-3.5 left-3.5 px-2.5 py-0.5 rounded-lg bg-sky-50 border border-sky-200 text-xs font-mono font-black text-sky-700">
+                                    #{exerciseIndex}
                                 </div>
 
-                                {/* Ses Dalgalanma Göstergesi */}
-                                <div className="absolute top-4 right-4 flex items-center gap-1">
-                                    <div className={cn("p-1.5 rounded-xl border transition-all", isPlayingAudio ? "bg-amber-500 text-slate-950 border-amber-400 animate-pulse" : "bg-white/5 border-white/10 text-slate-400")}>
-                                        <Volume2 className="w-4 h-4" />
-                                    </div>
+                                <div
+                                    className={cn(
+                                        'absolute top-3.5 right-3.5 p-2 rounded-xl border transition-all',
+                                        isPlayingAudio
+                                            ? 'bg-sky-600 text-white border-sky-600 animate-pulse'
+                                            : 'bg-slate-50 border-slate-200 text-slate-500'
+                                    )}
+                                >
+                                    <Volume2 className="w-4 h-4" />
                                 </div>
 
-                                {/* Arapça Görsel veya Karakter */}
-                                <div className="my-3 flex items-center justify-center min-h-[160px] sm:min-h-[200px]">
-                                    {currentAsset?.img ? (
-                                        <div className="relative w-48 h-32 sm:w-64 sm:h-40 flex items-center justify-center transition-transform group-hover:scale-105 duration-300">
-                                            <Image 
-                                                src={currentAsset.img}
-                                                alt={currentAsset.name || 'Elifba Kartı'}
+                                {/* Arapça Görsel */}
+                                <div className="my-2 flex items-center justify-center min-h-[140px] sm:min-h-[175px] w-full">
+                                    {currentItem.img ? (
+                                        <div className="relative w-48 h-28 sm:w-64 sm:h-36 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
+                                            <Image
+                                                src={currentItem.img}
+                                                alt={currentItem.name}
                                                 fill
-                                                className="object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.5)] filter brightness-110"
+                                                className="object-contain"
                                                 priority
                                             />
                                         </div>
                                     ) : (
-                                        <div className="font-arabic text-6xl sm:text-7xl font-bold text-amber-300 drop-shadow-md">
-                                            {currentMeta?.arabic || '؟'}
+                                        <div className="font-arabic text-6xl sm:text-7xl font-bold text-slate-900">
+                                            {currentItem.arabic || '؟'}
                                         </div>
                                     )}
                                 </div>
 
-                                {/* Harf / Kelime Okunuşu & Mahreç Bilgisi */}
-                                <div className="text-center space-y-1.5 mt-2 z-10">
-                                    <h3 className="text-xl sm:text-2xl font-black text-white tracking-wide">
-                                        {currentAsset?.name || currentMeta?.name || `Örnek #${exerciseIndex}`}
+                                {/* Okunuş & Mahreç İpucu */}
+                                <div className="text-center space-y-1.5 mt-1">
+                                    <h3 className="text-xl sm:text-2xl font-headline font-black text-slate-900">
+                                        {currentItem.name}
                                     </h3>
-                                    {currentMeta?.desc && (
-                                        <p className="text-xs sm:text-sm text-amber-300/90 font-medium max-w-md mx-auto">
-                                            💡 {currentMeta.desc}
+                                    {currentItem.desc && (
+                                        <p className="text-xs sm:text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-1 font-semibold max-w-md mx-auto">
+                                            💡 {currentItem.desc}
                                         </p>
                                     )}
-                                    <div className="text-[11px] text-slate-400 pt-1 flex items-center justify-center gap-1.5 opacity-80">
-                                        <span>(Dinlemek için karta dokunun)</span>
-                                    </div>
+                                    <p className="text-[11px] font-semibold text-slate-400">
+                                        Dinlemek için karta dokunabilirsiniz
+                                    </p>
                                 </div>
 
-                                {/* Kartın Alt Hızlı Ses Kontrolleri */}
-                                <div className="flex items-center gap-2 mt-4 pt-3 border-t border-white/10 w-full justify-center" onClick={(e) => e.stopPropagation()}>
+                                {/* Hızlı Ses Butonları */}
+                                <div
+                                    className="flex flex-wrap items-center gap-2 mt-4 pt-3 border-t border-slate-100 w-full justify-center"
+                                    onClick={(e) => e.stopPropagation()}
+                                >
                                     <Button
                                         size="sm"
-                                        variant="outline"
                                         onClick={() => playStageAudio()}
-                                        className="h-8 rounded-xl border-amber-500/40 text-amber-300 hover:bg-amber-500/20 text-xs font-bold gap-1.5 cursor-pointer"
+                                        className="h-9 px-3.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-extrabold gap-1.5 cursor-pointer"
                                     >
                                         <Play className="w-3.5 h-3.5 fill-current" /> Tekrar Dinle
                                     </Button>
@@ -701,25 +734,25 @@ export function ElifbaStepPracticeDialog({
                                             playStageAudio(undefined, newRate);
                                         }}
                                         className={cn(
-                                            "h-8 rounded-xl text-xs font-bold gap-1 cursor-pointer border",
-                                            playbackRate < 1.0 
-                                                ? "bg-purple-600 text-white border-purple-500" 
-                                                : "border-white/15 text-slate-300 hover:bg-white/10"
+                                            'h-9 px-3.5 rounded-xl text-xs font-extrabold gap-1.5 cursor-pointer border-2',
+                                            playbackRate < 1.0
+                                                ? 'bg-violet-600 hover:bg-violet-700 text-white border-violet-700'
+                                                : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
                                         )}
-                                        title="Ağır çekimde mahreci daha net dinleyin"
                                     >
-                                        🐢 {playbackRate < 1.0 ? '0.75x (Ağır)' : 'Yavaş Dinle'}
+                                        <Gauge className="w-3.5 h-3.5" />
+                                        <span>{playbackRate < 1.0 ? '0.75x (Yavaş Açık)' : 'Yavaş Dinle'}</span>
                                     </Button>
                                 </div>
                             </div>
 
-                            {/* İlerleme & Navigasyon Butonları */}
-                            <div className="w-full flex items-center justify-between gap-2 sm:gap-3 pt-1">
+                            {/* Gezinti Butonları */}
+                            <div className="w-full flex items-center justify-between gap-2 sm:gap-3">
                                 <Button
                                     variant="outline"
                                     disabled={exerciseIndex <= 1}
-                                    onClick={() => setExerciseIndex(prev => Math.max(1, prev - 1))}
-                                    className="rounded-2xl border-white/15 text-slate-300 hover:bg-white/10 h-10 px-2.5 sm:px-4 text-xs font-bold gap-1 cursor-pointer shrink-0"
+                                    onClick={() => setExerciseIndex((prev) => Math.max(1, prev - 1))}
+                                    className="rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 bg-white text-slate-700 hover:bg-slate-50 h-10 px-3 sm:px-4 text-xs font-extrabold gap-1 cursor-pointer shrink-0"
                                 >
                                     <ChevronLeft className="w-4 h-4" />
                                     <span className="hidden sm:inline">Önceki</span>
@@ -727,27 +760,27 @@ export function ElifbaStepPracticeDialog({
 
                                 <Button
                                     onClick={handleMarkItemDone}
-                                    className="flex-1 max-w-xs h-10 rounded-2xl font-black text-xs sm:text-sm bg-gradient-to-r from-emerald-600 via-teal-600 to-green-600 hover:from-emerald-500 hover:to-green-500 text-white shadow-lg shadow-emerald-900/40 gap-1.5 sm:gap-2 cursor-pointer active:scale-95 px-2"
+                                    className="flex-1 max-w-xs h-10 rounded-2xl font-black text-xs sm:text-sm bg-emerald-600 hover:bg-emerald-700 border-2 border-emerald-700 border-b-[4px] border-b-emerald-900 text-white shadow-sm gap-1.5 cursor-pointer active:translate-y-[1px] px-3"
                                 >
                                     <CheckCircle2 className="w-4 h-4 shrink-0" />
-                                    <span className="truncate">Okudum &amp; Tekrar Ettim</span>
+                                    <span className="truncate">Okudum &amp; Sonraki</span>
                                 </Button>
 
                                 <Button
                                     variant="outline"
                                     disabled={exerciseIndex >= currentStage.itemCount}
-                                    onClick={() => setExerciseIndex(prev => Math.min(currentStage.itemCount, prev + 1))}
-                                    className="rounded-2xl border-white/15 text-slate-300 hover:bg-white/10 h-10 px-2.5 sm:px-4 text-xs font-bold gap-1 cursor-pointer shrink-0"
+                                    onClick={() => setExerciseIndex((prev) => Math.min(currentStage.itemCount, prev + 1))}
+                                    className="rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 bg-white text-slate-700 hover:bg-slate-50 h-10 px-3 sm:px-4 text-xs font-extrabold gap-1 cursor-pointer shrink-0"
                                 >
                                     <span className="hidden sm:inline">Sonraki</span>
                                     <ChevronRight className="w-4 h-4" />
                                 </Button>
                             </div>
 
-                            {/* Mini Thumbnail / Numara Şeridi */}
-                            <div className="w-full pt-2">
-                                <div className="flex items-center gap-1.5 overflow-x-auto custom-scrollbar p-1.5 rounded-2xl bg-slate-900/60 border border-white/10">
-                                    {Array.from({ length: currentStage.itemCount }, (_, i) => i + 1).map(num => {
+                            {/* Numara Şeridi */}
+                            <div className="w-full">
+                                <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar p-2 rounded-2xl bg-white border-2 border-slate-200">
+                                    {Array.from({ length: currentStage.itemCount }, (_, i) => i + 1).map((num) => {
                                         const isCurrent = num === exerciseIndex;
                                         const isDone = completedItems[num];
                                         return (
@@ -756,14 +789,14 @@ export function ElifbaStepPracticeDialog({
                                                 type="button"
                                                 onClick={() => setExerciseIndex(num)}
                                                 className={cn(
-                                                    "w-7 h-7 sm:w-8 sm:h-8 rounded-xl font-mono text-xs font-bold flex items-center justify-center shrink-0 transition-all cursor-pointer border",
-                                                    isCurrent 
-                                                        ? "bg-amber-500 text-slate-950 border-amber-400 font-black shadow-md ring-2 ring-amber-400/50 scale-105" 
-                                                        : isDone 
-                                                        ? "bg-emerald-600/30 text-emerald-300 border-emerald-500/50 hover:bg-emerald-600/50" 
-                                                        : "bg-white/5 text-slate-400 border-white/10 hover:bg-white/10 hover:text-white"
+                                                    'w-8 h-8 rounded-xl font-mono text-xs font-extrabold flex items-center justify-center shrink-0 transition-all cursor-pointer border',
+                                                    isCurrent
+                                                        ? 'bg-sky-600 text-white border-sky-600 shadow-sm scale-105'
+                                                        : isDone
+                                                        ? 'bg-emerald-50 text-emerald-700 border-emerald-300'
+                                                        : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                                                 )}
-                                                title={`Kart ${num} ${isDone ? '(Çalışıldı ✓)' : ''}`}
+                                                title={`Kart ${num}`}
                                             >
                                                 {num}
                                             </button>
@@ -772,359 +805,333 @@ export function ElifbaStepPracticeDialog({
                                 </div>
                             </div>
 
-                            {/* 🎮 ŞİMDİ SORULARLA PEKİŞTİR BUTONU */}
-                            <div className="w-full pt-2">
-                                <Button
-                                    onClick={handleStartQuiz}
-                                    className="w-full h-12 rounded-2xl font-black text-sm sm:text-base bg-gradient-to-r from-amber-500 via-orange-500 to-rose-600 hover:from-amber-400 hover:to-rose-500 text-white shadow-xl shadow-amber-900/30 flex items-center justify-center gap-2 cursor-pointer transition-all hover:scale-[1.01] active:scale-95"
-                                >
-                                    <Gamepad2 className="w-5 h-5 text-amber-200" />
-                                    <span>Hazırım! Sorularla Pekiştirme Oyununu Başlat ➔</span>
-                                </Button>
-                            </div>
+                            {/* Pekiştirme Oyununu Başlat CTA */}
+                            <Button
+                                onClick={handleStartQuiz}
+                                className="w-full h-12 rounded-2xl font-black text-sm sm:text-base bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white border-2 border-sky-600 border-b-[4px] border-b-blue-800 shadow-sm flex items-center justify-center gap-2 cursor-pointer active:translate-y-[1px]"
+                            >
+                                <Gamepad2 className="w-5 h-5" />
+                                <span>Hazırım! Pekiştirme Oyununu Başlat</span>
+                                <ArrowRight className="w-4 h-4" />
+                            </Button>
                         </div>
                     )}
 
                     {/* ───────────────────────────────────────────────────────────── */}
-                    {/* AŞAMA 2: 🎯 SORULARLA PEKİŞTİR (EĞLENCELİ OYUN & TEST MODU) */}
+                    {/* AŞAMA 2: PEKİŞTİRME OYUNU (QUIZ)                             */}
                     {/* ───────────────────────────────────────────────────────────── */}
                     {activeTab === 'quiz' && currentQuestion && (
-                        <div className="flex flex-col justify-between h-full space-y-4 max-w-2xl mx-auto w-full">
-                            
-                            {/* Oyun Durum Çubuğu (Canlar, Puan, Combo & Soru İlerlemesi) */}
-                            <div className="w-full p-3 rounded-2xl bg-slate-900/80 border border-white/10 flex items-center justify-between gap-3 text-xs">
-                                {/* Canlar */}
+                        <div className="flex flex-col justify-between h-full gap-3.5 max-w-2xl mx-auto w-full">
+                            {/* Durum Çubuğu */}
+                            <div className="w-full px-3.5 py-2.5 rounded-2xl bg-white border-2 border-slate-200 flex items-center justify-between gap-3 text-xs shadow-sm">
                                 <div className="flex items-center gap-1">
                                     {Array.from({ length: 3 }).map((_, i) => (
-                                        <Heart 
-                                            key={i} 
+                                        <Heart
+                                            key={i}
                                             className={cn(
-                                                "w-5 h-5 transition-transform",
-                                                i < lives ? "fill-rose-500 text-rose-500 scale-100" : "text-slate-600 scale-90"
-                                            )} 
+                                                'w-5 h-5 transition-transform',
+                                                i < lives ? 'fill-rose-500 text-rose-500 scale-100' : 'text-slate-300 scale-90'
+                                            )}
                                         />
                                     ))}
                                 </div>
 
-                                {/* Soru Numarası */}
-                                <div className="font-bold text-slate-300">
+                                <div className="font-extrabold text-slate-700">
                                     Soru {currentQuestionIndex + 1} / {questions.length}
                                 </div>
 
-                                {/* Skor & Combo */}
                                 <div className="flex items-center gap-2">
                                     {streak > 1 && (
-                                        <Badge className="bg-amber-500 text-slate-950 font-black animate-bounce text-[10px]">
-                                            🔥 Combo x{streak}
+                                        <Badge className="bg-amber-400 text-slate-950 font-black text-[10px] border border-amber-500">
+                                            🔥 x{streak}
                                         </Badge>
                                     )}
-                                    <span className="font-mono font-black text-emerald-400 text-sm">
+                                    <span className="font-mono font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-lg text-xs">
                                         ⭐ {score} Puan
                                     </span>
                                 </div>
                             </div>
 
-                            {/* Soru Gövdesi */}
-                            <div className="flex-1 flex flex-col items-center justify-center space-y-4 py-2">
-                                
-                                {/* Soru Yönergesi */}
-                                <div className="text-center space-y-1">
-                                    <Badge className="bg-violet-500/20 text-violet-300 border-violet-500/30 text-[10px] font-bold uppercase">
-                                        {currentQuestion.type === 'audio_to_card' ? '🎧 Dinle & Kartı Bul' : 
-                                         currentQuestion.type === 'card_to_name' ? '👁️ Görseli Tanı' : '⚡ Doğru mu / Yanlış mı?'}
-                                    </Badge>
-                                    <h4 className="text-base sm:text-lg font-black text-white max-w-lg mx-auto">
-                                        {currentQuestion.promptText}
-                                    </h4>
+                            {lives === 0 && answerFeedback === null ? (
+                                /* Canlar bittiğinde net yeniden deneme ekranı */
+                                <div className="my-auto p-6 rounded-3xl bg-white border-2 border-rose-200 border-b-[5px] border-b-rose-300 text-center space-y-3 shadow-sm">
+                                    <div className="w-14 h-14 mx-auto rounded-2xl bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-500">
+                                        <Heart className="w-7 h-7" />
+                                    </div>
+                                    <h3 className="text-lg sm:text-xl font-headline font-black text-slate-900">
+                                        Canların Bitti! Ama Sorun Değil
+                                    </h3>
+                                    <p className="text-xs sm:text-sm text-slate-600 max-w-sm mx-auto">
+                                        Kartlara kısaca göz atıp yeniden deneyerek bu adımı kolayca tamamlayabilirsin.
+                                    </p>
+                                    <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5 pt-2">
+                                        <Button
+                                            onClick={handleStartQuiz}
+                                            className="w-full sm:w-auto h-10 px-5 rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white font-extrabold text-xs sm:text-sm cursor-pointer"
+                                        >
+                                            <RotateCcw className="w-4 h-4 mr-1.5" /> Tekrar Oyna
+                                        </Button>
+                                        <Button
+                                            variant="outline"
+                                            onClick={() => setActiveTab('exercise')}
+                                            className="w-full sm:w-auto h-10 px-5 rounded-2xl border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 font-extrabold text-xs sm:text-sm cursor-pointer"
+                                        >
+                                            <BookOpen className="w-4 h-4 mr-1.5" /> Egzersize Dön
+                                        </Button>
+                                    </div>
                                 </div>
+                            ) : (
+                                /* Soru Gövdesi */
+                                <div className="flex-1 flex flex-col items-center justify-center gap-4 py-1">
+                                    <div className="text-center space-y-1.5">
+                                        <Badge className="bg-violet-50 text-violet-700 border-violet-200 text-[10px] font-black uppercase">
+                                            {currentQuestion.type === 'audio_to_card'
+                                                ? '🎧 Dinle & Kartı Bul'
+                                                : currentQuestion.type === 'card_to_name'
+                                                ? '👁️ Görseli Tanı'
+                                                : '⚡ Doğru mu / Yanlış mı?'}
+                                        </Badge>
+                                        <h4 className="text-base sm:text-lg font-headline font-black text-slate-900 max-w-lg mx-auto">
+                                            {currentQuestion.promptText}
+                                        </h4>
+                                    </div>
 
-                                {/* Tip 1: Sesli Soru Butonu */}
-                                {currentQuestion.type === 'audio_to_card' && (
-                                    <div className="my-2">
+                                    {/* Tip 1: Sesli Soru */}
+                                    {currentQuestion.type === 'audio_to_card' && (
                                         <button
                                             type="button"
                                             onClick={playCurrentQuestionAudio}
                                             className={cn(
-                                                "w-20 h-20 sm:w-24 sm:h-24 rounded-full flex flex-col items-center justify-center border-4 transition-all cursor-pointer shadow-xl",
-                                                isPlayingAudio 
-                                                    ? "bg-amber-500 border-amber-300 text-slate-950 scale-105 shadow-amber-500/40 animate-pulse" 
-                                                    : "bg-gradient-to-br from-violet-600 to-indigo-700 border-violet-400/50 text-white hover:scale-105"
+                                                'w-20 h-20 sm:w-24 sm:h-24 rounded-full flex flex-col items-center justify-center border-4 transition-all cursor-pointer shadow-md',
+                                                isPlayingAudio
+                                                    ? 'bg-amber-400 border-amber-300 text-slate-950 scale-105 animate-pulse'
+                                                    : 'bg-gradient-to-br from-sky-500 to-indigo-600 border-sky-200 text-white hover:scale-105'
                                             )}
                                         >
-                                            <Volume2 className="w-8 h-8 sm:w-10 sm:h-10" />
-                                            <span className="text-[10px] font-bold mt-1 uppercase tracking-wider">
+                                            <Volume2 className="w-8 h-8 sm:w-9 sm:h-9" />
+                                            <span className="text-[10px] font-black mt-0.5 uppercase tracking-wider">
                                                 {isPlayingAudio ? 'Dinleniyor' : 'Dinle'}
                                             </span>
                                         </button>
-                                    </div>
-                                )}
+                                    )}
 
-                                {/* Tip 2: Görsel Soru (Büyük Kart Ekranda) */}
-                                {currentQuestion.type === 'card_to_name' && (
-                                    <div className="my-2 p-4 rounded-3xl bg-slate-900 border border-white/10 flex items-center justify-center min-w-[160px] min-h-[140px] shadow-lg">
-                                        {(() => {
-                                            const asset = getStageItemAssetUrls(currentStage.id, currentQuestion.targetIndex);
-                                            return asset?.img ? (
-                                                <div className="relative w-40 h-28">
-                                                    <Image 
-                                                        src={asset.img}
-                                                        alt="Soru Kartı"
-                                                        fill
-                                                        className="object-contain filter brightness-110 drop-shadow-md"
-                                                    />
-                                                </div>
-                                            ) : (
-                                                <span className="text-4xl font-bold font-arabic text-amber-300">
-                                                    {getStageItemMeta(currentStage.id, currentQuestion.targetIndex)?.arabic || '؟'}
-                                                </span>
-                                            );
-                                        })()}
-                                    </div>
-                                )}
-
-                                {/* Tip 3: Doğru mu / Yanlış mı? Gösterimi */}
-                                {currentQuestion.type === 'true_false' && currentQuestion.tfData && (
-                                    <div className="my-2 p-5 rounded-3xl bg-slate-900 border border-white/10 flex flex-col items-center justify-center space-y-3 min-w-[200px] shadow-lg">
-                                        {(() => {
-                                            const asset = getStageItemAssetUrls(currentStage.id, currentQuestion.targetIndex);
-                                            return (
-                                                <>
-                                                    {asset?.img ? (
-                                                        <div className="relative w-36 h-24">
-                                                            <Image 
-                                                                src={asset.img}
-                                                                alt="TF Kartı"
-                                                                fill
-                                                                className="object-contain filter brightness-110"
-                                                            />
-                                                        </div>
-                                                    ) : (
-                                                        <span className="text-4xl font-arabic text-amber-300">
-                                                            {getStageItemMeta(currentStage.id, currentQuestion.targetIndex)?.arabic || '؟'}
-                                                        </span>
-                                                    )}
-                                                    <div className="flex items-center gap-2 pt-2 border-t border-white/10">
-                                                        <span className="text-xs text-slate-400">Okunuşu:</span>
-                                                        <span className="text-lg font-black text-amber-400">
-                                                            &ldquo;{currentQuestion.tfData.displayedName}&rdquo;
-                                                        </span>
+                                    {/* Tip 2: Görsel Soru */}
+                                    {currentQuestion.type === 'card_to_name' && (
+                                        <div className="p-4 rounded-3xl bg-white border-2 border-slate-200 border-b-[4px] flex items-center justify-center min-w-[170px] min-h-[125px] shadow-sm">
+                                            {(() => {
+                                                const item = resolveStageItem(currentStage.id, currentQuestion.targetIndex);
+                                                return item.img ? (
+                                                    <div className="relative w-40 h-24">
+                                                        <Image src={item.img} alt="Soru Kartı" fill className="object-contain" />
                                                     </div>
-                                                </>
-                                            );
-                                        })()}
-                                    </div>
-                                )}
+                                                ) : (
+                                                    <span className="text-4xl font-bold font-arabic text-slate-900">
+                                                        {item.arabic || '؟'}
+                                                    </span>
+                                                );
+                                            })()}
+                                        </div>
+                                    )}
 
-                                {/* Çoktan Seçmeli Seçenekler (Tip 1 & Tip 2) */}
-                                {(currentQuestion.type === 'audio_to_card' || currentQuestion.type === 'card_to_name') && (
-                                    <div className="grid grid-cols-2 gap-2 sm:gap-3 w-full max-w-lg">
-                                        {currentQuestion.options.map((opt) => {
-                                            const isSelected = selectedOptionIndex === opt.index;
-                                            const isCorrect = opt.isCorrect;
-                                            const showStatus = selectedOptionIndex !== null;
-
-                                            return (
-                                                <button
-                                                    key={opt.index}
-                                                    type="button"
-                                                    disabled={selectedOptionIndex !== null}
-                                                    onClick={() => handleSelectOption(opt.index)}
-                                                    className={cn(
-                                                        "p-2.5 sm:p-4 rounded-2xl border-2 transition-all flex flex-col items-center justify-center min-h-[80px] sm:min-h-[92px] cursor-pointer shadow-md touch-manipulation",
-                                                        showStatus && isCorrect
-                                                            ? "bg-emerald-600/30 border-emerald-400 text-white font-black shadow-emerald-500/20 scale-[1.02] ring-2 ring-emerald-400"
-                                                            : showStatus && isSelected && !isCorrect
-                                                            ? "bg-rose-600/30 border-rose-500 text-white shadow-rose-500/20 ring-2 ring-rose-400"
-                                                            : "bg-slate-900 border-white/15 text-slate-200 hover:border-amber-400/60 hover:bg-slate-850 hover:scale-[1.01]"
-                                                    )}
-                                                >
-                                                    {currentQuestion.type === 'audio_to_card' ? (
-                                                        opt.img ? (
-                                                            <div className="relative w-full max-w-[110px] sm:max-w-[130px] h-13 sm:h-16 flex items-center justify-center">
-                                                                <Image 
-                                                                    src={opt.img}
-                                                                    alt={opt.name}
-                                                                    fill
-                                                                    className="object-contain filter brightness-110"
-                                                                />
+                                    {/* Tip 3: Doğru / Yanlış Gösterimi */}
+                                    {currentQuestion.type === 'true_false' && currentQuestion.tfData && (
+                                        <div className="p-4 sm:p-5 rounded-3xl bg-white border-2 border-slate-200 border-b-[4px] flex flex-col items-center justify-center gap-2.5 min-w-[210px] shadow-sm">
+                                            {(() => {
+                                                const item = resolveStageItem(currentStage.id, currentQuestion.targetIndex);
+                                                return (
+                                                    <>
+                                                        {item.img ? (
+                                                            <div className="relative w-36 h-20">
+                                                                <Image src={item.img} alt="Soru Kartı" fill className="object-contain" />
                                                             </div>
                                                         ) : (
-                                                            <span className="text-xl sm:text-2xl font-bold font-arabic">{opt.name}</span>
-                                                        )
-                                                    ) : (
-                                                        <span className="text-sm sm:text-base md:text-lg font-black tracking-wide text-center">
-                                                            {opt.name}
-                                                        </span>
-                                                    )}
-                                                </button>
-                                            );
-                                        })}
-                                    </div>
-                                )}
+                                                            <span className="text-4xl font-arabic text-slate-900">
+                                                                {item.arabic || '؟'}
+                                                            </span>
+                                                        )}
+                                                        <div className="flex items-center gap-2 pt-2 border-t border-slate-100">
+                                                            <span className="text-xs font-semibold text-slate-500">Okunuşu:</span>
+                                                            <span className="text-base sm:text-lg font-black text-sky-700">
+                                                                &ldquo;{currentQuestion.tfData.displayedName}&rdquo;
+                                                            </span>
+                                                        </div>
+                                                    </>
+                                                );
+                                            })()}
+                                        </div>
+                                    )}
 
-                                {/* Doğru / Yanlış Butonları (Tip 3) */}
-                                {currentQuestion.type === 'true_false' && (
-                                    <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full max-w-md pt-2">
-                                        <button
-                                            type="button"
-                                            disabled={selectedOptionIndex !== null}
-                                            onClick={() => handleSelectTF(true)}
-                                            className={cn(
-                                                "p-3 sm:p-4 rounded-2xl border-2 font-black text-xs sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer shadow-md touch-manipulation",
-                                                selectedOptionIndex !== null && currentQuestion.tfData?.isMatch
-                                                    ? "bg-emerald-600 text-white border-emerald-400 ring-2 ring-emerald-400"
-                                                    : selectedOptionIndex === 1 && !currentQuestion.tfData?.isMatch
-                                                    ? "bg-rose-600 text-white border-rose-400"
-                                                    : "bg-emerald-950/40 border-emerald-500/40 text-emerald-300 hover:bg-emerald-600 hover:text-white"
-                                            )}
-                                        >
-                                            <Check className="w-4 h-4 sm:w-5 sm:h-5" /> DOĞRU
-                                        </button>
-                                        <button
-                                            type="button"
-                                            disabled={selectedOptionIndex !== null}
-                                            onClick={() => handleSelectTF(false)}
-                                            className={cn(
-                                                "p-3 sm:p-4 rounded-2xl border-2 font-black text-xs sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer shadow-md touch-manipulation",
-                                                selectedOptionIndex !== null && !currentQuestion.tfData?.isMatch
-                                                    ? "bg-emerald-600 text-white border-emerald-400 ring-2 ring-emerald-400"
-                                                    : selectedOptionIndex === 0 && currentQuestion.tfData?.isMatch
-                                                    ? "bg-rose-600 text-white border-rose-400"
-                                                    : "bg-rose-950/40 border-rose-500/40 text-rose-300 hover:bg-rose-600 hover:text-white"
-                                            )}
-                                        >
-                                            <XCircle className="w-4 h-4 sm:w-5 sm:h-5" /> YANLIŞ
-                                        </button>
-                                    </div>
-                                )}
-                            </div>
+                                    {/* Seçenekler (Tip 1 & Tip 2) */}
+                                    {(currentQuestion.type === 'audio_to_card' || currentQuestion.type === 'card_to_name') && (
+                                        <div className="grid grid-cols-2 gap-2.5 sm:gap-3 w-full max-w-lg">
+                                            {currentQuestion.options.map((opt) => {
+                                                const isSelected = selectedOptionIndex === opt.index;
+                                                const isCorrect = opt.isCorrect;
+                                                const showStatus = selectedOptionIndex !== null;
 
-                            {/* Cevap Geri Bildirim Şeridi */}
-                            {answerFeedback && (
-                                <div className={cn(
-                                    "p-3 rounded-2xl text-center font-bold text-xs sm:text-sm animate-in fade-in zoom-in-95 duration-200 border",
-                                    answerFeedback === 'correct' 
-                                        ? "bg-emerald-500/20 border-emerald-500/40 text-emerald-300" 
-                                        : "bg-rose-500/20 border-rose-500/40 text-rose-300"
-                                )}>
-                                    {answerFeedback === 'correct' 
-                                        ? "Harika! Doğru Cevap 🎉 (+100 Puan)" 
-                                        : "Bir dahaki sefere! Doğrusu sesli olarak tekrar çalınıyor..."}
+                                                return (
+                                                    <button
+                                                        key={opt.index}
+                                                        type="button"
+                                                        disabled={selectedOptionIndex !== null}
+                                                        onClick={() => handleQuizAnswer(opt.isCorrect, opt.index)}
+                                                        className={cn(
+                                                            'p-3 sm:p-4 rounded-2xl border-2 border-b-[4px] transition-all flex flex-col items-center justify-center min-h-[82px] sm:min-h-[92px] cursor-pointer shadow-sm active:translate-y-[1px]',
+                                                            showStatus && isCorrect
+                                                                ? 'bg-emerald-50 border-emerald-500 border-b-emerald-600 text-emerald-900 font-black ring-2 ring-emerald-400/40'
+                                                                : showStatus && isSelected && !isCorrect
+                                                                ? 'bg-rose-50 border-rose-500 border-b-rose-600 text-rose-900 ring-2 ring-rose-400/40'
+                                                                : 'bg-white border-slate-200 border-b-slate-300 text-slate-800 hover:border-sky-300 hover:bg-sky-50/40'
+                                                        )}
+                                                    >
+                                                        {currentQuestion.type === 'audio_to_card' ? (
+                                                            opt.img ? (
+                                                                <div className="relative w-full max-w-[120px] h-14 sm:h-16 flex items-center justify-center">
+                                                                    <Image src={opt.img} alt={opt.name} fill className="object-contain" />
+                                                                </div>
+                                                            ) : (
+                                                                <span className="text-xl sm:text-2xl font-bold font-arabic">{opt.name}</span>
+                                                            )
+                                                        ) : (
+                                                            <span className="text-sm sm:text-base font-black text-center">
+                                                                {opt.name}
+                                                            </span>
+                                                        )}
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
+                                    )}
+
+                                    {/* Doğru / Yanlış Butonları (Tip 3) */}
+                                    {currentQuestion.type === 'true_false' && (
+                                        <div className="grid grid-cols-2 gap-3 w-full max-w-md pt-1">
+                                            <button
+                                                type="button"
+                                                disabled={selectedOptionIndex !== null}
+                                                onClick={() =>
+                                                    handleQuizAnswer(Boolean(currentQuestion.tfData?.isMatch), 1)
+                                                }
+                                                className={cn(
+                                                    'p-3.5 sm:p-4 rounded-2xl border-2 border-b-[4px] font-black text-sm sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer shadow-sm',
+                                                    selectedOptionIndex !== null && currentQuestion.tfData?.isMatch
+                                                        ? 'bg-emerald-600 text-white border-emerald-700'
+                                                        : selectedOptionIndex === 1 && !currentQuestion.tfData?.isMatch
+                                                        ? 'bg-rose-600 text-white border-rose-700'
+                                                        : 'bg-white border-emerald-300 border-b-emerald-400 text-emerald-700 hover:bg-emerald-50'
+                                                )}
+                                            >
+                                                <Check className="w-5 h-5" /> DOĞRU
+                                            </button>
+                                            <button
+                                                type="button"
+                                                disabled={selectedOptionIndex !== null}
+                                                onClick={() =>
+                                                    handleQuizAnswer(!currentQuestion.tfData?.isMatch, 0)
+                                                }
+                                                className={cn(
+                                                    'p-3.5 sm:p-4 rounded-2xl border-2 border-b-[4px] font-black text-sm sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer shadow-sm',
+                                                    selectedOptionIndex !== null && !currentQuestion.tfData?.isMatch
+                                                        ? 'bg-emerald-600 text-white border-emerald-700'
+                                                        : selectedOptionIndex === 0 && currentQuestion.tfData?.isMatch
+                                                        ? 'bg-rose-600 text-white border-rose-700'
+                                                        : 'bg-white border-rose-300 border-b-rose-400 text-rose-700 hover:bg-rose-50'
+                                                )}
+                                            >
+                                                <XCircle className="w-5 h-5" /> YANLIŞ
+                                            </button>
+                                        </div>
+                                    )}
                                 </div>
                             )}
 
-                            {/* Canlar bittiğinde uyarı */}
-                            {lives === 0 && (
-                                <div className="p-4 rounded-2xl bg-rose-950/60 border border-rose-500/40 text-center space-y-2">
-                                    <div className="text-sm font-black text-rose-300">
-                                        Canların Bitti! Ama Sorun Değil 🤗
-                                    </div>
-                                    <p className="text-xs text-slate-300">
-                                        Birkaç tekrar yaparak harika sonuçlar alabilirsin.
-                                    </p>
-                                    <div className="flex items-center justify-center gap-2 pt-2">
-                                        <Button
-                                            size="sm"
-                                            onClick={handleRetryQuiz}
-                                            className="rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs cursor-pointer"
-                                        >
-                                            <RotateCcw className="w-3.5 h-3.5 mr-1" /> Tekrar Oyna
-                                        </Button>
-                                        <Button
-                                            size="sm"
-                                            variant="outline"
-                                            onClick={() => setActiveTab('exercise')}
-                                            className="rounded-xl border-white/15 text-slate-300 hover:bg-white/10 text-xs cursor-pointer"
-                                        >
-                                            Egzersize Dön
-                                        </Button>
-                                    </div>
+                            {/* Geri Bildirim Şeridi */}
+                            {answerFeedback && (
+                                <div
+                                    className={cn(
+                                        'p-3 rounded-2xl text-center font-extrabold text-xs sm:text-sm border-2',
+                                        answerFeedback === 'correct'
+                                            ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                                            : 'bg-rose-50 border-rose-200 text-rose-700'
+                                    )}
+                                >
+                                    {answerFeedback === 'correct'
+                                        ? 'Harika! Doğru Cevap 🎉'
+                                        : 'Yanlış oldu, doğrusu sesli olarak tekrar çalınıyor...'}
                                 </div>
                             )}
                         </div>
                     )}
 
                     {/* ───────────────────────────────────────────────────────────── */}
-                    {/* AŞAMA 3: 🏆 SINIF OKUMASINA HAZIRIM (BAŞARI & ROZET EKRANI) */}
+                    {/* AŞAMA 3: BAŞARI & ÖZET EKRANI                                */}
                     {/* ───────────────────────────────────────────────────────────── */}
                     {activeTab === 'result' && (
-                        <div className="flex flex-col items-center justify-center space-y-5 max-w-lg mx-auto w-full py-4 text-center">
-                            
-                            {/* Kupa & Rozet İkonu */}
+                        <div className="flex flex-col items-center justify-center gap-4 max-w-lg mx-auto w-full py-3 text-center my-auto">
                             <div className="relative">
-                                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-tr from-amber-500 via-yellow-400 to-orange-500 flex items-center justify-center text-slate-950 shadow-2xl shadow-amber-500/40 border-4 border-yellow-200 animate-bounce">
-                                    <Trophy className="w-12 h-12 sm:w-14 sm:h-14 fill-current drop-shadow-md" />
+                                <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-tr from-amber-400 to-orange-500 flex items-center justify-center text-white shadow-lg border-4 border-amber-100">
+                                    <Trophy className="w-10 h-10 sm:w-12 sm:h-12" />
                                 </div>
-                                <div className="absolute -bottom-2 -right-2 px-2.5 py-1 rounded-full bg-emerald-600 text-white font-mono font-black text-xs border-2 border-slate-950 shadow-md">
+                                <span className="absolute -bottom-1.5 -right-2 px-2.5 py-0.5 rounded-full bg-emerald-600 text-white font-black text-[11px] border-2 border-white shadow-sm">
                                     ✓ Hazır
-                                </div>
+                                </span>
                             </div>
 
-                            {/* Yıldızlar */}
                             <div className="flex items-center gap-1.5">
                                 {Array.from({ length: 3 }).map((_, i) => (
-                                    <Star 
-                                        key={i} 
+                                    <Star
+                                        key={i}
                                         className={cn(
-                                            "w-7 h-7 sm:w-8 sm:h-8 transition-transform",
-                                            i < starsCount ? "fill-amber-400 text-amber-400 scale-110 drop-shadow-[0_0_12px_rgba(251,191,36,0.6)]" : "text-slate-700 scale-90"
-                                        )} 
+                                            'w-7 h-7 transition-transform',
+                                            i < starsCount ? 'fill-amber-400 text-amber-400 scale-110' : 'text-slate-300 scale-95'
+                                        )}
                                     />
                                 ))}
                             </div>
 
-                            {/* Tebrik Mesajı */}
-                            <div className="space-y-1.5">
-                                <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight drop-shadow-md">
-                                    Tebrikler! Sınıf Okumasına Hazırsın 🌟
+                            <div className="space-y-1">
+                                <h3 className="text-2xl font-headline font-black text-slate-900">
+                                    Tebrikler! Adımı Tamamladın
                                 </h3>
-                                <p className="text-xs sm:text-sm text-slate-300 max-w-md mx-auto leading-relaxed">
-                                    <strong>{currentStage.title}</strong> adımını egzersiz ve oyunla başarıyla tamamladın. Artık sınıfta öğretmenine ve arkadaşlarına bu adımı güvenle okuyabilirsin!
+                                <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+                                    <strong>{currentStage.title}</strong> egzersiz ve oyun alıştırmalarını tamamladın.
                                 </p>
                             </div>
 
-                            {/* Skor ve İstatistikler Kutusu */}
-                            <div className="grid grid-cols-3 gap-2 w-full p-4 rounded-3xl bg-slate-900 border border-white/10 shadow-xl">
-                                <div className="p-2 rounded-2xl bg-white/5 border border-white/5">
-                                    <div className="text-[10px] text-slate-400 font-bold uppercase">Toplam Puan</div>
-                                    <div className="text-lg font-black text-amber-400 font-mono mt-0.5">
-                                        {score}
-                                    </div>
+                            {/* İstatistikler */}
+                            <div className="grid grid-cols-3 gap-2.5 w-full">
+                                <div className="p-3 rounded-2xl bg-white border-2 border-slate-200 shadow-sm">
+                                    <div className="text-[10px] text-slate-500 font-bold uppercase">Oyun Puanı</div>
+                                    <div className="text-lg font-black text-sky-600 font-mono mt-0.5">{score}</div>
                                 </div>
-                                <div className="p-2 rounded-2xl bg-white/5 border border-white/5">
-                                    <div className="text-[10px] text-slate-400 font-bold uppercase">Maks Combo</div>
-                                    <div className="text-lg font-black text-rose-400 font-mono mt-0.5">
-                                        🔥 x{maxStreak || 1}
-                                    </div>
+                                <div className="p-3 rounded-2xl bg-white border-2 border-slate-200 shadow-sm">
+                                    <div className="text-[10px] text-slate-500 font-bold uppercase">Maks Seri</div>
+                                    <div className="text-lg font-black text-amber-600 font-mono mt-0.5">🔥 x{maxStreak || 1}</div>
                                 </div>
-                                <div className="p-2 rounded-2xl bg-white/5 border border-white/5">
-                                    <div className="text-[10px] text-slate-400 font-bold uppercase">Egzersiz</div>
-                                    <div className="text-lg font-black text-emerald-400 font-mono mt-0.5">
-                                        %{exercisePercent}
-                                    </div>
+                                <div className="p-3 rounded-2xl bg-white border-2 border-slate-200 shadow-sm">
+                                    <div className="text-[10px] text-slate-500 font-bold uppercase">Egzersiz</div>
+                                    <div className="text-lg font-black text-emerald-600 font-mono mt-0.5">%{exercisePercent}</div>
                                 </div>
                             </div>
 
-                            {/* Eğer Yanlış Yapılan Kartlar Varsa Tekrar Önerisi */}
                             {mistakes.length > 0 && (
-                                <div className="w-full p-3.5 rounded-2xl bg-amber-950/40 border border-amber-500/30 text-left space-y-2">
-                                    <div className="flex items-center gap-1.5 text-xs font-bold text-amber-300">
-                                        <Lightbulb className="w-4 h-4 text-amber-400 shrink-0" />
-                                        <span>Sınıfta okumadan önce şu kartlara bir kez daha göz atabilirsin:</span>
+                                <div className="w-full p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 text-left space-y-2">
+                                    <div className="flex items-center gap-1.5 text-xs font-extrabold text-amber-800">
+                                        <Lightbulb className="w-4 h-4 text-amber-600 shrink-0" />
+                                        <span>Tekrar dinlemek istediğin kartlar:</span>
                                     </div>
-                                    <div className="flex items-center gap-2 overflow-x-auto custom-scrollbar pb-1">
-                                        {mistakes.map(mIdx => {
-                                            const asset = getStageItemAssetUrls(currentStage.id, mIdx);
+                                    <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
+                                        {mistakes.map((mIdx) => {
+                                            const item = resolveStageItem(currentStage.id, mIdx);
                                             return (
                                                 <button
                                                     key={mIdx}
                                                     type="button"
-                                                    onClick={() => playStageAudio(asset?.audio)}
-                                                    className="px-2.5 py-1.5 rounded-xl bg-slate-900 border border-amber-500/40 text-xs font-bold text-white hover:bg-amber-500/20 flex items-center gap-1.5 shrink-0 cursor-pointer"
-                                                    title={`${asset?.name || `Kart ${mIdx}`} (Dinle)`}
+                                                    onClick={() => playStageAudio(item.audio)}
+                                                    className="px-2.5 py-1.5 rounded-xl bg-white border border-amber-300 text-xs font-bold text-slate-800 hover:bg-amber-100 flex items-center gap-1.5 shrink-0 cursor-pointer"
                                                 >
-                                                    <Volume2 className="w-3.5 h-3.5 text-amber-400" />
-                                                    <span>{asset?.name || `Kart #${mIdx}`}</span>
+                                                    <Volume2 className="w-3.5 h-3.5 text-amber-600" />
+                                                    <span>{item.name}</span>
                                                 </button>
                                             );
                                         })}
@@ -1133,19 +1140,20 @@ export function ElifbaStepPracticeDialog({
                             )}
 
                             {/* Aksiyon Butonları */}
-                            <div className="flex flex-col sm:flex-row items-center gap-2.5 w-full pt-2">
-                                <Link 
+                            <div className="flex flex-col sm:flex-row items-center gap-2.5 w-full pt-1">
+                                <Link
                                     href="/elifba/macera"
                                     onClick={() => onOpenChange(false)}
-                                    className="w-full sm:w-auto h-11 px-4 rounded-2xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-black text-xs sm:text-sm shadow-md flex items-center justify-center gap-1.5 cursor-pointer"
+                                    className="w-full sm:w-auto h-11 px-4 rounded-2xl bg-amber-400 hover:bg-amber-500 text-slate-950 font-black text-xs sm:text-sm border-2 border-amber-500 border-b-[4px] border-b-amber-700 flex items-center justify-center gap-1.5 cursor-pointer"
                                 >
-                                    <span>🗺️ Macera Haritası</span>
+                                    <Compass className="w-4 h-4" />
+                                    <span>Macera Haritası</span>
                                 </Link>
 
                                 <Button
                                     variant="outline"
-                                    onClick={handleRetryQuiz}
-                                    className="w-full sm:flex-1 h-11 rounded-2xl border-white/15 text-slate-200 hover:bg-white/10 text-xs sm:text-sm font-bold gap-2 cursor-pointer"
+                                    onClick={handleStartQuiz}
+                                    className="w-full sm:flex-1 h-11 rounded-2xl border-2 border-slate-200 border-b-[3px] border-b-slate-300 bg-white text-slate-700 hover:bg-slate-50 text-xs sm:text-sm font-extrabold gap-1.5 cursor-pointer"
                                 >
                                     <RotateCcw className="w-4 h-4" /> Yeniden Oyna
                                 </Button>
@@ -1153,15 +1161,17 @@ export function ElifbaStepPracticeDialog({
                                 {nextStage ? (
                                     <Button
                                         onClick={handleGoToNextStage}
-                                        className="w-full sm:flex-1 h-11 rounded-2xl bg-gradient-to-r from-emerald-600 via-teal-600 to-green-600 hover:from-emerald-500 hover:to-green-500 text-white font-black text-xs sm:text-sm shadow-lg shadow-emerald-900/40 gap-2 cursor-pointer"
+                                        className="w-full sm:flex-1 h-11 rounded-2xl bg-emerald-600 hover:bg-emerald-700 border-2 border-emerald-700 border-b-[4px] border-b-emerald-900 text-white font-black text-xs sm:text-sm gap-1.5 cursor-pointer"
                                     >
-                                        <span>Sonraki Adıma Geç (Adım {nextStage.stepNumber})</span>
+                                        <span>
+                                            {nextStage.isDua ? `Sonraki Dua (${nextStage.stepNumber})` : `Sonraki Adım (${nextStage.stepNumber})`}
+                                        </span>
                                         <ArrowRight className="w-4 h-4" />
                                     </Button>
                                 ) : (
                                     <Button
                                         onClick={() => onOpenChange(false)}
-                                        className="w-full sm:flex-1 h-11 rounded-2xl bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white font-black text-xs sm:text-sm shadow-lg gap-2 cursor-pointer"
+                                        className="w-full sm:flex-1 h-11 rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-600 text-white font-black text-xs sm:text-sm gap-1.5 cursor-pointer"
                                     >
                                         <Check className="w-4 h-4" />
                                         <span>Tamamla &amp; Kapat</span>
@@ -1172,16 +1182,14 @@ export function ElifbaStepPracticeDialog({
                     )}
                 </div>
 
-                {/* ══ 3. ALT BİLGİ VE HIZLI GEÇİŞ ÇUBUĞU ══ */}
-                <div className="p-3 border-t border-white/10 bg-slate-900/90 flex items-center justify-between text-xs text-slate-400 px-4 sm:px-6 shrink-0">
-                    <div className="flex items-center gap-2">
-                        <GraduationCap className="w-4 h-4 text-emerald-400" />
-                        <span className="text-[11px] font-medium hidden sm:inline">
-                            Diyanet İşleri Başkanlığı Elifba Müfredatı ile %100 Uyumlu
+                {/* ══ 3. ALT BİLGİ ÇUBUĞU ══ */}
+                <div className="py-2.5 px-4 sm:px-5 border-t border-slate-200/80 bg-white/90 flex items-center justify-between text-xs text-slate-500 shrink-0">
+                    <div className="flex items-center gap-1.5 font-semibold">
+                        <GraduationCap className="w-4 h-4 text-sky-600" />
+                        <span className="text-[11px] hidden sm:inline">
+                            Diyanet Elifba Müfredatı ile Uyumlu Sesli Alıştırma
                         </span>
-                        <span className="text-[11px] font-medium sm:hidden">
-                            Diyanet Elifba Müfredatı
-                        </span>
+                        <span className="text-[11px] sm:hidden">Diyanet Elifba Müfredatı</span>
                     </div>
 
                     <div className="flex items-center gap-2">
@@ -1189,17 +1197,20 @@ export function ElifbaStepPracticeDialog({
                             <button
                                 type="button"
                                 onClick={handleStartQuiz}
-                                className="text-amber-400 hover:text-amber-300 font-bold text-xs flex items-center gap-1 cursor-pointer"
+                                className="text-sky-600 hover:text-sky-700 font-extrabold text-xs flex items-center gap-1 cursor-pointer"
                             >
-                                <span>Pekiştirme Oyununa Geç</span>
+                                <span>Oyuna Geç</span>
                                 <ArrowRight className="w-3.5 h-3.5" />
                             </button>
                         )}
                         {activeTab === 'quiz' && (
                             <button
                                 type="button"
-                                onClick={() => setActiveTab('exercise')}
-                                className="text-slate-400 hover:text-white font-bold text-xs flex items-center gap-1 cursor-pointer"
+                                onClick={() => {
+                                    clearPendingTimersAndAudio();
+                                    setActiveTab('exercise');
+                                }}
+                                className="text-slate-600 hover:text-slate-900 font-extrabold text-xs flex items-center gap-1 cursor-pointer"
                             >
                                 <ArrowLeft className="w-3.5 h-3.5" />
                                 <span>Egzersize Dön</span>
