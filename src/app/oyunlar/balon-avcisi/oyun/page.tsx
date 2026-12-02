@@ -8,6 +8,7 @@ import {
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { getBalloonHunterDataAction, submitBalloonHunterScoreAction, type BalloonHunterQuestion } from '../actions';
@@ -482,23 +483,43 @@ function Game() {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="flex items-center justify-center min-h-[100dvh] bg-slate-950 text-white">
-                <Loader2 className="h-12 w-12 animate-spin text-sky-400" />
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Balon Avcısı hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || undefined} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'start') {
         return (
-            <div className="flex items-center justify-center min-h-[100dvh] bg-slate-950 text-white text-center p-4">
-                <div className="bg-slate-900 border border-red-500/30 p-8 rounded-3xl max-w-sm">
-                    <AlertTriangle className="mx-auto h-12 w-12 text-rose-400 mb-4" />
-                    <h2 className="text-xl font-bold mb-2">Oyun Başlatılamadı</h2>
-                    <p className="text-slate-400 text-sm mb-6">{error}</p>
-                    <Button asChild className="w-full"><Link href={backUrl}>Geri Dön</Link></Button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Balon Avcısı"
+                subtitle={topicName}
+                description="Ekrandaki tanımı oku, gökyüzünde yükselen doğru kavram balonunu patlat!"
+                icon={<Target className="w-8 h-8" />}
+                accentGradient="from-sky-400 to-blue-600"
+                backUrl={backUrl}
+                stats={[
+                    { label: 'Bölüm', value: `${levels.length} Kavram` },
+                    { label: 'Can Hakkı', value: '3 Can' },
+                ]}
+                primaryActionLabel="Oyuna Başla"
+                onStart={startGame}
+                controlsHint="Kontroller: Balona veya doğrultuya dokunup ateş et"
+            />
+        );
+    }
+
+    if (gameState === 'gameover') {
+        return (
+            <GameEndScreen
+                score={score}
+                onSave={handleSaveAndExit}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={startGame}
+                backUrl={backUrl}
+            />
         );
     }
 
@@ -514,42 +535,29 @@ function Game() {
             lives={lives}
             maxLives={3}
             backUrl={backUrl}
-            isFinished={gameState === 'gameover'}
-            fitToScreen={gameState !== 'gameover'}
-            contentClassName={cn("w-full min-h-0 relative select-none p-0", gameState === 'gameover' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden touch-none")}
+            isFinished={false}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 relative select-none p-0 h-full overflow-hidden touch-none"
         >
-            {gameState === 'gameover' ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen 
-                        score={score} 
-                        onSave={handleSaveAndExit} 
-                        isSaving={isSaving} 
-                        scoreSaved={isScoreSaved} 
-                        onRestart={startGame} 
-                        backUrl={backUrl} 
-                    />
-                </div>
-            ) : (
-                <BalloonBoard
-                    gameAreaRef={gameAreaRef}
-                    handleInput={handleInput}
-                    balloons={balloons}
-                    projectiles={projectiles}
-                    effects={effects}
-                    angle={angle}
-                    gameState={gameState}
-                    currentLevel={currentLevel}
-                    startGame={startGame}
-                    backUrl={backUrl}
-                />
-            )}
+            <BalloonBoard
+                gameAreaRef={gameAreaRef}
+                handleInput={handleInput}
+                balloons={balloons}
+                projectiles={projectiles}
+                effects={effects}
+                angle={angle}
+                gameState={gameState}
+                currentLevel={currentLevel}
+                startGame={startGame}
+                backUrl={backUrl}
+            />
         </WordwallShell>
     );
 }
 
 export default function BalonAvcisiGamePage() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-sky-400" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Balon Avcısı yükleniyor..." />}>
             <Game />
         </Suspense>
     );

@@ -14,6 +14,7 @@ import {
 import { cn } from '@/lib/utils';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
 import Confetti from 'react-dom-confetti';
 import { getGameBackUrl } from '@/lib/game-navigation';
@@ -53,7 +54,7 @@ function BilBakalimInnerGame() {
     const [eliminatedTerms, setEliminatedTerms] = useState<Set<string>>(new Set());
     const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
 
-    const [gameState, setGameState] = useState<'loading' | 'playing' | 'won' | 'error' | 'finished'>('loading');
+    const [gameState, setGameState] = useState<'loading' | 'home' | 'playing' | 'won' | 'error' | 'finished'>('loading');
     const [error, setError] = useState<string | null>(null);
 
     // Skor ve Kombo
@@ -126,7 +127,7 @@ function BilBakalimInnerGame() {
 
             // Kartları tahtada rastgele karıştır
             setAllCards([...cards].sort(() => Math.random() - 0.5));
-            setGameState('playing');
+            setGameState('home');
         }
     }, [searchParams]);
 
@@ -235,26 +236,55 @@ function BilBakalimInnerGame() {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="min-h-[100dvh] w-full flex flex-col items-center justify-center bg-slate-950 text-white gap-4">
-                <Loader2 className="animate-spin h-12 w-12 text-indigo-500" />
-                <p className="text-lg font-bold tracking-wider animate-pulse">Bil Bakalım Yükleniyor...</p>
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Bil Bakalım hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || "Bu konu için henüz uygun kavram tanımı eklenmemiş."} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'home') {
         return (
-            <div className="min-h-[100dvh] w-full bg-slate-950 flex items-center justify-center text-center p-4">
-                <div className="bg-slate-900/90 backdrop-blur-md p-8 rounded-3xl border border-white/10 shadow-2xl max-w-md w-full text-white">
-                    <XOctagon className="h-16 w-16 text-rose-400 mx-auto mb-4" />
-                    <h2 className="text-2xl font-black mb-2">Soru Bulunamadı</h2>
-                    <p className="text-slate-400 mb-6 text-sm">{error || "Bu konu için henüz uygun kavram tanımı eklenmemiş."}</p>
-                    <Button onClick={() => router.push(backUrl)} className="w-full h-12 bg-indigo-600 hover:bg-indigo-700 rounded-xl font-bold">
-                        Geri Dön
-                    </Button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Bil Bakalım"
+                subtitle={topicName}
+                description="Yukarıda gösterilen tanıma ait kavram kartını seç ve tüm tahtayı temizle!"
+                icon={<Target className="w-8 h-8" />}
+                accentGradient="from-emerald-500 to-teal-600"
+                backUrl={backUrl}
+                isMission={isMission}
+                stats={[
+                    { label: 'Kavram', value: `${allCards.length} Kart` },
+                    { label: 'Hedef', value: 'Doğru Eşleştir' },
+                ]}
+                primaryActionLabel="Oyuna Başla"
+                onStart={() => {
+                    setElapsedSeconds(0);
+                    setGameState('playing');
+                }}
+            />
+        );
+    }
+
+    if (gameState === 'won' || gameState === 'finished') {
+        return (
+            <GameEndScreen
+                score={score}
+                onSave={user ? handleSaveAndExit : undefined}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={handleRestart}
+                backUrl={backUrl}
+                isSuccess={isAllSolved}
+                isMission={isMission}
+                customMessage={
+                    isMission
+                        ? (isAllSolved
+                            ? "Tebrikler! Tüm kavramları doğru eşleştirip eleyerek görevi tamamladın."
+                            : "Tüm kartları eleyemedin. Görevi geçmek için tüm soruları tamamlamalısın.")
+                        : undefined
+                }
+            />
         );
     }
 
@@ -277,35 +307,13 @@ function BilBakalimInnerGame() {
             score={score}
             timeLeft={elapsedSeconds}
             backUrl={backUrl}
-            isFinished={gameState === 'won' || gameState === 'finished'}
-            fitToScreen={gameState !== 'won' && gameState !== 'finished'}
-            contentClassName={cn("w-full min-h-0 flex flex-col justify-between p-2 sm:p-4 select-none", (gameState === 'won' || gameState === 'finished') ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
+            isFinished={false}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 flex flex-col justify-between p-2 sm:p-4 select-none h-full overflow-hidden"
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 160, spread: 130, startVelocity: 40 }} />
             </div>
-
-            {gameState === 'won' || gameState === 'finished' ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen 
-                        score={score}
-                        onSave={user ? handleSaveAndExit : undefined}
-                        isSaving={isSaving}
-                        scoreSaved={isScoreSaved}
-                        onRestart={handleRestart}
-                        backUrl={backUrl}
-                        isSuccess={isAllSolved}
-                        isMission={isMission}
-                        customMessage={
-                            isMission 
-                                ? (isAllSolved 
-                                    ? "Tebrikler! Tüm kavramları doğru eşleştirip eleyerek görevi tamamladın." 
-                                    : "Tüm kartları eleyemedin. Görevi geçmek için tüm soruları tamamlamalısın.")
-                                : undefined
-                        }
-                    />
-                </div>
-            ) : (
                 <div className={cn(
                     "w-full h-full max-w-6xl mx-auto flex flex-col justify-between gap-3 sm:gap-4 transition-all",
                     gameShake && "animate-shake"
@@ -418,7 +426,6 @@ function BilBakalimInnerGame() {
                         <span>{allCards.length - remainingCardsCount} / {allCards.length} Tamamlandı</span>
                     </div>
                 </div>
-            )}
 
             {/* Titreme Animasyonu */}
             <style jsx global>{`
@@ -439,12 +446,7 @@ function BilBakalimInnerGame() {
 
 export default function BilBakalimPage() {
     return (
-        <Suspense fallback={
-            <div className="min-h-[100dvh] w-full flex flex-col items-center justify-center bg-slate-950 text-white gap-3">
-                <Loader2 className="animate-spin h-10 w-10 text-indigo-500" />
-                <span className="font-bold tracking-widest text-slate-400 uppercase text-xs">Yükleniyor...</span>
-            </div>
-        }>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Bil Bakalım yükleniyor..." />}>
             <BilBakalimInnerGame />
         </Suspense>
     );

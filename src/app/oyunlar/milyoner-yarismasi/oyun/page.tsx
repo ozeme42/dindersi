@@ -12,6 +12,7 @@ import type { Question } from '@/lib/types';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { useToast } from '@/hooks/use-toast';
 import { getGameBackUrl } from '@/lib/game-navigation';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
@@ -268,7 +269,7 @@ function MilyonerGame() {
     const [error, setError] = useState<string | null>(null);
 
     const [qIndex, setQIndex] = useState(0);
-    const [gameState, setGameState] = useState<'playing' | 'won' | 'lost' | 'withdraw'>('playing');
+    const [gameState, setGameState] = useState<'home' | 'playing' | 'won' | 'lost' | 'withdraw'>('home');
     const [selectedOption, setSelectedOption] = useState<string | null>(null);
     const [revealState, setRevealState] = useState('none');
     const [lifelines, setLifelines] = useState({ fifty: true, phone: true, audience: true });
@@ -505,25 +506,30 @@ function MilyonerGame() {
     };
 
     if (isLoading || userLoading) {
-        return (
-            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950 text-white">
-                <Loader2 className="h-12 w-12 animate-spin text-indigo-400" />
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="1000 Puan İster? hazırlanıyor..." backUrl={backUrl} />;
     }
     
     if (error) {
+        return <GameStatusScreen variant="error" message={error} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'home') {
         return (
-            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950 text-white">
-                <div className="text-center space-y-4 max-w-md bg-slate-900 p-8 rounded-3xl border border-red-500/30">
-                    <AlertTriangle className="h-14 w-14 text-red-400 mx-auto" />
-                    <h3 className="text-xl font-bold">Oyun Başlatılamadı</h3>
-                    <p className="text-slate-400 text-sm">{error}</p>
-                    <Button asChild variant="secondary" className="w-full">
-                        <Link href={backUrl}>Geri Dön</Link>
-                    </Button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Kim 1000 Puan İster?"
+                subtitle={topicName}
+                description="10 basamaklı bilgi yarışmasında jokerlerini akıllıca kullan, sorulara doğru yanıt vererek zirveye ulaş!"
+                icon={<Trophy className="w-8 h-8" />}
+                accentGradient="from-violet-500 to-purple-600"
+                backUrl={backUrl}
+                isMission={isMission}
+                stats={[
+                    { label: 'Basamak', value: `${questions.length} Soru` },
+                    { label: 'Jokerler', value: '3 Joker' },
+                ]}
+                primaryActionLabel="Yarışmaya Başla"
+                onStart={() => setGameState('playing')}
+            />
         );
     }
 
@@ -536,6 +542,29 @@ function MilyonerGame() {
 
     const isSuccess = gameState === 'won' && currentPrize === 1000;
 
+    if (gameState !== 'playing') {
+        return (
+            <GameEndScreen
+                score={currentPrize}
+                onSave={user ? handleSaveAndExit : undefined}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={resetGame}
+                backUrl={backUrl}
+                isSuccess={isSuccess}
+                successThreshold={1000}
+                isMission={isMission}
+                customMessage={
+                    isMission
+                        ? (isSuccess
+                            ? "Tebrikler! 1.000 XP barajını aşarak Milyoner görevini başarıyla tamamladın."
+                            : `Maalesef ${currentPrize} XP aldın. Görevi tamamlamak için 1.000 XP barajına (büyük ödüle) ulaşmalısın.`)
+                        : undefined
+                }
+            />
+        );
+    }
+
     return (
         <WordwallShell
             title="Kim 1000 Puan İster?"
@@ -544,51 +573,28 @@ function MilyonerGame() {
             totalQuestions={questions.length}
             score={currentPrize}
             backUrl={backUrl}
-            isFinished={gameState !== 'playing'}
-            fitToScreen={gameState === 'playing'}
-            contentClassName={cn("w-full min-h-0 p-1.5 sm:p-3 flex flex-col", gameState !== 'playing' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
+            isFinished={false}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 p-1.5 sm:p-3 flex flex-col h-full overflow-hidden"
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={confettiConfig} />
             </div>
 
-            {gameState !== 'playing' ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen 
-                        score={currentPrize} 
-                        onSave={user ? handleSaveAndExit : undefined} 
-                        isSaving={isSaving} 
-                        scoreSaved={isScoreSaved} 
-                        onRestart={resetGame} 
-                        backUrl={backUrl} 
-                        isSuccess={isSuccess}
-                        successThreshold={1000}
-                        isMission={isMission}
-                        customMessage={
-                            isMission 
-                                ? (isSuccess 
-                                    ? "Tebrikler! 1.000 XP barajını aşarak Milyoner görevini başarıyla tamamladın." 
-                                    : `Maalesef ${currentPrize} XP aldın. Görevi tamamlamak için 1.000 XP barajına (büyük ödüle) ulaşmalısın.`)
-                                : undefined
-                        }
-                    />
-                </div>
-            ) : (
-                <MilyonerBoard
-                    questions={questions}
-                    qIndex={qIndex}
-                    revealState={revealState}
-                    selectedOption={selectedOption}
-                    eliminatedOptions={eliminatedOptions}
-                    lifelines={lifelines}
-                    handleOptionSelect={handleOptionSelect}
-                    withdraw={withdraw}
-                    useFiftyFifty={useFiftyFifty}
-                    usePhone={usePhone}
-                    useAudience={useAudience}
-                    isMission={isMission}
-                />
-            )}
+            <MilyonerBoard
+                questions={questions}
+                qIndex={qIndex}
+                revealState={revealState}
+                selectedOption={selectedOption}
+                eliminatedOptions={eliminatedOptions}
+                lifelines={lifelines}
+                handleOptionSelect={handleOptionSelect}
+                withdraw={withdraw}
+                useFiftyFifty={useFiftyFifty}
+                usePhone={usePhone}
+                useAudience={useAudience}
+                isMission={isMission}
+            />
 
             {/* JOKER MODALLARI */}
             {modalContent && (
@@ -628,7 +634,7 @@ function MilyonerGame() {
 
 function MilyonerOyunPage() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-indigo-400"/></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Kim 1000 Puan İster? yükleniyor..." />}>
             <MilyonerGame />
         </Suspense>
     );

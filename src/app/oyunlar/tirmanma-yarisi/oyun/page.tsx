@@ -9,6 +9,8 @@ import { useAuth } from "@/context/auth-context";
 import { cn } from "@/lib/utils";
 import { getGameBackUrl, getTeacherActivitiesUrl } from "@/lib/game-navigation";
 import { WordwallShell, useWordwall } from "@/components/wordwall/wordwall-shell";
+import { GameEndScreen } from "@/components/game-end-screen";
+import { GameStartScreen, GameStatusScreen } from "@/components/game-start-screen";
 
 // --- TİPLER ---
 export interface Question {
@@ -636,30 +638,58 @@ function ClimbingDuelGameContent() {
         setConfetti(newConfetti);
     };
 
-    if (isLoading) return <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-900 text-white flex-col gap-4"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /><span>Oyun Yükleniyor...</span></div>;
-    if (error) return (
-        <div className="min-h-[100dvh] w-full flex items-center justify-center p-6 sm:p-8 bg-red-950 text-red-100 text-center text-lg sm:text-xl flex-col gap-4">
-            <div className="max-w-md font-semibold">{error}</div>
-            <div className="flex items-center gap-3">
-                <Button onClick={() => window.location.reload()} className="bg-white text-slate-900 hover:bg-slate-200">
-                    <RefreshCw className="mr-2 h-4 w-4"/> Yenile
-                </Button>
-                <Button onClick={() => router.push(backUrl)} variant="outline" className="bg-transparent border-white/30 text-white hover:bg-white/10">
-                    Geri Dön
-                </Button>
-            </div>
-        </div>
-    );
+    if (isLoading) {
+        return <GameStatusScreen variant="loading" message="Tırmanma Yarışı hazırlanıyor..." backUrl={backUrl} />;
+    }
+    if (error) {
+        return <GameStatusScreen variant="error" message={error} backUrl={backUrl} onRetry={() => window.location.reload()} />;
+    }
 
-    const isFinished = gameState === 'win';
+    if (gameState === 'home') {
+        return (
+            <GameStartScreen
+                title="Tırmanma Yarışı"
+                subtitle={topicName || "İki Kişilik Zirve Düellosu"}
+                description="İki takımlı canlı yarışma! Zirveye ilk ulaşan takım kazanır."
+                icon={<Trophy className="w-8 h-8" />}
+                accentGradient="from-sky-500 to-emerald-600"
+                backUrl={backUrl}
+                rules={[
+                    'Mavi Takım (Sol) ve Kırmızı Takım (Sağ) aynı anda yarışır.',
+                    'Her doğru cevap karakteri halatta yukarı tırmandırır.',
+                    'Yanlış cevap aşağı kaydırır!',
+                    '100 puana ulaşıp bayrağı kapan takım kazanır.',
+                ]}
+                primaryActionLabel="Yarışa Başla"
+                onStart={startGame}
+            />
+        );
+    }
+
+    if (gameState === 'win') {
+        const blueWon = scores.p1 >= scores.p2;
+        return (
+            <GameEndScreen
+                customTitle={`${winnerText} Kazandı!`}
+                customMessage="Zirveye ilk ulaşan takım yarışı kazandı!"
+                teamResults={[
+                    { name: 'Mavi Takım', score: scores.p1, isWinner: blueWon },
+                    { name: 'Kırmızı Takım', score: scores.p2, isWinner: !blueWon },
+                ]}
+                onRestart={startGame}
+                backUrl={backUrl}
+            />
+        );
+    }
 
     return (
         <WordwallShell
             title="Tırmanma Yarışı"
             subtitle={topicName || "İki Kişilik Zirve Düellosu"}
             score={Math.max(scores.p1, scores.p2)}
+            isTeamScore={true}
             backUrl={backUrl}
-            isFinished={isFinished}
+            isFinished={false}
             fitToScreen={true}
             contentClassName="w-full h-full min-h-0 overflow-hidden relative flex flex-col p-1 sm:p-2"
         >
@@ -687,7 +717,7 @@ function ClimbingDuelGameContent() {
 
 export default function SmartboardClimbingDuelPage() {
     return (
-        <Suspense fallback={<div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-900"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Tırmanma Yarışı yükleniyor..." />}>
             <ClimbingDuelGameContent />
         </Suspense>
     );

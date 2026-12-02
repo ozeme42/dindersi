@@ -17,6 +17,8 @@ import type { GetQuizInput } from "@/lib/types";
 import { getQuestionsFromBank } from "@/lib/quiz-actions";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { WordwallShell, useWordwall } from "@/components/wordwall/wordwall-shell";
+import { GameEndScreen } from "@/components/game-end-screen";
+import { GameStartScreen, GameStatusScreen } from "@/components/game-start-screen";
 
 // --- OYUN AYARLARI ---
 const GRID_COLS = 6;
@@ -247,7 +249,7 @@ function FetihGameComponent() {
     const topicName = searchParams.get('topicName') || searchParams.get('title') || undefined;
     const { toast } = useToast();
 
-    const [gameState, setGameState] = useState<'loading' | 'playing' | 'finished'>('loading');
+    const [gameState, setGameState] = useState<'loading' | 'home' | 'playing' | 'finished'>('loading');
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
 
@@ -320,7 +322,7 @@ function FetihGameComponent() {
             gameTerritories[TOTAL_TERRITORIES - 1].isBase = true;
 
             setTerritories(gameTerritories);
-            setGameState('playing');
+            setGameState('home');
 
         } catch (e: any) {
             setError(e.message);
@@ -421,25 +423,47 @@ function FetihGameComponent() {
     };
 
     if (isLoading) {
-        return (
-            <div className="min-h-[100dvh] w-full bg-slate-950 flex flex-col p-6 gap-4 items-center justify-center">
-                <Loader2 className="w-14 h-14 text-emerald-500 animate-spin" />
-                <p className="text-emerald-400 font-bold animate-pulse">Fetih Alanı Hazırlanıyor...</p>
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Fetih Alanı hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (error) {
+        return <GameStatusScreen variant="error" message={error} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'home') {
         return (
-            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 p-4">
-                <Alert variant="destructive" className="max-w-md bg-red-950/50 border-red-900 text-white">
-                    <AlertTitle>Hata Oluştu</AlertTitle>
-                    <AlertDescription>{error}</AlertDescription>
-                    <Button asChild variant="outline" className="mt-4 bg-transparent border-white/20 text-white hover:bg-white/10">
-                        <Link href={backUrl}><Home className="mr-2 h-4 w-4"/> Geri Dön</Link>
-                    </Button>
-                </Alert>
-            </div>
+            <GameStartScreen
+                title="Fetih Oyunu"
+                subtitle={topicName || "Bölge Hakimiyeti ve Strateji"}
+                description="Komşu bölgelere saldır, soruları doğru bil ve haritanın hakimi ol!"
+                icon={<Swords className="w-8 h-8" />}
+                accentGradient="from-emerald-500 to-teal-600"
+                backUrl={backUrl}
+                stats={[
+                    { label: 'Harita', value: `${TOTAL_TERRITORIES} Bölge` },
+                    { label: 'Takımlar', value: `${teams.length} Takım` },
+                ]}
+                primaryActionLabel="Fethi Başlat"
+                onStart={() => setGameState('playing')}
+            />
+        );
+    }
+
+    if (gameState === 'finished' && winner) {
+        const sortedTeams = [...teams].sort((a, b) => b.score - a.score);
+        return (
+            <GameEndScreen
+                customTitle={`${winner.name} Kazandı!`}
+                customMessage="Haritanın tek hakimi belli oldu."
+                teamResults={sortedTeams.map((t) => ({
+                    name: t.name,
+                    score: t.score,
+                    subtitle: `${t.score} Bölge`,
+                    isWinner: t.id === winner.id,
+                }))}
+                onRestart={() => window.location.reload()}
+                backUrl={backUrl}
+            />
         );
     }
 
@@ -450,10 +474,11 @@ function FetihGameComponent() {
             title="Fetih Oyunu"
             subtitle={topicName || "Bölge Hakimiyeti ve Strateji"}
             score={currentScore}
+            isTeamScore={true}
             backUrl={backUrl}
-            isFinished={gameState === 'finished'}
-            fitToScreen={gameState === 'playing'}
-            contentClassName={cn("w-full min-h-0 relative flex flex-col p-2 sm:p-4", gameState === 'finished' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
+            isFinished={false}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 relative flex flex-col p-2 sm:p-4 h-full overflow-hidden"
         >
             <FetihGameBoard
                 teams={teams}
@@ -485,7 +510,7 @@ function FetihGameComponent() {
 
 export default function FetihOyunPage() {
     return (
-        <Suspense fallback={<div className="min-h-[100dvh] w-full bg-slate-950 flex items-center justify-center"><Loader2 className="w-14 h-14 text-emerald-500 animate-spin" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Fetih Oyunu yükleniyor..." />}>
             <FetihGameComponent />
         </Suspense>
     );

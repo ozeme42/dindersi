@@ -10,6 +10,8 @@ import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
+import { isStudentGameUser } from '@/lib/game-role';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import Confetti from 'react-dom-confetti';
 import Link from 'next/link';
@@ -85,7 +87,7 @@ function SentenceClickGame() {
     
     const [shakingWordId, setShakingWordId] = useState<string | null>(null);
     const [score, setScore] = useState(0);
-    const [gameState, setGameState] = useState<'playing' | 'finished'>('playing');
+    const [gameState, setGameState] = useState<'home' | 'playing' | 'finished'>('home');
     const [isSaving, setIsSaving] = useState(false);
     const [isScoreSaved, setIsScoreSaved] = useState(false);
     const [isLevelComplete, setIsLevelComplete] = useState(false);
@@ -247,17 +249,31 @@ function SentenceClickGame() {
         setSentences(prev => [...prev].sort(() => Math.random() - 0.5));
     }
 
-    if (isLoading) return <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-cyan-400" /><span className="ml-4 text-xl text-white font-bold animate-pulse">Hazırlanıyor...</span></div>;
-    
-    if (error) return (
-        <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950 text-red-400 p-8 text-center">
-            <div>
-                <h2 className="text-2xl font-bold mb-4">Hata</h2>
-                <p>{error}</p>
-                <Button asChild className="mt-4" variant="secondary"><a href={backUrl}>Geri Dön</a></Button>
-            </div>
-        </div>
-    );
+    const topicTitle = searchParams.get('topicName') || searchParams.get('courseName') || 'Cümle Kurma';
+    const isStudent = isStudentGameUser(user);
+
+    if (isLoading) return <GameStatusScreen variant="loading" message="Cümle Kurma hazırlanıyor..." backUrl={backUrl} />;
+    if (error) return <GameStatusScreen variant="error" message={error} backUrl={backUrl} />;
+
+    if (gameState === 'home') {
+        return (
+            <GameStartScreen
+                title="Cümle Kurma"
+                subtitle={topicTitle}
+                description="Karışık verilen kelimelere doğru sırayla dokun ve cümleleri tamamla!"
+                icon={<Sparkles className="w-8 h-8" />}
+                accentGradient="from-orange-400 to-rose-500"
+                backUrl={backUrl}
+                isMission={isMission}
+                stats={[
+                    { label: 'Cümle', value: `${sentences.length} Aşama` },
+                    { label: 'Tür', value: 'Sıralama' },
+                ]}
+                primaryActionLabel="Oyuna Başla"
+                onStart={() => setGameState('playing')}
+            />
+        );
+    }
 
     if (gameState === 'finished') {
         return (
@@ -326,10 +342,12 @@ function SentenceClickGame() {
                                 <span className="hidden sm:inline">BİTİR</span>
                             </Button>
 
-                            <div className="flex items-center gap-2 bg-slate-950/50 px-3 py-1.5 rounded-xl border border-yellow-500/30">
-                                <Trophy className="h-5 w-5 text-yellow-400" />
-                                <span className="font-black text-xl text-yellow-400 tabular-nums">{score}</span>
-                            </div>
+                            {isStudent && (
+                                <div className="flex items-center gap-2 bg-slate-950/50 px-3 py-1.5 rounded-xl border border-yellow-500/30">
+                                    <Trophy className="h-5 w-5 text-yellow-400" />
+                                    <span className="font-black text-xl text-yellow-400 tabular-nums">{score}</span>
+                                </div>
+                            )}
                             <div className="text-xs sm:text-lg font-bold bg-slate-800/80 px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-xl border border-white/10 text-slate-300">
                                 {currentSentenceIndex + 1}/{sentences.length}
                             </div>
@@ -413,5 +431,5 @@ function SentenceClickGame() {
 }
 
 export default function Page() {
-    return <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-900"><Loader2 className="h-16 w-16 animate-spin text-white" /></div>}><SentenceClickGame /></Suspense>;
+    return <Suspense fallback={<GameStatusScreen variant="loading" message="Cümle Kurma yükleniyor..." />}><SentenceClickGame /></Suspense>;
 }

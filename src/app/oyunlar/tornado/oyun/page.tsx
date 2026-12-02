@@ -17,6 +17,8 @@ import { useAuth } from '@/context/auth-context';
 import { getGameBackUrl, getTeacherActivitiesUrl } from '@/lib/game-navigation';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
+import { isStudentGameUser } from '@/lib/game-role';
 
 const KUTU_SAYISI = 30;
 const SORU_SAYISI = 15;
@@ -243,10 +245,14 @@ function TornadoBoard({
             <div className="shrink-0 mb-3">
                 {teamCount === 1 ? (
                     <div className="flex flex-wrap items-center justify-between gap-2 px-2 sm:px-4 py-1.5 sm:py-2">
-                        <div className={cn("px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-xl border shadow-md flex items-center gap-2 sm:gap-3", theme.subPanelBg, theme.cardBorder)}>
-                            <span className={cn("text-[11px] sm:text-xs font-bold uppercase tracking-wider", theme.subText)}>Puanınız:</span>
-                            <span className="text-xl sm:text-3xl font-black text-amber-400 tabular-nums">{puanlar[teams[0]] || 0}</span>
-                        </div>
+                        {isStudentGameUser(user) ? (
+                            <div className={cn("px-3.5 sm:px-5 py-1.5 sm:py-2 rounded-xl border shadow-md flex items-center gap-2 sm:gap-3", theme.subPanelBg, theme.cardBorder)}>
+                                <span className={cn("text-[11px] sm:text-xs font-bold uppercase tracking-wider", theme.subText)}>Puanınız:</span>
+                                <span className="text-xl sm:text-3xl font-black text-amber-400 tabular-nums">{puanlar[teams[0]] || 0}</span>
+                            </div>
+                        ) : (
+                            <div />
+                        )}
                         <div className="flex items-center gap-2">
                             <span className={cn("text-[11px] sm:text-xs font-medium px-2.5 sm:px-3 py-1.5 rounded-lg border", theme.subPanelBg, theme.cardBorder, theme.subText)}>
                                 {acilanKutular.size} / {KUTU_SAYISI} Kutu
@@ -555,27 +561,82 @@ function TornadoGame() {
     };
 
     if (isLoading) {
-        return (
-            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950">
-                <Loader2 className="h-12 w-12 animate-spin text-indigo-500" /> 
-                <span className="ml-3 text-white font-bold animate-pulse">Tornado Hazırlanıyor...</span>
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Tornado hazırlanıyor..." backUrl={exitLink} />;
     }
 
     if (error) {
+        return <GameStatusScreen variant="error" message={error} backUrl={exitLink} />;
+    }
+
+    if (gameState === 'setup') {
         return (
-            <div className="w-full h-full min-h-[100dvh] flex items-center justify-center p-4 bg-slate-950">
-                <Alert variant="destructive" className="max-w-lg bg-red-950/50 border-red-500/50 text-red-200">
-                    <AlertTitle>Hata!</AlertTitle>
-                    <AlertDescription>{error}</AlertDescription>
-                    <div className="mt-4">
-                        <Button asChild variant="outline" className="border-white/10 text-white hover:bg-white/10">
-                            <Link href={exitLink}><Home className="mr-2 h-4 w-4"/>Geri Dön</Link>
-                        </Button>
-                    </div>
-                </Alert>
-            </div>
+            <GameStartScreen
+                title="Tornado"
+                subtitle={topicName || 'Gizemli Kutular'}
+                description="Kutuları seç, soruları çöz ve fırtınadan kaçınarak en yüksek skora ulaş!"
+                icon={<Wind className="w-8 h-8" />}
+                accentGradient="from-indigo-500 to-purple-600"
+                backUrl={exitLink}
+                modes={[
+                    {
+                        id: '1',
+                        title: '1 Kişilik',
+                        subtitle: 'Bireysel kutu açma oyunu',
+                        icon: <User className="w-5 h-5" />,
+                        onClick: () => initGame(1),
+                    },
+                    {
+                        id: '2',
+                        title: '2 Takım',
+                        subtitle: 'Grup düellosu',
+                        icon: <Users className="w-5 h-5" />,
+                        onClick: () => initGame(2),
+                    },
+                    {
+                        id: '3',
+                        title: '3 Takım',
+                        subtitle: 'Sınıf mücadelesi',
+                        icon: <Users className="w-5 h-5" />,
+                        onClick: () => initGame(3),
+                    },
+                    {
+                        id: '4',
+                        title: '4 Takım',
+                        subtitle: 'Büyük turnuva',
+                        icon: <Users className="w-5 h-5" />,
+                        onClick: () => initGame(4),
+                    },
+                ]}
+            />
+        );
+    }
+
+    if (gameState === 'finished') {
+        const sortedScores = Object.entries(puanlar).sort(([, a], [, b]) => b - a);
+        if (teamCount && teamCount > 1) {
+            return (
+                <GameEndScreen
+                    customTitle={winner ? `${winner} Kazandı!` : 'Berabere!'}
+                    teamResults={sortedScores.map(([grup, puan], idx) => ({
+                        name: grup,
+                        score: puan,
+                        isWinner: idx === 0 && Boolean(winner),
+                    }))}
+                    onRestart={() => setGameState('setup')}
+                    backUrl={exitLink}
+                />
+            );
+        }
+
+        return (
+            <GameEndScreen
+                score={puanlar[teams[0]] || 0}
+                onSave={handleSaveAndExit}
+                isSaving={isSubmitting}
+                scoreSaved={isScoreSaved}
+                onRestart={() => setGameState('setup')}
+                backUrl={exitLink}
+            />
         );
     }
 
@@ -586,13 +647,11 @@ function TornadoGame() {
             title="Tornado"
             subtitle={topicName || (teamCount && teamCount > 1 ? `${teamCount} Takım Yarışı` : 'Gizemli Kutular')}
             score={currentScore}
+            isTeamScore={teamCount !== null && teamCount > 1}
             backUrl={exitLink}
-            isFinished={isFinished}
-            fitToScreen={gameState === 'playing'}
-            contentClassName={cn(
-                "w-full h-full min-h-0 relative flex flex-col p-2 sm:p-4",
-                gameState === 'playing' ? "overflow-hidden" : "overflow-y-auto"
-            )}
+            isFinished={false}
+            fitToScreen={true}
+            contentClassName="w-full h-full min-h-0 relative flex flex-col p-2 sm:p-4 overflow-hidden"
         >
             <TornadoBoard
                 gameState={gameState}
@@ -649,7 +708,7 @@ function TornadoGame() {
 
 export default function StudentTornadoOyunPage() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-purple-500" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Tornado yükleniyor..." />}>
             <TornadoGame/>
         </Suspense>
     );

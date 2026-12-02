@@ -16,12 +16,16 @@ import { collection, getDocs, query, where } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import Confetti from 'react-dom-confetti';
 import { getGameBackUrl } from '@/lib/game-navigation';
+import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
+import { isStudentGameUser } from '@/lib/game-role';
 
 // --- SABİTLER ---
 const MAX_ATTEMPTS_PER_TOPIC = 10;
 
 function KavramYarismaGame() {
     const { user } = useAuth();
+    const isStudent = isStudentGameUser(user);
     const { toast } = useToast();
     const searchParams = useSearchParams();
     const router = useRouter();
@@ -290,7 +294,7 @@ function KavramYarismaGame() {
         if(timerRef.current) clearInterval(timerRef.current);
         const totalScore = scoreLeft;
         
-        if (!user) {
+        if (!user || !isStudent) {
             router.push(backUrl);
             return;
         }
@@ -378,151 +382,71 @@ function KavramYarismaGame() {
         );
     }
 
-    if (gameState === 'loading') return <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950"><Loader2 className="w-16 h-16 animate-spin text-indigo-500" /></div>;
-    if (error) return <div className="min-h-[100dvh] w-full flex flex-col items-center justify-center bg-slate-950 text-white p-4 text-center"><p className="text-xl sm:text-2xl mb-4">{error}</p><Button onClick={() => router.back()}>Geri Dön</Button></div>;
-
-    // --- MOD SEÇİMİ ---
-    if (gameState === 'mode-select') {
-        return (
-            <div className="min-h-[100dvh] w-full bg-slate-950 flex flex-col items-center justify-center p-4 py-8 relative overflow-x-hidden overflow-y-auto">
-                <div className="absolute inset-0 grid grid-cols-2 opacity-20 pointer-events-none">
-                    <div className="bg-gradient-to-br from-indigo-500 to-transparent"></div>
-                    <div className="bg-gradient-to-bl from-rose-500 to-transparent"></div>
-                </div>
-
-                <div className="relative z-10 w-full max-w-2xl text-center space-y-6 animate-in zoom-in-95 duration-500">
-                    <h1 className="text-3xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-rose-400 drop-shadow-lg">
-                        KAVRAM DÜELLOSU
-                    </h1>
-                    
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
-                        <button 
-                            onClick={() => startGame('single')}
-                            className="group relative bg-slate-900/60 border-2 border-slate-700 hover:border-indigo-500 rounded-2xl p-6 transition-all hover:shadow-[0_0_30px_rgba(99,102,241,0.3)] hover:-translate-y-1"
-                        >
-                            <div className="absolute top-3 right-3 bg-indigo-500/20 text-indigo-300 text-[10px] font-bold px-2 py-0.5 rounded-full border border-indigo-500/30">
-                                SIRALAMA
-                            </div>
-                            <div className="bg-indigo-500/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform border border-indigo-500/20">
-                                <User className="w-8 h-8 text-indigo-400" />
-                            </div>
-                            <h3 className="text-xl font-bold text-white mb-1">Tek Kişilik</h3>
-                            <p className="text-sm text-slate-400 leading-tight">Puan topla, yanlış yaparsan puanın düşer.</p>
-                        </button>
-
-                        <button 
-                            onClick={() => startGame('team')}
-                            className="group relative bg-slate-900/60 border-2 border-slate-700 hover:border-rose-500 rounded-2xl p-6 transition-all hover:shadow-[0_0_30px_rgba(244,63,94,0.3)] hover:-translate-y-1"
-                        >
-                             <div className="absolute top-3 right-3 bg-rose-500/20 text-rose-300 text-[10px] font-bold px-2 py-0.5 rounded-full border border-rose-500/30">
-                                VS MODU
-                            </div>
-                            <div className="bg-rose-500/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform border border-rose-500/20">
-                                <Users className="w-8 h-8 text-rose-400" />
-                            </div>
-                            <h3 className="text-xl font-bold text-white mb-1">Düello (VS)</h3>
-                            <p className="text-sm text-slate-400 leading-tight">Arkadaşınla kapış. Her kavram 3 kez sorulur.</p>
-                        </button>
-                    </div>
-                    
-                    <Button variant="ghost" size="sm" onClick={() => router.back()} className="text-slate-500 hover:text-white mt-4 h-8 text-sm">
-                        <ArrowLeft className="mr-2 h-4 w-4" /> Ana Menüye Dön
-                    </Button>
-                </div>
-            </div>
-        )
+    if (gameState === 'loading') {
+        return <GameStatusScreen variant="loading" message="Kavram Yarışması hazırlanıyor..." backUrl={backUrl} />;
+    }
+    if (error) {
+        return <GameStatusScreen variant="error" message={error} backUrl={backUrl} />;
     }
 
-    // --- OYUN SONU EKRANI ---
+    if (gameState === 'mode-select') {
+        return (
+            <GameStartScreen
+                title="Kavram Yarışması"
+                subtitle={topicName}
+                description="Tanımları hızlıca incele, doğru kavramı herkesten önce yakala!"
+                icon={<Trophy className="w-8 h-8" />}
+                accentGradient="from-pink-500 to-rose-500"
+                backUrl={backUrl}
+                modes={[
+                    {
+                        id: 'single',
+                        title: 'Tek Kişilik',
+                        subtitle: 'Hızlı kavram pratik modu',
+                        icon: <User className="w-5 h-5" />,
+                        onClick: () => startGame('single'),
+                    },
+                    {
+                        id: 'team',
+                        title: 'Düello (VS)',
+                        subtitle: 'Mavi vs Kırmızı iki kişilik yarış',
+                        badge: 'VS MODU',
+                        icon: <Users className="w-5 h-5" />,
+                        onClick: () => startGame('team'),
+                    },
+                ]}
+            />
+        );
+    }
+
     if (gameState === 'end') {
         const isTeam = gameMode === 'team';
-        let winnerText = "Oyun Bitti!";
-        let winnerDesc = `Toplam Puan: ${scoreLeft}`;
-        let WinnerIcon = Trophy;
-        let iconColor = "text-yellow-400";
-        
-        // Çıkış butonu için hedef URL
-        const exitHref = backUrl;
-
         if (isTeam) {
-            if (scoreLeft > scoreRight) {
-                winnerText = "MAVİ TAKIM KAZANDI!";
-                winnerDesc = "Mavi takımın zaferi!";
-                iconColor = "text-blue-400";
-            } else if (scoreRight > scoreLeft) {
-                winnerText = "KIRMIZI TAKIM KAZANDI!";
-                winnerDesc = "Kırmızı takımın zaferi!";
-                iconColor = "text-red-400";
-            } else {
-                winnerText = "BERABERE!";
-                winnerDesc = "Dostluk kazandı.";
-            }
+            const isTie = scoreLeft === scoreRight;
+            const blueWon = scoreLeft > scoreRight;
+            return (
+                <GameEndScreen
+                    customTitle={isTie ? 'Berabere!' : blueWon ? 'Mavi Takım Kazandı!' : 'Kırmızı Takım Kazandı!'}
+                    customMessage={isTie ? 'Dostluk kazandı.' : blueWon ? 'Mavi takım yarışı önde bitirdi.' : 'Kırmızı takım yarışı önde bitirdi.'}
+                    teamResults={[
+                        { name: 'Mavi Takım', score: scoreLeft, isWinner: !isTie && blueWon },
+                        { name: 'Kırmızı Takım', score: scoreRight, isWinner: !isTie && !blueWon },
+                    ]}
+                    onRestart={resetGame}
+                    backUrl={backUrl}
+                />
+            );
         }
 
         return (
-             <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950 overflow-y-auto overflow-x-hidden">
-                 <Card className="w-full max-w-lg text-center bg-slate-900 border-white/10 overflow-hidden shadow-2xl animate-in zoom-in-95">
-                    <div className="bg-gradient-to-r from-indigo-600 via-purple-600 to-rose-600 p-1"></div>
-                    <CardHeader className="pb-2">
-                        <WinnerIcon className={`h-16 w-16 mx-auto mb-4 drop-shadow-lg ${iconColor}`}/>
-                        <CardTitle className="text-3xl md:text-4xl text-white font-black">{winnerText}</CardTitle>
-                        <CardDescription className="text-slate-300 text-xl mt-2">{winnerDesc}</CardDescription>
-                    </CardHeader>
-                    <CardContent className="space-y-6 pt-6">
-                          <div className="flex justify-center gap-8">
-                            <div className="text-center p-4 rounded-2xl bg-slate-800/50 border border-white/5 min-w-[120px]">
-                                <p className={`text-sm font-bold mb-1 ${isTeam ? 'text-blue-400' : 'text-indigo-400'}`}>{isTeam ? 'MAVİ' : 'PUAN'}</p>
-                                <p className="text-5xl font-black text-white">{scoreLeft}</p>
-                            </div>
-                            {isTeam && (
-                                <div className="text-center p-4 rounded-2xl bg-slate-800/50 border border-white/5 min-w-[120px]">
-                                    <p className="text-sm font-bold text-red-400 mb-1">KIRMIZI</p>
-                                    <p className="text-5xl font-black text-white">{scoreRight}</p>
-                                </div>
-                            )}
-                         </div>
-                    </CardContent>
-                    <CardFooter className="flex-col gap-3 p-6 md:p-8 bg-slate-900/50">
-                        {!isTeam && user && (
-                             <Button 
-                                onClick={handleSaveAndExit} 
-                                disabled={isSaving || scoreSaved}
-                                size="lg" 
-                                className="w-full bg-emerald-600 hover:bg-emerald-500 font-bold text-lg h-14"
-                            >
-                                {isSaving ? <Loader2 className="w-6 h-6 animate-spin" /> : scoreSaved ? <CheckCircle2 className="w-6 h-6 mr-2" /> : <Trophy className="w-6 h-6 mr-2" />}
-                                {scoreSaved ? "Kaydedildi" : "Puanı Kaydet & Çık"}
-                            </Button>
-                        )}
-                        <div className="grid grid-cols-2 gap-3 w-full">
-                            <Button onClick={resetGame} variant="outline" size="lg" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-12 text-sm font-bold">
-                                <Repeat className="mr-2 h-4 w-4"/> Tekrar
-                            </Button>
-                            <Button asChild variant="outline" size="lg" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-12 text-sm font-bold">
-                                <Link href={exitHref}><Layers className="mr-2 h-4 w-4"/> Konu Değiştir</Link>
-                            </Button>
-                        </div>
-                        <div className="grid grid-cols-2 gap-3 w-full">
-                            {user?.role === 'student' ? (
-                                <Button asChild variant="outline" size="lg" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-10 text-xs font-semibold">
-                                    <Link href="/student"><LayoutDashboard className="mr-1.5 h-3.5 w-3.5"/> Öğrenci Paneli</Link>
-                                </Button>
-                            ) : !user ? (
-                                <Button asChild variant="outline" size="lg" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-10 text-xs font-semibold">
-                                    <Link href="/login?redirect=/oyunlar/kavram-yarismasi"><LogIn className="mr-1.5 h-3.5 w-3.5"/> Giriş Yap</Link>
-                                </Button>
-                            ) : (
-                                <Button asChild variant="outline" size="lg" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-10 text-xs font-semibold">
-                                    <Link href="/teacher"><LayoutDashboard className="mr-1.5 h-3.5 w-3.5"/> Öğretmen Paneli</Link>
-                                </Button>
-                            )}
-                            <Button asChild variant="outline" size="lg" className="border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-10 text-xs font-semibold">
-                                <Link href="/oyunlar"><Gamepad2 className="mr-1.5 h-3.5 w-3.5"/> Tüm Oyunlar</Link>
-                            </Button>
-                        </div>
-                    </CardFooter>
-                 </Card>
-            </div>
+            <GameEndScreen
+                score={scoreLeft}
+                onSave={handleSaveAndExit}
+                isSaving={isSaving}
+                scoreSaved={scoreSaved}
+                onRestart={resetGame}
+                backUrl={backUrl}
+            />
         );
     }
 
@@ -579,7 +503,7 @@ function KavramYarismaGame() {
                                 <span className={cn("font-mono text-xl md:text-2xl font-bold", timeLeft <= 5 ? "text-rose-500" : "text-white")}>
                                     {timeLeft}
                                 </span>
-                                {!leftLocked && !showNextButton && (
+                                {isStudent && !leftLocked && !showNextButton && (
                                     <div className="ml-1 px-1.5 py-0.5 bg-emerald-500/20 rounded text-emerald-400 text-xs md:text-sm font-bold animate-in fade-in">
                                         +{currentPotentialScore}
                                     </div>
@@ -597,10 +521,12 @@ function KavramYarismaGame() {
                                 </div>
                              )}
 
-                             <div className="text-right mr-1 bg-slate-900/50 px-3 py-1 rounded-lg border border-white/10 min-w-[80px] md:min-w-[100px]">
-                                <span className="block text-[8px] md:text-[10px] text-indigo-400 font-bold tracking-wider uppercase">Puan</span>
-                                <span className="text-xl md:text-2xl font-black text-white leading-none">{scoreLeft}</span>
-                             </div>
+                             {isStudent && (
+                                <div className="text-right mr-1 bg-slate-900/50 px-3 py-1 rounded-lg border border-white/10 min-w-[80px] md:min-w-[100px]">
+                                    <span className="block text-[8px] md:text-[10px] text-indigo-400 font-bold tracking-wider uppercase">Puan</span>
+                                    <span className="text-xl md:text-2xl font-black text-white leading-none">{scoreLeft}</span>
+                                </div>
+                             )}
                              
                              <Button 
                                 onClick={endGame} 
@@ -743,7 +669,7 @@ function KavramYarismaGame() {
 
 export default function KavramDuellosuOyunPage() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-900"><Loader2 className="w-16 h-16 animate-spin text-indigo-500" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Kavram Yarışması yükleniyor..." />}>
             <KavramYarismaGame />
         </Suspense>
     )

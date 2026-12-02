@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { Button } from '@/components/ui/button';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { playSound } from '@/lib/audio-service';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from "@/lib/utils";
@@ -1067,32 +1068,104 @@ function CarkifelekGameClient() {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950 text-white">
-                <Loader2 className="h-14 w-14 animate-spin text-purple-500" />
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Çarkıfelek hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
         return (
-            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950 text-white p-4">
-                <div className="max-w-md w-full rounded-3xl bg-slate-900 border border-white/10 p-6 sm:p-8 text-center shadow-2xl space-y-4">
-                    <div className="mx-auto w-14 h-14 rounded-2xl bg-rose-500/20 border border-rose-500/40 flex items-center justify-center">
-                        <X className="w-7 h-7 text-rose-400" />
-                    </div>
-                    <h2 className="text-xl font-black">Sorular Yüklenemedi</h2>
-                    <p className="text-sm text-slate-300">{error || 'Bu konu için uygun soru bulunamadı.'}</p>
-                    <div className="flex flex-col sm:flex-row gap-2.5 pt-2 justify-center">
-                        <Button onClick={() => window.location.reload()} className="bg-purple-600 hover:bg-purple-500 text-white font-bold">
-                            Tekrar Dene
-                        </Button>
-                        <Button variant="outline" onClick={() => router.push(backUrl)} className="bg-transparent border-white/20 text-white hover:bg-white/10">
-                            <ArrowLeft className="mr-2 h-4 w-4" /> Geri Dön
-                        </Button>
-                    </div>
-                </div>
-            </div>
+            <GameStatusScreen
+                variant="error"
+                message={error || 'Bu konu için uygun soru bulunamadı.'}
+                backUrl={backUrl}
+                onRetry={() => window.location.reload()}
+            />
+        );
+    }
+
+    if (gameState === 'setup') {
+        return (
+            <GameStartScreen
+                title="Çarkıfelek"
+                subtitle={topicName}
+                description="Bireysel oyna veya sınıfta takımlarla çarkı çevirip soruları yanıtla!"
+                icon={<Zap className="w-8 h-8" />}
+                accentGradient="from-fuchsia-500 to-pink-600"
+                backUrl={backUrl}
+                modes={[
+                    {
+                        id: 'single',
+                        title: 'Tek Kişilik',
+                        subtitle: `En fazla ${MAX_SOLO_TURNS} turluk bireysel oyun`,
+                        icon: <User className="w-5 h-5" />,
+                        onClick: () => handleStartGame('single'),
+                    },
+                    {
+                        id: 'team',
+                        title: 'Takım Savaşı',
+                        subtitle: '2–5 takımlı sınıf yarışması',
+                        icon: <Users className="w-5 h-5" />,
+                    },
+                ]}
+                selectedModeId={gameMode}
+                onSelectMode={(id) => {
+                    if (id === 'team') setGameMode('team');
+                }}
+                modeContent={
+                    gameMode === 'team' ? (
+                        <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2.5">
+                            <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500 text-center">
+                                Kaç Takım Yarışacak?
+                            </p>
+                            <div className="grid grid-cols-4 gap-2">
+                                {[2, 3, 4, 5].map((num) => (
+                                    <button
+                                        key={num}
+                                        type="button"
+                                        onClick={() => handleStartGame('team', num)}
+                                        className="py-2.5 rounded-xl bg-white hover:bg-sky-50 border-2 border-slate-200 border-b-[3px] border-b-slate-300 hover:border-sky-400 font-black text-sm text-slate-800 transition-all cursor-pointer active:translate-y-[1px]"
+                                    >
+                                        {num} Takım
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+                    ) : undefined
+                }
+            />
+        );
+    }
+
+    if (gameState === 'finished') {
+        if (gameMode === 'single') {
+            return (
+                <GameEndScreen
+                    score={score}
+                    onSave={handleSaveAndExit}
+                    isSaving={isSaving}
+                    scoreSaved={isScoreSaved}
+                    onRestart={() => handleStartGame('single')}
+                    backUrl={backUrl}
+                />
+            );
+        }
+
+        const activeTeams = teamScores.slice(0, teamCount);
+        const maxTeamScore = Math.max(...activeTeams);
+        const sortedTeamResults = activeTeams
+            .map((s, idx) => ({
+                name: `${idx + 1}. Takım`,
+                score: s,
+                isWinner: s === maxTeamScore && maxTeamScore > 0,
+            }))
+            .sort((a, b) => b.score - a.score);
+
+        return (
+            <GameEndScreen
+                customTitle="Takım Yarışı Bitti!"
+                teamResults={sortedTeamResults}
+                onRestart={() => handleStartGame('team', teamCount)}
+                backUrl={backUrl}
+            />
         );
     }
 
@@ -1104,10 +1177,10 @@ function CarkifelekGameClient() {
             title="Çarkıfelek"
             subtitle={topicName}
             score={gameMode === 'single' ? score : (teamScores[currentTeamTurn] || 0)}
+            isTeamScore={gameMode === 'team'}
             backUrl={backUrl}
-            isFinished={gameState === 'finished'}
-            fitToScreen={gameState !== 'finished'}
-            contentClassName={cn("w-full min-h-0 p-1 sm:p-2.5 flex flex-col justify-center items-center", gameState === 'finished' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 p-1 sm:p-2.5 flex flex-col justify-center items-center h-full overflow-hidden"
         >
             <CarkifelekBoard
                 gameState={gameState}
@@ -1149,7 +1222,7 @@ function CarkifelekGameClient() {
 
 export default function CarkifelekGamePage() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-purple-500" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Çarkıfelek açılıyor..." />}>
             <CarkifelekGameClient />
         </Suspense>
     );

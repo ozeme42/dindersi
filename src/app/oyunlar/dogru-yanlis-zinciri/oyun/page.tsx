@@ -15,6 +15,7 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import Confetti from 'react-dom-confetti';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
 import { getGameBackUrl } from '@/lib/game-navigation';
@@ -212,7 +213,7 @@ function TrueFalseChainGame() {
     const router = useRouter();
 
     const [questions, setQuestions] = useState<Question[]>([]);
-    const [gameState, setGameState] = useState<'loading' | 'playing' | 'finished' | 'error'>('loading');
+    const [gameState, setGameState] = useState<'loading' | 'home' | 'playing' | 'finished' | 'error'>('loading');
     const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
     const [score, setScore] = useState(0);
     const [correctCount, setCorrectCount] = useState(0);
@@ -248,7 +249,7 @@ function TrueFalseChainGame() {
             setGameState('error');
         } else {
             setQuestions(result.questions);
-            setGameState('playing');
+            setGameState('home');
         }
     }, [searchParams]);
 
@@ -388,30 +389,51 @@ function TrueFalseChainGame() {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950">
-                <Loader2 className="h-12 w-12 animate-spin text-emerald-500" />
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Seri (Doğru / Yanlış) hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || undefined} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'home') {
         return (
-            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950">
-                <div className="text-center space-y-4 max-w-md bg-slate-900/90 p-8 rounded-3xl border border-white/10 shadow-2xl">
-                    <Ghost className="h-16 w-16 text-rose-500 mx-auto" />
-                    <h3 className="text-2xl font-black text-white">Oyun Başlatılamadı</h3>
-                    <p className="text-slate-400 text-sm">{error}</p>
-                    <div className="flex gap-3 pt-2">
-                        <Button onClick={handleRestart} variant="outline" className="flex-1 border-white/10 text-white hover:bg-white/5">
-                            <RotateCcw className="mr-2 h-4 w-4" /> Tekrar Dene
-                        </Button>
-                        <Button asChild className="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold">
-                            <Link href={isMission ? '/student/gorevler' : backUrl}>Geri Dön</Link>
-                        </Button>
-                    </div>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Seri (Doğru / Yanlış)"
+                subtitle={topicName}
+                description="İfadelerin Doğru mu Yanlış mı olduğuna hızlıca karar ver, serini koru!"
+                icon={<Flame className="w-8 h-8" />}
+                accentGradient="from-amber-500 to-rose-600"
+                backUrl={backUrl}
+                isMission={isMission}
+                stats={[
+                    { label: 'Soru', value: `${questions.length} Soru` },
+                    { label: 'Başlangıç', value: `${INITIAL_TIME} Saniye` },
+                ]}
+                primaryActionLabel="Oyuna Başla"
+                onStart={() => {
+                    setTimeLeft(INITIAL_TIME);
+                    setGameState('playing');
+                }}
+                controlsHint="Klavye: D / Sol Ok = Doğru, Y / Sağ Ok = Yanlış"
+            />
+        );
+    }
+
+    if (gameState === 'finished') {
+        return (
+            <GameEndScreen
+                score={score}
+                onSave={user ? handleSaveAndExit : undefined}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={handleRestart}
+                backUrl={isMission ? '/student/gorevler' : backUrl}
+                isSuccess={isThresholdPassed}
+                successThreshold={70}
+                isMission={isMission}
+                customMessage={`🔥 En Uzun Seri: ${maxStreak}x | Doğru: ${correctCount}/${questions.length} (${Math.round((correctCount / (questions.length || 1)) * 100)}%)`}
+            />
         );
     }
 
@@ -426,30 +448,15 @@ function TrueFalseChainGame() {
             score={score}
             timeLeft={timeLeft}
             backUrl={isMission ? '/student/gorevler' : backUrl}
-            isFinished={gameState === 'finished'}
-            fitToScreen={gameState !== 'finished'}
-            contentClassName={cn("w-full min-h-0 p-1.5 sm:p-2.5 md:p-3", gameState === 'finished' ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
+            isFinished={false}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 p-1.5 sm:p-2.5 md:p-3 h-full overflow-hidden"
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 120, spread: 90 }} />
             </div>
 
-            {gameState === 'finished' ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen
-                        score={score}
-                        onSave={user ? handleSaveAndExit : undefined}
-                        isSaving={isSaving}
-                        scoreSaved={isScoreSaved}
-                        onRestart={handleRestart}
-                        backUrl={isMission ? '/student/gorevler' : backUrl}
-                        isSuccess={isThresholdPassed}
-                        successThreshold={70}
-                        isMission={isMission}
-                        customMessage={`🔥 En Uzun Seri: ${maxStreak}x | Doğru: ${correctCount}/${questions.length} (${Math.round((correctCount / (questions.length || 1)) * 100)}%)`}
-                    />
-                </div>
-            ) : currentQuestion ? (
+            {currentQuestion ? (
                 <TrueFalseStage
                     question={currentQuestion}
                     feedback={feedback}
@@ -466,11 +473,7 @@ function TrueFalseChainGame() {
 
 export default function Page() {
     return (
-        <Suspense fallback={
-            <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950">
-                <Loader2 className="h-12 w-12 animate-spin text-emerald-500" />
-            </div>
-        }>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Seri (Doğru / Yanlış) yükleniyor..." />}>
             <TrueFalseChainGame />
         </Suspense>
     );

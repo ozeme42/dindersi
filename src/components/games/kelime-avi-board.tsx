@@ -23,6 +23,8 @@ import {
 import { cn } from '@/lib/utils';
 import { playSound } from '@/lib/audio-service';
 import { GENERIC_TURKISH_WORDS } from '@/lib/generic-words';
+import { useAuth } from '@/context/auth-context';
+import { isStudentGameUser } from '@/lib/game-role';
 import confetti from 'canvas-confetti';
 
 const DIRECTIONS = [
@@ -146,6 +148,8 @@ export function KelimeAviBoard({
   renderEndScreen,
   onRequestNewRound,
 }: KelimeAviBoardProps) {
+  const { user } = useAuth();
+  const isStudent = isStudentGameUser(user);
   const [roundNonce, setRoundNonce] = useState(0);
   const [selection, setSelection] = useState<Cell[]>([]);
   const [foundWords, setFoundWords] = useState<Set<string>>(new Set());
@@ -494,17 +498,14 @@ export function KelimeAviBoard({
   if (isFinished) {
     if (renderEndScreen) {
       return (
-        <div
-          ref={boardRootRef}
-          className="w-full h-full flex-1 flex items-center justify-center p-4 overflow-y-auto bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)]"
-        >
+        <>
           {renderEndScreen({
             score,
             isAllFound: foundWords.size === wordsToFind.length,
             elapsedSeconds,
             onRestart: triggerRestart,
           })}
-        </div>
+        </>
       );
     }
 
@@ -547,11 +548,13 @@ export function KelimeAviBoard({
               </div>
             </div>
           ) : (
-            <div className="grid grid-cols-2 gap-3">
-              <div className="rounded-2xl bg-[#183830]/10 border border-[#183830]/15 p-3">
-                <div className="text-xs font-extrabold uppercase text-[#4a635a]">Puan</div>
-                <div className="text-2xl font-black text-[#143028]">{score}</div>
-              </div>
+            <div className={cn("grid gap-3", isStudent ? "grid-cols-2" : "grid-cols-1")}>
+              {isStudent && (
+                <div className="rounded-2xl bg-[#183830]/10 border border-[#183830]/15 p-3">
+                  <div className="text-xs font-extrabold uppercase text-[#4a635a]">Puan</div>
+                  <div className="text-2xl font-black text-[#143028]">{score}</div>
+                </div>
+              )}
               <div className="rounded-2xl bg-[#183830]/10 border border-[#183830]/15 p-3">
                 <div className="text-xs font-extrabold uppercase text-[#4a635a]">Süre</div>
                 <div className="text-2xl font-black text-[#143028]">{elapsedSeconds} sn</div>
@@ -645,12 +648,12 @@ export function KelimeAviBoard({
                 B: {teamScores[1]}
               </span>
             </div>
-          ) : (
+          ) : isStudent ? (
             <div className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-black/35 border border-white/15 text-xs sm:text-sm font-black text-[#ffd166] tabular-nums shrink-0">
               <Trophy className="w-3.5 h-3.5" />
               <span>{score}</span>
             </div>
-          )}
+          ) : null}
         </div>
 
         {/* Sağ: Ses + Karıştır + Bulmacayı Genişlet + Tam Ekran */}

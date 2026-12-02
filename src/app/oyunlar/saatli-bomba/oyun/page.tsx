@@ -11,6 +11,7 @@ import {
 import { getSaatliBombaQuestionsAction, submitSaatliBombaScoreAction, type BombQuestion } from '../actions';
 import { WordwallShell } from '@/components/wordwall/wordwall-shell';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { playSound } from '@/lib/audio-service';
 import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
@@ -464,7 +465,7 @@ function SaatliBombaContent() {
         setGameState('gameover');
         playSound('win');
 
-        if (user && score > 0 && gameMode === 'solo') {
+        if (user?.role === 'student' && score > 0 && gameMode === 'solo') {
             setIsSaving(true);
             try {
                 const res = await submitSaatliBombaScoreAction(user.uid, score, gameContext);
@@ -1241,20 +1242,170 @@ function SaatliBombaContent() {
             ? (teamScores[activeTeamIndex] ?? 0)
             : Math.max(p1Score, p2Score);
 
+    if (gameState === 'loading') {
+        return <GameStatusScreen variant="loading" message="Saatli Bomba hazırlanıyor..." backUrl={backUrl} />;
+    }
+
+    if (gameState === 'error') {
+        return (
+            <GameStatusScreen
+                variant="error"
+                message={errorMessage || 'Bu konu için yeterli soru veya kavram bulunamadı.'}
+                backUrl={backUrl}
+                onRetry={loadQuestions}
+            />
+        );
+    }
+
+    if (gameState === 'start') {
+        return (
+            <GameStartScreen
+                title={gameName}
+                subtitle={topicName}
+                description="Doğru kablonun rengini seçerek bombayı etkisiz hale getir!"
+                icon={<Bomb className="w-8 h-8" />}
+                accentGradient="from-rose-500 to-amber-500"
+                backUrl={backUrl}
+                selectedModeId={gameMode}
+                onSelectMode={(id) => setGameMode(id as 'solo' | 'team' | 'duel')}
+                modes={[
+                    {
+                        id: 'duel',
+                        title: 'Canlı Düello (2 Kişi)',
+                        subtitle: 'Yan yana hızlı tepki yarışı',
+                        icon: <Swords className="w-5 h-5" />,
+                    },
+                    {
+                        id: 'team',
+                        title: 'Takım Yarışı',
+                        subtitle: '2–4 takımlı sınıf mücadelesi',
+                        icon: <Users className="w-5 h-5" />,
+                    },
+                    {
+                        id: 'solo',
+                        title: 'Bireysel Mod',
+                        subtitle: 'Tek kişilik pratik ve hız oyunu',
+                        icon: <User className="w-5 h-5" />,
+                    },
+                ]}
+                modeContent={
+                    gameMode === 'team' ? (
+                        <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-2.5">
+                            <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500 block text-center">
+                                Takım Sayısı:
+                            </span>
+                            <div className="grid grid-cols-3 gap-2">
+                                {[2, 3, 4].map((num) => (
+                                    <button
+                                        key={num}
+                                        type="button"
+                                        onClick={() => setTeamCount(num)}
+                                        className={cn(
+                                            'py-2 px-3 rounded-xl font-black text-xs sm:text-sm border-2 transition-all cursor-pointer text-center',
+                                            teamCount === num
+                                                ? 'bg-sky-500 border-sky-600 text-white shadow-sm'
+                                                : 'bg-white border-slate-200 text-slate-600 hover:bg-slate-50'
+                                        )}
+                                    >
+                                        {num} Takım
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+                    ) : undefined
+                }
+                stats={
+                    gameMode === 'solo'
+                        ? [
+                              { label: 'Can Hakkı', value: '3 Can', icon: <Heart className="w-4 h-4 text-rose-500" /> },
+                              { label: 'Süre', value: '18 Saniye', icon: <Timer className="w-4 h-4 text-amber-500" /> },
+                              { label: 'Hedef', value: 'Doğru Kablo', icon: <Scissors className="w-4 h-4 text-emerald-500" /> },
+                          ]
+                        : undefined
+                }
+                primaryActionLabel={
+                    gameMode === 'duel'
+                        ? 'Yan Yana Düelloyu Başlat'
+                        : gameMode === 'team'
+                          ? 'Takım Yarışmasını Başlat'
+                          : 'Oyunu Başlat'
+                }
+                onStart={startGame}
+            />
+        );
+    }
+
+    if (gameState === 'gameover') {
+        if (gameMode === 'duel') {
+            const isTie = p1Score === p2Score;
+            const p1Won = p1Score > p2Score;
+            return (
+                <GameEndScreen
+                    customTitle={isTie ? 'Beraberlik!' : p1Won ? '1. Oyuncu (Kırmızı) Kazandı!' : '2. Oyuncu (Mavi) Kazandı!'}
+                    customMessage="Kavramları en hızlı tespit edip bombayı etkisiz hale getiren taraf kazandı!"
+                    teamResults={[
+                        { name: '1. Oyuncu (Kırmızı)', score: p1Score, isWinner: !isTie && p1Won },
+                        { name: '2. Oyuncu (Mavi)', score: p2Score, isWinner: !isTie && !p1Won },
+                    ]}
+                    onRestart={startGame}
+                    backUrl={backUrl}
+                />
+            );
+        }
+
+        if (gameMode === 'team') {
+            const activeTeamsWithScores = DEFAULT_TEAMS.slice(0, teamCount)
+                .map((t, idx) => ({
+                    ...t,
+                    score: teamScores[idx] || 0,
+                }))
+                .sort((a, b) => b.score - a.score);
+            const isTie = activeTeamsWithScores[0].score === activeTeamsWithScores[1]?.score && activeTeamsWithScores[0].score > 0;
+            const winningTeam = activeTeamsWithScores[0];
+
+            return (
+                <GameEndScreen
+                    customTitle={isTie ? 'Beraberlik!' : `${winningTeam.name} Kazandı!`}
+                    customMessage={isTie ? 'Takımlar eşit puan topladı!' : `${winningTeam.name} bombaları en yüksek başarıyla imha etti!`}
+                    teamResults={activeTeamsWithScores.map((t, idx) => ({
+                        name: t.name,
+                        score: t.score,
+                        isWinner: !isTie && idx === 0 && t.score > 0,
+                    }))}
+                    onRestart={startGame}
+                    backUrl={backUrl}
+                />
+            );
+        }
+
+        return (
+            <GameEndScreen
+                score={score}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onSave={() => router.push(backUrl)}
+                onRestart={startGame}
+                onPlayAgain={startGame}
+                backUrl={backUrl}
+            />
+        );
+    }
+
     return (
         <WordwallShell
             title={gameName}
             subtitle={topicName}
             score={activeScore}
+            isTeamScore={gameMode !== 'solo'}
             lives={gameMode === 'solo' ? lives : undefined}
             maxLives={3}
             currentQuestionIndex={gameState === 'playing' || gameState === 'defused' || gameState === 'exploded' ? currentIndex : undefined}
             totalQuestions={questions.length > 0 ? questions.length : undefined}
             backUrl={backUrl}
-            isFinished={gameState === 'gameover'}
+            isFinished={false}
             showTimer={false}
-            fitToScreen={gameState !== 'gameover' && gameState !== 'start' && gameState !== 'error'}
-            contentClassName={cn("w-full min-h-0 flex flex-col items-center justify-start sm:justify-center p-1 sm:p-2.5", (gameState === 'gameover' || gameState === 'start' || gameState === 'error') ? "flex-1 overflow-y-auto" : "h-full overflow-y-auto sm:overflow-hidden")}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 flex flex-col items-center justify-start sm:justify-center p-1 sm:p-2.5 h-full overflow-y-auto sm:overflow-hidden"
         >
             {renderStage()}
         </WordwallShell>
@@ -1263,12 +1414,7 @@ function SaatliBombaContent() {
 
 export default function SaatliBombaOyunPage() {
     return (
-        <Suspense fallback={
-            <div className="w-full min-h-[100dvh] flex flex-col items-center justify-center bg-slate-950 text-white gap-3">
-                <Bomb className="w-12 h-12 text-red-500 animate-spin" />
-                <span className="text-lg font-bold">Saatli Bomba Açılıyor...</span>
-            </div>
-        }>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Saatli Bomba açılıyor..." />}>
             <SaatliBombaContent />
         </Suspense>
     );

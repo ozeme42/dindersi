@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
 import Link from 'next/link';
@@ -175,7 +176,7 @@ const OpenEndedGame = () => {
 
     const [questions, setQuestions] = useState<Question[]>([]);
     const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
-    const [gameState, setGameState] = useState<'loading' | 'playing' | 'finished' | 'error'>('loading');
+    const [gameState, setGameState] = useState<'loading' | 'home' | 'playing' | 'finished' | 'error'>('loading');
     const [error, setError] = useState<string | null>(null);
     const [score, setScore] = useState(0);
     const [userAnswer, setUserAnswer] = useState('');
@@ -207,7 +208,7 @@ const OpenEndedGame = () => {
             setGameState('error');
         } else if (fetchedQuestions.length > 0) {
             setQuestions(fetchedQuestions as Question[]);
-            setGameState('playing');
+            setGameState('home');
         } else {
             setError("Bu kriterlere uygun soru bulunamadı.");
             setGameState('error');
@@ -286,28 +287,42 @@ const OpenEndedGame = () => {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="min-h-screen bg-slate-950 flex flex-col items-center justify-center gap-4 text-white">
-                <Loader2 className="h-14 w-14 animate-spin text-indigo-400" />
-                <span className="font-black text-lg uppercase tracking-wider text-slate-300">Sorular Hazırlanıyor...</span>
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Sorular hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || undefined} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'home') {
         return (
-            <div className="min-h-screen bg-slate-950 flex flex-col items-center justify-center p-4 text-white">
-                <div className="bg-slate-900 border border-red-500/40 p-8 rounded-3xl max-w-md w-full text-center shadow-2xl">
-                    <div className="bg-red-500/10 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-4 text-red-400">
-                        <AlertTriangle className="h-8 w-8" />
-                    </div>
-                    <h3 className="text-xl font-black mb-2">Hata Oluştu</h3>
-                    <p className="text-slate-400 mb-6 font-medium text-sm">{error}</p>
-                    <Button asChild className="w-full bg-slate-800 hover:bg-slate-700 text-white rounded-xl h-12 font-bold">
-                        <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4" /> Geri Dön</Link>
-                    </Button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Açık Uçlu Cevaplama"
+                subtitle={gameContext.topicName}
+                description="Verilen tanımı oku ve doğru kavramın adını yazarak soruları yanıtla!"
+                icon={<Pencil className="w-8 h-8" />}
+                accentGradient="from-indigo-500 to-purple-600"
+                backUrl={backUrl}
+                stats={[
+                    { label: 'Soru Sayısı', value: `${questions.length} Soru` },
+                    { label: 'Biçim', value: 'Yazılı Cevap' },
+                ]}
+                primaryActionLabel="Oyuna Başla"
+                onStart={() => setGameState('playing')}
+            />
+        );
+    }
+
+    if (gameState === 'finished') {
+        return (
+            <GameEndScreen
+                score={score}
+                onSave={handleSaveAndExit}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={restartGame}
+                backUrl={backUrl}
+            />
         );
     }
 
@@ -321,22 +336,10 @@ const OpenEndedGame = () => {
             totalQuestions={questions.length}
             score={score}
             backUrl={backUrl}
-            isFinished={gameState === 'finished'}
-            fitToScreen={gameState !== 'finished'}
+            fitToScreen={true}
             contentClassName="w-full h-full min-h-0 overflow-y-auto custom-scrollbar p-2 sm:p-4 pb-8 flex flex-col justify-start sm:justify-center items-center"
         >
-            {gameState === 'finished' ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen 
-                        score={score}
-                        onSave={handleSaveAndExit}
-                        isSaving={isSaving}
-                        scoreSaved={isScoreSaved}
-                        onRestart={restartGame}
-                        backUrl={backUrl}
-                    />
-                </div>
-            ) : currentQuestion ? (
+            {currentQuestion ? (
                 <OpenEndedGameBoard
                     currentQuestion={currentQuestion}
                     currentQuestionIndex={currentQuestionIndex}
@@ -355,7 +358,7 @@ const OpenEndedGame = () => {
 
 const OpenEndedGamePage = () => {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-indigo-500" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Açık Uçlu Cevaplama yükleniyor..." />}>
             <OpenEndedGame />
         </Suspense>
     );

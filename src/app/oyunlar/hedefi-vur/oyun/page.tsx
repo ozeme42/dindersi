@@ -9,6 +9,7 @@ import { useAuth } from '@/context/auth-context';
 import { playSound } from '@/lib/audio-service';
 import { useToast } from '@/hooks/use-toast';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import Confetti from 'react-dom-confetti';
 import { getGameBackUrl } from '@/lib/game-navigation';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
@@ -505,64 +506,55 @@ function HitTheTargetGame() {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950 text-white">
-                <Loader2 className="h-14 w-14 animate-spin text-rose-500" />
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Hedefler hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || undefined} backUrl={backUrl} />;
+    }
+
+    // Açılış Ekranı
+    if (gameState === 'home') {
         return (
-            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950 text-white">
-                <div className="text-center space-y-4 max-w-sm bg-slate-900 border border-red-500/30 p-8 rounded-3xl">
-                    <p className="text-red-400 font-bold">{error}</p>
-                    <button onClick={() => router.push(backUrl)} className="w-full py-3 bg-slate-800 hover:bg-slate-700 font-bold rounded-xl">Geri Dön</button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Hedefi Vur"
+                subtitle={topicName}
+                description="Tanımı dikkatlice oku, poligon levhalarından doğru kavramın olduğu hedefi vur!"
+                icon={<Target className="w-8 h-8" />}
+                accentGradient="from-rose-500 to-amber-500"
+                backUrl={backUrl}
+                isMission={isMission}
+                stats={[
+                    { label: 'Tur', value: `${rounds.length} Soru`, icon: <Target className="w-4 h-4" /> },
+                    { label: 'Süre', value: '15 Saniye', icon: <Clock className="w-4 h-4" /> },
+                ]}
+                primaryActionLabel="Atışa Başla"
+                onStart={startGame}
+                controlsHint="Kontroller: Doğrudan hedefe dokun veya 1, 2, 3, 4 tuşlarını kullan"
+            />
         );
     }
 
-    // Lobi Ekranı
-    if (gameState === 'home') {
+    if (gameState === 'finished') {
         return (
-            <WordwallShell
-                title="Hedefi Vur"
-                subtitle={topicName}
+            <GameEndScreen
+                score={finalScoreToSave}
+                onSave={user ? handleSaveAndExit : undefined}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={startGame}
                 backUrl={backUrl}
-                fitToScreen={false}
-                contentClassName="w-full min-h-0 overflow-y-auto relative flex flex-col items-center justify-center p-4"
-            >
-                <div className="w-full max-w-md p-6 sm:p-8 rounded-3xl border-2 shadow-2xl backdrop-blur-xl flex flex-col items-center text-center gap-6 bg-slate-900/90 border-rose-500/40">
-                    <div className="w-18 h-18 rounded-full flex items-center justify-center bg-rose-500/20 text-rose-400 border border-rose-400/40">
-                        <Target className="w-10 h-10 animate-bounce" />
-                    </div>
-
-                    <div>
-                        <h1 className="text-3xl sm:text-4xl font-black uppercase tracking-tight text-white">
-                            Hedefi Vur
-                        </h1>
-                        <p className="text-sm font-medium mt-2 text-slate-300">
-                            Tanımı dikkatlice oku, poligon levhalarından doğru kavramın olduğu hedefi vur!
-                        </p>
-                    </div>
-
-                    <div className="w-full flex flex-col gap-3">
-                        <button
-                            type="button"
-                            onClick={startGame}
-                            className="w-full py-4 rounded-2xl bg-gradient-to-r from-rose-600 via-red-600 to-amber-600 hover:from-rose-500 hover:to-amber-500 text-white font-black text-lg shadow-xl cursor-pointer active:scale-95 transition-all flex items-center justify-center gap-2"
-                        >
-                            <Target className="w-5 h-5" /> Atışa Başla!
-                        </button>
-                    </div>
-
-                    <div className="text-xs font-bold px-4 py-2 rounded-xl border border-white/10 bg-white/5 text-slate-400 flex items-center gap-2">
-                        <span>🎮 Kontroller:</span>
-                        <span>Doğrudan hedefe dokun veya 1, 2, 3, 4 tuşlarını kullan</span>
-                    </div>
-                </div>
-            </WordwallShell>
+                isSuccess={isThresholdPassed}
+                successThreshold={50}
+                isMission={isMission}
+                customMessage={
+                    isMission
+                        ? (isThresholdPassed
+                            ? `Tebrikler! ${correctHits}/${rounds.length} hedefi doğru vurarak %50 barajını geçtin.`
+                            : `Maalesef ${correctHits}/${rounds.length} hedef vurdun. Görevi geçmek için en az %50 başarı (${minRequiredHits} doğru hedef) sağlamalısın.`)
+                        : undefined
+                }
+            />
         );
     }
 
@@ -576,58 +568,31 @@ function HitTheTargetGame() {
             totalQuestions={rounds.length}
             score={score}
             backUrl={backUrl}
-            isFinished={gameState === 'finished'}
-            fitToScreen={gameState === 'playing'}
-            contentClassName={cn(
-                "w-full h-full min-h-0 relative select-none p-0 flex flex-col",
-                gameState === 'finished' ? "overflow-y-auto" : "overflow-hidden"
-            )}
+            fitToScreen={true}
+            contentClassName="w-full h-full min-h-0 relative select-none p-0 flex flex-col overflow-hidden"
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 120, spread: 360 }} />
             </div>
 
-            {gameState === 'finished' ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300 p-4">
-                    <GameEndScreen 
-                        score={finalScoreToSave}
-                        onSave={user ? handleSaveAndExit : undefined}
-                        isSaving={isSaving}
-                        scoreSaved={isScoreSaved}
-                        onRestart={startGame}
-                        backUrl={backUrl}
-                        isSuccess={isThresholdPassed}
-                        successThreshold={50}
-                        isMission={isMission}
-                        customMessage={
-                            isMission 
-                                ? (isThresholdPassed 
-                                    ? `Tebrikler! ${correctHits}/${rounds.length} hedefi doğru vurarak %50 barajını geçtin.`
-                                    : `Maalesef ${correctHits}/${rounds.length} hedef vurdun. Görevi geçmek için en az %50 başarı (${minRequiredHits} doğru hedef) sağlamalısın.`)
-                                : undefined
-                        }
-                    />
-                </div>
-            ) : (
-                <HedefiVurBoard
-                    currentRound={currentRound}
-                    roundIndex={currentRoundIndex}
-                    totalRounds={rounds.length}
-                    options={options}
-                    timeLeft={timeLeft}
-                    streak={streak}
-                    feedback={feedback}
-                    laserOrigin={null}
-                    onShoot={handleShoot}
-                />
-            )}
+            <HedefiVurBoard
+                currentRound={currentRound}
+                roundIndex={currentRoundIndex}
+                totalRounds={rounds.length}
+                options={options}
+                timeLeft={timeLeft}
+                streak={streak}
+                feedback={feedback}
+                laserOrigin={null}
+                onShoot={handleShoot}
+            />
         </WordwallShell>
     );
 }
 
 export default function HitTheTargetPage() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950"><Loader2 className="h-16 w-16 animate-spin text-rose-500" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Hedefi Vur yükleniyor..." />}>
             <HitTheTargetGame />
         </Suspense>
     );

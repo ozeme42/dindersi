@@ -8,6 +8,7 @@ import { getSiberSifreKiriciAction, submitSiberSifreKiriciScoreAction } from '..
 import { useAuth } from "@/context/auth-context";
 import { cn } from "@/lib/utils";
 import { GameEndScreen } from "@/components/game-end-screen";
+import { GameStartScreen, GameStatusScreen } from "@/components/game-start-screen";
 import { useToast } from "@/hooks/use-toast";
 import { getGameBackUrl } from "@/lib/game-navigation";
 import { WordwallShell, useWordwall } from "@/components/wordwall/wordwall-shell";
@@ -336,29 +337,44 @@ function SiberSifreKiriciContent() {
     }, [currentQIndex, questions]);
 
     if (gameState === 'loading') {
-        return (
-            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 font-mono">
-                <div className="text-emerald-400 flex flex-col items-center">
-                    <Loader2 className="w-12 h-12 animate-spin mb-4" />
-                    <p>{"> SİSTEME BAĞLANILIYOR..."}</p>
-                </div>
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Siber Şifre Kırıcı hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || undefined} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'home') {
         return (
-            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 font-mono p-4">
-                <div className="text-rose-400 flex flex-col items-center max-w-md text-center">
-                    <ShieldAlert className="w-12 h-12 mb-4" />
-                    <p className="mb-4">{error}</p>
-                    <Button onClick={() => router.push(backUrl)} className="bg-rose-900 hover:bg-rose-800 text-white">Geri Dön</Button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Siber Şifre Kırıcı"
+                subtitle={topicName || "Şifre Çözücü"}
+                description="Soruları doğru yanıtlayarak şifreli kelimenin harflerini tek tek aç ve süre dolmadan gizli kavramı çöz!"
+                icon={<TerminalSquare className="w-8 h-8" />}
+                accentGradient="from-emerald-500 to-teal-600"
+                backUrl={backUrl}
+                stats={[
+                    { label: 'Süre', value: '90 Saniye' },
+                    { label: 'Tür', value: 'Şifre Çözme' },
+                ]}
+                primaryActionLabel="Başla"
+                onStart={startGame}
+            />
         );
     }
 
-    const isFinished = gameState === 'gameover';
+    if (gameState === 'gameover') {
+        return (
+            <GameEndScreen
+                score={score}
+                onSave={handleSaveAndExit}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={startGame}
+                backUrl={backUrl}
+            />
+        );
+    }
 
     return (
         <WordwallShell
@@ -368,41 +384,27 @@ function SiberSifreKiriciContent() {
             timeLeft={timeLeft}
             maxTime={90}
             backUrl={backUrl}
-            isFinished={isFinished}
-            fitToScreen={!isFinished}
-            contentClassName={cn("w-full min-h-0 relative flex flex-col p-2 sm:p-4", isFinished ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 h-full overflow-hidden relative flex flex-col p-2 sm:p-4"
         >
-            {isFinished ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen
-                        score={score}
-                        onSave={handleSaveAndExit}
-                        isSaving={isSaving}
-                        scoreSaved={isScoreSaved}
-                        onRestart={startGame}
-                        backUrl={backUrl}
-                    />
-                </div>
-            ) : (
-                <SiberBoard
-                    gameState={gameState === 'playing' ? 'playing' : 'home'}
-                    startGame={startGame}
-                    secretWord={secretWord}
-                    revealedIndices={revealedIndices}
-                    hackedText={hackedText}
-                    currentQ={currentQ}
-                    options={options}
-                    handleAnswer={handleAnswer}
-                    glitch={glitch}
-                />
-            )}
+            <SiberBoard
+                gameState="playing"
+                startGame={startGame}
+                secretWord={secretWord}
+                revealedIndices={revealedIndices}
+                hackedText={hackedText}
+                currentQ={currentQ}
+                options={options}
+                handleAnswer={handleAnswer}
+                glitch={glitch}
+            />
         </WordwallShell>
     );
 }
 
 export default function SiberSifreKiriciPage() {
     return (
-        <Suspense fallback={<div className="min-h-[100dvh] w-full bg-slate-950 flex items-center justify-center"><Loader2 className="w-12 h-12 text-emerald-400 animate-spin" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Siber Şifre Kırıcı yükleniyor..." />}>
             <SiberSifreKiriciContent />
         </Suspense>
     );

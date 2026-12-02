@@ -7,6 +7,7 @@ import { useSearchParams, useRouter } from 'next/navigation';
 import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { getGameBackUrl, getTeacherActivitiesUrl } from '@/lib/game-navigation';
@@ -830,88 +831,116 @@ function GameContent() {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950 text-white">
-                <Loader2 className="w-14 h-14 animate-spin text-cyan-400" />
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Doğru Kapı hazırlanıyor..." backUrl={backUrl} />;
     }
     
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || undefined} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'home') {
         return (
-            <div className="flex items-center justify-center min-h-[100dvh] bg-slate-950 text-white text-center p-4">
-                <div className="bg-slate-900 border border-red-500/30 p-8 rounded-3xl max-w-sm">
-                    <p className="text-red-400 font-bold mb-4">{error}</p>
-                    <Button onClick={() => router.push(backUrl)} className="w-full bg-slate-800 hover:bg-slate-700">
-                        Geri Dön
-                    </Button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Doğru Kapı"
+                subtitle={topicName}
+                description="Yukarıdaki soruyu oku, doğru cevabın olduğu şeride geç ve engelleri aş!"
+                icon={<Rocket className="w-8 h-8" />}
+                accentGradient="from-cyan-500 to-blue-600"
+                backUrl={backUrl}
+                modes={[
+                    {
+                        id: 'solo',
+                        title: 'Tek Kişilik',
+                        subtitle: 'Bireysel alıştırma ve seri bonusu',
+                        icon: <User className="w-5 h-5" />,
+                        onClick: () => startGame('solo'),
+                    },
+                    {
+                        id: 'duel',
+                        title: '2 Kişilik Düello',
+                        subtitle: 'Sol Takım vs Sağ Takım',
+                        icon: <Users className="w-5 h-5" />,
+                        onClick: () => startGame('duel'),
+                    },
+                ]}
+                controlsHint="Kontroller: A / D veya Sol / Sağ Ok Tuşları, Dokunmatik"
+            />
         );
     }
 
-    const isSoloGameOver = gameState === 'gameover';
-    const isFinished = gameState === 'gameover' || gameState === 'win';
+    if (gameState === 'gameover') {
+        return (
+            <GameEndScreen
+                score={p1Scores}
+                onSave={handleSaveAndExit}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={() => startGame('solo')}
+                backUrl={backUrl}
+            />
+        );
+    }
+
+    if (gameState === 'win') {
+        const isP1Win = p1Scores > p2Scores || (p1Scores === p2Scores && p1Lives >= p2Lives);
+        const isTie = p1Scores === p2Scores && p1Lives === p2Lives;
+        return (
+            <GameEndScreen
+                customTitle={isTie ? "Berabere!" : isP1Win ? "Sol Takım (Mavi) Kazandı!" : "Sağ Takım (Turuncu) Kazandı!"}
+                customMessage={isTie ? "İki takım da harika bir yarış çıkardı." : "Doğru kapıları seçen taraf yarışı önde tamamladı."}
+                teamResults={[
+                    { name: 'Sol Takım (Mavi)', score: p1Scores, subtitle: `${p1Lives} Can Kaldı`, isWinner: !isTie && isP1Win },
+                    { name: 'Sağ Takım (Turuncu)', score: p2Scores, subtitle: `${p2Lives} Can Kaldı`, isWinner: !isTie && !isP1Win },
+                ]}
+                onRestart={() => startGame('duel')}
+                backUrl={backUrl}
+            />
+        );
+    }
 
     return (
         <WordwallShell
             title="Doğru Kapı"
             subtitle={topicName}
             score={p1Scores}
+            isTeamScore={gameMode === 'duel'}
             lives={p1Lives}
             maxLives={gameMode === 'solo' ? 5 : 3}
             backUrl={backUrl}
-            isFinished={isFinished}
-            fitToScreen={gameState === 'playing'}
-            contentClassName={cn(
-                "w-full h-full min-h-0 relative select-none p-0 flex flex-col",
-                gameState === 'playing' ? "overflow-hidden" : "overflow-y-auto"
-            )}
+            fitToScreen={true}
+            contentClassName="w-full h-full min-h-0 relative select-none p-0 flex flex-col overflow-hidden"
         >
-            {isSoloGameOver ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen
-                        score={p1Scores}
-                        onSave={handleSaveAndExit}
-                        isSaving={isSaving}
-                        scoreSaved={isScoreSaved}
-                        onRestart={() => startGame('solo')}
-                        backUrl={backUrl}
-                    />
-                </div>
-            ) : (
-                <DoğruYolBoard
-                    gameState={gameState}
-                    gameMode={gameMode}
-                    startGame={startGame}
-                    currentGate={currentGate}
-                    questionIndex={questionIndex}
-                    totalQuestions={questions.length}
-                    p1Lane={p1Lane}
-                    setP1Lane={setP1Lane}
-                    p2Lane={p2Lane}
-                    setP2Lane={setP2Lane}
-                    p1Scores={p1Scores}
-                    p2Scores={p2Scores}
-                    p1Lives={p1Lives}
-                    p2Lives={p2Lives}
-                    distanceProgress={distanceProgress}
-                    streak={streak}
-                    feedbackP1={feedbackP1}
-                    feedbackP2={feedbackP2}
-                    triggerGatePass={handleGatePass}
-                    setGameState={setGameState}
-                    router={router}
-                    backUrl={backUrl}
-                />
-            )}
+            <DoğruYolBoard
+                gameState="playing"
+                gameMode={gameMode}
+                startGame={startGame}
+                currentGate={currentGate}
+                questionIndex={questionIndex}
+                totalQuestions={questions.length}
+                p1Lane={p1Lane}
+                setP1Lane={setP1Lane}
+                p2Lane={p2Lane}
+                setP2Lane={setP2Lane}
+                p1Scores={p1Scores}
+                p2Scores={p2Scores}
+                p1Lives={p1Lives}
+                p2Lives={p2Lives}
+                distanceProgress={distanceProgress}
+                streak={streak}
+                feedbackP1={feedbackP1}
+                feedbackP2={feedbackP2}
+                triggerGatePass={handleGatePass}
+                setGameState={setGameState}
+                router={router}
+                backUrl={backUrl}
+            />
         </WordwallShell>
     );
 }
 
 export default function DogruYolKosucusuPage() {
     return (
-        <Suspense fallback={<div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950"><Loader2 className="w-16 h-16 animate-spin text-cyan-400" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Doğru Kapı yükleniyor..." />}>
             <GameContent />
         </Suspense>
     );

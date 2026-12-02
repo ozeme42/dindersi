@@ -10,6 +10,7 @@ import { playSound } from "@/lib/audio-service";
 import Confetti from 'react-dom-confetti';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
 import { GameEndScreen } from "@/components/game-end-screen";
+import { GameStartScreen, GameStatusScreen } from "@/components/game-start-screen";
 import { useAuth } from "@/context/auth-context";
 import { getGameBackUrl } from "@/lib/game-navigation";
 
@@ -264,7 +265,7 @@ function AnagramWallComponent() {
                     colorIndex: index % 6,
                 }));
                 setCards(gameCards.sort(() => Math.random() - 0.5));
-                setGameState('playing');
+                setGameState('intro');
                 setElapsedSeconds(0);
                 setScore(0);
             }
@@ -330,27 +331,43 @@ function AnagramWallComponent() {
     };
 
     if (gameState === 'loading') {
-        return (
-            <div className="min-h-[100dvh] w-full flex items-center justify-center bg-slate-950">
-                <Loader2 className="w-14 h-14 animate-spin text-purple-500" />
-            </div>
-        );
+        return <GameStatusScreen variant="loading" message="Anagram Duvarı hazırlanıyor..." backUrl={backUrl} />;
     }
 
     if (gameState === 'error') {
+        return <GameStatusScreen variant="error" message={error || undefined} backUrl={backUrl} />;
+    }
+
+    if (gameState === 'intro') {
         return (
-            <div className="min-h-[100dvh] w-full bg-slate-950 flex flex-col items-center justify-center p-4 text-center">
-                <div className="bg-slate-900/90 p-8 rounded-3xl border border-white/10 shadow-2xl max-w-md">
-                    <div className="bg-red-500/10 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-5 text-red-500">
-                        <AlertTriangle className="w-10 h-10" />
-                    </div>
-                    <h2 className="text-2xl font-black text-white mb-2">Hata Oluştu</h2>
-                    <p className="text-slate-400 text-sm mb-6">{error}</p>
-                    <Button size="lg" variant="outline" className="w-full border-white/10 text-white hover:bg-white/5" onClick={() => router.push(backUrl)}>
-                        <ArrowLeft className="mr-2 w-5 h-5" /> Geri Dön
-                    </Button>
-                </div>
-            </div>
+            <GameStartScreen
+                title="Anagram Duvarı"
+                subtitle={topicName}
+                description="Karışık harfli kavram kartlarına bak, doğru kelimeyi bulup tüm duvarı çöz!"
+                icon={<Wand2 className="w-8 h-8" />}
+                accentGradient="from-fuchsia-500 to-rose-600"
+                backUrl={backUrl}
+                stats={[
+                    { label: 'Kelime', value: `${cards.length} Kart` },
+                    { label: 'Tür', value: 'Anagram' },
+                ]}
+                primaryActionLabel="Oyuna Başla"
+                onStart={() => {
+                    setElapsedSeconds(0);
+                    setGameState('playing');
+                }}
+            />
+        );
+    }
+
+    if (gameState === 'finished') {
+        return (
+            <GameEndScreen
+                score={score}
+                onRestart={resetGame}
+                backUrl={backUrl}
+                isSuccess={cards.length > 0 && cards.every((c) => c.isSolved)}
+            />
         );
     }
 
@@ -366,44 +383,26 @@ function AnagramWallComponent() {
             score={score}
             timeLeft={elapsedSeconds}
             backUrl={backUrl}
-            isFinished={gameState === 'finished'}
+            isFinished={false}
             toolbarExtra={<AnagramToolbarExtra onReset={resetGame} onReveal={revealAll} />}
-            fitToScreen={gameState !== 'finished'}
-            contentClassName={cn(
-                "w-full h-full min-h-0 p-1.5 sm:p-2.5 md:p-3",
-                gameState === 'finished' ? "overflow-y-auto" : "overflow-hidden"
-            )}
+            fitToScreen={true}
+            contentClassName="w-full h-full min-h-0 p-1.5 sm:p-2.5 md:p-3 overflow-hidden"
         >
             <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none z-50">
                 <Confetti active={showConfetti} config={{ elementCount: 140, spread: 120 }} />
             </div>
 
-            {gameState === 'finished' ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen
-                        score={score}
-                        onRestart={resetGame}
-                        backUrl={backUrl}
-                        isSuccess={solvedCount === cards.length}
-                    />
-                </div>
-            ) : (
-                <AnagramWallBoard
-                    cards={cards}
-                    onCardClick={handleCardClick}
-                />
-            )}
+            <AnagramWallBoard
+                cards={cards}
+                onCardClick={handleCardClick}
+            />
         </WordwallShell>
     );
 }
 
 export default function AnagramGamePage() {
     return (
-        <Suspense fallback={
-            <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950">
-                <Loader2 className="w-14 h-14 animate-spin text-purple-500" />
-            </div>
-        }>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="Anagram Duvarı yükleniyor..." />}>
             <AnagramWallComponent />
         </Suspense>
     );

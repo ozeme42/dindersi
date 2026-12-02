@@ -13,6 +13,7 @@ import {
     Clock, Heart, Trophy, Sparkles, Palette, HelpCircle
 } from 'lucide-react';
 import { playSound } from '@/lib/audio-service';
+import { isStudentGameUser } from '@/lib/game-role';
 
 export interface WordwallContextValue {
     theme: WordwallThemeConfig;
@@ -65,6 +66,7 @@ export function WordwallShell({
     showProgress = true,
     fitToScreen = false,
     hideFooterOnFullscreen = true,
+    isTeamScore = false,
 }: WordwallShellProps) {
     const router = useRouter();
     const searchParams = useSearchParams();
@@ -170,6 +172,7 @@ export function WordwallShell({
     };
 
     const isTimeUrgent = timerMode !== 'countup' && timeLeft !== undefined && timeLeft <= 5 && timeLeft > 0;
+    const showScorePill = score !== undefined && (isTeamScore || isStudentGameUser(user));
 
     return (
         <WordwallContext.Provider value={{ theme, themeId, setThemeId: handleSelectTheme, soundEnabled, toggleSound, isFullscreen, toggleFullscreen }}>
@@ -221,7 +224,7 @@ export function WordwallShell({
                 {( (showProgress && currentQuestionIndex !== undefined && totalQuestions !== undefined) ||
                    (showTimer && timeLeft !== undefined) ||
                    lives !== undefined ||
-                   score !== undefined ) && (
+                   showScorePill ) && (
                     <div className="order-3 sm:order-2 w-full sm:w-auto flex items-center justify-center flex-wrap gap-1.5 sm:gap-3 pt-1 sm:pt-0 border-t border-white/10 sm:border-t-0">
                         {/* Soru İlerlemesi */}
                         {showProgress && currentQuestionIndex !== undefined && totalQuestions !== undefined && (
@@ -269,8 +272,8 @@ export function WordwallShell({
                             </div>
                         )}
 
-                        {/* Puan / Skor */}
-                        {score !== undefined && (
+                        {/* Puan / Skor (Öğrenci veya Takım Yarışması) */}
+                        {showScorePill && (
                             <div className={cn(
                                 "rounded-lg sm:rounded-xl border font-black flex items-center gap-1 sm:gap-1.5 shadow-sm",
                                 isFullscreen ? "px-2 py-0.5 text-[11px] sm:text-xs" : "px-2 py-0.5 sm:px-3 sm:py-1.5 text-[11px] sm:text-sm",

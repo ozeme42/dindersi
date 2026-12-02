@@ -12,6 +12,7 @@ import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { playSound } from '@/lib/audio-service';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { getGameBackUrl } from '@/lib/game-navigation';
 import { WordwallShell, useWordwall } from '@/components/wordwall/wordwall-shell';
 
@@ -238,6 +239,7 @@ function GameComponent() {
     const [hintIndex, setHintIndex] = useState(0);
 
     const [isLoading, setIsLoading] = useState(true);
+    const [hasStarted, setHasStarted] = useState(false);
     const [error, setError] = useState<string | null>(null);
     const [isFinished, setIsFinished] = useState(false);
     const [isSaving, setIsSaving] = useState(false);
@@ -431,20 +433,51 @@ function GameComponent() {
 
     const currentWordString = currentSelection.map(idx => shuffledLetters[idx]).join("");
 
-    if (isLoading) return <div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-14 w-14 animate-spin text-fuchsia-500" /></div>;
+    if (isLoading) return <GameStatusScreen variant="loading" message="İlim Hazinesi hazırlanıyor..." backUrl={backUrl} />;
 
     if (error) {
+        return <GameStatusScreen variant="error" message={error} backUrl={backUrl} />;
+    }
+
+    if (!hasStarted) {
         return (
-            <div className="flex min-h-[100dvh] w-full items-center justify-center p-4 bg-slate-950">
-                 <Alert variant="destructive" className="max-w-lg bg-slate-900 border-red-500/30 text-center">
-                    <AlertTriangle className="h-10 w-10 text-red-500 mx-auto mb-4" />
-                    <AlertTitle className="text-xl text-white font-bold mb-2">Hata</AlertTitle>
-                    <AlertDescription className="text-slate-400 mb-6">{error}</AlertDescription>
-                    <Button asChild variant="secondary" className="w-full bg-slate-800 text-white hover:bg-slate-700 border-white/10">
-                        <Link href={backUrl}>Geri Dön</Link>
-                    </Button>
-                </Alert>
-            </div>
+            <GameStartScreen
+                title="İlim Hazinesi"
+                subtitle={topicName || "Kelimeleri Birleştir"}
+                description="Çemberdeki harfleri parmağınla veya farenle birleştirerek ipucunda anlatılan kavramı keşfet!"
+                icon={<Sparkles className="w-8 h-8" />}
+                accentGradient="from-fuchsia-500 to-indigo-600"
+                backUrl={backUrl}
+                isMission={isMission}
+                stats={[
+                    { label: 'Sandık', value: `${levels.length} Seviye` },
+                    { label: 'Tür', value: 'Harf Çemberi' },
+                ]}
+                primaryActionLabel="Oyuna Başla"
+                onStart={() => setHasStarted(true)}
+            />
+        );
+    }
+
+    if (isFinished) {
+        return (
+            <GameEndScreen
+                score={score}
+                onSave={user ? handleSaveAndExit : undefined}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={handleRestart}
+                backUrl={backUrl}
+                isSuccess={isSuccess}
+                isMission={isMission}
+                customMessage={
+                    isMission
+                        ? (isSuccess
+                            ? "Tebrikler! Tüm hazineleri toplayarak görevi başarıyla tamamladın."
+                            : "Maalesef tüm sandıkları açamadın. Görevi geçmek için tüm sandıkları açmalısın.")
+                        : undefined
+                }
+            />
         );
     }
 
@@ -458,31 +491,11 @@ function GameComponent() {
             currentQuestionIndex={levelIndex}
             totalQuestions={levels.length}
             backUrl={backUrl}
-            isFinished={isFinished}
-            fitToScreen={!isFinished}
-            contentClassName={cn("w-full min-h-0 relative flex flex-col p-2 sm:p-4", isFinished ? "flex-1 overflow-y-auto" : "h-full overflow-hidden")}
+            isFinished={false}
+            fitToScreen={true}
+            contentClassName="w-full min-h-0 relative flex flex-col p-2 sm:p-4 h-full overflow-hidden"
         >
-            {isFinished ? (
-                <div className="w-full max-w-xl mx-auto my-auto animate-in zoom-in-95 duration-300">
-                    <GameEndScreen 
-                        score={score}
-                        onSave={user ? handleSaveAndExit : undefined}
-                        isSaving={isSaving}
-                        scoreSaved={isScoreSaved}
-                        onRestart={handleRestart}
-                        backUrl={backUrl}
-                        isSuccess={isSuccess}
-                        isMission={isMission}
-                        customMessage={
-                            isMission 
-                                ? (isSuccess 
-                                    ? "Tebrikler! Tüm hazineleri toplayarak görevi başarıyla tamamladın." 
-                                    : "Maalesef tüm sandıkları açamadın. Görevi geçmek için tüm sandıkları açmalısın.")
-                                : undefined
-                        }
-                    />
-                </div>
-            ) : currentLevel ? (
+            {currentLevel ? (
                 <IlimHazinesiBoard
                     currentLevel={currentLevel}
                     targetWords={targetWords}
@@ -506,7 +519,7 @@ function GameComponent() {
 
 export default function IlimHazinesiPage() {
     return (
-        <Suspense fallback={<div className="flex min-h-[100dvh] items-center justify-center bg-slate-950"><Loader2 className="h-14 w-14 animate-spin text-fuchsia-500" /></div>}>
+        <Suspense fallback={<GameStatusScreen variant="loading" message="İlim Hazinesi yükleniyor..." />}>
             <GameComponent />
         </Suspense>
     );

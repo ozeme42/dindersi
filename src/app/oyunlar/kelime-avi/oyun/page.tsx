@@ -24,6 +24,7 @@ import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { GameEndScreen } from '@/components/game-end-screen';
+import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
 import { getGameBackUrl } from '@/lib/game-navigation';
 
@@ -33,7 +34,7 @@ function WordSearchGame() {
   const searchParams = useSearchParams();
   const containerRef = useRef<HTMLDivElement>(null);
 
-  const [gameState, setGameState] = useState<'loading' | 'playing' | 'error'>('loading');
+  const [gameState, setGameState] = useState<'loading' | 'home' | 'playing' | 'error'>('loading');
   const [concepts, setConcepts] = useState<string[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [gameKey, setGameKey] = useState(0);
@@ -66,7 +67,7 @@ function WordSearchGame() {
     } else {
       setConcepts(result.concepts);
       setIsScoreSaved(false);
-      setGameState('playing');
+      setGameState('home');
     }
   }, [searchParams]);
 
@@ -141,6 +142,63 @@ function WordSearchGame() {
       setIsSaving(false);
     }
   };
+
+  if (gameState === 'loading') {
+    return <GameStatusScreen variant="loading" message="Kelime Avı hazırlanıyor..." backUrl={backUrl} />;
+  }
+
+  if (gameState === 'error') {
+    return (
+      <GameStatusScreen
+        variant="error"
+        message={error || undefined}
+        backUrl={backUrl}
+        onRetry={handleRestart}
+      />
+    );
+  }
+
+  if (gameState === 'home') {
+    return (
+      <GameStartScreen
+        title="Kelime Avı"
+        subtitle={topicName}
+        description="Harf tablosunun içine gizlenmiş konu kavramlarını bulup işaretle!"
+        icon={<Gamepad2 className="w-8 h-8" />}
+        accentGradient="from-teal-500 to-emerald-600"
+        backUrl={backUrl}
+        isMission={isMission}
+        modes={
+          isMission
+            ? undefined
+            : [
+                {
+                  id: 'solo',
+                  title: 'Tek Kişilik',
+                  subtitle: 'Bireysel kelime bulma oyunu',
+                  icon: <User className="w-5 h-5" />,
+                  onClick: () => {
+                    setGameMode('solo');
+                    setGameState('playing');
+                  },
+                },
+                {
+                  id: 'takim',
+                  title: '2 Takım (A - B)',
+                  subtitle: 'Takımlar sırayla kelime arar',
+                  icon: <Users className="w-5 h-5" />,
+                  onClick: () => {
+                    setGameMode('takim');
+                    setGameState('playing');
+                  },
+                },
+              ]
+        }
+        primaryActionLabel={isMission ? 'Oyuna Başla' : undefined}
+        onStart={isMission ? () => setGameState('playing') : undefined}
+      />
+    );
+  }
 
   return (
     <div
@@ -223,13 +281,10 @@ function WordSearchGame() {
             <button
               type="button"
               onClick={handleRestart}
-              disabled={gameState === 'loading'}
-              className="flex items-center justify-center w-8 h-8 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white transition-all cursor-pointer disabled:opacity-50"
+              className="flex items-center justify-center w-8 h-8 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white transition-all cursor-pointer"
               title="Oyunu Yeniden Başlat"
             >
-              <RotateCcw
-                className={cn('w-3.5 h-3.5 text-cyan-400', gameState === 'loading' && 'animate-spin')}
-              />
+              <RotateCcw className="w-3.5 h-3.5 text-cyan-400" />
             </button>
 
             <button
@@ -271,74 +326,34 @@ function WordSearchGame() {
 
       {/* Ana Oyun Alanı */}
       <main className="flex-1 min-h-0 flex flex-col overflow-hidden">
-        {gameState === 'loading' ? (
-          <div className="flex flex-col items-center justify-center flex-1 gap-4 text-center p-6 bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)]">
-            <div className="relative">
-              <div className="w-16 h-16 rounded-2xl bg-amber-500/15 border border-amber-400/35 flex items-center justify-center animate-pulse">
-                <Gamepad2 className="w-8 h-8 text-amber-400" />
-              </div>
-              <Loader2 className="w-6 h-6 text-amber-400 animate-spin absolute -top-1 -right-1" />
+        <KelimeAviBoard
+          key={`ka-${gameKey}`}
+          words={concepts}
+          title={topicName}
+          gameMode={gameMode}
+          onRequestNewRound={handleRestart}
+          renderEndScreen={({ score, isAllFound, onRestart }) => (
+            <div className="fixed inset-0 z-50 overflow-y-auto">
+              <GameEndScreen
+                score={score}
+                onSave={user ? () => saveScore(score, isAllFound) : undefined}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
+                onRestart={onRestart}
+                backUrl={backUrl}
+                isSuccess={isAllFound}
+                isMission={isMission}
+                customMessage={
+                  isMission
+                    ? isAllFound
+                      ? 'Tebrikler! Tüm kelimeleri bularak görevi başarıyla tamamladın.'
+                      : 'Maalesef tüm kelimeleri bulamadın. Görevi geçmek için tüm kelimeleri bulmalısın.'
+                    : undefined
+                }
+              />
             </div>
-            <div className="space-y-1">
-              <h2 className="text-lg font-bold text-white tracking-wide">Oyun Hazırlanıyor...</h2>
-              <p className="text-xs sm:text-sm text-emerald-200/80 max-w-sm">
-                Kavramlar harf tablosuna yerleştiriliyor.
-              </p>
-            </div>
-          </div>
-        ) : gameState === 'error' ? (
-          <div className="flex flex-col items-center justify-center flex-1 gap-4 text-center p-6 bg-[radial-gradient(ellipse_at_top,#24544a_0%,#163830_55%,#0e231e_100%)]">
-            <div className="w-16 h-16 rounded-2xl bg-rose-500/15 border border-rose-400/35 flex items-center justify-center text-rose-400">
-              <AlertCircle className="w-8 h-8" />
-            </div>
-            <div className="space-y-1 max-w-md">
-              <h2 className="text-lg font-bold text-white tracking-wide">Kavramlar Yüklenemedi</h2>
-              <p className="text-xs sm:text-sm text-rose-300">{error}</p>
-            </div>
-            <div className="flex items-center gap-3 mt-2">
-              <Button
-                variant="outline"
-                onClick={handleRestart}
-                className="gap-2 bg-white/10 border-white/15 hover:bg-white/20 text-white"
-              >
-                <RotateCcw className="w-4 h-4" />
-                Tekrar Dene
-              </Button>
-              <Link href={backUrl}>
-                <Button className="bg-amber-600 hover:bg-amber-500 text-white">Geri Dön</Button>
-              </Link>
-            </div>
-          </div>
-        ) : (
-          <KelimeAviBoard
-            key={`ka-${gameKey}`}
-            words={concepts}
-            title={topicName}
-            gameMode={gameMode}
-            onRequestNewRound={handleRestart}
-            renderEndScreen={({ score, isAllFound, onRestart }) => (
-              <div className="w-full max-w-xl mx-auto animate-in zoom-in-95 duration-300">
-                <GameEndScreen
-                  score={score}
-                  onSave={user ? () => saveScore(score, isAllFound) : undefined}
-                  isSaving={isSaving}
-                  scoreSaved={isScoreSaved}
-                  onRestart={onRestart}
-                  backUrl={backUrl}
-                  isSuccess={isAllFound}
-                  isMission={isMission}
-                  customMessage={
-                    isMission
-                      ? isAllFound
-                        ? 'Tebrikler! Tüm kelimeleri bularak görevi başarıyla tamamladın.'
-                        : 'Maalesef tüm kelimeleri bulamadın. Görevi geçmek için tüm kelimeleri bulmalısın.'
-                      : undefined
-                  }
-                />
-              </div>
-            )}
-          />
-        )}
+          )}
+        />
       </main>
     </div>
   );
@@ -346,13 +361,7 @@ function WordSearchGame() {
 
 export default function Page() {
   return (
-    <Suspense
-      fallback={
-        <div className="flex min-h-[100dvh] w-full items-center justify-center bg-slate-950">
-          <Loader2 className="h-12 w-12 animate-spin text-amber-500" />
-        </div>
-      }
-    >
+    <Suspense fallback={<GameStatusScreen variant="loading" message="Kelime Avı yükleniyor..." />}>
       <WordSearchGame />
     </Suspense>
   );

@@ -82,4 +82,5 @@ export interface WordwallShellProps {
     showProgress?: boolean;
     fitToScreen?: boolean;
     hideFooterOnFullscreen?: boolean;
+    isTeamScore?: boolean;
 }
