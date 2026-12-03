@@ -7,9 +7,7 @@ import { getKelimeAviAction, submitKelimeAviScoreAction } from '../actions';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import {
-  Loader2,
   Gamepad2,
-  AlertCircle,
   RotateCcw,
   ArrowLeft,
   BookOpen,
@@ -17,17 +15,13 @@ import {
   Minimize2,
   ChevronUp,
   ChevronDown,
-  User,
-  Users,
 } from 'lucide-react';
-import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { useToast } from '@/hooks/use-toast';
 import { GameEndScreen } from '@/components/game-end-screen';
-import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
+import { GameStatusScreen } from '@/components/game-start-screen';
 import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
 import { getGameBackUrl } from '@/lib/game-navigation';
-import { getMissionStepBySlug, getMissionStepIndex, parseActiveMissionSteps } from '@/lib/mission-steps';
 
 function WordSearchGame() {
   const { user } = useAuth();
@@ -35,11 +29,10 @@ function WordSearchGame() {
   const searchParams = useSearchParams();
   const containerRef = useRef<HTMLDivElement>(null);
 
-  const [gameState, setGameState] = useState<'loading' | 'home' | 'playing' | 'error'>('loading');
+  const [gameState, setGameState] = useState<'loading' | 'playing' | 'error'>('loading');
   const [concepts, setConcepts] = useState<string[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [gameKey, setGameKey] = useState(0);
-  const [gameMode, setGameMode] = useState<'solo' | 'takim'>('solo');
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isHeaderHidden, setIsHeaderHidden] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
@@ -69,9 +62,9 @@ function WordSearchGame() {
       const list = isMission ? result.concepts.slice(0, 8) : result.concepts;
       setConcepts(list);
       setIsScoreSaved(false);
-      setGameState('home');
+      setGameState('playing');
     }
-  }, [searchParams]);
+  }, [searchParams, isMission]);
 
   useEffect(() => {
     fetchGameData();
@@ -160,63 +153,6 @@ function WordSearchGame() {
     );
   }
 
-  if (gameState === 'home') {
-    const missionStepInfo = isMission ? getMissionStepBySlug('kelime-avi') : null;
-    const missionStepIdx = isMission ? getMissionStepIndex('kelime-avi', searchParams) : -1;
-    const activeMissionSteps = isMission ? parseActiveMissionSteps(searchParams) : [];
-    return (
-      <GameStartScreen
-        title="Kelime Avı"
-        subtitle={topicName}
-        description={
-          isMission && missionStepInfo
-            ? `${missionStepIdx >= 0 ? `Adım ${missionStepIdx + 1}/${activeMissionSteps.length} (${missionStepInfo.phase})` : 'Görev Yolculuğu'} • ${missionStepInfo.thresholdRule}.`
-            : 'Harf tablosunun içine gizlenmiş konu kavramlarını bulup işaretle!'
-        }
-        icon={<Gamepad2 className="w-8 h-8" />}
-        accentGradient="from-teal-500 to-emerald-600"
-        backUrl={backUrl}
-        isMission={isMission}
-        stats={
-          isMission
-            ? [
-                { label: 'Kelime', value: `${concepts.length} Kavram` },
-                { label: 'Hedef', value: 'Hepsini Bul' },
-              ]
-            : undefined
-        }
-        modes={
-          isMission
-            ? undefined
-            : [
-                {
-                  id: 'solo',
-                  title: 'Tek Kişilik',
-                  subtitle: 'Bireysel kelime bulma oyunu',
-                  icon: <User className="w-5 h-5" />,
-                  onClick: () => {
-                    setGameMode('solo');
-                    setGameState('playing');
-                  },
-                },
-                {
-                  id: 'takim',
-                  title: '2 Takım (A - B)',
-                  subtitle: 'Takımlar sırayla kelime arar',
-                  icon: <Users className="w-5 h-5" />,
-                  onClick: () => {
-                    setGameMode('takim');
-                    setGameState('playing');
-                  },
-                },
-              ]
-        }
-        primaryActionLabel={isMission ? 'Oyuna Başla' : undefined}
-        onStart={isMission ? () => setGameState('playing') : undefined}
-      />
-    );
-  }
-
   return (
     <div
       ref={containerRef}
@@ -262,41 +198,8 @@ function WordSearchGame() {
             </div>
           </div>
 
-          {/* Sağ: Mod + Yenile + Tam Ekran + Gizle */}
+          {/* Sağ: Yenile + Tam Ekran + Gizle */}
           <div className="flex items-center gap-1.5 shrink-0">
-            {!isMission && (
-              <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-white/10 text-xs h-8">
-                <button
-                  type="button"
-                  onClick={() => setGameMode('solo')}
-                  className={cn(
-                    'flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer',
-                    gameMode === 'solo'
-                      ? 'bg-amber-500 text-slate-950 shadow-xs'
-                      : 'text-slate-400 hover:text-white'
-                  )}
-                  title="Tek Kişilik Oyun Modu"
-                >
-                  <User className="w-3.5 h-3.5" />
-                  <span className="hidden md:inline">Tek</span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setGameMode('takim')}
-                  className={cn(
-                    'flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer',
-                    gameMode === 'takim'
-                      ? 'bg-indigo-600 text-white shadow-xs'
-                      : 'text-slate-400 hover:text-white'
-                  )}
-                  title="Takımlı Oyun Modu"
-                >
-                  <Users className="w-3.5 h-3.5" />
-                  <span className="hidden md:inline">Takım</span>
-                </button>
-              </div>
-            )}
-
             <button
               type="button"
               onClick={handleRestart}
@@ -349,7 +252,7 @@ function WordSearchGame() {
           key={`ka-${gameKey}`}
           words={concepts}
           title={topicName}
-          gameMode={gameMode}
+          gameMode="solo"
           onRequestNewRound={handleRestart}
           renderEndScreen={({ score, isAllFound, onRestart }) => (
             <div className="fixed inset-0 z-50 overflow-y-auto">

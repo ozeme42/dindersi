@@ -337,15 +337,20 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   const [filterCategory, setFilterCategory] = useState<'all' | 'kavram' | 'soru'>('all');
   const [gameMode, setGameMode] = useState<'solo' | 'takim'>('solo');
   const [isHeaderHidden, setIsHeaderHidden] = useState(false);
-  const effectiveGameMode = isMission ? 'solo' : gameMode;
+  const isSoloOnlyTemplate = activeTemplate === 'kelime-avi' || activeTemplate === 'bizim-kelime-avi';
+  const effectiveGameMode = isMission || isSoloOnlyTemplate ? 'solo' : gameMode;
 
   const handleSelectTemplate = (templateKey: string) => {
     setActiveTemplate(templateKey);
+    if (templateKey === 'kelime-avi' || templateKey === 'bizim-kelime-avi') {
+      setGameMode('solo');
+    }
     setGameKey(k => k + 1);
     setShowAllTemplates(false);
   };
 
   const handleModeChange = (newMode: 'solo' | 'takim') => {
+    if (isSoloOnlyTemplate && newMode === 'takim') return;
     setGameMode(newMode);
     setGameKey(k => k + 1);
     if (iframeRef.current && iframeRef.current.contentWindow) {
@@ -665,36 +670,38 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
                   <ChevronDown className={cn("w-3 h-3 transition-transform", showAllTemplates && "rotate-180")} />
                 </button>
 
-                <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-white/10 text-xs h-8">
-                  <button
-                    type="button"
-                    onClick={() => handleModeChange('solo')}
-                    className={cn(
-                      "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
-                      gameMode === 'solo'
-                        ? "bg-amber-500 text-slate-950 shadow-xs"
-                        : "text-slate-400 hover:text-white"
-                    )}
-                    title="Tek Kişilik Oyun Modu"
-                  >
-                    <User className="w-3.5 h-3.5" />
-                    <span className="hidden md:inline">Tek</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleModeChange('takim')}
-                    className={cn(
-                      "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
-                      gameMode === 'takim'
-                        ? "bg-indigo-600 text-white shadow-xs"
-                        : "text-slate-400 hover:text-white"
-                    )}
-                    title="Takımlı Oyun Modu"
-                  >
-                    <Users className="w-3.5 h-3.5" />
-                    <span className="hidden md:inline">Takım</span>
-                  </button>
-                </div>
+                {!isSoloOnlyTemplate && (
+                  <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-white/10 text-xs h-8">
+                    <button
+                      type="button"
+                      onClick={() => handleModeChange('solo')}
+                      className={cn(
+                        "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
+                        gameMode === 'solo'
+                          ? "bg-amber-500 text-slate-950 shadow-xs"
+                          : "text-slate-400 hover:text-white"
+                      )}
+                      title="Tek Kişilik Oyun Modu"
+                    >
+                      <User className="w-3.5 h-3.5" />
+                      <span className="hidden md:inline">Tek</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleModeChange('takim')}
+                      className={cn(
+                        "flex items-center gap-1 px-2 h-full rounded-md font-bold transition-all cursor-pointer",
+                        gameMode === 'takim'
+                          ? "bg-indigo-600 text-white shadow-xs"
+                          : "text-slate-400 hover:text-white"
+                      )}
+                      title="Takımlı Oyun Modu"
+                    >
+                      <Users className="w-3.5 h-3.5" />
+                      <span className="hidden md:inline">Takım</span>
+                    </button>
+                  </div>
+                )}
               </>
             )}
 
