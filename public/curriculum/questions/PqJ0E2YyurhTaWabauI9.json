@@ -1,431 +1,110 @@
 [
   {
-    "id": "09NMEgEmU2A7fOMJhHTc",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
     "difficulty": "Zor",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
     "options": [
       "sığınma",
       "meydan okuma",
       "uzaklaşma",
       "kızma"
     ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Boşluk Doldurma",
-    "className": "6. Sınıf",
-    "text": "Gücünün yetmediği durumlarda kendini emniyete almak isteyen insan, kendisine güven verecek güçlü bir varlığa ___ ihtiyacı duyar.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
     "correctAnswer": "sığınma",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "text": "Gücünün yetmediği durumlarda kendini emniyete almak isteyen insan, kendisine güven verecek güçlü bir varlığa ___ ihtiyacı duyar.",
+    "className": "6. Sınıf",
+    "type": "Boşluk Doldurma",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "09NMEgEmU2A7fOMJhHTc"
   },
   {
-    "id": "2kYr5JKhUgmrpaZJypjB",
-    "type": "Çoktan Seçmeli",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Orta",
-    "correctAnswer": "Kişi dua sayesinde kendini yalnız ve çaresiz hissetmez.",
-    "text": "İmanın insana kazandırdığı manevi huzurla ilgili olarak aşağıdakilerden hangisi doğrudur?",
     "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "topic": "3. İmanın İnsana Kazandırdıkları",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
     "options": [
       "Kişi dua sayesinde kendini yalnız ve çaresiz hissetmez.",
       "İnanan insan her zaman maddi sıkıntılar yaşar.",
       "İman, insanın kaygılarını artırır.",
       "Dua etmek insanı mutsuzluğa sürükler."
     ],
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "4pkD8eKEYCVKBdIb0sto",
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "text": "İmanın insana kazandırdığı manevi huzurla ilgili olarak aşağıdakilerden hangisi doğrudur?",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "correctAnswer": "Kişi dua sayesinde kendini yalnız ve çaresiz hissetmez.",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
     "className": "6. Sınıf",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "2kYr5JKhUgmrpaZJypjB"
+  },
+  {
+    "correctAnswer": "sorumluluk",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
     "text": "İnsanı diğer varlıklardan ayıran en önemli özellikler arasında akıl, irade ve ___ bilinci yer alır.",
-    "difficulty": "Kolay",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Boşluk Doldurma",
     "options": [
       "sorumluluk",
       "kıskançlık",
       "şöhret",
       "zenginlik"
     ],
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "difficulty": "Kolay",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "topicId": "PqJ0E2YyurhTaWabauI9",
-    "correctAnswer": "sorumluluk",
-    "topic": "3. İmanın İnsana Kazandırdıkları"
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "4pkD8eKEYCVKBdIb0sto"
   },
   {
-    "id": "7CgVo2Q6F7RmaJPv11G6",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Orta",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "İnanan insan, kendisine yapılmasını istemediği bir davranışı ___ yapmaz.",
     "type": "Boşluk Doldurma",
     "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "correctAnswer": "başkasına",
     "topic": "3. İmanın İnsana Kazandırdıkları",
-    "text": "İnanan insan, kendisine yapılmasını istemediği bir davranışı ___ yapmaz.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "className": "6. Sınıf",
     "options": [
       "başkasına",
       "dostuna",
       "ailesine",
       "akrabasına"
-    ]
+    ],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "correctAnswer": "başkasına",
+    "difficulty": "Orta",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "7CgVo2Q6F7RmaJPv11G6"
   },
   {
-    "id": "90Hksn7mjDUkzZbFV820",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "type": "Çoktan Seçmeli",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
     "topicId": "PqJ0E2YyurhTaWabauI9",
     "text": "Dua eden bir kimseden aşağıdakilerden hangisi beklenmez?",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "correctAnswer": "Sadece zor zamanlarda Allah'ı hatırlaması",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "difficulty": "Kolay",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
     "options": [
       "Samimi ve yürekten dua etmesi",
       "Allah'ın huzurunda olduğunun bilincinde olması",
       "Sadece zor zamanlarda Allah'ı hatırlaması",
       "Ağzından çıkan sözlere dikkat etmesi"
     ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "correctAnswer": "Sadece zor zamanlarda Allah'ı hatırlaması",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topic": "3. İmanın İnsana Kazandırdıkları"
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "90Hksn7mjDUkzZbFV820"
   },
   {
-    "id": "CzkU0OearntqD3GM8E1O",
-    "correctAnswer": "rızasına",
-    "type": "Boşluk Doldurma",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "text": "Allah'a inanan bir insan yaptığı işlerde ve bütün niyetlerinde O'nun ___ uygun davranmaya çalışır.",
-    "difficulty": "Zor",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "className": "6. Sınıf",
-    "options": [
-      "rızasına",
-      "öfkesine",
-      "kızgınlığına",
-      "isteğine"
-    ]
-  },
-  {
-    "id": "DDnnwgCMeDZCdURzSwH5",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "text": "İnanan insan, yarattığı her varlığı sever ve onların haklarına saygılı davranır.",
-    "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "EJCE4c9bGk91ezKKmsNw",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "text": "İmanın insana kazandırdığı ahlaki değerler göz önüne alındığında, inanan bir insanın başkalarıyla ilişkisinde temel alması gereken ilke hangisidir?",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Kendisine yapılmasını istemediği bir davranışı başkasına yapmamak",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "Çoktan Seçmeli",
-    "className": "6. Sınıf",
-    "difficulty": "Zor",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "options": [
-      "Kendisine yapılmasını istemediği bir davranışı başkasına yapmamak",
-      "Her zaman kendi menfaatini ön planda tutmak",
-      "Sadece kendisi gibi düşünenlere saygı duymak",
-      "Hatalı insanları hemen cezalandırmak"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    }
-  },
-  {
-    "id": "Gk9guLccVSgCCN7iAlkt",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Zor",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "text": "İman eden bir insan, üstünlüğün ırk ve renkte değil, takvada olduğunu bilir.",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "JCOdBm7w8DfVKQcsB8Ha",
-    "correctAnswer": "dua",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "type": "Boşluk Doldurma",
-    "options": [
-      "dua",
-      "oruç",
-      "hac",
-      "zekat"
-    ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Sınırlı ve sonlu olan insanın sonsuz güç ve kudret sahibi olan Allah ile iletişim kurmasına ___ denir.",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Kolay",
-    "className": "6. Sınıf",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    }
-  },
-  {
-    "id": "NPrDgf47qmfYgIfwG7i9",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "correctAnswer": "Güzel ahlakın iman olgunluğunun bir göstergesi olması",
-    "type": "Çoktan Seçmeli",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Zor",
-    "options": [
-      "Güzel ahlakın iman olgunluğunun bir göstergesi olması",
-      "Fiziksel özelliklerin ahlaktan daha önemli olması",
-      "Sadece peygamberlerin bu şekilde dua etmesi gerektiği",
-      "Ahlakın çalışarak değil sadece dua ile kazanıldığı"
-    ],
-    "className": "6. Sınıf",
-    "text": "Hz. Muhammed'in (sav) \"Allah’ım, yaratılışımı güzel yaptığın gibi ahlakımı da güzelleştir.\" şeklinde dua etmesinin temel sebebi nedir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "topic": "3. İmanın İnsana Kazandırdıkları"
-  },
-  {
-    "id": "NPuFWaXtVQCWrd9jjRtD",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "difficulty": "Kolay",
-    "correctAnswer": "Doğru",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Bütün Müslümanların birbirinin kardeşi olduğu bilinci, inanan insanlar arasında sevgi ve birlikteliği güçlendirir.",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "options": [],
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "Ok4Gpt5zfIJNDSn0HmOj",
-    "className": "6. Sınıf",
-    "options": [
-      "İnsan, Allah sevgisiyle O'nun emirlerine itaat etmeye çalışır.",
-      "İman eden insan sıkıntılar karşısında ümitsizliğe kapılır.",
-      "İnanan insan sadece kendi çıkarlarını gözetir.",
-      "İman, insan ile Allah arasındaki iletişimi tamamen keser."
-    ],
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "type": "Çoktan Seçmeli",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "text": "İmanın insana kazandırdığı özelliklerle ilgili olarak aşağıdakilerden hangisi söylenebilir?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "İnsan, Allah sevgisiyle O'nun emirlerine itaat etmeye çalışır.",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Orta",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
-  },
-  {
-    "id": "PlTydwObK3gIiwS8ShKh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "text": "Müminlerin iman bakımından en mükemmeli, ahlak bakımından en ___ olanıdır.",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Boşluk Doldurma",
-    "options": [
-      "güzel",
-      "zengin",
-      "güçlü",
-      "yaşlı"
-    ],
-    "className": "6. Sınıf",
-    "difficulty": "Orta",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "correctAnswer": "güzel",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "3. İmanın İnsana Kazandırdıkları"
-  },
-  {
-    "id": "QlpbjQI7dsOdfcbl4RNc",
-    "text": "Dua eden kişi samimi olmalı ve Allah'ın huzurunda bulunduğunun bilinciyle hareket etmelidir.",
-    "options": [],
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Orta",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Doğru/Yanlış",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "correctAnswer": "Doğru"
-  },
-  {
-    "id": "S0vcyZMv7jlirPivj9O3",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "options": [],
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "correctAnswer": "Doğru",
-    "difficulty": "Kolay",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "text": "Akıl, irade ve sorumluluk bilinci insanı diğer varlıklardan ayıran en önemli özelliklerdendir.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "TD769sdjPXMgGJ3n8Kma",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "className": "6. Sınıf",
-    "type": "Çoktan Seçmeli",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "difficulty": "Orta",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "text": "Allah'ın kendisini her an görüp işittiğini bilerek hareket eden bir inanan kişinin sergilemesi beklenen davranış aşağıdakilerden hangisidir?",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "options": [
-      "Söz ve davranışlarında ölçülü olmak",
-      "Sadece başkaları yanındayken dürüst davranmak",
-      "Hatalarını gizlemeye çalışmak",
-      "Kendi başına buyruk yaşamak"
-    ],
-    "correctAnswer": "Söz ve davranışlarında ölçülü olmak"
-  },
-  {
-    "id": "ZQw9V677K83rLCGCXrzy",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Zor",
-    "correctAnswer": "Yanlış",
-    "className": "6. Sınıf",
-    "type": "Doğru/Yanlış",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "text": "İmanın insana kazandırdığı en önemli özelliklerden biri de kişiye yalnızlık ve çaresizlik duygusu vermesidir.",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    }
-  },
-  {
-    "id": "b0BF1ZUxUHYvkZZqnXim",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "type": "Çoktan Seçmeli",
-    "correctAnswer": "Fiziksel güç",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
     "options": [
       "Akıl",
@@ -433,46 +112,106 @@
       "Sorumluluk bilinci",
       "Fiziksel güç"
     ],
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
     "text": "İnsanı diğer varlıklardan ayıran temel özellikler arasında aşağıdakilerden hangisi yer almaz?",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "difficulty": "Kolay",
+    "className": "6. Sınıf",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "className": "6. Sınıf"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "type": "Çoktan Seçmeli",
+    "correctAnswer": "Fiziksel güç",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "b0BF1ZUxUHYvkZZqnXim"
   },
   {
-    "id": "dRIF004n5KhtlVgScP5R",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Âdem'in",
+    "difficulty": "Zor",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Boşluk Doldurma",
     "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "text": "Allah'a inanan bir insan yaptığı işlerde ve bütün niyetlerinde O'nun ___ uygun davranmaya çalışır.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6. Sınıf",
+    "correctAnswer": "rızasına",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "options": [
+      "rızasına",
+      "öfkesine",
+      "kızgınlığına",
+      "isteğine"
+    ],
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "CzkU0OearntqD3GM8E1O"
+  },
+  {
+    "options": [],
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Orta",
+    "text": "İnanan insan, yarattığı her varlığı sever ve onların haklarına saygılı davranır.",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "correctAnswer": "Doğru",
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "DDnnwgCMeDZCdURzSwH5"
+  },
+  {
+    "difficulty": "Kolay",
+    "className": "6. Sınıf",
+    "text": "İman eden bir kimse bütün insanların Hz. ___ çocukları olduğunu bilir.",
     "options": [
       "Âdem'in",
       "Nuh'un",
       "İbrahim'in",
       "Musa'nın"
     ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Kolay",
     "type": "Boşluk Doldurma",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "text": "İman eden bir kimse bütün insanların Hz. ___ çocukları olduğunu bilir."
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Âdem'in",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "dRIF004n5KhtlVgScP5R"
   },
   {
-    "id": "eQL9iJeh6M6jgpp1Tcdy",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
     "topicId": "PqJ0E2YyurhTaWabauI9",
+    "type": "Çoktan Seçmeli",
+    "correctAnswer": "Kendisine yapılmasını istemediği bir davranışı başkasına yapmamak",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Zor",
+    "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "options": [
+      "Kendisine yapılmasını istemediği bir davranışı başkasına yapmamak",
+      "Her zaman kendi menfaatini ön planda tutmak",
+      "Sadece kendisi gibi düşünenlere saygı duymak",
+      "Hatalı insanları hemen cezalandırmak"
+    ],
+    "text": "İmanın insana kazandırdığı ahlaki değerler göz önüne alındığında, inanan bir insanın başkalarıyla ilişkisinde temel alması gereken ilke hangisidir?",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "EJCE4c9bGk91ezKKmsNw"
+  },
+  {
+    "correctAnswer": "gayret",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "text": "Allah sevgisi kalbe yerleşmeye başladığında inanan insan O'na itaat etmeye ve emirlerini yerine getirmeye ___ gösterir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Orta",
     "className": "6. Sınıf",
     "options": [
       "gayret",
@@ -480,169 +219,298 @@
       "engel",
       "isyan"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "difficulty": "Orta",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "type": "Boşluk Doldurma",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "correctAnswer": "gayret",
-    "text": "Allah sevgisi kalbe yerleşmeye başladığında inanan insan O'na itaat etmeye ve emirlerini yerine getirmeye ___ gösterir.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "eQL9iJeh6M6jgpp1Tcdy"
   },
   {
-    "id": "fhkKFb4pIIvbqpyg8hz8",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Dua, yalnızca insanın kendi kendine konuşmasıdır ve Allah ile iletişim kurmasını sağlamaz.",
-    "correctAnswer": "Yanlış",
-    "difficulty": "Orta",
-    "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "options": [],
-    "topic": "3. İmanın İnsana Kazandırdıkları",
     "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9"
-  },
-  {
-    "id": "hYri0Xy4ZOEtHCnBB22b",
-    "className": "6. Sınıf",
-    "difficulty": "Orta",
-    "type": "Çoktan Seçmeli",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Irk, renk, dil ve din ayrımı yapmadan herkesi sevme",
-    "text": "İslam dinine göre bütün insanların Hz. Âdem'in soyundan geldiği inancı toplumda hangi tutumun gelişmesini sağlar?",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "PqJ0E2YyurhTaWabauI9",
+    "correctAnswer": "Yanlış",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Orta",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "text": "Dua, yalnızca insanın kendi kendine konuşmasıdır ve Allah ile iletişim kurmasını sağlamaz.",
+    "options": [],
+    "type": "Doğru/Yanlış",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "fhkKFb4pIIvbqpyg8hz8"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "İman eden bir insan, üstünlüğün ırk ve renkte değil, takvada olduğunu bilir.",
+    "className": "6. Sınıf",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "type": "Doğru/Yanlış",
+    "options": [],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Zor",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "correctAnswer": "Doğru",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "Gk9guLccVSgCCN7iAlkt"
+  },
+  {
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Irk, renk, dil ve din ayrımı yapmadan herkesi sevme",
       "Sadece kendi soyundan gelenlere yardım etme",
       "Diğer topluluklarla iletişimi tamamen koparma",
       "Üstünlüğün ırka göre olduğunu savunma"
-    ]
+    ],
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "correctAnswer": "Irk, renk, dil ve din ayrımı yapmadan herkesi sevme",
+    "text": "İslam dinine göre bütün insanların Hz. Âdem'in soyundan geldiği inancı toplumda hangi tutumun gelişmesini sağlar?",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "hYri0Xy4ZOEtHCnBB22b"
   },
   {
-    "id": "jKw7bIpERgM7rZeh0FJV",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Sınırlı ve sonlu olan insanın sonsuz güç ve kudret sahibi olan Allah ile iletişim kurmasına ___ denir.",
+    "correctAnswer": "dua",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "difficulty": "Kolay",
+    "type": "Boşluk Doldurma",
     "topic": "3. İmanın İnsana Kazandırdıkları",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "type": "Doğru/Yanlış",
+    "options": [
+      "dua",
+      "oruç",
+      "hac",
+      "zekat"
+    ],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "JCOdBm7w8DfVKQcsB8Ha"
+  },
+  {
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "text": "Allah'a inanan bir insan, O'nun kendisini her an gördüğünü ve duyduğunu bilerek hareket eder.",
+    "difficulty": "Kolay",
     "className": "6. Sınıf",
     "correctAnswer": "Doğru",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Allah'a inanan bir insan, O'nun kendisini her an gördüğünü ve duyduğunu bilerek hareket eder.",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "type": "Doğru/Yanlış",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Kolay"
+    "options": [],
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "jKw7bIpERgM7rZeh0FJV"
   },
   {
-    "id": "lrPVVm3TlMa68HibbpRc",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Dua",
-    "type": "Çoktan Seçmeli",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Kolay",
-    "text": "Sınırlı ve sonlu olan insanın, sonsuz güç ve kudret sahibi olan Allah ile iletişim kurması anlamına gelen ibadet aşağıdakilerden hangisidir?",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
+    "className": "6. Sınıf",
     "options": [
       "Oruç",
       "Dua",
       "Zekat",
       "Hac"
     ],
-    "className": "6. Sınıf",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "topic": "3. İmanın İnsana Kazandırdıkları"
-  },
-  {
-    "id": "nt1tMb6wYItWiV5Yd8S0",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Doğru",
-    "className": "6. Sınıf",
-    "text": "Hz. Muhammed (sav) iman bakımından en mükemmel müminlerin ahlak bakımından en güzel olanlar olduğunu belirtmiştir.",
-    "options": [],
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "type": "Çoktan Seçmeli",
     "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "difficulty": "Kolay",
+    "text": "Sınırlı ve sonlu olan insanın, sonsuz güç ve kudret sahibi olan Allah ile iletişim kurması anlamına gelen ibadet aşağıdakilerden hangisidir?",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Dua",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "lrPVVm3TlMa68HibbpRc"
   },
   {
-    "id": "vCsoyeX5hdWEJEc3F7rJ",
+    "options": [
+      "Güzel ahlakın iman olgunluğunun bir göstergesi olması",
+      "Fiziksel özelliklerin ahlaktan daha önemli olması",
+      "Sadece peygamberlerin bu şekilde dua etmesi gerektiği",
+      "Ahlakın çalışarak değil sadece dua ile kazanıldığı"
+    ],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "className": "6. Sınıf",
-    "difficulty": "Orta",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "correctAnswer": "Güzel ahlakın iman olgunluğunun bir göstergesi olması",
+    "difficulty": "Zor",
+    "type": "Çoktan Seçmeli",
     "topic": "3. İmanın İnsana Kazandırdıkları",
+    "text": "Hz. Muhammed'in (sav) \"Allah’ım, yaratılışımı güzel yaptığın gibi ahlakımı da güzelleştir.\" şeklinde dua etmesinin temel sebebi nedir?",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "NPrDgf47qmfYgIfwG7i9"
+  },
+  {
+    "type": "Doğru/Yanlış",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "correctAnswer": "Doğru",
+    "text": "Bütün Müslümanların birbirinin kardeşi olduğu bilinci, inanan insanlar arasında sevgi ve birlikteliği güçlendirir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "className": "6. Sınıf",
+    "options": [],
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "NPuFWaXtVQCWrd9jjRtD"
+  },
+  {
+    "options": [],
+    "difficulty": "Zor",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "type": "Doğru/Yanlış",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "correctAnswer": "Doğru",
+    "text": "Hz. Muhammed (sav) iman bakımından en mükemmel müminlerin ahlak bakımından en güzel olanlar olduğunu belirtmiştir.",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "nt1tMb6wYItWiV5Yd8S0"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "İnsan, Allah sevgisiyle O'nun emirlerine itaat etmeye çalışır.",
+    "text": "İmanın insana kazandırdığı özelliklerle ilgili olarak aşağıdakilerden hangisi söylenebilir?",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "options": [
+      "İnsan, Allah sevgisiyle O'nun emirlerine itaat etmeye çalışır.",
+      "İman eden insan sıkıntılar karşısında ümitsizliğe kapılır.",
+      "İnanan insan sadece kendi çıkarlarını gözetir.",
+      "İman, insan ile Allah arasındaki iletişimi tamamen keser."
+    ],
+    "className": "6. Sınıf",
+    "type": "Çoktan Seçmeli",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Orta",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "Ok4Gpt5zfIJNDSn0HmOj"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Müminlerin iman bakımından en mükemmeli, ahlak bakımından en ___ olanıdır.",
+    "difficulty": "Orta",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "options": [
+      "güzel",
+      "zengin",
+      "güçlü",
+      "yaşlı"
+    ],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "type": "Boşluk Doldurma",
+    "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "güzel",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "PlTydwObK3gIiwS8ShKh"
+  },
+  {
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "text": "Dua eden kişi samimi olmalı ve Allah'ın huzurunda bulunduğunun bilinciyle hareket etmelidir.",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "type": "Doğru/Yanlış",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "correctAnswer": "Doğru",
+    "difficulty": "Orta",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "options": [],
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "QlpbjQI7dsOdfcbl4RNc"
+  },
+  {
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "Doğru",
+    "difficulty": "Kolay",
+    "options": [],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Doğru/Yanlış",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Akıl, irade ve sorumluluk bilinci insanı diğer varlıklardan ayıran en önemli özelliklerdendir.",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "S0vcyZMv7jlirPivj9O3"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "type": "Çoktan Seçmeli",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "difficulty": "Orta",
+    "text": "Allah'ın kendisini her an görüp işittiğini bilerek hareket eden bir inanan kişinin sergilemesi beklenen davranış aşağıdakilerden hangisidir?",
+    "options": [
+      "Söz ve davranışlarında ölçülü olmak",
+      "Sadece başkaları yanındayken dürüst davranmak",
+      "Hatalarını gizlemeye çalışmak",
+      "Kendi başına buyruk yaşamak"
+    ],
+    "correctAnswer": "Söz ve davranışlarında ölçülü olmak",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "TD769sdjPXMgGJ3n8Kma"
+  },
+  {
     "options": [
       "çaresiz",
       "mutlu",
       "güvende",
       "huzurlu"
     ],
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "text": "Dua sayesinde Allah ile sürekli iletişim hâlinde olan insan kendini yalnız ve ___ hissetmez.",
+    "className": "6. Sınıf",
+    "correctAnswer": "çaresiz",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "PqJ0E2YyurhTaWabauI9",
-    "correctAnswer": "çaresiz"
+    "type": "Boşluk Doldurma",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "difficulty": "Orta",
+    "text": "Dua sayesinde Allah ile sürekli iletişim hâlinde olan insan kendini yalnız ve ___ hissetmez.",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "vCsoyeX5hdWEJEc3F7rJ"
   },
   {
-    "id": "wcOIXIJccZdpg4Rbiw96",
-    "difficulty": "Zor",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "correctAnswer": "ahlak",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
     "text": "İmanın insana kazandırdığı en temel değerlerden biri de kişiye güzel bir ___ kazandırmasıdır.",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "correctAnswer": "ahlak",
     "options": [
       "ahlak",
       "meslek",
@@ -652,23 +520,16 @@
     "type": "Boşluk Doldurma",
     "className": "6. Sınıf",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "difficulty": "Zor",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "wcOIXIJccZdpg4Rbiw96"
   },
   {
-    "id": "wx0dbi4K481FoYujG9aC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "type": "Çoktan Seçmeli",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
     "correctAnswer": "İman ile güzel ahlak birbiriyle doğrudan ilişkilidir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Zor",
     "topicName": "3. İmanın İnsana Kazandırdıkları",
     "options": [
       "İman ile güzel ahlak birbiriyle doğrudan ilişkilidir.",
@@ -676,27 +537,46 @@
       "Sadece ibadet edenlerin ahlakı güzel olur.",
       "İman, ahlaktan bağımsız bir olgudur."
     ],
+    "className": "6. Sınıf",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
     "text": "\"Müminlerin iman bakımından en mükemmeli, ahlak bakımından en güzel olanıdır.\" mealindeki hadis-i şeriften çıkarılacak asıl sonuç nedir?",
-    "difficulty": "Zor"
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Çoktan Seçmeli",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "wx0dbi4K481FoYujG9aC"
   },
   {
-    "id": "znXDXMvKJV9HazyiDu2N",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Güzel ahlak ile iman arasında hiçbir ilişki bulunmamaktadır.",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "3. İmanın İnsana Kazandırdıkları",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "topic": "3. İmanın İnsana Kazandırdıkları",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211406,
-      "nanoseconds": 613000000
-    },
     "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Kolay",
+    "options": [],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "correctAnswer": "Yanlış",
+    "text": "Güzel ahlak ile iman arasında hiçbir ilişki bulunmamaktadır.",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Yanlış"
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "znXDXMvKJV9HazyiDu2N"
+  },
+  {
+    "options": [],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Doğru/Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "correctAnswer": "Yanlış",
+    "text": "İmanın insana kazandırdığı en önemli özelliklerden biri de kişiye yalnızlık ve çaresizlik duygusu vermesidir.",
+    "topic": "3. İmanın İnsana Kazandırdıkları",
+    "topicName": "3. İmanın İnsana Kazandırdıkları",
+    "difficulty": "Zor",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:06.613Z",
+    "id": "ZQw9V677K83rLCGCXrzy"
   }
 ]

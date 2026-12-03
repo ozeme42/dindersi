@@ -1,600 +1,155 @@
 [
   {
-    "id": "5cTHargfPYiMpbKiuggA",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "difficulty": "Orta",
-    "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "text": "Selam, Müslümanların birbirlerine kötü dileklerini bildirmek üzere söyledikleri bir cümledir.",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "type": "Doğru/Yanlış",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "correctAnswer": "Yanlış",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
-  },
-  {
-    "id": "5qJ6PV4L3Z644LgH7Oip",
     "difficulty": "Orta",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "type": "Doğru/Yanlış",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "Doğru",
-    "text": "İletişim ve konuşma adabına uygun davranmanın en önemli kuralı yalandan uzak durmaktır.",
     "options": [],
-    "className": "6",
+    "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "5cTHargfPYiMpbKiuggA"
   },
   {
-    "id": "6OsgFLKAC4Lst4fk7Iap",
-    "difficulty": "Zor",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "text": "İletişim ve konuşma adabına uygun davranmanın en önemli kuralı yalandan uzak durmaktır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Hz. Peygamber, doğruluğundan emin olunmayan bilgiyi paylaşmamak gerektiğini “Duyduğu her şeyi söylemesi, kişiye _______ olarak yeter.” sözüyle ifade eder.",
-    "correctAnswer": "günah",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "5qJ6PV4L3Z644LgH7Oip"
+  },
+  {
+    "text": "Hz. Peygamber, doğruluğundan emin olunmayan bilgiyi paylaşmamak gerektiğini “Duyduğu her şeyi söylemesi, kişiye _______ olarak yeter.” sözüyle ifade eder.",
     "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "sevap",
       "fayda",
       "günah",
       "hak"
-    ]
-  },
-  {
-    "id": "73e5ztc3aT03gNCQaZ5l",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "text": "Hz. Muhammed (sav) yumuşak davranmayı eleştirmiş, kaba davranmayı teşvik etmiştir.",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    ],
+    "correctAnswer": "günah",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "options": [],
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "correctAnswer": "Yanlış",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "className": "6"
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "6OsgFLKAC4Lst4fk7Iap"
   },
   {
-    "id": "7z8YhoX8lhG4wuGCEFxf",
+    "text": "Hz. Muhammed (sav) yumuşak davranmayı eleştirmiş, kaba davranmayı teşvik etmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "73e5ztc3aT03gNCQaZ5l"
+  },
+  {
+    "text": "İletişim ve konuşma adabına uygun davranmanın en önemli kuralı _______ sözlü olmaktır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "yalancı",
       "doğru",
       "kötü",
       "karmaşık"
     ],
-    "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "correctAnswer": "doğru",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "difficulty": "Kolay",
-    "type": "Boşluk Doldurma",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "text": "İletişim ve konuşma adabına uygun davranmanın en önemli kuralı _______ sözlü olmaktır."
-  },
-  {
-    "id": "8MRf4vuQWoT7makHCuDy",
-    "correctAnswer": "teşekkür",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "options": [
-      "beklemek",
-      "unutmak",
-      "teşekkür",
-      "reddetmek"
-    ],
-    "className": "6",
-    "difficulty": "Kolay",
-    "text": "Yapılan bir iyiliğe _______ etmek, nezaket sahibi olmanın en temel göstergelerindendir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "7z8YhoX8lhG4wuGCEFxf"
   },
   {
-    "id": "8fV2sKQkDMXO21xc72F5",
     "text": "Aşağıdakilerden hangisi nezaket sahibi olmanın sonuçlarından biri değildir?",
-    "correctAnswer": "Sadece kendi çıkarlarını düşünmek",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
     "type": "Çoktan Seçmeli",
-    "className": "6",
+    "difficulty": "Kolay",
     "options": [
       "Yapılan bir iyiliğe teşekkür etmek",
       "İnsanlara güler yüzle yaklaşmak",
       "Yanlışlıkla çarpılan arkadaştan özür dilemek",
       "Sadece kendi çıkarlarını düşünmek"
     ],
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "difficulty": "Kolay",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "CcRdmnMGIgccD7WmlVcV",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "difficulty": "Kolay",
-    "correctAnswer": "İnsanlar arasındaki ilişkileri düzenlemek ve yaşamı kolaylaştırmak",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "correctAnswer": "Sadece kendi çıkarlarını düşünmek",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Toplumsal yaşamda adap ve nezaket kurallarına uyulmasının temel nedeni nedir?",
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "options": [
-      "Sadece dini vecibeleri yerine getirmek",
-      "Toplumda karmaşa ve düzensizlik yaratmak",
-      "İnsanlar arasındaki ilişkileri düzenlemek ve yaşamı kolaylaştırmak",
-      "Başkaları üzerinde üstünlük sağlamak"
-    ],
-    "type": "Çoktan Seçmeli",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "8fV2sKQkDMXO21xc72F5"
   },
   {
-    "id": "CfXVwKk45BpWvCXIB8Rg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Bana hiç 'Öf!' demedi.",
-    "className": "6",
-    "options": [
-      "Bana sık sık kızardı.",
-      "Bana hiç 'Öf!' demedi.",
-      "Yaptığım her şeyi sorguladı.",
-      "Bana sadece önemli konularda konuşurdu."
-    ],
-    "difficulty": "Zor",
-    "text": "Hz. Peygamber'in on yıl yanında kalan Enes bin Malik, onun nezaketini anlatırken hangi ifadesini kullanmıştır?",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "Çoktan Seçmeli",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "CoH1Siogrw679qU22t8s",
+    "text": "Yapılan bir iyiliğe _______ etmek, nezaket sahibi olmanın en temel göstergelerindendir.",
     "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "correctAnswer": "kurallara",
-    "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "İnsan toplumsal bir varlıktır ve toplumsal yaşamın düzen içinde devam edebilmesi, insanların uyacağı birtakım _______ varlığına bağlıdır.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "difficulty": "Kolay",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
     "options": [
-      "arzulara",
-      "kurallara",
-      "beklentilere",
-      "isteğe"
-    ]
-  },
-  {
-    "id": "DDvJvj6hIZMLKvuwnc2a",
-    "difficulty": "Zor",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "correctAnswer": "Besmele çekmesini, sağ elle ve önünden yemesini",
-    "text": "Hz. Peygamber, yemekte eli tabağın her tarafında dolaşan Ömer İbni Ebu Seleme'ye hangi ikazı yapmıştır?",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "type": "Çoktan Seçmeli",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "options": [
-      "Acele etmesini",
-      "Sadece kendi yemeğini yemesini",
-      "Besmele çekmesini, sağ elle ve önünden yemesini",
-      "Sadece belirli yiyecekleri tercih etmesini"
+      "beklemek",
+      "unutmak",
+      "teşekkür",
+      "reddetmek"
     ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6"
-  },
-  {
-    "id": "EUkj3TftKLIcbyGVzyga",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "Ağzımızda yiyecek varken konuşmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "correctAnswer": "teşekkür",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "difficulty": "Kolay",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "type": "Çoktan Seçmeli",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "options": [
-      "Yemeğe besmeleyle başlamak",
-      "Yemekten önce elleri yıkamak",
-      "Ağzımızda yiyecek varken konuşmak",
-      "Yemeği oturarak yemek"
-    ],
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Aşağıdakilerden hangisi sofra adabı kurallarından biri değildir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
-  },
-  {
-    "id": "G93p4U3PO4rJoTGZ99Hr",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "correctAnswer": "Yanlış",
-    "options": [],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "Doğru/Yanlış",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Sosyal medyada yüz yüze iletişimde yapılamayacak kaba davranışlar sergilenebilir.",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "difficulty": "Orta"
-  },
-  {
-    "id": "IEACvrFotAUmxtsut1WU",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "type": "Doğru/Yanlış",
-    "text": "İslam'da selamlaşma adabı 'Size bir selam verildiği zaman ya daha güzeliyle veya dengi ile karşılık verin' ifadeleriyle açıklanır.",
-    "difficulty": "Orta",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "correctAnswer": "Doğru",
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
-  },
-  {
-    "id": "JH74Wtl9XcOW5lGi7ZFk",
-    "correctAnswer": "huzur",
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Toplumda adap ve nezaket kurallarına uyan kişiler arttıkça insanların birbirlerine karşı sevgi ve saygıları artar, toplumdaki birlik ve _______ pekişir.",
-    "difficulty": "Orta",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "className": "6",
-    "options": [
-      "rekabet",
-      "gerginlik",
-      "huzur",
-      "çekişme"
-    ]
-  },
-  {
-    "id": "JNprs3J1RRCzg2z6s2vt",
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "difficulty": "Kolay",
-    "text": "Nezaket, insanı yormayan bununla birlikte diğer insanları mutlu eden ince _______ davranışlardır.",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "nazik",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "options": [
-      "zorlayıcı",
-      "bencil",
-      "önemsiz",
-      "nazik"
-    ],
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topicId": "vRXPNsriVkZKk9ndhOw2"
-  },
-  {
-    "id": "L55qcr6QIg4QRyTdf4N1",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "temizlik",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "difficulty": "Kolay",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "options": [
-      "temizlik",
-      "hız",
-      "sakinlik",
-      "sessizlik"
-    ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "text": "Hz. Muhammed (sav), sofra adabıyla ilgili önem verdiği konulardan biri de _______ olup, yemekten önce ve sonra ellerin yıkanmasını öğütlemiştir.",
-    "className": "6",
-    "type": "Boşluk Doldurma"
-  },
-  {
-    "id": "MmTOXFXWsyqaEUzBvt4o",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "correctAnswer": "şükredilmesi",
-    "className": "6",
-    "options": [
-      "istemek",
-      "saymak",
-      "şükredilmesi",
-      "aramak"
-    ],
-    "difficulty": "Zor",
-    "text": "İslam’da rızkın helal yollardan kazanılması ve verdiği nimetlerden dolayı Allah’a (cc) _______ edilmesi de sofra adabı kapsamında değerlendirilmiştir.",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
-  },
-  {
-    "id": "O827ofqMfmk3rYFkRNts",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "correctAnswer": "Her zaman büyük olan küçük olana selam vermelidir.",
-    "text": "İslam’da selamlaşma adabına göre aşağıdakilerden hangisi yanlıştır?",
-    "className": "6",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "Çoktan Seçmeli",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "options": [
-      "Sayıca az olanlar sayıca çok olanlara selam verir.",
-      "Yürüyen, oturana selam verir.",
-      "Küçük olan büyüğe selam verir.",
-      "Her zaman büyük olan küçük olana selam vermelidir."
-    ],
-    "difficulty": "Zor",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "Q2ToW6XC1mHfq5DV8iWT",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "options": [
-      "Nazik",
-      "Edebiyat",
-      "Saygı",
-      "İnce"
-    ],
-    "type": "Çoktan Seçmeli",
-    "text": "Nezaket kelimesi hangi kelimeden türemiştir?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "Nazik",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "SGvRvoEmUGvUYazIbnnZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "options": [
-      "kaynağı",
-      "uzunluğu",
-      "doğruluğu",
-      "hızı"
-    ],
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "className": "6",
-    "difficulty": "Orta",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "doğruluğu",
-    "type": "Boşluk Doldurma",
-    "text": "Sosyal medyayı kullanırken Türkçeyi doğru kullanmaya özen gösterilmeli ve paylaşılması gereken bilgilerin _______ kontrol edilmelidir.",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "UkkMHnwjxMNBFPVJ00hf",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "difficulty": "Kolay",
-    "type": "Doğru/Yanlış",
-    "correctAnswer": "Doğru",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "className": "6",
-    "text": "Adap ve nezaket kurallarına uymak insanlara saygı duymanın bir gereğidir.",
-    "options": []
-  },
-  {
-    "id": "WrI9TC9OlM1LAYebHaG1",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "difficulty": "Orta",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "options": [
-      "İnsanlara kötü söz söyleyiniz.",
-      "Sesinizi yükseltmeyiniz.",
-      "Her zaman bağırarak konuşunuz.",
-      "Sadece sessiz kalınız."
-    ],
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "Çoktan Seçmeli",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "correctAnswer": "Sesinizi yükseltmeyiniz.",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Kur'an-ı Kerim'de iletişim adabıyla ilgili olarak insanlara hangi öğüt verilir?"
-  },
-  {
-    "id": "ZrGE7Y1d4hdazFVxkBEr",
-    "correctAnswer": "Bir toplumda örf, âdet, kural hâlini almış iyi ve güzel davranışlar",
-    "type": "Çoktan Seçmeli",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Edep kelimesinin anlamı aşağıdakilerden hangisidir?",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "difficulty": "Orta",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "options": [
-      "Kötü ve çirkin davranışlar",
-      "Bir toplumda örf, âdet, kural hâlini almış iyi ve güzel davranışlar",
-      "Sadece belirli bir zümrenin uyması gereken kurallar",
-      "Sözlü iletişim kuralları"
-    ],
-    "className": "6"
-  },
-  {
-    "id": "baWgowogZu0o4CEP1oy8",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "Yanlış",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "8MRf4vuQWoT7makHCuDy"
+  },
+  {
     "text": "Nezaket kelimesi 'kaba' kelimesinden türetilmiştir.",
-    "options": [],
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "Doğru/Yanlış",
     "difficulty": "Kolay",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "options": [],
+    "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "bjM1EJGeQmGR8ReJG8jI",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "özenle",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "baWgowogZu0o4CEP1oy8"
+  },
+  {
+    "text": "Nazik insanlar, etrafındaki insanlara saygıyla yaklaşır ve onlarla konuşurken kullandığı kelimeleri _______ seçer.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
     "options": [
       "gelişigüzel",
@@ -602,451 +157,716 @@
       "bilinçsizce",
       "özenle"
     ],
-    "className": "6",
-    "type": "Boşluk Doldurma",
+    "correctAnswer": "özenle",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "text": "Nazik insanlar, etrafındaki insanlara saygıyla yaklaşır ve onlarla konuşurken kullandığı kelimeleri _______ seçer.",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "bjM1EJGeQmGR8ReJG8jI"
   },
   {
-    "id": "bqtKpEveSnM5YitORFkj",
+    "text": "Kur'an-ı Kerim'de sofra adabıyla ilgili hangi konuda uyarı yer almaktadır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Sadece tatlı yemek",
       "Aşırı baharat kullanmak",
       "İsraftan kaçınmak",
       "Sadece el ile yemek"
     ],
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Kur'an-ı Kerim'de sofra adabıyla ilgili hangi konuda uyarı yer almaktadır?",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Çoktan Seçmeli",
     "correctAnswer": "İsraftan kaçınmak",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "bqtKpEveSnM5YitORFkj"
   },
   {
-    "id": "bsPipnLhMpMLUYPYkeEG",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "text": "Sosyal medyada paylaşılması gereken bilgilerle ilgili olarak adap kuralları neyi önermektedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Her bilgiyi anında paylaşmak",
       "Bilgilerin doğruluğunu kontrol etmek",
       "Sadece beğeni toplamak için paylaşım yapmak",
       "Kişisel düşünceleri doğruluk kontrolü yapmadan yaymak"
     ],
-    "type": "Çoktan Seçmeli",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "text": "Sosyal medyada paylaşılması gereken bilgilerle ilgili olarak adap kuralları neyi önermektedir?",
-    "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "correctAnswer": "Bilgilerin doğruluğunu kontrol etmek",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "bsPipnLhMpMLUYPYkeEG"
   },
   {
-    "id": "bxy1LSF3DP9JBsuu0J5n",
-    "difficulty": "Orta",
     "text": "Müslümanların birbirlerine iyi niyet ve saygı dileklerini bildirmek üzere söyledikleri “Allah sana sağlık, afiyet, esenlik, barış, güven, huzur, sevgi versin.” anlamındaki dua cümlesi _______ olarak adlandırılır.",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
     "type": "Boşluk Doldurma",
-    "className": "6",
-    "correctAnswer": "selam",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "difficulty": "Orta",
     "options": [
       "dua",
       "selam",
       "şükür",
       "istemek"
-    ]
+    ],
+    "correctAnswer": "selam",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "bxy1LSF3DP9JBsuu0J5n"
   },
   {
-    "id": "dJaphPd5hDrQuufJ7VlN",
+    "text": "Toplumsal yaşamda adap ve nezaket kurallarına uyulmasının temel nedeni nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Sadece dini vecibeleri yerine getirmek",
+      "Toplumda karmaşa ve düzensizlik yaratmak",
+      "İnsanlar arasındaki ilişkileri düzenlemek ve yaşamı kolaylaştırmak",
+      "Başkaları üzerinde üstünlük sağlamak"
+    ],
+    "correctAnswer": "İnsanlar arasındaki ilişkileri düzenlemek ve yaşamı kolaylaştırmak",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "difficulty": "Zor",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "CcRdmnMGIgccD7WmlVcV"
+  },
+  {
+    "text": "Hz. Peygamber'in on yıl yanında kalan Enes bin Malik, onun nezaketini anlatırken hangi ifadesini kullanmıştır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Bana sık sık kızardı.",
+      "Bana hiç 'Öf!' demedi.",
+      "Yaptığım her şeyi sorguladı.",
+      "Bana sadece önemli konularda konuşurdu."
+    ],
+    "correctAnswer": "Bana hiç 'Öf!' demedi.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "CfXVwKk45BpWvCXIB8Rg"
+  },
+  {
+    "text": "İnsan toplumsal bir varlıktır ve toplumsal yaşamın düzen içinde devam edebilmesi, insanların uyacağı birtakım _______ varlığına bağlıdır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "arzulara",
+      "kurallara",
+      "beklentilere",
+      "isteğe"
+    ],
+    "correctAnswer": "kurallara",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "CoH1Siogrw679qU22t8s"
+  },
+  {
+    "text": "Hz. Peygamber, yemekte eli tabağın her tarafında dolaşan Ömer İbni Ebu Seleme'ye hangi ikazı yapmıştır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Acele etmesini",
+      "Sadece kendi yemeğini yemesini",
+      "Besmele çekmesini, sağ elle ve önünden yemesini",
+      "Sadece belirli yiyecekleri tercih etmesini"
+    ],
+    "correctAnswer": "Besmele çekmesini, sağ elle ve önünden yemesini",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "DDvJvj6hIZMLKvuwnc2a"
+  },
+  {
+    "text": "Sofra adabında yemek yerken aşırı yemek yemek tavsiye edilir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
     "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Sofra adabında yemek yerken aşırı yemek yemek tavsiye edilir.",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "options": [],
-    "type": "Doğru/Yanlış",
     "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "dJaphPd5hDrQuufJ7VlN"
   },
   {
-    "id": "dNbQnX5zfi0CvtDcoRVU",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "correctAnswer": "edep",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "className": "6",
+    "text": "Adap, _______ kelimesinin çoğuludur ve bir toplumda örf, âdet, kural hâlini almış iyi ve güzel davranışlar demektir.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
     "options": [
       "edep",
       "adaplı",
       "saygı",
       "kural"
     ],
-    "text": "Adap, _______ kelimesinin çoğuludur ve bir toplumda örf, âdet, kural hâlini almış iyi ve güzel davranışlar demektir.",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "correctAnswer": "edep",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "dNbQnX5zfi0CvtDcoRVU"
   },
   {
-    "id": "eqG3tqfs4QmMMte1fMDR",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "text": "Yemek yerken _______ kaçınmak, tabağımıza yiyebileceğimiz kadar yemek almak ve yemeği bitirmek sofra adabının önemli kurallarındandır.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
-    "className": "6",
     "options": [
       "konuşmaktan",
       "acele etmekten",
       "israftan",
       "oturmaktan"
     ],
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "correctAnswer": "israftan",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "israftan"
-  },
-  {
-    "id": "g54TDksDVQ8xE5rBDEWZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "options": [],
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Zor",
-    "text": "İslam'da rızkın helal yollardan kazanılması sofra adabı kapsamında değerlendirilmez.",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "correctAnswer": "Yanlış",
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak"
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "eqG3tqfs4QmMMte1fMDR"
   },
   {
-    "id": "gqUPwN9mNd47c7DEZoiG",
-    "correctAnswer": "Doğru",
-    "className": "6",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "difficulty": "Zor",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "options": [],
-    "text": "Hz. Peygamber, yemekten önce ve sonra elleri yıkamanın yemeği bereketlendireceğini belirtmiştir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "huEpeEt3vVXJhOFSdev6",
-    "difficulty": "Kolay",
-    "text": "Aşağıdakilerden hangisi selamlaşma adabının temel amacıdır?",
-    "correctAnswer": "Karşılıklı iyi dileklerde bulunmak",
+    "text": "Aşağıdakilerden hangisi sofra adabı kurallarından biri değildir?",
     "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Yemeğe besmeleyle başlamak",
+      "Yemekten önce elleri yıkamak",
+      "Ağzımızda yiyecek varken konuşmak",
+      "Yemeği oturarak yemek"
+    ],
+    "correctAnswer": "Ağzımızda yiyecek varken konuşmak",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "EUkj3TftKLIcbyGVzyga"
+  },
+  {
+    "text": "İslam'da rızkın helal yollardan kazanılması sofra adabı kapsamında değerlendirilmez.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "g54TDksDVQ8xE5rBDEWZ"
+  },
+  {
+    "text": "Sosyal medyada yüz yüze iletişimde yapılamayacak kaba davranışlar sergilenebilir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "G93p4U3PO4rJoTGZ99Hr"
+  },
+  {
+    "text": "Hz. Peygamber, yemekten önce ve sonra elleri yıkamanın yemeği bereketlendireceğini belirtmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "gqUPwN9mNd47c7DEZoiG"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi selamlaşma adabının temel amacıdır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Sadece bir ritüel gerçekleştirmek",
       "Karşılıklı iyi dileklerde bulunmak",
       "Karşıdaki kişiyi denemek",
       "Daha iyi olduğunu göstermek"
     ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "correctAnswer": "Karşılıklı iyi dileklerde bulunmak",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "huEpeEt3vVXJhOFSdev6"
   },
   {
-    "id": "kyBOSpTz4uCS7XAStvKp",
+    "text": "İslam'da selamlaşma adabı 'Size bir selam verildiği zaman ya daha güzeliyle veya dengi ile karşılık verin' ifadeleriyle açıklanır.",
+    "type": "Doğru/Yanlış",
     "difficulty": "Orta",
-    "text": "Hz. Muhammed'in (sav) iletişim şekli hakkında verilen bilgi nedir?",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "Çoktan Seçmeli",
-    "correctAnswer": "Her dinleyenin rahatlıkla anlayabileceği şekilde açıktı.",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "IEACvrFotAUmxtsut1WU"
+  },
+  {
+    "text": "Toplumda adap ve nezaket kurallarına uyan kişiler arttıkça insanların birbirlerine karşı sevgi ve saygıları artar, toplumdaki birlik ve _______ pekişir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "rekabet",
+      "gerginlik",
+      "huzur",
+      "çekişme"
+    ],
+    "correctAnswer": "huzur",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "JH74Wtl9XcOW5lGi7ZFk"
+  },
+  {
+    "text": "Nezaket, insanı yormayan bununla birlikte diğer insanları mutlu eden ince _______ davranışlardır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "zorlayıcı",
+      "bencil",
+      "önemsiz",
+      "nazik"
+    ],
+    "correctAnswer": "nazik",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "JNprs3J1RRCzg2z6s2vt"
+  },
+  {
+    "text": "Hz. Muhammed'in (sav) iletişim şekli hakkında verilen bilgi nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Konuşması herkes tarafından anlaşılmazdı.",
       "Her dinleyenin rahatlıkla anlayabileceği şekilde açıktı.",
       "Sadece belirli kişilere özgü bir konuşma tarzı vardı.",
       "Genellikle sessiz kalmayı tercih ederdi."
     ],
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "correctAnswer": "Her dinleyenin rahatlıkla anlayabileceği şekilde açıktı.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "kyBOSpTz4uCS7XAStvKp"
   },
   {
-    "id": "lGxoGeF7iT3d6PFxDe5d",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "className": "6",
+    "text": "Hz. Muhammed (sav), sofra adabıyla ilgili önem verdiği konulardan biri de _______ olup, yemekten önce ve sonra ellerin yıkanmasını öğütlemiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "temizlik",
+      "hız",
+      "sakinlik",
+      "sessizlik"
+    ],
+    "correctAnswer": "temizlik",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "type": "Doğru/Yanlış",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "L55qcr6QIg4QRyTdf4N1"
+  },
+  {
+    "text": "Toplumda adap ve nezaket kurallarına uyan kişiler arttıkça insanların birbirlerine karşı sevgi ve saygıları azalır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
     "options": [],
     "correctAnswer": "Yanlış",
-    "text": "Toplumda adap ve nezaket kurallarına uyan kişiler arttıkça insanların birbirlerine karşı sevgi ve saygıları azalır.",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
-  },
-  {
-    "id": "lYZa6SFWyvwjRQzY6hTd",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "İletişim adabının önemli kurallarından biri de konuşmada _______ anlaşılır ifadeler kullanmaktır.",
-    "difficulty": "Kolay",
-    "type": "Boşluk Doldurma",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "lGxoGeF7iT3d6PFxDe5d"
+  },
+  {
+    "text": "İletişim adabının önemli kurallarından biri de konuşmada _______ anlaşılır ifadeler kullanmaktır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "karmaşık",
       "uzun",
       "açık",
       "gizli"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "correctAnswer": "açık"
-  },
-  {
-    "id": "oXPKxC7L5B0e2uC5ZTrO",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "difficulty": "Kolay",
-    "type": "Doğru/Yanlış",
+    "correctAnswer": "açık",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "text": "Nezaket, insanı yoran ama diğer insanları mutlu eden davranışlardır.",
-    "correctAnswer": "Yanlış",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "ofGc5zw1EbwlcrsrKH4D",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "lYZa6SFWyvwjRQzY6hTd"
+  },
+  {
+    "text": "İslam’da rızkın helal yollardan kazanılması ve verdiği nimetlerden dolayı Allah’a (cc) _______ edilmesi de sofra adabı kapsamında değerlendirilmiştir.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Zor",
-    "text": "Sosyal medyada iletişim ve kimlik bilgileri herkese açık şekilde paylaşılmalıdır.",
-    "correctAnswer": "Yanlış",
+    "options": [
+      "istemek",
+      "saymak",
+      "şükredilmesi",
+      "aramak"
+    ],
+    "correctAnswer": "şükredilmesi",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
-  },
-  {
-    "id": "oiP0HaPSEoWslg1lkOdb",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "text": "Birisiyle karşılaşınca selam vermek, adap ve nezaket kurallarındandır.",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
     "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "type": "Doğru/Yanlış",
-    "correctAnswer": "Doğru",
-    "className": "6",
-    "options": [],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "difficulty": "Kolay",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "MmTOXFXWsyqaEUzBvt4o"
   },
   {
-    "id": "ptMianWA44YneOeJCHn9",
-    "options": [],
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "correctAnswer": "Doğru",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "difficulty": "Orta",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "text": "Hz. Muhammed (sav), konuşmasında her dinleyenin rahatlıkla anlayabileceği şekilde açık ifadeler kullanırdı.",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak"
-  },
-  {
-    "id": "rjqqYoDSkAMfJ04DrG6N",
+    "text": "İslam’da selamlaşma adabına göre aşağıdakilerden hangisi yanlıştır?",
     "type": "Çoktan Seçmeli",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "difficulty": "Zor",
+    "options": [
+      "Sayıca az olanlar sayıca çok olanlara selam verir.",
+      "Yürüyen, oturana selam verir.",
+      "Küçük olan büyüğe selam verir.",
+      "Her zaman büyük olan küçük olana selam vermelidir."
+    ],
+    "correctAnswer": "Her zaman büyük olan küçük olana selam vermelidir.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "correctAnswer": "Her zaman ölçülü hareket ederler.",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "O827ofqMfmk3rYFkRNts"
+  },
+  {
+    "text": "Sosyal medyada iletişim ve kimlik bilgileri herkese açık şekilde paylaşılmalıdır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "ofGc5zw1EbwlcrsrKH4D"
+  },
+  {
+    "text": "Birisiyle karşılaşınca selam vermek, adap ve nezaket kurallarındandır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "oiP0HaPSEoWslg1lkOdb"
+  },
+  {
+    "text": "Nezaket, insanı yoran ama diğer insanları mutlu eden davranışlardır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "oXPKxC7L5B0e2uC5ZTrO"
+  },
+  {
+    "text": "Hz. Muhammed (sav), konuşmasında her dinleyenin rahatlıkla anlayabileceği şekilde açık ifadeler kullanırdı.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "ptMianWA44YneOeJCHn9"
+  },
+  {
+    "text": "Nezaket kelimesi hangi kelimeden türemiştir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Nazik",
+      "Edebiyat",
+      "Saygı",
+      "İnce"
+    ],
+    "correctAnswer": "Nazik",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "Q2ToW6XC1mHfq5DV8iWT"
+  },
+  {
     "text": "Nazik insanların hareket etme biçimi için aşağıdakilerden hangisi söylenebilir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "İnsanların kalbini kırmaya dikkat etmezler.",
       "Her zaman ölçülü hareket ederler.",
       "Her zaman kendi çıkarlarını gözetirler.",
       "Sadece tanıdıklarıyla nazik olurlar."
     ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    }
-  },
-  {
-    "id": "tVT6qZlhklFHAmdszQFD",
-    "correctAnswer": "besmele",
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
-    "className": "6",
-    "text": "Sofra adabında Allah’ın Resulü, yemek yiyeceği zaman _______ çekmeyi tavsiye etmiştir.",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "correctAnswer": "Her zaman ölçülü hareket ederler.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
-    "options": [
-      "dua",
-      "şükür",
-      "tekbir",
-      "besmele"
-    ],
-    "type": "Boşluk Doldurma",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "rjqqYoDSkAMfJ04DrG6N"
   },
   {
-    "id": "tnUcn7gv3hqsZa1pujtr",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "text": "Sosyal medyayı kullanırken Türkçeyi doğru kullanmaya özen gösterilmeli ve paylaşılması gereken bilgilerin _______ kontrol edilmelidir.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
-    "correctAnswer": "Özel bilgiler herkesle paylaşılmamalıdır.",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "Çoktan Seçmeli",
+    "options": [
+      "kaynağı",
+      "uzunluğu",
+      "doğruluğu",
+      "hızı"
+    ],
+    "correctAnswer": "doğruluğu",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "SGvRvoEmUGvUYazIbnnZ"
+  },
+  {
+    "text": "Sosyal medyayı kullanırken adap ve nezaket kurallarına göre aşağıdakilerden hangisine dikkat edilmelidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Türkçeyi yanlış kullanmak serbesttir.",
       "İletişim ve kimlik bilgileri herkese açık şekilde paylaşılmalıdır.",
       "Özel bilgiler herkesle paylaşılmamalıdır.",
       "Kaba ve kırıcı sözler kullanılabilir."
     ],
-    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
-    "text": "Sosyal medyayı kullanırken adap ve nezaket kurallarına göre aşağıdakilerden hangisine dikkat edilmelidir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360883,
-      "nanoseconds": 370000000
-    },
+    "correctAnswer": "Özel bilgiler herkesle paylaşılmamalıdır.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "vRXPNsriVkZKk9ndhOw2"
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "tnUcn7gv3hqsZa1pujtr"
+  },
+  {
+    "text": "Sofra adabında Allah’ın Resulü, yemek yiyeceği zaman _______ çekmeyi tavsiye etmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "dua",
+      "şükür",
+      "tekbir",
+      "besmele"
+    ],
+    "correctAnswer": "besmele",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "tVT6qZlhklFHAmdszQFD"
+  },
+  {
+    "text": "Adap ve nezaket kurallarına uymak insanlara saygı duymanın bir gereğidir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "UkkMHnwjxMNBFPVJ00hf"
+  },
+  {
+    "text": "Kur'an-ı Kerim'de iletişim adabıyla ilgili olarak insanlara hangi öğüt verilir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "İnsanlara kötü söz söyleyiniz.",
+      "Sesinizi yükseltmeyiniz.",
+      "Her zaman bağırarak konuşunuz.",
+      "Sadece sessiz kalınız."
+    ],
+    "correctAnswer": "Sesinizi yükseltmeyiniz.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "WrI9TC9OlM1LAYebHaG1"
+  },
+  {
+    "text": "Edep kelimesinin anlamı aşağıdakilerden hangisidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Kötü ve çirkin davranışlar",
+      "Bir toplumda örf, âdet, kural hâlini almış iyi ve güzel davranışlar",
+      "Sadece belirli bir zümrenin uyması gereken kurallar",
+      "Sözlü iletişim kuralları"
+    ],
+    "correctAnswer": "Bir toplumda örf, âdet, kural hâlini almış iyi ve güzel davranışlar",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "topicName": "3.Adap ve Nezaket Kurallarına Uymak",
+    "topic": "3.Adap ve Nezaket Kurallarına Uymak",
+    "createdAt": "2026-01-02T13:34:43.370Z",
+    "id": "ZrGE7Y1d4hdazFVxkBEr"
   }
 ]

@@ -12,6 +12,7 @@ import { cn } from '@/lib/utils';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { getLiveTopicYazilacaklarAction } from '../actions';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
     if (!topicId) return [];
@@ -117,7 +118,7 @@ function YazilacaklarDisplayPage() {
             // 2. Static JSON fallback (/curriculum/yazilacaklar/${topicId}.json)
             if (definitions.length === 0 && notes.length === 0) {
                 try {
-                    const staticRes = await fetch(`/curriculum/yazilacaklar/${topicId}.json`);
+                    const staticRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
                     if (staticRes.ok) {
                         const staticJson = await staticRes.json();
                         if (Array.isArray(staticJson.conceptDefinitions)) {
@@ -136,7 +137,7 @@ function YazilacaklarDisplayPage() {
             if (!topicData) {
                 let foundTitle = '';
                 try {
-                    const mRes = await fetch('/curriculum/manifest.json');
+                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
                     if (mRes.ok) {
                         const mData = await mRes.json();
                         for (const cg of mData.classGroups || []) {

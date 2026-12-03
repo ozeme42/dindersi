@@ -364,7 +364,18 @@ function AtolyeGameViewContent({
 
 export function AtolyeGameView(props: AtolyeGameViewProps) {
   return (
-    <Suspense fallback={<GameStatusScreen variant="loading" message="Etkinlik hazırlanıyor..." />}>
+    <Suspense
+      fallback={
+        <div className="min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] flex flex-col items-center justify-center p-4 text-center font-sans">
+          <div className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-lg px-8 py-7 flex flex-col items-center gap-3">
+            <div className="h-10 w-10 rounded-full border-4 border-sky-200 border-t-sky-500 animate-spin" />
+            <p className="text-sm sm:text-base font-bold text-slate-700">
+              Etkinlik hazırlanıyor...
+            </p>
+          </div>
+        </div>
+      }
+    >
       <AtolyeGameViewContent {...props} />
     </Suspense>
   );

@@ -1,498 +1,228 @@
 [
   {
-    "id": "8lb8CzlqH7cc9bFAH5Po",
-    "className": "5. Sınıf",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "text": "Esre harekesi, ince harfleri ___ sesiyle okutur.",
+    "type": "Boşluk Doldurma",
     "options": [
       "a",
       "e",
       "i",
       "u"
     ],
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "correctAnswer": "i",
-    "difficulty": "Orta",
     "classId": "twWbpZwPI54mwIXyX7F0",
+    "text": "Esre harekesi, ince harfleri ___ sesiyle okutur.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "type": "Boşluk Doldurma"
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "difficulty": "Orta",
+    "className": "5. Sınıf",
+    "correctAnswer": "i",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "8lb8CzlqH7cc9bFAH5Po"
   },
   {
-    "id": "8q2ZmT2VbtALRBXxcHaD",
-    "difficulty": "Kolay",
-    "type": "Çoktan Seçmeli",
-    "className": "5. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
     "text": "Harflerin ünlü olarak seslendirilmesine yardımcı olan işaretlere ne ad verilir?",
     "classId": "twWbpZwPI54mwIXyX7F0",
     "correctAnswer": "Hareke",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
     "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "options": [
       "Tecvid",
       "Med",
       "Hareke",
       "Şedde"
     ],
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme"
-  },
-  {
-    "id": "974MXZ6tbRvQvQbWydSJ",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "Çoktan Seçmeli",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "className": "5. Sınıf",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "options": [
-      "üstün",
-      "esre",
-      "ötre",
-      "şedde"
-    ],
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
     "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "Boşluk Doldurma",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "text": "Harfin altında bulunan yatık çizgi şeklindeki harekeye ___ denir.",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "correctAnswer": "esre"
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "8q2ZmT2VbtALRBXxcHaD"
   },
   {
-    "id": "AOx1lJcR6DkNlWucwcYW",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "className": "5. Sınıf",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "type": "Boşluk Doldurma",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "correctAnswer": "esre",
+    "difficulty": "Kolay",
+    "className": "5. Sınıf",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "Boşluk Doldurma",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "options": [
       "üstün",
       "esre",
       "ötre",
       "şedde"
     ],
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "text": "Harfin altında bulunan yatık çizgi şeklindeki harekeye ___ denir.",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "974MXZ6tbRvQvQbWydSJ"
+  },
+  {
     "difficulty": "Zor",
-    "text": "\"عَلِمَ\" kelimesindeki ikinci harfin harekesi ___ harekesidir."
-  },
-  {
-    "id": "HzEdHDiJ9k6vCtVDMWlB",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "text": "\"عَلِمَ\" kelimesinde sırasıyla üstün, ötre ve esre harekeleri yer alır.",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "difficulty": "Zor",
-    "type": "Doğru/Yanlış",
-    "correctAnswer": "Yanlış",
-    "className": "5. Sınıf",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "options": [],
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme"
-  },
-  {
-    "id": "Ii1cCibQXp8Y0j3FaA5a",
-    "options": [],
-    "className": "5. Sınıf",
-    "difficulty": "Kolay",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "text": "Esre harekesi, ince harfleri \"e\" sesiyle okutur.",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "correctAnswer": "Yanlış"
-  },
-  {
-    "id": "KcPJgsWgBQPfFfyDokMC",
-    "correctAnswer": "Doğru",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "text": "Ötre harekesi kalın harfleri \"u\" sesi ile okutur.",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "className": "5. Sınıf",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme"
-  },
-  {
-    "id": "LFowzKQM1j7ERu12jA1H",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "text": "Üstün harekesi, kalın harfleri \"a\" sesi ile okutur.",
-    "className": "5. Sınıf",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "type": "Doğru/Yanlış",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "difficulty": "Kolay"
-  },
-  {
-    "id": "NgaKDmW9jUq7kUcvnuFn",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "text": "\"رَفَعَ\" kelimesinde bulunan tüm harekeler ___ harekesidir.",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "className": "5. Sınıf",
-    "type": "Boşluk Doldurma",
-    "correctAnswer": "üstün",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "difficulty": "Orta",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "options": [
-      "üstün",
-      "esre",
-      "ötre",
-      "cezim"
-    ]
-  },
-  {
-    "id": "O05OT9svrjmolTA7oUSS",
-    "correctAnswer": "Ötre",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "className": "5. Sınıf",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "type": "Çoktan Seçmeli",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "options": [
-      "Esre",
-      "Cezim",
-      "Üstün",
-      "Ötre"
-    ],
-    "text": "Harfin üstünde bulunan ve küçük bir \"vav\" (و) harfine benzeyen hareke hangisidir?",
-    "difficulty": "Kolay"
-  },
-  {
-    "id": "QfUu1EukYZumWFqVS34D",
-    "className": "5. Sınıf",
-    "type": "Çoktan Seçmeli",
-    "text": "\"كُتِبَ\" (Kutibe) kelimesinin sırasıyla harekeleri hangi seçenekte doğru verilmiştir?",
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "correctAnswer": "Ötre - Esre - Üstün",
-    "options": [
-      "Ötre - Üstün - Esre",
-      "Üstün - Esre - Ötre",
-      "Ötre - Esre - Üstün",
-      "Esre - Ötre - Üstün"
-    ],
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme"
-  },
-  {
-    "id": "TD3LoJhOhNJD9FPUoX8K",
-    "type": "Doğru/Yanlış",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "correctAnswer": "Yanlış",
-    "text": "\"سَجَدَ\" kelimesinde esre harekesi kullanılmıştır.",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "difficulty": "Orta",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "options": [],
-    "className": "5. Sınıf"
-  },
-  {
-    "id": "UGAEXcO81FW6zrs217Zc",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "text": "Üstün harekesi, harfin üstünde bulunan yatık bir çizgidir.",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "type": "Doğru/Yanlış",
-    "className": "5. Sınıf",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "difficulty": "Kolay",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme"
-  },
-  {
-    "id": "UxffBipDF5G2BRAxmj4x",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "options": [],
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "correctAnswer": "Yanlış",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Kolay",
-    "text": "Ötre harekesi, harfin altında bulunan yatık bir çizgidir.",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "className": "5. Sınıf"
-  },
-  {
-    "id": "W6GMM9PCsTd67wBJzEbZ",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "correctAnswer": "Harfin altında bulunan yatık bir çizgidir.",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "Çoktan Seçmeli",
-    "options": [
-      "Harfin üstünde bulunan yatık bir çizgidir.",
-      "Harfin altında bulunan yatık bir çizgidir.",
-      "Harfin üstünde bulunan küçük bir vav harfidir.",
-      "Harfin yanına yazılan iki noktadır."
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "text": "Esre harekesinin tanımı ve konumu ile ilgili verilen bilgilerden hangisi doğrudur?",
-    "className": "5. Sınıf",
-    "difficulty": "Kolay",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z"
-  },
-  {
-    "id": "Zt726aNkQSu1TzOOypc5",
-    "className": "5. Sınıf",
-    "options": [
-      "e",
-      "a",
-      "ı",
-      "u"
-    ],
-    "difficulty": "Kolay",
-    "correctAnswer": "a",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "type": "Boşluk Doldurma",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "text": "Üstün harekesi, kalın harfleri ___ sesi ile okutur.",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme"
-  },
-  {
-    "id": "a56KoBHzNeSvVvb96F0r",
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "className": "5. Sınıf",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "correctAnswer": "ı - i arası",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "text": "Esre harekesi kalın harfleri hangi ses aralığında okutur?",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "type": "Çoktan Seçmeli",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "options": [
       "e - a arası",
       "ı - i arası",
       "u - ü arası",
       "o - ö arası"
-    ]
+    ],
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "className": "5. Sınıf",
+    "type": "Çoktan Seçmeli",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "correctAnswer": "ı - i arası",
+    "text": "Esre harekesi kalın harfleri hangi ses aralığında okutur?",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "a56KoBHzNeSvVvb96F0r"
   },
   {
-    "id": "eG9TD4yDLcU262N1KLGw",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "classId": "twWbpZwPI54mwIXyX7F0",
+    "className": "5. Sınıf",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "correctAnswer": "u - ü",
-    "difficulty": "Orta",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "difficulty": "Zor",
+    "options": [
+      "üstün",
+      "esre",
+      "ötre",
+      "şedde"
+    ],
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "Boşluk Doldurma",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "correctAnswer": "esre",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "text": "\"عَلِمَ\" kelimesindeki ikinci harfin harekesi ___ harekesidir.",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "AOx1lJcR6DkNlWucwcYW"
+  },
+  {
+    "difficulty": "Orta",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "options": [
       "a - e",
       "ı - i",
       "u - ü",
       "o - ö"
     ],
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "className": "5. Sınıf",
     "type": "Çoktan Seçmeli",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "className": "5. Sınıf",
+    "correctAnswer": "u - ü",
+    "classId": "twWbpZwPI54mwIXyX7F0",
     "text": "Ötre harekesi ince harfleri hangi iki ses arasından bir sesle okutur?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    }
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "eG9TD4yDLcU262N1KLGw"
   },
   {
-    "id": "elX2r0psfngk3ZcNLsWU",
-    "correctAnswer": "Doğru",
-    "className": "5. Sınıf",
-    "text": "Esre harekesi kalın harfleri \"ı-i\" arası bir sesle okutur.",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "options": [],
+    "className": "5. Sınıf",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "text": "Esre harekesi kalın harfleri \"ı-i\" arası bir sesle okutur.",
     "difficulty": "Zor",
     "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0"
+    "correctAnswer": "Doğru",
+    "type": "Doğru/Yanlış",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "elX2r0psfngk3ZcNLsWU"
   },
   {
-    "id": "fj5OjvTXRqhwIGhOJs9X",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "correctAnswer": "u",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "Çoktan Seçmeli",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "difficulty": "Orta",
-    "className": "5. Sınıf",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "Çoktan Seçmeli",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "text": "Ötre harekesi kalın harfleri hangi sesle okutur?",
     "options": [
       "a",
       "i",
       "u",
       "ü"
     ],
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "text": "Ötre harekesi kalın harfleri hangi sesle okutur?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z"
+    "className": "5. Sınıf",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "fj5OjvTXRqhwIGhOJs9X"
   },
   {
-    "id": "hTkd2tg2BnewBMp2enni",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "correctAnswer": "Üstün - Esre - Üstün",
+    "difficulty": "Orta",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "className": "5. Sınıf",
     "options": [
       "Üstün - Esre - Üstün",
       "Ötre - Esre - Üstün",
       "Üstün - Üstün - Esre",
       "Esre - Esre - Üstün"
     ],
-    "text": "\"حَفِظَ\" (Hafiza) kelimesinin harekeleri sırasıyla hangisidir?",
-    "type": "Çoktan Seçmeli",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "correctAnswer": "Üstün - Esre - Üstün",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "classId": "twWbpZwPI54mwIXyX7F0",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    }
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "Çoktan Seçmeli",
+    "className": "5. Sınıf",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "text": "\"حَفِظَ\" (Hafiza) kelimesinin harekeleri sırasıyla hangisidir?",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "hTkd2tg2BnewBMp2enni"
   },
   {
-    "id": "iCtuZ1Dp1SiOdgEM4xZV",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "difficulty": "Kolay",
+    "correctAnswer": "Yanlış",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "className": "5. Sınıf",
+    "difficulty": "Zor",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "Doğru/Yanlış",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "text": "\"عَلِمَ\" kelimesinde sırasıyla üstün, ötre ve esre harekeleri yer alır.",
+    "options": [],
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "HzEdHDiJ9k6vCtVDMWlB"
+  },
+  {
+    "options": [],
+    "difficulty": "Kolay",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "correctAnswer": "Yanlış",
+    "className": "5. Sınıf",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "text": "Esre harekesi, ince harfleri \"e\" sesiyle okutur.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "Ii1cCibQXp8Y0j3FaA5a"
+  },
+  {
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "correctAnswer": "e",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "Boşluk Doldurma",
+    "text": "Üstün harekesi ince harfleri ___ sesi ile okutur.",
+    "difficulty": "Kolay",
     "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "options": [
       "a",
@@ -500,186 +230,335 @@
       "e",
       "u"
     ],
-    "text": "Üstün harekesi ince harfleri ___ sesi ile okutur.",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "correctAnswer": "e",
-    "type": "Boşluk Doldurma",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0"
-  },
-  {
-    "id": "jJAtqcUIQofffOlhI56I",
-    "text": "\"كُتُبُ\" kelimesindeki tüm harfler ötre harekesiyle okunur.",
-    "correctAnswer": "Doğru",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "classId": "twWbpZwPI54mwIXyX7F0",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "difficulty": "Orta",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "className": "5. Sınıf"
+    "className": "5. Sınıf",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "iCtuZ1Dp1SiOdgEM4xZV"
   },
   {
-    "id": "kjWvt5wplxWzHb68t8lX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "correctAnswer": "Doğru",
+    "type": "Doğru/Yanlış",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "text": "\"كُتُبُ\" kelimesindeki tüm harfler ötre harekesiyle okunur.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "options": [],
+    "difficulty": "Orta",
+    "classId": "twWbpZwPI54mwIXyX7F0",
     "className": "5. Sınıf",
     "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "type": "Boşluk Doldurma",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "jJAtqcUIQofffOlhI56I"
+  },
+  {
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "difficulty": "Orta",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "text": "Ötre harekesi kalın harfleri \"u\" sesi ile okutur.",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "className": "5. Sınıf",
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "KcPJgsWgBQPfFfyDokMC"
+  },
+  {
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "options": [
       "üstün",
       "esre",
       "ötre",
       "tenvin"
     ],
-    "difficulty": "Orta",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "text": "\"كُتِبَ\" kelimesinin ilk harfinin harekesi ___ harekesidir.",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "className": "5. Sınıf",
+    "type": "Boşluk Doldurma",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "correctAnswer": "ötre",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme"
+    "difficulty": "Orta",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "text": "\"كُتِبَ\" kelimesinin ilk harfinin harekesi ___ harekesidir.",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "kjWvt5wplxWzHb68t8lX"
   },
   {
-    "id": "xdsvuExKBlNHNEczDMPV",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "difficulty": "Kolay",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "className": "5. Sınıf",
+    "correctAnswer": "Doğru",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "options": [],
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "text": "Üstün harekesi, kalın harfleri \"a\" sesi ile okutur.",
+    "type": "Doğru/Yanlış",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "LFowzKQM1j7ERu12jA1H"
+  },
+  {
+    "text": "\"رَفَعَ\" kelimesinde bulunan tüm harekeler ___ harekesidir.",
+    "options": [
+      "üstün",
+      "esre",
+      "ötre",
+      "cezim"
+    ],
+    "className": "5. Sınıf",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "Boşluk Doldurma",
+    "correctAnswer": "üstün",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "difficulty": "Orta",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "NgaKDmW9jUq7kUcvnuFn"
+  },
+  {
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "difficulty": "Kolay",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "className": "5. Sınıf",
+    "type": "Çoktan Seçmeli",
+    "correctAnswer": "Ötre",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "text": "Harfin üstünde bulunan ve küçük bir \"vav\" (و) harfine benzeyen hareke hangisidir?",
+    "options": [
+      "Esre",
+      "Cezim",
+      "Üstün",
+      "Ötre"
+    ],
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "O05OT9svrjmolTA7oUSS"
+  },
+  {
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "options": [
+      "Ötre - Üstün - Esre",
+      "Üstün - Esre - Ötre",
+      "Ötre - Esre - Üstün",
+      "Esre - Ötre - Üstün"
+    ],
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "Çoktan Seçmeli",
+    "correctAnswer": "Ötre - Esre - Üstün",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "className": "5. Sınıf",
+    "text": "\"كُتِبَ\" (Kutibe) kelimesinin sırasıyla harekeleri hangi seçenekte doğru verilmiştir?",
+    "difficulty": "Zor",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "QfUu1EukYZumWFqVS34D"
+  },
+  {
+    "className": "5. Sınıf",
+    "type": "Doğru/Yanlış",
+    "correctAnswer": "Yanlış",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "text": "\"سَجَدَ\" kelimesinde esre harekesi kullanılmıştır.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "difficulty": "Orta",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "options": [],
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "TD3LoJhOhNJD9FPUoX8K"
+  },
+  {
     "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "correctAnswer": "Doğru",
-    "difficulty": "Kolay",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "classId": "twWbpZwPI54mwIXyX7F0",
     "type": "Doğru/Yanlış",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "options": [],
     "className": "5. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "text": "Harflerin ünlü olarak seslendirilmesini sağlayan işaretlere hareke denir.",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "mPXB7O3EmMECtMAEp13Z"
+    "difficulty": "Kolay",
+    "text": "Üstün harekesi, harfin üstünde bulunan yatık bir çizgidir.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "UGAEXcO81FW6zrs217Zc"
   },
   {
-    "id": "y5Cd1nLY2dkc2C6vIGBu",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "options": [],
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "correctAnswer": "Yanlış",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "difficulty": "Kolay",
+    "type": "Doğru/Yanlış",
+    "className": "5. Sınıf",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "text": "Ötre harekesi, harfin altında bulunan yatık bir çizgidir.",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "UxffBipDF5G2BRAxmj4x"
+  },
+  {
+    "type": "Çoktan Seçmeli",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "text": "Esre harekesinin tanımı ve konumu ile ilgili verilen bilgilerden hangisi doğrudur?",
+    "correctAnswer": "Harfin altında bulunan yatık bir çizgidir.",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "options": [
+      "Harfin üstünde bulunan yatık bir çizgidir.",
+      "Harfin altında bulunan yatık bir çizgidir.",
+      "Harfin üstünde bulunan küçük bir vav harfidir.",
+      "Harfin yanına yazılan iki noktadır."
+    ],
+    "className": "5. Sınıf",
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "W6GMM9PCsTd67wBJzEbZ"
+  },
+  {
+    "correctAnswer": "Doğru",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "difficulty": "Kolay",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "className": "5. Sınıf",
+    "text": "Harflerin ünlü olarak seslendirilmesini sağlayan işaretlere hareke denir.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "options": [],
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "xdsvuExKBlNHNEczDMPV"
+  },
+  {
+    "text": "Harflerin ünlü olarak seslendirilmesine yardımcı olan işaretlere ___ denir.",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "type": "Boşluk Doldurma",
+    "className": "5. Sınıf",
+    "difficulty": "Kolay",
     "options": [
       "tecvid",
       "hareke",
       "tenvin",
       "med"
     ],
-    "text": "Harflerin ünlü olarak seslendirilmesine yardımcı olan işaretlere ___ denir.",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "classId": "twWbpZwPI54mwIXyX7F0",
     "correctAnswer": "hareke",
-    "type": "Boşluk Doldurma",
-    "className": "5. Sınıf",
-    "difficulty": "Kolay",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    }
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "y5Cd1nLY2dkc2C6vIGBu"
   },
   {
-    "id": "ygAkRVg3hKq9ZDnTXAM1",
-    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "className": "5. Sınıf",
-    "type": "Boşluk Doldurma",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
+    "difficulty": "Orta",
+    "correctAnswer": "vav",
+    "className": "5. Sınıf",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "Boşluk Doldurma",
     "options": [
       "elif",
       "vav",
       "ye",
       "be"
     ],
-    "difficulty": "Orta",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "text": "Ötre harekesi, harfin üstünde bulunan ve küçük bir ___ harfine benzeyen işarettir.",
-    "correctAnswer": "vav",
     "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    "text": "Ötre harekesi, harfin üstünde bulunan ve küçük bir ___ harfine benzeyen işarettir.",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "ygAkRVg3hKq9ZDnTXAM1"
   },
   {
-    "id": "ypXLIWgMVxAj1u0lgnbr",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
     "text": "Ötre harekesi, ince harfleri ___ arası bir sesle okutur.",
     "topicId": "mPXB7O3EmMECtMAEp13Z",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "Boşluk Doldurma",
+    "className": "5. Sınıf",
+    "correctAnswer": "u - ü",
     "options": [
       "a - e",
       "ı - i",
       "u - ü",
       "o - ö"
     ],
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "difficulty": "Zor",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "className": "5. Sınıf",
-    "correctAnswer": "u - ü"
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "ypXLIWgMVxAj1u0lgnbr"
   },
   {
-    "id": "zJ2hgFyl8hZmxlOH6tcL",
-    "text": "Harfin üstünde bulunan ve ince harfleri \"e\", kalın harfleri ise \"a\" sesiyle okutan hareke hangisidir?",
-    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "correctAnswer": "Üstün",
-    "type": "Çoktan Seçmeli",
     "options": [
       "Esre",
       "Üstün",
       "Ötre",
       "Cezim"
     ],
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "correctAnswer": "Üstün",
     "className": "5. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "classId": "twWbpZwPI54mwIXyX7F0",
     "difficulty": "Kolay",
-    "classId": "twWbpZwPI54mwIXyX7F0"
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "Çoktan Seçmeli",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "text": "Harfin üstünde bulunan ve ince harfleri \"e\", kalın harfleri ise \"a\" sesiyle okutan hareke hangisidir?",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "zJ2hgFyl8hZmxlOH6tcL"
   },
   {
-    "id": "zZLGUIq8uiZmNp7KwbHN",
-    "text": "Aşağıdaki kelimelerin hangisinde yer alan tüm harfler \"üstün\" harekesiyle okunur?",
-    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "classId": "twWbpZwPI54mwIXyX7F0",
+    "options": [
+      "e",
+      "a",
+      "ı",
+      "u"
+    ],
     "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "text": "Üstün harekesi, kalın harfleri ___ sesi ile okutur.",
+    "difficulty": "Kolay",
+    "className": "5. Sınıf",
+    "type": "Boşluk Doldurma",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "correctAnswer": "a",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "Zt726aNkQSu1TzOOypc5"
+  },
+  {
     "topicName": "4. Harfleri Harekelerle Telaffuz Etme",
     "type": "Çoktan Seçmeli",
     "options": [
@@ -688,15 +567,16 @@
       "دَرَسَ",
       "عَلِمَ"
     ],
+    "text": "Aşağıdaki kelimelerin hangisinde yer alan tüm harfler \"üstün\" harekesiyle okunur?",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
     "difficulty": "Orta",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "correctAnswer": "دَرَسَ",
     "className": "5. Sınıf",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211208,
-      "nanoseconds": 786000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "topic": "4. Harfleri Harekelerle Telaffuz Etme",
+    "createdAt": "2026-09-12T11:06:48.786Z",
+    "id": "zZLGUIq8uiZmNp7KwbHN"
   }
 ]

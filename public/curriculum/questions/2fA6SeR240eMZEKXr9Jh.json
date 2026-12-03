@@ -1,14 +1,13 @@
 [
   {
-    "id": "1HAhlRjIq1hFlkRA6GCv",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
     "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "Kur'an-ı Kerim, Arapçada \"okumak\" anlamına gelen ___ fiilinden türemiş bir isimdir.",
     "className": "5. Sınıf",
+    "correctAnswer": "karae",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "type": "Boşluk Doldurma",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "options": [
       "ketebe",
@@ -17,492 +16,206 @@
       "alime"
     ],
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "Boşluk Doldurma",
-    "correctAnswer": "karae",
+    "createdAt": "2026-09-12T11:04:34.276Z",
     "difficulty": "Orta",
-    "text": "Kur'an-ı Kerim, Arapçada \"okumak\" anlamına gelen ___ fiilinden türemiş bir isimdir.",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
+    "id": "1HAhlRjIq1hFlkRA6GCv"
   },
   {
-    "id": "5LK28MjtivAaXMAG5bPl",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "correctAnswer": "23",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "Kur'an-ı Kerim, yaklaşık ___ yılda parça parça indirilerek tamamlanmıştır.",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "className": "5. Sınıf",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "10",
       "23",
       "40",
       "63"
     ],
-    "type": "Boşluk Doldurma",
-    "correctAnswer": "23",
-    "className": "5. Sınıf",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "text": "Kur'an-ı Kerim, yaklaşık ___ yılda parça parça indirilerek tamamlanmıştır.",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "difficulty": "Orta",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "5LK28MjtivAaXMAG5bPl"
   },
   {
-    "id": "9pAR3AnolJCyCo3Hbc7g",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "difficulty": "Zor",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "className": "5. Sınıf",
-    "correctAnswer": "Yanlış",
-    "options": [],
-    "text": "Kur'an okumaya başlarken sadece \"Bismillahirrahmanirrahim\" demek yeterlidir, \"eûzü\" çekmek gerekmez.",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "type": "Doğru/Yanlış",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "options": [],
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "correctAnswer": "Yanlış",
+    "text": "Kur'an okumaya başlarken sadece \"Bismillahirrahmanirrahim\" demek yeterlidir, \"eûzü\" çekmek gerekmez.",
+    "className": "5. Sınıf",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "9pAR3AnolJCyCo3Hbc7g"
   },
   {
-    "id": "APUTPTpKqSvhzBiF9TWB",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
+    "text": "Kur'an-ı Kerim hangi yılda ve hangi mübarek gecede indirilmeye başlanmıştır?",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "options": [
+      "610 yılı Kadir Gecesi",
+      "632 yılı Berat Gecesi",
+      "571 yılı Mevlid Gecesi",
+      "610 yılı Regaib Gecesi"
+    ],
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "className": "5. Sınıf",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "difficulty": "Orta",
     "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "type": "Çoktan Seçmeli",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "correctAnswer": "610 yılı Kadir Gecesi",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "AoKQ6E21e0wQjttWaxs1"
+  },
+  {
     "options": [
       "Sadece kutsal günlerde okunması",
       "Ezberlenip kütüphanelerde saklanması",
       "Üzerinde düşünülüp hayat kılavuzu edinilmesi",
       "Sadece ölülere okunması"
     ],
+    "text": "Sâd suresi 29. ayette geçen \"Bu Kur'an, âyetlerini düşünsünler ve akıl sahipleri öğüt alsınlar diye sana indirdiğimiz mübarek bir kitaptır.\" ifadesine göre Kur'an'ın indiriliş temel amacı nedir?",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "className": "5. Sınıf",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "correctAnswer": "Üzerinde düşünülüp hayat kılavuzu edinilmesi",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Zor",
-    "text": "Sâd suresi 29. ayette geçen \"Bu Kur'an, âyetlerini düşünsünler ve akıl sahipleri öğüt alsınlar diye sana indirdiğimiz mübarek bir kitaptır.\" ifadesine göre Kur'an'ın indiriliş temel amacı nedir?"
-  },
-  {
-    "id": "AoKQ6E21e0wQjttWaxs1",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "className": "5. Sınıf",
-    "correctAnswer": "610 yılı Kadir Gecesi",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "text": "Kur'an-ı Kerim hangi yılda ve hangi mübarek gecede indirilmeye başlanmıştır?",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "classId": "twWbpZwPI54mwIXyX7F0",
-    "type": "Çoktan Seçmeli",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "options": [
-      "610 yılı Kadir Gecesi",
-      "632 yılı Berat Gecesi",
-      "571 yılı Mevlid Gecesi",
-      "610 yılı Regaib Gecesi"
-    ]
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "APUTPTpKqSvhzBiF9TWB"
   },
   {
-    "id": "ArZPPvLOWzLrxVgmPOQe",
-    "type": "Doğru/Yanlış",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "text": "Peygamber Efendimiz, Kur'an okuyan kişiye Kur'an'ın kıyamet gününde şefaatçi olacağını müjdelemiştir.",
-    "difficulty": "Orta",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "options": [],
+    "className": "5. Sınıf",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "type": "Doğru/Yanlış",
+    "correctAnswer": "Doğru",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "correctAnswer": "Doğru",
-    "className": "5. Sınıf",
-    "options": []
+    "difficulty": "Orta",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "ArZPPvLOWzLrxVgmPOQe"
   },
   {
-    "id": "ElLw1DFjs5NCt0pLOQBY",
-    "correctAnswer": "114",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "text": "Kur'an-ı Kerim toplam kaç sureden oluşmaktadır?",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "Çoktan Seçmeli",
     "className": "5. Sınıf",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "difficulty": "Kolay",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "classId": "twWbpZwPI54mwIXyX7F0",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "Çoktan Seçmeli",
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "options": [
       "114",
       "112",
       "116",
       "120"
-    ]
-  },
-  {
-    "id": "Ld61RfRsheDWyfNI7v8u",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "correctAnswer": "Kovulmuş şeytanın şerrinden Allah'a sığınırım.",
-    "type": "Çoktan Seçmeli",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "className": "5. Sınıf",
-    "options": [
-      "Kovulmuş şeytanın şerrinden Allah'a sığınırım.",
-      "Esirgeyen ve bağışlayan Allah'ın adıyla başlarım.",
-      "Hamd, alemlerin Rabbi olan Allah'adır.",
-      "Allah'ım beni ve ailemi her türlü kötülükten koru."
     ],
-    "text": "\"Eûzü billâhi mineşşeytânirracîm\" ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "difficulty": "Orta",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
-  },
-  {
-    "id": "ML14RTUcwRfKYWkKxgKJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "correctAnswer": "Yanlış",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "className": "5. Sınıf",
-    "text": "İstiaze terimi, \"Esirgeyen ve bağışlayan Allah'ın adıyla\" anlamına gelen \"Bismillahirrahmanirrahim\" ifadesidir.",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "difficulty": "Orta",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "options": []
-  },
-  {
-    "id": "OTcstsPos3KDD3iYIR1u",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "text": "\"Kur'an okunduğu zaman onu dinleyin ve susun ki size merhamet edilsin.\" (A'râf suresi, 204. ayet) ayeti, Müslümanların hangi sorumluluğunu belirtir?",
-    "difficulty": "Orta",
-    "type": "Çoktan Seçmeli",
-    "className": "5. Sınıf",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "options": [
-      "Kur'an'ı ezberleme",
-      "Kur'an okunurken saygı ve ilgiyle dinleme",
-      "Kur'an'ı güzel sesle okuma",
-      "Kur'an ayetlerini tercüme etme"
-    ],
-    "correctAnswer": "Kur'an okunurken saygı ve ilgiyle dinleme",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
-  },
-  {
-    "id": "PC1O9eSAH5xQo6ErsGo9",
-    "difficulty": "Kolay",
-    "text": "Kur'an-ı Kerim, Yüce Allah'ın sözlerini içeren ve ___ suresi ile başlayıp Nâs suresiyle biten ilahi bir kitaptır.",
-    "options": [
-      "Fâtiha",
-      "Bakara",
-      "İhlâs",
-      "Yâsîn"
-    ],
-    "className": "5. Sınıf",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "Boşluk Doldurma",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "correctAnswer": "Fâtiha",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
-  },
-  {
-    "id": "PqUI59JnYDPT3Lec6f2Z",
-    "type": "Doğru/Yanlış",
-    "className": "5. Sınıf",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "correctAnswer": "Yanlış",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "text": "Kur'an-ı Kerim, insanlara ahiret hayatı hakkında hiçbir bilgi vermez, sadece dünya hayatını düzenler.",
-    "options": [],
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
-  },
-  {
-    "id": "SYcagWyr92veIX4RBTvC",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "difficulty": "Orta",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "options": [
-      "Fâtiha - Bakara",
-      "Yâsîn - Nâs",
-      "Fâtiha - Nâs",
-      "Alak - Nâs"
-    ],
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "text": "Kur'an-ı Kerim'in ilk ve son sureleri sırasıyla aşağıdakilerden hangisidir?",
-    "className": "5. Sınıf",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "type": "Çoktan Seçmeli",
-    "correctAnswer": "Fâtiha - Nâs"
-  },
-  {
-    "id": "WWMI25lATVYb2RCLrZ1v",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "className": "5. Sınıf",
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "type": "Doğru/Yanlış",
-    "difficulty": "Kolay",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "options": [],
-    "text": "Kur'an okunurken onu saygı ve ilgiyle dinlemek Müslümanların göstermesi gereken saygı davranışlarındandır.",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
-  },
-  {
-    "id": "Z90Rl3SYc6Z6ODKlASRY",
-    "correctAnswer": "Kadir Gecesi'nde",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "text": "Kur'an-ı Kerim, 610 yılı Ramazan ayının ___ indirilmeye başlanmıştır.",
-    "options": [
-      "Kadir Gecesi'nde",
-      "Mevlid Gecesi'nde",
-      "Berat Gecesi'nde",
-      "Mi'rac Gecesi'nde"
-    ],
-    "type": "Boşluk Doldurma",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "className": "5. Sınıf",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    }
-  },
-  {
-    "id": "Z9XyUzRHxutjfqMoJBS6",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "correctAnswer": "İstiaze",
-    "difficulty": "Orta",
-    "text": "\"Kovulmuş şeytanın şerrinden Allah'a sığınırım\" anlamına gelen \"Eûzü billâhi mineşşeytânirracîm\" ifadesine ___ denir.",
-    "className": "5. Sınıf",
-    "options": [
-      "Besmele",
-      "İstiaze",
-      "İstiğfar",
-      "Tekbir"
-    ],
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "Boşluk Doldurma",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    }
-  },
-  {
-    "id": "ZLB6xUdlUgO7ivvG1z8f",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "correctAnswer": "Karae",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "className": "5. Sınıf",
-    "type": "Çoktan Seçmeli",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "correctAnswer": "114",
+    "text": "Kur'an-ı Kerim toplam kaç sureden oluşmaktadır?",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "difficulty": "Kolay",
-    "options": [
-      "Karae",
-      "Ketebe",
-      "Secede",
-      "Alime"
-    ],
-    "text": "Kur'an-ı Kerim kelime anlamı olarak hangi Arapça fiilden türemiştir?",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "ElLw1DFjs5NCt0pLOQBY"
   },
   {
-    "id": "eQuGgTlgjXJJkrTFqgZM",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "difficulty": "Kolay",
+    "className": "5. Sınıf",
+    "type": "Doğru/Yanlış",
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "text": "Kur'an-ı Kerim, Yüce Allah tarafından Hz. Muhammed'e (sav) Cebrail (as) aracılığıyla indirilmiştir.",
-    "options": [],
-    "difficulty": "Kolay",
-    "type": "Doğru/Yanlış",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "classId": "twWbpZwPI54mwIXyX7F0",
+    "options": [],
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "correctAnswer": "Doğru",
-    "className": "5. Sınıf"
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "eQuGgTlgjXJJkrTFqgZM"
   },
   {
-    "id": "f6M0cfMd3bSUuWvgGhMy",
+    "type": "Boşluk Doldurma",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "difficulty": "Orta",
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "text": "Nahl suresi 98. ayette, \"Kur'an okuduğun zaman kovulmuş ___ Allah'a sığın.\" buyrulmaktadır.",
     "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "type": "Boşluk Doldurma",
     "options": [
       "nefisten",
       "şeytandan",
       "insandan",
       "dünyadan"
     ],
-    "className": "5. Sınıf",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "correctAnswer": "şeytandan"
-  },
-  {
-    "id": "fOHjmQSACLbbskoFbV2c",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "text": "Sözlükte \"sığınma, bağlanma, korunma ve güvenme\" anlamına gelen, her türlü kötülükten Yüce Allah'a sığınıp yalnızca O'ndan yardım istemek şeklinde tanımlanan kavram hangisidir?",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "className": "5. Sınıf",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Zor",
-    "options": [
-      "İstiaze",
-      "Tecvid",
-      "Meal",
-      "Tefsir"
-    ],
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "correctAnswer": "İstiaze",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "classId": "twWbpZwPI54mwIXyX7F0"
-  },
-  {
-    "id": "faexUEypGItcSuThSUQX",
-    "className": "5. Sınıf",
-    "correctAnswer": "Eûzü çekmek (İstiaze)",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "classId": "twWbpZwPI54mwIXyX7F0",
+    "className": "5. Sınıf",
+    "text": "Nahl suresi 98. ayette, \"Kur'an okuduğun zaman kovulmuş ___ Allah'a sığın.\" buyrulmaktadır.",
+    "correctAnswer": "şeytandan",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "f6M0cfMd3bSUuWvgGhMy"
+  },
+  {
+    "type": "Çoktan Seçmeli",
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "text": "\"Kur'an okuduğun zaman kovulmuş şeytandan Allah'a sığın.\" (Nahl suresi, 98. ayet) ifadesi Kur'an okuma adabından hangisi ile doğrudan ilişkilidir?",
     "options": [
       "Abdest almak",
       "Kıbleye dönmek",
       "Eûzü çekmek (İstiaze)",
       "Tecvidli okumak"
     ],
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "correctAnswer": "Eûzü çekmek (İstiaze)",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "difficulty": "Orta",
-    "type": "Çoktan Seçmeli"
+    "text": "\"Kur'an okuduğun zaman kovulmuş şeytandan Allah'a sığın.\" (Nahl suresi, 98. ayet) ifadesi Kur'an okuma adabından hangisi ile doğrudan ilişkilidir?",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "className": "5. Sınıf",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "faexUEypGItcSuThSUQX"
   },
   {
-    "id": "g5Pe8lMBCVIMPl1Hdilk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "type": "Çoktan Seçmeli",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "correctAnswer": "İstiaze",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "difficulty": "Zor",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "text": "Sözlükte \"sığınma, bağlanma, korunma ve güvenme\" anlamına gelen, her türlü kötülükten Yüce Allah'a sığınıp yalnızca O'ndan yardım istemek şeklinde tanımlanan kavram hangisidir?",
+    "options": [
+      "İstiaze",
+      "Tecvid",
+      "Meal",
+      "Tefsir"
+    ],
     "className": "5. Sınıf",
-    "correctAnswer": "öğrenen",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "fOHjmQSACLbbskoFbV2c"
+  },
+  {
     "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "options": [
       "ezberleyen",
@@ -510,193 +223,360 @@
       "öğrenen",
       "yazan"
     ],
+    "correctAnswer": "öğrenen",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "text": "\"Sizin en hayırlınız, Kur'an'ı ___ ve öğretendir.\" hadis-i şerifi Kur'an öğreniminin önemini vurgular.",
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "difficulty": "Kolay",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "Boşluk Doldurma"
+    "type": "Boşluk Doldurma",
+    "className": "5. Sınıf",
+    "difficulty": "Kolay",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "g5Pe8lMBCVIMPl1Hdilk"
   },
   {
-    "id": "iiWiWq07tuPvg0WrXpLg",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "classId": "twWbpZwPI54mwIXyX7F0",
     "text": "Müslümanların Kur'an-ı Kerim'e dokunurken ve okurken abdestli olmaya özen göstermeleri, ona duyulan saygının bir gereğidir.",
-    "className": "5. Sınıf",
     "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "type": "Doğru/Yanlış",
-    "correctAnswer": "Doğru",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
     "unitId": "SxbbRsztz3FrWwzGVAoh",
     "options": [],
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "classId": "twWbpZwPI54mwIXyX7F0"
+    "className": "5. Sınıf",
+    "type": "Doğru/Yanlış",
+    "correctAnswer": "Doğru",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "iiWiWq07tuPvg0WrXpLg"
   },
   {
-    "id": "lFKfU1ffIlw2jWLFXMqB",
-    "text": "Kur'an-ı Kerim, indirildiği günden günümüze kadar hiçbir değişikliğe uğramadan gelmiştir.",
-    "difficulty": "Kolay",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
     "classId": "twWbpZwPI54mwIXyX7F0",
-    "options": [],
+    "difficulty": "Orta",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "Çoktan Seçmeli",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "correctAnswer": "Kovulmuş şeytanın şerrinden Allah'a sığınırım.",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "className": "5. Sınıf",
-    "correctAnswer": "Doğru",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    "text": "\"Eûzü billâhi mineşşeytânirracîm\" ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+    "options": [
+      "Kovulmuş şeytanın şerrinden Allah'a sığınırım.",
+      "Esirgeyen ve bağışlayan Allah'ın adıyla başlarım.",
+      "Hamd, alemlerin Rabbi olan Allah'adır.",
+      "Allah'ım beni ve ailemi her türlü kötülükten koru."
+    ],
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "Ld61RfRsheDWyfNI7v8u"
   },
   {
-    "id": "nHOJ2PYpTkT38fUIEEDN",
+    "correctAnswer": "Doğru",
+    "className": "5. Sınıf",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "type": "Doğru/Yanlış",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "difficulty": "Kolay",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "options": [],
+    "text": "Kur'an-ı Kerim, indirildiği günden günümüze kadar hiçbir değişikliğe uğramadan gelmiştir.",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "lFKfU1ffIlw2jWLFXMqB"
+  },
+  {
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "correctAnswer": "Yanlış",
+    "type": "Doğru/Yanlış",
+    "options": [],
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "İstiaze terimi, \"Esirgeyen ve bağışlayan Allah'ın adıyla\" anlamına gelen \"Bismillahirrahmanirrahim\" ifadesidir.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "difficulty": "Orta",
+    "className": "5. Sınıf",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "ML14RTUcwRfKYWkKxgKJ"
+  },
+  {
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "type": "Boşluk Doldurma",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "correctAnswer": "Besmele",
+    "className": "5. Sınıf",
+    "difficulty": "Kolay",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "options": [
       "Salavat",
       "Hamdele",
       "Besmele",
       "Tekbir"
     ],
-    "correctAnswer": "Besmele",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "difficulty": "Kolay",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "className": "5. Sınıf",
-    "type": "Boşluk Doldurma",
     "text": "Kur'an-ı Kerim okumaya başlarken okunan, \"Esirgeyen ve bağışlayan Allah'ın adıyla\" anlamına gelen ifadeye ___ denir.",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "nHOJ2PYpTkT38fUIEEDN"
   },
   {
-    "id": "nQzJCsQWWcAE72rqBphd",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "className": "5. Sınıf",
     "correctAnswer": "Doğru",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "text": "Kur'an-ı Kerim yaklaşık 23 yıllık bir zaman diliminde parça parça indirilmiştir.",
     "options": [],
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "difficulty": "Orta",
-    "text": "Kur'an-ı Kerim yaklaşık 23 yıllık bir zaman diliminde parça parça indirilmiştir.",
-    "className": "5. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "type": "Doğru/Yanlış",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı"
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "nQzJCsQWWcAE72rqBphd"
   },
   {
-    "id": "nY9GH2K6pKhSPxzBo4a3",
-    "type": "Boşluk Doldurma",
-    "classId": "twWbpZwPI54mwIXyX7F0",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "className": "5. Sınıf",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "correctAnswer": "abdest",
     "options": [
       "teyemmüm",
       "gusül",
       "abdest",
       "boy abdesti"
     ],
-    "text": "Müslümanlar, Kur'an-ı Kerim okurken ve ona dokunurken bedensel ve manevi temizlik sağlayan ___ almaya özen gösterirler.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "correctAnswer": "abdest",
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "difficulty": "Kolay"
-  },
-  {
-    "id": "qUJ0EHCdihRQbLcVtmxi",
-    "correctAnswer": "Yanlış",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "type": "Boşluk Doldurma",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "Müslümanlar, Kur'an-ı Kerim okurken ve ona dokunurken bedensel ve manevi temizlik sağlayan ___ almaya özen gösterirler.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "difficulty": "Kolay",
     "classId": "twWbpZwPI54mwIXyX7F0",
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "nY9GH2K6pKhSPxzBo4a3"
+  },
+  {
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "options": [
+      "Kur'an'ı ezberleme",
+      "Kur'an okunurken saygı ve ilgiyle dinleme",
+      "Kur'an'ı güzel sesle okuma",
+      "Kur'an ayetlerini tercüme etme"
+    ],
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "options": [],
+    "type": "Çoktan Seçmeli",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "text": "\"Kur'an okunduğu zaman onu dinleyin ve susun ki size merhamet edilsin.\" (A'râf suresi, 204. ayet) ayeti, Müslümanların hangi sorumluluğunu belirtir?",
     "difficulty": "Orta",
+    "className": "5. Sınıf",
+    "correctAnswer": "Kur'an okunurken saygı ve ilgiyle dinleme",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "OTcstsPos3KDD3iYIR1u"
+  },
+  {
+    "correctAnswer": "Fâtiha",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
     "className": "5. Sınıf",
-    "text": "Kur'an-ı Kerim'ı okumak sadece bir bilgi edinme sürecidir, ibadet değeri taşımaz.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
-    "type": "Doğru/Yanlış"
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "type": "Boşluk Doldurma",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "Kur'an-ı Kerim, Yüce Allah'ın sözlerini içeren ve ___ suresi ile başlayıp Nâs suresiyle biten ilahi bir kitaptır.",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "difficulty": "Kolay",
+    "options": [
+      "Fâtiha",
+      "Bakara",
+      "İhlâs",
+      "Yâsîn"
+    ],
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "PC1O9eSAH5xQo6ErsGo9"
   },
   {
-    "id": "wJxYkpiyogw6C0mp8P6f",
-    "correctAnswer": "susun",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "difficulty": "Zor",
-    "classId": "twWbpZwPI54mwIXyX7F0",
+    "className": "5. Sınıf",
+    "text": "Kur'an-ı Kerim, insanlara ahiret hayatı hakkında hiçbir bilgi vermez, sadece dünya hayatını düzenler.",
+    "options": [],
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "correctAnswer": "Yanlış",
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "PqUI59JnYDPT3Lec6f2Z"
+  },
+  {
+    "correctAnswer": "Yanlış",
+    "type": "Doğru/Yanlış",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "className": "5. Sınıf",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "difficulty": "Orta",
+    "options": [],
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "text": "Kur'an-ı Kerim'ı okumak sadece bir bilgi edinme sürecidir, ibadet değeri taşımaz.",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "qUJ0EHCdihRQbLcVtmxi"
+  },
+  {
+    "type": "Çoktan Seçmeli",
+    "className": "5. Sınıf",
+    "options": [
+      "Fâtiha - Bakara",
+      "Yâsîn - Nâs",
+      "Fâtiha - Nâs",
+      "Alak - Nâs"
+    ],
+    "correctAnswer": "Fâtiha - Nâs",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "difficulty": "Orta",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "Kur'an-ı Kerim'in ilk ve son sureleri sırasıyla aşağıdakilerden hangisidir?",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "SYcagWyr92veIX4RBTvC"
+  },
+  {
     "options": [
       "konuşun",
       "düşünün",
       "susun",
       "ağlayın"
     ],
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "Boşluk Doldurma",
-    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
+    "difficulty": "Zor",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "className": "5. Sınıf",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "text": "\"Kur'an okunduğu zaman onu dinleyin ve ___ ki size merhamet edilsin.\" (A'râf suresi, 204. ayet)"
+    "correctAnswer": "susun",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "\"Kur'an okunduğu zaman onu dinleyin ve ___ ki size merhamet edilsin.\" (A'râf suresi, 204. ayet)",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "wJxYkpiyogw6C0mp8P6f"
   },
   {
-    "id": "x1WzXSX7ZRdrlSDkEhGk",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "text": "Kur'an okunurken onu saygı ve ilgiyle dinlemek Müslümanların göstermesi gereken saygı davranışlarındandır.",
+    "options": [],
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "correctAnswer": "Doğru",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "className": "5. Sınıf",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "classId": "twWbpZwPI54mwIXyX7F0",
+    "difficulty": "Kolay",
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "WWMI25lATVYb2RCLrZ1v"
+  },
+  {
     "text": "Peygamber Efendimiz (sav), \"Sizin en hayırlınız...\" şeklindeki hadisini nasıl tamamlamıştır?",
+    "correctAnswer": "...Kur'an'ı öğrenen ve öğretendir.",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "className": "5. Sınıf",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
     "options": [
       "...namaz kılan ve kıldırandır.",
       "...Kur'an'ı öğrenen ve öğretendir.",
       "...sadaka veren ve paylaşandır.",
       "...anne babasına iyi davranandır."
     ],
-    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Kolay",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
-    "correctAnswer": "...Kur'an'ı öğrenen ve öğretendir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211074,
-      "nanoseconds": 276000000
-    },
+    "difficulty": "Kolay",
+    "type": "Çoktan Seçmeli",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "x1WzXSX7ZRdrlSDkEhGk"
+  },
+  {
+    "text": "Kur'an-ı Kerim, 610 yılı Ramazan ayının ___ indirilmeye başlanmıştır.",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "correctAnswer": "Kadir Gecesi'nde",
+    "difficulty": "Orta",
+    "options": [
+      "Kadir Gecesi'nde",
+      "Mevlid Gecesi'nde",
+      "Berat Gecesi'nde",
+      "Mi'rac Gecesi'nde"
+    ],
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "className": "5. Sınıf"
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "className": "5. Sınıf",
+    "type": "Boşluk Doldurma",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "Z90Rl3SYc6Z6ODKlASRY"
+  },
+  {
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "text": "\"Kovulmuş şeytanın şerrinden Allah'a sığınırım\" anlamına gelen \"Eûzü billâhi mineşşeytânirracîm\" ifadesine ___ denir.",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "type": "Boşluk Doldurma",
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "difficulty": "Orta",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "className": "5. Sınıf",
+    "correctAnswer": "İstiaze",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "options": [
+      "Besmele",
+      "İstiaze",
+      "İstiğfar",
+      "Tekbir"
+    ],
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "Z9XyUzRHxutjfqMoJBS6"
+  },
+  {
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "difficulty": "Kolay",
+    "topicName": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "text": "Kur'an-ı Kerim kelime anlamı olarak hangi Arapça fiilden türemiştir?",
+    "classId": "twWbpZwPI54mwIXyX7F0",
+    "options": [
+      "Karae",
+      "Ketebe",
+      "Secede",
+      "Alime"
+    ],
+    "topic": "1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı",
+    "className": "5. Sınıf",
+    "type": "Çoktan Seçmeli",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "correctAnswer": "Karae",
+    "createdAt": "2026-09-12T11:04:34.276Z",
+    "id": "ZLB6xUdlUgO7ivvG1z8f"
   }
 ]

@@ -1,264 +1,293 @@
 [
   {
-    "id": "0JyYiuwSNN05iQOKz6Zd",
+    "correctAnswer": "peltek",
+    "topicName": "2. Peltek Harfler",
+    "type": "Boşluk Doldurma",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
     "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "className": "6. Sınıf",
+    "text": "Dil (diş-damak) mahrecinden olan ذ, ث ve ظ harflerine ___ harfler denir.",
+    "topic": "2. Peltek Harfler",
     "options": [
       "peltek",
       "uzun",
       "kesik",
       "sessiz"
     ],
-    "difficulty": "Kolay",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topic": "2. Peltek Harfler",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "text": "Dil (diş-damak) mahrecinden olan ذ, ث ve ظ harflerine ___ harfler denir.",
-    "correctAnswer": "peltek",
-    "topicName": "2. Peltek Harfler",
-    "type": "Boşluk Doldurma"
+    "className": "6. Sınıf",
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "0JyYiuwSNN05iQOKz6Zd"
   },
   {
-    "id": "1KXil6UzVAysvxRGCrj1",
-    "correctAnswer": "Doğru",
+    "topic": "2. Peltek Harfler",
+    "topicName": "2. Peltek Harfler",
     "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "type": "Doğru/Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6. Sınıf",
-    "topic": "2. Peltek Harfler",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "options": [],
-    "text": "Dil (diş-damak) mahrecinden olan harflerden biri de ث harfidir.",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topicName": "2. Peltek Harfler",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "type": "Doğru/Yanlış"
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "text": "Dil (diş-damak) mahrecinden olan harflerden biri de ث harfidir.",
+    "options": [],
+    "difficulty": "Orta",
+    "correctAnswer": "Doğru",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "1KXil6UzVAysvxRGCrj1"
   },
   {
-    "id": "2uNNlAzEh3q5wmWoiGE2",
-    "topicName": "2. Peltek Harfler",
-    "difficulty": "Orta",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
     "options": [
       "ث",
       "ذ",
       "ظ",
       "ب"
     ],
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topic": "2. Peltek Harfler",
-    "className": "6. Sınıf",
-    "correctAnswer": "ظ",
     "text": "Peltek harflerden ___ harfi kalın ve kuvvetli bir özelliğe sahiptir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "type": "Boşluk Doldurma"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "2. Peltek Harfler",
+    "type": "Boşluk Doldurma",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "className": "6. Sınıf",
+    "difficulty": "Orta",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "topicName": "2. Peltek Harfler",
+    "correctAnswer": "ظ",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "2uNNlAzEh3q5wmWoiGE2"
   },
   {
-    "id": "6dkMA3R9CzVyzbRTdSW8",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "className": "6. Sınıf",
-    "difficulty": "Kolay",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topic": "2. Peltek Harfler",
+    "difficulty": "Kolay",
+    "options": [],
+    "className": "6. Sınıf",
+    "type": "Doğru/Yanlış",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicName": "2. Peltek Harfler",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
     "text": "Peltek harfleri yanlış seslendirmek cümlenin ve kelimenin anlamını değiştirmez.",
     "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2. Peltek Harfler",
     "correctAnswer": "Yanlış",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "type": "Doğru/Yanlış",
-    "options": []
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "6dkMA3R9CzVyzbRTdSW8"
   },
   {
-    "id": "75HLx7EYlbvJ6kgohx5O",
-    "correctAnswer": "",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "text": "ذ harfi yerine yanlışlıkla ظ harfinin okunması kelimenin anlamını nasıl etkiler?",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicName": "2. Peltek Harfler",
+    "type": "Çoktan Seçmeli",
     "unitId": "waqliNVrLS4mJP6QVbBS",
+    "difficulty": "Orta",
+    "correctAnswer": "",
     "options": [
       "Anlamı pekiştirir",
       "Anlamı tamamen değiştirir",
       "Hiçbir etkisi olmaz",
       "Anlamı zenginleştirir"
     ],
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
     "topic": "2. Peltek Harfler",
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Orta",
-    "topicName": "2. Peltek Harfler",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "text": "ذ harfi yerine yanlışlıkla ظ harfinin okunması kelimenin anlamını nasıl etkiler?"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "75HLx7EYlbvJ6kgohx5O"
   },
   {
-    "id": "86LFr3buATBNdA6dz9dQ",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "className": "6. Sınıf",
-    "correctAnswer": "değişir",
-    "difficulty": "Orta",
+    "topicName": "2. Peltek Harfler",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topic": "2. Peltek Harfler",
     "options": [
       "değişir",
       "aynı kalır",
       "güzelleşir",
       "uzar"
     ],
-    "type": "Boşluk Doldurma",
+    "text": "ذ harfi yerine yanlışııkla ظ harfinin okunmasıyla kelimenin anlamı ___.",
+    "correctAnswer": "değişir",
+    "difficulty": "Orta",
+    "className": "6. Sınıf",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topicName": "2. Peltek Harfler",
-    "topic": "2. Peltek Harfler",
-    "text": "ذ harfi yerine yanlışııkla ظ harfinin okunmasıyla kelimenin anlamı ___."
+    "type": "Boşluk Doldurma",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "86LFr3buATBNdA6dz9dQ"
   },
   {
-    "id": "954DyDrQg04JBC7aMiTX",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Boşluk Doldurma",
+    "topicName": "2. Peltek Harfler",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "text": "ث harfi seslendirilirken dil ucunun üst kısmı üst ön dişlerin ___ değdirilir.",
     "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
+    "topic": "2. Peltek Harfler",
+    "type": "Boşluk Doldurma",
     "correctAnswer": "başlarına",
+    "difficulty": "Zor",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "options": [
       "başlarına",
       "köküne",
       "arkasına",
       "altına"
     ],
-    "difficulty": "Zor",
-    "text": "ث harfi seslendirilirken dil ucunun üst kısmı üst ön dişlerin ___ değdirilir.",
-    "className": "6. Sınıf",
-    "topic": "2. Peltek Harfler",
-    "topicName": "2. Peltek Harfler",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH"
-  },
-  {
-    "id": "AZ0EPVsvlb0oSMw6voIS",
-    "correctAnswer": "Doğru",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "className": "6. Sınıf",
-    "text": "ظ harfi seslendirilirken dil ucu ذ harfine göre daha az dışarı çıkarılır.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "difficulty": "Zor",
-    "topicName": "2. Peltek Harfler",
-    "topic": "2. Peltek Harfler",
-    "options": []
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "954DyDrQg04JBC7aMiTX"
   },
   {
-    "id": "Bfjmd1PFgkw0gfT6UOsE",
-    "topic": "2. Peltek Harfler",
-    "text": "ظ harfi peltek harflerden biridir ve kalın seslidir.",
-    "topicName": "2. Peltek Harfler",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
     "type": "Doğru/Yanlış",
+    "correctAnswer": "Yanlış",
     "difficulty": "Orta",
+    "text": "ث ve ذ harfleri kalın ve kuvvetli harfler grubundandır.",
     "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "correctAnswer": "Doğru",
     "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "unitId": "waqliNVrLS4mJP6QVbBS"
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topic": "2. Peltek Harfler",
+    "topicName": "2. Peltek Harfler",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "asoiSfovAtcE07ahNe7h"
   },
   {
-    "id": "Eu29ewKNshyTbI3832w8",
+    "text": "ظ harfi seslendirilirken dil ucu ذ harfine göre daha az dışarı çıkarılır.",
+    "correctAnswer": "Doğru",
+    "difficulty": "Zor",
+    "topic": "2. Peltek Harfler",
     "topicName": "2. Peltek Harfler",
+    "type": "Doğru/Yanlış",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "className": "6. Sınıf",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "options": [],
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "AZ0EPVsvlb0oSMw6voIS"
+  },
+  {
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "text": "ظ harfi peltek harflerden biridir ve kalın seslidir.",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "topicName": "2. Peltek Harfler",
+    "topic": "2. Peltek Harfler",
+    "difficulty": "Orta",
+    "type": "Doğru/Yanlış",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "options": [],
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Doğru",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "Bfjmd1PFgkw0gfT6UOsE"
+  },
+  {
+    "text": "Kur'an okurken harflerin mahreçlerine dikkat etmek kelime anlamının bozulmasını önler.",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "options": [],
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "2. Peltek Harfler",
+    "className": "6. Sınıf",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "topicName": "2. Peltek Harfler",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "correctAnswer": "Doğru",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "bpUTSsUNQCPWOHl3MyNG"
+  },
+  {
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "text": "Peltek harflerden olan ث ve ذ harfleri ince ve ___ seslidir.",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "correctAnswer": "yumuşak",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "Boşluk Doldurma",
+    "topicName": "2. Peltek Harfler",
+    "difficulty": "Zor",
+    "className": "6. Sınıf",
+    "options": [
+      "kuvvetli",
+      "kalın",
+      "sert",
+      "yumuşak"
+    ],
+    "topic": "2. Peltek Harfler",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "dghm16oeHYGwyjudHH3O"
+  },
+  {
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
     "difficulty": "Kolay",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "correctAnswer": "Üst ön dişlerin ucuna",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Peltek harflerin telaffuzu sırasında dil ucu nereye değdirilir?",
     "className": "6. Sınıf",
     "unitId": "waqliNVrLS4mJP6QVbBS",
+    "correctAnswer": "Üst ön dişlerin ucuna",
     "topic": "2. Peltek Harfler",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
+    "text": "Peltek harflerin telaffuzu sırasında dil ucu nereye değdirilir?",
+    "topicName": "2. Peltek Harfler",
     "options": [
       "Üst ön dişlerin ucuna",
       "Alt dişlerin arkasına",
       "Damak ortasına",
       "Dudak dışına tamamen"
-    ]
+    ],
+    "type": "Çoktan Seçmeli",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "Eu29ewKNshyTbI3832w8"
   },
   {
-    "id": "FNKh29RlnFh3mnqIYvlp",
-    "correctAnswer": "ث - ذ",
-    "topicName": "2. Peltek Harfler",
     "options": [
       "ظ - ذ",
       "ث - ذ",
       "ث - ظ",
       "ر - ز"
     ],
-    "type": "Çoktan Seçmeli",
     "topic": "2. Peltek Harfler",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "text": "Aşağıdaki peltek harf ikililerinden hangisi ince ve yumuşak grupta yer alır?",
     "unitId": "waqliNVrLS4mJP6QVbBS",
     "className": "6. Sınıf",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "difficulty": "Zor"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Aşağıdaki peltek harf ikililerinden hangisi ince ve yumuşak grupta yer alır?",
+    "correctAnswer": "ث - ذ",
+    "difficulty": "Zor",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "type": "Çoktan Seçmeli",
+    "topicName": "2. Peltek Harfler",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "FNKh29RlnFh3mnqIYvlp"
   },
   {
-    "id": "KCaC4ofY4dVMM2YlSDCK",
+    "className": "6. Sınıf",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Orta",
+    "correctAnswer": "Doğru",
+    "options": [],
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topic": "2. Peltek Harfler",
+    "text": "Kur'an alfabesindeki harfler çıkış yerlerine göre dudak, dil ve boğaz harfleri olarak üçe ayrılır.",
     "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
     "topicName": "2. Peltek Harfler",
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "hDU4uJmvLd2xKOkxpSXI"
+  },
+  {
+    "className": "6. Sınıf",
+    "topic": "2. Peltek Harfler",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "difficulty": "Orta",
+    "text": "Kur'an alfabesindeki peltek harfler dil ve ön dişlerin ___ çıkarılır.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
     "correctAnswer": "uçlarından",
     "options": [
       "uçlarından",
@@ -267,415 +296,273 @@
       "ortasından"
     ],
     "type": "Boşluk Doldurma",
-    "className": "6. Sınıf",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "difficulty": "Orta",
-    "text": "Kur'an alfabesindeki peltek harfler dil ve ön dişlerin ___ çıkarılır.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "topic": "2. Peltek Harfler",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+    "topicName": "2. Peltek Harfler",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "KCaC4ofY4dVMM2YlSDCK"
   },
   {
-    "id": "LW2FEeNkw0JKJh7sDMgs",
-    "text": "Kur'an alfabesindeki harfler çıkış yerlerine göre kaç gruba ayrılır?",
-    "difficulty": "Orta",
-    "topicName": "2. Peltek Harfler",
     "correctAnswer": "Üç",
-    "type": "Çoktan Seçmeli",
-    "topic": "2. Peltek Harfler",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "unitId": "waqliNVrLS4mJP6QVbBS",
     "options": [
       "İki",
       "Üç",
       "Dört",
       "Beş"
     ],
-    "courseId": "jNuWVWjo3Mq4RegZIVVH"
-  },
-  {
-    "id": "PyVD3YoNfn6X631pWfXx",
-    "difficulty": "Kolay",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "options": [
-      "sayısını",
-      "anlamını",
-      "renfini",
-      "şeklini"
-    ],
-    "topic": "2. Peltek Harfler",
-    "className": "6. Sınıf",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "unitId": "waqliNVrLS4mJP6QVbBS",
-    "text": "Kur'an-ı Kerim okurken harflerin mahreçlerine dikkat edilmemesi kelimenin ___ değiştirir.",
-    "topicName": "2. Peltek Harfler",
-    "correctAnswer": "anlamını",
-    "type": "Boşluk Doldurma"
-  },
-  {
-    "id": "QlWS95gIfSkKq78whYKq",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "difficulty": "Kolay",
-    "options": [],
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "correctAnswer": "Yanlış",
-    "topicName": "2. Peltek Harfler",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "text": "Türkçede peltek olarak seslendirilen öz Türkçe harfler bulunmaktadır.",
-    "className": "6. Sınıf",
-    "topic": "2. Peltek Harfler"
-  },
-  {
-    "id": "Uqw1Cr2Y5bOklc0NoG9H",
+    "difficulty": "Orta",
     "topic": "2. Peltek Harfler",
-    "text": "Aşağıdaki harflerden hangisi Kur'an-ı Kerim'deki peltek harflerden biridir?",
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "difficulty": "Kolay",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "text": "Kur'an alfabesindeki harfler çıkış yerlerine göre kaç gruba ayrılır?",
+    "topicName": "2. Peltek Harfler",
     "type": "Çoktan Seçmeli",
-    "options": [
-      "س",
-      "ذ",
-      "ج",
-      "ر"
-    ],
-    "correctAnswer": "ذ",
-    "topicName": "2. Peltek Harfler",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "waqliNVrLS4mJP6QVbBS"
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "LW2FEeNkw0JKJh7sDMgs"
   },
   {
-    "id": "WM78HQe02QcNlKfGNMr2",
-    "topicName": "2. Peltek Harfler",
-    "topic": "2. Peltek Harfler",
-    "difficulty": "Orta",
-    "correctAnswer": "telaffuzlarına",
-    "className": "6. Sınıf",
-    "type": "Boşluk Doldurma",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "text": "Peltek harflerin mahreçleri doğru bir şekilde öğrenilmeli ve ___ dikkat edilmelidir.",
-    "options": [
-      "telaffuzlarına",
-      "yazılışlarına",
-      "renklerine",
-      "sayılarına"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    }
-  },
-  {
-    "id": "Zt7rkUhCkXRWITdSH7G5",
-    "difficulty": "Zor",
-    "correctAnswer": "boğaz",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topicName": "2. Peltek Harfler",
-    "topic": "2. Peltek Harfler",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "className": "6. Sınıf",
-    "options": [
-      "boğaz",
-      "damak",
-      "diş",
-      "burun"
-    ],
-    "text": "Kur'an alfabesindeki harfler çıkış yerlerine göre dudak, dil ve ___ harfleri olmak üzere üçe ayrılır."
-  },
-  {
-    "id": "asoiSfovAtcE07ahNe7h",
-    "difficulty": "Orta",
-    "correctAnswer": "Yanlış",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "topicName": "2. Peltek Harfler",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "topic": "2. Peltek Harfler",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "className": "6. Sınıf",
-    "options": [],
-    "text": "ث ve ذ harfleri kalın ve kuvvetli harfler grubundandır."
-  },
-  {
-    "id": "bpUTSsUNQCPWOHl3MyNG",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "topicName": "2. Peltek Harfler",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "topic": "2. Peltek Harfler",
-    "difficulty": "Kolay",
-    "type": "Doğru/Yanlış",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "className": "6. Sınıf",
-    "text": "Kur'an okurken harflerin mahreçlerine dikkat etmek kelime anlamının bozulmasını önler."
-  },
-  {
-    "id": "dghm16oeHYGwyjudHH3O",
-    "options": [
-      "kuvvetli",
-      "kalın",
-      "sert",
-      "yumuşak"
-    ],
-    "correctAnswer": "yumuşak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "className": "6. Sınıf",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "type": "Boşluk Doldurma",
-    "topic": "2. Peltek Harfler",
-    "topicName": "2. Peltek Harfler",
-    "difficulty": "Zor",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "text": "Peltek harflerden olan ث ve ذ harfleri ince ve ___ seslidir."
-  },
-  {
-    "id": "hDU4uJmvLd2xKOkxpSXI",
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "options": [],
-    "className": "6. Sınıf",
-    "type": "Doğru/Yanlış",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "difficulty": "Orta",
-    "topic": "2. Peltek Harfler",
-    "text": "Kur'an alfabesindeki harfler çıkış yerlerine göre dudak, dil ve boğaz harfleri olarak üçe ayrılır.",
-    "topicName": "2. Peltek Harfler",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH"
-  },
-  {
-    "id": "m1xl3wpYZswh1D0R6uub",
     "type": "Çoktan Seçmeli",
-    "difficulty": "Kolay",
-    "className": "6. Sınıf",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "text": "Kur'an-ı Kerim okurken peltek harflerin mahrecine dikkat edilmemesinin sonucu aşağıdakilerden hangisidir?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "topicName": "2. Peltek Harfler",
-    "topic": "2. Peltek Harfler",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
     "options": [
       "Kelimenin anlamı değişebilir",
       "Kelimeler daha hızlı okunur",
       "Hatip sesini kaybeder",
       "Ayetler ezberlenemez"
     ],
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
     "correctAnswer": "Kelimenin anlamı değişebilir",
-    "unitId": "waqliNVrLS4mJP6QVbBS"
-  },
-  {
-    "id": "qPYh9QRMvAwNJt7LS1wi",
-    "type": "Doğru/Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "text": "Peltek harflerin telaffuzunda üst ön dişlerin hiçbir etkisi yoktur.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "options": [],
-    "correctAnswer": "Yanlış",
+    "text": "Kur'an-ı Kerim okurken peltek harflerin mahrecine dikkat edilmemesinin sonucu aşağıdakilerden hangisidir?",
     "topic": "2. Peltek Harfler",
-    "unitId": "waqliNVrLS4mJP6QVbBS",
     "topicName": "2. Peltek Harfler",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "className": "6. Sınıf",
     "difficulty": "Kolay",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "m1xl3wpYZswh1D0R6uub"
   },
   {
-    "id": "ryv4NVX1H9nQlR5G2ApY",
-    "correctAnswer": "göstermek",
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "type": "Boşluk Doldurma",
     "unitId": "waqliNVrLS4mJP6QVbBS",
+    "options": [
+      "sayısını",
+      "anlamını",
+      "renfini",
+      "şeklini"
+    ],
+    "correctAnswer": "anlamını",
+    "text": "Kur'an-ı Kerim okurken harflerin mahreçlerine dikkat edilmemesi kelimenin ___ değiştirir.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "topic": "2. Peltek Harfler",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "topicName": "2. Peltek Harfler",
     "topicId": "Lo5XBOdDV8gW1cIZh9GU",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "text": "Türkçede peltek seslendirilen bir harf bulunmadığı için bu harflerin seslendirilmesine özen ___ gerekir.",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "PyVD3YoNfn6X631pWfXx"
+  },
+  {
+    "text": "Türkçede peltek olarak seslendirilen öz Türkçe harfler bulunmaktadır.",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "options": [],
+    "className": "6. Sınıf",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "correctAnswer": "Yanlış",
+    "type": "Doğru/Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
     "difficulty": "Kolay",
+    "topic": "2. Peltek Harfler",
+    "topicName": "2. Peltek Harfler",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "QlWS95gIfSkKq78whYKq"
+  },
+  {
+    "text": "Peltek harflerin telaffuzunda üst ön dişlerin hiçbir etkisi yoktur.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Yanlış",
+    "className": "6. Sınıf",
+    "topic": "2. Peltek Harfler",
+    "type": "Doğru/Yanlış",
+    "options": [],
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicName": "2. Peltek Harfler",
+    "difficulty": "Kolay",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "qPYh9QRMvAwNJt7LS1wi"
+  },
+  {
+    "topic": "2. Peltek Harfler",
+    "correctAnswer": "göstermek",
+    "difficulty": "Kolay",
+    "topicName": "2. Peltek Harfler",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "className": "6. Sınıf",
+    "type": "Boşluk Doldurma",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
     "options": [
       "göstermek",
       "dinlemek",
       "unutmak",
       "kaçınmak"
     ],
-    "topic": "2. Peltek Harfler"
+    "text": "Türkçede peltek seslendirilen bir harf bulunmadığı için bu harflerin seslendirilmesine özen ___ gerekir.",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "ryv4NVX1H9nQlR5G2ApY"
   },
   {
-    "id": "w1oVMf5dnolJY9JqwaXe",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Kolay",
-    "className": "6. Sınıf",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "text": "Peltek harfler dil ve ön dişlerin uçlarından çıkarılır.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "topicName": "2. Peltek Harfler",
+    "options": [
+      "س",
+      "ذ",
+      "ج",
+      "ر"
+    ],
     "topic": "2. Peltek Harfler",
-    "options": [],
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "correctAnswer": "Doğru"
-  },
-  {
-    "id": "wHm1j9m7umJTcUTjlXOj",
-    "difficulty": "Orta",
-    "correctAnswer": "Dil ve ön dişlerin uçları",
+    "correctAnswer": "ذ",
     "unitId": "waqliNVrLS4mJP6QVbBS",
     "topicName": "2. Peltek Harfler",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Kolay",
+    "type": "Çoktan Seçmeli",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "text": "Aşağıdaki harflerden hangisi Kur'an-ı Kerim'deki peltek harflerden biridir?",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "Uqw1Cr2Y5bOklc0NoG9H"
+  },
+  {
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "type": "Doğru/Yanlış",
+    "correctAnswer": "Doğru",
+    "text": "Peltek harfler dil ve ön dişlerin uçlarından çıkarılır.",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicName": "2. Peltek Harfler",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "options": [],
+    "className": "6. Sınıf",
+    "difficulty": "Kolay",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "2. Peltek Harfler",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "w1oVMf5dnolJY9JqwaXe"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "2. Peltek Harfler",
     "options": [
       "Boğaz ve yanaklar",
       "Dudaklar ve dişler",
       "Dil ve ön dişlerin uçları",
       "Damak ve küçük dil"
     ],
-    "topic": "2. Peltek Harfler",
+    "className": "6. Sınıf",
+    "topicName": "2. Peltek Harfler",
     "text": "Kur'an alfabesinde peltek harflerin mahreci (çıkış yeri) aşağıdakilerden hangisidir?",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "type": "Çoktan Seçmeli",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "yYB4vMulwcREVhMGv0OA",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2. Peltek Harfler",
-    "topic": "2. Peltek Harfler",
-    "difficulty": "Zor",
-    "options": [
-      "ب",
-      "م",
-      "و",
-      "ث"
-    ],
     "unitId": "waqliNVrLS4mJP6QVbBS",
-    "text": "Aşağıdaki harflerden hangisi dudak harfleri grubunda yer almaz?",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
-    "correctAnswer": "ث",
-    "type": "Çoktan Seçmeli"
+    "difficulty": "Orta",
+    "correctAnswer": "Dil ve ön dişlerin uçları",
+    "type": "Çoktan Seçmeli",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "wHm1j9m7umJTcUTjlXOj"
   },
   {
-    "id": "ygCqmu2Kej9fcrRyF3mL",
-    "topic": "2. Peltek Harfler",
-    "text": "Türk alfabesinde peltek harflere karşılık gelen özel bir ses bulunmamasının doğurduğu sonuç nedir?",
-    "type": "Çoktan Seçmeli",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
     "topicName": "2. Peltek Harfler",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
+    "correctAnswer": "telaffuzlarına",
+    "type": "Boşluk Doldurma",
+    "className": "6. Sınıf",
+    "topic": "2. Peltek Harfler",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Orta",
+    "options": [
+      "telaffuzlarına",
+      "yazılışlarına",
+      "renklerine",
+      "sayılarına"
+    ],
+    "text": "Peltek harflerin mahreçleri doğru bir şekilde öğrenilmeli ve ___ dikkat edilmelidir.",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "WM78HQe02QcNlKfGNMr2"
+  },
+  {
     "options": [
       "Bu harflerin okunmasına özen gösterilmelidir",
       "Bu harfler tamamen okunmaz",
       "Sadece elif harfi okunur",
       "Peltek harfler kalın okunur"
     ],
-    "difficulty": "Zor",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
-    "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "correctAnswer": "Bu harflerin okunmasına özen gösterilmelidir",
     "className": "6. Sınıf",
-    "unitId": "waqliNVrLS4mJP6QVbBS"
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "Çoktan Seçmeli",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "topic": "2. Peltek Harfler",
+    "topicName": "2. Peltek Harfler",
+    "text": "Türk alfabesinde peltek harflere karşılık gelen özel bir ses bulunmamasının doğurduğu sonuç nedir?",
+    "difficulty": "Zor",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "ygCqmu2Kej9fcrRyF3mL"
   },
   {
-    "id": "zZSg8rpstnM798dsWpMf",
+    "options": [
+      "ب",
+      "م",
+      "و",
+      "ث"
+    ],
+    "topicName": "2. Peltek Harfler",
+    "topic": "2. Peltek Harfler",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "ث",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "text": "Aşağıdaki harflerden hangisi dudak harfleri grubunda yer almaz?",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "yYB4vMulwcREVhMGv0OA"
+  },
+  {
+    "correctAnswer": "boğaz",
+    "className": "6. Sınıf",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "difficulty": "Zor",
+    "options": [
+      "boğaz",
+      "damak",
+      "diş",
+      "burun"
+    ],
+    "type": "Boşluk Doldurma",
+    "topic": "2. Peltek Harfler",
+    "topicName": "2. Peltek Harfler",
+    "text": "Kur'an alfabesindeki harfler çıkış yerlerine göre dudak, dil ve ___ harfleri olmak üzere üçe ayrılır.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "Zt7rkUhCkXRWITdSH7G5"
+  },
+  {
+    "correctAnswer": "ظ",
+    "text": "Peltek harflerden hangisi kalın ve kuvvetli bir ses özelliğine sahiptir?",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "type": "Çoktan Seçmeli",
     "options": [
       "ث",
@@ -683,20 +570,13 @@
       "ظ",
       "س"
     ],
-    "unitId": "waqliNVrLS4mJP6QVbBS",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Peltek harflerden hangisi kalın ve kuvvetli bir ses özelliğine sahiptir?",
-    "correctAnswer": "ظ",
-    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
     "courseId": "jNuWVWjo3Mq4RegZIVVH",
-    "topic": "2. Peltek Harfler",
-    "topicName": "2. Peltek Harfler",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211293,
-      "nanoseconds": 892000000
-    },
     "difficulty": "Orta",
-    "className": "6. Sınıf"
+    "topicName": "2. Peltek Harfler",
+    "topic": "2. Peltek Harfler",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "createdAt": "2026-09-12T11:08:13.892Z",
+    "id": "zZSg8rpstnM798dsWpMf"
   }
 ]

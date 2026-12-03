@@ -13,6 +13,7 @@ import {
     ChevronDown, ChevronUp, Settings2, UserPlus, X, Flag, Sparkles
 } from "lucide-react";
 import Link from "next/link";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { getQuestionsFromBank, type GetQuizOutput } from "@/lib/quiz-actions";
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
@@ -352,7 +353,7 @@ function TeamCompetitionComponent() {
 
                             // 1. Önce yerel JSON dosyasını dene (0ms, 0 Firestore reads)
                             try {
-                                const fileRes = await fetch('/curriculum/guest-students.json');
+                                const fileRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
                                 if (fileRes.ok) {
                                     allGuests = await fileRes.json();
                                 }
@@ -382,7 +383,7 @@ function TeamCompetitionComponent() {
                 } else {
                     let allGuests: UserProfile[] = [];
                     try {
-                        const fileRes = await fetch('/curriculum/guest-students.json');
+                        const fileRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
                         if (fileRes.ok) allGuests = await fileRes.json();
                     } catch {}
                     if (allGuests.length > 0) {

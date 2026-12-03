@@ -13,6 +13,7 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import type { UserProfile, Course, Unit, Topic, SchoolClass } from "@/lib/types";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { useAuth } from "@/context/auth-context";
 import { Loader2 } from "lucide-react";
 import { SelectionGrid } from "@/components/selection-grid";
@@ -87,7 +88,7 @@ export function TakimYarismaSetupClientPage({ gameConfig }: { gameConfig: any })
       try {
         // 1. STATİK MANIFEST ÖNCELİĞİ (0 FIRESTORE READS):
         try {
-          const mRes = await fetch('/curriculum/manifest.json');
+          const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
           if (mRes.ok) {
             const mData = await mRes.json();
             const studentClassName = user.class?.split(' - ')[0]?.trim();

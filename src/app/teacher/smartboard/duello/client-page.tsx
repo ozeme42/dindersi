@@ -13,6 +13,7 @@ import { db } from "@/lib/firebase";
 import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useAuth } from "@/context/auth-context";
 import { SelectionGrid } from "@/components/selection-grid";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { useToast } from "@/hooks/use-toast";
 
 const steps = [
@@ -54,7 +55,7 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
       setIsLoading(true);
       try {
         const [manifestRes, coursesSnapshot, classesSnapshot] = await Promise.all([
-          fetch('/curriculum/manifest.json').catch(() => null),
+          fetchCurriculumFresh('/curriculum/manifest.json').catch(() => null),
           getDocs(query(collection(db, "courses"), orderBy("title"))).catch(() => null),
           getDocs(query(collection(db, "classes"), orderBy("createdAt", "asc"))).catch(() => null)
         ]);

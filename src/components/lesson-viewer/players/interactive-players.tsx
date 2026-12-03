@@ -11,6 +11,7 @@ import {
 import { Button } from '@/components/ui/button';
 import { cn, transformGoogleDriveImageUrl } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import { PresentationDrawingBoard } from '@/components/presentation-drawing-board';
 import type { 
     VisualStep, AnagramStep, AnagramGameStep, 
@@ -1452,8 +1453,8 @@ export function MatchingPlayer({
 
                     if (rawPairs.length === 0) {
                         const [yazRes, actRes] = await Promise.all([
-                            fetch(`/curriculum/yazilacaklar/${topicId}.json?v=${Date.now()}`).catch(() => null),
-                            fetch(`/curriculum/activities/${topicId}.json?v=${Date.now()}`).catch(() => null),
+                            fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`).catch(() => null),
+                            fetchCurriculumFresh(`/curriculum/activities/${topicId}.json`).catch(() => null),
                         ]);
                         const seen = new Set<string>();
                         if (yazRes && yazRes.ok) {

@@ -16,6 +16,7 @@ import { doc, getDoc, getDocs, collection, onSnapshot, writeBatch, serverTimesta
 import { db } from "@/lib/firebase";
 import { CourseSidebar } from "@/components/course-sidebar";
 import { getCachedSteps, setCachedSteps, isGameStep } from "@/lib/lesson-cache";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 
 type LocalProgress = {
     answers: { [stepIndex: number]: any };
@@ -98,7 +99,7 @@ function PageContent() {
             setTimeout(async () => {
                 try {
                     let freshSteps: LessonStep[] | null = null;
-                    const res = await fetch(`/curriculum/flows/${contentId}.json?v=${Date.now()}`, { cache: 'no-cache' });
+                    const res = await fetchCurriculumFresh(`/curriculum/flows/${contentId}.json`);
                     if (res.ok) {
                         const json = await res.json();
                         if (Array.isArray(json) && json.length > 0) freshSteps = json;
@@ -133,7 +134,7 @@ function PageContent() {
 
         // 1. STATİK ÖNCELİK: /curriculum/flows/${contentId}.json (0ms, 0 Firestore reads)
         try {
-            const res = await fetch(`/curriculum/flows/${contentId}.json?v=${Date.now()}`, { cache: 'no-cache' });
+            const res = await fetchCurriculumFresh(`/curriculum/flows/${contentId}.json`);
             if (res.ok) {
                 const steps = await res.json();
                 if (Array.isArray(steps) && steps.length > 0) {
@@ -192,7 +193,7 @@ function PageContent() {
             const [progressSnap, userSnap, manifestRes] = await Promise.all([
                 user ? getDoc(doc(db, 'users', user.uid, 'progress', courseId)) : Promise.resolve(null),
                 user ? getDoc(doc(db, 'users', user.uid)) : Promise.resolve(null),
-                fetch('/curriculum/manifest.json')
+                fetchCurriculumFresh('/curriculum/manifest.json')
             ]);
             
             const mergedProgress: UserProgress = {};

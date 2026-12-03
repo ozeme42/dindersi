@@ -1,410 +1,49 @@
 [
   {
-    "id": "2CWKyeQGnMGzZXXbdAFG",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "difficulty": "Orta",
-    "className": "6",
     "text": "“Namaz, dinin ___.” hadisi, namazın İslam dinindeki merkezi yerini belirtir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
     "type": "Boşluk Doldurma",
-    "correctAnswer": "direğidir",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "difficulty": "Orta",
     "options": [
       "temelidir",
       "kapısıdır",
       "direğidir",
       "çatısıdır"
     ],
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "correctAnswer": "direğidir",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "2CWKyeQGnMGzZXXbdAFG"
   },
   {
-    "id": "3483hYXhIF40W7LJS4PE",
+    "text": "Peygamber Efendimiz namazı neden cennetin anahtarına benzetmiştir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Çünkü sadece namaz kılanlar cennete girebilir.",
       "Çünkü namaz cennete giden yolu açar.",
       "Çünkü namaz çok zor bir ibadettir.",
       "Çünkü cennete anahtarla girilir."
     ],
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "correctAnswer": "Çünkü namaz cennete giden yolu açar.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Kolay",
-    "className": "6",
-    "text": "Peygamber Efendimiz namazı neden cennetin anahtarına benzetmiştir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "correctAnswer": "Çünkü namaz cennete giden yolu açar."
-  },
-  {
-    "id": "BaZeZ1cHK2GqSWCNv7uj",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "difficulty": "Kolay",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Çoktan Seçmeli",
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "text": "Namaz ibadeti, Kur'an-ı Kerim'de hangi terimle de ifade edilir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "correctAnswer": "Salat",
-    "options": [
-      "Sıyam",
-      "Zekat",
-      "Salat",
-      "Hac"
-    ],
-    "topic": "2. Peygamberimizin Hayatında Namaz"
-  },
-  {
-    "id": "BoMDqJC4JwhRASGKgRYC",
-    "options": [],
-    "text": "Kur'an-ı Kerim'de namaz için kullanılan terimlerden biri de \"salat\"tır.",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "difficulty": "Kolay",
-    "type": "Doğru/Yanlış",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "correctAnswer": "Doğru"
-  },
-  {
-    "id": "D9qSnUJ5X7dBN3hZEvFv",
-    "correctAnswer": "Doğru",
-    "text": "Peygamber Efendimiz, namazı cennetin anahtarı olarak nitelendirmiştir.",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
     "topic": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Kolay",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "options": []
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "3483hYXhIF40W7LJS4PE"
   },
   {
-    "id": "EU5RsjIHZl7k0oPMEKDs",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Orta",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "options": [],
-    "text": "Peygamber Efendimiz'in, \"Namazı gözünün nuru\" olarak görmesi, namazın kendisine bir yük olduğunu ifade eder.",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "correctAnswer": "Yanlış"
-  },
-  {
-    "id": "FIasTtewYzgneurEKLbM",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Boşluk Doldurma",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Peygamber Efendimiz namazı ___ olarak görmüştür.",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "correctAnswer": "gözünün nuru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "options": [
-      "yük",
-      "oyun",
-      "gözünün nuru",
-      "sıkıntı"
-    ],
-    "difficulty": "Kolay",
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "topic": "2. Peygamberimizin Hayatında Namaz"
-  },
-  {
-    "id": "FfJiY2ALq5EoIgwtfeDy",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "className": "6",
-    "options": [
-      "kolaylaştırılan",
-      "aksatılan",
-      "terkedilen",
-      "ertelenen"
-    ],
-    "correctAnswer": "aksatılan",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Boşluk Doldurma",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "text": "Peygamberimizin hayatındaki örnekliğe göre, namaz, şartlar ne kadar zor olursa olsun asla ___ bir ibadet değildir.",
-    "difficulty": "Orta"
-  },
-  {
-    "id": "HHxR5OH2Bl4ZJOaE9IdK",
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "options": [
-      "Fiziksel temizlik sağladığını.",
-      "Günahları silip yok ettiğini.",
-      "İnsanları dünyadan uzaklaştırdığını.",
-      "Sadece ruhsal bir ibadet olduğunu."
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Çoktan Seçmeli",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "correctAnswer": "Günahları silip yok ettiğini.",
-    "text": "Peygamber Efendimiz'in beş vakit namazı, kirleri temizleyen bir nehir benzetmesiyle açıklaması, namazın hangi etkisini belirtir?",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "HVldJhzYma7BtqCrW0GE",
-    "text": "Yüce Allah'ın \"Namazı dosdoğru kılın...\" ayeti, namazın sadece şeklen yerine getirilmesinin yeterli olduğunu belirtir.",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "options": [],
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Doğru/Yanlış",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "className": "6",
-    "difficulty": "Zor",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    }
-  },
-  {
-    "id": "I6Nv60CCEKwGyNqFqZ3L",
-    "options": [
-      "Namazın sadece cemaatle kılınması gerektiğini.",
-      "Namazın insanlara manevi huzur verdiğini.",
-      "Namaz vaktinin gelmesini istemediğini.",
-      "Namazın zor bir ibadet olduğunu."
-    ],
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Orta",
-    "text": "Peygamber Efendimiz'in Hz. Bilal'e \"Kalk ey Bilal! Ezan okuyup da namaz kılmamızı sağlayarak bizi rahatlat!\" demesi, namazın hangi yönünü vurgular?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "correctAnswer": "Namazın insanlara manevi huzur verdiğini.",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Çoktan Seçmeli"
-  },
-  {
-    "id": "IKKiUUuWc55eOL9oKuUO",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "difficulty": "Zor",
-    "correctAnswer": "Allah'ın nimetlerine şükrederek O'na yönelmesini.",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Evrendeki bütün canlıların Allah'ı kendi dilleriyle zikretmesi (Güneşin ısıtması, Ayın aydınlatması gibi) insanların namaz ibadetiyle hangi ilişkiyi kurmasını teşvik eder?",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Çoktan Seçmeli",
-    "options": [
-      "Doğayı taklit etmesini.",
-      "Doğanın bir parçası olduğunu anlamasını.",
-      "Allah'ın nimetlerine şükrederek O'na yönelmesini.",
-      "Bilimsel araştırmalar yapmasını."
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "IoPJpPYtptDBH0tDSMjY",
-    "text": "Peygamber Efendimiz'e zor ve sıkıntılı zamanlarda huzur veren ibadet aşağıdakilerden hangisidir?",
-    "type": "Çoktan Seçmeli",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "correctAnswer": "Namaz",
-    "options": [
-      "Oruç",
-      "Zekat",
-      "Namaz",
-      "Hac"
-    ],
-    "difficulty": "Kolay",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "unitId": "ARSRniTfx324ZswltLyy"
-  },
-  {
-    "id": "Oe8COLn5Othr6vRhgC0M",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "vaktinde",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "options": [
-      "cemaatle",
-      "vaktinde",
-      "uzun",
-      "kısık sesle"
-    ],
-    "className": "6",
-    "text": "Abdullah bin Mesud'un aktardığına göre, Allah katında en güzel amel ___ kılınan namazdır.",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "difficulty": "Orta",
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    }
-  },
-  {
-    "id": "PFuACBgPoJblzIsQuNTv",
-    "options": [
-      "oruçtur",
-      "zekattır",
-      "namazdır",
-      "hacdır"
-    ],
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "className": "6",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Kolay",
-    "text": "“Cennetin anahtarı ___.” hadisinde, ibadetin önemi vurgulanmıştır.",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "correctAnswer": "namazdır",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    }
-  },
-  {
-    "id": "QGjxwOXzoSdfujiRco8G",
-    "correctAnswer": "İnanma, sığınma ve dua etme gibi manevi ihtiyaçları karşılaması.",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Çoktan Seçmeli",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "text": "Namazın, insanın ruh sağlığını koruması için yapabileceği en önemli ibadet olmasının nedeni aşağıdakilerden hangisidir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "difficulty": "Orta",
-    "options": [
-      "Maddi ihtiyaçları karşılaması.",
-      "Sadece bedensel faydaları olması.",
-      "İnanma, sığınma ve dua etme gibi manevi ihtiyaçları karşılaması.",
-      "Sadece toplumsal faydaları olması."
-    ],
-    "className": "6"
-  },
-  {
-    "id": "YVyD4LvaET1phICI7b7G",
-    "correctAnswer": "Doğru",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "options": [],
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "type": "Doğru/Yanlış",
-    "text": "Peygamber Efendimiz, beş vakit namazın günahları silip yok ettiğini, bir nehirde yıkanmanın kiri temizlemesine benzeterek açıklamıştır.",
-    "className": "6",
-    "topic": "2. Peygamberimizin Hayatında Namaz"
-  },
-  {
-    "id": "aHbLT1yRh1ciXf8G7UVn",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "correctAnswer": "Rabbiyle",
     "text": "Peygamber Efendimiz, bir müminin namaz kıldığında ___ özel olarak konuştuğunu buyurmuştur.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
     "options": [
       "meleklerle",
@@ -412,92 +51,127 @@
       "Rabbiyle",
       "insanlarla"
     ],
-    "className": "6",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
+    "correctAnswer": "Rabbiyle",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
     "topic": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Boşluk Doldurma",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "aHbLT1yRh1ciXf8G7UVn"
   },
   {
-    "id": "b1RcMaCMUaW8i6SAkHT1",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Peygamber Efendimiz, müezzini Hz. Bilal'e ezan okumasını söyleyerek kendilerini ___ istedi.",
     "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "className": "6",
+    "difficulty": "Kolay",
     "options": [
       "dinlendirmesini",
       "rahatlatmasını",
       "uyandırmasını",
       "sevindirmesini"
     ],
-    "difficulty": "Kolay",
-    "text": "Peygamber Efendimiz, müezzini Hz. Bilal'e ezan okumasını söyleyerek kendilerini ___ istedi.",
     "correctAnswer": "rahatlatmasını",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "b1RcMaCMUaW8i6SAkHT1"
   },
   {
-    "id": "cRyNwIloUFtdiqUVzpkZ",
-    "options": [],
+    "text": "Namaz ibadeti, Kur'an-ı Kerim'de hangi terimle de ifade edilir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Sıyam",
+      "Zekat",
+      "Salat",
+      "Hac"
+    ],
+    "correctAnswer": "Salat",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "BaZeZ1cHK2GqSWCNv7uj"
+  },
+  {
+    "text": "Kur'an-ı Kerim'de namaz için kullanılan terimlerden biri de \"salat\"tır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "BoMDqJC4JwhRASGKgRYC"
+  },
+  {
+    "text": "Namaz, insanın sadece maddi ihtiyaçlarını karşılamasına yardımcı olur.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
     "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "text": "Namaz, insanın sadece maddi ihtiyaçlarını karşılamasına yardımcı olur."
-  },
-  {
-    "id": "dxVFU60DxrvIrotudoZM",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Doğru",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "difficulty": "Orta",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "options": [],
     "topic": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Doğru/Yanlış",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "text": "Peygamber Efendimiz, savaş zamanlarında bile namaz kılmayı ihmal etmemiştir.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz"
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "cRyNwIloUFtdiqUVzpkZ"
   },
   {
-    "id": "e42Gan8QKfTbc7qwALjz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "type": "Boşluk Doldurma",
+    "text": "Peygamber Efendimiz, namazı cennetin anahtarı olarak nitelendirmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "D9qSnUJ5X7dBN3hZEvFv"
+  },
+  {
+    "text": "Peygamber Efendimiz, savaş zamanlarında bile namaz kılmayı ihmal etmemiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "dxVFU60DxrvIrotudoZM"
+  },
+  {
+    "text": "Peygamber Efendimiz, namazı ___ kirleri temizleyen bir nehre benzeterek, günahları temizleyici özelliğini vurgulamıştır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "bedensel",
       "maddi",
@@ -505,214 +179,337 @@
       "dünyevi"
     ],
     "correctAnswer": "manevi",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "text": "Peygamber Efendimiz, namazı ___ kirleri temizleyen bir nehre benzeterek, günahları temizleyici özelliğini vurgulamıştır.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
     "className": "6",
-    "difficulty": "Zor",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "2. Peygamberimizin Hayatında Namaz"
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "e42Gan8QKfTbc7qwALjz"
   },
   {
-    "id": "f4deMSK0t4LAtGjDo6DW",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "difficulty": "Zor",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "text": "Peygamber Efendimiz'in, \"Namazı gözünün nuru\" olarak görmesi, namazın kendisine bir yük olduğunu ifade eder.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "correctAnswer": "Doğru",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "EU5RsjIHZl7k0oPMEKDs"
+  },
+  {
     "text": "Peygamber Efendimiz, gücü yetmeyenlerin namazı oturarak veya yan üstü yatarak kılabileceğini belirterek, namazın her durumda kılınabilirliğini vurgulamıştır.",
-    "options": [],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "Doğru/Yanlış",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "f4deMSK0t4LAtGjDo6DW"
   },
   {
-    "id": "gixx1ojJxGl3RGRHan6z",
+    "text": "Peygamberimizin hayatındaki örnekliğe göre, namaz, şartlar ne kadar zor olursa olsun asla ___ bir ibadet değildir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "kolaylaştırılan",
+      "aksatılan",
+      "terkedilen",
+      "ertelenen"
+    ],
+    "correctAnswer": "aksatılan",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "FfJiY2ALq5EoIgwtfeDy"
+  },
+  {
+    "text": "Peygamber Efendimiz namazı ___ olarak görmüştür.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "yük",
+      "oyun",
+      "gözünün nuru",
+      "sıkıntı"
+    ],
+    "correctAnswer": "gözünün nuru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "FIasTtewYzgneurEKLbM"
+  },
+  {
     "text": "Peygamber Efendimiz, Hz. Bilal'e ezan okuyarak kendilerini dinlendirmesini istemiştir.",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "className": "6",
     "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "difficulty": "Orta",
     "options": [],
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
     "correctAnswer": "Yanlış",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "avEzguf40OWvPgXJgHcz",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Orta"
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "gixx1ojJxGl3RGRHan6z"
   },
   {
-    "id": "hpKRExjv1CkjPV3bLHVz",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "text": "Peygamber Efendimiz'in beş vakit namazı, kirleri temizleyen bir nehir benzetmesiyle açıklaması, namazın hangi etkisini belirtir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Fiziksel temizlik sağladığını.",
+      "Günahları silip yok ettiğini.",
+      "İnsanları dünyadan uzaklaştırdığını.",
+      "Sadece ruhsal bir ibadet olduğunu."
+    ],
+    "correctAnswer": "Günahları silip yok ettiğini.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "HHxR5OH2Bl4ZJOaE9IdK"
+  },
+  {
     "text": "Evrendeki tüm varlıkların Allah'ı kendi dillerince tesbih etmesi, insanların Allah'a şükretme zorunluluğunu ortadan kaldırır.",
+    "type": "Doğru/Yanlış",
     "difficulty": "Zor",
     "options": [],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "topicId": "avEzguf40OWvPgXJgHcz",
     "correctAnswer": "Yanlış",
-    "topic": "2. Peygamberimizin Hayatında Namaz"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "hpKRExjv1CkjPV3bLHVz"
   },
   {
-    "id": "iS2TFukt23GqMflrrL7V",
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "text": "Yüce Allah'ın \"Namazı dosdoğru kılın...\" ayeti, namazın sadece şeklen yerine getirilmesinin yeterli olduğunu belirtir.",
+    "type": "Doğru/Yanlış",
     "difficulty": "Zor",
-    "correctAnswer": "Namazın zamanında ifa edilmesinin faziletine.",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "HVldJhzYma7BtqCrW0GE"
+  },
+  {
+    "text": "Peygamber Efendimiz'in Hz. Bilal'e \"Kalk ey Bilal! Ezan okuyup da namaz kılmamızı sağlayarak bizi rahatlat!\" demesi, namazın hangi yönünü vurgular?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Namazın sadece cemaatle kılınması gerektiğini.",
+      "Namazın insanlara manevi huzur verdiğini.",
+      "Namaz vaktinin gelmesini istemediğini.",
+      "Namazın zor bir ibadet olduğunu."
+    ],
+    "correctAnswer": "Namazın insanlara manevi huzur verdiğini.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "I6Nv60CCEKwGyNqFqZ3L"
+  },
+  {
+    "text": "Evrendeki bütün canlıların Allah'ı kendi dilleriyle zikretmesi (Güneşin ısıtması, Ayın aydınlatması gibi) insanların namaz ibadetiyle hangi ilişkiyi kurmasını teşvik eder?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Doğayı taklit etmesini.",
+      "Doğanın bir parçası olduğunu anlamasını.",
+      "Allah'ın nimetlerine şükrederek O'na yönelmesini.",
+      "Bilimsel araştırmalar yapmasını."
+    ],
+    "correctAnswer": "Allah'ın nimetlerine şükrederek O'na yönelmesini.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "IKKiUUuWc55eOL9oKuUO"
+  },
+  {
+    "text": "Peygamber Efendimiz'e zor ve sıkıntılı zamanlarda huzur veren ibadet aşağıdakilerden hangisidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Oruç",
+      "Zekat",
+      "Namaz",
+      "Hac"
+    ],
+    "correctAnswer": "Namaz",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "IoPJpPYtptDBH0tDSMjY"
+  },
+  {
+    "text": "Peygamber Efendimiz namaz kılmayı çok severdi ve ona huzur verirdi.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "id4QmozVBjqZ7OTCztgm"
+  },
+  {
     "text": "\"Allah katında en güzel amel hangisidir?\" sorusuna Resulullah'ın (sav) \"Vaktinde kılınan namaz.\" buyurması, namazın hangi özelliğine dikkat çeker?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Namazın cemaatle kılınmasının önemine.",
       "Namazın sadece farz olmasına.",
       "Namazın zamanında ifa edilmesinin faziletine.",
       "Namazın uzun kılınmasının sevabına."
     ],
-    "type": "Çoktan Seçmeli",
-    "topicId": "avEzguf40OWvPgXJgHcz",
+    "correctAnswer": "Namazın zamanında ifa edilmesinin faziletine.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6"
-  },
-  {
-    "id": "id4QmozVBjqZ7OTCztgm",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "options": [],
-    "difficulty": "Kolay",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "type": "Doğru/Yanlış",
-    "correctAnswer": "Doğru",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
     "topic": "2. Peygamberimizin Hayatında Namaz",
-    "text": "Peygamber Efendimiz namaz kılmayı çok severdi ve ona huzur verirdi."
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "iS2TFukt23GqMflrrL7V"
   },
   {
-    "id": "j0lCJZ858H83qCnddv0j",
-    "correctAnswer": "Namazı hiçbir zaman ihmal etmediğini.",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Çoktan Seçmeli",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "difficulty": "Orta",
     "text": "Hz. Huzeyfe'nin \"Ben Peygamber Efendimiz'le birlikte savaş zamanında namaz kıldım.\" sözü, Peygamberimizin namaz ibadetiyle ilgili hangi özelliğini gösterir?",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Namazı sadece özel zamanlarda kıldığını.",
       "Namazı hiçbir zaman ihmal etmediğini.",
       "Namazı savaşta cemaatle kıldığını.",
       "Namazı zor durumda bırakabildiğini."
     ],
-    "className": "6",
+    "correctAnswer": "Namazı hiçbir zaman ihmal etmediğini.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
     "topic": "2. Peygamberimizin Hayatında Namaz",
-    "topicId": "avEzguf40OWvPgXJgHcz"
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "j0lCJZ858H83qCnddv0j"
   },
   {
-    "id": "j8Djq0ozVfY2j55Ejk3P",
+    "text": "Yüce Allah'ın \"Namazı dosdoğru kılın...\" ayetiyle namazı emretmesinin temel gerekçelerinden biri nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "İnsanın var olması ve sahip olduğu nimetlere karşı şükretmesi.",
       "İnsanların bir araya gelmesini sağlamak.",
       "İnsanları disipline etmek.",
       "Sadece belli kişilerin namaz kılması."
     ],
-    "text": "Yüce Allah'ın \"Namazı dosdoğru kılın...\" ayetiyle namazı emretmesinin temel gerekçelerinden biri nedir?",
-    "difficulty": "Orta",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "type": "Çoktan Seçmeli",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "correctAnswer": "İnsanın var olması ve sahip olduğu nimetlere karşı şükretmesi.",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "topicName": "2. Peygamberimizin Hayatında Namaz"
-  },
-  {
-    "id": "jCsBb9TGjNe6ixEyNGMe",
-    "correctAnswer": "Doğru",
-    "difficulty": "Orta",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "text": "Namaz, kulun Rabb'iyle kurduğu özel bir bağ olarak kabul edilir.",
-    "options": [],
-    "topicId": "avEzguf40OWvPgXJgHcz",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "className": "6"
-  },
-  {
-    "id": "jzKOxF4cVgWYfUaKygxK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "type": "Doğru/Yanlış",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "correctAnswer": "Doğru",
-    "text": "Peygamber Efendimiz, namazı bir Müslüman olmanın en önemli alametlerinden biri olarak görmüştür.",
     "className": "6",
-    "difficulty": "Zor",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "options": []
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "j8Djq0ozVfY2j55Ejk3P"
   },
   {
-    "id": "jzSQ3Ilum4ulqYJT0ZSk",
+    "text": "Namaz, kulun Rabb'iyle kurduğu özel bir bağ olarak kabul edilir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "jCsBb9TGjNe6ixEyNGMe"
+  },
+  {
+    "text": "Peygamber Efendimiz, namazı bir Müslüman olmanın en önemli alametlerinden biri olarak görmüştür.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "jzKOxF4cVgWYfUaKygxK"
+  },
+  {
     "text": "Peygamber Efendimiz, zor ve sıkıntılı zamanlarında ___ vaktini gözlerdi.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "yemek",
       "uyku",
@@ -720,156 +517,183 @@
       "çalışma"
     ],
     "correctAnswer": "namaz",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "type": "Boşluk Doldurma",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
-    "difficulty": "Kolay",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
     "topic": "2. Peygamberimizin Hayatında Namaz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    }
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "jzSQ3Ilum4ulqYJT0ZSk"
   },
   {
-    "id": "k7dO6uehPDYMZvk0DADT",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
     "text": "Peygamber Efendimiz, namazı dinin çatısı olarak ifade etmiştir.",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "className": "6",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
     "type": "Doğru/Yanlış",
     "difficulty": "Kolay",
     "options": [],
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
     "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "k7dO6uehPDYMZvk0DADT"
   },
   {
-    "id": "kNoEecTxCpDb0sxR1kt7",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "text": "Peygamber Efendimiz'in namazı hiçbir zaman yük olarak görmemesi ve şartlar ne kadar zor olursa olsun aksatmaması, namazın Müslümanlar için hangi anlamını pekiştirir?",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
     "options": [
       "Sadece özel kişilerin yapması gereken bir ibadet olduğunu.",
       "İnsanların sadece zor zamanlarda sığınacağı bir eylem olduğunu.",
       "Müslüman hayatının ayrılmaz ve vazgeçilmez bir parçası olduğunu.",
       "Sadece dini liderlerin örnek alması gereken bir davranış olduğunu."
     ],
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "className": "6",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Peygamber Efendimiz'in namazı hiçbir zaman yük olarak görmemesi ve şartlar ne kadar zor olursa olsun aksatmaması, namazın Müslümanlar için hangi anlamını pekiştirir?",
     "correctAnswer": "Müslüman hayatının ayrılmaz ve vazgeçilmez bir parçası olduğunu.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Çoktan Seçmeli"
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "kNoEecTxCpDb0sxR1kt7"
   },
   {
-    "id": "kQzlW2yvn0KG1p1DKQz2",
-    "topicId": "avEzguf40OWvPgXJgHcz",
     "text": "Kur'an-ı Kerim'de namaz kelimesi ___ olarak da geçer.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "dua",
       "salat",
       "ibadet",
       "secde"
     ],
-    "type": "Boşluk Doldurma",
     "correctAnswer": "salat",
-    "difficulty": "Kolay",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "unitId": "ARSRniTfx324ZswltLyy"
-  },
-  {
-    "id": "ltrDZiD4zE4pUK345mhL",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "correctAnswer": "huşu içinde",
-    "className": "6",
-    "text": "Kur'an-ı Kerim'de geçen \"Namazı dosdoğru kılın...\" ayeti, namazın sadece şekil olarak değil, aynı zamanda ___ yönüyle de önemine işaret eder.",
     "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "kQzlW2yvn0KG1p1DKQz2"
+  },
+  {
+    "text": "Kur'an-ı Kerim'de geçen \"Namazı dosdoğru kılın...\" ayeti, namazın sadece şekil olarak değil, aynı zamanda ___ yönüyle de önemine işaret eder.",
     "type": "Boşluk Doldurma",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "difficulty": "Zor",
     "options": [
       "cemaatle",
       "huşu içinde",
       "gizlice",
       "hızlıca"
     ],
-    "difficulty": "Zor"
+    "correctAnswer": "huşu içinde",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "ltrDZiD4zE4pUK345mhL"
   },
   {
-    "id": "n6zC4sM2cu70WYEC1nBg",
     "text": "Peygamber Efendimiz, namazın dinimizdeki önemini vurgulamak için hangi benzetmeyi kullanmıştır?",
     "type": "Çoktan Seçmeli",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Dinin direği",
+    "difficulty": "Kolay",
     "options": [
       "Dinin kapısı",
       "Dinin direği",
       "Dinin yolu",
       "Dinin güneşi"
     ],
-    "difficulty": "Kolay",
-    "className": "6",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "rMwKI4H6HqvSL5Z3HAza",
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Orta",
+    "correctAnswer": "Dinin direği",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Peygamber Efendimiz'in \"Bir Mümin namaz kıldığı zaman Rabb'iyle özel olarak konuşmaktadır.\" hadisi, namazın hangi yönünü ön plana çıkarır?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
     "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "n6zC4sM2cu70WYEC1nBg"
+  },
+  {
+    "text": "Abdullah bin Mesud'un aktardığına göre, Allah katında en güzel amel ___ kılınan namazdır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "cemaatle",
+      "vaktinde",
+      "uzun",
+      "kısık sesle"
+    ],
+    "correctAnswer": "vaktinde",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "Oe8COLn5Othr6vRhgC0M"
+  },
+  {
+    "text": "“Cennetin anahtarı ___.” hadisinde, ibadetin önemi vurgulanmıştır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "oruçtur",
+      "zekattır",
+      "namazdır",
+      "hacdır"
+    ],
+    "correctAnswer": "namazdır",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "PFuACBgPoJblzIsQuNTv"
+  },
+  {
+    "text": "Namazın, insanın ruh sağlığını koruması için yapabileceği en önemli ibadet olmasının nedeni aşağıdakilerden hangisidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Maddi ihtiyaçları karşılaması.",
+      "Sadece bedensel faydaları olması.",
+      "İnanma, sığınma ve dua etme gibi manevi ihtiyaçları karşılaması.",
+      "Sadece toplumsal faydaları olması."
+    ],
+    "correctAnswer": "İnanma, sığınma ve dua etme gibi manevi ihtiyaçları karşılaması.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "QGjxwOXzoSdfujiRco8G"
+  },
+  {
+    "text": "Peygamber Efendimiz'in \"Bir Mümin namaz kıldığı zaman Rabb'iyle özel olarak konuşmaktadır.\" hadisi, namazın hangi yönünü ön plana çıkarır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Toplumsal bir ibadet olduğunu.",
       "Bireysel bir dua ve iletişim aracı olduğunu.",
@@ -877,69 +701,19 @@
       "Sadece dünya işleri için olduğunu."
     ],
     "correctAnswer": "Bireysel bir dua ve iletişim aracı olduğunu.",
-    "unitId": "ARSRniTfx324ZswltLyy"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "rMwKI4H6HqvSL5Z3HAza"
   },
   {
-    "id": "tFVIwgyhaSXepfYOdXlE",
-    "className": "6",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "text": "Peygamber Efendimiz namazı ne olarak nitelendirmiştir?",
-    "options": [
-      "Bir görev",
-      "Bir zorunluluk",
-      "Gözünün nuru",
-      "Bir yük"
-    ],
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "correctAnswer": "Gözünün nuru"
-  },
-  {
-    "id": "tMfzR7KrHNXkGxkG8kRY",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "correctAnswer": "Doğru",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Orta",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "className": "6",
-    "text": "Abdullah bin Mesud'a göre Allah katında en güzel amel, vaktinde kılınan namazdır.",
-    "options": []
-  },
-  {
-    "id": "teB9PkSjndsFkqmnlIbY",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "correctAnswer": "şükrünün",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "text": "Namazın kul ile Rabbi arasında özel bir bağ kurması, aynı zamanda insanın Yüce Allah'a karşı ___ en büyük göstergesidir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
+    "type": "Boşluk Doldurma",
     "difficulty": "Zor",
     "options": [
       "güveninin",
@@ -947,106 +721,152 @@
       "şükrünün",
       "korkusunun"
     ],
-    "type": "Boşluk Doldurma"
+    "correctAnswer": "şükrünün",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "teB9PkSjndsFkqmnlIbY"
   },
   {
-    "id": "tn0wpstyYnghEMjkSx99",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "correctAnswer": "Namazın her durumda kolaylaştırılabileceğini.",
+    "text": "Peygamber Efendimiz namazı ne olarak nitelendirmiştir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Bir görev",
+      "Bir zorunluluk",
+      "Gözünün nuru",
+      "Bir yük"
+    ],
+    "correctAnswer": "Gözünün nuru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "tFVIwgyhaSXepfYOdXlE"
+  },
+  {
+    "text": "Abdullah bin Mesud'a göre Allah katında en güzel amel, vaktinde kılınan namazdır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "tMfzR7KrHNXkGxkG8kRY"
+  },
+  {
+    "text": "Peygamberimizin, \"Namazı ayakta kıl. Eğer buna gücün yetmezse oturarak kıl. Buna da gücün yetmezse o zaman yan üstü yatarak kıl.\" hadisi hangi ilkeyi vurgular?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Namazın sadece ayakta kılınması gerektiğini.",
       "Namazın her durumda kolaylaştırılabileceğini.",
       "Namazın sadece sağlıklı kişilere farz olduğunu.",
       "Namazın sadece farz namazlar için geçerli olduğunu."
     ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "correctAnswer": "Namazın her durumda kolaylaştırılabileceğini.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "difficulty": "Zor",
-    "type": "Çoktan Seçmeli",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
     "topic": "2. Peygamberimizin Hayatında Namaz",
-    "text": "Peygamberimizin, \"Namazı ayakta kıl. Eğer buna gücün yetmezse oturarak kıl. Buna da gücün yetmezse o zaman yan üstü yatarak kıl.\" hadisi hangi ilkeyi vurgular?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    }
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "tn0wpstyYnghEMjkSx99"
   },
   {
-    "id": "v4qgvwvPIgcqsfVFWz33",
+    "text": "İnsanın inanma, sığınma ve dua etme gibi temel ___ ihtiyaçlarını karşılayan namaz, ruh sağlığı için önemlidir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "maddi",
       "bedensel",
       "sosyal",
       "manevi"
     ],
-    "type": "Boşluk Doldurma",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "text": "İnsanın inanma, sığınma ve dua etme gibi temel ___ ihtiyaçlarını karşılayan namaz, ruh sağlığı için önemlidir.",
-    "difficulty": "Orta",
     "correctAnswer": "manevi",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "v4qgvwvPIgcqsfVFWz33"
   },
   {
-    "id": "xZmvieeelINPKOlrRquR",
-    "topicId": "avEzguf40OWvPgXJgHcz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
+    "text": "Hz. Huzeyfe'nin anlattıklarına göre, Peygamber Efendimiz ___ zamanlarda bile namazını kılmayı ihmal etmemiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "barış",
       "savaş",
       "eğlence",
       "dinlenme"
     ],
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "text": "Hz. Huzeyfe'nin anlattıklarına göre, Peygamber Efendimiz ___ zamanlarda bile namazını kılmayı ihmal etmemiştir.",
-    "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "correctAnswer": "savaş",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Zor"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "xZmvieeelINPKOlrRquR"
   },
   {
-    "id": "yAhVvrQY0bTXK8HfnFsi",
-    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "text": "Peygamber Efendimiz, gücü yetmeyenlerin namazı önce oturarak, buna da gücü yetmezse ___ kılabileceğini belirtmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "dışarıda",
       "yan üstü yatarak",
       "sessizce",
       "cemaatsiz"
     ],
-    "difficulty": "Zor",
+    "correctAnswer": "yan üstü yatarak",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386289,
-      "nanoseconds": 798000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "yan üstü yatarak",
-    "topicId": "avEzguf40OWvPgXJgHcz",
     "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
     "topicName": "2. Peygamberimizin Hayatında Namaz",
-    "type": "Boşluk Doldurma",
-    "text": "Peygamber Efendimiz, gücü yetmeyenlerin namazı önce oturarak, buna da gücü yetmezse ___ kılabileceğini belirtmiştir."
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "yAhVvrQY0bTXK8HfnFsi"
+  },
+  {
+    "text": "Peygamber Efendimiz, beş vakit namazın günahları silip yok ettiğini, bir nehirde yıkanmanın kiri temizlemesine benzeterek açıklamıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "avEzguf40OWvPgXJgHcz",
+    "topicName": "2. Peygamberimizin Hayatında Namaz",
+    "topic": "2. Peygamberimizin Hayatında Namaz",
+    "createdAt": "2026-01-02T20:38:09.798Z",
+    "id": "YVyD4LvaET1phICI7b7G"
   }
 ]

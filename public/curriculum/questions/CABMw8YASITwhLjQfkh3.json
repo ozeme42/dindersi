@@ -1,296 +1,243 @@
 [
   {
-    "id": "03c0WYGoSXyGDCzHwi8l",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Çoktan Seçmeli",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "text": "Hz. Peygamber'in gençlerle iletişiminde onlara verdiği değerlerden biri, onların aile özlemini fark edip Medine'ye İslam'ı öğrenmeye gelen gençlere hangi tavsiyede bulunmasıdır?",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "correctAnswer": "Ailelerinin yanına dönüp öğrendiklerini öğretmelerini söylemesi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Medine'de kalmalarını emretmesi",
       "Aileleriyle bağlarını koparmalarını istemesi",
       "Ailelerinin yanına dönüp öğrendiklerini öğretmelerini söylemesi",
       "Başka şehirlere gitmelerini önermesi"
     ],
-    "className": "6",
-    "difficulty": "Orta",
+    "correctAnswer": "Ailelerinin yanına dönüp öğrendiklerini öğretmelerini söylemesi",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3"
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "03c0WYGoSXyGDCzHwi8l"
   },
   {
-    "id": "06VnnSs4ETMNVnqrwxOw",
-    "className": "6",
+    "text": "Hz. Peygamber'in gençlik yıllarındaki hangi özelliği onun insanların güvenini kazanmasını sağlamıştır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Zenginliği",
       "Asil soyu",
       "Çalışkanlığı ve dürüstlüğü",
       "Savaşçılığı"
     ],
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Çoktan Seçmeli",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "text": "Hz. Peygamber'in gençlik yıllarındaki hangi özelliği onun insanların güvenini kazanmasını sağlamıştır?",
     "correctAnswer": "Çalışkanlığı ve dürüstlüğü",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "06VnnSs4ETMNVnqrwxOw"
   },
   {
-    "id": "07uFIiCOcQWFgctIfJQh",
-    "className": "6",
+    "text": "Hz. Peygamber'in gençlere karşı merhametli ve kolaylaştırıcı bir öğretmen olduğunu belirten eşi kimdir? '...Allah beni sıkıntı verip zorlaştırıcı olarak göndermedi. Beni ancak kolaylaştırıcı bir öğretmen olarak gönderdi.'",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "Hz. Fatıma",
       "Ümmü Seleme",
       "Hz. Ayşe",
       "Hz. Hatice"
     ],
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Orta",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Hz. Peygamber'in gençlere karşı merhametli ve kolaylaştırıcı bir öğretmen olduğunu belirten eşi kimdir? '...Allah beni sıkıntı verip zorlaştırıcı olarak göndermedi. Beni ancak kolaylaştırıcı bir öğretmen olarak gönderdi.'",
     "correctAnswer": "Hz. Ayşe",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "07uFIiCOcQWFgctIfJQh"
   },
   {
-    "id": "1RE7FZi76FDzxkDYS1P1",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
     "text": "Hz. Peygamber, genç sahabilerin ___ keşfederek onları doğru bir şekilde yönlendirmiştir.",
-    "className": "6",
-    "difficulty": "Kolay",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "Boşluk Doldurma",
-    "correctAnswer": "Yeteneklerini",
+    "difficulty": "Kolay",
     "options": [
       "Akrabalarını",
       "Yeteneklerini",
       "Mal varlıklarını",
       "Evlerini"
     ],
+    "correctAnswer": "Yeteneklerini",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "1RE7FZi76FDzxkDYS1P1"
   },
   {
-    "id": "3AbFvUDCI7IGNnxVoBfj",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "text": "Peygamberimizin çevresindeki genç sahabilere karşı her zaman sert ve otoriter bir dil kullandığı doğrudur.",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "Doğru/Yanlış",
     "difficulty": "Kolay",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "className": "6",
-    "correctAnswer": "Yanlış",
     "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
     "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "3AbFvUDCI7IGNnxVoBfj"
   },
   {
-    "id": "3mMUOHUdhhXloCbFyK8G",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
+    "text": "Yüce Allah'ın Hz. Muhammed'i 'alemlere rahmet olarak gönderdik' buyurması, onun insanlarla olan iletişiminde hangi ilkenin temelini oluşturmuştur?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Korku ve tehdit",
       "Sertlik ve katılık",
       "Şefkat ve merhamet",
       "Mesafeli bir ilişki"
     ],
-    "type": "Çoktan Seçmeli",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "correctAnswer": "Şefkat ve merhamet",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "text": "Yüce Allah'ın Hz. Muhammed'i 'alemlere rahmet olarak gönderdik' buyurması, onun insanlarla olan iletişiminde hangi ilkenin temelini oluşturmuştur?",
-    "difficulty": "Zor",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "3sIZJYv3PECysxKa5dHG",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "correctAnswer": "Doğru",
-    "type": "Doğru/Yanlış",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
     "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "3mMUOHUdhhXloCbFyK8G"
+  },
+  {
     "text": "Hz. Peygamber, gençlere büyük görevler vermeden önce onlara inanç ve ibadet noktasında Allah'a karşı sorumluluklarını öğretmiştir.",
-    "options": [],
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    }
-  },
-  {
-    "id": "4TwwFtJbGA1RavLl8Gne",
-    "correctAnswer": "Yanlış",
     "type": "Doğru/Yanlış",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "text": "Hz. Peygamber, gençlerin yalnızca dini konularda görevlendirmiş, idari veya askeri konularda yetki vermekten kaçınmıştır.",
-    "difficulty": "Orta",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "difficulty": "Zor",
     "options": [],
-    "className": "6"
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "3sIZJYv3PECysxKa5dHG"
   },
   {
-    "id": "4iZEGxFnRM2HzHkeAzJE",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
+    "text": "Sahabiler, Hz. Peygamber'in söz ve davranışlarına karşı hangi tutumu sergilemişlerdir?",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Kolay",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "options": [
       "Umursamaz davranmışlardır",
       "Nasihatlerini dikkatle dinleyip uygulamışlardır",
       "Eleştirel yaklaşmışlardır",
       "Genellikle göz ardı etmişlerdir"
     ],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "correctAnswer": "Nasihatlerini dikkatle dinleyip uygulamışlardır",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Sahabiler, Hz. Peygamber'in söz ve davranışlarına karşı hangi tutumu sergilemişlerdir?"
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "4iZEGxFnRM2HzHkeAzJE"
   },
   {
-    "id": "5vtbOLfrOkNbQ3A0N3XW",
-    "className": "6",
+    "text": "Hz. Peygamber, gençlerin yalnızca dini konularda görevlendirmiş, idari veya askeri konularda yetki vermekten kaçınmıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
-    "correctAnswer": "Irk ayrımcılığı",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "4TwwFtJbGA1RavLl8Gne"
+  },
+  {
+    "text": "Ebu Zer (ra) ile Bilal Habeşi (ra) arasındaki tartışmada, Ebu Zer'in Bilal'i ten renginden dolayı aşağılaması üzerine Hz. Peygamber'in Ebu Zer'e söylediği uyarı cümlesi, onun cahiliyeden izler taşıdığını vurgulamıştır. Hz. Peygamber'in burada ima ettiği cahiliye izi, hangi tür bir ayrımcılıktır?",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "Yaş ayrımcılığı",
       "Eğitim ayrımcılığı",
       "Irk ayrımcılığı",
       "Statü ayrımcılığı"
     ],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "correctAnswer": "Irk ayrımcılığı",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Zor",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Boşluk Doldurma",
-    "text": "Ebu Zer (ra) ile Bilal Habeşi (ra) arasındaki tartışmada, Ebu Zer'in Bilal'i ten renginden dolayı aşağılaması üzerine Hz. Peygamber'in Ebu Zer'e söylediği uyarı cümlesi, onun cahiliyeden izler taşıdığını vurgulamıştır. Hz. Peygamber'in burada ima ettiği cahiliye izi, hangi tür bir ayrımcılıktır?"
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "5vtbOLfrOkNbQ3A0N3XW"
   },
   {
-    "id": "66N57lGudg9dcDvvPHyf",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "className": "6",
-    "difficulty": "Orta",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
     "text": "Yüce Allah, Hz. Muhammed'i (sav) insanlığa bir _______ olarak göndermiştir.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "rahmet",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "korkutucu",
       "uyarıcı",
       "rahmet",
       "cezalandırıcı"
-    ]
+    ],
+    "correctAnswer": "rahmet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "66N57lGudg9dcDvvPHyf"
   },
   {
-    "id": "6AmEQY5yTvOHp8De7kYr",
     "text": "Hz. Peygamber, Medine'ye İslam'ı öğrenmek amacıyla gelen gençlerin memleketlerini özlediğini fark edip, onlara ailelerinin yanına dönmelerini ve öğrendiklerini kendi toplumlarına ___ önermiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "Unutmalarını",
       "Gizlemelerini",
       "Öğretmelerini",
       "Değiştirmelerini"
     ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "className": "6",
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "correctAnswer": "Öğretmelerini",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "difficulty": "Orta",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "6AmEQY5yTvOHp8De7kYr"
   },
   {
-    "id": "6IPbUGn4wPJD3zWg5jrH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
+    "text": "Hz. Peygamber'in gençleri sorumluluk alma konusunda yetiştirmesinin en güzel örneklerinden biri kimdir?",
     "type": "Çoktan Seçmeli",
     "difficulty": "Orta",
     "options": [
@@ -299,1257 +246,320 @@
       "Muaz bin Cebel",
       "Kab bin Malik"
     ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "correctAnswer": "Muaz bin Cebel",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Hz. Peygamber'in gençleri sorumluluk alma konusunda yetiştirmesinin en güzel örneklerinden biri kimdir?",
-    "topicId": "CABMw8YASITwhLjQfkh3",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Muaz bin Cebel"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "6IPbUGn4wPJD3zWg5jrH"
   },
   {
-    "id": "6lyDlLdehZKncqS8ylCU",
+    "text": "Hz. Peygamber, gençlerle iletişim kurarken onları _______ amacıyla vaaz için belli günler kollamıştır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "bilgilendirmek",
       "yormak",
       "usandırmamak",
       "eğlendirmek"
     ],
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
     "correctAnswer": "usandırmamak",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Zor",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Hz. Peygamber, gençlerle iletişim kurarken onları _______ amacıyla vaaz için belli günler kollamıştır.",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi"
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "6lyDlLdehZKncqS8ylCU"
   },
   {
-    "id": "7I11HlctNrRg2LfTs48r",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
+    "text": "Hz. Peygamber'in gençlerle iletişiminde ön plana çıkan en temel özellik aşağıdakilerden hangisidir?",
     "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Sert bir otorite kurmak",
       "Merhamet ve şefkat göstermek",
       "Uzaktan gözlemlemek",
       "Sadece vaaz vermek"
     ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Hz. Peygamber'in gençlerle iletişiminde ön plana çıkan en temel özellik aşağıdakilerden hangisidir?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "className": "6",
     "correctAnswer": "Merhamet ve şefkat göstermek",
-    "difficulty": "Kolay",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "7I11HlctNrRg2LfTs48r"
   },
   {
-    "id": "8oLaEPPLdbNhLzATKTkl",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
+    "text": "Ebu Mahzure'nin hikayesinde, Hz. Peygamber'in Ebu Mahzure'ye karşı gösterdiği anlayışlı tavır sonucunda genç, Mekke'de hangi görevi üstlenmiştir?",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Zor",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
     "options": [
       "Savaşçı",
       "Tüccar",
       "Müezzin",
       "Yönetici"
     ],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "correctAnswer": "Müezzin",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "type": "Çoktan Seçmeli",
-    "text": "Ebu Mahzure'nin hikayesinde, Hz. Peygamber'in Ebu Mahzure'ye karşı gösterdiği anlayışlı tavır sonucunda genç, Mekke'de hangi görevi üstlenmiştir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "correctAnswer": "Müezzin"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "8oLaEPPLdbNhLzATKTkl"
   },
   {
-    "id": "8tfk35ui7yuWep7XXAuD",
-    "correctAnswer": "Muaz bin Cebel'e",
+    "text": "Hz. Peygamber'in \"İnsanlara karşı da güzel ahlakla davran!\" tavsiyesi kime yapılmıştır?",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Orta",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
     "options": [
       "Ebu Zer'e",
       "Bilal Habeşi'ye",
       "Muaz bin Cebel'e",
       "Kab bin Malik'e"
     ],
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Çoktan Seçmeli",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "text": "Hz. Peygamber'in \"İnsanlara karşı da güzel ahlakla davran!\" tavsiyesi kime yapılmıştır?",
+    "correctAnswer": "Muaz bin Cebel'e",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
-    "className": "6"
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "8tfk35ui7yuWep7XXAuD"
   },
   {
-    "id": "AqvqE2cPcgwjGKXMDJ2G",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "text": "Hz. Peygamber, Hudeybiye Antlaşması sonrasında eşi Ümmü Seleme (ra) ile istişare ederek sahabilerin kararsızlığını gidermiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "aihHDruDPaVW6ULTwGDZ"
+  },
+  {
     "text": "Hz. Peygamber'in önemli kararlar alırken istişare etmeyi öğütlemesi, İslam'daki hangi önemli değeri vurgular?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Tek adam yönetimini",
       "Demokrasinin olmadığını",
       "Ortak akla ve danışmaya verilen önemi",
       "Sadece yöneticinin karar verme yetkisini"
     ],
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Çoktan Seçmeli",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "correctAnswer": "Ortak akla ve danışmaya verilen önemi",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Orta",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "AqvqE2cPcgwjGKXMDJ2G"
   },
   {
-    "id": "AzkAvBj54coa271ZTGU3",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6",
-    "correctAnswer": "ten rengiyle alay etme",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
+    "text": "Ebu Zer (ra) ve Bilal Habeşi (ra) arasındaki tartışmada, Hz. Peygamber Ebu Zer'i _______ ile ilgili uyararak hatasını telafi etmesini sağlamıştır.",
     "type": "Boşluk Doldurma",
     "difficulty": "Orta",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "options": [
       "mirası bölüşme",
       "ten rengiyle alay etme",
       "namazı aksatma",
       "orucu tutmama"
     ],
-    "text": "Ebu Zer (ra) ve Bilal Habeşi (ra) arasındaki tartışmada, Hz. Peygamber Ebu Zer'i _______ ile ilgili uyararak hatasını telafi etmesini sağlamıştır.",
+    "correctAnswer": "ten rengiyle alay etme",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "CcOm6T6DZxkj2Z8vVNrK",
-    "correctAnswer": "Doğru",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, hatalı davranış sergileyen gençlere karşı dahi yumuşak bir dil kullanmaya özen göstermiştir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "options": [],
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
     "className": "6",
-    "difficulty": "Orta"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "AzkAvBj54coa271ZTGU3"
   },
   {
-    "id": "CdMIY0kcjPfQQmhwJf5U",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "text": "Ebu Mahzure'nin hikayesinde, Hz. Peygamber'in onu müezzin olarak görevlendirmesinin temel nedeni nedir?",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Orta",
-    "text": "İstişare, yani görüş alışverişinde bulunma, Hz. Peygamber'in gençlerle kurduğu iletişimde önemli bir unsur değildi.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "className": "6",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "DE3FP38HjoH188dExjne",
-    "correctAnswer": "Yanlış",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "options": [],
-    "type": "Doğru/Yanlış",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "className": "6",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Sahabiler, Hz. Peygamber'in söz ve davranışlarına büyük değer vermemişlerdir."
-  },
-  {
-    "id": "EkDPVvNukA5WfF4H74ZC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "type": "Çoktan Seçmeli",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6",
-    "correctAnswer": "Çalışkanlığı ve dürüstlüğüyle",
-    "text": "Peygamberimiz'in gençlik yıllarında hangi özellikleriyle çevresinde güven kazanmıştır?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "difficulty": "Kolay",
-    "options": [
-      "Zenginliği ve sosyal statüsüyle",
-      "Çalışkanlığı ve dürüstlüğüyle",
-      "Askeri yetenekleriyle",
-      "Soylu bir aileden gelmesiyle"
-    ],
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "FUQNzyiNXBzOMviqyY8F",
-    "options": [
-      "Bakara Suresi",
-      "Al-i İmran Suresi",
-      "Maide Suresi",
-      "Yasin Suresi"
-    ],
-    "difficulty": "Zor",
-    "type": "Boşluk Doldurma",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "text": "Hz. Peygamber'in insanlarla kurduğu doğru iletişimin İslam'ın hızlı benimsenmesinde önemli etkisi olduğunu vurgulayan 'Sen onlara sırf Allah'ın lütfettiği merhamet sayesinde yumuşak davrandın. Eğer kaba, katı kalpli olsaydın, hiç şüphesiz etrafından dağılır giderlerdi...' ayeti, hangi surenin bir bölümüdür?",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "correctAnswer": "Al-i İmran Suresi",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6"
-  },
-  {
-    "id": "GSCTT5jzvEzif6shfA7C",
-    "type": "Boşluk Doldurma",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Yemen",
-    "text": "Hz. Peygamber, genç sahabilerden Muaz bin Cebel'i, Kur'an-ı Kerim'i öğretmesi ve yargı işlerini yürütmesi için hangi bölgeye kadı olarak göndermiştir?",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "options": [
-      "Mekke",
-      "Şam",
-      "Yemen",
-      "Medine"
-    ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "difficulty": "Zor",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topicId": "CABMw8YASITwhLjQfkh3"
-  },
-  {
-    "id": "H4AZY3JulEQu2sscr1Gm",
-    "difficulty": "Orta",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, gençlerin duygularını anlamaya çalışmış ve memleketlerini özleyen gençlere ailelerinin yanına dönmelerini önermiştir.",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Doğru/Yanlış",
-    "className": "6",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "Hu0XK4I0dTgks5DzqnkF",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Zehra'nın hikayesinde, öğretmeninin Zehra'ya verdiği öğüdün özü nedir?",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6",
-    "options": [
-      "Sadece büyük sorumluluklar alması gerektiği",
-      "Küçük sorumlulukları doğru şekilde yerine getirenlerin büyük sorumluluklara hazır olacağı",
-      "Sahabilerin hayatını taklit etmenin gereksiz olduğu",
-      "Sorumlulukların başkaları tarafından verilmesi gerektiği"
-    ],
-    "correctAnswer": "Küçük sorumlulukları doğru şekilde yerine getirenlerin büyük sorumluluklara hazır olacağı",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "Hw8K4x3YYJSXptz9Re52",
-    "text": "Mekke'nin fethinden sonra Ebu Mahzure, Hz. Peygamber'in _______ davrandığı için Müslüman olmuştur.",
-    "options": [
-      "hoşgörülü",
-      "sert",
-      "umursamaz",
-      "öfkeli"
-    ],
-    "correctAnswer": "hoşgörülü",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Boşluk Doldurma",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "difficulty": "Kolay",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6"
-  },
-  {
-    "id": "IDh8NK1x944KFzM9IASY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "text": "Hz. Peygamber, kendisine karşı savaşan insanlara bile merhametle yaklaşmasının en belirgin örneğini hangi durumda göstermiştir?",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "type": "Çoktan Seçmeli",
-    "options": [
-      "Mekke'nin Fethinde",
-      "Uhud Savaşı'nda yaralanmasına rağmen düşmanlarına dua etmesiyle",
-      "Bedir Savaşı'nda esirlere kötü davranmasıyla",
-      "Hayber'in Fethi'nde Yahudilere karşı tutumuyla"
-    ],
-    "correctAnswer": "Uhud Savaşı'nda yaralanmasına rağmen düşmanlarına dua etmesiyle",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Orta",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "JLxrWT5kv3TwmrQJcmP5",
-    "text": "Hz. Peygamber, gençlerin yeteneklerini keşfetmelerine yardımcı olmak yerine, onlara hangi alanda ilerleyeceklerini doğrudan emretmiştir.",
-    "options": [],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Zor",
-    "type": "Doğru/Yanlış",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "correctAnswer": "Yanlış",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    }
-  },
-  {
-    "id": "JMssZneen8bWXzxpZjLt",
-    "className": "6",
-    "text": "Hz. Peygamber, Uhud Savaşı'nda düşmanlarına bile merhametle yaklaşarak 'Allah'ım, kavmimi ___, çünkü onlar bilmiyorlar.' demiştir.",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Boşluk Doldurma",
-    "options": [
-      "Lanetle",
-      "Affet",
-      "Ceza ver",
-      "Uyar"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Kolay",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "correctAnswer": "Affet"
-  },
-  {
-    "id": "K2e5h6nmGCgiLru6ppY2",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Kolay",
-    "options": [
-      "Savaşçı",
-      "Rahmet",
-      "Tüccar",
-      "Yönetici"
-    ],
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "className": "6",
-    "text": "Hz. Peygamber, insanlığa bir ___ olarak gönderilmiştir.",
-    "correctAnswer": "Rahmet",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Boşluk Doldurma",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    }
-  },
-  {
-    "id": "KGbD2TddlTWsJtlj65b8",
-    "text": "Ebu Mahzure olayında, Hz. Peygamber gençleri ezanı alaylı bir şekilde taklit ederken, sesi güzel olan Ebu Mahzure'ye ___ okumasını öğretmiştir.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "type": "Boşluk Doldurma",
-    "className": "6",
-    "options": [
-      "Şiir",
-      "Kasideler",
-      "Ezan",
-      "Mevlit"
-    ],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Ezan"
-  },
-  {
-    "id": "KRsq6z5A0akEBg0RwuNh",
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Zor",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "options": [
-      "Gururlu olmanın erdemli olduğu",
-      "Hatalardan ders çıkarma ve telafi etme",
-      "Her zaman haklı olma",
-      "Tartışmaktan kaçınma"
-    ],
-    "correctAnswer": "Hatalardan ders çıkarma ve telafi etme",
-    "className": "6",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Ebu Zer (ra) ve Bilal Habeşi (ra) arasındaki olayda, Ebu Zer'in pişmanlığı ve özür dilemesi, Hz. Peygamber'in gençlere hangi konuda önemli bir ders verdiğini gösterir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "KTcpoOWPFWgaFV4v4IdH",
-    "correctAnswer": "Doğru",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "options": [],
-    "difficulty": "Orta",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Hz. Peygamber, Uhud Savaşı'nda düşmanlarına bile merhametle yaklaşmış ve onlar için af dilemiştir.",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    }
-  },
-  {
-    "id": "KWRPiHkt8DXCRd8nSWcq",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "options": [
-      "Gülümserdi",
-      "Selam verirdi",
-      "Nasihat ederdi",
-      "Sohbet ederdi"
-    ],
-    "difficulty": "Kolay",
-    "correctAnswer": "Gülümserdi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "type": "Çoktan Seçmeli",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "text": "Cerir bin Abdullah'ın anlattığına göre, Resulullah onu her gördüğünde ne yapardı?",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6"
-  },
-  {
-    "id": "L1lAA3h28kLsm8donRg2",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "difficulty": "Zor",
-    "correctAnswer": "öğretmen",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Hz. Peygamber, Müslüman gençlerin Medine'den memleketlerine dönmelerini ve öğrendiklerini kendi toplumlarına öğretmelerini önererek gençlere _______ rolü vermiştir.",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Boşluk Doldurma",
-    "options": [
-      "öğrenci",
-      "öğretmen",
-      "izleyici",
-      "asker"
-    ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "className": "6"
-  },
-  {
-    "id": "LC6q3HGSWk8bLaUfznDi",
-    "options": [
-      "Kuş",
-      "Kitap",
-      "Su",
-      "Yiyecek"
-    ],
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Resulullah'ın konuştuğunda sahabilerin, başlarının üzerinde ___ varmış gibi sessiz ve dikkatli dinlediğini Üsame bin Şerîk (ra) anlatmıştır.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "type": "Boşluk Doldurma",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "correctAnswer": "Kuş"
-  },
-  {
-    "id": "LipcpCBUiVGN4Wvagdti",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "kolaylaştırıcılık",
-    "type": "Boşluk Doldurma",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "className": "6",
-    "options": [
-      "otoriterlik",
-      "sertlik",
-      "kolaylaştırıcılık",
-      "kayıtsızlık"
-    ],
-    "text": "Resulullah'ın \"Allah beni sıkıntı verip zorlaştırıcı olarak göndermedi. Beni ancak kolaylaştırıcı bir öğretmen olarak gönderdi.\" sözü, onun gençlerle iletişimdeki _______ ilkesini vurgular.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "difficulty": "Zor",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
-  },
-  {
-    "id": "MHcGYO3n7HOcLDRctTbi",
-    "options": [
-      "Sus",
-      "Gel",
-      "Git",
-      "Öf"
-    ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Sahabilerden Enes bin Malik, Resulullah'ın on sene yanında kaldığını ve kendisine hiçbir zaman '___' bile demediğini belirtmiştir.",
-    "correctAnswer": "Öf",
-    "type": "Boşluk Doldurma",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
-  },
-  {
-    "id": "NG4suQTNLKgTQzIHEbOu",
-    "text": "Hudeybiye Antlaşması'ndan sonra sahabilerin kararsız kaldığı bir durumda, Hz. Peygamber'in eşi Ümmü Seleme (ra) ile istişare ederek bir çözüm bulması, hangi konudaki önderliğini gösterir?",
-    "className": "6",
-    "type": "Çoktan Seçmeli",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "options": [
-      "Askeri deha",
-      "İletişimde cinsiyet ayrımı",
-      "Kadınların görüşlerine değer verme",
-      "Yalnızca eşinden tavsiye alma"
-    ],
-    "correctAnswer": "Kadınların görüşlerine değer verme",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "OazSS6TtisuFd5Xzs9kI",
-    "options": [
-      "Onları görmezden gelmeye",
-      "Küçüklere şefkat ve merhametle yaklaşmaya",
-      "Sadece yetişkinlerle ilgilenmeye",
-      "Sık sık eleştirmeye"
-    ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "correctAnswer": "Küçüklere şefkat ve merhametle yaklaşmaya",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, gençlere karşı davranışlarında hangi konuya özellikle hassasiyet göstermiştir?",
-    "difficulty": "Kolay",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "Çoktan Seçmeli"
-  },
-  {
-    "id": "OspHUBR4mRcx6RcZ9ShI",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "options": [],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Kab bin Malik (ra), Tebük Seferi'ne katılamadığı için pişman olmamış ve tövbe etmemiştir.",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Yanlış",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "Q4JLqVpMvDvSgOgk9fhU",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Zor",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Yanlış",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "text": "Kab bin Malik'in Tebük Seferi'ne katılamaması durumunda, Hz. Peygamber ona hiçbir telafi imkanı sunmamış, hatasını düzeltmesine fırsat vermemiştir.",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    }
-  },
-  {
-    "id": "Qyt4LW8EZNREay8Sq4Xh",
-    "className": "6",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "correctAnswer": "Kapıdan çevirmediğini ve gülümsediğini",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Çoktan Seçmeli",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "options": [
-      "Azarladığını",
-      "Gülümsemediğini",
-      "Kapıdan çevirmediğini ve gülümsediğini",
-      "Sadece tebrik ettiğini"
-    ],
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Cerir bin Abdullah (ra), Müslüman olduğundan beri Hz. Peygamber'in kendisini her gördüğünde hangi tavrı sergilediğini belirtmiştir?"
-  },
-  {
-    "id": "RfkpNJ05b5Ybp3QslbLJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "difficulty": "Orta",
-    "className": "6",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, gençlerin sadece güçlü yönlerini ön plana çıkararak onları takdir etmiş, zayıf yönlerini ise tamamen görmezden gelmiştir.",
-    "options": [],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "correctAnswer": "Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "Rg7nbXskOdFVjWqQydBR",
-    "text": "Hz. Peygamber, genç sahabilerin güçlü yönlerini ön plana çıkararak onları takdir etmiştir.",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Orta",
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "options": [],
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "RnG3YkKLrNMLqB9OlzZl",
-    "type": "Çoktan Seçmeli",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "text": "Hz. Peygamber, \"Allah'ım, kavmimi affet, çünkü onlar bilmiyorlar.\" sözünü hangi olay sırasında söylemiştir?",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Uhud Savaşı",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "difficulty": "Kolay",
-    "options": [
-      "Bedir Savaşı",
-      "Hendek Savaşı",
-      "Uhud Savaşı",
-      "Mekke'nin Fethi"
-    ],
-    "className": "6"
-  },
-  {
-    "id": "Sh8dsNW0KTglxz3c881d",
-    "text": "Kur'an-ı Kerim'deki \"Sen onlara sırf Allah'ın lütfettiği merhamet sayesinde yumuşak davrandın. Eğer kaba, katı kalpli olsaydın, hiç şüphesiz etrafından dağılır giderlerdi...\" ayeti Hz. Peygamber'in hangi özelliğini vurgulamaktadır?",
-    "options": [
-      "Askeri dehasını",
-      "Liderlik vasfını",
-      "Merhametli ve yumuşak huylu oluşunu",
-      "Ticaret yeteneğini"
-    ],
-    "difficulty": "Zor",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Çoktan Seçmeli",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "correctAnswer": "Merhametli ve yumuşak huylu oluşunu",
-    "className": "6"
-  },
-  {
-    "id": "ShoLz2R7kHYbTMDm5Pz3",
-    "difficulty": "Zor",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Kur'an-ı Kerim'de istişarenin emredildiğine dair bir ayet bulunmamaktadır.",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Yanlış",
-    "className": "6",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "options": []
-  },
-  {
-    "id": "TSbR0AHvzupQsLF6QKKN",
-    "correctAnswer": "Gençlerin potansiyellerini keşfedip doğru alanlara yönlendirme",
-    "type": "Çoktan Seçmeli",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber'in genç sahabileri ilmî, askerî veya yönetim alanlarında görevlendirmesi, onun gençlerle iletişimde hangi ilkeyi benimsediğini gösterir?",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Zor",
-    "options": [
-      "Gençlerin her alanda yetersiz olduğu",
-      "Gençlerin potansiyellerini keşfedip doğru alanlara yönlendirme",
-      "Gençlere rastgele görevler verme",
-      "Sadece belirli gençlere odaklanma"
-    ],
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3"
-  },
-  {
-    "id": "UXqFN318vwfNADjbJm8p",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "options": [
-      "Malını harcaması konusunda",
-      "Savaş stratejileri konusunda",
-      "Ten rengi üzerinden ayıplama konusunda",
-      "Oruç tutması konusunda"
-    ],
-    "difficulty": "Orta",
-    "text": "Ebu Zer (ra) ile Bilal Habeşi (ra) arasında yaşanan olayda, Hz. Peygamber Ebu Zer'i hangi konuda uyarmıştır?",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Ten rengi üzerinden ayıplama konusunda",
-    "type": "Çoktan Seçmeli"
-  },
-  {
-    "id": "ViKHtDGpzruvAbsXyiNR",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Hz. Peygamber, gençlere karşı her zaman şefkat ve merhametle yaklaşmıştır.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "className": "6",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Doğru",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    }
-  },
-  {
-    "id": "WCrWtLNd6fLaZFQiUnV2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Zor",
-    "className": "6",
-    "correctAnswer": "Doğru",
-    "options": [],
-    "text": "Hz. Peygamber, Ebu Zer'i (ra), Bilal Habeşi'ye (ra) ten renginden dolayı yaptığı haksızlık sebebiyle 'cahiliye' izleri taşıdığı konusunda uyarmıştır.",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
-  },
-  {
-    "id": "WVCVazWGFt0t4IiazAsE",
-    "text": "Hz. Peygamber, önemli kararlar almadan önce çevresindeki insanlarla fikir alışverişinde bulunmaya büyük önem verirdi. Bu uygulamaya İslam'da ___ adı verilir.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Boşluk Doldurma",
-    "options": [
-      "İçtihat",
-      "Kıssas",
-      "İstişare",
-      "İcma"
-    ],
-    "className": "6",
-    "correctAnswer": "İstişare",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Orta",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
-  },
-  {
-    "id": "Wg7SKwHmvWTmQRjy9lU8",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "className": "6",
-    "correctAnswer": "Doğru",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Hz. Muhammed (sav) gençlik yıllarında sadece büyüklerin değil, gençlerin de sevgisini ve güvenini kazanmıştır.",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "options": []
-  },
-  {
-    "id": "Ww4a7b1sDLg9cqJAJ3h0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "difficulty": "Zor",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6",
-    "options": [
-      "Sadece cezalandırmayı",
-      "Hatalardan ders çıkarmayı ve telafi etmeyi",
-      "Sorumluluktan kaçınmayı",
-      "Hataları görmezden gelmeyi"
-    ],
-    "type": "Çoktan Seçmeli",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Hatalardan ders çıkarmayı ve telafi etmeyi",
-    "text": "Kab bin Malik'in Tebük Seferi'ne katılamaması olayı, Hz. Peygamber'in hatalı davranışlar karşısında sahabilere neyi öğrettiğini gösterir?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "Zm0I5VG7eNF4y3LdO2ua",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Orta",
-    "correctAnswer": "Abdullah bin Mesud (ra)",
-    "className": "6",
-    "type": "Çoktan Seçmeli",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "text": "Hz. Peygamber'in, sahabilere vaaz verirken onları usandırmamak amacıyla belli günler kolladığını söyleyen sahabe kimdir?",
-    "options": [
-      "Ebu Hüreyre (ra)",
-      "Abdullah bin Mesud (ra)",
-      "Enes bin Malik (ra)",
-      "Muaz bin Cebel (ra)"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    }
-  },
-  {
-    "id": "Zr016Z38h6sdvzODnNel",
-    "correctAnswer": "Doğru",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Kolay",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Hz. Peygamber'in çevresindeki genç sahabiler, ona her zaman derin bir saygı duymuşlardır.",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "type": "Doğru/Yanlış",
-    "options": []
-  },
-  {
-    "id": "aihHDruDPaVW6ULTwGDZ",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Zor",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Doğru",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Hz. Peygamber, Hudeybiye Antlaşması sonrasında eşi Ümmü Seleme (ra) ile istişare ederek sahabilerin kararsızlığını gidermiştir.",
-    "className": "6",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Doğru/Yanlış",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "options": []
-  },
-  {
-    "id": "b3gqlb81EV5cAKTxnSgK",
     "options": [
       "Cezalandırmak istemesi",
       "Sesi güzel olduğu için onu İslam'a ısındırmak",
       "Mekke'de müezzin olmaması",
       "Ebu Mahzure'nin ailesinin gücü"
     ],
-    "className": "6",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "correctAnswer": "Sesi güzel olduğu için onu İslam'a ısındırmak",
-    "type": "Çoktan Seçmeli",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Ebu Mahzure'nin hikayesinde, Hz. Peygamber'in onu müezzin olarak görevlendirmesinin temel nedeni nedir?",
-    "difficulty": "Orta"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "b3gqlb81EV5cAKTxnSgK"
   },
   {
-    "id": "bStSNJzRiszkYhkvnpQZ",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "text": "Enes bin Malik, Resulullah'ın kötü sözler söyleyen birisi olduğunu belirtmiştir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "className": "6",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
     "options": [],
     "correctAnswer": "Yanlış",
-    "type": "Doğru/Yanlış",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Kolay",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "bStSNJzRiszkYhkvnpQZ"
   },
   {
-    "id": "cEzlg4mcEDATtO3ydk97",
+    "text": "Hz. Peygamber, hatalı davranış sergileyen gençlere karşı dahi yumuşak bir dil kullanmaya özen göstermiştir.",
     "type": "Doğru/Yanlış",
-    "options": [],
     "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "text": "Uhud Savaşı'nda Müslümanlar büyük kayıplar vermiş olsa da Hz. Peygamber yaralanmamıştır.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Yanlış"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "CcOm6T6DZxkj2Z8vVNrK"
   },
   {
-    "id": "cIyfeWiuR7cjydPOKgxz",
-    "type": "Boşluk Doldurma",
-    "correctAnswer": "Hubab bin Münzir",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "text": "Bedir Savaşı'nda ordunun konuşlanacağı yer konusunda sahabileriyle istişare eden Hz. Peygamber, stratejik açıdan en doğru kararı öneren sahabenin önerisini kabul etmiştir. Bu sahabe ___ idi.",
-    "className": "6",
-    "difficulty": "Zor",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "text": "İstişare, yani görüş alışverişinde bulunma, Hz. Peygamber'in gençlerle kurduğu iletişimde önemli bir unsur değildi.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "CdMIY0kcjPfQQmhwJf5U"
+  },
+  {
+    "text": "Uhud Savaşı'nda Müslümanlar büyük kayıplar vermiş olsa da Hz. Peygamber yaralanmamıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "cEzlg4mcEDATtO3ydk97"
+  },
+  {
+    "text": "Bedir Savaşı'nda ordunun konuşlanacağı yer konusunda sahabileriyle istişare eden Hz. Peygamber, stratejik açıdan en doğru kararı öneren sahabenin önerisini kabul etmiştir. Bu sahabe ___ idi.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "Hz. Ömer",
       "Hz. Ali",
       "Hubab bin Münzir",
       "Ebu Bekir"
-    ]
-  },
-  {
-    "id": "cVd9N5JfwuJTBrht5OWk",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    ],
+    "correctAnswer": "Hubab bin Münzir",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "merhamet",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "cIyfeWiuR7cjydPOKgxz"
+  },
+  {
+    "text": "Hz. Peygamber, önemli kararları alırken istişare etmekten kaçınmıştır, çünkü kararları kendisi vermeyi tercih etmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "cqFFsslVSHzv9Hsth0Cg"
+  },
+  {
+    "text": "Hz. Peygamber, gençlerle iletişiminde onlara karşı her zaman şefkat ve _______ temelli bir yaklaşım sergilemiştir.",
     "type": "Boşluk Doldurma",
     "difficulty": "Kolay",
-    "className": "6",
-    "text": "Hz. Peygamber, gençlerle iletişiminde onlara karşı her zaman şefkat ve _______ temelli bir yaklaşım sergilemiştir.",
     "options": [
       "öfke",
       "merhamet",
       "uzaklık",
       "sertlik"
-    ]
-  },
-  {
-    "id": "cqFFsslVSHzv9Hsth0Cg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "correctAnswer": "Yanlış",
-    "difficulty": "Orta",
-    "className": "6",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, önemli kararları alırken istişare etmekten kaçınmıştır, çünkü kararları kendisi vermeyi tercih etmiştir.",
+    ],
+    "correctAnswer": "merhamet",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "cVd9N5JfwuJTBrht5OWk"
   },
   {
-    "id": "dqM8qXzbFAz3nGsDmii1",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
+    "text": "Sahabiler, Hz. Peygamber'in söz ve davranışlarına büyük değer vermemişlerdir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "DE3FP38HjoH188dExjne"
+  },
+  {
+    "text": "Hz. Peygamber, gençleri sorumluluk alma ve bu sorumluluğu yerine getirme konusunda nasıl yetiştirmiştir?",
     "type": "Çoktan Seçmeli",
     "difficulty": "Orta",
     "options": [
@@ -1558,45 +568,57 @@
       "Yeteneklerini keşfedip doğru bir şekilde yönlendirerek",
       "Hatalarını sürekli yüzlerine vurarak"
     ],
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, gençleri sorumluluk alma ve bu sorumluluğu yerine getirme konusunda nasıl yetiştirmiştir?",
     "correctAnswer": "Yeteneklerini keşfedip doğru bir şekilde yönlendirerek",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3"
-  },
-  {
-    "id": "eYHiWHybPy2ZXHF53TmI",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "difficulty": "Zor",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
     "className": "6",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "text": "Ebu Zer (ra) ile Bilal Habeşi (ra) arasındaki olayda, Hz. Peygamber'in Ebu Zer'e yönelik uyarısı, ırk ayrımcılığına karşı kesin bir duruş sergilediğini göstermiştir.",
-    "options": [],
-    "correctAnswer": "Doğru",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "dqM8qXzbFAz3nGsDmii1"
   },
   {
-    "id": "fMyVWCBM53kfWaCNj8GY",
-    "text": "Tebük Seferi'ne katılamayan ve hatasını dürüstçe açıklayan sahabe _______ bin Malik'tir.",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topicId": "CABMw8YASITwhLjQfkh3",
+    "text": "Peygamberimiz'in gençlik yıllarında hangi özellikleriyle çevresinde güven kazanmıştır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Zenginliği ve sosyal statüsüyle",
+      "Çalışkanlığı ve dürüstlüğüyle",
+      "Askeri yetenekleriyle",
+      "Soylu bir aileden gelmesiyle"
+    ],
+    "correctAnswer": "Çalışkanlığı ve dürüstlüğüyle",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Boşluk Doldurma",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "EkDPVvNukA5WfF4H74ZC"
+  },
+  {
+    "text": "Ebu Zer (ra) ile Bilal Habeşi (ra) arasındaki olayda, Hz. Peygamber'in Ebu Zer'e yönelik uyarısı, ırk ayrımcılığına karşı kesin bir duruş sergilediğini göstermiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "eYHiWHybPy2ZXHF53TmI"
+  },
+  {
+    "text": "Tebük Seferi'ne katılamayan ve hatasını dürüstçe açıklayan sahabe _______ bin Malik'tir.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
     "options": [
       "Enes",
@@ -1605,219 +627,547 @@
       "Bilal"
     ],
     "correctAnswer": "Kab",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
-  },
-  {
-    "id": "g17Zwf9feLS3ae1uefYZ",
-    "options": [],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Zor",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "text": "Muaz bin Cebel (ra), Hz. Peygamber tarafından Kur'an-ı Kerim'i öğretmesi ve yargı işlerini yürütmesi için Yemen'e gönderilmiş genç sahabelerden biridir.",
     "className": "6",
-    "correctAnswer": "Doğru"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "fMyVWCBM53kfWaCNj8GY"
   },
   {
-    "id": "gCQkAzUhrN5Runobvlsd",
+    "text": "Hz. Peygamber'in insanlarla kurduğu doğru iletişimin İslam'ın hızlı benimsenmesinde önemli etkisi olduğunu vurgulayan 'Sen onlara sırf Allah'ın lütfettiği merhamet sayesinde yumuşak davrandın. Eğer kaba, katı kalpli olsaydın, hiç şüphesiz etrafından dağılır giderlerdi...' ayeti, hangi surenin bir bölümüdür?",
+    "type": "Boşluk Doldurma",
     "difficulty": "Zor",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Stratejik kararlarda uzmanlara danıştığını ve esnek davrandığını",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "text": "Hz. Peygamber'in Bedir Savaşı'nda ordunun konuşlanacağı yer konusunda sahabileriyle istişare etmesi ve Hubab bin Münzir'in önerisini kabul etmesi, onun hangi yönünü gösterir?",
+    "options": [
+      "Bakara Suresi",
+      "Al-i İmran Suresi",
+      "Maide Suresi",
+      "Yasin Suresi"
+    ],
+    "correctAnswer": "Al-i İmran Suresi",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "type": "Çoktan Seçmeli",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "FUQNzyiNXBzOMviqyY8F"
+  },
+  {
+    "text": "Muaz bin Cebel (ra), Hz. Peygamber tarafından Kur'an-ı Kerim'i öğretmesi ve yargı işlerini yürütmesi için Yemen'e gönderilmiş genç sahabelerden biridir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "g17Zwf9feLS3ae1uefYZ"
+  },
+  {
+    "text": "Hz. Peygamber'in Bedir Savaşı'nda ordunun konuşlanacağı yer konusunda sahabileriyle istişare etmesi ve Hubab bin Münzir'in önerisini kabul etmesi, onun hangi yönünü gösterir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Hiyerarşiye önem vermediğini",
       "Kendi kararlarından vazgeçtiğini",
       "Stratejik kararlarda uzmanlara danıştığını ve esnek davrandığını",
       "Gençlerin her zaman haklı olduğunu"
     ],
-    "className": "6"
-  },
-  {
-    "id": "hJZ1MxOaMEQ2IAHVIEg2",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "correctAnswer": "Stratejik kararlarda uzmanlara danıştığını ve esnek davrandığını",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "text": "Ebu Mahzure, Mekke'nin fethinden sonra hemen Müslüman olmuş ve ezanı taklit etmemiştir.",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "correctAnswer": "Yanlış",
-    "difficulty": "Orta"
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "gCQkAzUhrN5Runobvlsd"
   },
   {
-    "id": "haNiz0HCKftflA0uQ7k5",
-    "correctAnswer": "Hayır, asla",
+    "text": "Hz. Peygamber, genç sahabilerden Muaz bin Cebel'i, Kur'an-ı Kerim'i öğretmesi ve yargı işlerini yürütmesi için hangi bölgeye kadı olarak göndermiştir?",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
+    "options": [
+      "Mekke",
+      "Şam",
+      "Yemen",
+      "Medine"
+    ],
+    "correctAnswer": "Yemen",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "difficulty": "Kolay",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "GSCTT5jzvEzif6shfA7C"
+  },
+  {
+    "text": "Hz. Peygamber, gençlerin duygularını anlamaya çalışmış ve memleketlerini özleyen gençlere ailelerinin yanına dönmelerini önermiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "H4AZY3JulEQu2sscr1Gm"
+  },
+  {
+    "text": "Enes bin Malik'in ifadesine göre, Hz. Peygamber gençlere karşı kötü söz söyleyen birisi miydi?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Evet, bazen",
       "Hayır, asla",
       "Sadece sinirlendiğinde",
       "Nadiren"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Çoktan Seçmeli",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "correctAnswer": "Hayır, asla",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "text": "Enes bin Malik'in ifadesine göre, Hz. Peygamber gençlere karşı kötü söz söyleyen birisi miydi?",
-    "className": "6"
-  },
-  {
-    "id": "icGOKSWSMf7PSSB0VaDE",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "correctAnswer": "Doğru",
-    "options": [],
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "text": "Hz. Peygamber, Müslüman olduğundan beri Cerir bin Abdullah'ı hiç kapıdan çevirmemiştir.",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "type": "Doğru/Yanlış"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "haNiz0HCKftflA0uQ7k5"
   },
   {
-    "id": "m38PItiEGEhM9iXstuJt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "difficulty": "Zor",
-    "correctAnswer": "Yanlış",
-    "className": "6",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
+    "text": "Ebu Mahzure, Mekke'nin fethinden sonra hemen Müslüman olmuş ve ezanı taklit etmemiştir.",
     "type": "Doğru/Yanlış",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "difficulty": "Orta",
     "options": [],
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, gençlerin her türlü duygu ve düşüncelerini kendisiyle paylaşmaktan çekinmelerini tavsiye etmiştir."
-  },
-  {
-    "id": "md8SwRzv6bpAOErR4FS6",
-    "type": "Boşluk Doldurma",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber'in 'Allah'a karşı gelmekten sakın, yaptığın kötülüğün ardından bir iyilik yap ki onu yok etsin ve temizlesin, insanlara karşı da güzel ahlakla davran!' şeklindeki nasihatini kime verdiği belirtilmiştir?",
+    "correctAnswer": "Yanlış",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
     "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "hJZ1MxOaMEQ2IAHVIEg2"
+  },
+  {
+    "text": "Zehra'nın hikayesinde, öğretmeninin Zehra'ya verdiği öğüdün özü nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Sadece büyük sorumluluklar alması gerektiği",
+      "Küçük sorumlulukları doğru şekilde yerine getirenlerin büyük sorumluluklara hazır olacağı",
+      "Sahabilerin hayatını taklit etmenin gereksiz olduğu",
+      "Sorumlulukların başkaları tarafından verilmesi gerektiği"
+    ],
+    "correctAnswer": "Küçük sorumlulukları doğru şekilde yerine getirenlerin büyük sorumluluklara hazır olacağı",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "Hu0XK4I0dTgks5DzqnkF"
+  },
+  {
+    "text": "Mekke'nin fethinden sonra Ebu Mahzure, Hz. Peygamber'in _______ davrandığı için Müslüman olmuştur.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "hoşgörülü",
+      "sert",
+      "umursamaz",
+      "öfkeli"
+    ],
+    "correctAnswer": "hoşgörülü",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "Hw8K4x3YYJSXptz9Re52"
+  },
+  {
+    "text": "Hz. Peygamber, kendisine karşı savaşan insanlara bile merhametle yaklaşmasının en belirgin örneğini hangi durumda göstermiştir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Mekke'nin Fethinde",
+      "Uhud Savaşı'nda yaralanmasına rağmen düşmanlarına dua etmesiyle",
+      "Bedir Savaşı'nda esirlere kötü davranmasıyla",
+      "Hayber'in Fethi'nde Yahudilere karşı tutumuyla"
+    ],
+    "correctAnswer": "Uhud Savaşı'nda yaralanmasına rağmen düşmanlarına dua etmesiyle",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "IDh8NK1x944KFzM9IASY"
+  },
+  {
+    "text": "Hz. Peygamber, Müslüman olduğundan beri Cerir bin Abdullah'ı hiç kapıdan çevirmemiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "icGOKSWSMf7PSSB0VaDE"
+  },
+  {
+    "text": "Hz. Peygamber, gençlerin yeteneklerini keşfetmelerine yardımcı olmak yerine, onlara hangi alanda ilerleyeceklerini doğrudan emretmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "JLxrWT5kv3TwmrQJcmP5"
+  },
+  {
+    "text": "Hz. Peygamber, Uhud Savaşı'nda düşmanlarına bile merhametle yaklaşarak 'Allah'ım, kavmimi ___, çünkü onlar bilmiyorlar.' demiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "Lanetle",
+      "Affet",
+      "Ceza ver",
+      "Uyar"
+    ],
+    "correctAnswer": "Affet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "JMssZneen8bWXzxpZjLt"
+  },
+  {
+    "text": "Hz. Peygamber, insanlığa bir ___ olarak gönderilmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "Savaşçı",
+      "Rahmet",
+      "Tüccar",
+      "Yönetici"
+    ],
+    "correctAnswer": "Rahmet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "K2e5h6nmGCgiLru6ppY2"
+  },
+  {
+    "text": "Ebu Mahzure olayında, Hz. Peygamber gençleri ezanı alaylı bir şekilde taklit ederken, sesi güzel olan Ebu Mahzure'ye ___ okumasını öğretmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "Şiir",
+      "Kasideler",
+      "Ezan",
+      "Mevlit"
+    ],
+    "correctAnswer": "Ezan",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "KGbD2TddlTWsJtlj65b8"
+  },
+  {
+    "text": "Ebu Zer (ra) ve Bilal Habeşi (ra) arasındaki olayda, Ebu Zer'in pişmanlığı ve özür dilemesi, Hz. Peygamber'in gençlere hangi konuda önemli bir ders verdiğini gösterir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Gururlu olmanın erdemli olduğu",
+      "Hatalardan ders çıkarma ve telafi etme",
+      "Her zaman haklı olma",
+      "Tartışmaktan kaçınma"
+    ],
+    "correctAnswer": "Hatalardan ders çıkarma ve telafi etme",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "KRsq6z5A0akEBg0RwuNh"
+  },
+  {
+    "text": "Hz. Peygamber, Uhud Savaşı'nda düşmanlarına bile merhametle yaklaşmış ve onlar için af dilemiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "KTcpoOWPFWgaFV4v4IdH"
+  },
+  {
+    "text": "Cerir bin Abdullah'ın anlattığına göre, Resulullah onu her gördüğünde ne yapardı?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Gülümserdi",
+      "Selam verirdi",
+      "Nasihat ederdi",
+      "Sohbet ederdi"
+    ],
+    "correctAnswer": "Gülümserdi",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "KWRPiHkt8DXCRd8nSWcq"
+  },
+  {
+    "text": "Hz. Peygamber, Müslüman gençlerin Medine'den memleketlerine dönmelerini ve öğrendiklerini kendi toplumlarına öğretmelerini önererek gençlere _______ rolü vermiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
+    "options": [
+      "öğrenci",
+      "öğretmen",
+      "izleyici",
+      "asker"
+    ],
+    "correctAnswer": "öğretmen",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "L1lAA3h28kLsm8donRg2"
+  },
+  {
+    "text": "Resulullah'ın konuştuğunda sahabilerin, başlarının üzerinde ___ varmış gibi sessiz ve dikkatli dinlediğini Üsame bin Şerîk (ra) anlatmıştır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "Kuş",
+      "Kitap",
+      "Su",
+      "Yiyecek"
+    ],
+    "correctAnswer": "Kuş",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "LC6q3HGSWk8bLaUfznDi"
+  },
+  {
+    "text": "Resulullah'ın \"Allah beni sıkıntı verip zorlaştırıcı olarak göndermedi. Beni ancak kolaylaştırıcı bir öğretmen olarak gönderdi.\" sözü, onun gençlerle iletişimdeki _______ ilkesini vurgular.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
+    "options": [
+      "otoriterlik",
+      "sertlik",
+      "kolaylaştırıcılık",
+      "kayıtsızlık"
+    ],
+    "correctAnswer": "kolaylaştırıcılık",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "LipcpCBUiVGN4Wvagdti"
+  },
+  {
+    "text": "Hz. Peygamber, gençlerin her türlü duygu ve düşüncelerini kendisiyle paylaşmaktan çekinmelerini tavsiye etmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "m38PItiEGEhM9iXstuJt"
+  },
+  {
+    "text": "Hz. Peygamber'in 'Allah'a karşı gelmekten sakın, yaptığın kötülüğün ardından bir iyilik yap ki onu yok etsin ve temizlesin, insanlara karşı da güzel ahlakla davran!' şeklindeki nasihatini kime verdiği belirtilmiştir?",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "Ebu Zer",
       "Muaz bin Cebel",
       "Enes bin Malik",
       "Kab bin Malik"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "difficulty": "Orta",
     "correctAnswer": "Muaz bin Cebel",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "md8SwRzv6bpAOErR4FS6"
   },
   {
-    "id": "mde31FPy9fmt9YxCcPJc",
     "text": "Tebük Seferi'ne geç kaldığı için pişman olup tövbe eden ve tüm malını Allah yolunda feda etmek isteyen sahabe, Hz. Peygamber'in yönlendirmesiyle malının sadece bir kısmını sadaka olarak dağıtmıştır. Bu sahabenin adı ______ idi.",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "className": "6",
     "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "difficulty": "Zor",
     "options": [
       "Enes bin Malik",
       "Muaz bin Cebel",
       "Kab bin Malik",
       "Abdullah bin Mesud"
     ],
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "correctAnswer": "Kab bin Malik",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor"
-  },
-  {
-    "id": "n4AnF0Oh0IKDWIpN6Wor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "difficulty": "Kolay",
-    "text": "Hz. Peygamber, insanlığa sadece Arap toplumuna değil, bütün alemlere rahmet olarak gönderilmiştir.",
-    "correctAnswer": "Doğru",
-    "type": "Doğru/Yanlış",
     "className": "6",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "options": [],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "mde31FPy9fmt9YxCcPJc"
   },
   {
-    "id": "nLHI8kEidSjVHKiESAVS",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
+    "text": "Sahabilerden Enes bin Malik, Resulullah'ın on sene yanında kaldığını ve kendisine hiçbir zaman '___' bile demediğini belirtmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "Sus",
+      "Gel",
+      "Git",
+      "Öf"
+    ],
+    "correctAnswer": "Öf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "MHcGYO3n7HOcLDRctTbi"
+  },
+  {
+    "text": "Hz. Peygamber, insanlığa sadece Arap toplumuna değil, bütün alemlere rahmet olarak gönderilmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "n4AnF0Oh0IKDWIpN6Wor"
+  },
+  {
+    "text": "Hudeybiye Antlaşması'ndan sonra sahabilerin kararsız kaldığı bir durumda, Hz. Peygamber'in eşi Ümmü Seleme (ra) ile istişare ederek bir çözüm bulması, hangi konudaki önderliğini gösterir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Askeri deha",
+      "İletişimde cinsiyet ayrımı",
+      "Kadınların görüşlerine değer verme",
+      "Yalnızca eşinden tavsiye alma"
+    ],
+    "correctAnswer": "Kadınların görüşlerine değer verme",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "NG4suQTNLKgTQzIHEbOu"
+  },
+  {
+    "text": "Hz. Peygamber, Enes bin Malik'e on sene boyunca bir kez olsun _______ bile dememiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "teşekkür",
       "öf",
@@ -1825,278 +1175,568 @@
       "ne güzel"
     ],
     "correctAnswer": "öf",
-    "text": "Hz. Peygamber, Enes bin Malik'e on sene boyunca bir kez olsun _______ bile dememiştir.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "Boşluk Doldurma",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "nLHI8kEidSjVHKiESAVS"
   },
   {
-    "id": "pdomwaGEvHmEN9qt7mN9",
-    "difficulty": "Zor",
-    "text": "Peygamber Efendimiz'in amcasının ona erken yaşlarda ticaret hayatına atılmasına yardımcı olması, onun gençlik yıllarında hangi özelliğini kazanmasında etkili olmuştur?",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "text": "Hz. Peygamber, gençlere karşı davranışlarında hangi konuya özellikle hassasiyet göstermiştir?",
     "type": "Çoktan Seçmeli",
-    "correctAnswer": "Çalışkanlık ve dürüstlük",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "difficulty": "Kolay",
+    "options": [
+      "Onları görmezden gelmeye",
+      "Küçüklere şefkat ve merhametle yaklaşmaya",
+      "Sadece yetişkinlerle ilgilenmeye",
+      "Sık sık eleştirmeye"
+    ],
+    "correctAnswer": "Küçüklere şefkat ve merhametle yaklaşmaya",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "OazSS6TtisuFd5Xzs9kI"
+  },
+  {
+    "text": "Kab bin Malik (ra), Tebük Seferi'ne katılamadığı için pişman olmamış ve tövbe etmemiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "OspHUBR4mRcx6RcZ9ShI"
+  },
+  {
+    "text": "Peygamber Efendimiz'in amcasının ona erken yaşlarda ticaret hayatına atılmasına yardımcı olması, onun gençlik yıllarında hangi özelliğini kazanmasında etkili olmuştur?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Yüksek eğitim seviyesi",
       "Sanatsal yetenekleri",
       "Çalışkanlık ve dürüstlük",
       "Askeri rütbe"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "q6f4h5qROoZfl2EBacn0",
-    "difficulty": "Kolay",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, gençlik yıllarında çevresinde yaşananlara karşı olgun bir tavır sergilemiştir.",
-    "correctAnswer": "Doğru",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Doğru/Yanlış",
-    "className": "6",
-    "options": [],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
+    "correctAnswer": "Çalışkanlık ve dürüstlük",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    }
-  },
-  {
-    "id": "qWdPBn6TMRsSBZYMZt5f",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "className": "6",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "pdomwaGEvHmEN9qt7mN9"
+  },
+  {
+    "text": "Kab bin Malik'in Tebük Seferi'ne katılamaması durumunda, Hz. Peygamber ona hiçbir telafi imkanı sunmamış, hatasını düzeltmesine fırsat vermemiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "Q4JLqVpMvDvSgOgk9fhU"
+  },
+  {
+    "text": "Hz. Peygamber, gençlik yıllarında çevresinde yaşananlara karşı olgun bir tavır sergilemiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "q6f4h5qROoZfl2EBacn0"
+  },
+  {
+    "text": "Sahabiler, Peygamberimiz konuştuğunda _______ üzerinde kuş varmış gibi sessiz ve dikkatli bir şekilde onu dinlerlerdi.",
     "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "ellerinin",
       "kalplerinin",
       "başlarının",
       "omuzlarının"
     ],
-    "difficulty": "Kolay",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Sahabiler, Peygamberimiz konuştuğunda _______ üzerinde kuş varmış gibi sessiz ve dikkatli bir şekilde onu dinlerlerdi.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
     "correctAnswer": "başlarının",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "qWdPBn6TMRsSBZYMZt5f"
   },
   {
-    "id": "qZZNQUAL5vVgh95Mbhii",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385824,
-      "nanoseconds": 531000000
-    },
-    "className": "6",
-    "correctAnswer": "Peygamberimizin merhamet ve şefkatinden emin olmaları",
+    "text": "Cerir bin Abdullah (ra), Müslüman olduğundan beri Hz. Peygamber'in kendisini her gördüğünde hangi tavrı sergilediğini belirtmiştir?",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Kolay",
+    "options": [
+      "Azarladığını",
+      "Gülümsemediğini",
+      "Kapıdan çevirmediğini ve gülümsediğini",
+      "Sadece tebrik ettiğini"
+    ],
+    "correctAnswer": "Kapıdan çevirmediğini ve gülümsediğini",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "Qyt4LW8EZNREay8Sq4Xh"
+  },
+  {
+    "text": "Hz. Peygamber'in gençlerle iletişim kurarken gençlerin duygu ve düşüncelerini paylaşmaktan çekinmemelerinin sebebi nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Peygamberimizin gençlere karşı kayıtsız olması",
       "Peygamberimizin merhamet ve şefkatinden emin olmaları",
       "Peygamberimizin onları zorlaması",
       "Peygamberimizin her zaman haklı olması"
     ],
+    "correctAnswer": "Peygamberimizin merhamet ve şefkatinden emin olmaları",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "Çoktan Seçmeli",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber'in gençlerle iletişim kurarken gençlerin duygu ve düşüncelerini paylaşmaktan çekinmemelerinin sebebi nedir?"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "qZZNQUAL5vVgh95Mbhii"
   },
   {
-    "id": "t6Dz4Qg4kxxf1poSsj3w",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "text": "Hz. Peygamber, gençlere sorumluluk verme noktasında Kur'an'ı Kerim'i iyi bilen _______ bin Cebel'i Yemen'e kadı olarak göndermiştir.",
+    "text": "Hz. Peygamber, gençlerin sadece güçlü yönlerini ön plana çıkararak onları takdir etmiş, zayıf yönlerini ise tamamen görmezden gelmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "RfkpNJ05b5Ybp3QslbLJ"
+  },
+  {
+    "text": "Hz. Peygamber, genç sahabilerin güçlü yönlerini ön plana çıkararak onları takdir etmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "Rg7nbXskOdFVjWqQydBR"
+  },
+  {
+    "text": "Hz. Peygamber, \"Allah'ım, kavmimi affet, çünkü onlar bilmiyorlar.\" sözünü hangi olay sırasında söylemiştir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Bedir Savaşı",
+      "Hendek Savaşı",
+      "Uhud Savaşı",
+      "Mekke'nin Fethi"
+    ],
+    "correctAnswer": "Uhud Savaşı",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "RnG3YkKLrNMLqB9OlzZl"
+  },
+  {
+    "text": "Kur'an-ı Kerim'deki \"Sen onlara sırf Allah'ın lütfettiği merhamet sayesinde yumuşak davrandın. Eğer kaba, katı kalpli olsaydın, hiç şüphesiz etrafından dağılır giderlerdi...\" ayeti Hz. Peygamber'in hangi özelliğini vurgulamaktadır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Askeri dehasını",
+      "Liderlik vasfını",
+      "Merhametli ve yumuşak huylu oluşunu",
+      "Ticaret yeteneğini"
+    ],
+    "correctAnswer": "Merhametli ve yumuşak huylu oluşunu",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "Sh8dsNW0KTglxz3c881d"
+  },
+  {
+    "text": "Kur'an-ı Kerim'de istişarenin emredildiğine dair bir ayet bulunmamaktadır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "ShoLz2R7kHYbTMDm5Pz3"
+  },
+  {
+    "text": "Hz. Peygamber, gençlere sorumluluk verme noktasında Kur'an'ı Kerim'i iyi bilen _______ bin Cebel'i Yemen'e kadı olarak göndermiştir.",
     "type": "Boşluk Doldurma",
     "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
     "options": [
       "Muaz",
       "Enes",
       "Abdullah",
       "Cerir"
     ],
-    "className": "6",
-    "topicId": "CABMw8YASITwhLjQfkh3",
     "correctAnswer": "Muaz",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "tlxjhCp67UTUkbG8DxpE",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "text": "Hz. Peygamber, gençlik yıllarında çalışkanlığı, dürüstlüğü ve _______ ile tanınan bir genç olmuştur.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "type": "Boşluk Doldurma",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "güven veren kişiliği",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "t6Dz4Qg4kxxf1poSsj3w"
+  },
+  {
+    "text": "Hz. Peygamber, gençlik yıllarında çalışkanlığı, dürüstlüğü ve _______ ile tanınan bir genç olmuştur.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "zenginliği",
       "gösterişi",
       "cömertliği",
       "güven veren kişiliği"
     ],
-    "difficulty": "Kolay"
+    "correctAnswer": "güven veren kişiliği",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "tlxjhCp67UTUkbG8DxpE"
   },
   {
-    "id": "tuCyZTLuoxRPosY71La6",
+    "text": "Hz. Peygamber'in genç sahabileri ilmî, askerî veya yönetim alanlarında görevlendirmesi, onun gençlerle iletişimde hangi ilkeyi benimsediğini gösterir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Gençlerin her alanda yetersiz olduğu",
+      "Gençlerin potansiyellerini keşfedip doğru alanlara yönlendirme",
+      "Gençlere rastgele görevler verme",
+      "Sadece belirli gençlere odaklanma"
+    ],
+    "correctAnswer": "Gençlerin potansiyellerini keşfedip doğru alanlara yönlendirme",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "TSbR0AHvzupQsLF6QKKN"
+  },
+  {
+    "text": "Hz. Peygamber, Hudeybiye Antlaşması'ndan sonra sahabilerin kararsızlığı karşısında _______ ile istişare ederek bir çözüm yolu bulmuştur.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "Hz. Ebubekir",
       "Hz. Ömer",
       "Hz. Ali",
       "Ümmü Seleme (ra)"
     ],
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "type": "Boşluk Doldurma",
-    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "difficulty": "Zor",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "correctAnswer": "Ümmü Seleme (ra)",
-    "text": "Hz. Peygamber, Hudeybiye Antlaşması'ndan sonra sahabilerin kararsızlığı karşısında _______ ile istişare ederek bir çözüm yolu bulmuştur."
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "tuCyZTLuoxRPosY71La6"
   },
   {
-    "id": "vB2BSwSDFbRzhehKxhUa",
+    "text": "Ebu Zer (ra) ile Bilal Habeşi (ra) arasında yaşanan olayda, Hz. Peygamber Ebu Zer'i hangi konuda uyarmıştır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Malını harcaması konusunda",
+      "Savaş stratejileri konusunda",
+      "Ten rengi üzerinden ayıplama konusunda",
+      "Oruç tutması konusunda"
+    ],
+    "correctAnswer": "Ten rengi üzerinden ayıplama konusunda",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
     "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "UXqFN318vwfNADjbJm8p"
+  },
+  {
     "text": "Hz. Peygamber, önemli kararlar alırken çevresindeki insanlarla _______ etmeye büyük önem vermiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "tartışma",
       "istişare",
       "pazarlık",
       "emir verme"
     ],
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "correctAnswer": "istişare",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Boşluk Doldurma",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "difficulty": "Orta",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "vB2BSwSDFbRzhehKxhUa"
   },
   {
-    "id": "vPcq1MY8zxR3bbvpC8Ek",
+    "text": "Hz. Peygamber, çocuklara ve gençlere şefkat ve merhametle yaklaşmaya özen göstermiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "type": "Çoktan Seçmeli",
-    "correctAnswer": "Doğru ve etkili kararlar almak için akıl ve tecrübelerden yararlanmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "text": "Hz. Peygamber'in gençlerle istişare etmesinin temel amacı nedir?",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "veUgjq4gZoTPGhgCkZRy"
+  },
+  {
+    "text": "Hz. Peygamber, gençlere karşı her zaman şefkat ve merhametle yaklaşmıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "ViKHtDGpzruvAbsXyiNR"
+  },
+  {
+    "text": "Hz. Peygamber'in gençlerle istişare etmesinin temel amacı nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Kendi kararlarının onaylanmasını sağlamak",
       "Gençlerin fikirlerini hiçe saymak",
       "Doğru ve etkili kararlar almak için akıl ve tecrübelerden yararlanmak",
       "Gençleri oyalamak"
     ],
+    "correctAnswer": "Doğru ve etkili kararlar almak için akıl ve tecrübelerden yararlanmak",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "difficulty": "Orta"
-  },
-  {
-    "id": "veUgjq4gZoTPGhgCkZRy",
-    "text": "Hz. Peygamber, çocuklara ve gençlere şefkat ve merhametle yaklaşmaya özen göstermiştir.",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
     "className": "6",
-    "type": "Doğru/Yanlış",
-    "options": [],
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Kolay",
-    "correctAnswer": "Doğru",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "vPcq1MY8zxR3bbvpC8Ek"
   },
   {
-    "id": "wKBIuCoLtb6bDZquOveL",
-    "text": "Hz. Peygamber, gençlerin _______ keşfederek onları doğru bir şekilde yönlendirmiştir.",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "text": "Hz. Peygamber, Ebu Zer'i (ra), Bilal Habeşi'ye (ra) ten renginden dolayı yaptığı haksızlık sebebiyle 'cahiliye' izleri taşıdığı konusunda uyarmıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "difficulty": "Orta",
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767385390,
-      "nanoseconds": 572000000
-    },
-    "correctAnswer": "yeteneklerini",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
     "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "WCrWtLNd6fLaZFQiUnV2"
+  },
+  {
+    "text": "Hz. Muhammed (sav) gençlik yıllarında sadece büyüklerin değil, gençlerin de sevgisini ve güvenini kazanmıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "Wg7SKwHmvWTmQRjy9lU8"
+  },
+  {
+    "text": "Hz. Peygamber, gençlerin _______ keşfederek onları doğru bir şekilde yönlendirmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "kusurlarını",
       "yeteneklerini",
       "zayıflıklarını",
       "korkularını"
     ],
+    "correctAnswer": "yeteneklerini",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "CABMw8YASITwhLjQfkh3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "wKBIuCoLtb6bDZquOveL"
+  },
+  {
+    "text": "Hz. Peygamber, önemli kararlar almadan önce çevresindeki insanlarla fikir alışverişinde bulunmaya büyük önem verirdi. Bu uygulamaya İslam'da ___ adı verilir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "İçtihat",
+      "Kıssas",
+      "İstişare",
+      "İcma"
+    ],
+    "correctAnswer": "İstişare",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "WVCVazWGFt0t4IiazAsE"
+  },
+  {
+    "text": "Kab bin Malik'in Tebük Seferi'ne katılamaması olayı, Hz. Peygamber'in hatalı davranışlar karşısında sahabilere neyi öğrettiğini gösterir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Sadece cezalandırmayı",
+      "Hatalardan ders çıkarmayı ve telafi etmeyi",
+      "Sorumluluktan kaçınmayı",
+      "Hataları görmezden gelmeyi"
+    ],
+    "correctAnswer": "Hatalardan ders çıkarmayı ve telafi etmeyi",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "Ww4a7b1sDLg9cqJAJ3h0"
+  },
+  {
+    "text": "Hz. Peygamber'in, sahabilere vaaz verirken onları usandırmamak amacıyla belli günler kolladığını söyleyen sahabe kimdir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Ebu Hüreyre (ra)",
+      "Abdullah bin Mesud (ra)",
+      "Enes bin Malik (ra)",
+      "Muaz bin Cebel (ra)"
+    ],
+    "correctAnswer": "Abdullah bin Mesud (ra)",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:30:24.531Z",
+    "id": "Zm0I5VG7eNF4y3LdO2ua"
+  },
+  {
+    "text": "Hz. Peygamber'in çevresindeki genç sahabiler, ona her zaman derin bir saygı duymuşlardır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "topicName": "1. Peygamberimizin Gençlerle İletişimi",
+    "topic": "1. Peygamberimizin Gençlerle İletişimi",
+    "createdAt": "2026-01-02T20:23:10.572Z",
+    "id": "Zr016Z38h6sdvzODnNel"
   }
 ]

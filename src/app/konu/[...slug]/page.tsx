@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState, useRef, useMemo } from 'react';
 import { useParams, useSearchParams, useRouter } from 'next/navigation';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import {
     Loader2,
     ArrowLeft,
@@ -138,7 +139,7 @@ const SummaryTab = ({
         const fetchHtml = async () => {
             try {
                 try {
-                    const staticRes = await fetch(`/curriculum/ozetler/${topicId}.html?v=${Date.now()}`);
+                    const staticRes = await fetchCurriculumFresh(`/curriculum/ozetler/${topicId}.html`);
                     if (staticRes.ok) {
                         const text = await staticRes.text();
                         if (text && text.trim().length > 0) {
@@ -884,7 +885,7 @@ function TopicPageContent() {
     useEffect(() => {
         let isMounted = true;
         if (!user || !topicId || topicId === 'undefined') return;
-        fetch(`/curriculum/flows/${topicId}.json?v=${Date.now()}`)
+        fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`)
             .then((res) => (res.ok ? res.json() : null))
             .then((data) => {
                 if (!isMounted) return;

@@ -13,6 +13,7 @@ import Link from 'next/link';
 import { db } from '@/lib/firebase';
 import { collection, getDocs, query, where, orderBy } from 'firebase/firestore';
 import type { SchoolClass, UserProfile } from '@/lib/types';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Label } from '@/components/ui/label';
 import { UserAvatar } from '@/components/user-avatar';
@@ -76,7 +77,7 @@ export default function WheelOfFortunePage() {
                 let fetchedClasses: SchoolClass[] = [];
                 // 1. Sınıfları önce yerel dosyadan oku
                 try {
-                    const cRes = await fetch('/curriculum/classes.json');
+                    const cRes = await fetchCurriculumFresh('/curriculum/classes.json');
                     if (cRes.ok) fetchedClasses = await cRes.json();
                 } catch {}
                 if (!fetchedClasses || fetchedClasses.length === 0) {
@@ -92,7 +93,7 @@ export default function WheelOfFortunePage() {
                 let loadedGuests: UserProfile[] = [];
                 // 2. Sanal öğrencileri önce yerel JSON dosyasından oku (0ms, 0 Firestore reads)
                 try {
-                    const gRes = await fetch('/curriculum/guest-students.json');
+                    const gRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
                     if (gRes.ok) loadedGuests = await gRes.json();
                 } catch (fErr) {
                     console.warn("Yerel sanal öğrenciler dosyası okunamadı, Firestore'a geçiliyor:", fErr);

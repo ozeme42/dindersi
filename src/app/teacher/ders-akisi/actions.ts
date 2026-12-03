@@ -1,6 +1,7 @@
 'use server';
 
 import type { Topic, Unit, Course, SchoolClass } from "@/lib/types";
+import { ensureContainerCurriculumFresh } from "@/lib/live-curriculum-sync";
 import fs from 'fs/promises';
 import path from 'path';
 
@@ -104,6 +105,7 @@ async function collectLiveFlowIds(): Promise<Set<string>> {
 }
 
 export async function getFlowData(): Promise<EnrichedClass[]> {
+    await ensureContainerCurriculumFresh();
     const now = Date.now();
     if (memoryCache && (now - memoryCache.timestamp < CACHE_TTL_MS)) {
         return memoryCache.data;

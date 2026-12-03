@@ -3,6 +3,7 @@
 
 import { useState, useEffect, Suspense, useMemo, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -259,7 +260,7 @@ function IndividualCompetitionComponent() {
 
                             // 1. Önce yerel JSON dosyasını dene (0ms, 0 Firestore reads)
                             try {
-                                const fileRes = await fetch('/curriculum/guest-students.json');
+                                const fileRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
                                 if (fileRes.ok) {
                                     allGuests = await fileRes.json();
                                 }
@@ -289,7 +290,7 @@ function IndividualCompetitionComponent() {
                 } else {
                     let allGuests: UserProfile[] = [];
                     try {
-                        const fileRes = await fetch('/curriculum/guest-students.json');
+                        const fileRes = await fetchCurriculumFresh('/curriculum/guest-students.json');
                         if (fileRes.ok) allGuests = await fileRes.json();
                     } catch {}
                     if (allGuests.length > 0) {

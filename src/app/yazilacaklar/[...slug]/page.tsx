@@ -12,6 +12,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { getCurriculumForSelection } from '@/components/actions/get-curriculum-for-selection';
 import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 function YazilacaklarDisplayPage() {
     const params = useParams();
@@ -99,7 +100,7 @@ function YazilacaklarDisplayPage() {
 
             if ((data.notes?.length || 0) === 0 && (data.conceptDefinitions?.length || 0) === 0) {
                 try {
-                    const res = await fetch(`/curriculum/yazilacaklar/${topicId}.json`);
+                    const res = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
                     if (res.ok) {
                         data = await res.json();
                     }
@@ -108,7 +109,7 @@ function YazilacaklarDisplayPage() {
 
             if ((data.notes?.length || 0) === 0 && (data.conceptDefinitions?.length || 0) === 0) {
                 try {
-                    const aRes = await fetch(`/curriculum/activities/${topicId}.json`);
+                    const aRes = await fetchCurriculumFresh(`/curriculum/activities/${topicId}.json`);
                     if (aRes.ok) {
                         const aData = await aRes.json();
                         const defs = aData.filter((a: any) => a.type === 'definition' && a.content?.term && a.content?.definition)

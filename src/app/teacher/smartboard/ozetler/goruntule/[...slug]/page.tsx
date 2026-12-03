@@ -13,6 +13,7 @@ import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/compo
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary } from '@/lib/structured-summary';
 import Link from 'next/link';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 function OzetDisplayPage() {
     const params = useParams();
@@ -80,7 +81,7 @@ function OzetDisplayPage() {
 
                 // 1. Önce statik HTML dosyasından anında oku (0ms gecikme)
                 try {
-                    const staticRes = await fetch(`/curriculum/ozetler/${targetId}.html?v=${Date.now()}`);
+                    const staticRes = await fetchCurriculumFresh(`/curriculum/ozetler/${targetId}.html`);
                     if (staticRes.ok) {
                         const text = await staticRes.text();
                         if (text && text.trim().length > 0) {

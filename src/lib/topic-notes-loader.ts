@@ -3,6 +3,7 @@
 import { collection, doc, getDoc, getDocs, query, where } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
 import { getCachedData, setCachedData } from '@/lib/lesson-cache';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 export type TopicConceptDefinition = {
   concept: string;
@@ -45,7 +46,7 @@ export async function getAllDefinitionsForTopic(
   }
 
   try {
-    const yRes = await fetch(`/curriculum/yazilacaklar/${topicId}.json`);
+    const yRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
     if (yRes.ok) {
       const yData = await yRes.json();
       if (Array.isArray(yData.conceptDefinitions)) {
@@ -59,7 +60,7 @@ export async function getAllDefinitionsForTopic(
   }
 
   try {
-    const actRes = await fetch(`/curriculum/activities/${topicId}.json`);
+    const actRes = await fetchCurriculumFresh(`/curriculum/activities/${topicId}.json`);
     if (actRes.ok) {
       const items = await actRes.json();
       (items || []).forEach((item: any) => {
@@ -76,9 +77,7 @@ export async function getAllDefinitionsForTopic(
   }
 
   try {
-    const flowRes = await fetch(`/curriculum/flows/${topicId}.json?v=${Date.now()}`, {
-      cache: 'no-cache',
-    });
+    const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`);
     if (flowRes.ok) {
       const steps = await flowRes.json();
       for (const step of steps || []) {
@@ -117,7 +116,7 @@ export async function getAllDefinitionsForTopic(
 
   const results = Array.from(defsMap.values());
   if (results.length > 0) {
-    setCachedData(cacheKey, results);
+    setCachedData(cacheKey, results, 30 * 1000);
   }
   return results;
 }
@@ -138,7 +137,7 @@ export async function getAllNotesForTopic(
 
   if (notesSet.size === 0) {
     try {
-      const yRes = await fetch(`/curriculum/yazilacaklar/${topicId}.json`);
+      const yRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
       if (yRes.ok) {
         const yData = await yRes.json();
         if (Array.isArray(yData.notes)) {
@@ -155,9 +154,7 @@ export async function getAllNotesForTopic(
 
   if (notesSet.size === 0) {
     try {
-      const flowRes = await fetch(`/curriculum/flows/${topicId}.json?v=${Date.now()}`, {
-        cache: 'no-cache',
-      });
+      const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`);
       if (flowRes.ok) {
         const steps = await flowRes.json();
         for (const step of steps || []) {

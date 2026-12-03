@@ -8,6 +8,7 @@ import { cn } from '@/lib/utils';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import Link from 'next/link';
 import { getCurriculumForSelection } from '@/components/actions/get-curriculum-for-selection';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 function OzetDisplayPage() {
     const params = useParams();
@@ -33,7 +34,7 @@ function OzetDisplayPage() {
             setIsLoading(true);
             try {
                 // Fetch HTML content from static storage (still stored as files for performance in iframes)
-                const res = await fetch(`/curriculum/ozetler/${contentId}.html`);
+                const res = await fetchCurriculumFresh(`/curriculum/ozetler/${contentId}.html`);
                 if (!res.ok) {
                     throw new Error('Özet içeriği bulunamadı veya yüklenemedi.');
                 }

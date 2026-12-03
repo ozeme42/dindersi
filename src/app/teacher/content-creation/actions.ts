@@ -5,13 +5,11 @@ import { FieldValue } from "firebase-admin/firestore";
 import fs from 'fs/promises';
 import fsSync from 'fs';
 import path from 'path';
-import { revalidatePath, revalidateTag } from 'next/cache';
 import { commitBatchInChunks, requireTeacher } from "@/lib/server-auth";
+import { invalidateAllCurriculumCaches } from "@/lib/cache-invalidation";
+import { recordCurriculumUpdate } from "@/lib/live-curriculum-sync";
 
-import { clearCurriculumSelectionCache } from "@/components/actions/get-curriculum-for-selection";
-import { clearFlowDataCache } from "@/app/teacher/ders-akisi/actions";
-
-export async function syncCurriculumManifest() {
+export async function syncCurriculumManifest(options?: { skipRecord?: boolean }) {
     try {
         const db = getAdminDb();
         const manifestPath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
@@ -121,21 +119,11 @@ export async function syncCurriculumManifest() {
         const freshManifest = { classGroups: newClassGroups };
         await fs.writeFile(manifestPath, JSON.stringify(freshManifest, null, 2), 'utf8');
 
-        // Bellek içi önbellekleri sıfırla ve sayfaları anında yeniden doğrula
-        try {
-            await clearCurriculumSelectionCache();
-        } catch {}
-        try {
-            await clearFlowDataCache();
-        } catch {}
-        try {
-            (revalidateTag as any)('curriculum');
-            revalidatePath('/');
-            revalidatePath('/student');
-            revalidatePath('/curriculum');
-            revalidatePath('/teacher/ders-akisi');
-            revalidatePath('/teacher/content-creation');
-        } catch {}
+        // Bellek içi tüm önbellekleri sıfırla ve sayfaları anında yeniden doğrula
+        if (!options?.skipRecord) {
+            await recordCurriculumUpdate({ manifest: true });
+        }
+        await invalidateAllCurriculumCaches();
     } catch (err) {
         console.error("Error auto-syncing manifest:", err);
     }

@@ -4,26 +4,33 @@
 import { db } from "@/lib/firebase";
 import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import type { SchoolClass, Course, Unit, Topic } from "@/lib/types";
+import { ensureContainerCurriculumFresh } from "@/lib/live-curriculum-sync";
 import fs from 'fs/promises';
 import path from 'path';
 
 export type EnrichedCourse = Course & { units: (Unit & { topics: Topic[] })[] };
 export type EnrichedClass = SchoolClass & { courses: EnrichedCourse[] };
 
-let CACHED_MANIFEST: { timestamp: number; data: any } | null = null;
-const MANIFEST_TTL = 1000 * 60 * 30;
+let CACHED_MANIFEST: { mtimeMs: number; data: any } | null = null;
+
+export async function clearActivitiesManifestCache() {
+    CACHED_MANIFEST = null;
+}
 
 async function getLoadedManifest(): Promise<any | null> {
-    if (CACHED_MANIFEST && (Date.now() - CACHED_MANIFEST.timestamp < MANIFEST_TTL)) {
-        return CACHED_MANIFEST.data;
-    }
+    await ensureContainerCurriculumFresh();
     const filePath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
     try {
+        const stat = await fs.stat(filePath);
+        if (CACHED_MANIFEST && CACHED_MANIFEST.mtimeMs === stat.mtimeMs) {
+            return CACHED_MANIFEST.data;
+        }
         const fileContent = await fs.readFile(filePath, 'utf-8');
         const data = JSON.parse(fileContent);
-        CACHED_MANIFEST = { timestamp: Date.now(), data };
+        CACHED_MANIFEST = { mtimeMs: stat.mtimeMs, data };
         return data;
-    } catch (e) {
+    } catch {
+        CACHED_MANIFEST = null;
         return null;
     }
 }

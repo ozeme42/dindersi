@@ -1,125 +1,110 @@
 [
   {
-    "id": "0OIiBWkSiOfEGddcNogO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "type": "Çoktan Seçmeli",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "correctAnswer": "Kelimeişehadetteki 'abdühû' ve Kur'an'daki 'nebilerin sonuncusudur' ayetiyle",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "text": "Hz. Muhammed'in (sav) insanlardan seçilmiş bir insan ve son peygamber olduğu hangi ifadelerle daha çok vurgulanmıştır?",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
     "options": [
       "Kelimeitevhitteki 'Lâ ilâhe illallah' vurgusuyla",
       "İhlas suresindeki ayetlerle",
       "Kelimeişehadetteki 'abdühû' ve Kur'an'daki 'nebilerin sonuncusudur' ayetiyle",
       "Taha suresindeki ayetlerle"
     ],
-    "text": "Hz. Muhammed'in (sav) insanlardan seçilmiş bir insan ve son peygamber olduğu hangi ifadelerle daha çok vurgulanmıştır?",
-    "correctAnswer": "Kelimeişehadetteki 'abdühû' ve Kur'an'daki 'nebilerin sonuncusudur' ayetiyle",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Çoktan Seçmeli",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "className": "6. Sınıf",
     "difficulty": "Zor",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet"
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "0OIiBWkSiOfEGddcNogO"
   },
   {
-    "id": "0ulIfLGY0mcqXTFeA1YC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "type": "Boşluk Doldurma",
+    "className": "6. Sınıf",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "text": "Kelimeişehadette yer alan \"abdühû\" ifadesi \"O'nun ___\" anlamına gelir.",
+    "difficulty": "Orta",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
     "options": [
       "kulu",
       "elçisi",
       "sevgilisi",
       "dostu"
     ],
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "text": "Kelimeişehadette yer alan \"abdühû\" ifadesi \"O'nun ___\" anlamına gelir.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "correctAnswer": "kulu",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "difficulty": "Orta",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet"
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "0ulIfLGY0mcqXTFeA1YC"
   },
   {
-    "id": "0ymDAi8Q3N2ZoqfrLDbd",
     "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "Yanlış",
     "options": [],
-    "text": "Hz. Muhammed (sav) insanlığa gönderilen peygamberlerin ilki ve başlangıcıdır.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
     "type": "Doğru/Yanlış",
+    "className": "6. Sınıf",
     "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "correctAnswer": "Yanlış"
+    "text": "Hz. Muhammed (sav) insanlığa gönderilen peygamberlerin ilki ve başlangıcıdır.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Orta",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "0ymDAi8Q3N2ZoqfrLDbd"
   },
   {
-    "id": "2oY6IXyELQ2ww06fGvTO",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "difficulty": "Zor",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "text": "Kişinin gerçek anlamda mümin ve Müslüman olması için kelimeişehadeti dili ile söylemesi yetmez, ona ___ de inanması gerekir.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "kalpten",
     "type": "Boşluk Doldurma",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
     "options": [
       "aklen",
       "kalpten",
       "zorla",
       "kesinlikle"
-    ]
-  },
-  {
-    "id": "3vkZJ0k1Eh0iC82aPs9s",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Doğru/Yanlış",
+    ],
     "className": "6. Sınıf",
-    "options": [],
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "text": "İslam’ı kabul etmenin ilk şartı kelimeitevhiti veya kelimeişehadeti inanarak söylemektir.",
-    "difficulty": "Kolay",
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k"
+    "difficulty": "Zor",
+    "text": "Kişinin gerçek anlamda mümin ve Müslüman olması için kelimeişehadeti dili ile söylemesi yetmez, ona ___ de inanması gerekir.",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "correctAnswer": "kalpten",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "2oY6IXyELQ2ww06fGvTO"
   },
   {
-    "id": "4TqWnFGdxZ5733AT7qdQ",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "Doğru",
+    "className": "6. Sınıf",
     "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "İslam’ı kabul etmenin ilk şartı kelimeitevhiti veya kelimeişehadeti inanarak söylemektir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Kolay",
+    "options": [],
+    "type": "Doğru/Yanlış",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "3vkZJ0k1Eh0iC82aPs9s"
+  },
+  {
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "difficulty": "Kolay",
     "type": "Boşluk Doldurma",
+    "correctAnswer": "peygamber",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "Allah (cc) her topluma insanları uyarması, emir ve yasaklarını bildirmesi için ___ göndermiştir.",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
     "options": [
       "melek",
@@ -127,65 +112,95 @@
       "kitap",
       "evliya"
     ],
-    "text": "Allah (cc) her topluma insanları uyarması, emir ve yasaklarını bildirmesi için ___ göndermiştir.",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "correctAnswer": "peygamber",
-    "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "4TqWnFGdxZ5733AT7qdQ"
   },
   {
-    "id": "6y9n7aS4c0q60cLU2LMt",
-    "text": "\"Abdühû\" ifadesi Hz. Muhammed'in (sav) insani yönüne dikkat çekmektedir.",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "Doğru",
     "type": "Doğru/Yanlış",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "difficulty": "Zor",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "options": [],
     "className": "6. Sınıf",
-    "correctAnswer": "Doğru"
+    "text": "\"Abdühû\" ifadesi Hz. Muhammed'in (sav) insani yönüne dikkat çekmektedir.",
+    "options": [],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "difficulty": "Zor",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "6y9n7aS4c0q60cLU2LMt"
   },
   {
-    "id": "8QFDFJdXg4bTSYpBjQI6",
+    "text": "Kişinin kalbinde olanı sadece ___ bilir.",
+    "difficulty": "Kolay",
     "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
     "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "type": "Boşluk Doldurma",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "correctAnswer": "Allah",
     "options": [
       "peygamberler",
       "melekler",
       "Allah",
       "insanlar"
     ],
-    "correctAnswer": "Allah",
-    "difficulty": "Kolay",
-    "text": "Kişinin kalbinde olanı sadece ___ bilir.",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Boşluk Doldurma"
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "8QFDFJdXg4bTSYpBjQI6"
   },
   {
-    "id": "BG4wnTuuBS5buw9UXxwF",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Kelimeişehadette yer alan \"eşhedü\" kelimesi hangi anlama gelmektedir?",
+    "className": "6. Sınıf",
+    "type": "Çoktan Seçmeli",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "options": [
+      "İbadet etmek",
+      "Şahitlik yapmak, tanıklık etmek",
+      "Yardım etmek",
+      "Tövbe etmek"
+    ],
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "difficulty": "Kolay",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "Şahitlik yapmak, tanıklık etmek",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "b17QJcnnjbpnnU3oE4pH"
+  },
+  {
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "İhlas suresi",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "difficulty": "Orta",
+    "className": "6. Sınıf",
+    "text": "Aşağıdaki surelerden hangisinde Allah'ın (cc) bir olduğu, hiçbir şeye muhtaç olmadığı, doğmadığı ve doğurmadığı belirtilmektedir?",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "options": [
+      "İhlas suresi",
+      "Fatiha suresi",
+      "Nas suresi",
+      "Felak suresi"
+    ],
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "type": "Çoktan Seçmeli",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "b58eSyUv8fRSdsxpiiV2"
+  },
+  {
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Kolay",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
     "options": [
       "Günde beş vakit namaz kılmak",
       "Ramazan ayında oruç tutmak",
@@ -193,500 +208,324 @@
       "İhtiyacı olanlara zekat vermek"
     ],
     "type": "Çoktan Seçmeli",
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "text": "İslam'ı kabul etmenin ilk şartı aşağıdakilerden hangisidir?",
     "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
     "correctAnswer": "Kelimeitevhiti veya kelimeişehadeti inanarak söylemek",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Kolay",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "text": "İslam'ı kabul etmenin ilk şartı aşağıdakilerden hangisidir?",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "BG4wnTuuBS5buw9UXxwF"
   },
   {
-    "id": "BYFyGjECweoGv3qQmZND",
     "options": [],
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "type": "Doğru/Yanlış",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "difficulty": "Orta",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Yanlış",
+    "text": "Kişinin kelimeişehadeti dili ile söylemesi çevresindeki insanların onun Müslüman olduğuna tanık olması için yeterlidir.",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
     "topic": "2. Kelimeitevhit ve Kelimeişehadet",
     "className": "6. Sınıf",
-    "text": "Kelimeitevhitte Hz. Muhammed'in (sav) Allah'ın kulu olduğu anlamına gelen \"abdühû\" ifadesi geçer.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "type": "Doğru/Yanlış",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "correctAnswer": "Doğru",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "bKa4AL4wNqQGyg339Prq"
   },
   {
-    "id": "CaMXztiRtspFZ5qmr3K1",
+    "type": "Doğru/Yanlış",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "options": [],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "text": "Kelimeitevhitte Hz. Muhammed'in (sav) Allah'ın kulu olduğu anlamına gelen \"abdühû\" ifadesi geçer.",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
     "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "className": "6. Sınıf",
+    "correctAnswer": "Yanlış",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "BYFyGjECweoGv3qQmZND"
+  },
+  {
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "Allah'tan başka ilah yoktur.",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "options": [
       "Allah'tan başka ilah yoktur, Muhammed Allah'ın elçisidir.",
       "Allah'tan başka ilah yoktur.",
       "Muhammed Allah'ın kulu ve elçisidir.",
       "Ben şahitlik ederim ki Allah'tan başka ilah yoktur."
     ],
+    "difficulty": "Kolay",
     "text": "Kelimeitevhitin okunuşunda yer alan \"Lâ ilâhe illallah\" ifadesinin anlamı aşağıdakilerden hangisidir?",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "correctAnswer": "Allah'tan başka ilah yoktur.",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "difficulty": "Kolay",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet"
-  },
-  {
-    "id": "HcDHW2vOGtGCLPG031pC",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Orta",
-    "correctAnswer": "tanıklık",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "className": "6. Sınıf",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Kelimeişehadette geçen \"eşhedü\" kelimesi şahitlik yapmak ve ___ etmek demektir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "options": [
-      "tanıklık",
-      "ibadet",
-      "yardım",
-      "itaat"
-    ],
-    "type": "Boşluk Doldurma"
-  },
-  {
-    "id": "KegAr9tnd0GzLu4nQKRp",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "options": [
-      "Sadece kelimeişehadeti diliyle söylemesi yeterlidir.",
-      "Kelimeişehadeti diliyle söylemesi ve kalpten de inanması gerekir.",
-      "Kelimeişehadeti sadece ezberlemesi gerekir.",
-      "Kelimeişehadeti günde en az yüz defa tekrar etmesi gerekir."
-    ],
-    "text": "Bir kişinin gerçek anlamda mümin ve Müslüman olabilmesi için aşağıdakilerden hangisi gereklidir?",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "correctAnswer": "Kelimeişehadeti diliyle söylemesi ve kalpten de inanması gerekir.",
     "type": "Çoktan Seçmeli",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Orta",
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "LR9G3nq94CafQHJBkVQV",
-    "className": "6. Sınıf",
-    "text": "Kelimeişehadette \"eşhedü\" diyerek kişi İslam’ı kabul ettiğini insanlara duyurur.",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
     "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "difficulty": "Zor",
-    "correctAnswer": "Doğru",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "CaMXztiRtspFZ5qmr3K1"
   },
   {
-    "id": "MOE6Qm9Qo2efiPZSBKoF",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
     "type": "Boşluk Doldurma",
-    "correctAnswer": "muhtaç",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "text": "İhlas suresinde Allah'ın bir olduğu ve Samed olduğu, yani her şeyin O'na muhtaç olduğu fakat O'nun hiçbir şeye ___ olmadığı belirtilir.",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "options": [
-      "muhtaç",
-      "bağlı",
-      "yakın",
-      "dahil"
-    ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Zor",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "MkY445Xox9G1Mc0zhDoo",
-    "correctAnswer": "Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Kişi kelimeişehadeti ömründe bir defa söylemekle yetinmeli, bir daha tekrar etmemelidir.",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Zor",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    }
-  },
-  {
-    "id": "N7vQznxHj2N4WZcKIMAL",
-    "difficulty": "Kolay",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "text": "Kelimeitevhitte Allah'tan başka ilah olmadığı ve Hz. Muhammed'in Allah'ın ___ olduğu dile getirilir.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Boşluk Doldurma",
-    "correctAnswer": "elçisidir",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "className": "6. Sınıf",
-    "options": [
-      "kulu",
-      "elçisidir",
-      "dostudur",
-      "şahididir"
-    ]
-  },
-  {
-    "id": "R5M39LQMmG3M8bF6V24q",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "correctAnswer": "Eşhedü ellâ ilâhe illallah / Ve eşhedü enne Muḥammeden abdühû ve rasûlüh.",
-    "className": "6. Sınıf",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Kelimeişehadetin okunuşu ile ilgili aşağıdakilerden hangisi doğrudur?",
-    "difficulty": "Orta",
-    "type": "Çoktan Seçmeli",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "options": [
-      "Eşhedü ellâ ilâhe illallah / Ve eşhedü enne Muḥammeden abdühû ve rasûlüh.",
-      "Lâ ilâhe illallah / Muḥammedürrasulüllâh",
-      "Sübhanallahi vel hamdülillahi ve la ilahe illallahu vallahu ekber",
-      "Allâhümme innî es'elüke el-afve vel-âfiyeh"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008"
-  },
-  {
-    "id": "RJRPkejzs74fC8JZLxE0",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Çoktan Seçmeli",
-    "text": "Aşağıdaki ayetlerden hangisinde Hz. Muhammed'in (sav) insan olduğu ve kendisine vahyolunduğu belirtilmektedir?",
-    "className": "6. Sınıf",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "difficulty": "Zor",
-    "correctAnswer": "Kehf suresi, 110. ayet",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "options": [
-      "Kehf suresi, 110. ayet",
-      "Taha suresi, 8. ayet",
-      "Ahzab suresi, 40. ayet",
-      "Nahl suresi, 36. ayet"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    }
-  },
-  {
-    "id": "Sh0IhaR0tuO3SfpZ8hYr",
-    "text": "Kelimeitevhit ve kelimeişehadet İslam inancının özünü oluşturur.",
-    "options": [],
-    "difficulty": "Kolay",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "type": "Doğru/Yanlış",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "correctAnswer": "Doğru",
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "WWONgaYSzn732Bp7FuL8",
-    "type": "Doğru/Yanlış",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "text": "Allah'ın (cc) ortağı ve dengi yoktur, O hiçbir varlığa ihtiyaç duymaz.",
-    "difficulty": "Kolay",
-    "options": [],
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "correctAnswer": "Doğru",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet"
-  },
-  {
-    "id": "YhFREBwRarzahREBRN6I",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "difficulty": "Kolay",
-    "text": "Kelimeitevhitte yer alan \"Muḥammedürrasulüllâh\" ifadesi neyi bildirmektedir?",
-    "options": [
-      "Hz. Muhammed'in son peygamber olduğunu",
-      "Hz. Muhammed'in Allah'ın elçisi olduğunu",
-      "Allah'ın tek ve eşsiz olduğunu",
-      "Peygamberlerin insanları uyardığını"
-    ],
-    "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "correctAnswer": "Hz. Muhammed'in Allah'ın elçisi olduğunu"
-  },
-  {
-    "id": "b17QJcnnjbpnnU3oE4pH",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "options": [
-      "İbadet etmek",
-      "Şahitlik yapmak, tanıklık etmek",
-      "Yardım etmek",
-      "Tövbe etmek"
-    ],
-    "correctAnswer": "Şahitlik yapmak, tanıklık etmek",
-    "className": "6. Sınıf",
-    "type": "Çoktan Seçmeli",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Kolay",
-    "text": "Kelimeişehadette yer alan \"eşhedü\" kelimesi hangi anlama gelmektedir?",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008"
-  },
-  {
-    "id": "b58eSyUv8fRSdsxpiiV2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Aşağıdaki surelerden hangisinde Allah'ın (cc) bir olduğu, hiçbir şeye muhtaç olmadığı, doğmadığı ve doğurmadığı belirtilmektedir?",
-    "options": [
-      "İhlas suresi",
-      "Fatiha suresi",
-      "Nas suresi",
-      "Felak suresi"
-    ],
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "type": "Çoktan Seçmeli",
-    "correctAnswer": "İhlas suresi",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "difficulty": "Orta",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet"
-  },
-  {
-    "id": "bKa4AL4wNqQGyg339Prq",
-    "difficulty": "Orta",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "text": "Kişinin kelimeişehadeti dili ile söylemesi çevresindeki insanların onun Müslüman olduğuna tanık olması için yeterlidir.",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "className": "6. Sınıf",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "clZbmCCcNnvwDedkM7yx",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "text": "Kelimeitevhitte yer alan \"Lâ ilâhe illallah\" ifadesi Allah'ın var ve ___ olduğunu belirtir.",
     "correctAnswer": "bir",
-    "className": "6. Sınıf",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Kolay",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "text": "Kelimeitevhitte yer alan \"Lâ ilâhe illallah\" ifadesi Allah'ın var ve ___ olduğunu belirtir.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Kolay",
+    "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
     "options": [
       "bir",
       "ulu",
       "yüce",
       "büyük"
     ],
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "clZbmCCcNnvwDedkM7yx"
   },
   {
-    "id": "fBlO0zT5Pc81jY1hcwvU",
-    "text": "Kelimeitevhitte \"eşhedü\" kelimesi yer almaktadır.",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "correctAnswer": "Yanlış",
+    "options": [],
+    "difficulty": "Kolay",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
     "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "Kelimeitevhitte \"eşhedü\" kelimesi yer almaktadır.",
     "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "fBlO0zT5Pc81jY1hcwvU"
+  },
+  {
+    "type": "Boşluk Doldurma",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "Kelimeişehadette geçen \"eşhedü\" kelimesi şahitlik yapmak ve ___ etmek demektir.",
+    "options": [
+      "tanıklık",
+      "ibadet",
+      "yardım",
+      "itaat"
+    ],
+    "className": "6. Sınıf",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "tanıklık",
+    "difficulty": "Orta",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "HcDHW2vOGtGCLPG031pC"
+  },
+  {
+    "type": "Çoktan Seçmeli",
+    "className": "6. Sınıf",
+    "text": "Bir kişinin gerçek anlamda mümin ve Müslüman olabilmesi için aşağıdakilerden hangisi gereklidir?",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "difficulty": "Orta",
+    "correctAnswer": "Kelimeişehadeti diliyle söylemesi ve kalpten de inanması gerekir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "options": [
+      "Sadece kelimeişehadeti diliyle söylemesi yeterlidir.",
+      "Kelimeişehadeti diliyle söylemesi ve kalpten de inanması gerekir.",
+      "Kelimeişehadeti sadece ezberlemesi gerekir.",
+      "Kelimeişehadeti günde en az yüz defa tekrar etmesi gerekir."
+    ],
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "KegAr9tnd0GzLu4nQKRp"
+  },
+  {
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "options": [],
     "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Yanlış",
+    "difficulty": "Zor",
+    "text": "Kelimeişehadette \"eşhedü\" diyerek kişi İslam’ı kabul ettiğini insanlara duyurur.",
     "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Doğru/Yanlış",
+    "correctAnswer": "Doğru",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "LR9G3nq94CafQHJBkVQV"
   },
   {
-    "id": "pAV5BxUrTWzFvtxVk5ro",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "text": "Kişi kelimeişehadeti ömründe bir defa söylemekle yetinmeli, bir daha tekrar etmemelidir.",
+    "difficulty": "Zor",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "correctAnswer": "O'nun kulu",
+    "correctAnswer": "Yanlış",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "type": "Doğru/Yanlış",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "options": [],
     "className": "6. Sınıf",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "MkY445Xox9G1Mc0zhDoo"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Zor",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "options": [
+      "muhtaç",
+      "bağlı",
+      "yakın",
+      "dahil"
+    ],
+    "className": "6. Sınıf",
+    "type": "Boşluk Doldurma",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "muhtaç",
+    "text": "İhlas suresinde Allah'ın bir olduğu ve Samed olduğu, yani her şeyin O'na muhtaç olduğu fakat O'nun hiçbir şeye ___ olmadığı belirtilir.",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "MOE6Qm9Qo2efiPZSBKoF"
+  },
+  {
+    "options": [
+      "kulu",
+      "elçisidir",
+      "dostudur",
+      "şahididir"
+    ],
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Kolay",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "elçisidir",
+    "className": "6. Sınıf",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "text": "Kelimeitevhitte Allah'tan başka ilah olmadığı ve Hz. Muhammed'in Allah'ın ___ olduğu dile getirilir.",
+    "type": "Boşluk Doldurma",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "N7vQznxHj2N4WZcKIMAL"
+  },
+  {
+    "type": "Çoktan Seçmeli",
+    "className": "6. Sınıf",
+    "correctAnswer": "O'nun kulu",
+    "text": "Kelimeişehadette geçen \"abdühû\" kelimesinin Türkçe anlamı aşağıdakilerden hangisidir?",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Orta",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "options": [
       "O'nun elçisi",
       "O'nun kulu",
       "O'nun birliği",
       "O'nun şahidi"
     ],
-    "difficulty": "Orta",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Kelimeişehadette geçen \"abdühû\" kelimesinin Türkçe anlamı aşağıdakilerden hangisidir?",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "type": "Çoktan Seçmeli"
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "pAV5BxUrTWzFvtxVk5ro"
   },
   {
-    "id": "sfVuI2c9cOvDZ3t6mQYu",
-    "correctAnswer": "sonuncusu",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "className": "6. Sınıf",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "Kelimeişehadetin okunuşu ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "options": [
+      "Eşhedü ellâ ilâhe illallah / Ve eşhedü enne Muḥammeden abdühû ve rasûlüh.",
+      "Lâ ilâhe illallah / Muḥammedürrasulüllâh",
+      "Sübhanallahi vel hamdülillahi ve la ilahe illallahu vallahu ekber",
+      "Allâhümme innî es'elüke el-afve vel-âfiyeh"
+    ],
+    "difficulty": "Orta",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "type": "Çoktan Seçmeli",
+    "correctAnswer": "Eşhedü ellâ ilâhe illallah / Ve eşhedü enne Muḥammeden abdühû ve rasûlüh.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "R5M39LQMmG3M8bF6V24q"
+  },
+  {
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "Kehf suresi, 110. ayet",
+    "text": "Aşağıdaki ayetlerden hangisinde Hz. Muhammed'in (sav) insan olduğu ve kendisine vahyolunduğu belirtilmektedir?",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Zor",
+    "type": "Çoktan Seçmeli",
+    "options": [
+      "Kehf suresi, 110. ayet",
+      "Taha suresi, 8. ayet",
+      "Ahzab suresi, 40. ayet",
+      "Nahl suresi, 36. ayet"
+    ],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "RJRPkejzs74fC8JZLxE0"
+  },
+  {
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "text": "Kur'an-ı Kerim'de Hz. Muhammed'in (sav) nebilerin ___ olduğu vurgulanmıştır.",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Boşluk Doldurma",
+    "correctAnswer": "sonuncusu",
+    "className": "6. Sınıf",
     "options": [
       "ilki",
       "atası",
       "sonuncusu",
       "yardımcısı"
     ],
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
     "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "type": "Boşluk Doldurma",
-    "className": "6. Sınıf",
-    "text": "Kur'an-ı Kerim'de Hz. Muhammed'in (sav) nebilerin ___ olduğu vurgulanmıştır."
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Orta",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "sfVuI2c9cOvDZ3t6mQYu"
   },
   {
-    "id": "uKBshLIWHonO1NwoKNAu",
-    "text": "İslam'ı kabul etmenin ilk şartı kelimeitevhiti veya kelimeişehadeti inanarak ___.",
-    "topicId": "IBbQYMuXD3s3GnK6RC3k",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211385,
-      "nanoseconds": 910000000
-    },
-    "type": "Boşluk Doldurma",
+    "type": "Doğru/Yanlış",
+    "text": "Kelimeitevhit ve kelimeişehadet İslam inancının özünü oluşturur.",
+    "options": [],
     "className": "6. Sınıf",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "correctAnswer": "Doğru",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "Sh0IhaR0tuO3SfpZ8hYr"
+  },
+  {
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
     "options": [
       "yazmaktır",
       "söylemektir",
@@ -694,9 +533,50 @@
       "ezberlemektir"
     ],
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "İslam'ı kabul etmenin ilk şartı kelimeitevhiti veya kelimeişehadeti inanarak ___.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "difficulty": "Kolay",
+    "correctAnswer": "söylemektir",
+    "type": "Boşluk Doldurma",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "uKBshLIWHonO1NwoKNAu"
+  },
+  {
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "difficulty": "Kolay",
+    "className": "6. Sınıf",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "Allah'ın (cc) ortağı ve dengi yoktur, O hiçbir varlığa ihtiyaç duymaz.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Doğru",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "söylemektir"
+    "options": [],
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "WWONgaYSzn732Bp7FuL8"
+  },
+  {
+    "className": "6. Sınıf",
+    "difficulty": "Kolay",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "correctAnswer": "Hz. Muhammed'in Allah'ın elçisi olduğunu",
+    "type": "Çoktan Seçmeli",
+    "topic": "2. Kelimeitevhit ve Kelimeişehadet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicName": "2. Kelimeitevhit ve Kelimeişehadet",
+    "text": "Kelimeitevhitte yer alan \"Muḥammedürrasulüllâh\" ifadesi neyi bildirmektedir?",
+    "options": [
+      "Hz. Muhammed'in son peygamber olduğunu",
+      "Hz. Muhammed'in Allah'ın elçisi olduğunu",
+      "Allah'ın tek ve eşsiz olduğunu",
+      "Peygamberlerin insanları uyardığını"
+    ],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:09:45.910Z",
+    "id": "YhFREBwRarzahREBRN6I"
   }
 ]

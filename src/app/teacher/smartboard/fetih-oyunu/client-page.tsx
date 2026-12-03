@@ -11,6 +11,7 @@ import { db } from "@/lib/firebase";
 import type { UserProfile, Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { Loader2 } from "lucide-react";
 import { SelectionGrid } from "@/components/selection-grid";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { useToast } from "@/hooks/use-toast";
 import { Input } from "@/components/ui/input";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -75,8 +76,8 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
     setIsLoading(true);
     try {
         const [manifestRes, guestRes, classesSnap, coursesSnap] = await Promise.all([
-            fetch('/curriculum/manifest.json').catch(() => null),
-            fetch('/curriculum/guest-students.json').catch(() => null),
+            fetchCurriculumFresh('/curriculum/manifest.json').catch(() => null),
+            fetchCurriculumFresh('/curriculum/guest-students.json').catch(() => null),
             getDocs(query(collection(db, 'classes'), orderBy('name'))).catch(() => null),
             getDocs(query(collection(db, 'courses'))).catch(() => null)
         ]);

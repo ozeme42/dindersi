@@ -16,13 +16,14 @@ import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary } from '@/lib/structured-summary';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 async function getHtmlContentForTopic(topicId: string, topicData?: any): Promise<string> {
     if (topicData?.htmlContent && typeof topicData.htmlContent === 'string' && topicData.htmlContent.trim()) {
         return topicData.htmlContent;
     }
     try {
-        const ozRes = await fetch(`/curriculum/ozetler/${topicId}.html`);
+        const ozRes = await fetchCurriculumFresh(`/curriculum/ozetler/${topicId}.html`);
         if (ozRes.ok) {
             return await ozRes.text();
         }
@@ -87,7 +88,7 @@ function DersNotlariDisplayPage() {
             let topicTitle = '';
 
             try {
-                const manifestRes = await fetch('/curriculum/manifest.json');
+                const manifestRes = await fetchCurriculumFresh('/curriculum/manifest.json');
                 if (manifestRes.ok) {
                     const manifest = await manifestRes.json();
                     for (const g of manifest.classGroups || []) {
@@ -154,7 +155,7 @@ function DersNotlariDisplayPage() {
                 let unitHtmlContent = unitData?.htmlContent || '';
                 if (!unitHtmlContent) {
                     try {
-                        const ozRes = await fetch(`/curriculum/ozetler/${unitId}.html`);
+                        const ozRes = await fetchCurriculumFresh(`/curriculum/ozetler/${unitId}.html`);
                         if (ozRes.ok) unitHtmlContent = await ozRes.text();
                     } catch (e) {}
                 }
@@ -166,7 +167,7 @@ function DersNotlariDisplayPage() {
                     notes: allNotes,
                     htmlContent: unitHtmlContent
                 };
-                setCachedData(cacheKey, unitContent);
+                setCachedData(cacheKey, unitContent, 30 * 1000);
                 setContent(unitContent);
 
             } else {

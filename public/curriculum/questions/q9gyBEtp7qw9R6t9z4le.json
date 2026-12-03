@@ -1,121 +1,117 @@
 [
   {
-    "id": "2t4cwsdmWbzsBcMsunTx",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Müşrik",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "text": "Allah'a inandığını söylediği hâlde O'na ortak, yardımcı ve eş koşan kişilere ne ad verilir?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "topic": "4. İman Bakımından İnsanlar",
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Kolay",
     "options": [
       "Müşrik",
       "Mümin",
       "Münafık",
       "Ehlikitap"
-    ]
-  },
-  {
-    "id": "61BoPPTGnNm2Ui6jgfub",
-    "text": "Kur'an-ı Kerim'den önce gönderilen Tevrat, Zebur ve İncil zaman içinde asli özelliklerini kaybetmiştir.",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "options": [],
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "type": "Doğru/Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    ],
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topic": "4. İman Bakımından İnsanlar",
+    "type": "Çoktan Seçmeli",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "4. İman Bakımından İnsanlar",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "difficulty": "Zor",
+    "correctAnswer": "Müşrik",
+    "topic": "4. İman Bakımından İnsanlar",
+    "text": "Allah'a inandığını söylediği hâlde O'na ortak, yardımcı ve eş koşan kişilere ne ad verilir?",
     "className": "6. Sınıf",
-    "correctAnswer": "Doğru"
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "difficulty": "Kolay",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "2t4cwsdmWbzsBcMsunTx"
   },
   {
-    "id": "6Hu7vWA1imCibfYw7SYG",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topic": "4. İman Bakımından İnsanlar",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "difficulty": "Zor",
+    "options": [],
+    "type": "Doğru/Yanlış",
+    "correctAnswer": "Doğru",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6. Sınıf",
+    "text": "Kur'an-ı Kerim'den önce gönderilen Tevrat, Zebur ve İncil zaman içinde asli özelliklerini kaybetmiştir.",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "61BoPPTGnNm2Ui6jgfub"
+  },
+  {
     "topic": "4. İman Bakımından İnsanlar",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "options": [
       "Faydalı işler üretmesi",
       "Çevresini kırmaması ve bozmaması",
       "Güzel yerlerde bulunması",
       "Sadece maddi kazanç peşinde koşması"
     ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "difficulty": "Orta",
-    "text": "Hz. Muhammed'in (sav) 'Mümin bal arısına benzer; güzel şeyler yer, güzel şeyler üretir...' hadisinde müminin hangi yönü vurgulanmamıştır?",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "4. İman Bakımından İnsanlar",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "text": "Hz. Muhammed'in (sav) 'Mümin bal arısına benzer; güzel şeyler yer, güzel şeyler üretir...' hadisinde müminin hangi yönü vurgulanmamıştır?",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "className": "6. Sınıf",
+    "type": "Çoktan Seçmeli",
     "correctAnswer": "Sadece maddi kazanç peşinde koşması",
-    "type": "Çoktan Seçmeli"
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "6Hu7vWA1imCibfYw7SYG"
   },
   {
-    "id": "83Et9MUbsu83Hvz8CuXk",
-    "type": "Doğru/Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "topic": "4. İman Bakımından İnsanlar",
-    "options": [],
-    "text": "Münafık, kalbiyle inandığı hâlde diliyle inkâr eden iki yüzlü kimsedir.",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "className": "6. Sınıf",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "Doğru/Yanlış",
+    "text": "Münafık, kalbiyle inandığı hâlde diliyle inkâr eden iki yüzlü kimsedir.",
+    "topic": "4. İman Bakımından İnsanlar",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "correctAnswer": "Yanlış",
-    "topicName": "4. İman Bakımından İnsanlar",
+    "options": [],
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "difficulty": "Kolay",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "topicName": "4. İman Bakımından İnsanlar",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "83Et9MUbsu83Hvz8CuXk"
   },
   {
-    "id": "A2sAbXC5PmpF1ZZXzGJ2",
+    "difficulty": "Orta",
     "options": [
       "Ehlikitap",
       "Ehlibeyt",
       "Ashabıkehf",
       "Ensar"
     ],
-    "type": "Boşluk Doldurma",
-    "difficulty": "Orta",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "text": "Müslümanlar dışındaki Yahudi ve Hristiyanları ifade etmek için Kur'an-ı Kerim'de ___ ifadesi kullanılır.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
     "topic": "4. İman Bakımından İnsanlar",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "correctAnswer": "Ehlikitap"
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "correctAnswer": "Ehlikitap",
+    "type": "Boşluk Doldurma",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "text": "Müslümanlar dışındaki Yahudi ve Hristiyanları ifade etmek için Kur'an-ı Kerim'de ___ ifadesi kullanılır.",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "A2sAbXC5PmpF1ZZXzGJ2"
   },
   {
-    "id": "AglIZjekClkgGBc9uBs6",
+    "correctAnswer": "Doğru",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "className": "6. Sınıf",
+    "topic": "4. İman Bakımından İnsanlar",
+    "text": "İçerdiği olumsuz anlamdan dolayı müminlere şaka amaçlı da olsa kâfir denilmesi yasaklanmıştır.",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Kolay",
+    "type": "Doğru/Yanlış",
+    "options": [],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "aa7eEWEzIlr4sS6ReG6K"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6. Sınıf",
     "options": [
       "Mümin",
@@ -123,131 +119,205 @@
       "Kâfir",
       "Ehlikitap"
     ],
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "correctAnswer": "Kâfir",
-    "text": "Allah'ın varlığını, birliğini ve gönderdiği hükümleri inkâr eden, peygamberleri ve kitapları reddeden kimselere ne denir?",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "topic": "4. İman Bakımından İnsanlar",
     "type": "Çoktan Seçmeli",
-    "difficulty": "Kolay"
-  },
-  {
-    "id": "ArOBs5dCIeUGrRW4dpbP",
+    "correctAnswer": "Kâfir",
     "topic": "4. İman Bakımından İnsanlar",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "correctAnswer": "Yanlış",
     "topicName": "4. İman Bakımından İnsanlar",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "type": "Doğru/Yanlış",
-    "difficulty": "Zor",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "text": "Münafıkların özelliklerinden biri de Allah'ın ayetlerini ciddiye alıp onlara tam anlamıyla uymalarıdır."
+    "text": "Allah'ın varlığını, birliğini ve gönderdiği hükümleri inkâr eden, peygamberleri ve kitapları reddeden kimselere ne denir?",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "difficulty": "Kolay",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "AglIZjekClkgGBc9uBs6"
   },
   {
-    "id": "EF1EiCWY2N1D4ewzxSxw",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "text": "Münafıkların özelliklerinden biri de Allah'ın ayetlerini ciddiye alıp onlara tam anlamıyla uymalarıdır.",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "difficulty": "Zor",
+    "type": "Doğru/Yanlış",
     "topic": "4. İman Bakımından İnsanlar",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "options": [],
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Yanlış",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "ArOBs5dCIeUGrRW4dpbP"
+  },
+  {
+    "topicName": "4. İman Bakımından İnsanlar",
+    "options": [
+      "Zenginlik ve bolluk",
+      "Bela ve musibetler",
+      "Seyahat etmek",
+      "İlim öğrenmek"
+    ],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Zor",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Çoktan Seçmeli",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "topic": "4. İman Bakımından İnsanlar",
+    "correctAnswer": "Bela ve musibetler",
+    "className": "6. Sınıf",
+    "text": "Hz. Muhammed (sav) müminleri yeşil ekine benzetirken rüzgarla eğilip yıkılmamalarını hangi duruma benzeterek açıklamıştır?",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "c7vq74p5jnqhu1TGaZql"
+  },
+  {
+    "correctAnswer": "Doğru",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Doğru/Yanlış",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "difficulty": "Zor",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "text": "Kur'an-ı Kerim'de inkâr edenlerin hepsi kâfir olarak nitelendirilmiştir.",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "4. İman Bakımından İnsanlar",
+    "options": [],
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "cm62QHdO8msxzLpeBUAa"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "type": "Boşluk Doldurma",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "difficulty": "Kolay",
     "options": [
       "Münafık",
       "Müşrik",
       "Mümin",
       "Ehlikitap"
     ],
+    "text": "Kalbiyle inanmadığı hâlde diliyle Müslüman olduğunu söyleyen iki yüzlü kişilere ___ denir.",
+    "className": "6. Sınıf",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
     "correctAnswer": "Münafık",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "difficulty": "Kolay",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
+    "topic": "4. İman Bakımından İnsanlar",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "EF1EiCWY2N1D4ewzxSxw"
+  },
+  {
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "text": "Allah'a inandığını söylediği hâlde O'na ortak koşan kimselere ___ denir.",
     "type": "Boşluk Doldurma",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "text": "Kalbiyle inanmadığı hâlde diliyle Müslüman olduğunu söyleyen iki yüzlü kişilere ___ denir."
-  },
-  {
-    "id": "FLWxZJeu15LbyXoziTTs",
-    "className": "6. Sınıf",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "text": "Münafıklar genellikle Müslüman toplumların dışında yaşayan ve bunu açıkça belirten kişilerdir.",
-    "difficulty": "Orta",
-    "correctAnswer": "Yanlış",
-    "topic": "4. İman Bakımından İnsanlar",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "options": [],
+    "className": "6. Sınıf",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "Doğru/Yanlış",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "correctAnswer": "Müşrik",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "difficulty": "Kolay",
+    "options": [
+      "Müşrik",
+      "Mümin",
+      "Kâfir",
+      "Münafık"
+    ],
+    "topic": "4. İman Bakımından İnsanlar",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "eIFawc5k3d9Ta3S2sS7f"
   },
   {
-    "id": "FvbTRboqMLiiNeA7Fqun",
     "difficulty": "Orta",
+    "options": [],
+    "text": "Münafıklar genellikle Müslüman toplumların dışında yaşayan ve bunu açıkça belirten kişilerdir.",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "Yanlış",
+    "type": "Doğru/Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "topicName": "4. İman Bakımından İnsanlar",
     "topic": "4. İman Bakımından İnsanlar",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "FLWxZJeu15LbyXoziTTs"
+  },
+  {
+    "topic": "4. İman Bakımından İnsanlar",
+    "className": "6. Sınıf",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
     "text": "Müşrikler ibadetlerini sadece Allah'ın rızasını kazanmak için yaparlar.",
     "topicName": "4. İman Bakımından İnsanlar",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "Doğru/Yanlış",
-    "className": "6. Sınıf",
     "options": [],
+    "type": "Doğru/Yanlış",
     "correctAnswer": "Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "difficulty": "Orta",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "FvbTRboqMLiiNeA7Fqun"
   },
   {
-    "id": "HDSgSmL0F88nsKtC97uC",
+    "topicName": "4. İman Bakımından İnsanlar",
     "correctAnswer": "Doğru",
-    "text": "Mümin, Allah katından peygamberler aracılığıyla gelen her şeyi tereddütsüz doğrulayan kimsedir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
+    "type": "Doğru/Yanlış",
+    "text": "Ehlikitap ifadesi, Müslümanlar dışında kendilerine ilahi kitap gönderilmiş olan Yahudi ve Hristiyanlar için kullanılır.",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "topic": "4. İman Bakımından İnsanlar",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "className": "6. Sınıf",
+    "difficulty": "Orta",
+    "options": [],
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "gx5i10RDmKqclSX2xbFb"
+  },
+  {
+    "topicName": "4. İman Bakımından İnsanlar",
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "options": [],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topic": "4. İman Bakımından İnsanlar",
+    "text": "Mümin, Allah katından peygamberler aracılığıyla gelen her şeyi tereddütsüz doğrulayan kimsedir.",
+    "type": "Doğru/Yanlış",
+    "className": "6. Sınıf",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
     "difficulty": "Kolay",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "4. İman Bakımından İnsanlar"
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "HDSgSmL0F88nsKtC97uC"
   },
   {
-    "id": "ImxrFjdxIFc7J23VAViD",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "options": [
+      "Zebur",
+      "Musaf",
+      "Gazete",
+      "Divan"
+    ],
+    "topicName": "4. İman Bakımından İnsanlar",
+    "text": "Kur'an-ı Kerim'den önce gönderilen kutsal kitaplardan biri de ___ kitabıdır.",
+    "difficulty": "Zor",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "4. İman Bakımından İnsanlar",
+    "type": "Boşluk Doldurma",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Orta",
+    "correctAnswer": "Zebur",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "hnYz3ICzNSNrUYx7B6HD"
+  },
+  {
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "topic": "4. İman Bakımından İnsanlar",
+    "correctAnswer": "Açık sözlü ve dürüst olur.",
     "options": [
       "Konuşunca yalan söyler.",
       "Söz verince sözünde durmaz.",
@@ -255,129 +325,114 @@
       "Açık sözlü ve dürüst olur."
     ],
     "text": "Aşağıdakilerden hangisi Hz. Muhammed'in (sav) bir hadisinde belirttiği münafıkların alametlerinden biri değildir?",
-    "topic": "4. İman Bakımından İnsanlar",
-    "correctAnswer": "Açık sözlü ve dürüst olur.",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "4. İman Bakımından İnsanlar",
+    "difficulty": "Orta",
     "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "ImxrFjdxIFc7J23VAViD"
   },
   {
-    "id": "MQrrYO7DvGeOyYYNluTQ",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "topic": "4. İman Bakımından İnsanlar",
-    "className": "6. Sınıf",
     "options": [],
+    "topic": "4. İman Bakımından İnsanlar",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Doğru",
-    "difficulty": "Zor",
-    "text": "Hz. Muhammed (sav) bir hadisinde mümini hurma ağacına benzeterek her zaman meyve verdiğini belirtmiştir.",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "4. İman Bakımından İnsanlar",
-    "type": "Doğru/Yanlış"
+    "type": "Doğru/Yanlış",
+    "className": "6. Sınıf",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "difficulty": "Zor",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "text": "Hz. Muhammed (sav) bir hadisinde mümini hurma ağacına benzeterek her zaman meyve verdiğini belirtmiştir.",
+    "correctAnswer": "Doğru",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "MQrrYO7DvGeOyYYNluTQ"
   },
   {
-    "id": "NPVtjEgw0ZNWwTjJSUuR",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "className": "6. Sınıf",
+    "options": [
+      "Müşrik",
+      "Münafık",
+      "Kâfir",
+      "Ehlikitap"
+    ],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "topic": "4. İman Bakımından İnsanlar",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "text": "Kalbiyle inanmadığı hâlde diliyle Müslüman olduğunu söyleyen iki yüzlü kimseleri ifade eden kavram aşağıdakilerden hangisidir?",
+    "correctAnswer": "Münafık",
+    "difficulty": "Kolay",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "Çoktan Seçmeli",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "mtg6AndJsDizORwe27EU"
+  },
+  {
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "text": "Münafığın alametlerinden biri de konuşunca ___ söylemesidir.",
     "options": [
       "yalan",
       "doğruyu",
       "şiir",
       "masal"
     ],
-    "topicName": "4. İman Bakımından İnsanlar",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topic": "4. İman Bakımından İnsanlar",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
     "difficulty": "Orta",
-    "text": "Münafığın alametlerinden biri de konuşunca ___ söylemesidir.",
-    "correctAnswer": "yalan",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "correctAnswer": "yalan",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "NPVtjEgw0ZNWwTjJSUuR"
   },
   {
-    "id": "PlYzbtIC3HdTujOZuG82",
+    "text": "Hz. Muhammed (sav) müminleri bal arısına, hurma ağacına ve yeşil ___ benzetmiştir.",
+    "difficulty": "Orta",
     "topicName": "4. İman Bakımından İnsanlar",
+    "topic": "4. İman Bakımından İnsanlar",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Boşluk Doldurma",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "ekine",
     "options": [
       "ekine",
       "yaprağa",
       "çiçeğe",
       "dala"
     ],
-    "topic": "4. İman Bakımından İnsanlar",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "ekine",
-    "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Hz. Muhammed (sav) müminleri bal arısına, hurma ağacına ve yeşil ___ benzetmiştir.",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "type": "Boşluk Doldurma"
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "PlYzbtIC3HdTujOZuG82"
   },
   {
-    "id": "SmDch2SaMqgm8ePOUCou",
-    "text": "Kur'an-ı Kerim'den önce gönderilmiş ve zaman içinde asli özelliklerini kaybederek bozulmuş olan kutsal kitaplar hangi seçenekte eksiksiz verilmiştir?",
-    "difficulty": "Zor",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "options": [
       "Tevrat, Zebur, İncil",
       "Zebur, İncil, Kur'an",
       "Tevrat, İncil, Kur'an",
       "Sadece Tevrat ve İncil"
     ],
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "topic": "4. İman Bakımından İnsanlar",
+    "correctAnswer": "Tevrat, Zebur, İncil",
+    "className": "6. Sınıf",
+    "text": "Kur'an-ı Kerim'den önce gönderilmiş ve zaman içinde asli özelliklerini kaybederek bozulmuş olan kutsal kitaplar hangi seçenekte eksiksiz verilmiştir?",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "type": "Çoktan Seçmeli",
     "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "correctAnswer": "Tevrat, Zebur, İncil",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    }
+    "difficulty": "Zor",
+    "topic": "4. İman Bakımından İnsanlar",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "SmDch2SaMqgm8ePOUCou"
   },
   {
-    "id": "TZeFZlL9gvMxEPLxmDva",
-    "difficulty": "Zor",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "text": "Kur'an-ı Kerim'de insanların inanç bakımından mümin, kâfir, münafık ve müşrik olarak sınıflandırılmasının temel sebebi aşağıdakilerden hangisidir?",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
     "options": [
       "Allah'ın insanları inanma veya inkâr konusunda serbest bırakmış olması",
       "Toplumsal sınıflar oluşturulmak istenmesi",
@@ -386,317 +441,142 @@
     ],
     "topic": "4. İman Bakımından İnsanlar",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "type": "Çoktan Seçmeli",
     "correctAnswer": "Allah'ın insanları inanma veya inkâr konusunda serbest bırakmış olması",
-    "topicName": "4. İman Bakımından İnsanlar"
-  },
-  {
-    "id": "Xbw1rNGmRl06gsucVfJx",
-    "options": [
-      "Ehlikitap",
-      "Mümin",
-      "Kâfir",
-      "Münafık"
-    ],
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
     "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Allah'ın varlığını, birliğini ve gönderdiği hükümleri inkâr eden kimseye ___ adı verilir.",
-    "difficulty": "Kolay",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Kâfir",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "type": "Boşluk Doldurma",
-    "topic": "4. İman Bakımından İnsanlar"
-  },
-  {
-    "id": "Y3FN91bXYbhlZIuC9Uei",
-    "topic": "4. İman Bakımından İnsanlar",
-    "correctAnswer": "Ehlikitap",
-    "options": [
-      "Ehlikitap",
-      "Müşrik",
-      "Münafık",
-      "Kâfir"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "className": "6. Sınıf",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Orta",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Müslümanlar dışında kendilerine ilahi bir kitap gönderilmiş olan Yahudi ve Hristiyanları ifade etmek için Kur'an-ı Kerim'de hangi kavram kullanılmaktadır?",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "type": "Çoktan Seçmeli"
-  },
-  {
-    "id": "Yyr6MdEmksezVp5QFAz8",
-    "options": [
-      "Müşrik",
-      "Münafık",
-      "Mümin",
-      "Kâfir"
-    ],
+    "text": "Kur'an-ı Kerim'de insanların inanç bakımından mümin, kâfir, münafık ve müşrik olarak sınıflandırılmasının temel sebebi aşağıdakilerden hangisidir?",
     "difficulty": "Zor",
-    "className": "6. Sınıf",
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "text": "Şirk kelimesinden türetilen ve Allah'a ortak koşan anlamına gelen kelime ___ kelimesidir.",
-    "topic": "4. İman Bakımından İnsanlar",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Müşrik"
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "TZeFZlL9gvMxEPLxmDva"
   },
   {
-    "id": "ZByoEzjmEAJDgvbRNOA0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
+    "className": "6. Sınıf",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "correctAnswer": "Mümin",
     "topic": "4. İman Bakımından İnsanlar",
     "difficulty": "Kolay",
-    "className": "6. Sınıf",
-    "correctAnswer": "Mümin",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Allah katından gelen her şeyi tereddütsüz doğrulayan ve kabul eden kişiye ___ denir.",
+    "topicName": "4. İman Bakımından İnsanlar",
     "options": [
       "Mümin",
       "Kâfir",
       "Münafık",
       "Müşrik"
     ],
-    "text": "Allah katından peygamberler aracılığıyla gelen her şeyi tereddütsüz doğrulayan ve kabul eden kimseye ne ad verilir?",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Çoktan Seçmeli",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "4. İman Bakımından İnsanlar"
-  },
-  {
-    "id": "ZOTvpy5uaOPXDe6EJfsF",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
     "type": "Boşluk Doldurma",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "wmhv0Or3xg0oL61iuNnH"
+  },
+  {
+    "type": "Boşluk Doldurma",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Kolay",
+    "options": [
+      "Ehlikitap",
+      "Mümin",
+      "Kâfir",
+      "Münafık"
+    ],
+    "correctAnswer": "Kâfir",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Allah'ın varlığını, birliğini ve gönderdiği hükümleri inkâr eden kimseye ___ adı verilir.",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "topic": "4. İman Bakımından İnsanlar",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "Xbw1rNGmRl06gsucVfJx"
+  },
+  {
+    "topic": "4. İman Bakımından İnsanlar",
+    "correctAnswer": "Ehlikitap",
+    "className": "6. Sınıf",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "text": "Müslümanlar dışında kendilerine ilahi bir kitap gönderilmiş olan Yahudi ve Hristiyanları ifade etmek için Kur'an-ı Kerim'de hangi kavram kullanılmaktadır?",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Orta",
+    "options": [
+      "Ehlikitap",
+      "Müşrik",
+      "Münafık",
+      "Kâfir"
+    ],
+    "type": "Çoktan Seçmeli",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "Y3FN91bXYbhlZIuC9Uei"
+  },
+  {
+    "text": "Şirk kelimesinden türetilen ve Allah'a ortak koşan anlamına gelen kelime ___ kelimesidir.",
+    "options": [
+      "Müşrik",
+      "Münafık",
+      "Mümin",
+      "Kâfir"
+    ],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Boşluk Doldurma",
+    "correctAnswer": "Müşrik",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "difficulty": "Zor",
+    "className": "6. Sınıf",
+    "topic": "4. İman Bakımından İnsanlar",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "Yyr6MdEmksezVp5QFAz8"
+  },
+  {
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "type": "Çoktan Seçmeli",
+    "text": "Allah katından peygamberler aracılığıyla gelen her şeyi tereddütsüz doğrulayan ve kabul eden kimseye ne ad verilir?",
+    "options": [
+      "Mümin",
+      "Kâfir",
+      "Münafık",
+      "Müşrik"
+    ],
+    "topic": "4. İman Bakımından İnsanlar",
+    "correctAnswer": "Mümin",
+    "difficulty": "Kolay",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "4. İman Bakımından İnsanlar",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "ZByoEzjmEAJDgvbRNOA0"
+  },
+  {
+    "topicName": "4. İman Bakımından İnsanlar",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
     "correctAnswer": "Kehf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "4. İman Bakımından İnsanlar",
+    "difficulty": "Zor",
+    "text": "İnsanların inanma konusunda serbest bırakıldığını belirten ayetlerden biri de ___ suresinde yer alır.",
     "options": [
       "Kehf",
       "Fatiha",
       "İhlas",
       "Nas"
     ],
-    "className": "6. Sınıf",
-    "text": "İnsanların inanma konusunda serbest bırakıldığını belirten ayetlerden biri de ___ suresinde yer alır.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "difficulty": "Zor",
-    "topicName": "4. İman Bakımından İnsanlar",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topic": "4. İman Bakımından İnsanlar"
-  },
-  {
-    "id": "aa7eEWEzIlr4sS6ReG6K",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "4. İman Bakımından İnsanlar",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "options": [],
-    "topicName": "4. İman Bakımından İnsanlar",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "type": "Doğru/Yanlış",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Doğru",
-    "text": "İçerdiği olumsuz anlamdan dolayı müminlere şaka amaçlı da olsa kâfir denilmesi yasaklanmıştır.",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "difficulty": "Kolay"
-  },
-  {
-    "id": "c7vq74p5jnqhu1TGaZql",
-    "type": "Çoktan Seçmeli",
-    "options": [
-      "Zenginlik ve bolluk",
-      "Bela ve musibetler",
-      "Seyahat etmek",
-      "İlim öğrenmek"
-    ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "text": "Hz. Muhammed (sav) müminleri yeşil ekine benzetirken rüzgarla eğilip yıkılmamalarını hangi duruma benzeterek açıklamıştır?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "correctAnswer": "Bela ve musibetler",
-    "className": "6. Sınıf",
-    "topic": "4. İman Bakımından İnsanlar",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "difficulty": "Zor"
-  },
-  {
-    "id": "cm62QHdO8msxzLpeBUAa",
-    "topic": "4. İman Bakımından İnsanlar",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Kur'an-ı Kerim'de inkâr edenlerin hepsi kâfir olarak nitelendirilmiştir.",
-    "difficulty": "Zor",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "type": "Doğru/Yanlış",
-    "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicName": "4. İman Bakımından İnsanlar"
-  },
-  {
-    "id": "eIFawc5k3d9Ta3S2sS7f",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "options": [
-      "Müşrik",
-      "Mümin",
-      "Kâfir",
-      "Münafık"
-    ],
-    "text": "Allah'a inandığını söylediği hâlde O'na ortak koşan kimselere ___ denir.",
-    "correctAnswer": "Müşrik",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "topic": "4. İman Bakımından İnsanlar",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "type": "Boşluk Doldurma",
-    "difficulty": "Kolay",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "gx5i10RDmKqclSX2xbFb",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "text": "Ehlikitap ifadesi, Müslümanlar dışında kendilerine ilahi kitap gönderilmiş olan Yahudi ve Hristiyanlar için kullanılır.",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "topic": "4. İman Bakımından İnsanlar",
     "className": "6. Sınıf",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Doğru/Yanlış",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "4. İman Bakımından İnsanlar"
-  },
-  {
-    "id": "hnYz3ICzNSNrUYx7B6HD",
-    "type": "Boşluk Doldurma",
-    "topic": "4. İman Bakımından İnsanlar",
-    "text": "Kur'an-ı Kerim'den önce gönderilen kutsal kitaplardan biri de ___ kitabıdır.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Zor",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "options": [
-      "Zebur",
-      "Musaf",
-      "Gazete",
-      "Divan"
-    ],
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Zebur",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "mtg6AndJsDizORwe27EU",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "difficulty": "Kolay",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Kalbiyle inanmadığı hâlde diliyle Müslüman olduğunu söyleyen iki yüzlü kimseleri ifade eden kavram aşağıdakilerden hangisidir?",
-    "options": [
-      "Müşrik",
-      "Münafık",
-      "Kâfir",
-      "Ehlikitap"
-    ],
-    "className": "6. Sınıf",
-    "topic": "4. İman Bakımından İnsanlar",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "correctAnswer": "Münafık",
-    "type": "Çoktan Seçmeli",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "wmhv0Or3xg0oL61iuNnH",
-    "topicId": "q9gyBEtp7qw9R6t9z4le",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211428,
-      "nanoseconds": 782000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "topic": "4. İman Bakımından İnsanlar",
-    "options": [
-      "Mümin",
-      "Kâfir",
-      "Münafık",
-      "Müşrik"
-    ],
-    "difficulty": "Kolay",
-    "correctAnswer": "Mümin",
-    "text": "Allah katından gelen her şeyi tereddütsüz doğrulayan ve kabul eden kişiye ___ denir.",
-    "type": "Boşluk Doldurma",
-    "topicName": "4. İman Bakımından İnsanlar",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "createdAt": "2026-09-12T11:10:28.782Z",
+    "id": "ZOTvpy5uaOPXDe6EJfsF"
   }
 ]

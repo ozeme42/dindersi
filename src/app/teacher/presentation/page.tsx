@@ -13,6 +13,7 @@ import {
 import { doc, getDoc, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
 import { getCachedSteps, setCachedSteps } from '@/lib/lesson-cache';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import type { Topic, Unit, LessonStep } from '@/lib/types';
 import { LessonContentViewer, getStepTypeBadge } from '@/components/lesson-content-viewer';
 import {
@@ -821,7 +822,7 @@ function PresentationPageContent() {
                     // Stale-While-Revalidate: Arka planda statik dosyadaki yenilikleri kontrol et (0 Firestore read)
                     setTimeout(async () => {
                         try {
-                            const flowRes = await fetch(`/curriculum/flows/${topicId}.json?v=${Date.now()}`, { cache: 'no-cache' });
+                            const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`);
                             if (flowRes.ok) {
                                 const freshSteps = await flowRes.json();
                                 if (Array.isArray(freshSteps) && freshSteps.length > 0) {
@@ -849,7 +850,7 @@ function PresentationPageContent() {
             let loadedSourceText = '';
 
             try {
-                const flowRes = await fetch(`/curriculum/flows/${targetId}.json?v=${Date.now()}`, { cache: 'no-cache' });
+                const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${targetId}.json`);
                 if (flowRes.ok) {
                     const staticSteps = await flowRes.json();
                     if (Array.isArray(staticSteps) && staticSteps.length > 0) {
@@ -915,7 +916,7 @@ function PresentationPageContent() {
                     const targetId = topicId || unitId;
                     let foundTitle = topicId ? 'Konu Sunumu' : 'Ünite Sunumu';
                     try {
-                        const mRes = await fetch('/curriculum/manifest.json');
+                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
                         if (mRes.ok) {
                             const manifest = await mRes.json();
                             for (const g of manifest.classGroups || []) {
@@ -931,7 +932,7 @@ function PresentationPageContent() {
                         }
                     } catch (mErr) {}
 
-                    const flowRes = await fetch(`/curriculum/flows/${targetId}.json`);
+                    const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${targetId}.json`);
                     if (flowRes.ok) {
                         const staticSteps = await flowRes.json();
                         if (staticSteps.length > 0) {

@@ -13,6 +13,7 @@ import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useAuth } from "@/context/auth-context";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { SelectionGrid } from "@/components/selection-grid";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { Slider } from "@/components/ui/slider";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
@@ -81,7 +82,7 @@ export function DuelloSetupClientPage({ gameConfig }: { gameConfig: any }) {
       try {
         // 1. STATİK MANIFEST ÖNCELİĞİ (0 FIRESTORE READS):
         try {
-          const mRes = await fetch('/curriculum/manifest.json');
+          const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
           if (mRes.ok) {
             const mData = await mRes.json();
             const studentClassName = user.class?.split(' - ')[0]?.trim();

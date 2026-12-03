@@ -26,6 +26,7 @@ import {
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import { useAuth } from '@/context/auth-context';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import { db } from '@/lib/firebase';
 import {
     collection,
@@ -421,7 +422,7 @@ function PageContent() {
 
                 let totalCoursesCount = 1;
                 try {
-                    const mRes = await fetch('/curriculum/manifest.json');
+                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
                     if (mRes.ok) {
                         const mData = await mRes.json();
                         const studentGrade = user.class?.match(/\d+/)?.[0];

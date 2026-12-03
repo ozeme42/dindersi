@@ -4,6 +4,7 @@ import { getAdminDb } from "@/lib/firebase-admin";
 import type { Topic, SchoolClass, Course, Unit, UserProfile, ActivityItem } from "@/lib/types";
 import { sortCoursesByPriority } from "@/lib/course-order";
 import { unstable_noStore as noStore } from 'next/cache';
+import { ensureContainerCurriculumFresh } from '@/lib/live-curriculum-sync';
 import fs from 'fs/promises';
 import path from 'path';
 
@@ -87,6 +88,7 @@ export async function getCurriculumForSelection(
     forceRefresh: boolean = false
 ): Promise<{ classGroups: ClassGroup[], error?: string }> {
     noStore();
+    await ensureContainerCurriculumFresh();
     try {
         // 1. STATİK ÖNCELİK (0 FIRESTORE READS - In-memory Cached)
         const manifest = await getLoadedManifest(forceRefresh);

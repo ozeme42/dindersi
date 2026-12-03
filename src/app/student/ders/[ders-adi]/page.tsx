@@ -6,6 +6,7 @@ import { Loader2 } from 'lucide-react';
 import { useRouter, useParams } from 'next/navigation';
 
 import { db } from '@/lib/firebase';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import { collection, getDocs, orderBy, query } from 'firebase/firestore';
 
 export default function CourseRedirectPage() {
@@ -19,7 +20,7 @@ export default function CourseRedirectPage() {
             const findFirstUnitAndRedirect = async () => {
                 try {
                     let firstUnitId: string | null = null;
-                    const res = await fetch('/curriculum/manifest.json');
+                    const res = await fetchCurriculumFresh('/curriculum/manifest.json');
                     if (res.ok) {
                         const manifest = await res.json();
                         let targetCourse = null;

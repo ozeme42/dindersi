@@ -13,6 +13,7 @@ import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useAuth } from "@/context/auth-context";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { SelectionGrid } from "@/components/selection-grid";
 import { Checkbox } from "@/components/ui/checkbox";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -77,7 +78,7 @@ export function BireyselYarismaClientPage({ gameConfig }: { gameConfig: any }) {
       try {
         // 1. STATİK MANIFEST ÖNCELİĞİ (0 FIRESTORE READS):
         try {
-          const mRes = await fetch('/curriculum/manifest.json');
+          const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
           if (mRes.ok) {
             const mData = await mRes.json();
             const studentClassName = user.class?.split(' - ')[0]?.trim();

@@ -11,6 +11,7 @@ import { getAdminDb } from "@/lib/firebase-admin";
 import { collection, doc, getDoc, query, where, getDocs, limit as firestoreLimit, Query, and, collectionGroup } from "firebase/firestore";
 import { normalizeTr, isDefinitionValidAndClean } from "./quiz-validation";
 import { normalizeConcept } from "./concept-utils";
+import { ensureContainerCurriculumFresh } from "./live-curriculum-sync";
 
 // This is a type guard to check if an object is a valid Question.
 function isQuestion(obj: any): obj is Question {
@@ -200,16 +201,22 @@ export async function getQuestionsFromBank(params: GetQuizInput): Promise<GetQui
 }
 
 // Global module-level in-memory caches for fast response times (short TTL on topic cache for live parity)
-const STATIC_FILE_CACHE = new Map<string, any[]>();
+interface StaticFileCacheEntry {
+    data: any;
+    mtimeMs: number;
+}
+const STATIC_FILE_CACHE = new Map<string, StaticFileCacheEntry>();
 const STATIC_TOPIC_CACHE = new Map<string, (ActivityItem | Question)[]>();
 const STATIC_TOPIC_TIMESTAMPS = new Map<string, number>();
+const STATIC_TOPIC_MTIMES = new Map<string, number>();
 const STATIC_TOPIC_TTL_MS = 20_000;
-let CACHED_MANIFEST: any = null;
+let CACHED_MANIFEST: { mtimeMs: number; data: any } | null = null;
 
 export async function clearStaticGameCache() {
     STATIC_FILE_CACHE.clear();
     STATIC_TOPIC_CACHE.clear();
     STATIC_TOPIC_TIMESTAMPS.clear();
+    STATIC_TOPIC_MTIMES.clear();
     CACHED_MANIFEST = null;
     MEMORY_CACHE.clear();
 }
@@ -220,26 +227,31 @@ const getStaticTopicCached = (key: string): (ActivityItem | Question)[] | null =
     if (Date.now() - ts > STATIC_TOPIC_TTL_MS) {
         STATIC_TOPIC_CACHE.delete(key);
         STATIC_TOPIC_TIMESTAMPS.delete(key);
+        STATIC_TOPIC_MTIMES.delete(key);
         return null;
     }
     return STATIC_TOPIC_CACHE.get(key) || null;
 };
 
-const setStaticTopicCached = (key: string, items: (ActivityItem | Question)[]) => {
+const setStaticTopicCached = (key: string, items: (ActivityItem | Question)[], questionFileMtimeMs: number = 0) => {
     STATIC_TOPIC_CACHE.set(key, items);
     STATIC_TOPIC_TIMESTAMPS.set(key, Date.now());
+    STATIC_TOPIC_MTIMES.set(key, questionFileMtimeMs);
 };
 
 const readJsonFile = async (filePath: string): Promise<any | null> => {
-    if (STATIC_FILE_CACHE.has(filePath)) {
-        return STATIC_FILE_CACHE.get(filePath) || null;
-    }
     try {
+        const stat = await fs.stat(filePath);
+        const cached = STATIC_FILE_CACHE.get(filePath);
+        if (cached && cached.mtimeMs === stat.mtimeMs) {
+            return cached.data;
+        }
         const fileContent = await fs.readFile(filePath, 'utf-8');
         const parsed = JSON.parse(fileContent);
-        STATIC_FILE_CACHE.set(filePath, parsed);
+        STATIC_FILE_CACHE.set(filePath, { data: parsed, mtimeMs: stat.mtimeMs });
         return parsed;
     } catch (e: any) {
+        STATIC_FILE_CACHE.delete(filePath);
         if (e.code !== 'ENOENT') console.error(`Error reading ${filePath}:`, e);
         return null;
     }
@@ -565,12 +577,12 @@ const readDataForTopic = async (
     topicIdToFetch: string,
     context?: { courseId?: string; unitId?: string }
 ): Promise<(ActivityItem | Question)[]> => {
+    const questionPath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicIdToFetch}.json`);
+    const currentQuestionMtime = (await getFileMtimeMs(questionPath)) || 0;
     const cachedSingle = getStaticTopicCached(topicIdToFetch);
-    if (cachedSingle) {
+    if (cachedSingle && (STATIC_TOPIC_MTIMES.get(topicIdToFetch) || 0) === currentQuestionMtime) {
         return cachedSingle;
     }
-
-    const questionPath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicIdToFetch}.json`);
 
     const [studioItems, questionRaw] = await Promise.all([
         readStudioItemsForTopic(topicIdToFetch, context),
@@ -595,19 +607,25 @@ const readDataForTopic = async (
         ...dbQuestions,
     ];
 
-    setStaticTopicCached(topicIdToFetch, allCombined);
+    setStaticTopicCached(topicIdToFetch, allCombined, currentQuestionMtime);
     return allCombined;
 };
 
 async function getManifestCached(): Promise<any | null> {
-    if (!CACHED_MANIFEST) {
-        try {
-            const manifestPath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
-            const manifestContent = await fs.readFile(manifestPath, 'utf-8');
-            CACHED_MANIFEST = JSON.parse(manifestContent);
-        } catch {}
+    const manifestPath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
+    try {
+        const stat = await fs.stat(manifestPath);
+        if (CACHED_MANIFEST && CACHED_MANIFEST.mtimeMs === stat.mtimeMs) {
+            return CACHED_MANIFEST.data;
+        }
+        const manifestContent = await fs.readFile(manifestPath, 'utf-8');
+        const data = JSON.parse(manifestContent);
+        CACHED_MANIFEST = { mtimeMs: stat.mtimeMs, data };
+        return data;
+    } catch {
+        CACHED_MANIFEST = null;
+        return null;
     }
-    return CACHED_MANIFEST;
 }
 
 // Helper: Unit ID'nin ait olduğu dersi bulan yardımcı
@@ -645,6 +663,7 @@ export async function getStaticGameData(params: {
   unitId?: string;
   topicId?: string;
 }): Promise<(ActivityItem | Question)[]> {
+    await ensureContainerCurriculumFresh();
     const { unitId, topicId } = params;
     let courseId = params.courseId;
 

@@ -4,9 +4,7 @@ import fs from 'fs/promises';
 import path from 'path';
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireTeacher, sanitizePathSegment, serializeFirestoreData } from "@/lib/server-auth";
-import { clearStaticGameCache } from '@/lib/quiz-actions';
-import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
-import { clearQuestionBankCache } from '@/app/student/soru-bankasi/actions';
+import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
 
 // Helper to ensure the directory exists
 async function ensureDirExists(filePath: string) {
@@ -52,9 +50,7 @@ export async function saveStaticData(dataType: string, id: string, data: any): P
         await ensureDirExists(filePath);
         const fileContent = JSON.stringify(data, null, 2);
         await fs.writeFile(filePath, fileContent, 'utf-8');
-        clearStaticGameCache();
-        clearCurriculumSelectionCache();
-        clearQuestionBankCache();
+        await invalidateAllCurriculumCaches();
         return { success: true };
     } catch (error: any) {
         return { success: false, error: error?.message || 'Dosya yazılırken hata oluştu.' };
@@ -98,6 +94,7 @@ export async function saveStaticHtmlContent(dataType: string, id: string, conten
 
         await ensureDirExists(filePath);
         await fs.writeFile(filePath, content, 'utf-8');
+        await invalidateAllCurriculumCaches();
         return { success: true };
     } catch (error: any) {
         return { success: false, error: error?.message || 'HTML dosyası yazılırken hata oluştu.' };
@@ -197,9 +194,7 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
             }
         }
 
-        clearStaticGameCache();
-        clearCurriculumSelectionCache();
-        clearQuestionBankCache();
+        await invalidateAllCurriculumCaches();
 
         return {
             success: true,

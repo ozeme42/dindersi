@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import Link from 'next/link';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import {
   Workflow,
   Loader2,
@@ -132,7 +133,7 @@ export default function DersAkisiPage() {
       const isStatic = process.env.NEXT_PUBLIC_STATIC_BUILD === 'true';
       if (isStatic) {
         try {
-          const res = await fetch('/curriculum/manifest.json');
+          const res = await fetchCurriculumFresh('/curriculum/manifest.json');
           if (!res.ok) throw new Error('Manifest not found');
           const manifest = await res.json();
           setCurriculum(manifest.classGroups || []);

@@ -100,18 +100,15 @@ export async function updateUnitContent(courseId: string, unitId: string, data: 
         }
 
         try {
-            const { clearCurriculumSelectionCache } = await import('@/components/actions/get-curriculum-for-selection');
-            const { clearFlowDataCache } = await import('@/app/teacher/ders-akisi/actions');
-            const { revalidatePath, revalidateTag } = await import('next/cache');
-            
-            clearFlowDataCache();
-            await clearCurriculumSelectionCache();
-            (revalidateTag as any)('curriculum');
-            revalidatePath('/');
-            revalidatePath('/student');
-            revalidatePath('/curriculum');
-            revalidatePath('/teacher/content-creation');
-            revalidatePath('/teacher/ders-akisi');
+            const { recordCurriculumUpdate } = await import('@/lib/live-curriculum-sync');
+            const { invalidateAllCurriculumCaches } = await import('@/lib/cache-invalidation');
+            await recordCurriculumUpdate({
+                manifest: true,
+                ...(data.steps !== undefined ? { flows: [safeUnitId] } : {}),
+                ...(data.htmlContent !== undefined ? { ozetler: [safeUnitId] } : {}),
+                ...(data.sourceText !== undefined ? { sourceTexts: true } : {}),
+            });
+            await invalidateAllCurriculumCaches();
         } catch {}
 
         return { success: true };

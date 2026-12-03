@@ -16,6 +16,7 @@ import { generateTopicSummary } from '@/ai/flows/generate-topic-summary-flow';
 import { deleteBulkActivityItems, saveActivityItem } from '@/app/teacher/activity-data/actions';
 import { updateTopicContent } from '@/app/teacher/content-creation/edit/actions';
 import { TeacherShell } from '@/components/teacher-shell';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 async function getDefinitionsForTopic(topicId: string): Promise<ActivityItem[]> {
     if (!topicId) return [];
@@ -77,7 +78,7 @@ function OzetPageContent() {
             } else {
                 let title = 'Ders Özeti';
                 try {
-                    const mRes = await fetch('/curriculum/manifest.json');
+                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
                     if (mRes.ok) {
                         const manifest = await mRes.json();
                         for (const g of manifest.classGroups || []) {
@@ -99,7 +100,7 @@ function OzetPageContent() {
                 let staticDefs: ActivityItem[] = [];
 
                 try {
-                    const yRes = await fetch(`/curriculum/yazilacaklar/${topicId}.json`);
+                    const yRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${topicId}.json`);
                     if (yRes.ok) {
                         const yData = await yRes.json();
                         staticNotes = yData.notes || [];
@@ -118,7 +119,7 @@ function OzetPageContent() {
 
                 if (staticDefs.length === 0) {
                     try {
-                        const aRes = await fetch(`/curriculum/activities/${topicId}.json`);
+                        const aRes = await fetchCurriculumFresh(`/curriculum/activities/${topicId}.json`);
                         if (aRes.ok) {
                             const aData = await aRes.json();
                             staticDefs = aData

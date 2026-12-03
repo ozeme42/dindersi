@@ -341,13 +341,11 @@ export function GameStartScreen({
   );
 }
 
-export function GameStatusScreen({
-  variant,
+function GameStatusScreenError({
   message,
   backUrl,
   onRetry,
 }: {
-  variant: 'loading' | 'error';
   message?: string;
   backUrl?: string;
   onRetry?: () => void;
@@ -360,19 +358,6 @@ export function GameStatusScreen({
     searchParams,
     defaultBackUrl: backUrl || '/oyunlar',
   });
-
-  if (variant === 'loading') {
-    return (
-      <div className="min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] flex flex-col items-center justify-center p-4 text-center font-sans">
-        <div className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-lg px-8 py-7 flex flex-col items-center gap-3">
-          <Loader2 className="h-10 w-10 animate-spin text-sky-500" />
-          <p className="text-sm sm:text-base font-bold text-slate-700">
-            {message || 'Oyun hazırlanıyor...'}
-          </p>
-        </div>
-      </div>
-    );
-  }
 
   return (
     <div className="min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] flex items-center justify-center p-4 text-center font-sans">
@@ -410,4 +395,31 @@ export function GameStatusScreen({
       </div>
     </div>
   );
+}
+
+export function GameStatusScreen({
+  variant,
+  message,
+  backUrl,
+  onRetry,
+}: {
+  variant: 'loading' | 'error';
+  message?: string;
+  backUrl?: string;
+  onRetry?: () => void;
+}) {
+  if (variant === 'loading') {
+    return (
+      <div className="min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] flex flex-col items-center justify-center p-4 text-center font-sans">
+        <div className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-lg px-8 py-7 flex flex-col items-center gap-3">
+          <Loader2 className="h-10 w-10 animate-spin text-sky-500" />
+          <p className="text-sm sm:text-base font-bold text-slate-700">
+            {message || 'Oyun hazırlanıyor...'}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  return <GameStatusScreenError message={message} backUrl={backUrl} onRetry={onRetry} />;
 }

@@ -1,112 +1,87 @@
 [
   {
-    "id": "1CcEkFCnItPvIR795uPk",
     "text": "\"İnsanlara teşekkür etmeyen, Allah'a şükredemez.\" hadisi, aşağıdakilerden hangisinin önemini vurgulamaktadır?",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "İnsanlara sürekli hediye vermenin",
       "Toplumsal ilişkilerde minnettarlığın",
       "Sadece Allah'a şükretmenin yeterli olduğunun",
       "Başkalarına iyilik yapma zorunluluğunun"
     ],
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Çoktan Seçmeli",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "correctAnswer": "Toplumsal ilişkilerde minnettarlığın",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "difficulty": "Orta",
     "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Toplumsal ilişkilerde minnettarlığın",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    }
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "1CcEkFCnItPvIR795uPk"
   },
   {
-    "id": "22PXGtlJQezuTTYoGw2z",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "text": "Bir nimete ulaşan kişinin ilk olarak Allah'a şükretmesi, ardından insanlara teşekkür etmesi Peygamberimizin tavsiye ettiği bir davranıştır.",
     "type": "Doğru/Yanlış",
     "difficulty": "Orta",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "options": [],
-    "text": "Bir nimete ulaşan kişinin ilk olarak Allah'a şükretmesi, ardından insanlara teşekkür etmesi Peygamberimizin tavsiye ettiği bir davranıştır.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
     "correctAnswer": "Doğru",
-    "className": "6"
-  },
-  {
-    "id": "4OjWD0U7M5IgspBdOKCr",
-    "correctAnswer": "Şükreden bir kul olma arzusunun",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "options": [
-      "Peygamberimizin günahlarından korktuğunun",
-      "Şükreden bir kul olma arzusunun",
-      "İnsanlara örnek olma çabasının",
-      "İbadetlerde aşırıya kaçtığının"
-    ],
-    "type": "Çoktan Seçmeli",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
-    "text": "Hz. Peygamber'in uzun süre namaz kılıp ayakları şiştiğinde Hz. Aişe'nin \"Yüce Allah senin bütün günahlarını bağışladığı hâlde niçin bu kadar çok namaz kılıyorsun?\" sorusuna verdiği cevap, aşağıdakilerden hangisinin bir göstergesidir?",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "4kyY9OUVl9ERZEVoiFEv",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "correctAnswer": "Sadece ihtiyaç kadar tüketmek ve israftan kaçınmak",
     "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "22PXGtlJQezuTTYoGw2z"
+  },
+  {
+    "text": "Aşağıdaki davranışlardan hangisi, Allah'ın verdiği rızık nimetine karşı şükrü ifade etme yollarından biridir?",
     "type": "Çoktan Seçmeli",
     "difficulty": "Orta",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "options": [
       "Sürekli sadaka vermek",
       "Sadece ihtiyaç kadar tüketmek ve israftan kaçınmak",
       "Başkalarıyla rızkı kıyaslamak",
       "Sadece sofrada dua etmek"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "text": "Aşağıdaki davranışlardan hangisi, Allah'ın verdiği rızık nimetine karşı şükrü ifade etme yollarından biridir?"
+    "correctAnswer": "Sadece ihtiyaç kadar tüketmek ve israftan kaçınmak",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "4kyY9OUVl9ERZEVoiFEv"
   },
   {
-    "id": "8Vr3V6VMWQTRZyQlYhZF",
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "text": "Hz. Peygamber'in uzun süre namaz kılıp ayakları şiştiğinde Hz. Aişe'nin \"Yüce Allah senin bütün günahlarını bağışladığı hâlde niçin bu kadar çok namaz kılıyorsun?\" sorusuna verdiği cevap, aşağıdakilerden hangisinin bir göstergesidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Peygamberimizin günahlarından korktuğunun",
+      "Şükreden bir kul olma arzusunun",
+      "İnsanlara örnek olma çabasının",
+      "İbadetlerde aşırıya kaçtığının"
+    ],
+    "correctAnswer": "Şükreden bir kul olma arzusunun",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Boşluk Doldurma",
-    "text": "Hz. Peygamber ve Muhacirler, Medineli Ensar'ın kendilerine gösterdiği iyiliği her fırsatta övgü ile anarak onlara _________ etmişlerdir.",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "4OjWD0U7M5IgspBdOKCr"
+  },
+  {
+    "text": "Hz. Peygamber ve Muhacirler, Medineli Ensar'ın kendilerine gösterdiği iyiliği her fırsatta övgü ile anarak onlara _________ etmişlerdir.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
     "options": [
       "hizmet",
       "minnet",
@@ -114,129 +89,173 @@
       "vefa"
     ],
     "correctAnswer": "teşekkür",
-    "className": "6",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "topic": "3. Peygamberimizin Hayatında Şükür"
-  },
-  {
-    "id": "9Zo9BpoXWJAwzXW2FM5T",
     "className": "6",
-    "options": [],
-    "difficulty": "Zor",
-    "correctAnswer": "Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Rızık nimetine karşı şükretmek sadece dua etmekle sınırlı olup, israftan kaçınmak gibi davranışsal göstergeleri içermez.",
-    "topic": "3. Peygamberimizin Hayatında Şükür"
-  },
-  {
-    "id": "9y2oPBDKKot5UufestFp",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
     "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "8Vr3V6VMWQTRZyQlYhZF"
+  },
+  {
     "text": "Namaz kılmak, Hz. Peygamber'in şükrünü ifade etme yollarından biri olup, onun dualarında da şükreden bir kul olmayı dilediği belirtilmiştir.",
-    "className": "6",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "difficulty": "Zor",
     "options": [],
     "correctAnswer": "Doğru",
-    "difficulty": "Zor",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "9y2oPBDKKot5UufestFp"
   },
   {
-    "id": "BojfL8is3ObOhe9WrV6Y",
+    "text": "Rızık nimetine karşı şükretmek sadece dua etmekle sınırlı olup, israftan kaçınmak gibi davranışsal göstergeleri içermez.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "9Zo9BpoXWJAwzXW2FM5T"
+  },
+  {
+    "text": "Şükretmek, insanın fıtri bir ihtiyacıdır ve kişiyi daha mutlu bir hale getirir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "bjWx6v4kxjiOOYPr7CDb"
+  },
+  {
+    "text": "Bir hadiste Muaz'a yapılan tavsiyede, her namazın ardından \"Allah’ım seni __________, sana şükretmek ve sana güzelce ibadet etmek için bana yardım et.\" duası yer almaktadır. Bu, ibadetin zikir ve şükürle iç içe olduğunu gösterir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "tefekkür etmek",
       "zikretmek",
       "düşünmek",
       "anımsamak"
     ],
+    "correctAnswer": "zikretmek",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Bir hadiste Muaz'a yapılan tavsiyede, her namazın ardından \"Allah’ım seni __________, sana şükretmek ve sana güzelce ibadet etmek için bana yardım et.\" duası yer almaktadır. Bu, ibadetin zikir ve şükürle iç içe olduğunu gösterir.",
-    "difficulty": "Zor",
-    "type": "Boşluk Doldurma",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
     "unitId": "ARSRniTfx324ZswltLyy",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "correctAnswer": "zikretmek"
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "BojfL8is3ObOhe9WrV6Y"
   },
   {
-    "id": "DAkYMZ1zOxq7FFaBEum3",
-    "difficulty": "Orta",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "teşekkür",
+    "text": "Müminin durumu gerçekten çok ilginç ve hayranlık uyandırıcıdır. Çünkü her hâli kendisi için bir hayır sebebidir. Sevinecek olsa __________, başına bir bela gelecek olsa sabreder.",
     "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "dua eder",
+      "şükreder",
+      "ağlar",
+      "yardım ister"
+    ],
+    "correctAnswer": "şükreder",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "text": "\"İnsanlara __________ etmeyen, Allah'a şükredemez.\" hadisi, toplumsal ilişkilerde minnettarlığın önemini vurgular.",
     "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "buw2yWPoYscgeX6GRo3c"
+  },
+  {
+    "text": "Nisa suresi 147. ayetinde \"Eğer siz iman eder ve _________ ederseniz Allah size niçin azap etsin? Allah şükre karşılık veren ve her şeyi bilendir.\" buyrularak, imanın şükürle bütünleştiğinde Allah'ın azabından korunmaya vesile olduğu belirtilir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
+    "options": [
+      "ibadet",
+      "hamd",
+      "zikir",
+      "şükr"
+    ],
+    "correctAnswer": "şükr",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "ctf2ob8kd3UURKEvAVkh"
+  },
+  {
+    "text": "\"İnsanlara __________ etmeyen, Allah'a şükredemez.\" hadisi, toplumsal ilişkilerde minnettarlığın önemini vurgular.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "yardım",
       "teşekkür",
       "itaat",
       "ikram"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
+    "correctAnswer": "teşekkür",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "className": "6"
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "DAkYMZ1zOxq7FFaBEum3"
   },
   {
-    "id": "DFeqaizVGEsrC6xHKPec",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
     "text": "Kur'an-ı Kerim'de \"Şüphesiz biz insanı en güzel biçimde yaratmışızdır.\" buyrularak her insanın Allah katında özel ve __________ olduğu vurgulanır.",
-    "correctAnswer": "değerli",
     "type": "Boşluk Doldurma",
-    "className": "6",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "difficulty": "Kolay",
     "options": [
       "zayıf",
       "sınırlı",
       "değerli",
       "kusurlu"
     ],
-    "difficulty": "Kolay",
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "correctAnswer": "değerli",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "DFeqaizVGEsrC6xHKPec"
   },
   {
-    "id": "Dgqdcs7DbBGOSx4IDo5b",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "text": "Şükretmek, insan fıtratında nasıl bir etki oluşturur?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "İnsanı bencil yapar",
       "İnsanı daha mutsuz eder",
@@ -244,449 +263,20 @@
       "İnsanı sürekli beklenti içine sokar"
     ],
     "correctAnswer": "İnsanı daha mutlu ve huzurlu yapar",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Çoktan Seçmeli",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "text": "Şükretmek, insan fıtratında nasıl bir etki oluşturur?"
-  },
-  {
-    "id": "EZBH3WygyGumLDO5M54a",
-    "correctAnswer": "Doğru",
-    "difficulty": "Zor",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "text": "Şükür secdesi, mutlu olunan her durumda yapılabilen ve Allah'a minnettarlığı ifade eden bir ibadet şeklidir."
-  },
-  {
-    "id": "Edf1eHn18OUmO6u4N27r",
-    "difficulty": "Kolay",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "options": [
-      "niyet",
-      "düşünce",
-      "davranış",
-      "temenni"
-    ],
-    "type": "Boşluk Doldurma",
-    "className": "6",
-    "correctAnswer": "davranış",
-    "text": "Şükür, görülen iyiliğe karşı söz ve __________ ile hoşnutluk gösterme ve yapılan iyiliğin kıymetini bilmedir.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    }
-  },
-  {
-    "id": "G9EAfMezUYfeHgQyGykK",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "correctAnswer": "hayırla",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "options": [
-      "dua ile",
-      "hayırla",
-      "sevgiyle",
-      "minnetle"
-    ],
-    "type": "Boşluk Doldurma",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "text": "Hz. Peygamber'in \"Kendisine bir ikramda bulunulan kişi, imkânı varsa karşılığını versin. İmkânı yok ise (ikramda bulunanı) __________ yâd etsin. Çünkü hayırla yâd eden kimse, teşekkür etmiş olur. Bunu yapmayan ise nankörlük etmiş olur...\" buyurarak teşekkürün farklı yollarını belirtmiştir.",
-    "className": "6",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh"
-  },
-  {
-    "id": "Gcilt3QFGkhJNs6Z8Tql",
-    "text": "Peygamber Efendimiz, hayatındaki tüm sıkıntılı durumlarda dahi şikâyet etmemiş, sabrederek Allah'a _________ etmeyi tercih etmiştir.",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "correctAnswer": "hamd",
-    "type": "Boşluk Doldurma",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "options": [
-      "dua",
-      "hamd",
-      "tefekkür",
-      "ibadet"
-    ],
-    "difficulty": "Kolay",
-    "className": "6",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "GtsFtYOns3PNLZnW3gaG",
-    "options": [
-      "dua etmeyi",
-      "sadaka vermeyi",
-      "şükretmeyi",
-      "oruç tutmayı"
-    ],
-    "type": "Boşluk Doldurma",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Peygamber Efendimiz, dualarında da şükreden bir kul olmayı dilemiş ve \"Allah’ım! Senden işte (dinde) sebat etmeyi, doğruluğa da azmetmeyi istiyorum. Aynı şekilde nimetine __________, sana güzel ibadette bulunmayı talep ediyor...\" diye niyaz etmiştir.",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "difficulty": "Orta",
-    "className": "6",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "correctAnswer": "şükretmeyi"
-  },
-  {
-    "id": "JAhS71pxqRKF9X4b0UXw",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "difficulty": "Kolay",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "options": [
-      "İnsanın doğa üzerindeki üstünlüğü",
-      "İnsanın fiziksel güzelliği",
-      "Her insanın Allah katında özel ve değerli olduğu",
-      "İnsanın sorumluluklarının çokluğu"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "text": "Kur'an-ı Kerim'de insanla ilgili olarak \"Şüphesiz biz insanı en güzel biçimde yaratmışızdır.\" ayeti hangi konuya vurgu yapar?",
-    "className": "6",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Çoktan Seçmeli",
-    "correctAnswer": "Her insanın Allah katında özel ve değerli olduğu"
-  },
-  {
-    "id": "OK1VdoX4YJztAVUpDvrC",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "options": [
-      "Allah, yalnızca şükreden kullarına azap etmez.",
-      "İman ve şükür, Allah'ın azabından korunmanın temel yollarındandır.",
-      "Şükür, imandan daha önemlidir.",
-      "İman eden herkes mutlaka şükretmelidir."
-    ],
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "difficulty": "Zor",
-    "text": "Nisa Suresi 147. ayette \"Eğer siz iman eder ve şükrederseniz Allah size niçin azap etsin? Allah şükre karşılık veren ve her şeyi bilendir.\" buyrulmaktadır. Bu ayetten çıkarılabilecek en kapsamlı sonuç aşağıdakilerden hangisidir?",
-    "correctAnswer": "İman ve şükür, Allah'ın azabından korunmanın temel yollarındandır.",
-    "className": "6",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "PDi0wnJwAlmJf1BFkxXk",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "correctAnswer": "Doğru",
-    "options": [],
-    "className": "6",
-    "text": "Mümin, sevinecek olsa şükreder, başına bir bela gelecek olsa sabreder ve bu her iki durum da kendisi için hayırlıdır.",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    }
-  },
-  {
-    "id": "Q3GOVcRgKm9RgRwHL3q6",
-    "correctAnswer": "Elhamdülillah",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "className": "6",
-    "difficulty": "Kolay",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "text": "Hz. Peygamber'in Allah'a olan şükrünü dile getirirken sıkça kullandığı ifade \"__________\"dir.",
-    "options": [
-      "Sübhanallah",
-      "Elhamdülillah",
-      "Allahu Ekber",
-      "Estağfirullah"
-    ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "Boşluk Doldurma",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "SolYqBgHgRvmPbOTtS9K",
-    "text": "Hz. Peygamber'in \"Sana her namazın ardından şu duayı söylemeyi terk etmemeni tavsiye ediyorum: Allah'ım seni zikretmek, sana şükretmek ve sana güzelce ibadet etmek için bana yardım et.\" duası, zikir, şükür ve ibadet arasındaki ilişkiyi nasıl özetler?",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "type": "Çoktan Seçmeli",
-    "className": "6",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "correctAnswer": "Zikir şükre, şükür ibadete götürür ve bu üçü birbirini tamamlar.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
-    "options": [
-      "Zikir ibadete yol açar, ibadet şükrü getirir.",
-      "Zikir şükre, şükür ibadete götürür ve bu üçü birbirini tamamlar.",
-      "İbadet zikir ve şükürden daha önemlidir.",
-      "Şükür sadece dualarla ifade edilir."
-    ],
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "YCFPQa2OdD9G8hc3v09f",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Hz. Peygamber, Allah'ın kendisine verdiği nimetlerin farkında olarak yaşamış ve kendisini başkalarıyla kıyaslamamıştır.",
-    "options": [],
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Doğru/Yanlış",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Orta",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
-    "correctAnswer": "Doğru"
-  },
-  {
-    "id": "YEotQ8k1HdPRVAryHd49",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Bakara Suresi 152. ayette geçen \"Artık siz beni anın ki ben de sizi anayım. Bana şükredin bana nankörlük etmeyin!\" ifadesi, Allah'ı anmanın şükre, şükrün ise nankörlükten kaçınmaya vesile olduğunu belirtir.",
-    "options": [],
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
-    "correctAnswer": "Doğru"
-  },
-  {
-    "id": "YkfBcF3jbPO2EWb44szL",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "correctAnswer": "Hamt, sadece Allah'a mahsus bir övgüyü içerirken, şükür hem Allah'a hem insanlara karşı olabilir.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
-    "difficulty": "Orta",
-    "text": "Fatiha suresinde geçen \"Hamd, âlemlerin Rabbi olan Allah’a mahsustur.\" ayetinden hareketle \"hamt\" kavramının \"şükür\"den farkı nedir?",
-    "options": [
-      "Hamt, sadece sözlü olarak ifade edilirken, şükür davranışlarla da gösterilir.",
-      "Hamt, sadece Allah'a mahsus bir övgüyü içerirken, şükür hem Allah'a hem insanlara karşı olabilir.",
-      "Şükür, hamt kavramından daha kapsamlıdır.",
-      "İkisi arasında hiçbir fark yoktur, eş anlamlıdırlar."
-    ]
-  },
-  {
-    "id": "YnaSOIHXXXghwvtdD5SW",
-    "difficulty": "Kolay",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "options": [],
-    "correctAnswer": "Yanlış",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "text": "Allah (cc), her insanı özel olarak yaratmıştır ve kendimizi başkalarıyla kıyaslamamızı ister."
-  },
-  {
-    "id": "ZzIUO6fgBu7Yr1JnsQAH",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "type": "Doğru/Yanlış",
-    "correctAnswer": "Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "options": [],
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "text": "Hamt ve şükür kavramları tamamen aynı anlama gelir ve birbirinin yerine kullanılabilir.",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6"
-  },
-  {
-    "id": "bjWx6v4kxjiOOYPr7CDb",
-    "difficulty": "Kolay",
-    "correctAnswer": "Doğru",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "text": "Şükretmek, insanın fıtri bir ihtiyacıdır ve kişiyi daha mutlu bir hale getirir.",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "className": "6",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "buw2yWPoYscgeX6GRo3c",
-    "difficulty": "Orta",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "text": "Müminin durumu gerçekten çok ilginç ve hayranlık uyandırıcıdır. Çünkü her hâli kendisi için bir hayır sebebidir. Sevinecek olsa __________, başına bir bela gelecek olsa sabreder.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
-    "type": "Boşluk Doldurma",
-    "correctAnswer": "şükreder",
     "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "options": [
-      "dua eder",
-      "şükreder",
-      "ağlar",
-      "yardım ister"
-    ]
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "Dgqdcs7DbBGOSx4IDo5b"
   },
   {
-    "id": "ctf2ob8kd3UURKEvAVkh",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "difficulty": "Zor",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "type": "Boşluk Doldurma",
-    "correctAnswer": "şükr",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "options": [
-      "ibadet",
-      "hamd",
-      "zikir",
-      "şükr"
-    ],
-    "text": "Nisa suresi 147. ayetinde \"Eğer siz iman eder ve _________ ederseniz Allah size niçin azap etsin? Allah şükre karşılık veren ve her şeyi bilendir.\" buyrularak, imanın şükürle bütünleştiğinde Allah'ın azabından korunmaya vesile olduğu belirtilir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "dLaoF5dCVu8Jd0dhC7EB",
-    "difficulty": "Zor",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
     "text": "Muhacirlerin Medineli Ensar'a duydukları minnettarlığı ifade ederken \"Tüm sevapları alıp götüreceklerinden korktuk.\" demeleri ve Resulullah'ın cevabı (\"Hayır öyle değil… Siz onlar için dua ettiğiniz kendilerinin yaptığı bu iyilikleri bildiğiniz sürece onlara karşı sorumluluğunuzu yerine getirmiş olursunuz.\") aşağıdaki ilkelerden hangisine ışık tutar?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Sevap kazanmada rekabetin önemi",
       "İyiliğe iyilikle karşılık vermenin sadece maddi yollarla mümkün olduğu",
@@ -694,17 +284,55 @@
       "İyilik yapanların ödülünün sadece ahirette olacağı."
     ],
     "correctAnswer": "Minnettarlığın sözlü ifade edilmesi ve dua ile de yerine getirilebileceği",
-    "type": "Çoktan Seçmeli",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6"
-  },
-  {
-    "id": "f13NWk6ZJo0JRnJfL4N1",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
-    "correctAnswer": "Sabrederek Allah'a hamdetmek",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "dLaoF5dCVu8Jd0dhC7EB"
+  },
+  {
+    "text": "Şükür, görülen iyiliğe karşı söz ve __________ ile hoşnutluk gösterme ve yapılan iyiliğin kıymetini bilmedir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "niyet",
+      "düşünce",
+      "davranış",
+      "temenni"
+    ],
+    "correctAnswer": "davranış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "Edf1eHn18OUmO6u4N27r"
+  },
+  {
+    "text": "Şükür secdesi, mutlu olunan her durumda yapılabilen ve Allah'a minnettarlığı ifade eden bir ibadet şeklidir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "EZBH3WygyGumLDO5M54a"
+  },
+  {
+    "text": "Peygamber Efendimizin hayatında yaşadığı zorluklar karşısında sergilediği tutum aşağıdakilerden hangisidir?",
     "type": "Çoktan Seçmeli",
     "difficulty": "Kolay",
     "options": [
@@ -713,90 +341,58 @@
       "Sabrederek Allah'a hamdetmek",
       "İnsanlardan yardım istemek"
     ],
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "text": "Peygamber Efendimizin hayatında yaşadığı zorluklar karşısında sergilediği tutum aşağıdakilerden hangisidir?",
+    "correctAnswer": "Sabrederek Allah'a hamdetmek",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh"
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "f13NWk6ZJo0JRnJfL4N1"
   },
   {
-    "id": "fJXNXL9wzdaSylkYojeK",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
-    "text": "\"İnsanlara teşekkür etmeyen, Allah'a şükredemez.\" hadisi, sadece sözlü olarak teşekkür etmenin önemini vurgular.",
+    "text": "Hz. Peygamber, bir şey için çok mutlu olduğunda şükretmeyi unutmamış hatta bunu ifade etmek için __________ yapmıştır.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
-    "className": "6",
-    "options": [],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "topic": "3. Peygamberimizin Hayatında Şükür"
-  },
-  {
-    "id": "fXMTRauOSQReOSCZsSc5",
-    "options": [],
-    "correctAnswer": "Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
-    "className": "6",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "text": "Hz. Peygamber, kendisine yapılan ikramlara karşılık vermenin sadece maddi imkanlarla mümkün olduğunu öğütlemiştir."
-  },
-  {
-    "id": "fgMJb3D5lm2h7BP4txZ0",
-    "correctAnswer": "şükür secdesi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "unitId": "ARSRniTfx324ZswltLyy",
     "options": [
       "şükür duası",
       "şükür secdesi",
       "şükür orucu",
       "şükür namazı"
     ],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "className": "6",
+    "correctAnswer": "şükür secdesi",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Orta",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
     "topic": "3. Peygamberimizin Hayatında Şükür",
-    "text": "Hz. Peygamber, bir şey için çok mutlu olduğunda şükretmeyi unutmamış hatta bunu ifade etmek için __________ yapmıştır.",
-    "topicName": "3. Peygamberimizin Hayatında Şükür"
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "fgMJb3D5lm2h7BP4txZ0"
   },
   {
-    "id": "fmO7YczPI7tiPNnHVPXn",
+    "text": "\"İnsanlara teşekkür etmeyen, Allah'a şükredemez.\" hadisi, sadece sözlü olarak teşekkür etmenin önemini vurgular.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "fJXNXL9wzdaSylkYojeK"
+  },
+  {
+    "text": "Allah (cc), zorluklara ve nimetlere doğru bir açıdan bakılmasını ister çünkü her imtihanda insanı daha güzel bir yere __________ ister.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "bırakmak",
       "uzaklaştırmak",
@@ -804,205 +400,419 @@
       "yalnız bırakmak"
     ],
     "correctAnswer": "taşımak",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "className": "6",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Kolay",
-    "text": "Allah (cc), zorluklara ve nimetlere doğru bir açıdan bakılmasını ister çünkü her imtihanda insanı daha güzel bir yere __________ ister.",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "topic": "3. Peygamberimizin Hayatında Şükür"
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "fmO7YczPI7tiPNnHVPXn"
   },
   {
-    "id": "gRCkDnNAyS4B9Nnsa4qy",
+    "text": "Hz. Peygamber, kendisine yapılan ikramlara karşılık vermenin sadece maddi imkanlarla mümkün olduğunu öğütlemiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
     "topic": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "fXMTRauOSQReOSCZsSc5"
+  },
+  {
+    "text": "Hz. Peygamber'in \"Kendisine bir ikramda bulunulan kişi, imkânı varsa karşılığını versin. İmkânı yok ise (ikramda bulunanı) __________ yâd etsin. Çünkü hayırla yâd eden kimse, teşekkür etmiş olur. Bunu yapmayan ise nankörlük etmiş olur...\" buyurarak teşekkürün farklı yollarını belirtmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
+    "options": [
+      "dua ile",
+      "hayırla",
+      "sevgiyle",
+      "minnetle"
+    ],
+    "correctAnswer": "hayırla",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "G9EAfMezUYfeHgQyGykK"
+  },
+  {
+    "text": "Peygamber Efendimiz, hayatındaki tüm sıkıntılı durumlarda dahi şikâyet etmemiş, sabrederek Allah'a _________ etmeyi tercih etmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "dua",
+      "hamd",
+      "tefekkür",
+      "ibadet"
+    ],
+    "correctAnswer": "hamd",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "Gcilt3QFGkhJNs6Z8Tql"
+  },
+  {
+    "text": "Hz. Peygamber'in hediyeleşme alışkanlığı ve \"Kendisine bir ikramda bulunulan kişi, imkânı varsa karşılığını versin. İmkânı yok ise (ikramda bulunana) hayırla yâd etsin...\" hadisi, insanlara teşekkür etme konusunda ne gibi bir derinlik sunar?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Teşekkürün sadece sözlü olması gerektiğini.",
       "Teşekkürün sadece maddi karşılıklarla mümkün olduğunu.",
       "Teşekkürün hem sözlü hem de fiili (maddi veya manevi) olabileceğini ve minnettarlığın farklı yollarla ifade edilebileceğini.",
       "İkramda bulunulan kişiye borçlu kalmanın ayıp olduğunu."
     ],
-    "unitId": "ARSRniTfx324ZswltLyy",
     "correctAnswer": "Teşekkürün hem sözlü hem de fiili (maddi veya manevi) olabileceğini ve minnettarlığın farklı yollarla ifade edilebileceğini.",
-    "className": "6",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Hz. Peygamber'in hediyeleşme alışkanlığı ve \"Kendisine bir ikramda bulunulan kişi, imkânı varsa karşılığını versin. İmkânı yok ise (ikramda bulunana) hayırla yâd etsin...\" hadisi, insanlara teşekkür etme konusunda ne gibi bir derinlik sunar?",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Çoktan Seçmeli"
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "gRCkDnNAyS4B9Nnsa4qy"
   },
   {
-    "id": "hkryKoXIg9ny2fRM85pF",
-    "correctAnswer": "Sahip olunanlara odaklanmak yerine eksiklere yoğunlaşmak, bireyi mutsuz ve yetersiz hissettirir; şükür ise öz güveni artırır.",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "text": "Peygamber Efendimiz, dualarında da şükreden bir kul olmayı dilemiş ve \"Allah’ım! Senden işte (dinde) sebat etmeyi, doğruluğa da azmetmeyi istiyorum. Aynı şekilde nimetine __________, sana güzel ibadette bulunmayı talep ediyor...\" diye niyaz etmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "dua etmeyi",
+      "sadaka vermeyi",
+      "şükretmeyi",
+      "oruç tutmayı"
+    ],
+    "correctAnswer": "şükretmeyi",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Zor",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "GtsFtYOns3PNLZnW3gaG"
+  },
+  {
+    "text": "Verilen metindeki \"Elif\" karakterinin yaşadığı dönüşüm, başkalarıyla kıyaslama yapmanın ve şükretmemenin insan psikolojisi üzerindeki etkileri hakkında ne gibi bir ders verir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Başkalarıyla kıyaslama yapmak insanı motive eder.",
       "Sahip olunanlara odaklanmak yerine eksiklere yoğunlaşmak, bireyi mutsuz ve yetersiz hissettirir; şükür ise öz güveni artırır.",
       "Mutluluğun sırrı, başkalarından daha iyi imkanlara sahip olmaktır.",
       "Aile desteği olmadan kişi asla değişemez."
     ],
-    "text": "Verilen metindeki \"Elif\" karakterinin yaşadığı dönüşüm, başkalarıyla kıyaslama yapmanın ve şükretmemenin insan psikolojisi üzerindeki etkileri hakkında ne gibi bir ders verir?",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Çoktan Seçmeli"
-  },
-  {
-    "id": "kdArA0byVkN4RDbk82JL",
-    "type": "Doğru/Yanlış",
+    "correctAnswer": "Sahip olunanlara odaklanmak yerine eksiklere yoğunlaşmak, bireyi mutsuz ve yetersiz hissettirir; şükür ise öz güveni artırır.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "options": [],
-    "text": "Hz. Peygamber'in ayakları şişene kadar namaz kılması, sadece günahlarının affedilmesi için değil, şükreden bir kul olma arzusundan kaynaklanmaktadır.",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "difficulty": "Orta",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "hkryKoXIg9ny2fRM85pF"
   },
   {
-    "id": "l0l6ny0P7TwaB2Zvx4ZW",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "text": "Kur'an-ı Kerim'de insanla ilgili olarak \"Şüphesiz biz insanı en güzel biçimde yaratmışızdır.\" ayeti hangi konuya vurgu yapar?",
     "type": "Çoktan Seçmeli",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "text": "Peygamberimizin hayatındaki şükür ve hamt anlayışı, bir müminin dünya hayatına bakış açısını nasıl etkilemelidir?",
+    "difficulty": "Kolay",
+    "options": [
+      "İnsanın doğa üzerindeki üstünlüğü",
+      "İnsanın fiziksel güzelliği",
+      "Her insanın Allah katında özel ve değerli olduğu",
+      "İnsanın sorumluluklarının çokluğu"
+    ],
+    "correctAnswer": "Her insanın Allah katında özel ve değerli olduğu",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "JAhS71pxqRKF9X4b0UXw"
+  },
+  {
+    "text": "Hz. Peygamber'in ayakları şişene kadar namaz kılması, sadece günahlarının affedilmesi için değil, şükreden bir kul olma arzusundan kaynaklanmaktadır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "kdArA0byVkN4RDbk82JL"
+  },
+  {
+    "text": "Peygamberimizin hayatındaki şükür ve hamt anlayışı, bir müminin dünya hayatına bakış açısını nasıl etkilemelidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Her zorlukta şikâyet etmeye yönlendirmelidir.",
       "Sadece kolay zamanlarda Allah'a hamdetmeye teşvik etmelidir.",
       "Hayatın bir sınav olduğu bilinciyle nimet ve zorluklara doğru bir açıdan bakmaya sevk etmelidir.",
       "Başkalarının sahip olduklarını kıskanmaya neden olmalıdır."
     ],
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "difficulty": "Orta",
-    "className": "6",
     "correctAnswer": "Hayatın bir sınav olduğu bilinciyle nimet ve zorluklara doğru bir açıdan bakmaya sevk etmelidir.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh"
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "l0l6ny0P7TwaB2Zvx4ZW"
   },
   {
-    "id": "mF8LupSbPfyKDfGu88lq",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "text": "Hz. Peygamber'in şükrünü dile getirirken en sık kullandığı ifadelerden biri aşağıdakilerden hangisidir?",
     "type": "Çoktan Seçmeli",
-    "correctAnswer": "Elhamdülillah",
     "difficulty": "Kolay",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "options": [
       "Sübhanallah",
       "Allahu Ekber",
       "Elhamdülillah",
       "İnşallah"
     ],
-    "text": "Hz. Peygamber'in şükrünü dile getirirken en sık kullandığı ifadelerden biri aşağıdakilerden hangisidir?",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    }
-  },
-  {
-    "id": "pIq8ev2OdSaKo3KITnK6",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "correctAnswer": "Elhamdülillah",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "ARSRniTfx324ZswltLyy",
-    "text": "Hz. Peygamber, hayatındaki zorluklar karşısında şikâyet etmek yerine sabretmeyi ve Allah'a hamdetmeyi tercih etmiştir.",
-    "options": [],
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "type": "Doğru/Yanlış",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay"
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "mF8LupSbPfyKDfGu88lq"
   },
   {
-    "id": "pe5kUTc6bMc0859F7cLs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "options": [],
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "text": "Nisa Suresi 147. ayette \"Eğer siz iman eder ve şükrederseniz Allah size niçin azap etsin? Allah şükre karşılık veren ve her şeyi bilendir.\" buyrulmaktadır. Bu ayetten çıkarılabilecek en kapsamlı sonuç aşağıdakilerden hangisidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Allah, yalnızca şükreden kullarına azap etmez.",
+      "İman ve şükür, Allah'ın azabından korunmanın temel yollarındandır.",
+      "Şükür, imandan daha önemlidir.",
+      "İman eden herkes mutlaka şükretmelidir."
+    ],
+    "correctAnswer": "İman ve şükür, Allah'ın azabından korunmanın temel yollarındandır.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "difficulty": "Orta",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "OK1VdoX4YJztAVUpDvrC"
+  },
+  {
+    "text": "Mümin, sevinecek olsa şükreder, başına bir bela gelecek olsa sabreder ve bu her iki durum da kendisi için hayırlıdır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "PDi0wnJwAlmJf1BFkxXk"
+  },
+  {
     "text": "Hamt, yalnızca Allah'a mahsus bir övgüyü içerirken, şükür hem Allah'tan gelen nimetler hem de insanlardan gelen iyilikler için minnettarlığı ifade edebilir.",
-    "correctAnswer": "Doğru",
-    "unitId": "ARSRniTfx324ZswltLyy",
     "type": "Doğru/Yanlış",
-    "topicName": "3. Peygamberimizin Hayatında Şükür"
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "pe5kUTc6bMc0859F7cLs"
   },
   {
-    "id": "r3QOE7gy5VmBJBJWRd2q",
-    "difficulty": "Orta",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "text": "Hamt, yalnızca Allah'a mahsus bir övgüyü içerirken, __________, Allah'tan (cc) veya insanlardan gelen nimet ve iyiliğin kıymetini bilmekten dolayı minnettarlığı ifade etmektir.",
+    "text": "Hz. Peygamber, hayatındaki zorluklar karşısında şikâyet etmek yerine sabretmeyi ve Allah'a hamdetmeyi tercih etmiştir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "pIq8ev2OdSaKo3KITnK6"
+  },
+  {
+    "text": "Hz. Peygamber'in Allah'a olan şükrünü dile getirirken sıkça kullandığı ifade \"__________\"dir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "Sübhanallah",
+      "Elhamdülillah",
+      "Allahu Ekber",
+      "Estağfirullah"
+    ],
+    "correctAnswer": "Elhamdülillah",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "Q3GOVcRgKm9RgRwHL3q6"
+  },
+  {
+    "text": "Hamt, yalnızca Allah'a mahsus bir övgüyü içerirken, __________, Allah'tan (cc) veya insanlardan gelen nimet ve iyiliğin kıymetini bilmekten dolayı minnettarlığı ifade etmektir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "ibadet",
       "dua",
       "zikir",
       "şükür"
     ],
-    "type": "Boşluk Doldurma",
     "correctAnswer": "şükür",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "r3QOE7gy5VmBJBJWRd2q"
   },
   {
-    "id": "zAJWLLMP034bLljpjAsg",
+    "text": "Hz. Peygamber'in \"Sana her namazın ardından şu duayı söylemeyi terk etmemeni tavsiye ediyorum: Allah'ım seni zikretmek, sana şükretmek ve sana güzelce ibadet etmek için bana yardım et.\" duası, zikir, şükür ve ibadet arasındaki ilişkiyi nasıl özetler?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Zikir ibadete yol açar, ibadet şükrü getirir.",
+      "Zikir şükre, şükür ibadete götürür ve bu üçü birbirini tamamlar.",
+      "İbadet zikir ve şükürden daha önemlidir.",
+      "Şükür sadece dualarla ifade edilir."
+    ],
+    "correctAnswer": "Zikir şükre, şükür ibadete götürür ve bu üçü birbirini tamamlar.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
     "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "SolYqBgHgRvmPbOTtS9K"
+  },
+  {
+    "text": "Hz. Peygamber, Allah'ın kendisine verdiği nimetlerin farkında olarak yaşamış ve kendisini başkalarıyla kıyaslamamıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "YCFPQa2OdD9G8hc3v09f"
+  },
+  {
+    "text": "Bakara Suresi 152. ayette geçen \"Artık siz beni anın ki ben de sizi anayım. Bana şükredin bana nankörlük etmeyin!\" ifadesi, Allah'ı anmanın şükre, şükrün ise nankörlükten kaçınmaya vesile olduğunu belirtir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "YEotQ8k1HdPRVAryHd49"
+  },
+  {
+    "text": "Fatiha suresinde geçen \"Hamd, âlemlerin Rabbi olan Allah’a mahsustur.\" ayetinden hareketle \"hamt\" kavramının \"şükür\"den farkı nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Hamt, sadece sözlü olarak ifade edilirken, şükür davranışlarla da gösterilir.",
+      "Hamt, sadece Allah'a mahsus bir övgüyü içerirken, şükür hem Allah'a hem insanlara karşı olabilir.",
+      "Şükür, hamt kavramından daha kapsamlıdır.",
+      "İkisi arasında hiçbir fark yoktur, eş anlamlıdırlar."
+    ],
+    "correctAnswer": "Hamt, sadece Allah'a mahsus bir övgüyü içerirken, şükür hem Allah'a hem insanlara karşı olabilir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "YkfBcF3jbPO2EWb44szL"
+  },
+  {
+    "text": "Allah (cc), her insanı özel olarak yaratmıştır ve kendimizi başkalarıyla kıyaslamamızı ister.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "YnaSOIHXXXghwvtdD5SW"
+  },
+  {
+    "text": "Allah'ın bize verdiği _________ nimetine karşı şükrümüzü, çevre kirliliğine sebep olacak davranışlardan uzak durarak gösterebiliriz.",
     "type": "Boşluk Doldurma",
     "difficulty": "Zor",
     "options": [
@@ -1012,41 +822,51 @@
       "tabiat"
     ],
     "correctAnswer": "tabiat",
-    "unitId": "ARSRniTfx324ZswltLyy",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "text": "Allah'ın bize verdiği _________ nimetine karşı şükrümüzü, çevre kirliliğine sebep olacak davranışlardan uzak durarak gösterebiliriz.",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
     "topicName": "3. Peygamberimizin Hayatında Şükür",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
     "topic": "3. Peygamberimizin Hayatında Şükür",
-    "className": "6"
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "zAJWLLMP034bLljpjAsg"
   },
   {
-    "id": "zFSyykFp0w06SeL0xxMF",
-    "difficulty": "Kolay",
-    "type": "Çoktan Seçmeli",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "correctAnswer": "Sevgi ve saygıyla Allah'a yönelen her türlü övgü",
-    "unitId": "ARSRniTfx324ZswltLyy",
-    "topicName": "3. Peygamberimizin Hayatında Şükür",
     "text": "Aşağıdakilerden hangisi \"hamt\" kavramının temel anlamını en iyi ifade eder?",
-    "topic": "3. Peygamberimizin Hayatında Şükür",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "olwWE2RkQXNg6J31Lnjh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767386355,
-      "nanoseconds": 384000000
-    },
-    "className": "6",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Birinden iyilik beklemek",
       "Sadece insanlara teşekkür etmek",
       "Sevgi ve saygıyla Allah'a yönelen her türlü övgü",
       "Zorluklara katlanmak"
-    ]
+    ],
+    "correctAnswer": "Sevgi ve saygıyla Allah'a yönelen her türlü övgü",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "zFSyykFp0w06SeL0xxMF"
+  },
+  {
+    "text": "Hamt ve şükür kavramları tamamen aynı anlama gelir ve birbirinin yerine kullanılabilir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "ARSRniTfx324ZswltLyy",
+    "topicId": "olwWE2RkQXNg6J31Lnjh",
+    "topicName": "3. Peygamberimizin Hayatında Şükür",
+    "topic": "3. Peygamberimizin Hayatında Şükür",
+    "createdAt": "2026-01-02T20:39:15.384Z",
+    "id": "ZzIUO6fgBu7Yr1JnsQAH"
   }
 ]

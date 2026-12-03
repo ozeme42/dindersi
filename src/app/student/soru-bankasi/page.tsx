@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { useAuth } from "@/context/auth-context";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { db } from "@/lib/firebase";
 import { collection, getDocs, doc, getDoc, query, orderBy } from "firebase/firestore";
 import type { Course, SchoolClass, UserProgress } from "@/lib/types";
@@ -197,7 +198,7 @@ export default function SoruBankasiPage() {
 
                 let candidateCourses: { id: string; title: string; totalTopics: number; className?: string }[] = [];
                 try {
-                    const mRes = await fetch('/curriculum/manifest.json');
+                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
                     if (mRes.ok) {
                         const mData = await mRes.json();
                         const group = mData.classGroups?.find((g: any) =>

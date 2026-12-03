@@ -10,34 +10,106 @@ import type { AiActivityDataOutput } from "@/ai/flows/generate-activity-data-flo
 import type { CategorizationGameData, ActivityItem } from "@/lib/types";
 import fs from 'fs/promises';
 import path from 'path';
-import { clearStaticGameCache } from '@/lib/quiz-actions';
+import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
+import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 
-export async function syncTopicActivityFiles(topicId?: string | null) {
-    if (!topicId) return;
-    try {
-        const safeTopicId = sanitizePathSegment(topicId);
-        const adminDb = getAdminDb();
-        const allTopicItemsSnap = await adminDb.collection("activityItems").where("topicId", "==", safeTopicId).get();
-        const allItems = allTopicItemsSnap.docs.map(d => ({ id: d.id, ...serializeFirestoreData(d.data()) }));
-        const jsonStr = JSON.stringify(allItems, null, 2);
-        
-        const dir1 = path.join(process.cwd(), 'public', 'curriculum', 'activities');
-        const dir2 = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
-        await fs.mkdir(dir1, { recursive: true }).catch(() => {});
-        await fs.mkdir(dir2, { recursive: true }).catch(() => {});
-        await fs.writeFile(path.join(dir1, `${safeTopicId}.json`), jsonStr, 'utf-8').catch(() => {});
-        await fs.writeFile(path.join(dir2, `${safeTopicId}.json`), jsonStr, 'utf-8').catch(() => {});
+const ACTIVITIES_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activities');
+const ACTIVITY_ITEMS_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
+const ACTIVITY_COUNTS_PATH = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
 
+let activityCountsWriteQueue: Promise<void> = Promise.resolve();
+
+function runActivityCountsUpdate(updater: (counts: Record<string, number>) => void): Promise<void> {
+    const task = activityCountsWriteQueue.then(async () => {
+        let counts: Record<string, number> = {};
         try {
-            const countsFilePath = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
-            let counts: Record<string, number> = {};
-            try {
-                const existing = await fs.readFile(countsFilePath, 'utf-8');
-                counts = JSON.parse(existing);
-            } catch {}
-            counts[safeTopicId] = allItems.length;
-            await fs.writeFile(countsFilePath, JSON.stringify(counts, null, 2), 'utf-8').catch(() => {});
+            const existing = await fs.readFile(ACTIVITY_COUNTS_PATH, 'utf-8');
+            counts = JSON.parse(existing);
         } catch {}
+
+        updater(counts);
+
+        await fs.mkdir(path.dirname(ACTIVITY_COUNTS_PATH), { recursive: true });
+        await fs.writeFile(ACTIVITY_COUNTS_PATH, JSON.stringify(counts, null, 2), 'utf-8');
+    });
+    activityCountsWriteQueue = task.catch(() => {});
+    return task;
+}
+
+async function collectAffectedActivityTopicIds(
+    adminDb: FirebaseFirestore.Firestore,
+    itemIds: string[],
+    explicitTopicId?: string | null
+): Promise<string[]> {
+    const topicIds = new Set<string>();
+    if (explicitTopicId) topicIds.add(explicitTopicId);
+
+    const chunkSize = 100;
+    for (let i = 0; i < itemIds.length; i += chunkSize) {
+        const chunk = itemIds.slice(i, i + chunkSize).filter(Boolean);
+        if (chunk.length === 0) continue;
+        const refs = chunk.map(id => adminDb.collection("activityItems").doc(id));
+        const snaps = await adminDb.getAll(...refs);
+        for (const snap of snaps) {
+            const tId = snap.data()?.topicId;
+            if (typeof tId === 'string' && tId.trim()) {
+                topicIds.add(tId.trim());
+            }
+        }
+    }
+
+    return Array.from(topicIds);
+}
+
+export async function syncTopicActivityFiles(
+    topicIdOrIds?: string | (string | null | undefined)[] | null,
+    options?: { skipRecord?: boolean }
+) {
+    const rawList = Array.isArray(topicIdOrIds) ? topicIdOrIds : [topicIdOrIds];
+    const safeTopicIds = Array.from(
+        new Set(
+            rawList
+                .filter((id): id is string => typeof id === 'string' && id.trim().length > 0)
+                .map(id => sanitizePathSegment(id))
+        )
+    );
+    if (safeTopicIds.length === 0) return;
+
+    try {
+        const adminDb = getAdminDb();
+        await Promise.all([
+            fs.mkdir(ACTIVITIES_DIR, { recursive: true }),
+            fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true }),
+        ]);
+
+        const updatedCounts: Record<string, number> = {};
+
+        await Promise.all(
+            safeTopicIds.map(async (safeTopicId) => {
+                const allTopicItemsSnap = await adminDb.collection("activityItems").where("topicId", "==", safeTopicId).get();
+                const allItems = allTopicItemsSnap.docs.map(d => ({ id: d.id, ...serializeFirestoreData(d.data()) }));
+                const jsonStr = JSON.stringify(allItems, null, 2);
+
+                await Promise.all([
+                    fs.writeFile(path.join(ACTIVITIES_DIR, `${safeTopicId}.json`), jsonStr, 'utf-8'),
+                    fs.writeFile(path.join(ACTIVITY_ITEMS_DIR, `${safeTopicId}.json`), jsonStr, 'utf-8'),
+                ]);
+
+                updatedCounts[safeTopicId] = allItems.length;
+            })
+        );
+
+        await runActivityCountsUpdate((counts) => {
+            for (const [tId, count] of Object.entries(updatedCounts)) {
+                if (count > 0) counts[tId] = count;
+                else delete counts[tId];
+            }
+        });
+
+        if (!options?.skipRecord) {
+            await recordCurriculumUpdate({ activities: safeTopicIds });
+        }
+        await invalidateAllCurriculumCaches(['/teacher/activity-data', '/teacher/activities']);
     } catch (fsErr) {
         console.warn("Could not sync activity files:", fsErr);
     }
@@ -109,7 +181,6 @@ export async function saveGeneratedActivityItems({ courseId, unitId, topicId, co
             await commitBatchInChunks(adminDb, itemsToInsert, (batch, data) => {
                 batch.set(activityItemsCollection.doc(), data);
             });
-            await clearStaticGameCache();
             await syncTopicActivityFiles(topicId);
         }
 
@@ -132,7 +203,10 @@ export async function saveActivityItem(item: Partial<ActivityItem>): Promise<{ s
         }
 
         let savedId = id;
+        let previousTopicId: string | undefined;
         if (id && !id.startsWith('new-') && !id.startsWith('static-')) {
+            const existingSnap = await adminDb.collection("activityItems").doc(id).get();
+            previousTopicId = existingSnap.data()?.topicId;
             await adminDb.collection("activityItems").doc(id).update(dataToSave);
         } else {
             const docRef = await adminDb.collection("activityItems").add({
@@ -142,11 +216,7 @@ export async function saveActivityItem(item: Partial<ActivityItem>): Promise<{ s
             savedId = docRef.id;
         }
 
-        await clearStaticGameCache();
-
-        if (dataToSave.topicId) {
-            await syncTopicActivityFiles(dataToSave.topicId);
-        }
+        await syncTopicActivityFiles([previousTopicId, dataToSave.topicId]);
 
         return { success: true, id: savedId };
     } catch(error: any) {
@@ -164,14 +234,13 @@ export async function deleteBulkActivityItems(itemIds: string[], topicId?: strin
     try {
         await requireTeacher();
         const adminDb = getAdminDb();
+        const affectedTopicIds = await collectAffectedActivityTopicIds(adminDb, itemIds, topicId);
+
         await commitBatchInChunks(adminDb, itemIds, (batch, id) => {
             batch.delete(adminDb.collection("activityItems").doc(id));
         });
 
-        if (topicId) {
-            await syncTopicActivityFiles(topicId);
-            await clearStaticGameCache();
-        }
+        await syncTopicActivityFiles(affectedTopicIds);
 
         return { success: true, count: itemIds.length };
 
@@ -273,7 +342,6 @@ export async function importBulkActivityData(
             batch.set(activityItemsCollection.doc(), data);
         });
         await syncTopicActivityFiles(topicId);
-        await clearStaticGameCache();
 
         return { success: true, count: itemsToInsert.length };
 

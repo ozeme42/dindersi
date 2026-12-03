@@ -16,6 +16,7 @@ import { prepareNotebookSheetForIframe } from '@/lib/notebook-sheet-template';
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary } from '@/lib/structured-summary';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 
 async function getDefinitionsForTopic(topicId: string): Promise<{ concept: string; definition: string; }[]> {
     if (!topicId) return [];
@@ -52,7 +53,7 @@ async function getContent(courseId: string, unitId: string, topicId?: string): P
 
         // 1. Önce statik HTML dosyasından anında oku (0ms gecikme)
         try {
-            const staticRes = await fetch(`/curriculum/ozetler/${targetId}.html?v=${Date.now()}`);
+            const staticRes = await fetchCurriculumFresh(`/curriculum/ozetler/${targetId}.html`);
             if (staticRes.ok) {
                 const text = await staticRes.text();
                 if (text && text.trim().length > 0) {

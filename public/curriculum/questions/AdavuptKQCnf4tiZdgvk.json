@@ -1,253 +1,253 @@
 [
   {
-    "id": "0JNzAtY4WUt6HXzaGrHa",
-    "difficulty": "Zor",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
+    "options": [],
     "className": "6. Sınıf",
-    "correctAnswer": "Müslim, İman",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topic": "1. İman ve İslam",
-    "type": "Çoktan Seçmeli",
+    "correctAnswer": "Doğru",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "AdavuptKQCnf4tiZdgvk",
     "topicName": "1. İman ve İslam",
+    "difficulty": "Orta",
+    "type": "Doğru/Yanlış",
+    "topic": "1. İman ve İslam",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "text": "Hz. Âdem'den Hz. Muhammed'e kadar tüm peygamberlerin tebliğ ettiği dinin ortak adı İslam'dır.",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "0jFwLkMp8r90IpgRFjaq"
+  },
+  {
+    "topicName": "1. İman ve İslam",
+    "difficulty": "Zor",
     "options": [
       "Müslim, İman",
       "Buhari, Zekât",
       "Tirmizi, Hac",
       "Ebu Davud, Salat"
     ],
-    "text": "Cebrail (as) insan kılığında gelerek Hz. Muhammed'e iman ve İslam'ı sormuş, Hz. Peygamber de bunları açıklamıştır. Bu olayın anlatıldığı ünlü hadis hangi kaynak kitapta geçmektedir?"
+    "correctAnswer": "Müslim, İman",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Çoktan Seçmeli",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "topic": "1. İman ve İslam",
+    "text": "Cebrail (as) insan kılığında gelerek Hz. Muhammed'e iman ve İslam'ı sormuş, Hz. Peygamber de bunları açıklamıştır. Bu olayın anlatıldığı ünlü hadis hangi kaynak kitapta geçmektedir?",
+    "className": "6. Sınıf",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "0JNzAtY4WUt6HXzaGrHa"
   },
   {
-    "id": "0N9nab67bVJtGsvAihBb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "className": "6. Sınıf",
-    "difficulty": "Orta",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Yanlış",
     "type": "Doğru/Yanlış",
     "options": [],
     "topicName": "1. İman ve İslam",
-    "text": "İslam'ı kabul eden kişiye mümin, inanan kişiye ise Müslüman denir.",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "1. İman ve İslam",
-    "topicId": "AdavuptKQCnf4tiZdgvk"
-  },
-  {
-    "id": "0jFwLkMp8r90IpgRFjaq",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Doğru",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "className": "6. Sınıf",
-    "options": [],
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topic": "1. İman ve İslam",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "İslam'ı kabul eden kişiye mümin, inanan kişiye ise Müslüman denir.",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "correctAnswer": "Yanlış",
     "difficulty": "Orta",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "text": "Hz. Âdem'den Hz. Muhammed'e kadar tüm peygamberlerin tebliğ ettiği dinin ortak adı İslam'dır.",
-    "topicName": "1. İman ve İslam",
-    "type": "Doğru/Yanlış"
+    "className": "6. Sınıf",
+    "topic": "1. İman ve İslam",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "0N9nab67bVJtGsvAihBb"
   },
   {
-    "id": "4v1yq48vk9MjML2aM7dK",
-    "topic": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
     "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "Fıtrat",
+    "topicName": "1. İman ve İslam",
+    "topic": "1. İman ve İslam",
+    "text": "Doğan her çocuğun inanmaya uygun özelliklerde, yani Allah'ı birleyebilecek bir kabiliyette yaratıldığını ifade eden kavram aşağıdakilerden hangisidir?",
     "options": [
       "Fıtrat",
       "Cüz'i irade",
       "Tasdik",
       "Şahitlik"
     ],
-    "text": "Doğan her çocuğun inanmaya uygun özelliklerde, yani Allah'ı birleyebilecek bir kabiliyette yaratıldığını ifade eden kavram aşağıdakilerden hangisidir?",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Kolay",
-    "topicName": "1. İman ve İslam",
     "type": "Çoktan Seçmeli",
-    "correctAnswer": "Fıtrat"
+    "difficulty": "Kolay",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "4v1yq48vk9MjML2aM7dK"
   },
   {
-    "id": "68ElLdQVYuTVPXsMQsKC",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "type": "Doğru/Yanlış",
     "difficulty": "Zor",
     "text": "Cebrail (as) peygamberlere vahiy getirmekle birlikte insanların dinini öğrenmesi için insani surette de gelmiştir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "options": [],
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "topicName": "1. İman ve İslam",
-    "topic": "1. İman ve İslam",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "type": "Doğru/Yanlış",
+    "correctAnswer": "Doğru",
     "topicId": "AdavuptKQCnf4tiZdgvk",
-    "correctAnswer": "Doğru"
+    "className": "6. Sınıf",
+    "topic": "1. İman ve İslam",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "68ElLdQVYuTVPXsMQsKC"
   },
   {
-    "id": "6e4AuwWI8sEpJWy1JY60",
-    "type": "Boşluk Doldurma",
-    "topicName": "1. İman ve İslam",
-    "text": "Şüphesiz Allah katında din ___ sözü Al-i İmran suresinde yer almaktadır.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "correctAnswer": "İslam'dır",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "topic": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
+    "text": "Şüphesiz Allah katında din ___ sözü Al-i İmran suresinde yer almaktadır.",
+    "type": "Boşluk Doldurma",
+    "topicName": "1. İman ve İslam",
     "options": [
       "İslam'dır",
       "İmandır",
       "Haktır",
       "İhsandır"
     ],
-    "difficulty": "Zor"
+    "difficulty": "Zor",
+    "className": "6. Sınıf",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topic": "1. İman ve İslam",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "6e4AuwWI8sEpJWy1JY60"
   },
   {
-    "id": "6kovoMHKH6KM2QOcLcxE",
-    "correctAnswer": "fıtrat",
     "type": "Boşluk Doldurma",
-    "topic": "1. İman ve İslam",
-    "text": "Doğan her çocuğun inanmaya uygun özelliklerde ve ___ üzere yaratıldığı bildirilmiştir.",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "topicName": "1. İman ve İslam",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "text": "Doğan her çocuğun inanmaya uygun özelliklerde ve ___ üzere yaratıldığı bildirilmiştir.",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "topic": "1. İman ve İslam",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "correctAnswer": "fıtrat",
     "options": [
       "fıtrat",
       "islam",
       "iman",
       "amel"
     ],
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "7ZrMGDBH5jy3X7b9EzzV",
-    "correctAnswer": "Doğru",
-    "difficulty": "Kolay",
-    "options": [],
-    "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "topic": "1. İman ve İslam",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. İman ve İslam",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "text": "Namaz kılmak, zekât vermek ve oruç tutmak İslam'ın temel şartları arasında yer alır."
-  },
-  {
-    "id": "AZBsTY7GHVf9BlPcwVJ2",
-    "difficulty": "Kolay",
-    "topicName": "1. İman ve İslam",
-    "options": [],
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "className": "6. Sınıf",
-    "type": "Doğru/Yanlış",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Doğru",
-    "text": "İman, insanın fıtratında yer alan ruhsal bir ihtiyaçtır.",
-    "topic": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    }
-  },
-  {
-    "id": "EtKG0YIU5uI62EQAatZE",
-    "text": "İman ile İslam birbirini tamamlayan iki ayrılmaz bütündür.",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "topic": "1. İman ve İslam",
-    "difficulty": "Kolay",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "options": [],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "1. İman ve İslam",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Doğru"
-  },
-  {
-    "id": "KPVowGWZ5gEGnIK3pyUu",
     "difficulty": "Orta",
-    "type": "Boşluk Doldurma",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "6kovoMHKH6KM2QOcLcxE"
+  },
+  {
+    "text": "Namaz kılmak, zekât vermek ve oruç tutmak İslam'ın temel şartları arasında yer alır.",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "type": "Doğru/Yanlış",
+    "topicName": "1. İman ve İslam",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6. Sınıf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "text": "İslam'ı bir din olarak benimseyip inandıklarını yaşayarak gösteren kişiye ___ denir.",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topic": "1. İman ve İslam",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Kolay",
+    "correctAnswer": "Doğru",
+    "options": [],
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "7ZrMGDBH5jy3X7b9EzzV"
+  },
+  {
+    "options": [],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "1. İman ve İslam",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Doğru",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "topic": "1. İman ve İslam",
+    "className": "6. Sınıf",
+    "text": "İman, insanın fıtratında yer alan ruhsal bir ihtiyaçtır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "AZBsTY7GHVf9BlPcwVJ2"
+  },
+  {
+    "className": "6. Sınıf",
+    "text": "İman esasları arasında Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve ___ inanmak vardır.",
+    "correctAnswer": "kadere",
+    "type": "Boşluk Doldurma",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topicName": "1. İman ve İslam",
+    "topic": "1. İman ve İslam",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Zor",
+    "options": [
+      "hacca",
+      "kadere",
+      "zekâta",
+      "oruca"
+    ],
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "bEE44PqPSYC4SfXL9CqG"
+  },
+  {
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Çoktan Seçmeli",
+    "text": "İmanın kelime anlamları arasında aşağıdakilerden hangisi yer almaz?",
+    "difficulty": "Orta",
+    "options": [
+      "Güvende olmak",
+      "Tasdik etmek",
+      "Güven vermek",
+      "İtaat etmek"
+    ],
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "1. İman ve İslam",
+    "topic": "1. İman ve İslam",
+    "correctAnswer": "İtaat etmek",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "dDeQjDQSR0WPLT961JB3"
+  },
+  {
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "text": "İman ile İslam birbirini tamamlayan iki ayrılmaz bütündür.",
+    "topic": "1. İman ve İslam",
+    "type": "Doğru/Yanlış",
+    "topicName": "1. İman ve İslam",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "correctAnswer": "Doğru",
+    "options": [],
+    "className": "6. Sınıf",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "EtKG0YIU5uI62EQAatZE"
+  },
+  {
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "correctAnswer": "Müslüman",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
     "topicName": "1. İman ve İslam",
+    "text": "İslam'ı bir din olarak benimseyip inandıklarını yaşayarak gösteren kişiye ___ denir.",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topic": "1. İman ve İslam",
     "options": [
       "Mümin",
       "Müslüman",
       "Müşrik",
       "Mafur"
     ],
-    "topic": "1. İman ve İslam"
+    "type": "Boşluk Doldurma",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Orta",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "KPVowGWZ5gEGnIK3pyUu"
   },
   {
-    "id": "LEazMEpP44EzTwz1FjmS",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "className": "6. Sınıf",
+    "difficulty": "Orta",
+    "correctAnswer": "Zekât vermek",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "type": "Çoktan Seçmeli",
     "text": "Aşağıdakilerden hangisi İslam'ın inanç esasları (iman) ile ilgili konulardan biri değildir?",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "options": [
@@ -256,260 +256,34 @@
       "Kaderin Allah'tan olduğuna inanmak",
       "Ahiret gününe inanmak"
     ],
-    "type": "Çoktan Seçmeli",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
     "topicName": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "correctAnswer": "Zekât vermek",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
     "topic": "1. İman ve İslam",
-    "className": "6. Sınıf",
-    "difficulty": "Orta"
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "LEazMEpP44EzTwz1FjmS"
   },
   {
-    "id": "PnnZ9wWDFmXisXGRVX08",
-    "correctAnswer": "Yanlış",
     "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
     "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "options": [],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topic": "1. İman ve İslam",
-    "type": "Doğru/Yanlış",
-    "topicName": "1. İman ve İslam",
     "text": "İslam sözlükte inkâr etmek ve karşı gelmek anlamına gelir.",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk"
-  },
-  {
-    "id": "S2Kxhc6klvHIvOoagiHO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "options": [],
-    "topic": "1. İman ve İslam",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "className": "6. Sınıf",
-    "correctAnswer": "Doğru",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Orta",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Fıtrat, insanın doğuştan sahip olduğu huy, tabiat ve karakter özellikleridir.",
-    "topicName": "1. İman ve İslam"
-  },
-  {
-    "id": "Sb0gqi1VqmG8jAQGKOjT",
-    "className": "6. Sınıf",
-    "options": [
-      "İslam",
-      "Fıtrat",
-      "Tevhid",
-      "Tasdik"
-    ],
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "correctAnswer": "Fıtrat",
-    "topic": "1. İman ve İslam",
-    "difficulty": "Kolay",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "topicName": "1. İman ve İslam",
-    "type": "Çoktan Seçmeli",
-    "text": "İnsanın yaratılıştan sahip olduğu ahlak, huy, tabiat ve Allah'ın varlığını tanıyabilme yeteneği olarak tanımlanan kavram aşağıdakilerden hangisidir?"
-  },
-  {
-    "id": "T3c8zJLY0qjQbg1Chmi0",
-    "topicName": "1. İman ve İslam",
-    "topic": "1. İman ve İslam",
-    "className": "6. Sınıf",
     "correctAnswer": "Yanlış",
-    "type": "Doğru/Yanlış",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "text": "İman sadece dil ile söylemekten ibarettir, kalbin tasdik etmesi şart değildir.",
+    "type": "Doğru/Yanlış",
     "options": [],
-    "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    }
-  },
-  {
-    "id": "TPTTCgQgdHyVQO0Hh5Ll",
-    "topic": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "options": [
-      "İman",
-      "İslam",
-      "Fıtrat",
-      "Tevhit"
-    ],
-    "text": "Sözlükte kurtuluşa erme, emniyette olma ve teslimiyet gösterme anlamına gelen kelime ___ kelimesidir.",
-    "type": "Boşluk Doldurma",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "topicId": "AdavuptKQCnf4tiZdgvk",
-    "difficulty": "Kolay",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "İslam",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "1. İman ve İslam"
-  },
-  {
-    "id": "TWV9fO7VD42k2pZqim5m",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Meleklere ve ahiret gününe inanmak İslam'ın şartları arasında gösterilir.",
     "topic": "1. İman ve İslam",
     "topicName": "1. İman ve İslam",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Yanlış",
-    "difficulty": "Zor",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "className": "6. Sınıf",
-    "options": []
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "PnnZ9wWDFmXisXGRVX08"
   },
   {
-    "id": "VM8RrCFYGSlDbuByNmuJ",
-    "options": [
-      "Al-i İmran suresi",
-      "Bakara suresi",
-      "Nas suresi",
-      "Fatiha suresi"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6. Sınıf",
-    "topic": "1. İman ve İslam",
-    "text": "Allah katında geçerli olan tek dinin İslam olduğunu belirten ayet hangi surede yer almaktadır?",
-    "difficulty": "Orta",
-    "correctAnswer": "Al-i İmran suresi",
+    "correctAnswer": "İman inancın kalpte tasdik edilmesi, İslam ise bunun hayata yansımasıdır.",
     "topicName": "1. İman ve İslam",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "Çoktan Seçmeli"
-  },
-  {
-    "id": "Z3J369y9oZicVA6K2tuI",
-    "options": [
-      "İslam",
-      "Fıtrat",
-      "Tevhid",
-      "İman"
-    ],
-    "text": "İnsanın yaratılıştan sahip olduğu ahlak, huy ve karakter özelliklerine ___ denir.",
-    "type": "Boşluk Doldurma",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "topic": "1. İman ve İslam",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "correctAnswer": "Fıtrat",
-    "className": "6. Sınıf"
-  },
-  {
-    "id": "bEE44PqPSYC4SfXL9CqG",
-    "correctAnswer": "kadere",
-    "topic": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "difficulty": "Zor",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "type": "Boşluk Doldurma",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "options": [
-      "hacca",
-      "kadere",
-      "zekâta",
-      "oruca"
-    ],
-    "topicName": "1. İman ve İslam",
-    "text": "İman esasları arasında Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve ___ inanmak vardır."
-  },
-  {
-    "id": "dDeQjDQSR0WPLT961JB3",
-    "topic": "1. İman ve İslam",
-    "className": "6. Sınıf",
-    "text": "İmanın kelime anlamları arasında aşağıdakilerden hangisi yer almaz?",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "Çoktan Seçmeli",
-    "topicName": "1. İman ve İslam",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Orta",
-    "options": [
-      "Güvende olmak",
-      "Tasdik etmek",
-      "Güven vermek",
-      "İtaat etmek"
-    ],
-    "correctAnswer": "İtaat etmek"
-  },
-  {
-    "id": "pTQHELrbKowCNzXaWm8v",
-    "topic": "1. İman ve İslam",
-    "text": "İman ve İslam ilişkisiyle ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6. Sınıf",
     "type": "Çoktan Seçmeli",
     "options": [
@@ -518,185 +292,291 @@
       "İman inancın kalpte tasdik edilmesi, İslam ise bunun hayata yansımasıdır.",
       "İslam olmadan da tam bir iman sahibi olunabilir."
     ],
+    "topic": "1. İman ve İslam",
     "difficulty": "Zor",
+    "text": "İman ve İslam ilişkisiyle ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "1. İman ve İslam",
-    "correctAnswer": "İman inancın kalpte tasdik edilmesi, İslam ise bunun hayata yansımasıdır."
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "pTQHELrbKowCNzXaWm8v"
   },
   {
-    "id": "rSf3Y4zNxvLXFHmCa0LX",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "className": "6. Sınıf",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Hz. Muhammed'in Allah'tan getirdiği bilgilerin hepsini gönülden benimseyip inanmaya ___ denir.",
+    "type": "Boşluk Doldurma",
     "options": [
       "İman",
       "İslam",
       "İbadet",
       "Fıtrat"
     ],
-    "type": "Boşluk Doldurma",
-    "difficulty": "Kolay",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "topicName": "1. İman ve İslam",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "Hz. Muhammed'in Allah'tan getirdiği bilgilerin hepsini gönülden benimseyip inanmaya ___ denir.",
+    "className": "6. Sınıf",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "1. İman ve İslam",
+    "topic": "1. İman ve İslam",
     "correctAnswer": "İman",
-    "topic": "1. İman ve İslam"
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "rSf3Y4zNxvLXFHmCa0LX"
   },
   {
-    "id": "rW7ZoE2kB80653ofvlPa",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "difficulty": "Kolay",
-    "correctAnswer": "Cebrail",
     "topic": "1. İman ve İslam",
     "className": "6. Sınıf",
+    "options": [
+      "İman",
+      "İbadet",
+      "İslam",
+      "Tevhit"
+    ],
+    "type": "Çoktan Seçmeli",
+    "topicName": "1. İman ve İslam",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "text": "Hz. Muhammed'in Allah'tan getirdiği bilgilerin hepsini kalpten benimsemek ve doğru olduğunu tereddüt etmeden kabul etmek anlamına gelen kavram hangisidir?",
+    "correctAnswer": "İman",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Kolay",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "rv3Ekm3oDUCgUjD0EGFs"
+  },
+  {
     "options": [
       "Mikail",
       "İsrafil",
       "Cebrail",
       "Azrail"
     ],
-    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "className": "6. Sınıf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicName": "1. İman ve İslam",
-    "text": "Hz. Muhammed'e gelerek dinin temel esaslarını soru-cevap şeklinde soran ve Hz. Peygamber tarafından 'O Cebrail'di, size dininizi öğretmeye gelmişti' şeklinde tanıtılan melek aşağıdakilerden hangisidir?"
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "topic": "1. İman ve İslam",
+    "text": "Hz. Muhammed'e gelerek dinin temel esaslarını soru-cevap şeklinde soran ve Hz. Peygamber tarafından 'O Cebrail'di, size dininizi öğretmeye gelmişti' şeklinde tanıtılan melek aşağıdakilerden hangisidir?",
+    "correctAnswer": "Cebrail",
+    "type": "Çoktan Seçmeli",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "rW7ZoE2kB80653ofvlPa"
   },
   {
-    "id": "rv3Ekm3oDUCgUjD0EGFs",
+    "options": [],
+    "correctAnswer": "Doğru",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicName": "1. İman ve İslam",
-    "type": "Çoktan Seçmeli",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "difficulty": "Kolay",
-    "text": "Hz. Muhammed'in Allah'tan getirdiği bilgilerin hepsini kalpten benimsemek ve doğru olduğunu tereddüt etmeden kabul etmek anlamına gelen kavram hangisidir?",
-    "correctAnswer": "İman",
     "className": "6. Sınıf",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "AdavuptKQCnf4tiZdgvk",
     "topic": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "options": [
-      "İman",
-      "İbadet",
-      "İslam",
-      "Tevhit"
-    ]
+    "text": "Fıtrat, insanın doğuştan sahip olduğu huy, tabiat ve karakter özellikleridir.",
+    "topicName": "1. İman ve İslam",
+    "difficulty": "Orta",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "S2Kxhc6klvHIvOoagiHO"
   },
   {
-    "id": "sEL4FFLD2Zf25Ud6OkBB",
-    "difficulty": "Zor",
+    "topic": "1. İman ve İslam",
+    "options": [
+      "İslam",
+      "Fıtrat",
+      "Tevhid",
+      "Tasdik"
+    ],
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "topicName": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "text": "İman inandığımız esasların kalpten tasdik edilmesi, ___ ise imanın hayata yansımasıdır.",
+    "difficulty": "Kolay",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Fıtrat",
+    "text": "İnsanın yaratılıştan sahip olduğu ahlak, huy, tabiat ve Allah'ın varlığını tanıyabilme yeteneği olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "type": "Çoktan Seçmeli",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "Sb0gqi1VqmG8jAQGKOjT"
+  },
+  {
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6. Sınıf",
+    "topic": "1. İman ve İslam",
+    "correctAnswer": "İslam",
     "options": [
       "İslam",
       "Fıtrat",
       "Ahlak",
       "İbadet"
     ],
-    "topicId": "AdavuptKQCnf4tiZdgvk",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "İslam",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "type": "Boşluk Doldurma",
-    "topic": "1. İman ve İslam",
-    "className": "6. Sınıf"
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "difficulty": "Zor",
+    "text": "İman inandığımız esasların kalpten tasdik edilmesi, ___ ise imanın hayata yansımasıdır.",
+    "topicName": "1. İman ve İslam",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "sEL4FFLD2Zf25Ud6OkBB"
   },
   {
-    "id": "uIeT9F63LICNVEmG0eCy",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "Doğru/Yanlış",
+    "className": "6. Sınıf",
+    "text": "İman sadece dil ile söylemekten ibarettir, kalbin tasdik etmesi şart değildir.",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
+    "correctAnswer": "Yanlış",
+    "difficulty": "Zor",
+    "options": [],
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "1. İman ve İslam",
+    "topicName": "1. İman ve İslam",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "T3c8zJLY0qjQbg1Chmi0"
+  },
+  {
+    "difficulty": "Kolay",
+    "className": "6. Sınıf",
+    "options": [
+      "İman",
+      "İslam",
+      "Fıtrat",
+      "Tevhit"
+    ],
+    "correctAnswer": "İslam",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "Boşluk Doldurma",
     "topicId": "AdavuptKQCnf4tiZdgvk",
     "topic": "1. İman ve İslam",
+    "text": "Sözlükte kurtuluşa erme, emniyette olma ve teslimiyet gösterme anlamına gelen kelime ___ kelimesidir.",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicName": "1. İman ve İslam",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "TPTTCgQgdHyVQO0Hh5Ll"
+  },
+  {
+    "topic": "1. İman ve İslam",
+    "correctAnswer": "Yanlış",
     "className": "6. Sınıf",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "text": "Meleklere ve ahiret gününe inanmak İslam'ın şartları arasında gösterilir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "1. İman ve İslam",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "difficulty": "Zor",
+    "options": [],
+    "type": "Doğru/Yanlış",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "TWV9fO7VD42k2pZqim5m"
+  },
+  {
+    "text": "Allah'a itaat etmek ve Hz. Muhammed'in din adına bildirdiklerini kalp ile onaylayıp dil ile söylemeye ___ denir.",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "İslam",
+    "topic": "1. İman ve İslam",
+    "topicName": "1. İman ve İslam",
+    "type": "Boşluk Doldurma",
     "options": [
       "İman",
       "İslam",
       "Tevhid",
       "Fıtrat"
     ],
-    "type": "Boşluk Doldurma",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
     "difficulty": "Orta",
-    "correctAnswer": "İslam",
-    "topicName": "1. İman ve İslam",
-    "text": "Allah'a itaat etmek ve Hz. Muhammed'in din adına bildirdiklerini kalp ile onaylayıp dil ile söylemeye ___ denir."
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "uIeT9F63LICNVEmG0eCy"
   },
   {
-    "id": "uOsFsqpvcklkfM8vymWU",
-    "type": "Boşluk Doldurma",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "AdavuptKQCnf4tiZdgvk",
-    "topic": "1. İman ve İslam",
     "text": "Hadiste Hz. Muhammed'e gelerek dini sorularla soran melek Hz. ___ idi.",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "className": "6. Sınıf",
+    "correctAnswer": "Cebrail",
+    "type": "Boşluk Doldurma",
+    "topicName": "1. İman ve İslam",
     "options": [
       "Mikail",
       "Cebrail",
       "İsrafil",
       "Azrail"
     ],
-    "topicName": "1. İman ve İslam",
-    "correctAnswer": "Cebrail",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
+    "topic": "1. İman ve İslam",
     "difficulty": "Kolay",
-    "className": "6. Sınıf",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "uOsFsqpvcklkfM8vymWU"
   },
   {
-    "id": "uyBTjPZhX75OwVzBHHmS",
+    "difficulty": "Orta",
     "options": [
       "İman",
       "İslam",
       "Fıtrat",
       "Tasdik"
     ],
-    "correctAnswer": "İslam",
-    "difficulty": "Orta",
+    "topicName": "1. İman ve İslam",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "topic": "1. İman ve İslam",
+    "text": "Sözlükte 'kurtuluşa erme, emniyette olma, itaat ve teslimiyet gösterme' anlamlarına gelen dinî kavram aşağıdakilerden hangisidir?",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "correctAnswer": "İslam",
+    "type": "Çoktan Seçmeli",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "uyBTjPZhX75OwVzBHHmS"
+  },
+  {
+    "topic": "1. İman ve İslam",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicName": "1. İman ve İslam",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "difficulty": "Orta",
+    "options": [
+      "Al-i İmran suresi",
+      "Bakara suresi",
+      "Nas suresi",
+      "Fatiha suresi"
+    ],
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "text": "Allah katında geçerli olan tek dinin İslam olduğunu belirten ayet hangi surede yer almaktadır?",
+    "type": "Çoktan Seçmeli",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "correctAnswer": "Al-i İmran suresi",
+    "className": "6. Sınıf",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "VM8RrCFYGSlDbuByNmuJ"
+  },
+  {
+    "type": "Boşluk Doldurma",
+    "topicName": "1. İman ve İslam",
+    "options": [
+      "İslam",
+      "Fıtrat",
+      "Tevhid",
+      "İman"
+    ],
+    "correctAnswer": "Fıtrat",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "text": "İnsanın yaratılıştan sahip olduğu ahlak, huy ve karakter özelliklerine ___ denir.",
     "topicId": "AdavuptKQCnf4tiZdgvk",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "topic": "1. İman ve İslam",
-    "topicName": "1. İman ve İslam",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789211370,
-      "nanoseconds": 267000000
-    },
-    "type": "Çoktan Seçmeli",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "text": "Sözlükte 'kurtuluşa erme, emniyette olma, itaat ve teslimiyet gösterme' anlamlarına gelen dinî kavram aşağıdakilerden hangisidir?",
-    "className": "6. Sınıf"
+    "className": "6. Sınıf",
+    "difficulty": "Kolay",
+    "createdAt": "2026-09-12T11:09:30.267Z",
+    "id": "Z3J369y9oZicVA6K2tuI"
   }
 ]

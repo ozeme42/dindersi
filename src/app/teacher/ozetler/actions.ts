@@ -7,8 +7,8 @@ import { requireTeacher, sanitizePathSegment } from '@/lib/server-auth';
 import { syncCurriculumManifest } from '@/app/teacher/content-creation/actions';
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
-import { revalidatePath, revalidateTag } from 'next/cache';
-import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
+import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
+import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 import { formatNotebookSheetHtml } from '@/lib/notebook-sheet-template';
 import {
     countStructuredSummaryWords,
@@ -264,29 +264,32 @@ export async function saveOzetContent(
         await requireTeacher();
         await fs.mkdir(OZETLER_DIR, { recursive: true }).catch(() => {});
 
-        // 1. Yerel HTML dosyasına kaydet (v2 ise gömülü JSON + A4 yazdırılabilir HTML)
+        // 1. Yerel HTML dosyasına kaydet veya boşsa temizle (v2 ise gömülü JSON + A4 yazdırılabilir HTML)
         const targetHtmlPath = path.join(OZETLER_DIR, `${targetId}.html`);
-        await fs.writeFile(targetHtmlPath, trimmedHtml, 'utf-8').catch(() => {});
-
-        // JSON dosyasına kaydet (v2 yapılandırılmış veri dahil)
         const targetJsonPath = path.join(OZETLER_DIR, `${targetId}.json`);
-        try {
-            await fs.writeFile(targetJsonPath, JSON.stringify(
-                structured
-                    ? {
-                        version: 2,
-                        summary: structured,
-                        htmlContent: trimmedHtml,
-                        updatedAt: new Date().toISOString()
-                    }
-                    : {
-                        htmlContent: trimmedHtml,
-                        updatedAt: new Date().toISOString()
-                    },
-                null,
-                2
-            ), 'utf-8');
-        } catch {}
+        if (trimmedHtml) {
+            await fs.writeFile(targetHtmlPath, trimmedHtml, 'utf-8').catch(() => {});
+            try {
+                await fs.writeFile(targetJsonPath, JSON.stringify(
+                    structured
+                        ? {
+                            version: 2,
+                            summary: structured,
+                            htmlContent: trimmedHtml,
+                            updatedAt: new Date().toISOString()
+                        }
+                        : {
+                            htmlContent: trimmedHtml,
+                            updatedAt: new Date().toISOString()
+                        },
+                    null,
+                    2
+                ), 'utf-8');
+            } catch {}
+        } else {
+            await fs.unlink(targetHtmlPath).catch(() => {});
+            await fs.unlink(targetJsonPath).catch(() => {});
+        }
 
         // v2 Konu Özetinde kavramlar ve defter notlarını yazilacaklar/{id}.json ile senkronize et
         const syncedYazilacaklar = structured && isTopic && (structured.concepts.length > 0 || structured.notebookNotes.length > 0)
@@ -400,20 +403,13 @@ export async function saveOzetContent(
             console.warn('Manifest local update warning:', mErr);
         }
 
-        syncCurriculumManifest().catch(() => {});
-
-        try {
-            await clearCurriculumSelectionCache();
-            (revalidateTag as any)('curriculum');
-            revalidatePath('/');
-            revalidatePath('/student');
-            revalidatePath('/teacher/ozetler');
-            revalidatePath('/teacher/smartboard/ozetler');
-            revalidatePath('/student/ozetler');
-            revalidatePath('/student/ders-notlari');
-            revalidatePath('/konu');
-            revalidatePath('/ozetler');
-        } catch {}
+        await syncCurriculumManifest({ skipRecord: true }).catch(() => {});
+        await recordCurriculumUpdate({
+            ozetler: [targetId],
+            ...(syncedYazilacaklar ? { yazilacaklar: [targetId] } : {}),
+            manifest: true,
+        });
+        await invalidateAllCurriculumCaches();
 
         return { success: true, wordCount };
     } catch (error: any) {
@@ -744,17 +740,10 @@ export async function saveItemSourceText(
             console.warn('source-texts.json update warning:', fErr);
         }
 
-        // 3. Manifest senkronizasyonu
-        syncCurriculumManifest().catch(() => {});
-
-        try {
-            await clearCurriculumSelectionCache();
-            (revalidateTag as any)('curriculum');
-            revalidatePath('/');
-            revalidatePath('/student');
-            revalidatePath('/teacher/ozetler');
-            revalidatePath('/teacher/source-texts');
-        } catch {}
+        // 3. Manifest ve tüm önbelleklerin anlık senkronizasyonu
+        await syncCurriculumManifest({ skipRecord: true }).catch(() => {});
+        await recordCurriculumUpdate({ sourceTexts: true, manifest: true });
+        await invalidateAllCurriculumCaches();
 
         return { success: true, wordCount };
     } catch (error: any) {

@@ -11,6 +11,7 @@ import { db } from "@/lib/firebase";
 import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { SelectionGrid } from "@/components/selection-grid";
 import { TeacherShell } from "@/components/teacher-shell";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 
 // Adımlar (Ayarlar ve Takım Oluşturma kaldırıldı)
 const steps = [
@@ -53,7 +54,7 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
       setIsLoading(true);
       try {
         const [manifestRes, coursesSnapshot, classesSnapshot] = await Promise.all([
-          fetch('/curriculum/manifest.json').catch(() => null),
+          fetchCurriculumFresh('/curriculum/manifest.json').catch(() => null),
           getDocs(query(collection(db, "courses"), orderBy("title"))).catch(() => null),
           getDocs(query(collection(db, "classes"), orderBy("createdAt", "asc"))).catch(() => null)
         ]);

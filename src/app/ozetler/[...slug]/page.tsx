@@ -14,6 +14,7 @@ import { FullscreenToggle } from '@/components/fullscreen-toggle';
 import Link from 'next/link';
 import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { SketchnoteNotesViewer } from '@/components/sketchnote-notes-viewer';
 import { SmartboardPresentationModal, type SmartboardSectionItem } from '@/components/smartboard-presentation-modal';
@@ -317,7 +318,7 @@ function OzetDisplayPage() {
                     let courseTitle = 'Ders';
 
                     try {
-                        const mRes = await fetch('/curriculum/manifest.json');
+                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
                         if (mRes.ok) {
                             const manifest = await mRes.json();
                             for (const g of manifest.classGroups || []) {
@@ -336,14 +337,14 @@ function OzetDisplayPage() {
 
                     let htmlContent = '';
                     try {
-                        const ozRes = await fetch(`/curriculum/ozetler/${targetId}.html`);
+                        const ozRes = await fetchCurriculumFresh(`/curriculum/ozetler/${targetId}.html`);
                         if (ozRes.ok) htmlContent = await ozRes.text();
                     } catch (ozErr) {}
 
                     let conceptDefinitions: { concept: string; definition: string }[] = [];
                     let notes: string[] = [];
                     try {
-                        const yRes = await fetch(`/curriculum/yazilacaklar/${targetId}.json`);
+                        const yRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${targetId}.json`);
                         if (yRes.ok) {
                             const yData = await yRes.json();
                             notes = yData.notes || [];
@@ -411,7 +412,7 @@ function OzetDisplayPage() {
                 const targetId = (topicId && topicId !== 'undefined') ? topicId : unitId;
                 let finalHtml = data.htmlContent || '';
                 try {
-                    const staticRes = await fetch(`/curriculum/ozetler/${targetId}.html?v=${Date.now()}`);
+                    const staticRes = await fetchCurriculumFresh(`/curriculum/ozetler/${targetId}.html`);
                     if (staticRes.ok) {
                         const text = await staticRes.text();
                         if (text && text.trim().length > 0) {

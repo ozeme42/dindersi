@@ -5,9 +5,8 @@ import path from 'path';
 import { getAdminDb } from '@/lib/firebase-admin';
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
-import { clearStaticGameCache } from '@/lib/quiz-actions';
-import { revalidatePath, revalidateTag } from 'next/cache';
-import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
+import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
+import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 import { normalizeConcept } from '@/lib/concept-utils';
 import { db as clientDb } from '@/lib/firebase';
 import { collection, doc, getDoc, getDocs, query, setDoc, where } from 'firebase/firestore';
@@ -402,20 +401,7 @@ async function writeTopicStudioToFirestore(params: {
 }
 
 async function invalidateStudioCaches() {
-    await clearStaticGameCache().catch(() => {});
-    try {
-        await clearCurriculumSelectionCache();
-        (revalidateTag as any)('curriculum');
-        revalidatePath('/');
-        revalidatePath('/student');
-        revalidatePath('/student/ders-notlari');
-        revalidatePath('/student/yazilacaklar');
-        revalidatePath('/curriculum');
-        revalidatePath('/oyunlar');
-        revalidatePath('/teacher/smartboard/yazilacaklar');
-        revalidatePath('/teacher/smartboard/yazilacaklar/oyun');
-        revalidatePath('/teacher/activity-data');
-    } catch {}
+    await invalidateAllCurriculumCaches();
 }
 
 const formatCourseTitle = (title: string): string => {
@@ -804,6 +790,12 @@ export async function saveCentralActivityDataAction(params: {
             return { success: false, error: 'Ne canlı veritabanına ne de yerel dosyalara kaydedilemedi.' };
         }
 
+        await recordCurriculumUpdate({
+            yazilacaklar: [topicId],
+            activities: [topicId],
+            manifest: true,
+            ...(sourceText ? { sourceTexts: true } : {}),
+        });
         await invalidateStudioCaches();
 
         return { success: true, savedToFirestore, syncedToFiles, updatedAt };
@@ -978,6 +970,10 @@ export async function syncCentralStudioBidirectionalAction(): Promise<{
             }
         }
 
+        await recordCurriculumUpdate({
+            manifest: true,
+            sourceTexts: true,
+        });
         await invalidateStudioCaches();
 
         return { success: true, pulledFromLive, pushedToLive, readOnlyFs };

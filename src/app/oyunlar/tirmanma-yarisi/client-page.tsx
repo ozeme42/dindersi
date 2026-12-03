@@ -13,6 +13,7 @@ import { db } from "@/lib/firebase";
 import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useAuth } from "@/context/auth-context";
 import { SelectionGrid } from "@/components/selection-grid";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { useToast } from "@/hooks/use-toast";
 
 const steps = [
@@ -53,7 +54,7 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
       try {
         // 1. STATİK MANIFEST ÖNCELİĞİ (0 FIRESTORE READS):
         try {
-          const mRes = await fetch('/curriculum/manifest.json');
+          const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
           if (mRes.ok) {
             const mData = await mRes.json();
             if (mData.classGroups && mData.classGroups.length > 0) {

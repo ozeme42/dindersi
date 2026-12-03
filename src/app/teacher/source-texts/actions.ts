@@ -3,6 +3,8 @@
 import { getAdminDb } from '@/lib/firebase-admin';
 import { requireTeacher } from '@/lib/server-auth';
 import { syncCurriculumManifest } from '@/app/teacher/content-creation/actions';
+import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
+import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 
 import fs from 'fs/promises';
 import path from 'path';
@@ -49,13 +51,11 @@ export async function saveTopicSourceText(courseId: string, unitId: string, topi
                 updatedAt: new Date()
             });
 
-        // Yerel source-texts.json dosyasını güncelle
-        updateLocalSourceText(topicId, trimmed).catch(() => {});
-
-        // Manifest dosyasını senkronize et
-        syncCurriculumManifest().catch((err) => {
-            console.warn('Failed to sync curriculum manifest after saving source text:', err);
-        });
+        // Yerel source-texts.json dosyasını ve manifesti anında senkronize et
+        await updateLocalSourceText(topicId, trimmed);
+        await syncCurriculumManifest({ skipRecord: true });
+        await recordCurriculumUpdate({ sourceTexts: true, manifest: true });
+        await invalidateAllCurriculumCaches(['/teacher/source-texts', '/teacher/questions', '/teacher/ozetler']);
 
         return { success: true };
     } catch (error: any) {
@@ -83,10 +83,11 @@ export async function clearTopicSourceText(courseId: string, unitId: string, top
                 updatedAt: new Date()
             });
 
-        // Yerel source-texts.json dosyasını güncelle
-        updateLocalSourceText(topicId, '').catch(() => {});
-
-        syncCurriculumManifest().catch(() => {});
+        // Yerel source-texts.json dosyasını ve manifesti anında senkronize et
+        await updateLocalSourceText(topicId, '');
+        await syncCurriculumManifest({ skipRecord: true });
+        await recordCurriculumUpdate({ sourceTexts: true, manifest: true });
+        await invalidateAllCurriculumCaches(['/teacher/source-texts', '/teacher/questions', '/teacher/ozetler']);
 
         return { success: true };
     } catch (error: any) {

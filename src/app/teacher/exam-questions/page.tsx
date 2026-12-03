@@ -61,6 +61,7 @@ import { useToast } from "@/hooks/use-toast";
 import { AIGenerationDialog } from "@/components/ai-generation-dialog";
 import { BulkImportDialog } from "@/components/bulk-import-dialog";
 import { cn } from "@/lib/utils";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { SelectionGrid } from "@/components/selection-grid";
 import { saveQuestion, updateQuestionDifficulty, deleteBulkQuestions, saveBulkQuestions, saveGeneratedQuestions } from "./actions";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -188,8 +189,8 @@ export default function ExamQuestionBankPage() {
     setIsLoading(true);
     try {
       const [manifestRes, countsRes, classesSnapshot] = await Promise.all([
-        fetch('/curriculum/manifest.json'),
-        fetch('/curriculum/exam-question-counts.json').catch(() => null),
+        fetchCurriculumFresh('/curriculum/manifest.json'),
+        fetchCurriculumFresh('/curriculum/question-counts.json').catch(() => null),
         getDocs(query(collection(db, "classes"), orderBy("createdAt", "asc"))).catch(() => null)
       ]);
 

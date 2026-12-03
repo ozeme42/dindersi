@@ -1,37 +1,24 @@
 [
   {
-    "id": "0wIdojeHkEdiuNXf4NBG",
+    "text": "Osmanlı'da kuş evleri, estetikten çok savunma amaçlı yapılmıştır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "text": "Osmanlı'da kuş evleri, estetikten çok savunma amaçlı yapılmıştır.",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "difficulty": "Kolay",
     "topicName": "2.Merhametli Olmak",
     "topic": "2.Merhametli Olmak",
-    "correctAnswer": "Yanlış"
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "0wIdojeHkEdiuNXf4NBG"
   },
   {
-    "id": "48JrdyuRRKe4tU8Y30YF",
     "text": "Merhametin bireysel faydalarından biri aşağıdakilerden hangisidir?",
     "type": "Çoktan Seçmeli",
-    "topicName": "2.Merhametli Olmak",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "topic": "2.Merhametli Olmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "difficulty": "Kolay",
     "options": [
       "Kaba davranışları artırma",
       "Empati becerisini geliştirme",
@@ -39,138 +26,215 @@
       "Huzursuzluk yaratma"
     ],
     "correctAnswer": "Empati becerisini geliştirme",
-    "difficulty": "Kolay",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "48JrdyuRRKe4tU8Y30YF"
   },
   {
-    "id": "4s01yEVLiwPl49GqpiTM",
-    "className": "6",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "difficulty": "Kolay",
-    "correctAnswer": "Merhametli",
-    "topic": "2.Merhametli Olmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicName": "2.Merhametli Olmak",
     "text": "\"Karıncayı bile incitmez.\" ifadesi _______ bir kişiyi tanımlar.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "Kibirli",
       "Bencil",
       "Merhametli",
       "Kaba"
     ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "Boşluk Doldurma",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "5gqAl1s5w4QnIzvro2cY",
-    "className": "6",
-    "text": "Merhametli olmak, bireyin empati becerilerini geliştirmesine yardımcı olur.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "correctAnswer": "Doğru",
-    "type": "Doğru/Yanlış",
-    "topic": "2.Merhametli Olmak",
-    "options": [],
-    "topicName": "2.Merhametli Olmak",
-    "difficulty": "Kolay",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "correctAnswer": "Merhametli",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "4s01yEVLiwPl49GqpiTM"
   },
   {
-    "id": "7GbjWymI3vJvvXGugPD6",
+    "text": "Merhametli olmak, bireyin empati becerilerini geliştirmesine yardımcı olur.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "5gqAl1s5w4QnIzvro2cY"
+  },
+  {
+    "text": "Bireyin tüm canlılara merhamet etmesi, karşısındakini bir _______ olarak kabul etmesini ve anlamaya çalışmasını gerektirir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "Varlık",
       "Can",
       "Nesne",
       "Araç"
     ],
-    "type": "Boşluk Doldurma",
-    "topic": "2.Merhametli Olmak",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "text": "Bireyin tüm canlılara merhamet etmesi, karşısındakini bir _______ olarak kabul etmesini ve anlamaya çalışmasını gerektirir.",
-    "topicName": "2.Merhametli Olmak",
     "correctAnswer": "Can",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "difficulty": "Zor"
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "7GbjWymI3vJvvXGugPD6"
   },
   {
-    "id": "7HMoN8XTRG1fJ7vHgTPk",
-    "topic": "2.Merhametli Olmak",
-    "topicName": "2.Merhametli Olmak",
     "text": "Hz. Peygamber, Kur'an'da âlemlere rahmet olarak gönderilmiştir.",
-    "correctAnswer": "Doğru",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "Doğru/Yanlış",
     "difficulty": "Orta",
-    "className": "6",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "options": [],
+    "correctAnswer": "Doğru",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "options": []
-  },
-  {
-    "id": "8L09mRarjT1ocMl3vmT8",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
     "topic": "2.Merhametli Olmak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "7HMoN8XTRG1fJ7vHgTPk"
+  },
+  {
+    "text": "Osmanlı'da estetiğin ve merhametin sembolü olarak _______ inşa edilmiştir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
     "options": [
       "Camiler",
       "Hanlar",
       "Kuş evleri",
       "Kervansaraylar"
     ],
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
-    "difficulty": "Orta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "text": "Osmanlı'da estetiğin ve merhametin sembolü olarak _______ inşa edilmiştir.",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "correctAnswer": "Kuş evleri"
-  },
-  {
-    "id": "DNEkfTeKAJBXUC2Nr9Mh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "correctAnswer": "Kuş evleri",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "8L09mRarjT1ocMl3vmT8"
+  },
+  {
+    "text": "Osmanlı Devleti'nde hayvanlara gösterilen merhametin sembollerinden biri nedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Hanlar",
+      "Köprüler",
+      "Kuş evleri",
+      "Camiler"
+    ],
+    "correctAnswer": "Kuş evleri",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "aCiIPU3YqvtKFBIx5vli"
+  },
+  {
+    "text": "Merhametli insanlar, yaşamın her alanında sorunların çözümü için gayret göstererek _______ ve paylaşmanın artmasına katkıda bulunur.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
+    "options": [
+      "Rekabet",
+      "Gelişme",
+      "Dayanışma",
+      "Kâr"
+    ],
+    "correctAnswer": "Dayanışma",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "akDvz9mzjcRkKQ9Savnp"
+  },
+  {
+    "text": "Merhametin tanımı içinde aşağıdaki eylemlerden hangisi bulunmaz?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Şefkat gösterme",
+      "Acıma",
+      "Yumuşak huylu olma",
+      "İntikam alma"
+    ],
+    "correctAnswer": "İntikam alma",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "bJh6IjufJhdA8xiXGqdX"
+  },
+  {
+    "text": "Merhamet, yaratılanlara _______ ile yaklaşmakla mümkündür.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "Saygı",
+      "Korku",
+      "Sevgi",
+      "Uzaklık"
+    ],
+    "correctAnswer": "Sevgi",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "bpcnmGr2Fu8Rjppht5Me"
+  },
+  {
+    "text": "Merhamet, kin, kibir, kıskançlık ve nefret gibi olumsuz duyguların oluşmasına yol açar.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "celCmXamxmPXuVKzewqF"
+  },
+  {
+    "text": "Merhametli bir kişinin \"Karıncayı bile incitmez.\" diye tanımlanması, onun hangi özelliğiyle doğrudan ilişkilidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Çalışkanlığı",
       "Cömertliği",
@@ -178,14 +242,19 @@
       "Bilgeliği"
     ],
     "correctAnswer": "Tüm canlılara duyarlılığı",
-    "topic": "2.Merhametli Olmak",
-    "difficulty": "Zor",
-    "text": "Merhametli bir kişinin \"Karıncayı bile incitmez.\" diye tanımlanması, onun hangi özelliğiyle doğrudan ilişkilidir?",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
-    "type": "Çoktan Seçmeli"
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "DNEkfTeKAJBXUC2Nr9Mh"
   },
   {
-    "id": "DRQtx2vKylU5VSlXLb4u",
+    "text": "Merhametli olmak, bireyin empatik becerilerini geliştirerek hangi tür davranışlardan uzak durmasını sağlar?",
+    "type": "Çoktan Seçmeli",
     "difficulty": "Zor",
     "options": [
       "Nezaket",
@@ -193,84 +262,126 @@
       "Kaba ve kırıcı",
       "Yardımsever"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "type": "Çoktan Seçmeli",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "correctAnswer": "Kaba ve kırıcı",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "text": "Merhametli olmak, bireyin empatik becerilerini geliştirerek hangi tür davranışlardan uzak durmasını sağlar?",
     "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
     "topic": "2.Merhametli Olmak",
-    "correctAnswer": "Kaba ve kırıcı"
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "DRQtx2vKylU5VSlXLb4u"
   },
   {
-    "id": "ENg0YPLjRqVZZkgn7E8J",
-    "className": "6",
-    "difficulty": "Kolay",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicName": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topic": "2.Merhametli Olmak",
+    "text": "\"Rahman\" ismi, Allah'ın (cc) ahirette sadece inananlara merhamet etmesini ifade eder.",
     "type": "Doğru/Yanlış",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "difficulty": "Kolay",
+    "options": [],
     "correctAnswer": "Yanlış",
-    "options": [],
-    "text": "\"Rahman\" ismi, Allah'ın (cc) ahirette sadece inananlara merhamet etmesini ifade eder."
-  },
-  {
-    "id": "G9pQz0b5Ealur5Gsk9pu",
-    "correctAnswer": "Doğru",
-    "topicName": "2.Merhametli Olmak",
-    "difficulty": "Kolay",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topic": "2.Merhametli Olmak",
-    "text": "Merhamet, yaratılanlara sevgiyle yaklaşmakla mümkündür.",
-    "options": [],
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    }
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "ENg0YPLjRqVZZkgn7E8J"
   },
   {
-    "id": "KOJFsO7QnM5Q97pYRis3",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
+    "text": "Kur'an-ı Kerim'de Allah'ın rahmetini ifade eden pek çok ayet bulunmaktadır.",
+    "type": "Doğru/Yanlış",
     "difficulty": "Zor",
-    "correctAnswer": "Yanlış",
     "options": [],
-    "type": "Doğru/Yanlış",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topic": "2.Merhametli Olmak",
-    "topicName": "2.Merhametli Olmak",
-    "text": "Merhamet, bireylerin güven ve huzur içinde yaşamalarında önemsiz bir yere sahiptir.",
+    "correctAnswer": "Doğru",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc"
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "feYxSuJxVNqfJKMgprSI"
   },
   {
-    "id": "KcApdAGsLOJBoceqEZ40",
+    "text": "Merhamet, yaratılanlara sevgiyle yaklaşmakla mümkündür.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "G9pQz0b5Ealur5Gsk9pu"
+  },
+  {
+    "text": "Allah'ın (cc) ahirette sadece inananlara merhamet etmesini ifade eden ismi _______'dir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "Rahman",
+      "Rezzak",
+      "Rahîm",
+      "Settar"
+    ],
+    "correctAnswer": "Rahîm",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "hcMJ57PXyJH27oe1430M"
+  },
+  {
+    "text": "Merhamet, İslam'da övülen ahlaki davranışlardandır.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Kolay",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "hiUow7tHoeSbywq1lwWd"
+  },
+  {
+    "text": "Şefkat gösterme, acıma ve bağışlama merhametin ilişkili olduğu _______ kavramlardan biridir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
+    "options": [
+      "Adalet",
+      "Şefkat",
+      "Cesaret",
+      "Öfke"
+    ],
+    "correctAnswer": "Şefkat",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "jheZvhn99kVcnmB04R8k"
+  },
+  {
+    "text": "Hz. Peygamber, Kur'an'da âlemlere _______ olarak gönderilmiştir.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Orta",
     "options": [
       "Savaşçı",
@@ -278,515 +389,37 @@
       "Rahmet",
       "Rehber"
     ],
-    "className": "6",
     "correctAnswer": "Rahmet",
-    "type": "Boşluk Doldurma",
-    "topic": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "text": "Hz. Peygamber, Kur'an'da âlemlere _______ olarak gönderilmiştir.",
-    "topicName": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
-  },
-  {
-    "id": "OUbeYF41AvPCzyzeLKLu",
-    "topicName": "2.Merhametli Olmak",
-    "difficulty": "Zor",
-    "text": "Merhametin, bütün varlıklara sevgiyle yaklaşıldığında anlam kazanması, hangi kavramla güçlü bir bağını gösterir?",
-    "correctAnswer": "Sevgi",
-    "topic": "2.Merhametli Olmak",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "Çoktan Seçmeli",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "options": [
-      "Adalet",
-      "Birlik",
-      "Sevgi",
-      "Cesaret"
-    ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
-  },
-  {
-    "id": "OmMOS6oapubMwZujCH5d",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "type": "Çoktan Seçmeli",
-    "className": "6",
-    "text": "Allah'ın (cc) ahirette sadece inananlara merhamet etmesini ve onları bağışlayacak olmasını ifade eden ismi hangisidir?",
-    "options": [
-      "Rahman",
-      "Rezzak",
-      "Rahîm",
-      "Kerim"
-    ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "correctAnswer": "Rahîm",
-    "topic": "2.Merhametli Olmak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
-    "difficulty": "Orta",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "KcApdAGsLOJBoceqEZ40"
   },
   {
-    "id": "R3sLP1a8XPfXeenHy8rQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topic": "2.Merhametli Olmak",
-    "text": "Tüm canlıların acıları karşısında duyarlı davranmak vicdani bir sorumluluktur.",
-    "difficulty": "Orta",
+    "text": "Merhamet, bireylerin güven ve huzur içinde yaşamalarında önemsiz bir yere sahiptir.",
     "type": "Doğru/Yanlış",
-    "className": "6",
-    "options": [],
-    "correctAnswer": "Doğru",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
-  },
-  {
-    "id": "SrEmcbyuLjjSkXHPbfa3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "topic": "2.Merhametli Olmak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "className": "6",
-    "options": [
-      "Rekabet",
-      "Eleştiri",
-      "Empati",
-      "Korku"
-    ],
-    "difficulty": "Orta",
-    "text": "Merhamet, insanların _______ yapma becerilerini geliştirerek kaba ve kırıcı davranışlardan uzak durmalarını sağlar.",
-    "correctAnswer": "Empati",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicName": "2.Merhametli Olmak",
-    "type": "Boşluk Doldurma",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
-  },
-  {
-    "id": "UQj9LZbvedsgaaz07mkG",
-    "options": [],
-    "className": "6",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topic": "2.Merhametli Olmak",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "correctAnswer": "Doğru",
-    "text": "Merhametle ilişkili kavramlar arasında şefkat ve vicdan bulunur.",
-    "topicName": "2.Merhametli Olmak",
-    "type": "Doğru/Yanlış",
-    "difficulty": "Orta"
-  },
-  {
-    "id": "UoAU71PZK3piDX2KEhxn",
-    "type": "Çoktan Seçmeli",
-    "correctAnswer": "Hz. Muhammed (sav)",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "text": "\"Ant olsun, size kendi içinizden öyle bir peygamber gelmiştir ki sizin sıkıntıya düşmeniz ona çok ağır gelir. O size çok düşkün, müminlere karşı da çok şefkatli ve merhametlidir.\" ayeti kime işaret etmektedir?",
-    "className": "6",
-    "options": [
-      "Hz. İsa",
-      "Hz. Musa",
-      "Hz. İbrahim",
-      "Hz. Muhammed (sav)"
-    ],
     "difficulty": "Zor",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topic": "2.Merhametli Olmak",
-    "topicName": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3"
-  },
-  {
-    "id": "VO5sjK9ThIiDdBFkvPu7",
-    "options": [
-      "Kudretli",
-      "Adaletli",
-      "Esirgeyen",
-      "Yüce"
-    ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "topic": "2.Merhametli Olmak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "text": "\"Ayetlerimize inananlar sana geldiğinde onlara de ki: Selam size! Rabb'iniz kendine merhamet etmeyi yazdı. Gerçek şu ki sizden kim bilmeyerek bir kötülük yapar da ardından tövbe edip kendisini düzeltirse bilsin ki Allah çok bağışlayan, çok _______'dir.\"",
-    "correctAnswer": "Esirgeyen",
-    "topicName": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "Boşluk Doldurma",
-    "difficulty": "Zor"
-  },
-  {
-    "id": "YK1ET1xSjl7OYOO5yoD7",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "options": [
-      "Savaşçı",
-      "Rahmet",
-      "Hakim",
-      "Tüccar"
-    ],
-    "correctAnswer": "Rahmet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topic": "2.Merhametli Olmak",
-    "type": "Çoktan Seçmeli",
-    "difficulty": "Kolay",
-    "topicName": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "text": "Peygamber Efendimiz Hz. Muhammed (sav) Kur'an'da âlemlere ne olarak gönderilmiştir?",
-    "courseId": "r5TWTCIlp018sP37lPL3"
-  },
-  {
-    "id": "YQxmUnhnwjj1Gx8Txgg0",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "className": "6",
-    "text": "Tüm canlıların acıları karşısında duyarlı davranmak vicdani bir sorumluluk olduğu kadar _______ gereğidir.",
-    "options": [
-      "Adaletin",
-      "Merhametin",
-      "Cömertliğin",
-      "Korkunun"
-    ],
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topic": "2.Merhametli Olmak",
-    "topicName": "2.Merhametli Olmak",
-    "difficulty": "Orta",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "correctAnswer": "Merhametin"
-  },
-  {
-    "id": "ZABcpMeOj3HYBMIsiqLh",
-    "topic": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicName": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "options": [],
     "correctAnswer": "Yanlış",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "text": "Merhametli insanlar, toplumsal sorunların çözümüne katkıda bulunmazlar.",
-    "difficulty": "Orta",
-    "options": [],
     "className": "6",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "ZLIHYJFalHldgnnNXqqY",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
     "topic": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "correctAnswer": "Yanlış",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "className": "6",
-    "type": "Doğru/Yanlış",
-    "options": [],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "difficulty": "Zor",
-    "text": "Allah'ın (cc) \"Rahîm\" ismi, dünyadaki bütün varlıklara merhamet etmesini ifade eder."
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "KOJFsO7QnM5Q97pYRis3"
   },
   {
-    "id": "ZWEpFFtyr0ZgwXrYULW8",
-    "difficulty": "Orta",
-    "topic": "2.Merhametli Olmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "className": "6",
+    "text": "İslam ahlakında övülen ve tavsiye edilen davranışlardan biri olan merhamet, Kur'an'da genellikle hangi kelime ile ifade edilir?",
     "type": "Çoktan Seçmeli",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "correctAnswer": "Kin",
-    "topicName": "2.Merhametli Olmak",
-    "text": "Merhamet, hangi olumsuz duyguların önüne geçerek birey ve toplumda pozitif bir etki yaratır?",
-    "options": [
-      "Neşe",
-      "Sevgi",
-      "Kin",
-      "Saygı"
-    ]
-  },
-  {
-    "id": "aCiIPU3YqvtKFBIx5vli",
-    "text": "Osmanlı Devleti'nde hayvanlara gösterilen merhametin sembollerinden biri nedir?",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicName": "2.Merhametli Olmak",
-    "options": [
-      "Hanlar",
-      "Köprüler",
-      "Kuş evleri",
-      "Camiler"
-    ],
-    "difficulty": "Kolay",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topic": "2.Merhametli Olmak",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "correctAnswer": "Kuş evleri",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "akDvz9mzjcRkKQ9Savnp",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicName": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "text": "Merhametli insanlar, yaşamın her alanında sorunların çözümü için gayret göstererek _______ ve paylaşmanın artmasına katkıda bulunur.",
-    "difficulty": "Zor",
-    "correctAnswer": "Dayanışma",
-    "className": "6",
-    "options": [
-      "Rekabet",
-      "Gelişme",
-      "Dayanışma",
-      "Kâr"
-    ],
-    "type": "Boşluk Doldurma",
-    "topic": "2.Merhametli Olmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP"
-  },
-  {
-    "id": "bJh6IjufJhdA8xiXGqdX",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
     "difficulty": "Orta",
-    "type": "Çoktan Seçmeli",
-    "options": [
-      "Şefkat gösterme",
-      "Acıma",
-      "Yumuşak huylu olma",
-      "İntikam alma"
-    ],
-    "topicName": "2.Merhametli Olmak",
-    "topic": "2.Merhametli Olmak",
-    "text": "Merhametin tanımı içinde aşağıdaki eylemlerden hangisi bulunmaz?",
-    "correctAnswer": "İntikam alma",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc"
-  },
-  {
-    "id": "bpcnmGr2Fu8Rjppht5Me",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "options": [
-      "Saygı",
-      "Korku",
-      "Sevgi",
-      "Uzaklık"
-    ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "topic": "2.Merhametli Olmak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "className": "6",
-    "text": "Merhamet, yaratılanlara _______ ile yaklaşmakla mümkündür.",
-    "difficulty": "Kolay",
-    "correctAnswer": "Sevgi",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "Boşluk Doldurma",
-    "topicName": "2.Merhametli Olmak"
-  },
-  {
-    "id": "celCmXamxmPXuVKzewqF",
-    "type": "Doğru/Yanlış",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
-    "text": "Merhamet, kin, kibir, kıskançlık ve nefret gibi olumsuz duyguların oluşmasına yol açar.",
-    "difficulty": "Zor",
-    "options": [],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2.Merhametli Olmak",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "correctAnswer": "Yanlış",
-    "topic": "2.Merhametli Olmak"
-  },
-  {
-    "id": "feYxSuJxVNqfJKMgprSI",
-    "difficulty": "Zor",
-    "options": [],
-    "topicName": "2.Merhametli Olmak",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Doğru",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "text": "Kur'an-ı Kerim'de Allah'ın rahmetini ifade eden pek çok ayet bulunmaktadır.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "className": "6",
-    "topic": "2.Merhametli Olmak",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "hcMJ57PXyJH27oe1430M",
-    "className": "6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "type": "Boşluk Doldurma",
-    "topicName": "2.Merhametli Olmak",
-    "difficulty": "Orta",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "correctAnswer": "Rahîm",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "topic": "2.Merhametli Olmak",
-    "text": "Allah'ın (cc) ahirette sadece inananlara merhamet etmesini ifade eden ismi _______'dir.",
-    "options": [
-      "Rahman",
-      "Rezzak",
-      "Rahîm",
-      "Settar"
-    ]
-  },
-  {
-    "id": "hiUow7tHoeSbywq1lwWd",
-    "options": [],
-    "topicName": "2.Merhametli Olmak",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "correctAnswer": "Doğru",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "className": "6",
-    "text": "Merhamet, İslam'da övülen ahlaki davranışlardandır.",
-    "topic": "2.Merhametli Olmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "Doğru/Yanlış"
-  },
-  {
-    "id": "jheZvhn99kVcnmB04R8k",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicName": "2.Merhametli Olmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "Boşluk Doldurma",
-    "topic": "2.Merhametli Olmak",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "difficulty": "Kolay",
-    "correctAnswer": "Şefkat",
-    "options": [
-      "Adalet",
-      "Şefkat",
-      "Cesaret",
-      "Öfke"
-    ],
-    "text": "Şefkat gösterme, acıma ve bağışlama merhametin ilişkili olduğu _______ kavramlardan biridir.",
-    "className": "6"
-  },
-  {
-    "id": "lPCjGDt5iDouy36rrz4F",
-    "topic": "2.Merhametli Olmak",
     "options": [
       "Hikmet",
       "Adalet",
@@ -794,83 +427,62 @@
       "Rahmet"
     ],
     "correctAnswer": "Rahmet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "className": "6",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "text": "İslam ahlakında övülen ve tavsiye edilen davranışlardan biri olan merhamet, Kur'an'da genellikle hangi kelime ile ifade edilir?",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
-    "difficulty": "Orta",
-    "type": "Çoktan Seçmeli",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "lPCjGDt5iDouy36rrz4F"
   },
   {
-    "id": "nKuUXPlb6oYy8d8omv4o",
     "text": "Merhamet, kin, kibir, kıskançlık ve _______ gibi olumsuz duyguların önüne geçerek huzur ortamı sağlar.",
-    "className": "6",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "correctAnswer": "Nefret",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "Neşe",
       "Sevgi",
       "Nefret",
       "Saygı"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
+    "correctAnswer": "Nefret",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
     "topic": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "difficulty": "Zor"
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "nKuUXPlb6oYy8d8omv4o"
   },
   {
-    "id": "nlozgmLCYPyu5TNuhue4",
+    "text": "Allah'ın (cc) tüm varlıklara dünyada gösterdiği merhameti ifade eden ismi hangisidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Rahîm",
       "Rahman",
       "Malik",
       "Semi"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "text": "Allah'ın (cc) tüm varlıklara dünyada gösterdiği merhameti ifade eden ismi hangisidir?",
-    "className": "6",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "difficulty": "Kolay",
-    "type": "Çoktan Seçmeli",
-    "topic": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "correctAnswer": "Rahman",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "nlozgmLCYPyu5TNuhue4"
   },
   {
-    "id": "o16nJTJWW3JJ6f6vvMjQ",
-    "topicName": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
-    "type": "Çoktan Seçmeli",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "difficulty": "Zor",
     "text": "Kur'an-ı Kerim'deki bir ayette \"Allah'ın nimetlerini saymaya kalksanız başa çıkamazsınız. Allah gerçekten bağışlayıcıdır, merhametlidir.\" ifadesi Allah'ın hangi özelliğine vurgu yapar?",
-    "topic": "2.Merhametli Olmak",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
     "options": [
       "Kudret",
       "İlim",
@@ -878,175 +490,383 @@
       "Azamet"
     ],
     "correctAnswer": "Rahmet",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    }
-  },
-  {
-    "id": "okbjsMDkhao0ywkPYxjd",
-    "correctAnswer": "Toplumsal huzuru azaltma",
-    "difficulty": "Orta",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "Çoktan Seçmeli",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "text": "Aşağıdakilerden hangisi merhametli olmanın toplumsal boyutlarından biri değildir?",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "topic": "2.Merhametli Olmak",
     "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "o16nJTJWW3JJ6f6vvMjQ"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi merhametli olmanın toplumsal boyutlarından biri değildir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
     "options": [
       "Dayanışmayı artırma",
       "Sorunların çözümüne katkı sağlama",
       "Toplumsal huzuru azaltma",
       "Paylaşmayı teşvik etme"
-    ]
+    ],
+    "correctAnswer": "Toplumsal huzuru azaltma",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "okbjsMDkhao0ywkPYxjd"
   },
   {
-    "id": "tp58SL41iPHKio6dk1D5",
-    "topic": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "text": "Allah'ın (cc) ahirette sadece inananlara merhamet etmesini ve onları bağışlayacak olmasını ifade eden ismi hangisidir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Rahman",
+      "Rezzak",
+      "Rahîm",
+      "Kerim"
+    ],
+    "correctAnswer": "Rahîm",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "OmMOS6oapubMwZujCH5d"
+  },
+  {
+    "text": "Merhametin, bütün varlıklara sevgiyle yaklaşıldığında anlam kazanması, hangi kavramla güçlü bir bağını gösterir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Adalet",
+      "Birlik",
+      "Sevgi",
+      "Cesaret"
+    ],
+    "correctAnswer": "Sevgi",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "OUbeYF41AvPCzyzeLKLu"
+  },
+  {
+    "text": "Tüm canlıların acıları karşısında duyarlı davranmak vicdani bir sorumluluktur.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "R3sLP1a8XPfXeenHy8rQ"
+  },
+  {
+    "text": "Merhamet, insanların _______ yapma becerilerini geliştirerek kaba ve kırıcı davranışlardan uzak durmalarını sağlar.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "Rekabet",
+      "Eleştiri",
+      "Empati",
+      "Korku"
+    ],
+    "correctAnswer": "Empati",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "SrEmcbyuLjjSkXHPbfa3"
+  },
+  {
+    "text": "Kur'an-ı Kerim'de \"Rabb'iniz kendine _______ etmeyi yazdı.\" buyrularak Yüce Allah'ın rahmetine vurgu yapılır.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
     "options": [
       "Sevgi",
       "Merhamet",
       "Kudret",
       "Adalet"
     ],
-    "text": "Kur'an-ı Kerim'de \"Rabb'iniz kendine _______ etmeyi yazdı.\" buyrularak Yüce Allah'ın rahmetine vurgu yapılır.",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "type": "Boşluk Doldurma",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "topicName": "2.Merhametli Olmak",
     "correctAnswer": "Merhamet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "difficulty": "Zor"
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "tp58SL41iPHKio6dk1D5"
   },
   {
-    "id": "u391whDS9k8kK5s1EQ5s",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "correctAnswer": "Rahman",
+    "text": "Allah'ın (cc) dünyadaki bütün varlıklara merhamet etmesini ifade eden ismi _______'dır.",
+    "type": "Boşluk Doldurma",
     "difficulty": "Kolay",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "className": "6",
     "options": [
       "Rahîm",
       "Malik",
       "Rahman",
       "Kadîr"
     ],
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "Boşluk Doldurma",
-    "topic": "2.Merhametli Olmak",
+    "correctAnswer": "Rahman",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "text": "Allah'ın (cc) dünyadaki bütün varlıklara merhamet etmesini ifade eden ismi _______'dır.",
-    "topicName": "2.Merhametli Olmak"
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "u391whDS9k8kK5s1EQ5s"
   },
   {
-    "id": "uQESrsBFGfz6bdPbcuMC",
-    "text": "Müminlerin başlıca nitelikleri arasında sayılan ve Kur'an'da sıkça ele alınan kavram _______'tir.",
-    "topic": "2.Merhametli Olmak",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "text": "\"Ant olsun, size kendi içinizden öyle bir peygamber gelmiştir ki sizin sıkıntıya düşmeniz ona çok ağır gelir. O size çok düşkün, müminlere karşı da çok şefkatli ve merhametlidir.\" ayeti kime işaret etmektedir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Zor",
+    "options": [
+      "Hz. İsa",
+      "Hz. Musa",
+      "Hz. İbrahim",
+      "Hz. Muhammed (sav)"
+    ],
+    "correctAnswer": "Hz. Muhammed (sav)",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "UoAU71PZK3piDX2KEhxn"
+  },
+  {
+    "text": "Müminlerin başlıca nitelikleri arasında sayılan ve Kur'an'da sıkça ele alınan kavram _______'tir.",
     "type": "Boşluk Doldurma",
+    "difficulty": "Kolay",
     "options": [
       "İlim",
       "Sabır",
       "Cömertlik",
       "Merhamet"
     ],
+    "correctAnswer": "Merhamet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "topicName": "2.Merhametli Olmak",
-    "difficulty": "Kolay",
-    "correctAnswer": "Merhamet"
-  },
-  {
-    "id": "vMMcnILfikLgCtb0lbro",
-    "difficulty": "Orta",
-    "text": "Merhametli bir kişi, kin ve nefret duygularını güçlendirir.",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "type": "Doğru/Yanlış",
-    "className": "6",
     "topic": "2.Merhametli Olmak",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "classId": "2bn7xp3tBzOZZG6kHyXP",
-    "correctAnswer": "Yanlış",
-    "topicName": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "options": []
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "uQESrsBFGfz6bdPbcuMC"
   },
   {
-    "id": "vuvlUjENksl7wDNyWyBQ",
-    "className": "6",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "text": "Merhametle ilişkili kavramlar arasında şefkat ve vicdan bulunur.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Doğru",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "UQj9LZbvedsgaaz07mkG"
+  },
+  {
+    "text": "Merhametli bir kişi, kin ve nefret duygularını güçlendirir.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "vMMcnILfikLgCtb0lbro"
+  },
+  {
+    "text": "\"Ayetlerimize inananlar sana geldiğinde onlara de ki: Selam size! Rabb'iniz kendine merhamet etmeyi yazdı. Gerçek şu ki sizden kim bilmeyerek bir kötülük yapar da ardından tövbe edip kendisini düzeltirse bilsin ki Allah çok bağışlayan, çok _______'dir.\"",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Zor",
+    "options": [
+      "Kudretli",
+      "Adaletli",
+      "Esirgeyen",
+      "Yüce"
+    ],
+    "correctAnswer": "Esirgeyen",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "VO5sjK9ThIiDdBFkvPu7"
+  },
+  {
     "text": "Bireyin tüm canlılara merhamet etmesi, karşısındakini bir can olarak kabul etmesini gerektirir.",
     "type": "Doğru/Yanlış",
-    "options": [],
     "difficulty": "Zor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topicName": "2.Merhametli Olmak",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topic": "2.Merhametli Olmak",
+    "options": [],
     "correctAnswer": "Doğru",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
-  },
-  {
-    "id": "zzWUGCW7n746eOvAMGpJ",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "classId": "2bn7xp3tBzOZZG6kHyXP",
     "className": "6",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "vuvlUjENksl7wDNyWyBQ"
+  },
+  {
+    "text": "Peygamber Efendimiz Hz. Muhammed (sav) Kur'an'da âlemlere ne olarak gönderilmiştir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
+    "options": [
+      "Savaşçı",
+      "Rahmet",
+      "Hakim",
+      "Tüccar"
+    ],
+    "correctAnswer": "Rahmet",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "YK1ET1xSjl7OYOO5yoD7"
+  },
+  {
+    "text": "Tüm canlıların acıları karşısında duyarlı davranmak vicdani bir sorumluluk olduğu kadar _______ gereğidir.",
+    "type": "Boşluk Doldurma",
+    "difficulty": "Orta",
+    "options": [
+      "Adaletin",
+      "Merhametin",
+      "Cömertliğin",
+      "Korkunun"
+    ],
+    "correctAnswer": "Merhametin",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "YQxmUnhnwjj1Gx8Txgg0"
+  },
+  {
+    "text": "Merhametli insanlar, toplumsal sorunların çözümüne katkıda bulunmazlar.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Orta",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "ZABcpMeOj3HYBMIsiqLh"
+  },
+  {
+    "text": "Allah'ın (cc) \"Rahîm\" ismi, dünyadaki bütün varlıklara merhamet etmesini ifade eder.",
+    "type": "Doğru/Yanlış",
+    "difficulty": "Zor",
+    "options": [],
+    "correctAnswer": "Yanlış",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "ZLIHYJFalHldgnnNXqqY"
+  },
+  {
+    "text": "Merhamet, hangi olumsuz duyguların önüne geçerek birey ve toplumda pozitif bir etki yaratır?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Orta",
+    "options": [
+      "Neşe",
+      "Sevgi",
+      "Kin",
+      "Saygı"
+    ],
+    "correctAnswer": "Kin",
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "ZWEpFFtyr0ZgwXrYULW8"
+  },
+  {
+    "text": "Aşağıdakilerden hangisi merhametle en doğrudan ilişkili kavramlardan biridir?",
+    "type": "Çoktan Seçmeli",
+    "difficulty": "Kolay",
     "options": [
       "Öfke",
       "Kin",
       "Şefkat",
       "Kıskançlık"
     ],
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767360816,
-      "nanoseconds": 699000000
-    },
-    "topic": "2.Merhametli Olmak",
-    "difficulty": "Kolay",
-    "text": "Aşağıdakilerden hangisi merhametle en doğrudan ilişkili kavramlardan biridir?",
-    "topicName": "2.Merhametli Olmak",
     "correctAnswer": "Şefkat",
-    "type": "Çoktan Seçmeli",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "classId": "2bn7xp3tBzOZZG6kHyXP",
+    "className": "6",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "topicName": "2.Merhametli Olmak",
+    "topic": "2.Merhametli Olmak",
+    "createdAt": "2026-01-02T13:33:36.699Z",
+    "id": "zzWUGCW7n746eOvAMGpJ"
   }
 ]

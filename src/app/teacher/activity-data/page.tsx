@@ -72,6 +72,7 @@ import {
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { db } from "@/lib/firebase";
+import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { collection, getDocs, query, orderBy, deleteDoc, doc, getDoc, where } from "firebase/firestore";
 import type { ActivityItem, Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useToast } from "@/hooks/use-toast";
@@ -313,8 +314,8 @@ export default function ActivityDataManagementPage() {
         setIsLoading(true);
         try {
             const [manifestRes, countsRes, classesSnapshot] = await Promise.all([
-                fetch('/curriculum/manifest.json'),
-                fetch('/curriculum/activity-counts.json').catch(() => null),
+                fetchCurriculumFresh('/curriculum/manifest.json'),
+                fetchCurriculumFresh('/curriculum/activity-counts.json').catch(() => null),
                 getDocs(query(collection(db, "classes"), orderBy("createdAt", "asc"))).catch(() => null)
             ]);
 
@@ -494,7 +495,7 @@ export default function ActivityDataManagementPage() {
 
             if (fetchedItems.length === 0 && (topicCountsRef.current[topicId] || 0) > 0) {
                 try {
-                    const staticRes = await fetch(`/curriculum/activityItems/${topicId}.json`);
+                    const staticRes = await fetchCurriculumFresh(`/curriculum/activityItems/${topicId}.json`);
                     if (staticRes.ok) {
                         const staticList = await staticRes.json();
                         fetchedItems = staticList.map((item: any) => ({

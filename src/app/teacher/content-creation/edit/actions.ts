@@ -3,11 +3,10 @@
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireTeacher, sanitizePathSegment } from "@/lib/server-auth";
 import type { LessonStep } from "@/lib/types";
-import { revalidatePath, revalidateTag } from "next/cache";
 import fs from 'fs/promises';
 import path from 'path';
-import { clearFlowDataCache } from "@/app/teacher/ders-akisi/actions";
-import { clearCurriculumSelectionCache } from "@/components/actions/get-curriculum-for-selection";
+import { invalidateAllCurriculumCaches } from "@/lib/cache-invalidation";
+import { recordCurriculumUpdate } from "@/lib/live-curriculum-sync";
 
 export async function updateTopicContent({ 
     courseId, 
@@ -121,19 +120,14 @@ export async function updateTopicContent({
             console.warn("Could not auto-sync manifest in updateTopicContent:", manifestErr);
         }
 
-        // Bellek içi önbelleği sıfırla ve sayfaları yeniden doğrula
-        try {
-            clearFlowDataCache();
-            await clearCurriculumSelectionCache();
-            (revalidateTag as any)('curriculum');
-            revalidatePath('/');
-            revalidatePath('/student');
-            revalidatePath('/teacher/ders-akisi');
-            revalidatePath('/curriculum');
-            revalidatePath('/teacher/content-creation');
-        } catch (e) {
-            // Edge runtime fallback
-        }
+        // Bellek içi tüm önbellekleri sıfırla ve delta kaydını işle
+        await recordCurriculumUpdate({
+            flows: [safeTopicId],
+            manifest: true,
+            ...(htmlContent ? { ozetler: [safeTopicId] } : {}),
+            ...(sourceText ? { sourceTexts: true } : {}),
+        });
+        await invalidateAllCurriculumCaches();
 
         return { success: true };
     } catch (error: any) {

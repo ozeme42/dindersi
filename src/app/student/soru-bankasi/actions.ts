@@ -20,13 +20,13 @@ import {
 import { revalidatePath } from 'next/cache'; 
 import type { Course, Unit, Topic, Question, QuestionBankProgress, TestResult, QuestionBankStats } from '@/lib/types';
 import { getQuestionsFromBank } from '@/lib/quiz-actions';
+import { ensureContainerCurriculumFresh } from '@/lib/live-curriculum-sync';
 import fs from 'fs/promises';
 import path from 'path';
 
-// In-memory cache for manifest.json and question counts
-let CACHED_SB_MANIFEST: { timestamp: number; data: any } | null = null;
-const QUESTION_COUNTS_CACHE = new Map<string, { easy: number; medium: number; hard: number }>();
-const SB_CACHE_TTL = 1000 * 60 * 30; // 30 minutes
+// In-memory caches with file mtime tracking (0ms reads + instant freshness on file updates)
+let CACHED_SB_MANIFEST: { mtimeMs: number; data: any } | null = null;
+const QUESTION_COUNTS_CACHE = new Map<string, { easy: number; medium: number; hard: number; mtimeMs: number }>();
 
 export async function clearQuestionBankCache() {
     CACHED_SB_MANIFEST = null;
@@ -34,16 +34,19 @@ export async function clearQuestionBankCache() {
 }
 
 async function getLoadedSbManifest(): Promise<any | null> {
-    if (CACHED_SB_MANIFEST && (Date.now() - CACHED_SB_MANIFEST.timestamp < SB_CACHE_TTL)) {
-        return CACHED_SB_MANIFEST.data;
-    }
+    await ensureContainerCurriculumFresh();
     const filePath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
     try {
+        const stat = await fs.stat(filePath);
+        if (CACHED_SB_MANIFEST && CACHED_SB_MANIFEST.mtimeMs === stat.mtimeMs) {
+            return CACHED_SB_MANIFEST.data;
+        }
         const fileContent = await fs.readFile(filePath, 'utf-8');
         const data = JSON.parse(fileContent);
-        CACHED_SB_MANIFEST = { timestamp: Date.now(), data };
+        CACHED_SB_MANIFEST = { mtimeMs: stat.mtimeMs, data };
         return data;
-    } catch (e) {
+    } catch {
+        CACHED_SB_MANIFEST = null;
         return null;
     }
 }
@@ -202,30 +205,39 @@ export async function getQuestionsForTest(topicId: string, difficulty: 'Kolay' |
     }
 }
 
-// 4. SORU SAYILARINI GETİR (RAM Önbellekli & Statik Öncelikli)
+// 4. SORU SAYILARINI GETİR (Dosya mtime takip eden RAM Önbellekli & Statik Öncelikli)
 export async function getQuestionCounts(topicId: string): Promise<{ easy: number, medium: number, hard: number } | null> {
     if (!topicId) return null;
-    
-    // RAM Önbellek kontrolü (0ms, 0 disk I/O, 0 Firestore reads)
-    if (QUESTION_COUNTS_CACHE.has(topicId)) {
-        return QUESTION_COUNTS_CACHE.get(topicId)!;
+    await ensureContainerCurriculumFresh();
+
+    const filePath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicId}.json`);
+    let fileMtimeMs = 0;
+    try {
+        const stat = await fs.stat(filePath);
+        fileMtimeMs = stat.mtimeMs;
+    } catch {}
+
+    const cached = QUESTION_COUNTS_CACHE.get(topicId);
+    if (cached && fileMtimeMs > 0 && cached.mtimeMs === fileMtimeMs) {
+        return { easy: cached.easy, medium: cached.medium, hard: cached.hard };
     }
 
     const counts = { easy: 0, medium: 0, hard: 0 };
-    try {
-        const filePath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicId}.json`);
-        const fileContent = await fs.readFile(filePath, 'utf-8');
-        let questions = JSON.parse(fileContent) as Question[];
-        questions = deduplicateQuestions(questions);
+    if (fileMtimeMs > 0) {
+        try {
+            const fileContent = await fs.readFile(filePath, 'utf-8');
+            let questions = JSON.parse(fileContent) as Question[];
+            questions = deduplicateQuestions(questions);
 
-        questions.forEach(question => {
-            const d = question.difficulty?.toLowerCase();
-            if (d === 'kolay' || d === 'easy') counts.easy++;
-            else if (d === 'orta' || d === 'medium') counts.medium++;
-            else if (d === 'zor' || d === 'hard') counts.hard++;
-        });
-    } catch {
-        // Static file doesn't exist, proceed to Firestore check
+            questions.forEach(question => {
+                const d = question.difficulty?.toLowerCase();
+                if (d === 'kolay' || d === 'easy') counts.easy++;
+                else if (d === 'orta' || d === 'medium') counts.medium++;
+                else if (d === 'zor' || d === 'hard') counts.hard++;
+            });
+        } catch {
+            // Static file read failed, fall back below
+        }
     }
 
     if (counts.easy === 0 && counts.medium === 0 && counts.hard === 0) {
@@ -243,7 +255,7 @@ export async function getQuestionCounts(topicId: string): Promise<{ easy: number
         }
     }
 
-    QUESTION_COUNTS_CACHE.set(topicId, counts);
+    QUESTION_COUNTS_CACHE.set(topicId, { ...counts, mtimeMs: fileMtimeMs });
     return counts;
 }
 

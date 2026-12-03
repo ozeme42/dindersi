@@ -90,21 +90,21 @@ const QUESTION_TYPE_OPTIONS = [
     label: 'Çoktan Seçmeli', 
     desc: '4 seçenekli standart test sorusu',
     icon: HelpCircle,
-    color: 'from-blue-500/20 to-indigo-500/20 border-blue-500/30 text-blue-400'
+    color: 'bg-sky-50 border-sky-200 text-sky-600'
   },
   { 
     id: 'tf', 
     label: 'Doğru / Yanlış', 
     desc: 'Öğrencinin bilgiyi doğruladığı önerme sorusu',
     icon: CheckCircle2,
-    color: 'from-emerald-500/20 to-teal-500/20 border-emerald-500/30 text-emerald-400'
+    color: 'bg-emerald-50 border-emerald-200 text-emerald-600'
   },
   { 
     id: 'fitb', 
     label: 'Boşluk Doldurma', 
     desc: 'Cümledeki eksik kavramı tamamlama sorusu',
     icon: BookOpen,
-    color: 'from-amber-500/20 to-orange-500/20 border-amber-500/30 text-amber-400'
+    color: 'bg-amber-50 border-amber-200 text-amber-600'
   },
 ] as const;
 
@@ -444,7 +444,7 @@ export function AIGenerationDialog({
 
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-4xl w-[96vw] max-h-[94vh] flex flex-col gap-0 bg-slate-950 border-white/15 text-slate-100 shadow-2xl rounded-3xl overflow-hidden p-0 z-[70] [&>button:last-child]:hidden">
+      <DialogContent className="max-w-4xl w-[96vw] max-h-[94vh] flex flex-col gap-0 bg-white border-2 border-slate-200 text-slate-900 shadow-2xl rounded-3xl overflow-hidden p-0 z-[70] [&>button:last-child]:hidden">
         <DialogTitle className="sr-only">Yapay Zekâ Soru Stüdyosu</DialogTitle>
         <DialogDescription className="sr-only">
           {context?.selectionNames?.topicName 
@@ -452,59 +452,60 @@ export function AIGenerationDialog({
             : 'Soru Bankası için akıllı soru üretim stüdyosu'}
         </DialogDescription>
         {/* ══ 1. ÜST BAŞLIK & AYARLAR ÇUBUĞU ══ */}
-        <div className="p-3.5 sm:p-4 px-4 sm:px-6 border-b border-white/10 bg-slate-900/90 backdrop-blur-md flex flex-row items-center justify-between flex-shrink-0">
-          <div className="flex items-center gap-3">
-            <div className="p-2 sm:p-2.5 bg-gradient-to-br from-indigo-500/20 via-purple-500/20 to-pink-500/20 rounded-2xl border border-purple-500/30 text-purple-400 shadow-md flex-shrink-0">
-              <Sparkles className="h-4 w-4 sm:h-5 sm:w-5 text-yellow-300 animate-pulse" />
+        <div className="p-3.5 sm:p-4 px-4 sm:px-6 border-b border-slate-200 bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 text-white flex flex-row items-center justify-between flex-shrink-0">
+          <div className="flex items-center gap-3 min-w-0">
+            <div className="p-2 sm:p-2.5 bg-white/15 rounded-2xl border border-white/25 text-amber-200 shadow-inner flex-shrink-0">
+              <Sparkles className="h-4 w-4 sm:h-5 sm:w-5" />
             </div>
-            <div>
-              <h3 className="text-sm sm:text-base md:text-lg font-black uppercase tracking-tight text-white flex items-center gap-2">
-                ✨ Yapay Zekâ Soru Stüdyosu
+            <div className="min-w-0">
+              <h3 className="text-sm sm:text-base md:text-lg font-headline font-black tracking-tight text-white flex items-center gap-2 truncate">
+                Yapay Zekâ Soru Stüdyosu
               </h3>
-              <p className="text-[11px] sm:text-xs text-slate-400 truncate max-w-[240px] sm:max-w-md">
+              <p className="text-[11px] sm:text-xs text-violet-100 truncate max-w-[230px] sm:max-w-md font-medium">
                 {context?.selectionNames?.topicName 
-                  ? `${context.selectionNames.className || ''} > ${context.selectionNames.courseName || ''} > ${context.selectionNames.unitName || ''} > ${context.selectionNames.topicName}`
+                  ? `${context.selectionNames.className || ''} › ${context.selectionNames.courseName || ''} › ${context.selectionNames.unitName || ''} › ${context.selectionNames.topicName}`
                   : 'Soru Bankası için akıllı soru üretim sihirbazı.'}
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 shrink-0">
             <Button 
               type="button"
               variant="outline" 
               size="sm"
               onClick={() => setShowSettings(!showSettings)}
               className={cn(
-                "border-white/10 text-xs font-bold rounded-xl transition-all h-8",
-                showSettings ? "bg-indigo-600 text-white border-indigo-500 shadow-md" : "bg-slate-900 text-slate-300 hover:bg-slate-800"
+                "border text-xs font-extrabold rounded-xl transition-all h-8",
+                showSettings ? "bg-white text-violet-700 border-white shadow-sm" : "bg-white/15 border-white/25 text-white hover:bg-white/25"
               )}
             >
-              <Settings2 className="w-3.5 h-3.5 mr-1.5 text-indigo-400" />
+              <Settings2 className="w-3.5 h-3.5 sm:mr-1.5" />
               <span className="hidden sm:inline">Model & API</span>
             </Button>
 
             <button
               type="button"
               onClick={handleClose}
-              className="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
+              aria-label="Kapat"
+              className="p-1.5 rounded-xl bg-white/15 text-white hover:bg-white/25 transition-colors"
             >
-              <X className="w-5 h-5" />
+              <X className="w-4 h-4 sm:w-5 sm:h-5" />
             </button>
           </div>
         </div>
 
         {/* ══ 2. MODEL & API AYARLARI ÇEKMECESİ ══ */}
         {showSettings && (
-          <div className="bg-slate-900/95 border-b border-white/10 p-4 sm:p-5 space-y-4 animate-in slide-in-from-top-2 duration-200 flex-shrink-0">
+          <div className="bg-slate-50 border-b border-slate-200 p-4 sm:p-5 space-y-4 animate-in slide-in-from-top-2 duration-200 flex-shrink-0">
             <div className="flex items-center justify-between">
-              <h4 className="text-xs font-black uppercase tracking-wider text-indigo-300 flex items-center gap-1.5">
+              <h4 className="text-xs font-black uppercase tracking-wider text-indigo-700 flex items-center gap-1.5">
                 <Key className="w-3.5 h-3.5" /> Google AI Studio API Anahtarı & Model Seçimi
               </h4>
             </div>
 
             <div className="space-y-1.5">
-              <Label className="text-xs text-slate-400">Google AI Studio API Anahtarı</Label>
+              <Label className="text-xs text-slate-600 font-bold">Google AI Studio API Anahtarı</Label>
               <div className="flex gap-2">
                 <div className="relative flex-1">
                   <input 
@@ -512,12 +513,12 @@ export function AIGenerationDialog({
                     value={apiKey}
                     onChange={(e) => setApiKey(e.target.value)}
                     placeholder="AIzaSy... (API anahtarınızı yapıştırın)"
-                    className="w-full bg-slate-950 border border-white/10 rounded-xl px-3 py-2 text-xs font-mono text-white focus:outline-none focus:border-indigo-500"
+                    className="w-full bg-white border-2 border-slate-200 rounded-xl px-3 py-2 text-xs font-mono text-slate-900 focus:outline-none focus:border-indigo-400"
                   />
                   <button
                     type="button"
                     onClick={() => setShowApiKeyText(!showApiKeyText)}
-                    className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white"
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700"
                   >
                     {showApiKeyText ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
                   </button>
@@ -527,7 +528,7 @@ export function AIGenerationDialog({
                   size="sm"
                   onClick={handleSaveApiKeyToSystem}
                   disabled={isSavingSystemKey || !apiKey.trim()}
-                  className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs rounded-xl px-4"
+                  className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl px-4"
                 >
                   {isSavingSystemKey ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : isKeySaved ? <Check className="w-3.5 h-3.5" /> : <Save className="w-3.5 h-3.5 mr-1" />}
                   {isKeySaved ? 'Kaydedildi' : 'Sisteme Kaydet'}
@@ -536,7 +537,7 @@ export function AIGenerationDialog({
             </div>
 
             <div className="space-y-1.5">
-              <Label className="text-xs text-slate-400">Aktif Gemini Modeli</Label>
+              <Label className="text-xs text-slate-600 font-bold">Aktif Gemini Modeli</Label>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {FREE_GEMINI_MODELS.map(m => (
                   <button
@@ -547,14 +548,14 @@ export function AIGenerationDialog({
                       setIsCustomModel(false);
                     }}
                     className={cn(
-                      "p-2 rounded-xl border text-left transition-all",
+                      "p-2.5 rounded-xl border-2 text-left transition-all",
                       selectedModel === m.id && !isCustomModel
-                        ? "bg-indigo-600/30 border-indigo-500 text-white shadow-md"
-                        : "bg-slate-950 border-white/5 text-slate-400 hover:text-slate-200"
+                        ? "bg-indigo-50 border-indigo-500 text-indigo-950 shadow-2xs"
+                        : "bg-white border-slate-200 text-slate-600 hover:border-slate-300"
                     )}
                   >
-                    <div className="font-bold text-[11px] truncate text-white">{m.name}</div>
-                    <div className="text-[9px] text-slate-500 truncate">{m.tag}</div>
+                    <div className="font-extrabold text-[11px] truncate text-slate-900">{m.name}</div>
+                    <div className="text-[10px] text-slate-500 truncate">{m.tag}</div>
                   </button>
                 ))}
               </div>
@@ -563,24 +564,24 @@ export function AIGenerationDialog({
         )}
 
         {/* ══ 3. DOĞRUDAN KAYITLI KAYNAK KONU METNİ ÇUBUĞU ══ */}
-        <div className="bg-slate-900/60 border-b border-white/10 p-3 sm:px-6 flex flex-col gap-2 flex-shrink-0">
-          <div className="flex items-center justify-between">
+        <div className="bg-teal-50/70 border-b border-teal-200/80 p-3 sm:px-6 flex flex-col gap-2 flex-shrink-0">
+          <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="p-1 bg-indigo-500/20 rounded-lg text-indigo-300 border border-indigo-500/30">
+              <span className="p-1.5 bg-teal-100 rounded-lg text-teal-700 border border-teal-200">
                 <FileText className="w-3.5 h-3.5" />
               </span>
-              <span className="text-xs font-bold text-slate-200">Kayıtlı Kaynak Konu Metni</span>
+              <span className="text-xs font-extrabold text-slate-800">Kayıtlı Kaynak Konu Metni</span>
 
               {isFetchingRemoteText || context?.isLoadingSourceText ? (
-                <span className="inline-flex items-center gap-1.5 text-[10px] font-medium text-amber-300 bg-amber-950/60 border border-amber-500/30 px-2 py-0.5 rounded-full">
-                  <Loader2 className="w-3 h-3 animate-spin" /> Veritabanından Getiriliyor...
+                <span className="inline-flex items-center gap-1.5 text-[10px] font-bold text-amber-800 bg-amber-100 border border-amber-200 px-2 py-0.5 rounded-full">
+                  <Loader2 className="w-3 h-3 animate-spin" /> Getiriliyor...
                 </span>
               ) : localSourceText.trim().length > 0 ? (
-                <span className="text-[10px] font-bold text-indigo-300 bg-indigo-950/70 border border-indigo-500/30 px-2 py-0.5 rounded-full">
+                <span className="text-[10px] font-extrabold text-teal-800 bg-white border border-teal-200 px-2 py-0.5 rounded-full">
                   {localSourceText.length.toLocaleString('tr-TR')} karakter • {wordCount.toLocaleString('tr-TR')} kelime
                 </span>
               ) : (
-                <span className="text-[10px] font-bold text-amber-300 bg-amber-950/70 border border-amber-500/30 px-2 py-0.5 rounded-full">
+                <span className="text-[10px] font-extrabold text-amber-800 bg-amber-100 border border-amber-200 px-2 py-0.5 rounded-full">
                   Müfredat Bilgisiyle Üretilecek
                 </span>
               )}
@@ -588,94 +589,85 @@ export function AIGenerationDialog({
 
             <Button
               type="button"
-              variant="ghost"
+              variant="outline"
               size="sm"
               onClick={() => setIsSourceTextOpen(!isSourceTextOpen)}
-              className="h-7 px-2.5 text-xs text-indigo-300 hover:text-white hover:bg-white/10 font-bold rounded-lg"
+              className="h-7 px-2.5 text-xs bg-white border-teal-200 text-teal-700 hover:bg-teal-100 font-bold rounded-lg shrink-0"
             >
               {isSourceTextOpen ? (
-                <><ChevronUp className="w-3.5 h-3.5 mr-1" /> Metin Kutusunu Kapat</>
+                <><ChevronUp className="w-3.5 h-3.5 mr-1" /> Gizle</>
               ) : (
-                <><ChevronDown className="w-3.5 h-3.5 mr-1" /> Metni Düzenle / Gör 📝</>
+                <><ChevronDown className="w-3.5 h-3.5 mr-1" /> Metni Gör / Düzenle</>
               )}
             </Button>
           </div>
 
-          {/* Genişletilmiş Kaynak Metin Alanı */}
           {isSourceTextOpen && (
             <div className="mt-1 animate-in fade-in-50 duration-200">
               <Textarea 
                 value={localSourceText}
                 onChange={(e) => setLocalSourceText(e.target.value)}
-                placeholder="Bu konu için sistemde kayıtlı kaynak ders metni burada yer alır. Gerekirse metne ekleme yapabilir veya düzenleyebilirsiniz..."
-                className="min-h-[110px] max-h-[220px] bg-slate-950 border-white/15 rounded-xl text-xs text-white placeholder:text-slate-500 focus:border-indigo-500 font-sans leading-relaxed"
+                placeholder="Bu konu için sistemde kayıtlı kaynak ders metni burada yer alır. Gerekirse düzenleyebilirsiniz..."
+                className="min-h-[110px] max-h-[220px] bg-white border-2 border-teal-200 rounded-xl text-xs text-slate-900 placeholder:text-slate-400 focus:border-teal-400 font-sans leading-relaxed"
               />
             </div>
           )}
         </div>
 
         {/* ══ 4. ANA İÇERİK ALANI (SETUP / GENERATING / REVIEW) ══ */}
-        <div className="flex-1 overflow-y-auto p-4 sm:p-6">
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 bg-[#f8faff]">
           {step === 'setup' && (
             <div className="space-y-6 max-w-3xl mx-auto">
-              {/* HIZLI HAZIR SINAV PAKETLERİ (PRESETS) */}
+              {/* HIZLI HAZIR SINAV PAKETLERİ */}
               <div className="space-y-2">
                 <div className="flex items-center justify-between">
-                  <Label className="text-xs font-bold text-slate-300 uppercase tracking-wider flex items-center gap-1.5">
-                    <Flame className="w-3.5 h-3.5 text-orange-400" /> Hızlı Hazır Paketler
+                  <Label className="text-xs font-extrabold text-slate-700 uppercase tracking-wider flex items-center gap-1.5">
+                    <Flame className="w-3.5 h-3.5 text-orange-500" /> Hızlı Hazır Paketler
                   </Label>
-                  <span className="text-[10px] text-slate-500">Tek tıkla hazır konfigürasyon</span>
+                  <span className="text-[11px] font-semibold text-slate-400">Tek tıkla hazır konfigürasyon</span>
                 </div>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                   <button
                     type="button"
                     onClick={() => applyPreset('balanced')}
-                    className="p-2.5 rounded-2xl border border-indigo-500/30 bg-indigo-950/30 hover:bg-indigo-900/40 text-left transition-all group"
+                    className="p-3 rounded-2xl border-2 border-indigo-200 bg-white hover:bg-indigo-50 text-left transition-all shadow-2xs"
                   >
-                    <div className="text-xs font-black text-indigo-300 flex items-center gap-1 group-hover:text-indigo-200">
-                      🎯 Tam Sınav
-                    </div>
-                    <div className="text-[10px] text-slate-400 mt-0.5">MCQ + D/Y + Boşluk</div>
+                    <div className="text-xs font-black text-indigo-700">🎯 Tam Sınav</div>
+                    <div className="text-[10px] font-semibold text-slate-500 mt-0.5">MCQ + D/Y + Boşluk</div>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => applyPreset('mcqOnly')}
-                    className="p-2.5 rounded-2xl border border-blue-500/30 bg-blue-950/30 hover:bg-blue-900/40 text-left transition-all group"
+                    className="p-3 rounded-2xl border-2 border-sky-200 bg-white hover:bg-sky-50 text-left transition-all shadow-2xs"
                   >
-                    <div className="text-xs font-black text-blue-300 flex items-center gap-1 group-hover:text-blue-200">
-                      📝 Test Odaklı
-                    </div>
-                    <div className="text-[10px] text-slate-400 mt-0.5">5 Nitelikli Çoktan Seçmeli</div>
+                    <div className="text-xs font-black text-sky-700">📝 Test Odaklı</div>
+                    <div className="text-[10px] font-semibold text-slate-500 mt-0.5">5 Çoktan Seçmeli</div>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => applyPreset('quickScan')}
-                    className="p-2.5 rounded-2xl border border-teal-500/30 bg-teal-950/30 hover:bg-teal-900/40 text-left transition-all group"
+                    className="p-3 rounded-2xl border-2 border-teal-200 bg-white hover:bg-teal-50 text-left transition-all shadow-2xs"
                   >
-                    <div className="text-xs font-black text-teal-300 flex items-center gap-1 group-hover:text-teal-200">
-                      ⚡ Hızlı Tarama
-                    </div>
-                    <div className="text-[10px] text-slate-400 mt-0.5">D/Y + Boşluk Doldurma</div>
+                    <div className="text-xs font-black text-teal-700">⚡ Hızlı Tarama</div>
+                    <div className="text-[10px] font-semibold text-slate-500 mt-0.5">D/Y + Boşluk</div>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => applyPreset('lgs')}
-                    className="p-2.5 rounded-2xl border border-amber-500/30 bg-amber-950/30 hover:bg-amber-900/40 text-left transition-all group"
+                    className="p-3 rounded-2xl border-2 border-amber-200 bg-white hover:bg-amber-50 text-left transition-all shadow-2xs"
                   >
-                    <div className="text-xs font-black text-amber-300 flex items-center gap-1 group-hover:text-amber-200">
-                      🏆 LGS Formatı
-                    </div>
-                    <div className="text-[10px] text-slate-400 mt-0.5">Yeni Nesil Beceri Temelli</div>
+                    <div className="text-xs font-black text-amber-700">🏆 LGS Formatı</div>
+                    <div className="text-[10px] font-semibold text-slate-500 mt-0.5">Beceri Temelli</div>
                   </button>
                 </div>
               </div>
 
               {/* 1. SORU TİPLERİ */}
               <div className="space-y-2">
-                <Label className="text-xs font-bold text-slate-300 uppercase tracking-wider">
+                <Label className="text-xs font-extrabold text-slate-700 uppercase tracking-wider">
                   1. Üretilecek Soru Tipleri
                 </Label>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
@@ -688,21 +680,21 @@ export function AIGenerationDialog({
                         type="button"
                         onClick={() => toggleType(type.id)}
                         className={cn(
-                          "p-3 rounded-2xl border text-left transition-all flex items-start gap-3",
+                          "p-3 rounded-2xl border-2 text-left transition-all flex items-start gap-3 bg-white",
                           isSelected
-                            ? "bg-slate-900 border-indigo-500 shadow-md ring-1 ring-indigo-500/30"
-                            : "bg-slate-950/60 border-white/5 opacity-60 hover:opacity-100 hover:border-white/20"
+                            ? "border-violet-500 shadow-sm ring-2 ring-violet-200"
+                            : "border-slate-200 opacity-75 hover:opacity-100 hover:border-slate-300"
                         )}
                       >
-                        <div className={cn("p-2 rounded-xl border flex-shrink-0 bg-gradient-to-br", type.color)}>
+                        <div className={cn("p-2 rounded-xl border flex-shrink-0", type.color)}>
                           <Icon className="w-4 h-4" />
                         </div>
                         <div className="min-w-0 flex-1">
-                          <div className="text-xs font-bold text-white flex items-center justify-between">
+                          <div className="text-xs font-black text-slate-900 flex items-center justify-between">
                             {type.label}
-                            {isSelected && <Check className="w-3.5 h-3.5 text-indigo-400" />}
+                            {isSelected && <Check className="w-3.5 h-3.5 text-violet-600" />}
                           </div>
-                          <div className="text-[10px] text-slate-400 mt-0.5 leading-snug">{type.desc}</div>
+                          <div className="text-[11px] font-medium text-slate-500 mt-0.5 leading-snug">{type.desc}</div>
                         </div>
                       </button>
                     );
@@ -712,18 +704,17 @@ export function AIGenerationDialog({
 
               {/* 2. ZORLUK SEVİYELERİ VE SORU SAYISI */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {/* ZORLUK */}
                 <div className="space-y-2">
-                  <Label className="text-xs font-bold text-slate-300 uppercase tracking-wider">
+                  <Label className="text-xs font-extrabold text-slate-700 uppercase tracking-wider">
                     2. Zorluk Seviyeleri
                   </Label>
                   <div className="grid grid-cols-3 gap-2">
                     {(['Kolay', 'Orta', 'Zor'] as const).map(lvl => {
                       const isSelected = selectedDifficulties.includes(lvl);
                       const colors = {
-                        'Kolay': isSelected ? 'bg-emerald-500/20 border-emerald-500 text-emerald-300' : 'bg-slate-950 border-white/5 text-slate-400',
-                        'Orta': isSelected ? 'bg-amber-500/20 border-amber-500 text-amber-300' : 'bg-slate-950 border-white/5 text-slate-400',
-                        'Zor': isSelected ? 'bg-rose-500/20 border-rose-500 text-rose-300' : 'bg-slate-950 border-white/5 text-slate-400',
+                        'Kolay': isSelected ? 'bg-emerald-50 border-emerald-500 text-emerald-800' : 'bg-white border-slate-200 text-slate-500',
+                        'Orta': isSelected ? 'bg-amber-50 border-amber-500 text-amber-800' : 'bg-white border-slate-200 text-slate-500',
+                        'Zor': isSelected ? 'bg-rose-50 border-rose-500 text-rose-800' : 'bg-white border-slate-200 text-slate-500',
                       };
                       return (
                         <button
@@ -731,7 +722,7 @@ export function AIGenerationDialog({
                           type="button"
                           onClick={() => toggleDifficulty(lvl)}
                           className={cn(
-                            "py-2.5 px-3 rounded-xl border text-center text-xs font-bold transition-all",
+                            "py-2.5 px-3 rounded-xl border-2 text-center text-xs font-black transition-all",
                             colors[lvl]
                           )}
                         >
@@ -742,13 +733,12 @@ export function AIGenerationDialog({
                   </div>
                 </div>
 
-                {/* SAYI SEÇİCİ */}
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">
-                    <Label className="text-xs font-bold text-slate-300 uppercase tracking-wider">
+                    <Label className="text-xs font-extrabold text-slate-700 uppercase tracking-wider">
                       3. Tip Başına Soru Sayısı
                     </Label>
-                    <span className="text-xs font-extrabold text-indigo-400">
+                    <span className="text-xs font-black text-violet-600">
                       Toplam ~{estimatedTotalQuestions} Soru
                     </span>
                   </div>
@@ -759,39 +749,39 @@ export function AIGenerationDialog({
                         type="button"
                         onClick={() => setCountPerType(cnt)}
                         className={cn(
-                          "flex-1 py-2 rounded-xl border text-xs font-bold transition-all",
+                          "flex-1 py-2 rounded-xl border-2 text-xs font-extrabold transition-all",
                           countPerType === cnt
-                            ? "bg-indigo-600 border-indigo-500 text-white shadow-md"
-                            : "bg-slate-950 border-white/10 text-slate-400 hover:text-white"
+                            ? "bg-violet-600 border-violet-600 text-white shadow-xs"
+                            : "bg-white border-slate-200 text-slate-600 hover:border-slate-300"
                         )}
                       >
                         {cnt}
                       </button>
                     ))}
-                    <div className="w-20">
+                    <div className="w-16 sm:w-20">
                       <Input
                         type="number"
                         min={1}
                         max={30}
                         value={countPerType}
                         onChange={(e) => setCountPerType(Math.max(1, Math.min(30, parseInt(e.target.value) || 1)))}
-                        className="h-9 bg-slate-950 border-white/10 text-center text-xs font-bold text-white"
+                        className="h-9 bg-white border-2 border-slate-200 text-center text-xs font-black text-slate-900 rounded-xl"
                       />
                     </div>
                   </div>
                 </div>
               </div>
 
-              {/* 3. ÖZEL ÖĞRETMEN TALİMATI / ODAK ALANI */}
+              {/* 3. ÖZEL ÖĞRETMEN TALİMATI */}
               <div className="space-y-1.5">
-                <Label className="text-xs font-bold text-slate-300 uppercase tracking-wider flex items-center gap-1.5">
-                  <Wand2 className="w-3.5 h-3.5 text-purple-400" /> 4. Özel AI İstemi / Odak Alanı (İsteğe Bağlı)
+                <Label className="text-xs font-extrabold text-slate-700 uppercase tracking-wider flex items-center gap-1.5">
+                  <Wand2 className="w-3.5 h-3.5 text-violet-600" /> 4. Özel AI İstemi / Odak Alanı (İsteğe Bağlı)
                 </Label>
                 <Textarea
                   value={customPrompt}
                   onChange={(e) => setCustomPrompt(e.target.value)}
-                  placeholder="Örn: 2026 LGS tarzı metin yorumlama sorularına ağırlık ver, günlük hayatta yardımlaşma örnekleri kullan..."
-                  className="min-h-[70px] bg-slate-950 border-white/15 rounded-xl text-xs text-white placeholder:text-slate-500 focus:border-indigo-500"
+                  placeholder="Örn: LGS tarzı metin yorumlama sorularına ağırlık ver, günlük hayattan örnekler kullan..."
+                  className="min-h-[76px] bg-white border-2 border-slate-200 rounded-xl text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-violet-400"
                 />
               </div>
             </div>
@@ -799,22 +789,19 @@ export function AIGenerationDialog({
 
           {/* ══ GENERATING EKRANI ══ */}
           {step === 'generating' && (
-            <div className="flex flex-col items-center justify-center min-h-[380px] gap-4 text-center">
-              <div className="relative">
-                <div className="w-16 h-16 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-500 animate-spin blur-md opacity-70"></div>
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <Sparkles className="h-8 w-8 text-yellow-300 animate-pulse" />
-                </div>
+            <div className="flex flex-col items-center justify-center min-h-[360px] gap-4 text-center">
+              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-violet-500 to-indigo-600 flex items-center justify-center shadow-lg">
+                <Sparkles className="h-8 w-8 text-amber-200 animate-pulse" />
               </div>
               <div className="space-y-1 max-w-sm">
-                <h4 className="text-base font-black text-white">Yapay Zekâ Soruları Hazırlıyor...</h4>
-                <p className="text-xs text-slate-400">
+                <h4 className="text-base font-black text-slate-900">Yapay Zekâ Soruları Hazırlıyor...</h4>
+                <p className="text-xs text-slate-500 font-semibold">
                   {context?.selectionNames?.topicName 
                     ? `"${context.selectionNames.topicName}" konusu analiz ediliyor ve kazanımlara uygun sorular kurgulanıyor.`
                     : 'Kaynak metin inceleniyor ve sorular üretiliyor.'}
                 </p>
               </div>
-              <Badge variant="outline" className="text-[11px] font-mono text-indigo-300 border-indigo-500/30 bg-indigo-950/40">
+              <Badge variant="outline" className="text-[11px] font-mono text-indigo-700 border-indigo-200 bg-indigo-50">
                 Model: {activeModelId}
               </Badge>
             </div>
@@ -823,28 +810,27 @@ export function AIGenerationDialog({
           {/* ══ REVIEW EKRANI ══ */}
           {step === 'review' && (
             <div className="space-y-4">
-              <div className="flex items-center justify-between flex-wrap gap-2 pb-2 border-b border-white/10">
+              <div className="flex items-center justify-between flex-wrap gap-2 pb-3 border-b border-slate-200">
                 <div className="flex items-center gap-2">
-                  <h4 className="text-sm font-black text-white">
+                  <h4 className="text-sm sm:text-base font-black text-slate-900">
                     🎉 {generatedQuestions.length} Soru Üretildi
                   </h4>
-                  <span className="text-xs text-slate-400">
-                    (Kaydetmeden önce soruları doğrudan düzenleyebilirsiniz)
+                  <span className="text-xs font-semibold text-slate-500">
+                    (Kaydetmeden önce doğrudan düzenleyebilirsiniz)
                   </span>
                 </div>
 
-                {/* Filtre Butonları */}
-                <div className="flex items-center gap-1.5 bg-slate-900 p-1 rounded-xl border border-white/10">
+                <div className="flex items-center gap-1 bg-white p-1 rounded-xl border-2 border-slate-200">
                   {(['all', 'Çoktan Seçmeli', 'Doğru/Yanlış', 'Boşluk Doldurma'] as const).map(filterKey => (
                     <button
                       key={filterKey}
                       type="button"
                       onClick={() => setReviewFilter(filterKey)}
                       className={cn(
-                        "px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all",
+                        "px-2.5 py-1 rounded-lg text-[11px] font-extrabold transition-all",
                         reviewFilter === filterKey
-                          ? "bg-indigo-600 text-white shadow-sm"
-                          : "text-slate-400 hover:text-white"
+                          ? "bg-violet-600 text-white shadow-2xs"
+                          : "text-slate-500 hover:text-slate-900"
                       )}
                     >
                       {filterKey === 'all' ? 'Tümü' : filterKey}
@@ -853,23 +839,22 @@ export function AIGenerationDialog({
                 </div>
               </div>
 
-              {/* Soru Kartları */}
-              <div className="space-y-3 max-h-[55vh] overflow-y-auto pr-1">
+              <div className="space-y-3 max-h-[54vh] overflow-y-auto pr-1">
                 {filteredReviewedQuestions.map((q, idx) => (
-                  <Card key={q.tempId} className="p-4 bg-slate-900/70 border border-white/10 rounded-2xl space-y-3">
+                  <Card key={q.tempId} className="p-4 bg-white border-2 border-slate-200 rounded-2xl space-y-3 shadow-2xs">
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-center gap-2">
-                        <span className="w-6 h-6 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 flex items-center justify-center text-xs font-bold">
+                        <span className="w-6 h-6 rounded-lg bg-violet-100 text-violet-700 border border-violet-200 flex items-center justify-center text-xs font-black">
                           {idx + 1}
                         </span>
-                        <Badge variant="outline" className="text-[10px] font-bold bg-white/5 border-white/10 text-slate-300">
+                        <Badge variant="outline" className="text-[10px] font-bold bg-slate-50 border-slate-200 text-slate-700">
                           {q.type}
                         </Badge>
                         <Badge className={cn(
                           "text-[10px] font-bold border",
-                          q.difficulty === 'Kolay' ? 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30' :
-                          q.difficulty === 'Orta' ? 'bg-amber-500/20 text-amber-400 border-amber-500/30' :
-                          'bg-rose-500/20 text-rose-400 border-rose-500/30'
+                          q.difficulty === 'Kolay' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' :
+                          q.difficulty === 'Orta' ? 'bg-amber-50 text-amber-700 border-amber-200' :
+                          'bg-rose-50 text-rose-700 border-rose-200'
                         )}>
                           {q.difficulty}
                         </Badge>
@@ -880,10 +865,10 @@ export function AIGenerationDialog({
                           value={q.difficulty}
                           onValueChange={(val) => updateQuestion(q.tempId, { difficulty: val as Question['difficulty'] })}
                         >
-                          <SelectTrigger className="h-7 w-24 text-[11px] bg-slate-950 border-white/10 text-slate-300">
+                          <SelectTrigger className="h-7 w-24 text-[11px] bg-white border-slate-200 text-slate-700 font-bold">
                             <SelectValue />
                           </SelectTrigger>
-                          <SelectContent className="bg-slate-900 border-white/10 text-white">
+                          <SelectContent className="bg-white border-slate-200 text-slate-900">
                             <SelectItem value="Kolay">Kolay</SelectItem>
                             <SelectItem value="Orta">Orta</SelectItem>
                             <SelectItem value="Zor">Zor</SelectItem>
@@ -893,26 +878,24 @@ export function AIGenerationDialog({
                         <button
                           type="button"
                           onClick={() => deleteQuestion(q.tempId)}
-                          className="p-1 text-slate-400 hover:text-rose-400 transition-colors rounded-lg hover:bg-rose-500/10"
+                          className="p-1.5 text-slate-400 hover:text-rose-600 transition-colors rounded-lg hover:bg-rose-50"
                         >
                           <Trash2 className="w-4 h-4" />
                         </button>
                       </div>
                     </div>
 
-                    {/* Soru Metni */}
                     <Textarea 
                       value={q.text}
                       onChange={(e) => updateQuestion(q.tempId, { text: e.target.value })}
-                      className="bg-slate-950 border-white/10 rounded-xl text-xs font-medium text-white focus:border-indigo-500"
+                      className="bg-slate-50 border-2 border-slate-200 rounded-xl text-xs sm:text-sm font-medium text-slate-900 focus:border-violet-400 focus:bg-white"
                       rows={2}
                     />
 
-                    {/* Seçenekler / Şıklar (Çoktan Seçmeli veya Boşluk Doldurma) */}
                     {(q.type === 'Çoktan Seçmeli' || q.type === 'Boşluk Doldurma') && (
                       <div className="space-y-1.5 pt-1">
-                        <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">
-                          Seçenekler (Doğru cevabı yuvarlağa tıklayarak seçin):
+                        <span className="text-[10px] font-extrabold text-slate-500 uppercase tracking-wider">
+                          Seçenekler (Doğru cevabı seçin):
                         </span>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                           {(q.options || []).map((opt: string, optIdx: number) => {
@@ -921,10 +904,10 @@ export function AIGenerationDialog({
                               <div 
                                 key={optIdx} 
                                 className={cn(
-                                  "flex items-center gap-2 p-1.5 px-2.5 rounded-xl border transition-all",
+                                  "flex items-center gap-2 p-1.5 px-2.5 rounded-xl border-2 transition-all",
                                   isCorrect 
-                                    ? "bg-emerald-950/40 border-emerald-500/50 text-emerald-300" 
-                                    : "bg-slate-950 border-white/5 text-slate-300"
+                                    ? "bg-emerald-50 border-emerald-400 text-emerald-900" 
+                                    : "bg-slate-50 border-slate-200 text-slate-700"
                                 )}
                               >
                                 <input
@@ -932,7 +915,7 @@ export function AIGenerationDialog({
                                   name={`correct-${q.tempId}`}
                                   checked={isCorrect}
                                   onChange={() => updateQuestion(q.tempId, { correctAnswer: opt })}
-                                  className="accent-emerald-500 cursor-pointer"
+                                  className="accent-emerald-600 cursor-pointer"
                                 />
                                 <Input 
                                   value={opt}
@@ -945,7 +928,7 @@ export function AIGenerationDialog({
                                     }
                                     updateQuestion(q.tempId, updateObj);
                                   }}
-                                  className="h-7 bg-transparent border-0 text-xs text-white p-0 focus-visible:ring-0"
+                                  className="h-7 bg-transparent border-0 text-xs font-semibold text-slate-900 p-0 focus-visible:ring-0"
                                 />
                               </div>
                             );
@@ -954,19 +937,18 @@ export function AIGenerationDialog({
                       </div>
                     )}
 
-                    {/* Doğru / Yanlış Seçimi */}
                     {q.type === 'Doğru/Yanlış' && (
                       <div className="flex items-center gap-3 pt-1">
-                        <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Doğru Cevap:</span>
+                        <span className="text-[10px] font-extrabold text-slate-500 uppercase tracking-wider">Doğru Cevap:</span>
                         <div className="flex items-center gap-2">
                           <button
                             type="button"
                             onClick={() => updateQuestion(q.tempId, { correctAnswer: 'Doğru' })}
                             className={cn(
-                              "px-3 py-1 rounded-lg text-xs font-bold border transition-all",
+                              "px-3 py-1 rounded-lg text-xs font-bold border-2 transition-all",
                               q.correctAnswer === 'Doğru'
-                                ? "bg-emerald-600 border-emerald-500 text-white"
-                                : "bg-slate-950 border-white/10 text-slate-400 hover:text-white"
+                                ? "bg-emerald-600 border-emerald-600 text-white"
+                                : "bg-white border-slate-200 text-slate-600 hover:border-slate-300"
                             )}
                           >
                             ✓ Doğru
@@ -975,10 +957,10 @@ export function AIGenerationDialog({
                             type="button"
                             onClick={() => updateQuestion(q.tempId, { correctAnswer: 'Yanlış' })}
                             className={cn(
-                              "px-3 py-1 rounded-lg text-xs font-bold border transition-all",
+                              "px-3 py-1 rounded-lg text-xs font-bold border-2 transition-all",
                               q.correctAnswer === 'Yanlış'
-                                ? "bg-rose-600 border-rose-500 text-white"
-                                : "bg-slate-950 border-white/10 text-slate-400 hover:text-white"
+                                ? "bg-rose-600 border-rose-600 text-white"
+                                : "bg-white border-slate-200 text-slate-600 hover:border-slate-300"
                             )}
                           >
                             ✗ Yanlış
@@ -994,14 +976,14 @@ export function AIGenerationDialog({
         </div>
 
         {/* ══ 5. ALT AKSİYON BARI (FOOTER) ══ */}
-        <div className="p-3.5 sm:p-4 px-4 sm:px-6 border-t border-white/10 bg-slate-900/90 backdrop-blur-md flex items-center justify-between flex-shrink-0">
+        <div className="p-3.5 sm:p-4 px-4 sm:px-6 border-t border-slate-200 bg-white flex items-center justify-between flex-shrink-0">
           {step === 'setup' && (
             <>
               <Button
                 type="button"
-                variant="ghost"
+                variant="outline"
                 onClick={handleClose}
-                className="text-slate-400 hover:text-white text-xs font-bold rounded-xl"
+                className="bg-white hover:bg-slate-50 border-slate-200 text-slate-700 hover:text-slate-900 text-xs font-bold rounded-xl"
               >
                 Vazgeç
               </Button>
@@ -1009,10 +991,10 @@ export function AIGenerationDialog({
                 type="button"
                 onClick={handleGenerate}
                 disabled={isFetchingRemoteText || selectedTypes.length === 0}
-                className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold text-xs h-10 px-6 rounded-xl shadow-lg shadow-purple-900/30 transition-all hover:scale-[1.02]"
+                className="bg-gradient-to-r from-violet-600 to-indigo-600 hover:brightness-105 text-white font-extrabold text-xs h-10 px-6 rounded-xl shadow-sm"
               >
-                <Sparkles className="w-4 h-4 mr-2 text-yellow-300 animate-pulse" />
-                ✨ {estimatedTotalQuestions} Adet Soru Üret
+                <Sparkles className="w-4 h-4 mr-2 text-amber-200" />
+                {estimatedTotalQuestions} Adet Soru Üret
               </Button>
             </>
           )}
@@ -1023,7 +1005,7 @@ export function AIGenerationDialog({
                 type="button"
                 variant="outline"
                 onClick={() => setStep('setup')}
-                className="border-white/10 text-slate-300 hover:text-white bg-slate-900 text-xs font-bold rounded-xl"
+                className="border-slate-200 text-slate-700 bg-white text-xs font-bold rounded-xl"
               >
                 <ArrowLeft className="w-3.5 h-3.5 mr-1.5" /> Ayarlara Dön
               </Button>
@@ -1032,7 +1014,7 @@ export function AIGenerationDialog({
                 type="button"
                 onClick={handleSaveToLibrary}
                 disabled={isSavingQuestions || generatedQuestions.length === 0}
-                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs h-10 px-6 rounded-xl shadow-lg shadow-emerald-900/30 transition-all hover:scale-[1.02]"
+                className="bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs h-10 px-6 rounded-xl shadow-sm"
               >
                 {isSavingQuestions ? (
                   <><Loader2 className="w-4 h-4 mr-2 animate-spin" /> Kaydediliyor...</>
@@ -1047,9 +1029,9 @@ export function AIGenerationDialog({
             <div className="w-full flex justify-end">
               <Button
                 type="button"
-                variant="ghost"
+                variant="outline"
                 onClick={() => setStep('setup')}
-                className="text-slate-400 hover:text-white text-xs font-bold rounded-xl"
+                className="bg-white hover:bg-slate-50 border-slate-200 text-slate-700 hover:text-slate-900 text-xs font-bold rounded-xl"
               >
                 İptal Et
               </Button>
