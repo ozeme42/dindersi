@@ -104,68 +104,103 @@ export function GameStartScreen({
       </div>
 
       <div className="relative z-10 w-full max-w-xl animate-in zoom-in-95 fade-in duration-300 my-auto">
-        <div className="w-full rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-xl shadow-slate-200/60 overflow-hidden">
-          {/* Üst Navigasyon ve Rol Bilgisi */}
-          <div className="flex items-center justify-between gap-2 px-4 sm:px-6 pt-4 sm:pt-5">
-            <button
-              type="button"
-              onClick={handleBack}
-              className="h-9 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 font-bold text-xs flex items-center gap-1.5 transition-all active:translate-y-[1px] cursor-pointer"
-            >
-              <ArrowLeft className="w-3.5 h-3.5" />
-              <span>Geri</span>
-            </button>
-
-            {roleMode === 'student' ? (
-              isMissionMode ? (
-                <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center gap-1.5">
-                  <ListTodo className="w-3.5 h-3.5 text-emerald-600" />
+        <div className="w-full rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 shadow-[0_24px_60px_-15px_rgba(79,70,229,0.2)] overflow-hidden">
+          {isMissionMode ? (
+            <div className="relative bg-gradient-to-br from-violet-600 via-purple-600 to-indigo-700 px-5 sm:px-7 pt-4 sm:pt-5 pb-6 text-white overflow-hidden">
+              <div className="absolute -top-16 -right-12 w-52 h-52 rounded-full bg-fuchsia-400/25 blur-3xl pointer-events-none" />
+              <div className="absolute -bottom-16 -left-12 w-48 h-48 rounded-full bg-sky-400/20 blur-3xl pointer-events-none" />
+              <div className="relative z-10 flex items-center justify-between gap-2 mb-5">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className="h-9 px-3 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-xs flex items-center gap-1.5 transition-all active:translate-y-[1px] cursor-pointer backdrop-blur-sm"
+                >
+                  <ArrowLeft className="w-3.5 h-3.5" />
+                  <span>Geri</span>
+                </button>
+                <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-emerald-400/20 text-emerald-100 border border-emerald-300/40 flex items-center gap-1.5 backdrop-blur-sm">
+                  <ListTodo className="w-3.5 h-3.5 text-emerald-200" />
                   GÖREV MODU
                 </span>
-              ) : (
-                <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-sky-50 text-sky-700 border border-sky-200 flex items-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-sky-500" />
-                  ÖĞRENCİ • XP KAZANILIR
-                </span>
-              )
-            ) : roleMode === 'guest' ? (
-              <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-slate-100 text-slate-600 border border-slate-200 flex items-center gap-1.5">
-                <Gamepad2 className="w-3.5 h-3.5 text-slate-500" />
-                SERBEST OYUN
-              </span>
-            ) : null}
-          </div>
-
-          {/* Başlık & Oyun İkonu */}
-          <div className="px-5 sm:px-7 pt-5 pb-4 text-center flex flex-col items-center">
-            <div
-              className={cn(
-                'w-16 h-16 sm:w-18 sm:h-18 rounded-2xl bg-gradient-to-br text-white flex items-center justify-center shadow-lg mb-3.5',
-                accentGradient
-              )}
-            >
-              {icon || <Gamepad2 className="w-8 h-8" />}
-            </div>
-
-            <h1 className="font-headline text-2xl sm:text-3xl font-black tracking-tight text-slate-900">
-              {title}
-            </h1>
-
-            {subtitle && (
-              <div className="mt-1.5 inline-flex items-center px-3 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 font-bold text-xs max-w-full">
-                <span className="truncate">{subtitle}</span>
               </div>
-            )}
 
-            {description && (
-              <p className="mt-3 text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-md">
-                {description}
-              </p>
-            )}
-          </div>
+              <div className="relative z-10 text-center flex flex-col items-center">
+                <div className="w-16 h-16 sm:w-18 sm:h-18 rounded-2xl bg-white/15 backdrop-blur-md border border-white/30 text-white flex items-center justify-center shadow-inner mb-3.5">
+                  {icon || <Gamepad2 className="w-8 h-8" />}
+                </div>
+                <h1 className="font-headline text-2xl sm:text-3xl font-black tracking-tight text-white">
+                  {title}
+                </h1>
+                {subtitle && (
+                  <div className="mt-1.5 inline-flex items-center px-3 py-0.5 rounded-full bg-white/15 border border-white/25 text-purple-100 font-bold text-xs max-w-full backdrop-blur-sm">
+                    <span className="truncate">{subtitle}</span>
+                  </div>
+                )}
+                {description && (
+                  <p className="mt-3 text-xs sm:text-sm text-purple-100/95 font-semibold leading-relaxed max-w-md">
+                    {description}
+                  </p>
+                )}
+              </div>
+            </div>
+          ) : (
+            <>
+              {/* Üst Navigasyon ve Rol Bilgisi */}
+              <div className="flex items-center justify-between gap-2 px-4 sm:px-6 pt-4 sm:pt-5">
+                <button
+                  type="button"
+                  onClick={handleBack}
+                  className="h-9 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 font-bold text-xs flex items-center gap-1.5 transition-all active:translate-y-[1px] cursor-pointer"
+                >
+                  <ArrowLeft className="w-3.5 h-3.5" />
+                  <span>Geri</span>
+                </button>
+
+                {roleMode === 'student' ? (
+                  <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-sky-50 text-sky-700 border border-sky-200 flex items-center gap-1.5">
+                    <Sparkles className="w-3.5 h-3.5 text-sky-500" />
+                    ÖĞRENCİ • XP KAZANILIR
+                  </span>
+                ) : roleMode === 'guest' ? (
+                  <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-slate-100 text-slate-600 border border-slate-200 flex items-center gap-1.5">
+                    <Gamepad2 className="w-3.5 h-3.5 text-slate-500" />
+                    SERBEST OYUN
+                  </span>
+                ) : null}
+              </div>
+
+              {/* Başlık & Oyun İkonu */}
+              <div className="px-5 sm:px-7 pt-5 pb-4 text-center flex flex-col items-center">
+                <div
+                  className={cn(
+                    'w-16 h-16 sm:w-18 sm:h-18 rounded-2xl bg-gradient-to-br text-white flex items-center justify-center shadow-lg mb-3.5',
+                    accentGradient
+                  )}
+                >
+                  {icon || <Gamepad2 className="w-8 h-8" />}
+                </div>
+
+                <h1 className="font-headline text-2xl sm:text-3xl font-black tracking-tight text-slate-900">
+                  {title}
+                </h1>
+
+                {subtitle && (
+                  <div className="mt-1.5 inline-flex items-center px-3 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 font-bold text-xs max-w-full">
+                    <span className="truncate">{subtitle}</span>
+                  </div>
+                )}
+
+                {description && (
+                  <p className="mt-3 text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-md">
+                    {description}
+                  </p>
+                )}
+              </div>
+            </>
+          )}
 
           {/* Gövde İçerikleri */}
-          <div className="px-5 sm:px-7 pb-6 space-y-4">
+          <div className={cn('px-5 sm:px-7 pb-6 space-y-4', isMissionMode && 'pt-5')}>
             {/* Hızlı Bilgiler (Can / Süre vb.) */}
             {stats && stats.length > 0 && (
               <div

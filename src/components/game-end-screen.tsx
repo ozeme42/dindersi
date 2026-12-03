@@ -19,7 +19,7 @@ import {
     buildMissionsReturnUrl,
     getMissionStepIndex,
     getNextMissionStep,
-    MISSION_STEPS,
+    parseActiveMissionSteps,
 } from "@/lib/mission-steps";
 
 export interface GameEndTeamResult {
@@ -104,8 +104,9 @@ export function GameEndScreen({
     const allGamesUrl = '/oyunlar';
     const studentHubUrl = '/student';
     const missionsUrl = buildMissionsReturnUrl(searchParams);
-    const currentMissionIdx = isMissionMode ? getMissionStepIndex(gameSlug) : -1;
-    const nextMissionStep = isMissionMode ? getNextMissionStep(gameSlug) : null;
+    const activeMissionSteps = parseActiveMissionSteps(searchParams);
+    const currentMissionIdx = isMissionMode ? getMissionStepIndex(gameSlug, searchParams) : -1;
+    const nextMissionStep = isMissionMode ? getNextMissionStep(gameSlug, searchParams) : null;
     const nextMissionGameUrl = nextMissionStep ? buildMissionGameUrl(nextMissionStep.type, searchParams) : null;
     const teacherHubUrl = '/teacher';
 
@@ -239,7 +240,7 @@ export function GameEndScreen({
                                 )}>
                                     <ListTodo className="w-3.5 h-3.5" />
                                     {currentMissionIdx >= 0
-                                        ? `GÖREV MODU • ADIM ${currentMissionIdx + 1}/${MISSION_STEPS.length}`
+                                        ? `GÖREV MODU • ADIM ${currentMissionIdx + 1}/${activeMissionSteps.length}`
                                         : 'GÖREV MODU'}
                                 </span>
                             ) : isGuest ? (

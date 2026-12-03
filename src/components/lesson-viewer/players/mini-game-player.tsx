@@ -129,6 +129,20 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
     color: 'from-rose-500 to-amber-500',
     category: 'soru'
   },
+  'dogru-kapi': {
+    name: 'Doğru Kapı',
+    icon: '🚪',
+    desc: 'Doğru cevabın olduğu şeride ve kapıya yönel!',
+    color: 'from-sky-500 to-blue-600',
+    category: 'soru'
+  },
+  'fetih': {
+    name: 'Fetih Oyunu',
+    icon: '⚔️',
+    desc: '6x5 haritada bölgeleri fethet, kaleyi ele geçir!',
+    color: 'from-orange-500 to-red-600',
+    category: 'soru'
+  },
 
   // 🧠 Anahtar Kavram & Terim Oyunları
   'eslesen-ciftler': {
@@ -207,10 +221,17 @@ const TEMPLATE_INFO: Record<string, { name: string; icon: string; desc: string; 
     desc: 'Harf çarkını birleştir, kavram sandığını aç!',
     color: 'from-amber-500 to-orange-600',
     category: 'kavram'
+  },
+  'acik-uclu-cevapla': {
+    name: 'Açık Uçlu',
+    icon: '✏️',
+    desc: 'Tanımdan yola çıkarak kavramın adını yaz!',
+    color: 'from-indigo-500 to-purple-600',
+    category: 'kavram'
   }
 };
 
-const KELIME_SABLONLARI = ['eslesen-ciftler', 'eslestir', 'bil-bakalim', 'adam-asmaca', 'anagram', 'kelime-avi', 'bizim-kelime-avi', 'bulmaca', 'ilim-hazinesi'];
+const KELIME_SABLONLARI = ['eslesen-ciftler', 'eslestir', 'bil-bakalim', 'acik-uclu-cevapla', 'adam-asmaca', 'anagram', 'kelime-avi', 'bizim-kelime-avi', 'bulmaca', 'ilim-hazinesi'];
 
 export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({ 
   step, 
@@ -429,7 +450,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         ogrenciMi: isStudent, // Öğrenci için tahtaya öğrenci kaldırma uyarısı çıkmaz
         gorevModu: Boolean(isMission),
         soruSay: isMission
-          ? (activeTemplate === 'eslestir' || activeTemplate === 'eslesen-ciftler' || activeTemplate === 'hedefi-vur' || activeTemplate === 'bil-bakalim' || activeTemplate === 'milyoner'
+          ? (activeTemplate === 'eslestir' || activeTemplate === 'eslesen-ciftler' || activeTemplate === 'hedefi-vur' || activeTemplate === 'bil-bakalim' || activeTemplate === 'milyoner' || activeTemplate === 'dogru-kapi'
               ? 10
               : activeTemplate === 'cumle-kurma'
                 ? 6

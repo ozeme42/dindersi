@@ -27,6 +27,7 @@ import { GameEndScreen } from '@/components/game-end-screen';
 import { GameStartScreen, GameStatusScreen } from '@/components/game-start-screen';
 import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
 import { getGameBackUrl } from '@/lib/game-navigation';
+import { getMissionStepBySlug, getMissionStepIndex, parseActiveMissionSteps } from '@/lib/mission-steps';
 
 function WordSearchGame() {
   const { user } = useAuth();
@@ -65,7 +66,8 @@ function WordSearchGame() {
       setError(result.error || 'Kelime bulunamadı.');
       setGameState('error');
     } else {
-      setConcepts(result.concepts);
+      const list = isMission ? result.concepts.slice(0, 8) : result.concepts;
+      setConcepts(list);
       setIsScoreSaved(false);
       setGameState('home');
     }
@@ -159,15 +161,30 @@ function WordSearchGame() {
   }
 
   if (gameState === 'home') {
+    const missionStepInfo = isMission ? getMissionStepBySlug('kelime-avi') : null;
+    const missionStepIdx = isMission ? getMissionStepIndex('kelime-avi', searchParams) : -1;
+    const activeMissionSteps = isMission ? parseActiveMissionSteps(searchParams) : [];
     return (
       <GameStartScreen
         title="Kelime Avı"
         subtitle={topicName}
-        description="Harf tablosunun içine gizlenmiş konu kavramlarını bulup işaretle!"
+        description={
+          isMission && missionStepInfo
+            ? `${missionStepIdx >= 0 ? `Adım ${missionStepIdx + 1}/${activeMissionSteps.length} (${missionStepInfo.phase})` : 'Görev Yolculuğu'} • ${missionStepInfo.thresholdRule}.`
+            : 'Harf tablosunun içine gizlenmiş konu kavramlarını bulup işaretle!'
+        }
         icon={<Gamepad2 className="w-8 h-8" />}
         accentGradient="from-teal-500 to-emerald-600"
         backUrl={backUrl}
         isMission={isMission}
+        stats={
+          isMission
+            ? [
+                { label: 'Kelime', value: `${concepts.length} Kavram` },
+                { label: 'Hedef', value: 'Hepsini Bul' },
+              ]
+            : undefined
+        }
         modes={
           isMission
             ? undefined

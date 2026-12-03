@@ -341,6 +341,14 @@ const LoggedOutPage = ({ classGroups }: { classGroups: PublicClass[] }) => {
 
                     <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
                         <Link
+                            href="/leaderboard"
+                            title="Liderlik Tablosu"
+                            className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 h-9 sm:h-10 rounded-xl bg-amber-50 hover:bg-amber-100 border-2 border-amber-200 border-b-[3px] border-b-amber-300 text-amber-800 font-extrabold text-xs sm:text-sm transition-all active:translate-y-[1px]"
+                        >
+                            <Trophy className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-500 shrink-0" />
+                            <span className="hidden sm:inline">Liderlik</span>
+                        </Link>
+                        <Link
                             href="/login"
                             className="inline-flex items-center gap-1.5 px-3 sm:px-4 h-9 sm:h-10 rounded-xl bg-white hover:bg-slate-50 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 font-extrabold text-xs sm:text-sm transition-all active:translate-y-[1px]"
                         >
@@ -365,9 +373,19 @@ const LoggedOutPage = ({ classGroups }: { classGroups: PublicClass[] }) => {
                     <div className="absolute -left-10 -bottom-14 w-56 h-56 rounded-full bg-sky-300/15 blur-2xl pointer-events-none" />
                     <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 sm:gap-6">
                         <div className="space-y-1.5 sm:space-y-2 max-w-2xl">
-                            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-emerald-50">
-                                <Sparkles className="w-3 h-3 text-amber-300" />
-                                <span>5–8. Sınıf &amp; Diyanet Elifba</span>
+                            <div className="flex flex-wrap items-center gap-2">
+                                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-emerald-50">
+                                    <Sparkles className="w-3 h-3 text-amber-300" />
+                                    <span>5–8. Sınıf &amp; Diyanet Elifba</span>
+                                </div>
+                                <Link
+                                    href="/leaderboard"
+                                    className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-400 hover:bg-amber-300 text-amber-950 text-[10px] sm:text-xs font-black uppercase tracking-wider shadow-xs transition-colors"
+                                >
+                                    <Trophy className="w-3 h-3 shrink-0" />
+                                    <span>Liderlik Tablosu</span>
+                                    <ArrowRight className="w-3 h-3 shrink-0" />
+                                </Link>
                             </div>
                             <h2 className="text-lg sm:text-2xl lg:text-3xl font-headline font-black tracking-tight leading-snug">
                                 Konu Özetleri, Eğitsel Oyunlar ve Adım Adım Kur&apos;an Tek Yerde

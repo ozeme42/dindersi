@@ -2,6 +2,7 @@
 'use server';
 
 import { getAdminDb } from "@/lib/firebase-admin";
+import { getVerifiedServerUser } from "@/lib/server-auth";
 import { FieldValue, Timestamp } from "firebase-admin/firestore";
 import { unstable_noStore as noStore } from 'next/cache';
 import type { UserProfile, Announcement } from "@/lib/types";
@@ -13,18 +14,59 @@ type LeaderboardEntry = UserProfile & { score: number };
 export type HallOfFamePeriod = { periodName: string; winners: LeaderboardEntry[]; };
 export type ClassLeaderboardEntry = { name: string; totalScore: number; studentCount: number; };
 
+function maskDisplayName(name?: string | null): string {
+  const raw = (name || '').trim();
+  if (!raw) return 'Ö***';
+  return raw
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((word) => {
+      const first = Array.from(word)[0] || '';
+      return `${first}***`;
+    })
+    .join(' ');
+}
+
+function sanitizeLeaderboardEntry(entry: any, maskNames: boolean): LeaderboardEntry {
+  return {
+    uid: entry.uid || '',
+    displayName: maskNames ? maskDisplayName(entry.displayName) : (entry.displayName || 'Öğrenci'),
+    email: '',
+    role: 'student',
+    class: entry.class || '',
+    schoolName: entry.schoolName || '',
+    score: entry.score || 0,
+    avatar: entry.avatar || undefined,
+    equippedFrameUrl: entry.equippedFrameUrl || null,
+    equippedBadgeId: entry.equippedBadgeId || null,
+  };
+}
+
+async function shouldMaskPublicViewer(): Promise<boolean> {
+  const viewer = await getVerifiedServerUser();
+  return !viewer || viewer.role === 'guest' || viewer.role === 'pending';
+}
+
 const serialize = (data: any): any => {
   if (data === null || data === undefined) return null;
+  if (typeof data !== 'object') return data;
   if (Array.isArray(data)) return data.map(serialize);
-  if (data && typeof data === 'object' && typeof data.toDate === 'function') return data.toDate().toISOString();
-  if (data && typeof data === 'object' && '_seconds' in data) return new Date(data._seconds * 1000).toISOString();
   if (data instanceof Date) return data.toISOString();
-  if (typeof data === 'object') {
-    const newObj: { [key: string]: any } = {};
-    for (const key in data) if (Object.prototype.hasOwnProperty.call(data, key)) newObj[key] = serialize(data[key]);
-    return newObj;
+  if (typeof data.toDate === 'function') {
+    try {
+      return data.toDate().toISOString();
+    } catch {
+      return null;
+    }
   }
-  return data;
+  if ('_seconds' in data && typeof data._seconds === 'number') {
+    return new Date(data._seconds * 1000).toISOString();
+  }
+  const newObj: Record<string, any> = {};
+  for (const key of Object.keys(data)) {
+    newObj[key] = serialize(data[key]);
+  }
+  return newObj;
 };
 
 // ==========================================
@@ -35,14 +77,13 @@ export async function getLiveLeaderboard(): Promise<LeaderboardEntry[]> {
     noStore();
     const adminDb = getAdminDb();
     try {
+        const maskNames = await shouldMaskPublicViewer();
         const usersQuery = adminDb.collection('users').where('role', '==', 'student');
         const usersSnapshot = await usersQuery.get();
         
-        const allStudents = usersSnapshot.docs.map(doc => ({ 
-            ...doc.data(), 
-            uid: doc.id, 
-            score: doc.data().score || 0 
-        })) as LeaderboardEntry[];
+        const allStudents = usersSnapshot.docs.map(doc =>
+            sanitizeLeaderboardEntry({ ...doc.data(), uid: doc.id, score: doc.data().score || 0 }, maskNames)
+        );
 
         allStudents.sort((a, b) => b.score - a.score);
 
@@ -56,12 +97,15 @@ export async function getLiveLeaderboard(): Promise<LeaderboardEntry[]> {
 export async function getHallOfFameData(): Promise<{ seasons: HallOfFamePeriod[], monthly: HallOfFamePeriod[] }> {
     noStore();
     const adminDb = getAdminDb();
+    const maskNames = await shouldMaskPublicViewer();
     
     // Arşivlenmiş Sezonlar
     const seasonsSnap = await adminDb.collection('archivedSeasons').orderBy('createdAt', 'desc').get();
     const seasons = seasonsSnap.docs.map(doc => ({ 
         periodName: doc.data().seasonName, 
-        winners: doc.data().leaderboard 
+        winners: (Array.isArray(doc.data().leaderboard) ? doc.data().leaderboard : []).map((w: any) =>
+            sanitizeLeaderboardEntry(w, maskNames)
+        )
     } as HallOfFamePeriod));
 
     // Aylık Hesaplama
@@ -97,7 +141,7 @@ export async function getHallOfFameData(): Promise<{ seasons: HallOfFamePeriod[]
                     .filter((entry): entry is { student: UserProfile; score: number } => !!entry.student && entry.score > 0)
                     .sort((a, b) => b.score - a.score)
                     .slice(0, 10) 
-                    .map(entry => ({...entry.student, score: entry.score }));
+                    .map(entry => sanitizeLeaderboardEntry({ ...entry.student, score: entry.score }, maskNames));
 
                 if (leaderboard.length > 0) {
                     monthlyWinners.push({ periodName: format(monthStart, 'MMMM yyyy', { locale: tr }), winners: leaderboard });
@@ -177,7 +221,7 @@ export async function getLeaderboardSettings() {
     try {
         const docSnap = await adminDb.collection('settings').doc('leaderboard').get();
         const data = docSnap.exists ? docSnap.data() : {};
-        return {
+        return serialize({
             seasonName: data?.seasonName || 'Liderlik Tablosu',
             holidayMode: data?.holidayMode || false,
             holidayMessage: data?.holidayMessage || '',
@@ -186,23 +230,23 @@ export async function getLeaderboardSettings() {
             seasonEndDate: data?.seasonEndDate || null,
             scoreCalculationStartDate: data?.scoreCalculationStartDate || null,
             requireApproval: data?.requireApproval ?? true,
-        };
+        });
     } catch (error) { return null; }
 }
 
 export async function saveLeaderboardSettings(settings: any) {
     const adminDb = getAdminDb();
     try {
-        const dataToSave = {
-            seasonName: settings.seasonName,
-            holidayMessage: settings.holidayMessage,
-            rewards: settings.rewards,
-            seasonStartDate: settings.seasonStartDate || null,
-            seasonEndDate: settings.seasonEndDate || null,
-            scoreCalculationStartDate: settings.scoreCalculationStartDate || null,
-            // requireApproval buradan kaldırıldı, kendi fonksiyonu var
+        const dataToSave: Record<string, any> = {
             updatedAt: new Date().toISOString()
         };
+        if (settings.seasonName !== undefined) dataToSave.seasonName = settings.seasonName;
+        if (settings.holidayMessage !== undefined) dataToSave.holidayMessage = settings.holidayMessage;
+        if (settings.rewards !== undefined) dataToSave.rewards = settings.rewards;
+        if (settings.seasonStartDate !== undefined) dataToSave.seasonStartDate = settings.seasonStartDate || null;
+        if (settings.seasonEndDate !== undefined) dataToSave.seasonEndDate = settings.seasonEndDate || null;
+        if (settings.scoreCalculationStartDate !== undefined) dataToSave.scoreCalculationStartDate = settings.scoreCalculationStartDate || null;
+
         await adminDb.collection('settings').doc('leaderboard').set(dataToSave, { merge: true });
         return { success: true };
     } catch (e: any) { return { success: false, error: e.message }; }
@@ -212,30 +256,36 @@ export async function saveLeaderboardSettings(settings: any) {
 export async function startHolidayMode(currentSeasonName: string, holidayMessage: string) {
     const adminDb = getAdminDb();
     try {
-        const usersSnap = await adminDb.collection('users').where('role', '==', 'student').orderBy('score', 'desc').limit(100).get();
-        const leaderboard = usersSnap.docs.map(doc => ({ uid: doc.id, ...doc.data() }));
+        const allStudentsSnap = await adminDb.collection('users').where('role', '==', 'student').get();
+        const leaderboard = allStudentsSnap.docs
+            .map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile))
+            .sort((a, b) => (b.score || 0) - (a.score || 0))
+            .slice(0, 100);
 
         await adminDb.collection('archivedSeasons').add({
-            seasonName: currentSeasonName,
+            seasonName: currentSeasonName || 'Liderlik Tablosu',
             leaderboard,
             createdAt: new Date(),
             type: 'season_final'
         });
 
-        const batch = adminDb.batch();
-        const allStudents = await adminDb.collection('users').where('role', '==', 'student').get();
+        let batch = adminDb.batch();
         let ops = 0;
 
-        for (const doc of allStudents.docs) {
+        for (const doc of allStudentsSnap.docs) {
             batch.update(doc.ref, { score: 0 });
             ops++;
-            if (ops >= 450) { await batch.commit(); ops = 0; }
+            if (ops >= 450) {
+                await batch.commit();
+                batch = adminDb.batch();
+                ops = 0;
+            }
         }
         if (ops > 0) await batch.commit();
 
         await adminDb.collection('settings').doc('leaderboard').set({
             holidayMode: true,
-            holidayMessage: holidayMessage,
+            holidayMessage: holidayMessage || 'İyi tatiller!',
             seasonName: "TATİL DÖNEMİ",
             updatedAt: new Date().toISOString()
         }, { merge: true });
@@ -248,29 +298,31 @@ export async function startHolidayMode(currentSeasonName: string, holidayMessage
 export async function finishHolidayAndStartSeason(newSeasonName: string, rewards: any) {
     const adminDb = getAdminDb();
     try {
-        const usersSnap = await adminDb.collection('users').where('role', '==', 'student').orderBy('score', 'desc').limit(100).get();
-        const leaderboard = usersSnap.docs.map(doc => ({ uid: doc.id, ...doc.data() }));
+        const allStudentsSnap = await adminDb.collection('users').where('role', '==', 'student').get();
+        const leaderboard = allStudentsSnap.docs
+            .map(doc => ({ uid: doc.id, ...doc.data() } as UserProfile))
+            .sort((a, b) => (b.score || 0) - (a.score || 0))
+            .slice(0, 100);
         const top3 = leaderboard.slice(0, 3);
-        
-        await adminDb.collection('archivedSeasons').add({ 
-            seasonName: "Tatil Kupası", 
-            leaderboard, 
-            createdAt: new Date(), 
-            type: 'holiday_cup' 
+
+        await adminDb.collection('archivedSeasons').add({
+            seasonName: "Tatil Kupası",
+            leaderboard,
+            createdAt: new Date(),
+            type: 'holiday_cup'
         });
-        
-        const batch = adminDb.batch();
-        const allStudents = await adminDb.collection('users').where('role', '==', 'student').get();
+
+        let batch = adminDb.batch();
         let ops = 0;
-        
-        for (const doc of allStudents.docs) {
+
+        for (const doc of allStudentsSnap.docs) {
             let startScore = 0;
             let msg = "";
-            
-            if (top3[0] && doc.id === top3[0].uid) { startScore = rewards.first; msg = "Tatil 1.si Ödülü"; }
-            else if (top3[1] && doc.id === top3[1].uid) { startScore = rewards.second; msg = "Tatil 2.si Ödülü"; }
-            else if (top3[2] && doc.id === top3[2].uid) { startScore = rewards.third; msg = "Tatil 3.sü Ödülü"; }
-            
+
+            if (top3[0] && doc.id === top3[0].uid) { startScore = Number(rewards?.first) || 0; msg = "Tatil 1.si Ödülü"; }
+            else if (top3[1] && doc.id === top3[1].uid) { startScore = Number(rewards?.second) || 0; msg = "Tatil 2.si Ödülü"; }
+            else if (top3[2] && doc.id === top3[2].uid) { startScore = Number(rewards?.third) || 0; msg = "Tatil 3.sü Ödülü"; }
+
             batch.update(doc.ref, { score: startScore });
             ops++;
 
@@ -279,16 +331,21 @@ export async function finishHolidayAndStartSeason(newSeasonName: string, rewards
                 batch.set(ref, { userId: doc.id, points: startScore, gameType: 'holiday_reward', context: msg, timestamp: FieldValue.serverTimestamp() });
                 ops++;
             }
-            
-            if (ops >= 450) { await batch.commit(); ops = 0; }
+
+            if (ops >= 450) {
+                await batch.commit();
+                batch = adminDb.batch();
+                ops = 0;
+            }
         }
         if (ops > 0) await batch.commit();
-        
-        await adminDb.collection('settings').doc('leaderboard').update({ 
+
+        await adminDb.collection('settings').doc('leaderboard').set({
             holidayMode: false,
             seasonName: newSeasonName,
+            rewards: rewards || { first: 500, second: 250, third: 100 },
             updatedAt: new Date().toISOString()
-        });
+        }, { merge: true });
 
         return { success: true, message: "Yeni sezon başlatıldı." };
     } catch (e: any) { return { success: false, error: e.message }; }
@@ -302,53 +359,55 @@ export async function undoLastSeasonAction() {
         const settings = settingsSnap.data();
         const isHolidayMode = settings?.holidayMode || false;
 
-        let archiveQuery;
-        let targetSeasonName = "";
-        let targetHolidayMode = false;
-        let undoType = "";
+        const targetType = isHolidayMode ? 'season_final' : 'holiday_cup';
+        const undoType = isHolidayMode ? "Sezon Bitirme Geri Alındı" : "Tatil Bitirme Geri Alındı";
+        const targetHolidayMode = !isHolidayMode;
 
-        if (isHolidayMode) {
-            undoType = "Sezon Bitirme Geri Alındı";
-            archiveQuery = adminDb.collection('archivedSeasons').where('type', '==', 'season_final').orderBy('createdAt', 'desc').limit(1);
-            targetHolidayMode = false; 
-        } else {
-            undoType = "Tatil Bitirme Geri Alındı";
-            archiveQuery = adminDb.collection('archivedSeasons').where('type', '==', 'holiday_cup').orderBy('createdAt', 'desc').limit(1);
-            targetHolidayMode = true; 
-            targetSeasonName = "TATİL DÖNEMİ";
+        const archivesSnap = await adminDb.collection('archivedSeasons').orderBy('createdAt', 'desc').limit(25).get();
+        const archiveDoc = archivesSnap.docs.find(d => d.data().type === targetType);
+
+        if (!archiveDoc) {
+            return { success: false, error: "Geri alınacak bir dönem arşivi bulunamadı." };
         }
 
-        const archiveSnap = await archiveQuery.get();
-        if (archiveSnap.empty) return { success: false, error: "Geri alınacak bir işlem (arşiv kaydı) bulunamadı. Lütfen daha önce işlem yapılıp yapılmadığını kontrol edin." };
-
-        const archiveDoc = archiveSnap.docs[0];
         const archiveData = archiveDoc.data();
         const leaderboardBackup = archiveData.leaderboard;
 
-        if (!leaderboardBackup || leaderboardBackup.length === 0) return { success: false, error: "Arşiv dosyası boş." };
+        if (!leaderboardBackup || leaderboardBackup.length === 0) {
+            return { success: false, error: "Arşiv kaydı boş." };
+        }
 
-        if (!isHolidayMode) targetSeasonName = archiveData.seasonName || "Liderlik Tablosu";
+        const targetSeasonName = isHolidayMode
+            ? (archiveData.seasonName || "Liderlik Tablosu")
+            : "TATİL DÖNEMİ";
 
-        const batch = adminDb.batch();
+        let batch = adminDb.batch();
         let ops = 0;
 
         for (const userBackup of leaderboardBackup) {
             if (userBackup.uid) {
                 batch.update(adminDb.collection('users').doc(userBackup.uid), { score: userBackup.score || 0 });
                 ops++;
-                if (ops >= 450) { await batch.commit(); ops = 0; }
+                if (ops >= 450) {
+                    await batch.commit();
+                    batch = adminDb.batch();
+                    ops = 0;
+                }
             }
         }
-        
+
         batch.delete(archiveDoc.ref);
         ops++;
-        batch.update(adminDb.collection('settings').doc('leaderboard'), { holidayMode: targetHolidayMode, seasonName: targetSeasonName, updatedAt: new Date().toISOString() });
+        batch.update(adminDb.collection('settings').doc('leaderboard'), {
+            holidayMode: targetHolidayMode,
+            seasonName: targetSeasonName,
+            updatedAt: new Date().toISOString()
+        });
         ops++;
 
         if (ops > 0) await batch.commit();
 
         return { success: true, message: `${undoType}. Puanlar eski haline döndürüldü.` };
-
     } catch (e: any) { return { success: false, error: "Geri alma başarısız: " + e.message }; }
 }
 
@@ -385,52 +444,45 @@ export async function deleteAnnouncement(id: string): Promise<{ success: boolean
     try { await adminDb.collection('announcements').doc(id).delete(); return { success: true }; } catch (e: any) { return { success: false, error: e.message }; }
 }
 
-
 // ==========================================
-// 5. YENİ: AYRI TARİHLİ PUAN TAMİR SİSTEMİ
+// 5. PUAN TAMİR SİSTEMİ (Tek Adımlı & Güvenli)
 // ==========================================
-// Bu fonksiyon artık "Sezon Başlangıç Tarihi"ne değil,
-// Özel olarak ayarlanan "Hesaplama Başlangıç Tarihi"ne bakar.
 
-export async function repairAllStudentScores() {
+export async function repairAllStudentScores(customStartDateIso?: string | null) {
     const adminDb = getAdminDb();
     try {
-        // 1. AYARLARDAN TARİHİ AL
+        if (customStartDateIso) {
+            await adminDb.collection('settings').doc('leaderboard').set(
+                { scoreCalculationStartDate: customStartDateIso, updatedAt: new Date().toISOString() },
+                { merge: true }
+            );
+        }
+
         const settingsDoc = await adminDb.collection('settings').doc('leaderboard').get();
         const settings = settingsDoc.data();
-        
-        let startDate = null;
-        
-        // ÖNCELİK YENİ EKLENEN TARİHTE
-        if (settings?.scoreCalculationStartDate) {
+
+        let startDate: Date | null = null;
+        if (customStartDateIso) {
+            startDate = new Date(customStartDateIso);
+        } else if (settings?.scoreCalculationStartDate) {
             startDate = new Date(settings.scoreCalculationStartDate);
-        } 
-        // Eğer o yoksa eskisini kullan (Fallback)
-        else if (settings?.seasonStartDate) {
+        } else if (settings?.seasonStartDate) {
             startDate = new Date(settings.seasonStartDate);
         }
 
         if (!startDate || isNaN(startDate.getTime())) {
-            return { 
-                success: false, 
-                error: "Lütfen önce Yönetim panelinden 'Puan Hesaplama Başlangıç Tarihi'ni ayarlayıp kaydedin." 
+            return {
+                success: false,
+                error: "Lütfen puanların hangi tarihten itibaren hesaplanacağını seçin."
             };
         }
 
-        console.log("Hesaplama Başlangıç Tarihi:", startDate.toISOString());
-
-        // 2. TÜM PUANLARI ÇEK
         const eventsSnap = await adminDb.collection('scoreEvents').get();
-        
         const scoresMap = new Map<string, number>();
         let skippedCount = 0;
-        let processedCount = 0;
 
-        // 3. TEK TEK TARİH KONTROLÜ YAP
         eventsSnap.forEach(doc => {
             const data = doc.data();
-            
-            // Tarihi güvenli şekilde çevir
             let eventDate: Date | null = null;
             if (data.timestamp && typeof data.timestamp.toDate === 'function') {
                 eventDate = data.timestamp.toDate();
@@ -440,29 +492,24 @@ export async function repairAllStudentScores() {
                 eventDate = new Date(data.timestamp);
             }
 
-            // Eğer tarih belirlenen hesaplama tarihinden ESKİYSE atla
             if (!eventDate || eventDate.getTime() < startDate!.getTime()) {
                 skippedCount++;
-                return; // Döngüyü atla, bu puanı toplama
+                return;
             }
 
-            // Tarih uygunsa topla
             const uid = data.userId;
             const points = Number(data.points) || 0;
             if (uid && !isNaN(points)) {
-                const current = scoresMap.get(uid) || 0;
-                scoresMap.set(uid, current + points);
-                processedCount++;
+                scoresMap.set(uid, (scoresMap.get(uid) || 0) + points);
             }
         });
 
-        // 4. ÖĞRENCİLERİ GÜNCELLE
         const usersSnap = await adminDb.collection('users').where('role', '==', 'student').get();
-        const batch = adminDb.batch();
+        let batch = adminDb.batch();
         let ops = 0;
         let updateCount = 0;
 
-        usersSnap.forEach(doc => {
+        for (const doc of usersSnap.docs) {
             const calculatedScore = scoresMap.get(doc.id) || 0;
             const currentDbScore = doc.data().score || 0;
 
@@ -470,26 +517,27 @@ export async function repairAllStudentScores() {
                 batch.update(doc.ref, { score: calculatedScore });
                 ops++;
                 updateCount++;
-                if (ops >= 450) { batch.commit(); ops = 0; }
+                if (ops >= 450) {
+                    await batch.commit();
+                    batch = adminDb.batch();
+                    ops = 0;
+                }
             }
-        });
+        }
 
-        if (ops > 0) { await batch.commit(); }
+        if (ops > 0) await batch.commit();
 
-        const dateStr = startDate.toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute:'2-digit' });
-        
-        return { 
-            success: true, 
-            message: `BAŞARILI: ${dateStr} tarihinden İTİBAREN hesaplandı. Daha eski ${skippedCount} kayıt yoksayıldı.` 
+        const dateStr = startDate.toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+
+        return {
+            success: true,
+            message: `${dateStr} sonrası hesaplandı (${updateCount} öğrenci güncellendi, ${skippedCount} eski kayıt atlandı).`
         };
-
     } catch (e: any) {
         return { success: false, error: "Hata: " + e.message };
     }
 }
 
-
-// YENİ: Sadece onay ayarını kaydetmek için özel fonksiyon
 export async function saveApprovalSetting(requireApproval: boolean): Promise<{ success: boolean; error?: string }> {
     const adminDb = getAdminDb();
     try {

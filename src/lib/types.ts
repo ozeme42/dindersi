@@ -50,6 +50,17 @@ export type UserProfile = {
     };
 };
 
+export type ShopCategory =
+    | 'islamic'
+    | 'sports'
+    | 'gaming'
+    | 'nature_space'
+    | 'science_tech'
+    | 'fun_style'
+    | 'letters';
+
+export type ShopRarity = 'common' | 'rare' | 'epic' | 'legendary';
+
 export type ShopItem = {
     id: string;
     name: string;
@@ -58,6 +69,9 @@ export type ShopItem = {
     assetUrl?: string; // For CSS gradients or image URLs
     component?: React.ComponentType<any>; // For SVG icon components
     description: string;
+    category?: ShopCategory;
+    rarity?: ShopRarity;
+    tag?: string;
 };
 
 export type Achievement = {

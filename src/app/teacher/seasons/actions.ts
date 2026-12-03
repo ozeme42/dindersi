@@ -1,4 +1,3 @@
-
 'use server';
 
 import { getAdminDb } from "@/lib/firebase-admin";
@@ -15,23 +14,31 @@ type ArchivedSeason = {
         class: string;
         score: number;
         avatar?: string;
+        [key: string]: any;
     }[];
-}
+};
 
 const serialize = (data: any): any => {
-  if (!data) return data;
-  if (Array.isArray(data)) return data.map(serialize);
-  if (data instanceof Timestamp) return data.toDate().toISOString();
-  if (typeof data === 'object' && Object.prototype.toString.call(data) === '[object Object]') {
-    const newObj: { [key: string]: any } = {};
-    for (const key in data) {
-      if (Object.prototype.hasOwnProperty.call(data, key)) {
-        newObj[key] = serialize(data[key]);
-      }
+    if (data === null || data === undefined) return data;
+    if (typeof data !== 'object') return data;
+    if (Array.isArray(data)) return data.map(serialize);
+    if (data instanceof Date) return data.toISOString();
+    if (data instanceof Timestamp || typeof data.toDate === 'function') {
+        try {
+            return data.toDate().toISOString();
+        } catch {
+            return null;
+        }
     }
-    return newObj;
-  }
-  return data;
+    if ('_seconds' in data && typeof data._seconds === 'number') {
+        return new Date(data._seconds * 1000).toISOString();
+    }
+
+    const plainObj: Record<string, any> = {};
+    for (const key of Object.keys(data)) {
+        plainObj[key] = serialize(data[key]);
+    }
+    return plainObj;
 };
 
 export async function getArchivedSeasons(): Promise<ArchivedSeason[]> {
@@ -42,19 +49,16 @@ export async function getArchivedSeasons(): Promise<ArchivedSeason[]> {
         if (seasonsSnap.empty) {
             return [];
         }
-        
-        const seasons = seasonsSnap.docs.map(doc => {
+
+        return seasonsSnap.docs.map(doc => {
             const data = doc.data();
-            return {
+            return serialize({
                 id: doc.id,
-                seasonName: data.seasonName,
-                createdAt: serialize(data.createdAt),
-                leaderboard: data.leaderboard || [],
-            };
+                seasonName: data.seasonName || 'Arşivlenmiş Sezon',
+                createdAt: data.createdAt || '',
+                leaderboard: Array.isArray(data.leaderboard) ? data.leaderboard : [],
+            }) as ArchivedSeason;
         });
-
-        return seasons;
-
     } catch (error) {
         console.error("Error fetching archived seasons:", error);
         return [];

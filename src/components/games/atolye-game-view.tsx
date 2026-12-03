@@ -16,6 +16,8 @@ import { GameEndScreen } from '@/components/game-end-screen';
 import {
   evaluateAtolyeMissionResult,
   getMissionStepBySlug,
+  getMissionStepIndex,
+  parseActiveMissionSteps,
   type AtolyeCompletedPayload,
 } from '@/lib/mission-steps';
 import type { MiniGameQuestion } from '@/lib/types';
@@ -59,6 +61,8 @@ function AtolyeGameViewContent({
 
   const backUrl = getGameBackUrl({ user, searchParams });
   const missionStepInfo = useMemo(() => getMissionStepBySlug(gamePath), [gamePath]);
+  const missionStepIdx = useMemo(() => getMissionStepIndex(gamePath, searchParams), [gamePath, searchParams]);
+  const activeMissionSteps = useMemo(() => parseActiveMissionSteps(searchParams), [searchParams]);
 
   const [questions, setQuestions] = useState<MiniGameQuestion[]>([]);
   const [topicTitle, setTopicTitle] = useState<string>('');
@@ -148,7 +152,7 @@ function AtolyeGameViewContent({
     const cap =
       gamePath === 'milyoner-yarismasi'
         ? 1000
-        : gamePath === 'cumle-olusturma' || gamePath === 'bil-bakalim'
+        : gamePath === 'cumle-olusturma' || gamePath === 'bil-bakalim' || gamePath === 'acik-uclu-cevapla'
           ? 250
           : gamePath === 'hedefi-vur'
             ? 200
@@ -264,7 +268,7 @@ function AtolyeGameViewContent({
           questions.length,
           initialTemplate === 'dogru-yanlis-zinciri'
             ? 20
-            : initialTemplate === 'eslestir' || initialTemplate === 'eslesen-ciftler' || initialTemplate === 'hedefi-vur' || initialTemplate === 'bil-bakalim' || initialTemplate === 'milyoner'
+            : initialTemplate === 'eslestir' || initialTemplate === 'eslesen-ciftler' || initialTemplate === 'hedefi-vur' || initialTemplate === 'bil-bakalim' || initialTemplate === 'milyoner' || initialTemplate === 'dogru-kapi'
               ? 10
               : initialTemplate === 'cumle-kurma'
                 ? 6
@@ -278,7 +282,7 @@ function AtolyeGameViewContent({
         subtitle={topicTitle || topicNameParam || defaultSubtitle}
         description={
           isMission && missionStepInfo
-            ? `Görev Yolculuğu adımı: ${missionStepInfo.thresholdRule}.`
+            ? `${missionStepIdx >= 0 ? `Adım ${missionStepIdx + 1}/${activeMissionSteps.length} (${missionStepInfo.phase})` : 'Görev Yolculuğu'} • ${missionStepInfo.thresholdRule}.`
             : 'Konu kavramları ve sorular hazırlandı. Etkinliği başlatmak için aşağıdaki butona dokunun.'
         }
         icon={isMission ? <ListTodo className="w-8 h-8" /> : <Gamepad2 className="w-8 h-8" />}

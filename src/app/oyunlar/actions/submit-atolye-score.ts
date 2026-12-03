@@ -52,6 +52,18 @@ const ATOLYE_GAME_CONFIG: Record<
     maxScore: 1000,
     matchGameTypes: ['milyoner-yarismasi', 'Milyoner Yarışması', 'Milyoner'],
   },
+  'acik-uclu-cevapla': {
+    gameType: 'Açık Uçlu Cevaplama',
+    missionGameType: 'acik-uclu-cevapla',
+    maxScore: 250,
+    matchGameTypes: ['Açık Uçlu Cevaplama', 'acik-uclu-cevapla'],
+  },
+  'dogru-yol-kosucusu': {
+    gameType: 'Doğru Kapı',
+    missionGameType: 'dogru-yol-kosucusu',
+    maxScore: 300,
+    matchGameTypes: ['Doğru Kapı', 'Doğru Yol Koşucusu', 'dogru-yol-kosucusu', 'dogru-kapi'],
+  },
   'kavram-avi': {
     gameType: 'Kavram Avı',
     missionGameType: 'kavram-avi',

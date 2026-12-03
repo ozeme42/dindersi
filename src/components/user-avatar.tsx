@@ -15,9 +15,9 @@ export type UserForAvatar = {
 };
 
 const FRAME_PADDING_MAP = {
-  sm: 'p-[2.5px]',
-  md: 'p-[3px]',
-  lg: 'p-[5px]',
+  sm: 'p-[3px]',
+  md: 'p-[4px]',
+  lg: 'p-[6px]',
 } as const;
 
 export function UserAvatar({
@@ -53,20 +53,27 @@ export function UserAvatar({
       className={cn(
         'relative h-10 w-10 shrink-0 rounded-full overflow-hidden',
         className,
-        hasFrame && cn('!border-0 shadow-sm', FRAME_PADDING_MAP[frameSize])
+        hasFrame && cn('!border-0 shadow-[0_6px_16px_-4px_rgba(15,23,42,0.22)] ring-1 ring-white/80', FRAME_PADDING_MAP[frameSize])
       )}
     >
       {hasFrame && (
         <>
-          <span aria-hidden="true" className="absolute inset-0 rounded-full bg-slate-900" />
+          <span
+            aria-hidden="true"
+            className="absolute inset-0 rounded-full bg-gradient-to-br from-slate-100 via-white to-slate-200"
+          />
           <span
             aria-hidden="true"
             className="absolute inset-0 rounded-full pointer-events-none"
             style={{
-              background: frameBackground,
+              backgroundImage: frameBackground,
               backgroundSize: 'cover',
               backgroundPosition: 'center',
             }}
+          />
+          <span
+            aria-hidden="true"
+            className="absolute inset-0 rounded-full pointer-events-none ring-1 ring-inset ring-white/60"
           />
         </>
       )}
@@ -74,12 +81,12 @@ export function UserAvatar({
       <div
         className={cn(
           'relative z-10 w-full h-full rounded-full overflow-hidden',
-          hasFrame && 'bg-white p-[1.5px]'
+          hasFrame && 'bg-white p-[2px] shadow-inner'
         )}
       >
         <Avatar className="w-full h-full">
           {BadgeIcon ? (
-            <div className="w-full h-full flex items-center justify-center rounded-full bg-gradient-to-br from-slate-800 via-slate-900 to-indigo-950 overflow-hidden p-[10%] shadow-inner">
+            <div className="w-full h-full flex items-center justify-center rounded-full bg-gradient-to-br from-white via-sky-50 to-indigo-50/90 overflow-hidden p-[4%] ring-1 ring-inset ring-slate-200/80 shadow-inner">
               <BadgeIcon className="w-full h-full" />
             </div>
           ) : (
