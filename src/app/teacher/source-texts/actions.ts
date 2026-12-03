@@ -51,11 +51,15 @@ export async function saveTopicSourceText(courseId: string, unitId: string, topi
                 updatedAt: new Date()
             });
 
-        // Yerel source-texts.json dosyasını ve manifesti anında senkronize et
-        await updateLocalSourceText(topicId, trimmed);
-        await syncCurriculumManifest({ skipRecord: true });
-        await recordCurriculumUpdate({ sourceTexts: true, manifest: true });
-        await invalidateAllCurriculumCaches(['/teacher/source-texts', '/teacher/questions', '/teacher/ozetler']);
+        // Yerel source-texts.json dosyasını ve manifesti anında senkronize et (Firestore yazımı sonrası hata döndürmesin)
+        try {
+            await updateLocalSourceText(topicId, trimmed);
+            await syncCurriculumManifest({ skipRecord: true });
+            await recordCurriculumUpdate({ sourceTexts: true, manifest: true });
+            await invalidateAllCurriculumCaches(['/teacher/source-texts', '/teacher/questions', '/teacher/ozetler']);
+        } catch (syncErr) {
+            console.warn('Post-save sync warning in saveTopicSourceText:', syncErr);
+        }
 
         return { success: true };
     } catch (error: any) {
@@ -83,11 +87,15 @@ export async function clearTopicSourceText(courseId: string, unitId: string, top
                 updatedAt: new Date()
             });
 
-        // Yerel source-texts.json dosyasını ve manifesti anında senkronize et
-        await updateLocalSourceText(topicId, '');
-        await syncCurriculumManifest({ skipRecord: true });
-        await recordCurriculumUpdate({ sourceTexts: true, manifest: true });
-        await invalidateAllCurriculumCaches(['/teacher/source-texts', '/teacher/questions', '/teacher/ozetler']);
+        // Yerel source-texts.json dosyasını ve manifesti anında senkronize et (Firestore yazımı sonrası hata döndürmesin)
+        try {
+            await updateLocalSourceText(topicId, '');
+            await syncCurriculumManifest({ skipRecord: true });
+            await recordCurriculumUpdate({ sourceTexts: true, manifest: true });
+            await invalidateAllCurriculumCaches(['/teacher/source-texts', '/teacher/questions', '/teacher/ozetler']);
+        } catch (syncErr) {
+            console.warn('Post-save sync warning in clearTopicSourceText:', syncErr);
+        }
 
         return { success: true };
     } catch (error: any) {

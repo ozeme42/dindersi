@@ -99,7 +99,12 @@ export function bumpCurriculumFileVersion(explicitVersion?: number): Promise<num
  * Used on Cloud Run / App Hosting cold starts to pull ONLY changed items (not the entire database).
  */
 export async function recordCurriculumUpdate(input: DirtySyncInput): Promise<void> {
-    const now = await bumpCurriculumFileVersion();
+    let now = Date.now();
+    try {
+        now = await bumpCurriculumFileVersion();
+    } catch (err) {
+        console.warn('bumpCurriculumFileVersion warning:', err);
+    }
     try {
         const adminDb = getAdminDb();
         const payload: Record<string, any> = {

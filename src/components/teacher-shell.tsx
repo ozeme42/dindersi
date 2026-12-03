@@ -101,7 +101,7 @@ export function TeacherShell({
                     </div>
 
                     {rightActions && (
-                        <div className="flex flex-wrap items-center gap-2 shrink-0">
+                        <div className="flex flex-wrap items-center gap-2 w-full sm:w-auto min-w-0">
                             {rightActions}
                         </div>
                     )}

@@ -9,6 +9,7 @@ import { Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { updateTopicContent } from './actions';
 import { setCachedSteps } from '@/lib/lesson-cache';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
 import { TopicEditor, type DraggableLessonStep } from './topic-editor';
 
@@ -80,15 +81,21 @@ function TopicEditorWrapper() {
     const handleSaveFlow = async () => {
         if (!courseId || !unitId || !topicId) return;
         setIsSaving(true);
-        const stepsToSave = steps.map(({ id, ...rest }) => rest);
-        const result = await updateTopicContent({ courseId, unitId, topicId, steps: stepsToSave, sourceText, htmlContent });
-        if (result.success) { 
-            setCachedSteps(topicId, stepsToSave as any);
-            toast({ title: "Başarılı", description: "Ders akışı başarıyla kaydedildi." });
-        } else { 
-            toast({ title: "Hata", description: result.error, variant: "destructive" }); 
+        try {
+            const stepsToSave = steps.map(({ id, ...rest }) => rest);
+            const result = await updateTopicContent({ courseId, unitId, topicId, steps: stepsToSave, sourceText, htmlContent });
+            if (result?.success) {
+                setCachedSteps(topicId, stepsToSave as any);
+                invalidateClientCurriculumVersion();
+                toast({ title: "Başarılı", description: "Ders akışı başarıyla kaydedildi." });
+            } else {
+                toast({ title: "Hata", description: result?.error || "Ders akışı kaydedilemedi.", variant: "destructive" });
+            }
+        } catch (err: any) {
+            toast({ title: "Hata", description: err?.message || "Kaydetme sırasında beklenmeyen bir hata oluştu.", variant: "destructive" });
+        } finally {
+            setIsSaving(false);
         }
-        setIsSaving(false);
     };
     
     const handleStepsGenerated = (newSteps: LessonStep[], targetIdx?: number) => {

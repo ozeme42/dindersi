@@ -27,12 +27,16 @@ export async function updateTopicContent({
         await requireTeacher();
         const safeTopicId = sanitizePathSegment(topicId);
         const plainSteps = JSON.parse(JSON.stringify(steps));
-        const updatePayload = {
+        const updatePayload: Record<string, any> = {
             steps: plainSteps,
-            sourceText: sourceText || '',
-            htmlContent: htmlContent || '',
             itemCount: plainSteps.length,
         };
+        if (sourceText !== undefined) {
+            updatePayload.sourceText = sourceText || '';
+        }
+        if (htmlContent !== undefined) {
+            updatePayload.htmlContent = htmlContent || '';
+        }
 
         const adminDb = getAdminDb();
         await adminDb
@@ -120,14 +124,18 @@ export async function updateTopicContent({
             console.warn("Could not auto-sync manifest in updateTopicContent:", manifestErr);
         }
 
-        // Bellek içi tüm önbellekleri sıfırla ve delta kaydını işle
-        await recordCurriculumUpdate({
-            flows: [safeTopicId],
-            manifest: true,
-            ...(htmlContent ? { ozetler: [safeTopicId] } : {}),
-            ...(sourceText ? { sourceTexts: true } : {}),
-        });
-        await invalidateAllCurriculumCaches();
+        // Bellek içi tüm önbellekleri sıfırla ve delta kaydını işle (Firestore yazımı sonrası hata döndürmesin)
+        try {
+            await recordCurriculumUpdate({
+                flows: [safeTopicId],
+                manifest: true,
+                ...(htmlContent ? { ozetler: [safeTopicId] } : {}),
+                ...(sourceText ? { sourceTexts: true } : {}),
+            });
+            await invalidateAllCurriculumCaches();
+        } catch (syncErr) {
+            console.warn("Post-save sync/cache warning in updateTopicContent:", syncErr);
+        }
 
         return { success: true };
     } catch (error: any) {

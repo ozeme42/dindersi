@@ -45,7 +45,7 @@ export async function invalidateAllCurriculumCaches(extraPaths: string[] = []): 
     ]);
 
     try {
-        (revalidateTag as any)('curriculum');
+        (revalidateTag as any)('curriculum', 'max');
     } catch {}
 
     const allPaths = Array.from(new Set([...CORE_CURRICULUM_PATHS, ...extraPaths]));

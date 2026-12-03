@@ -10,6 +10,8 @@ import type { Unit, LessonStep } from '@/lib/types';
 import { Loader2, FileText, RefreshCw } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { updateUnitContent, getUnitSourceText } from './actions';
+import { setCachedSteps } from '@/lib/lesson-cache';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { TopicEditor } from '@/app/teacher/content-creation/edit/topic-editor'; 
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
 import { Textarea } from '@/components/ui/textarea';
@@ -149,11 +151,13 @@ function UnitFlowEditor() {
         try {
             const result = await updateUnitContent(courseId, unitId, dataToSave);
 
-            if (result.success) {
+            if (result?.success) {
+                setCachedSteps(unitId, dataToSave.steps as any);
+                invalidateClientCurriculumVersion();
+                setUnit((prev) => prev ? { ...prev, ...dataToSave } : prev);
                 toast({ title: "Başarılı", description: "Ünite akışı kaydedildi." });
-                await fetchUnitData();
             } else {
-                toast({ title: "Hata", description: result.error, variant: "destructive" });
+                toast({ title: "Hata", description: result?.error || "Ünite akışı kaydedilemedi.", variant: "destructive" });
             }
         } catch (error) {
             toast({ title: "Hata", description: "Kaydetme sırasında beklenmedik hata.", variant: "destructive" });
