@@ -3,9 +3,11 @@
 import { getAdminDb } from "@/lib/firebase-admin";
 import { FieldValue } from "firebase-admin/firestore";
 import { commitBatchInChunks, requireTeacher, serializeFirestoreData } from "@/lib/server-auth";
-import type { EvaluationScale, UserProfile, ScaleEntry } from "@/lib/types";
+import type { EvaluationScale, EvaluationScaleColumn, UserProfile, ScaleEntry } from "@/lib/types";
 import { unstable_noStore as noStore } from 'next/cache';
 import { SCALE_TEMPLATES, type ScaleTemplate } from '@/lib/scale-templates';
+
+const DEFAULT_TEMPLATE_IDS = new Set(SCALE_TEMPLATES.map((t) => t.id));
 
 export async function getTeacherScales(_teacherId?: string): Promise<{ success: boolean; data?: EvaluationScale[]; error?: string }> {
     noStore();
@@ -18,7 +20,7 @@ export async function getTeacherScales(_teacherId?: string): Promise<{ success: 
         }
         const querySnapshot = await q.get();
         const scales = querySnapshot.docs.map(doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) } as EvaluationScale));
-        
+
         scales.sort((a, b) => (a.name || '').localeCompare(b.name || '', 'tr', { numeric: true }));
 
         return { success: true, data: scales };
@@ -42,7 +44,9 @@ export async function createScale(data: Omit<EvaluationScale, 'id' | 'createdAt'
             teacherId: caller.role === 'superadmin' ? (data.teacherId || caller.uid) : caller.uid,
             classId: data.classId,
             courseId: data.courseId,
-            columns: (data.type === 'checklist' || data.type === 'points') ? (data.columns || [{ id: `col_${Date.now()}`, name: 'Görev 1', type: data.type === 'checklist' ? 'status' : 'number' }]) : [],
+            columns: (data.type === 'checklist' || data.type === 'points')
+                ? (data.columns || [{ id: `col_${Date.now()}`, name: 'Kriter 1', type: data.type === 'checklist' ? 'status' : 'number' }])
+                : (data.columns || []),
             createdAt: FieldValue.serverTimestamp(),
         };
 
@@ -55,6 +59,113 @@ export async function createScale(data: Omit<EvaluationScale, 'id' | 'createdAt'
     }
 }
 
+/**
+ * Aynı ölçeği tek seferde bir veya birden fazla şube için ayrı ayrı oluşturur.
+ */
+export async function createScalesForBranches(payload: {
+    baseName: string;
+    branches: string[];
+    classId: string;
+    className: string;
+    courseId: string;
+    type: EvaluationScale['type'];
+    columns: EvaluationScaleColumn[];
+    teacherId?: string;
+}): Promise<{ success: boolean; ids?: string[]; count?: number; error?: string }> {
+    try {
+        const caller = await requireTeacher();
+        const cleanBaseName = payload.baseName.trim();
+        const branches = Array.from(new Set(payload.branches.map((b) => b.trim()).filter(Boolean)));
+
+        if (!cleanBaseName || branches.length === 0 || !payload.classId || !payload.className || !payload.courseId) {
+            return { success: false, error: 'Sınıf, en az bir şube, ders ve ölçek adı zorunludur.' };
+        }
+
+        const adminDb = getAdminDb();
+        const teacherId = caller.role === 'superadmin' ? (payload.teacherId || caller.uid) : caller.uid;
+        const normalizedColumns: EvaluationScaleColumn[] = payload.columns.length > 0
+            ? payload.columns.map((c, idx) => ({
+                id: c.id || `col_${Date.now()}_${idx}`,
+                name: c.name.trim() || `Kriter ${idx + 1}`,
+                type: payload.type === 'points' ? 'number' : 'status',
+            }))
+            : [{ id: `col_${Date.now()}`, name: 'Kriter 1', type: payload.type === 'points' ? 'number' : 'status' }];
+
+        const createdIds: string[] = [];
+        await commitBatchInChunks(adminDb, branches, (batch, branch) => {
+            const docRef = adminDb.collection('evaluationScales').doc();
+            createdIds.push(docRef.id);
+            batch.set(docRef, {
+                name: `${cleanBaseName} (${payload.className} - ${branch})`,
+                type: payload.type,
+                teacherId,
+                classId: payload.classId,
+                courseId: payload.courseId,
+                columns: normalizedColumns,
+                createdAt: FieldValue.serverTimestamp(),
+            });
+        });
+
+        return { success: true, ids: createdIds, count: createdIds.length };
+    } catch (error: any) {
+        console.error("Error creating scales for branches:", error);
+        return { success: false, error: error?.message || 'Ölçekler oluşturulurken bir hata oluştu.' };
+    }
+}
+
+/**
+ * Mevcut özel ölçeğin adını, dersini, türünü veya kriter sütunlarını günceller.
+ * Öğrenci kayıtlarını (entries) korur.
+ */
+export async function updateScale(
+    scaleId: string,
+    data: {
+        name: string;
+        type: EvaluationScale['type'];
+        courseId: string;
+        columns: EvaluationScaleColumn[];
+    }
+): Promise<{ success: boolean; error?: string }> {
+    if (!scaleId) {
+        return { success: false, error: "Güncellenecek ölçek ID'si belirtilmedi." };
+    }
+    try {
+        const caller = await requireTeacher();
+        const adminDb = getAdminDb();
+        const scaleRef = adminDb.collection('evaluationScales').doc(scaleId);
+        const snap = await scaleRef.get();
+        if (!snap.exists) {
+            return { success: false, error: 'Ölçek bulunamadı.' };
+        }
+        if (caller.role !== 'superadmin' && snap.data()?.teacherId !== caller.uid) {
+            return { success: false, error: 'Bu ölçeği düzenleme yetkiniz yok.' };
+        }
+
+        const cleanName = data.name.trim();
+        if (!cleanName || !data.courseId) {
+            return { success: false, error: 'Ölçek adı ve ders zorunludur.' };
+        }
+
+        const normalizedColumns: EvaluationScaleColumn[] = data.columns.map((c, idx) => ({
+            id: c.id || `col_${Date.now()}_${idx}`,
+            name: c.name.trim() || `Kriter ${idx + 1}`,
+            type: data.type === 'points' ? 'number' : 'status',
+        }));
+
+        await scaleRef.update({
+            name: cleanName,
+            type: data.type,
+            courseId: data.courseId,
+            columns: normalizedColumns,
+            updatedAt: FieldValue.serverTimestamp(),
+        });
+
+        return { success: true };
+    } catch (error: any) {
+        console.error("Error updating scale:", error);
+        return { success: false, error: error?.message || 'Ölçek güncellenirken bir hata oluştu.' };
+    }
+}
 
 export async function deleteScale(scaleId: string): Promise<{ success: boolean; error?: string }> {
     if (!scaleId) {
@@ -78,7 +189,7 @@ export async function deleteScale(scaleId: string): Promise<{ success: boolean; 
             batch.delete(entryDoc.ref);
         });
         await scaleRef.delete();
-        
+
         return { success: true };
     } catch (error: any) {
         console.error("Error deleting scale and its entries:", error);
@@ -93,49 +204,90 @@ export async function getScaleTemplates(): Promise<ScaleTemplate[]> {
     try {
         await requireTeacher();
         const adminDb = getAdminDb();
-        const snap = await adminDb.collection('scaleTemplates').orderBy('name').get();
-        
-        if (snap.empty) {
-            return serializeFirestoreData(SCALE_TEMPLATES);
+        const snap = await adminDb.collection('scaleTemplates').get();
+
+        const merged = new Map<string, ScaleTemplate>();
+        for (const t of serializeFirestoreData(SCALE_TEMPLATES)) {
+            merged.set(t.id, t);
         }
-        
-        const templates = snap.docs.map(doc => ({ id: doc.id, ...serializeFirestoreData(doc.data()) } as ScaleTemplate));
-        return templates;
+
+        for (const doc of snap.docs) {
+            const raw = serializeFirestoreData(doc.data()) as Partial<ScaleTemplate> & { deleted?: boolean };
+            if (raw.deleted) {
+                merged.delete(doc.id);
+                continue;
+            }
+            merged.set(doc.id, {
+                id: doc.id,
+                name: raw.name || 'İsimsiz Şablon',
+                description: raw.description || '',
+                type: (raw.type as ScaleTemplate['type']) || 'checklist',
+                columns: Array.isArray(raw.columns) ? raw.columns : [],
+            });
+        }
+
+        return Array.from(merged.values()).sort((a, b) => (a.name || '').localeCompare(b.name || '', 'tr', { numeric: true }));
     } catch (e) {
         console.error("Error fetching templates:", e);
         return serializeFirestoreData(SCALE_TEMPLATES);
     }
 }
 
-export async function saveScaleTemplate(template: Partial<ScaleTemplate>): Promise<{ success: boolean, error?: string }> {
+export async function saveScaleTemplate(template: Partial<ScaleTemplate>): Promise<{ success: boolean, id?: string, error?: string }> {
     try {
         await requireTeacher();
         const adminDb = getAdminDb();
-        if (template.id && !template.id.startsWith('temp-')) {
-            await adminDb.collection('scaleTemplates').doc(template.id).update({
-                ...template,
-                updatedAt: FieldValue.serverTimestamp()
-            });
-        } else {
-            const { id, ...data } = template;
-            await adminDb.collection('scaleTemplates').add({
-                ...data,
-                createdAt: FieldValue.serverTimestamp()
-            });
+        const cleanName = (template.name || '').trim();
+        if (!cleanName) {
+            return { success: false, error: 'Şablon adı boş bırakılamaz.' };
         }
-        return { success: true };
+
+        const templateType: ScaleTemplate['type'] = template.type || 'checklist';
+        const cleanColumns = (template.columns || []).map((col, idx) => ({
+            id: col.id || `col_${Date.now()}_${idx}`,
+            name: (col.name || '').trim() || `Kriter ${idx + 1}`,
+            type: (templateType === 'points' ? 'number' : 'status') as 'status' | 'number',
+        }));
+
+        const payload = {
+            name: cleanName,
+            description: (template.description || '').trim(),
+            type: templateType,
+            columns: cleanColumns,
+            deleted: false,
+            updatedAt: FieldValue.serverTimestamp(),
+        };
+
+        if (template.id && !template.id.startsWith('temp-')) {
+            await adminDb.collection('scaleTemplates').doc(template.id).set(payload, { merge: true });
+            return { success: true, id: template.id };
+        } else {
+            const docRef = await adminDb.collection('scaleTemplates').add({
+                ...payload,
+                createdAt: FieldValue.serverTimestamp(),
+            });
+            return { success: true, id: docRef.id };
+        }
     } catch (e: any) {
-        return { success: false, error: e.message };
+        return { success: false, error: e?.message || 'Şablon kaydedilemedi.' };
     }
 }
 
 export async function deleteScaleTemplate(id: string): Promise<{ success: boolean, error?: string }> {
     try {
         await requireTeacher();
-        await getAdminDb().collection('scaleTemplates').doc(id).delete();
+        const adminDb = getAdminDb();
+        if (DEFAULT_TEMPLATE_IDS.has(id)) {
+            await adminDb.collection('scaleTemplates').doc(id).set({
+                deleted: true,
+                updatedAt: FieldValue.serverTimestamp(),
+            }, { merge: true });
+        } else {
+            await adminDb.collection('scaleTemplates').doc(id).delete();
+        }
         return { success: true };
     } catch (e: any) {
-        return { success: false, error: e.message };
+        return { success: false, error: e?.message || 'Şablon silinemedi.' };
     }
 }
 
