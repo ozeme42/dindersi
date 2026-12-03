@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useState, useEffect, useCallback, useMemo } from 'react';
+import { Suspense, useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { useSearchParams, useRouter, useParams } from 'next/navigation';
 import { db } from '@/lib/firebase';
 import { doc, getDoc, collection, query, where, getDocs } from 'firebase/firestore';
@@ -11,8 +11,11 @@ import {
     Loader2, BookOpen, Save, ArrowLeft, Sparkles, 
     Eye, Upload, Gamepad2, Shuffle, 
     Puzzle, Video, FileText, Image as ImageIcon, GraduationCap, HelpCircle,
-    ChevronDown, Plus, Wand2, Send, Layers
+    ChevronDown, Plus, Wand2, Send, Layers, Undo2, Redo2, ExternalLink, CheckCircle2, AlertCircle
 } from 'lucide-react';
+import {
+    Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle
+} from '@/components/ui/dialog';
 import { useToast } from '@/hooks/use-toast';
 import { updateTopicContent } from './actions';
 import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilacaklar/actions';
@@ -49,7 +52,7 @@ export type { DraggableLessonStep };
 // ══ ANA KONU DÜZENLEYİCİ BİLEŞENİ ══
 export function TopicEditor({ 
     title, setTitle, steps, setSteps, sourceText, setSourceText, htmlContent, setHtmlContent,
-    onSave, isSaving, isUnitFlow = false, onOpenAi, onOpenAIGeneration, children,
+    onSave, isSaving, hasUnsavedChanges = false, isUnitFlow = false, onOpenAi, onOpenAIGeneration, children,
     courseId: propCourseId, unitId: propUnitId, topicId: propTopicId
 }: { 
     title: string, setTitle: (t: string) => void,
@@ -58,6 +61,7 @@ export function TopicEditor({
     htmlContent?: string, setHtmlContent?: (c: string) => void,
     onSave: () => Promise<void>,
     isSaving: boolean,
+    hasUnsavedChanges?: boolean,
     isUnitFlow?: boolean,
     onOpenAi?: (targetIndex?: number) => void;
     onOpenAIGeneration?: (type?: any) => void;
@@ -74,11 +78,69 @@ export function TopicEditor({
     const [isLibraryPanelOpen, setIsLibraryPanelOpen] = useState(false);
     const [isGameSelectorOpen, setIsGameSelectorOpen] = useState(false);
     const [isRegisteredAssetsOpen, setIsRegisteredAssetsOpen] = useState(false);
+    const [isSourceDialogOpen, setIsSourceDialogOpen] = useState(false);
     const [insertAtIndex, setInsertAtIndex] = useState<number | undefined>(undefined);
     const [libraryConfig, setLibraryConfig] = useState<{ filter: any[]; multiSelect: boolean; stepType: any; targetIndex?: number }>({ filter: [], multiSelect: false, stepType: 'content' });
     
     const [quickPromptText, setQuickPromptText] = useState('');
     const [isQuickPromptGenerating, setIsQuickPromptGenerating] = useState(false);
+
+    // ══ UNDO / REDO HISTORY ══
+    const [historyPast, setHistoryPast] = useState<DraggableLessonStep[][]>([]);
+    const [historyFuture, setHistoryFuture] = useState<DraggableLessonStep[][]>([]);
+    const lastInspectorGroupTimeRef = useRef<number>(0);
+
+    const applyStepsWithHistory = useCallback(
+        (
+            updater: DraggableLessonStep[] | ((prev: DraggableLessonStep[]) => DraggableLessonStep[]),
+            options?: { groupInspector?: boolean }
+        ) => {
+            setSteps((prev) => {
+                const next = typeof updater === 'function' ? updater(prev) : updater;
+                if (next === prev) return prev;
+                const now = Date.now();
+                const isGroupedBurst =
+                    options?.groupInspector && now - lastInspectorGroupTimeRef.current < 800;
+
+                if (options?.groupInspector) {
+                    lastInspectorGroupTimeRef.current = now;
+                } else {
+                    lastInspectorGroupTimeRef.current = 0;
+                }
+
+                if (!isGroupedBurst) {
+                    setHistoryPast((past) => [...past.slice(-24), prev]);
+                    setHistoryFuture([]);
+                }
+                return next;
+            });
+        },
+        [setSteps]
+    );
+
+    const handleUndo = useCallback(() => {
+        setHistoryPast((past) => {
+            if (past.length === 0) return past;
+            const previous = past[past.length - 1];
+            setSteps((curr) => {
+                setHistoryFuture((future) => [curr, ...future.slice(0, 24)]);
+                return previous;
+            });
+            return past.slice(0, -1);
+        });
+    }, [setSteps]);
+
+    const handleRedo = useCallback(() => {
+        setHistoryFuture((future) => {
+            if (future.length === 0) return future;
+            const [next, ...rest] = future;
+            setSteps((curr) => {
+                setHistoryPast((past) => [...past.slice(-24), curr]);
+                return next;
+            });
+            return rest;
+        });
+    }, [setSteps]);
 
     const { toast } = useToast();
     const searchParams = useSearchParams();
@@ -106,6 +168,52 @@ export function TopicEditor({
             setSelectedStepIndex(steps.length - 1);
         }
     }, [steps.length, selectedStepIndex]);
+
+    // ══ KLAVYE KISAYOLLARI (Ctrl+S, Ctrl+Z, Ctrl+Y, Alt+↑/↓) ══
+    useEffect(() => {
+        const onKeyDown = (e: KeyboardEvent) => {
+            const target = e.target as HTMLElement | null;
+            const isTypingField =
+                target?.tagName === 'INPUT' ||
+                target?.tagName === 'TEXTAREA' ||
+                target?.isContentEditable;
+
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+                e.preventDefault();
+                if (!isSaving) {
+                    void onSave();
+                }
+                return;
+            }
+
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !isTypingField) {
+                e.preventDefault();
+                if (e.shiftKey) {
+                    handleRedo();
+                } else {
+                    handleUndo();
+                }
+                return;
+            }
+
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'y' && !isTypingField) {
+                e.preventDefault();
+                handleRedo();
+                return;
+            }
+
+            if (e.altKey && e.key === 'ArrowUp') {
+                e.preventDefault();
+                setSelectedStepIndex((i) => Math.max(0, i - 1));
+            } else if (e.altKey && e.key === 'ArrowDown') {
+                e.preventDefault();
+                setSelectedStepIndex((i) => Math.min(Math.max(0, steps.length - 1), i + 1));
+            }
+        };
+
+        window.addEventListener('keydown', onKeyDown);
+        return () => window.removeEventListener('keydown', onKeyDown);
+    }, [isSaving, onSave, handleUndo, handleRedo, steps.length]);
     
     const sensors = useSensors(
         useSensor(PointerSensor, {
@@ -128,7 +236,7 @@ export function TopicEditor({
     const handleDragEnd = (event: DragEndEvent) => {
         const { active, over } = event;
         if (over && active.id !== over.id) {
-            setSteps((items) => {
+            applyStepsWithHistory((items) => {
                 const oldIndex = items.findIndex((item) => item.id === active.id);
                 const newIndex = items.findIndex((item) => item.id === over.id);
                 return arrayMove(items, oldIndex, newIndex);
@@ -139,7 +247,12 @@ export function TopicEditor({
     const handleMoveStep = (fromIndex: number, direction: 'up' | 'down') => {
         const toIndex = direction === 'up' ? fromIndex - 1 : fromIndex + 1;
         if (toIndex < 0 || toIndex >= steps.length) return;
-        setSteps(items => arrayMove(items, fromIndex, toIndex));
+        applyStepsWithHistory(items => arrayMove(items, fromIndex, toIndex));
+        if (selectedStepIndex === fromIndex) {
+            setSelectedStepIndex(toIndex);
+        } else if (selectedStepIndex === toIndex) {
+            setSelectedStepIndex(fromIndex);
+        }
     };
 
     const handleQuickPromptGenerate = async () => {
@@ -159,7 +272,7 @@ export function TopicEditor({
                     ...step,
                     id: (step as any).id || `step-${Date.now()}-${idx}-${Math.random()}`
                 }));
-                setSteps(prev => [...prev, ...newStepsWithIds]);
+                applyStepsWithHistory(prev => [...prev, ...newStepsWithIds]);
                 setQuickPromptText('');
                 toast({
                     title: "✅ Slayt Başarıyla Eklendi",
@@ -464,7 +577,7 @@ export function TopicEditor({
 
         const newStepWithId: DraggableLessonStep = { ...newStep, id: `step-${Date.now()}-${Math.random()}` };
         
-        setSteps(currentSteps => {
+        applyStepsWithHistory(currentSteps => {
             if (atIndex !== undefined && atIndex >= 0 && atIndex <= currentSteps.length) {
                 const updated = [...currentSteps];
                 updated.splice(atIndex, 0, newStepWithId);
@@ -486,7 +599,7 @@ export function TopicEditor({
             id: `step-${Date.now()}-${Math.random()}`,
             title: `${stepToCopy.title} (Kopya)`
         };
-        setSteps(currentSteps => {
+        applyStepsWithHistory(currentSteps => {
             const updated = [...currentSteps];
             updated.splice(index + 1, 0, clonedStep);
             return updated;
@@ -496,7 +609,7 @@ export function TopicEditor({
     };
 
     const handleDeleteStep = (stepIndex: number) => {
-        setSteps(currentSteps => currentSteps.filter((_, index) => index !== stepIndex));
+        applyStepsWithHistory(currentSteps => currentSteps.filter((_, index) => index !== stepIndex));
     };
 
     const handleTogglePublishStep = (index: number) => {
@@ -504,7 +617,7 @@ export function TopicEditor({
         if (!currentStep) return;
         const nextVal = !(currentStep.isPublished ?? true);
 
-        setSteps(currentSteps => {
+        applyStepsWithHistory(currentSteps => {
             const newSteps = [...currentSteps];
             if (!newSteps[index]) return currentSteps;
             newSteps[index] = { ...newSteps[index], isPublished: nextVal };
@@ -525,7 +638,7 @@ export function TopicEditor({
 
     const handleUpdateStep = (updatedStep: LessonStep) => {
         if (editingStep === null) return;
-        setSteps(currentSteps => {
+        applyStepsWithHistory(currentSteps => {
             const newSteps = [...currentSteps];
             newSteps[editingStep.index] = { ...updatedStep, id: newSteps[editingStep.index].id };
             return newSteps;
@@ -539,7 +652,7 @@ export function TopicEditor({
             ...step,
             id: `step-${Date.now()}-${index}-${Math.random()}`
         }));
-        setSteps(currentSteps => [...currentSteps, ...newStepsWithIds]);
+        applyStepsWithHistory(currentSteps => [...currentSteps, ...newStepsWithIds]);
     };
 
     const handleAutoBuild10StepFlow = (autoSteps: LessonStep[]) => {
@@ -547,7 +660,7 @@ export function TopicEditor({
             ...step,
             id: `step-${Date.now()}-${index}-${Math.random()}`
         }));
-        setSteps(stepsWithIds);
+        applyStepsWithHistory(stepsWithIds);
     };
 
     const handleGameSelected = (gameStep: ActivityLinkStep) => {
@@ -559,7 +672,7 @@ export function TopicEditor({
             id: `step-${Date.now()}-${Math.random()}`
         };
 
-        setSteps(currentSteps => {
+        applyStepsWithHistory(currentSteps => {
             if (insertAtIndex !== undefined && insertAtIndex >= 0 && insertAtIndex <= currentSteps.length) {
                 const updated = [...currentSteps];
                 updated.splice(insertAtIndex, 0, stepWithId);
@@ -692,7 +805,7 @@ export function TopicEditor({
             id: `step-${Date.now()}-${index}-${Math.random()}`
         }));
 
-        setSteps(currentSteps => {
+        applyStepsWithHistory(currentSteps => {
             const targetIdx = libraryConfig.targetIndex;
             if (targetIdx !== undefined && targetIdx >= 0 && targetIdx <= currentSteps.length) {
                 const updated = [...currentSteps];
@@ -873,7 +986,7 @@ export function TopicEditor({
             id: `step-${Date.now()}-${Math.random()}`
         };
 
-        setSteps(prev => {
+        applyStepsWithHistory(prev => {
             if (atIndex !== undefined && atIndex >= 0 && atIndex <= prev.length) {
                 const next = [...prev];
                 next.splice(atIndex, 0, stepWithId);
@@ -922,48 +1035,94 @@ export function TopicEditor({
         { label: 'Veri Bankasından Eşleştirme Ekle', action: () => handleOpenLibrary(['definition'], true, 'matching') },
     ];
 
+    const livePresentationHref = useMemo(() => {
+        if (!courseId || !unitId) return null;
+        const params = new URLSearchParams({ courseId, unitId });
+        if (topicId && !isUnitFlow) {
+            params.set('topicId', topicId);
+        }
+        return `/teacher/presentation?${params.toString()}`;
+    }, [courseId, unitId, topicId, isUnitFlow]);
+
+    const sourceWordCount = useMemo(
+        () => (sourceText ? sourceText.trim().split(/\s+/).filter(Boolean).length : 0),
+        [sourceText]
+    );
+
     return (
-        <div className="min-h-screen bg-slate-950 text-slate-100 pb-24">
-            <div className="w-full px-3 sm:px-4 lg:px-6 space-y-4">
+        <div className="min-h-screen bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 pb-16">
+            <div className="w-full px-3 sm:px-4 lg:px-6 pt-3 space-y-4">
                 
                 {/* ══ STÜDYO ÜST ARAÇ ÇUBUĞU ══ */}
-                <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-slate-900/80 backdrop-blur-xl border border-white/10 p-4 sm:p-5 rounded-3xl shadow-2xl sticky top-4 z-40">
-                    <div className="flex items-center gap-3 w-full md:w-auto">
+                <div className="flex flex-col xl:flex-row justify-between items-start xl:items-center gap-3 bg-white/95 backdrop-blur-xl border-2 border-slate-200 p-3.5 sm:p-4 rounded-3xl shadow-sm sticky top-3 z-40">
+                    <div className="flex items-center gap-3 w-full xl:w-auto min-w-0">
                         <Link href="/teacher/content-creation">
-                            <Button variant="ghost" size="icon" className="h-10 w-10 text-slate-400 hover:text-white hover:bg-white/10 rounded-2xl">
+                            <Button variant="outline" size="icon" className="h-10 w-10 bg-slate-50 border-slate-200 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-2xl shrink-0 cursor-pointer" title="İçerik Yönetimine Dön">
                                 <ArrowLeft className="h-5 w-5" />
                             </Button>
                         </Link>
                         <div className="flex-1 min-w-0">
-                            <div className="flex items-center gap-2">
-                                <span className="text-[10px] font-black uppercase text-indigo-400 tracking-wider">
+                            <div className="flex items-center gap-2 flex-wrap">
+                                <span className="text-[10px] font-black uppercase text-indigo-600 tracking-wider">
                                     {isUnitFlow ? 'Ünite Akışı Stüdyosu' : 'Sunum & Ders Stüdyosu'}
                                 </span>
-                                <Badge variant="outline" className="text-[9px] bg-slate-950 border-white/10 text-slate-400">
+                                <Badge variant="outline" className="text-[10px] bg-indigo-50 border-indigo-200 text-indigo-700 font-bold">
                                     {steps.length} Slayt
                                 </Badge>
+                                {hasUnsavedChanges ? (
+                                    <Badge variant="outline" className="text-[10px] bg-amber-50 border-amber-300 text-amber-800 font-bold gap-1">
+                                        <AlertCircle className="w-3 h-3 text-amber-600" />
+                                        Kaydedilmedi
+                                    </Badge>
+                                ) : (
+                                    <Badge variant="outline" className="text-[10px] bg-emerald-50 border-emerald-200 text-emerald-700 font-bold gap-1 hidden sm:inline-flex">
+                                        <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+                                        Güncel
+                                    </Badge>
+                                )}
                             </div>
                             <Input
                                 value={title}
                                 onChange={(e) => setTitle(e.target.value)}
                                 placeholder="Ders Başlığı..."
-                                className="text-lg sm:text-xl font-black bg-transparent border-0 p-0 h-auto text-white focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-slate-600"
+                                className="text-base sm:text-xl font-black bg-transparent border-0 p-0 h-auto text-slate-900 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-slate-400"
                             />
                         </div>
                     </div>
 
-                    <div className="flex gap-2 flex-wrap items-center w-full md:w-auto justify-end">
-                        
-                        {/* Görünüm Modu Switcher: 🖥️ Stüdyo vs 📋 Liste */}
-                        <div className="flex items-center bg-slate-950/80 p-1 rounded-2xl border border-white/10 shadow-inner">
+                    <div className="flex gap-2 flex-wrap items-center w-full xl:w-auto justify-end">
+                        {/* Geri Al / İleri Al */}
+                        <div className="flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200">
+                            <button
+                                type="button"
+                                onClick={handleUndo}
+                                disabled={historyPast.length === 0}
+                                title="Geri Al (Ctrl+Z)"
+                                className="p-1.5 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-white disabled:opacity-30 cursor-pointer transition-colors"
+                            >
+                                <Undo2 className="w-4 h-4" />
+                            </button>
+                            <button
+                                type="button"
+                                onClick={handleRedo}
+                                disabled={historyFuture.length === 0}
+                                title="İleri Al (Ctrl+Y)"
+                                className="p-1.5 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-white disabled:opacity-30 cursor-pointer transition-colors"
+                            >
+                                <Redo2 className="w-4 h-4" />
+                            </button>
+                        </div>
+
+                        {/* Görünüm Modu Switcher: Stüdyo vs Liste */}
+                        <div className="flex items-center bg-slate-100 p-1 rounded-2xl border border-slate-200">
                             <button
                                 type="button"
                                 onClick={() => setViewMode('studio')}
                                 className={cn(
-                                    "flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer",
+                                    "flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-bold transition-all cursor-pointer",
                                     viewMode === 'studio'
-                                        ? "bg-indigo-600 text-white shadow-md shadow-indigo-950/60"
-                                        : "text-slate-400 hover:text-white"
+                                        ? "bg-indigo-600 text-white shadow-xs"
+                                        : "text-slate-600 hover:text-slate-900"
                                 )}
                             >
                                 <Monitor className="w-3.5 h-3.5" /> Stüdyo
@@ -972,60 +1131,94 @@ export function TopicEditor({
                                 type="button"
                                 onClick={() => setViewMode('list')}
                                 className={cn(
-                                    "flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer",
+                                    "flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-bold transition-all cursor-pointer",
                                     viewMode === 'list'
-                                        ? "bg-indigo-600 text-white shadow-md shadow-indigo-950/60"
-                                        : "text-slate-400 hover:text-white"
+                                        ? "bg-indigo-600 text-white shadow-xs"
+                                        : "text-slate-600 hover:text-slate-900"
                                 )}
                             >
                                 <ListFilter className="w-3.5 h-3.5" /> Liste
                             </button>
                         </div>
 
-                        {/* ⋯ Diğer Araçlar — overflow menü */}
+                        {/* Kaynak Metin Hızlı Modalı */}
+                        <Button
+                            type="button"
+                            variant="outline"
+                            size="sm"
+                            onClick={() => setIsSourceDialogOpen(true)}
+                            className="border-slate-200 bg-white text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-xl font-bold text-xs h-9 cursor-pointer"
+                            title="Ders kaynak metnini hızlıca görüntüle veya yapıştır"
+                        >
+                            <FileText className="w-3.5 h-3.5 mr-1.5 text-indigo-600" />
+                            <span className="hidden sm:inline">Kaynak</span>
+                            {sourceWordCount > 0 && (
+                                <span className="ml-1.5 px-1.5 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[10px] font-black">
+                                    {sourceWordCount}
+                                </span>
+                            )}
+                        </Button>
+
+                        {/* Diğer Araçlar */}
                         <DropdownMenu>
                             <DropdownMenuTrigger asChild>
-                                <Button variant="outline" size="sm" className="border-white/15 text-slate-400 hover:text-white hover:bg-white/10 rounded-xl font-bold text-xs h-9">
+                                <Button variant="outline" size="sm" className="border-slate-200 bg-white text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-xl font-bold text-xs h-9 cursor-pointer">
                                     ⋯ Araçlar
                                 </Button>
                             </DropdownMenuTrigger>
-                            <DropdownMenuContent className="bg-slate-950 border border-white/15 text-white w-60 rounded-2xl shadow-2xl p-2 z-50">
+                            <DropdownMenuContent className="bg-white border-2 border-slate-200 text-slate-900 w-60 rounded-2xl shadow-xl p-2 z-50">
                                 <DropdownMenuLabel className="text-[10px] font-black uppercase text-slate-500 tracking-wider px-2 pb-1">Ders Kurulum Araçları</DropdownMenuLabel>
                                 <DropdownMenuItem
                                     onClick={() => setIsRegisteredAssetsOpen(true)}
-                                    className="text-xs font-bold text-amber-300 focus:bg-amber-600/20 focus:text-white rounded-xl cursor-pointer px-2.5 py-2"
+                                    className="text-xs font-bold text-amber-700 focus:bg-amber-50 focus:text-amber-900 rounded-xl cursor-pointer px-2.5 py-2"
                                 >
-                                    <Wand2 className="w-4 h-4 mr-2 text-amber-400" /> ⚡ 10 Adımlık Dersi Otomatik Kur
+                                    <Wand2 className="w-4 h-4 mr-2 text-amber-600" /> 10 Adımlık Dersi Otomatik Kur
                                 </DropdownMenuItem>
                                 <DropdownMenuItem
                                     onClick={() => setIsRegisteredAssetsOpen(true)}
-                                    className="text-xs font-semibold focus:bg-indigo-600 focus:text-white rounded-xl cursor-pointer px-2.5 py-2"
+                                    className="text-xs font-semibold text-slate-700 focus:bg-indigo-50 focus:text-indigo-900 rounded-xl cursor-pointer px-2.5 py-2"
                                 >
-                                    <BookOpen className="w-4 h-4 mr-2 text-indigo-400" /> Konu Varlıkları Çekmecesi
+                                    <BookOpen className="w-4 h-4 mr-2 text-indigo-600" /> Konu Varlıkları Çekmecesi
                                 </DropdownMenuItem>
-                                <DropdownMenuSeparator className="bg-white/10 my-1" />
+                                <DropdownMenuSeparator className="bg-slate-100 my-1" />
                                 <DropdownMenuItem
                                     onClick={() => { setInsertAtIndex(undefined); setIsGameSelectorOpen(true); }}
-                                    className="text-xs font-semibold focus:bg-orange-600 focus:text-white rounded-xl cursor-pointer px-2.5 py-2"
+                                    className="text-xs font-semibold text-slate-700 focus:bg-orange-50 focus:text-orange-900 rounded-xl cursor-pointer px-2.5 py-2"
                                 >
-                                    <Gamepad2 className="w-4 h-4 mr-2 text-orange-400" /> Oyun / Etkinlik Ekle
+                                    <Gamepad2 className="w-4 h-4 mr-2 text-orange-600" /> Oyun / Etkinlik Ekle
                                 </DropdownMenuItem>
-                                <DropdownMenuSeparator className="bg-white/10 my-1" />
+                                <DropdownMenuSeparator className="bg-slate-100 my-1" />
                                 <DropdownMenuItem
                                     onClick={() => setIsBulkImportOpen(true)}
-                                    className="text-xs font-semibold focus:bg-slate-700 focus:text-white rounded-xl cursor-pointer px-2.5 py-2"
+                                    className="text-xs font-semibold text-slate-700 focus:bg-slate-100 focus:text-slate-900 rounded-xl cursor-pointer px-2.5 py-2"
                                 >
-                                    <Upload className="w-4 h-4 mr-2 text-slate-400" /> Toplu İçe Aktarma
+                                    <Upload className="w-4 h-4 mr-2 text-slate-500" /> Toplu İçe Aktarma
                                 </DropdownMenuItem>
                             </DropdownMenuContent>
                         </DropdownMenu>
 
+                        {livePresentationHref && (
+                            <Button
+                                variant="outline"
+                                size="sm"
+                                asChild
+                                className="border-teal-200 bg-teal-50/80 text-teal-800 hover:bg-teal-100 hover:text-teal-900 rounded-xl text-xs font-bold h-9 cursor-pointer"
+                                title="Akıllı Tahta Sunumunu Yeni Sekmede Aç"
+                            >
+                                <Link href={livePresentationHref} target="_blank">
+                                    <ExternalLink className="mr-1.5 h-3.5 w-3.5 text-teal-600" />
+                                    <span className="hidden md:inline">Canlı Sunum</span>
+                                    <span className="md:hidden">Sunum</span>
+                                </Link>
+                            </Button>
+                        )}
+
                         <Button 
-                            variant="secondary" 
+                            variant="outline" 
                             onClick={() => setIsPreviewOpen(true)} 
-                            className="bg-slate-800 text-white hover:bg-slate-700 border border-white/10 shadow-md rounded-xl text-xs font-bold h-9"
+                            className="bg-white text-slate-700 hover:bg-slate-50 hover:text-slate-900 border-slate-200 shadow-xs rounded-xl text-xs font-bold h-9 cursor-pointer"
                         >
-                            <Eye className="mr-1.5 h-3.5 w-3.5 text-cyan-400" /> Önizle
+                            <Eye className="mr-1.5 h-3.5 w-3.5 text-sky-600" /> Önizle
                         </Button>
 
                         <Button 
@@ -1033,15 +1226,21 @@ export function TopicEditor({
                                 if (onOpenAi) onOpenAi();
                                 else if (onOpenAIGeneration) onOpenAIGeneration();
                             }}
-                            className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white border-0 shadow-lg shadow-purple-950/40 rounded-xl text-xs font-black cursor-pointer h-9"
+                            className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white border-0 shadow-sm rounded-xl text-xs font-black cursor-pointer h-9"
                         >
-                            <Sparkles className="mr-1.5 h-3.5 w-3.5 text-yellow-300 animate-pulse" /> AI Stüdyosu
+                            <Sparkles className="mr-1.5 h-3.5 w-3.5 text-yellow-200" /> AI Stüdyosu
                         </Button>
 
                         <Button 
                             onClick={onSave} 
-                            disabled={isSaving} 
-                            className="bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-500 hover:to-green-500 text-white font-black rounded-xl shadow-lg shadow-emerald-950/50 cursor-pointer disabled:opacity-40 text-xs px-5 h-9"
+                            disabled={isSaving}
+                            title="Değişiklikleri Kaydet (Ctrl+S)"
+                            className={cn(
+                                "text-white font-black rounded-xl shadow-sm cursor-pointer disabled:opacity-40 text-xs px-4 h-9 transition-all",
+                                hasUnsavedChanges
+                                    ? "bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-500 hover:to-green-500 ring-2 ring-emerald-500/30"
+                                    : "bg-emerald-600 hover:bg-emerald-500"
+                            )}
                         >
                             {isSaving ? <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" /> : <Save className="mr-1.5 h-3.5 w-3.5" />}
                             Kaydet
@@ -1051,22 +1250,24 @@ export function TopicEditor({
 
                 {children}
 
-                {/* ══ 1. STÜDYO MODU (PowerPoint / Canva Tarzı Boyutlandırılabilir & Gizlenebilir 3 Panelli Workspace) ══ */}
+                {/* ══ 1. STÜDYO MODU ══ */}
                 {viewMode === 'studio' ? (
                     <ResizableStudioLayout
                         defaultLeftWidth={280}
                         defaultRightWidth={380}
                         leftTitle="Slaytlar"
                         rightTitle="Düzenleyici"
+                        slideCount={steps.length}
                         leftPanel={
                             <SlideFilmstrip
                                 steps={steps}
                                 selectedIndex={selectedStepIndex}
                                 onSelectIndex={setSelectedStepIndex}
                                 onReorderSteps={(oldIdx, newIdx) => {
-                                    setSteps(items => arrayMove(items, oldIdx, newIdx));
+                                    applyStepsWithHistory(items => arrayMove(items, oldIdx, newIdx));
                                     setSelectedStepIndex(newIdx);
                                 }}
+                                onMoveStep={handleMoveStep}
                                 onAddStep={handleAddStep}
                                 onDuplicateStep={handleDuplicateStep}
                                 onDeleteStep={handleDeleteStep}
@@ -1099,11 +1300,11 @@ export function TopicEditor({
                             <SlideInspector
                                 step={steps[selectedStepIndex] || null}
                                 onUpdateStep={(updatedStep) => {
-                                    setSteps(currentSteps => {
+                                    applyStepsWithHistory(currentSteps => {
                                         const newSteps = [...currentSteps];
                                         newSteps[selectedStepIndex] = updatedStep;
                                         return newSteps;
-                                    });
+                                    }, { groupInspector: true });
                                 }}
                                 sourceText={sourceText}
                                 setSourceText={setSourceText}
@@ -1121,32 +1322,32 @@ export function TopicEditor({
                     <div className="flex flex-col lg:flex-row gap-5 items-start">
                         {/* SOL: ADIM LİSTESİ */}
                         <div className="flex-1 w-full min-w-0 space-y-4">
-                            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-1 pb-1 border-b border-white/8">
+                            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-2xl bg-white border-2 border-slate-200 shadow-sm">
                                 <div className="flex items-center gap-3">
-                                    <div className="p-2 bg-purple-500/20 rounded-xl border border-purple-500/30 text-purple-400">
+                                    <div className="p-2 bg-purple-50 rounded-xl border border-purple-200 text-purple-600">
                                         <Layers className="h-4 w-4" />
                                     </div>
                                     <div>
-                                        <h2 className="text-base font-black text-white">Ders Akışı Adımları</h2>
+                                        <h2 className="text-base font-black text-slate-900">Ders Akışı Adımları</h2>
                                         <p className="text-[11px] text-slate-500">Sürükle-bırak ile sırala • Aralarına tıklayarak yeni adım ekle</p>
                                     </div>
-                                    <Badge variant="outline" className="text-[9px] bg-slate-950 border-purple-500/20 text-purple-300">
+                                    <Badge variant="outline" className="text-[10px] bg-purple-50 border-purple-200 text-purple-700 font-bold">
                                         {steps.length} adım
                                     </Badge>
                                 </div>
 
-                                {/* ══ HIZLI ADIM EKLEME BUTONLARI (Anlatım Ekle & Değerlendirme Ekle & Oyun Ekle) ══ */}
+                                {/* HIZLI ADIM EKLEME BUTONLARI */}
                                 <div className="flex items-center gap-2 flex-wrap">
                                     {/* Anlatım Ekle Dropdown */}
                                     <DropdownMenu>
                                         <DropdownMenuTrigger asChild>
-                                            <Button size="sm" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl h-8 px-3 shadow-md shadow-indigo-950/50 cursor-pointer">
+                                            <Button size="sm" className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl h-8 px-3 shadow-xs cursor-pointer">
                                                 <Plus className="h-3.5 w-3.5 mr-1" /> Anlatım Ekle
-                                                <ChevronDown className="h-3 w-3 ml-1 opacity-70" />
+                                                <ChevronDown className="h-3 w-3 ml-1 opacity-80" />
                                             </Button>
                                         </DropdownMenuTrigger>
-                                        <DropdownMenuContent className="bg-slate-950 border border-white/15 text-white w-64 max-h-[80vh] overflow-y-auto rounded-2xl shadow-2xl p-2 z-50 scrollbar-thin scrollbar-thumb-white/20">
-                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-indigo-400 tracking-wider px-2 py-1">Anlatım Slaytı Türleri</DropdownMenuLabel>
+                                        <DropdownMenuContent className="bg-white border-2 border-slate-200 text-slate-900 w-64 max-h-[80vh] overflow-y-auto rounded-2xl shadow-xl p-2 z-50">
+                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-indigo-600 tracking-wider px-2 py-1">Anlatım Slaytı Türleri</DropdownMenuLabel>
                                             {[
                                                 { label: '📑 Konu Başlıkları Kartları', type: 'topicOutline' as LessonStep['type'], title: '📑 Konu Başlıkları' },
                                                 { label: '🤔 Giriş Sorusu (Dikkat Çekme)', type: 'hookQuestion' as LessonStep['type'], title: 'Derse Başlarken: Bir Düşünelim!' },
@@ -1170,34 +1371,34 @@ export function TopicEditor({
                                                 <DropdownMenuItem
                                                     key={opt.label}
                                                     onClick={() => handleAddStep(opt.type, opt.title)}
-                                                    className="text-xs font-semibold focus:bg-indigo-600 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                    className="text-xs font-semibold text-slate-700 focus:bg-indigo-50 focus:text-indigo-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                                 >
                                                     {opt.label}
                                                 </DropdownMenuItem>
                                             ))}
-                                            <DropdownMenuSeparator className="bg-white/10 my-1" />
-                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-amber-400 tracking-wider px-2 py-1">📚 Veri Bankasından</DropdownMenuLabel>
+                                            <DropdownMenuSeparator className="bg-slate-100 my-1" />
+                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-amber-700 tracking-wider px-2 py-1">Veri Bankasından</DropdownMenuLabel>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['concept'], true, 'conceptExplanation')}
-                                                className="text-xs font-bold text-cyan-300 focus:bg-cyan-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-sky-700 focus:bg-sky-50 focus:text-sky-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-cyan-400" /> Veri Bankasından Kavram Kartları
+                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-sky-600" /> Veri Bankasından Kavram Kartları
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['definition'], true, 'flashcard')}
-                                                className="text-xs font-bold text-emerald-300 focus:bg-emerald-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-emerald-700 focus:bg-emerald-50 focus:text-emerald-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-emerald-400" /> Veri Bankasından Bilgi Kartları
+                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-emerald-600" /> Veri Bankasından Bilgi Kartları
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['images'], true, 'visual')}
-                                                className="text-xs font-bold text-teal-300 focus:bg-teal-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-teal-700 focus:bg-teal-50 focus:text-teal-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <ImageIcon className="w-3.5 h-3.5 mr-2 text-teal-400" /> Arşivden Görsel Ekle...
+                                                <ImageIcon className="w-3.5 h-3.5 mr-2 text-teal-600" /> Arşivden Görsel Ekle...
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleImportSavedTopicNotes()}
-                                                className="text-xs font-bold text-violet-300 focus:bg-violet-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-violet-700 focus:bg-violet-50 focus:text-violet-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
                                                 <span className="mr-2">✏️</span> Yazılacaklar → Defter Notu Adımı
                                             </DropdownMenuItem>
@@ -1207,13 +1408,13 @@ export function TopicEditor({
                                     {/* Değerlendirme Ekle Dropdown */}
                                     <DropdownMenu>
                                         <DropdownMenuTrigger asChild>
-                                            <Button size="sm" className="bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs rounded-xl h-8 px-3 shadow-md shadow-purple-950/50 cursor-pointer">
+                                            <Button size="sm" className="bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs rounded-xl h-8 px-3 shadow-xs cursor-pointer">
                                                 <Plus className="h-3.5 w-3.5 mr-1" /> Değerlendirme Ekle
-                                                <ChevronDown className="h-3 w-3 ml-1 opacity-70" />
+                                                <ChevronDown className="h-3 w-3 ml-1 opacity-80" />
                                             </Button>
                                         </DropdownMenuTrigger>
-                                        <DropdownMenuContent className="bg-slate-950 border border-white/15 text-white w-64 max-h-[80vh] overflow-y-auto rounded-2xl shadow-2xl p-2 z-50 scrollbar-thin scrollbar-thumb-white/20">
-                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-purple-400 tracking-wider px-2 py-1">🎮 Toplu Oyun & Değerlendirme</DropdownMenuLabel>
+                                        <DropdownMenuContent className="bg-white border-2 border-slate-200 text-slate-900 w-64 max-h-[80vh] overflow-y-auto rounded-2xl shadow-xl p-2 z-50">
+                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-purple-600 tracking-wider px-2 py-1">Toplu Oyun & Değerlendirme</DropdownMenuLabel>
                                             {[
                                                 { label: '🎮 Toplu Test Arenası (Yarışma & Test Oyunu)', type: 'miniGame' as LessonStep['type'], title: '🎮 Değerlendirme & Test Oyunu' },
                                                 { label: '🧩 Paragraf Boşluk Doldurma (Cloze Oyunu)', type: 'clozeParagraph' as LessonStep['type'], title: '🧩 Paragraf Boşluk Doldurma' },
@@ -1224,42 +1425,42 @@ export function TopicEditor({
                                                 <DropdownMenuItem
                                                     key={opt.label}
                                                     onClick={() => handleAddStep(opt.type, opt.title)}
-                                                    className="text-xs font-semibold focus:bg-purple-600 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                    className="text-xs font-semibold text-slate-700 focus:bg-purple-50 focus:text-purple-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                                 >
                                                     {opt.label}
                                                 </DropdownMenuItem>
                                             ))}
-                                            <DropdownMenuSeparator className="bg-white/10 my-1" />
-                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-amber-400 tracking-wider px-2 py-1">📚 Veri Bankasından</DropdownMenuLabel>
+                                            <DropdownMenuSeparator className="bg-slate-100 my-1" />
+                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-amber-700 tracking-wider px-2 py-1">Veri Bankasından</DropdownMenuLabel>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['definition'], true, 'matching')}
-                                                className="text-xs font-bold text-amber-300 focus:bg-amber-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-amber-700 focus:bg-amber-50 focus:text-amber-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-amber-400" /> 📚 Veri Bankasından Tanım Eşleştirme
+                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-amber-600" /> Veri Bankasından Tanım Eşleştirme
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['concept'], true, 'anagramFlashcard')}
-                                                className="text-xs font-bold text-fuchsia-300 focus:bg-fuchsia-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-fuchsia-700 focus:bg-fuchsia-50 focus:text-fuchsia-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <Puzzle className="w-3.5 h-3.5 mr-2 text-fuchsia-400" /> 🔤 Veri Bankasından Anagram Kartları (Dokun & Çevir)
+                                                <Puzzle className="w-3.5 h-3.5 mr-2 text-fuchsia-600" /> Veri Bankasından Anagram Kartları (Dokun & Çevir)
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['concept'], true, 'anagramGame')}
-                                                className="text-xs font-semibold text-purple-300 focus:bg-purple-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-semibold text-purple-700 focus:bg-purple-50 focus:text-purple-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <Gamepad2 className="w-3.5 h-3.5 mr-2 text-purple-400" /> 🎮 Veri Bankasından Kelime Dehası (Oyun)
+                                                <Gamepad2 className="w-3.5 h-3.5 mr-2 text-purple-600" /> Veri Bankasından Kelime Dehası (Oyun)
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['sentence'], true, 'sentenceScramble')}
-                                                className="text-xs font-bold text-cyan-300 focus:bg-cyan-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-cyan-700 focus:bg-cyan-50 focus:text-cyan-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <Shuffle className="w-3.5 h-3.5 mr-2 text-cyan-400" /> 🧩 Veri Bankasından Cümle Sıralama
+                                                <Shuffle className="w-3.5 h-3.5 mr-2 text-cyan-600" /> Veri Bankasından Cümle Sıralama
                                             </DropdownMenuItem>
                                             <DropdownMenuItem
                                                 onClick={() => handleOpenLibrary(['questions'], true, 'questions')}
-                                                className="text-xs font-bold text-indigo-300 focus:bg-indigo-600/20 focus:text-white rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                className="text-xs font-bold text-indigo-700 focus:bg-indigo-50 focus:text-indigo-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                             >
-                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-indigo-400" /> ❓ Soru Bankasından Soru Seç...
+                                                <BookOpen className="w-3.5 h-3.5 mr-2 text-indigo-600" /> Soru Bankasından Soru Seç...
                                             </DropdownMenuItem>
                                         </DropdownMenuContent>
                                     </DropdownMenu>
@@ -1269,9 +1470,9 @@ export function TopicEditor({
                                         size="sm"
                                         variant="outline"
                                         onClick={() => { setInsertAtIndex(undefined); setIsGameSelectorOpen(true); }}
-                                        className="border-orange-500/30 text-orange-300 hover:bg-orange-600/20 hover:text-white rounded-xl h-8 px-3 text-xs font-bold bg-orange-950/30 cursor-pointer"
+                                        className="border-orange-200 text-orange-700 hover:bg-orange-50 hover:text-orange-900 rounded-xl h-8 px-3 text-xs font-bold bg-orange-50/70 cursor-pointer"
                                     >
-                                        <Gamepad2 className="h-3.5 w-3.5 mr-1 text-orange-400" /> Oyun Ekle
+                                        <Gamepad2 className="h-3.5 w-3.5 mr-1 text-orange-600" /> Oyun Ekle
                                     </Button>
                                 </div>
                             </div>
@@ -1333,11 +1534,11 @@ export function TopicEditor({
                                                 ))}
                                             </>
                                         ) : (
-                                            <div className="flex flex-col items-center justify-center py-20 border-2 border-dashed border-slate-800 rounded-3xl bg-slate-900/40 text-slate-500 text-center p-6">
-                                                <Wand2 className="h-16 w-16 mb-4 text-orange-400 opacity-40 animate-pulse" />
-                                                <p className="text-xl font-bold text-white mb-1">Ders akışı henüz boş.</p>
-                                                <p className="text-xs text-slate-400 max-w-md mb-6">
-                                                    Yukarıdaki <strong>"⚡ 10 Adımlık Dersi Kur"</strong> butonuna basarak tam ders akışınızı oluşturabilirsiniz.
+                                            <div className="flex flex-col items-center justify-center py-20 border-2 border-dashed border-slate-300 rounded-3xl bg-white text-slate-500 text-center p-6">
+                                                <Wand2 className="h-14 w-14 mb-3 text-indigo-400" />
+                                                <p className="text-lg font-bold text-slate-900 mb-1">Ders akışı henüz boş.</p>
+                                                <p className="text-xs text-slate-500 max-w-md mb-6">
+                                                    Yukarıdaki <strong>"⋯ Araçlar → 10 Adımlık Dersi Otomatik Kur"</strong> veya <strong>"AI Stüdyosu"</strong> ile tam ders akışınızı oluşturabilirsiniz.
                                                 </p>
                                             </div>
                                         )}
@@ -1346,17 +1547,17 @@ export function TopicEditor({
                             </DndContext>
                         </div>
 
-                        {/* SAĞ SIDEBAR (Mobilde altta, masaüstünde sabit sağ panel) */}
+                        {/* SAĞ SIDEBAR */}
                         <div className="flex flex-col gap-4 w-full lg:w-80 xl:w-96 flex-shrink-0 lg:sticky lg:top-24 self-start">
-                            <Card className="bg-slate-900/70 backdrop-blur-xl border border-white/10 shadow-lg overflow-hidden rounded-2xl">
-                                <div className="flex items-center gap-2 px-4 py-3 border-b border-white/8">
-                                    <div className="p-1.5 rounded-lg bg-indigo-500/20 text-indigo-400 border border-indigo-500/30">
+                            <Card className="bg-white border-2 border-slate-200 shadow-sm overflow-hidden rounded-2xl">
+                                <div className="flex items-center gap-2 px-4 py-3 border-b border-slate-100 bg-slate-50/70">
+                                    <div className="p-1.5 rounded-lg bg-indigo-50 text-indigo-600 border border-indigo-200">
                                         <FileText className="h-3.5 w-3.5" />
                                     </div>
-                                    <span className="text-xs font-black text-white flex-1">Kaynak Metin</span>
+                                    <span className="text-xs font-black text-slate-900 flex-1">Kaynak Metin</span>
                                     {sourceText && (
-                                        <span className="text-[10px] font-bold text-indigo-300 bg-indigo-950/60 border border-indigo-500/30 px-2 py-0.5 rounded-full">
-                                            {sourceText.trim().split(/\s+/).filter(Boolean).length} kelime
+                                        <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2 py-0.5 rounded-full">
+                                            {sourceWordCount} kelime
                                         </span>
                                     )}
                                 </div>
@@ -1365,16 +1566,16 @@ export function TopicEditor({
                                         value={sourceText} 
                                         onChange={(e) => setSourceText(e.target.value)}
                                         placeholder="Ders kitabı metnini buraya yapıştırın. Yapay zeka bu metni temel alır..."
-                                        className="min-h-[160px] max-h-[320px] text-xs bg-slate-950 border-white/10 text-white focus:border-indigo-500 rounded-xl leading-relaxed font-sans resize-y"
+                                        className="min-h-[160px] max-h-[320px] text-xs bg-slate-50 border-slate-200 text-slate-900 focus:bg-white focus:border-indigo-500 rounded-xl leading-relaxed font-sans resize-y"
                                     />
-                                    <p className="text-[10px] text-slate-500 mt-2">💡 AI tüm içerikleri bu metinden üretir.</p>
+                                    <p className="text-[10px] text-slate-500 mt-2">AI tüm içerikleri bu metinden üretir.</p>
                                 </div>
                             </Card>
 
-                            <Card className="bg-gradient-to-b from-indigo-950/70 to-purple-950/50 border border-indigo-500/25 shadow-lg rounded-2xl overflow-hidden">
-                                <div className="flex items-center gap-2 px-4 py-3 border-b border-white/8">
-                                    <Sparkles className="h-3.5 w-3.5 text-yellow-300 animate-pulse" />
-                                    <span className="text-xs font-black text-white">AI Asistanı ile Slayt Üret</span>
+                            <Card className="bg-gradient-to-b from-indigo-50 to-purple-50 border-2 border-indigo-200 shadow-sm rounded-2xl overflow-hidden">
+                                <div className="flex items-center gap-2 px-4 py-3 border-b border-indigo-100">
+                                    <Sparkles className="h-3.5 w-3.5 text-indigo-600" />
+                                    <span className="text-xs font-black text-indigo-900">AI Asistanı ile Slayt Üret</span>
                                 </div>
                                 <div className="p-3 space-y-2">
                                     <div className="flex gap-2">
@@ -1388,7 +1589,7 @@ export function TopicEditor({
                                                 }
                                             }}
                                             placeholder="Slayt isteğinizi yazın..."
-                                            className="bg-slate-950/90 border-white/15 text-[11px] text-white placeholder:text-slate-500 h-9 rounded-xl flex-1"
+                                            className="bg-white border-indigo-200 text-[11px] text-slate-900 placeholder:text-slate-400 h-9 rounded-xl flex-1"
                                         />
                                         <Button
                                             type="button"
@@ -1404,6 +1605,41 @@ export function TopicEditor({
                         </div>
                     </div>
                 )}
+
+                {/* Hızlı Kaynak Metin Diyaloğu */}
+                <Dialog open={isSourceDialogOpen} onOpenChange={setIsSourceDialogOpen}>
+                    <DialogContent className="bg-white border-2 border-slate-200 text-slate-900 sm:max-w-2xl rounded-2xl shadow-xl">
+                        <DialogHeader>
+                            <DialogTitle className="flex items-center gap-2 text-lg font-black text-slate-900">
+                                <FileText className="w-5 h-5 text-indigo-600" />
+                                Ders Kaynak Metni
+                                {sourceWordCount > 0 && (
+                                    <Badge variant="outline" className="bg-indigo-50 text-indigo-700 border-indigo-200 text-xs">
+                                        {sourceWordCount} kelime
+                                    </Badge>
+                                )}
+                            </DialogTitle>
+                            <DialogDescription className="text-xs text-slate-500">
+                                Yapay zeka slayt ve soru üretiminde bu metni esas alır. Değişiklik sonrası üstten Kaydet (Ctrl+S) yapmayı unutmayın.
+                            </DialogDescription>
+                        </DialogHeader>
+                        <Textarea
+                            value={sourceText}
+                            onChange={(e) => setSourceText(e.target.value)}
+                            placeholder="Ders kitabı veya konu metnini buraya yapıştırın..."
+                            className="min-h-[280px] max-h-[60vh] bg-slate-50 border-slate-200 text-slate-900 text-xs leading-relaxed rounded-xl focus:bg-white focus:border-indigo-500"
+                        />
+                        <DialogFooter>
+                            <Button
+                                type="button"
+                                onClick={() => setIsSourceDialogOpen(false)}
+                                className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl cursor-pointer"
+                            >
+                                Tamam
+                            </Button>
+                        </DialogFooter>
+                    </DialogContent>
+                </Dialog>
 
                 {/* ══ DİYALOGLAR VE MODALLAR ══ */}
                 <BulkStepImportDialog 

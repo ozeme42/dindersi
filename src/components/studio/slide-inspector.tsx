@@ -58,9 +58,9 @@ export function SlideInspector({
 
     if (!step) {
         return (
-            <div className="flex flex-col h-full bg-slate-950/80 rounded-3xl border border-white/10 p-6 items-center justify-center text-center text-slate-500">
-                <Layers className="h-12 w-12 mx-auto mb-3 text-slate-600 opacity-40" />
-                <h4 className="text-sm font-bold text-slate-300 mb-1">Slayt Seçilmedi</h4>
+            <div className="flex flex-col h-full bg-white rounded-3xl border-2 border-slate-200 p-6 items-center justify-center text-center text-slate-500 shadow-sm">
+                <Layers className="h-12 w-12 mx-auto mb-3 text-slate-300" />
+                <h4 className="text-sm font-bold text-slate-800 mb-1">Slayt Seçilmedi</h4>
                 <p className="text-xs text-slate-500">Düzenlemek için sol taraftaki şeritten bir slayta tıklayın.</p>
             </div>
         );
@@ -176,15 +176,15 @@ export function SlideInspector({
     };
 
     return (
-        <div className="flex flex-col h-full bg-slate-950/80 rounded-3xl border border-white/10 overflow-hidden shadow-2xl">
+        <div className="flex flex-col h-full bg-white rounded-3xl border-2 border-slate-200 overflow-hidden shadow-sm">
             {/* Inspector Header */}
-            <div className="p-3.5 border-b border-white/8 bg-slate-900/60 flex items-center justify-between flex-shrink-0">
+            <div className="p-3.5 border-b border-slate-200 bg-slate-50/90 flex items-center justify-between flex-shrink-0">
                 <div className="flex items-center gap-2">
                     <span className={cn("inline-flex items-center gap-1.5 text-xs font-black px-2.5 py-0.5 rounded-lg border", meta.color)}>
                         {meta.icon}
                         <span>{meta.label}</span>
                     </span>
-                    <span className="text-xs font-black text-white">Slayt Özellikleri</span>
+                    <span className="text-xs font-black text-slate-800">Slayt Özellikleri</span>
                 </div>
             </div>
 
@@ -193,33 +193,33 @@ export function SlideInspector({
                 
                 {/* Slayt Başlığı */}
                 <div className="space-y-1.5">
-                    <Label className="text-[11px] font-black uppercase text-slate-400 tracking-wider">
+                    <Label className="text-[11px] font-black uppercase text-slate-500 tracking-wider">
                         Slayt Başlığı
                     </Label>
                     <Input
                         value={step.title || ''}
                         onChange={(e) => handleFieldChange('title', e.target.value)}
                         placeholder="Slayt başlığı girin..."
-                        className="bg-slate-950 border-white/15 text-white font-bold text-sm h-10 rounded-xl focus:border-indigo-500"
+                        className="bg-slate-50 border-slate-200 text-slate-900 font-bold text-sm h-10 rounded-xl focus:bg-white focus:border-indigo-500"
                     />
                 </div>
 
                 {/* ══ SLAYT GÖRÜNÜRLÜĞÜ (ÖĞRENCİ vs SADECE ÖĞRETMEN) ══ */}
-                <div className="p-3 rounded-2xl bg-slate-900/90 border border-white/10 flex items-center justify-between gap-2">
+                <div className="p-3 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2.5 min-w-0">
                         <div className={cn(
                             "w-8 h-8 rounded-xl flex items-center justify-center shrink-0 border",
                             (step.isPublished ?? true)
-                                ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-400"
-                                : "bg-amber-500/15 border-amber-500/30 text-amber-400"
+                                ? "bg-emerald-50 border-emerald-200 text-emerald-600"
+                                : "bg-amber-50 border-amber-200 text-amber-600"
                         )}>
                             {(step.isPublished ?? true) ? <Users className="w-4 h-4" /> : <Lock className="w-4 h-4" />}
                         </div>
                         <div className="flex flex-col min-w-0">
-                            <span className="text-xs font-bold text-slate-200">
+                            <span className="text-xs font-bold text-slate-800">
                                 {(step.isPublished ?? true) ? "Öğrenciye Açık" : "Öğrencide Gizli"}
                             </span>
-                            <span className="text-[10px] text-slate-400 truncate">
+                            <span className="text-[10px] text-slate-500 truncate">
                                 {(step.isPublished ?? true) 
                                     ? "Öğrenci ve öğretmen görür" 
                                     : "Sadece tahtada öğretmen görür"}
@@ -234,22 +234,22 @@ export function SlideInspector({
                         className={cn(
                             "h-8 px-2.5 text-xs font-bold rounded-xl border transition-all cursor-pointer shrink-0",
                             (step.isPublished ?? true)
-                                ? "bg-white/5 hover:bg-amber-500/10 hover:border-amber-500/30 hover:text-amber-300 text-slate-400 border-white/10"
-                                : "bg-amber-500/20 hover:bg-emerald-500/20 hover:border-emerald-500/30 hover:text-emerald-300 text-amber-300 border-amber-500/40"
+                                ? "bg-white hover:bg-amber-50 hover:border-amber-300 hover:text-amber-700 text-slate-600 border-slate-200"
+                                : "bg-amber-100 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-700 text-amber-800 border-amber-300"
                         )}
                     >
                         {(step.isPublished ?? true) ? (
                             <span className="flex items-center gap-1"><EyeOff className="w-3.5 h-3.5" /> Gizle</span>
                         ) : (
-                            <span className="flex items-center gap-1"><Eye className="w-3.5 h-3.5 text-emerald-400" /> Öğrenciye Aç</span>
+                            <span className="flex items-center gap-1"><Eye className="w-3.5 h-3.5 text-emerald-600" /> Öğrenciye Aç</span>
                         )}
                     </Button>
                 </div>
 
                 {/* ══ AI İLE BU SLAYTI DÜZENLE KUTUSU ══ */}
-                <div className="p-3 rounded-2xl bg-gradient-to-br from-indigo-950/80 via-slate-900/90 to-purple-950/80 border border-indigo-500/30 space-y-2">
-                    <div className="flex items-center gap-1.5 text-xs font-black text-indigo-300">
-                        <Sparkles className="w-3.5 h-3.5 text-yellow-300 animate-pulse" />
+                <div className="p-3 rounded-2xl bg-gradient-to-br from-indigo-50/90 via-white to-purple-50/90 border-2 border-indigo-200/80 space-y-2">
+                    <div className="flex items-center gap-1.5 text-xs font-black text-indigo-700">
+                        <Sparkles className="w-3.5 h-3.5 text-indigo-600" />
                         <span>AI ile Bu Slaytı Geliştir</span>
                     </div>
 
@@ -264,7 +264,7 @@ export function SlideInspector({
                                 }
                             }}
                             placeholder="Örn: Konuyla ilgili Arapça ayet ve mealini ekle..."
-                            className="bg-slate-950/90 border-white/15 text-xs text-white placeholder:text-slate-500 h-8 rounded-xl flex-1"
+                            className="bg-white border-indigo-200 text-xs text-slate-900 placeholder:text-slate-400 h-8 rounded-xl flex-1 focus:border-indigo-500"
                         />
                         <Button
                             size="sm"
@@ -280,16 +280,17 @@ export function SlideInspector({
                     {/* Hızlı AI Komut Çipleri */}
                     <div className="flex flex-wrap gap-1 pt-1">
                         {[
-                            "Konuyla ilgili Arapça ayet ve Türkçe mealini ekle",
-                            "Daha akıcı ve sade bir üslupla yeniden yaz",
-                            "Deftere yazılacak maddeler halinde özetle",
-                            "Seçenekleri ve çeldiricileri daha kaliteli yap",
+                            "Kısalt ve öğrenci seviyesine uygun sadeleştir",
+                            "Konuyla ilgili Arapça ayet/hadis ve meal ekle",
+                            "Deftere yazılacak özet maddeler çıkar",
+                            "Çeldiricileri ve açıklamaları güçlendir",
                         ].map((chip, idx) => (
                             <button
                                 key={idx}
                                 type="button"
+                                disabled={isAiRefining}
                                 onClick={() => handleAiRefine(chip)}
-                                className="text-[10px] px-2 py-1 rounded-lg bg-slate-950/80 hover:bg-indigo-950 border border-white/10 hover:border-indigo-400 text-slate-300 hover:text-white transition-colors cursor-pointer text-left"
+                                className="text-[10px] font-semibold px-2 py-1 rounded-lg bg-white hover:bg-indigo-50 border border-indigo-200 hover:border-indigo-400 text-slate-700 hover:text-indigo-800 transition-colors cursor-pointer text-left disabled:opacity-50"
                             >
                                 ✨ {chip}
                             </button>
@@ -303,26 +304,26 @@ export function SlideInspector({
                     {step.type === 'topicOutline' && (
                         <div className="space-y-4">
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-blue-400 font-bold">ℹ️ Açıklama / Alt Başlık</Label>
+                                <Label className="text-xs text-blue-700 font-bold">ℹ️ Açıklama / Alt Başlık</Label>
                                 <Input
                                     value={(step as TopicOutlineStep).description || ''}
                                     onChange={e => handleFieldChange('description', e.target.value)}
                                     placeholder="Örn: Bu derste öğreneceğimiz ana başlıklar..."
-                                    className="bg-slate-950 border-white/10 text-xs"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs"
                                 />
                             </div>
 
                             <div className="space-y-2 pt-1">
                                 <div className="flex items-center justify-between">
-                                    <Label className="text-xs text-blue-300 font-bold uppercase tracking-wider flex items-center gap-1">
-                                        <Layers className="w-3.5 h-3.5 text-blue-400" />
+                                    <Label className="text-xs text-blue-700 font-bold uppercase tracking-wider flex items-center gap-1">
+                                        <Layers className="w-3.5 h-3.5 text-blue-600" />
                                         Başlık Kartları ({((step as TopicOutlineStep).items || []).length})
                                     </Label>
                                     <Button
                                         type="button"
                                         size="sm"
                                         variant="outline"
-                                        className="h-7 text-xs border-blue-500/30 text-blue-400 hover:bg-blue-500/10 gap-1"
+                                        className="h-7 text-xs border-blue-200 text-blue-700 hover:bg-blue-50 gap-1 cursor-pointer"
                                         onClick={() => {
                                             const items = ((step as TopicOutlineStep).items || []);
                                             const nextNum = items.length + 1;
@@ -341,8 +342,8 @@ export function SlideInspector({
                                         const title = typeof item === 'string' ? item : item.title;
                                         const num = (typeof item === 'object' && item.number) ? item.number : idx + 1;
                                         return (
-                                            <div key={idx} className="flex items-center gap-2 p-2 rounded-xl bg-slate-900/80 border border-white/10">
-                                                <div className="w-7 h-7 rounded-lg bg-blue-500/20 border border-blue-500/30 flex items-center justify-center text-blue-400 font-black text-xs shrink-0">
+                                            <div key={idx} className="flex items-center gap-2 p-2 rounded-xl bg-slate-50 border-slate-200 border">
+                                                <div className="w-7 h-7 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-700 font-black text-xs shrink-0">
                                                     {num}
                                                 </div>
                                                 <Input
@@ -354,7 +355,7 @@ export function SlideInspector({
                                                         handleFieldChange('items', items);
                                                     }}
                                                     placeholder="Başlık..."
-                                                    className="bg-slate-950 border-white/10 text-xs h-8 flex-1"
+                                                    className="bg-white border-slate-200 text-slate-900 text-xs h-8 flex-1"
                                                 />
                                                 <Button
                                                     type="button"
@@ -385,30 +386,30 @@ export function SlideInspector({
                     {step.type === 'hookQuestion' && (
                         <div className="space-y-3">
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-amber-400 font-bold">🏷️ Üst Rozet / Etiket</Label>
+                                <Label className="text-xs text-amber-700 font-bold">🏷️ Üst Rozet / Etiket</Label>
                                 <Input
                                     value={(step as HookQuestionStep).tag || ''}
                                     onChange={e => handleFieldChange('tag', e.target.value)}
                                     placeholder="Örn: 🤔 Derse Başlarken: Bir Düşünelim!"
-                                    className="bg-slate-950 border-white/10 text-xs"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs"
                                 />
                             </div>
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-slate-300 font-bold">❓ Giriş & Merak Sorusu Metni</Label>
+                                <Label className="text-xs text-slate-700 font-bold">❓ Giriş & Merak Sorusu Metni</Label>
                                 <Textarea
                                     value={(step as HookQuestionStep).question || ''}
                                     onChange={e => handleFieldChange('question', e.target.value)}
                                     placeholder="Dikkat çekici soru metnini yazın..."
-                                    className="bg-slate-950 border-white/10 min-h-[90px] text-xs font-semibold"
+                                    className="bg-white border-slate-200 text-slate-900 min-h-[90px] text-xs font-semibold"
                                 />
                             </div>
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-amber-300 font-bold">💡 Tartışma & Düşünme İpucu</Label>
+                                <Label className="text-xs text-amber-700 font-bold">💡 Tartışma & Düşünme İpucu</Label>
                                 <Textarea
                                     value={(step as HookQuestionStep).thoughtStarter || ''}
                                     onChange={e => handleFieldChange('thoughtStarter', e.target.value)}
                                     placeholder="Öğrencilerin tartışması için ipucu..."
-                                    className="bg-slate-950 border-white/10 min-h-[70px] text-xs"
+                                    className="bg-white border-slate-200 text-slate-900 min-h-[70px] text-xs"
                                 />
                             </div>
                         </div>
@@ -418,17 +419,17 @@ export function SlideInspector({
                     {step.type === 'notebookNote' && (
                         <div className="space-y-3">
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-emerald-400 font-bold">✏️ Defter Başlığı</Label>
+                                <Label className="text-xs text-emerald-700 font-bold">✏️ Defter Başlığı</Label>
                                 <Input
                                     value={(step as NotebookNoteStep).noteTitle || ''}
                                     onChange={e => handleFieldChange('noteTitle', e.target.value)}
                                     placeholder="Örn: Dersin En Önemli Özet Maddeleri"
-                                    className="bg-slate-950 border-white/10 text-xs font-bold"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs font-bold"
                                 />
                             </div>
                             <div className="space-y-2">
                                 <div className="flex items-center justify-between">
-                                    <Label className="text-xs text-slate-300 font-bold">Deftere Yazılacak Maddeler</Label>
+                                    <Label className="text-xs text-slate-700 font-bold">Deftere Yazılacak Maddeler</Label>
                                     <Button
                                         size="sm"
                                         type="button"
@@ -440,17 +441,17 @@ export function SlideInspector({
                                 </div>
                                 {((step as NotebookNoteStep).notes || []).map((note, nIdx) => (
                                     <div key={nIdx} className="flex items-center gap-1.5">
-                                        <span className="text-[10px] font-mono text-emerald-400 w-4">{nIdx + 1}.</span>
+                                        <span className="text-[10px] font-mono text-emerald-700 w-4">{nIdx + 1}.</span>
                                         <Input
                                             value={note}
                                             onChange={e => handleArrayChange('notes', nIdx, null, e.target.value)}
-                                            className="bg-slate-950 border-white/10 text-xs flex-1 h-8"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs flex-1 h-8"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('notes', nIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -464,16 +465,16 @@ export function SlideInspector({
                     {step.type === 'categoryTable' && (
                         <div className="space-y-3">
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-teal-400 font-bold">Tablo Başlığı</Label>
+                                <Label className="text-xs text-teal-700 font-bold">Tablo Başlığı</Label>
                                 <Input
                                     value={(step as CategoryTableStep).tableTitle || ''}
                                     onChange={e => handleFieldChange('tableTitle', e.target.value)}
-                                    className="bg-slate-950 border-white/10 text-xs font-bold"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs font-bold"
                                 />
                             </div>
                             <div className="space-y-2">
                                 <div className="flex items-center justify-between">
-                                    <Label className="text-xs text-slate-300 font-bold">Kategoriler / Sütunlar</Label>
+                                    <Label className="text-xs text-slate-700 font-bold">Kategoriler / Sütunlar</Label>
                                     <Button
                                         size="sm"
                                         type="button"
@@ -484,19 +485,19 @@ export function SlideInspector({
                                     </Button>
                                 </div>
                                 {((step as CategoryTableStep).categories || []).map((cat, cIdx) => (
-                                    <div key={cIdx} className="p-2.5 rounded-xl bg-slate-900 border border-white/10 space-y-2">
+                                    <div key={cIdx} className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
                                         <div className="flex items-center justify-between gap-2">
                                             <Input
                                                 value={cat.name}
                                                 onChange={e => handleArrayChange('categories', cIdx, 'name', e.target.value)}
                                                 placeholder="Kategori Adı"
-                                                className="bg-slate-950 border-white/10 text-xs font-bold h-7 flex-1"
+                                                className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7 flex-1"
                                             />
                                             <Button
                                                 variant="ghost"
                                                 size="icon"
                                                 onClick={() => handleRemoveItemFromArray('categories', cIdx)}
-                                                className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                                className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                             >
                                                 <Trash2 className="h-3 w-3" />
                                             </Button>
@@ -505,7 +506,7 @@ export function SlideInspector({
                                             value={(cat.items || []).join('\n')}
                                             onChange={e => handleArrayChange('categories', cIdx, 'items', e.target.value.split('\n').filter(Boolean))}
                                             placeholder="Her satıra bir madde yazın..."
-                                            className="bg-slate-950 border-white/10 text-xs min-h-[60px]"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs min-h-[60px]"
                                         />
                                     </div>
                                 ))}
@@ -517,7 +518,7 @@ export function SlideInspector({
                     {step.type === 'processFlow' && (
                         <div className="space-y-3">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-blue-400 font-bold">Aşama & Yol Haritası</Label>
+                                <Label className="text-xs text-blue-700 font-bold">Aşama & Yol Haritası</Label>
                                 <Button
                                     size="sm"
                                     type="button"
@@ -531,20 +532,20 @@ export function SlideInspector({
                                 </Button>
                             </div>
                             {((step as ProcessFlowStep).steps || []).map((st, sIdx) => (
-                                <div key={sIdx} className="p-2.5 rounded-xl bg-slate-900 border border-white/10 space-y-1.5">
+                                <div key={sIdx} className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                                     <div className="flex items-center gap-1.5">
-                                        <span className="text-[10px] font-black text-blue-400 font-mono">#{sIdx + 1}</span>
+                                        <span className="text-[10px] font-black text-blue-700 font-mono">#{sIdx + 1}</span>
                                         <Input
                                             value={st.title}
                                             onChange={e => handleArrayChange('steps', sIdx, 'title', e.target.value)}
                                             placeholder="Aşama Başlığı"
-                                            className="bg-slate-950 border-white/10 text-xs font-bold h-7 flex-1"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7 flex-1"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('steps', sIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -553,7 +554,7 @@ export function SlideInspector({
                                         value={st.description}
                                         onChange={e => handleArrayChange('steps', sIdx, 'description', e.target.value)}
                                         placeholder="Aşama açıklaması..."
-                                        className="bg-slate-950 border-white/10 text-xs min-h-[50px]"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs min-h-[50px]"
                                     />
                                 </div>
                             ))}
@@ -564,16 +565,16 @@ export function SlideInspector({
                     {step.type === 'mcq' && (
                         <div className="space-y-3">
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-violet-400 font-bold">Soru Metni</Label>
+                                <Label className="text-xs text-violet-700 font-bold">Soru Metni</Label>
                                 <Textarea
                                     value={(step as McqStep).question || ''}
                                     onChange={e => handleFieldChange('question', e.target.value)}
                                     placeholder="Soru metnini yazın..."
-                                    className="bg-slate-950 border-white/10 text-xs min-h-[80px]"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs min-h-[80px]"
                                 />
                             </div>
                             <div className="space-y-2">
-                                <Label className="text-xs text-slate-300 font-bold">Seçenekler (Doğru olanı işaretleyin)</Label>
+                                <Label className="text-xs text-slate-700 font-bold">Seçenekler (Doğru olanı işaretleyin)</Label>
                                 {((step as McqStep).options || []).map((opt, oIdx) => {
                                     const letter = String.fromCharCode(65 + oIdx);
                                     const isCorrect = (step as McqStep).correctAnswer === opt;
@@ -584,7 +585,7 @@ export function SlideInspector({
                                                 onClick={() => handleFieldChange('correctAnswer', opt)}
                                                 className={cn(
                                                     "w-7 h-7 rounded-lg text-xs font-black flex items-center justify-center border transition-all cursor-pointer",
-                                                    isCorrect ? "bg-emerald-500 text-white border-emerald-400" : "bg-slate-900 text-slate-400 border-white/10"
+                                                    isCorrect ? "bg-emerald-500 text-white border-emerald-400" : "bg-slate-100 text-slate-600 border-slate-200"
                                                 )}
                                                 title="Doğru Cevap Olarak İşaretle"
                                             >
@@ -601,7 +602,7 @@ export function SlideInspector({
                                                         handleFieldChange('correctAnswer', e.target.value);
                                                     }
                                                 }}
-                                                className="bg-slate-950 border-white/10 text-xs h-8 flex-1"
+                                                className="bg-white border-slate-200 text-slate-900 text-xs h-8 flex-1"
                                             />
                                         </div>
                                     );
@@ -614,23 +615,23 @@ export function SlideInspector({
                     {step.type === 'tf' && (
                         <div className="space-y-3">
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-rose-400 font-bold">İfade Metni</Label>
+                                <Label className="text-xs text-rose-700 font-bold">İfade Metni</Label>
                                 <Textarea
                                     value={(step as TfStep).statement || ''}
                                     onChange={e => handleFieldChange('statement', e.target.value)}
                                     placeholder="Doğru/Yanlış ifadesini yazın..."
-                                    className="bg-slate-950 border-white/10 text-xs min-h-[80px]"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs min-h-[80px]"
                                 />
                             </div>
                             <div className="space-y-1.5">
-                                <Label className="text-xs text-slate-300 font-bold">Doğru Cevap</Label>
+                                <Label className="text-xs text-slate-700 font-bold">Doğru Cevap</Label>
                                 <div className="flex gap-2">
                                     <button
                                         type="button"
                                         onClick={() => handleFieldChange('isTrue', true)}
                                         className={cn(
                                             "flex-1 py-2 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 cursor-pointer",
-                                            (step as TfStep).isTrue ? "bg-emerald-600 text-white border-emerald-400" : "bg-slate-900 text-slate-400 border-white/10"
+                                            (step as TfStep).isTrue ? "bg-emerald-600 text-white border-emerald-400" : "bg-slate-100 text-slate-600 border-slate-200"
                                         )}
                                     >
                                         <CheckCircle2 className="w-4 h-4" /> Doğru
@@ -640,7 +641,7 @@ export function SlideInspector({
                                         onClick={() => handleFieldChange('isTrue', false)}
                                         className={cn(
                                             "flex-1 py-2 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 cursor-pointer",
-                                            !(step as TfStep).isTrue ? "bg-rose-600 text-white border-rose-400" : "bg-slate-900 text-slate-400 border-white/10"
+                                            !(step as TfStep).isTrue ? "bg-rose-600 text-white border-rose-400" : "bg-slate-100 text-slate-600 border-slate-200"
                                         )}
                                     >
                                         <XCircle className="w-4 h-4" /> Yanlış
@@ -654,12 +655,12 @@ export function SlideInspector({
                     {step.type === 'content' && (
                         <div className="space-y-3">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-sky-400 font-bold">Metin & Cümleler</Label>
+                                <Label className="text-xs text-sky-700 font-bold">Metin & Cümleler</Label>
                                 <Button
                                     size="sm"
                                     variant="outline"
                                     onClick={() => setContentMode(m => m === 'list' ? 'raw' : 'list')}
-                                    className="h-6 text-[10px] border-white/10 bg-slate-950 text-slate-300"
+                                    className="h-6 text-[10px] border-slate-200 bg-white text-slate-700 hover:bg-slate-100"
                                 >
                                     {contentMode === 'list' ? '📝 Kod / HTML' : '✨ Cümle Listesi'}
                                 </Button>
@@ -669,7 +670,7 @@ export function SlideInspector({
                                 <div className="space-y-2">
                                     {parseSentences((step as any).content || '').map((sent, sIdx, arr) => (
                                         <div key={sIdx} className="flex items-start gap-1.5">
-                                            <span className="text-[10px] font-mono text-sky-400 w-4 pt-2">{sIdx + 1}.</span>
+                                            <span className="text-[10px] font-mono text-sky-700 w-4 pt-2">{sIdx + 1}.</span>
                                             <Textarea
                                                 value={sent}
                                                 onChange={e => {
@@ -677,13 +678,13 @@ export function SlideInspector({
                                                     updated[sIdx] = e.target.value;
                                                     updateSentences(updated);
                                                 }}
-                                                className="bg-slate-950 border-white/10 text-xs min-h-[50px] flex-1"
+                                                className="bg-white border-slate-200 text-slate-900 text-xs min-h-[50px] flex-1"
                                             />
                                             <Button
                                                 variant="ghost"
                                                 size="icon"
                                                 onClick={() => updateSentences(arr.filter((_, idx) => idx !== sIdx))}
-                                                className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0 mt-1"
+                                                className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0 mt-1"
                                             >
                                                 <Trash2 className="h-3 w-3" />
                                             </Button>
@@ -693,7 +694,7 @@ export function SlideInspector({
                                         size="sm"
                                         type="button"
                                         onClick={() => updateSentences([...parseSentences((step as any).content || ''), 'Yeni açıklama cümlesi...'])}
-                                        className="w-full h-8 text-xs bg-slate-900 border border-dashed border-sky-500/30 text-sky-300 hover:bg-sky-950"
+                                        className="w-full h-8 text-xs bg-sky-50 border border-dashed border-sky-300 text-sky-700 hover:bg-sky-100"
                                     >
                                         + Yeni Cümle Ekle
                                     </Button>
@@ -703,7 +704,7 @@ export function SlideInspector({
                                     value={(step as any).content || ''}
                                     onChange={e => handleFieldChange('content', e.target.value)}
                                     placeholder="HTML etiketli metin..."
-                                    className="bg-slate-950 border-white/10 text-xs font-mono min-h-[160px]"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs font-mono min-h-[160px]"
                                 />
                             )}
                         </div>
@@ -712,12 +713,12 @@ export function SlideInspector({
                     {/* 8. htmlSlide */}
                     {step.type === 'htmlSlide' && (
                         <div className="space-y-2">
-                            <Label className="text-xs text-sky-400 font-bold">İnteraktif HTML Kodu</Label>
+                            <Label className="text-xs text-sky-700 font-bold">İnteraktif HTML Kodu</Label>
                             <Textarea
                                 value={(step as HtmlSlideStep).htmlContent || ''}
                                 onChange={e => handleFieldChange('htmlContent', e.target.value)}
                                 placeholder="HTML & CSS kodunu buraya yapıştırın..."
-                                className="bg-slate-950 border-white/10 font-mono text-xs min-h-[220px]"
+                                className="bg-white border-slate-200 text-slate-900 font-mono text-xs min-h-[220px]"
                             />
                         </div>
                     )}
@@ -726,7 +727,7 @@ export function SlideInspector({
                     {step.type === 'flashcard' && (
                         <div className="space-y-2">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-emerald-400 font-bold">Bilgi Kartları</Label>
+                                <Label className="text-xs text-emerald-700 font-bold">Bilgi Kartları</Label>
                                 <Button
                                     size="sm"
                                     type="button"
@@ -737,19 +738,19 @@ export function SlideInspector({
                                 </Button>
                             </div>
                             {((step as FlashcardStep).cards || []).map((card, cIdx) => (
-                                <div key={cIdx} className="p-2 rounded-xl bg-slate-900 border border-white/10 space-y-1.5">
+                                <div key={cIdx} className="p-2 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                                     <div className="flex items-center gap-1.5">
                                         <Input
                                             value={card.term}
                                             onChange={e => handleArrayChange('cards', cIdx, 'term', e.target.value)}
                                             placeholder="Ön Yüz (Terim)"
-                                            className="bg-slate-950 border-white/10 text-xs font-bold h-7 flex-1"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7 flex-1"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('cards', cIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -758,7 +759,7 @@ export function SlideInspector({
                                         value={card.definition}
                                         onChange={e => handleArrayChange('cards', cIdx, 'definition', e.target.value)}
                                         placeholder="Arka Yüz (Tanım / Açıklama)"
-                                        className="bg-slate-950 border-white/10 text-xs min-h-[45px]"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs min-h-[45px]"
                                     />
                                 </div>
                             ))}
@@ -769,7 +770,7 @@ export function SlideInspector({
                     {step.type === 'conceptExplanation' && (
                         <div className="space-y-2">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-indigo-400 font-bold">Kavram Açıklamaları</Label>
+                                <Label className="text-xs text-indigo-700 font-bold">Kavram Açıklamaları</Label>
                                 <Button
                                     size="sm"
                                     type="button"
@@ -780,19 +781,19 @@ export function SlideInspector({
                                 </Button>
                             </div>
                             {((step as any).items || []).map((item: any, iIdx: number) => (
-                                <div key={iIdx} className="p-2.5 rounded-xl bg-slate-900 border border-white/10 space-y-1.5">
+                                <div key={iIdx} className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                                     <div className="flex items-center gap-1.5">
                                         <Input
                                             value={item.concept}
                                             onChange={e => handleArrayChange('items', iIdx, 'concept', e.target.value)}
                                             placeholder="Kavram Adı"
-                                            className="bg-slate-950 border-white/10 text-xs font-bold h-7 flex-1"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7 flex-1"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('items', iIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -801,7 +802,7 @@ export function SlideInspector({
                                         value={item.definition}
                                         onChange={e => handleArrayChange('items', iIdx, 'definition', e.target.value)}
                                         placeholder="Tanım / Açıklama"
-                                        className="bg-slate-950 border-white/10 text-xs min-h-[45px]"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs min-h-[45px]"
                                     />
                                 </div>
                             ))}
@@ -812,29 +813,29 @@ export function SlideInspector({
                     {step.type === 'conceptMatrix' && (
                         <div className="space-y-3">
                             <div className="space-y-1">
-                                <Label className="text-xs text-purple-400 font-bold">Konu Başlığı</Label>
+                                <Label className="text-xs text-purple-700 font-bold">Konu Başlığı</Label>
                                 <Input
                                     value={(step as any).topicName || ''}
                                     onChange={e => handleFieldChange('topicName', e.target.value)}
                                     placeholder="Analiz edilen konu adı..."
-                                    className="bg-slate-950 border-white/10 text-xs h-8"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs h-8"
                                 />
                             </div>
                             <div className="space-y-2">
-                                <Label className="text-xs text-slate-300 font-bold">4 Kadran</Label>
+                                <Label className="text-xs text-slate-700 font-bold">4 Kadran</Label>
                                 {((step as any).quadrants || []).map((q: any, qIdx: number) => (
-                                    <div key={qIdx} className="p-2 rounded-xl bg-slate-900 border border-white/10 space-y-1.5">
+                                    <div key={qIdx} className="p-2 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                                         <Input
                                             value={q.label}
                                             onChange={e => handleArrayChange('quadrants', qIdx, 'label', e.target.value)}
                                             placeholder="Kadran Başlığı (Örn: 1. Nedir?)"
-                                            className="bg-slate-950 border-white/10 text-xs font-bold h-7"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7"
                                         />
                                         <Textarea
                                             value={q.content}
                                             onChange={e => handleArrayChange('quadrants', qIdx, 'content', e.target.value)}
                                             placeholder="Kadran içeriği..."
-                                            className="bg-slate-950 border-white/10 text-xs min-h-[45px]"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs min-h-[45px]"
                                         />
                                     </div>
                                 ))}
@@ -846,7 +847,7 @@ export function SlideInspector({
                     {(step.type === 'matching' || (step as any).type === 'conceptMatching') && (
                         <div className="space-y-2">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-amber-400 font-bold">Eşleştirme Çiftleri</Label>
+                                <Label className="text-xs text-amber-700 font-bold">Eşleştirme Çiftleri</Label>
                                 <Button
                                     size="sm"
                                     type="button"
@@ -857,19 +858,19 @@ export function SlideInspector({
                                 </Button>
                             </div>
                             {((step as any).pairs || []).map((p: any, pIdx: number) => (
-                                <div key={pIdx} className="p-2 rounded-xl bg-slate-900 border border-white/10 space-y-1.5">
+                                <div key={pIdx} className="p-2 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                                     <div className="flex items-center gap-1.5">
                                         <Input
                                             value={p.concept}
                                             onChange={e => handleArrayChange('pairs', pIdx, 'concept', e.target.value)}
                                             placeholder="Kavram / Sol Taraf"
-                                            className="bg-slate-950 border-white/10 text-xs font-bold h-7 flex-1"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7 flex-1"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('pairs', pIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -878,7 +879,7 @@ export function SlideInspector({
                                         value={p.definition}
                                         onChange={e => handleArrayChange('pairs', pIdx, 'definition', e.target.value)}
                                         placeholder="Tanım / Sağ Taraf"
-                                        className="bg-slate-950 border-white/10 text-xs min-h-[40px]"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs min-h-[40px]"
                                     />
                                 </div>
                             ))}
@@ -889,7 +890,7 @@ export function SlideInspector({
                     {step.type === 'trueFalseList' && (
                         <div className="space-y-2">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-purple-400 font-bold">Doğru / Yanlış İfadeleri</Label>
+                                <Label className="text-xs text-purple-700 font-bold">Doğru / Yanlış İfadeleri</Label>
                                 <Button
                                     size="sm"
                                     type="button"
@@ -900,20 +901,20 @@ export function SlideInspector({
                                 </Button>
                             </div>
                             {((step as any).questions || []).map((q: any, qIdx: number) => (
-                                <div key={qIdx} className="p-2.5 rounded-xl bg-slate-900 border border-white/10 space-y-2">
+                                <div key={qIdx} className="p-2.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
                                     <div className="flex items-start gap-1.5">
-                                        <span className="text-[10px] font-mono text-purple-400 pt-1">{qIdx + 1}.</span>
+                                        <span className="text-[10px] font-mono text-purple-700 pt-1">{qIdx + 1}.</span>
                                         <Textarea
                                             value={q.statement}
                                             onChange={e => handleArrayChange('questions', qIdx, 'statement', e.target.value)}
                                             placeholder="İfade metni..."
-                                            className="bg-slate-950 border-white/10 text-xs min-h-[45px] flex-1"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs min-h-[45px] flex-1"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('questions', qIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -924,7 +925,7 @@ export function SlideInspector({
                                             onClick={() => handleArrayChange('questions', qIdx, 'isTrue', true)}
                                             className={cn(
                                                 "flex-1 py-1 rounded-lg text-xs font-bold border transition-all flex items-center justify-center gap-1",
-                                                q.isTrue ? "bg-emerald-600 text-white border-emerald-400" : "bg-slate-950 text-slate-500 border-white/10"
+                                                q.isTrue ? "bg-emerald-600 text-white border-emerald-400" : "bg-slate-100 text-slate-500 border-slate-200"
                                             )}
                                         >
                                             <CheckCircle2 className="w-3 h-3" /> Doğru
@@ -934,7 +935,7 @@ export function SlideInspector({
                                             onClick={() => handleArrayChange('questions', qIdx, 'isTrue', false)}
                                             className={cn(
                                                 "flex-1 py-1 rounded-lg text-xs font-bold border transition-all flex items-center justify-center gap-1",
-                                                !q.isTrue ? "bg-rose-600 text-white border-rose-400" : "bg-slate-950 text-slate-500 border-white/10"
+                                                !q.isTrue ? "bg-rose-600 text-white border-rose-400" : "bg-slate-100 text-slate-500 border-slate-200"
                                             )}
                                         >
                                             <XCircle className="w-3 h-3" /> Yanlış
@@ -949,16 +950,16 @@ export function SlideInspector({
                     {step.type === 'fitb' && (
                         <div className="space-y-3">
                             <div className="space-y-1">
-                                <Label className="text-xs text-amber-400 font-bold">Cümle (Boşluğu _____ ile belirtin)</Label>
+                                <Label className="text-xs text-amber-700 font-bold">Cümle (Boşluğu _____ ile belirtin)</Label>
                                 <Textarea
                                     value={(step as any).sentenceWithBlank || ''}
                                     onChange={e => handleFieldChange('sentenceWithBlank', e.target.value)}
                                     placeholder="Namazın şartlarından biri _____ abdest almaktır."
-                                    className="bg-slate-950 border-white/10 text-xs min-h-[60px]"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs min-h-[60px]"
                                 />
                             </div>
                             <div className="space-y-2">
-                                <Label className="text-xs text-slate-300 font-bold">Seçenekler & Doğru Cevap</Label>
+                                <Label className="text-xs text-slate-700 font-bold">Seçenekler & Doğru Cevap</Label>
                                 {((step as any).options || []).map((opt: string, oIdx: number) => {
                                     const isCorrect = (step as any).correctAnswer === opt;
                                     return (
@@ -968,7 +969,7 @@ export function SlideInspector({
                                                 onClick={() => handleFieldChange('correctAnswer', opt)}
                                                 className={cn(
                                                     "w-7 h-7 rounded-lg text-xs font-black flex items-center justify-center border transition-all",
-                                                    isCorrect ? "bg-emerald-500 text-white border-emerald-400" : "bg-slate-900 text-slate-400 border-white/10"
+                                                    isCorrect ? "bg-emerald-500 text-white border-emerald-400" : "bg-slate-100 text-slate-600 border-slate-200"
                                                 )}
                                             >
                                                 {String.fromCharCode(65 + oIdx)}
@@ -984,7 +985,7 @@ export function SlideInspector({
                                                         handleFieldChange('correctAnswer', e.target.value);
                                                     }
                                                 }}
-                                                className="bg-slate-950 border-white/10 text-xs h-8 flex-1"
+                                                className="bg-white border-slate-200 text-slate-900 text-xs h-8 flex-1"
                                             />
                                         </div>
                                     );
@@ -997,16 +998,16 @@ export function SlideInspector({
                     {step.type === 'visual' && (
                         <div className="space-y-3">
                             <div className="space-y-1">
-                                <Label className="text-xs text-teal-400 font-bold">Görsel URL Adresi</Label>
+                                <Label className="text-xs text-teal-700 font-bold">Görsel URL Adresi</Label>
                                 <Input
                                     value={(step as any).imageUrl || ''}
                                     onChange={e => handleFieldChange('imageUrl', e.target.value)}
                                     placeholder="https://..."
-                                    className="bg-slate-950 border-white/10 text-xs h-8"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs h-8"
                                 />
                             </div>
                             {(step as any).imageUrl && (
-                                <div className="rounded-xl overflow-hidden border border-white/10 max-h-48 bg-slate-950 flex items-center justify-center">
+                                <div className="rounded-xl overflow-hidden border border-slate-200 max-h-48 bg-slate-100 flex items-center justify-center">
                                     <img src={(step as any).imageUrl} alt="Önizleme" className="max-h-48 object-contain" />
                                 </div>
                             )}
@@ -1022,7 +1023,7 @@ export function SlideInspector({
                                     value={(step as any).url || ''}
                                     onChange={e => handleFieldChange('url', e.target.value)}
                                     placeholder="https://www.youtube.com/embed/..."
-                                    className="bg-slate-950 border-white/10 text-xs h-8"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs h-8"
                                 />
                             </div>
                             <p className="text-[10px] text-slate-500">💡 YouTube için embed URL kullanınız (Örn: https://www.youtube.com/embed/VIDEO_ID)</p>
@@ -1033,12 +1034,12 @@ export function SlideInspector({
                     {step.type === 'iframe' && (
                         <div className="space-y-3">
                             <div className="space-y-1">
-                                <Label className="text-xs text-indigo-400 font-bold">Simülasyon / Web Sayfası URL</Label>
+                                <Label className="text-xs text-indigo-700 font-bold">Simülasyon / Web Sayfası URL</Label>
                                 <Input
                                     value={(step as any).url || ''}
                                     onChange={e => handleFieldChange('url', e.target.value)}
                                     placeholder="https://phet.colorado.edu/..."
-                                    className="bg-slate-950 border-white/10 text-xs h-8"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs h-8"
                                 />
                             </div>
                         </div>
@@ -1048,12 +1049,12 @@ export function SlideInspector({
                     {step.type === 'objectiveList' && (
                         <div className="space-y-2">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-yellow-400 font-bold">Öğrenme Hedefleri (Kazanımlar)</Label>
+                                <Label className="text-xs text-amber-700 font-bold">Öğrenme Hedefleri (Kazanımlar)</Label>
                                 <Button
                                     size="sm"
                                     type="button"
                                     onClick={() => handleAddItemToArray('items', 'Yeni öğrenme hedefi...')}
-                                    className="h-6 text-[10px] bg-yellow-600 text-white rounded-lg px-2"
+                                    className="h-6 text-[10px] bg-amber-600 hover:bg-amber-500 text-white rounded-lg px-2"
                                 >
                                     + Hedef Ekle
                                 </Button>
@@ -1063,13 +1064,13 @@ export function SlideInspector({
                                     <Input
                                         value={item}
                                         onChange={e => handleArrayChange('items', iIdx, null, e.target.value)}
-                                        className="bg-slate-950 border-white/10 text-xs h-8 flex-1"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs h-8 flex-1"
                                     />
                                     <Button
                                         variant="ghost"
                                         size="icon"
                                         onClick={() => handleRemoveItemFromArray('items', iIdx)}
-                                        className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                        className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                     >
                                         <Trash2 className="h-3 w-3" />
                                     </Button>
@@ -1082,7 +1083,7 @@ export function SlideInspector({
                     {step.type === 'accordion' && (
                         <div className="space-y-2">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-emerald-400 font-bold">Akordiyon Bölümleri</Label>
+                                <Label className="text-xs text-emerald-700 font-bold">Akordiyon Bölümleri</Label>
                                 <Button
                                     size="sm"
                                     type="button"
@@ -1093,19 +1094,19 @@ export function SlideInspector({
                                 </Button>
                             </div>
                             {((step as any).items || []).map((item: any, iIdx: number) => (
-                                <div key={iIdx} className="p-2 rounded-xl bg-slate-900 border border-white/10 space-y-1.5">
+                                <div key={iIdx} className="p-2 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                                     <div className="flex items-center gap-1.5">
                                         <Input
                                             value={item.title}
                                             onChange={e => handleArrayChange('items', iIdx, 'title', e.target.value)}
                                             placeholder="Bölüm Başlığı"
-                                            className="bg-slate-950 border-white/10 text-xs font-bold h-7 flex-1"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7 flex-1"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('items', iIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -1114,7 +1115,7 @@ export function SlideInspector({
                                         value={item.content}
                                         onChange={e => handleArrayChange('items', iIdx, 'content', e.target.value)}
                                         placeholder="Bölüm içeriği..."
-                                        className="bg-slate-950 border-white/10 text-xs min-h-[45px]"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs min-h-[45px]"
                                     />
                                 </div>
                             ))}
@@ -1125,21 +1126,21 @@ export function SlideInspector({
                     {step.type === 'sentenceScramble' && (
                         <div className="space-y-3">
                             <div className="space-y-1">
-                                <Label className="text-xs text-cyan-400 font-bold">Karışık Cümle (Kelimeler arası boşluk bırakın)</Label>
+                                <Label className="text-xs text-cyan-700 font-bold">Karışık Cümle (Kelimeler arası boşluk bırakın)</Label>
                                 <Input
                                     value={(step as any).scrambledSentence || ''}
                                     onChange={e => handleFieldChange('scrambledSentence', e.target.value)}
                                     placeholder="namazdır dinin direği"
-                                    className="bg-slate-950 border-white/10 text-xs h-8"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs h-8"
                                 />
                             </div>
                             <div className="space-y-1">
-                                <Label className="text-xs text-emerald-400 font-bold">Doğru Sıralı Cümle</Label>
+                                <Label className="text-xs text-emerald-700 font-bold">Doğru Sıralı Cümle</Label>
                                 <Input
                                     value={(step as any).correctSentence || ''}
                                     onChange={e => handleFieldChange('correctSentence', e.target.value)}
                                     placeholder="namaz dinin direğidir"
-                                    className="bg-slate-950 border-white/10 text-xs h-8"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs h-8"
                                 />
                             </div>
                         </div>
@@ -1149,7 +1150,7 @@ export function SlideInspector({
                     {(step.type === 'anagramGame' || step.type === 'anagramFlashcard') && (
                         <div className="space-y-2">
                             <div className="flex items-center justify-between">
-                                <Label className="text-xs text-fuchsia-400 font-bold">Anagram Kelimeleri</Label>
+                                <Label className="text-xs text-fuchsia-700 font-bold">Anagram Kelimeleri</Label>
                                 <Button
                                     size="sm"
                                     type="button"
@@ -1160,7 +1161,7 @@ export function SlideInspector({
                                 </Button>
                             </div>
                             {((step as any).cards || []).map((card: any, cIdx: number) => (
-                                <div key={cIdx} className="p-2 rounded-xl bg-slate-900 border border-white/10 space-y-1.5">
+                                <div key={cIdx} className="p-2 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
                                     <div className="flex items-center gap-1.5">
                                         <Input
                                             value={card.correctAnswer}
@@ -1170,20 +1171,20 @@ export function SlideInspector({
                                                 handleArrayChange('cards', cIdx, 'scrambledWord', scrambleAnagramWord(val));
                                             }}
                                             placeholder="Doğru Kelime"
-                                            className="bg-slate-950 border-white/10 text-xs font-bold h-7 flex-1"
+                                            className="bg-white border-slate-200 text-slate-900 text-xs font-bold h-7 flex-1"
                                         />
                                         <Input
                                             value={card.scrambledWord || ''}
                                             onChange={e => handleArrayChange('cards', cIdx, 'scrambledWord', e.target.value.toLocaleUpperCase('tr-TR'))}
                                             placeholder="Ön Yüz (Karışık)"
                                             title="Ön Yüzde Gözükecek Karışık Harfler"
-                                            className="bg-slate-950 border-white/10 text-xs font-mono text-fuchsia-300 h-7 flex-1"
+                                            className="bg-white border-slate-200 text-xs font-mono text-fuchsia-700 h-7 flex-1"
                                         />
                                         <Button
                                             variant="ghost"
                                             size="icon"
                                             onClick={() => handleRemoveItemFromArray('cards', cIdx)}
-                                            className="h-7 w-7 text-slate-500 hover:text-rose-400 p-0"
+                                            className="h-7 w-7 text-slate-500 hover:text-rose-700 p-0"
                                         >
                                             <Trash2 className="h-3 w-3" />
                                         </Button>
@@ -1192,7 +1193,7 @@ export function SlideInspector({
                                         value={card.definition}
                                         onChange={e => handleArrayChange('cards', cIdx, 'definition', e.target.value)}
                                         placeholder="Tanım / İpucu (İsteğe Bağlı)"
-                                        className="bg-slate-950 border-white/10 text-xs h-7"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs h-7"
                                     />
                                 </div>
                             ))}
@@ -1201,19 +1202,19 @@ export function SlideInspector({
                 </div>
 
                 {/* ══ ALT ÇEKMECELER: Kaynak Metin & İnteraktif HTML ══ */}
-                <div className="pt-4 space-y-2 border-t border-white/10">
+                <div className="pt-4 space-y-2 border-t border-slate-200">
                     {/* Kaynak Metin Çekmecesi */}
-                    <div className="border border-white/8 rounded-2xl bg-slate-900/40 overflow-hidden">
+                    <div className="border border-slate-200 rounded-2xl bg-slate-50/70 overflow-hidden">
                         <button
                             type="button"
                             onClick={() => setIsSourceTextOpen(v => !v)}
-                            className="w-full flex items-center justify-between p-3 hover:bg-white/5 transition-colors cursor-pointer text-left"
+                            className="w-full flex items-center justify-between p-3 hover:bg-slate-100/70 transition-colors cursor-pointer text-left"
                         >
                             <div className="flex items-center gap-2">
-                                <FileText className="w-3.5 h-3.5 text-indigo-400" />
-                                <span className="text-xs font-bold text-white">Ders Kaynak Metni</span>
+                                <FileText className="w-3.5 h-3.5 text-indigo-600" />
+                                <span className="text-xs font-bold text-slate-800">Ders Kaynak Metni</span>
                             </div>
-                            <ChevronDown className={cn("w-3.5 h-3.5 text-slate-400 transition-transform", isSourceTextOpen && "rotate-180")} />
+                            <ChevronDown className={cn("w-3.5 h-3.5 text-slate-500 transition-transform", isSourceTextOpen && "rotate-180")} />
                         </button>
                         {isSourceTextOpen && (
                             <div className="p-3 pt-0">
@@ -1221,7 +1222,7 @@ export function SlideInspector({
                                     value={sourceText}
                                     onChange={e => setSourceText(e.target.value)}
                                     placeholder="Ders kitabı metnini buraya yapıştırın..."
-                                    className="bg-slate-950 border-white/10 text-xs min-h-[140px]"
+                                    className="bg-white border-slate-200 text-slate-900 text-xs min-h-[140px]"
                                 />
                             </div>
                         )}
@@ -1229,17 +1230,17 @@ export function SlideInspector({
 
                     {/* İnteraktif HTML Çekmecesi */}
                     {setHtmlContent && (
-                        <div className="border border-white/8 rounded-2xl bg-slate-900/40 overflow-hidden">
+                        <div className="border border-slate-200 rounded-2xl bg-slate-50/70 overflow-hidden">
                             <button
                                 type="button"
                                 onClick={() => setIsTopicHtmlOpen(v => !v)}
-                                className="w-full flex items-center justify-between p-3 hover:bg-white/5 transition-colors cursor-pointer text-left"
+                                className="w-full flex items-center justify-between p-3 hover:bg-slate-100/70 transition-colors cursor-pointer text-left"
                             >
                                 <div className="flex items-center gap-2">
-                                    <FileText className="w-3.5 h-3.5 text-rose-400" />
-                                    <span className="text-xs font-bold text-white">Konu İnteraktif HTML Kodu</span>
+                                    <FileText className="w-3.5 h-3.5 text-rose-600" />
+                                    <span className="text-xs font-bold text-slate-800">Konu İnteraktif HTML Kodu</span>
                                 </div>
-                                <ChevronDown className={cn("w-3.5 h-3.5 text-slate-400 transition-transform", isTopicHtmlOpen && "rotate-180")} />
+                                <ChevronDown className={cn("w-3.5 h-3.5 text-slate-500 transition-transform", isTopicHtmlOpen && "rotate-180")} />
                             </button>
                             {isTopicHtmlOpen && (
                                 <div className="p-3 pt-0">
@@ -1247,7 +1248,7 @@ export function SlideInspector({
                                         value={htmlContent || ''}
                                         onChange={e => setHtmlContent(e.target.value)}
                                         placeholder="Konu detay sayfasında gösterilecek tam HTML kodunu girin..."
-                                        className="bg-slate-950 border-white/10 text-xs font-mono min-h-[140px]"
+                                        className="bg-white border-slate-200 text-slate-900 text-xs font-mono min-h-[140px]"
                                     />
                                 </div>
                             )}

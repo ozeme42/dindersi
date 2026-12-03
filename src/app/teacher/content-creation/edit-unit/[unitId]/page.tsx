@@ -57,6 +57,15 @@ function UnitFlowEditor() {
     const [steps, setSteps] = useState<(LessonStep & { id: string })[]>([]);
     const [sourceText, setSourceText] = useState('');
     const [htmlContent, setHtmlContent] = useState('');
+    const [savedSnapshot, setSavedSnapshot] = useState('');
+
+    const serializeUnitState = (t: string, sList: (LessonStep & { id: string })[], src: string, html: string) =>
+        JSON.stringify({
+            title: t,
+            steps: sList.map(({ id, ...rest }) => rest),
+            sourceText: src || '',
+            htmlContent: html || '',
+        });
 
     const fetchUnitData = useCallback(async () => {
         if (!courseId || !unitId) {
@@ -71,10 +80,12 @@ function UnitFlowEditor() {
 
             if (unitSnap.exists()) {
                 const unitData = { id: unitSnap.id, ...unitSnap.data() } as Unit;
+                const loadedSteps = addStableIdsToSteps(unitData.steps || []);
+                const loadedHtml = unitData.htmlContent || '';
                 
                 setTitle(unitData.title);
-                setSteps(addStableIdsToSteps(unitData.steps || []));
-                setHtmlContent(unitData.htmlContent || '');
+                setSteps(loadedSteps);
+                setHtmlContent(loadedHtml);
                 setUnit(unitData);
 
                 // Kaynak metin: Eğer ünitede doğrudan metin yoksa tüm konu metinlerini topla
@@ -90,6 +101,7 @@ function UnitFlowEditor() {
                     }
                 }
                 setSourceText(loadedSourceText);
+                setSavedSnapshot(serializeUnitState(unitData.title, loadedSteps, loadedSourceText, loadedHtml));
 
             } else {
                 toast({ title: "Hata", description: "Ünite bulunamadı.", variant: "destructive" });
@@ -106,6 +118,21 @@ function UnitFlowEditor() {
     useEffect(() => {
         fetchUnitData();
     }, [fetchUnitData]);
+
+    const hasUnsavedChanges =
+        !isLoading &&
+        savedSnapshot !== '' &&
+        serializeUnitState(title, steps, sourceText, htmlContent) !== savedSnapshot;
+
+    useEffect(() => {
+        if (!hasUnsavedChanges) return;
+        const onBeforeUnload = (e: BeforeUnloadEvent) => {
+            e.preventDefault();
+            e.returnValue = '';
+        };
+        window.addEventListener('beforeunload', onBeforeUnload);
+        return () => window.removeEventListener('beforeunload', onBeforeUnload);
+    }, [hasUnsavedChanges]);
 
     const handleRefreshSourceFromTopics = async () => {
         if (!courseId || !unitId) return;
@@ -155,6 +182,7 @@ function UnitFlowEditor() {
                 setCachedSteps(unitId, dataToSave.steps as any);
                 invalidateClientCurriculumVersion();
                 setUnit((prev) => prev ? { ...prev, ...dataToSave } : prev);
+                setSavedSnapshot(serializeUnitState(title, steps, sourceText, htmlContent));
                 toast({ title: "Başarılı", description: "Ünite akışı kaydedildi." });
             } else {
                 toast({ title: "Hata", description: result?.error || "Ünite akışı kaydedilemedi.", variant: "destructive" });
@@ -196,6 +224,7 @@ function UnitFlowEditor() {
                 setSourceText={setSourceText}
                 onSave={handleSave}
                 isSaving={isSaving}
+                hasUnsavedChanges={hasUnsavedChanges}
                 isUnitFlow={true}
                 onOpenAi={() => {
                     setIsAiOpen(true);

@@ -26,6 +26,7 @@ function TopicEditorWrapper() {
     const [htmlContent, setHtmlContent] = useState('');
     const [isLoading, setIsLoading] = useState(true);
     const [isSaving, setIsSaving] = useState(false);
+    const [savedSnapshot, setSavedSnapshot] = useState<string>('');
     
     const [isAIOpen, setIsAIOpen] = useState(false);
     const [aiTargetIndex, setAiTargetIndex] = useState<number | undefined>(undefined);
@@ -36,6 +37,13 @@ function TopicEditorWrapper() {
             id: (step as any).id || `step-${Date.now()}-${index}-${Math.random()}` 
         }));
     };
+
+    const serializeState = (sList: DraggableLessonStep[], src: string, html: string) =>
+        JSON.stringify({
+            steps: sList.map(({ id, ...rest }) => rest),
+            sourceText: src || '',
+            htmlContent: html || '',
+        });
 
     useEffect(() => {
         let isMounted = true;
@@ -52,10 +60,14 @@ function TopicEditorWrapper() {
                 if (isMounted) {
                     if (topicSnap.exists()) {
                         const topicData = { id: topicSnap.id, ...topicSnap.data() } as Topic;
+                        const loadedSteps = addIdToSteps(topicData.steps || []);
+                        const loadedSource = topicData.sourceText || '';
+                        const loadedHtml = topicData.htmlContent || '';
                         setTitle(topicData.title || '');
-                        setSteps(addIdToSteps(topicData.steps || []));
-                        setSourceText(topicData.sourceText || '');
-                        setHtmlContent(topicData.htmlContent || '');
+                        setSteps(loadedSteps);
+                        setSourceText(loadedSource);
+                        setHtmlContent(loadedHtml);
+                        setSavedSnapshot(serializeState(loadedSteps, loadedSource, loadedHtml));
                     } else {
                         toast({ title: "Hata", description: "Konu bulunamadı.", variant: "destructive" });
                     }
@@ -78,6 +90,21 @@ function TopicEditorWrapper() {
         };
     }, [courseId, unitId, topicId]);
 
+    const hasUnsavedChanges =
+        !isLoading &&
+        savedSnapshot !== '' &&
+        serializeState(steps, sourceText, htmlContent) !== savedSnapshot;
+
+    useEffect(() => {
+        if (!hasUnsavedChanges) return;
+        const onBeforeUnload = (e: BeforeUnloadEvent) => {
+            e.preventDefault();
+            e.returnValue = '';
+        };
+        window.addEventListener('beforeunload', onBeforeUnload);
+        return () => window.removeEventListener('beforeunload', onBeforeUnload);
+    }, [hasUnsavedChanges]);
+
     const handleSaveFlow = async () => {
         if (!courseId || !unitId || !topicId) return;
         setIsSaving(true);
@@ -87,6 +114,7 @@ function TopicEditorWrapper() {
             if (result?.success) {
                 setCachedSteps(topicId, stepsToSave as any);
                 invalidateClientCurriculumVersion();
+                setSavedSnapshot(serializeState(steps, sourceText, htmlContent));
                 toast({ title: "Başarılı", description: "Ders akışı başarıyla kaydedildi." });
             } else {
                 toast({ title: "Hata", description: result?.error || "Ders akışı kaydedilemedi.", variant: "destructive" });
@@ -119,15 +147,15 @@ function TopicEditorWrapper() {
 
     if (isLoading) {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950">
-                <Loader2 className="h-16 w-16 animate-spin text-purple-500" />
+            <div className="flex h-screen items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]">
+                <Loader2 className="h-14 w-14 animate-spin text-indigo-600" />
             </div>
         );
     }
     
     if (!courseId || !unitId || !topicId) {
         return (
-            <div className="flex h-screen items-center justify-center bg-slate-950 text-red-400 font-bold">
+            <div className="flex h-screen items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-rose-600 font-bold">
                 Geçersiz URL. Lütfen içerik yönetimi sayfasından bir konu seçin.
             </div>
         );
@@ -142,6 +170,7 @@ function TopicEditorWrapper() {
                 htmlContent={htmlContent} setHtmlContent={setHtmlContent}
                 onSave={handleSaveFlow}
                 isSaving={isSaving}
+                hasUnsavedChanges={hasUnsavedChanges}
                 onOpenAi={(idx) => {
                     setAiTargetIndex(idx);
                     setTimeout(() => setIsAIOpen(true), 10);
@@ -164,7 +193,7 @@ function TopicEditorWrapper() {
 
 export default function Page() {
     return (
-        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-slate-950"><Loader2 className="h-12 w-12 animate-spin text-purple-500" /></div>}>
+        <Suspense fallback={<div className="flex h-screen items-center justify-center bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff]"><Loader2 className="h-12 w-12 animate-spin text-indigo-600" /></div>}>
             <TopicEditorWrapper />
         </Suspense>
     );
