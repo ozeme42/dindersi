@@ -275,6 +275,7 @@ export function BookReadingTester({
     // Görünüm & Yakınlaştırma State'leri
     const [zoomLevel, setZoomLevel] = useState<number>(1.0);
     const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+    const [isImageFullscreen, setIsImageFullscreen] = useState<boolean>(false);
     const [themeMode, setThemeMode] = useState<'paper' | 'dark' | 'light'>('paper');
     const [showRuler, setShowRuler] = useState<boolean>(false);
     const [rulerTopPercent, setRulerTopPercent] = useState<number>(25);
@@ -665,6 +666,12 @@ export function BookReadingTester({
         if (!isOpen) return;
 
         const handleKeyDown = (e: KeyboardEvent) => {
+            if (e.key === 'Escape' && isImageFullscreen) {
+                e.preventDefault();
+                e.stopPropagation();
+                setIsImageFullscreen(false);
+                return;
+            }
             if (e.key === 'Escape' && isStudentPickerOpen) {
                 e.stopPropagation();
                 setIsStudentPickerOpen(false);
@@ -691,10 +698,21 @@ export function BookReadingTester({
 
         window.addEventListener('keydown', handleKeyDown, true);
         return () => window.removeEventListener('keydown', handleKeyDown, true);
-    }, [isOpen, showRuler, isStudentPickerOpen, currentStudentIndex, allStudents]);
+    }, [isOpen, showRuler, isStudentPickerOpen, isImageFullscreen, currentStudentIndex, allStudents]);
 
     return (
-        <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
+        <Dialog
+            open={isOpen}
+            onOpenChange={(open) => {
+                if (!open) {
+                    if (isImageFullscreen) {
+                        setIsImageFullscreen(false);
+                        return;
+                    }
+                    onClose();
+                }
+            }}
+        >
             <DialogContent
                 ref={modalRef}
                 className={cn(
@@ -1077,6 +1095,18 @@ export function BookReadingTester({
                                             <RotateCcw className="w-3 h-3" />
                                         </button>
                                         </div>
+                                        {!imgLoadFailed && (
+                                            <Button
+                                                type="button"
+                                                size="sm"
+                                                onClick={() => setIsImageFullscreen(true)}
+                                                className="h-7 px-2.5 rounded-xl font-bold text-[10px] bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1 cursor-pointer shadow-xs"
+                                                title="Sayfa görselini tam ekranda büyüt (veya görsele çift tıklayın)"
+                                            >
+                                                <Maximize2 className="w-3 h-3" />
+                                                <span>Görseli Tam Ekran Yap</span>
+                                            </Button>
+                                        )}
                                     </div>
                                 ) : (
                                     <div className={cn("flex items-center gap-1 px-2 py-0.5 rounded-xl border", isLightUI ? "bg-slate-100 border-slate-200 text-slate-700" : "bg-white/5 border-white/10")}>
@@ -1255,17 +1285,35 @@ export function BookReadingTester({
                                     style={{ transform: `scale(${zoomLevel})`, transformOrigin: 'top center' }}
                                 >
                                     {!imgLoadFailed ? (
-                                        <img
-                                            src={imgSrc}
-                                            alt={currentPage.title}
-                                            onError={handleImageError}
-                                            className={cn(
-                                                "h-auto max-h-[82vh] w-auto max-w-full object-contain rounded-xl shadow-2xl border-2 pointer-events-none select-none transition-all",
-                                                themeMode === 'paper' ? "border-amber-900/10 shadow-amber-950/20" :
-                                                themeMode === 'light' ? "border-slate-200 shadow-slate-900/10" :
-                                                "border-white/10 shadow-black/80 invert-[0.92] hue-rotate-180 contrast-125"
-                                            )}
-                                        />
+                                        <div
+                                            className="relative group/img cursor-zoom-in"
+                                            onDoubleClick={() => setIsImageFullscreen(true)}
+                                            title="Tam ekranda açmak için çift tıklayın veya sağ üstteki butona basın"
+                                        >
+                                            <img
+                                                src={imgSrc}
+                                                alt={currentPage.title}
+                                                onError={handleImageError}
+                                                className={cn(
+                                                    "h-auto max-h-[82vh] w-auto max-w-full object-contain rounded-xl shadow-2xl border-2 select-none transition-all",
+                                                    themeMode === 'paper' ? "border-amber-900/10 shadow-amber-950/20" :
+                                                    themeMode === 'light' ? "border-slate-200 shadow-slate-900/10" :
+                                                    "border-white/10 shadow-black/80 invert-[0.92] hue-rotate-180 contrast-125"
+                                                )}
+                                            />
+                                            <button
+                                                type="button"
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    setIsImageFullscreen(true);
+                                                }}
+                                                className="absolute top-3 right-3 px-2.5 py-1.5 rounded-xl bg-slate-950/75 hover:bg-slate-950 text-white text-[11px] font-bold flex items-center gap-1.5 shadow-lg backdrop-blur-md opacity-85 group-hover/img:opacity-100 transition-all cursor-pointer border border-white/20"
+                                                title="Görseli Tam Ekran Aç"
+                                            >
+                                                <Maximize2 className="w-3.5 h-3.5" />
+                                                <span>Tam Ekran</span>
+                                            </button>
+                                        </div>
                                     ) : null}
 
                                     {/* Resim Yüklenemezse veya Yoksa Gösterilen Doğrudan Firebase Yükleme Paneli */}
@@ -1926,6 +1974,181 @@ export function BookReadingTester({
                         isLight={isLightUI}
                         className={className}
                     />
+                )}
+
+                {/* GÖRSEL TAM EKRAN MODU (LIGHTBOX / AKILLI TAHTA SUNUMU) */}
+                {isImageFullscreen && !imgLoadFailed && imgSrc && (
+                    <div
+                        className={cn(
+                            "fixed inset-0 z-[150] flex flex-col overflow-hidden select-none",
+                            themeMode === 'paper'
+                                ? "bg-[#f9f5ea] text-slate-900"
+                                : themeMode === 'light'
+                                    ? "bg-white text-slate-900"
+                                    : "bg-[#060913] text-white"
+                        )}
+                    >
+                        {/* Üst Kontrol Çubuğu */}
+                        <div className={cn(
+                            "px-4 py-2.5 border-b flex items-center justify-between gap-2 flex-wrap shrink-0 backdrop-blur-xl",
+                            themeMode === 'dark'
+                                ? "bg-slate-950/85 border-white/10"
+                                : "bg-white/90 border-slate-200 shadow-xs"
+                        )}>
+                            <div className="flex items-center gap-2 min-w-0">
+                                {(() => {
+                                    const currentIdx = availablePagesForGrade.findIndex(p => p.id === currentPage.id);
+                                    const prevPage = currentIdx > 0 ? availablePagesForGrade[currentIdx - 1] : null;
+                                    const nextPage = currentIdx >= 0 && currentIdx < availablePagesForGrade.length - 1 ? availablePagesForGrade[currentIdx + 1] : null;
+                                    return (
+                                        <div className={cn("flex items-center gap-1 p-0.5 rounded-xl border shrink-0", themeMode === 'dark' ? "bg-white/5 border-white/10" : "bg-slate-100 border-slate-200")}>
+                                            <button
+                                                type="button"
+                                                disabled={!prevPage}
+                                                onClick={() => prevPage && setSelectedPageId(prevPage.id)}
+                                                className="p-1.5 rounded-lg cursor-pointer disabled:opacity-30 hover:bg-black/5 dark:hover:bg-white/10"
+                                                title="Önceki Sayfa"
+                                            >
+                                                <ChevronLeft className="w-4 h-4" />
+                                            </button>
+                                            <button
+                                                type="button"
+                                                disabled={!nextPage}
+                                                onClick={() => nextPage && setSelectedPageId(nextPage.id)}
+                                                className="p-1.5 rounded-lg cursor-pointer disabled:opacity-30 hover:bg-black/5 dark:hover:bg-white/10"
+                                                title="Sonraki Sayfa"
+                                            >
+                                                <ChevronRight className="w-4 h-4" />
+                                            </button>
+                                        </div>
+                                    );
+                                })()}
+                                <Badge className="bg-emerald-600 text-white font-black text-xs px-2.5 py-0.5 shrink-0">
+                                    {currentPage.grade}. Sınıf • Sayfa {currentPage.pageNumber}
+                                </Badge>
+                                <span className="font-black text-sm truncate">{currentPage.title}</span>
+                            </div>
+
+                            <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+                                <Button
+                                    type="button"
+                                    size="sm"
+                                    variant="outline"
+                                    onClick={() => setShowRuler(prev => !prev)}
+                                    className={cn(
+                                        "h-8 px-2.5 rounded-xl text-xs font-bold cursor-pointer",
+                                        showRuler ? "bg-amber-500/20 border-amber-500 text-amber-700 dark:text-amber-300" : ""
+                                    )}
+                                    title="Satır Takip Cetveli (↑ / ↓)"
+                                >
+                                    <AlignJustify className="w-3.5 h-3.5 mr-1" />
+                                    Cetvel
+                                </Button>
+
+                                <div className={cn("flex items-center p-0.5 rounded-xl border", themeMode === 'dark' ? "bg-white/5 border-white/10" : "bg-slate-100 border-slate-200")}>
+                                    {([
+                                        { id: 'paper', label: 'Kağıt' },
+                                        { id: 'light', label: 'Aydınlık' },
+                                        { id: 'dark', label: 'Koyu' }
+                                    ] as const).map((t) => (
+                                        <button
+                                            key={t.id}
+                                            type="button"
+                                            onClick={() => setThemeMode(t.id)}
+                                            className={cn(
+                                                "px-2 py-1 rounded-lg text-[11px] font-bold cursor-pointer transition-all",
+                                                themeMode === t.id
+                                                    ? "bg-emerald-600 text-white shadow-xs"
+                                                    : "opacity-70 hover:opacity-100"
+                                            )}
+                                        >
+                                            {t.label}
+                                        </button>
+                                    ))}
+                                </div>
+
+                                <div className={cn("flex items-center gap-1 px-2 py-0.5 rounded-xl border", themeMode === 'dark' ? "bg-white/5 border-white/10" : "bg-slate-100 border-slate-200")}>
+                                    <button
+                                        type="button"
+                                        onClick={() => setZoomLevel(prev => Math.max(0.7, prev - 0.15))}
+                                        className="p-1 cursor-pointer hover:opacity-80"
+                                        title="Uzaklaştır"
+                                    >
+                                        <ZoomOut className="w-4 h-4" />
+                                    </button>
+                                    <span className="text-xs font-mono font-black w-11 text-center">
+                                        %{Math.round(zoomLevel * 100)}
+                                    </span>
+                                    <button
+                                        type="button"
+                                        onClick={() => setZoomLevel(prev => Math.min(2.8, prev + 0.15))}
+                                        className="p-1 cursor-pointer hover:opacity-80"
+                                        title="Yakınlaştır"
+                                    >
+                                        <ZoomIn className="w-4 h-4" />
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => setZoomLevel(1.0)}
+                                        className="p-1 cursor-pointer hover:opacity-80"
+                                        title="Sıfırla"
+                                    >
+                                        <RotateCcw className="w-3.5 h-3.5" />
+                                    </button>
+                                </div>
+
+                                <Button
+                                    type="button"
+                                    size="sm"
+                                    variant="outline"
+                                    onClick={toggleFullscreen}
+                                    className="h-8 px-2.5 rounded-xl text-xs font-bold cursor-pointer"
+                                    title="Tarayıcıyı tam ekran yap / çık"
+                                >
+                                    {isFullscreen ? <Minimize2 className="w-3.5 h-3.5 mr-1" /> : <Maximize2 className="w-3.5 h-3.5 mr-1" />}
+                                    <span>{isFullscreen ? 'Pencere' : 'Ekranı Kapla'}</span>
+                                </Button>
+
+                                <Button
+                                    type="button"
+                                    size="sm"
+                                    onClick={() => setIsImageFullscreen(false)}
+                                    className="h-8 px-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs cursor-pointer shadow-sm"
+                                >
+                                    <X className="w-4 h-4 mr-1" />
+                                    Kapat (ESC)
+                                </Button>
+                            </div>
+                        </div>
+
+                        {/* Tam Ekran Görsel Alanı */}
+                        <div className="relative flex-1 min-h-0 overflow-auto p-3 sm:p-5 flex items-center justify-center">
+                            {showRuler && (
+                                <div
+                                    className="absolute left-0 right-0 z-30 pointer-events-none transition-all duration-150"
+                                    style={{ top: `${rulerTopPercent}%` }}
+                                >
+                                    <div className="h-16 sm:h-20 w-full bg-amber-400/25 border-y-2 border-amber-500 shadow-[0_0_25px_rgba(245,158,11,0.3)]" />
+                                </div>
+                            )}
+
+                            <div
+                                className="flex items-center justify-center transition-transform duration-200"
+                                style={{ transform: `scale(${zoomLevel})`, transformOrigin: 'top center' }}
+                            >
+                                <img
+                                    src={imgSrc}
+                                    alt={currentPage.title}
+                                    className={cn(
+                                        "max-h-[calc(100vh-88px)] w-auto max-w-full object-contain rounded-xl shadow-2xl border-2 select-none",
+                                        themeMode === 'paper' ? "border-amber-900/15" :
+                                        themeMode === 'light' ? "border-slate-200" :
+                                        "border-white/15 invert-[0.92] hue-rotate-180 contrast-125"
+                                    )}
+                                />
+                            </div>
+                        </div>
+                    </div>
                 )}
             </DialogContent>
         </Dialog>
