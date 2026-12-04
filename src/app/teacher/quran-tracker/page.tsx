@@ -469,22 +469,23 @@ export default function QuranTrackerPage() {
         }
     }, [className, bookPages]);
 
-    // MEB Kitap Okuma Canlı Testini Başlat (Öğrencinin kaldığı sayfadan devam eder)
+    // MEB Kitap Okuma Canlı Testini Başlat (Öğrencinin kaldığı sayfadan devam eder; öğrenci seçili değilse önizleme/görsel modunda açar)
     const handleOpenBookTester = (pageId?: string, student?: UserProfile) => {
-        const activeStudent = student || (filteredStudents.length > 0 ? filteredStudents[0] : students[0]);
-        if (activeStudent) {
-            setTestingBookStudent(activeStudent);
-        }
+        const activeStudent = student || (filteredStudents.length > 0 ? filteredStudents[0] : students[0]) || null;
+        setTestingBookStudent(activeStudent);
 
         let targetPageId = pageId;
-        if (!targetPageId && activeStudent) {
-            const prog = progressMap[activeStudent.uid];
-            const readings = prog?.bookReadings || {};
+        if (!targetPageId) {
             const pages = bookPages.filter(p => p.grade === selectedBookGrade).sort((a, b) => a.pageNumber - b.pageNumber);
-            const inProgressPage = pages.find(p => readings[p.id]?.status === 'in_progress');
-            const unreadPage = pages.find(p => !readings[p.id] || readings[p.id]?.status === 'needs_practice');
-            const target = inProgressPage || unreadPage || pages[0];
-            targetPageId = target?.id || 'p5-1';
+            if (activeStudent) {
+                const prog = progressMap[activeStudent.uid];
+                const readings = prog?.bookReadings || {};
+                const inProgressPage = pages.find(p => readings[p.id]?.status === 'in_progress');
+                const unreadPage = pages.find(p => !readings[p.id] || readings[p.id]?.status === 'needs_practice');
+                targetPageId = (inProgressPage || unreadPage || pages[0])?.id || 'p5-1';
+            } else {
+                targetPageId = pages[0]?.id || 'p5-1';
+            }
         }
 
         if (targetPageId) {
@@ -3013,7 +3014,7 @@ export default function QuranTrackerPage() {
             {/* ──────────────────────────────────────────────────────────── */}
             {/* 6. MEB KUR'AN DERS KİTABI CANLI OKUMA & 10 KRİTERLİ RUBRİK MODALI */}
             {/* ──────────────────────────────────────────────────────────── */}
-            {isBookTesterOpen && testingBookStudent && (
+            {isBookTesterOpen && (
                 <BookReadingTester
                     isOpen={isBookTesterOpen}
                     onClose={() => setIsBookTesterOpen(false)}

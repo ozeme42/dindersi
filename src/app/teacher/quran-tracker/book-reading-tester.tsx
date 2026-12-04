@@ -560,7 +560,14 @@ export function BookReadingTester({
 
     // Değerlendirmeyi Kaydet
     const handleSaveProgress = async (advanceNextStudent = false) => {
-        if (!student) return;
+        if (!student) {
+            toast({
+                title: "Öğrenci Seçilmedi",
+                description: "Puan kaydetmek için üstteki ekrandan bir sınıf ve şube seçin. Sayfa görselini şimdi yükleyip Firebase'e kaydedebilirsiniz.",
+                variant: "destructive"
+            });
+            return;
+        }
         setIsSaving(true);
 
         const status = currentScore >= 70 ? 'completed' : (currentScore >= 40 ? 'in_progress' : 'needs_practice');
@@ -681,8 +688,6 @@ export function BookReadingTester({
         return () => window.removeEventListener('keydown', handleKeyDown, true);
     }, [isOpen, showRuler, isStudentPickerOpen, currentStudentIndex, allStudents]);
 
-    if (!student) return null;
-
     return (
         <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
             <DialogContent
@@ -696,7 +701,7 @@ export function BookReadingTester({
                 )}
             >
                 <DialogHeader className="sr-only">
-                    <DialogTitle>MEB Kur&apos;an Ders Kitabı Okuma &amp; Tilavet Değerlendirmesi - {student.displayName}</DialogTitle>
+                    <DialogTitle>MEB Kur&apos;an Ders Kitabı Okuma &amp; Tilavet Değerlendirmesi{student ? ` - ${student.displayName}` : ' (Önizleme Modu)'}</DialogTitle>
                     <DialogDescription>
                         Ders kitabı okuma sayfası ve 10 kriterli tecvid/tilavet canlı değerlendirme rubriği
                     </DialogDescription>
@@ -853,17 +858,35 @@ export function BookReadingTester({
                     </div>
 
                     {/* 2. AKILLI TAHTA ÖĞRENCİ SPOTLIGHT & HIZLI DEĞİŞTİRME ÇUBUĞU */}
-                    <SmartboardStudentBar
-                        student={student}
-                        allStudents={allStudents}
-                        currentStudentIndex={currentStudentIndex}
-                        onPrevStudent={handlePrevStudent}
-                        onNextStudent={handleNextStudent}
-                        onOpenPicker={() => setIsStudentPickerOpen(true)}
-                        onPickRandom={handlePickRandomStudent}
-                        isLight={isLightUI}
-                        subtitle={`${currentPage.grade}. Sınıf · ${currentPage.pageNumber}. Sayfa: ${currentPage.title}`}
-                    />
+                    {student ? (
+                        <SmartboardStudentBar
+                            student={student}
+                            allStudents={allStudents}
+                            currentStudentIndex={currentStudentIndex}
+                            onPrevStudent={handlePrevStudent}
+                            onNextStudent={handleNextStudent}
+                            onOpenPicker={() => setIsStudentPickerOpen(true)}
+                            onPickRandom={handlePickRandomStudent}
+                            isLight={isLightUI}
+                            subtitle={`${currentPage.grade}. Sınıf · ${currentPage.pageNumber}. Sayfa: ${currentPage.title}`}
+                        />
+                    ) : (
+                        <div className={cn(
+                            "px-4 py-2 border-b flex items-center justify-between flex-wrap gap-2 text-xs font-semibold",
+                            isLightUI
+                                ? "bg-amber-50/90 border-amber-200 text-amber-900"
+                                : "bg-amber-500/10 border-amber-500/20 text-amber-200"
+                        )}>
+                            <div className="flex items-center gap-2">
+                                <Badge className="bg-amber-500 text-slate-950 font-black text-[10px]">
+                                    Önizleme &amp; Görsel Modu
+                                </Badge>
+                                <span>
+                                    Henüz sınıf/öğrenci seçilmedi — sayfaları inceleyip doğrudan görsel yükleyebilirsiniz. Puan kaydetmek için ana ekrandan sınıf ve şube seçin.
+                                </span>
+                            </div>
+                        </div>
+                    )}
                 </div>
 
                 {/* ════════════════════════════════════════════════════════════ */}
@@ -1850,16 +1873,18 @@ export function BookReadingTester({
                 </div>
 
                 {/* TAM EKRAN UYUMLU ÖĞRENCİ SEÇİCİ OVERLAY */}
-                <SmartboardStudentRosterOverlay
-                    isOpen={isStudentPickerOpen}
-                    onClose={() => setIsStudentPickerOpen(false)}
-                    allStudents={allStudents}
-                    currentStudentUid={student.uid}
-                    onSelectStudent={onSelectStudent}
-                    onPickRandom={handlePickRandomStudent}
-                    isLight={isLightUI}
-                    className={className}
-                />
+                {student && (
+                    <SmartboardStudentRosterOverlay
+                        isOpen={isStudentPickerOpen}
+                        onClose={() => setIsStudentPickerOpen(false)}
+                        allStudents={allStudents}
+                        currentStudentUid={student.uid}
+                        onSelectStudent={onSelectStudent}
+                        onPickRandom={handlePickRandomStudent}
+                        isLight={isLightUI}
+                        className={className}
+                    />
+                )}
             </DialogContent>
         </Dialog>
     );
