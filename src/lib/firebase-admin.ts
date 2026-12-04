@@ -1,6 +1,13 @@
 import { initializeApp, getApps, getApp, cert, ServiceAccount } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
 import { getAuth } from 'firebase-admin/auth';
+import { getStorage } from 'firebase-admin/storage';
+
+const DEFAULT_STORAGE_BUCKET = (
+  process.env.FIREBASE_STORAGE_BUCKET ||
+  process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET ||
+  'tamuyum.firebasestorage.app'
+).trim();
 
 export function getAdminApp() {
   if (getApps().length > 0) {
@@ -20,12 +27,14 @@ export function getAdminApp() {
     };
     return initializeApp({
       credential: cert(serviceAccount),
+      storageBucket: DEFAULT_STORAGE_BUCKET,
     });
   }
 
   // Fallback to Application Default Credentials (ADC) for production environments like Firebase App Hosting
   return initializeApp({
     projectId: process.env.FIREBASE_PROJECT_ID || process.env.GCLOUD_PROJECT || 'tamuyum',
+    storageBucket: DEFAULT_STORAGE_BUCKET,
   });
 }
 
@@ -36,4 +45,8 @@ export function getAdminDb() {
 
 export function getAdminAuth() {
   return getAuth(getAdminApp());
+}
+
+export function getAdminStorageBucket(bucketName?: string) {
+  return getStorage(getAdminApp()).bucket((bucketName || DEFAULT_STORAGE_BUCKET).trim());
 }

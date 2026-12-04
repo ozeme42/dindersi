@@ -45,7 +45,10 @@ import {
     Volume2,
     VolumeX,
     Plus,
-    Minus
+    Minus,
+    UploadCloud,
+    Image as ImageIcon,
+    CheckCircle2 as CheckCircleIcon
 } from "lucide-react";
 import { Textarea } from "@/components/ui/textarea";
 import { SmartboardStudentBar, SmartboardStudentRosterOverlay } from "./components/smartboard-student-bar";
@@ -67,10 +70,16 @@ import {
 } from "@/lib/kuran-ders-kitabi-data";
 import {
     saveStudentBookReadingProgress,
+    saveCustomQuranBookPage,
     type QuranStudentProgress,
     type BookReadingRecord,
     type AyahScoreRecord
 } from "./actions";
+import {
+    extractImageFromClipboard,
+    isFirebaseStorageUrl,
+    uploadKuranPageImage
+} from "@/lib/upload-kuran-image";
 
 interface BookReadingTesterProps {
     isOpen: boolean;
@@ -86,6 +95,7 @@ interface BookReadingTesterProps {
     currentProgress?: QuranStudentProgress;
     onProgressSaved?: () => void;
     allPages?: KuranBookPage[];
+    onPagesUpdated?: (pages: KuranBookPage[]) => void;
     ambianceTheme?: 'dark' | 'light';
 }
 
@@ -152,6 +162,7 @@ export function BookReadingTester({
     currentProgress,
     allPages,
     onProgressSaved,
+    onPagesUpdated,
     ambianceTheme = 'light'
 }: BookReadingTesterProps) {
     const { toast } = useToast();
@@ -269,12 +280,16 @@ export function BookReadingTester({
     // Görünüm Formatı: Kitap Görseli veya Kristal Netlikte Hat / Vektör Metin
     const [displayMode, setDisplayMode] = useState<'image' | 'vector'>('image');
     const [imgSrc, setImgSrc] = useState<string>(currentPage.imageSrc);
-    const [imgLoadFailed, setImgLoadFailed] = useState<boolean>(false);
+    const [imgLoadFailed, setImgLoadFailed] = useState<boolean>(!currentPage.imageSrc?.trim());
+    const [isUploadingPageImage, setIsUploadingPageImage] = useState<boolean>(false);
+    const [isDraggingPageImage, setIsDraggingPageImage] = useState<boolean>(false);
+    const pageImageInputRef = useRef<HTMLInputElement | null>(null);
     const [vectorFontSize, setVectorFontSize] = useState<number>(36);
 
     useEffect(() => {
-        setImgSrc(currentPage.imageSrc);
-        setImgLoadFailed(false);
+        const nextSrc = (currentPage.imageSrc || '').trim();
+        setImgSrc(nextSrc);
+        setImgLoadFailed(!nextSrc);
     }, [currentPage]);
 
     const handleImageError = () => {
@@ -286,6 +301,49 @@ export function BookReadingTester({
             setImgLoadFailed(true);
         }
     };
+
+    const handleUploadAndSavePageImage = useCallback(async (file: File) => {
+        if (!currentPage) return;
+        setIsUploadingPageImage(true);
+        try {
+            const { url } = await uploadKuranPageImage(file, {
+                grade: currentPage.grade,
+                pageId: currentPage.id,
+                pageNumber: currentPage.pageNumber
+            });
+
+            const updatedPage: KuranBookPage = {
+                ...currentPage,
+                imageSrc: url
+            };
+            const saveRes = await saveCustomQuranBookPage(updatedPage);
+            if (!saveRes.success) {
+                throw new Error(saveRes.error || 'Görsel bağlantısı Firestore\'a kaydedilemedi.');
+            }
+
+            setImgSrc(url);
+            setImgLoadFailed(false);
+            setDisplayMode('image');
+            if (saveRes.pages) {
+                onPagesUpdated?.(saveRes.pages);
+            }
+
+            playChime('save');
+            toast({
+                title: "Görsel Firebase'e Kaydedildi!",
+                description: `${currentPage.grade}. Sınıf Sayfa ${currentPage.pageNumber} görseli canlı veritabanına işlendi.`
+            });
+        } catch (err: any) {
+            toast({
+                title: 'Görsel Yükleme Hatası',
+                description: err?.message || 'Görsel Firebase\'e kaydedilemedi.',
+                variant: 'destructive'
+            });
+        } finally {
+            setIsUploadingPageImage(false);
+            if (pageImageInputRef.current) pageImageInputRef.current.value = '';
+        }
+    }, [currentPage, onPagesUpdated, toast]);
 
     // Tam Ekran Uyumlu Öğrenci Listesi Overlay
     const [isStudentPickerOpen, setIsStudentPickerOpen] = useState<boolean>(false);
@@ -816,10 +874,30 @@ export function BookReadingTester({
                     {/* ──────────────────────────────────────────────────────── */}
                     {/* SOL TARAF: KİTAP OKUMA SAYFASI TUVALİ                    */}
                     {/* ──────────────────────────────────────────────────────── */}
-                    <div className={cn(
-                        "flex-1 min-h-0 flex flex-col relative overflow-hidden border-b lg:border-b-0 lg:border-r",
-                        isLightUI ? "border-slate-200 bg-slate-100/60" : "border-white/10 bg-[#080d19]"
-                    )}>
+                    <div
+                        onPaste={(e) => {
+                            if (displayMode !== 'image' || isUploadingPageImage) return;
+                            const pasted = extractImageFromClipboard(e.clipboardData);
+                            if (pasted) {
+                                e.preventDefault();
+                                handleUploadAndSavePageImage(pasted);
+                            }
+                        }}
+                        className={cn(
+                            "flex-1 min-h-0 flex flex-col relative overflow-hidden border-b lg:border-b-0 lg:border-r",
+                            isLightUI ? "border-slate-200 bg-slate-100/60" : "border-white/10 bg-[#080d19]"
+                        )}
+                    >
+                        <input
+                            ref={pageImageInputRef}
+                            type="file"
+                            accept="image/png,image/jpeg,image/webp,image/gif"
+                            className="hidden"
+                            onChange={(e) => {
+                                const file = e.target.files?.[0];
+                                if (file) handleUploadAndSavePageImage(file);
+                            }}
+                        />
                         
                         {/* Sayfa Üst Bilgi Barı & Görünüm Seçici */}
                         <div className={cn(
@@ -870,7 +948,28 @@ export function BookReadingTester({
 
                                 {/* Görünüme Göre Büyütme / Punto Kontrolleri */}
                                 {displayMode === 'image' ? (
-                                    <div className={cn("flex items-center gap-1 px-2 py-0.5 rounded-xl border", isLightUI ? "bg-slate-100 border-slate-200 text-slate-700" : "bg-white/5 border-white/10")}>
+                                    <div className="flex items-center gap-1.5 flex-wrap">
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            disabled={isUploadingPageImage}
+                                            onClick={() => pageImageInputRef.current?.click()}
+                                            className={cn(
+                                                "h-7 px-2.5 rounded-xl font-bold text-[10px] flex items-center gap-1 cursor-pointer transition-all shadow-xs",
+                                                isFirebaseStorageUrl(imgSrc)
+                                                    ? "bg-emerald-600 hover:bg-emerald-500 text-white"
+                                                    : "bg-violet-600 hover:bg-violet-500 text-white"
+                                            )}
+                                            title="Bu sayfa için bilgisayardan veya panodan (Ctrl+V) görsel yükleyip Firebase'e kaydet"
+                                        >
+                                            {isUploadingPageImage ? (
+                                                <Loader2 className="w-3 h-3 animate-spin" />
+                                            ) : (
+                                                <UploadCloud className="w-3 h-3" />
+                                            )}
+                                            <span>{isUploadingPageImage ? 'Kaydediliyor...' : imgLoadFailed ? 'Görsel Yükle' : 'Görseli Değiştir'}</span>
+                                        </Button>
+                                        <div className={cn("flex items-center gap-1 px-2 py-0.5 rounded-xl border", isLightUI ? "bg-slate-100 border-slate-200 text-slate-700" : "bg-white/5 border-white/10")}>
                                         <button
                                             type="button"
                                             onClick={() => setZoomLevel(prev => Math.max(0.7, prev - 0.15))}
@@ -898,6 +997,7 @@ export function BookReadingTester({
                                         >
                                             <RotateCcw className="w-3 h-3" />
                                         </button>
+                                        </div>
                                     </div>
                                 ) : (
                                     <div className={cn("flex items-center gap-1 px-2 py-0.5 rounded-xl border", isLightUI ? "bg-slate-100 border-slate-200 text-slate-700" : "bg-white/5 border-white/10")}>
@@ -1089,41 +1189,83 @@ export function BookReadingTester({
                                         />
                                     ) : null}
 
-                                    {/* Resim Yüklenemezse veya Yoksa Gösterilen Zengin Çözüm Paneli */}
+                                    {/* Resim Yüklenemezse veya Yoksa Gösterilen Doğrudan Firebase Yükleme Paneli */}
                                     {imgLoadFailed && (
                                         <div
+                                            onDragOver={(e) => {
+                                                e.preventDefault();
+                                                setIsDraggingPageImage(true);
+                                            }}
+                                            onDragLeave={() => setIsDraggingPageImage(false)}
+                                            onDrop={(e) => {
+                                                e.preventDefault();
+                                                setIsDraggingPageImage(false);
+                                                const dropped = e.dataTransfer.files?.[0];
+                                                if (dropped && !isUploadingPageImage) {
+                                                    handleUploadAndSavePageImage(dropped);
+                                                }
+                                            }}
                                             className={cn(
-                                                "w-[520px] max-w-full min-h-[480px] p-8 rounded-3xl border-4 border-dashed flex flex-col items-center justify-center text-center shadow-xl",
-                                                themeMode === 'paper' ? "bg-amber-50/90 border-amber-400/50 text-slate-800" :
-                                                themeMode === 'light' ? "bg-slate-50 border-slate-300 text-slate-800" :
-                                                "bg-slate-900/90 border-violet-500/40 text-slate-100"
+                                                "w-[520px] max-w-full min-h-[460px] p-6 sm:p-8 rounded-3xl border-4 border-dashed flex flex-col items-center justify-center text-center shadow-xl transition-all",
+                                                isDraggingPageImage
+                                                    ? "border-emerald-500 bg-emerald-500/15 scale-[1.01]"
+                                                    : themeMode === 'paper'
+                                                        ? "bg-amber-50/90 border-amber-400/50 text-slate-800"
+                                                        : themeMode === 'light'
+                                                            ? "bg-slate-50 border-slate-300 text-slate-800"
+                                                            : "bg-slate-900/90 border-violet-500/40 text-slate-100"
                                             )}
                                         >
-                                            <div className="w-16 h-16 rounded-3xl bg-emerald-500/15 border-2 border-emerald-500/30 flex items-center justify-center text-emerald-600 mb-4 shadow-inner">
-                                                <BookOpen className="w-8 h-8" />
+                                            <div className="w-16 h-16 rounded-3xl bg-violet-500/15 border-2 border-violet-500/30 flex items-center justify-center text-violet-600 dark:text-violet-300 mb-4 shadow-inner">
+                                                {isUploadingPageImage ? (
+                                                    <Loader2 className="w-8 h-8 animate-spin" />
+                                                ) : (
+                                                    <UploadCloud className="w-8 h-8" />
+                                                )}
                                             </div>
                                             <Badge className="mb-2 bg-emerald-600 text-white font-black text-xs px-3 py-1">
                                                 {currentPage.grade}. Sınıf • Sayfa {currentPage.pageNumber}
                                             </Badge>
                                             <h3 className="text-xl font-black mb-1">{currentPage.title}</h3>
-                                            <p className="text-xs text-slate-500 mb-4 font-semibold">{currentPage.surahInfo}</p>
+                                            <p className="text-xs text-slate-500 dark:text-slate-400 mb-5 font-semibold">{currentPage.surahInfo}</p>
 
-                                            {/* Butonla Kristal Hat Moduna Geç */}
-                                            <Button
-                                                onClick={() => setDisplayMode('vector')}
-                                                className="mb-6 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs rounded-xl shadow-md cursor-pointer"
-                                            >
-                                                <Sparkles className="w-3.5 h-3.5 mr-1.5" />
-                                                Kristal Netlikte Hat Metnine Geç
-                                            </Button>
+                                            <div className="flex flex-wrap items-center justify-center gap-2.5 mb-5">
+                                                <Button
+                                                    type="button"
+                                                    disabled={isUploadingPageImage}
+                                                    onClick={() => pageImageInputRef.current?.click()}
+                                                    className="bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white font-black text-xs rounded-xl shadow-lg cursor-pointer h-10 px-4"
+                                                >
+                                                    {isUploadingPageImage ? (
+                                                        <Loader2 className="w-4 h-4 mr-1.5 animate-spin" />
+                                                    ) : (
+                                                        <UploadCloud className="w-4 h-4 mr-1.5" />
+                                                    )}
+                                                    <span>
+                                                        {isUploadingPageImage
+                                                            ? "Firebase'e Kaydediliyor..."
+                                                            : "Görsel Seç & Firebase'e Kaydet"}
+                                                    </span>
+                                                </Button>
 
-                                            <div className="p-3.5 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-900 dark:text-amber-300 text-xs text-left w-full space-y-1">
-                                                <p className="font-bold flex items-center gap-1.5">
-                                                    <Sparkles className="w-4 h-4 text-amber-500 shrink-0" />
-                                                    Çözünürlüğü Bozulmayan Görsel Nasıl Alınır?
+                                                <Button
+                                                    type="button"
+                                                    variant="outline"
+                                                    onClick={() => setDisplayMode('vector')}
+                                                    className="font-bold text-xs rounded-xl shadow-xs cursor-pointer h-10 border-emerald-500/40 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/10"
+                                                >
+                                                    <Sparkles className="w-3.5 h-3.5 mr-1.5" />
+                                                    Kristal Hat Metnine Geç
+                                                </Button>
+                                            </div>
+
+                                            <div className="p-3.5 rounded-2xl bg-violet-500/10 border border-violet-500/25 text-xs text-left w-full space-y-1">
+                                                <p className="font-bold flex items-center gap-1.5 text-violet-700 dark:text-violet-300">
+                                                    <ImageIcon className="w-4 h-4 shrink-0" />
+                                                    Hızlı Kaydetme (Canlı Firebase)
                                                 </p>
                                                 <p className="text-[11px] opacity-90 leading-relaxed">
-                                                    Bilgisayarda PDF&apos;i <b>%200 veya %300</b> büyüterek ekran görüntüsü aldığınızda pikseller çok daha yüksek kaydedilir ve akıllı tahtada bozulmaz.
+                                                    Sayfa görselini buraya <b>sürükleyip bırakabilir</b>, yukarıdaki butondan seçebilir veya ekran görüntüsü alıp doğrudan <b>Ctrl+V</b> ile yapıştırabilirsiniz. Görsel otomatik olarak Firebase Storage&apos;a ve Firestore&apos;a kaydedilir.
                                                 </p>
                                             </div>
                                         </div>

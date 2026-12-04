@@ -4,12 +4,12 @@ import { getFirestore, enableIndexedDbPersistence } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 export const firebaseConfig = {
-  apiKey: "AIzaSyCcMLHz5eLpV10YMXFkNSCVxYhxR6WxyBs",
-  authDomain: "tamuyum.firebaseapp.com",
-  projectId: "tamuyum",
-  storageBucket: "tamuyum.appspot.com",
-  messagingSenderId: "912689470856",
-  appId: "1:912689470856:web:42898bb6fdc9c4dfa22e3d"
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY || "AIzaSyCcMLHz5eLpV10YMXFkNSCVxYhxR6WxyBs",
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN || "tamuyum.firebaseapp.com",
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID || "tamuyum",
+  storageBucket: (process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET || "tamuyum.firebasestorage.app").trim(),
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID || "912689470856",
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID || "1:912689470856:web:42898bb6fdc9c4dfa22e3d"
 };
 
 let app: FirebaseApp;

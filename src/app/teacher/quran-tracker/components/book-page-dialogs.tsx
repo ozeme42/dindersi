@@ -4,13 +4,16 @@ import React from 'react';
 import {
     BookOpen,
     Check,
+    CheckCircle2,
     FileText,
     Image as ImageIcon,
     Loader2,
     Plus,
     RotateCcw,
     Sparkles,
-    Trash2
+    Trash2,
+    UploadCloud,
+    X
 } from 'lucide-react';
 import {
     AlertDialog,
@@ -36,6 +39,12 @@ import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Textarea } from '@/components/ui/textarea';
 import type { KuranBookPage, KuranPageAyah } from '@/lib/kuran-ders-kitabi-data';
+import { useToast } from '@/hooks/use-toast';
+import {
+    extractImageFromClipboard,
+    isFirebaseStorageUrl,
+    uploadKuranPageImage
+} from '@/lib/upload-kuran-image';
 import { cn } from '@/lib/utils';
 
 export interface BookPageEditorDialogProps {
@@ -97,10 +106,61 @@ export function BookPageEditorDialog({
     onSavePage
 }: BookPageEditorDialogProps) {
     const isDark = ambianceTheme === 'dark';
+    const { toast } = useToast();
+    const [isUploadingImage, setIsUploadingImage] = React.useState(false);
+    const [isDraggingImage, setIsDraggingImage] = React.useState(false);
+    const [previewLoadError, setPreviewLoadError] = React.useState(false);
+    const fileInputRef = React.useRef<HTMLInputElement>(null);
+
+    React.useEffect(() => {
+        setPreviewLoadError(false);
+    }, [formImageSrc, open]);
+
+    const handleUploadImageFile = React.useCallback(
+        async (file: File) => {
+            setIsUploadingImage(true);
+            try {
+                const { url } = await uploadKuranPageImage(file, {
+                    grade: formGrade,
+                    pageId: editingPageId,
+                    pageNumber: formPageNumber
+                });
+                onFormImageSrcChange(url);
+                setPreviewLoadError(false);
+                toast({
+                    title: "Görsel Firebase'e Yüklendi",
+                    description: 'Kalıcı görsel bağlantısı eklendi. Değişiklikleri kaydetmeyi unutmayın.'
+                });
+            } catch (err: any) {
+                toast({
+                    title: 'Görsel Yüklenemedi',
+                    description: err?.message || 'Görsel yüklenirken bir hata oluştu.',
+                    variant: 'destructive'
+                });
+            } finally {
+                setIsUploadingImage(false);
+                if (fileInputRef.current) fileInputRef.current.value = '';
+            }
+        },
+        [editingPageId, formGrade, formPageNumber, onFormImageSrcChange, toast]
+    );
+
+    const handleDialogPaste = React.useCallback(
+        (e: React.ClipboardEvent) => {
+            const pastedImage = extractImageFromClipboard(e.clipboardData);
+            if (!pastedImage || isUploadingImage) return;
+            e.preventDefault();
+            handleUploadImageFile(pastedImage);
+        },
+        [handleUploadImageFile, isUploadingImage]
+    );
+
+    const isFirebaseBacked = isFirebaseStorageUrl(formImageSrc);
 
     return (
         <Dialog open={open} onOpenChange={onOpenChange}>
             <DialogContent
+                onPaste={handleDialogPaste}
                 className={cn(
                     'max-w-2xl max-h-[90vh] overflow-y-auto custom-scrollbar p-6 rounded-3xl border shadow-2xl',
                     isDark ? 'bg-slate-950 border-white/15 text-white' : 'bg-white border-slate-200 text-slate-900'
@@ -209,23 +269,126 @@ export function BookPageEditorDialog({
                         />
                     </div>
 
-                    {/* Görsel Yolu / Linki */}
-                    <div className="space-y-1.5">
+                    {/* Görsel Yükleme (Firebase Storage) & Link */}
+                    <div className="space-y-2">
                         <div className="flex items-center justify-between gap-2 flex-wrap">
                             <label className={cn('font-bold flex items-center gap-1.5', isDark ? 'text-slate-300' : 'text-slate-700')}>
                                 <ImageIcon className="w-3.5 h-3.5 text-purple-400" />
-                                <span>Görsel Yolu veya Web Linki</span>
+                                <span>Sayfa Görseli (Firebase&apos;e Doğrudan Yükle)</span>
                             </label>
-                            <span className={cn('text-[10px] font-mono', isDark ? 'text-slate-400' : 'text-slate-500')}>
-                                public/kuran/5/sayfa1.jpg veya https://...
-                            </span>
+                            {isFirebaseBacked && (
+                                <Badge className="bg-emerald-500/20 text-emerald-600 dark:text-emerald-300 border border-emerald-500/30 text-[10px] font-bold">
+                                    <CheckCircle2 className="w-3 h-3 mr-1" /> Firebase&apos;de Kayıtlı
+                                </Badge>
+                            )}
                         </div>
+
+                        <input
+                            ref={fileInputRef}
+                            type="file"
+                            accept="image/png,image/jpeg,image/webp,image/gif"
+                            className="hidden"
+                            onChange={(e) => {
+                                const file = e.target.files?.[0];
+                                if (file) handleUploadImageFile(file);
+                            }}
+                        />
+
+                        <div
+                            onDragOver={(e) => {
+                                e.preventDefault();
+                                setIsDraggingImage(true);
+                            }}
+                            onDragLeave={() => setIsDraggingImage(false)}
+                            onDrop={(e) => {
+                                e.preventDefault();
+                                setIsDraggingImage(false);
+                                const dropped = e.dataTransfer.files?.[0];
+                                if (dropped && !isUploadingImage) {
+                                    handleUploadImageFile(dropped);
+                                }
+                            }}
+                            onClick={() => !isUploadingImage && fileInputRef.current?.click()}
+                            className={cn(
+                                'rounded-2xl border-2 border-dashed p-3 transition-all cursor-pointer flex items-center gap-3',
+                                isDraggingImage
+                                    ? 'border-emerald-400 bg-emerald-500/10'
+                                    : isDark
+                                        ? 'border-white/15 bg-white/5 hover:border-purple-400/50 hover:bg-white/8'
+                                        : 'border-slate-300 bg-slate-50/80 hover:border-purple-400 hover:bg-purple-50/40'
+                            )}
+                        >
+                            {/* Önizleme Kutusu */}
+                            <div
+                                className={cn(
+                                    'w-16 h-20 rounded-xl border overflow-hidden shrink-0 flex items-center justify-center',
+                                    isDark ? 'bg-black/40 border-white/10' : 'bg-white border-slate-200'
+                                )}
+                            >
+                                {isUploadingImage ? (
+                                    <Loader2 className="w-6 h-6 animate-spin text-purple-500" />
+                                ) : formImageSrc && !previewLoadError ? (
+                                    <img
+                                        src={formImageSrc}
+                                        alt="Sayfa önizleme"
+                                        onError={() => setPreviewLoadError(true)}
+                                        className="w-full h-full object-cover"
+                                    />
+                                ) : (
+                                    <ImageIcon className="w-6 h-6 text-slate-400 opacity-60" />
+                                )}
+                            </div>
+
+                            <div className="flex-1 min-w-0 space-y-1">
+                                <div className="flex items-center gap-2 flex-wrap">
+                                    <span className={cn('font-black text-xs', isDark ? 'text-white' : 'text-slate-900')}>
+                                        {isUploadingImage
+                                            ? "Firebase Storage'a yükleniyor..."
+                                            : 'Görsel Seç, Sürükle veya Ctrl+V ile Yapıştır'}
+                                    </span>
+                                </div>
+                                <p className={cn('text-[11px] leading-snug', isDark ? 'text-slate-400' : 'text-slate-600')}>
+                                    Kitap sayfası fotoğrafı veya ekran görüntüsü doğrudan canlı Firebase Storage&apos;a kaydedilir.
+                                </p>
+                                <div className="flex items-center gap-2 pt-0.5">
+                                    <Button
+                                        type="button"
+                                        size="sm"
+                                        disabled={isUploadingImage}
+                                        onClick={(e) => {
+                                            e.stopPropagation();
+                                            fileInputRef.current?.click();
+                                        }}
+                                        className="h-7 px-2.5 rounded-lg font-bold text-[11px] bg-purple-600 hover:bg-purple-500 text-white cursor-pointer"
+                                    >
+                                        <UploadCloud className="w-3.5 h-3.5 mr-1" />
+                                        {formImageSrc ? 'Görseli Değiştir' : 'Dosyadan Görsel Seç'}
+                                    </Button>
+                                    {formImageSrc && (
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="ghost"
+                                            disabled={isUploadingImage}
+                                            onClick={(e) => {
+                                                e.stopPropagation();
+                                                onFormImageSrcChange('');
+                                            }}
+                                            className="h-7 px-2 rounded-lg font-bold text-[11px] text-rose-500 hover:text-rose-600 hover:bg-rose-500/10 cursor-pointer"
+                                        >
+                                            <X className="w-3 h-3 mr-1" /> Temizle
+                                        </Button>
+                                    )}
+                                </div>
+                            </div>
+                        </div>
+
                         <Input
                             value={formImageSrc}
                             onChange={(e) => onFormImageSrcChange(e.target.value)}
-                            placeholder="/kuran/5/sayfa1.jpg"
+                            placeholder="Otomatik Firebase linki veya https://... / /kuran/5/sayfa1.jpg"
                             className={cn(
-                                'h-9 rounded-xl font-mono text-xs border',
+                                'h-8 rounded-xl font-mono text-[11px] border',
                                 isDark ? 'bg-white/8 border-white/15 text-white' : 'bg-white border-slate-300 text-slate-900'
                             )}
                         />
@@ -346,7 +509,7 @@ export function BookPageEditorDialog({
                     </Button>
                     <Button
                         onClick={onSavePage}
-                        disabled={isSavingPage}
+                        disabled={isSavingPage || isUploadingImage}
                         className="rounded-xl font-black text-xs bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white shadow-lg cursor-pointer"
                     >
                         {isSavingPage ? <Loader2 className="w-4 h-4 animate-spin mr-1.5" /> : <Check className="w-4 h-4 mr-1.5" />}

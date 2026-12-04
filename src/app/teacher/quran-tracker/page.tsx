@@ -45,7 +45,9 @@ import {
     XCircle,
     Save,
     Share2,
-    FileSpreadsheet
+    FileSpreadsheet,
+    UploadCloud,
+    Image as ImageIcon
 } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -90,6 +92,7 @@ import {
     DeleteBookPageDialog,
     ResetBookPagesAlertDialog
 } from './components/book-page-dialogs';
+import { isFirebaseStorageUrl, uploadKuranPageImage } from '@/lib/upload-kuran-image';
 import { QuranWorksheetPrintDialog } from '@/components/quran-worksheet-print-dialog';
 import {
     KURAN_BOOK_PAGES,
@@ -166,6 +169,9 @@ export default function QuranTrackerPage() {
     // Dinamik Ders Kitabı Okuma Sayfaları (Firestore Kayıtlı Liste)
     const [bookPages, setBookPages] = useState<KuranBookPage[]>(KURAN_BOOK_PAGES);
     const [isLoadingBookPages, setIsLoadingBookPages] = useState<boolean>(true);
+    const [uploadingCardPageId, setUploadingCardPageId] = useState<string | null>(null);
+    const quickPageImageInputRef = React.useRef<HTMLInputElement | null>(null);
+    const quickUploadTargetPageRef = React.useRef<KuranBookPage | null>(null);
 
     // Sayfa Ekleme / Düzenleme Dialog State'leri
     const [isPageDialogOpen, setIsPageDialogOpen] = useState<boolean>(false);
@@ -623,6 +629,40 @@ export default function QuranTrackerPage() {
             toast({ title: "Hata", description: e?.message || "Sayfa kaydedilirken sorun oluştu.", variant: "destructive" });
         } finally {
             setIsSavingPage(false);
+        }
+    };
+
+    // Sayfa Kartından Doğrudan Görsel Yükle ve Firebase'e Kaydet
+    const handleQuickUploadPageImage = async (page: KuranBookPage, file: File) => {
+        setUploadingCardPageId(page.id);
+        try {
+            const { url } = await uploadKuranPageImage(file, {
+                grade: page.grade,
+                pageId: page.id,
+                pageNumber: page.pageNumber
+            });
+            const res = await saveCustomQuranBookPage({ ...page, imageSrc: url });
+            if (!res.success) {
+                throw new Error(res.error || 'Görsel bağlantısı kaydedilemedi.');
+            }
+            if (res.pages) {
+                setBookPages(res.pages);
+            } else {
+                await loadBookPages();
+            }
+            toast({
+                title: "Görsel Firebase'e Kaydedildi!",
+                description: `${page.grade}. Sınıf Sayfa ${page.pageNumber} görseli canlı veritabanına işlendi.`
+            });
+        } catch (err: any) {
+            toast({
+                title: 'Görsel Yükleme Hatası',
+                description: err?.message || 'Görsel yüklenirken bir hata oluştu.',
+                variant: 'destructive'
+            });
+        } finally {
+            setUploadingCardPageId(null);
+            if (quickPageImageInputRef.current) quickPageImageInputRef.current.value = '';
         }
     };
 
@@ -2345,6 +2385,19 @@ export default function QuranTrackerPage() {
                         </div>
 
                         {/* 3. İpucu & Bilgilendirme Şeridi */}
+                        <input
+                            ref={quickPageImageInputRef}
+                            type="file"
+                            accept="image/png,image/jpeg,image/webp,image/gif"
+                            className="hidden"
+                            onChange={(e) => {
+                                const file = e.target.files?.[0];
+                                const targetPage = quickUploadTargetPageRef.current;
+                                if (file && targetPage) {
+                                    handleQuickUploadPageImage(targetPage, file);
+                                }
+                            }}
+                        />
                         <div className={cn(
                             "p-3.5 rounded-2xl border flex items-start gap-3 text-xs",
                             ambianceTheme === 'dark'
@@ -2353,14 +2406,9 @@ export default function QuranTrackerPage() {
                         )}>
                             <Sparkles className="w-4 h-4 text-violet-500 shrink-0 mt-0.5" />
                             <div className="leading-relaxed">
-                                <span className={cn("font-bold", ambianceTheme === 'dark' ? "text-white" : "text-violet-950")}>Pratik Görsel Kullanımı:</span> Kitap sayfalarının fotoğraflarını veya taranmış görsellerini projenin{' '}
-                                <code className={cn(
-                                    "px-1.5 py-0.5 rounded font-mono text-[11px] border",
-                                    ambianceTheme === 'dark' ? "bg-black/40 text-pink-300 border-white/10" : "bg-white text-pink-600 border-violet-200"
-                                )}>
-                                    public/kuran/{selectedBookGrade}/sayfa1.jpg
-                                </code>{' '}
-                                klasörüne ekleyebilir veya doğrudan internet linki verebilirsiniz. Sayfaları yukarıdaki butonlarla kolayca ekleyebilir, düzenleyebilir ve silebilirsiniz.
+                                <span className={cn("font-bold", ambianceTheme === 'dark' ? "text-white" : "text-violet-950")}>Canlı Firebase Görsel Kaydı:</span> Herhangi bir sayfa kartındaki{' '}
+                                <span className="font-bold text-purple-600 dark:text-purple-300">Görsel Yükle</span> butonunu kullanarak, sürükleyip bırakarak veya{' '}
+                                <span className="font-bold text-emerald-700 dark:text-emerald-300">Canlı Okut</span> ekranında <kbd className="px-1.5 py-0.5 rounded bg-black/10 dark:bg-white/10 font-mono text-[10px]">Ctrl+V</kbd> ile ekran görüntüsü yapıştırarak kitap görsellerini doğrudan canlı Firebase Storage + Firestore&apos;a kaydedebilirsiniz.
                             </div>
                         </div>
 
@@ -2456,6 +2504,31 @@ export default function QuranTrackerPage() {
                                                             <Button
                                                                 size="icon"
                                                                 variant="ghost"
+                                                                disabled={uploadingCardPageId === page.id}
+                                                                onClick={(e) => {
+                                                                    e.stopPropagation();
+                                                                    quickUploadTargetPageRef.current = page;
+                                                                    quickPageImageInputRef.current?.click();
+                                                                }}
+                                                                className={cn(
+                                                                    "h-7 w-7 rounded-lg transition-all cursor-pointer",
+                                                                    isFirebaseStorageUrl(page.imageSrc)
+                                                                        ? "text-emerald-500 hover:text-emerald-600 hover:bg-emerald-500/10"
+                                                                        : ambianceTheme === 'dark'
+                                                                            ? "text-violet-300 hover:text-white hover:bg-violet-500/20"
+                                                                            : "text-violet-600 hover:text-violet-800 hover:bg-violet-50"
+                                                                )}
+                                                                title="Sayfa görselini seçip doğrudan Firebase'e kaydet"
+                                                            >
+                                                                {uploadingCardPageId === page.id ? (
+                                                                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                                                                ) : (
+                                                                    <UploadCloud className="w-3.5 h-3.5" />
+                                                                )}
+                                                            </Button>
+                                                            <Button
+                                                                size="icon"
+                                                                variant="ghost"
                                                                 onClick={(e) => { e.stopPropagation(); handleOpenEditPage(page); }}
                                                                 className={cn(
                                                                     "h-7 w-7 rounded-lg transition-all cursor-pointer",
@@ -2520,6 +2593,72 @@ export default function QuranTrackerPage() {
                                                             {page.arabicPreview}
                                                         </div>
                                                     )}
+
+                                                    {/* Sayfa Görseli Hızlı Yükleme / Durum Şeridi */}
+                                                    <div
+                                                        onDragOver={(e) => e.preventDefault()}
+                                                        onDrop={(e) => {
+                                                            e.preventDefault();
+                                                            e.stopPropagation();
+                                                            const dropped = e.dataTransfer.files?.[0];
+                                                            if (dropped && uploadingCardPageId !== page.id) {
+                                                                handleQuickUploadPageImage(page, dropped);
+                                                            }
+                                                        }}
+                                                        onClick={(e) => {
+                                                            e.stopPropagation();
+                                                            if (uploadingCardPageId === page.id) return;
+                                                            quickUploadTargetPageRef.current = page;
+                                                            quickPageImageInputRef.current?.click();
+                                                        }}
+                                                        className={cn(
+                                                            "flex items-center justify-between gap-2 px-2.5 py-2 rounded-2xl border border-dashed cursor-pointer transition-all",
+                                                            isFirebaseStorageUrl(page.imageSrc)
+                                                                ? ambianceTheme === 'dark'
+                                                                    ? "bg-emerald-500/10 border-emerald-500/35 hover:bg-emerald-500/15"
+                                                                    : "bg-emerald-50/80 border-emerald-300 hover:bg-emerald-100/70"
+                                                                : ambianceTheme === 'dark'
+                                                                    ? "bg-white/5 border-white/15 hover:border-purple-400/50 hover:bg-white/8"
+                                                                    : "bg-slate-50 border-slate-300 hover:border-purple-400 hover:bg-purple-50/40"
+                                                        )}
+                                                        title="Tıklayıp seçin veya görseli sürükleyip bırakın"
+                                                    >
+                                                        <div className="flex items-center gap-2 min-w-0">
+                                                            {uploadingCardPageId === page.id ? (
+                                                                <Loader2 className="w-4 h-4 animate-spin text-purple-500 shrink-0" />
+                                                            ) : isFirebaseStorageUrl(page.imageSrc) ? (
+                                                                <img
+                                                                    src={page.imageSrc}
+                                                                    alt={page.title}
+                                                                    className="w-7 h-9 rounded-md object-cover border border-emerald-400/40 shrink-0"
+                                                                />
+                                                            ) : (
+                                                                <ImageIcon className="w-4 h-4 text-slate-400 shrink-0" />
+                                                            )}
+                                                            <div className="min-w-0">
+                                                                <div className={cn(
+                                                                    "text-[11px] font-bold truncate",
+                                                                    isFirebaseStorageUrl(page.imageSrc)
+                                                                        ? ambianceTheme === 'dark' ? "text-emerald-300" : "text-emerald-800"
+                                                                        : ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-700"
+                                                                )}>
+                                                                    {uploadingCardPageId === page.id
+                                                                        ? "Firebase'e yükleniyor..."
+                                                                        : isFirebaseStorageUrl(page.imageSrc)
+                                                                            ? "Firebase Görseli Kayıtlı"
+                                                                            : "Görsel Yükle (Sürükle / Seç)"}
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <Badge className={cn(
+                                                            "text-[10px] font-bold shrink-0 border-0",
+                                                            isFirebaseStorageUrl(page.imageSrc)
+                                                                ? "bg-emerald-600 text-white"
+                                                                : "bg-violet-600 text-white"
+                                                        )}>
+                                                            {isFirebaseStorageUrl(page.imageSrc) ? "Değiştir" : "Yükle"}
+                                                        </Badge>
+                                                    </div>
 
                                                     {/* Sınıf İlerleme Çubuğu */}
                                                     <div className="space-y-1 pt-1">
@@ -2898,6 +3037,7 @@ export default function QuranTrackerPage() {
                     currentProgress={testingBookStudent ? progressMap[testingBookStudent.uid] : undefined}
                     onProgressSaved={loadTrackerData}
                     allPages={bookPages}
+                    onPagesUpdated={(updatedPages) => setBookPages(updatedPages)}
                     ambianceTheme={ambianceTheme}
                 />
             )}
