@@ -1,6 +1,7 @@
 'use client';
 
 import { auth } from '@/lib/firebase';
+import { convertPdfFirstPageToImageFile } from '@/lib/pdf-page-renderer';
 
 const MAX_VERCEL_SAFE_BYTES = 3.2 * 1024 * 1024; // 3.2 MB (Vercel 4.5 MB limiti altı)
 const MAX_TARGET_DIMENSION = 2200;
@@ -14,6 +15,7 @@ export interface UploadKuranImageOptions {
 export interface UploadKuranImageResult {
     url: string;
     storagePath: string;
+    convertedFromPdfPages?: number;
 }
 
 export function isFirebaseStorageUrl(src?: string | null): boolean {
@@ -107,17 +109,30 @@ async function prepareImageForUpload(file: File): Promise<File> {
 }
 
 /**
- * Kur'an okuma sayfası görselini Firebase Storage'a yükler ve kalıcı indirme URL'ini döner.
+ * Kur'an okuma sayfası görselini (veya tek sayfalık PDF'i) Firebase Storage'a yükler
+ * ve kalıcı indirme URL'ini döner.
  */
 export async function uploadKuranPageImage(
     rawFile: File,
     options: UploadKuranImageOptions
 ): Promise<UploadKuranImageResult> {
-    if (!rawFile || !rawFile.type.startsWith('image/')) {
-        throw new Error('Lütfen geçerli bir görsel dosyası (JPG, PNG, WebP) seçin.');
+    if (!rawFile) {
+        throw new Error('Lütfen geçerli bir görsel (JPG, PNG, WebP) veya PDF dosyası seçin.');
     }
 
-    const preparedFile = await prepareImageForUpload(rawFile);
+    const isPdf = rawFile.type === 'application/pdf' || rawFile.name.toLowerCase().endsWith('.pdf');
+    let sourceFile = rawFile;
+    let convertedFromPdfPages: number | undefined;
+
+    if (isPdf) {
+        const converted = await convertPdfFirstPageToImageFile(rawFile);
+        sourceFile = converted.imageFile;
+        convertedFromPdfPages = converted.totalPages;
+    } else if (!rawFile.type.startsWith('image/')) {
+        throw new Error('Lütfen geçerli bir görsel (JPG, PNG, WebP) veya PDF dosyası seçin.');
+    }
+
+    const preparedFile = await prepareImageForUpload(sourceFile);
     const formData = new FormData();
     formData.append('file', preparedFile);
     formData.append('grade', String(options.grade || 5));
@@ -158,5 +173,6 @@ export async function uploadKuranPageImage(
     return {
         url: payload.url,
         storagePath: payload.storagePath || '',
+        convertedFromPdfPages,
     };
 }

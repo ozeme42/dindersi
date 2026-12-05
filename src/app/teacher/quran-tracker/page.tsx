@@ -92,6 +92,7 @@ import {
     DeleteBookPageDialog,
     ResetBookPagesAlertDialog
 } from './components/book-page-dialogs';
+import { BulkBookPagesDialog } from './components/bulk-book-pages-dialog';
 import { isFirebaseStorageUrl, uploadKuranPageImage } from '@/lib/upload-kuran-image';
 import { QuranWorksheetPrintDialog } from '@/components/quran-worksheet-print-dialog';
 import {
@@ -191,6 +192,7 @@ export default function QuranTrackerPage() {
     const [isDeletingPage, setIsDeletingPage] = useState<boolean>(false);
     const [isResetBooksDialogOpen, setIsResetBooksDialogOpen] = useState<boolean>(false);
     const [isResettingBooks, setIsResettingBooks] = useState<boolean>(false);
+    const [isBulkBookImportOpen, setIsBulkBookImportOpen] = useState<boolean>(false);
 
     // Seçili Sınıfın Sayfaları (Dinamik)
     const currentGradePages = useMemo(() => {
@@ -2389,7 +2391,7 @@ export default function QuranTrackerPage() {
                         <input
                             ref={quickPageImageInputRef}
                             type="file"
-                            accept="image/png,image/jpeg,image/webp,image/gif"
+                            accept="image/png,image/jpeg,image/webp,image/gif,application/pdf,.pdf"
                             className="hidden"
                             onChange={(e) => {
                                 const file = e.target.files?.[0];
@@ -2407,9 +2409,9 @@ export default function QuranTrackerPage() {
                         )}>
                             <Sparkles className="w-4 h-4 text-violet-500 shrink-0 mt-0.5" />
                             <div className="leading-relaxed">
-                                <span className={cn("font-bold", ambianceTheme === 'dark' ? "text-white" : "text-violet-950")}>Canlı Firebase Görsel Kaydı:</span> Herhangi bir sayfa kartındaki{' '}
-                                <span className="font-bold text-purple-600 dark:text-purple-300">Görsel Yükle</span> butonunu kullanarak, sürükleyip bırakarak veya{' '}
-                                <span className="font-bold text-emerald-700 dark:text-emerald-300">Canlı Okut</span> ekranında <kbd className="px-1.5 py-0.5 rounded bg-black/10 dark:bg-white/10 font-mono text-[10px]">Ctrl+V</kbd> ile ekran görüntüsü yapıştırarak kitap görsellerini doğrudan canlı Firebase Storage + Firestore&apos;a kaydedebilirsiniz.
+                                <span className={cn("font-bold", ambianceTheme === 'dark' ? "text-white" : "text-violet-950")}>Canlı Firebase Görsel &amp; PDF Kaydı:</span> 4–5 sayfalık ders kitabı bölümlerini{' '}
+                                <span className="font-bold text-purple-600 dark:text-purple-300">Toplu Görsel / PDF Yükle</span> butonuyla tek seferde aktarabilir; tekil kartlardan görsel/PDF seçebilir veya{' '}
+                                <span className="font-bold text-emerald-700 dark:text-emerald-300">Canlı Okut</span> ekranında <kbd className="px-1.5 py-0.5 rounded bg-black/10 dark:bg-white/10 font-mono text-[10px]">Ctrl+V</kbd> ile ekran görüntüsü yapıştırabilirsiniz.
                             </div>
                         </div>
 
@@ -2427,7 +2429,15 @@ export default function QuranTrackerPage() {
                                         {currentGradePages.length} Sayfa
                                     </Badge>
                                 </div>
-                                <div className="flex items-center gap-2 shrink-0">
+                                <div className="flex items-center gap-2 shrink-0 flex-wrap">
+                                    <Button
+                                        onClick={() => setIsBulkBookImportOpen(true)}
+                                        className="h-9 px-3.5 rounded-xl font-black text-xs bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white shadow-md shadow-purple-900/30 hover:scale-[1.02] transition-all cursor-pointer flex items-center gap-1.5"
+                                        title="Birden fazla görseli veya 4–5 sayfalık PDF bölümünü tek seferde Firebase'e kaydet"
+                                    >
+                                        <Layers className="w-4 h-4" />
+                                        <span>Toplu Görsel / PDF Yükle</span>
+                                    </Button>
                                     <Button
                                         onClick={() => handleOpenAddPage(selectedBookGrade)}
                                         className="h-9 px-3.5 rounded-xl font-black text-xs bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-md shadow-emerald-900/30 hover:scale-[1.02] transition-all cursor-pointer flex items-center gap-1.5"
@@ -2465,12 +2475,20 @@ export default function QuranTrackerPage() {
                                     <p className={cn("text-xs max-w-md", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600")}>
                                         Bu sınıf seviyesine ait henüz bir sayfa tanımlanmamış. Dilediğiniz sayfa numarası, sûre bilgisi ve âyet metinleriyle hemen yeni bir sayfa ekleyin.
                                     </p>
-                                    <Button
-                                        onClick={() => handleOpenAddPage(selectedBookGrade)}
-                                        className="mt-2 h-9 px-4 rounded-xl font-bold text-xs bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-lg cursor-pointer"
-                                    >
-                                        <FilePlus2 className="w-4 h-4 mr-1.5" /> Yeni Okuma Sayfası Ekle
-                                    </Button>
+                                    <div className="flex flex-wrap items-center justify-center gap-2 mt-2">
+                                        <Button
+                                            onClick={() => setIsBulkBookImportOpen(true)}
+                                            className="h-9 px-4 rounded-xl font-black text-xs bg-gradient-to-r from-violet-600 to-purple-600 text-white shadow-lg cursor-pointer"
+                                        >
+                                            <Layers className="w-4 h-4 mr-1.5" /> Toplu Görsel / PDF Yükle
+                                        </Button>
+                                        <Button
+                                            onClick={() => handleOpenAddPage(selectedBookGrade)}
+                                            className="h-9 px-4 rounded-xl font-bold text-xs bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-lg cursor-pointer"
+                                        >
+                                            <FilePlus2 className="w-4 h-4 mr-1.5" /> Yeni Okuma Sayfası Ekle
+                                        </Button>
+                                    </div>
                                 </div>
                             ) : (
                                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
@@ -3087,6 +3105,16 @@ export default function QuranTrackerPage() {
                 onConfirmReset={handleConfirmResetPagesToDefault}
                 isResetting={isResettingBooks}
                 ambianceTheme={ambianceTheme}
+            />
+
+            {/* 9. TOPLU GÖRSEL & PDF SAYFA AKTARMA MODALI */}
+            <BulkBookPagesDialog
+                open={isBulkBookImportOpen}
+                onOpenChange={setIsBulkBookImportOpen}
+                ambianceTheme={ambianceTheme}
+                defaultGrade={selectedBookGrade}
+                existingPages={bookPages}
+                onSaved={(updatedPages) => setBookPages(updatedPages)}
             />
 
         </div>

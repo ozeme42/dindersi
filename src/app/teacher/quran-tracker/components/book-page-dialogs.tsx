@@ -286,7 +286,7 @@ export function BookPageEditorDialog({
                         <input
                             ref={fileInputRef}
                             type="file"
-                            accept="image/png,image/jpeg,image/webp,image/gif"
+                            accept="image/png,image/jpeg,image/webp,image/gif,application/pdf,.pdf"
                             className="hidden"
                             onChange={(e) => {
                                 const file = e.target.files?.[0];

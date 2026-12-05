@@ -961,7 +961,7 @@ export function BookReadingTester({
                         <input
                             ref={pageImageInputRef}
                             type="file"
-                            accept="image/png,image/jpeg,image/webp,image/gif"
+                            accept="image/png,image/jpeg,image/webp,image/gif,application/pdf,.pdf"
                             className="hidden"
                             onChange={(e) => {
                                 const file = e.target.files?.[0];
