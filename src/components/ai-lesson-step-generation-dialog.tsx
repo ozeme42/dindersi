@@ -102,6 +102,9 @@ export const ALL_ACTIVITY_OPTIONS: ActivityOption[] = [
 
     // 🎯 Değerlendirme & Oyun Modülleri (Assessment)
     { id: 'multipleChoiceQuestions', label: '🎮 Toplu Test Arenası (Yarışma & Test Oyunu)', description: 'Çoktan seçmeli yarışma ve oyun adımı (Soru sayısı ayarlanabilir, Çarkıfelek, Kutuyu Aç vb.)', icon: <Gamepad2 className="w-4 h-4 text-amber-400" />, category: 'degerlendirme' },
+    { id: 'individualMcqQuestions', label: '🔘 Çoktan Seçmeli Sorular (Her Soru Ayrı Adım)', description: 'Üretilen her çoktan seçmeli soruyu ders akışına ayrı bir slayt/adım olarak ekler (Tekli MCQ)', icon: <HelpCircle className="w-4 h-4 text-violet-400" />, category: 'degerlendirme' },
+    { id: 'individualFillInTheBlankQuestions', label: '✏️ Boşluk Doldurma Soruları (Her Soru Ayrı Adım)', description: 'Üretilen her boşluk doldurma cümlesini ders akışına ayrı bir adım olarak ekler (Tekli Boşluk)', icon: <FileText className="w-4 h-4 text-sky-400" />, category: 'degerlendirme' },
+    { id: 'individualTrueFalseQuestions', label: '❓ Doğru / Yanlış Soruları (Her Soru Ayrı Adım)', description: 'Üretilen her doğru/yanlış ifadesini ders akışına ayrı bir adım olarak ekler (Tekli D/Y)', icon: <CheckCircle2 className="w-4 h-4 text-emerald-400" />, category: 'degerlendirme' },
     { id: 'clozeParagraph', label: '🧩 Paragraf Boşluk Doldurma (Cloze Oyunu)', description: 'Metinden 3-4 kilit kavramı boşluk bırakarak kelime taşlarıyla oyunlaştırılmış tek adım üretir', icon: <FileText className="w-4 h-4 text-emerald-400" />, category: 'degerlendirme' },
     { id: 'categorySort', label: '📁 Kategorilere Yerleştirme (3D Sandık Oyunu)', description: 'Metindeki kavramları 3D sandıklara dokunarak yerleştirme oyunu olarak tek adımda toplar', icon: <Boxes className="w-4 h-4 text-purple-400" />, category: 'degerlendirme' },
     { id: 'openEndedQuestions', label: '💭 Açık Uçlu Düşün & Tartış (Spiralli Defter)', description: 'Yeni spiralli defter tasarımıyla 3 adet düşündürücü soru, ipucu ve model cevap', icon: <MessageSquare className="w-4 h-4 text-amber-400" />, category: 'degerlendirme' },
@@ -144,6 +147,9 @@ export function AiLessonStepGenerationDialog({
   const [localSourceText, setLocalSourceText] = useState(sourceText || topicTitle || '');
   const [selectedModules, setSelectedModules] = useState<{ [key: string]: boolean }>({});
   const [multipleChoiceCount, setMultipleChoiceCount] = useState<number>(5);
+  const [individualMcqCount, setIndividualMcqCount] = useState<number>(5);
+  const [individualFitbCount, setIndividualFitbCount] = useState<number>(5);
+  const [individualTfCount, setIndividualTfCount] = useState<number>(5);
   const [isGenerating, setIsGenerating] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
   const [activeTab, setActiveTab] = useState<'prompt' | 'anlatim' | 'degerlendirme'>('prompt');
@@ -438,19 +444,49 @@ export function AiLessonStepGenerationDialog({
         // 3. Standart Yapılandırılmış Modüller
         const standardModules: GenerateLessonContentInput['modules'] = {};
         let needsStandardCall = false;
+        const nonStandardKeys = new Set([
+            'conceptMap',
+            'htmlSlide',
+            'openEndedQuestions',
+            'clozeParagraph',
+            'categorySort',
+            'individualMcqQuestions',
+            'individualFillInTheBlankQuestions',
+            'individualTrueFalseQuestions',
+        ]);
         for (const key in selectedModules) {
-            if (key !== 'conceptMap' && key !== 'htmlSlide' && key !== 'openEndedQuestions' && key !== 'clozeParagraph' && key !== 'categorySort' && selectedModules[key]) {
+            if (!nonStandardKeys.has(key) && selectedModules[key]) {
                 standardModules[key as keyof typeof standardModules] = true;
                 needsStandardCall = true;
             }
         }
+        if (selectedModules.individualMcqQuestions) {
+            standardModules.multipleChoiceQuestions = true;
+            needsStandardCall = true;
+        }
+        if (selectedModules.individualFillInTheBlankQuestions) {
+            standardModules.fillInTheBlankQuestions = true;
+            needsStandardCall = true;
+        }
+        if (selectedModules.individualTrueFalseQuestions) {
+            standardModules.trueFalseQuestions = true;
+            needsStandardCall = true;
+        }
 
         if (needsStandardCall) {
+            const effectiveMcqCount = Math.max(
+                selectedModules.multipleChoiceQuestions ? multipleChoiceCount : 0,
+                selectedModules.individualMcqQuestions ? individualMcqCount : 0
+            ) || multipleChoiceCount;
+
             const input: GenerateLessonContentInput = {
                 topicSummary: trimmedText,
                 modules: standardModules,
-                multipleChoiceCount: multipleChoiceCount,
-                itemCount: multipleChoiceCount,
+                multipleChoiceCount: effectiveMcqCount,
+                itemCount: effectiveMcqCount,
+                tfCount: individualTfCount,
+                fitbCount: individualFitbCount,
+                includeFillInMcq: !!selectedModules.multipleChoiceQuestions,
                 apiKey: activeKey,
                 modelName: activeModel,
             };
@@ -864,7 +900,7 @@ export function AiLessonStepGenerationDialog({
             });
         }
 
-        // 8. Doğru / Yanlış Listesi
+        // 8. Doğru / Yanlış Listesi (Toplu Tek Ekran)
         if (activeModules.trueFalseQuestions && output.trueFalseQuestions && output.trueFalseQuestions.length > 0) {
             newSteps.push({
                 type: 'trueFalseList',
@@ -875,6 +911,19 @@ export function AiLessonStepGenerationDialog({
                 })),
                 isPublished: true
             } as TrueFalseListStep);
+        }
+
+        // 8b. Doğru / Yanlış Soruları (Her Soru Ayrı Adım - Tekli D/Y)
+        if (activeModules.individualTrueFalseQuestions && output.trueFalseQuestions && output.trueFalseQuestions.length > 0) {
+            output.trueFalseQuestions.slice(0, individualTfCount).forEach((q: any, idx: number) => {
+                newSteps.push({
+                    type: 'tf',
+                    title: `❓ Doğru / Yanlış ${idx + 1}`,
+                    statement: cleanQuestionText(q.statement || q.question || q.text || ''),
+                    isTrue: q.isTrue !== undefined ? q.isTrue : true,
+                    isPublished: true
+                });
+            });
         }
 
         // 9. Çoktan Seçmeli Test Soruları -> TOPLU OYUN ARENASI (MiniGame)
@@ -901,6 +950,29 @@ export function AiLessonStepGenerationDialog({
                         correctAnswerIndex: correctIdx >= 0 ? correctIdx : 0
                     };
                 })
+            });
+        }
+
+        // 9b. Çoktan Seçmeli Test Soruları (Her Soru Ayrı Adım - Tekli MCQ)
+        if (activeModules.individualMcqQuestions && output.multipleChoiceQuestions && output.multipleChoiceQuestions.length > 0) {
+            output.multipleChoiceQuestions.slice(0, individualMcqCount).forEach((q, idx) => {
+                const rawOpts = q.options && q.options.length >= 2 ? [...q.options] : ['Seçenek A', 'Seçenek B', 'Seçenek C', 'Seçenek D'];
+                const correctText = typeof q.correctAnswer === 'string' && q.correctAnswer
+                    ? q.correctAnswer
+                    : (typeof (q as any).correctAnswerIndex === 'number' && rawOpts[(q as any).correctAnswerIndex]
+                        ? rawOpts[(q as any).correctAnswerIndex]
+                        : rawOpts[0]);
+                const shuffledOpts = [...rawOpts].sort(() => 0.5 - Math.random());
+                const matchedCorrect = shuffledOpts.includes(correctText) ? correctText : shuffledOpts[0];
+
+                newSteps.push({
+                    type: 'mcq',
+                    title: `🔘 Kontrol Sorusu ${idx + 1}`,
+                    question: cleanQuestionText(q.question),
+                    options: shuffledOpts,
+                    correctAnswer: matchedCorrect,
+                    isPublished: true
+                });
             });
         }
 
@@ -932,6 +1004,27 @@ export function AiLessonStepGenerationDialog({
                     isPublished: true
                 });
             }
+        }
+
+        // 10b. Boşluk Doldurma Soruları (Her Soru Ayrı Adım - Tekli FITB)
+        if (activeModules.individualFillInTheBlankQuestions && output.fillInTheBlankQuestions && output.fillInTheBlankQuestions.length > 0) {
+            output.fillInTheBlankQuestions.slice(0, individualFitbCount).forEach((q, idx) => {
+                const rawOpts = q.options && q.options.length >= 2
+                    ? [...q.options]
+                    : [q.correctAnswer || 'Doğru Cevap', 'Seçenek B', 'Seçenek C', 'Seçenek D'];
+                const correctText = q.correctAnswer || rawOpts[0];
+                const shuffledOpts = [...rawOpts].sort(() => 0.5 - Math.random());
+                const matchedCorrect = shuffledOpts.includes(correctText) ? correctText : shuffledOpts[0];
+
+                newSteps.push({
+                    type: 'fitb',
+                    title: `✏️ Boşluk Doldurma ${idx + 1}`,
+                    sentenceWithBlank: cleanQuestionText(q.sentenceWithBlank),
+                    options: shuffledOpts,
+                    correctAnswer: matchedCorrect,
+                    isPublished: true
+                });
+            });
         }
 
         // 🎮 Oyun Atölyesi İnteraktif Mini Oyun Adımı (Çarkıfelek, Kutu Açma vb. - Ekstra Oyun Seçildiyse)
@@ -1429,34 +1522,54 @@ export function AiLessonStepGenerationDialog({
                                         {opt.description}
                                     </p>
 
-                                    {/* 🎮 Toplu Test Arenası Soru Sayısı Belirleme */}
-                                    {opt.id === 'multipleChoiceQuestions' && isChecked && (
-                                        <div 
+                                    {/* 🎮 Toplu Test Arenası / Tekli Soru Adımları Soru Sayısı Belirleme */}
+                                    {(opt.id === 'multipleChoiceQuestions' ||
+                                      opt.id === 'individualMcqQuestions' ||
+                                      opt.id === 'individualFillInTheBlankQuestions' ||
+                                      opt.id === 'individualTrueFalseQuestions') &&
+                                      isChecked && (
+                                        <div
                                             className="mt-2.5 pt-2 border-t border-amber-500/20 flex items-center justify-between gap-1"
                                             onClick={(e) => e.stopPropagation()}
                                         >
                                             <span className="text-[10px] font-bold text-amber-300 flex items-center gap-1">
-                                                <span>🎯 Soru Sayısı:</span>
+                                                <span>{opt.id === 'multipleChoiceQuestions' ? '🎯 Soru Sayısı:' : '🪜 Adım Sayısı:'}</span>
                                             </span>
                                             <div className="flex items-center gap-1 bg-amber-950/80 p-0.5 rounded-lg border border-amber-500/40">
-                                                {[3, 5, 7, 10].map(cnt => (
-                                                    <button
-                                                        key={cnt}
-                                                        type="button"
-                                                        onClick={(e) => {
-                                                            e.stopPropagation();
-                                                            setMultipleChoiceCount(cnt);
-                                                        }}
-                                                        className={cn(
-                                                            "px-2 py-0.5 rounded text-[10px] font-bold transition-all cursor-pointer",
-                                                            multipleChoiceCount === cnt
-                                                                ? "bg-amber-500 text-slate-950 font-black shadow-sm"
-                                                                : "text-amber-200/70 hover:bg-amber-500/20 hover:text-white"
-                                                        )}
-                                                    >
-                                                        {cnt}
-                                                    </button>
-                                                ))}
+                                                {(opt.id === 'multipleChoiceQuestions' || opt.id === 'individualMcqQuestions'
+                                                    ? [3, 5, 7, 10]
+                                                    : [3, 5, 7]
+                                                ).map(cnt => {
+                                                    const currentVal =
+                                                        opt.id === 'multipleChoiceQuestions'
+                                                            ? multipleChoiceCount
+                                                            : opt.id === 'individualMcqQuestions'
+                                                                ? individualMcqCount
+                                                                : opt.id === 'individualFillInTheBlankQuestions'
+                                                                    ? individualFitbCount
+                                                                    : individualTfCount;
+                                                    return (
+                                                        <button
+                                                            key={cnt}
+                                                            type="button"
+                                                            onClick={(e) => {
+                                                                e.stopPropagation();
+                                                                if (opt.id === 'multipleChoiceQuestions') setMultipleChoiceCount(cnt);
+                                                                else if (opt.id === 'individualMcqQuestions') setIndividualMcqCount(cnt);
+                                                                else if (opt.id === 'individualFillInTheBlankQuestions') setIndividualFitbCount(cnt);
+                                                                else setIndividualTfCount(cnt);
+                                                            }}
+                                                            className={cn(
+                                                                "px-2 py-0.5 rounded text-[10px] font-bold transition-all cursor-pointer",
+                                                                currentVal === cnt
+                                                                    ? "bg-amber-500 text-slate-950 font-black shadow-sm"
+                                                                    : "text-amber-200/70 hover:bg-amber-500/20 hover:text-white"
+                                                            )}
+                                                        >
+                                                            {cnt}
+                                                        </button>
+                                                    );
+                                                })}
                                             </div>
                                         </div>
                                     )}

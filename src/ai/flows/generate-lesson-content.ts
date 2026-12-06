@@ -16,6 +16,9 @@ const GenerateLessonContentInputSchema = z.object({
   modelName: z.string().optional(),
   itemCount: z.number().optional(), // e.g. 5 questions / concepts
   multipleChoiceCount: z.number().optional(), // Toplu testte üretilecek özel soru sayısı
+  tfCount: z.number().optional(), // Doğru/Yanlış soru sayısı
+  fitbCount: z.number().optional(), // Boşluk doldurma soru sayısı
+  includeFillInMcq: z.boolean().optional(), // Çoktan seçmeli test içine boşluklu soru karıştırılsın mı
   modules: z.object({
     hookQuestion: z.boolean().optional(),
     notebookNote: z.boolean().optional(),
@@ -294,8 +297,12 @@ export async function generateLessonContent(input: GenerateLessonContentInput): 
     }
 
     const targetMcqCount = Math.max(1, Math.min(input.multipleChoiceCount || input.itemCount || 5, 15));
-    const testCount = Math.max(1, Math.round(targetMcqCount * 0.6));
+    const testCount = input.includeFillInMcq === false
+      ? targetMcqCount
+      : Math.max(1, Math.round(targetMcqCount * 0.6));
     const fillBlankCount = Math.max(0, targetMcqCount - testCount);
+    const targetTfCount = Math.max(1, Math.min(input.tfCount || 5, 12));
+    const targetFitbCount = Math.max(1, Math.min(input.fitbCount || 5, 12));
 
     const requestedExamples = requestedKeys.map(k => moduleInstructions[k]).join(',\n\n');
 
@@ -339,8 +346,10 @@ ${requestedExamples}
     - Çünkü sorular akıllı tahtada oyun modüllerinde (Çarkıfelek, Kutuyu Aç, Oyun Arenası vb.) ve değerlendirmede kaynak metin OLMADAN bağımsız olarak ekrana gelecektir.
     - Soru kökü gerekirse 1 cümlelik ön açıklama/bağlam içermeli; öznesiyle, konusuyla ve nesnesiyle TAM BİR SORU olmalıdır (Örnek: "İslam'da zekât, varlıklı kimselerin ihtiyaç sahiplerine yılda bir kez malından pay vermesidir. Buna göre zekât ibadetinin toplumdaki zengin ile yoksul arasındaki sevgi bağına katkısı nedir?").
     - Sorularda çeldiriciler mantıklı olmalı, \`correctAnswer\` tam olarak \`options\` dizisindeki seçeneklerden biriyle BİREBİR AYNI olmalıdır.
-11. Anagram sorularında \`scrambledWord\` harfleri karışık olmalı, \`correctAnswer\` doğru kelime olmalıdır.
-12. SADECE saf JSON nesnesi döndür.
+11. "trueFalseQuestions" seçildiyse dizide TAM ${targetTfCount} ADET dengeli (doğru ve yanlış ifadeler karışık) bağımsız yargı cümlesi üret.
+12. "fillInTheBlankQuestions" seçildiyse dizide TAM ${targetFitbCount} ADET cümle üret; her cümlede tek bir kilit kavram '___' ile boş bırakılsın, 4 seçenek ("options") verilsin ve "correctAnswer" bu seçeneklerden biriyle BİREBİR AYNI olsun.
+13. Anagram sorularında \`scrambledWord\` harfleri karışık olmalı, \`correctAnswer\` doğru kelime olmalıdır.
+14. SADECE saf JSON nesnesi döndür.
 `;
 
     const text = await runGeminiWithFallback({

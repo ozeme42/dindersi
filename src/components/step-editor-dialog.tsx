@@ -30,6 +30,7 @@ import { extractOpenEndedQuestions } from '@/ai/flows/extract-open-ended-questio
 import { extractClozeParagraph } from '@/ai/flows/extract-cloze-paragraph-flow';
 import { extractCategorySorting } from '@/ai/flows/extract-category-sorting-flow';
 import { extractTrueFalse } from '@/ai/flows/extract-true-false-flow';
+import { generateLessonContent } from '@/ai/flows/generate-lesson-content';
 import type { 
     ActivityItem, LessonStep, AnagramGameStep, AnagramFlashcardStep, 
     SentenceScrambleStep, FlashcardStep, AccordionStep, ConceptExplanationStep, 
@@ -1932,10 +1933,79 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                 );
             }
 
-            case 'mcq':
+            case 'mcq': {
                 const mcqStep = editedStep as McqStep;
+
+                const handleExtractSingleMcq = async (source: 'previousStep' | 'sourceText') => {
+                    const textToUse = source === 'previousStep' ? (context?.previousStepText || '') : (context?.sourceText || '');
+                    if (!textToUse.trim()) {
+                        toast({
+                            title: "Metin Bulunamadı",
+                            description: "Analiz edilecek kaynak metin bulunamadı.",
+                            variant: "destructive"
+                        });
+                        return;
+                    }
+                    setIsExtractingQuestions(true);
+                    try {
+                        const result = await extractGameQuestions({
+                            text: textToUse,
+                            count: 1,
+                            mode: 'questions',
+                            topicTitle: context?.topicTitle
+                        });
+                        if (result.questions && result.questions.length > 0) {
+                            const q = result.questions[0];
+                            handleValueChange('question', q.question);
+                            handleValueChange('options', q.options);
+                            handleValueChange('correctAnswer', q.options[q.correctAnswerIndex] || q.options[0]);
+                            toast({
+                                title: "Çoktan Seçmeli Soru Hazırlandı! ✨",
+                                description: "Metinden 1 adet 4 seçenekli kontrol sorusu oluşturuldu."
+                            });
+                        }
+                    } catch (err: any) {
+                        toast({ title: "Hata", description: err?.message || "Oluşturulamadı.", variant: "destructive" });
+                    } finally {
+                        setIsExtractingQuestions(false);
+                    }
+                };
+
                 return (
                     <div className="space-y-4">
+                        {(context?.previousStepText || context?.sourceText) && (
+                            <div className="p-3 rounded-xl bg-purple-950/40 border border-purple-500/30 flex items-center justify-between gap-2 flex-wrap">
+                                <div className="text-xs text-purple-300 font-bold flex items-center gap-1.5">
+                                    <Sparkles className="w-3.5 h-3.5" /> Metinden Çoktan Seçmeli Üret:
+                                </div>
+                                <div className="flex gap-1.5">
+                                    {context?.previousStepText && (
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            disabled={isExtractingQuestions}
+                                            onClick={() => handleExtractSingleMcq('previousStep')}
+                                            className="bg-purple-600 hover:bg-purple-500 text-white text-xs h-7 px-2.5 font-bold cursor-pointer"
+                                        >
+                                            {isExtractingQuestions ? <Loader2 className="w-3 h-3 animate-spin mr-1" /> : null}
+                                            Önceki Adımdan
+                                        </Button>
+                                    )}
+                                    {context?.sourceText && (
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="outline"
+                                            disabled={isExtractingQuestions}
+                                            onClick={() => handleExtractSingleMcq('sourceText')}
+                                            className="border-purple-500/40 text-purple-300 text-xs h-7 px-2.5 font-bold cursor-pointer"
+                                        >
+                                            Kaynak Metinden
+                                        </Button>
+                                    )}
+                                </div>
+                            </div>
+                        )}
                         <div className="space-y-2">
                             <Label className="text-sm font-bold text-slate-300">Soru Metni</Label>
                             <Textarea 
@@ -2014,6 +2084,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                         </div>
                     </div>
                 );
+            }
 
             case 'tf': {
                 const tfStep = editedStep as TfStep;
@@ -2129,10 +2200,80 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                 );
             }
 
-            case 'fitb':
+            case 'fitb': {
                 const fitbStep = editedStep as FitbStep;
+
+                const handleExtractSingleFitb = async (source: 'previousStep' | 'sourceText') => {
+                    const textToUse = source === 'previousStep' ? (context?.previousStepText || '') : (context?.sourceText || '');
+                    if (!textToUse.trim()) {
+                        toast({
+                            title: "Metin Bulunamadı",
+                            description: "Analiz edilecek kaynak metin bulunamadı.",
+                            variant: "destructive"
+                        });
+                        return;
+                    }
+                    setIsExtractingQuestions(true);
+                    try {
+                        const result = await generateLessonContent({
+                            topicSummary: textToUse,
+                            fitbCount: 1,
+                            modules: { fillInTheBlankQuestions: true }
+                        });
+                        if (result.fillInTheBlankQuestions && result.fillInTheBlankQuestions.length > 0) {
+                            const q = result.fillInTheBlankQuestions[0];
+                            const opts = q.options && q.options.length >= 2 ? q.options : [q.correctAnswer, 'Seçenek B', 'Seçenek C', 'Seçenek D'];
+                            const shuffled = [...opts].sort(() => 0.5 - Math.random());
+                            handleValueChange('sentenceWithBlank', q.sentenceWithBlank);
+                            handleValueChange('correctAnswer', q.correctAnswer);
+                            handleValueChange('options', shuffled);
+                            toast({
+                                title: "Boşluk Doldurma Hazırlandı! ✨",
+                                description: "Metinden 1 adet boşluk doldurma sorusu oluşturuldu."
+                            });
+                        }
+                    } catch (err: any) {
+                        toast({ title: "Hata", description: err?.message || "Oluşturulamadı.", variant: "destructive" });
+                    } finally {
+                        setIsExtractingQuestions(false);
+                    }
+                };
+
                 return (
                     <div className="space-y-4">
+                        {(context?.previousStepText || context?.sourceText) && (
+                            <div className="p-3 rounded-xl bg-purple-950/40 border border-purple-500/30 flex items-center justify-between gap-2 flex-wrap">
+                                <div className="text-xs text-purple-300 font-bold flex items-center gap-1.5">
+                                    <Sparkles className="w-3.5 h-3.5" /> Metinden Boşluk Doldurma Üret:
+                                </div>
+                                <div className="flex gap-1.5">
+                                    {context?.previousStepText && (
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            disabled={isExtractingQuestions}
+                                            onClick={() => handleExtractSingleFitb('previousStep')}
+                                            className="bg-purple-600 hover:bg-purple-500 text-white text-xs h-7 px-2.5 font-bold cursor-pointer"
+                                        >
+                                            {isExtractingQuestions ? <Loader2 className="w-3 h-3 animate-spin mr-1" /> : null}
+                                            Önceki Adımdan
+                                        </Button>
+                                    )}
+                                    {context?.sourceText && (
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="outline"
+                                            disabled={isExtractingQuestions}
+                                            onClick={() => handleExtractSingleFitb('sourceText')}
+                                            className="border-purple-500/40 text-purple-300 text-xs h-7 px-2.5 font-bold cursor-pointer"
+                                        >
+                                            Kaynak Metinden
+                                        </Button>
+                                    )}
+                                </div>
+                            </div>
+                        )}
                         <div className="space-y-2">
                             <Label className="text-sm font-bold text-slate-300">Boşluklu Cümle</Label>
                             <Textarea 
@@ -2162,6 +2303,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                         </div>
                     </div>
                 );
+            }
 
             case 'sentenceScramble':
                 const scrambleStep = editedStep as SentenceScrambleStep;

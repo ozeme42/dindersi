@@ -429,6 +429,21 @@ export function SlideFilmstrip({
                                         {opt.label}
                                     </DropdownMenuItem>
                                 ))}
+                                <DropdownMenuSeparator className="bg-slate-100 my-1" />
+                                <DropdownMenuLabel className="text-[10px] font-black uppercase text-indigo-600 tracking-wider px-2 py-1">Tekli Sorular (Adım Adım)</DropdownMenuLabel>
+                                {[
+                                    { label: '🔘 Tekli Çoktan Seçmeli Soru', type: 'mcq' as LessonStep['type'], title: 'Kontrol Sorusu' },
+                                    { label: '✏️ Tekli Boşluk Doldurma', type: 'fitb' as LessonStep['type'], title: 'Boşluk Doldurma' },
+                                    { label: '❓ Tekli Doğru / Yanlış', type: 'tf' as LessonStep['type'], title: 'Doğru/Yanlış' },
+                                ].map(opt => (
+                                    <DropdownMenuItem 
+                                        key={opt.label} 
+                                        onClick={() => onAddStep(opt.type!, opt.title!, selectedIndex + 1)}
+                                        className="text-xs font-semibold text-slate-700 focus:bg-indigo-50 focus:text-indigo-900 rounded-lg cursor-pointer px-2.5 py-1.5"
+                                    >
+                                        {opt.label}
+                                    </DropdownMenuItem>
+                                ))}
                                 {onOpenLibrary && (
                                     <>
                                         <DropdownMenuSeparator className="bg-slate-100 my-1" />

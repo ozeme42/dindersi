@@ -1032,6 +1032,9 @@ export function TopicEditor({
         { label: '📁 Kategorilere Yerleştirme (3D Sandık Oyunu)', type: 'categorySort', defaultTitle: '📁 Kategorilere Yerleştirme Oyunu' },
         { label: '💭 Açık Uçlu Düşün & Tartış (Spiralli Defter)', type: 'openEndedQuestions', defaultTitle: '💭 Düşün, Tartış, Keşfet!' },
         { label: '✅/❌ Doğru / Yanlış Listesi (Toplu Ekran)', type: 'trueFalseList', defaultTitle: 'Doğru/Yanlış Alıştırması' },
+        { label: '🔘 Tekli Çoktan Seçmeli Soru (Adım)', type: 'mcq', defaultTitle: 'Kontrol Sorusu' },
+        { label: '✏️ Tekli Boşluk Doldurma (Adım)', type: 'fitb', defaultTitle: 'Boşluk Doldurma' },
+        { label: '❓ Tekli Doğru / Yanlış (Adım)', type: 'tf', defaultTitle: 'Doğru/Yanlış' },
         { label: 'Veri Bankasından Eşleştirme Ekle', action: () => handleOpenLibrary(['definition'], true, 'matching') },
     ];
 
@@ -1426,6 +1429,21 @@ export function TopicEditor({
                                                     key={opt.label}
                                                     onClick={() => handleAddStep(opt.type, opt.title)}
                                                     className="text-xs font-semibold text-slate-700 focus:bg-purple-50 focus:text-purple-900 rounded-lg cursor-pointer px-2.5 py-1.5"
+                                                >
+                                                    {opt.label}
+                                                </DropdownMenuItem>
+                                            ))}
+                                            <DropdownMenuSeparator className="bg-slate-100 my-1" />
+                                            <DropdownMenuLabel className="text-[10px] font-black uppercase text-indigo-600 tracking-wider px-2 py-1">Tekli Sorular (Adım Adım)</DropdownMenuLabel>
+                                            {[
+                                                { label: '🔘 Tekli Çoktan Seçmeli Soru', type: 'mcq' as LessonStep['type'], title: 'Kontrol Sorusu' },
+                                                { label: '✏️ Tekli Boşluk Doldurma', type: 'fitb' as LessonStep['type'], title: 'Boşluk Doldurma' },
+                                                { label: '❓ Tekli Doğru / Yanlış', type: 'tf' as LessonStep['type'], title: 'Doğru/Yanlış' },
+                                            ].map(opt => (
+                                                <DropdownMenuItem
+                                                    key={opt.label}
+                                                    onClick={() => handleAddStep(opt.type, opt.title)}
+                                                    className="text-xs font-semibold text-slate-700 focus:bg-indigo-50 focus:text-indigo-900 rounded-lg cursor-pointer px-2.5 py-1.5"
                                                 >
                                                     {opt.label}
                                                 </DropdownMenuItem>
