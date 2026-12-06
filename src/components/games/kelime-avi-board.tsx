@@ -179,10 +179,11 @@ export function KelimeAviBoard({
       const saved = localStorage.getItem('kelime_avi_font_size');
       if (saved) {
         const parsed = parseFloat(saved);
-        if (!isNaN(parsed) && parsed >= 0.7 && parsed <= 2.5) return parsed;
+        if (!isNaN(parsed) && parsed >= 0.7 && parsed <= 3.0) return parsed;
       }
+      return window.innerWidth >= 1024 ? 1.55 : 1.35;
     }
-    return 1.35;
+    return 1.5;
   });
 
   const [gridScale, setGridScaleState] = useState<number>(() => {
@@ -199,7 +200,7 @@ export function KelimeAviBoard({
   const setFontSize = useCallback((updater: number | ((prev: number) => number)) => {
     setFontSizeState((prev) => {
       const val = typeof updater === 'function' ? updater(prev) : updater;
-      const clamped = Math.max(0.7, Math.min(2.5, Number(val.toFixed(2))));
+      const clamped = Math.max(0.7, Math.min(3.0, Number(val.toFixed(2))));
       try {
         localStorage.setItem('kelime_avi_font_size', String(clamped));
       } catch {}
@@ -422,11 +423,15 @@ export function KelimeAviBoard({
   const estimatedCellPx = squarePx
     ? Math.max(14, (squarePx - 20 - (gridSize - 1) * cellGapPx) / gridSize)
     : 32;
+  const isDesktopArena = layoutMetrics ? layoutMetrics.arenaW >= 900 : false;
   const dynamicCellFontPx = Math.max(
-    11,
+    12,
     Math.min(
-      estimatedCellPx * 0.75,
-      estimatedCellPx * 0.57 * (fontSize / 1.25) * (gridScale > 1 ? Math.min(1.12, gridScale) : 1)
+      estimatedCellPx * (isDesktopArena ? 0.84 : 0.76),
+      estimatedCellPx *
+        (isDesktopArena ? 0.68 : 0.58) *
+        (fontSize / 1.35) *
+        (gridScale > 1 ? Math.min(1.15, gridScale) : 1)
     )
   );
 
@@ -437,10 +442,14 @@ export function KelimeAviBoard({
   const isDense = wordsToFind.length >= 7;
 
   const pillFontStyle = {
-    fontSize: isDense
-      ? `clamp(0.82rem, calc(${fontSize} * 0.92rem), 1.85rem)`
-      : `clamp(0.9rem, calc(${fontSize} * 1.05rem), 2.1rem)`,
-    lineHeight: '1.2',
+    fontSize: isDesktopArena
+      ? isDense
+        ? `clamp(1.12rem, calc(${fontSize} * 1.24rem), 2.75rem)`
+        : `clamp(1.25rem, calc(${fontSize} * 1.42rem), 3.1rem)`
+      : isDense
+        ? `clamp(0.84rem, calc(${fontSize} * 0.94rem), 1.9rem)`
+        : `clamp(0.92rem, calc(${fontSize} * 1.08rem), 2.15rem)`,
+    lineHeight: '1.22',
   };
 
   const progressPct =
@@ -475,8 +484,8 @@ export function KelimeAviBoard({
         style={pillFontStyle}
         title={word}
         className={cn(
-          'transition-all duration-200 font-black rounded-xl border flex items-center justify-between gap-2 uppercase tracking-tight select-none whitespace-nowrap',
-          isDense ? 'px-3 py-1.5' : 'px-3.5 py-2',
+          'transition-all duration-200 font-black rounded-xl border flex items-center justify-between gap-2.5 uppercase tracking-tight select-none whitespace-nowrap',
+          isDense ? 'px-3.5 py-2 lg:px-4 lg:py-2.5' : 'px-4 py-2.5 lg:px-5 lg:py-3',
           isFound
             ? cn(hl.pill, 'line-through opacity-85 shadow-none')
             : 'bg-gradient-to-b from-[#fffef8] to-[#f3ead4] text-[#1d2a30] border-[#d6c7a5] shadow-[0_3px_0_#bfae87] hover:-translate-y-0.5'
@@ -754,7 +763,7 @@ export function KelimeAviBoard({
             <span className="px-1 text-amber-300 text-[11px]">%{Math.round(fontSize * 100)}</span>
             <button
               type="button"
-              onClick={() => setFontSize((s) => Math.min(2.5, s + 0.1))}
+              onClick={() => setFontSize((s) => Math.min(3.0, s + 0.1))}
               className="w-6 h-6 rounded-md bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer"
               title="Yazıyı Büyüt"
             >
@@ -907,14 +916,14 @@ export function KelimeAviBoard({
         {!isPuzzleFocused && (
           <div
             ref={panelRef}
-            className="hidden lg:flex flex-shrink-0 flex-col w-fit min-w-[270px] max-w-[48vw] h-full max-h-full min-h-0 rounded-2xl bg-[#0d211c]/88 backdrop-blur-md border border-white/15 shadow-2xl overflow-hidden transition-all"
+            className="hidden lg:flex flex-shrink-0 flex-col w-fit min-w-[300px] xl:min-w-[340px] max-w-[50vw] h-full max-h-full min-h-0 rounded-2xl bg-[#0d211c]/88 backdrop-blur-md border border-white/15 shadow-2xl overflow-hidden transition-all"
           >
-            <div className="px-3.5 py-2.5 bg-black/25 border-b border-white/10 flex items-center justify-between gap-4 shrink-0">
-              <span className="flex items-center gap-2 font-black text-sm xl:text-base text-amber-300">
+            <div className="px-4 py-2.5 bg-black/25 border-b border-white/10 flex items-center justify-between gap-4 shrink-0">
+              <span className="flex items-center gap-2 font-black text-base xl:text-lg text-amber-300">
                 <Search className="w-4 h-4 xl:w-5 xl:h-5" />
                 <span>Kelimeler</span>
               </span>
-              <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 px-2.5 py-0.5 rounded-full text-xs font-black">
+              <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 px-2.5 py-0.5 rounded-full text-xs xl:text-sm font-black">
                 {foundWords.size} / {wordsToFind.length}
               </span>
             </div>
@@ -955,7 +964,7 @@ export function KelimeAviBoard({
                   </span>
                   <button
                     type="button"
-                    onClick={() => setFontSize((s) => Math.min(2.5, s + 0.1))}
+                    onClick={() => setFontSize((s) => Math.min(3.0, s + 0.1))}
                     className="w-6 h-6 rounded hover:bg-white/15 active:scale-95 flex items-center justify-center font-black text-[11px] cursor-pointer"
                     title="Yazıyı Büyüt"
                   >
@@ -989,7 +998,7 @@ export function KelimeAviBoard({
                 <button
                   type="button"
                   onClick={() => {
-                    setFontSize(1.35);
+                    setFontSize(typeof window !== 'undefined' && window.innerWidth >= 1024 ? 1.55 : 1.35);
                     setGridScale(1.0);
                   }}
                   className="w-7 h-7 rounded-lg bg-black/35 hover:bg-white/15 active:scale-95 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer"

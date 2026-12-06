@@ -2258,6 +2258,7 @@ body.sb-eslestir .es-kart.eslesti{animation:es-pop .5s cubic-bezier(.34,1.56,.64
 body.sb-eslestir .ucan.es-yildiz{font-size:2.4rem;color:#ffd166;text-shadow:0 0 12px rgba(255,209,102,.9)}
 body.sb-eslestir .es-kart.hata{animation:salla .35s;border-color:#ff6b6b}
 @media (max-width:760px){body.sb-eslestir .es-ekran{grid-template-columns:1fr}}
+@media (min-width:901px){body.sb-eslestir .es-ekran{max-width:1560px;gap:clamp(16px,2.4vw,36px)}body.sb-eslestir .es-kart{padding:clamp(14px,2.5vh,28px) 22px;font-size:clamp(1.25rem,2vw,2.25rem);line-height:1.3}body.sb-eslestir .es-kart.kelime{font-size:clamp(1.45rem,2.45vw,2.75rem)}}
 
 
 /* eslesen-ciftler */
@@ -2357,6 +2358,7 @@ body.sb-kelime-avi .ka-liste li.ka-pop{animation:ka-pop .5s cubic-bezier(.34,1.5
 body.sb-kelime-avi .ucan.ka-yildiz{font-size:2.6rem;color:#ffd166;text-shadow:0 0 14px rgba(255,209,102,.95),0 2px 0 #b8741b}
 @media (max-width:900px),(orientation:portrait){body.sb-kelime-avi .ka-ekran{grid-template-columns:1fr}
 body.sb-kelime-avi .ka-kagit{width:min(100%,70vh)}}
+@media (min-width:901px){body.sb-kelime-avi .ka-ekran{grid-template-columns:minmax(0,1fr) clamp(320px,35vw,560px);gap:24px;max-width:1620px}body.sb-kelime-avi .ka-h{font-size:calc(clamp(1.2rem,calc((100vh - 170px) / var(--boy) * .72),3.4rem) * var(--ka-fs, 1))}body.sb-kelime-avi .ka-baslik{font-size:clamp(1.55rem,2.4vw,2.3rem)}body.sb-kelime-avi .ka-liste li{font-size:calc(clamp(1.35rem,2.2vw,2.7rem) * var(--ka-fs, 1));padding:12px 16px}}
 
 /* kelime-avi font kontrol */
 body.sb-kelime-avi .ka-font-ctrl{display:flex;align-items:center;gap:5px;background:rgba(0,0,0,.3);border-radius:12px;padding:5px 10px;border:1.5px solid rgba(255,255,255,.15);flex-shrink:0;align-self:flex-start}
@@ -10268,17 +10270,17 @@ const SABLON = {
       <div class="ka-sag"><div class="ka-baslik"><svg viewBox="0 0 24 24" class="ka-buyutec" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="rgba(180,230,255,.35)" stroke="#ffd166" stroke-width="2.6"/><path d="M15 15l6 6" stroke="#ffd166" stroke-width="3.4" stroke-linecap="round"/></svg>Kelimeler <span id="kaSay"></span></div><div class="ka-font-ctrl"><button class="ka-font-btn" id="kaFontAz">A-</button><span class="ka-font-val" id="kaFontVal">100%</span><button class="ka-font-btn" id="kaFontBuy">A+</button></div><ol class="ka-liste" id="kaListe"></ol></div></div>`;
     kaHucreler(); kaCiz();
     // Font büyütme kontrolü
-    let kaFs = +(localStorage.getItem('ka_font_scale') || 1);
+    let kaFs = +(localStorage.getItem('ka_font_scale') || (window.innerWidth >= 901 ? 1.15 : 1));
     const kaFsGuncelle = v => {
       kaFs = Math.max(0.6, Math.min(2.5, v));
       localStorage.setItem('ka_font_scale', kaFs);
       const pct = Math.round(kaFs * 100);
       const fv = $('#kaFontVal'); if (fv) fv.textContent = pct + '%';
+      const ek = $('.ka-ekran');
+      if (ek) ek.style.setProperty('--ka-fs', String(kaFs));
       // Ka-kagit'i genişlet → zemin + harfler birlikte büyür
       const kagit = document.querySelector('.ka-kagit');
       if (kagit) kagit.style.width = `min(${Math.round(kaFs * 100)}%, calc(${kaFs} * (100vh - 140px)))`;
-      const liEl = $('#kaListe');
-      if (liEl) liEl.style.fontSize = `clamp(.9rem,calc(${kaFs} * 1.6vw),3rem)`;
       // SVG koordinatlarını yeniden hesapla
       requestAnimationFrame(kaBoya);
     };
