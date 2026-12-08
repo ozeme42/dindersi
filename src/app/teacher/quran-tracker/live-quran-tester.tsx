@@ -23,7 +23,6 @@ import {
     Loader2,
     RotateCcw,
     Sparkles,
-    Keyboard,
     BookOpen,
     Sun,
     Moon,
@@ -1680,25 +1679,6 @@ export function LiveQuranTester({
 
                     {/* Aksiyon Çubuğu */}
                     <div className="flex items-center justify-between gap-2">
-                        {/* Klavye Kısayolları */}
-                        <div className={cn(
-                            "hidden xl:flex items-center gap-2 text-[10px] font-mono flex-wrap",
-                            isLight ? "text-slate-600" : "text-slate-500"
-                        )}>
-                            <span className={cn("flex items-center gap-1 font-bold mr-0.5", isLight ? "text-amber-800" : "text-slate-400")}>
-                                <Keyboard className="w-3 h-3 text-amber-500" /> Kısayollar:
-                            </span>
-                            {([['1','Doğru'],['2','Yardım'],['3','Tekrar'],['←→','Kart'],['Alt+←→','Öğrenci'],['Boşluk','Ses'],['P','Pano'],['F','Tam Ekran']] as [string,string][]).map(([key, label]) => (
-                                <span key={key} className="flex items-center gap-1">
-                                    <kbd className={cn(
-                                        "px-1.5 py-0.5 rounded border text-[10px]",
-                                        isLight ? "bg-slate-100 border-slate-300 text-slate-700 shadow-xs" : "bg-white/10 border-white/15 text-white/60"
-                                    )}>{key}</kbd>
-                                    <span>{label}</span>
-                                </span>
-                            ))}
-                        </div>
-
                         {/* Sağ Aksiyonlar */}
                         <div className="flex items-center flex-wrap gap-2 ml-auto">
                             <Button variant="ghost" size="sm"

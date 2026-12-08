@@ -101,6 +101,7 @@ export function BottomNavBar() {
         '/student/yarismalar/takim/oyun',
         '/teacher/presentation',
         '/teacher/smartboard/',
+        '/teacher/quran-tracker',
     ];
 
     if (isEmbedded || distractionFreePaths.some((p) => pathname.startsWith(p))) {
