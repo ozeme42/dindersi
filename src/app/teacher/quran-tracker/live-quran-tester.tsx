@@ -1677,18 +1677,18 @@ export function LiveQuranTester({
                         </div>
                     )}
 
-                    {/* Aksiyon Çubuğu */}
-                    <div className="flex items-center justify-between gap-2">
-                        {/* Sağ Aksiyonlar */}
-                        <div className="flex items-center flex-wrap gap-2 ml-auto">
+                    {/* Aksiyon Çubuğu (Her zaman tek satır) */}
+                    <div className="flex flex-nowrap items-center justify-between gap-1.5 sm:gap-2 overflow-x-auto custom-scrollbar">
+                        {/* Sol Yardımcı Butonlar */}
+                        <div className="flex flex-nowrap items-center gap-1.5 shrink-0">
                             <Button variant="ghost" size="sm"
                                 onClick={() => setCardStatuses({})}
                                 className={cn(
-                                    "h-9 text-xs font-bold cursor-pointer",
+                                    "h-9 px-2.5 text-xs font-bold cursor-pointer whitespace-nowrap shrink-0",
                                     isLight ? "text-slate-600 hover:text-slate-900 hover:bg-slate-100" : "text-slate-400 hover:text-white"
                                 )}
                             >
-                                <RotateCcw className="w-3.5 h-3.5 mr-1.5" /> Sıfırla
+                                <RotateCcw className="w-3.5 h-3.5 mr-1 shrink-0" /> Sıfırla
                             </Button>
 
                             {/* Otomatik Ses (flaş kart modunda) */}
@@ -1697,28 +1697,31 @@ export function LiveQuranTester({
                                     type="button"
                                     onClick={() => setAutoPlayAudio(prev => !prev)}
                                     className={cn(
-                                        "h-9 px-3 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5",
+                                        "h-9 px-2.5 sm:px-3 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap shrink-0",
                                         autoPlayAudio
                                             ? (isLight ? "bg-cyan-100 text-cyan-900 border-cyan-300" : "bg-cyan-500/15 text-cyan-300 border-cyan-500/30")
                                             : (isLight ? "bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200 hover:text-slate-900" : "bg-white/5 text-slate-400 border-white/10 hover:text-white hover:bg-white/10")
                                     )}
                                     title="Her yeni harfte telaffuz sesini otomatik çal"
                                 >
-                                    <Volume2 className="w-3.5 h-3.5" />
+                                    <Volume2 className="w-3.5 h-3.5 shrink-0" />
                                     <span>{autoPlayAudio ? 'Oto Ses: Açık' : 'Oto Ses'}</span>
                                 </button>
                             )}
+                        </div>
 
+                        {/* Sağ Ana Kaydet / Geç Aksiyonları */}
+                        <div className="flex flex-nowrap items-center gap-1.5 sm:gap-2 ml-auto shrink-0">
                             {/* Sonraki Adıma Terfi Butonu */}
                             {nextStage && stats.score >= 70 && (
                                 <Button
                                     type="button"
                                     onClick={handlePromoteToNextStage}
                                     disabled={isSaving}
-                                    className="h-9 px-3.5 font-black text-xs rounded-xl shadow-md cursor-pointer bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-white border-0 flex items-center gap-1.5 shadow-amber-900/30"
+                                    className="h-9 px-2.5 sm:px-3.5 font-black text-xs rounded-xl shadow-md cursor-pointer bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-white border-0 flex items-center gap-1.5 shadow-amber-900/30 whitespace-nowrap shrink-0"
                                     title={`Öğrenciyi sonraki aşamaya geçir: ${nextStage.title}`}
                                 >
-                                    <Sparkles className="w-3.5 h-3.5" />
+                                    <Sparkles className="w-3.5 h-3.5 shrink-0" />
                                     <span>Sonraki Adım ({nextStage.shortTitle}) ➔</span>
                                 </Button>
                             )}
@@ -1729,18 +1732,19 @@ export function LiveQuranTester({
                                 onClick={handleSaveProgress}
                                 disabled={isSaving}
                                 className={cn(
-                                    "h-9 px-4 font-black text-xs sm:text-sm rounded-xl shadow-md transition-all cursor-pointer border-0",
+                                    "h-9 px-3 sm:px-3.5 font-black text-xs sm:text-sm rounded-xl shadow-md transition-all cursor-pointer border-0 whitespace-nowrap shrink-0",
                                     stats.score >= 70
                                         ? "bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-emerald-900/40"
                                         : "bg-indigo-600 hover:bg-indigo-500 text-white"
                                 )}
+                                title={stats.score >= 70 ? `Geçti — Kaydet (%${stats.score})` : `Kaydet (%${stats.score})`}
                             >
                                 {isSaving ? (
-                                    <Loader2 className="w-4 h-4 mr-1.5 animate-spin" />
+                                    <Loader2 className="w-4 h-4 mr-1.5 animate-spin shrink-0" />
                                 ) : (
-                                    <Save className="w-4 h-4 mr-1.5" />
+                                    <Save className="w-4 h-4 mr-1.5 shrink-0" />
                                 )}
-                                {isSaving ? 'Kaydediliyor...' : stats.score >= 70 ? `Geçti — Kaydet (%${stats.score})` : `Kaydet (%${stats.score})`}
+                                {isSaving ? 'Kaydediliyor...' : `Kaydet (%${stats.score})`}
                             </Button>
 
                             {/* Kaydet & Sıradaki Öğrenciye Geç (Sınıfta Hızlı Akış) */}
@@ -1749,11 +1753,11 @@ export function LiveQuranTester({
                                     type="button"
                                     onClick={handleSaveAndNextStudent}
                                     disabled={isSaving}
-                                    className="h-9 px-4 font-black text-xs sm:text-sm rounded-xl shadow-md transition-all cursor-pointer border-0 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white flex items-center gap-1.5"
+                                    className="h-9 px-3 sm:px-3.5 font-black text-xs sm:text-sm rounded-xl shadow-md transition-all cursor-pointer border-0 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white flex items-center gap-1.5 whitespace-nowrap shrink-0"
                                     title="Bu öğrencinin puanını kaydet ve sıradaki öğrenciye geç"
                                 >
-                                    <span>Kaydet &amp; Sıradaki</span>
-                                    <ArrowRight className="w-4 h-4" />
+                                    <span>Kaydet &amp; Geç</span>
+                                    <ArrowRight className="w-4 h-4 shrink-0" />
                                 </Button>
                             )}
                         </div>

@@ -1930,9 +1930,9 @@ export function BookReadingTester({
                             </div>
                         </div>
 
-                        {/* ALT ŞERİT: KAYDETME BUTONLARI */}
+                        {/* ALT ŞERİT: KAYDETME BUTONLARI (TEK SATIR) */}
                         <div className={cn(
-                            "px-3.5 sm:px-4 py-2.5 border-t shrink-0 flex flex-col sm:flex-row items-stretch sm:items-center gap-2",
+                            "px-3.5 sm:px-4 py-2.5 border-t shrink-0 flex flex-row flex-nowrap items-center gap-2",
                             isLightUI ? "border-slate-200 bg-white shadow-xs" : "border-white/10 bg-white/5"
                         )}>
                             <Button
@@ -1941,11 +1941,11 @@ export function BookReadingTester({
                                 onClick={() => handleSaveProgress(false)}
                                 variant="outline"
                                 className={cn(
-                                    "flex-1 h-10 rounded-xl font-bold text-xs border cursor-pointer",
+                                    "flex-1 min-w-0 h-10 rounded-xl font-bold text-xs border cursor-pointer whitespace-nowrap",
                                     isLightUI ? "bg-slate-100 hover:bg-slate-200 border-slate-300 text-slate-800 shadow-xs" : "bg-white/10 hover:bg-white/15 border-white/20 text-white"
                                 )}
                             >
-                                {isSaving ? <Loader2 className="w-4 h-4 animate-spin mr-1.5" /> : <Save className="w-4 h-4 mr-1.5" />}
+                                {isSaving ? <Loader2 className="w-4 h-4 animate-spin mr-1.5 shrink-0" /> : <Save className="w-4 h-4 mr-1.5 shrink-0" />}
                                 Sadece Kaydet
                             </Button>
 
@@ -1953,10 +1953,10 @@ export function BookReadingTester({
                                 type="button"
                                 disabled={isSaving}
                                 onClick={() => handleSaveProgress(true)}
-                                className="flex-1 h-10 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-black text-xs shadow-md cursor-pointer"
+                                className="flex-1 min-w-0 h-10 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-black text-xs shadow-md cursor-pointer whitespace-nowrap"
                             >
-                                {isSaving ? <Loader2 className="w-4 h-4 animate-spin mr-1.5" /> : <Check className="w-4 h-4 mr-1.5" />}
-                                Kaydet &amp; Sıradaki Öğrenci [→]
+                                {isSaving ? <Loader2 className="w-4 h-4 animate-spin mr-1.5 shrink-0" /> : <Check className="w-4 h-4 mr-1.5 shrink-0" />}
+                                Kaydet &amp; Sıradaki →
                             </Button>
                         </div>
                     </div>
