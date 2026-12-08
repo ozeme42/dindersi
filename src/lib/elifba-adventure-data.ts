@@ -200,16 +200,12 @@ export const ADVENTURE_ISLANDS: AdventureIsland[] = DIYANET_SECTIONS.map(sec => 
     };
 });
 
-// Okuma adının kelimesi/harfi birebir yazılı olan aşamalar (Eşleştirme oyunu için uygun)
+// Okuma adının kelimesi/harfi birebir yazılı olan aşamalar (Eşleştirme ve metin okuma soruları için uygun).
+// cuz4, cuz7, cuz8, cuz9, cuz18 gibi kelime/karma örnek içeren adımlar yalnızca Sesli Av + Görsel üzerinden işlenir.
 const EXACT_READING_STAGE_IDS = new Set([
     'cuz1',
     'cuz2',
     'cuz3',
-    'cuz4',
-    'cuz7',
-    'cuz8',
-    'cuz9',
-    'cuz18',
     'dualar'
 ]);
 
@@ -319,13 +315,13 @@ function buildItemsAndRoundsForStage(stage: ElifbaStage): {
             { stageId: 'cuz1', itemIndex: 4, label: 'Peltek Se (Harf)', tip: 'Üstünde 3 nokta: Peltek Se' },
             { stageId: 'cuz1', itemIndex: 21, label: 'Kalın Kaf (Harf)', tip: 'İki noktalı kalın boğaz harfi Kaf' },
             { stageId: 'cuz2', itemIndex: 5, label: 'Cim (Harekeli)', tip: 'Üstün, esre ve ötre: Ce - Ci - Cü' },
-            { stageId: 'cuz4', itemIndex: 14, label: 'Sa (Üstün)', tip: 'Kalın Sad harfi üstünle Sa okunur' },
-            { stageId: 'cuz7', itemIndex: 2, label: 'Bi (Esre)', tip: 'Be esreyle Bi sesini verir' },
-            { stageId: 'cuz8', itemIndex: 10, label: 'Ru (Ötre)', tip: 'Ra harfi ötreyle kalın Ru okunur' },
-            { stageId: 'cuz9', itemIndex: 22, label: 'El (Cezm)', tip: 'Elif + Lam cezm = El hecesi' },
+            { stageId: 'cuz4', itemIndex: 14, label: 'Üstün Örneği', tip: 'Üstün harekesiyle kelime okuma alıştırması' },
+            { stageId: 'cuz7', itemIndex: 2, label: 'Esre Örneği', tip: 'Esre ve üstün harekeli kelime okuma alıştırması' },
+            { stageId: 'cuz8', itemIndex: 10, label: 'Ötre Örneği', tip: 'Ötre harekesiyle kelime okuma alıştırması' },
+            { stageId: 'cuz9', itemIndex: 1, label: 'Cezm Örneği', tip: 'Cezimli harfi kendinden önceki harekeye bağlama' },
             { stageId: 'cuz13', itemIndex: 1, label: 'Med Elif Örneği', tip: 'Harekesiz Elif önceki üstünü 1 elif uzatır' },
             { stageId: 'cuz15', itemIndex: 1, label: 'Med Vâv Örneği', tip: 'Ötreden sonra harekesiz Vav uzatma yapar' },
-            { stageId: 'cuz18', itemIndex: 22, label: 'Elle (Şedde)', tip: 'Şeddeli harf iki kez kuvvetlice okunur' },
+            { stageId: 'cuz18', itemIndex: 1, label: 'Şedde Örneği', tip: 'Şeddeli harf iki kez kuvvetlice okunur' },
             { stageId: 'cuz20', itemIndex: 1, label: 'İki Üstün (Tenvin)', tip: 'Çift üstün -en / -an sesi verir' },
             { stageId: 'cuz28', itemIndex: 1, label: 'Lafzatullah / Mukattaa', tip: "Kur'an okuma öncesi son ileri kaide" }
         ];

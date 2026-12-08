@@ -637,109 +637,109 @@ export const ELIFBA_UNITS: ElifbaUnit[] = [
                 "index": 1,
                 "audio": "/elifba/dosyalar/1-2.mp3",
                 "img": "/elifba/dosyalar/1-3.png",
-                "alt": "E (Üstün)"
+                "alt": "Ders 4 Örnek #1"
             },
             {
                 "index": 2,
                 "audio": "/elifba/dosyalar/2-2.mp3",
                 "img": "/elifba/dosyalar/2-3.png",
-                "alt": "Be (Üstün)"
+                "alt": "Ders 4 Örnek #2"
             },
             {
                 "index": 3,
                 "audio": "/elifba/dosyalar/3-2.mp3",
                 "img": "/elifba/dosyalar/3-3.png",
-                "alt": "Te (Üstün)"
+                "alt": "Ders 4 Örnek #3"
             },
             {
                 "index": 4,
                 "audio": "/elifba/dosyalar/4-2.mp3",
                 "img": "/elifba/dosyalar/4-3.png",
-                "alt": "Se (Peltek Üstün)"
+                "alt": "Ders 4 Örnek #4"
             },
             {
                 "index": 5,
                 "audio": "/elifba/dosyalar/5-2.mp3",
                 "img": "/elifba/dosyalar/5-3.png",
-                "alt": "Ce (Üstün)"
+                "alt": "Ders 4 Örnek #5"
             },
             {
                 "index": 6,
                 "audio": "/elifba/dosyalar/6-2.mp3",
                 "img": "/elifba/dosyalar/6-3.png",
-                "alt": "Ha (Üstün)"
+                "alt": "Ders 4 Örnek #6"
             },
             {
                 "index": 7,
                 "audio": "/elifba/dosyalar/7-2.mp3",
                 "img": "/elifba/dosyalar/7-3.png",
-                "alt": "Ha (Hı Üstün)"
+                "alt": "Ders 4 Örnek #7"
             },
             {
                 "index": 8,
                 "audio": "/elifba/dosyalar/8-2.mp3",
                 "img": "/elifba/dosyalar/8-3.png",
-                "alt": "De (Üstün)"
+                "alt": "Ders 4 Örnek #8"
             },
             {
                 "index": 9,
                 "audio": "/elifba/dosyalar/9-2.mp3",
                 "img": "/elifba/dosyalar/9-3.png",
-                "alt": "Ze (Peltek Üstün)"
+                "alt": "Ders 4 Örnek #9"
             },
             {
                 "index": 10,
                 "audio": "/elifba/dosyalar/10-2.mp3",
                 "img": "/elifba/dosyalar/10-3.png",
-                "alt": "Ra (Üstün)"
+                "alt": "Ders 4 Örnek #10"
             },
             {
                 "index": 11,
                 "audio": "/elifba/dosyalar/11-2.mp3",
                 "img": "/elifba/dosyalar/11-3.png",
-                "alt": "Ze (Üstün)"
+                "alt": "Ders 4 Örnek #11"
             },
             {
                 "index": 12,
                 "audio": "/elifba/dosyalar/12-2.mp3",
                 "img": "/elifba/dosyalar/12-3.png",
-                "alt": "Se (Üstün)"
+                "alt": "Ders 4 Örnek #12"
             },
             {
                 "index": 13,
                 "audio": "/elifba/dosyalar/13-2.mp3",
                 "img": "/elifba/dosyalar/13-3.png",
-                "alt": "Şe (Üstün)"
+                "alt": "Ders 4 Örnek #13"
             },
             {
                 "index": 14,
                 "audio": "/elifba/dosyalar/14-2.mp3",
                 "img": "/elifba/dosyalar/14-3.png",
-                "alt": "Sa (Üstün)"
+                "alt": "Ders 4 Örnek #14"
             },
             {
                 "index": 15,
                 "audio": "/elifba/dosyalar/15-2.mp3",
                 "img": "/elifba/dosyalar/15-3.png",
-                "alt": "Da (Üstün)"
+                "alt": "Ders 4 Örnek #15"
             },
             {
                 "index": 16,
                 "audio": "/elifba/dosyalar/16-2.mp3",
                 "img": "/elifba/dosyalar/16-3.png",
-                "alt": "Ta (Üstün)"
+                "alt": "Ders 4 Örnek #16"
             },
             {
                 "index": 17,
                 "audio": "/elifba/dosyalar/17-2.mp3",
                 "img": "/elifba/dosyalar/17-3.png",
-                "alt": "Za (Peltek Üstün)"
+                "alt": "Ders 4 Örnek #17"
             },
             {
                 "index": 18,
                 "audio": "/elifba/dosyalar/18-2.mp3",
                 "img": "/elifba/dosyalar/18-3.png",
-                "alt": "A (Ayn Üstün)"
+                "alt": "Ders 4 Örnek #18"
             }
         ]
     },
@@ -962,169 +962,169 @@ export const ELIFBA_UNITS: ElifbaUnit[] = [
                 "index": 1,
                 "audio": "/elifba/dosyalar/1-5.mp3",
                 "img": "/elifba/dosyalar/1-6.png",
-                "alt": "İ (Esre)"
+                "alt": "Ders 7 Örnek #1"
             },
             {
                 "index": 2,
                 "audio": "/elifba/dosyalar/2-5.mp3",
                 "img": "/elifba/dosyalar/2-6.png",
-                "alt": "Bi (Esre)"
+                "alt": "Ders 7 Örnek #2"
             },
             {
                 "index": 3,
                 "audio": "/elifba/dosyalar/3-5.mp3",
                 "img": "/elifba/dosyalar/3-6.png",
-                "alt": "Ti (Esre)"
+                "alt": "Ders 7 Örnek #3"
             },
             {
                 "index": 4,
                 "audio": "/elifba/dosyalar/4-5.mp3",
                 "img": "/elifba/dosyalar/4-6.png",
-                "alt": "Si (Peltek Esre)"
+                "alt": "Ders 7 Örnek #4"
             },
             {
                 "index": 5,
                 "audio": "/elifba/dosyalar/5-5.mp3",
                 "img": "/elifba/dosyalar/5-6.png",
-                "alt": "Ci (Esre)"
+                "alt": "Ders 7 Örnek #5"
             },
             {
                 "index": 6,
                 "audio": "/elifba/dosyalar/6-5.mp3",
                 "img": "/elifba/dosyalar/6-6.png",
-                "alt": "Hi (Esre)"
+                "alt": "Ders 7 Örnek #6"
             },
             {
                 "index": 7,
                 "audio": "/elifba/dosyalar/7-5.mp3",
                 "img": "/elifba/dosyalar/7-6.png",
-                "alt": "Hı (Esre)"
+                "alt": "Ders 7 Örnek #7"
             },
             {
                 "index": 8,
                 "audio": "/elifba/dosyalar/8-5.mp3",
                 "img": "/elifba/dosyalar/8-6.png",
-                "alt": "Di (Esre)"
+                "alt": "Ders 7 Örnek #8"
             },
             {
                 "index": 9,
                 "audio": "/elifba/dosyalar/9-5.mp3",
                 "img": "/elifba/dosyalar/9-6.png",
-                "alt": "Zi (Peltek Esre)"
+                "alt": "Ders 7 Örnek #9"
             },
             {
                 "index": 10,
                 "audio": "/elifba/dosyalar/10-5.mp3",
                 "img": "/elifba/dosyalar/10-6.png",
-                "alt": "Ri (Esre)"
+                "alt": "Ders 7 Örnek #10"
             },
             {
                 "index": 11,
                 "audio": "/elifba/dosyalar/11-5.mp3",
                 "img": "/elifba/dosyalar/11-6.png",
-                "alt": "Zi (Esre)"
+                "alt": "Ders 7 Örnek #11"
             },
             {
                 "index": 12,
                 "audio": "/elifba/dosyalar/12-5.mp3",
                 "img": "/elifba/dosyalar/12-6.png",
-                "alt": "Si (Esre)"
+                "alt": "Ders 7 Örnek #12"
             },
             {
                 "index": 13,
                 "audio": "/elifba/dosyalar/13-5.mp3",
                 "img": "/elifba/dosyalar/13-6.png",
-                "alt": "Şi (Esre)"
+                "alt": "Ders 7 Örnek #13"
             },
             {
                 "index": 14,
                 "audio": "/elifba/dosyalar/14-5.mp3",
                 "img": "/elifba/dosyalar/14-6.png",
-                "alt": "Sı (Esre)"
+                "alt": "Ders 7 Örnek #14"
             },
             {
                 "index": 15,
                 "audio": "/elifba/dosyalar/15-3.mp3",
                 "img": "/elifba/dosyalar/15-4.png",
-                "alt": "Dı (Esre)"
+                "alt": "Ders 7 Örnek #15"
             },
             {
                 "index": 16,
                 "audio": "/elifba/dosyalar/16-3.mp3",
                 "img": "/elifba/dosyalar/16-4.png",
-                "alt": "Tı (Esre)"
+                "alt": "Ders 7 Örnek #16"
             },
             {
                 "index": 17,
                 "audio": "/elifba/dosyalar/17-3.mp3",
                 "img": "/elifba/dosyalar/17-4.png",
-                "alt": "Zı (Peltek Esre)"
+                "alt": "Ders 7 Örnek #17"
             },
             {
                 "index": 18,
                 "audio": "/elifba/dosyalar/18-3.mp3",
                 "img": "/elifba/dosyalar/18-4.png",
-                "alt": "'I (Esre)"
+                "alt": "Ders 7 Örnek #18"
             },
             {
                 "index": 19,
                 "audio": "/elifba/dosyalar/19-2.mp3",
                 "img": "/elifba/dosyalar/19-3.png",
-                "alt": "Ğı (Esre)"
+                "alt": "Ders 7 Örnek #19"
             },
             {
                 "index": 20,
                 "audio": "/elifba/dosyalar/20-2.mp3",
                 "img": "/elifba/dosyalar/20-3.png",
-                "alt": "Fi (Esre)"
+                "alt": "Ders 7 Örnek #20"
             },
             {
                 "index": 21,
                 "audio": "/elifba/dosyalar/21-2.mp3",
                 "img": "/elifba/dosyalar/21-3.png",
-                "alt": "Kı (Esre)"
+                "alt": "Ders 7 Örnek #21"
             },
             {
                 "index": 22,
                 "audio": "/elifba/dosyalar/22-2.mp3",
                 "img": "/elifba/dosyalar/22-3.png",
-                "alt": "Ki (Esre)"
+                "alt": "Ders 7 Örnek #22"
             },
             {
                 "index": 23,
                 "audio": "/elifba/dosyalar/23-2.mp3",
                 "img": "/elifba/dosyalar/23-3.png",
-                "alt": "Li (Esre)"
+                "alt": "Ders 7 Örnek #23"
             },
             {
                 "index": 24,
                 "audio": "/elifba/dosyalar/24-2.mp3",
                 "img": "/elifba/dosyalar/24-3.png",
-                "alt": "Mi (Esre)"
+                "alt": "Ders 7 Örnek #24"
             },
             {
                 "index": 25,
                 "audio": "/elifba/dosyalar/25-2.mp3",
                 "img": "/elifba/dosyalar/25-3.png",
-                "alt": "Ni (Esre)"
+                "alt": "Ders 7 Örnek #25"
             },
             {
                 "index": 26,
                 "audio": "/elifba/dosyalar/26-2.mp3",
                 "img": "/elifba/dosyalar/26-3.png",
-                "alt": "Vi (Esre)"
+                "alt": "Ders 7 Örnek #26"
             },
             {
                 "index": 27,
                 "audio": "/elifba/dosyalar/27-2.mp3",
                 "img": "/elifba/dosyalar/27-3.png",
-                "alt": "Hi (Esre)"
+                "alt": "Ders 7 Örnek #27"
             },
             {
                 "index": 28,
                 "audio": "/elifba/dosyalar/28-2.mp3",
                 "img": "/elifba/dosyalar/28-3.png",
-                "alt": "Yi (Esre)"
+                "alt": "Ders 7 Örnek #28"
             }
         ]
     },
@@ -1147,169 +1147,169 @@ export const ELIFBA_UNITS: ElifbaUnit[] = [
                 "index": 1,
                 "audio": "/elifba/dosyalar/1-6.mp3",
                 "img": "/elifba/dosyalar/1-7.png",
-                "alt": "Ü (Ötre)"
+                "alt": "Ders 8 Örnek #1"
             },
             {
                 "index": 2,
                 "audio": "/elifba/dosyalar/2-6.mp3",
                 "img": "/elifba/dosyalar/2-7.png",
-                "alt": "Bü (Ötre)"
+                "alt": "Ders 8 Örnek #2"
             },
             {
                 "index": 3,
                 "audio": "/elifba/dosyalar/3-6.mp3",
                 "img": "/elifba/dosyalar/3-7.png",
-                "alt": "Tü (Ötre)"
+                "alt": "Ders 8 Örnek #3"
             },
             {
                 "index": 4,
                 "audio": "/elifba/dosyalar/4-6.mp3",
                 "img": "/elifba/dosyalar/4-7.png",
-                "alt": "Sü (Peltek Ötre)"
+                "alt": "Ders 8 Örnek #4"
             },
             {
                 "index": 5,
                 "audio": "/elifba/dosyalar/5-6.mp3",
                 "img": "/elifba/dosyalar/5-7.png",
-                "alt": "Cü (Ötre)"
+                "alt": "Ders 8 Örnek #5"
             },
             {
                 "index": 6,
                 "audio": "/elifba/dosyalar/6-6.mp3",
                 "img": "/elifba/dosyalar/6-7.png",
-                "alt": "Hu (Ötre)"
+                "alt": "Ders 8 Örnek #6"
             },
             {
                 "index": 7,
                 "audio": "/elifba/dosyalar/7-6.mp3",
                 "img": "/elifba/dosyalar/7-7.png",
-                "alt": "Hu (Hı Ötre)"
+                "alt": "Ders 8 Örnek #7"
             },
             {
                 "index": 8,
                 "audio": "/elifba/dosyalar/8-6.mp3",
                 "img": "/elifba/dosyalar/8-7.png",
-                "alt": "Dü (Ötre)"
+                "alt": "Ders 8 Örnek #8"
             },
             {
                 "index": 9,
                 "audio": "/elifba/dosyalar/9-6.mp3",
                 "img": "/elifba/dosyalar/9-7.png",
-                "alt": "Zü (Peltek Ötre)"
+                "alt": "Ders 8 Örnek #9"
             },
             {
                 "index": 10,
                 "audio": "/elifba/dosyalar/10-6.mp3",
                 "img": "/elifba/dosyalar/10-7.png",
-                "alt": "Ru (Ötre)"
+                "alt": "Ders 8 Örnek #10"
             },
             {
                 "index": 11,
                 "audio": "/elifba/dosyalar/11-6.mp3",
                 "img": "/elifba/dosyalar/11-7.png",
-                "alt": "Zü (Ötre)"
+                "alt": "Ders 8 Örnek #11"
             },
             {
                 "index": 12,
                 "audio": "/elifba/dosyalar/12-6.mp3",
                 "img": "/elifba/dosyalar/12-7.png",
-                "alt": "Sü (Ötre)"
+                "alt": "Ders 8 Örnek #12"
             },
             {
                 "index": 13,
                 "audio": "/elifba/dosyalar/13-6.mp3",
                 "img": "/elifba/dosyalar/13-7.png",
-                "alt": "Şü (Ötre)"
+                "alt": "Ders 8 Örnek #13"
             },
             {
                 "index": 14,
                 "audio": "/elifba/dosyalar/14-6.mp3",
                 "img": "/elifba/dosyalar/14-7.png",
-                "alt": "Su (Ötre)"
+                "alt": "Ders 8 Örnek #14"
             },
             {
                 "index": 15,
                 "audio": "/elifba/dosyalar/15-4.mp3",
                 "img": "/elifba/dosyalar/15-5.png",
-                "alt": "Du (Ötre)"
+                "alt": "Ders 8 Örnek #15"
             },
             {
                 "index": 16,
                 "audio": "/elifba/dosyalar/16-4.mp3",
                 "img": "/elifba/dosyalar/16-5.png",
-                "alt": "Tu (Ötre)"
+                "alt": "Ders 8 Örnek #16"
             },
             {
                 "index": 17,
                 "audio": "/elifba/dosyalar/17-4.mp3",
                 "img": "/elifba/dosyalar/17-5.png",
-                "alt": "Zu (Peltek Ötre)"
+                "alt": "Ders 8 Örnek #17"
             },
             {
                 "index": 18,
                 "audio": "/elifba/dosyalar/18-4.mp3",
                 "img": "/elifba/dosyalar/18-5.png",
-                "alt": "'U (Ötre)"
+                "alt": "Ders 8 Örnek #18"
             },
             {
                 "index": 19,
                 "audio": "/elifba/dosyalar/19-3.mp3",
                 "img": "/elifba/dosyalar/19-4.png",
-                "alt": "Ğu (Ötre)"
+                "alt": "Ders 8 Örnek #19"
             },
             {
                 "index": 20,
                 "audio": "/elifba/dosyalar/20-3.mp3",
                 "img": "/elifba/dosyalar/20-4.png",
-                "alt": "Fü (Ötre)"
+                "alt": "Ders 8 Örnek #20"
             },
             {
                 "index": 21,
                 "audio": "/elifba/dosyalar/21-3.mp3",
                 "img": "/elifba/dosyalar/21-4.png",
-                "alt": "Ku (Ötre)"
+                "alt": "Ders 8 Örnek #21"
             },
             {
                 "index": 22,
                 "audio": "/elifba/dosyalar/22-3.mp3",
                 "img": "/elifba/dosyalar/22-4.png",
-                "alt": "Kü (Ötre)"
+                "alt": "Ders 8 Örnek #22"
             },
             {
                 "index": 23,
                 "audio": "/elifba/dosyalar/23-3.mp3",
                 "img": "/elifba/dosyalar/23-4.png",
-                "alt": "Lü (Ötre)"
+                "alt": "Ders 8 Örnek #23"
             },
             {
                 "index": 24,
                 "audio": "/elifba/dosyalar/24-3.mp3",
                 "img": "/elifba/dosyalar/24-4.png",
-                "alt": "Mü (Ötre)"
+                "alt": "Ders 8 Örnek #24"
             },
             {
                 "index": 25,
                 "audio": "/elifba/dosyalar/25-3.mp3",
                 "img": "/elifba/dosyalar/25-4.png",
-                "alt": "Nü (Ötre)"
+                "alt": "Ders 8 Örnek #25"
             },
             {
                 "index": 26,
                 "audio": "/elifba/dosyalar/26-3.mp3",
                 "img": "/elifba/dosyalar/26-4.png",
-                "alt": "Vü (Ötre)"
+                "alt": "Ders 8 Örnek #26"
             },
             {
                 "index": 27,
                 "audio": "/elifba/dosyalar/27-3.mp3",
                 "img": "/elifba/dosyalar/27-4.png",
-                "alt": "Hü (Ötre)"
+                "alt": "Ders 8 Örnek #27"
             },
             {
                 "index": 28,
                 "audio": "/elifba/dosyalar/28-3.mp3",
                 "img": "/elifba/dosyalar/28-4.png",
-                "alt": "Yü (Ötre)"
+                "alt": "Ders 8 Örnek #28"
             }
         ]
     },
@@ -1334,163 +1334,163 @@ export const ELIFBA_UNITS: ElifbaUnit[] = [
                 "index": 1,
                 "audio": "/elifba/dosyalar/1-7.mp3",
                 "img": "/elifba/dosyalar/1-8.png",
-                "alt": "Eb (Cezm)"
+                "alt": "Ders 9 Örnek #1"
             },
             {
                 "index": 2,
                 "audio": "/elifba/dosyalar/2-7.mp3",
                 "img": "/elifba/dosyalar/2-8.png",
-                "alt": "Et (Cezm)"
+                "alt": "Ders 9 Örnek #2"
             },
             {
                 "index": 3,
                 "audio": "/elifba/dosyalar/3-7.mp3",
                 "img": "/elifba/dosyalar/3-8.png",
-                "alt": "Es (Peltek Cezm)"
+                "alt": "Ders 9 Örnek #3"
             },
             {
                 "index": 4,
                 "audio": "/elifba/dosyalar/4-7.mp3",
                 "img": "/elifba/dosyalar/4-8.png",
-                "alt": "Ec (Cezm)"
+                "alt": "Ders 9 Örnek #4"
             },
             {
                 "index": 5,
                 "audio": "/elifba/dosyalar/5-7.mp3",
                 "img": "/elifba/dosyalar/5-8.png",
-                "alt": "Eh (Cezm)"
+                "alt": "Ders 9 Örnek #5"
             },
             {
                 "index": 6,
                 "audio": "/elifba/dosyalar/6-7.mp3",
                 "img": "/elifba/dosyalar/6-8.png",
-                "alt": "Eh (Hı Cezm)"
+                "alt": "Ders 9 Örnek #6"
             },
             {
                 "index": 7,
                 "audio": "/elifba/dosyalar/7-7.mp3",
                 "img": "/elifba/dosyalar/7-8.png",
-                "alt": "Ed (Cezm)"
+                "alt": "Ders 9 Örnek #7"
             },
             {
                 "index": 8,
                 "audio": "/elifba/dosyalar/8-7.mp3",
                 "img": "/elifba/dosyalar/8-8.png",
-                "alt": "Ez (Peltek Cezm)"
+                "alt": "Ders 9 Örnek #8"
             },
             {
                 "index": 9,
                 "audio": "/elifba/dosyalar/9-7.mp3",
                 "img": "/elifba/dosyalar/9-8.png",
-                "alt": "Er (Cezm)"
+                "alt": "Ders 9 Örnek #9"
             },
             {
                 "index": 10,
                 "audio": "/elifba/dosyalar/10-7.mp3",
                 "img": "/elifba/dosyalar/10-8.png",
-                "alt": "Ez (Cezm)"
+                "alt": "Ders 9 Örnek #10"
             },
             {
                 "index": 11,
                 "audio": "/elifba/dosyalar/11-7.mp3",
                 "img": "/elifba/dosyalar/11-8.png",
-                "alt": "Es (Cezm)"
+                "alt": "Ders 9 Örnek #11"
             },
             {
                 "index": 12,
                 "audio": "/elifba/dosyalar/12-7.mp3",
                 "img": "/elifba/dosyalar/12-8.png",
-                "alt": "Eş (Cezm)"
+                "alt": "Ders 9 Örnek #12"
             },
             {
                 "index": 13,
                 "audio": "/elifba/dosyalar/13-7.mp3",
                 "img": "/elifba/dosyalar/13-8.png",
-                "alt": "Es (Sad Cezm)"
+                "alt": "Ders 9 Örnek #13"
             },
             {
                 "index": 14,
                 "audio": "/elifba/dosyalar/14-7.mp3",
                 "img": "/elifba/dosyalar/14-8.png",
-                "alt": "Ed (Dad Cezm)"
+                "alt": "Ders 9 Örnek #14"
             },
             {
                 "index": 15,
                 "audio": "/elifba/dosyalar/15-5.mp3",
                 "img": "/elifba/dosyalar/15-6.png",
-                "alt": "Et (Tı Cezm)"
+                "alt": "Ders 9 Örnek #15"
             },
             {
                 "index": 16,
                 "audio": "/elifba/dosyalar/16-5.mp3",
                 "img": "/elifba/dosyalar/16-6.png",
-                "alt": "Ez (Zı Cezm)"
+                "alt": "Ders 9 Örnek #16"
             },
             {
                 "index": 17,
                 "audio": "/elifba/dosyalar/17-5.mp3",
                 "img": "/elifba/dosyalar/17-6.png",
-                "alt": "E' (Ayn Cezm)"
+                "alt": "Ders 9 Örnek #17"
             },
             {
                 "index": 18,
                 "audio": "/elifba/dosyalar/18-5.mp3",
                 "img": "/elifba/dosyalar/18-6.png",
-                "alt": "Eğ (Gayn Cezm)"
+                "alt": "Ders 9 Örnek #18"
             },
             {
                 "index": 19,
                 "audio": "/elifba/dosyalar/19-4.mp3",
                 "img": "/elifba/dosyalar/19-5.png",
-                "alt": "Ef (Cezm)"
+                "alt": "Ders 9 Örnek #19"
             },
             {
                 "index": 20,
                 "audio": "/elifba/dosyalar/20-4.mp3",
                 "img": "/elifba/dosyalar/20-5.png",
-                "alt": "Ek (Kaf Cezm)"
+                "alt": "Ders 9 Örnek #20"
             },
             {
                 "index": 21,
                 "audio": "/elifba/dosyalar/21-4.mp3",
                 "img": "/elifba/dosyalar/21-5.png",
-                "alt": "Ek (Kef Cezm)"
+                "alt": "Ders 9 Örnek #21"
             },
             {
                 "index": 22,
                 "audio": "/elifba/dosyalar/22-4.mp3",
                 "img": "/elifba/dosyalar/22-5.png",
-                "alt": "El (Cezm)"
+                "alt": "Ders 9 Örnek #22"
             },
             {
                 "index": 23,
                 "audio": "/elifba/dosyalar/23-4.mp3",
                 "img": "/elifba/dosyalar/23-5.png",
-                "alt": "Em (Cezm)"
+                "alt": "Ders 9 Örnek #23"
             },
             {
                 "index": 24,
                 "audio": "/elifba/dosyalar/24-4.mp3",
                 "img": "/elifba/dosyalar/24-5.png",
-                "alt": "En (Cezm)"
+                "alt": "Ders 9 Örnek #24"
             },
             {
                 "index": 25,
                 "audio": "/elifba/dosyalar/25-4.mp3",
                 "img": "/elifba/dosyalar/25-5.png",
-                "alt": "Ev (Cezm)"
+                "alt": "Ders 9 Örnek #25"
             },
             {
                 "index": 26,
                 "audio": "/elifba/dosyalar/26-4.mp3",
                 "img": "/elifba/dosyalar/26-5.png",
-                "alt": "Eh (He Cezm)"
+                "alt": "Ders 9 Örnek #26"
             },
             {
                 "index": 27,
                 "audio": "/elifba/dosyalar/27-4.mp3",
                 "img": "/elifba/dosyalar/27-5.png",
-                "alt": "Ey (Cezm)"
+                "alt": "Ders 9 Örnek #27"
             }
         ]
     },
@@ -2989,169 +2989,169 @@ export const ELIFBA_UNITS: ElifbaUnit[] = [
                 "index": 1,
                 "audio": "/elifba/dosyalar/1-16.mp3",
                 "img": "/elifba/dosyalar/1-17.png",
-                "alt": "Ebbe (Şedde)"
+                "alt": "Ders 18 Örnek #1"
             },
             {
                 "index": 2,
                 "audio": "/elifba/dosyalar/2-16.mp3",
                 "img": "/elifba/dosyalar/2-17.png",
-                "alt": "Ette (Şedde)"
+                "alt": "Ders 18 Örnek #2"
             },
             {
                 "index": 3,
                 "audio": "/elifba/dosyalar/3-16.mp3",
                 "img": "/elifba/dosyalar/3-17.png",
-                "alt": "Esse (Peltek Şedde)"
+                "alt": "Ders 18 Örnek #3"
             },
             {
                 "index": 4,
                 "audio": "/elifba/dosyalar/4-16.mp3",
                 "img": "/elifba/dosyalar/4-17.png",
-                "alt": "Ecce (Şedde)"
+                "alt": "Ders 18 Örnek #4"
             },
             {
                 "index": 5,
                 "audio": "/elifba/dosyalar/5-16.mp3",
                 "img": "/elifba/dosyalar/5-17.png",
-                "alt": "Ehhe (Şedde)"
+                "alt": "Ders 18 Örnek #5"
             },
             {
                 "index": 6,
                 "audio": "/elifba/dosyalar/6-16.mp3",
                 "img": "/elifba/dosyalar/6-17.png",
-                "alt": "Ehhe (Hı Şedde)"
+                "alt": "Ders 18 Örnek #6"
             },
             {
                 "index": 7,
                 "audio": "/elifba/dosyalar/7-16.mp3",
                 "img": "/elifba/dosyalar/7-17.png",
-                "alt": "Edde (Şedde)"
+                "alt": "Ders 18 Örnek #7"
             },
             {
                 "index": 8,
                 "audio": "/elifba/dosyalar/8-16.mp3",
                 "img": "/elifba/dosyalar/8-17.png",
-                "alt": "Ezze (Peltek Şedde)"
+                "alt": "Ders 18 Örnek #8"
             },
             {
                 "index": 9,
                 "audio": "/elifba/dosyalar/9-16.mp3",
                 "img": "/elifba/dosyalar/9-17.png",
-                "alt": "Erre (Şedde)"
+                "alt": "Ders 18 Örnek #9"
             },
             {
                 "index": 10,
                 "audio": "/elifba/dosyalar/10-16.mp3",
                 "img": "/elifba/dosyalar/10-17.png",
-                "alt": "Ezze (Şedde)"
+                "alt": "Ders 18 Örnek #10"
             },
             {
                 "index": 11,
                 "audio": "/elifba/dosyalar/11-16.mp3",
                 "img": "/elifba/dosyalar/11-17.png",
-                "alt": "Esse (Şedde)"
+                "alt": "Ders 18 Örnek #11"
             },
             {
                 "index": 12,
                 "audio": "/elifba/dosyalar/12-16.mp3",
                 "img": "/elifba/dosyalar/12-17.png",
-                "alt": "Eşşe (Şedde)"
+                "alt": "Ders 18 Örnek #12"
             },
             {
                 "index": 13,
                 "audio": "/elifba/dosyalar/13-16.mp3",
                 "img": "/elifba/dosyalar/13-17.png",
-                "alt": "Essa (Sad Şedde)"
+                "alt": "Ders 18 Örnek #13"
             },
             {
                 "index": 14,
                 "audio": "/elifba/dosyalar/14-16.mp3",
                 "img": "/elifba/dosyalar/14-17.png",
-                "alt": "Edda (Dad Şedde)"
+                "alt": "Ders 18 Örnek #14"
             },
             {
                 "index": 15,
                 "audio": "/elifba/dosyalar/15-14.mp3",
                 "img": "/elifba/dosyalar/15-15.png",
-                "alt": "Etta (Tı Şedde)"
+                "alt": "Ders 18 Örnek #15"
             },
             {
                 "index": 16,
                 "audio": "/elifba/dosyalar/16-14.mp3",
                 "img": "/elifba/dosyalar/16-15.png",
-                "alt": "Ezza (Zı Şedde)"
+                "alt": "Ders 18 Örnek #16"
             },
             {
                 "index": 17,
                 "audio": "/elifba/dosyalar/17-14.mp3",
                 "img": "/elifba/dosyalar/17-15.png",
-                "alt": "E''a (Ayn Şedde)"
+                "alt": "Ders 18 Örnek #17"
             },
             {
                 "index": 18,
                 "audio": "/elifba/dosyalar/18-14.mp3",
                 "img": "/elifba/dosyalar/18-15.png",
-                "alt": "Eğğa (Gayn Şedde)"
+                "alt": "Ders 18 Örnek #18"
             },
             {
                 "index": 19,
                 "audio": "/elifba/dosyalar/19-13.mp3",
                 "img": "/elifba/dosyalar/19-14.png",
-                "alt": "Effe (Şedde)"
+                "alt": "Ders 18 Örnek #19"
             },
             {
                 "index": 20,
                 "audio": "/elifba/dosyalar/20-13.mp3",
                 "img": "/elifba/dosyalar/20-14.png",
-                "alt": "Ekka (Kaf Şedde)"
+                "alt": "Ders 18 Örnek #20"
             },
             {
                 "index": 21,
                 "audio": "/elifba/dosyalar/21-13.mp3",
                 "img": "/elifba/dosyalar/21-14.png",
-                "alt": "Ekke (Kef Şedde)"
+                "alt": "Ders 18 Örnek #21"
             },
             {
                 "index": 22,
                 "audio": "/elifba/dosyalar/22-13.mp3",
                 "img": "/elifba/dosyalar/22-14.png",
-                "alt": "Elle (Şedde)"
+                "alt": "Ders 18 Örnek #22"
             },
             {
                 "index": 23,
                 "audio": "/elifba/dosyalar/23-13.mp3",
                 "img": "/elifba/dosyalar/23-14.png",
-                "alt": "Emme (Şedde)"
+                "alt": "Ders 18 Örnek #23"
             },
             {
                 "index": 24,
                 "audio": "/elifba/dosyalar/24-13.mp3",
                 "img": "/elifba/dosyalar/24-14.png",
-                "alt": "Enne (Şedde)"
+                "alt": "Ders 18 Örnek #24"
             },
             {
                 "index": 25,
                 "audio": "/elifba/dosyalar/25-13.mp3",
                 "img": "/elifba/dosyalar/25-14.png",
-                "alt": "Evve (Şedde)"
+                "alt": "Ders 18 Örnek #25"
             },
             {
                 "index": 26,
                 "audio": "/elifba/dosyalar/26-13.mp3",
                 "img": "/elifba/dosyalar/26-14.png",
-                "alt": "Ehhe (He Şedde)"
+                "alt": "Ders 18 Örnek #26"
             },
             {
                 "index": 27,
                 "audio": "/elifba/dosyalar/27-13.mp3",
                 "img": "/elifba/dosyalar/27-14.png",
-                "alt": "Eyye (Şedde)"
+                "alt": "Ders 18 Örnek #27"
             },
             {
                 "index": 28,
                 "audio": "/elifba/dosyalar/28-11.mp3",
                 "img": "/elifba/dosyalar/28-12.png",
-                "alt": "Örnek 28"
+                "alt": "Ders 18 Örnek #28"
             }
         ]
     },
