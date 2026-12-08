@@ -26,7 +26,10 @@ import {
     Lock,
     Unlock,
     Star,
-    AlertCircle
+    AlertCircle,
+    Headphones,
+    Check,
+    X
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
@@ -275,6 +278,7 @@ export function LearnPhaseView({
     const [cardIdx, setCardIdx] = useState(0);
     const [repeats, setRepeats] = useState<Record<string, number>>({});
     const [slowRate, setSlowRate] = useState(false);
+    const [repeatCooldown, setRepeatCooldown] = useState(false);
 
     const currentItem = items[cardIdx] || items[0];
     const reqRepeats = stage.requiredRepeats;
@@ -284,7 +288,12 @@ export function LearnPhaseView({
     useEffect(() => {
         setCardIdx(0);
         setRepeats({});
+        setRepeatCooldown(false);
     }, [stage.id, activeRound.roundIndex]);
+
+    useEffect(() => {
+        setRepeatCooldown(false);
+    }, [cardIdx]);
 
     // Kart açıldığında sesi otomatik çal
     useEffect(() => {
@@ -304,8 +313,20 @@ export function LearnPhaseView({
     const allRoundsDone =
         stage.miniRounds.length <= 1 || completedRounds.length >= stage.miniRounds.length;
 
+    const repeatStepHints = [
+        '1. Dikkatle dinle ve harfe/kelimeye bak',
+        '2. Yüksek sesle tekrar et',
+        '3. Çıkış yerine dikkat ederek tane tane söyle',
+        '4. Akıcı şekilde tekrar et',
+        '5. Son ustalık tekrarı!'
+    ];
+    const currentStepHint = repeatStepHints[Math.min(currentCount, repeatStepHints.length - 1)];
+
     const handleRepeatTap = () => {
-        if (!currentItem) return;
+        if (!currentItem || repeatCooldown) return;
+        setRepeatCooldown(true);
+        setTimeout(() => setRepeatCooldown(false), 850);
+
         if (soundEnabled) playAdventureTone('pop');
         playAudio(currentItem.audSrc, slowRate ? 0.75 : 1.0);
 
@@ -323,13 +344,13 @@ export function LearnPhaseView({
             if (cardIdx < items.length - 1) {
                 setTimeout(() => {
                     setCardIdx(prev => Math.min(items.length - 1, prev + 1));
-                }, 600);
+                }, 650);
             } else if (completedCount + 1 === items.length) {
                 confetti({ particleCount: 55, spread: 70, origin: { y: 0.65 } });
                 onMascotMessage(
                     stage.miniRounds.length > 1
-                        ? `Süper! ${activeRound.roundIndex}. turun kartlarını tamamladın. Şimdi mini pekiştirme oyununa geç! 🎮`
-                        : 'Süper! Tüm kartları bol tekrar ile öğrendin. Şimdi Pekiştirme Oyununa geçebilirsin! 🎮'
+                        ? `Süper! ${activeRound.roundIndex}. turun kartlarını ${reqRepeats}'er kez tekrar ettin. Şimdi çok aşamalı pekiştirme oyunlarına geç! 🎮`
+                        : `Süper! Tüm kartları ${reqRepeats}'er kez tekrar ederek öğrendin. Şimdi Pekiştirme Oyunlarına geçebilirsin! 🎮`
                 );
             }
         }
@@ -484,19 +505,25 @@ export function LearnPhaseView({
                         <button
                             type="button"
                             onClick={handleRepeatTap}
+                            disabled={repeatCooldown}
                             className={cn(
-                                'inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl font-black text-sm border-b-4 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md',
+                                'inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl font-black text-sm border-b-4 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md disabled:opacity-75 disabled:cursor-wait',
                                 currentCount >= reqRepeats
                                     ? 'bg-emerald-500 hover:bg-emerald-400 text-white border-emerald-700'
                                     : 'bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 border-orange-700 animate-pulse'
                             )}
                         >
-                            <span>🗣️ Dinledim &amp; Tekrar Ettim</span>
+                            <span>{repeatCooldown ? '🔊 Dinleniyor...' : '🗣️ Dinledim & Tekrar Ettim'}</span>
                             <span className="bg-black/15 px-2 py-0.5 rounded-full text-xs font-black">
                                 {currentCount}/{reqRepeats}
                             </span>
                         </button>
                     </div>
+                    {currentCount < reqRepeats && (
+                        <p className="mt-2.5 text-[11px] font-extrabold text-sky-700/80">
+                            {currentStepHint}
+                        </p>
+                    )}
                 </div>
 
                 {/* Kart Geçiş & Küçük Önizleme Çubuğu */}
@@ -612,13 +639,48 @@ export function LearnPhaseView({
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// FAZ 2: PEKİŞTİRME MİNİ OYUNLARI (MİNİ TUR BAZLI EŞLEŞTİRME + SESLİ AV)
+// FAZ 2: PEKİŞTİRME MİNİ OYUNLARI (3 FARKLI FORMAT + HATA TEKRAR KUYRUĞU)
 // ─────────────────────────────────────────────────────────────────────────────
 
 interface PracticeDrillQuestion {
     target: AdventureItem;
     options: AdventureItem[];
     isReview: boolean;
+    isRetry?: boolean;
+}
+
+interface PracticeTfQuestion {
+    uid: string;
+    card: AdventureItem;
+    playedItem: AdventureItem;
+    isMatch: boolean;
+    isRetry?: boolean;
+}
+
+function buildTfQuestionForCard(
+    card: AdventureItem,
+    stage: AdventureStage,
+    forceMatch?: boolean,
+    isRetry: boolean = false
+): PracticeTfQuestion {
+    const distractors = buildDistractorPool(card, stage, 3);
+    const shouldMatch = forceMatch !== undefined ? forceMatch : Math.random() >= 0.48;
+    if (shouldMatch || distractors.length === 0) {
+        return {
+            uid: `${card.id}_${Math.random().toString(36).slice(2, 7)}`,
+            card,
+            playedItem: card,
+            isMatch: true,
+            isRetry
+        };
+    }
+    return {
+        uid: `${card.id}_${Math.random().toString(36).slice(2, 7)}`,
+        card,
+        playedItem: distractors[0],
+        isMatch: false,
+        isRetry
+    };
 }
 
 export function ReinforcePhaseView({
@@ -661,19 +723,24 @@ export function ReinforcePhaseView({
         };
 
     const roundItems = activeRound.items;
-    const hasMatchRound =
-        stage.hasExactReading && stage.curriculumId !== 'dualar' && roundItems.length >= 3;
+    const isTextMatch = stage.hasExactReading && stage.curriculumId !== 'dualar';
+    const hasMatchRound = stage.curriculumId !== 'dualar' && roundItems.length >= 3;
+    const hasTfRound = stage.items.length >= 2 && roundItems.length >= 1;
 
-    const [subRound, setSubRound] = useState<'match' | 'audio' | 'done'>(
-        hasMatchRound ? 'match' : 'audio'
-    );
+    const initialSubRound: 'match' | 'tf' | 'audio' = hasMatchRound
+        ? 'match'
+        : hasTfRound
+        ? 'tf'
+        : 'audio';
 
-    // Tur 1: İkili Kart Eşleştirme State
+    const [subRound, setSubRound] = useState<'match' | 'tf' | 'audio' | 'done'>(initialSubRound);
+
+    // ── Format 1: Eşleştirme (Okunuş Metni veya Ses Balonu) ──
     const matchItems = useMemo(() => {
         return [...roundItems].sort(() => Math.random() - 0.5).slice(0, 4);
     }, [stage.id, activeRound.roundIndex, roundItems]);
 
-    const shuffledNames = useMemo(() => {
+    const shuffledRight = useMemo(() => {
         return [...matchItems].sort(() => Math.random() - 0.5);
     }, [matchItems]);
 
@@ -683,8 +750,21 @@ export function ReinforcePhaseView({
     const [wrongPair, setWrongPair] = useState<[string, string] | null>(null);
     const [matchCombo, setMatchCombo] = useState(0);
 
-    // Tur 2: Güvenli Sesli Tanıma Oyunu State
-    const drillQuestions: PracticeDrillQuestion[] = useMemo(() => {
+    // ── Format 2: Doğru / Yanlış (Ses-Kart Kontrolü + Hata Tekrar Kuyruğu) ──
+    const initialTfQueue = useMemo<PracticeTfQuestion[]>(() => {
+        const shuffled = [...roundItems].sort(() => Math.random() - 0.5);
+        return shuffled.map((card, i) => buildTfQuestionForCard(card, stage, i % 2 === 0, false));
+    }, [stage, activeRound.roundIndex, roundItems]);
+
+    const [tfQueue, setTfQueue] = useState<PracticeTfQuestion[]>(initialTfQueue);
+    const [tfIdx, setTfIdx] = useState(0);
+    const [tfChoice, setTfChoice] = useState<boolean | null>(null);
+    const [tfFeedback, setTfFeedback] = useState<'correct' | 'wrong' | null>(null);
+    const [tfCombo, setTfCombo] = useState(0);
+    const retriedTfIdsRef = React.useRef<Set<string>>(new Set());
+
+    // ── Format 3: Sesli Av & Hafıza Tekrarı (+ Hata Tekrar Kuyruğu) ──
+    const initialDrillQueue: PracticeDrillQuestion[] = useMemo(() => {
         const list: PracticeDrillQuestion[] = [];
         const baseShuffled = [...roundItems].sort(() => Math.random() - 0.5);
         baseShuffled.forEach(item => {
@@ -693,19 +773,21 @@ export function ReinforcePhaseView({
             list.push({ target: item, options, isReview: false });
         });
 
-        // Önceki mini turlardan veya önceki adımlardan 1 hatırlama sorusu
+        // Önceki mini turlardan veya önceki adımlardan aralıklı hatırlama soruları
         if (activeRound.roundIndex > 1) {
             const prevRoundItems = stage.miniRounds
                 .filter(mr => mr.roundIndex < activeRound.roundIndex)
                 .flatMap(mr => mr.items);
             if (prevRoundItems.length > 0) {
-                const rev = prevRoundItems[Math.floor(Math.random() * prevRoundItems.length)];
-                const distractors = buildDistractorPool(rev, stage, 3);
-                const options = [rev, ...distractors].sort(() => Math.random() - 0.5);
-                list.push({ target: rev, options, isReview: true });
+                const pickedRev = [...prevRoundItems].sort(() => Math.random() - 0.5).slice(0, 2);
+                pickedRev.forEach(rev => {
+                    const distractors = buildDistractorPool(rev, stage, 3);
+                    const options = [rev, ...distractors].sort(() => Math.random() - 0.5);
+                    list.push({ target: rev, options, isReview: true });
+                });
             }
         } else {
-            const reviews = getReviewItems(stage, 1);
+            const reviews = getReviewItems(stage, 2);
             reviews.forEach(rev => {
                 const distractors = buildDistractorPool(rev, stage, 3);
                 const options = [rev, ...distractors].sort(() => Math.random() - 0.5);
@@ -716,31 +798,59 @@ export function ReinforcePhaseView({
         return list;
     }, [stage, activeRound.roundIndex, roundItems]);
 
+    const [drillQueue, setDrillQueue] = useState<PracticeDrillQuestion[]>(initialDrillQueue);
     const [drillIdx, setDrillIdx] = useState(0);
     const [drillWrongIds, setDrillWrongIds] = useState<string[]>([]);
     const [drillSuccessId, setDrillSuccessId] = useState<string | null>(null);
     const [drillHint, setDrillHint] = useState<string | null>(null);
     const [drillCombo, setDrillCombo] = useState(0);
+    const retriedDrillIdsRef = React.useRef<Set<string>>(new Set());
 
     useEffect(() => {
-        setSubRound(hasMatchRound ? 'match' : 'audio');
+        setSubRound(initialSubRound);
         setMatchedIds([]);
         setSelectedImgId(null);
         setSelectedNameId(null);
+        setWrongPair(null);
+        setMatchCombo(0);
+
+        setTfQueue(initialTfQueue);
+        setTfIdx(0);
+        setTfChoice(null);
+        setTfFeedback(null);
+        setTfCombo(0);
+        retriedTfIdsRef.current = new Set();
+
+        setDrillQueue(initialDrillQueue);
         setDrillIdx(0);
         setDrillWrongIds([]);
         setDrillSuccessId(null);
         setDrillHint(null);
-    }, [stage.id, activeRound.roundIndex, hasMatchRound]);
+        setDrillCombo(0);
+        retriedDrillIdsRef.current = new Set();
+    }, [stage.id, activeRound.roundIndex, initialSubRound, initialTfQueue, initialDrillQueue]);
 
+    const currentTf = tfQueue[tfIdx];
+    const currentDrill = drillQueue[drillIdx];
+
+    // Otomatik ses çalma: Doğru/Yanlış ve Sesli Av
     useEffect(() => {
-        if (subRound === 'audio' && drillQuestions[drillIdx]) {
+        if (subRound === 'tf' && currentTf) {
             const t = setTimeout(() => {
-                playAudio(drillQuestions[drillIdx].target.audSrc);
+                playAudio(currentTf.playedItem.audSrc);
             }, 250);
             return () => clearTimeout(t);
         }
-    }, [subRound, drillIdx, drillQuestions, playAudio]);
+    }, [subRound, tfIdx, currentTf, playAudio]);
+
+    useEffect(() => {
+        if (subRound === 'audio' && currentDrill) {
+            const t = setTimeout(() => {
+                playAudio(currentDrill.target.audSrc);
+            }, 250);
+            return () => clearTimeout(t);
+        }
+    }, [subRound, drillIdx, currentDrill, playAudio]);
 
     // Eşleştirme kontrolü
     useEffect(() => {
@@ -751,7 +861,7 @@ export function ReinforcePhaseView({
             setMatchCombo(nextCombo);
             if (soundEnabled) playAdventureTone('correct', nextCombo);
             const matchedItem = matchItems.find(m => m.id === selectedImgId);
-            if (matchedItem) playAudio(matchedItem.audSrc);
+            if (matchedItem && isTextMatch) playAudio(matchedItem.audSrc);
             onAddXp(10);
 
             const nextMatched = [...matchedIds, selectedImgId];
@@ -763,24 +873,39 @@ export function ReinforcePhaseView({
             if (nextMatched.length === matchItems.length) {
                 confetti({ particleCount: 45, spread: 60, origin: { y: 0.65 } });
                 setTimeout(() => {
-                    setSubRound('audio');
-                    onMascotMessage('Eşleştirme tamam! Şimdi sesi dinleyip kartı yakala! 🎧');
-                }, 800);
+                    if (hasTfRound) {
+                        setSubRound('tf');
+                        onMascotMessage('Eşleştirme tamam! Şimdi Doğru/Yanlış kontrolüyle kulak keskinliğini test edelim! ⚖️');
+                    } else {
+                        setSubRound('audio');
+                        onMascotMessage('Eşleştirme tamam! Şimdi sesi dinleyip kartı yakala! 🎧');
+                    }
+                }, 750);
             }
         } else {
             setMatchCombo(0);
             if (soundEnabled) playAdventureTone('wrong');
             setWrongPair([selectedImgId, selectedNameId]);
-            onMascotMessage('Bu ikisi eşleşmedi, şekle tekrar dikkatle bak bakalım! 🔍');
+            onMascotMessage('Bu ikisi eşleşmedi, sesi tekrar dinleyip şekle dikkatle bak! 🔍');
             setTimeout(() => {
                 setWrongPair(null);
                 setSelectedImgId(null);
                 setSelectedNameId(null);
-            }, 600);
+            }, 650);
         }
-    }, [selectedImgId, selectedNameId, matchCombo, matchedIds, matchItems, soundEnabled, playAudio, onAddXp, onMascotMessage]);
-
-    const currentDrill = drillQuestions[drillIdx];
+    }, [
+        selectedImgId,
+        selectedNameId,
+        matchCombo,
+        matchedIds,
+        matchItems,
+        isTextMatch,
+        hasTfRound,
+        soundEnabled,
+        playAudio,
+        onAddXp,
+        onMascotMessage
+    ]);
 
     const updatedCompletedRounds = useMemo(() => {
         return Array.from(new Set([...completedRounds, activeRound.roundIndex]));
@@ -791,23 +916,96 @@ export function ReinforcePhaseView({
         stage.miniRounds.find(mr => !updatedCompletedRounds.includes(mr.roundIndex))?.roundIndex ||
         Math.min(stage.miniRounds.length, activeRound.roundIndex + 1);
 
+    const handleSelectTfAnswer = (answerVal: boolean) => {
+        if (!currentTf || tfChoice !== null) return;
+        setTfChoice(answerVal);
+        const isCorrect = answerVal === currentTf.isMatch;
+
+        if (isCorrect) {
+            const nextCombo = tfCombo + 1;
+            setTfCombo(nextCombo);
+            setTfFeedback('correct');
+            if (soundEnabled) playAdventureTone('correct', nextCombo);
+            confetti({ particleCount: 20, spread: 45, origin: { y: 0.7 } });
+            onAddXp(10);
+            onMascotMessage(
+                currentTf.isMatch
+                    ? `Harika kulak! Bu ses gerçekten bu karta aitti! ✅`
+                    : `Dikkatliydin! Çalınan ses başka bir karta aitti! 🎯`
+            );
+
+            setTimeout(() => {
+                setTfChoice(null);
+                setTfFeedback(null);
+                if (tfIdx + 1 < tfQueue.length) {
+                    setTfIdx(prev => prev + 1);
+                } else {
+                    setSubRound('audio');
+                    onMascotMessage('Doğru/Yanlış kontrolü tamam! Şimdi Sesli Av ile son pekiştirmeyi yap! 🎧');
+                }
+            }, 850);
+        } else {
+            setTfCombo(0);
+            setTfFeedback('wrong');
+            if (soundEnabled) playAdventureTone('wrong');
+            playAudio(currentTf.card.audSrc);
+            onMascotMessage(
+                currentTf.isMatch
+                    ? 'Aslında çalınan ses tam da bu kartın sesiydi! Kartı tekrar dinle ve aklında tut! 🔄'
+                    : 'Dikkat! Çalınan ses başka bir kartındı. Şimdi bu kartın gerçek sesini dinle! 🔄'
+            );
+
+            // Öğrenene kadar hata kuyruğuna 1 tekrar ekle
+            if (!retriedTfIdsRef.current.has(currentTf.card.id)) {
+                retriedTfIdsRef.current.add(currentTf.card.id);
+                setTfQueue(prev => [...prev, buildTfQuestionForCard(currentTf.card, stage, undefined, true)]);
+            }
+
+            setTimeout(() => {
+                setTfChoice(null);
+                setTfFeedback(null);
+                if (tfIdx + 1 < tfQueue.length) {
+                    setTfIdx(prev => prev + 1);
+                } else {
+                    setSubRound('audio');
+                }
+            }, 1350);
+        }
+    };
+
     const handleSelectDrillOption = (opt: AdventureItem) => {
         if (!currentDrill || drillSuccessId) return;
 
         if (opt.id === currentDrill.target.id) {
-            const nextCombo = drillCombo + 1;
+            const hadWrongOnThisQ = drillWrongIds.length > 0;
+            const nextCombo = hadWrongOnThisQ ? 0 : drillCombo + 1;
             setDrillCombo(nextCombo);
             setDrillSuccessId(opt.id);
             setDrillHint(null);
             if (soundEnabled) playAdventureTone('correct', nextCombo);
             confetti({ particleCount: 25, spread: 50, origin: { y: 0.7 } });
-            onAddXp(10);
-            onMascotMessage(`Harika! "${opt.name}" doğru! ✨`);
+            onAddXp(hadWrongOnThisQ ? 5 : 10);
+
+            // İlk seferde yanlış yapıldıysa gerçek öğrenme için kuyruğun sonuna 1 tekrar ekle
+            let willAppendRetry = false;
+            if (hadWrongOnThisQ && !retriedDrillIdsRef.current.has(currentDrill.target.id)) {
+                retriedDrillIdsRef.current.add(currentDrill.target.id);
+                willAppendRetry = true;
+                const distractors = buildDistractorPool(currentDrill.target, stage, 3);
+                const retryOptions = [currentDrill.target, ...distractors].sort(() => Math.random() - 0.5);
+                setDrillQueue(prev => [
+                    ...prev,
+                    { target: currentDrill.target, options: retryOptions, isReview: true, isRetry: true }
+                ]);
+                onMascotMessage(`Doğru! Az önce zorlandığın için "${opt.name}" kartını birazdan tekrar soracağım! 🔄`);
+            } else {
+                onMascotMessage(`Harika! "${opt.name}" doğru! ✨`);
+            }
 
             setTimeout(() => {
                 setDrillSuccessId(null);
                 setDrillWrongIds([]);
-                if (drillIdx + 1 < drillQuestions.length) {
+                if (drillIdx + 1 < drillQueue.length + (willAppendRetry ? 1 : 0)) {
                     setDrillIdx(prev => prev + 1);
                 } else {
                     if (soundEnabled) playAdventureTone('fanfare');
@@ -818,8 +1016,8 @@ export function ReinforcePhaseView({
                     const willFinishAll = updatedCompletedRounds.length >= stage.miniRounds.length;
                     onMascotMessage(
                         willFinishAll
-                            ? 'Tüm mini turlar bitti! Artık Adım Ustalık Sınavına hazırsın! 🏆'
-                            : `Harika! ${activeRound.roundIndex}. tur tamamlandı! Sıradaki tura geçebilirsin! 🚀`
+                            ? 'Tüm mini turlar tamamlandı! Şimdi çok formatlı Ustalık Sınavına hazırsın! 🏆'
+                            : `Harika! ${activeRound.roundIndex}. tur başarıyla tamamlandı! Sıradaki tura geçebilirsin! 🚀`
                     );
                 }
             }, 900);
@@ -829,7 +1027,7 @@ export function ReinforcePhaseView({
             if (!drillWrongIds.includes(opt.id)) {
                 setDrillWrongIds(prev => [...prev, opt.id]);
             }
-            setDrillHint(`Seçtiğin kart "${opt.name}" idi. Sesi tekrar dinleyip doğrusunu bul!`);
+            setDrillHint(`Seçtiğin kart "${opt.name}" idi. Gerçek sesi tekrar dinleyip doğrusunu bul!`);
             playAudio(opt.audSrc);
             setTimeout(() => {
                 playAudio(currentDrill.target.audSrc);
@@ -851,7 +1049,7 @@ export function ReinforcePhaseView({
 
             <div className="bg-white rounded-[2rem] border-4 border-emerald-200 shadow-[0_12px_35px_rgba(16,185,129,0.12)] p-5 sm:p-8 relative">
                 {/* Üst Bar */}
-                <div className="flex items-center justify-between gap-2 mb-5">
+                <div className="flex items-center justify-between gap-2 mb-4">
                     <button
                         type="button"
                         onClick={onBackToMap}
@@ -863,9 +1061,11 @@ export function ReinforcePhaseView({
 
                     <div className="px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-black">
                         {subRound === 'match'
-                            ? `Tur ${activeRound.roundIndex} • Eşleştirme (${matchedIds.length}/${matchItems.length})`
+                            ? `Tur ${activeRound.roundIndex} • 1/3 Eşleştirme (${matchedIds.length}/${matchItems.length})`
+                            : subRound === 'tf'
+                            ? `Tur ${activeRound.roundIndex} • 2/3 Doğru/Yanlış (${tfIdx + 1}/${tfQueue.length})`
                             : subRound === 'audio'
-                            ? `Tur ${activeRound.roundIndex} • Sesli Av (${drillIdx + 1}/${drillQuestions.length})`
+                            ? `Tur ${activeRound.roundIndex} • 3/3 Sesli Av (${drillIdx + 1}/${drillQueue.length})`
                             : `Tur ${activeRound.roundIndex} Tamamlandı! 🎉`}
                     </div>
 
@@ -879,20 +1079,66 @@ export function ReinforcePhaseView({
                     </button>
                 </div>
 
-                {/* ── TUR 1: ŞEKİL & SES EŞLEŞTİRME ── */}
+                {/* Alt Aşama İlerleme Şeridi */}
+                {subRound !== 'done' && (
+                    <div className="grid grid-cols-3 gap-1.5 mb-5 bg-slate-50 p-1 rounded-2xl border border-slate-200 text-[11px] font-black">
+                        <div
+                            className={cn(
+                                'py-1.5 px-2 rounded-xl text-center transition-all',
+                                !hasMatchRound
+                                    ? 'text-slate-400 line-through opacity-50'
+                                    : subRound === 'match'
+                                    ? 'bg-emerald-500 text-white shadow-xs'
+                                    : 'bg-emerald-100 text-emerald-800'
+                            )}
+                        >
+                            1. Eşleştirme
+                        </div>
+                        <div
+                            className={cn(
+                                'py-1.5 px-2 rounded-xl text-center transition-all',
+                                !hasTfRound
+                                    ? 'text-slate-400 line-through opacity-50'
+                                    : subRound === 'tf'
+                                    ? 'bg-emerald-500 text-white shadow-xs'
+                                    : subRound === 'audio'
+                                    ? 'bg-emerald-100 text-emerald-800'
+                                    : 'text-slate-500'
+                            )}
+                        >
+                            2. Doğru / Yanlış
+                        </div>
+                        <div
+                            className={cn(
+                                'py-1.5 px-2 rounded-xl text-center transition-all',
+                                subRound === 'audio'
+                                    ? 'bg-emerald-500 text-white shadow-xs'
+                                    : 'text-slate-500'
+                            )}
+                        >
+                            3. Sesli Av
+                        </div>
+                    </div>
+                )}
+
+                {/* ── FORMAT 1: ŞEKİL & OKUNUŞ / SES BALONU EŞLEŞTİRME ── */}
                 {subRound === 'match' && (
                     <div>
                         <div className="text-center mb-5">
                             <h2 className="text-xl sm:text-2xl font-black text-slate-900">
-                                🧩 Şekli ve Okunuşunu Eşleştir!
+                                {isTextMatch
+                                    ? '🧩 Şekli ve Okunuşunu Eşleştir!'
+                                    : '🎧 Sesi Dinle ve Arapça Kartla Eşleştir!'}
                             </h2>
                             <p className="text-xs sm:text-sm font-bold text-slate-500 mt-1">
-                                Soldan bir Arapça kart seç, sağdan onun doğru okunuşuna dokun!
+                                {isTextMatch
+                                    ? 'Soldan bir Arapça kart seç, sağdan onun doğru okunuşuna dokun!'
+                                    : 'Sağdaki ses balonlarına dokunup dinle, soldaki doğru Arapça kartla eşleştir!'}
                             </p>
                         </div>
 
                         <div className="grid grid-cols-2 gap-3 sm:gap-5">
-                            {/* Sol Sütun: Saf Arapça Kartlar */}
+                            {/* Sol Sütun: Arapça Şekil */}
                             <div className="space-y-3">
                                 <div className="text-center text-xs font-black uppercase tracking-wider text-sky-600">
                                     Arapça Şekli
@@ -933,12 +1179,12 @@ export function ReinforcePhaseView({
                                 })}
                             </div>
 
-                            {/* Sağ Sütun: Okunuş Adları */}
+                            {/* Sağ Sütun: Okunuşu (cuz1..3) veya Ses Balonları (cuz4..28) */}
                             <div className="space-y-3">
                                 <div className="text-center text-xs font-black uppercase tracking-wider text-emerald-600">
-                                    Okunuşu
+                                    {isTextMatch ? 'Okunuşu' : 'Ses Kaydı'}
                                 </div>
-                                {shuffledNames.map(item => {
+                                {shuffledRight.map((item, idx) => {
                                     const isMatched = matchedIds.includes(item.id);
                                     const isSelected = selectedNameId === item.id;
                                     const isWrong = wrongPair?.[1] === item.id;
@@ -948,7 +1194,11 @@ export function ReinforcePhaseView({
                                             key={item.id}
                                             disabled={isMatched}
                                             onClick={() => {
-                                                if (soundEnabled) playAdventureTone('click');
+                                                if (!isTextMatch) {
+                                                    playAudio(item.audSrc);
+                                                } else if (soundEnabled) {
+                                                    playAdventureTone('click');
+                                                }
                                                 setSelectedNameId(item.id);
                                             }}
                                             className={cn(
@@ -962,7 +1212,28 @@ export function ReinforcePhaseView({
                                                     : 'bg-slate-50 border-slate-200 hover:border-emerald-300 text-slate-800 border-b-4'
                                             )}
                                         >
-                                            <span className="line-clamp-2 text-center">{item.name}</span>
+                                            {isTextMatch ? (
+                                                <span className="line-clamp-2 text-center">{item.name}</span>
+                                            ) : (
+                                                <div className="flex items-center gap-2.5">
+                                                    <span className={cn(
+                                                        'w-10 h-10 rounded-xl flex items-center justify-center shrink-0',
+                                                        isSelected
+                                                            ? 'bg-emerald-500 text-white'
+                                                            : 'bg-sky-100 text-sky-700'
+                                                    )}>
+                                                        <Volume2 className="w-5 h-5" />
+                                                    </span>
+                                                    <div className="text-left">
+                                                        <div className="text-sm font-black leading-tight">
+                                                            Ses #{idx + 1}
+                                                        </div>
+                                                        <div className="text-[11px] font-bold opacity-70">
+                                                            {isMatched ? item.name : 'Dinle & Seç'}
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            )}
                                         </button>
                                     );
                                 })}
@@ -971,15 +1242,113 @@ export function ReinforcePhaseView({
                     </div>
                 )}
 
-                {/* ── TUR 2: GÜVENLİ SESLİ TANIMA OYUNU (KOPYASIZ KARTLAR) ── */}
-                {subRound === 'audio' && currentDrill && (
+                {/* ── FORMAT 2: DOĞRU / YANLIŞ SES-KART KONTROLÜ ── */}
+                {subRound === 'tf' && currentTf && (
                     <div className="text-center">
-                        {currentDrill.isReview && (
-                            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs font-black mb-2">
-                                <RotateCcw className="w-3.5 h-3.5" />
-                                <span>Hatırlama Tekrarı!</span>
+                        <div className="flex items-center justify-center gap-2 mb-2 flex-wrap">
+                            {currentTf.isRetry && (
+                                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-rose-100 border border-rose-300 text-rose-900 text-xs font-black">
+                                    <RotateCcw className="w-3.5 h-3.5" /> Hata Tekrarı — Dikkatle Kontrol Et!
+                                </span>
+                            )}
+                            {tfCombo >= 2 && (
+                                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-black">
+                                    <Flame className="w-3.5 h-3.5 fill-orange-500" /> {tfCombo}x Seri
+                                </span>
+                            )}
+                        </div>
+
+                        <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
+                            ⚖️ Çalan Ses Bu Kartın mı?
+                        </h2>
+                        <p className="text-xs sm:text-sm font-bold text-slate-500 mb-4">
+                            Kartı incele ve sesi dinle. Gerçek okunuşuysa Doğru, farklıysa Yanlış seç!
+                        </p>
+
+                        <div className="w-56 h-40 sm:w-64 sm:h-44 mx-auto bg-gradient-to-b from-sky-50/70 to-white rounded-3xl border-3 border-sky-200 shadow-md flex items-center justify-center p-4 mb-4">
+                            <StageItemMedia
+                                src={currentTf.card.imgSrc}
+                                alt={currentTf.card.name}
+                                fallbackText={currentTf.card.arabic || currentTf.card.name}
+                                className="max-h-full max-w-full object-contain"
+                                textClassName="text-5xl"
+                            />
+                        </div>
+
+                        <button
+                            type="button"
+                            onClick={() => playAudio(currentTf.playedItem.audSrc)}
+                            className="inline-flex items-center gap-2.5 bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-black text-sm sm:text-base px-7 py-3 rounded-2xl border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-lg mb-5"
+                        >
+                            <Volume2 className="w-5 h-5" />
+                            <span>Sesi Tekrar Dinle</span>
+                        </button>
+
+                        {tfFeedback && (
+                            <div className={cn(
+                                'mb-4 rounded-2xl px-4 py-2.5 text-xs sm:text-sm font-black border-2',
+                                tfFeedback === 'correct'
+                                    ? 'bg-emerald-50 border-emerald-300 text-emerald-800'
+                                    : 'bg-rose-50 border-rose-300 text-rose-800'
+                            )}>
+                                {tfFeedback === 'correct'
+                                    ? `✅ Tebrikler! Doğru karar (${currentTf.card.name})`
+                                    : `❌ Yanlış! Çalan ses farklıydı. Bu kartın gerçek sesi çalınıyor...`}
                             </div>
                         )}
+
+                        <div className="grid grid-cols-2 gap-3.5 max-w-md mx-auto">
+                            {[
+                                { val: true, label: 'Evet, Doğru!', icon: Check },
+                                { val: false, label: 'Hayır, Yanlış!', icon: X }
+                            ].map(btn => {
+                                const isPicked = tfChoice === btn.val;
+                                const isRightAns = currentTf.isMatch === btn.val;
+                                const BtnIcon = btn.icon;
+                                return (
+                                    <button
+                                        key={String(btn.val)}
+                                        type="button"
+                                        disabled={tfChoice !== null}
+                                        onClick={() => handleSelectTfAnswer(btn.val)}
+                                        className={cn(
+                                            'py-4 px-4 rounded-2xl border-3 border-b-[5px] font-black text-sm sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer active:translate-y-[2px]',
+                                            tfChoice === null
+                                                ? btn.val
+                                                    ? 'bg-emerald-500 hover:bg-emerald-400 text-white border-emerald-700 shadow-md'
+                                                    : 'bg-rose-500 hover:bg-rose-400 text-white border-rose-700 shadow-md'
+                                                : isRightAns
+                                                ? 'bg-emerald-500 text-white border-emerald-700 ring-4 ring-emerald-200'
+                                                : isPicked
+                                                ? 'bg-rose-500 text-white border-rose-700 animate-shake'
+                                                : 'bg-slate-100 text-slate-400 border-slate-200 opacity-50'
+                                        )}
+                                    >
+                                        <BtnIcon className="w-5 h-5" />
+                                        <span>{btn.label}</span>
+                                    </button>
+                                );
+                            })}
+                        </div>
+                    </div>
+                )}
+
+                {/* ── FORMAT 3: GÜVENLİ SESLİ TANIMA OYUNU (HATA TEKRARLI) ── */}
+                {subRound === 'audio' && currentDrill && (
+                    <div className="text-center">
+                        <div className="flex items-center justify-center gap-2 mb-2 flex-wrap">
+                            {currentDrill.isRetry ? (
+                                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-100 border border-rose-300 text-rose-900 text-xs font-black">
+                                    <RotateCcw className="w-3.5 h-3.5" />
+                                    <span>Hata Tekrarı — Öğrendiğini Göster!</span>
+                                </div>
+                            ) : currentDrill.isReview && (
+                                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs font-black">
+                                    <RotateCcw className="w-3.5 h-3.5" />
+                                    <span>Hatırlama Tekrarı!</span>
+                                </div>
+                            )}
+                        </div>
 
                         <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-3">
                             🎧 Sesi Dinle ve Doğru Kartı Yakala!
@@ -1102,8 +1471,8 @@ export function ReinforcePhaseView({
                                         Adım {stage.id} Pekiştirmesi Tamamlandı!
                                     </h2>
                                     <p className="text-sm sm:text-base font-bold text-slate-600 mt-1 max-w-md mx-auto">
-                                        Bu adımdaki tüm turları bitirdin! Şimdi sıradaki Diyanet adımının kilidini açmak için{' '}
-                                        <strong>Ustalık Sınavı</strong> seni bekliyor!
+                                        Bu adımdaki tüm turları 3 farklı oyun formatıyla bitirdin! Şimdi sıradaki adımın kilidini açmak için{' '}
+                                        <strong>Çok Formatlı Ustalık Sınavı</strong> seni bekliyor!
                                     </p>
                                 </div>
 
@@ -1114,7 +1483,7 @@ export function ReinforcePhaseView({
                                     <div>
                                         ❤️ Hak: <strong>3 Kalp</strong>
                                     </div>
-                                    <div>⭐ Ödül: Yıldızlar, Rozet ve Sıradaki Diyanet Adımı!</div>
+                                    <div>🎮 Formatlar: Sesli Bulma, Karttan Ses Seçme ve Doğru/Yanlış</div>
                                 </div>
 
                                 <button
@@ -1138,13 +1507,15 @@ export function ReinforcePhaseView({
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// FAZ 3: USTALIK SINAVI & KİLİT AÇMA GEÇİŞ TESTİ (ADIMIN TAMAMI ÜZERİNDEN)
+// FAZ 3: ÇOK FORMATLI USTALIK SINAVI & KİLİT AÇMA GEÇİŞ TESTİ
 // ─────────────────────────────────────────────────────────────────────────────
 
 interface ExamQuestion {
-    mode: 'audio_to_arabic' | 'arabic_to_name';
+    mode: 'audio_to_arabic' | 'card_to_audio' | 'audio_tf' | 'arabic_to_name';
     target: AdventureItem;
     options: AdventureItem[];
+    tfAudioItem?: AdventureItem;
+    tfIsMatch?: boolean;
     isReview: boolean;
 }
 
@@ -1177,16 +1548,16 @@ export function ExamPhaseView({
     const [correctCount, setCorrectCount] = useState(0);
     const [combo, setCombo] = useState(0);
     const [selectedOptId, setSelectedOptId] = useState<string | null>(null);
+    const [auditionedOptId, setAuditionedOptId] = useState<string | null>(null);
     const [feedback, setFeedback] = useState<'correct' | 'wrong' | null>(null);
     const [mistakes, setMistakes] = useState<AdventureItem[]>([]);
     const [isFinished, setIsFinished] = useState(false);
 
-    // Her mini turdan en az 1 örnek içerecek dengeli Ustalık Sınavı
+    // Her mini turdan temsilci + önceki adımlardan pekiştirme içeren 4 formatlı kapsamlı sınav
     const questions: ExamQuestion[] = useMemo(() => {
         const list: ExamQuestion[] = [];
         const picked: AdventureItem[] = [];
 
-        // Önce her mini turdan 1 temsilci seç (tüm adımı kapsaması için)
         stage.miniRounds.forEach(mr => {
             if (mr.items.length > 0) {
                 const pick = mr.items[Math.floor(Math.random() * mr.items.length)];
@@ -1196,8 +1567,9 @@ export function ExamPhaseView({
             }
         });
 
-        // En az 6-8 ana soruya tamamla
-        const targetMainCount = stage.isGate ? 8 : Math.max(6, picked.length);
+        const targetMainCount = stage.isGate
+            ? 10
+            : Math.max(8, Math.min(10, stage.miniRounds.length * 2 + 2));
         const remainingPool = [...stage.items]
             .filter(it => !picked.some(p => p.id === it.id))
             .sort(() => Math.random() - 0.5);
@@ -1206,30 +1578,74 @@ export function ExamPhaseView({
         }
 
         const allowTextNameMode = stage.hasExactReading && stage.curriculumId !== 'dualar';
+        const allowAudioTf = stage.items.length >= 2;
 
         picked.forEach((target, idx) => {
-            const distractors = buildDistractorPool(target, stage, 3);
-            const options = [target, ...distractors].sort(() => Math.random() - 0.5);
-            const useNameMode = allowTextNameMode && idx % 3 === 1;
-            list.push({
-                mode: useNameMode ? 'arabic_to_name' : 'audio_to_arabic',
-                target,
-                options,
-                isReview: false
-            });
+            const distractors3 = buildDistractorPool(target, stage, 3);
+            const distractors2 = distractors3.slice(0, 2);
+
+            let mode: ExamQuestion['mode'] = 'audio_to_arabic';
+            const slot = idx % 4;
+            if (slot === 1 && distractors2.length >= 2) {
+                mode = 'card_to_audio';
+            } else if (slot === 2 && allowAudioTf) {
+                mode = 'audio_tf';
+            } else if (slot === 3 && allowTextNameMode) {
+                mode = 'arabic_to_name';
+            } else if (slot === 3 && distractors2.length >= 2) {
+                mode = 'card_to_audio';
+            }
+
+            if (mode === 'card_to_audio') {
+                const opts3 = [target, ...distractors2].sort(() => Math.random() - 0.5);
+                list.push({
+                    mode: 'card_to_audio',
+                    target,
+                    options: opts3,
+                    isReview: false
+                });
+            } else if (mode === 'audio_tf') {
+                const isMatch = idx % 8 === 2 || distractors3.length === 0;
+                list.push({
+                    mode: 'audio_tf',
+                    target,
+                    options: [],
+                    tfAudioItem: isMatch ? target : distractors3[0],
+                    tfIsMatch: isMatch,
+                    isReview: false
+                });
+            } else {
+                const options = [target, ...distractors3].sort(() => Math.random() - 0.5);
+                list.push({
+                    mode,
+                    target,
+                    options,
+                    isReview: false
+                });
+            }
         });
 
-        // Önceki adımlardan 2 aralıklı tekrar sorusu
-        const reviews = getReviewItems(stage, stage.isGate ? 2 : 1);
-        reviews.forEach(rev => {
+        // Önceki adımlardan aralıklı tekrar soruları
+        const reviews = getReviewItems(stage, stage.isGate ? 3 : 2);
+        reviews.forEach((rev, idx) => {
             const distractors = buildDistractorPool(rev, stage, 3);
-            const options = [rev, ...distractors].sort(() => Math.random() - 0.5);
-            list.push({
-                mode: 'audio_to_arabic',
-                target: rev,
-                options,
-                isReview: true
-            });
+            if (idx % 2 === 1 && distractors.length >= 2) {
+                const opts3 = [rev, ...distractors.slice(0, 2)].sort(() => Math.random() - 0.5);
+                list.push({
+                    mode: 'card_to_audio',
+                    target: rev,
+                    options: opts3,
+                    isReview: true
+                });
+            } else {
+                const options = [rev, ...distractors].sort(() => Math.random() - 0.5);
+                list.push({
+                    mode: 'audio_to_arabic',
+                    target: rev,
+                    options,
+                    isReview: true
+                });
+            }
         });
 
         return list.sort(() => Math.random() - 0.5);
@@ -1243,19 +1659,29 @@ export function ExamPhaseView({
         setCorrectCount(0);
         setCombo(0);
         setSelectedOptId(null);
+        setAuditionedOptId(null);
         setFeedback(null);
         setMistakes([]);
         setIsFinished(false);
         setExamKey(k => k + 1);
-        onMascotMessage(`Adım ${stage.id}: ${stage.shortTitle} Ustalık Sınavı başladı! Başarılar! 🏆`);
+        onMascotMessage(`Adım ${stage.id}: ${stage.shortTitle} Çok Formatlı Ustalık Sınavı başladı! Başarılar! 🏆`);
     };
 
     useEffect(() => {
-        if (!isFinished && currentQ && currentQ.mode === 'audio_to_arabic') {
-            const timer = setTimeout(() => {
-                playAudio(currentQ.target.audSrc);
-            }, 250);
-            return () => clearTimeout(timer);
+        setAuditionedOptId(null);
+        if (!isFinished && currentQ) {
+            if (currentQ.mode === 'audio_to_arabic') {
+                const timer = setTimeout(() => {
+                    playAudio(currentQ.target.audSrc);
+                }, 250);
+                return () => clearTimeout(timer);
+            }
+            if (currentQ.mode === 'audio_tf' && currentQ.tfAudioItem) {
+                const timer = setTimeout(() => {
+                    playAudio(currentQ.tfAudioItem!.audSrc);
+                }, 250);
+                return () => clearTimeout(timer);
+            }
         }
     }, [qIdx, isFinished, currentQ, playAudio]);
 
@@ -1267,8 +1693,8 @@ export function ExamPhaseView({
             setIsFinished(true);
 
             if (passed) {
-                const stars = accuracy === 100 && finalLives === 3 ? 3 : accuracy >= 88 ? 2 : 1;
-                const xpEarned = finalCorrect * 15 + stars * 20;
+                const stars = accuracy === 100 && finalLives === 3 ? 3 : accuracy >= 90 ? 2 : 1;
+                const xpEarned = finalCorrect * 18 + stars * 25;
                 if (soundEnabled) playAdventureTone('fanfare');
                 confetti({ particleCount: 130, spread: 95, origin: { y: 0.5 } });
                 onExamPassed(stars, accuracy, xpEarned);
@@ -1278,18 +1704,16 @@ export function ExamPhaseView({
             } else {
                 if (soundEnabled) playAdventureTone('wrong');
                 onMascotMessage(
-                    `Az kaldı! Hedef %${stage.passingScorePercent}, sen %${accuracy} yaptın. Yanlışları dinleyip tekrar dene! 🐥`
+                    `Az kaldı! Hedef %${stage.passingScorePercent}, sen %${accuracy} yaptın. Yanlışlarını dinleyip tekrar dene! 🐥`
                 );
             }
         },
         [questions.length, stage.id, stage.passingScorePercent, soundEnabled, onExamPassed, onMascotMessage]
     );
 
-    const handleSelectOption = (opt: AdventureItem) => {
-        if (selectedOptId !== null || !currentQ) return;
-
-        setSelectedOptId(opt.id);
-        const isCorrect = opt.id === currentQ.target.id;
+    const recordAnswerOutcome = (isCorrect: boolean, chosenId: string) => {
+        if (!currentQ) return;
+        setSelectedOptId(chosenId);
 
         if (isCorrect) {
             const nextCorrect = correctCount + 1;
@@ -1299,7 +1723,7 @@ export function ExamPhaseView({
             setFeedback('correct');
             if (soundEnabled) playAdventureTone('correct', nextCombo);
             confetti({ particleCount: 25, spread: 45, origin: { y: 0.7 } });
-            onMascotMessage(`Doğru! "${opt.name}" 🌟`);
+            onMascotMessage(`Doğru! "${currentQ.target.name}" 🌟`);
 
             setTimeout(() => {
                 setSelectedOptId(null);
@@ -1321,7 +1745,7 @@ export function ExamPhaseView({
             }
             playAudio(currentQ.target.audSrc);
             onMascotMessage(
-                `Dikkat! Doğrusu "${currentQ.target.name}" olacaktı. Bir sonraki soruda başaracaksın! 🐥`
+                `Dikkat! Bu soruda doğrusu "${currentQ.target.name}" olacaktı. Sesi dikkatle dinle! 🐥`
             );
 
             setTimeout(() => {
@@ -1332,13 +1756,23 @@ export function ExamPhaseView({
                 } else {
                     setQIdx(prev => prev + 1);
                 }
-            }, 1200);
+            }, 1300);
         }
+    };
+
+    const handleSelectOption = (opt: AdventureItem) => {
+        if (selectedOptId !== null || !currentQ) return;
+        recordAnswerOutcome(opt.id === currentQ.target.id, opt.id);
+    };
+
+    const handleSelectExamTf = (val: boolean) => {
+        if (selectedOptId !== null || !currentQ) return;
+        recordAnswerOutcome(val === Boolean(currentQ.tfIsMatch), String(val));
     };
 
     const accuracyPercent = Math.round((correctCount / Math.max(1, questions.length)) * 100);
     const didPass = lives > 0 && accuracyPercent >= stage.passingScorePercent;
-    const earnedStars = accuracyPercent === 100 && lives === 3 ? 3 : accuracyPercent >= 88 ? 2 : 1;
+    const earnedStars = accuracyPercent === 100 && lives === 3 ? 3 : accuracyPercent >= 90 ? 2 : 1;
 
     return (
         <div className="w-full max-w-2xl mx-auto px-3 sm:px-4 pb-10">
@@ -1406,10 +1840,10 @@ export function ExamPhaseView({
                                 )}
                             </div>
 
-                            {currentQ.mode === 'audio_to_arabic' ? (
+                            {currentQ.mode === 'audio_to_arabic' && (
                                 <>
                                     <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-4">
-                                        Sesi dinle ve doğru kartı seç!
+                                        🎧 Sesi dinle ve doğru kartı seç!
                                     </h2>
                                     <button
                                         type="button"
@@ -1420,10 +1854,57 @@ export function ExamPhaseView({
                                         <span>Sesi Dinle</span>
                                     </button>
                                 </>
-                            ) : (
+                            )}
+
+                            {currentQ.mode === 'card_to_audio' && (
+                                <>
+                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
+                                        📖 Kartı Oku ve Doğru Sesini Seç!
+                                    </h2>
+                                    <p className="text-xs font-bold text-slate-500 mb-3">
+                                        Aşağıdaki 3 ses kaydını sırayla dinle ve bu kartın doğru okunuşunu işaretle!
+                                    </p>
+                                    <div className="w-52 h-36 mx-auto bg-gradient-to-b from-sky-50/70 to-white rounded-3xl border-3 border-sky-200 shadow-md flex items-center justify-center p-4">
+                                        <StageItemMedia
+                                            src={currentQ.target.imgSrc}
+                                            alt={currentQ.target.name}
+                                            fallbackText={currentQ.target.arabic || currentQ.target.name}
+                                            className="max-h-full max-w-full object-contain"
+                                            textClassName="text-5xl"
+                                        />
+                                    </div>
+                                </>
+                            )}
+
+                            {currentQ.mode === 'audio_tf' && currentQ.tfAudioItem && (
                                 <>
                                     <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-3">
-                                        Bu kartın okunuşu hangisidir?
+                                        ⚖️ Çalınan Ses Bu Kartın Okunuşu mu?
+                                    </h2>
+                                    <div className="w-52 h-36 mx-auto bg-gradient-to-b from-indigo-50/70 to-white rounded-3xl border-3 border-indigo-200 shadow-md flex items-center justify-center p-4 mb-3.5">
+                                        <StageItemMedia
+                                            src={currentQ.target.imgSrc}
+                                            alt={currentQ.target.name}
+                                            fallbackText={currentQ.target.arabic || currentQ.target.name}
+                                            className="max-h-full max-w-full object-contain"
+                                            textClassName="text-5xl"
+                                        />
+                                    </div>
+                                    <button
+                                        type="button"
+                                        onClick={() => playAudio(currentQ.tfAudioItem!.audSrc)}
+                                        className="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-black text-sm px-6 py-2.5 rounded-2xl border-b-4 border-indigo-900 active:border-b-0 active:translate-y-1 transition-all cursor-pointer shadow-md"
+                                    >
+                                        <Volume2 className="w-5 h-5" />
+                                        <span>Sesi Tekrar Dinle</span>
+                                    </button>
+                                </>
+                            )}
+
+                            {currentQ.mode === 'arabic_to_name' && (
+                                <>
+                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-3">
+                                        🔤 Bu kartın okunuşu hangisidir?
                                     </h2>
                                     <div className="w-44 h-36 mx-auto bg-white rounded-3xl border-3 border-sky-200 shadow-md flex items-center justify-center p-4">
                                         <StageItemMedia
@@ -1438,70 +1919,172 @@ export function ExamPhaseView({
                             )}
                         </div>
 
-                        {/* 4 Seçenek (Sınavda kopyasız!) */}
-                        <div className="grid grid-cols-2 gap-3.5 sm:gap-4 mt-5">
-                            {currentQ.options.map(opt => {
-                                const isSelected = selectedOptId === opt.id;
-                                const isTarget = opt.id === currentQ.target.id;
+                        {/* SEÇENEK ALANI */}
+                        {currentQ.mode === 'card_to_audio' ? (
+                            <div className="space-y-3 mt-4 max-w-lg mx-auto">
+                                {currentQ.options.map((opt, idx) => {
+                                    const isSelected = selectedOptId === opt.id;
+                                    const isTarget = opt.id === currentQ.target.id;
+                                    const isAuditioned = auditionedOptId === opt.id;
+                                    const letterCode = String.fromCharCode(65 + idx);
 
-                                let stateClass =
-                                    'border-slate-200 bg-white hover:border-sky-400 border-b-[5px] active:border-b-2 active:translate-y-[3px]';
-
-                                if (selectedOptId !== null) {
-                                    if (isTarget) {
-                                        stateClass =
-                                            'border-emerald-500 bg-emerald-50 ring-4 ring-emerald-200 scale-[1.03]';
-                                    } else if (isSelected && feedback === 'wrong') {
-                                        stateClass =
-                                            'border-rose-500 bg-rose-50 ring-4 ring-rose-200 animate-shake';
-                                    } else {
-                                        stateClass = 'border-slate-200 bg-slate-50 opacity-50';
-                                    }
-                                }
-
-                                return (
-                                    <button
-                                        key={opt.id}
-                                        disabled={selectedOptId !== null}
-                                        onClick={() => handleSelectOption(opt)}
-                                        className={cn(
-                                            'rounded-3xl border-3 p-4 min-h-[120px] sm:min-h-[140px] flex flex-col items-center justify-center transition-all cursor-pointer relative shadow-sm',
-                                            stateClass
-                                        )}
-                                    >
-                                        {currentQ.mode === 'audio_to_arabic' ? (
-                                            <>
-                                                <div className="h-20 sm:h-24 flex items-center justify-center">
-                                                    <StageItemMedia
-                                                        src={opt.imgSrc}
-                                                        alt={opt.name}
-                                                        fallbackText={opt.arabic || opt.name}
-                                                        className="max-h-full max-w-[130px] object-contain"
-                                                        textClassName="text-4xl sm:text-5xl"
-                                                    />
+                                    return (
+                                        <div
+                                            key={opt.id}
+                                            className={cn(
+                                                'rounded-2xl border-3 p-3 flex items-center justify-between gap-3 transition-all bg-white shadow-sm',
+                                                selectedOptId !== null
+                                                    ? isTarget
+                                                        ? 'border-emerald-500 bg-emerald-50 ring-4 ring-emerald-200'
+                                                        : isSelected && feedback === 'wrong'
+                                                        ? 'border-rose-500 bg-rose-50 ring-4 ring-rose-200 animate-shake'
+                                                        : 'border-slate-200 opacity-50'
+                                                    : isAuditioned
+                                                    ? 'border-sky-400 bg-sky-50/70'
+                                                    : 'border-slate-200 hover:border-sky-300'
+                                            )}
+                                        >
+                                            <button
+                                                type="button"
+                                                onClick={() => {
+                                                    setAuditionedOptId(opt.id);
+                                                    playAudio(opt.audSrc);
+                                                }}
+                                                className="flex-1 flex items-center gap-3 text-left cursor-pointer py-1 px-1"
+                                            >
+                                                <span className="w-10 h-10 rounded-xl bg-sky-500 text-white flex items-center justify-center shrink-0 shadow-xs">
+                                                    <Headphones className="w-5 h-5" />
+                                                </span>
+                                                <div>
+                                                    <div className="font-black text-sm sm:text-base text-slate-900">
+                                                        Ses Seçeneği {letterCode}
+                                                    </div>
+                                                    <div className="text-[11px] font-bold text-sky-700">
+                                                        Dinlemek için dokun 🔊
+                                                    </div>
                                                 </div>
-                                                {selectedOptId !== null && (isTarget || isSelected) && (
-                                                    <span
-                                                        className={cn(
-                                                            'mt-2 text-xs font-black px-2.5 py-0.5 rounded-full',
-                                                            isTarget
-                                                                ? 'bg-emerald-600 text-white'
-                                                                : 'bg-rose-500 text-white'
-                                                        )}
-                                                    >
-                                                        {opt.name}
-                                                    </span>
+                                            </button>
+
+                                            <button
+                                                type="button"
+                                                disabled={selectedOptId !== null}
+                                                onClick={() => handleSelectOption(opt)}
+                                                className={cn(
+                                                    'px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm border-2 transition-all cursor-pointer shrink-0',
+                                                    selectedOptId !== null
+                                                        ? isTarget
+                                                            ? 'bg-emerald-500 border-emerald-600 text-white'
+                                                            : isSelected
+                                                            ? 'bg-rose-500 border-rose-600 text-white'
+                                                            : 'bg-slate-100 border-slate-200 text-slate-400'
+                                                        : 'bg-emerald-500 hover:bg-emerald-400 border-emerald-700 border-b-4 text-white active:border-b-2'
                                                 )}
-                                            </>
-                                        ) : (
-                                            <div className="text-base sm:text-lg font-black text-slate-900">
-                                                {opt.name}
-                                            </div>
-                                        )}
-                                    </button>
-                                );
-                            })}
-                        </div>
+                                            >
+                                                ✓ Seç
+                                            </button>
+                                        </div>
+                                    );
+                                })}
+                            </div>
+                        ) : currentQ.mode === 'audio_tf' ? (
+                            <div className="grid grid-cols-2 gap-3.5 max-w-md mx-auto mt-4">
+                                {[
+                                    { val: true, label: 'Evet, Doğru!', icon: Check },
+                                    { val: false, label: 'Hayır, Yanlış!', icon: X }
+                                ].map(btn => {
+                                    const isPicked = selectedOptId === String(btn.val);
+                                    const isRightAns = Boolean(currentQ.tfIsMatch) === btn.val;
+                                    const BtnIcon = btn.icon;
+                                    return (
+                                        <button
+                                            key={String(btn.val)}
+                                            type="button"
+                                            disabled={selectedOptId !== null}
+                                            onClick={() => handleSelectExamTf(btn.val)}
+                                            className={cn(
+                                                'py-5 px-4 rounded-2xl border-3 border-b-[5px] font-black text-sm sm:text-base flex items-center justify-center gap-2 transition-all cursor-pointer active:translate-y-[2px]',
+                                                selectedOptId === null
+                                                    ? btn.val
+                                                        ? 'bg-emerald-500 hover:bg-emerald-400 text-white border-emerald-700 shadow-md'
+                                                        : 'bg-rose-500 hover:bg-rose-400 text-white border-rose-700 shadow-md'
+                                                    : isRightAns
+                                                    ? 'bg-emerald-500 text-white border-emerald-700 ring-4 ring-emerald-200'
+                                                    : isPicked && feedback === 'wrong'
+                                                    ? 'bg-rose-500 text-white border-rose-700 animate-shake'
+                                                    : 'bg-slate-100 text-slate-400 border-slate-200 opacity-50'
+                                            )}
+                                        >
+                                            <BtnIcon className="w-5 h-5" />
+                                            <span>{btn.label}</span>
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        ) : (
+                            <div className="grid grid-cols-2 gap-3.5 sm:gap-4 mt-5">
+                                {currentQ.options.map(opt => {
+                                    const isSelected = selectedOptId === opt.id;
+                                    const isTarget = opt.id === currentQ.target.id;
+
+                                    let stateClass =
+                                        'border-slate-200 bg-white hover:border-sky-400 border-b-[5px] active:border-b-2 active:translate-y-[3px]';
+
+                                    if (selectedOptId !== null) {
+                                        if (isTarget) {
+                                            stateClass =
+                                                'border-emerald-500 bg-emerald-50 ring-4 ring-emerald-200 scale-[1.03]';
+                                        } else if (isSelected && feedback === 'wrong') {
+                                            stateClass =
+                                                'border-rose-500 bg-rose-50 ring-4 ring-rose-200 animate-shake';
+                                        } else {
+                                            stateClass = 'border-slate-200 bg-slate-50 opacity-50';
+                                        }
+                                    }
+
+                                    return (
+                                        <button
+                                            key={opt.id}
+                                            disabled={selectedOptId !== null}
+                                            onClick={() => handleSelectOption(opt)}
+                                            className={cn(
+                                                'rounded-3xl border-3 p-4 min-h-[120px] sm:min-h-[140px] flex flex-col items-center justify-center transition-all cursor-pointer relative shadow-sm',
+                                                stateClass
+                                            )}
+                                        >
+                                            {currentQ.mode === 'audio_to_arabic' ? (
+                                                <>
+                                                    <div className="h-20 sm:h-24 flex items-center justify-center">
+                                                        <StageItemMedia
+                                                            src={opt.imgSrc}
+                                                            alt={opt.name}
+                                                            fallbackText={opt.arabic || opt.name}
+                                                            className="max-h-full max-w-[130px] object-contain"
+                                                            textClassName="text-4xl sm:text-5xl"
+                                                        />
+                                                    </div>
+                                                    {selectedOptId !== null && (isTarget || isSelected) && (
+                                                        <span
+                                                            className={cn(
+                                                                'mt-2 text-xs font-black px-2.5 py-0.5 rounded-full',
+                                                                isTarget
+                                                                    ? 'bg-emerald-600 text-white'
+                                                                    : 'bg-rose-500 text-white'
+                                                            )}
+                                                        >
+                                                            {opt.name}
+                                                        </span>
+                                                    )}
+                                                </>
+                                            ) : (
+                                                <div className="text-base sm:text-lg font-black text-slate-900">
+                                                    {opt.name}
+                                                </div>
+                                            )}
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        )}
                     </>
                 ) : (
                     /* ── SINAV SONUÇ EKRANI ── */

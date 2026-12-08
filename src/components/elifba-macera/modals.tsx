@@ -227,7 +227,7 @@ export function StageLauncherModal({
                                 2. Pekiştirme Mini Oyunları
                             </div>
                             <div className="text-xs font-bold text-slate-500">
-                                Şekil eşleştirme &amp; sesli tanıma ile hafızana kazı
+                                Eşleştirme, Doğru/Yanlış ve Sesli Av oyunlarıyla kalıcı öğren
                             </div>
                         </div>
                         {(allRoundsCompleted || progress.learnDone || isFree) && (
