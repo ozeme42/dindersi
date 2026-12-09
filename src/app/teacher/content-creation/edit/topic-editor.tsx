@@ -1314,6 +1314,7 @@ export function TopicEditor({
                                 htmlContent={htmlContent}
                                 setHtmlContent={setHtmlContent}
                                 topicTitle={title}
+                                previousStepText={selectedStepIndex > 0 ? extractTextFromStep(steps[selectedStepIndex - 1]) : undefined}
                                 courseId={context?.courseId}
                                 unitId={context?.unitId}
                                 topicId={context?.topicId}
@@ -1439,6 +1440,7 @@ export function TopicEditor({
                                                 { label: '🔘 Tekli Çoktan Seçmeli Soru', type: 'mcq' as LessonStep['type'], title: 'Kontrol Sorusu' },
                                                 { label: '✏️ Tekli Boşluk Doldurma', type: 'fitb' as LessonStep['type'], title: 'Boşluk Doldurma' },
                                                 { label: '❓ Tekli Doğru / Yanlış', type: 'tf' as LessonStep['type'], title: 'Doğru/Yanlış' },
+                                                { label: '🧩 Cümle Düzeltme (Sıralama)', type: 'sentenceScramble' as LessonStep['type'], title: '🧩 Cümle Düzeltme' },
                                             ].map(opt => (
                                                 <DropdownMenuItem
                                                     key={opt.label}

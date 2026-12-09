@@ -349,7 +349,8 @@ ${requestedExamples}
 11. "trueFalseQuestions" seçildiyse dizide TAM ${targetTfCount} ADET dengeli (doğru ve yanlış ifadeler karışık) bağımsız yargı cümlesi üret.
 12. "fillInTheBlankQuestions" seçildiyse dizide TAM ${targetFitbCount} ADET cümle üret; her cümlede tek bir kilit kavram '___' ile boş bırakılsın, 4 seçenek ("options") verilsin ve "correctAnswer" bu seçeneklerden biriyle BİREBİR AYNI olsun.
 13. Anagram sorularında \`scrambledWord\` harfleri karışık olmalı, \`correctAnswer\` doğru kelime olmalıdır.
-14. SADECE saf JSON nesnesi döndür.
+14. "sentenceScrambleQuestions" seçildiyse kaynak metindeki en önemli fikirlerden ortaokul seviyesine uygun, 4 ile 7 kelime arasında 3 adet kurallı ve anlamlı Türkçe cümle üret; kelimeleri karıştırılmış halini \`scrambledSentence\`, doğru sırayı \`correctSentence\` alanına yaz.
+15. SADECE saf JSON nesnesi döndür.
 `;
 
     const text = await runGeminiWithFallback({

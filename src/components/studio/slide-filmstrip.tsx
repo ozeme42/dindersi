@@ -435,6 +435,7 @@ export function SlideFilmstrip({
                                     { label: '🔘 Tekli Çoktan Seçmeli Soru', type: 'mcq' as LessonStep['type'], title: 'Kontrol Sorusu' },
                                     { label: '✏️ Tekli Boşluk Doldurma', type: 'fitb' as LessonStep['type'], title: 'Boşluk Doldurma' },
                                     { label: '❓ Tekli Doğru / Yanlış', type: 'tf' as LessonStep['type'], title: 'Doğru/Yanlış' },
+                                    { label: '🧩 Cümle Düzeltme (Sıralama)', type: 'sentenceScramble' as LessonStep['type'], title: '🧩 Cümle Düzeltme' },
                                 ].map(opt => (
                                     <DropdownMenuItem 
                                         key={opt.label} 

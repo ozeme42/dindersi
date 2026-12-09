@@ -28,7 +28,28 @@ export function extractTextFromStep(step: LessonStep | null | undefined): string
             return (step.cards || []).map(c => `${c.term}: ${c.definition}`).join('\n');
         case 'trueFalseList':
             return (step.questions || []).map(q => `${q.statement} (${q.isTrue ? 'Doğru' : 'Yanlış'})`).join('\n');
+        case 'objectiveList':
+            return (step.items || []).join('\n');
+        case 'accordion':
+            return (step.items || []).map(i => `${i.title}: ${(i.content || '').replace(/<[^>]*>/g, ' ').trim()}`).join('\n');
+        case 'clozeParagraph': {
+            let txt = step.paragraphWithBlanks || '';
+            (step.blanks || []).forEach(b => {
+                txt = txt.replace(`[${b.id}]`, b.targetWord);
+            });
+            return txt;
+        }
+        case 'openEndedQuestions':
+            return (step.questions || []).map(q => `${q.question} ${q.modelAnswer || ''}`).join('\n');
+        case 'mcq':
+            return `${step.question} Doğru cevap: ${step.correctAnswer}`;
+        case 'fitb':
+            return (step.sentenceWithBlank || '').replace(/_+/g, step.correctAnswer || '');
+        case 'tf':
+            return step.statement || '';
+        case 'sentenceScramble':
+            return step.correctSentence || '';
         default:
-            return '';
+            return (step as any).description || (step as any).title || '';
     }
 }

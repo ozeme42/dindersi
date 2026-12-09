@@ -43,7 +43,7 @@ import type {
     CategorySortStep, CategorySortCategory, CategorySortItem
 } from '@/lib/types';
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { cn, cleanForAnagram, transformGoogleDriveImageUrl, isGoogleDriveUrl } from "@/lib/utils";
+import { cn, cleanForAnagram, scrambleSentenceWords, transformGoogleDriveImageUrl, isGoogleDriveUrl } from "@/lib/utils";
 import { LibraryImportDialog } from './library-import-dialog';
 import { PdfSlidePlayer, formatPdfEmbedUrl } from '@/components/pdf-slide-player';
 import { useToast } from "@/hooks/use-toast";
@@ -288,6 +288,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
     const [miniGameQuestionCount, setMiniGameQuestionCount] = useState<number>(5);
     const [miniGameConceptCount, setMiniGameConceptCount] = useState<number>(8);
     const [clozeSentenceCount, setClozeSentenceCount] = useState<number>(4);
+    const [scrambleCandidates, setScrambleCandidates] = useState<{ correctSentence: string; scrambledSentence: string }[]>([]);
 
     const handlePdfFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
         const file = e.target.files?.[0];
@@ -2306,35 +2307,150 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                 );
             }
 
-            case 'sentenceScramble':
+            case 'sentenceScramble': {
                 const scrambleStep = editedStep as SentenceScrambleStep;
+
+                const handleExtractSentenceScramble = async (source: 'previousStep' | 'sourceText') => {
+                    const textToUse = source === 'previousStep' ? (context?.previousStepText || '') : (context?.sourceText || '');
+                    if (!textToUse.trim()) {
+                        toast({
+                            title: "Metin Bulunamadı",
+                            description: "Analiz edilecek kaynak metin bulunamadı.",
+                            variant: "destructive"
+                        });
+                        return;
+                    }
+                    setIsExtractingQuestions(true);
+                    try {
+                        const result = await generateLessonContent({
+                            topicSummary: textToUse,
+                            modules: { sentenceScrambleQuestions: true }
+                        });
+                        const items = (result.sentenceScrambleQuestions || [])
+                            .filter(q => q?.correctSentence?.trim())
+                            .map(q => ({
+                                correctSentence: q.correctSentence.trim(),
+                                scrambledSentence: scrambleSentenceWords(q.correctSentence.trim()),
+                            }));
+                        if (items.length > 0) {
+                            setScrambleCandidates(items);
+                            handleValueChange('correctSentence', items[0].correctSentence);
+                            handleValueChange('scrambledSentence', items[0].scrambledSentence);
+                            toast({
+                                title: "Cümle Düzeltme Hazırlandı! 🧩",
+                                description: `${source === 'previousStep' ? 'Önceki adımdan' : 'Kaynak metinden'} ${items.length} cümle üretildi.`
+                            });
+                        } else {
+                            toast({ title: "Uyarı", description: result.error || "Cümle üretilemedi.", variant: "destructive" });
+                        }
+                    } catch (err: any) {
+                        toast({ title: "Hata", description: err?.message || "Oluşturulamadı.", variant: "destructive" });
+                    } finally {
+                        setIsExtractingQuestions(false);
+                    }
+                };
+
                 return (
                     <div className="space-y-4">
+                        {(context?.previousStepText || context?.sourceText) && (
+                            <div className="p-3 rounded-xl bg-cyan-950/40 border border-cyan-500/30 space-y-2.5">
+                                <div className="flex items-center justify-between gap-2 flex-wrap">
+                                    <div className="text-xs text-cyan-300 font-bold flex items-center gap-1.5">
+                                        <Sparkles className="w-3.5 h-3.5" /> Metinden Cümle Düzeltme Üret:
+                                    </div>
+                                    <div className="flex gap-1.5">
+                                        {context?.previousStepText && (
+                                            <Button
+                                                type="button"
+                                                size="sm"
+                                                disabled={isExtractingQuestions}
+                                                onClick={() => handleExtractSentenceScramble('previousStep')}
+                                                className="bg-cyan-600 hover:bg-cyan-500 text-white text-xs h-7 px-2.5 font-bold cursor-pointer"
+                                            >
+                                                {isExtractingQuestions ? <Loader2 className="w-3 h-3 animate-spin mr-1" /> : null}
+                                                Önceki Adımdan
+                                            </Button>
+                                        )}
+                                        {context?.sourceText && (
+                                            <Button
+                                                type="button"
+                                                size="sm"
+                                                variant="outline"
+                                                disabled={isExtractingQuestions}
+                                                onClick={() => handleExtractSentenceScramble('sourceText')}
+                                                className="border-cyan-500/40 text-cyan-300 text-xs h-7 px-2.5 font-bold cursor-pointer"
+                                            >
+                                                Kaynak Metinden
+                                            </Button>
+                                        )}
+                                    </div>
+                                </div>
+                                {context?.previousStepText && (
+                                    <div className="text-[11px] text-slate-400 italic line-clamp-2 bg-black/25 rounded-lg px-2.5 py-1.5 border border-white/10">
+                                        <span className="font-bold not-italic text-cyan-400 mr-1">📄 Önceki Adım:</span>
+                                        &ldquo;{context.previousStepText}&rdquo;
+                                    </div>
+                                )}
+                                {scrambleCandidates.length > 1 && (
+                                    <div className="space-y-1.5 pt-1 border-t border-cyan-500/20">
+                                        <span className="text-[11px] font-bold text-cyan-300 block">Üretilen diğer cümle seçenekleri (tıkla seç):</span>
+                                        <div className="flex flex-wrap gap-1.5">
+                                            {scrambleCandidates.map((cand, idx) => (
+                                                <button
+                                                    key={idx}
+                                                    type="button"
+                                                    onClick={() => {
+                                                        handleValueChange('correctSentence', cand.correctSentence);
+                                                        handleValueChange('scrambledSentence', scrambleSentenceWords(cand.correctSentence));
+                                                    }}
+                                                    className={cn(
+                                                        "text-left text-xs px-2.5 py-1 rounded-lg border transition-all cursor-pointer",
+                                                        scrambleStep.correctSentence === cand.correctSentence
+                                                            ? "bg-cyan-600 text-white border-cyan-400 font-bold"
+                                                            : "bg-slate-900 text-slate-300 border-white/15 hover:border-cyan-400"
+                                                    )}
+                                                >
+                                                    {cand.correctSentence}
+                                                </button>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+                            </div>
+                        )}
                         <div className="space-y-2">
                             <Label className="text-sm font-bold text-slate-300">Doğru Cümle</Label>
                             <Textarea 
                                 value={scrambleStep.correctSentence || ''} 
                                 onChange={e => {
                                     const newCorrect = e.target.value;
-                                    const newScrambled = newCorrect.split(' ').sort(() => Math.random() - 0.5).join(' ');
                                     handleValueChange('correctSentence', newCorrect);
-                                    handleValueChange('scrambledSentence', newScrambled);
+                                    handleValueChange('scrambledSentence', scrambleSentenceWords(newCorrect));
                                 }} 
                                 placeholder="Öğrencinin düzelteceği doğru cümleyi girin..."
                                 className="bg-slate-950 border-white/10 min-h-[90px]"
                             />
                         </div>
                         <div className="space-y-2">
-                            <Label className="text-xs text-slate-400">Karışık Hali (Otomatik Üretilir)</Label>
+                            <div className="flex items-center justify-between">
+                                <Label className="text-xs text-slate-400">Karışık Hali (Otomatik Üretilir)</Label>
+                                <button
+                                    type="button"
+                                    onClick={() => handleValueChange('scrambledSentence', scrambleSentenceWords(scrambleStep.correctSentence || scrambleStep.scrambledSentence || ''))}
+                                    className="text-xs font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1 cursor-pointer"
+                                >
+                                    <Shuffle className="w-3 h-3" /> Tekrar Karıştır
+                                </button>
+                            </div>
                             <Input 
                                 value={scrambleStep.scrambledSentence || ''} 
-                                readOnly 
-                                disabled 
+                                onChange={e => handleValueChange('scrambledSentence', e.target.value)}
                                 className="bg-slate-900 border-white/10 text-cyan-300 font-mono text-xs"
                             />
                         </div>
                     </div>
                 );
+            }
 
             case 'anagramGame':
             case 'anagramFlashcard':

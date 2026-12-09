@@ -68,6 +68,25 @@ export function scrambleAnagramWord(text: string): string {
   return words.map(w => scrambleSingleWord(w)).join(' ');
 }
 
+/**
+ * Cümle kelimelerini yer değiştirerek orijinal sıradan farklı karışık bir kelime dizilimi üretir.
+ */
+export function scrambleSentenceWords(sentence: string): string {
+  const words = (sentence || '').trim().split(/\s+/).filter(Boolean);
+  if (words.length <= 1) return words.join(' ');
+  const shuffled = [...words];
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  if (shuffled.join(' ') === words.join(' ')) {
+    // Sıra aynı kaldıysa ilk iki farklı kelimeyi veya uçları kaydır
+    const first = shuffled.shift()!;
+    shuffled.push(first);
+  }
+  return shuffled.join(' ');
+}
+
 // Türkiye saatine göre tarih stringi (YYYY-MM-DD)
 export function getTurkeyDateString(date: Date = new Date()): string {
     return new Date(date.toLocaleString('en-US', { timeZone: 'Europe/Istanbul' })).toISOString().split('T')[0];
