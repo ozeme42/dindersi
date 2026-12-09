@@ -47,7 +47,8 @@ import {
     Share2,
     FileSpreadsheet,
     UploadCloud,
-    Image as ImageIcon
+    Image as ImageIcon,
+    ArrowUpDown
 } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -124,7 +125,8 @@ export default function QuranTrackerPage() {
     const [className, setClassName] = useState<string>('');
 
     // Görünüm & Tema Modları (Varsayılan olarak Açık, Ferah ve Canlı Renkli)
-    const [viewMode, setViewMode] = useState<'cards' | 'matrix'>('cards');
+    const [viewMode, setViewMode] = useState<'cards' | 'groups' | 'matrix'>('cards');
+    const [sortBy, setSortBy] = useState<'name' | 'stale_first' | 'step_asc' | 'step_desc'>('name');
     const [ambianceTheme, setAmbianceTheme] = useState<'dark' | 'light'>(() => {
         if (typeof window === 'undefined') return 'light';
         try {
@@ -354,6 +356,7 @@ export default function QuranTrackerPage() {
                     ...prev,
                     [student.uid]: {
                         ...current,
+                        lastAssessedAt: new Date().toISOString(),
                         stages: {
                             ...current.stages,
                             [resolvedId]: {
@@ -427,7 +430,8 @@ export default function QuranTrackerPage() {
                 ...prev,
                 [student.uid]: {
                     ...(prev[student.uid] || {} as any),
-                    cuzPage: pageNum
+                    cuzPage: pageNum,
+                    lastAssessedAt: new Date().toISOString()
                 }
             }));
             toast({ title: "Kaydedildi", description: `${student.displayName} Cüz Sayfa ${pageNum} olarak güncellendi.` });
@@ -754,27 +758,6 @@ export default function QuranTrackerPage() {
         };
     }, [students, progressMap, currentGradePages]);
 
-    // Filtrelenmiş Öğrenci Listesi
-    const filteredStudents = useMemo(() => {
-        return students.filter(s => {
-            const matchesSearch = !searchTerm.trim() ||
-                (s.displayName || '').toLocaleLowerCase('tr').includes(searchTerm.toLocaleLowerCase('tr')) ||
-                (s.studentNumber || '').includes(searchTerm);
-
-            if (!matchesSearch) return false;
-
-            const prog = progressMap[s.uid];
-            const isQuran = (prog?.cuzPage && prog.cuzPage > 0) || isDiyanetStageCompleted(prog?.stages, 'cuz');
-            const stepNum = prog ? getDiyanetStepNumber(prog.currentStageId || 'cuz1', prog.cuzPage) : 1;
-
-            if (statusFilter === 'quran') return isQuran;
-            if (statusFilter === 'advanced') return !isQuran && stepNum >= 20;
-            if (statusFilter === 'cezm_med') return !isQuran && stepNum >= 9 && stepNum < 20;
-            if (statusFilter === 'letters') return !isQuran && stepNum < 9;
-            return true;
-        });
-    }, [students, searchTerm, statusFilter, progressMap]);
-
     // Diyanet 30 Aşamalı Öğrenci İlerleme Bilgisi
     const getStudentStageInfo = useCallback((studentUid: string) => {
         const prog = progressMap[studentUid];
@@ -890,6 +873,164 @@ export default function QuranTrackerPage() {
             currentStageId: activeStage.id
         };
     }, [progressMap]);
+
+    // Son Değerlendirme / Okutma Zamanı Bilgisi
+    const getLastAssessedInfo = useCallback((studentUid: string) => {
+        const prog = progressMap[studentUid];
+        let latestMs: number | null = null;
+
+        const considerDate = (val?: string) => {
+            if (!val) return;
+            const parsed = Date.parse(val);
+            if (!isNaN(parsed) && (latestMs === null || parsed > latestMs)) {
+                latestMs = parsed;
+            }
+        };
+
+        if (prog) {
+            considerDate(prog.lastAssessedAt);
+            Object.values(prog.stages || {}).forEach((st: any) => considerDate(st?.completedAt));
+            Object.values(prog.bookReadings || {}).forEach((br: any) => considerDate(br?.completedAt));
+        }
+
+        if (latestMs === null) {
+            return {
+                timestampMs: null as number | null,
+                daysAgo: null as number | null,
+                label: 'Hiç okutulmadı',
+                tone: 'never' as const,
+            };
+        }
+
+        const now = new Date();
+        const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+        const d = new Date(latestMs);
+        const assessedMidnight = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+        const daysAgo = Math.max(0, Math.round((todayMidnight - assessedMidnight) / 86400000));
+
+        const label =
+            daysAgo === 0 ? 'Bugün okudu' :
+            daysAgo === 1 ? 'Dün okudu' :
+            `${daysAgo} gün önce`;
+
+        const tone: 'fresh' | 'warm' | 'stale' =
+            daysAgo <= 3 ? 'fresh' :
+            daysAgo <= 6 ? 'warm' :
+            'stale';
+
+        return {
+            timestampMs: latestMs,
+            daysAgo,
+            label,
+            tone,
+        };
+    }, [progressMap]);
+
+    // Filtrelenmiş ve Sıralanmış Öğrenci Listesi
+    const filteredStudents = useMemo(() => {
+        const filtered = students.filter(s => {
+            const matchesSearch = !searchTerm.trim() ||
+                (s.displayName || '').toLocaleLowerCase('tr').includes(searchTerm.toLocaleLowerCase('tr')) ||
+                (s.studentNumber || '').includes(searchTerm);
+
+            if (!matchesSearch) return false;
+
+            const prog = progressMap[s.uid];
+            const isQuran = (prog?.cuzPage && prog.cuzPage > 0) || isDiyanetStageCompleted(prog?.stages, 'cuz');
+            const stepNum = getStudentStageInfo(s.uid).stepNumber;
+
+            if (statusFilter === 'quran') return isQuran;
+            if (statusFilter === 'advanced') return !isQuran && stepNum >= 20;
+            if (statusFilter === 'cezm_med') return !isQuran && stepNum >= 9 && stepNum < 20;
+            if (statusFilter === 'letters') return !isQuran && stepNum < 9;
+            return true;
+        });
+
+        const sorted = [...filtered];
+        if (sortBy === 'stale_first') {
+            sorted.sort((a, b) => {
+                const aMs = getLastAssessedInfo(a.uid).timestampMs ?? 0;
+                const bMs = getLastAssessedInfo(b.uid).timestampMs ?? 0;
+                if (aMs !== bMs) return aMs - bMs;
+                const aStep = getStudentStageInfo(a.uid).stepNumber;
+                const bStep = getStudentStageInfo(b.uid).stepNumber;
+                if (aStep !== bStep) return aStep - bStep;
+                return (a.displayName || '').localeCompare(b.displayName || '', 'tr', { sensitivity: 'base' });
+            });
+        } else if (sortBy === 'step_asc') {
+            sorted.sort((a, b) => {
+                const aStep = getStudentStageInfo(a.uid).stepNumber;
+                const bStep = getStudentStageInfo(b.uid).stepNumber;
+                if (aStep !== bStep) return aStep - bStep;
+                const aCuz = progressMap[a.uid]?.cuzPage || 0;
+                const bCuz = progressMap[b.uid]?.cuzPage || 0;
+                if (aCuz !== bCuz) return aCuz - bCuz;
+                const aMs = getLastAssessedInfo(a.uid).timestampMs ?? 0;
+                const bMs = getLastAssessedInfo(b.uid).timestampMs ?? 0;
+                if (aMs !== bMs) return aMs - bMs;
+                return (a.displayName || '').localeCompare(b.displayName || '', 'tr', { sensitivity: 'base' });
+            });
+        } else if (sortBy === 'step_desc') {
+            sorted.sort((a, b) => {
+                const aStep = getStudentStageInfo(a.uid).stepNumber;
+                const bStep = getStudentStageInfo(b.uid).stepNumber;
+                if (aStep !== bStep) return bStep - aStep;
+                const aCuz = progressMap[a.uid]?.cuzPage || 0;
+                const bCuz = progressMap[b.uid]?.cuzPage || 0;
+                if (aCuz !== bCuz) return bCuz - aCuz;
+                return (a.displayName || '').localeCompare(b.displayName || '', 'tr', { sensitivity: 'base' });
+            });
+        } else {
+            sorted.sort((a, b) => (a.displayName || '').localeCompare(b.displayName || '', 'tr', { sensitivity: 'base' }));
+        }
+
+        return sorted;
+    }, [students, searchTerm, statusFilter, sortBy, progressMap, getStudentStageInfo, getLastAssessedInfo]);
+
+    // Adım Grupları Görünümü için Öğrencileri Aktif Adıma Göre Grupla
+    const stepGroups = useMemo(() => {
+        const map = new Map<number, {
+            stepNumber: number;
+            stageId: string;
+            title: string;
+            shortTitle: string;
+            sectionTitle: string;
+            level: 'letters' | 'cezm_med' | 'advanced' | 'dualar' | 'quran';
+            items: Array<{
+                student: UserProfile;
+                stageInfo: ReturnType<typeof getStudentStageInfo>;
+                lastInfo: ReturnType<typeof getLastAssessedInfo>;
+                cuzPage?: number;
+            }>;
+        }>();
+
+        filteredStudents.forEach(student => {
+            const stageInfo = getStudentStageInfo(student.uid);
+            const lastInfo = getLastAssessedInfo(student.uid);
+            const prog = progressMap[student.uid];
+            const cuzPage = prog?.cuzPage;
+            const stageDef = getDiyanetStageByStep(stageInfo.stepNumber);
+
+            let group = map.get(stageInfo.stepNumber);
+            if (!group) {
+                group = {
+                    stepNumber: stageInfo.stepNumber,
+                    stageId: stageInfo.currentStageId,
+                    title: stageInfo.stepNumber >= 30 ? "Adım 30: Kur'an-ı Kerim / Cüz" : (stageDef?.title || stageInfo.fullTitle),
+                    shortTitle: stageInfo.stepNumber >= 30 ? "Kur'an / Cüz" : (stageDef?.shortTitle || stageInfo.currentTitle),
+                    sectionTitle: stageInfo.sectionTitle,
+                    level: stageInfo.level,
+                    items: [],
+                };
+                map.set(stageInfo.stepNumber, group);
+            }
+            group.items.push({ student, stageInfo, lastInfo, cuzPage });
+        });
+
+        const groups = Array.from(map.values());
+        groups.sort((a, b) => sortBy === 'step_desc' ? b.stepNumber - a.stepNumber : a.stepNumber - b.stepNumber);
+        return groups;
+    }, [filteredStudents, getStudentStageInfo, getLastAssessedInfo, progressMap, sortBy]);
 
     // Matris için filtrelenmiş aşama sütunları
     const matrixStages = useMemo(() => {
@@ -1059,7 +1200,7 @@ export default function QuranTrackerPage() {
                             </Select>
                         )}
 
-                        {/* Görünüm Modu Değiştirici: Kartlar vs Matris */}
+                        {/* Görünüm Modu Değiştirici: Pano vs Adım Grupları vs Matris */}
                         <div className={cn(
                             "flex items-center p-1 rounded-2xl border transition-all",
                             ambianceTheme === 'dark' ? "bg-white/6 border-white/12" : "bg-slate-100 border-slate-300"
@@ -1077,6 +1218,20 @@ export default function QuranTrackerPage() {
                             >
                                 <LayoutGrid className="w-3.5 h-3.5" />
                                 <span className="hidden sm:inline">Pano</span>
+                            </button>
+                            <button
+                                type="button"
+                                onClick={() => setViewMode('groups')}
+                                className={cn(
+                                    "px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer",
+                                    viewMode === 'groups'
+                                        ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-900/40"
+                                        : ambianceTheme === 'dark' ? "text-slate-400 hover:text-white" : "text-slate-600 hover:text-slate-900"
+                                )}
+                                title="Kimin hangi adımda kaldığını gruplar halinde gör"
+                            >
+                                <Layers className="w-3.5 h-3.5" />
+                                <span className="hidden sm:inline">Adım Grupları</span>
                             </button>
                             <button
                                 type="button"
@@ -1319,9 +1474,9 @@ export default function QuranTrackerPage() {
                         ? "bg-white/5 border-white/10 ring-1 ring-white/5 backdrop-blur-sm"
                         : "bg-white border-slate-200 shadow-sm"
                 )}>
-                    {/* Sol: İsim / No Arama Input */}
-                    <div className="flex items-center gap-2 flex-1 max-w-md">
-                        <div className="relative w-full">
+                    {/* Sol: İsim / No Arama + Akıllı Sıralama */}
+                    <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 flex-1 max-w-2xl">
+                        <div className="relative w-full sm:flex-1">
                             <Search className="absolute left-3 top-2.5 h-4 w-4 text-violet-500" />
                             <Input
                                 placeholder="Öğrenci adı veya okul no ile ara..."
@@ -1343,6 +1498,46 @@ export default function QuranTrackerPage() {
                                 </button>
                             )}
                         </div>
+
+                        <Select value={sortBy} onValueChange={(v) => setSortBy(v as any)}>
+                            <SelectTrigger
+                                className={cn(
+                                    "w-full sm:w-[235px] h-9 rounded-xl font-bold text-xs border shrink-0 transition-all",
+                                    sortBy !== 'name'
+                                        ? (ambianceTheme === 'dark'
+                                            ? "bg-amber-500/20 border-amber-400/50 text-amber-200"
+                                            : "bg-amber-50 border-amber-400 text-amber-900")
+                                        : (ambianceTheme === 'dark'
+                                            ? "bg-white/8 border-white/15 text-white"
+                                            : "bg-slate-50 border-slate-200 text-slate-800")
+                                )}
+                            >
+                                <div className="flex items-center gap-1.5 truncate">
+                                    <ArrowUpDown className="w-3.5 h-3.5 shrink-0 opacity-80" />
+                                    <SelectValue placeholder="Sıralama" />
+                                </div>
+                            </SelectTrigger>
+                            <SelectContent
+                                className={
+                                    ambianceTheme === 'dark'
+                                        ? "bg-indigo-950 border-white/15 text-white"
+                                        : "bg-white border-slate-200 text-slate-900 shadow-xl"
+                                }
+                            >
+                                <SelectItem value="name" className="font-bold text-xs cursor-pointer">
+                                    🔤 İsme Göre (A → Z)
+                                </SelectItem>
+                                <SelectItem value="stale_first" className="font-bold text-xs cursor-pointer">
+                                    🕒 En Uzun Okutulmayan Üstte
+                                </SelectItem>
+                                <SelectItem value="step_asc" className="font-bold text-xs cursor-pointer">
+                                    🐢 En Gerideki Adım Üstte
+                                </SelectItem>
+                                <SelectItem value="step_desc" className="font-bold text-xs cursor-pointer">
+                                    🚀 En İleri Adım Üstte
+                                </SelectItem>
+                            </SelectContent>
+                        </Select>
                     </div>
 
                     {/* Orta: Seviye Filtre Butonları */}
@@ -1454,6 +1649,7 @@ export default function QuranTrackerPage() {
                             const prog = progressMap[student.uid];
                             const cuzPage = prog?.cuzPage;
                             const stageInfo = getStudentStageInfo(student.uid);
+                            const lastInfo = getLastAssessedInfo(student.uid);
 
                             return (
                                 <Card
@@ -1482,10 +1678,21 @@ export default function QuranTrackerPage() {
                                                     )}>
                                                         {student.displayName}
                                                     </h3>
-                                                    <div className={cn("flex items-center gap-1.5 mt-0.5 text-[11px] font-mono font-bold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                                    <div className={cn("flex flex-wrap items-center gap-1.5 mt-0.5 text-[11px] font-mono font-bold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
                                                         <span>No: {student.studentNumber || '-'}</span>
                                                         <span>•</span>
                                                         <span className="text-violet-500">#{idx + 1}</span>
+                                                        <span className={cn(
+                                                            "inline-flex items-center gap-1 px-1.5 py-0.2 rounded-md font-sans text-[10px] font-extrabold border",
+                                                            lastInfo.tone === 'fresh'
+                                                                ? (ambianceTheme === 'dark' ? "bg-emerald-500/15 border-emerald-500/30 text-emerald-300" : "bg-emerald-50 border-emerald-200 text-emerald-700")
+                                                                : lastInfo.tone === 'warm'
+                                                                    ? (ambianceTheme === 'dark' ? "bg-amber-500/15 border-amber-500/30 text-amber-300" : "bg-amber-50 border-amber-200 text-amber-800")
+                                                                    : (ambianceTheme === 'dark' ? "bg-rose-500/15 border-rose-500/35 text-rose-300" : "bg-rose-50 border-rose-200 text-rose-700")
+                                                        )}>
+                                                            <Clock className="w-2.5 h-2.5" />
+                                                            {lastInfo.label}
+                                                        </span>
                                                     </div>
                                                 </div>
                                             </div>
@@ -1804,6 +2011,214 @@ export default function QuranTrackerPage() {
                         })}
                     </div>
 
+                ) : viewMode === 'groups' ? (
+
+                    /* ──────────────────────────────────────────────────────────── */
+                    /* 4.A2 ADIMLARA GÖRE GRUPLU GÖRÜNÜM (KİM HANGİ ADIMDA?)        */
+                    /* ──────────────────────────────────────────────────────────── */
+                    <div className="space-y-4">
+                        {/* Hızlı Adım Atlama Şeridi */}
+                        <div className={cn(
+                            "p-3.5 sm:p-4 rounded-3xl border shadow-lg space-y-2.5",
+                            ambianceTheme === 'dark' ? "bg-white/5 border-white/10 backdrop-blur-sm" : "bg-white border-slate-200 shadow-sm"
+                        )}>
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                                <div className="flex items-center gap-2">
+                                    <Layers className="w-4 h-4 text-emerald-500" />
+                                    <span className={cn("text-xs sm:text-sm font-black", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                        Sınıfın Adım Dağılımı ({stepGroups.length} farklı adım • {filteredStudents.length} öğrenci)
+                                    </span>
+                                </div>
+                                <span className={cn("text-[11px] font-semibold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                    İlgili adıma atlamak için rozete tıklayın
+                                </span>
+                            </div>
+
+                            <div className="flex flex-wrap items-center gap-1.5">
+                                {stepGroups.map(g => (
+                                    <button
+                                        key={g.stepNumber}
+                                        type="button"
+                                        onClick={() => {
+                                            document.getElementById(`step-group-${g.stepNumber}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                        }}
+                                        className={cn(
+                                            "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-black border transition-all hover:scale-105 cursor-pointer",
+                                            g.level === 'quran'
+                                                ? (ambianceTheme === 'dark' ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-200" : "bg-emerald-50 border-emerald-300 text-emerald-800")
+                                                : g.level === 'advanced' || g.level === 'dualar'
+                                                    ? (ambianceTheme === 'dark' ? "bg-amber-500/20 border-amber-400/40 text-amber-200" : "bg-amber-50 border-amber-300 text-amber-900")
+                                                    : g.level === 'cezm_med'
+                                                        ? (ambianceTheme === 'dark' ? "bg-sky-500/20 border-sky-400/40 text-sky-200" : "bg-sky-50 border-sky-300 text-sky-800")
+                                                        : (ambianceTheme === 'dark' ? "bg-violet-500/20 border-violet-400/40 text-violet-200" : "bg-violet-50 border-violet-300 text-violet-800")
+                                        )}
+                                    >
+                                        <span>Adım {g.stepNumber}</span>
+                                        <span className="opacity-75 font-bold">· {g.shortTitle}</span>
+                                        <span className="px-1.5 py-0.2 rounded-full bg-black/15 dark:bg-white/15 font-mono text-[11px]">
+                                            {g.items.length}
+                                        </span>
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+
+                        {/* Her Aktif Adım İçin Grup Kartı */}
+                        <div className="space-y-4">
+                            {stepGroups.map(group => (
+                                <div
+                                    key={group.stepNumber}
+                                    id={`step-group-${group.stepNumber}`}
+                                    className={cn(
+                                        "rounded-3xl border overflow-hidden shadow-lg transition-all",
+                                        ambianceTheme === 'dark'
+                                            ? "bg-white/5 border-white/12 text-white backdrop-blur-sm"
+                                            : "bg-white border-slate-200 text-slate-900 shadow-sm"
+                                    )}
+                                >
+                                    {/* Grup Başlığı */}
+                                    <div
+                                        className={cn(
+                                            "px-4 sm:px-5 py-3.5 border-b flex flex-wrap items-center justify-between gap-2",
+                                            group.level === 'quran'
+                                                ? (ambianceTheme === 'dark' ? "bg-emerald-950/50 border-emerald-500/30" : "bg-emerald-50/90 border-emerald-200")
+                                                : group.level === 'advanced' || group.level === 'dualar'
+                                                    ? (ambianceTheme === 'dark' ? "bg-amber-950/40 border-amber-500/30" : "bg-amber-50/90 border-amber-200")
+                                                    : group.level === 'cezm_med'
+                                                        ? (ambianceTheme === 'dark' ? "bg-sky-950/40 border-sky-500/30" : "bg-sky-50/90 border-sky-200")
+                                                        : (ambianceTheme === 'dark' ? "bg-violet-950/40 border-violet-500/30" : "bg-violet-50/90 border-violet-200")
+                                        )}
+                                    >
+                                        <div className="flex items-center gap-3 min-w-0">
+                                            <div
+                                                className={cn(
+                                                    "w-10 h-10 rounded-2xl flex items-center justify-center font-black text-sm shrink-0 shadow-sm text-white",
+                                                    group.level === 'quran' ? "bg-emerald-600" :
+                                                    group.level === 'advanced' || group.level === 'dualar' ? "bg-amber-600" :
+                                                    group.level === 'cezm_med' ? "bg-sky-600" : "bg-violet-600"
+                                                )}
+                                            >
+                                                {group.stepNumber}
+                                            </div>
+                                            <div className="min-w-0">
+                                                <h3 className={cn("font-black text-sm sm:text-base truncate", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                                    {group.title}
+                                                </h3>
+                                                <p className={cn("text-[11px] font-semibold truncate", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-600")}>
+                                                    {group.sectionTitle}
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <Badge className={cn(
+                                            "font-black text-xs px-3 py-1 border-0",
+                                            group.level === 'quran' ? "bg-emerald-600 text-white" :
+                                            group.level === 'advanced' || group.level === 'dualar' ? "bg-amber-600 text-white" :
+                                            group.level === 'cezm_med' ? "bg-sky-600 text-white" : "bg-violet-600 text-white"
+                                        )}>
+                                            {group.items.length} Öğrenci Bu Adımda
+                                        </Badge>
+                                    </div>
+
+                                    {/* Bu Adımdaki Öğrenciler Izgarası */}
+                                    <div className="p-3 sm:p-4 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-2.5 sm:gap-3">
+                                        {group.items.map(({ student, lastInfo, cuzPage }) => {
+                                            const currentStageProg = progressMap[student.uid]?.stages?.[group.stageId];
+                                            const statuses = currentStageProg?.itemStatuses || {};
+                                            const repeatCount = Object.values(statuses).filter(s => s === '-').length;
+
+                                            return (
+                                                <div
+                                                    key={student.uid}
+                                                    className={cn(
+                                                        "p-3 rounded-2xl border flex items-center justify-between gap-2.5 transition-all",
+                                                        ambianceTheme === 'dark'
+                                                            ? "bg-white/[0.04] border-white/10 hover:bg-white/[0.08]"
+                                                            : "bg-slate-50/90 border-slate-200 hover:bg-white hover:border-violet-300 hover:shadow-sm"
+                                                    )}
+                                                >
+                                                    <div className="flex items-center gap-2.5 min-w-0">
+                                                        <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-purple-600 text-white font-black text-xs flex items-center justify-center shrink-0 shadow-sm">
+                                                            {student.displayName?.charAt(0) || 'Ö'}
+                                                        </div>
+                                                        <div className="min-w-0">
+                                                            <div className={cn("font-black text-xs sm:text-sm truncate", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                                                {student.displayName}
+                                                            </div>
+                                                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5 text-[10px]">
+                                                                <span className={cn("font-mono font-bold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                                                    #{student.studentNumber || '-'}
+                                                                </span>
+                                                                {cuzPage && cuzPage > 0 && (
+                                                                    <span className="px-1.5 py-0.2 rounded bg-emerald-600 text-white font-black">
+                                                                        Sayfa {cuzPage}
+                                                                    </span>
+                                                                )}
+                                                                <span
+                                                                    className={cn(
+                                                                        "inline-flex items-center gap-1 px-1.5 py-0.2 rounded font-extrabold border",
+                                                                        lastInfo.tone === 'fresh'
+                                                                            ? (ambianceTheme === 'dark' ? "bg-emerald-500/15 border-emerald-500/30 text-emerald-300" : "bg-emerald-50 border-emerald-200 text-emerald-700")
+                                                                            : lastInfo.tone === 'warm'
+                                                                                ? (ambianceTheme === 'dark' ? "bg-amber-500/15 border-amber-500/30 text-amber-300" : "bg-amber-50 border-amber-200 text-amber-800")
+                                                                                : (ambianceTheme === 'dark' ? "bg-rose-500/15 border-rose-500/35 text-rose-300" : "bg-rose-50 border-rose-200 text-rose-700")
+                                                                    )}
+                                                                >
+                                                                    <Clock className="w-2.5 h-2.5" />
+                                                                    {lastInfo.label}
+                                                                </span>
+                                                                {repeatCount > 0 && (
+                                                                    <span className="text-rose-500 font-black">
+                                                                        ✗{repeatCount}
+                                                                    </span>
+                                                                )}
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    {/* Hızlı Eylemler: Test Et, Karne, Adımı Geçti ✓ */}
+                                                    <div className="flex items-center gap-1.5 shrink-0">
+                                                        {group.stepNumber < 30 && (
+                                                            <button
+                                                                type="button"
+                                                                onClick={() => handleSetStageStatus(student, group.stageId, 'completed')}
+                                                                className="h-8 w-8 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-sm transition-all cursor-pointer"
+                                                                title={`Adım ${group.stepNumber} tamamlandı olarak işaretle`}
+                                                            >
+                                                                <Check className="w-4 h-4" />
+                                                            </button>
+                                                        )}
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => handleOpenLetterReport(student, group.stageId)}
+                                                            className={cn(
+                                                                "h-8 w-8 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
+                                                                ambianceTheme === 'dark'
+                                                                    ? "bg-white/6 border-white/15 text-violet-300 hover:bg-white/12"
+                                                                    : "bg-violet-50 border-violet-200 text-violet-700 hover:bg-violet-100"
+                                                            )}
+                                                            title="Harf Karnesini Aç"
+                                                        >
+                                                            <Eye className="w-3.5 h-3.5" />
+                                                        </button>
+                                                        <Button
+                                                            size="sm"
+                                                            onClick={() => handleStartLiveTest(student, group.stageId)}
+                                                            className="h-8 px-2.5 rounded-xl font-black text-xs bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white shadow cursor-pointer flex items-center gap-1"
+                                                        >
+                                                            <Play className="w-3 h-3 fill-white" />
+                                                            <span>Test Et</span>
+                                                        </Button>
+                                                    </div>
+                                                </div>
+                                            );
+                                        })}
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+
                 ) : (
 
                     /* ──────────────────────────────────────────────────────────── */
@@ -1921,11 +2336,12 @@ export default function QuranTrackerPage() {
                                         </th>
                                     </tr>
                                 </thead>
-                                <tbody className={cn("divide-y", ambianceTheme === 'dark' ? "divide-white/5" : "divide-slate-200")}>
+                                    <tbody className={cn("divide-y", ambianceTheme === 'dark' ? "divide-white/5" : "divide-slate-200")}>
                                     {filteredStudents.map((student, sIdx) => {
                                         const prog = progressMap[student.uid];
                                         const cuzPage = prog?.cuzPage;
                                         const stageInfo = getStudentStageInfo(student.uid);
+                                        const lastInfo = getLastAssessedInfo(student.uid);
 
                                         return (
                                             <tr
@@ -1948,7 +2364,15 @@ export default function QuranTrackerPage() {
                                                     </div>
                                                     <div className="truncate min-w-0">
                                                         <span className="truncate block max-w-[150px]">{student.displayName}</span>
-                                                        <span className={cn("text-[10px] font-mono font-normal", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>#{student.studentNumber || '-'}</span>
+                                                        <div className="flex items-center gap-1.5 text-[10px] font-normal">
+                                                            <span className={cn("font-mono", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>#{student.studentNumber || '-'}</span>
+                                                            <span className={cn(
+                                                                "font-bold",
+                                                                lastInfo.tone === 'fresh' ? "text-emerald-500" : lastInfo.tone === 'warm' ? "text-amber-500" : "text-rose-500"
+                                                            )}>
+                                                                · {lastInfo.label}
+                                                            </span>
+                                                        </div>
                                                     </div>
                                                 </td>
 
@@ -2736,20 +3160,38 @@ export default function QuranTrackerPage() {
                                     </p>
                                 </div>
 
-                                {/* Tablo İçi Öğrenci Arama */}
-                                <div className="relative w-full md:w-64">
-                                    <Search className="absolute left-3 top-2.5 h-3.5 w-3.5 text-purple-400" />
-                                    <Input
-                                        placeholder="Öğrenci ara..."
-                                        value={searchTerm}
-                                        onChange={(e) => setSearchTerm(e.target.value)}
-                                        className={cn(
-                                            "h-8.5 pl-8 text-xs rounded-xl border",
+                                {/* Tablo İçi Öğrenci Arama & Sıralama */}
+                                <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 w-full md:w-auto">
+                                    <div className="relative w-full sm:w-56">
+                                        <Search className="absolute left-3 top-2.5 h-3.5 w-3.5 text-purple-400" />
+                                        <Input
+                                            placeholder="Öğrenci ara..."
+                                            value={searchTerm}
+                                            onChange={(e) => setSearchTerm(e.target.value)}
+                                            className={cn(
+                                                "h-8.5 pl-8 text-xs rounded-xl border",
+                                                ambianceTheme === 'dark'
+                                                    ? "bg-white/8 border-white/15 text-white placeholder:text-slate-400"
+                                                    : "bg-white border-slate-300 text-slate-900 placeholder:text-slate-400"
+                                            )}
+                                        />
+                                    </div>
+                                    <Select value={sortBy} onValueChange={(v) => setSortBy(v as any)}>
+                                        <SelectTrigger className={cn(
+                                            "w-full sm:w-[210px] h-8.5 rounded-xl font-bold text-xs border shrink-0",
                                             ambianceTheme === 'dark'
-                                                ? "bg-white/8 border-white/15 text-white placeholder:text-slate-400"
-                                                : "bg-white border-slate-300 text-slate-900 placeholder:text-slate-400"
-                                        )}
-                                    />
+                                                ? "bg-white/8 border-white/15 text-white"
+                                                : "bg-white border-slate-300 text-slate-800"
+                                        )}>
+                                            <SelectValue placeholder="Sıralama" />
+                                        </SelectTrigger>
+                                        <SelectContent className={ambianceTheme === 'dark' ? "bg-indigo-950 border-white/15 text-white" : "bg-white border-slate-200 text-slate-900 shadow-xl"}>
+                                            <SelectItem value="name" className="font-bold text-xs cursor-pointer">🔤 İsme Göre (A → Z)</SelectItem>
+                                            <SelectItem value="stale_first" className="font-bold text-xs cursor-pointer">🕒 En Uzun Okutulmayan Üstte</SelectItem>
+                                            <SelectItem value="step_asc" className="font-bold text-xs cursor-pointer">🐢 En Gerideki Adım Üstte</SelectItem>
+                                            <SelectItem value="step_desc" className="font-bold text-xs cursor-pointer">🚀 En İleri Adım Üstte</SelectItem>
+                                        </SelectContent>
+                                    </Select>
                                 </div>
                             </div>
 
@@ -2811,6 +3253,7 @@ export default function QuranTrackerPage() {
                                                 });
                                                 const avgScore = completedCount > 0 ? Math.round(scoreSum / completedCount) : null;
                                                 const badge = avgScore !== null ? getTilavetGradeBadge(avgScore, ambianceTheme) : null;
+                                                const lastInfo = getLastAssessedInfo(student.uid);
 
                                                 return (
                                                     <tr
@@ -2838,8 +3281,14 @@ export default function QuranTrackerPage() {
                                                                     )}>
                                                                         {student.displayName}
                                                                     </div>
-                                                                    <div className={cn("text-[10px] font-mono", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600 font-semibold")}>
-                                                                        No: {student.studentNumber || '-'}
+                                                                    <div className={cn("flex items-center gap-1.5 text-[10px] font-mono", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600 font-semibold")}>
+                                                                        <span>No: {student.studentNumber || '-'}</span>
+                                                                        <span className={cn(
+                                                                            "font-sans font-extrabold",
+                                                                            lastInfo.tone === 'fresh' ? "text-emerald-500" : lastInfo.tone === 'warm' ? "text-amber-500" : "text-rose-500"
+                                                                        )}>
+                                                                            · {lastInfo.label}
+                                                                        </span>
                                                                     </div>
                                                                 </div>
                                                             </div>
