@@ -19,16 +19,16 @@ const useTeacherMode = () => {
     return user?.role === 'teacher' || user?.role === 'superadmin';
 };
 
-// 🎨 Cümle Oluşturma Oyunundaki Canlı Renk Paleti (WordButton)
+// 🎨 Oyun Atölyesi Canlı Kelime Taşı Paleti
 const WORD_COLORS = [
-    'bg-indigo-500 hover:bg-indigo-400 border-indigo-700 text-white',
-    'bg-pink-500 hover:bg-pink-400 border-pink-700 text-white',
-    'bg-cyan-500 hover:bg-cyan-400 border-cyan-700 text-slate-900',
-    'bg-emerald-500 hover:bg-emerald-400 border-emerald-700 text-white',
-    'bg-amber-400 hover:bg-amber-300 border-amber-600 text-slate-900',
-    'bg-violet-500 hover:bg-violet-400 border-violet-700 text-white',
-    'bg-rose-500 hover:bg-rose-400 border-rose-700 text-white',
-    'bg-lime-500 hover:bg-lime-400 border-lime-700 text-slate-900',
+    'bg-[#2f6b45] hover:bg-[#3f8a58] border-[#173a24] text-white',
+    'bg-[#ff8a3d] hover:bg-[#ff9c5c] border-[#b84c0b] text-[#1f2a24]',
+    'bg-[#2563eb] hover:bg-[#3b82f6] border-[#1e40af] text-white',
+    'bg-[#f0b429] hover:bg-[#f7c44b] border-[#a87507] text-[#1f2a24]',
+    'bg-[#e11d48] hover:bg-[#f43f5e] border-[#9f1239] text-white',
+    'bg-[#0d9488] hover:bg-[#14b8a6] border-[#115e59] text-white',
+    'bg-[#7c3aed] hover:bg-[#8b5cf6] border-[#5b21b6] text-white',
+    'bg-[#0284c7] hover:bg-[#0ea5e9] border-[#075985] text-white',
 ];
 
 type WordTile = {
@@ -346,38 +346,38 @@ export function ClozeParagraphPlayer({
     // Dinamik Font Boyutu Hesaplayıcıları
     const getParagraphTextClass = () => {
         switch (fontLevel) {
-            case 0: return "text-sm sm:text-lg md:text-xl leading-[1.7]";
-            case 1: return "text-base sm:text-xl md:text-2xl lg:text-[1.75rem] leading-[1.7]";
-            case 2: return "text-lg sm:text-2xl md:text-3xl lg:text-4xl leading-[1.75]";
-            case 3: return "text-xl sm:text-3xl md:text-4xl lg:text-[2.75rem] leading-[1.8]";
-            default: return "text-base sm:text-xl md:text-2xl lg:text-[1.75rem] leading-[1.7]";
+            case 0: return "text-base sm:text-lg md:text-xl leading-[1.75]";
+            case 1: return "text-lg sm:text-xl md:text-2xl lg:text-[1.7rem] leading-[1.75]";
+            case 2: return "text-xl sm:text-2xl md:text-3xl lg:text-[2.15rem] leading-[1.8]";
+            case 3: return "text-2xl sm:text-3xl md:text-4xl lg:text-[2.6rem] leading-[1.85]";
+            default: return "text-lg sm:text-xl md:text-2xl lg:text-[1.7rem] leading-[1.75]";
         }
     };
 
     const getPlacedWordTextClass = () => {
         switch (fontLevel) {
             case 0: return "text-sm sm:text-base md:text-lg px-3 py-1";
-            case 1: return "text-base sm:text-xl md:text-2xl px-4 py-1.5 sm:px-5 sm:py-2";
-            case 2: return "text-lg sm:text-2xl md:text-3xl px-5 py-2 sm:px-6 sm:py-2.5";
-            case 3: return "text-xl sm:text-3xl md:text-4xl px-6 py-2.5 sm:px-7 sm:py-3";
-            default: return "text-base sm:text-xl md:text-2xl px-4 py-1.5 sm:px-5 sm:py-2";
+            case 1: return "text-base sm:text-lg md:text-xl lg:text-2xl px-4 py-1 sm:px-5 sm:py-1.5";
+            case 2: return "text-lg sm:text-xl md:text-2xl lg:text-3xl px-5 py-1.5 sm:px-6 sm:py-2";
+            case 3: return "text-xl sm:text-2xl md:text-3xl lg:text-4xl px-6 py-2 sm:px-7 sm:py-2.5";
+            default: return "text-base sm:text-lg md:text-xl lg:text-2xl px-4 py-1 sm:px-5 sm:py-1.5";
         }
     };
 
     const getAvailableTileClass = () => {
         switch (fontLevel) {
-            case 0: return "px-4 py-2 sm:px-6 sm:py-3 text-base sm:text-lg";
-            case 1: return "px-6 py-3 sm:px-8 sm:py-3.5 md:px-9 md:py-4 text-lg sm:text-xl md:text-2xl";
-            case 2: return "px-7 py-3.5 sm:px-9 sm:py-4.5 md:px-11 md:py-5 text-xl sm:text-2xl md:text-3xl";
-            case 3: return "px-8 py-4 sm:px-10 sm:py-5 md:px-12 md:py-6 text-2xl sm:text-3xl md:text-4xl";
-            default: return "px-6 py-3 sm:px-8 sm:py-3.5 md:px-9 md:py-4 text-lg sm:text-xl md:text-2xl";
+            case 0: return "px-4 py-1.5 sm:px-5 sm:py-2 text-sm sm:text-base";
+            case 1: return "px-5 py-2 sm:px-7 sm:py-2.5 text-base sm:text-lg md:text-xl";
+            case 2: return "px-6 py-2.5 sm:px-8 sm:py-3 text-lg sm:text-xl md:text-2xl";
+            case 3: return "px-7 py-3 sm:px-9 sm:py-3.5 text-xl sm:text-2xl md:text-3xl";
+            default: return "px-5 py-2 sm:px-7 sm:py-2.5 text-base sm:text-lg md:text-xl";
         }
     };
 
-    // Numaralı satır satır cümle kartlarını render et
+    // Oyun Atölyesi Temalı Tam Genişlikte Numaralı Cümle Kartları
     const renderParagraphWithSlots = () => {
         return (
-            <div className="w-full max-w-5xl mx-auto flex flex-col gap-2.5 sm:gap-3.5 my-auto">
+            <div className="w-full flex-1 min-h-0 flex flex-col gap-2.5 sm:gap-3.5">
                 {sentenceLines.map((line, lineIdx) => {
                     const parts = line.split(/(\[\d+\])/g);
                     const rowSlotIds = Array.from(line.matchAll(/\[(\d+)\]/g)).map(m => m[1]);
@@ -404,59 +404,38 @@ export function ClozeParagraphPlayer({
                     return (
                         <motion.div
                             key={`${lineIdx}-${rowSlotIds.join('-')}`}
-                            initial={{ opacity: 0, y: 10 }}
+                            initial={{ opacity: 0, y: 8 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.22, delay: Math.min(lineIdx * 0.04, 0.24) }}
+                            transition={{ duration: 0.2, delay: Math.min(lineIdx * 0.035, 0.22) }}
                             className={cn(
-                                "w-full rounded-2xl sm:rounded-3xl border-2 px-3.5 py-3 sm:px-5 sm:py-4 flex items-start sm:items-center gap-3 sm:gap-4 transition-all text-left shadow-sm",
-                                isSketchnote
-                                    ? rowSolved
-                                        ? "bg-[#dcfce7] border-[#15803d] shadow-[4px_4px_0_#15803d]"
-                                        : rowHasBatchError || rowHasWrongAttempt
-                                            ? "bg-[#fee2e2] border-[#b91c1c] shadow-[4px_4px_0_#b91c1c]"
-                                            : rowIsTargetSelected
-                                                ? "bg-[#fef9c3] border-[#1e293b] shadow-[4px_4px_0_#1e293b] ring-2 ring-amber-400"
-                                                : "bg-white border-[#1e293b] shadow-[4px_4px_0_#1e293b]"
-                                    : isLightBoard
-                                        ? rowSolved
-                                            ? "bg-emerald-50/90 border-emerald-400 shadow-emerald-100"
-                                            : rowHasBatchError || rowHasWrongAttempt
-                                                ? "bg-rose-50/90 border-rose-400 shadow-rose-100"
-                                                : rowIsTargetSelected
-                                                    ? "bg-amber-50/80 border-amber-400 ring-2 ring-amber-300/60"
-                                                    : "bg-slate-50/80 border-slate-200 hover:border-indigo-300 hover:bg-white"
-                                        : rowSolved
-                                            ? "bg-emerald-950/35 border-emerald-500/50 shadow-[0_0_20px_rgba(16,185,129,0.12)]"
-                                            : rowHasBatchError || rowHasWrongAttempt
-                                                ? "bg-rose-950/40 border-rose-500/50"
-                                                : rowIsTargetSelected
-                                                    ? "bg-amber-950/30 border-amber-400/60 ring-2 ring-amber-400/30"
-                                                    : "bg-slate-800/70 border-white/10 hover:border-cyan-400/35 hover:bg-slate-800/90"
+                                "w-full flex-1 min-h-[72px] rounded-2xl border-2 px-4 py-3 sm:px-6 sm:py-4 flex items-center gap-3.5 sm:gap-5 transition-all shadow-[0_5px_0_rgba(0,0,0,0.22)]",
+                                rowSolved
+                                    ? "bg-[#e6f4ec] border-[#3f8a58] text-[#1c3b2c]"
+                                    : rowHasBatchError || rowHasWrongAttempt
+                                        ? "bg-[#fdecec] border-[#c8323a] text-[#1f2a24]"
+                                        : rowIsTargetSelected
+                                            ? "bg-[#f1e2bf] border-[#f0b429] text-[#1f2a24] ring-4 ring-[#f0b429]/45"
+                                            : "bg-[#faf4e6] border-[#d9dccf] hover:border-[#3f8a58] text-[#1f2a24]"
                             )}
                         >
                             {/* Sol Numara Rozeti */}
                             <div
                                 className={cn(
-                                    "w-9 h-9 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl flex items-center justify-center font-black text-base sm:text-xl shrink-0 tabular-nums transition-all mt-0.5 sm:mt-0 shadow-sm",
+                                    "w-10 h-10 sm:w-12 sm:h-12 rounded-2xl flex items-center justify-center font-black text-lg sm:text-2xl shrink-0 tabular-nums transition-all shadow-[0_3px_0_rgba(0,0,0,0.18)]",
                                     rowSolved
-                                        ? "bg-emerald-500 text-white shadow-emerald-500/30"
+                                        ? "bg-[#1f8a5a] text-white"
                                         : rowHasBatchError || rowHasWrongAttempt
-                                            ? "bg-rose-500 text-white"
-                                            : isSketchnote
-                                                ? "bg-[#fde047] text-slate-900 border-2 border-[#1e293b]"
-                                                : isLightBoard
-                                                    ? "bg-gradient-to-br from-indigo-600 to-purple-600 text-white"
-                                                    : "bg-gradient-to-br from-cyan-500/30 to-indigo-500/40 border border-cyan-400/40 text-cyan-200"
+                                            ? "bg-[#c8323a] text-white"
+                                            : "bg-[#2f6b45] text-[#faf4e6]"
                                 )}
                             >
                                 {rowSolved ? <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6" /> : lineIdx + 1}
                             </div>
 
-                            {/* Sağ: Boşluklu Cümle ve İpucu */}
-                            <div className="flex-1 min-w-0">
+                            {/* Sağ: İki Yana Yaslı (Sağa-Sola Yaslı) Cümle İçeriği */}
+                            <div className="flex-1 min-w-0 w-full">
                                 <div className={cn(
-                                    "font-extrabold tracking-normal transition-all",
-                                    isLightMode ? "text-slate-900" : "text-white drop-shadow-xs",
+                                    "w-full font-extrabold tracking-normal text-[#1f2a24] text-justify [text-align-last:left] transition-all",
                                     getParagraphTextClass()
                                 )}>
                                     {parts.map((part, index) => {
@@ -485,40 +464,38 @@ export function ClozeParagraphPlayer({
                                                         initial={{ scale: 0.85 }}
                                                         animate={{ scale: 1 }}
                                                         className={cn(
-                                                            "rounded-xl sm:rounded-2xl font-black shadow-lg border-2 border-b-[4px] inline-flex items-center gap-1.5 max-w-full whitespace-normal break-words",
+                                                            "rounded-xl sm:rounded-2xl font-black shadow-[0_4px_0_rgba(0,0,0,0.18)] border-2 inline-flex items-center gap-1.5 max-w-full whitespace-normal break-words",
                                                             batchStatus === false
-                                                                ? "bg-rose-100 text-rose-900 border-rose-500"
+                                                                ? "bg-[#fdecec] text-[#c8323a] border-[#c8323a]"
                                                                 : batchStatus === true || !batchMode
-                                                                    ? "bg-emerald-50 text-emerald-950 border-emerald-400"
-                                                                    : isLightMode
-                                                                        ? "bg-amber-50 text-slate-900 border-amber-400"
-                                                                        : "bg-white text-slate-900 border-slate-300",
+                                                                    ? "bg-[#2f6b45] text-white border-[#1c3b2c]"
+                                                                    : "bg-[#f1e2bf] text-[#1c3b2c] border-[#d8c08a]",
                                                             getPlacedWordTextClass()
                                                         )}
                                                     >
                                                         {batchStatus === false
-                                                            ? <XCircle className="w-5 h-5 text-rose-600 shrink-0" />
+                                                            ? <XCircle className="w-5 h-5 text-[#c8323a] shrink-0" />
                                                             : (batchStatus === true || !batchMode)
-                                                                ? <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
+                                                                ? <CheckCircle2 className="w-5 h-5 text-[#f0b429] shrink-0" />
                                                                 : null}
                                                         <span>{placedTile.word}</span>
                                                     </motion.span>
                                                 ) : (
                                                     <span
                                                         className={cn(
-                                                            "inline-flex items-center justify-center min-w-[110px] sm:min-w-[150px] h-10 sm:h-12 px-3 sm:px-4 rounded-xl sm:rounded-2xl border-[2.5px] border-dashed font-black text-center transition-all",
-                                                            isWrongAttempt && "border-red-500 bg-red-500/20 text-red-500 ring-4 ring-red-500 animate-shake",
-                                                            !isWrongAttempt && isTargetSlot && "border-amber-500 bg-amber-400/20 text-amber-700 ring-4 ring-amber-400/40 scale-105",
-                                                            !isWrongAttempt && !isTargetSlot && isTargetTileReady && (isLightMode ? "border-indigo-500 bg-indigo-50 text-indigo-700" : "border-cyan-400 bg-cyan-950/40 text-cyan-200"),
-                                                            !isWrongAttempt && !isTargetSlot && !isTargetTileReady && (isLightMode ? "border-slate-400 bg-white text-slate-600 hover:border-indigo-400" : "border-slate-500 bg-slate-900/90 text-slate-300 hover:border-cyan-400/60")
+                                                            "inline-flex items-center justify-center min-w-[120px] sm:min-w-[165px] h-10 sm:h-12 px-3.5 sm:px-4 rounded-xl sm:rounded-2xl border-[2.5px] border-dashed font-black text-center transition-all",
+                                                            isWrongAttempt && "border-[#c8323a] bg-[#fdecec] text-[#c8323a] ring-4 ring-[#c8323a]/35 animate-shake",
+                                                            !isWrongAttempt && isTargetSlot && "border-[#d97706] bg-[#f1e2bf] text-[#1c3b2c] ring-4 ring-[#f0b429]/50 scale-105",
+                                                            !isWrongAttempt && !isTargetSlot && isTargetTileReady && "border-[#2f6b45] bg-[#e6f1ea] text-[#1c3b2c]",
+                                                            !isWrongAttempt && !isTargetSlot && !isTargetTileReady && "border-[#2f6b45]/45 bg-white text-[#5d6b62] hover:border-[#2f6b45] hover:bg-[#f4f2ea]"
                                                         )}
                                                     >
-                                                        <span className="text-xs sm:text-sm md:text-base opacity-90 font-mono">
+                                                        <span className="text-xs sm:text-sm md:text-base font-extrabold tracking-wide">
                                                             [{slotId}] Boşluk
                                                         </span>
                                                         {showHints && blankItem?.hint && (
                                                             <span
-                                                                className="ml-1.5 text-sm text-amber-500 font-normal"
+                                                                className="ml-1.5 text-sm font-normal"
                                                                 title={blankItem.hint}
                                                             >
                                                                 💡
@@ -536,12 +513,7 @@ export function ClozeParagraphPlayer({
                                         {rowUnfilledHints.map(h => (
                                             <span
                                                 key={h.id}
-                                                className={cn(
-                                                    "inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-xs sm:text-sm font-semibold border",
-                                                    isLightMode
-                                                        ? "bg-amber-50 border-amber-200 text-amber-900"
-                                                        : "bg-amber-500/15 border-amber-400/30 text-amber-200"
-                                                )}
+                                                className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-xs sm:text-sm font-bold border bg-[#f1e2bf]/80 border-[#d8c08a] text-[#1f2a24]"
                                             >
                                                 <span>💡</span>
                                                 <span>{h.hint}</span>
@@ -561,63 +533,46 @@ export function ClozeParagraphPlayer({
         <div 
             ref={containerRef}
             className={cn(
-                "relative flex flex-col w-full overflow-y-auto overflow-x-hidden sm:overflow-hidden select-none transition-all duration-300",
-                isSketchnote
-                    ? "bg-[#fffdf7] text-[#1e293b]"
-                    : isLightBoard
-                        ? "bg-slate-50 text-slate-900"
-                        : "bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-black text-white",
+                "relative flex flex-col w-full h-full overflow-hidden select-none transition-all duration-300 bg-[#1c3b2c] text-[#f4ecd8]",
                 isFullscreen 
-                    ? "fixed inset-0 z-[100] p-3 sm:p-6 w-full h-full" 
-                    : cn(
-                        "w-full h-full rounded-2xl md:rounded-3xl p-3 sm:p-5",
-                        isSketchnote ? "border-[3px] border-[#1e293b] shadow-[6px_6px_0_#1e293b]" :
-                        isLightBoard ? "border-2 border-indigo-200 shadow-xl" :
-                        "border border-white/10 shadow-2xl"
-                    )
+                    ? "fixed inset-0 z-[100] p-3 sm:p-5 w-full h-full" 
+                    : "w-full h-full min-h-[calc(100vh-7rem)] rounded-2xl md:rounded-3xl p-3 sm:p-4 md:p-5 border-2 border-[#2f6b45] shadow-2xl"
             )}
         >
-            <div className="relative z-10 flex flex-col w-full h-full gap-3 sm:gap-4 justify-between">
+            {/* Oyun Atölyesi Hafif İç Işıltı */}
+            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(63,138,88,0.28),transparent_65%)]" />
+
+            <div className="relative z-10 flex flex-col w-full h-full gap-2.5 sm:gap-3.5 min-h-0">
                 
-                {/* ══ 1. HUD / BAŞLIK KONTROL BARI ══ */}
-                <div className={cn(
-                    "p-3 sm:p-4 rounded-3xl border shadow-xl relative overflow-hidden shrink-0",
-                    isSketchnote
-                        ? "bg-white border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b] text-slate-900"
-                        : isLightBoard
-                            ? "bg-white border-2 border-indigo-200 text-slate-900"
-                            : "bg-slate-900/75 backdrop-blur-md border-white/10 text-white"
-                )}>
-                    {/* Altta İlerleme Çizgisi */}
-                    <div className={cn("absolute bottom-0 left-0 h-1.5 w-full", isLightMode ? "bg-slate-200" : "bg-slate-800")}>
+                {/* ══ 1. OYUN ATÖLYESİ ÜST KONTROL ÇUBUĞU ══ */}
+                <div className="px-3.5 py-2.5 sm:px-5 sm:py-3 rounded-2xl border border-[#3f8a58]/40 bg-[#142b20]/90 shadow-lg relative overflow-hidden shrink-0">
+                    {/* Altta Oyun Atölyesi Altın İlerleme Çizgisi */}
+                    <div className="absolute bottom-0 left-0 h-1.5 w-full bg-black/25">
                         <div 
-                            className="h-full bg-gradient-to-r from-cyan-500 to-purple-500 transition-all duration-700" 
+                            className="h-full bg-[#f0b429] transition-all duration-500" 
                             style={{ width: `${progressPercentage}%` }} 
                         />
                     </div>
 
                     <div className="flex flex-wrap justify-between items-center gap-2">
-                        {/* Sol: İkon & Oyun Adı */}
-                        <div className="flex items-center gap-2 sm:gap-3 overflow-hidden">
-                            <div className={cn(
-                                "p-2 sm:p-2.5 rounded-2xl shrink-0 border",
-                                isLightMode ? "bg-indigo-50 border-indigo-200" : "bg-cyan-500/20 border-cyan-500/30"
-                            )}>
-                                <Sparkles className={cn("h-5 w-5 sm:h-6 sm:w-6", isLightMode ? "text-indigo-600" : "text-cyan-400")} />
+                        {/* Sol: İkon & Başlık */}
+                        <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                            <div className="p-2 rounded-xl shrink-0 bg-[#2f6b45] border border-[#3f8a58] text-[#f0b429] shadow-xs">
+                                <Sparkles className="h-5 w-5" />
                             </div>
                             <div className="min-w-0">
-                                <h1 className={cn("text-base sm:text-xl md:text-2xl font-black truncate", isLightMode ? "text-slate-900" : "text-white")}>
-                                    {step.title || 'Boşluk Doldurma'}
+                                <h1 className="text-base sm:text-xl md:text-2xl font-black text-[#faf4e6] truncate">
+                                    {step.title || '🧩 Boşluklu Cümleler'}
                                 </h1>
-                                <p className={cn("text-xs md:text-sm hidden sm:block truncate", isLightMode ? "text-slate-600" : "text-slate-400")}>
+                                <p className="text-xs md:text-sm hidden md:block truncate text-[#c9d6c5] font-semibold">
                                     {batchMode
-                                        ? 'Önce tüm kelimeleri yerleştirin, sonra Kontrol Et ile sınıfça doğrulayın.'
-                                        : 'Kelimeye tıkla, doğru boşluğa yerleşsin! Yanlış kelime oturmaz.'}
+                                        ? 'Üstteki kavramları boşluklara yerleştirin, sonra Kontrol Et ile doğrulayın.'
+                                        : 'Üstteki kavram kartına dokun, ardından cümledeki doğru boşluğa yerleştir!'}
                                 </p>
                             </div>
                         </div>
 
-                        {/* Sağ: Toplu Mod, Kontrol Et, İpuçları, Çözüm, Sayaç ve Tam Ekran Butonları */}
+                        {/* Sağ Kontroller */}
                         <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0">
                             <Button
                                 type="button"
@@ -631,14 +586,12 @@ export function ClozeParagraphPlayer({
                                 className={cn(
                                     "rounded-xl text-xs font-black h-9 px-2.5 sm:px-3 border cursor-pointer",
                                     batchMode
-                                        ? "bg-amber-400 text-slate-950 border-amber-500 hover:bg-amber-300"
-                                        : isLightMode
-                                            ? "bg-slate-100 text-slate-800 border-slate-300 hover:bg-slate-200"
-                                            : "bg-white/10 text-slate-200 border-white/15 hover:bg-white/20"
+                                        ? "bg-[#f0b429] text-[#1c3b2c] border-[#d89e14] hover:bg-[#f7c44b]"
+                                        : "bg-white/10 text-[#f4ecd8] border-white/15 hover:bg-white/20 hover:text-white"
                                 )}
                                 title="Anlık kontrol yerine önce tüm boşlukları doldurup sonra kontrol edin"
                             >
-                                {batchMode ? "📝 Toplu Mod Açık" : "⚡ Anlık Mod"}
+                                {batchMode ? "📝 Toplu Mod" : "⚡ Anlık Mod"}
                             </Button>
 
                             {batchMode && filledCount > 0 && !isCompleted && (
@@ -646,7 +599,7 @@ export function ClozeParagraphPlayer({
                                     type="button"
                                     size="sm"
                                     onClick={handleCheckBatch}
-                                    className="rounded-xl text-xs font-black h-9 px-3 bg-emerald-500 hover:bg-emerald-400 text-white shadow cursor-pointer"
+                                    className="rounded-xl text-xs font-black h-9 px-3 bg-[#1f8a5a] hover:bg-[#28a66e] text-white shadow cursor-pointer"
                                 >
                                     <Check className="w-4 h-4 mr-1" /> Kontrol Et
                                 </Button>
@@ -664,14 +617,12 @@ export function ClozeParagraphPlayer({
                                 className={cn(
                                     "rounded-xl text-xs sm:text-sm font-bold gap-1 h-9 px-2.5 sm:px-3 border cursor-pointer",
                                     showHints
-                                        ? "bg-amber-400/25 border-amber-400 text-amber-700"
-                                        : isLightMode
-                                            ? "bg-slate-100 text-slate-700 border-slate-300 hover:bg-slate-200"
-                                            : "text-amber-300 hover:text-white hover:bg-white/10 border-amber-500/30"
+                                        ? "bg-[#f0b429] text-[#1c3b2c] border-[#d89e14] hover:bg-[#f7c44b]"
+                                        : "bg-white/10 text-[#f4ecd8] border-white/15 hover:bg-white/20 hover:text-white"
                                 )}
                                 title="İpuçlarını Göster"
                             >
-                                <Lightbulb className="w-4 h-4 text-amber-500" />
+                                <Lightbulb className={cn("w-4 h-4", showHints ? "text-[#1c3b2c]" : "text-[#f0b429]")} />
                                 <span className="hidden md:inline">{showHints ? 'İpuçları Açık' : 'İpucu'}</span>
                             </Button>
 
@@ -682,15 +633,10 @@ export function ClozeParagraphPlayer({
                                     size="sm"
                                     variant="ghost"
                                     onClick={handleRevealSolution}
-                                    className={cn(
-                                        "rounded-xl text-xs sm:text-sm font-bold gap-1 h-9 px-2.5 sm:px-3 border cursor-pointer",
-                                        isLightMode
-                                            ? "bg-indigo-50 text-indigo-800 border-indigo-200 hover:bg-indigo-100"
-                                            : "text-cyan-300 hover:text-white hover:bg-white/10 border-cyan-500/30"
-                                    )}
+                                    className="rounded-xl text-xs sm:text-sm font-bold gap-1 h-9 px-2.5 sm:px-3 border bg-white/10 text-[#f4ecd8] border-white/15 hover:bg-white/20 hover:text-white cursor-pointer"
                                     title="Öğretmen Modu: Tüm boşlukları doldur"
                                 >
-                                    <Eye className="w-4 h-4" />
+                                    <Eye className="w-4 h-4 text-[#f0b429]" />
                                     <span className="hidden md:inline">Çözüm</span>
                                 </Button>
                             )}
@@ -701,35 +647,27 @@ export function ClozeParagraphPlayer({
                                 size="sm"
                                 variant="ghost"
                                 onClick={handleReset}
-                                className={cn(
-                                    "rounded-xl text-xs sm:text-sm font-bold gap-1 h-9 px-2.5 sm:px-3 border cursor-pointer",
-                                    isLightMode
-                                        ? "bg-slate-100 text-slate-800 border-slate-300 hover:bg-slate-200"
-                                        : "text-slate-300 hover:text-white hover:bg-white/10 border-white/10"
-                                )}
+                                className="rounded-xl text-xs sm:text-sm font-bold gap-1 h-9 px-2.5 sm:px-3 border bg-white/10 text-[#f4ecd8] border-white/15 hover:bg-white/20 hover:text-white cursor-pointer"
                                 title="Yeniden Başlat"
                             >
                                 <RotateCcw className="w-4 h-4" />
                                 <span className="hidden md:inline">Sıfırla</span>
                             </Button>
 
-                            {/* Canlı Font Ölçekleyici (A- / A+) */}
-                            <div className={cn(
-                                "flex items-center px-2 py-1 rounded-xl border gap-1",
-                                isLightMode ? "bg-slate-100 border-slate-300" : "bg-slate-950/80 border-white/10"
-                            )}>
+                            {/* Font Ölçekleyici */}
+                            <div className="flex items-center px-1.5 py-1 rounded-xl border bg-black/25 border-white/15 gap-0.5">
                                 <Button
                                     type="button"
                                     size="sm"
                                     variant="ghost"
                                     onClick={() => setFontLevel(prev => Math.max(0, prev - 1))}
                                     disabled={fontLevel <= 0}
-                                    className={cn("h-7 w-7 p-0 font-black disabled:opacity-30", isLightMode ? "text-slate-800 hover:bg-slate-200" : "text-slate-300 hover:text-white hover:bg-white/10")}
+                                    className="h-7 w-7 p-0 font-black disabled:opacity-30 text-[#f4ecd8] hover:bg-white/15 hover:text-white cursor-pointer"
                                     title="Yazıyı Küçült (A-)"
                                 >
                                     A-
                                 </Button>
-                                <span className={cn("text-[11px] font-mono font-bold min-w-[20px] text-center select-none", isLightMode ? "text-amber-700" : "text-amber-300")}>
+                                <span className="text-[11px] font-mono font-black min-w-[22px] text-center select-none text-[#f0b429]">
                                     {fontLevel === 0 ? 'N' : fontLevel === 1 ? 'L' : fontLevel === 2 ? 'XL' : 'XXL'}
                                 </span>
                                 <Button
@@ -738,31 +676,28 @@ export function ClozeParagraphPlayer({
                                     variant="ghost"
                                     onClick={() => setFontLevel(prev => Math.min(3, prev + 1))}
                                     disabled={fontLevel >= 3}
-                                    className={cn("h-7 w-7 p-0 font-black disabled:opacity-30", isLightMode ? "text-amber-700 hover:bg-slate-200" : "text-amber-400 hover:text-white hover:bg-white/10")}
+                                    className="h-7 w-7 p-0 font-black disabled:opacity-30 text-[#f0b429] hover:bg-white/15 hover:text-white cursor-pointer"
                                     title="Yazıyı Büyüt (A+)"
                                 >
                                     A+
                                 </Button>
                             </div>
 
-                            {/* Kupa & Sayaç Rozeti */}
-                            <div className={cn(
-                                "flex items-center gap-1.5 px-3 py-1.5 rounded-xl border",
-                                isLightMode ? "bg-amber-50 border-amber-300 text-amber-900" : "bg-slate-950/60 border-yellow-500/30 text-yellow-400"
-                            )}>
+                            {/* Kupa & Sayaç */}
+                            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl border bg-[#f0b429]/15 border-[#f0b429]/45 text-[#f0b429]">
                                 <Trophy className="h-4 w-4 sm:h-5 sm:w-5" />
                                 <span className="font-black text-sm sm:text-base tabular-nums">
                                     {filledCount}/{totalBlanks}
                                 </span>
                             </div>
 
-                            {/* Tam Ekran Butonu */}
+                            {/* Tam Ekran */}
                             <Button
                                 type="button"
                                 size="sm"
                                 variant="default"
                                 onClick={toggleFullscreen}
-                                className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-black rounded-xl h-9 px-3 sm:px-4 gap-1.5 text-xs sm:text-sm shadow-lg shadow-emerald-900/30 cursor-pointer"
+                                className="bg-[#2f6b45] hover:bg-[#3f8a58] border border-[#4ca66b] text-white font-black rounded-xl h-9 px-3 sm:px-4 gap-1.5 text-xs sm:text-sm shadow cursor-pointer"
                                 title={isFullscreen ? 'Tam Ekrandan Çık (Esc)' : 'Akıllı Tahta Tam Ekran'}
                             >
                                 {isFullscreen ? (
@@ -781,94 +716,88 @@ export function ClozeParagraphPlayer({
                     </div>
                 </div>
 
-                {/* ══ 2. OYUN ALANI: NUMARALI SATIR SATIR BOŞLUKLU CÜMLELER ══ */}
-                <div className={cn(
-                    "flex-1 min-h-[160px] rounded-3xl border-4 border-dashed transition-all duration-500 p-3.5 sm:p-6 md:p-7 flex flex-col items-center justify-start shadow-inner overflow-y-auto scrollbar-thin",
-                    isCompleted 
-                        ? (isLightMode ? "border-emerald-500 bg-emerald-50" : "border-green-500/50 bg-green-950/20 shadow-[0_0_50px_rgba(34,197,94,0.15)]")
-                        : (isLightMode ? "bg-white border-indigo-200" : "bg-slate-900/50 border-slate-700 hover:border-cyan-500/30")
-                )}>
-                    {renderParagraphWithSlots()}
-
-                    {/* Tebrik Kartı */}
-                    {isCompleted && (
-                        <motion.div 
-                            initial={{ scale: 0.9, opacity: 0 }}
-                            animate={{ scale: 1, opacity: 1 }}
-                            className={cn(
-                                "mt-6 border p-4 sm:p-6 rounded-2xl shadow-2xl flex items-center gap-4 sm:gap-6",
-                                isLightMode ? "bg-white border-emerald-400 text-slate-900" : "bg-slate-900/90 border-green-500/40 text-white"
-                            )}
-                        >
-                            <div className="bg-green-500/20 p-2.5 rounded-full shrink-0">
-                                <CheckCircle2 className="h-8 w-8 sm:h-10 sm:w-10 text-green-500" />
-                            </div>
-                            <div className="text-left">
-                                <p className="text-xl sm:text-2xl font-black text-emerald-600">Harika Başardın!</p>
-                                <p className={cn("text-xs sm:text-sm font-bold", isLightMode ? "text-slate-600" : "text-slate-300")}>Metindeki tüm boşluklar doğru kelimelerle tamamlandı.</p>
-                            </div>
-                        </motion.div>
-                    )}
-                </div>
-
-                {/* ══ 3. KELİME KARTLARI DESTESİ ══ */}
-                <div className={cn(
-                    "shrink-0 rounded-3xl border p-3 sm:p-5 shadow-2xl flex flex-col gap-3",
-                    isSketchnote
-                        ? "bg-white border-[2.5px] border-[#1e293b] shadow-[3px_3px_0_#1e293b]"
-                        : isLightBoard
-                            ? "bg-white border-2 border-indigo-200"
-                            : "bg-slate-900/80 backdrop-blur-md border-white/10"
-                )}>
-                    <div className="flex items-center justify-between px-2">
-                        <span className={cn("text-xs sm:text-sm font-black flex items-center gap-2", isLightMode ? "text-slate-900" : "text-white")}>
-                            <span>🔤</span>
-                            {availableTiles.length > 0 
-                                ? `Kullanılabilir Kelimeler (${availableTiles.length})` 
-                                : '🎉 Tüm kelimeler yerleştirildi!'}
+                {/* ══ 2. ÜST KELİME / KAVRAM KARTLARI TEPSİSİ ══ */}
+                <div className="shrink-0 w-full rounded-2xl sm:rounded-3xl border-2 border-[#d8c08a] bg-[#f1e2bf] text-[#1f2a24] px-4 py-2.5 sm:px-6 sm:py-3.5 shadow-[0_5px_0_rgba(0,0,0,0.22)] flex flex-col gap-2.5">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="text-xs sm:text-sm font-black text-[#1c3b2c] flex items-center gap-2">
+                            <span className="px-2.5 py-0.5 rounded-full bg-[#2f6b45] text-white text-[11px] font-black">
+                                YERLEŞTİRİLECEK KAVRAMLAR
+                            </span>
+                            <span className="text-xs font-extrabold text-[#5d6b62]">
+                                {availableTiles.length > 0
+                                    ? `(${availableTiles.length} kavram kaldı)`
+                                    : '🎉 Tüm kavramlar yerleştirildi!'}
+                            </span>
                         </span>
+
                         {wrongAttemptSlotId ? (
-                            <span className="text-xs sm:text-sm font-black text-red-500 animate-shake flex items-center gap-1">
-                                <XCircle className="w-4 h-4" /> Yanlış Kelime! O boşluğa uymaz.
+                            <span className="text-xs sm:text-sm font-black text-[#c8323a] animate-shake flex items-center gap-1">
+                                <XCircle className="w-4 h-4" /> Yanlış Kavram! Başka bir boşluk veya kavram deneyin.
                             </span>
                         ) : selectedTileId ? (
-                            <span className={cn("text-xs sm:text-sm font-black", isLightMode ? "text-indigo-700" : "text-cyan-300")}>
-                                👉 Şimdi kelimenin gideceği [?] boşluğuna dokun!
+                            <span className="text-xs sm:text-sm font-black text-[#2f6b45] bg-white/80 px-3 py-0.5 rounded-full border border-[#b7d5c2]">
+                                👉 Şimdi kelimenin gideceği [?] boşluğuna dokunun!
                             </span>
                         ) : (
-                            <span className={cn("text-[11px] sm:text-xs font-bold hidden sm:inline", isLightMode ? "text-slate-500" : "text-slate-400")}>
-                                👆 Önce kelimeye tıkla, sonra yukarıdaki boşluğa dokun.
+                            <span className="text-[11px] sm:text-xs font-bold text-[#5d6b62] hidden sm:inline">
+                                👆 Üstten bir kavram seçin, alttaki numaralı cümlenin boşluğuna dokunun.
                             </span>
                         )}
                     </div>
 
-                    {/* WordButton Butonları Izgarası */}
-                    <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 max-h-[160px] sm:max-h-[190px] overflow-y-auto p-1 scrollbar-thin scrollbar-thumb-white/20">
-                        <AnimatePresence>
-                            {availableTiles.map(tile => {
-                                const isSelected = selectedTileId === tile.id;
-                                const isShaking = shakingTileId === tile.id;
+                    {availableTiles.length > 0 && (
+                        <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 max-h-[145px] sm:max-h-[175px] overflow-y-auto py-1">
+                            <AnimatePresence>
+                                {availableTiles.map(tile => {
+                                    const isSelected = selectedTileId === tile.id;
+                                    const isShaking = shakingTileId === tile.id;
 
-                                return (
-                                    <button
-                                        key={tile.id}
-                                        type="button"
-                                        onClick={() => handleTileClick(tile)}
-                                        className={cn(
-                                            "relative group rounded-2xl font-black transition-all duration-200 border-b-[6px] sm:border-b-[8px] active:border-b-0 active:translate-y-2 outline-none select-none touch-manipulation cursor-pointer shadow-xl",
-                                            getAvailableTileClass(),
-                                            isShaking && "animate-shake bg-red-500 border-red-700 !text-white",
-                                            !isShaking && tile.colorClass,
-                                            isSelected && !isShaking && "ring-4 ring-amber-400 -translate-y-1 scale-105"
-                                        )}
-                                    >
-                                        <span className="relative z-10 drop-shadow-md">{tile.word}</span>
-                                        <div className="absolute inset-0 rounded-2xl bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity" />
-                                    </button>
-                                );
-                            })}
-                        </AnimatePresence>
-                    </div>
+                                    return (
+                                        <button
+                                            key={tile.id}
+                                            type="button"
+                                            onClick={() => handleTileClick(tile)}
+                                            className={cn(
+                                                "relative group rounded-xl sm:rounded-2xl font-black transition-all duration-150 border-b-[5px] active:border-b-0 active:translate-y-1 outline-none select-none touch-manipulation cursor-pointer shadow-md",
+                                                getAvailableTileClass(),
+                                                isShaking && "animate-shake bg-[#c8323a] border-[#7f1d1d] !text-white",
+                                                !isShaking && tile.colorClass,
+                                                isSelected && !isShaking && "ring-4 ring-white -translate-y-1 scale-105 shadow-xl"
+                                            )}
+                                        >
+                                            <span className="relative z-10">{tile.word}</span>
+                                        </button>
+                                    );
+                                })}
+                            </AnimatePresence>
+                        </div>
+                    )}
+                </div>
+
+                {/* ══ 3. EKRANI TAM DOLDURAN NUMARALI CÜMLELER ALANI ══ */}
+                <div className="flex-1 min-h-0 w-full flex flex-col gap-3 overflow-y-auto pr-0.5 scrollbar-thin">
+                    {renderParagraphWithSlots()}
+
+                    {/* Tamamlandı Tebrik Şeridi */}
+                    {isCompleted && (
+                        <motion.div
+                            initial={{ scale: 0.96, opacity: 0 }}
+                            animate={{ scale: 1, opacity: 1 }}
+                            className="shrink-0 w-full rounded-2xl border-2 border-[#3f8a58] bg-[#e6f4ec] text-[#1c3b2c] p-3.5 sm:p-4 shadow-lg flex items-center justify-between gap-4"
+                        >
+                            <div className="flex items-center gap-3">
+                                <div className="bg-[#1f8a5a] text-white p-2 rounded-xl shrink-0">
+                                    <CheckCircle2 className="h-6 w-6 sm:h-7 sm:w-7" />
+                                </div>
+                                <div className="text-left">
+                                    <p className="text-base sm:text-xl font-black text-[#1c3b2c]">Harika Başardın!</p>
+                                    <p className="text-xs sm:text-sm font-bold text-[#2f6b45]">
+                                        Tüm numaralı cümlelerdeki boşluklar doğru kavramlarla tamamlandı.
+                                    </p>
+                                </div>
+                            </div>
+                        </motion.div>
+                    )}
                 </div>
 
             </div>
