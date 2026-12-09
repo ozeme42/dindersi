@@ -210,12 +210,12 @@ const getInitialFormData = (item: Partial<LessonStep> | null): LessonStep | null
 
     // clozeParagraph normalizasyonu
     if (normalized.type === 'clozeParagraph') {
-        normalized.title = normalized.title || '🧩 Paragraf Boşluk Doldurma';
-        normalized.description = normalized.description || 'Boşluklara uygun kavramları yerleştiriniz:';
+        normalized.title = normalized.title || '🧩 Boşluklu Cümleler';
+        normalized.description = normalized.description || 'Numaralı cümlelerdeki boşluklara uygun kavramları yerleştiriniz:';
         normalized.paragraphWithBlanks = normalized.paragraphWithBlanks || 
-            'İslam dininde [1], zengin Müslümanların yılda bir kez yerine getirmesi gereken [2] bir ibadettir. Bu ibadeti yerine getirmek için kişinin [3] miktarı mala sahip olması şarttır.';
+            'İslam dininde [1], zengin Müslümanların yılda bir kez yerine getirmesi gereken önemli bir ibadettir.\nBu ibadet dinen [2] hükmünde olup toplumsal dayanışmayı güçlendirir.\nKişinin bu ibadetle yükümlü olması için [3] miktarı mala sahip olması şarttır.';
         normalized.blanks = normalized.blanks || [
-            { id: '1', targetWord: 'zekât', hint: 'İslamın 5 şartından biri' },
+            { id: '1', targetWord: 'zekât', hint: 'İslamın 5 temel şartından biri' },
             { id: '2', targetWord: 'farz', hint: 'Kesin hüküm' },
             { id: '3', targetWord: 'nisap', hint: 'Zenginlik ölçüsü' }
         ];
@@ -287,6 +287,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
     const [templateCategoryTab, setTemplateCategoryTab] = useState<'all' | 'kavram' | 'soru'>('all');
     const [miniGameQuestionCount, setMiniGameQuestionCount] = useState<number>(5);
     const [miniGameConceptCount, setMiniGameConceptCount] = useState<number>(8);
+    const [clozeSentenceCount, setClozeSentenceCount] = useState<number>(4);
 
     const handlePdfFileUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
         const file = e.target.files?.[0];
@@ -3739,13 +3740,13 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                         const result = await extractClozeParagraph({
                             text: textToUse,
                             topicTitle: context?.topicTitle,
-                            blankCount: 3
+                            blankCount: clozeSentenceCount
                         });
 
                         if (result.error || !result.paragraphWithBlanks || result.blanks.length === 0) {
                             toast({
-                                title: "Paragraf Üretilemedi",
-                                description: result.error || "Metinden boşluk doldurma paragrafı oluşturulamadı.",
+                                title: "Cümleler Üretilemedi",
+                                description: result.error || "Metinden numaralı boşluklu cümleler oluşturulamadı.",
                                 variant: "destructive"
                             });
                             return;
@@ -3755,8 +3756,8 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                         handleValueChange('blanks', result.blanks);
                         handleValueChange('distractors', result.distractors);
                         toast({
-                            title: "Paragraf Boşluk Doldurma Hazırlandı! 🧩🎉",
-                            description: `Metinden ${result.blanks.length} kilit kavramlı özet paragrafı ve çeldiriciler aktarıldı.`
+                            title: "Boşluklu Cümleler Hazırlandı! 🧩🎉",
+                            description: `Metinden ${result.blanks.length} satır numaralı boşluklu cümle ve çeldiriciler aktarıldı.`
                         });
                         setShowCustomTextInput(false);
                     } catch (err: any) {
@@ -3800,13 +3801,13 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                                     </span>
                                     <div>
                                         <div className="text-xs font-black text-white flex items-center gap-2">
-                                            Slayt / Konu Metninden Boşluk Doldurma Paragrafı Çıkar
+                                            Slayt / Konu Metninden Numaralı Boşluklu Cümleler Çıkar
                                             <span className="text-[10px] font-bold text-emerald-300 bg-emerald-950/80 border border-emerald-500/40 px-2 py-0.5 rounded-full">
-                                                Özet & Cloze Test
+                                                Satır Satır &amp; Cloze
                                             </span>
                                         </div>
                                         <div className="text-[11px] text-slate-400">
-                                            Önceki slayttaki veya ders konusundaki metni akıcı bir özete dönüştürür ve kritik kavramları [1], [2], [3] boşluklarına ayırır.
+                                            Önceki slayttaki veya ders konusundaki metni seçtiğiniz sayıda numaralı satırlar haline getirir ve her cümlede [1], [2]... boşluğu açar.
                                         </div>
                                     </div>
                                 </div>
@@ -3831,34 +3832,57 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                                 </div>
                             )}
 
-                            {/* Hızlı AI Çıkarma Butonları */}
-                            <div className="flex flex-wrap items-center gap-2 pt-1">
-                                {context?.previousStepText && (
-                                    <Button
-                                        type="button"
-                                        size="sm"
-                                        disabled={isExtractingQuestions}
-                                        onClick={() => handleExtractClozeFromText('previousStep')}
-                                        className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-black text-xs rounded-xl h-8 px-3.5 gap-1.5 shadow-md cursor-pointer"
-                                        title="Bir önceki slaytın metninden boşluk doldurma paragrafı oluştur"
-                                    >
-                                        {isExtractingQuestions ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Sparkles className="w-3.5 h-3.5" />}
-                                        <span>📄 Önceki Adım Metninden Paragraf Üret</span>
-                                    </Button>
-                                )}
+                            {/* Cümle Sayısı Seçimi & Hızlı AI Çıkarma Butonları */}
+                            <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                                <div className="flex flex-wrap items-center gap-2">
+                                    {context?.previousStepText && (
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            disabled={isExtractingQuestions}
+                                            onClick={() => handleExtractClozeFromText('previousStep')}
+                                            className="bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-black text-xs rounded-xl h-8 px-3.5 gap-1.5 shadow-md cursor-pointer"
+                                            title="Bir önceki slaytın metninden satır satır boşluklu cümleler oluştur"
+                                        >
+                                            {isExtractingQuestions ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Sparkles className="w-3.5 h-3.5" />}
+                                            <span>📄 Önceki Adımdan {clozeSentenceCount} Cümle Üret</span>
+                                        </Button>
+                                    )}
 
-                                {context?.sourceText && (
-                                    <Button
-                                        type="button"
-                                        size="sm"
-                                        variant="outline"
-                                        disabled={isExtractingQuestions}
-                                        onClick={() => handleExtractClozeFromText('sourceText')}
-                                        className="border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/20 text-xs font-bold rounded-xl h-8 px-3 cursor-pointer"
-                                    >
-                                        Kaynak Metinden Üret
-                                    </Button>
-                                )}
+                                    {context?.sourceText && (
+                                        <Button
+                                            type="button"
+                                            size="sm"
+                                            variant="outline"
+                                            disabled={isExtractingQuestions}
+                                            onClick={() => handleExtractClozeFromText('sourceText')}
+                                            className="border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/20 text-xs font-bold rounded-xl h-8 px-3 cursor-pointer"
+                                        >
+                                            Kaynak Metinden ({clozeSentenceCount})
+                                        </Button>
+                                    )}
+                                </div>
+
+                                <div className="flex items-center gap-1.5 bg-slate-950/80 px-2.5 py-1 rounded-xl border border-emerald-500/30">
+                                    <span className="text-[11px] font-bold text-emerald-300 whitespace-nowrap">Cümle Sayısı:</span>
+                                    <div className="flex items-center gap-1">
+                                        {[3, 4, 5, 6, 7, 8].map(cnt => (
+                                            <button
+                                                key={cnt}
+                                                type="button"
+                                                onClick={() => setClozeSentenceCount(cnt)}
+                                                className={cn(
+                                                    "w-6 h-6 rounded-lg text-[11px] font-black transition-all cursor-pointer",
+                                                    clozeSentenceCount === cnt
+                                                        ? "bg-emerald-500 text-slate-950 shadow-sm scale-105"
+                                                        : "text-slate-300 hover:bg-white/10 hover:text-white"
+                                                )}
+                                            >
+                                                {cnt}
+                                            </button>
+                                        ))}
+                                    </div>
+                                </div>
                             </div>
 
                             {/* Özel Metin Yapıştırma Alanı */}
@@ -3922,21 +3946,21 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                             </div>
                         </div>
 
-                        {/* ══ PARAGRAF METNİ ([1], [2] BOŞLUKLARIYLA) ══ */}
+                        {/* ══ BOŞLUKLU CÜMLELER (HER SATIR 1 CÜMLE) ══ */}
                         <div className="p-4 rounded-2xl bg-slate-900/80 border border-white/10 space-y-2">
-                            <div className="flex items-center justify-between">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
                                 <Label className="text-xs font-bold text-emerald-300 flex items-center gap-1.5">
-                                    <FileText className="w-4 h-4" /> Paragraf Metni (Boşlukları [1], [2], [3] şeklinde yazın):
+                                    <FileText className="w-4 h-4" /> Boşluklu Cümleler (Her satıra 1 cümle: [1], [2], [3]...):
                                 </Label>
                                 <span className="text-[11px] text-slate-400">
-                                    Örnek: "İslam dininde [1] yılda bir kez yerine getirilen [2] bir ibadettir."
+                                    Önizlemede her satır otomatik 1, 2, 3... şeklinde numaralı kart olur.
                                 </span>
                             </div>
                             <Textarea
                                 value={paragraphWithBlanks}
                                 onChange={e => handleValueChange('paragraphWithBlanks', e.target.value)}
-                                placeholder="Boşluklu paragraf metnini girin..."
-                                rows={4}
+                                placeholder={"İslam dininde [1], önemli bir mali ibadettir.\nBu ibadet dinen [2] hükmündedir.\nKişinin [3] miktarı mala sahip olması şarttır."}
+                                rows={Math.max(4, Math.min(9, blanksList.length + 1))}
                                 className="bg-slate-950 border-white/10 text-xs sm:text-sm text-white leading-relaxed rounded-xl font-medium"
                             />
                         </div>

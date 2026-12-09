@@ -34,7 +34,7 @@ export async function extractClozeParagraph(
       };
     }
 
-    const blankCount = Math.max(2, Math.min(input.blankCount || 3, 5));
+    const blankCount = Math.max(2, Math.min(input.blankCount || 4, 8));
 
     const { apiKey: resolvedKey, modelName: resolvedModel } = await resolveActiveGeminiConfig({
       apiKey: input.apiKey,
@@ -43,22 +43,25 @@ export async function extractClozeParagraph(
 
     const prompt = `
 Sen MEB Din Kültürü ve Ahlak Bilgisi dersi için akıllı tahtada öğrencilerin dikkatini toplayan, kilit kavramları pekiştiren uzman bir eğitim materyali tasarımcısısın.
-Aşağıda verilen kaynak metni incele ve bu metnin en önemli noktalarını özetleyen AKICI BİR PARAGRAF oluştur. Bu paragrafın içindeki EN KRİTİK ${blankCount} ADET KAVRAMI boşluk haline getir.
+Aşağıda verilen kaynak metni incele ve bu metnin en önemli bilgilerini öğreten, ALT ALTA SATIR SATIR ${blankCount} ADET BAĞIMSIZ BOŞLUK DOLDURMA CÜMLESİ oluştur.
 
 🔴 EN KATI KURALLAR:
-1. PARAGRAF (paragraphWithBlanks):
-   - Verilen metne %100 sadık, 2 ila 4 cümlelik, anlam bütünlüğü taşıyan akıcı bir özet paragrafı olsun.
-   - Paragraftaki boşlukları kesinlikle "[1]", "[2]", "[3]" gibi köşeli parantezli sayılarla belirt.
-   - Örnek: "İslam dininde [1], zengin Müslümanların yılda bir kez yerine getirmesi gereken [2] bir ibadettir. Bu ibadeti yerine getirmek için kişinin [3] miktarı mala sahip olması şarttır."
+1. CÜMLELER (paragraphWithBlanks):
+   - Kesinlikle TAM ${blankCount} ADET net, anlamlı ve tek başına okunabilen öğretici cümleden oluşmalıdır.
+   - Her cümle YENİ BİR SATIRDA olmalıdır (aralarında "\\n" kullan, tek paragraf halinde birleştirme!).
+   - Cümlelerin başına "1.", "2." gibi sayı EKLEME (arayüz numaralandırmayı kendisi yapar).
+   - 1. satırda sadece "[1]", 2. satırda sadece "[2]", ..., ${blankCount}. satırda sadece "[${blankCount}]" boşluğu yer almalıdır.
+   - Örnek (${blankCount === 3 ? '3 satır' : `${blankCount} satır`} için):
+"İslam dininde [1], zengin Müslümanların yılda bir kez yerine getirmesi gereken önemli bir mali ibadettir.\\nBu ibadet dinen [2] hükmünde olup toplumda yardımlaşmayı güçlendirir.\\nKişinin bu ibadetle yükümlü olması için [3] miktarı mala sahip olması gerekir."
 
 2. BOŞLUK KELİMELERİ (blanks):
    - Tam ${blankCount} adet olmalıdır.
-   - Her bir boşluk için (targetWord): Metinde geçen 1 veya 2 kelimelik net anahtar terim olmalıdır (Örn: "zekât", "farz", "nisap").
+   - Her bir boşluk için (targetWord): Cümleye cuk oturan, 1 veya 2 kelimelik net anahtar terim olmalıdır (Örn: "zekât", "farz", "nisap").
    - İpucu (hint): Öğrenci takıldığında yardımcı olacak 1 kısa cümlelik açıklama.
 
 3. ÇELDİRİCİ KELİMELER (distractors):
-   - Kesinlikle TAM 2 ADET olmalıdır.
-   - Ders konusuyla ve din kültürüyle yakından ilişkili, ancak bu paragraftaki boşluklara ait OLMAYAN kavramlar olmalıdır (Örn: "sadaka", "vacip").
+   - Kesinlikle ${blankCount >= 5 ? 3 : 2} ADET olmalıdır.
+   - Ders konusuyla ve din kültürüyle yakından ilişkili, ancak bu cümlelerdeki boşluklara ait OLMAYAN kavramlar olmalıdır (Örn: "sadaka", "vacip").
 
 === DERS / KONU BAŞLIĞI ===
 "${input.topicTitle || 'Din Kültürü ve Ahlak Bilgisi'}"
@@ -73,23 +76,18 @@ ${rawText}
 ### ÇIKTI FORMATI:
 SADECE aşağıdaki JSON formatında yanıt ver:
 {
-  "explanation": "Metinden ${blankCount} boşluklu özet paragrafı ve çeldiriciler oluşturuldu.",
-  "paragraphWithBlanks": "Paragraf metni [1] boşluk [2] devamı [3]...",
+  "explanation": "Metinden ${blankCount} satırlık numaralı boşluklu cümle alıştırması oluşturuldu.",
+  "paragraphWithBlanks": "Birinci öğretici cümle [1] devamı.\\nİkinci öğretici cümle [2] devamı.\\nÜçüncü öğretici cümle [3] devamı.",
   "blanks": [
     {
       "id": "1",
       "targetWord": "DoğruKelime1",
-      "hint": "1. boşluk için ipucu..."
+      "hint": "1. cümledeki boşluk için kısa ipucu..."
     },
     {
       "id": "2",
       "targetWord": "DoğruKelime2",
-      "hint": "2. boşluk için ipucu..."
-    },
-    {
-      "id": "3",
-      "targetWord": "DoğruKelime3",
-      "hint": "3. boşluk için ipucu..."
+      "hint": "2. cümledeki boşluk için kısa ipucu..."
     }
   ],
   "distractors": ["ÇeldiriciKelime1", "ÇeldiriciKelime2"]
@@ -115,7 +113,20 @@ SADECE aşağıdaki JSON formatında yanıt ver:
 
     const parsed = JSON.parse(cleaned);
 
-    const paragraphWithBlanks = String(parsed?.paragraphWithBlanks || '').trim();
+    let paragraphWithBlanks = String(parsed?.paragraphWithBlanks || '').replace(/\r\n/g, '\n').trim();
+    if (paragraphWithBlanks && !paragraphWithBlanks.includes('\n')) {
+      paragraphWithBlanks = paragraphWithBlanks
+        .split(/(?<=[.!?])\s+(?=[^\s])/)
+        .map(s => s.trim())
+        .filter(Boolean)
+        .join('\n');
+    } else if (paragraphWithBlanks) {
+      paragraphWithBlanks = paragraphWithBlanks
+        .split('\n')
+        .map(line => line.replace(/^\s*\d+[\.\)\-:]\s+/, '').trim())
+        .filter(Boolean)
+        .join('\n');
+    }
     const rawBlanks = Array.isArray(parsed?.blanks) ? parsed.blanks : [];
     const rawDistractors = Array.isArray(parsed?.distractors) ? parsed.distractors : [];
 

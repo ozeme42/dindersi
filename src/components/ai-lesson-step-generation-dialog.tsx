@@ -105,7 +105,7 @@ export const ALL_ACTIVITY_OPTIONS: ActivityOption[] = [
     { id: 'individualMcqQuestions', label: '🔘 Çoktan Seçmeli Sorular (Her Soru Ayrı Adım)', description: 'Üretilen her çoktan seçmeli soruyu ders akışına ayrı bir slayt/adım olarak ekler (Tekli MCQ)', icon: <HelpCircle className="w-4 h-4 text-violet-400" />, category: 'degerlendirme' },
     { id: 'individualFillInTheBlankQuestions', label: '✏️ Boşluk Doldurma Soruları (Her Soru Ayrı Adım)', description: 'Üretilen her boşluk doldurma cümlesini ders akışına ayrı bir adım olarak ekler (Tekli Boşluk)', icon: <FileText className="w-4 h-4 text-sky-400" />, category: 'degerlendirme' },
     { id: 'individualTrueFalseQuestions', label: '❓ Doğru / Yanlış Soruları (Her Soru Ayrı Adım)', description: 'Üretilen her doğru/yanlış ifadesini ders akışına ayrı bir adım olarak ekler (Tekli D/Y)', icon: <CheckCircle2 className="w-4 h-4 text-emerald-400" />, category: 'degerlendirme' },
-    { id: 'clozeParagraph', label: '🧩 Paragraf Boşluk Doldurma (Cloze Oyunu)', description: 'Metinden 3-4 kilit kavramı boşluk bırakarak kelime taşlarıyla oyunlaştırılmış tek adım üretir', icon: <FileText className="w-4 h-4 text-emerald-400" />, category: 'degerlendirme' },
+    { id: 'clozeParagraph', label: '🧩 Boşluklu Cümleler (Satır Satır Cloze)', description: 'Seçilen sayıda (3-8) satır satır numaralı boşluklu cümle ve kelime taşı alıştırması üretir', icon: <FileText className="w-4 h-4 text-emerald-400" />, category: 'degerlendirme' },
     { id: 'categorySort', label: '📁 Kategorilere Yerleştirme (3D Sandık Oyunu)', description: 'Metindeki kavramları 3D sandıklara dokunarak yerleştirme oyunu olarak tek adımda toplar', icon: <Boxes className="w-4 h-4 text-purple-400" />, category: 'degerlendirme' },
     { id: 'openEndedQuestions', label: '💭 Açık Uçlu Düşün & Tartış (Spiralli Defter)', description: 'Yeni spiralli defter tasarımıyla 3 adet düşündürücü soru, ipucu ve model cevap', icon: <MessageSquare className="w-4 h-4 text-amber-400" />, category: 'degerlendirme' },
     { id: 'trueFalseQuestions', label: '✓/✗ Doğru - Yanlış Listesi (Tek Ekran)', description: 'Tek ekranda çözülen etkileşimli toplu D/Y alıştırması', icon: <CheckCircle2 className="w-4 h-4 text-purple-400" />, category: 'degerlendirme' },
@@ -150,6 +150,7 @@ export function AiLessonStepGenerationDialog({
   const [individualMcqCount, setIndividualMcqCount] = useState<number>(5);
   const [individualFitbCount, setIndividualFitbCount] = useState<number>(5);
   const [individualTfCount, setIndividualTfCount] = useState<number>(5);
+  const [clozeSentenceCount, setClozeSentenceCount] = useState<number>(4);
   const [isGenerating, setIsGenerating] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
   const [activeTab, setActiveTab] = useState<'prompt' | 'anlatim' | 'degerlendirme'>('prompt');
@@ -534,7 +535,7 @@ export function AiLessonStepGenerationDialog({
                 const clozeRes = await extractClozeParagraph({
                     text: trimmedText,
                     topicTitle: topicTitle,
-                    blankCount: 3,
+                    blankCount: clozeSentenceCount,
                     apiKey: activeKey,
                     modelName: activeModel
                 });
@@ -982,7 +983,7 @@ export function AiLessonStepGenerationDialog({
             if (!hasClozeAlready) {
                 const combinedSentences = output.fillInTheBlankQuestions
                     .map((q, idx) => cleanQuestionText(q.sentenceWithBlank).replace(/_{3,}|\[blank\]|\.{3,}/gi, `[${idx + 1}]`))
-                    .join(' ');
+                    .join('\n');
                 
                 const blanks = output.fillInTheBlankQuestions.map((q, idx) => ({
                     id: `${idx + 1}`,
@@ -1522,23 +1523,32 @@ export function AiLessonStepGenerationDialog({
                                         {opt.description}
                                     </p>
 
-                                    {/* 🎮 Toplu Test Arenası / Tekli Soru Adımları Soru Sayısı Belirleme */}
+                                    {/* 🎮 Toplu Test Arenası / Tekli Soru Adımları / Boşluklu Cümle Sayısı Belirleme */}
                                     {(opt.id === 'multipleChoiceQuestions' ||
                                       opt.id === 'individualMcqQuestions' ||
                                       opt.id === 'individualFillInTheBlankQuestions' ||
-                                      opt.id === 'individualTrueFalseQuestions') &&
+                                      opt.id === 'individualTrueFalseQuestions' ||
+                                      opt.id === 'clozeParagraph') &&
                                       isChecked && (
                                         <div
                                             className="mt-2.5 pt-2 border-t border-amber-500/20 flex items-center justify-between gap-1"
                                             onClick={(e) => e.stopPropagation()}
                                         >
                                             <span className="text-[10px] font-bold text-amber-300 flex items-center gap-1">
-                                                <span>{opt.id === 'multipleChoiceQuestions' ? '🎯 Soru Sayısı:' : '🪜 Adım Sayısı:'}</span>
+                                                <span>
+                                                    {opt.id === 'multipleChoiceQuestions'
+                                                        ? '🎯 Soru Sayısı:'
+                                                        : opt.id === 'clozeParagraph'
+                                                            ? '📝 Cümle Sayısı:'
+                                                            : '🪜 Adım Sayısı:'}
+                                                </span>
                                             </span>
                                             <div className="flex items-center gap-1 bg-amber-950/80 p-0.5 rounded-lg border border-amber-500/40">
                                                 {(opt.id === 'multipleChoiceQuestions' || opt.id === 'individualMcqQuestions'
                                                     ? [3, 5, 7, 10]
-                                                    : [3, 5, 7]
+                                                    : opt.id === 'clozeParagraph'
+                                                        ? [3, 4, 5, 6, 7, 8]
+                                                        : [3, 5, 7]
                                                 ).map(cnt => {
                                                     const currentVal =
                                                         opt.id === 'multipleChoiceQuestions'
@@ -1547,7 +1557,9 @@ export function AiLessonStepGenerationDialog({
                                                                 ? individualMcqCount
                                                                 : opt.id === 'individualFillInTheBlankQuestions'
                                                                     ? individualFitbCount
-                                                                    : individualTfCount;
+                                                                    : opt.id === 'clozeParagraph'
+                                                                        ? clozeSentenceCount
+                                                                        : individualTfCount;
                                                     return (
                                                         <button
                                                             key={cnt}
@@ -1557,6 +1569,7 @@ export function AiLessonStepGenerationDialog({
                                                                 if (opt.id === 'multipleChoiceQuestions') setMultipleChoiceCount(cnt);
                                                                 else if (opt.id === 'individualMcqQuestions') setIndividualMcqCount(cnt);
                                                                 else if (opt.id === 'individualFillInTheBlankQuestions') setIndividualFitbCount(cnt);
+                                                                else if (opt.id === 'clozeParagraph') setClozeSentenceCount(cnt);
                                                                 else setIndividualTfCount(cnt);
                                                             }}
                                                             className={cn(

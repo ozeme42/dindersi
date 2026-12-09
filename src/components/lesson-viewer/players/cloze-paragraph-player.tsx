@@ -115,7 +115,27 @@ export function ClozeParagraphPlayer({
     }, [step.distractors]);
 
     const paragraphText = step.paragraphWithBlanks || 
-        'İslam dininde [1], zengin Müslümanların yılda bir kez yerine getirmesi gereken [2] bir ibadettir. Bu ibadeti yerine getirmek için kişinin [3] miktarı mala sahip olması şarttır.';
+        'İslam dininde [1], zengin Müslümanların yılda bir kez yerine getirmesi gereken önemli bir ibadettir.\nBu ibadet dinen [2] hükmünde olup toplumsal dayanışmayı güçlendirir.\nKişinin bu ibadetle yükümlü olması için [3] miktarı mala sahip olması şarttır.';
+
+    // Paragrafı veya satırları numaralı cümle satırlarına ayır (eski tek paragraf kayıtları da otomatik satır satır olur)
+    const sentenceLines = useMemo(() => {
+        const normalized = paragraphText.replace(/\r\n/g, '\n').trim();
+        let lines = normalized
+            .split('\n')
+            .map(line => line.replace(/^\s*\d+[\.\)\-:]\s+/, '').trim())
+            .filter(Boolean);
+
+        if (lines.length <= 1 && normalized) {
+            const sentenceSplit = normalized
+                .split(/(?<=[.!?])\s+(?=[^\s])/)
+                .map(s => s.replace(/^\s*\d+[\.\)\-:]\s+/, '').trim())
+                .filter(Boolean);
+            if (sentenceSplit.length > 1) {
+                lines = sentenceSplit;
+            }
+        }
+        return lines;
+    }, [paragraphText]);
 
     // Kelime havuzunu karıştır ve renklendir
     const initialPool: WordTile[] = useMemo(() => {
@@ -326,112 +346,211 @@ export function ClozeParagraphPlayer({
     // Dinamik Font Boyutu Hesaplayıcıları
     const getParagraphTextClass = () => {
         switch (fontLevel) {
-            case 0: return "text-base sm:text-xl md:text-2xl leading-relaxed";
-            case 1: return "text-lg sm:text-2xl md:text-3xl lg:text-4xl leading-relaxed";
-            case 2: return "text-xl sm:text-3xl md:text-4xl lg:text-5xl leading-loose";
-            case 3: return "text-2xl sm:text-4xl md:text-5xl lg:text-6xl leading-loose";
-            default: return "text-lg sm:text-2xl md:text-3xl lg:text-4xl leading-relaxed";
+            case 0: return "text-sm sm:text-lg md:text-xl leading-[1.7]";
+            case 1: return "text-base sm:text-xl md:text-2xl lg:text-[1.75rem] leading-[1.7]";
+            case 2: return "text-lg sm:text-2xl md:text-3xl lg:text-4xl leading-[1.75]";
+            case 3: return "text-xl sm:text-3xl md:text-4xl lg:text-[2.75rem] leading-[1.8]";
+            default: return "text-base sm:text-xl md:text-2xl lg:text-[1.75rem] leading-[1.7]";
         }
     };
 
     const getPlacedWordTextClass = () => {
         switch (fontLevel) {
-            case 0: return "text-base sm:text-lg md:text-xl px-4 py-2";
-            case 1: return "text-lg sm:text-2xl md:text-3xl px-5 py-2.5 sm:px-7 sm:py-3.5";
-            case 2: return "text-xl sm:text-3xl md:text-4xl px-6 py-3 sm:px-8 sm:py-4";
-            case 3: return "text-2xl sm:text-4xl md:text-5xl px-7 py-3.5 sm:px-9 sm:py-4.5";
-            default: return "text-lg sm:text-2xl md:text-3xl px-5 py-2.5 sm:px-7 sm:py-3.5";
+            case 0: return "text-sm sm:text-base md:text-lg px-3 py-1";
+            case 1: return "text-base sm:text-xl md:text-2xl px-4 py-1.5 sm:px-5 sm:py-2";
+            case 2: return "text-lg sm:text-2xl md:text-3xl px-5 py-2 sm:px-6 sm:py-2.5";
+            case 3: return "text-xl sm:text-3xl md:text-4xl px-6 py-2.5 sm:px-7 sm:py-3";
+            default: return "text-base sm:text-xl md:text-2xl px-4 py-1.5 sm:px-5 sm:py-2";
         }
     };
 
     const getAvailableTileClass = () => {
         switch (fontLevel) {
             case 0: return "px-4 py-2 sm:px-6 sm:py-3 text-base sm:text-lg";
-            case 1: return "px-6 py-3.5 sm:px-8 sm:py-4 md:px-10 md:py-5 text-lg sm:text-xl md:text-2xl";
-            case 2: return "px-7 py-4 sm:px-9 sm:py-5 md:px-12 md:py-6 text-xl sm:text-2xl md:text-3xl";
-            case 3: return "px-8 py-4.5 sm:px-10 sm:py-6 md:px-14 md:py-7 text-2xl sm:text-3xl md:text-4xl";
-            default: return "px-6 py-3.5 sm:px-8 sm:py-4 md:px-10 md:py-5 text-lg sm:text-xl md:text-2xl";
+            case 1: return "px-6 py-3 sm:px-8 sm:py-3.5 md:px-9 md:py-4 text-lg sm:text-xl md:text-2xl";
+            case 2: return "px-7 py-3.5 sm:px-9 sm:py-4.5 md:px-11 md:py-5 text-xl sm:text-2xl md:text-3xl";
+            case 3: return "px-8 py-4 sm:px-10 sm:py-5 md:px-12 md:py-6 text-2xl sm:text-3xl md:text-4xl";
+            default: return "px-6 py-3 sm:px-8 sm:py-3.5 md:px-9 md:py-4 text-lg sm:text-xl md:text-2xl";
         }
     };
 
-    // Paragrafı render et
+    // Numaralı satır satır cümle kartlarını render et
     const renderParagraphWithSlots = () => {
-        const parts = paragraphText.split(/(\[\d+\])/g);
-
         return (
-            <div className={cn(
-                "font-black tracking-normal transition-all text-center",
-                isLightMode ? "text-slate-900" : "text-white drop-shadow-md",
-                getParagraphTextClass()
-            )}>
-                {parts.map((part, index) => {
-                    const match = part.match(/\[(\d+)\]/);
-                    if (!match) {
-                        return <span key={index} className="mx-1">{part}</span>;
-                    }
-
-                    const slotId = match[1];
-                    const blankItem = blanks.find(b => b.id === slotId);
-                    const placedTile = placements[slotId];
-                    const isTargetSlot = selectedSlotId === slotId;
-                    const isTargetTileReady = Boolean(selectedTileId);
-                    const isWrongAttempt = wrongAttemptSlotId === slotId;
-                    const batchStatus = batchMode && checkedResults ? checkedResults[slotId] : undefined;
+            <div className="w-full max-w-5xl mx-auto flex flex-col gap-2.5 sm:gap-3.5 my-auto">
+                {sentenceLines.map((line, lineIdx) => {
+                    const parts = line.split(/(\[\d+\])/g);
+                    const rowSlotIds = Array.from(line.matchAll(/\[(\d+)\]/g)).map(m => m[1]);
+                    const rowAllFilled = rowSlotIds.length > 0 && rowSlotIds.every(id => Boolean(placements[id]));
+                    const rowHasBatchError =
+                        batchMode &&
+                        checkedResults !== null &&
+                        rowSlotIds.some(id => checkedResults[id] === false);
+                    const rowSolved =
+                        rowAllFilled &&
+                        (!batchMode || (checkedResults !== null && rowSlotIds.every(id => checkedResults[id] === true)));
+                    const rowHasWrongAttempt = rowSlotIds.some(id => id === wrongAttemptSlotId);
+                    const rowIsTargetSelected = rowSlotIds.some(id => id === selectedSlotId);
+                    const rowUnfilledHints = showHints
+                        ? rowSlotIds
+                              .filter(id => !placements[id])
+                              .map(id => {
+                                  const b = blanks.find(item => item.id === id);
+                                  return b?.hint ? { id, hint: b.hint } : null;
+                              })
+                              .filter((h): h is { id: string; hint: string } => Boolean(h))
+                        : [];
 
                     return (
-                        <span
-                            key={index}
-                            onClick={() => handleSlotClick(slotId)}
-                            className="inline-flex items-center align-middle mx-2 my-2 cursor-pointer select-none"
-                        >
-                            {placedTile ? (
-                                <motion.span
-                                    layout
-                                    initial={{ scale: 0.85 }}
-                                    animate={{ scale: 1 }}
-                                    className={cn(
-                                        "rounded-2xl font-black shadow-xl border-2 border-b-[5px] inline-flex items-center gap-1.5 sm:gap-2 max-w-full whitespace-normal break-words px-3 py-1.5 sm:px-4 sm:py-2",
-                                        batchStatus === false
-                                            ? "bg-rose-100 text-rose-900 border-rose-500"
-                                            : batchStatus === true || !batchMode
-                                                ? "bg-emerald-50 text-emerald-950 border-emerald-400"
-                                                : isLightMode
-                                                    ? "bg-amber-50 text-slate-900 border-amber-400"
-                                                    : "bg-white text-slate-900 border-slate-300",
-                                        getPlacedWordTextClass()
-                                    )}
-                                >
-                                    {batchStatus === false
-                                        ? <XCircle className="w-6 h-6 text-rose-600 inline-block" />
-                                        : (batchStatus === true || !batchMode)
-                                            ? <CheckCircle2 className="w-6 h-6 text-emerald-600 inline-block" />
-                                            : null}
-                                    <span>{placedTile.word}</span>
-                                </motion.span>
-                            ) : (
-                                <span
-                                    className={cn(
-                                        "inline-flex items-center justify-center min-w-[120px] sm:min-w-[160px] h-12 sm:h-16 px-4 py-2 rounded-2xl border-4 border-dashed font-black text-center transition-all",
-                                        isWrongAttempt && "border-red-500 bg-red-500/20 text-red-500 ring-4 ring-red-500 animate-shake",
-                                        !isWrongAttempt && isTargetSlot && "border-amber-500 bg-amber-400/20 text-amber-700 ring-4 ring-amber-400/40 scale-105",
-                                        !isWrongAttempt && !isTargetSlot && isTargetTileReady && (isLightMode ? "border-indigo-500 bg-indigo-50 text-indigo-700" : "border-cyan-400 bg-cyan-950/40 text-cyan-200"),
-                                        !isWrongAttempt && !isTargetSlot && !isTargetTileReady && (isLightMode ? "border-slate-400 bg-slate-100 text-slate-600 hover:border-indigo-400" : "border-slate-600 bg-slate-900/80 text-slate-300 hover:border-slate-400")
-                                    )}
-                                >
-                                    <span className="text-sm sm:text-base md:text-xl opacity-90 font-mono">
-                                        [{slotId}] Boşluk
-                                    </span>
-                                    {showHints && blankItem?.hint && (
-                                        <span 
-                                            className="ml-1.5 text-sm text-amber-500 font-normal" 
-                                            title={blankItem.hint}
-                                        >
-                                            💡
-                                        </span>
-                                    )}
-                                </span>
+                        <motion.div
+                            key={`${lineIdx}-${rowSlotIds.join('-')}`}
+                            initial={{ opacity: 0, y: 10 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.22, delay: Math.min(lineIdx * 0.04, 0.24) }}
+                            className={cn(
+                                "w-full rounded-2xl sm:rounded-3xl border-2 px-3.5 py-3 sm:px-5 sm:py-4 flex items-start sm:items-center gap-3 sm:gap-4 transition-all text-left shadow-sm",
+                                isSketchnote
+                                    ? rowSolved
+                                        ? "bg-[#dcfce7] border-[#15803d] shadow-[4px_4px_0_#15803d]"
+                                        : rowHasBatchError || rowHasWrongAttempt
+                                            ? "bg-[#fee2e2] border-[#b91c1c] shadow-[4px_4px_0_#b91c1c]"
+                                            : rowIsTargetSelected
+                                                ? "bg-[#fef9c3] border-[#1e293b] shadow-[4px_4px_0_#1e293b] ring-2 ring-amber-400"
+                                                : "bg-white border-[#1e293b] shadow-[4px_4px_0_#1e293b]"
+                                    : isLightBoard
+                                        ? rowSolved
+                                            ? "bg-emerald-50/90 border-emerald-400 shadow-emerald-100"
+                                            : rowHasBatchError || rowHasWrongAttempt
+                                                ? "bg-rose-50/90 border-rose-400 shadow-rose-100"
+                                                : rowIsTargetSelected
+                                                    ? "bg-amber-50/80 border-amber-400 ring-2 ring-amber-300/60"
+                                                    : "bg-slate-50/80 border-slate-200 hover:border-indigo-300 hover:bg-white"
+                                        : rowSolved
+                                            ? "bg-emerald-950/35 border-emerald-500/50 shadow-[0_0_20px_rgba(16,185,129,0.12)]"
+                                            : rowHasBatchError || rowHasWrongAttempt
+                                                ? "bg-rose-950/40 border-rose-500/50"
+                                                : rowIsTargetSelected
+                                                    ? "bg-amber-950/30 border-amber-400/60 ring-2 ring-amber-400/30"
+                                                    : "bg-slate-800/70 border-white/10 hover:border-cyan-400/35 hover:bg-slate-800/90"
                             )}
-                        </span>
+                        >
+                            {/* Sol Numara Rozeti */}
+                            <div
+                                className={cn(
+                                    "w-9 h-9 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl flex items-center justify-center font-black text-base sm:text-xl shrink-0 tabular-nums transition-all mt-0.5 sm:mt-0 shadow-sm",
+                                    rowSolved
+                                        ? "bg-emerald-500 text-white shadow-emerald-500/30"
+                                        : rowHasBatchError || rowHasWrongAttempt
+                                            ? "bg-rose-500 text-white"
+                                            : isSketchnote
+                                                ? "bg-[#fde047] text-slate-900 border-2 border-[#1e293b]"
+                                                : isLightBoard
+                                                    ? "bg-gradient-to-br from-indigo-600 to-purple-600 text-white"
+                                                    : "bg-gradient-to-br from-cyan-500/30 to-indigo-500/40 border border-cyan-400/40 text-cyan-200"
+                                )}
+                            >
+                                {rowSolved ? <CheckCircle2 className="w-5 h-5 sm:w-6 sm:h-6" /> : lineIdx + 1}
+                            </div>
+
+                            {/* Sağ: Boşluklu Cümle ve İpucu */}
+                            <div className="flex-1 min-w-0">
+                                <div className={cn(
+                                    "font-extrabold tracking-normal transition-all",
+                                    isLightMode ? "text-slate-900" : "text-white drop-shadow-xs",
+                                    getParagraphTextClass()
+                                )}>
+                                    {parts.map((part, index) => {
+                                        const match = part.match(/\[(\d+)\]/);
+                                        if (!match) {
+                                            return <span key={index}>{part}</span>;
+                                        }
+
+                                        const slotId = match[1];
+                                        const blankItem = blanks.find(b => b.id === slotId);
+                                        const placedTile = placements[slotId];
+                                        const isTargetSlot = selectedSlotId === slotId;
+                                        const isTargetTileReady = Boolean(selectedTileId);
+                                        const isWrongAttempt = wrongAttemptSlotId === slotId;
+                                        const batchStatus = batchMode && checkedResults ? checkedResults[slotId] : undefined;
+
+                                        return (
+                                            <span
+                                                key={index}
+                                                onClick={() => handleSlotClick(slotId)}
+                                                className="inline-flex items-center align-middle mx-1.5 my-0.5 cursor-pointer select-none"
+                                            >
+                                                {placedTile ? (
+                                                    <motion.span
+                                                        layout
+                                                        initial={{ scale: 0.85 }}
+                                                        animate={{ scale: 1 }}
+                                                        className={cn(
+                                                            "rounded-xl sm:rounded-2xl font-black shadow-lg border-2 border-b-[4px] inline-flex items-center gap-1.5 max-w-full whitespace-normal break-words",
+                                                            batchStatus === false
+                                                                ? "bg-rose-100 text-rose-900 border-rose-500"
+                                                                : batchStatus === true || !batchMode
+                                                                    ? "bg-emerald-50 text-emerald-950 border-emerald-400"
+                                                                    : isLightMode
+                                                                        ? "bg-amber-50 text-slate-900 border-amber-400"
+                                                                        : "bg-white text-slate-900 border-slate-300",
+                                                            getPlacedWordTextClass()
+                                                        )}
+                                                    >
+                                                        {batchStatus === false
+                                                            ? <XCircle className="w-5 h-5 text-rose-600 shrink-0" />
+                                                            : (batchStatus === true || !batchMode)
+                                                                ? <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
+                                                                : null}
+                                                        <span>{placedTile.word}</span>
+                                                    </motion.span>
+                                                ) : (
+                                                    <span
+                                                        className={cn(
+                                                            "inline-flex items-center justify-center min-w-[110px] sm:min-w-[150px] h-10 sm:h-12 px-3 sm:px-4 rounded-xl sm:rounded-2xl border-[2.5px] border-dashed font-black text-center transition-all",
+                                                            isWrongAttempt && "border-red-500 bg-red-500/20 text-red-500 ring-4 ring-red-500 animate-shake",
+                                                            !isWrongAttempt && isTargetSlot && "border-amber-500 bg-amber-400/20 text-amber-700 ring-4 ring-amber-400/40 scale-105",
+                                                            !isWrongAttempt && !isTargetSlot && isTargetTileReady && (isLightMode ? "border-indigo-500 bg-indigo-50 text-indigo-700" : "border-cyan-400 bg-cyan-950/40 text-cyan-200"),
+                                                            !isWrongAttempt && !isTargetSlot && !isTargetTileReady && (isLightMode ? "border-slate-400 bg-white text-slate-600 hover:border-indigo-400" : "border-slate-500 bg-slate-900/90 text-slate-300 hover:border-cyan-400/60")
+                                                        )}
+                                                    >
+                                                        <span className="text-xs sm:text-sm md:text-base opacity-90 font-mono">
+                                                            [{slotId}] Boşluk
+                                                        </span>
+                                                        {showHints && blankItem?.hint && (
+                                                            <span
+                                                                className="ml-1.5 text-sm text-amber-500 font-normal"
+                                                                title={blankItem.hint}
+                                                            >
+                                                                💡
+                                                            </span>
+                                                        )}
+                                                    </span>
+                                                )}
+                                            </span>
+                                        );
+                                    })}
+                                </div>
+
+                                {rowUnfilledHints.length > 0 && (
+                                    <div className="mt-2 flex flex-wrap gap-1.5">
+                                        {rowUnfilledHints.map(h => (
+                                            <span
+                                                key={h.id}
+                                                className={cn(
+                                                    "inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-xs sm:text-sm font-semibold border",
+                                                    isLightMode
+                                                        ? "bg-amber-50 border-amber-200 text-amber-900"
+                                                        : "bg-amber-500/15 border-amber-400/30 text-amber-200"
+                                                )}
+                                            >
+                                                <span>💡</span>
+                                                <span>{h.hint}</span>
+                                            </span>
+                                        ))}
+                                    </div>
+                                )}
+                            </div>
+                        </motion.div>
                     );
                 })}
             </div>
@@ -662,9 +781,9 @@ export function ClozeParagraphPlayer({
                     </div>
                 </div>
 
-                {/* ══ 2. OYUN ALANI: PARAGRAF VE BOŞLUKLAR ══ */}
+                {/* ══ 2. OYUN ALANI: NUMARALI SATIR SATIR BOŞLUKLU CÜMLELER ══ */}
                 <div className={cn(
-                    "flex-1 min-h-[160px] rounded-3xl border-4 border-dashed transition-all duration-500 p-5 sm:p-8 md:p-10 flex flex-col items-center justify-center content-center shadow-inner overflow-y-auto scrollbar-thin",
+                    "flex-1 min-h-[160px] rounded-3xl border-4 border-dashed transition-all duration-500 p-3.5 sm:p-6 md:p-7 flex flex-col items-center justify-start shadow-inner overflow-y-auto scrollbar-thin",
                     isCompleted 
                         ? (isLightMode ? "border-emerald-500 bg-emerald-50" : "border-green-500/50 bg-green-950/20 shadow-[0_0_50px_rgba(34,197,94,0.15)]")
                         : (isLightMode ? "bg-white border-indigo-200" : "bg-slate-900/50 border-slate-700 hover:border-cyan-500/30")
