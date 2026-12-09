@@ -1268,22 +1268,153 @@ export function SentenceScrambleGame({
 
 
 // 9. HtmlSlidePlayer
-export function HtmlSlidePlayer({ step, onSlideScrolledToEnd, presentationTheme }: { step: HtmlSlideStep, onSlideScrolledToEnd: () => void, presentationTheme?: string }) {
+export function HtmlSlidePlayer({
+    step,
+    onSlideScrolledToEnd,
+    presentationTheme,
+    fontSizeScale = 'normal',
+    isTeacher: propIsTeacher,
+}: {
+    step: HtmlSlideStep;
+    onSlideScrolledToEnd: () => void;
+    presentationTheme?: string;
+    fontSizeScale?: 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'normal' | 'huge' | string;
+    isTeacher?: boolean;
+}) {
+    const authIsTeacher = useTeacherMode();
+    const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
     const iframeRef = useRef<HTMLIFrameElement>(null);
     const isLightSlide = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
+    const getDefaultZoomPercent = useCallback(() => {
+        if (fontSizeScale === 'huge' || fontSizeScale === 'xl') return 150;
+        if (fontSizeScale === 'lg') return 140;
+        if (fontSizeScale === 'xs') return 100;
+        return isTeacher ? 130 : 110;
+    }, [fontSizeScale, isTeacher]);
+
+    const [fontPercent, setFontPercent] = useState<number>(() => {
+        if (typeof window !== 'undefined') {
+            try {
+                const saved = window.localStorage.getItem('htmlSlideFontPercent');
+                if (saved) {
+                    const parsed = parseInt(saved, 10);
+                    if (!Number.isNaN(parsed) && parsed >= 75 && parsed <= 220) {
+                        return parsed;
+                    }
+                }
+            } catch {
+                // localStorage erişilemezse varsayılana dön
+            }
+        }
+        return getDefaultZoomPercent();
+    });
+
+    const updateFontPercent = useCallback((nextValue: number) => {
+        const clamped = Math.max(75, Math.min(220, nextValue));
+        setFontPercent(clamped);
+        if (typeof window !== 'undefined') {
+            try {
+                window.localStorage.setItem('htmlSlideFontPercent', String(clamped));
+            } catch {
+                // yoksay
+            }
+        }
+    }, []);
+
+    // Açıktaki HTML içeriğine canlı font ölçeği uygula (iframe yenilemeden anında günceller)
+    const applyRootFontSizeToIframe = useCallback(() => {
+        const doc = iframeRef.current?.contentDocument;
+        if (!doc?.documentElement) return;
+        const basePx = (16 * fontPercent) / 100;
+        doc.documentElement.style.setProperty('font-size', `${basePx}px`, 'important');
+    }, [fontPercent]);
+
+    useEffect(() => {
+        applyRootFontSizeToIframe();
+    }, [applyRootFontSizeToIframe]);
+
     const fullDocument = useMemo(() => {
         let content = step.htmlContent || '';
-        
+        const initialPx = (16 * fontPercent) / 100;
+
+        const smartboardStyleBlock = `
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style id="smartboard-html-enhancer">
+        html {
+            font-size: ${initialPx}px !important;
+            width: 100% !important;
+            height: 100% !important;
+        }
+        html, body {
+            font-family: 'Nunito', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            margin: 0 !important;
+            padding: 0 !important;
+            width: 100% !important;
+            min-height: 100vh !important;
+            overflow-x: hidden !important;
+            box-sizing: border-box !important;
+        }
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        h1, h2, h3, .font-display {
+            font-family: 'Baloo 2', 'Nunito', sans-serif;
+        }
+        #presentation-container {
+            width: 100% !important;
+            max-width: 100% !important;
+            min-height: 100vh !important;
+            max-height: none !important;
+            border-radius: 0 !important;
+            padding-top: 3.75rem !important;
+            padding-bottom: ${isTeacher ? '5rem' : '1.5rem'} !important;
+        }
+        #presentation-container .slide-page {
+            width: 100% !important;
+            max-width: min(96vw, 1720px) !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+        @media (min-width: 768px) {
+            body > div:not(#presentation-container),
+            body > main,
+            body > section {
+                width: 100% !important;
+                max-width: min(96vw, 1720px) !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: ${isLightSlide ? '#f3ead2' : '#0f2f40'};
+        }
+        ::-webkit-scrollbar-thumb {
+            background: ${isLightSlide ? '#d6c59f' : '#2f6b45'};
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f0b429;
+        }
+    </style>`;
+
         if (content.includes('<html') || content.includes('<!DOCTYPE')) {
             if (!content.includes('tailwindcss')) {
-                content = content.replace('<head>', '<head><script src="https://cdn.tailwindcss.com"></script>');
+                content = content.replace(/<head([^>]*)>/i, `<head$1><script src="https://cdn.tailwindcss.com"></script>`);
+            }
+            if (content.includes('</head>')) {
+                content = content.replace(/<\/head>/i, `${smartboardStyleBlock}\n</head>`);
+            } else {
+                content = `${smartboardStyleBlock}\n${content}`;
             }
             return content;
         }
 
         return `<!DOCTYPE html>
-<html lang="tr" class="${isLightSlide ? '' : 'dark'}">
+<html lang="tr" class="${isLightSlide ? '' : 'dark'}" style="font-size: ${initialPx}px;">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1316,33 +1447,11 @@ export function HtmlSlidePlayer({ step, onSlideScrolledToEnd, presentationTheme 
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    ${smartboardStyleBlock}
     <style>
         html, body {
-            font-family: 'Nunito', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
             background: ${isLightSlide ? 'linear-gradient(180deg, #fffdf6 0%, #f3ead2 100%)' : 'linear-gradient(135deg, #1c3b2c 0%, #0f2f40 100%)'};
             color: ${isLightSlide ? '#1f2a24' : '#f8fafc'};
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            min-height: 100vh;
-            overflow-x: hidden;
-        }
-        h1, h2, h3, .font-display {
-            font-family: 'Baloo 2', 'Nunito', sans-serif;
-        }
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: ${isLightSlide ? '#f3ead2' : '#0f2f40'};
-        }
-        ::-webkit-scrollbar-thumb {
-            background: ${isLightSlide ? '#d6c59f' : '#2f6b45'};
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #f0b429;
         }
     </style>
 </head>
@@ -1350,7 +1459,9 @@ export function HtmlSlidePlayer({ step, onSlideScrolledToEnd, presentationTheme 
     ${content}
 </body>
 </html>`;
-    }, [step.htmlContent, isLightSlide]);
+        // fontPercent değiştiğinde iframe'i yeniden yüklemeden applyRootFontSizeToIframe ile güncelliyoruz
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [step.htmlContent, isLightSlide, isTeacher]);
 
     useEffect(() => {
         const iframe = iframeRef.current;
@@ -1361,6 +1472,7 @@ export function HtmlSlidePlayer({ step, onSlideScrolledToEnd, presentationTheme 
             }
         };
         const handleLoad = () => {
+            applyRootFontSizeToIframe();
             const contentWindow = iframe?.contentWindow;
             if (contentWindow) {
                 const checkScrollability = () => {
@@ -1368,16 +1480,16 @@ export function HtmlSlidePlayer({ step, onSlideScrolledToEnd, presentationTheme 
                     if (scrollHeight <= clientHeight + 10) onSlideScrolledToEnd();
                 };
                 checkScrollability();
-                setTimeout(checkScrollability, 500); 
+                setTimeout(checkScrollability, 500);
                 contentWindow.addEventListener('scroll', handleScroll);
                 contentWindow.addEventListener('touchmove', handleScroll);
             }
         };
-        
+
         if (iframe) {
             iframe.addEventListener('load', handleLoad);
         }
-        
+
         return () => {
             if (iframe?.contentWindow) {
                 iframe.contentWindow.removeEventListener('scroll', handleScroll);
@@ -1385,10 +1497,46 @@ export function HtmlSlidePlayer({ step, onSlideScrolledToEnd, presentationTheme 
             }
             if (iframe) iframe.removeEventListener('load', handleLoad);
         };
-    }, [step, onSlideScrolledToEnd]);
+    }, [step, onSlideScrolledToEnd, applyRootFontSizeToIframe]);
 
     return (
-        <div className={cn("w-full h-full overflow-hidden transition-colors", isLightSlide ? "bg-[#f3ead2]" : "bg-[#1c3b2c]")}>
+        <div className={cn("relative w-full h-full overflow-hidden transition-colors", isLightSlide ? "bg-[#f3ead2]" : "bg-[#1c3b2c]")}>
+            {/* Akıllı Tahta & Masaüstü İçin Font Büyütme / Küçültme Kontrol Çubuğu */}
+            <div
+                className="absolute top-2.5 right-3 sm:top-3 sm:right-4 z-30 flex items-center gap-1.5 px-2.5 py-1.5 rounded-2xl bg-[#142b20]/90 border-2 border-[#f0b429]/60 shadow-[0_6px_20px_rgba(0,0,0,0.4)] backdrop-blur-md select-none"
+                onClick={(e) => e.stopPropagation()}
+            >
+                <button
+                    type="button"
+                    onClick={() => updateFontPercent(fontPercent - 15)}
+                    disabled={fontPercent <= 75}
+                    className="h-9 sm:h-10 px-3 rounded-xl bg-white/15 hover:bg-white/25 disabled:opacity-35 text-white font-black text-sm sm:text-base border-b-2 border-black/30 active:translate-y-0.5 transition-all cursor-pointer"
+                    title="Yazıyı Küçült"
+                >
+                    A-
+                </button>
+                <span className="min-w-[3.25rem] text-center font-black text-xs sm:text-sm text-[#ffd166] tabular-nums">
+                    %{fontPercent}
+                </span>
+                <button
+                    type="button"
+                    onClick={() => updateFontPercent(fontPercent + 15)}
+                    disabled={fontPercent >= 220}
+                    className="h-9 sm:h-10 px-3 rounded-xl bg-[#22a866] hover:bg-[#27bc74] disabled:opacity-35 text-white font-black text-sm sm:text-base border-b-2 border-[#12663d] active:translate-y-0.5 transition-all cursor-pointer"
+                    title="Yazıyı Büyüt"
+                >
+                    A+
+                </button>
+                <button
+                    type="button"
+                    onClick={() => updateFontPercent(getDefaultZoomPercent())}
+                    className="h-9 sm:h-10 w-9 sm:w-10 rounded-xl bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] font-black border-b-2 border-[#b7791f] flex items-center justify-center active:translate-y-0.5 transition-all cursor-pointer"
+                    title="Varsayılan Boyuta Sıfırla"
+                >
+                    <RotateCcw className="w-4 h-4" />
+                </button>
+            </div>
+
             <iframe 
                 ref={iframeRef} 
                 srcDoc={fullDocument} 

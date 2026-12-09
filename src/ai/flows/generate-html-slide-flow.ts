@@ -68,30 +68,41 @@ Her slayt, \`oyun-atolyesi.html\` tasarım dilindeki gibi canlı, doygun, parlak
 
 ---
 
+### AKILLI TAHTA & MASAÜSTÜ TAM EKRAN + DEV TİPOGRAFİ KURALI (ÇOK ÖNEMLİ):
+Bu sunum özellikle masaüstü bilgisayarda ve sınıf akıllı tahtasında tam ekran açılacaktır. Bu yüzden:
+- **Ekranı %100 Doldur:** Kenarlarda boşluk, dar kart (max-w-3xl, max-w-4xl) veya dış kapsayıcıda köşe yuvarlama (rounded-3xl) BIRAKMA! İçerikler \`w-full max-w-[96vw] xl:max-w-[1720px] mx-auto\` genişliğinde tüm ekrana yayılsın.
+- **Dev Punto & 5 Metreden Okunabilirlik:** Akıllı tahtada en arka sıradaki öğrenci bile rahatça okuyabilsin:
+  - Ana Başlıklar (\`h1\`, \`h2\`): \`text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight\`
+  - Alt Başlıklar / Kart Başlıkları (\`h3\`): \`text-2xl sm:text-3xl md:text-4xl font-extrabold\`
+  - Gövde yazıları, maddeler, kart açıklamaları ve butonlar: \`text-xl sm:text-2xl md:text-3xl font-bold leading-relaxed\` (küçük \`text-xs\`/\`text-sm\` metinler kullanma!).
+- **Üst Sağ Boşluk:** Oynatıcının sağ üst köşesinde \`A- / % / A+\` font büyütme-küçültme çubuğu yer alacağı için üst çubukta sağ tarafa \`pr-44 sm:pr-56\` boşluğu ver.
+
+---
+
 ### SLAYT MİMARİSİ VE İÇERİK PLANI (${slideCount} Slayt):
 1. **Slayt 1 (Göz Alıcı Kapak & Giriş):**
    - Canlı sahne içinde ortalanmış büyük krem parşömen kapak kartı (veya iki sütunlu hero düzeni).
-   - Altın rozet (\`bg-[#ffd166] text-[#3d230d] font-extrabold\`), büyük \`Baloo 2\` başlık (\`text-4xl md:text-6xl font-extrabold\`), merak uyandıran giriş sorusu.
-   - Dikkat çeken 3D "Derse Başla ➔" butonu (\`onclick="nextSlide()"\`).
+   - Altın rozet (\`bg-[#ffd166] text-[#3d230d] text-base sm:text-xl font-extrabold\`), dev \`Baloo 2\` başlık (\`text-4xl sm:text-6xl md:text-7xl font-extrabold\`), merak uyandıran büyük giriş sorusu (\`text-xl sm:text-3xl\`).
+   - Dikkat çeken dev 3D "Derse Başla ➔" butonu (\`onclick="nextSlide()"\`, \`text-xl sm:text-3xl px-8 py-4\`).
 
 2. **Slayt 2 (Kilit Kavramlar & Tanımlar):**
    - Konunun en önemli 2-4 kavramı.
-   - Ekranı dolduran geniş ızgarada her kavram için 3D alt gölgeli krem parşömen kart (\`rounded-3xl p-6\`), solunda büyük canlı renkli ikon kutusu, net kalın başlık ve uzaktan rahat okunacak \`text-lg md:text-xl\` açıklama.
+   - Ekranı baştan sona dolduran geniş ızgarada her kavram için 3D alt gölgeli krem parşömen kart (\`rounded-3xl p-6 sm:p-8\`), solunda büyük canlı renkli ikon kutusu, net kalın başlık (\`text-2xl sm:text-4xl\`) ve akıllı tahtada rahat okunacak \`text-xl sm:text-2xl md:text-3xl\` açıklama.
 
 3. **Slayt 3 (Görsel İnfografik Akış / Süreç / Şema):**
    - Konunun aşamalarını gösteren adım adım büyük atölye kartları (1. Adım ➔ 2. Adım ➔ 3. Adım).
-   - Canlı numara rozetleri (\`#2f7be8\`, \`#1f9e66\`, \`#f0b429\`), belirgin yön okları.
+   - Canlı numara rozetleri (\`#2f7be8\`, \`#1f9e66\`, \`#f0b429\`), belirgin yön okları ve \`text-xl sm:text-2xl md:text-3xl\` anlatım.
 
 4. **Slayt 4 (Karşılaştırma / Kritik Noktalar / Doğru Bilinen Yanlışlar):**
-   - 2'li büyük karşılaştırma parşömen panelleri + altında altın renkli "💡 Kritik Hap Bilgi" bandı.
+   - 2'li büyük karşılaştırma parşömen panelleri + altında altın renkli dev "💡 Kritik Hap Bilgi" bandı (\`text-xl sm:text-2xl md:text-3xl\`).
 
 5. **Slayt 5 (Deftere Yazılacaklar & Altın Çıkarımlar):**
-   - "✏️ Defterimize Not Edelim" temalı sıcak parşömen defter sayfası (solunda ahşap/altın şerit, büyük okunaklı maddeler + "🔑 Altın Kural" rozeti).
+   - "✏️ Defterimize Not Edelim" temalı sıcak parşömen defter sayfası (solunda ahşap/altın şerit, dev okunaklı maddeler \`text-xl sm:text-2xl md:text-3xl\` + "🔑 Altın Kural" rozeti).
 
 ${slideCount >= 6 ? `
 6. **Slayt 6 (Sınıf İçi Pekiştirme & Hızlı Kontrol Oyunu):**
-   - Akıllı tahtada sınıfça çözülecek mini kontrol sorusu.
-   - 4 renkli 3D seçenek butonu (Mavi \`#2f7be8\`, Yeşil \`#1f9e66\`, Sarı \`#e2a400\`, Mercan \`#e5484d\`); doğruya basınca konfeti/tebrik mesajı, yanlışa basınca uyarı versin.
+   - Akıllı tahtada sınıfça çözülecek mini kontrol sorusu (\`text-2xl sm:text-4xl font-extrabold\`).
+   - 4 renkli büyük 3D seçenek butonu (\`text-xl sm:text-2xl md:text-3xl py-5 px-6\`, Mavi \`#2f7be8\`, Yeşil \`#1f9e66\`, Sarı \`#e2a400\`, Mercan \`#e5484d\`); doğruya basınca konfeti/tebrik mesajı, yanlışa basınca uyarı versin.
 ` : ''}
 
 ---
@@ -100,18 +111,18 @@ ${slideCount >= 6 ? `
 Slaytların ekranı %100 kaplayıp sayfa sayfa geçebilmesi için şu HTML + Vanilla JS yapısını kur:
 1. **Dış Kapsayıcı:**
    - \`<div id="presentation-container" class="relative w-full h-screen min-h-screen text-[#1f2a24] p-4 sm:p-6 md:p-8 flex flex-col justify-between overflow-hidden select-none transition-all duration-500" style="background: linear-gradient(135deg, #1c3b2c, #0f2f40); font-family: 'Nunito', sans-serif;">\`
-2. **Üst Çubuk (Yarı saydam cam şerit):**
-   - \`<div class="flex items-center justify-between gap-4 px-5 py-3 rounded-2xl bg-black/30 border border-white/15 backdrop-blur-md text-white shrink-0">\`
-   - Sol: Konu başlığı rozeti.
-   - Orta: Slayt Sayacı (\`<span id="slide-counter" class="px-4 py-1 rounded-full bg-[#ffd166] text-[#3d230d] font-extrabold text-sm shadow">1 / ${slideCount}</span>\`).
-   - Sağ: İlerleme Çubuğu (\`<div class="w-28 sm:w-36 bg-white/15 h-2.5 rounded-full overflow-hidden border border-white/10"><div id="slide-progress" class="bg-gradient-to-r from-[#ffd166] to-[#22a866] h-full transition-all duration-300" style="width: ${Math.round(100/slideCount)}%"></div></div>\`).
+2. **Üst Çubuk (Yarı saydam cam şerit — sağda font çubuğu için pr-44 sm:pr-56 bırak):**
+   - \`<div class="flex items-center justify-between gap-4 px-5 py-3 pr-44 sm:pr-56 rounded-2xl bg-black/30 border border-white/15 backdrop-blur-md text-white shrink-0">\`
+   - Sol: Konu başlığı rozeti (\`text-base sm:text-xl font-extrabold\`).
+   - Orta: Slayt Sayacı (\`<span id="slide-counter" class="px-4 py-1 rounded-full bg-[#ffd166] text-[#3d230d] font-extrabold text-sm sm:text-lg shadow">1 / ${slideCount}</span>\`).
+   - Sağ: İlerleme Çubuğu (\`<div class="w-28 sm:w-40 bg-white/15 h-3 rounded-full overflow-hidden border border-white/10"><div id="slide-progress" class="bg-gradient-to-r from-[#ffd166] to-[#22a866] h-full transition-all duration-300" style="width: ${Math.round(100/slideCount)}%"></div></div>\`).
 3. **Slayt Alanı:**
-   - Ortadaki tüm alanı doldursun: \`<div class="flex-1 flex items-center justify-center w-full py-3 md:py-5 overflow-y-auto">\` içinde her slayt \`<div class="slide-page w-full max-w-6xl mx-auto" data-slide="0" data-bg="linear-gradient(135deg, #1c3b2c, #0f2f40)">...</div>\`, diğerleri \`hidden\`.
-   - Yazılar akıllı tahtada 5 metreden okunacak kadar büyük ve net olsun (h1/h2: \`text-2xl sm:text-4xl md:text-5xl\`, gövde: \`text-base sm:text-xl\`).
+   - Ortadaki tüm alanı doldursun: \`<div class="flex-1 flex items-center justify-center w-full py-3 md:py-5 overflow-y-auto">\` içinde her slayt \`<div class="slide-page w-full max-w-[96vw] xl:max-w-[1720px] mx-auto" data-slide="0" data-bg="linear-gradient(135deg, #1c3b2c, #0f2f40)">...</div>\`, diğerleri \`hidden\`.
+   - Yazılar akıllı tahtada çok büyük ve net olsun (h1/h2: \`text-3xl sm:text-5xl md:text-6xl\`, kart başlıkları: \`text-2xl sm:text-3xl md:text-4xl\`, gövde: \`text-xl sm:text-2xl md:text-3xl\`).
 4. **Alt Kontrol Çubuğu:**
-   - Sol: \`<button id="btn-prev" onclick="prevSlide()" class="px-5 py-2.5 rounded-2xl bg-white/15 hover:bg-white/25 border-b-4 border-black/30 text-white font-extrabold text-sm flex items-center gap-2 transition-all cursor-pointer active:translate-y-0.5">◀ Önceki</button>\`
+   - Sol: \`<button id="btn-prev" onclick="prevSlide()" class="px-6 py-3 rounded-2xl bg-white/15 hover:bg-white/25 border-b-4 border-black/30 text-white font-extrabold text-base sm:text-xl flex items-center gap-2 transition-all cursor-pointer active:translate-y-0.5">◀ Önceki</button>\`
    - Orta: Tıklanabilir Slayt Noktaları (Dots).
-   - Sağ: \`<button id="btn-next" onclick="nextSlide()" class="px-6 py-2.5 rounded-2xl bg-[#1f9e66] hover:bg-[#22a866] border-b-4 border-[#12663d] text-white font-extrabold text-sm flex items-center gap-2 transition-all shadow-lg cursor-pointer active:translate-y-0.5">Sonraki ▶</button>\`
+   - Sağ: \`<button id="btn-next" onclick="nextSlide()" class="px-7 py-3 rounded-2xl bg-[#1f9e66] hover:bg-[#22a866] border-b-4 border-[#12663d] text-white font-extrabold text-base sm:text-xl flex items-center gap-2 transition-all shadow-lg cursor-pointer active:translate-y-0.5">Sonraki ▶</button>\`
 5. **Dahili JavaScript (\`<script>\` bloğu):**
    - \`currentSlide\` indeksi tut.
    - \`showSlide(index)\` fonksiyonu: aktif slaytı göster, diğerlerini gizle, kapsayıcının \`style.background\` değerini aktif slaytın \`data-bg\` değerine göre değiştir, sayaç (\`X / ${slideCount}\`) ve ilerleme çubuğunu güncelle, butonları aktif/pasif yap.

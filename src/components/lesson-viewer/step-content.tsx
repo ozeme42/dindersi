@@ -720,7 +720,15 @@ export function StepContent({
                  return <div className="h-full p-4"><iframe src={(step as IframeStep).url} title={step.title} className={cn("w-full border-0 rounded-3xl shadow-xl bg-white border border-slate-200", "h-full")} allowFullScreen></iframe></div>
             
             case 'htmlSlide':
-                 return <HtmlSlidePlayer step={step} onSlideScrolledToEnd={onSlideScrolledToEnd} presentationTheme={presentationTheme} />
+                 return (
+                     <HtmlSlidePlayer
+                         step={step}
+                         onSlideScrolledToEnd={onSlideScrolledToEnd}
+                         presentationTheme={presentationTheme}
+                         fontSizeScale={fontSizeScale}
+                         isTeacher={isTeacher}
+                     />
+                 );
 
             case 'pdfSlide':
                  return <PdfSlidePlayer 
