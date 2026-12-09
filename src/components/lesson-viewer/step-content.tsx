@@ -4,8 +4,9 @@ import React from 'react';
 import { 
     Lock, ArrowRight, Gamepad2, HelpCircle, 
     CheckCircle2, XCircle, CheckCircle, Sparkles, AlertTriangle,
-    RotateCcw, Eye
+    RotateCcw
 } from 'lucide-react';
+import { playSound } from '@/lib/audio-service';
 import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
@@ -73,16 +74,16 @@ function McqStepView({
     const isEditorialGold = presentationTheme === 'editorial-gold';
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
 
-    const [classVoteMode, setClassVoteMode] = React.useState<boolean>(isTeacher);
-    const [pendingChoice, setPendingChoice] = React.useState<string | null>(null);
     const [localRetry, setLocalRetry] = React.useState<boolean>(false);
+    const [retryAnswer, setRetryAnswer] = React.useState<string | null>(null);
 
     React.useEffect(() => {
-        setPendingChoice(null);
         setLocalRetry(false);
+        setRetryAnswer(null);
     }, [step]);
 
-    const isRevealed = Boolean(answer) && !localRetry;
+    const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
+    const isRevealed = Boolean(effectiveAnswer);
 
     const game3DOptions = [
         { card: 'bg-gradient-to-b from-sky-500 via-sky-600 to-blue-700 hover:from-sky-400 hover:to-blue-600 border-2 border-sky-300 border-b-[6px] border-b-blue-950 text-white shadow-xl shadow-sky-500/25 active:border-b-2 active:translate-y-1', badge: 'bg-white/25 text-white border-2 border-white/50' },
@@ -141,25 +142,19 @@ function McqStepView({
 
     const handleOptionClick = (option: string) => {
         if (isRevealed) return;
-        if (isTeacher && classVoteMode) {
-            setPendingChoice(prev => prev === option ? null : option);
-            return;
+        if (localRetry) {
+            setRetryAnswer(option);
+            playSound(option === step.correctAnswer ? 'correct' : 'incorrect');
         }
-        setLocalRetry(false);
         onAnswer(option);
     };
 
-    const handleRevealAnswer = () => {
-        setLocalRetry(false);
-        onAnswer(pendingChoice ?? step.correctAnswer);
-    };
-
     const handleResetQuestion = () => {
-        setPendingChoice(null);
+        setRetryAnswer(null);
         setLocalRetry(true);
     };
 
-    const selectedDisplayOption = isRevealed ? answer?.answer : pendingChoice;
+    const selectedDisplayOption = effectiveAnswer;
 
     return (
         <div className={cn(
@@ -202,40 +197,15 @@ function McqStepView({
                             </div>
                         )}
 
-                        <div className="flex flex-wrap items-center gap-2">
+                        {isRevealed && (
                             <button
                                 type="button"
-                                onClick={() => setClassVoteMode(prev => !prev)}
-                                className={cn(
-                                    "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer",
-                                    classVoteMode
-                                        ? "bg-amber-400 text-slate-950 border-amber-500 shadow-xs"
-                                        : (isGame3D || isDarkTheme)
-                                            ? "bg-white/10 text-slate-200 border-white/20 hover:bg-white/20"
-                                            : "bg-slate-100 text-slate-700 border-slate-300 hover:bg-slate-200"
-                                )}
-                                title="Sınıf Oyu modunda şık işaretlenir ama hemen açıklanmaz"
+                                onClick={handleResetQuestion}
+                                className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
                             >
-                                {classVoteMode ? "🗳️ Sınıf Oyu Modu Açık" : "⚡ Anlık Kontrol"}
+                                <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
                             </button>
-                            {isRevealed ? (
-                                <button
-                                    type="button"
-                                    onClick={handleResetQuestion}
-                                    className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                                >
-                                    <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
-                                </button>
-                            ) : classVoteMode && (
-                                <button
-                                    type="button"
-                                    onClick={handleRevealAnswer}
-                                    className="px-3.5 py-1 rounded-xl text-xs font-black bg-emerald-500 hover:bg-emerald-400 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                                >
-                                    <Eye className="w-3.5 h-3.5" /> {pendingChoice ? "Seçimi Kontrol Et & Aç" : "Cevabı Aç"}
-                                </button>
-                            )}
-                        </div>
+                        )}
                     </div>
                 )}
                 {!isTeacher && (
@@ -259,7 +229,6 @@ function McqStepView({
                 {step.options.map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
                     const isSelected = selectedDisplayOption === option;
-                    const isVoted = !isRevealed && pendingChoice === option;
                     const skTheme = sketchnoteOptions[index % sketchnoteOptions.length];
                     const gTheme = game3DOptions[index % game3DOptions.length];
                     const dTheme = darkOptionThemes[index % darkOptionThemes.length];
@@ -291,7 +260,6 @@ function McqStepView({
                                     "w-full h-auto justify-start text-left whitespace-normal rounded-2xl md:rounded-3xl border-2 transition-all duration-300 backdrop-blur-md shadow-md font-bold cursor-pointer",
                                     getMcqOptionFont(),
                                     !isRevealed && colorClass,
-                                    isVoted && "ring-4 ring-amber-400 scale-[1.01]",
                                     isRevealed && isCorrect ? (isGame3D ? "bg-emerald-500 border-2 border-emerald-300 border-b-[6px] border-b-emerald-950 text-white shadow-2xl shadow-emerald-500/50" : isSketchnote ? "bg-[#4ade80] border-[2.5px] border-[#15803d] text-emerald-950 shadow-[4px_4px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-xl shadow-emerald-500/30") : "",
                                     isRevealed && isSelected && !isCorrect ? (isGame3D ? "bg-rose-500 border-2 border-rose-300 border-b-[6px] border-b-rose-950 text-white shadow-2xl shadow-rose-500/50" : isSketchnote ? "bg-[#f87171] border-[2.5px] border-[#991b1b] text-rose-950 shadow-[4px_4px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-xl shadow-rose-500/30") : "",
                                     isRevealed && !isSelected && !isCorrect ? ((!isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
@@ -307,7 +275,6 @@ function McqStepView({
                                     {String.fromCharCode(65 + index)}
                                 </span>
                                 <span className={cn("flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug", isSketchnote && "font-['Patrick_Hand',cursive] font-bold text-slate-900")}>{option}</span>
-                                {isVoted && <span className="px-2.5 py-0.5 rounded-full text-xs font-black bg-amber-400 text-slate-950 ml-2 shrink-0">Seçim</span>}
                                 {isRevealed && isCorrect && <CheckCircle2 className="w-6 h-6 text-emerald-200 flex-shrink-0 ml-2" />}
                                 {isRevealed && isSelected && !isCorrect && <XCircle className="w-6 h-6 text-rose-200 flex-shrink-0 ml-2" />}
                             </Button>
@@ -357,17 +324,17 @@ function TfStepView({
     const isEditorialGold = presentationTheme === 'editorial-gold';
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
 
-    const [classVoteMode, setClassVoteMode] = React.useState<boolean>(isTeacher);
-    const [pendingChoice, setPendingChoice] = React.useState<string | null>(null);
     const [localRetry, setLocalRetry] = React.useState<boolean>(false);
+    const [retryAnswer, setRetryAnswer] = React.useState<string | null>(null);
 
     React.useEffect(() => {
-        setPendingChoice(null);
         setLocalRetry(false);
+        setRetryAnswer(null);
     }, [step]);
 
-    const isRevealed = Boolean(answer) && !localRetry;
-    const selectedDisplayOption = isRevealed ? answer?.answer : pendingChoice;
+    const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
+    const isRevealed = Boolean(effectiveAnswer);
+    const selectedDisplayOption = effectiveAnswer;
 
     const getTfQuestionFont = () => {
         if (!isTeacher) return isFullscreen ? "text-lg md:text-2xl" : "text-base md:text-xl";
@@ -401,11 +368,10 @@ function TfStepView({
 
     const handleChoice = (option: string) => {
         if (isRevealed) return;
-        if (isTeacher && classVoteMode) {
-            setPendingChoice(prev => prev === option ? null : option);
-            return;
+        if (localRetry) {
+            setRetryAnswer(option);
+            playSound(option === correctOption ? 'correct' : 'incorrect');
         }
-        setLocalRetry(false);
         onAnswer(option);
     };
 
@@ -450,39 +416,15 @@ function TfStepView({
                             </div>
                         )}
 
-                        <div className="flex flex-wrap items-center gap-2">
+                        {isRevealed && (
                             <button
                                 type="button"
-                                onClick={() => setClassVoteMode(prev => !prev)}
-                                className={cn(
-                                    "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer",
-                                    classVoteMode
-                                        ? "bg-amber-400 text-slate-950 border-amber-500 shadow-xs"
-                                        : (isGame3D || isDarkTheme)
-                                            ? "bg-white/10 text-slate-200 border-white/20 hover:bg-white/20"
-                                            : "bg-slate-100 text-slate-700 border-slate-300 hover:bg-slate-200"
-                                )}
+                                onClick={() => { setRetryAnswer(null); setLocalRetry(true); }}
+                                className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
                             >
-                                {classVoteMode ? "🗳️ Sınıf Oyu Modu Açık" : "⚡ Anlık Kontrol"}
+                                <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
                             </button>
-                            {isRevealed ? (
-                                <button
-                                    type="button"
-                                    onClick={() => { setPendingChoice(null); setLocalRetry(true); }}
-                                    className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                                >
-                                    <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
-                                </button>
-                            ) : classVoteMode && (
-                                <button
-                                    type="button"
-                                    onClick={() => { setLocalRetry(false); onAnswer(pendingChoice ?? correctOption); }}
-                                    className="px-3.5 py-1 rounded-xl text-xs font-black bg-emerald-500 hover:bg-emerald-400 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                                >
-                                    <Eye className="w-3.5 h-3.5" /> {pendingChoice ? "Seçimi Kontrol Et & Aç" : "Cevabı Aç"}
-                                </button>
-                            )}
-                        </div>
+                        )}
                     </div>
                 )}
                 {!isTeacher && (
@@ -506,7 +448,6 @@ function TfStepView({
                     const isSelected = selectedDisplayOption === option;
                     const isCorrect = option === correctOption;
                     const isTrue = option === "Doğru";
-                    const isVoted = !isRevealed && pendingChoice === option;
                     return (
                         <motion.div
                             key={option}
@@ -519,7 +460,6 @@ function TfStepView({
                                     "font-black transition-all duration-300 active:border-b-0 active:translate-y-1 shadow-xl cursor-pointer w-full sm:w-auto",
                                     isSketchnote && "font-['Patrick_Hand',cursive] text-2xl md:text-3xl",
                                     getTfButtonSize(),
-                                    isVoted && "ring-4 ring-amber-400 scale-[1.03]",
                                     !isRevealed && isTrue && (isGame3D ? "bg-gradient-to-b from-emerald-400 via-emerald-500 to-emerald-600 hover:brightness-110 border-4 border-emerald-200 border-b-[8px] md:border-b-[12px] border-b-emerald-900 text-white shadow-[0_15px_40px_rgba(16,185,129,0.55)]" : isSketchnote ? "bg-[#22c55e] hover:bg-[#16a34a] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : isDarkTheme ? "bg-emerald-950/60 border-2 border-emerald-500/50 text-emerald-300 hover:bg-emerald-900/60" : "bg-emerald-500 hover:bg-emerald-600 border-2 border-emerald-600 border-b-[4px] border-b-emerald-800 text-white shadow-lg shadow-emerald-500/25"),
                                     !isRevealed && !isTrue && (isGame3D ? "bg-gradient-to-b from-rose-400 via-rose-500 to-rose-600 hover:brightness-110 border-4 border-rose-200 border-b-[8px] md:border-b-[12px] border-b-rose-900 text-white shadow-[0_15px_40px_rgba(244,63,94,0.55)]" : isSketchnote ? "bg-[#ef4444] hover:bg-[#dc2626] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : isDarkTheme ? "bg-rose-950/60 border-2 border-rose-500/50 text-rose-300 hover:bg-rose-900/60" : "bg-rose-500 hover:bg-rose-600 border-2 border-rose-600 border-b-[4px] border-b-rose-800 text-white shadow-lg shadow-rose-500/25"),
                                     isRevealed && isCorrect && (isGame3D ? "bg-emerald-500 border-4 border-emerald-300 text-white shadow-[0_0_40px_rgba(16,185,129,0.8)]" : isSketchnote ? "bg-[#22c55e] border-[3px] border-[#15803d] text-white shadow-[5px_5px_0_#15803d]" : "bg-emerald-500 border-2 border-emerald-400 text-white shadow-[0_0_35px_rgba(16,185,129,0.7)]"),
@@ -578,17 +518,17 @@ function FitbStepView({
     const isEditorialGold = presentationTheme === 'editorial-gold';
     const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
 
-    const [classVoteMode, setClassVoteMode] = React.useState<boolean>(isTeacher);
-    const [pendingChoice, setPendingChoice] = React.useState<string | null>(null);
     const [localRetry, setLocalRetry] = React.useState<boolean>(false);
+    const [retryAnswer, setRetryAnswer] = React.useState<string | null>(null);
 
     React.useEffect(() => {
-        setPendingChoice(null);
         setLocalRetry(false);
+        setRetryAnswer(null);
     }, [step]);
 
-    const isRevealed = Boolean(answer) && !localRetry;
-    const selectedDisplayOption = isRevealed ? answer?.answer : pendingChoice;
+    const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
+    const isRevealed = Boolean(effectiveAnswer);
+    const selectedDisplayOption = effectiveAnswer;
 
     const sketchnoteFitbOptions = [
         { card: 'bg-[#f0f9ff] hover:bg-[#e0f2fe] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#38bdf8] text-[#0369a1] border-2 border-[#1e293b]' },
@@ -641,11 +581,10 @@ function FitbStepView({
 
     const handleOptionClick = (option: string) => {
         if (isRevealed) return;
-        if (isTeacher && classVoteMode) {
-            setPendingChoice(prev => prev === option ? null : option);
-            return;
+        if (localRetry) {
+            setRetryAnswer(option);
+            playSound(option === step.correctAnswer ? 'correct' : 'incorrect');
         }
-        setLocalRetry(false);
         onAnswer(option);
     };
 
@@ -683,39 +622,15 @@ function FitbStepView({
                                 <Sparkles className="w-3.5 h-3.5" /> Boşluk Doldurma
                             </div>
                         )}
-                        <div className="flex flex-wrap items-center gap-2">
+                        {isRevealed && (
                             <button
                                 type="button"
-                                onClick={() => setClassVoteMode(prev => !prev)}
-                                className={cn(
-                                    "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer",
-                                    classVoteMode
-                                        ? "bg-amber-400 text-slate-950 border-amber-500 shadow-xs"
-                                        : (isGame3D || isDarkTheme)
-                                            ? "bg-white/10 text-slate-200 border-white/20 hover:bg-white/20"
-                                            : "bg-slate-100 text-slate-700 border-slate-300 hover:bg-slate-200"
-                                )}
+                                onClick={() => { setRetryAnswer(null); setLocalRetry(true); }}
+                                className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
                             >
-                                {classVoteMode ? "🗳️ Sınıf Oyu Modu Açık" : "⚡ Anlık Kontrol"}
+                                <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
                             </button>
-                            {isRevealed ? (
-                                <button
-                                    type="button"
-                                    onClick={() => { setPendingChoice(null); setLocalRetry(true); }}
-                                    className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                                >
-                                    <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
-                                </button>
-                            ) : classVoteMode && (
-                                <button
-                                    type="button"
-                                    onClick={() => { setLocalRetry(false); onAnswer(pendingChoice ?? step.correctAnswer); }}
-                                    className="px-3.5 py-1 rounded-xl text-xs font-black bg-emerald-500 hover:bg-emerald-400 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                                >
-                                    <Eye className="w-3.5 h-3.5" /> {pendingChoice ? "Seçimi Kontrol Et & Aç" : "Cevabı Aç"}
-                                </button>
-                            )}
-                        </div>
+                        )}
                     </div>
                 )}
                 {!isTeacher && (
@@ -743,7 +658,6 @@ function FitbStepView({
                 {(step.options || []).map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
                     const isSelected = selectedDisplayOption === option;
-                    const isVoted = !isRevealed && pendingChoice === option;
                     const skTheme = sketchnoteFitbOptions[index % sketchnoteFitbOptions.length];
                     const dTheme = darkFitbThemes[index % darkFitbThemes.length];
                     const colorClass = isSketchnote
@@ -770,7 +684,6 @@ function FitbStepView({
                                     "w-full h-auto justify-start text-left whitespace-normal rounded-2xl md:rounded-3xl border-2 transition-all duration-300 backdrop-blur-md shadow-md font-bold cursor-pointer",
                                     getFitbOptionFont(),
                                     !isRevealed && colorClass,
-                                    isVoted && "ring-4 ring-amber-400 scale-[1.01]",
                                     isRevealed && isCorrect ? (isSketchnote ? "bg-[#4ade80] border-[2.5px] border-[#15803d] text-emerald-950 shadow-[4px_4px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-xl shadow-emerald-500/30") : "",
                                     isRevealed && isSelected && !isCorrect ? (isSketchnote ? "bg-[#f87171] border-[2.5px] border-[#991b1b] text-rose-950 shadow-[4px_4px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-xl shadow-rose-500/30") : "",
                                     isRevealed && !isSelected && !isCorrect ? ((!isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
@@ -786,7 +699,6 @@ function FitbStepView({
                                     {String.fromCharCode(65 + index)}
                                 </span>
                                 <span className={cn("flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug", isSketchnote && "font-['Patrick_Hand',cursive]")}>{option}</span>
-                                {isVoted && <span className="px-2.5 py-0.5 rounded-full text-xs font-black bg-amber-400 text-slate-950 ml-2 shrink-0">Seçim</span>}
                                 {isRevealed && isCorrect && <CheckCircle2 className="w-6 h-6 text-emerald-200 flex-shrink-0 ml-2" />}
                                 {isRevealed && isSelected && !isCorrect && <XCircle className="w-6 h-6 text-rose-200 flex-shrink-0 ml-2" />}
                             </Button>
