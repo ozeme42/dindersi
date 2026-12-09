@@ -1283,60 +1283,165 @@ export function HtmlSlidePlayer({
 }) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
+    const containerRef = useRef<HTMLDivElement>(null);
     const iframeRef = useRef<HTMLIFrameElement>(null);
     const isLightSlide = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
-    const getDefaultZoomPercent = useCallback(() => {
+    const [isPlayerFullscreen, setIsPlayerFullscreen] = useState(false);
+    const [autoFit, setAutoFit] = useState(true);
+    const autoFitRef = useRef(true);
+    autoFitRef.current = autoFit;
+
+    const getScalePercentFromProp = useCallback(() => {
         if (fontSizeScale === 'huge' || fontSizeScale === 'xl') return 135;
         if (fontSizeScale === 'lg') return 120;
-        if (fontSizeScale === 'xs') return 95;
-        return isTeacher ? 110 : 100;
-    }, [fontSizeScale, isTeacher]);
+        if (fontSizeScale === 'xs') return 85;
+        if (fontSizeScale === 'sm') return 95;
+        return 105;
+    }, [fontSizeScale]);
 
-    const [fontPercent, setFontPercent] = useState<number>(() => {
-        if (typeof window !== 'undefined') {
-            try {
-                const saved = window.localStorage.getItem('htmlSlideZoomV2');
-                if (saved) {
-                    const parsed = parseInt(saved, 10);
-                    if (!Number.isNaN(parsed) && parsed >= 70 && parsed <= 200) {
-                        return parsed;
-                    }
-                }
-            } catch {
-                // localStorage erişilemezse varsayılana dön
+    const [fontPercent, setFontPercent] = useState<number>(() => getScalePercentFromProp());
+    const fontPercentRef = useRef(fontPercent);
+    fontPercentRef.current = fontPercent;
+    const isFirstScaleMount = useRef(true);
+
+    // Dış sunum üst çubuğundaki A- / A+ değişince manuel ölçeği senkronize et
+    useEffect(() => {
+        if (isFirstScaleMount.current) {
+            isFirstScaleMount.current = false;
+            return;
+        }
+        setAutoFit(false);
+        autoFitRef.current = false;
+        setFontPercent(getScalePercentFromProp());
+    }, [fontSizeScale, getScalePercentFromProp]);
+
+    const applyRootFontSizeToIframe = useCallback((percentOverride?: number) => {
+        const doc = iframeRef.current?.contentDocument;
+        if (!doc?.documentElement) return;
+        const pct = percentOverride ?? fontPercentRef.current;
+        const basePx = (16 * pct) / 100;
+        doc.documentElement.style.setProperty('font-size', `${basePx}px`, 'important');
+    }, []);
+
+    // Mevcut aktif slaytı kaydırmaya gerek kalmadan tek ekrana sığdır (binary search rem ölçeği)
+    const fitSlideToViewport = useCallback(() => {
+        const win = iframeRef.current?.contentWindow;
+        const doc = iframeRef.current?.contentDocument;
+        if (!win || !doc?.documentElement || !doc.body) return;
+
+        const targetH = win.innerHeight;
+        const targetW = win.innerWidth;
+        if (targetH < 120 || targetW < 120) return;
+
+        let low = 10;    // %62.5 alt sınır
+        let high = 22.5; // %140.6 üst sınır
+        let best = low;
+
+        for (let i = 0; i < 8; i++) {
+            const mid = (low + high) / 2;
+            doc.documentElement.style.setProperty('font-size', `${mid}px`, 'important');
+            const middleWrapper = doc.querySelector('#presentation-container > div:nth-child(2)') as HTMLElement | null;
+            const h = doc.documentElement.scrollHeight;
+            const w = doc.documentElement.scrollWidth;
+            const middleFits = !middleWrapper || middleWrapper.scrollHeight <= middleWrapper.clientHeight + 2;
+            if (h <= targetH + 2 && w <= targetW + 2 && middleFits) {
+                best = mid;
+                low = mid;
+            } else {
+                high = mid;
             }
         }
-        return getDefaultZoomPercent();
-    });
+
+        const snappedPx = Math.round(best * 10) / 10;
+        doc.documentElement.style.setProperty('font-size', `${snappedPx}px`, 'important');
+        const nextPercent = Math.max(60, Math.min(150, Math.round((snappedPx / 16) * 100)));
+        setFontPercent(nextPercent);
+        fontPercentRef.current = nextPercent;
+    }, []);
 
     const updateFontPercent = useCallback((nextValue: number) => {
-        const clamped = Math.max(70, Math.min(200, nextValue));
+        const clamped = Math.max(60, Math.min(200, nextValue));
+        setAutoFit(false);
+        autoFitRef.current = false;
         setFontPercent(clamped);
-        if (typeof window !== 'undefined') {
+        fontPercentRef.current = clamped;
+        applyRootFontSizeToIframe(clamped);
+    }, [applyRootFontSizeToIframe]);
+
+    const handleEnableAutoFit = useCallback(() => {
+        setAutoFit(true);
+        autoFitRef.current = true;
+        fitSlideToViewport();
+    }, [fitSlideToViewport]);
+
+    const togglePlayerFullscreen = useCallback(async () => {
+        const el = containerRef.current;
+        if (!isPlayerFullscreen) {
+            setIsPlayerFullscreen(true);
             try {
-                window.localStorage.setItem('htmlSlideZoomV2', String(clamped));
+                if (el?.requestFullscreen && !document.fullscreenElement) {
+                    await el.requestFullscreen();
+                }
+            } catch {
+                // CSS fixed inset-0 tam ekran her durumda çalışır
+            }
+        } else {
+            setIsPlayerFullscreen(false);
+            try {
+                if (document.fullscreenElement) {
+                    await document.exitFullscreen();
+                }
             } catch {
                 // yoksay
             }
         }
-    }, []);
-
-    // Açıktaki HTML içeriğine canlı font ölçeği uygula (iframe yenilemeden anında günceller)
-    const applyRootFontSizeToIframe = useCallback(() => {
-        const doc = iframeRef.current?.contentDocument;
-        if (!doc?.documentElement) return;
-        const basePx = (16 * fontPercent) / 100;
-        doc.documentElement.style.setProperty('font-size', `${basePx}px`, 'important');
-    }, [fontPercent]);
+    }, [isPlayerFullscreen]);
 
     useEffect(() => {
-        applyRootFontSizeToIframe();
-    }, [applyRootFontSizeToIframe]);
+        const onFsChange = () => {
+            if (!document.fullscreenElement) {
+                setIsPlayerFullscreen(false);
+            }
+        };
+        const onKeyDown = (e: KeyboardEvent) => {
+            if (e.key === 'Escape' && isPlayerFullscreen) {
+                setIsPlayerFullscreen(false);
+            }
+        };
+        document.addEventListener('fullscreenchange', onFsChange);
+        window.addEventListener('keydown', onKeyDown);
+        return () => {
+            document.removeEventListener('fullscreenchange', onFsChange);
+            window.removeEventListener('keydown', onKeyDown);
+        };
+    }, [isPlayerFullscreen]);
+
+    useEffect(() => {
+        if (!autoFit) {
+            applyRootFontSizeToIframe();
+        }
+    }, [fontPercent, autoFit, applyRootFontSizeToIframe]);
+
+    // Tam ekran değişiminde iframe'e bottom-dock boşluğunu kaldırıp yeniden ekrana sığdır
+    useEffect(() => {
+        const doc = iframeRef.current?.contentDocument;
+        if (doc?.body) {
+            doc.body.classList.toggle('smartboard-fullscreen', isPlayerFullscreen);
+        }
+        if (autoFitRef.current) {
+            const t1 = setTimeout(fitSlideToViewport, 60);
+            const t2 = setTimeout(fitSlideToViewport, 250);
+            return () => {
+                clearTimeout(t1);
+                clearTimeout(t2);
+            };
+        }
+    }, [isPlayerFullscreen, fitSlideToViewport]);
 
     const fullDocument = useMemo(() => {
         let content = step.htmlContent || '';
-        const initialPx = (16 * fontPercent) / 100;
+        const initialPx = (16 * fontPercentRef.current) / 100;
 
         const smartboardStyleBlock = `
     <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -1369,18 +1474,26 @@ export function HtmlSlidePlayer({
             max-height: none !important;
             border-radius: 0 !important;
             border: 0 !important;
-            padding: 0.65rem 0.9rem ${isTeacher ? '3.5rem' : '0.85rem'} 0.9rem !important;
-            gap: 0.65rem !important;
+            padding: 0.55rem 0.9rem ${isTeacher ? '4rem' : '0.75rem'} 0.9rem !important;
+            gap: 0.55rem !important;
             display: flex !important;
             flex-direction: column !important;
             justify-content: space-between !important;
             overflow-y: auto !important;
             overflow-x: hidden !important;
         }
+        body.smartboard-fullscreen #presentation-container {
+            padding-bottom: 0.75rem !important;
+        }
         #presentation-container > div:first-child {
-            padding-right: 12.25rem !important;
-            min-height: 3rem !important;
+            padding-right: 11.5rem !important;
+            min-height: 2.85rem !important;
             flex-shrink: 0 !important;
+        }
+        @media (min-width: 640px) {
+            #presentation-container > div:first-child {
+                padding-right: 18rem !important;
+            }
         }
         #presentation-container > div:nth-child(2) {
             flex: 1 1 auto !important;
@@ -1407,6 +1520,7 @@ export function HtmlSlidePlayer({
         #presentation-container .slide-page:not(.hidden) > div {
             width: 100% !important;
             max-width: 100% !important;
+            min-height: 0 !important;
             flex: 1 1 auto !important;
         }
         #presentation-container #slide-counter {
@@ -1494,25 +1608,60 @@ export function HtmlSlidePlayer({
         }
     </style>
 </head>
-<body class="${isLightSlide ? 'text-[#1f2a24]' : 'text-slate-100'} w-full min-h-screen flex flex-col items-stretch justify-start overflow-x-hidden">
+<body class="${isLightSlide ? 'text-[#1f2a24]' : 'text-slate-100'} ${isPlayerFullscreen ? 'smartboard-fullscreen' : ''} w-full min-h-screen flex flex-col items-stretch justify-start overflow-x-hidden">
     ${content}
 </body>
 </html>`;
-        // fontPercent değiştiğinde iframe'i yeniden yüklemeden applyRootFontSizeToIframe ile güncelliyoruz
+        // fontPercent / isPlayerFullscreen değişimlerinde iframe'i yeniden yüklemeden DOM'u güncelliyoruz
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [step.htmlContent, isLightSlide, isTeacher]);
 
     useEffect(() => {
+        setAutoFit(true);
+        autoFitRef.current = true;
+    }, [step]);
+
+    useEffect(() => {
         const iframe = iframeRef.current;
+        let observer: MutationObserver | null = null;
+        let resizeObserver: ResizeObserver | null = null;
+        let rafId: number | null = null;
+
+        const scheduleFit = () => {
+            if (!autoFitRef.current) return;
+            if (rafId !== null) cancelAnimationFrame(rafId);
+            rafId = requestAnimationFrame(() => {
+                fitSlideToViewport();
+            });
+        };
+
         const handleScroll = () => {
             if (iframe?.contentWindow) {
                 const { scrollTop, scrollHeight, clientHeight } = iframe.contentWindow.document.documentElement;
                 if (scrollHeight - scrollTop - clientHeight < 10) onSlideScrolledToEnd();
             }
         };
+
         const handleLoad = () => {
-            applyRootFontSizeToIframe();
             const contentWindow = iframe?.contentWindow;
+            const doc = iframe?.contentDocument;
+            if (doc?.body) {
+                doc.body.classList.toggle('smartboard-fullscreen', isPlayerFullscreen);
+                observer = new MutationObserver(() => scheduleFit());
+                observer.observe(doc.body, {
+                    attributes: true,
+                    attributeFilter: ['class'],
+                    childList: true,
+                    subtree: true,
+                });
+            }
+            if (autoFitRef.current) {
+                fitSlideToViewport();
+                setTimeout(fitSlideToViewport, 120);
+                setTimeout(fitSlideToViewport, 400);
+            } else {
+                applyRootFontSizeToIframe();
+            }
             if (contentWindow) {
                 const checkScrollability = () => {
                     const { scrollHeight, clientHeight } = contentWindow.document.documentElement;
@@ -1527,28 +1676,42 @@ export function HtmlSlidePlayer({
 
         if (iframe) {
             iframe.addEventListener('load', handleLoad);
+            if (typeof ResizeObserver !== 'undefined') {
+                resizeObserver = new ResizeObserver(() => scheduleFit());
+                resizeObserver.observe(iframe);
+            }
         }
 
         return () => {
+            if (rafId !== null) cancelAnimationFrame(rafId);
+            observer?.disconnect();
+            resizeObserver?.disconnect();
             if (iframe?.contentWindow) {
                 iframe.contentWindow.removeEventListener('scroll', handleScroll);
                 iframe.contentWindow.removeEventListener('touchmove', handleScroll);
             }
             if (iframe) iframe.removeEventListener('load', handleLoad);
         };
-    }, [step, onSlideScrolledToEnd, applyRootFontSizeToIframe]);
+    }, [step, onSlideScrolledToEnd, fitSlideToViewport, applyRootFontSizeToIframe, isPlayerFullscreen]);
 
     return (
-        <div className={cn("relative w-full h-full overflow-hidden transition-colors", isLightSlide ? "bg-[#f3ead2]" : "bg-[#1c3b2c]")}>
-            {/* Akıllı Tahta & Masaüstü İçin Font Büyütme / Küçültme Kontrol Çubuğu */}
+        <div
+            ref={containerRef}
+            className={cn(
+                "w-full h-full overflow-hidden transition-colors",
+                isPlayerFullscreen ? "fixed inset-0 z-[220] w-screen h-screen" : "relative",
+                isLightSlide ? "bg-[#f3ead2]" : "bg-[#1c3b2c]"
+            )}
+        >
+            {/* Akıllı Tahta & Masaüstü İçin Font, Ekrana Sığdır ve Tam Ekran Kontrol Çubuğu */}
             <div
-                className="absolute top-3.5 right-4 z-30 flex items-center gap-1 px-2 py-1 rounded-xl bg-[#142b20]/95 border-2 border-[#f0b429]/70 shadow-[0_6px_18px_rgba(0,0,0,0.45)] backdrop-blur-md select-none"
+                className="absolute top-2.5 right-3 z-30 flex items-center gap-1 px-2 py-1 rounded-xl bg-[#142b20]/95 border-2 border-[#f0b429]/75 shadow-[0_6px_18px_rgba(0,0,0,0.45)] backdrop-blur-md select-none"
                 onClick={(e) => e.stopPropagation()}
             >
                 <button
                     type="button"
                     onClick={() => updateFontPercent(fontPercent - 10)}
-                    disabled={fontPercent <= 70}
+                    disabled={fontPercent <= 60}
                     className="h-8 px-2.5 rounded-lg bg-white/15 hover:bg-white/25 disabled:opacity-35 text-white font-black text-xs sm:text-sm border-b-2 border-black/30 active:translate-y-0.5 transition-all cursor-pointer"
                     title="Yazıyı Küçült"
                 >
@@ -1568,11 +1731,26 @@ export function HtmlSlidePlayer({
                 </button>
                 <button
                     type="button"
-                    onClick={() => updateFontPercent(getDefaultZoomPercent())}
-                    className="h-8 w-8 rounded-lg bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] font-black border-b-2 border-[#b7791f] flex items-center justify-center active:translate-y-0.5 transition-all cursor-pointer"
-                    title="Varsayılan Boyuta Sıfırla"
+                    onClick={handleEnableAutoFit}
+                    className={cn(
+                        "h-8 px-2.5 rounded-lg font-black text-xs border-b-2 flex items-center gap-1 active:translate-y-0.5 transition-all cursor-pointer",
+                        autoFit
+                            ? "bg-[#ffd166] text-[#3d230d] border-[#c49218]"
+                            : "bg-white/15 hover:bg-white/25 text-white border-black/30"
+                    )}
+                    title="Slaytı Tek Ekrana Otomatik Sığdır"
                 >
-                    <RotateCcw className="w-3.5 h-3.5" />
+                    <Maximize className="w-3.5 h-3.5" />
+                    <span className="hidden sm:inline">Sığdır</span>
+                </button>
+                <button
+                    type="button"
+                    onClick={togglePlayerFullscreen}
+                    className="h-8 px-2.5 rounded-lg bg-[#2f7be8] hover:bg-[#3f8af5] text-white font-black text-xs border-b-2 border-[#1b4f9c] flex items-center gap-1 active:translate-y-0.5 transition-all cursor-pointer"
+                    title={isPlayerFullscreen ? "Tam Ekrandan Çık (ESC)" : "Tam Ekran"}
+                >
+                    {isPlayerFullscreen ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
+                    <span className="hidden sm:inline">{isPlayerFullscreen ? "Küçült" : "Tam Ekran"}</span>
                 </button>
             </div>
 

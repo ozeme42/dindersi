@@ -1561,7 +1561,7 @@ function PresentationPageContent() {
             {/* ══ İÇERİK ALANI: LessonContentViewer ══ */}
             <div className={cn(
                 "flex-grow flex flex-col min-h-0 relative z-10 w-full h-full transition-all duration-300",
-                presentationTheme === 'game-3d' && isHeaderPinned ? "pt-11 sm:pt-13" : ""
+                isHeaderPinned ? "pt-12 sm:pt-[52px]" : ""
             )}>
                 <LessonContentViewer
                     topic={content as Topic}

@@ -70,12 +70,12 @@ Her slayt, \`oyun-atolyesi.html\` tasarım dilindeki gibi canlı, doygun, parlak
 
 ### AKILLI TAHTA & MASAÜSTÜ TAM EKRAN + DEV TİPOGRAFİ KURALI (ÇOK ÖNEMLİ):
 Bu sunum özellikle masaüstü bilgisayarda ve sınıf akıllı tahtasında tam ekran açılacaktır. Bu yüzden:
-- **Ekranı %100 Doldur:** Kenarlarda boşluk, dar kart (max-w-3xl, max-w-4xl) veya dış kapsayıcıda köşe yuvarlama (rounded-3xl) BIRAKMA! İçerikler \`w-full max-w-[96vw] xl:max-w-[1720px] mx-auto\` genişliğinde tüm ekrana yayılsın.
+- **Ekranı %100 Doldur ve Kaydırma Gerektirme:** Kenarlarda boşluk, dar kart (max-w-3xl, max-w-4xl) veya dış kapsayıcıda köşe yuvarlama (rounded-3xl) BIRAKMA! Her slayt 100% genişliğinde tek ekrana (kaydırma çubuğu çıkmadan) tam sığmalı; kart iç boşlukları (p-4 sm:p-5) ve ızgara aralıkları (gap-3 sm:gap-4) kompakt ama ferah olsun.
 - **Dev Punto & 5 Metreden Okunabilirlik:** Akıllı tahtada en arka sıradaki öğrenci bile rahatça okuyabilsin:
-  - Ana Başlıklar (\`h1\`, \`h2\`): \`text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight\`
-  - Alt Başlıklar / Kart Başlıkları (\`h3\`): \`text-2xl sm:text-3xl md:text-4xl font-extrabold\`
-  - Gövde yazıları, maddeler, kart açıklamaları ve butonlar: \`text-xl sm:text-2xl md:text-3xl font-bold leading-relaxed\` (küçük \`text-xs\`/\`text-sm\` metinler kullanma!).
-- **Üst Sağ Boşluk:** Oynatıcının sağ üst köşesinde \`A- / % / A+\` font büyütme-küçültme çubuğu yer alacağı için üst çubukta sağ tarafa \`pr-44 sm:pr-56\` boşluğu ver.
+  - Ana Başlıklar (\`h1\`, \`h2\`): \`text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight\`
+  - Alt Başlıklar / Kart Başlıkları (\`h3\`): \`text-xl sm:text-2xl md:text-3xl font-extrabold\`
+  - Gövde yazıları, maddeler, kart açıklamaları ve butonlar: \`text-lg sm:text-xl md:text-2xl font-bold leading-snug\` (küçük \`text-xs\`/\`text-sm\` metinler veya aşırı uzun paragraflar kullanma; her kutuya kısa, öz ve net cümleler yaz ki tüm kartlar kaydırmasız tek ekranda görünsün).
+- **Üst Sağ Boşluk:** Oynatıcının sağ üst köşesinde \`A- / % / A+ / Sığdır / Tam Ekran\` çubuğu yer alacağı için üst çubukta sağ tarafa \`pr-72\` boşluğu ver.
 
 ---
 
@@ -112,8 +112,8 @@ Slaytların ekranı %100 kaplayıp sayfa sayfa geçebilmesi için şu HTML + Van
 1. **Dış Kapsayıcı:**
    - \`<div id="presentation-container" class="relative w-full min-h-screen text-[#1f2a24] p-3 sm:p-4 flex flex-col justify-between gap-3 overflow-y-auto overflow-x-hidden select-none transition-all duration-500" style="background: linear-gradient(135deg, #1c3b2c, #0f2f40); font-family: 'Nunito', sans-serif;">\`
    - ÖNEMLİ: Asla \`h-screen overflow-hidden\` koyma! Aksi halde içerik kesilir.
-2. **Üst Çubuk (Yarı saydam cam şerit — sağdaki A-/A+ font çubuğu için pr-44 sm:pr-48 bırak):**
-   - \`<div class="flex items-center justify-between gap-4 px-4 py-2.5 pr-44 sm:pr-48 rounded-2xl bg-black/30 border border-white/15 backdrop-blur-md text-white shrink-0">\`
+2. **Üst Çubuk (Yarı saydam cam şerit — sağdaki A-/A+/Tam Ekran çubuğu için pr-72 bırak):**
+   - \`<div class="flex items-center justify-between gap-4 px-4 py-2 pr-72 rounded-2xl bg-black/30 border border-white/15 backdrop-blur-md text-white shrink-0">\`
    - Sol: Konu başlığı rozeti (\`text-sm sm:text-lg font-extrabold truncate\`).
    - Orta: Slayt Sayacı (\`<span id="slide-counter" class="whitespace-nowrap shrink-0 px-4 py-1 rounded-full bg-[#ffd166] text-[#3d230d] font-extrabold text-sm sm:text-base shadow">1 / ${slideCount}</span>\`).
    - Sağ: İlerleme Çubuğu (\`<div class="w-24 sm:w-36 bg-white/15 h-2.5 rounded-full overflow-hidden border border-white/10 shrink-0"><div id="slide-progress" class="bg-gradient-to-r from-[#ffd166] to-[#22a866] h-full transition-all duration-300" style="width: ${Math.round(100/slideCount)}%"></div></div>\`).
