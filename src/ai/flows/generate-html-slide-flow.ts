@@ -110,15 +110,18 @@ ${slideCount >= 6 ? `
 ### ETKİLEŞİM VE MOTOR GEREKSİNİMLERİ (ÇOK ÖNEMLİ):
 Slaytların ekranı %100 kaplayıp sayfa sayfa geçebilmesi için şu HTML + Vanilla JS yapısını kur:
 1. **Dış Kapsayıcı:**
-   - \`<div id="presentation-container" class="relative w-full h-screen min-h-screen text-[#1f2a24] p-4 sm:p-6 md:p-8 flex flex-col justify-between overflow-hidden select-none transition-all duration-500" style="background: linear-gradient(135deg, #1c3b2c, #0f2f40); font-family: 'Nunito', sans-serif;">\`
-2. **Üst Çubuk (Yarı saydam cam şerit — sağda font çubuğu için pr-44 sm:pr-56 bırak):**
-   - \`<div class="flex items-center justify-between gap-4 px-5 py-3 pr-44 sm:pr-56 rounded-2xl bg-black/30 border border-white/15 backdrop-blur-md text-white shrink-0">\`
-   - Sol: Konu başlığı rozeti (\`text-base sm:text-xl font-extrabold\`).
-   - Orta: Slayt Sayacı (\`<span id="slide-counter" class="px-4 py-1 rounded-full bg-[#ffd166] text-[#3d230d] font-extrabold text-sm sm:text-lg shadow">1 / ${slideCount}</span>\`).
-   - Sağ: İlerleme Çubuğu (\`<div class="w-28 sm:w-40 bg-white/15 h-3 rounded-full overflow-hidden border border-white/10"><div id="slide-progress" class="bg-gradient-to-r from-[#ffd166] to-[#22a866] h-full transition-all duration-300" style="width: ${Math.round(100/slideCount)}%"></div></div>\`).
-3. **Slayt Alanı:**
-   - Ortadaki tüm alanı doldursun: \`<div class="flex-1 flex items-center justify-center w-full py-3 md:py-5 overflow-y-auto">\` içinde her slayt \`<div class="slide-page w-full max-w-[96vw] xl:max-w-[1720px] mx-auto" data-slide="0" data-bg="linear-gradient(135deg, #1c3b2c, #0f2f40)">...</div>\`, diğerleri \`hidden\`.
-   - Yazılar akıllı tahtada çok büyük ve net olsun (h1/h2: \`text-3xl sm:text-5xl md:text-6xl\`, kart başlıkları: \`text-2xl sm:text-3xl md:text-4xl\`, gövde: \`text-xl sm:text-2xl md:text-3xl\`).
+   - \`<div id="presentation-container" class="relative w-full min-h-screen text-[#1f2a24] p-3 sm:p-4 flex flex-col justify-between gap-3 overflow-y-auto overflow-x-hidden select-none transition-all duration-500" style="background: linear-gradient(135deg, #1c3b2c, #0f2f40); font-family: 'Nunito', sans-serif;">\`
+   - ÖNEMLİ: Asla \`h-screen overflow-hidden\` koyma! Aksi halde içerik kesilir.
+2. **Üst Çubuk (Yarı saydam cam şerit — sağdaki A-/A+ font çubuğu için pr-44 sm:pr-48 bırak):**
+   - \`<div class="flex items-center justify-between gap-4 px-4 py-2.5 pr-44 sm:pr-48 rounded-2xl bg-black/30 border border-white/15 backdrop-blur-md text-white shrink-0">\`
+   - Sol: Konu başlığı rozeti (\`text-sm sm:text-lg font-extrabold truncate\`).
+   - Orta: Slayt Sayacı (\`<span id="slide-counter" class="whitespace-nowrap shrink-0 px-4 py-1 rounded-full bg-[#ffd166] text-[#3d230d] font-extrabold text-sm sm:text-base shadow">1 / ${slideCount}</span>\`).
+   - Sağ: İlerleme Çubuğu (\`<div class="w-24 sm:w-36 bg-white/15 h-2.5 rounded-full overflow-hidden border border-white/10 shrink-0"><div id="slide-progress" class="bg-gradient-to-r from-[#ffd166] to-[#22a866] h-full transition-all duration-300" style="width: ${Math.round(100/slideCount)}%"></div></div>\`).
+3. **Slayt Alanı (KESİLME OLMADAN TÜM EKRANI KAPLAR):**
+   - \`<div class="flex-1 flex flex-col items-stretch justify-start w-full min-h-0 overflow-y-auto">\` içinde her slayt \`<div class="slide-page w-full flex-1 flex flex-col justify-center" data-slide="0" data-bg="linear-gradient(135deg, #1c3b2c, #0f2f40)">...</div>\`, diğerleri \`hidden\`.
+   - Slayt içindeki ana krem parşömen kart \`w-full flex-1 flex flex-col justify-center p-5 sm:p-8 rounded-[26px]\` olmalı; ortada küçük kutu değil, tüm genişliği ve yüksekliği kaplayan ferah bir sunum panosu olmalı!
+   - ÖNEMLİ: Orta alanda ASLA \`items-center\` veya \`overflow-hidden\` kullanma; içerik büyükse üst ve alt kısmı kesilmeden kaydırılabilsin.
+   - Yazılar akıllı tahtada 5 metreden okunacak kadar büyük ve net olsun (h1/h2: \`text-3xl sm:text-4xl md:text-5xl\`, kart başlıkları: \`text-2xl sm:text-3xl\`, gövde: \`text-lg sm:text-xl md:text-2xl\`).
 4. **Alt Kontrol Çubuğu:**
    - Sol: \`<button id="btn-prev" onclick="prevSlide()" class="px-6 py-3 rounded-2xl bg-white/15 hover:bg-white/25 border-b-4 border-black/30 text-white font-extrabold text-base sm:text-xl flex items-center gap-2 transition-all cursor-pointer active:translate-y-0.5">◀ Önceki</button>\`
    - Orta: Tıklanabilir Slayt Noktaları (Dots).

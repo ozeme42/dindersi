@@ -1287,19 +1287,19 @@ export function HtmlSlidePlayer({
     const isLightSlide = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
 
     const getDefaultZoomPercent = useCallback(() => {
-        if (fontSizeScale === 'huge' || fontSizeScale === 'xl') return 150;
-        if (fontSizeScale === 'lg') return 140;
-        if (fontSizeScale === 'xs') return 100;
-        return isTeacher ? 130 : 110;
+        if (fontSizeScale === 'huge' || fontSizeScale === 'xl') return 135;
+        if (fontSizeScale === 'lg') return 120;
+        if (fontSizeScale === 'xs') return 95;
+        return isTeacher ? 110 : 100;
     }, [fontSizeScale, isTeacher]);
 
     const [fontPercent, setFontPercent] = useState<number>(() => {
         if (typeof window !== 'undefined') {
             try {
-                const saved = window.localStorage.getItem('htmlSlideFontPercent');
+                const saved = window.localStorage.getItem('htmlSlideZoomV2');
                 if (saved) {
                     const parsed = parseInt(saved, 10);
-                    if (!Number.isNaN(parsed) && parsed >= 75 && parsed <= 220) {
+                    if (!Number.isNaN(parsed) && parsed >= 70 && parsed <= 200) {
                         return parsed;
                     }
                 }
@@ -1311,11 +1311,11 @@ export function HtmlSlidePlayer({
     });
 
     const updateFontPercent = useCallback((nextValue: number) => {
-        const clamped = Math.max(75, Math.min(220, nextValue));
+        const clamped = Math.max(70, Math.min(200, nextValue));
         setFontPercent(clamped);
         if (typeof window !== 'undefined') {
             try {
-                window.localStorage.setItem('htmlSlideFontPercent', String(clamped));
+                window.localStorage.setItem('htmlSlideZoomV2', String(clamped));
             } catch {
                 // yoksay
             }
@@ -1365,25 +1365,64 @@ export function HtmlSlidePlayer({
             width: 100% !important;
             max-width: 100% !important;
             min-height: 100vh !important;
+            height: auto !important;
             max-height: none !important;
             border-radius: 0 !important;
-            padding-top: 3.75rem !important;
-            padding-bottom: ${isTeacher ? '5rem' : '1.5rem'} !important;
+            border: 0 !important;
+            padding: 0.65rem 0.9rem ${isTeacher ? '3.5rem' : '0.85rem'} 0.9rem !important;
+            gap: 0.65rem !important;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: space-between !important;
+            overflow-y: auto !important;
+            overflow-x: hidden !important;
         }
-        #presentation-container .slide-page {
+        #presentation-container > div:first-child {
+            padding-right: 12.25rem !important;
+            min-height: 3rem !important;
+            flex-shrink: 0 !important;
+        }
+        #presentation-container > div:nth-child(2) {
+            flex: 1 1 auto !important;
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: stretch !important;
+            justify-content: flex-start !important;
             width: 100% !important;
-            max-width: min(96vw, 1720px) !important;
-            margin-left: auto !important;
-            margin-right: auto !important;
+            min-height: 0 !important;
+            overflow-y: auto !important;
+            padding: 0 !important;
+        }
+        #presentation-container > div:last-child {
+            flex-shrink: 0 !important;
+        }
+        #presentation-container .slide-page:not(.hidden) {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: auto 0 !important;
+            display: flex !important;
+            flex-direction: column !important;
+            justify-content: flex-start !important;
+        }
+        #presentation-container .slide-page:not(.hidden) > div {
+            width: 100% !important;
+            max-width: 100% !important;
+            flex: 1 1 auto !important;
+        }
+        #presentation-container #slide-counter {
+            white-space: nowrap !important;
+            flex-shrink: 0 !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
         }
         @media (min-width: 768px) {
             body > div:not(#presentation-container),
             body > main,
             body > section {
                 width: 100% !important;
-                max-width: min(96vw, 1720px) !important;
-                margin-left: auto !important;
-                margin-right: auto !important;
+                max-width: 100% !important;
+                flex: 1 1 auto !important;
             }
         }
         ::-webkit-scrollbar {
@@ -1455,7 +1494,7 @@ export function HtmlSlidePlayer({
         }
     </style>
 </head>
-<body class="${isLightSlide ? 'text-[#1f2a24]' : 'text-slate-100'} w-full min-h-screen flex flex-col items-stretch justify-center overflow-x-hidden">
+<body class="${isLightSlide ? 'text-[#1f2a24]' : 'text-slate-100'} w-full min-h-screen flex flex-col items-stretch justify-start overflow-x-hidden">
     ${content}
 </body>
 </html>`;
@@ -1503,26 +1542,26 @@ export function HtmlSlidePlayer({
         <div className={cn("relative w-full h-full overflow-hidden transition-colors", isLightSlide ? "bg-[#f3ead2]" : "bg-[#1c3b2c]")}>
             {/* Akıllı Tahta & Masaüstü İçin Font Büyütme / Küçültme Kontrol Çubuğu */}
             <div
-                className="absolute top-2.5 right-3 sm:top-3 sm:right-4 z-30 flex items-center gap-1.5 px-2.5 py-1.5 rounded-2xl bg-[#142b20]/90 border-2 border-[#f0b429]/60 shadow-[0_6px_20px_rgba(0,0,0,0.4)] backdrop-blur-md select-none"
+                className="absolute top-3.5 right-4 z-30 flex items-center gap-1 px-2 py-1 rounded-xl bg-[#142b20]/95 border-2 border-[#f0b429]/70 shadow-[0_6px_18px_rgba(0,0,0,0.45)] backdrop-blur-md select-none"
                 onClick={(e) => e.stopPropagation()}
             >
                 <button
                     type="button"
-                    onClick={() => updateFontPercent(fontPercent - 15)}
-                    disabled={fontPercent <= 75}
-                    className="h-9 sm:h-10 px-3 rounded-xl bg-white/15 hover:bg-white/25 disabled:opacity-35 text-white font-black text-sm sm:text-base border-b-2 border-black/30 active:translate-y-0.5 transition-all cursor-pointer"
+                    onClick={() => updateFontPercent(fontPercent - 10)}
+                    disabled={fontPercent <= 70}
+                    className="h-8 px-2.5 rounded-lg bg-white/15 hover:bg-white/25 disabled:opacity-35 text-white font-black text-xs sm:text-sm border-b-2 border-black/30 active:translate-y-0.5 transition-all cursor-pointer"
                     title="Yazıyı Küçült"
                 >
                     A-
                 </button>
-                <span className="min-w-[3.25rem] text-center font-black text-xs sm:text-sm text-[#ffd166] tabular-nums">
+                <span className="min-w-[2.9rem] text-center font-black text-xs text-[#ffd166] tabular-nums">
                     %{fontPercent}
                 </span>
                 <button
                     type="button"
-                    onClick={() => updateFontPercent(fontPercent + 15)}
-                    disabled={fontPercent >= 220}
-                    className="h-9 sm:h-10 px-3 rounded-xl bg-[#22a866] hover:bg-[#27bc74] disabled:opacity-35 text-white font-black text-sm sm:text-base border-b-2 border-[#12663d] active:translate-y-0.5 transition-all cursor-pointer"
+                    onClick={() => updateFontPercent(fontPercent + 10)}
+                    disabled={fontPercent >= 200}
+                    className="h-8 px-2.5 rounded-lg bg-[#22a866] hover:bg-[#27bc74] disabled:opacity-35 text-white font-black text-xs sm:text-sm border-b-2 border-[#12663d] active:translate-y-0.5 transition-all cursor-pointer"
                     title="Yazıyı Büyüt"
                 >
                     A+
@@ -1530,10 +1569,10 @@ export function HtmlSlidePlayer({
                 <button
                     type="button"
                     onClick={() => updateFontPercent(getDefaultZoomPercent())}
-                    className="h-9 sm:h-10 w-9 sm:w-10 rounded-xl bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] font-black border-b-2 border-[#b7791f] flex items-center justify-center active:translate-y-0.5 transition-all cursor-pointer"
+                    className="h-8 w-8 rounded-lg bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] font-black border-b-2 border-[#b7791f] flex items-center justify-center active:translate-y-0.5 transition-all cursor-pointer"
                     title="Varsayılan Boyuta Sıfırla"
                 >
-                    <RotateCcw className="w-4 h-4" />
+                    <RotateCcw className="w-3.5 h-3.5" />
                 </button>
             </div>
 
