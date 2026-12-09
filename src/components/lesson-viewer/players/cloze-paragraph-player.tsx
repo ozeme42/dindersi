@@ -346,31 +346,31 @@ export function ClozeParagraphPlayer({
     // Dinamik Font Boyutu Hesaplayıcıları
     const getParagraphTextClass = () => {
         switch (fontLevel) {
-            case 0: return "text-base sm:text-lg md:text-xl leading-[1.75]";
-            case 1: return "text-lg sm:text-xl md:text-2xl lg:text-[1.7rem] leading-[1.75]";
-            case 2: return "text-xl sm:text-2xl md:text-3xl lg:text-[2.15rem] leading-[1.8]";
-            case 3: return "text-2xl sm:text-3xl md:text-4xl lg:text-[2.6rem] leading-[1.85]";
-            default: return "text-lg sm:text-xl md:text-2xl lg:text-[1.7rem] leading-[1.75]";
+            case 0: return "text-base sm:text-xl md:text-2xl lg:text-[1.7rem] leading-[1.75]";
+            case 1: return "text-lg sm:text-2xl md:text-[1.8rem] lg:text-[2.2rem] xl:text-[2.4rem] leading-[1.75]";
+            case 2: return "text-xl sm:text-3xl md:text-[2.25rem] lg:text-[2.75rem] xl:text-[3rem] leading-[1.8]";
+            case 3: return "text-2xl sm:text-4xl md:text-[2.7rem] lg:text-[3.25rem] xl:text-[3.5rem] leading-[1.85]";
+            default: return "text-lg sm:text-2xl md:text-[1.8rem] lg:text-[2.2rem] xl:text-[2.4rem] leading-[1.75]";
         }
     };
 
     const getPlacedWordTextClass = () => {
         switch (fontLevel) {
-            case 0: return "text-sm sm:text-base md:text-lg px-3 py-1";
-            case 1: return "text-base sm:text-lg md:text-xl lg:text-2xl px-4 py-1 sm:px-5 sm:py-1.5";
-            case 2: return "text-lg sm:text-xl md:text-2xl lg:text-3xl px-5 py-1.5 sm:px-6 sm:py-2";
-            case 3: return "text-xl sm:text-2xl md:text-3xl lg:text-4xl px-6 py-2 sm:px-7 sm:py-2.5";
-            default: return "text-base sm:text-lg md:text-xl lg:text-2xl px-4 py-1 sm:px-5 sm:py-1.5";
+            case 0: return "text-sm sm:text-lg md:text-xl lg:text-2xl px-3.5 py-1 md:px-4 md:py-1.5";
+            case 1: return "text-base sm:text-xl md:text-2xl lg:text-[1.85rem] px-4 py-1 sm:px-5 sm:py-1.5 md:px-6 md:py-2";
+            case 2: return "text-lg sm:text-2xl md:text-[1.9rem] lg:text-[2.35rem] px-5 py-1.5 sm:px-6 sm:py-2 md:px-7 md:py-2.5";
+            case 3: return "text-xl sm:text-3xl md:text-[2.3rem] lg:text-[2.8rem] px-6 py-2 sm:px-7 sm:py-2.5 md:px-8 md:py-3";
+            default: return "text-base sm:text-xl md:text-2xl lg:text-[1.85rem] px-4 py-1 sm:px-5 sm:py-1.5 md:px-6 md:py-2";
         }
     };
 
     const getAvailableTileClass = () => {
         switch (fontLevel) {
-            case 0: return "px-4 py-1.5 sm:px-5 sm:py-2 text-sm sm:text-base";
-            case 1: return "px-5 py-2 sm:px-7 sm:py-2.5 text-base sm:text-lg md:text-xl";
-            case 2: return "px-6 py-2.5 sm:px-8 sm:py-3 text-lg sm:text-xl md:text-2xl";
-            case 3: return "px-7 py-3 sm:px-9 sm:py-3.5 text-xl sm:text-2xl md:text-3xl";
-            default: return "px-5 py-2 sm:px-7 sm:py-2.5 text-base sm:text-lg md:text-xl";
+            case 0: return "px-4 py-1.5 sm:px-5 sm:py-2 md:px-6 md:py-2.5 text-sm sm:text-base md:text-xl";
+            case 1: return "px-5 py-2 sm:px-7 sm:py-2.5 md:px-8 md:py-3 text-base sm:text-lg md:text-2xl lg:text-[1.6rem]";
+            case 2: return "px-6 py-2.5 sm:px-8 sm:py-3 md:px-9 md:py-3.5 text-lg sm:text-xl md:text-[1.7rem] lg:text-[1.95rem]";
+            case 3: return "px-7 py-3 sm:px-9 sm:py-3.5 md:px-10 md:py-4 text-xl sm:text-2xl md:text-[2rem] lg:text-[2.25rem]";
+            default: return "px-5 py-2 sm:px-7 sm:py-2.5 md:px-8 md:py-3 text-base sm:text-lg md:text-2xl lg:text-[1.6rem]";
         }
     };
 
@@ -421,7 +421,7 @@ export function ClozeParagraphPlayer({
                             {/* Sol Numara Rozeti */}
                             <div
                                 className={cn(
-                                    "w-10 h-10 sm:w-12 sm:h-12 rounded-2xl flex items-center justify-center font-black text-lg sm:text-2xl shrink-0 tabular-nums transition-all shadow-[0_3px_0_rgba(0,0,0,0.18)]",
+                                    "w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-2xl flex items-center justify-center font-black text-lg sm:text-2xl md:text-3xl shrink-0 tabular-nums transition-all shadow-[0_3px_0_rgba(0,0,0,0.18)]",
                                     rowSolved
                                         ? "bg-[#1f8a5a] text-white"
                                         : rowHasBatchError || rowHasWrongAttempt
@@ -483,14 +483,14 @@ export function ClozeParagraphPlayer({
                                                 ) : (
                                                     <span
                                                         className={cn(
-                                                            "inline-flex items-center justify-center min-w-[120px] sm:min-w-[165px] h-10 sm:h-12 px-3.5 sm:px-4 rounded-xl sm:rounded-2xl border-[2.5px] border-dashed font-black text-center transition-all",
+                                                            "inline-flex items-center justify-center min-w-[120px] sm:min-w-[165px] md:min-w-[195px] lg:min-w-[225px] h-10 sm:h-12 md:h-14 px-3.5 sm:px-4 md:px-5 rounded-xl sm:rounded-2xl border-[2.5px] border-dashed font-black text-center transition-all",
                                                             isWrongAttempt && "border-[#c8323a] bg-[#fdecec] text-[#c8323a] ring-4 ring-[#c8323a]/35 animate-shake",
                                                             !isWrongAttempt && isTargetSlot && "border-[#d97706] bg-[#f1e2bf] text-[#1c3b2c] ring-4 ring-[#f0b429]/50 scale-105",
                                                             !isWrongAttempt && !isTargetSlot && isTargetTileReady && "border-[#2f6b45] bg-[#e6f1ea] text-[#1c3b2c]",
                                                             !isWrongAttempt && !isTargetSlot && !isTargetTileReady && "border-[#2f6b45]/45 bg-white text-[#5d6b62] hover:border-[#2f6b45] hover:bg-[#f4f2ea]"
                                                         )}
                                                     >
-                                                        <span className="text-xs sm:text-sm md:text-base font-extrabold tracking-wide">
+                                                        <span className="text-xs sm:text-sm md:text-lg lg:text-xl font-extrabold tracking-wide">
                                                             [{slotId}] Boşluk
                                                         </span>
                                                         {showHints && blankItem?.hint && (
@@ -719,11 +719,11 @@ export function ClozeParagraphPlayer({
                 {/* ══ 2. ÜST KELİME / KAVRAM KARTLARI TEPSİSİ ══ */}
                 <div className="shrink-0 w-full rounded-2xl sm:rounded-3xl border-2 border-[#d8c08a] bg-[#f1e2bf] text-[#1f2a24] px-4 py-2.5 sm:px-6 sm:py-3.5 shadow-[0_5px_0_rgba(0,0,0,0.22)] flex flex-col gap-2.5">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                        <span className="text-xs sm:text-sm font-black text-[#1c3b2c] flex items-center gap-2">
-                            <span className="px-2.5 py-0.5 rounded-full bg-[#2f6b45] text-white text-[11px] font-black">
+                        <span className="text-xs sm:text-sm md:text-base font-black text-[#1c3b2c] flex items-center gap-2">
+                            <span className="px-2.5 py-0.5 rounded-full bg-[#2f6b45] text-white text-[11px] md:text-xs font-black">
                                 YERLEŞTİRİLECEK KAVRAMLAR
                             </span>
-                            <span className="text-xs font-extrabold text-[#5d6b62]">
+                            <span className="text-xs md:text-sm font-extrabold text-[#5d6b62]">
                                 {availableTiles.length > 0
                                     ? `(${availableTiles.length} kavram kaldı)`
                                     : '🎉 Tüm kavramlar yerleştirildi!'}
@@ -746,7 +746,7 @@ export function ClozeParagraphPlayer({
                     </div>
 
                     {availableTiles.length > 0 && (
-                        <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 max-h-[145px] sm:max-h-[175px] overflow-y-auto py-1">
+                        <div className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5 md:gap-4 max-h-[145px] sm:max-h-[175px] md:max-h-[225px] lg:max-h-[250px] overflow-y-auto py-1">
                             <AnimatePresence>
                                 {availableTiles.map(tile => {
                                     const isSelected = selectedTileId === tile.id;
