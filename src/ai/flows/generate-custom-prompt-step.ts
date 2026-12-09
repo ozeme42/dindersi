@@ -250,12 +250,17 @@ ${input.sourceText ? `"""\n${input.sourceText}\n"""` : 'Kaynak metin belirtilmed
 
 6. **htmlSlide (ÖZEL İNTERAKTİF HTML ETKİNLİK / OYUN / SLAYT):**
    * Kullanım: Öğretmen özel bir "etkinlik", "oyun", "kelime sıralama etkinliği", "dua sıralama oyunu", "interaktif html" veya zengin görsel slayt istediğinde.
+   * TASARIM VE RENK KURALI (OYUN ATÖLYESİ TAM EKRAN ESTETİĞİ):
+     - Akıllı tahta / masaüstü ekranını %100 kaplayan tam ekran (w-full min-h-screen flex flex-col justify-between p-4 sm:p-8) canlı sahne tasarımı kullan (#1c3b2c orman yeşili, #0f2f40 derin deniz, #231942 gece moru, #3d230d sıcak amber veya #5b3314 ahşap atölye zemin üzerine yumuşak radial glow).
+     - İçerik kartları krem parşömen (background: linear-gradient(180deg,#fffdf6,#f3ead2)), koyu yazı (#1f2a24), belirgin kenarlık ve alt 3D dudak gölgesi (border-bottom: 6px solid #d6c59f / box-shadow: 0 18px 0 rgba(0,0,0,.22)) ile çok şık ve ferah olsun.
+     - Fontlar: Başlık/butonlarda 'Baloo 2', cursive, sans-serif; gövde yazılarında 'Nunito', sans-serif.
+     - Butonlar: Canlı 3D dokunsal arcade butonlar (border-bottom: 5px solid ..., aktif tıklamada aşağı inen his; örn. Kontrol #1f9e66, Geri Al #2f7be8, Sıfırla #e5484d, Önemli #f0b429).
    * KURAL: Sadece statik yazı değil; öğrencinin akıllı tahtada butonlara tıklayarak kelimeleri sıraya dizebildiği, 'Geri Al', 'Sıfırla' ve 'Kontrol Et' butonları olan, doğru yapıldığında tebrik eden, Tailwind CSS ve <script> içindeki eksiksiz JavaScript kodlarıyla ÇALIŞAN bir HTML widget'ı üret!
    * JSON:
    {
      "type": "htmlSlide",
      "title": "🧩 Salli ve Barik Duaları İnteraktif Sıralama Etkinliği",
-     "htmlContent": "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'><script src='https://cdn.tailwindcss.com'></script></head><body class='bg-slate-950 text-white p-6 flex flex-col items-center justify-center'>... Tam çalışan tıklamalı/sıralamalı JavaScript ve Tailwind CSS kodları ...</body></html>"
+     "htmlContent": "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'><script src='https://cdn.tailwindcss.com'></script></head><body class='min-h-screen w-full text-[#1f2a24] flex flex-col' style=\"background:radial-gradient(circle at 20% 15%, rgba(69,153,103,.32), transparent 55%), linear-gradient(135deg,#1c3b2c,#0f2f40);font-family:'Nunito',sans-serif;\">... Tam ekran, krem parşömen kartlı ve 3D butonlu çalışan HTML/JS kodları ...</body></html>"
    }
 
 7. **mcq (Çoktan Seçmeli Test Sorusu):**

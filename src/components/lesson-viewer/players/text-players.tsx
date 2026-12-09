@@ -19,6 +19,7 @@ import type {
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
 import { playSound } from '@/lib/audio-service';
+import { OYUN_ATOLYESI_ARENA_PALETTES, OYUN_ATOLYESI_OPTION_TILES } from '@/lib/oyun-atolyesi-palettes';
 
 const useTeacherMode = () => {
     const { user } = useAuth();
@@ -1447,42 +1448,30 @@ export function ProcessFlowPlayer({
     };
 
     const stepsList = step.steps || [];
-
-    const STEP_GRADIENTS = [
-        { active: 'from-blue-600 to-indigo-600 border-blue-400 text-white shadow-blue-500/40', badge: 'bg-blue-500/20 text-blue-300 border-blue-400/40' },
-        { active: 'from-emerald-600 to-teal-600 border-emerald-400 text-white shadow-emerald-500/40', badge: 'bg-emerald-500/20 text-emerald-300 border-emerald-400/40' },
-        { active: 'from-amber-600 to-orange-600 border-amber-400 text-white shadow-amber-500/40', badge: 'bg-amber-500/20 text-amber-300 border-amber-400/40' },
-        { active: 'from-purple-600 to-pink-600 border-purple-400 text-white shadow-purple-500/40', badge: 'bg-purple-500/20 text-purple-300 border-purple-400/40' },
-        { active: 'from-rose-600 to-red-600 border-rose-400 text-white shadow-rose-500/40', badge: 'bg-rose-500/20 text-rose-300 border-rose-400/40' },
-    ];
+    const activePalette = OYUN_ATOLYESI_ARENA_PALETTES[activeStepIndex % OYUN_ATOLYESI_ARENA_PALETTES.length];
 
     return (
-        <div className={cn(
-            "w-full h-full flex flex-col items-center justify-start p-3 md:p-5 pb-20 select-none max-w-5xl mx-auto overflow-y-auto",
-            isFullscreen ? "py-4 pb-20" : "py-2.5 pb-20"
-        )}>
+        <div
+            className={cn(
+                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-3 sm:gap-4 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] select-none overflow-hidden shadow-2xl transition-colors duration-500",
+                activePalette.arenaBg,
+                activePalette.arenaBorder
+            )}
+            style={{ backgroundImage: `radial-gradient(circle at 18% 12%, ${activePalette.glowColor}, transparent 55%)` }}
+        >
             {/* ══ BAŞLIK ROZETİ VE SIRALI TAHMİN KONTROLÜ ══ */}
-            <div className="flex flex-wrap items-center justify-center gap-2.5 mb-3 md:mb-4">
-                {isSketchnote ? (
-                    <div className="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#fefce8] border-[2.5px] border-[#1e293b] text-[#1e293b] text-base md:text-lg font-['Caveat',cursive] font-bold shadow-[3px_3px_0_#1e293b]">
-                        <Compass className="w-5 h-5 text-amber-600" />
-                        <span>🪜 {step.title || 'Adım Adım Yol Haritası & Süreç'}</span>
-                    </div>
-                ) : (
-                    <motion.div 
-                        initial={{ opacity: 0, y: -15 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        className={cn(
-                            "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-2 text-xs md:text-sm font-black uppercase tracking-wider shadow-sm backdrop-blur-xl",
-                            isLightTheme
-                                ? "bg-blue-50 border-blue-300 text-blue-800"
-                                : "bg-gradient-to-r from-blue-500/20 via-indigo-500/20 to-purple-500/20 border-blue-400/40 text-blue-200"
-                        )}
-                    >
-                        <Compass className={cn("w-4 h-4", isLightTheme ? "text-blue-600" : "text-blue-300")} />
-                        <span>{step.title || '🪜 Adım Adım Yol Haritası & Süreç'}</span>
-                    </motion.div>
-                )}
+            <div className={cn(
+                "flex flex-wrap items-center justify-between gap-2.5 px-4 py-2.5 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
+                activePalette.headerBg,
+                activePalette.headerBorder
+            )}>
+                <div className={cn(
+                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow",
+                    activePalette.pillClass
+                )}>
+                    <Compass className="w-4 h-4 shrink-0" />
+                    <span>{step.title || '🪜 Adım Adım Yol Haritası & Süreç'}</span>
+                </div>
 
                 {stepsList.length > 1 && (
                     <button
@@ -1496,14 +1485,10 @@ export function ProcessFlowPlayer({
                             });
                         }}
                         className={cn(
-                            "px-3.5 py-1.5 rounded-full text-xs font-black border transition-all cursor-pointer",
+                            "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[4px] transition-all cursor-pointer active:translate-y-0.5",
                             sequentialLock
-                                ? "bg-amber-400 text-slate-950 border-amber-500 shadow"
-                                : isSketchnote
-                                    ? "bg-white hover:bg-slate-100 text-slate-800 border-slate-400 font-['Patrick_Hand',cursive] text-sm"
-                                    : isLightTheme
-                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
-                                        : "bg-white/10 hover:bg-white/20 text-slate-200 border-white/20"
+                                ? "bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] border-[#b7791f]"
+                                : "bg-white/15 hover:bg-white/25 text-white border-white/25 border-b-black/30"
                         )}
                         title="Sonraki adım başlıklarını gizleyip sınıfa tahmin ettirin"
                     >
@@ -1513,44 +1498,34 @@ export function ProcessFlowPlayer({
             </div>
 
             {/* ══ STEPPER ÜST SEÇİCİ (Yatay Adım Çizgisi) ══ */}
-            <div className="w-full flex items-center justify-between gap-2 overflow-x-auto pb-3 mb-4">
+            <div className="w-full flex items-center justify-between gap-2.5 overflow-x-auto py-1 shrink-0">
                 {stepsList.map((item, idx) => {
                     const isCurrent = idx === activeStepIndex;
                     const isPassed = idx < activeStepIndex;
                     const isLockedFuture = sequentialLock && idx > highestUnlockedIdx;
                     const isUnlockableNext = sequentialLock && idx === highestUnlockedIdx + 1;
-                    const style = STEP_GRADIENTS[idx % STEP_GRADIENTS.length];
+                    const tileStyle = OYUN_ATOLYESI_OPTION_TILES[idx % OYUN_ATOLYESI_OPTION_TILES.length];
                     return (
-                        <div key={idx} className="flex-1 min-w-[120px] flex flex-col items-center">
+                        <div key={idx} className="flex-1 min-w-[130px] flex flex-col items-center">
                             <button
                                 onClick={() => handleSelectStep(idx)}
                                 className={cn(
-                                    "w-full p-2.5 sm:p-3.5 rounded-2xl border-2 transition-all flex items-center justify-center gap-2 shadow-md",
+                                    "w-full p-2.5 sm:p-3.5 rounded-2xl border-2 border-b-[5px] transition-all flex items-center justify-center gap-2 shadow-md",
                                     (isLockedFuture && !isUnlockableNext) ? "cursor-not-allowed opacity-50" : "cursor-pointer",
-                                    isSketchnote
-                                        ? (isCurrent
-                                            ? "bg-[#e0f2fe] border-[2.5px] border-[#0284c7] text-[#0369a1] shadow-[3px_3px_0_#0284c7] scale-105 font-['Patrick_Hand',cursive] font-bold"
-                                            : isPassed
-                                                ? "bg-[#f0fdf4] border-[2px] border-[#16a34a] text-[#15803d] font-['Patrick_Hand',cursive]"
-                                                : "bg-white border-[2px] border-slate-300 text-slate-700 hover:border-slate-800 font-['Patrick_Hand',cursive]")
-                                        : (isCurrent
-                                            ? `bg-gradient-to-r ${style.active} scale-105 shadow-lg`
-                                            : isPassed
-                                                ? (isLightTheme
-                                                    ? "bg-emerald-50 border-emerald-400 text-emerald-800 hover:bg-emerald-100"
-                                                    : "bg-slate-800/80 border-emerald-500/40 text-emerald-300 hover:bg-slate-800")
-                                                : isLightTheme
-                                                    ? "bg-white border-slate-300 text-slate-700 hover:border-slate-500"
-                                                    : "bg-slate-900/85 border-white/15 text-slate-300 hover:border-white/40")
+                                    isCurrent
+                                        ? cn(tileStyle.card, "scale-[1.03] ring-2 ring-[#ffd166]")
+                                        : isPassed
+                                            ? "bg-[#22a866] border-[#6ee7b7]/60 border-b-[#12663d] text-white"
+                                            : "bg-white/15 hover:bg-white/25 border-white/25 border-b-black/35 text-white"
                                 )}
                             >
                                 <span className={cn(
-                                    "w-6 h-6 rounded-full flex items-center justify-center font-black text-xs shrink-0",
-                                    isSketchnote ? "bg-black/10 text-slate-900" : isLightTheme && !isCurrent ? "bg-slate-200 text-slate-800" : "bg-black/25 text-white"
+                                    "w-7 h-7 rounded-xl flex items-center justify-center font-black text-xs shrink-0 border",
+                                    isCurrent ? tileStyle.badge : "bg-black/25 border-white/25 text-white"
                                 )}>
-                                    {isPassed ? <Check className="w-3.5 h-3.5" /> : idx + 1}
+                                    {isPassed ? <Check className="w-4 h-4" /> : idx + 1}
                                 </span>
-                                <span className="font-bold text-xs truncate">
+                                <span className="font-black text-xs sm:text-sm truncate">
                                     {isLockedFuture ? `Adım ${idx + 1} (?)` : item.title}
                                 </span>
                             </button>
@@ -1559,104 +1534,65 @@ export function ProcessFlowPlayer({
                 })}
             </div>
 
-            {/* ══ AKTİF ADIM DETAY KARTI ══ */}
+            {/* ══ AKTİF ADIM DETAY PARŞÖMEN KARTI ══ */}
             {stepsList[activeStepIndex] && (
                 <motion.div
                     key={activeStepIndex}
-                    initial={{ opacity: 0, scale: 0.96 }}
+                    initial={{ opacity: 0, scale: 0.97 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.25 }}
+                    transition={{ duration: 0.22 }}
                     className={cn(
-                        "relative w-full rounded-3xl p-6 sm:p-8 md:p-10 text-left overflow-hidden min-h-[220px] flex flex-col justify-between",
-                        isSketchnote
-                            ? "border-[3px] border-[#1e293b] bg-white shadow-[6px_6px_0_#1e293b]"
-                            : isLightTheme
-                                ? "border-2 border-blue-200 bg-white shadow-xl"
-                                : "border-2 border-white/15 bg-slate-900/95 shadow-2xl backdrop-blur-2xl"
+                        "relative w-full flex-1 rounded-[28px] border-[3px] p-6 sm:p-8 md:p-10 text-left overflow-y-auto flex flex-col justify-between transition-all",
+                        activePalette.cardBg,
+                        activePalette.cardBorder,
+                        activePalette.cardShadow
                     )}
                 >
-                    {!isSketchnote && (
-                        <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500" />
-                    )}
-                    
-                    <div>
-                        {isSketchnote ? (
-                            <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-[#fefce8] border-2 border-[#ca8a04] text-[#854d0e] font-['Patrick_Hand',cursive] text-sm font-bold shadow-[2px_2px_0_#ca8a04] mb-3">
-                                <span>📍 Adım {activeStepIndex + 1} / {stepsList.length}</span>
-                            </div>
-                        ) : (
-                            <div className={cn(
-                                "inline-flex items-center gap-2 px-3.5 py-1 rounded-xl border text-xs font-black uppercase tracking-wider mb-4",
-                                isLightTheme
-                                    ? "bg-blue-50 border-blue-200 text-blue-700"
-                                    : "bg-blue-500/20 border-blue-400/35 text-blue-300"
-                            )}>
-                                <span>ADIM {activeStepIndex + 1} / {stepsList.length}</span>
-                            </div>
-                        )}
+                    <div className="my-auto">
+                        <div className={cn(
+                            "inline-flex items-center gap-2 px-4 py-1 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider mb-4",
+                            activePalette.pillClass
+                        )}>
+                            <span>📍 ADIM {activeStepIndex + 1} / {stepsList.length}</span>
+                        </div>
 
                         <h3 className={cn(
-                            "text-2xl md:text-3xl font-black mb-3",
-                            isSketchnote ? "font-['Caveat',cursive] text-[#0f172a] text-3xl md:text-4xl" :
-                            isLightTheme ? "text-slate-900" : "text-white"
+                            "font-black mb-4 text-[#1f2a24] tracking-tight",
+                            isTeacher ? "text-3xl sm:text-4xl md:text-5xl" : "text-2xl sm:text-3xl"
                         )}>
                             {stepsList[activeStepIndex].title}
                         </h3>
 
                         <div
                             className={cn(
-                                "font-bold leading-relaxed [&_mark]:px-1.5 [&_mark]:py-0.5 [&_mark]:rounded-sm",
-                                isSketchnote 
-                                    ? "font-['Patrick_Hand',cursive] text-slate-800 text-xl md:text-2xl [&_mark]:bg-[#fef08a] [&_mark]:text-[#854d0e]" 
-                                    : isLightTheme
-                                        ? cn("text-slate-700 [&_mark]:bg-amber-200 [&_mark]:text-slate-900", getDescFontSize())
-                                        : cn("text-slate-100 [&_mark]:bg-amber-400 [&_mark]:text-slate-950 [&_strong]:text-amber-300", getDescFontSize())
+                                "font-bold leading-relaxed text-[#2c3a32] [&_mark]:px-2 [&_mark]:py-0.5 [&_mark]:rounded-md [&_mark]:bg-[#ffd166] [&_mark]:text-[#3d230d] [&_strong]:text-[#142b20]",
+                                getDescFontSize()
                             )}
                             dangerouslySetInnerHTML={{ __html: stepsList[activeStepIndex].description || '' }}
                         />
                     </div>
 
                     {/* Gezinme Butonları */}
-                    {isSketchnote ? (
-                        <div className="flex items-center justify-between border-t-2 border-slate-200 pt-4 mt-6">
-                            <Button
-                                variant="outline"
-                                onClick={handlePrevStep}
-                                disabled={activeStepIndex === 0}
-                                className="rounded-xl font-['Patrick_Hand',cursive] font-bold text-base border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b] bg-white hover:bg-slate-100 text-[#1e293b]"
-                            >
-                                <ArrowLeft className="w-4 h-4 mr-2" /> Önceki Adım
-                            </Button>
-                            <Button
-                                onClick={handleNextStep}
-                                disabled={activeStepIndex === stepsList.length - 1}
-                                className="rounded-xl font-['Patrick_Hand',cursive] font-bold text-base border-2 border-[#1e293b] shadow-[2px_2px_0_#1e293b] bg-[#e0f2fe] hover:bg-[#bae6fd] text-[#0369a1]"
-                            >
-                                Sıradaki Adım <ArrowRight className="w-4 h-4 ml-2" />
-                            </Button>
-                        </div>
-                    ) : (
-                        <div className={cn("flex items-center justify-between border-t pt-4 mt-6", isLightTheme ? "border-slate-200" : "border-white/10")}>
-                            <Button
-                                variant="outline"
-                                onClick={handlePrevStep}
-                                disabled={activeStepIndex === 0}
-                                className={cn(
-                                    "rounded-xl font-bold",
-                                    !isLightTheme && "bg-white/10 border-white/20 text-white hover:bg-white/20"
-                                )}
-                            >
-                                <ArrowLeft className="w-4 h-4 mr-2" /> Önceki Adım
-                            </Button>
-                            <Button
-                                onClick={handleNextStep}
-                                disabled={activeStepIndex === stepsList.length - 1}
-                                className="bg-blue-600 hover:bg-blue-500 text-white rounded-xl font-bold"
-                            >
-                                Sıradaki Adım <ArrowRight className="w-4 h-4 ml-2" />
-                            </Button>
-                        </div>
-                    )}
+                    <div className="flex items-center justify-between border-t-2 border-[#e2d3ae] pt-5 mt-6 shrink-0">
+                        <Button
+                            variant="outline"
+                            onClick={handlePrevStep}
+                            disabled={activeStepIndex === 0}
+                            className="rounded-2xl font-black text-sm sm:text-base px-5 py-5 bg-white hover:bg-[#f3ead2] text-[#1f2a24] border-2 border-[#c9b07a] border-b-[5px] cursor-pointer disabled:opacity-40"
+                        >
+                            <ArrowLeft className="w-4 h-4 mr-2" /> Önceki Adım
+                        </Button>
+                        <Button
+                            onClick={handleNextStep}
+                            disabled={activeStepIndex === stepsList.length - 1}
+                            className={cn(
+                                "rounded-2xl font-black text-sm sm:text-base px-6 py-5 border-2 border-b-[5px] cursor-pointer disabled:opacity-40",
+                                activePalette.nextBtnClass
+                            )}
+                        >
+                            Sıradaki Adım <ArrowRight className="w-4 h-4 ml-2" />
+                        </Button>
+                    </div>
                 </motion.div>
             )}
         </div>
@@ -1713,47 +1649,35 @@ export function ConceptMatrixPlayer({
         }
     };
 
-    const SKETCHNOTE_QUADRANTS = [
+    const OYUN_QUADRANT_STYLES = [
         {
-            border: 'border-[#ca8a04]',
-            bg: 'bg-[#fefce8]',
-            badge: 'bg-[#fef08a] text-[#854d0e] border border-[#ca8a04]',
-            text: 'text-slate-800 font-[\'Patrick_Hand\',cursive] [&_mark]:bg-[#fef08a] text-lg sm:text-xl',
-            shadow: 'shadow-[4px_4px_0_#ca8a04]'
+            border: 'border-[#2f7be8]',
+            bg: 'bg-gradient-to-b from-[#f8fbff] to-[#e5effe]',
+            badge: 'bg-[#2f7be8] text-white border-[#1e40af]',
+            text: 'text-[#13294b] [&_strong]:text-[#1e40af]',
+            shadow: 'shadow-[0_8px_0_#1e40af,0_18px_30px_rgba(0,0,0,0.3)]',
         },
         {
-            border: 'border-[#0284c7]',
-            bg: 'bg-[#e0f2fe]',
-            badge: 'bg-[#bae6fd] text-[#0369a1] border border-[#0284c7]',
-            text: 'text-slate-800 font-[\'Patrick_Hand\',cursive] [&_mark]:bg-[#fef08a] text-lg sm:text-xl',
-            shadow: 'shadow-[4px_4px_0_#0284c7]'
+            border: 'border-[#1f9e66]',
+            bg: 'bg-gradient-to-b from-[#f6fef9] to-[#e1f6eb]',
+            badge: 'bg-[#1f9e66] text-white border-[#12663d]',
+            text: 'text-[#142b20] [&_strong]:text-[#12663d]',
+            shadow: 'shadow-[0_8px_0_#12663d,0_18px_30px_rgba(0,0,0,0.3)]',
         },
         {
-            border: 'border-[#db2777]',
-            bg: 'bg-[#fdf2f8]',
-            badge: 'bg-[#fbcfe8] text-[#9d174d] border border-[#db2777]',
-            text: 'text-slate-800 font-[\'Patrick_Hand\',cursive] [&_mark]:bg-[#fef08a] text-lg sm:text-xl',
-            shadow: 'shadow-[4px_4px_0_#db2777]'
+            border: 'border-[#d97706]',
+            bg: 'bg-gradient-to-b from-[#fffdf5] to-[#faecd0]',
+            badge: 'bg-[#f0b429] text-[#3d230d] border-[#b7791f]',
+            text: 'text-[#3d230d] [&_strong]:text-[#92400e]',
+            shadow: 'shadow-[0_8px_0_#92400e,0_18px_30px_rgba(0,0,0,0.3)]',
         },
         {
-            border: 'border-[#16a34a]',
-            bg: 'bg-[#f0fdf4]',
-            badge: 'bg-[#bbf7d0] text-[#15803d] border border-[#16a34a]',
-            text: 'text-slate-800 font-[\'Patrick_Hand\',cursive] [&_mark]:bg-[#fef08a] text-lg sm:text-xl',
-            shadow: 'shadow-[4px_4px_0_#16a34a]'
-        }
-    ];
-
-    const QUADRANT_STYLES = isLightTheme ? [
-        { border: 'border-sky-300 hover:border-sky-500', bg: 'bg-sky-50 hover:bg-sky-100/80', badge: 'bg-sky-600 text-white', text: 'text-sky-950 [&_strong]:text-sky-800', shadow: 'shadow-md' },
-        { border: 'border-emerald-300 hover:border-emerald-500', bg: 'bg-emerald-50 hover:bg-emerald-100/80', badge: 'bg-emerald-600 text-white', text: 'text-emerald-950 [&_strong]:text-emerald-800', shadow: 'shadow-md' },
-        { border: 'border-amber-300 hover:border-amber-500', bg: 'bg-amber-50 hover:bg-amber-100/80', badge: 'bg-amber-500 text-slate-950', text: 'text-amber-950 [&_strong]:text-amber-900', shadow: 'shadow-md' },
-        { border: 'border-purple-300 hover:border-purple-500', bg: 'bg-purple-50 hover:bg-purple-100/80', badge: 'bg-purple-600 text-white', text: 'text-purple-950 [&_strong]:text-purple-800', shadow: 'shadow-md' },
-    ] : [
-        { border: 'border-sky-400/55 hover:border-sky-400', bg: 'bg-sky-950/60 hover:bg-sky-900/70', badge: 'bg-sky-500 text-white', text: 'text-sky-50 [&_strong]:text-amber-300', shadow: 'shadow-lg' },
-        { border: 'border-emerald-400/55 hover:border-emerald-400', bg: 'bg-emerald-950/60 hover:bg-emerald-900/70', badge: 'bg-emerald-500 text-white', text: 'text-emerald-50 [&_strong]:text-amber-300', shadow: 'shadow-lg' },
-        { border: 'border-amber-400/55 hover:border-amber-400', bg: 'bg-amber-950/55 hover:bg-amber-900/65', badge: 'bg-amber-400 text-slate-950', text: 'text-amber-50 [&_strong]:text-amber-300', shadow: 'shadow-lg' },
-        { border: 'border-purple-400/55 hover:border-purple-400', bg: 'bg-purple-950/60 hover:bg-purple-900/70', badge: 'bg-purple-500 text-white', text: 'text-purple-50 [&_strong]:text-amber-300', shadow: 'shadow-lg' },
+            border: 'border-[#6b3fd1]',
+            bg: 'bg-gradient-to-b from-[#fcfaff] to-[#ede7fc]',
+            badge: 'bg-[#6b3fd1] text-white border-[#44248d]',
+            text: 'text-[#231942] [&_strong]:text-[#44248d]',
+            shadow: 'shadow-[0_8px_0_#44248d,0_18px_30px_rgba(0,0,0,0.3)]',
+        },
     ];
 
     const quadrants = step.quadrants || [];
@@ -1778,14 +1702,19 @@ export function ConceptMatrixPlayer({
 
     const focusedQuad = focusedIndex !== null ? quadrants[focusedIndex] : null;
     const focusedStyle = focusedIndex !== null
-        ? (isSketchnote ? SKETCHNOTE_QUADRANTS[focusedIndex % SKETCHNOTE_QUADRANTS.length] : QUADRANT_STYLES[focusedIndex % QUADRANT_STYLES.length])
+        ? OYUN_QUADRANT_STYLES[focusedIndex % OYUN_QUADRANT_STYLES.length]
         : null;
+    const matrixArenaPalette = OYUN_ATOLYESI_ARENA_PALETTES[1]; // Derin Okyanus Atölyesi
 
     return (
-        <div className={cn(
-            "w-full h-full flex flex-col items-center justify-start p-3 md:p-6 pb-20 select-none max-w-5xl mx-auto overflow-y-auto",
-            isFullscreen ? "py-6 pb-20" : "py-3 pb-20"
-        )}>
+        <div
+            className={cn(
+                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 sm:gap-5 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] select-none overflow-y-auto shadow-2xl",
+                matrixArenaPalette.arenaBg,
+                matrixArenaPalette.arenaBorder
+            )}
+            style={{ backgroundImage: `radial-gradient(circle at 20% 15%, ${matrixArenaPalette.glowColor}, transparent 55%)` }}
+        >
             {/* ══ GERÇEK ODAK BÜYÜTME MODALI ══ */}
             {focusedQuad && focusedStyle && focusedIndex !== null && (
                 <div
@@ -1798,17 +1727,15 @@ export function ConceptMatrixPlayer({
                         transition={{ duration: 0.2 }}
                         onClick={(e) => e.stopPropagation()}
                         className={cn(
-                            "relative w-full max-w-4xl rounded-[2rem] p-6 sm:p-10 md:p-12 shadow-2xl flex flex-col gap-5",
-                            isSketchnote
-                                ? cn("border-[3px] border-[#1e293b] shadow-[8px_8px_0_#1e293b]", focusedStyle.bg)
-                                : isLightTheme
-                                    ? "bg-white border-2 border-indigo-200 text-slate-900"
-                                    : "bg-slate-900/95 border-2 border-white/25 text-white"
+                            "relative w-full max-w-4xl rounded-[28px] border-[3px] p-6 sm:p-10 md:p-12 flex flex-col gap-5",
+                            focusedStyle.bg,
+                            focusedStyle.border,
+                            focusedStyle.shadow
                         )}
                     >
                         <div className="flex items-center justify-between gap-3">
                             <span className={cn(
-                                "px-4 py-1.5 rounded-full text-sm font-black uppercase tracking-wider shadow-sm",
+                                "px-4 py-1.5 rounded-full text-sm font-black uppercase tracking-wider border-b-2 shadow-sm",
                                 focusedStyle.badge
                             )}>
                                 {focusedQuad.label}
@@ -1816,12 +1743,7 @@ export function ConceptMatrixPlayer({
                             <button
                                 type="button"
                                 onClick={() => setFocusedIndex(null)}
-                                className={cn(
-                                    "px-4 py-2 rounded-xl text-xs font-black border cursor-pointer transition-all",
-                                    (isSketchnote || isLightTheme)
-                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
-                                        : "bg-white/10 hover:bg-white/20 text-white border-white/20"
-                                )}
+                                className="px-4 py-2 rounded-xl text-xs sm:text-sm font-black border-2 border-[#c9b07a] border-b-[4px] bg-white hover:bg-[#f3ead2] text-[#1f2a24] cursor-pointer transition-all"
                             >
                                 Kapat (ESC)
                             </button>
@@ -1831,47 +1753,34 @@ export function ConceptMatrixPlayer({
                             <button
                                 type="button"
                                 onClick={() => setRevealedQuads(prev => ({ ...prev, [focusedIndex]: true }))}
-                                className={cn(
-                                    "py-10 px-6 rounded-2xl border-2 border-dashed font-black text-lg sm:text-2xl cursor-pointer",
-                                    (isSketchnote || isLightTheme)
-                                        ? "border-amber-500 bg-amber-50 hover:bg-amber-100 text-amber-800"
-                                        : "border-amber-400 bg-amber-500/15 hover:bg-amber-500/25 text-amber-400"
-                                )}
+                                className="py-12 px-6 rounded-2xl border-2 border-dashed border-[#d97706] bg-[#fffbeb] hover:bg-[#fef3c7] text-[#92400e] font-black text-xl sm:text-2xl cursor-pointer"
                             >
                                 Sınıfça Tahmin Edin • İçeriği Açmak İçin Dokunun
                             </button>
                         ) : (
                             <div
                                 className={cn(
-                                    "font-bold leading-relaxed max-h-[55vh] overflow-y-auto [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1.5 [&_mark]:rounded",
-                                    !isTeacher ? "text-base sm:text-xl md:text-2xl" : "text-2xl sm:text-3xl md:text-4xl",
-                                    isSketchnote ? "font-['Patrick_Hand',cursive] text-slate-900" : isLightTheme ? "text-slate-900" : "text-slate-100"
+                                    "font-bold leading-relaxed max-h-[55vh] overflow-y-auto [&_mark]:bg-[#ffd166] [&_mark]:text-[#3d230d] [&_mark]:px-1.5 [&_mark]:rounded",
+                                    !isTeacher ? "text-lg sm:text-xl md:text-2xl" : "text-2xl sm:text-3xl md:text-4xl",
+                                    focusedStyle.text
                                 )}
                                 dangerouslySetInnerHTML={{ __html: focusedQuad.content || '' }}
                             />
                         )}
 
                         {quadrants.length > 1 && (
-                            <div className={cn(
-                                "flex flex-wrap items-center justify-between gap-2 pt-3 border-t",
-                                (isSketchnote || isLightTheme) ? "border-slate-200" : "border-white/10"
-                            )}>
+                            <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t-2 border-black/10">
                                 <button
                                     type="button"
                                     onClick={() => setFocusedIndex((focusedIndex - 1 + quadrants.length) % quadrants.length)}
-                                    className={cn(
-                                        "px-4 py-2 rounded-xl font-bold text-sm border cursor-pointer transition-colors",
-                                        (isSketchnote || isLightTheme)
-                                            ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
-                                            : "bg-white/10 hover:bg-white/20 text-white border-white/15"
-                                    )}
+                                    className="px-4 py-2 rounded-xl font-black text-sm border-2 border-[#c9b07a] border-b-[4px] bg-white hover:bg-[#f3ead2] text-[#1f2a24] cursor-pointer transition-colors"
                                 >
                                     ← Önceki Boyut
                                 </button>
                                 <button
                                     type="button"
                                     onClick={() => setFocusedIndex((focusedIndex + 1) % quadrants.length)}
-                                    className="px-4 py-2 rounded-xl font-bold text-sm bg-indigo-600 hover:bg-indigo-500 text-white cursor-pointer"
+                                    className="px-5 py-2 rounded-xl font-black text-sm bg-[#2f7be8] hover:bg-[#3f8af5] border-2 border-b-[4px] border-[#1b4f9c] text-white cursor-pointer"
                                 >
                                     Sonraki Boyut →
                                 </button>
@@ -1882,29 +1791,19 @@ export function ConceptMatrixPlayer({
             )}
 
             {/* ══ BAŞLIK VE TAHMİN KONTROLÜ ══ */}
-            <div className="flex flex-wrap items-center justify-center gap-3 mb-4 md:mb-6">
-                {isSketchnote ? (
-                    <div className="inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#fefce8] border-[2.5px] border-[#1e293b] text-[#1e293b] text-base md:text-lg font-['Caveat',cursive] font-bold shadow-[3px_3px_0_#1e293b]">
-                        <Layers className="w-5 h-5 text-amber-600" />
-                        <span>🔲 {step.title || '4 Boyutta Konu Analizi'}</span>
-                        {step.topicName && <span className="opacity-80">({step.topicName})</span>}
-                    </div>
-                ) : (
-                    <motion.div 
-                        initial={{ opacity: 0, y: -15 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        className={cn(
-                            "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-2 text-xs md:text-sm font-black uppercase tracking-wider shadow-sm backdrop-blur-xl",
-                            isLightTheme
-                                ? "bg-purple-50 border-purple-300 text-purple-800"
-                                : "bg-gradient-to-r from-purple-500/20 via-sky-500/20 to-emerald-500/20 border-purple-400/40 text-purple-200"
-                        )}
-                    >
-                        <Layers className={cn("w-4 h-4", isLightTheme ? "text-purple-600" : "text-purple-300")} />
-                        <span>{step.title || '🔲 4 Boyutta Konu Analizi'}</span>
-                        {step.topicName && <span className="opacity-75">({step.topicName})</span>}
-                    </motion.div>
-                )}
+            <div className={cn(
+                "flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
+                matrixArenaPalette.headerBg,
+                matrixArenaPalette.headerBorder
+            )}>
+                <div className={cn(
+                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow",
+                    matrixArenaPalette.pillClass
+                )}>
+                    <Layers className="w-4 h-4 shrink-0" />
+                    <span>{step.title || '🔲 4 Boyutta Konu Analizi'}</span>
+                    {step.topicName && <span className="opacity-85">({step.topicName})</span>}
+                </div>
 
                 {quadrants.length > 0 && (
                     <button
@@ -1915,14 +1814,10 @@ export function ConceptMatrixPlayer({
                             setRevealedQuads({});
                         }}
                         className={cn(
-                            "px-3.5 py-1.5 rounded-full text-xs font-black border transition-all cursor-pointer",
+                            "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[4px] transition-all cursor-pointer active:translate-y-0.5",
                             hideContents
-                                ? "bg-amber-400 text-slate-950 border-amber-500 shadow"
-                                : isSketchnote
-                                    ? "bg-white hover:bg-slate-100 text-slate-800 border-slate-400 font-['Patrick_Hand',cursive] text-sm"
-                                    : isLightTheme
-                                        ? "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-300"
-                                        : "bg-white/10 hover:bg-white/20 text-slate-200 border-white/20"
+                                ? "bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] border-[#b7791f]"
+                                : "bg-white/15 hover:bg-white/25 text-white border-white/25 border-b-black/30"
                         )}
                     >
                         {hideContents ? "Tüm İçerikleri Aç" : "İçerikleri Gizle (Tahmin)"}
@@ -1931,16 +1826,16 @@ export function ConceptMatrixPlayer({
             </div>
 
             {/* ══ 2x2 MATRİS IZGARASI ══ */}
-            <div className={cn("grid gap-4 md:gap-5 w-full", isTeacher ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1 md:grid-cols-2")}>
+            <div className={cn("grid flex-1 gap-4 md:gap-6 w-full content-stretch", "grid-cols-1 md:grid-cols-2")}>
                 {quadrants.map((quad, idx) => {
-                    const style = isSketchnote ? SKETCHNOTE_QUADRANTS[idx % SKETCHNOTE_QUADRANTS.length] : QUADRANT_STYLES[idx % QUADRANT_STYLES.length];
+                    const style = OYUN_QUADRANT_STYLES[idx % OYUN_QUADRANT_STYLES.length];
                     const isHidden = hideContents && !revealedQuads[idx];
                     return (
                         <motion.div
                             key={idx}
-                            initial={{ opacity: 0, scale: 0.95 }}
+                            initial={{ opacity: 0, scale: 0.96 }}
                             animate={{ opacity: 1, scale: 1 }}
-                            transition={{ delay: idx * 0.08 }}
+                            transition={{ delay: idx * 0.06 }}
                             onClick={() => {
                                 playSound('pop');
                                 if (isHidden) {
@@ -1950,46 +1845,35 @@ export function ConceptMatrixPlayer({
                                 }
                             }}
                             className={cn(
-                                "rounded-3xl p-5 md:p-6 transition-all cursor-pointer relative flex flex-col justify-between min-h-[160px] md:min-h-[180px]",
-                                isSketchnote ? "border-[2.5px]" : "border-2 backdrop-blur-xl",
+                                "rounded-[26px] border-[3px] p-5 md:p-7 transition-all cursor-pointer relative flex flex-col justify-between min-h-[175px] hover:-translate-y-1",
                                 style.border,
                                 style.bg,
-                                style.shadow,
-                                "hover:scale-[1.01]"
+                                style.shadow
                             )}
                         >
                             <div>
                                 <div className="flex items-center justify-between mb-3 gap-2">
                                     <span className={cn(
-                                        "px-3 py-1 rounded-xl text-xs font-black uppercase tracking-wider shadow-sm",
-                                        isSketchnote ? "font-['Patrick_Hand',cursive] font-bold text-sm rounded-full" : "",
+                                        "px-3.5 py-1 rounded-full text-xs sm:text-sm font-black uppercase tracking-wider border-b-2 shadow-sm",
                                         style.badge
                                     )}>
                                         {quad.label}
                                     </span>
-                                    <span className={cn(
-                                        "text-xs font-bold shrink-0",
-                                        isSketchnote ? "text-slate-600 font-['Patrick_Hand',cursive]" : isLightTheme ? "text-slate-600" : "text-slate-300"
-                                    )}>
+                                    <span className="text-xs font-black px-2.5 py-1 rounded-lg bg-black/5 text-[#1f2a24]/75 shrink-0">
                                         {isHidden ? "Açmak İçin Dokun 👁️" : "Büyüt 🔍"}
                                     </span>
                                 </div>
 
                                 {isHidden ? (
-                                    <div className={cn(
-                                        "py-6 px-4 rounded-2xl border-2 border-dashed text-center font-bold text-sm sm:text-base",
-                                        (isSketchnote || isLightTheme)
-                                            ? "border-amber-400 bg-white/80 text-amber-900"
-                                            : "border-amber-400/50 bg-black/30 text-amber-200"
-                                    )}>
+                                    <div className="py-8 px-4 rounded-2xl border-2 border-dashed border-[#d97706] bg-white/80 text-center font-black text-base sm:text-lg text-[#92400e]">
                                         Tahmin Et • Görmek İçin Dokun
                                     </div>
                                 ) : (
                                     <div
                                         className={cn(
-                                            "font-bold leading-relaxed tracking-wide [&_mark]:bg-amber-300 [&_mark]:text-slate-950 [&_mark]:px-1 [&_mark]:rounded",
+                                            "font-bold leading-relaxed tracking-wide [&_mark]:bg-[#ffd166] [&_mark]:text-[#3d230d] [&_mark]:px-1.5 [&_mark]:rounded",
                                             style.text,
-                                            !isSketchnote && getContentFontSize()
+                                            getContentFontSize()
                                         )}
                                         dangerouslySetInnerHTML={{ __html: quad.content || '' }}
                                     />

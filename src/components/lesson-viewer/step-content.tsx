@@ -11,6 +11,7 @@ import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
+import { OYUN_ATOLYESI_ARENA_PALETTES, OYUN_ATOLYESI_OPTION_TILES, type OyunAtolyesiArenaPalette } from '@/lib/oyun-atolyesi-palettes';
 import type { 
     VisualStep, IframeStep, HtmlSlideStep, PdfSlideStep, ActivityLinkStep, 
     FlashcardStep, AnagramFlashcardStep, TrueFalseListStep, ConceptMapStep, 
@@ -52,6 +53,92 @@ const useTeacherMode = () => {
     return user?.role === 'teacher' || user?.role === 'superadmin';
 };
 
+function OyunAtolyesiArena({
+    palette,
+    badgeIcon,
+    badgeLabel,
+    isTeacher,
+    isRevealed,
+    onRetry,
+    headerExtra,
+    cardContent,
+    explanation,
+    children,
+}: {
+    palette: OyunAtolyesiArenaPalette;
+    badgeIcon: string;
+    badgeLabel: string;
+    isTeacher: boolean;
+    isRevealed: boolean;
+    onRetry: () => void;
+    headerExtra?: React.ReactNode;
+    cardContent: React.ReactNode;
+    explanation?: string;
+    children: React.ReactNode;
+}) {
+    return (
+        <div
+            className={cn(
+                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 sm:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] overflow-hidden shadow-2xl transition-colors duration-500",
+                palette.arenaBg,
+                palette.arenaBorder
+            )}
+            style={{ backgroundImage: `radial-gradient(circle at 18% 12%, ${palette.glowColor}, transparent 55%)` }}
+        >
+            {/* Üst Bilgi Çubuğu */}
+            <div className={cn(
+                "flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
+                palette.headerBg,
+                palette.headerBorder
+            )}>
+                <div className={cn(
+                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow",
+                    palette.pillClass
+                )}>
+                    <span>{badgeIcon}</span>
+                    <span>{badgeLabel}</span>
+                </div>
+                <div className="flex items-center gap-2">
+                    {headerExtra}
+                    {isTeacher && isRevealed && (
+                        <button
+                            type="button"
+                            onClick={onRetry}
+                            className="px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] border-b-[3px] border-[#b7791f] flex items-center gap-1.5 shadow cursor-pointer active:translate-y-0.5"
+                        >
+                            <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
+                        </button>
+                    )}
+                </div>
+            </div>
+
+            {/* Krem Parşömen Soru / İfade Kartı */}
+            <div className={cn(
+                "relative rounded-[26px] border-[3px] text-center transition-all flex items-center justify-center",
+                palette.cardBg,
+                palette.cardBorder,
+                palette.cardShadow,
+                isTeacher ? "p-6 sm:p-8 md:p-11 min-h-[9rem] md:min-h-[12rem]" : "p-5 sm:p-7 min-h-[7rem]"
+            )}>
+                {cardContent}
+            </div>
+
+            {/* Etkileşim / Şıklar Alanı */}
+            <div className="flex-1 flex flex-col justify-center">
+                {children}
+            </div>
+
+            {/* Açıklama Bandı (Cevap Açıldığında) */}
+            {isRevealed && explanation && (
+                <div className="p-4 sm:p-5 rounded-2xl border-2 border-[#f0b429] bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] text-[#1f2a24] shadow-[0_6px_0_#b7791f] text-left animate-in fade-in slide-in-from-bottom-2 duration-300 shrink-0">
+                    <p className="text-xs font-black uppercase tracking-wider text-[#9c6d0a] mb-1">💡 Açıklama</p>
+                    <p className="text-sm sm:text-base md:text-xl font-bold leading-relaxed">{explanation}</p>
+                </div>
+            )}
+        </div>
+    );
+}
+
 function McqStepView({
     step,
     onAnswer,
@@ -59,7 +146,7 @@ function McqStepView({
     isTeacher,
     isFullscreen,
     fontSizeScale,
-    presentationTheme,
+    stepIndex = 0,
 }: {
     step: McqStep;
     onAnswer: (answer: any) => void;
@@ -68,12 +155,8 @@ function McqStepView({
     isFullscreen: boolean;
     fontSizeScale: string;
     presentationTheme?: string;
+    stepIndex?: number;
 }) {
-    const isGame3D = presentationTheme === 'game-3d';
-    const isSketchnote = presentationTheme === 'sketchnote';
-    const isEditorialGold = presentationTheme === 'editorial-gold';
-    const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
-
     const [localRetry, setLocalRetry] = React.useState<boolean>(false);
     const [retryAnswer, setRetryAnswer] = React.useState<string | null>(null);
 
@@ -84,56 +167,26 @@ function McqStepView({
 
     const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
     const isRevealed = Boolean(effectiveAnswer);
-
-    const game3DOptions = [
-        { card: 'bg-gradient-to-b from-sky-500 via-sky-600 to-blue-700 hover:from-sky-400 hover:to-blue-600 border-2 border-sky-300 border-b-[6px] border-b-blue-950 text-white shadow-xl shadow-sky-500/25 active:border-b-2 active:translate-y-1', badge: 'bg-white/25 text-white border-2 border-white/50' },
-        { card: 'bg-gradient-to-b from-emerald-500 via-emerald-600 to-teal-700 hover:from-emerald-400 hover:to-teal-600 border-2 border-emerald-300 border-b-[6px] border-b-emerald-950 text-white shadow-xl shadow-emerald-500/25 active:border-b-2 active:translate-y-1', badge: 'bg-white/25 text-white border-2 border-white/50' },
-        { card: 'bg-gradient-to-b from-amber-400 via-amber-500 to-amber-600 hover:from-amber-300 hover:to-amber-500 border-2 border-amber-200 border-b-[6px] border-b-amber-950 text-amber-950 shadow-xl shadow-amber-500/25 active:border-b-2 active:translate-y-1', badge: 'bg-white/35 text-amber-950 border-2 border-amber-900/30' },
-        { card: 'bg-gradient-to-b from-rose-500 via-rose-600 to-red-700 hover:from-rose-400 hover:to-red-600 border-2 border-rose-300 border-b-[6px] border-b-rose-950 text-white shadow-xl shadow-rose-500/25 active:border-b-2 active:translate-y-1', badge: 'bg-white/25 text-white border-2 border-white/50' },
-    ];
-    const sketchnoteOptions = [
-        { card: 'bg-[#f0f9ff] hover:bg-[#e0f2fe] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#38bdf8] text-[#0369a1] border-2 border-[#1e293b]' },
-        { card: 'bg-[#fdf2f8] hover:bg-[#fce7f3] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#f472b6] text-[#9d174d] border-2 border-[#1e293b]' },
-        { card: 'bg-[#fefce8] hover:bg-[#fef08a] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#fde047] text-[#854d0e] border-2 border-[#1e293b]' },
-        { card: 'bg-[#f0fdf4] hover:bg-[#dcfce7] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#4ade80] text-[#15803d] border-2 border-[#1e293b]' },
-    ];
-    const optionColors = [
-        'border-2 border-sky-300 bg-sky-50/95 hover:bg-sky-100 text-sky-950 shadow-md shadow-sky-100/50',
-        'border-2 border-purple-300 bg-purple-50/95 hover:bg-purple-100 text-purple-950 shadow-md shadow-purple-100/50',
-        'border-2 border-amber-300 bg-amber-50/95 hover:bg-amber-100 text-amber-950 shadow-md shadow-amber-100/50',
-        'border-2 border-rose-300 bg-rose-50/95 hover:bg-rose-100 text-rose-950 shadow-md shadow-rose-100/50'
-    ];
-    const badgeColors = [
-        'bg-sky-500 text-white',
-        'bg-purple-500 text-white',
-        'bg-amber-500 text-white',
-        'bg-rose-500 text-white'
-    ];
-    const darkOptionThemes = [
-        { border: 'border-sky-400/50 hover:border-sky-300', bg: 'bg-sky-950/75 hover:bg-sky-900/80 text-white', badge: 'bg-sky-500/30 border-sky-300/50 text-sky-100' },
-        { border: 'border-violet-400/50 hover:border-violet-300', bg: 'bg-violet-950/75 hover:bg-violet-900/80 text-white', badge: 'bg-violet-500/30 border-violet-300/50 text-violet-100' },
-        { border: 'border-amber-400/50 hover:border-amber-300', bg: 'bg-amber-950/70 hover:bg-amber-900/80 text-white', badge: 'bg-amber-500/30 border-amber-300/50 text-amber-100' },
-        { border: 'border-rose-400/50 hover:border-rose-300', bg: 'bg-rose-950/75 hover:bg-rose-900/80 text-white', badge: 'bg-rose-500/30 border-rose-300/50 text-rose-100' },
-    ];
+    const palette = OYUN_ATOLYESI_ARENA_PALETTES[stepIndex % OYUN_ATOLYESI_ARENA_PALETTES.length];
 
     const getMcqQuestionFont = () => {
-        if (!isTeacher) return isFullscreen ? "text-lg md:text-2xl" : "text-base md:text-xl";
-        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-4xl sm:text-5xl md:text-6xl lg:text-7xl";
-        if (fontSizeScale === 'lg') return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl";
+        if (!isTeacher) return isFullscreen ? "text-xl md:text-3xl" : "text-lg md:text-2xl";
+        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-4xl sm:text-5xl md:text-6xl";
+        if (fontSizeScale === 'lg') return "text-3xl sm:text-4xl md:text-5xl";
         if (fontSizeScale === 'xs') return "text-2xl md:text-3xl";
-        return "text-3xl sm:text-4xl md:text-5xl";
+        return "text-2xl sm:text-4xl md:text-[2.75rem]";
     };
 
     const getMcqOptionFont = () => {
-        if (!isTeacher) return "p-3 sm:p-4 text-sm sm:text-base";
-        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl p-6 sm:p-8 md:p-10 min-h-[5.5rem] md:min-h-[7rem]";
-        if (fontSizeScale === 'lg') return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-7 md:p-8 min-h-[5rem] md:min-h-[6.5rem]";
-        if (fontSizeScale === 'xs') return "text-lg md:text-xl p-4 min-h-[3.5rem]";
-        return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-6 md:p-7 min-h-[4.5rem] md:min-h-[5.5rem]";
+        if (!isTeacher) return "p-4 sm:p-5 text-base sm:text-lg min-h-[4.25rem]";
+        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl p-6 sm:p-8 md:p-10 min-h-[6rem] md:min-h-[7.5rem]";
+        if (fontSizeScale === 'lg') return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-7 md:p-8 min-h-[5.5rem] md:min-h-[7rem]";
+        if (fontSizeScale === 'xs') return "text-lg md:text-xl p-4 min-h-[4rem]";
+        return "text-xl sm:text-2xl md:text-3xl p-5 sm:p-6 md:p-7 min-h-[5rem] md:min-h-[6rem]";
     };
 
     const getMcqBadgeSize = () => {
-        if (!isTeacher) return "h-7 w-7 text-xs sm:h-8 sm:w-8 sm:text-sm mr-3";
+        if (!isTeacher) return "h-9 w-9 text-sm sm:h-10 sm:w-10 sm:text-base mr-3";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "h-14 w-14 sm:h-16 sm:w-16 md:h-20 md:w-20 text-2xl sm:text-3xl md:text-4xl mr-4 md:mr-6";
         if (fontSizeScale === 'lg') return "h-12 w-12 sm:h-14 sm:w-14 md:h-16 md:w-16 text-xl sm:text-2xl md:text-3xl mr-4 md:mr-5";
         if (fontSizeScale === 'xs') return "h-10 w-10 text-lg mr-3";
@@ -154,150 +207,63 @@ function McqStepView({
         setLocalRetry(true);
     };
 
-    const selectedDisplayOption = effectiveAnswer;
-
     return (
-        <div className={cn(
-            "w-full mx-auto flex flex-col justify-center p-2 sm:p-4 pb-20",
-            isTeacher ? "max-w-[96%] w-full pt-4 md:pt-6 min-h-[65vh]" : "max-w-2xl py-2"
-        )}>
-            {/* Soru Kutusu */}
-            <div className={cn(
-                "relative rounded-3xl border transition-all text-center overflow-hidden shadow-xl",
-                isGame3D
-                    ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)]"
-                    : isSketchnote
-                    ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b]"
-                    : isEditorialGold
-                    ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)]"
-                    : isDarkTheme
-                    ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl"
-                    : "border-2 border-indigo-200 bg-white/95 text-slate-900 backdrop-blur-2xl shadow-indigo-100/60",
-                isTeacher ? "mb-4 md:mb-6 p-6 sm:p-8 md:p-10" : "mb-3 sm:mb-5 p-4 sm:p-6"
-            )}>
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
-                {isTeacher && (
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-                        {isGame3D ? (
-                            <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 border-2 border-amber-200 text-amber-950 text-xs font-black uppercase tracking-wider shadow-lg">
-                                <span>🕌</span>
-                                <span>3D Soru Arenası</span>
-                            </div>
-                        ) : isSketchnote ? (
-                            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#fde047] border-2 border-[#1e293b] text-slate-900 text-xs font-black uppercase tracking-wider shadow-[2px_2px_0_#1e293b]">
-                                <span>🕌</span>
-                                <span>DinDersi Atölyesi • Soru</span>
-                            </div>
-                        ) : (
-                            <div className={cn(
-                                "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider",
-                                isDarkTheme ? "bg-indigo-500/20 border-indigo-400/40 text-indigo-200" : "bg-indigo-50 border-indigo-200 text-indigo-700"
-                            )}>
-                                <HelpCircle className="w-3.5 h-3.5" /> Çoktan Seçmeli
-                            </div>
-                        )}
-
-                        {isRevealed && (
-                            <button
-                                type="button"
-                                onClick={handleResetQuestion}
-                                className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                            >
-                                <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
-                            </button>
-                        )}
-                    </div>
-                )}
-                {!isTeacher && (
-                    <div className={cn(
-                        "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider mb-2.5",
-                        isDarkTheme ? "bg-indigo-500/20 border-indigo-500/30 text-indigo-300" : "bg-indigo-50 border-indigo-200 text-indigo-700"
-                    )}>
-                        <HelpCircle className="w-3.5 h-3.5" /> Çoktan Seçmeli Soru
-                    </div>
-                )}
-                <h3 className={cn(
-                    "font-black leading-relaxed tracking-tight",
-                    (isGame3D || isDarkTheme) ? "text-white" : "text-slate-900",
-                    isSketchnote && "font-['Caveat',cursive]",
-                    getMcqQuestionFont()
-                )}>{step.question}</h3>
-            </div>
-
-            {/* Şıklar */}
-            <div className={cn("grid gap-2.5 sm:gap-4 md:gap-5", isTeacher ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1")}>
+        <OyunAtolyesiArena
+            palette={palette}
+            badgeIcon="🎯"
+            badgeLabel="Çoktan Seçmeli Soru"
+            isTeacher={isTeacher}
+            isRevealed={isRevealed}
+            onRetry={handleResetQuestion}
+            explanation={step.explanation}
+            cardContent={
+                <h3 className={cn("font-black leading-snug tracking-tight text-[#1f2a24]", getMcqQuestionFont())}>
+                    {step.question}
+                </h3>
+            }
+        >
+            <div className={cn("grid gap-3 sm:gap-4 md:gap-5", "grid-cols-1 sm:grid-cols-2")}>
                 {step.options.map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
-                    const isSelected = selectedDisplayOption === option;
-                    const skTheme = sketchnoteOptions[index % sketchnoteOptions.length];
-                    const gTheme = game3DOptions[index % game3DOptions.length];
-                    const dTheme = darkOptionThemes[index % darkOptionThemes.length];
-                    const colorClass = isGame3D
-                        ? gTheme.card
-                        : isSketchnote
-                            ? skTheme.card
-                            : isDarkTheme
-                                ? `${dTheme.bg} ${dTheme.border}`
-                                : optionColors[index % optionColors.length];
-                    const badgeClass = isGame3D
-                        ? gTheme.badge
-                        : isSketchnote
-                            ? skTheme.badge
-                            : isDarkTheme
-                                ? dTheme.badge
-                                : badgeColors[index % badgeColors.length];
+                    const isSelected = effectiveAnswer === option;
+                    const tileTheme = OYUN_ATOLYESI_OPTION_TILES[index % OYUN_ATOLYESI_OPTION_TILES.length];
 
                     return (
                         <motion.div
                             key={index}
-                            whileHover={!isRevealed ? { scale: 1.01, y: -1 } : {}}
+                            whileHover={!isRevealed ? { scale: 1.015, y: -2 } : {}}
                             whileTap={!isRevealed ? { scale: 0.985 } : {}}
                             className={cn("w-full h-full", isRevealed && isSelected && !isCorrect && "animate-shake")}
                         >
                             <Button
                                 variant="default"
                                 className={cn(
-                                    "w-full h-auto justify-start text-left whitespace-normal rounded-2xl md:rounded-3xl border-2 transition-all duration-300 backdrop-blur-md shadow-md font-bold cursor-pointer",
+                                    "w-full h-full justify-start text-left whitespace-normal rounded-2xl md:rounded-[22px] border-2 border-b-[6px] transition-all duration-200 font-black cursor-pointer",
                                     getMcqOptionFont(),
-                                    !isRevealed && colorClass,
-                                    isRevealed && isCorrect ? (isGame3D ? "bg-emerald-500 border-2 border-emerald-300 border-b-[6px] border-b-emerald-950 text-white shadow-2xl shadow-emerald-500/50" : isSketchnote ? "bg-[#4ade80] border-[2.5px] border-[#15803d] text-emerald-950 shadow-[4px_4px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-xl shadow-emerald-500/30") : "",
-                                    isRevealed && isSelected && !isCorrect ? (isGame3D ? "bg-rose-500 border-2 border-rose-300 border-b-[6px] border-b-rose-950 text-white shadow-2xl shadow-rose-500/50" : isSketchnote ? "bg-[#f87171] border-[2.5px] border-[#991b1b] text-rose-950 shadow-[4px_4px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-xl shadow-rose-500/30") : "",
-                                    isRevealed && !isSelected && !isCorrect ? ((!isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
+                                    !isRevealed && tileTheme.card,
+                                    isRevealed && isCorrect && "bg-[#22a866] border-[#6ee7b7] border-b-[#12663d] text-white shadow-[0_0_32px_rgba(34,168,102,0.55)]",
+                                    isRevealed && isSelected && !isCorrect && "bg-[#e5484d] border-[#fda4af] border-b-[#8e1f24] text-white shadow-[0_0_28px_rgba(229,72,77,0.5)]",
+                                    isRevealed && !isSelected && !isCorrect && "bg-white/10 border-white/15 border-b-white/10 text-white/40 opacity-45 shadow-none"
                                 )}
                                 onClick={() => handleOptionClick(option)}
                                 disabled={isRevealed}
                             >
                                 <span className={cn(
-                                    "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border shadow-sm",
+                                    "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border-2",
                                     getMcqBadgeSize(),
-                                    !isRevealed ? badgeClass : "bg-white/20 text-white border-white/40"
+                                    !isRevealed ? tileTheme.badge : "bg-white/20 text-white border-white/40"
                                 )}>
                                     {String.fromCharCode(65 + index)}
                                 </span>
-                                <span className={cn("flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug", isSketchnote && "font-['Patrick_Hand',cursive] font-bold text-slate-900")}>{option}</span>
-                                {isRevealed && isCorrect && <CheckCircle2 className="w-6 h-6 text-emerald-200 flex-shrink-0 ml-2" />}
-                                {isRevealed && isSelected && !isCorrect && <XCircle className="w-6 h-6 text-rose-200 flex-shrink-0 ml-2" />}
+                                <span className="flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug">{option}</span>
+                                {isRevealed && isCorrect && <CheckCircle2 className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
+                                {isRevealed && isSelected && !isCorrect && <XCircle className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
                             </Button>
                         </motion.div>
                     );
                 })}
             </div>
-
-            {/* Açıklama Kutusu (Cevap Açıldığında) */}
-            {isRevealed && step.explanation && (
-                <div className={cn(
-                    "mt-4 md:mt-6 p-4 sm:p-5 rounded-2xl border-2 text-left animate-in fade-in slide-in-from-bottom-2 duration-300",
-                    isSketchnote
-                        ? "bg-[#fefce8] border-[#ca8a04] text-slate-900 font-['Patrick_Hand',cursive] text-lg shadow-[4px_4px_0_#ca8a04]"
-                        : (isGame3D || isDarkTheme)
-                            ? "bg-emerald-950/60 border-emerald-400/50 text-emerald-50"
-                            : "bg-emerald-50 border-emerald-300 text-emerald-950"
-                )}>
-                    <p className="text-xs font-black uppercase tracking-wider opacity-75 mb-1">💡 Açıklama</p>
-                    <p className="text-sm sm:text-base md:text-lg font-bold leading-relaxed">{step.explanation}</p>
-                </div>
-            )}
-        </div>
+        </OyunAtolyesiArena>
     );
 }
 
@@ -308,7 +274,7 @@ function TfStepView({
     isTeacher,
     isFullscreen,
     fontSizeScale,
-    presentationTheme,
+    stepIndex = 0,
 }: {
     step: TfStep;
     onAnswer: (answer: any) => void;
@@ -317,13 +283,9 @@ function TfStepView({
     isFullscreen: boolean;
     fontSizeScale: string;
     presentationTheme?: string;
+    stepIndex?: number;
 }) {
     const correctOption = step.isTrue ? "Doğru" : "Yanlış";
-    const isGame3D = presentationTheme === 'game-3d';
-    const isSketchnote = presentationTheme === 'sketchnote';
-    const isEditorialGold = presentationTheme === 'editorial-gold';
-    const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
-
     const [localRetry, setLocalRetry] = React.useState<boolean>(false);
     const [retryAnswer, setRetryAnswer] = React.useState<string | null>(null);
 
@@ -334,36 +296,36 @@ function TfStepView({
 
     const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
     const isRevealed = Boolean(effectiveAnswer);
-    const selectedDisplayOption = effectiveAnswer;
+    const palette = OYUN_ATOLYESI_ARENA_PALETTES[(stepIndex + 1) % OYUN_ATOLYESI_ARENA_PALETTES.length];
 
     const getTfQuestionFont = () => {
-        if (!isTeacher) return isFullscreen ? "text-lg md:text-2xl" : "text-base md:text-xl";
-        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl";
-        if (fontSizeScale === 'lg') return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl";
+        if (!isTeacher) return isFullscreen ? "text-xl md:text-3xl" : "text-lg md:text-2xl";
+        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-4xl sm:text-5xl md:text-6xl lg:text-7xl";
+        if (fontSizeScale === 'lg') return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl";
         if (fontSizeScale === 'xs') return "text-2xl md:text-3xl";
-        return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl";
+        return "text-3xl sm:text-4xl md:text-5xl";
     };
 
     const getTfButtonSize = () => {
-        if (!isTeacher) return "h-14 sm:h-16 w-full sm:w-48 text-base sm:text-lg rounded-2xl";
+        if (!isTeacher) return "h-20 sm:h-24 w-full text-xl sm:text-2xl rounded-2xl border-b-[6px]";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') {
-            return "h-44 sm:h-52 md:h-60 w-64 sm:w-80 md:w-[28rem] text-4xl sm:text-5xl md:text-6xl border-b-[8px] md:border-b-[12px] rounded-3xl";
+            return "h-40 sm:h-48 md:h-56 w-full text-4xl sm:text-5xl md:text-6xl border-b-[10px] md:border-b-[12px] rounded-3xl";
         }
         if (fontSizeScale === 'lg') {
-            return "h-40 sm:h-48 md:h-52 w-56 sm:w-72 md:w-96 text-3xl sm:text-4xl md:text-5xl border-b-[6px] md:border-b-[10px] rounded-3xl";
+            return "h-36 sm:h-44 md:h-48 w-full text-3xl sm:text-4xl md:text-5xl border-b-[8px] md:border-b-[10px] rounded-3xl";
         }
         if (fontSizeScale === 'xs') {
-            return "h-28 w-44 text-2xl border-b-[4px] rounded-2xl";
+            return "h-28 w-full text-2xl border-b-[6px] rounded-2xl";
         }
-        return "h-36 sm:h-44 md:h-48 w-52 sm:w-64 md:w-80 text-3xl sm:text-4xl border-b-[6px] md:border-b-[8px] rounded-3xl";
+        return "h-32 sm:h-40 md:h-44 w-full text-3xl sm:text-4xl border-b-[8px] rounded-3xl";
     };
 
     const getTfIconSize = () => {
-        if (!isTeacher) return "h-5 w-5 sm:h-6 sm:w-6";
-        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "h-16 w-16 md:h-24 md:w-24";
-        if (fontSizeScale === 'lg') return "h-14 w-14 md:h-20 md:w-20";
-        if (fontSizeScale === 'xs') return "h-10 w-10";
-        return "h-12 w-12 md:h-16 md:w-16";
+        if (!isTeacher) return "h-7 w-7 sm:h-8 sm:w-8";
+        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "h-14 w-14 md:h-20 md:w-20";
+        if (fontSizeScale === 'lg') return "h-12 w-12 md:h-16 md:w-16";
+        if (fontSizeScale === 'xs') return "h-9 w-9";
+        return "h-11 w-11 md:h-14 md:w-14";
     };
 
     const handleChoice = (option: string) => {
@@ -376,101 +338,47 @@ function TfStepView({
     };
 
     return (
-        <div className={cn(
-            "w-full mx-auto flex flex-col justify-center p-2 sm:p-4 text-center pb-20",
-            isTeacher ? "max-w-[96%] w-full pt-4 md:pt-6 min-h-[65vh]" : "max-w-2xl py-2"
-        )}>
-            {/* İfade Kutusu */}
-            <div className={cn(
-                "relative rounded-3xl border transition-all text-center overflow-hidden shadow-xl",
-                isGame3D
-                    ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85),inset_0_2px_4px_rgba(255,255,255,0.25)]"
-                    : isSketchnote
-                    ? "border-[3.5px] border-[#1e293b] bg-[#fff7ed] text-slate-900 shadow-[6px_6px_0_#1e293b]"
-                    : isEditorialGold
-                    ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)]"
-                    : isDarkTheme
-                    ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl"
-                    : "border-2 border-purple-200 bg-white/95 text-slate-900 backdrop-blur-2xl shadow-purple-100/60",
-                isTeacher ? "mb-6 md:mb-8 p-6 sm:p-8 md:p-12" : "mb-4 sm:mb-6 p-5 sm:p-7"
-            )}>
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
-                {isTeacher && (
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-                        {isGame3D ? (
-                            <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 border-2 border-amber-200 text-amber-950 text-xs font-black uppercase tracking-wider shadow-lg">
-                                <span>⚖️</span>
-                                <span>3D Hikmet Terazisi</span>
-                            </div>
-                        ) : isSketchnote ? (
-                            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#fb923c] border-2 border-[#1e293b] text-slate-900 text-xs font-black uppercase tracking-wider shadow-[2px_2px_0_#1e293b]">
-                                <span>🕌</span>
-                                <span>DinDersi Atölyesi • Doğru / Yanlış</span>
-                            </div>
-                        ) : (
-                            <div className={cn(
-                                "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider",
-                                isDarkTheme ? "bg-purple-500/20 border-purple-400/40 text-purple-200" : "bg-purple-50 border-purple-200 text-purple-700"
-                            )}>
-                                <CheckCircle className="w-3.5 h-3.5" /> Doğru mu? Yanlış mı?
-                            </div>
-                        )}
-
-                        {isRevealed && (
-                            <button
-                                type="button"
-                                onClick={() => { setRetryAnswer(null); setLocalRetry(true); }}
-                                className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                            >
-                                <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
-                            </button>
-                        )}
-                    </div>
-                )}
-                {!isTeacher && (
-                    <div className={cn(
-                        "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider mb-2.5",
-                        isDarkTheme ? "bg-purple-500/20 border-purple-500/30 text-purple-300" : "bg-purple-50 border-purple-200 text-purple-700"
-                    )}>
-                        <CheckCircle className="w-3.5 h-3.5" /> Doğru mu? Yanlış mı?
-                    </div>
-                )}
-                <h3 className={cn(
-                    "font-black leading-relaxed tracking-tight",
-                    (isGame3D || isDarkTheme) ? "text-white" : "text-slate-900",
-                    isSketchnote && "font-['Caveat',cursive]",
-                    getTfQuestionFont()
-                )}>{step.statement}</h3>
-            </div>
-
-            <div className="grid grid-cols-2 sm:flex gap-3 sm:gap-6 justify-center">
+        <OyunAtolyesiArena
+            palette={palette}
+            badgeIcon="⚖️"
+            badgeLabel="Doğru mu? Yanlış mı?"
+            isTeacher={isTeacher}
+            isRevealed={isRevealed}
+            onRetry={() => { setRetryAnswer(null); setLocalRetry(true); }}
+            explanation={step.explanation}
+            cardContent={
+                <h3 className={cn("font-black leading-snug tracking-tight text-[#1f2a24]", getTfQuestionFont())}>
+                    {step.statement}
+                </h3>
+            }
+        >
+            <div className="grid grid-cols-2 gap-4 sm:gap-6 max-w-4xl mx-auto w-full">
                 {["Doğru", "Yanlış"].map((option) => {
-                    const isSelected = selectedDisplayOption === option;
+                    const isSelected = effectiveAnswer === option;
                     const isCorrect = option === correctOption;
                     const isTrue = option === "Doğru";
                     return (
                         <motion.div
                             key={option}
-                            whileHover={!isRevealed ? { scale: 1.04, y: -2 } : {}}
-                            whileTap={!isRevealed ? { scale: 0.95 } : {}}
-                            className={cn("w-full sm:w-auto", isRevealed && isSelected && !isCorrect && "animate-shake")}
+                            whileHover={!isRevealed ? { scale: 1.03, y: -2 } : {}}
+                            whileTap={!isRevealed ? { scale: 0.97 } : {}}
+                            className={cn("w-full", isRevealed && isSelected && !isCorrect && "animate-shake")}
                         >
                             <Button
                                 className={cn(
-                                    "font-black transition-all duration-300 active:border-b-0 active:translate-y-1 shadow-xl cursor-pointer w-full sm:w-auto",
-                                    isSketchnote && "font-['Patrick_Hand',cursive] text-2xl md:text-3xl",
+                                    "font-black transition-all duration-200 active:border-b-2 active:translate-y-1 shadow-xl cursor-pointer w-full border-2",
                                     getTfButtonSize(),
-                                    !isRevealed && isTrue && (isGame3D ? "bg-gradient-to-b from-emerald-400 via-emerald-500 to-emerald-600 hover:brightness-110 border-4 border-emerald-200 border-b-[8px] md:border-b-[12px] border-b-emerald-900 text-white shadow-[0_15px_40px_rgba(16,185,129,0.55)]" : isSketchnote ? "bg-[#22c55e] hover:bg-[#16a34a] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : isDarkTheme ? "bg-emerald-950/60 border-2 border-emerald-500/50 text-emerald-300 hover:bg-emerald-900/60" : "bg-emerald-500 hover:bg-emerald-600 border-2 border-emerald-600 border-b-[4px] border-b-emerald-800 text-white shadow-lg shadow-emerald-500/25"),
-                                    !isRevealed && !isTrue && (isGame3D ? "bg-gradient-to-b from-rose-400 via-rose-500 to-rose-600 hover:brightness-110 border-4 border-rose-200 border-b-[8px] md:border-b-[12px] border-b-rose-900 text-white shadow-[0_15px_40px_rgba(244,63,94,0.55)]" : isSketchnote ? "bg-[#ef4444] hover:bg-[#dc2626] border-[3px] border-[#1e293b] text-white shadow-[5px_5px_0_#1e293b]" : isDarkTheme ? "bg-rose-950/60 border-2 border-rose-500/50 text-rose-300 hover:bg-rose-900/60" : "bg-rose-500 hover:bg-rose-600 border-2 border-rose-600 border-b-[4px] border-b-rose-800 text-white shadow-lg shadow-rose-500/25"),
-                                    isRevealed && isCorrect && (isGame3D ? "bg-emerald-500 border-4 border-emerald-300 text-white shadow-[0_0_40px_rgba(16,185,129,0.8)]" : isSketchnote ? "bg-[#22c55e] border-[3px] border-[#15803d] text-white shadow-[5px_5px_0_#15803d]" : "bg-emerald-500 border-2 border-emerald-400 text-white shadow-[0_0_35px_rgba(16,185,129,0.7)]"),
-                                    isRevealed && isSelected && !isCorrect && (isGame3D ? "bg-rose-500 border-4 border-rose-300 text-white shadow-[0_0_40px_rgba(244,63,94,0.8)]" : isSketchnote ? "bg-[#ef4444] border-[3px] border-[#991b1b] text-white shadow-[5px_5px_0_#991b1b]" : "bg-rose-500 border-2 border-rose-400 text-white shadow-[0_0_30px_rgba(244,63,94,0.6)]"),
-                                    isRevealed && !isSelected && !isCorrect && "opacity-25 grayscale border-slate-300"
+                                    !isRevealed && isTrue && "bg-[#22a866] hover:bg-[#27bc74] border-[#6ee7b7]/60 border-b-[#12663d] text-white",
+                                    !isRevealed && !isTrue && "bg-[#e5484d] hover:bg-[#f1595e] border-[#fda4af]/60 border-b-[#8e1f24] text-white",
+                                    isRevealed && isCorrect && "bg-[#22a866] border-[#6ee7b7] border-b-[#12663d] text-white shadow-[0_0_38px_rgba(34,168,102,0.75)]",
+                                    isRevealed && isSelected && !isCorrect && "bg-[#e5484d] border-[#fda4af] border-b-[#8e1f24] text-white shadow-[0_0_35px_rgba(229,72,77,0.7)]",
+                                    isRevealed && !isSelected && !isCorrect && "opacity-30 grayscale border-white/20"
                                 )}
                                 onClick={() => handleChoice(option)}
                                 disabled={isRevealed}
                             >
-                                <div className="flex sm:flex-col items-center gap-2 sm:gap-3">
-                                    {option === "Doğru" ? <CheckCircle className={getTfIconSize()}/> : <XCircle className={getTfIconSize()}/>}
+                                <div className="flex items-center justify-center gap-3 sm:gap-4">
+                                    {isTrue ? <CheckCircle className={getTfIconSize()} /> : <XCircle className={getTfIconSize()} />}
                                     <span>{option}</span>
                                 </div>
                             </Button>
@@ -478,21 +386,7 @@ function TfStepView({
                     );
                 })}
             </div>
-
-            {isRevealed && step.explanation && (
-                <div className={cn(
-                    "mt-5 md:mt-6 p-4 sm:p-5 rounded-2xl border-2 text-left max-w-4xl mx-auto w-full animate-in fade-in slide-in-from-bottom-2 duration-300",
-                    isSketchnote
-                        ? "bg-[#fefce8] border-[#ca8a04] text-slate-900 font-['Patrick_Hand',cursive] text-lg shadow-[4px_4px_0_#ca8a04]"
-                        : (isGame3D || isDarkTheme)
-                            ? "bg-emerald-950/60 border-emerald-400/50 text-emerald-50"
-                            : "bg-emerald-50 border-emerald-300 text-emerald-950"
-                )}>
-                    <p className="text-xs font-black uppercase tracking-wider opacity-75 mb-1">💡 Açıklama</p>
-                    <p className="text-sm sm:text-base md:text-lg font-bold leading-relaxed">{step.explanation}</p>
-                </div>
-            )}
-        </div>
+        </OyunAtolyesiArena>
     );
 }
 
@@ -503,7 +397,7 @@ function FitbStepView({
     isTeacher,
     isFullscreen,
     fontSizeScale,
-    presentationTheme,
+    stepIndex = 0,
 }: {
     step: FitbStep;
     onAnswer: (answer: any) => void;
@@ -512,12 +406,8 @@ function FitbStepView({
     isFullscreen: boolean;
     fontSizeScale: string;
     presentationTheme?: string;
+    stepIndex?: number;
 }) {
-    const isGame3D = presentationTheme === 'game-3d';
-    const isSketchnote = presentationTheme === 'sketchnote';
-    const isEditorialGold = presentationTheme === 'editorial-gold';
-    const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio';
-
     const [localRetry, setLocalRetry] = React.useState<boolean>(false);
     const [retryAnswer, setRetryAnswer] = React.useState<string | null>(null);
 
@@ -528,51 +418,26 @@ function FitbStepView({
 
     const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
     const isRevealed = Boolean(effectiveAnswer);
-    const selectedDisplayOption = effectiveAnswer;
-
-    const sketchnoteFitbOptions = [
-        { card: 'bg-[#f0f9ff] hover:bg-[#e0f2fe] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#38bdf8] text-[#0369a1] border-2 border-[#1e293b]' },
-        { card: 'bg-[#fdf2f8] hover:bg-[#fce7f3] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#f472b6] text-[#9d174d] border-2 border-[#1e293b]' },
-        { card: 'bg-[#fefce8] hover:bg-[#fef08a] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#fde047] text-[#854d0e] border-2 border-[#1e293b]' },
-        { card: 'bg-[#f0fdf4] hover:bg-[#dcfce7] border-[2.5px] border-[#1e293b] text-slate-900 shadow-[4px_4px_0_#1e293b]', badge: 'bg-[#4ade80] text-[#15803d] border-2 border-[#1e293b]' },
-    ];
-    const optionColors = [
-        'border-2 border-cyan-300 bg-cyan-50/95 hover:bg-cyan-100 text-cyan-950 shadow-md shadow-cyan-100/50',
-        'border-2 border-purple-300 bg-purple-50/95 hover:bg-purple-100 text-purple-950 shadow-md shadow-purple-100/50',
-        'border-2 border-amber-300 bg-amber-50/95 hover:bg-amber-100 text-amber-950 shadow-md shadow-amber-100/50',
-        'border-2 border-rose-300 bg-rose-50/95 hover:bg-rose-100 text-rose-950 shadow-md shadow-rose-100/50'
-    ];
-    const badgeColors = [
-        'bg-cyan-500 text-white',
-        'bg-purple-500 text-white',
-        'bg-amber-500 text-white',
-        'bg-rose-500 text-white'
-    ];
-    const darkFitbThemes = [
-        { border: 'border-cyan-400/50 hover:border-cyan-300', bg: 'bg-cyan-950/75 hover:bg-cyan-900/80 text-white', badge: 'bg-cyan-500/30 border-cyan-300/50 text-cyan-100' },
-        { border: 'border-purple-400/50 hover:border-purple-300', bg: 'bg-purple-950/75 hover:bg-purple-900/80 text-white', badge: 'bg-purple-500/30 border-purple-300/50 text-purple-100' },
-        { border: 'border-amber-400/50 hover:border-amber-300', bg: 'bg-amber-950/70 hover:bg-amber-900/80 text-white', badge: 'bg-amber-500/30 border-amber-300/50 text-amber-100' },
-        { border: 'border-rose-400/50 hover:border-rose-300', bg: 'bg-rose-950/75 hover:bg-rose-900/80 text-white', badge: 'bg-rose-500/30 border-rose-300/50 text-rose-100' },
-    ];
+    const palette = OYUN_ATOLYESI_ARENA_PALETTES[(stepIndex + 2) % OYUN_ATOLYESI_ARENA_PALETTES.length];
 
     const getFitbSentenceFont = () => {
-        if (!isTeacher) return isFullscreen ? "text-xl md:text-2xl" : "text-base md:text-xl";
-        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-4xl sm:text-5xl md:text-6xl lg:text-7xl";
-        if (fontSizeScale === 'lg') return "text-3xl sm:text-4xl md:text-5xl lg:text-6xl";
+        if (!isTeacher) return isFullscreen ? "text-xl md:text-3xl" : "text-lg md:text-2xl";
+        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-4xl sm:text-5xl md:text-6xl";
+        if (fontSizeScale === 'lg') return "text-3xl sm:text-4xl md:text-5xl";
         if (fontSizeScale === 'xs') return "text-2xl md:text-3xl";
-        return "text-3xl sm:text-4xl md:text-5xl";
+        return "text-2xl sm:text-4xl md:text-[2.75rem]";
     };
 
     const getFitbOptionFont = () => {
-        if (!isTeacher) return "p-3 sm:p-4 text-sm sm:text-base";
-        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl p-6 sm:p-8 md:p-10 min-h-[5.5rem] md:min-h-[7rem]";
-        if (fontSizeScale === 'lg') return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-7 md:p-8 min-h-[5rem] md:min-h-[6.5rem]";
-        if (fontSizeScale === 'xs') return "text-lg md:text-xl p-4 min-h-[3.5rem]";
-        return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-6 md:p-7 min-h-[4.5rem] md:min-h-[5.5rem]";
+        if (!isTeacher) return "p-4 sm:p-5 text-base sm:text-lg min-h-[4.25rem]";
+        if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl p-6 sm:p-8 md:p-10 min-h-[6rem] md:min-h-[7.5rem]";
+        if (fontSizeScale === 'lg') return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-7 md:p-8 min-h-[5.5rem] md:min-h-[7rem]";
+        if (fontSizeScale === 'xs') return "text-lg md:text-xl p-4 min-h-[4rem]";
+        return "text-xl sm:text-2xl md:text-3xl p-5 sm:p-6 md:p-7 min-h-[5rem] md:min-h-[6rem]";
     };
 
     const getFitbBadgeSize = () => {
-        if (!isTeacher) return "h-7 w-7 text-xs sm:h-8 sm:w-8 sm:text-sm mr-3";
+        if (!isTeacher) return "h-9 w-9 text-sm sm:h-10 sm:w-10 sm:text-base mr-3";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "h-14 w-14 sm:h-16 sm:w-16 md:h-20 md:w-20 text-2xl sm:text-3xl md:text-4xl mr-4 md:mr-6";
         if (fontSizeScale === 'lg') return "h-12 w-12 sm:h-14 sm:w-14 md:h-16 md:w-16 text-xl sm:text-2xl md:text-3xl mr-4 md:mr-5";
         if (fontSizeScale === 'xs') return "h-10 w-10 text-lg mr-3";
@@ -588,139 +453,81 @@ function FitbStepView({
         onAnswer(option);
     };
 
+    const sentenceParts = (step.sentenceWithBlank || '').split('___');
+    const filledWord = isRevealed ? step.correctAnswer : (effectiveAnswer || '________');
+
     return (
-        <div className={cn(
-            "w-full mx-auto flex flex-col justify-center p-2 sm:p-4 text-center pb-20",
-            isTeacher ? "max-w-[96%] w-full pt-4 md:pt-6 min-h-[65vh]" : "max-w-2xl py-2"
-        )}>
-            <div className={cn(
-                "relative rounded-3xl border transition-all text-center overflow-hidden shadow-xl",
-                isGame3D
-                    ? "border-4 border-amber-400 bg-gradient-to-b from-slate-900/95 via-indigo-950/95 to-slate-950/98 text-white shadow-[0_12px_45px_rgba(0,0,0,0.85)]"
-                    : isSketchnote
-                    ? "border-[3.5px] border-[#1e293b] bg-[#fefce8] text-slate-900 shadow-[6px_6px_0_#1e293b]"
-                    : isEditorialGold
-                    ? "border-[1.5px] border-[#c8a24a]/50 bg-[#fffdf9]/95 text-slate-900 shadow-[0_20px_50px_rgba(120,85,20,0.12)]"
-                    : isDarkTheme
-                    ? "border-2 border-white/15 bg-slate-900/90 text-white backdrop-blur-2xl"
-                    : "border-2 border-amber-200 bg-white/95 text-slate-900 backdrop-blur-2xl shadow-amber-100/60",
-                isTeacher ? "mb-6 md:mb-8 p-6 sm:p-8 md:p-10" : "mb-3 sm:mb-5 p-4 sm:p-6"
-            )}>
-                <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-500/40 to-transparent" />
-                {isTeacher && (
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-                        {isSketchnote ? (
-                            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#fde047] border-2 border-[#1e293b] text-slate-900 text-xs font-black uppercase tracking-wider shadow-[2px_2px_0_#1e293b]">
-                                <span>🕌</span>
-                                <span>DinDersi Atölyesi • Boşluk Doldurma</span>
-                            </div>
-                        ) : (
-                            <div className={cn(
-                                "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider",
-                                (isGame3D || isDarkTheme) ? "bg-amber-500/20 border-amber-400/40 text-amber-200" : "bg-amber-50 border-amber-200 text-amber-800"
+        <OyunAtolyesiArena
+            palette={palette}
+            badgeIcon="🧩"
+            badgeLabel="Boşluk Doldurma"
+            isTeacher={isTeacher}
+            isRevealed={isRevealed}
+            onRetry={() => { setRetryAnswer(null); setLocalRetry(true); }}
+            explanation={step.explanation}
+            cardContent={
+                <h3 className={cn("font-black leading-relaxed tracking-wide text-[#1f2a24]", getFitbSentenceFont())}>
+                    {sentenceParts.length > 1 ? (
+                        <>
+                            {sentenceParts[0]}
+                            <span className={cn(
+                                "inline-block mx-2 px-4 py-0.5 rounded-xl border-b-4 transition-all",
+                                isRevealed
+                                    ? "bg-[#22a866] text-white border-[#12663d]"
+                                    : "bg-[#ffd166] text-[#3d230d] border-[#c49218]"
                             )}>
-                                <Sparkles className="w-3.5 h-3.5" /> Boşluk Doldurma
-                            </div>
-                        )}
-                        {isRevealed && (
-                            <button
-                                type="button"
-                                onClick={() => { setRetryAnswer(null); setLocalRetry(true); }}
-                                className="px-3 py-1 rounded-xl text-xs font-black bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow cursor-pointer"
-                            >
-                                <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
-                            </button>
-                        )}
-                    </div>
-                )}
-                {!isTeacher && (
-                    <div className={cn(
-                        "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-black uppercase tracking-wider mb-2.5",
-                        isDarkTheme ? "bg-amber-500/20 border-amber-500/30 text-amber-300" : "bg-amber-50 border-amber-200 text-amber-800"
-                    )}>
-                        <Sparkles className="w-3.5 h-3.5" /> Boşluk Doldurma
-                    </div>
-                )}
-                <h3 className={cn(
-                    "font-black leading-relaxed tracking-wide",
-                    (isGame3D || isDarkTheme) ? "text-white" : "text-slate-900",
-                    isSketchnote && "font-['Caveat',cursive]",
-                    getFitbSentenceFont()
-                )}>
-                    {isRevealed
-                        ? step.sentenceWithBlank?.replace('___', ` [ ${step.correctAnswer} ] `)
-                        : selectedDisplayOption
-                            ? step.sentenceWithBlank?.replace('___', ` [ ${selectedDisplayOption} ] `)
-                            : step.sentenceWithBlank?.replace('___', '________')}
+                                {filledWord}
+                            </span>
+                            {sentenceParts.slice(1).join('___')}
+                        </>
+                    ) : (
+                        step.sentenceWithBlank
+                    )}
                 </h3>
-            </div>
-            <div className={cn("grid gap-2.5 sm:gap-4 md:gap-6", isTeacher ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1 sm:grid-cols-2")}>
+            }
+        >
+            <div className="grid gap-3 sm:gap-4 md:gap-5 grid-cols-1 sm:grid-cols-2">
                 {(step.options || []).map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
-                    const isSelected = selectedDisplayOption === option;
-                    const skTheme = sketchnoteFitbOptions[index % sketchnoteFitbOptions.length];
-                    const dTheme = darkFitbThemes[index % darkFitbThemes.length];
-                    const colorClass = isSketchnote
-                        ? skTheme.card
-                        : (isGame3D || isDarkTheme)
-                            ? `${dTheme.bg} ${dTheme.border}`
-                            : optionColors[index % optionColors.length];
-                    const badgeClass = isSketchnote
-                        ? skTheme.badge
-                        : (isGame3D || isDarkTheme)
-                            ? dTheme.badge
-                            : badgeColors[index % badgeColors.length];
-                    
+                    const isSelected = effectiveAnswer === option;
+                    const tileTheme = OYUN_ATOLYESI_OPTION_TILES[index % OYUN_ATOLYESI_OPTION_TILES.length];
+
                     return (
                         <motion.div
                             key={index}
-                            whileHover={!isRevealed ? { scale: 1.01, y: -1 } : {}}
+                            whileHover={!isRevealed ? { scale: 1.015, y: -2 } : {}}
                             whileTap={!isRevealed ? { scale: 0.985 } : {}}
                             className={cn("w-full h-full", isRevealed && isSelected && !isCorrect && "animate-shake")}
                         >
                             <Button
                                 variant="default"
                                 className={cn(
-                                    "w-full h-auto justify-start text-left whitespace-normal rounded-2xl md:rounded-3xl border-2 transition-all duration-300 backdrop-blur-md shadow-md font-bold cursor-pointer",
+                                    "w-full h-full justify-start text-left whitespace-normal rounded-2xl md:rounded-[22px] border-2 border-b-[6px] transition-all duration-200 font-black cursor-pointer",
                                     getFitbOptionFont(),
-                                    !isRevealed && colorClass,
-                                    isRevealed && isCorrect ? (isSketchnote ? "bg-[#4ade80] border-[2.5px] border-[#15803d] text-emerald-950 shadow-[4px_4px_0_#15803d]" : "bg-emerald-500 border-emerald-400 text-white shadow-xl shadow-emerald-500/30") : "",
-                                    isRevealed && isSelected && !isCorrect ? (isSketchnote ? "bg-[#f87171] border-[2.5px] border-[#991b1b] text-rose-950 shadow-[4px_4px_0_#991b1b]" : "bg-rose-500 border-rose-400 text-white shadow-xl shadow-rose-500/30") : "",
-                                    isRevealed && !isSelected && !isCorrect ? ((!isDarkTheme && !isGame3D) ? "bg-slate-100 border-slate-200 text-slate-400 opacity-45 shadow-none" : "bg-white/5 border-white/10 text-slate-400 opacity-35") : ""
+                                    !isRevealed && tileTheme.card,
+                                    isRevealed && isCorrect && "bg-[#22a866] border-[#6ee7b7] border-b-[#12663d] text-white shadow-[0_0_32px_rgba(34,168,102,0.55)]",
+                                    isRevealed && isSelected && !isCorrect && "bg-[#e5484d] border-[#fda4af] border-b-[#8e1f24] text-white shadow-[0_0_28px_rgba(229,72,77,0.5)]",
+                                    isRevealed && !isSelected && !isCorrect && "bg-white/10 border-white/15 border-b-white/10 text-white/40 opacity-45 shadow-none"
                                 )}
                                 onClick={() => handleOptionClick(option)}
                                 disabled={isRevealed}
                             >
                                 <span className={cn(
-                                    "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border shadow-sm",
+                                    "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border-2",
                                     getFitbBadgeSize(),
-                                    !isRevealed ? badgeClass : "bg-white/20 text-white border-white/40"
+                                    !isRevealed ? tileTheme.badge : "bg-white/20 text-white border-white/40"
                                 )}>
                                     {String.fromCharCode(65 + index)}
                                 </span>
-                                <span className={cn("flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug", isSketchnote && "font-['Patrick_Hand',cursive]")}>{option}</span>
-                                {isRevealed && isCorrect && <CheckCircle2 className="w-6 h-6 text-emerald-200 flex-shrink-0 ml-2" />}
-                                {isRevealed && isSelected && !isCorrect && <XCircle className="w-6 h-6 text-rose-200 flex-shrink-0 ml-2" />}
+                                <span className="flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug">{option}</span>
+                                {isRevealed && isCorrect && <CheckCircle2 className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
+                                {isRevealed && isSelected && !isCorrect && <XCircle className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
                             </Button>
                         </motion.div>
                     );
                 })}
             </div>
-
-            {isRevealed && step.explanation && (
-                <div className={cn(
-                    "mt-4 md:mt-6 p-4 sm:p-5 rounded-2xl border-2 text-left animate-in fade-in slide-in-from-bottom-2 duration-300",
-                    isSketchnote
-                        ? "bg-[#fefce8] border-[#ca8a04] text-slate-900 font-['Patrick_Hand',cursive] text-lg shadow-[4px_4px_0_#ca8a04]"
-                        : (isGame3D || isDarkTheme)
-                            ? "bg-emerald-950/60 border-emerald-400/50 text-emerald-50"
-                            : "bg-emerald-50 border-emerald-300 text-emerald-950"
-                )}>
-                    <p className="text-xs font-black uppercase tracking-wider opacity-75 mb-1">💡 Açıklama</p>
-                    <p className="text-sm sm:text-base md:text-lg font-bold leading-relaxed">{step.explanation}</p>
-                </div>
-            )}
-        </div>
+        </OyunAtolyesiArena>
     );
 }
 
@@ -1026,6 +833,7 @@ export function StepContent({
                         isFullscreen={isFullscreen}
                         fontSizeScale={fontSizeScale}
                         presentationTheme={presentationTheme}
+                        stepIndex={currentStepIndex ?? 0}
                     />
                 );
             case 'tf':
@@ -1038,6 +846,7 @@ export function StepContent({
                         isFullscreen={isFullscreen}
                         fontSizeScale={fontSizeScale}
                         presentationTheme={presentationTheme}
+                        stepIndex={currentStepIndex ?? 0}
                     />
                 );
             case 'fitb':
@@ -1050,10 +859,11 @@ export function StepContent({
                         isFullscreen={isFullscreen}
                         fontSizeScale={fontSizeScale}
                         presentationTheme={presentationTheme}
+                        stepIndex={currentStepIndex ?? 0}
                     />
                 );
             case 'anagram': 
-                return <AnagramGame step={step as AnagramStep} onAnswer={onAnswer} answer={answer} isAnswerRevealed={!!answer} onCorrectAndNext={isTeacher ? () => {} : onCorrectAndNext} isTeacher={isTeacher} isFullscreen={isFullscreen} />;
+                return <AnagramGame step={step as AnagramStep} onAnswer={onAnswer} answer={answer} isAnswerRevealed={!!answer} onCorrectAndNext={isTeacher ? () => {} : onCorrectAndNext} isTeacher={isTeacher} isFullscreen={isFullscreen} paletteIndex={currentStepIndex ?? 0} />;
             
             case 'anagramGame': 
             case 'kelimeDahasi': 
@@ -1119,7 +929,7 @@ export function StepContent({
         }
     }
 
-    const isStepFullHeight = isTeacher || ['visual', 'htmlSlide', 'pdfSlide', 'iframe', 'activityLink', 'video', 'topicOutline', 'summaryOverview', 'categoryTable', 'hookQuestion', 'notebookNote', 'miniGame', 'categorySort', 'clozeParagraph', 'openEndedQuestions'].includes(step?.type || '');
+    const isStepFullHeight = isTeacher || ['visual', 'htmlSlide', 'pdfSlide', 'iframe', 'activityLink', 'video', 'topicOutline', 'summaryOverview', 'categoryTable', 'hookQuestion', 'notebookNote', 'miniGame', 'categorySort', 'clozeParagraph', 'openEndedQuestions', 'mcq', 'tf', 'fitb', 'anagram', 'anagramGame', 'kelimeDahasi', 'sentenceScramble', 'processFlow', 'conceptMatrix'].includes(step?.type || '');
 
     return (
         <div className={cn("relative w-full", isStepFullHeight ? "h-full" : "min-h-full flex flex-col justify-start")}>
