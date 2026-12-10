@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, Suspense, useMemo, useCallback } from "react";
+import { useState, useEffect, Suspense, useMemo, useCallback, useRef } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Loader2, TerminalSquare, ShieldAlert, Cpu, Unlock, Play } from "lucide-react";
@@ -16,9 +16,11 @@ import { WordwallShell, useWordwall } from "@/components/wordwall/wordwall-shell
 interface Question {
     id: string;
     text?: string;
+    question?: string;
     type: 'Çoktan Seçmeli' | 'Doğru/Yanlış' | 'Boşluk Doldurma' | string;
     options?: string[];
     correctAnswer?: string;
+    correctAnswerIndex?: number;
     isTrue?: boolean;
 }
 
@@ -42,6 +44,7 @@ function SiberBoard({
     options,
     handleAnswer,
     glitch,
+    isFinishing,
 }: {
     gameState: 'home' | 'playing';
     startGame: () => void;
@@ -52,6 +55,7 @@ function SiberBoard({
     options: string[];
     handleAnswer: (answer: string) => void;
     glitch: boolean;
+    isFinishing?: boolean;
 }) {
     const { theme } = useWordwall();
 
@@ -124,7 +128,7 @@ function SiberBoard({
                     <div className="flex items-start gap-2.5 sm:gap-3 mb-3 sm:mb-4">
                         <span className="text-emerald-400 font-bold text-base sm:text-lg">&gt;</span>
                         <p className={cn("text-sm sm:text-xl font-bold leading-relaxed break-words", theme.cardText)}>
-                            {currentQ?.text}
+                            {currentQ?.text || currentQ?.question || ''}
                         </p>
                     </div>
 
@@ -132,6 +136,7 @@ function SiberBoard({
                         {options.map((opt, idx) => (
                             <button 
                                 key={idx}
+                                disabled={isFinishing}
                                 onClick={() => handleAnswer(opt)}
                                 className={cn(
                                     "text-left p-3 sm:p-4 rounded-xl border-2 transition-all flex items-center gap-2.5 sm:gap-3 font-bold text-sm sm:text-base group cursor-pointer shadow-sm active:translate-y-1 hover:scale-[1.02]",
@@ -163,6 +168,8 @@ function SiberSifreKiriciContent() {
 
     // --- STATE ---
     const [gameState, setGameState] = useState<'loading' | 'error' | 'home' | 'playing' | 'gameover'>('loading');
+    const [isFinishing, setIsFinishing] = useState(false);
+    const isFinishingRef = useRef(false);
     const [error, setError] = useState<string | null>(null);
     const [questions, setQuestions] = useState<Question[]>([]);
     const [studioConcepts, setStudioConcepts] = useState<string[]>([]);
@@ -196,7 +203,7 @@ function SiberSifreKiriciContent() {
                 setGameState('error');
             } else {
                 const answerWords = result.questions
-                    .filter(q => q.type !== 'Doğru/Yanlış')
+                    .filter(q => q.type !== 'Doğru/Yanlış' && q.type !== 'tf')
                     .map(q => cleanSecretCandidate(q.correctAnswer || ''))
                     .filter(w => w.length >= 4 && w.length <= 12 && w !== 'DOĞRU' && w !== 'YANLIŞ');
 
@@ -219,12 +226,23 @@ function SiberSifreKiriciContent() {
 
     useEffect(() => { fetchGameData(); }, [fetchGameData]);
 
-    // Timer Effect
+    // Timer Effect (only restart interval when gameState transitions)
     useEffect(() => {
-        if (gameState === 'playing' && timeLeft > 0) {
-            const timer = setInterval(() => setTimeLeft(t => t - 1), 1000);
-            return () => clearInterval(timer);
-        } else if (gameState === 'playing' && timeLeft <= 0) {
+        if (gameState !== 'playing') return;
+        const timer = setInterval(() => {
+            setTimeLeft((t) => {
+                if (t <= 1) {
+                    clearInterval(timer);
+                    return 0;
+                }
+                return t - 1;
+            });
+        }, 1000);
+        return () => clearInterval(timer);
+    }, [gameState]);
+
+    useEffect(() => {
+        if (gameState === 'playing' && timeLeft <= 0) {
             setGameState('gameover');
         }
     }, [gameState, timeLeft]);
@@ -268,6 +286,8 @@ function SiberSifreKiriciContent() {
         setCurrentQIndex(0);
         setIsSaving(false);
         setIsScoreSaved(false);
+        isFinishingRef.current = false;
+        setIsFinishing(false);
         setHackedText(['> INIT ROOT...']);
         setGameState('playing');
     };
@@ -278,10 +298,23 @@ function SiberSifreKiriciContent() {
     };
 
     const handleAnswer = (answer: string) => {
+        if (gameState !== 'playing' || isFinishingRef.current) return;
         const q = questions[currentQIndex];
-        const isCorrect = q.type === 'Doğru/Yanlış' 
-            ? ((answer === "Doğru" && q.isTrue) || (answer === "Yanlış" && !q.isTrue) || (answer === q.correctAnswer))
-            : (answer === q.correctAnswer);
+        if (!q) return;
+
+        const isTF = q.type === 'Doğru/Yanlış' || q.type === 'tf';
+        const expectedCorrect =
+            typeof q.correctAnswer === 'string' && q.correctAnswer.trim().length > 0
+                ? q.correctAnswer
+                : (typeof q.correctAnswerIndex === 'number' && q.options?.[q.correctAnswerIndex]) || '';
+
+        const normAns = answer.trim().toLocaleLowerCase('tr-TR');
+        const normExp = expectedCorrect.trim().toLocaleLowerCase('tr-TR');
+        const isCorrect = isTF
+            ? ((normAns === 'doğru' && (q.isTrue === true || normExp === 'doğru' || normExp === 'true')) ||
+               (normAns === 'yanlış' && (q.isTrue === false || normExp === 'yanlış' || normExp === 'false')) ||
+               (normExp.length > 0 && normAns === normExp))
+            : (normExp.length > 0 && normAns === normExp);
 
         if (isCorrect) {
             const unrevealed = Array.from({ length: secretWord.length }, (_, i) => i).filter(i => !revealedIndices.has(i));
@@ -297,6 +330,8 @@ function SiberSifreKiriciContent() {
                 setHackedText(prev => [...prev, `> DECRYPTED SECTOR ${randomIdx} [OK]`].slice(-15));
                 
                 if (unrevealed.length === 1) {
+                    isFinishingRef.current = true;
+                    setIsFinishing(true);
                     const timeBonus = Math.min(60, timeLeft);
                     setScore(s => s + 10 + timeBonus);
                     setHackedText(prev => [...prev, `> TIME BONUS: +${timeBonus}`].slice(-15));
@@ -332,7 +367,9 @@ function SiberSifreKiriciContent() {
     const currentQ = questions[currentQIndex];
     const options = useMemo(() => {
         if (!currentQ) return [];
-        if (currentQ.type === 'Doğru/Yanlış') return ['Doğru', 'Yanlış'];
+        if (currentQ.type === 'Doğru/Yanlış' || currentQ.type === 'tf') {
+            return currentQ.options && currentQ.options.length >= 2 ? currentQ.options : ['Doğru', 'Yanlış'];
+        }
         return [...(currentQ.options || [])].sort(() => 0.5 - Math.random());
     }, [currentQIndex, questions]);
 
@@ -397,6 +434,7 @@ function SiberSifreKiriciContent() {
                 options={options}
                 handleAnswer={handleAnswer}
                 glitch={glitch}
+                isFinishing={isFinishing}
             />
         </WordwallShell>
     );

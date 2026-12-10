@@ -76,12 +76,13 @@ export async function getGameTopicQuestions(
             .slice(0, 30)
             .map((pair, idx) => {
                 const distractors = pickStudioDistractors(pair.term, distractorPool, 3);
-                const options = [pair.term, ...distractors];
+                const options = shuffleArray([pair.term, ...distractors]);
+                const correctAnswerIndex = Math.max(0, options.indexOf(pair.term));
                 return {
                     id: `studio-pair-${idx + 1}`,
                     question: pair.definition,
                     options,
-                    correctAnswerIndex: 0,
+                    correctAnswerIndex,
                     explanation: pair.definition,
                 };
             });

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, Suspense, useMemo } from 'react';
+import { useState, useEffect, Suspense, useMemo, useRef } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { useAuth } from "@/context/auth-context";
 import { getCarkifelekQuestions, submitCarkifelekScoreAction } from '../actions';
@@ -573,7 +573,12 @@ function CarkifelekBoard({
                             {currentSlice.type === 'pass' && "Bu turu pas geçiyorsun."}
                             {currentSlice.type === 'bankrupt' && "Eyvah! Puanlar sıfırlandı!"}
                             {currentSlice.type === 'joker' && "+50 Puan hediye kazandın!"}
-                            {currentSlice.type === 'steal' && (stealInfo ? `${stealInfo.from + 1}. Takım'dan ${stealInfo.amount} puan çaldın!` : "Çalacak puan bulunamadı.")}
+                            {currentSlice.type === 'steal' && (
+                                gameMode === 'single'
+                                    ? "+30 Puan Hırsızlık Bonusu kazandın!"
+                                    : (stealInfo ? `${stealInfo.from + 1}. Takım'dan ${stealInfo.amount} puan çaldın!` : "Çalacak puan bulunamadı.")
+                            )}
+                            {currentSlice.type === 'sabotage' && "Bu turda ekstra puan yok, sıradaki tura geçiliyor."}
                         </p>
                     </div>
                 </div>
@@ -626,13 +631,13 @@ function CarkifelekBoard({
                             <div className="flex-1 flex flex-col items-center justify-center max-w-5xl mx-auto w-full px-2 sm:px-4 text-center my-auto min-h-[100px] sm:min-h-[200px]">
                                 <h2 className={cn(
                                     "font-black tracking-tight leading-snug select-text text-slate-900",
-                                    currentQuestion.text.length > 140 
+                                    (currentQuestion.text || currentQuestion.question || '').length > 140 
                                         ? "text-2xl sm:text-3xl md:text-4xl lg:text-5xl" 
-                                        : currentQuestion.text.length > 80 
+                                        : (currentQuestion.text || currentQuestion.question || '').length > 80 
                                             ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl" 
                                             : "text-3xl sm:text-5xl md:text-6xl lg:text-7xl"
                                 )}>
-                                    {currentQuestion.text}
+                                    {currentQuestion.text || currentQuestion.question || ''}
                                 </h2>
                             </div>
 
@@ -763,9 +768,31 @@ function CarkifelekGameClient() {
     const [isScoreSaved, setIsScoreSaved] = useState(false);
     const [showConfetti, setShowConfetti] = useState(false);
     const [error, setError] = useState<string | null>(null);
+    const timeoutsRef = useRef<ReturnType<typeof setTimeout>[]>([]);
+    const scheduleTimeout = (fn: () => void, ms: number) => {
+        const t = setTimeout(fn, ms);
+        timeoutsRef.current.push(t);
+        return t;
+    };
+    const clearAllTimeouts = () => {
+        timeoutsRef.current.forEach(clearTimeout);
+        timeoutsRef.current = [];
+    };
+
+    useEffect(() => {
+        return () => {
+            clearAllTimeouts();
+        };
+    }, []);
+
     const [timeLeft, setTimeLeft] = useState<number | null>(null);
+    const unitIdParam = searchParams.get('unitId') || '';
+    const unitNameParam = searchParams.get('unitName') || '';
+    const topicIdParam = searchParams.get('topicId') || '';
     const topicName = searchParams.get('topicName') || 'Ders Soruları';
-    const gameContext = `Çarkıfelek - ${searchParams.get('courseName') || 'Ders'} > ${topicName}`;
+    const isUnitKarma = (topicIdParam === 'all' || topicName === 'Karma') && Boolean(unitNameParam || unitIdParam);
+    const contextTopicLabel = isUnitKarma ? `${unitNameParam || unitIdParam} • ${topicName}` : topicName;
+    const gameContext = `Çarkıfelek - ${searchParams.get('courseName') || 'Ders'} > ${contextTopicLabel}`;
     const backUrl = getGameBackUrl({ user, searchParams, defaultBackUrl: '/oyunlar/carkifelek' });
 
     const wheelGradientStops = useMemo(() => {
@@ -808,7 +835,7 @@ function CarkifelekGameClient() {
             setTeamScores(newScores);
         }
 
-        setTimeout(() => {
+        scheduleTimeout(() => {
             setFeedback(null);
             nextTurn();
         }, 2500);
@@ -818,9 +845,13 @@ function CarkifelekGameClient() {
         if (gameState !== 'question' || !currentQuestion) return;
 
         let initialTime = 30;
-        if (currentQuestion.type === 'tf') initialTime = 15;
+        if (currentQuestion.type === 'tf' || currentQuestion.type === 'Doğru/Yanlış') initialTime = 15;
 
         setTimeLeft(initialTime);
+    }, [gameState, currentQuestion]);
+
+    useEffect(() => {
+        if (gameState !== 'question' || !currentQuestion || feedback !== null) return;
 
         const timer = setInterval(() => {
             setTimeLeft((prev) => {
@@ -833,7 +864,7 @@ function CarkifelekGameClient() {
         }, 1000);
 
         return () => clearInterval(timer);
-    }, [gameState, currentQuestion]);
+    }, [gameState, currentQuestion, feedback]);
 
     useEffect(() => {
         if (gameState === 'question' && timeLeft === 0 && !feedback) {
@@ -843,6 +874,7 @@ function CarkifelekGameClient() {
     }, [gameState, timeLeft, feedback]);
 
     const handleStartGame = (mode: 'single' | 'team', count: number = 2) => {
+        clearAllTimeouts();
         setGameMode(mode);
         setTeamCount(count);
         setTeamScores(new Array(count).fill(0));
@@ -891,7 +923,7 @@ function CarkifelekGameClient() {
 
         setRotation(finalRotation);
 
-        setTimeout(() => {
+        scheduleTimeout(() => {
             setCurrentSlice(winningSlice);
             playSound('pop');
             processSliceResult(winningSlice);
@@ -902,7 +934,7 @@ function CarkifelekGameClient() {
         if (slice.type === 'pass') {
             playSound('lose');
             setGameState('result');
-            setTimeout(nextTurn, 2500);
+            scheduleTimeout(nextTurn, 2500);
         } else if (slice.type === 'bankrupt') {
             playSound('lose');
             if (gameMode === 'single') {
@@ -916,7 +948,7 @@ function CarkifelekGameClient() {
                 setStreak(newStreaks);
             }
             setGameState('result');
-            setTimeout(nextTurn, 3000);
+            scheduleTimeout(nextTurn, 3000);
         } else if (slice.type === 'joker') {
             playSound('win');
             if (gameMode === 'single') {
@@ -928,7 +960,7 @@ function CarkifelekGameClient() {
             }
             setShowConfetti(true);
             setGameState('result');
-            setTimeout(() => { 
+            scheduleTimeout(() => { 
                 setShowConfetti(false); 
                 nextTurn();
             }, 3000);
@@ -958,13 +990,13 @@ function CarkifelekGameClient() {
                 setScore(s => s + 30);
             }
             setGameState('result');
-            setTimeout(nextTurn, 4000);
+            scheduleTimeout(nextTurn, 4000);
         } else if (slice.type === 'sabotage') {
             if (gameMode === 'team') {
                 setGameState('sabotage_select');
             } else {
                 setGameState('result');
-                setTimeout(nextTurn, 2500);
+                scheduleTimeout(nextTurn, 2500);
             }
         } else {
             const pool = slice.type === 'easy' ? questionsEasy : questionsHard;
@@ -981,17 +1013,33 @@ function CarkifelekGameClient() {
                 return;
             }
 
-            const q = finalPool[Math.floor(Math.random() * finalPool.length)];
-            setCurrentQuestion(q);
+            const rawQ = finalPool[Math.floor(Math.random() * finalPool.length)];
+            const isTF = rawQ.type === 'tf' || rawQ.type === 'Doğru/Yanlış';
+            const resolvedOptions = (rawQ.options && rawQ.options.length >= 2)
+                ? rawQ.options
+                : (isTF ? ['Doğru', 'Yanlış'] : []);
+            const resolvedCorrectAnswer = rawQ.correctAnswer || (
+                isTF
+                    ? (rawQ.isTrue === false ? 'Yanlış' : 'Doğru')
+                    : (typeof rawQ.correctAnswerIndex === 'number' && resolvedOptions[rawQ.correctAnswerIndex]) || ''
+            );
+            setCurrentQuestion({
+                ...rawQ,
+                text: rawQ.text || rawQ.question || '',
+                options: resolvedOptions,
+                correctAnswer: resolvedCorrectAnswer,
+            });
             setGameState('question');
         }
     };
 
     const handleAnswer = (option: string) => {
-        if (!currentQuestion || !currentSlice) return;
+        if (!currentQuestion || !currentSlice || feedback !== null) return;
         
         setSelectedOption(option);
-        const isCorrect = option === currentQuestion.correctAnswer;
+        const normOpt = option.trim().toLocaleLowerCase('tr-TR');
+        const normCorrect = String(currentQuestion.correctAnswer ?? '').trim().toLocaleLowerCase('tr-TR');
+        const isCorrect = normOpt === normCorrect;
         
         if (isCorrect) {
             playSound('correct');
@@ -1041,7 +1089,7 @@ function CarkifelekGameClient() {
             }
         }
 
-        setTimeout(() => {
+        scheduleTimeout(() => {
             setFeedback(null);
             setSelectedOption(null);
             setShowConfetti(false);

@@ -206,15 +206,29 @@ function SaatliBombaContent() {
         setP2CutIndex(null);
         setP1Status('idle');
         setP2Status('idle');
+        p1StatusRef.current = 'idle';
+        p2StatusRef.current = 'idle';
         setRoundWinner(null);
+        roundWinnerRef.current = null;
     }, [currentQuestion, currentIndex]);
+
+    const scoreRef = useRef(0);
+    const livesRef = useRef(3);
+    const p1StatusRef = useRef<'idle' | 'defused' | 'exploded'>('idle');
+    const p2StatusRef = useRef<'idle' | 'defused' | 'exploded'>('idle');
+    const roundWinnerRef = useRef<'p1' | 'p2' | 'timeout' | null>(null);
 
     // Oyunu Başlat
     const startGame = () => {
         if (!questions.length) return;
         setScore(0);
+        scoreRef.current = 0;
         setStreak(0);
         setLives(3);
+        livesRef.current = 3;
+        p1StatusRef.current = 'idle';
+        p2StatusRef.current = 'idle';
+        roundWinnerRef.current = null;
         setTeamScores([0, 0, 0, 0]);
         setActiveTeamIndex(0);
         setP1Score(0);
@@ -272,13 +286,24 @@ function SaatliBombaContent() {
         setTimeout(() => setIsShaking(false), 700);
 
         setStreak(0);
+        roundWinnerRef.current = 'timeout';
+        p1StatusRef.current = 'exploded';
+        p2StatusRef.current = 'exploded';
         setRoundWinner('timeout');
         setP1Status('exploded');
         setP2Status('exploded');
+
+        let nextLives = livesRef.current;
+        if (gameMode === 'solo') {
+            nextLives = Math.max(0, livesRef.current - 1);
+            livesRef.current = nextLives;
+            setLives(nextLives);
+        }
+
         setGameState('exploded');
 
         setTimeout(() => {
-            if ((gameMode === 'solo' && lives - 1 <= 0) || currentIndex + 1 >= questions.length) {
+            if ((gameMode === 'solo' && nextLives <= 0) || currentIndex + 1 >= questions.length) {
                 finishGame();
             } else {
                 nextQuestion();
@@ -288,17 +313,21 @@ function SaatliBombaContent() {
 
     // ═══ DÜELLO MODU: OYUNCU 1 VE OYUNCU 2'NİN HAMLELERİ ═══
     const handleDuelWireCut = (player: 'p1' | 'p2', optIndex: number, optionText: string) => {
-        if (gameState !== 'playing' || !currentQuestion) return;
-        if (player === 'p1' && (p1Status !== 'idle' || roundWinner !== null)) return;
-        if (player === 'p2' && (p2Status !== 'idle' || roundWinner !== null)) return;
+        if (gameState !== 'playing' || isProcessingRef.current || !currentQuestion) return;
+        if (roundWinnerRef.current !== null) return;
+        if (player === 'p1' && p1StatusRef.current !== 'idle') return;
+        if (player === 'p2' && p2StatusRef.current !== 'idle') return;
 
         playSound('click');
-        const isCorrect = optionText.trim().toLowerCase() === currentQuestion.correctAnswer.trim().toLowerCase();
+        const isCorrect =
+            optionText.trim().toLocaleLowerCase('tr-TR') ===
+            String(currentQuestion.correctAnswer ?? '').trim().toLocaleLowerCase('tr-TR');
 
         if (isCorrect) {
             // İLK DOĞRU KESEN KAZANIR! Tur kilitlenir.
             if (timerRef.current) clearInterval(timerRef.current);
             isProcessingRef.current = true;
+            roundWinnerRef.current = player;
             playSound('win');
 
             try {
@@ -310,11 +339,13 @@ function SaatliBombaContent() {
             } catch (e) {}
 
             if (player === 'p1') {
+                p1StatusRef.current = 'defused';
                 setP1CutIndex(optIndex);
                 setP1Status('defused');
                 setP1Score(prev => prev + 1);
                 setRoundWinner('p1');
             } else {
+                p2StatusRef.current = 'defused';
                 setP2CutIndex(optIndex);
                 setP2Status('defused');
                 setP2Score(prev => prev + 1);
@@ -338,18 +369,21 @@ function SaatliBombaContent() {
             setTimeout(() => setIsShaking(false), 600);
 
             if (player === 'p1') {
+                p1StatusRef.current = 'exploded';
                 setP1CutIndex(optIndex);
                 setP1Status('exploded');
             } else {
+                p2StatusRef.current = 'exploded';
                 setP2CutIndex(optIndex);
                 setP2Status('exploded');
             }
 
             // Eğer iki oyuncu da yanlış yaptıysa tur biter
-            const otherFailed = player === 'p1' ? p2Status === 'exploded' : p1Status === 'exploded';
+            const otherFailed = player === 'p1' ? p2StatusRef.current === 'exploded' : p1StatusRef.current === 'exploded';
             if (otherFailed) {
                 if (timerRef.current) clearInterval(timerRef.current);
                 isProcessingRef.current = true;
+                roundWinnerRef.current = 'timeout';
                 setRoundWinner('timeout');
                 setGameState('exploded');
 
@@ -373,7 +407,9 @@ function SaatliBombaContent() {
 
         if (timerRef.current) clearInterval(timerRef.current);
 
-        const isCorrect = optionText.trim().toLowerCase() === currentQuestion.correctAnswer.trim().toLowerCase();
+        const isCorrect =
+            optionText.trim().toLocaleLowerCase('tr-TR') ===
+            String(currentQuestion.correctAnswer ?? '').trim().toLocaleLowerCase('tr-TR');
 
         if (isCorrect) {
             playSound('win');
@@ -390,7 +426,8 @@ function SaatliBombaContent() {
             const earnedPoints = 10 + timeBonus + streakBonus;
 
             if (gameMode === 'solo') {
-                setScore(prev => prev + earnedPoints);
+                scoreRef.current = scoreRef.current + earnedPoints;
+                setScore(scoreRef.current);
                 setStreak(prev => prev + 1);
             } else {
                 setTeamScores(prev => {
@@ -398,7 +435,8 @@ function SaatliBombaContent() {
                     next[activeTeamIndex] = (next[activeTeamIndex] || 0) + earnedPoints;
                     return next;
                 });
-                setScore(prev => prev + earnedPoints);
+                scoreRef.current = scoreRef.current + earnedPoints;
+                setScore(scoreRef.current);
             }
 
             setGameState('defused');
@@ -419,7 +457,8 @@ function SaatliBombaContent() {
             setStreak(0);
 
             if (gameMode === 'solo') {
-                const nextLives = lives - 1;
+                const nextLives = Math.max(0, livesRef.current - 1);
+                livesRef.current = nextLives;
                 setLives(nextLives);
                 setGameState('exploded');
 
@@ -460,25 +499,37 @@ function SaatliBombaContent() {
     };
 
     // Oyunu Tamamla
+    const saveSoloScore = async (): Promise<boolean> => {
+        const finalScore = scoreRef.current;
+        if (!user || user.role !== 'student' || finalScore <= 0 || isScoreSaved) {
+            return true;
+        }
+        if (isSaving) return false;
+        setIsSaving(true);
+        try {
+            const res = await submitSaatliBombaScoreAction(user.uid, finalScore, gameContext);
+            if (res.success) {
+                setIsScoreSaved(true);
+                return true;
+            } else if (res.error) {
+                toast({ title: "Bilgi", description: res.error, variant: "destructive" });
+            }
+            return false;
+        } catch (e) {
+            console.error("Skor kaydedilemedi:", e);
+            return false;
+        } finally {
+            setIsSaving(false);
+        }
+    };
+
     const finishGame = async () => {
         if (timerRef.current) clearInterval(timerRef.current);
         setGameState('gameover');
         playSound('win');
 
-        if (user?.role === 'student' && score > 0 && gameMode === 'solo') {
-            setIsSaving(true);
-            try {
-                const res = await submitSaatliBombaScoreAction(user.uid, score, gameContext);
-                if (res.success) {
-                    setIsScoreSaved(true);
-                } else if (res.error) {
-                    toast({ title: "Bilgi", description: res.error, variant: "destructive" });
-                }
-            } catch (e) {
-                console.error("Skor kaydedilemedi:", e);
-            } finally {
-                setIsSaving(false);
-            }
+        if (user?.role === 'student' && scoreRef.current > 0 && gameMode === 'solo') {
+            await saveSoloScore();
         }
     };
 
@@ -805,7 +856,10 @@ function SaatliBombaContent() {
                 score={score}
                 isSaving={isSaving}
                 scoreSaved={isScoreSaved}
-                onSave={() => router.push(backUrl)}
+                onSave={async () => {
+                    const ok = await saveSoloScore();
+                    if (ok) router.push(backUrl);
+                }}
                 onRestart={startGame}
                 onPlayAgain={startGame}
                 backUrl={backUrl}
@@ -1383,7 +1437,10 @@ function SaatliBombaContent() {
                 score={score}
                 isSaving={isSaving}
                 scoreSaved={isScoreSaved}
-                onSave={() => router.push(backUrl)}
+                onSave={async () => {
+                    const ok = await saveSoloScore();
+                    if (ok) router.push(backUrl);
+                }}
                 onRestart={startGame}
                 onPlayAgain={startGame}
                 backUrl={backUrl}

@@ -51,9 +51,10 @@ export async function getIlimHazinesiAction(
 
         for (const p of pairs) {
             const cleaned = cleanForAnagram(p.term).replace(/\s/g, '');
-            if (cleaned.length >= 3 && cleaned.length <= 16 && !seenWords.has(cleaned)) {
-                seenWords.add(cleaned);
-                validItems.push(p);
+            const alphaOnly = cleaned.replace(/[0-9]/g, '');
+            if (alphaOnly.length >= 3 && alphaOnly.length <= 16 && !seenWords.has(alphaOnly)) {
+                seenWords.add(alphaOnly);
+                validItems.push({ term: p.term, definition: p.definition });
             }
         }
 
@@ -63,7 +64,7 @@ export async function getIlimHazinesiAction(
 
         const shuffled = shuffleArray(validItems);
         const gameLevels: IlimHazinesiLevel[] = shuffled.slice(0, 10).map(item => {
-            const mainWord = cleanForAnagram(item.term);
+            const mainWord = cleanForAnagram(item.term).replace(/[0-9]/g, '').replace(/\s+/g, ' ').trim();
             const letters = shuffleArray(mainWord.replace(/\s/g, '').split(''));
             return {
                 mainWord,

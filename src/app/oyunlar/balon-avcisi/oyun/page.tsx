@@ -262,6 +262,8 @@ function Game() {
     const [angle, setAngle] = useState(0); 
 
     const requestRef = useRef<number>();
+    const timeoutsRef = useRef<ReturnType<typeof setTimeout>[]>([]);
+    const levelIndexRef = useRef(0);
     const lastSpawnTime = useRef(0);
     const balloonsRef = useRef<any[]>([]);
     const projectilesRef = useRef<any[]>([]);
@@ -272,27 +274,53 @@ function Game() {
     const [isSaving, setIsSaving] = useState(false);
     const [isScoreSaved, setIsScoreSaved] = useState(false);
 
+    const unitIdParam = searchParams.get('unitId') || '';
+    const unitNameParam = searchParams.get('unitName') || '';
+    const topicIdParam = searchParams.get('topicId') || '';
     const topicName = searchParams.get('topicName') || 'Kavram Avı';
-    const gameContext = `Balon Avcısı - ${searchParams.get('courseName') || 'Genel'} > ${topicName}`;
+    const isUnitKarma = (topicIdParam === 'all' || topicName === 'Karma') && Boolean(unitNameParam || unitIdParam);
+    const contextTopicLabel = isUnitKarma ? `${unitNameParam || unitIdParam} • ${topicName}` : topicName;
+    const gameContext = `Balon Avcısı - ${searchParams.get('courseName') || 'Genel'} > ${contextTopicLabel}`;
     const backUrl = getGameBackUrl({ user, searchParams, defaultBackUrl: '/oyunlar/balon-avcisi' });
 
+    const clearAllTimeouts = useCallback(() => {
+        timeoutsRef.current.forEach(clearTimeout);
+        timeoutsRef.current = [];
+    }, []);
+
     useEffect(() => {
+        return () => {
+            if (requestRef.current) cancelAnimationFrame(requestRef.current);
+            clearAllTimeouts();
+        };
+    }, [clearAllTimeouts]);
+
+    useEffect(() => {
+        let active = true;
         const fetchGameData = async () => {
-            const params = {
-                courseId: searchParams.get('courseId') || undefined,
-                unitId: searchParams.get('unitId') || undefined,
-                topicId: searchParams.get('topicId') || undefined,
-            };
-            const result = await getBalloonHunterDataAction(params);
-            if (result.error || result.questions.length === 0) {
-                setError(result.error || "Bu konu için uygun veri bulunamadı.");
+            try {
+                const params = {
+                    courseId: searchParams.get('courseId') || undefined,
+                    unitId: searchParams.get('unitId') || undefined,
+                    topicId: searchParams.get('topicId') || undefined,
+                };
+                const result = await getBalloonHunterDataAction(params);
+                if (!active) return;
+                if (result.error || result.questions.length === 0) {
+                    setError(result.error || "Bu konu için uygun veri bulunamadı.");
+                    setGameState('error');
+                } else {
+                    setLevels(result.questions);
+                    setGameState('start');
+                }
+            } catch {
+                if (!active) return;
+                setError("Oyun verileri yüklenirken hata oluştu.");
                 setGameState('error');
-            } else {
-                setLevels(result.questions);
-                setGameState('start');
             }
         };
         fetchGameData();
+        return () => { active = false; };
     }, [searchParams]);
     
     useEffect(() => {
@@ -316,8 +344,10 @@ function Game() {
     }, [gameState]);
 
     const startGame = () => {
+        clearAllTimeouts();
         setScore(0);
         setLives(3);
+        levelIndexRef.current = 0;
         setLevelIndex(0);
         setBalloons([]);
         setProjectiles([]);
@@ -344,8 +374,8 @@ function Game() {
             return;
         }
 
-        // Spawn balloons
-        if (time - lastSpawnTime.current > 1500) {
+        // Spawn balloons only while active (not advancing between levels)
+        if (!isAdvancingLevelRef.current && time - lastSpawnTime.current > 1500) {
             const isCorrect = Math.random() > 0.6;
             const text = isCorrect ? currentLevel.a : currentLevel.wrongs[Math.floor(Math.random() * currentLevel.wrongs.length)];
             
@@ -416,21 +446,24 @@ function Game() {
         playSound('correct');
         setScore(s => s + 10);
         addEffect(x, y, "+10", "#22c55e");
-        balloonsRef.current = balloonsRef.current.filter(b => !b.isCorrect);
-        setBalloons(balloonsRef.current);
-        setTimeout(() => {
+        // Clear all balloons so stale balloons from previous level cannot trigger false wrong hits
+        balloonsRef.current = [];
+        setBalloons([]);
+        const t = setTimeout(() => {
             isAdvancingLevelRef.current = false;
-            setLevelIndex(prev => {
-                const next = prev + 1;
-                if (next >= levels.length) {
-                    setGameState('gameover');
-                }
-                return next;
-            });
+            const nextIdx = levelIndexRef.current + 1;
+            if (nextIdx >= levels.length) {
+                setGameState('gameover');
+            } else {
+                levelIndexRef.current = nextIdx;
+                setLevelIndex(nextIdx);
+            }
         }, 300);
+        timeoutsRef.current.push(t);
     };
 
     const handleWrongHit = (x: number, y: number) => {
+        if (isAdvancingLevelRef.current) return;
         playSound('incorrect');
         setLives(l => l - 1);
         addEffect(x, y, "-1 ❤️", "#ef4444");
@@ -439,7 +472,8 @@ function Game() {
     const addEffect = (x: number, y: number, text: string, color: string) => {
         const id = Date.now() + Math.random();
         setEffects(prev => [...prev, { id, x, y, text, color }]);
-        setTimeout(() => setEffects(prev => prev.filter(e => e.id !== id)), 600);
+        const t = setTimeout(() => setEffects(prev => prev.filter(e => e.id !== id)), 600);
+        timeoutsRef.current.push(t);
     };
 
     const handleInput = (e: React.PointerEvent) => {
@@ -511,9 +545,13 @@ function Game() {
     }
 
     if (gameState === 'gameover') {
+        const dynamicThreshold = Math.min(50, Math.max(10, Math.ceil(levels.length / 2) * 10));
+        const isPassed = lives > 0 && levels.length > 0 && score >= dynamicThreshold;
         return (
             <GameEndScreen
                 score={score}
+                isSuccess={isPassed}
+                passThreshold={dynamicThreshold}
                 onSave={handleSaveAndExit}
                 isSaving={isSaving}
                 scoreSaved={isScoreSaved}

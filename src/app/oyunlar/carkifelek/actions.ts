@@ -34,6 +34,7 @@ export async function getCarkifelekQuestions(params: GetQuizInput): Promise<{ qu
                 if (derivedRes.questions && derivedRes.questions.length >= 2) {
                     allResult = derivedRes.questions.map((dq, idx) => ({
                         id: dq.id || `carki-derived-${idx}`,
+                        text: dq.question,
                         question: dq.question,
                         options: dq.options,
                         correctAnswer: dq.options[dq.correctAnswerIndex ?? 0],

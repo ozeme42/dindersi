@@ -57,10 +57,18 @@ const generateGridWithSize = (words: string[], size: number) => {
     if (word.length > size) continue;
     let placed = false;
     let attempts = 0;
-    while (!placed && attempts < 180) {
+    while (!placed && attempts < 220) {
       const direction = DIRECTIONS[Math.floor(Math.random() * DIRECTIONS.length)];
-      const row = Math.floor(Math.random() * size);
-      const col = Math.floor(Math.random() * size);
+      const minR = direction.y < 0 ? word.length - 1 : 0;
+      const maxR = direction.y > 0 ? size - word.length : size - 1;
+      const minC = direction.x < 0 ? word.length - 1 : 0;
+      const maxC = direction.x > 0 ? size - word.length : size - 1;
+      if (maxR < minR || maxC < minC) {
+        attempts++;
+        continue;
+      }
+      const row = minR + Math.floor(Math.random() * (maxR - minR + 1));
+      const col = minC + Math.floor(Math.random() * (maxC - minC + 1));
 
       let canPlace = true;
       for (let i = 0; i < word.length; i++) {

@@ -489,12 +489,8 @@ function TornadoGame() {
             const newScore = Math.max(0, (prevPuanlar[aktifGrup] || 0) + pointsToAdd);
             return { ...prevPuanlar, [aktifGrup]: newScore };
         });
-        
-        setTimeout(() => {
-            siraDegistir(false);
-        }, 50);
-
-    }, [siraIndeksi, teams, siraDegistir]);
+        // siraDegistir(false) is already triggered synchronously by QuestionDialog's onClose
+    }, [siraIndeksi, teams]);
 
     const kutucukSecildi = useCallback((kutucukNo: number) => {
         if (isProcessing || acilanKutular.has(kutucukNo + 1)) return;
@@ -697,8 +693,16 @@ function TornadoGame() {
                     questionData={openedQuestion}
                     onAnswer={handleAnswerQuestion}
                     timerDuration={15}
-                    pointsConfig={{ 'Kolay': 10, 'Orta': 20, 'Zor': 30 }}
-                    penaltyConfig={{ 'Kolay': 5, 'Orta': 10, 'Zor': 15 }}
+                    pointsConfig={{
+                        mcq: { Kolay: 10, Orta: 20, Zor: 30 },
+                        tf: { Kolay: 10, Orta: 20, Zor: 30 },
+                        fitb: { Kolay: 10, Orta: 20, Zor: 30 },
+                    }}
+                    penaltyConfig={{
+                        mcq: { Kolay: 5, Orta: 10, Zor: 15 },
+                        tf: { Kolay: 5, Orta: 10, Zor: 15 },
+                        fitb: { Kolay: 5, Orta: 10, Zor: 15 },
+                    }}
                     isFullscreen={false}
                 />
             )}

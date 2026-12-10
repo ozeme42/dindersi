@@ -102,8 +102,15 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
     if (currentStep > 1) {
         if (currentStep === 2) setSelection(s => ({...s, classId: '', className: ''}));
         if (currentStep === 3) setSelection(s => ({...s, courseId: '', courseName: ''}));
-        if (currentStep === 4) setSelection(s => ({...s, unitId: '', unitName: ''}));
-        if (currentStep === 5) setSelection(s => ({...s, topicId: '', topicName: ''}));
+        if (currentStep === 4) setSelection(s => ({...s, unitId: '', unitName: '', topicId: '', topicName: ''}));
+        if (currentStep === 5) {
+            if (selection.unitId === 'all') {
+                setSelection(s => ({...s, unitId: '', unitName: '', topicId: '', topicName: ''}));
+                setCurrentStep(3);
+                return;
+            }
+            setSelection(s => ({...s, topicId: '', topicName: ''}));
+        }
         setCurrentStep(currentStep - 1);
     }
   };
@@ -179,8 +186,11 @@ export function SmartboardDuelloSetupClientPage({ gameConfig }: { gameConfig: an
         courseId: selection.courseId,
         unitId: selection.unitId,
         topicId: selection.topicId,
+        courseName: selection.courseName,
+        unitName: selection.unitName,
+        topicName: selection.topicName,
     });
-    return `/teacher/smartboard/duello/oyun?${params.toString()}`;
+    return `/oyunlar/tirmanma-yarisi/oyun?${params.toString()}`;
   }
 
   const renderContent = () => {

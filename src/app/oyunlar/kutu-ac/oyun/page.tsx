@@ -34,13 +34,17 @@ export default function KutuAcOyunPage() {
 
                     if (q.type === 'Doğru/Yanlış' || q.type === 'tf') {
                         options = ['Doğru', 'Yanlış'];
-                        const isWrong = String(q.correctAnswer).toLowerCase().includes('yanlış') || String(q.correctAnswer).toLowerCase() === 'false';
+                        const ansLower = String(q.correctAnswer ?? '').trim().toLocaleLowerCase('tr-TR');
+                        const isWrong = (q as any).isTrue === false || ansLower.includes('yanlış') || ansLower === 'false';
                         correctIdx = isWrong ? 1 : 0;
                     } else {
+                        options = options.slice(0, 4);
                         if (typeof q.correctAnswerIndex === 'number' && q.correctAnswerIndex >= 0 && q.correctAnswerIndex < options.length) {
                             correctIdx = q.correctAnswerIndex;
                         } else if (typeof q.correctAnswer === 'string') {
-                            const found = options.indexOf(q.correctAnswer);
+                            const found = options.findIndex(
+                                (o) => o.trim().toLocaleLowerCase('tr-TR') === q.correctAnswer!.trim().toLocaleLowerCase('tr-TR')
+                            );
                             if (found !== -1) {
                                 correctIdx = found;
                             } else if (options.length > 0) {
@@ -59,7 +63,7 @@ export default function KutuAcOyunPage() {
                     formattedQuestions.push({
                         id: q.id || `kutu-q-${idx + 1}`,
                         question: qText,
-                        options: options.slice(0, 4),
+                        options,
                         correctAnswerIndex: correctIdx,
                     });
                 }

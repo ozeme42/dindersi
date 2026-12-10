@@ -508,14 +508,17 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   useEffect(() => {
     const handleMessage = (e: MessageEvent) => {
       if (e.data && e.data.type === 'GAME_BRIDGE_READY') {
-        sendDataToIframe();
+        // oyun-atolyesi.html already boots immediately from location.hash when hash payload is present.
+        if (activeTemplate === 'kelime-avi' || !iframeSrc.includes('#')) {
+          sendDataToIframe();
+        }
       } else if (e.data && e.data.type === 'ATOLYE_GAME_COMPLETED') {
         onGameCompletedRef.current?.(e.data as AtolyeCompletedPayload);
       }
     };
     window.addEventListener('message', handleMessage);
     return () => window.removeEventListener('message', handleMessage);
-  }, [gameData]);
+  }, [gameData, activeTemplate, iframeSrc]);
 
   // Tam ekran toggle
   const toggleFullscreen = async () => {

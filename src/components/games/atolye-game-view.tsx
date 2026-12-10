@@ -55,6 +55,7 @@ function AtolyeGameViewContent({
   const unitId = searchParams.get('unitId') || undefined;
   const topicId = searchParams.get('topicId') || undefined;
   const courseName = searchParams.get('courseName') || '';
+  const unitName = searchParams.get('unitName') || '';
   const topicNameParam = searchParams.get('topicName') || '';
   const isMission = searchParams.get('mode') === 'mission';
   const isStudent = isStudentGameUser(user);
@@ -160,13 +161,21 @@ function AtolyeGameViewContent({
     return Math.min(raw, cap);
   }, [completedPayload, gamePath]);
 
-  const gameContext = `${gameTitle} - ${courseName || defaultSubtitle} > ${topicNameParam || topicTitle || 'Genel'}`;
+  const rawTopicContext = topicNameParam || topicTitle || 'Genel';
+  const isUnitKarmaContext =
+    (topicId === 'all' || rawTopicContext === 'Karma') && Boolean(unitName || unitId);
+  const contextTopicLabel = isUnitKarmaContext
+    ? `${unitName || unitId} • ${rawTopicContext}`
+    : rawTopicContext;
+  const gameContext = `${gameTitle} - ${courseName || defaultSubtitle} > ${contextTopicLabel}`;
 
-  const handleSaveScore = useCallback(async () => {
-    if (!completedPayload || isSaving || isScoreSaved) return;
+  const handleSaveScore = useCallback(async (): Promise<boolean> => {
+    if (!completedPayload) return false;
+    if (isScoreSaved) return true;
+    if (isSaving) return false;
     if (!user) {
       router.push(backUrl);
-      return;
+      return true;
     }
 
     setIsSaving(true);
@@ -188,7 +197,7 @@ function AtolyeGameViewContent({
           description: result.error || 'Puan kaydedilemedi.',
           variant: 'destructive',
         });
-        return;
+        return false;
       }
 
       if (isMission) {
@@ -221,6 +230,7 @@ function AtolyeGameViewContent({
       }
 
       setIsScoreSaved(true);
+      return true;
     } catch (err) {
       console.error('Atolye skor kayıt hatası:', err);
       toast({
@@ -228,6 +238,7 @@ function AtolyeGameViewContent({
         description: 'Puan kaydedilirken bir hata oluştu.',
         variant: 'destructive',
       });
+      return false;
     } finally {
       setIsSaving(false);
     }

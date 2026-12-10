@@ -29,20 +29,40 @@ export default function MilyonerYarismasiOyunPage() {
           };
         }
 
-        const questions: MiniGameQuestion[] = res.questions.slice(0, 10).map((q, idx) => {
-          const opts = Array.isArray(q.options) ? [...q.options] : [];
-          for (let i = opts.length - 1; i > 0; i--) {
-            const j = Math.floor(Math.random() * (i + 1));
-            [opts[i], opts[j]] = [opts[j], opts[i]];
-          }
-          const correctIdx = opts.findIndex((o) => o === q.correctAnswer);
-          return {
-            id: q.id || `milyoner-${idx + 1}`,
-            question: String(q.text || ''),
-            options: opts,
-            correctAnswerIndex: correctIdx >= 0 ? correctIdx : 0,
-          };
-        });
+        const questions: MiniGameQuestion[] = res.questions
+          .map((q, idx): MiniGameQuestion | null => {
+            const rawOpts = Array.isArray(q.options) ? q.options.filter((o) => typeof o === 'string' && o.trim().length > 0) : [];
+            if (rawOpts.length < 2) return null;
+            const qText = String(q.text || q.question || '').trim();
+            if (!qText) return null;
+
+            const expectedCorrect =
+              typeof q.correctAnswer === 'string' && q.correctAnswer.trim().length > 0
+                ? q.correctAnswer.trim()
+                : typeof q.correctAnswerIndex === 'number' && rawOpts[q.correctAnswerIndex]
+                  ? rawOpts[q.correctAnswerIndex].trim()
+                  : rawOpts[0].trim();
+
+            const opts = [...rawOpts].slice(0, 4);
+            if (!opts.some((o) => o.trim().toLocaleLowerCase('tr-TR') === expectedCorrect.toLocaleLowerCase('tr-TR'))) {
+              opts[0] = expectedCorrect;
+            }
+            for (let i = opts.length - 1; i > 0; i--) {
+              const j = Math.floor(Math.random() * (i + 1));
+              [opts[i], opts[j]] = [opts[j], opts[i]];
+            }
+            const correctIdx = opts.findIndex(
+              (o) => o.trim().toLocaleLowerCase('tr-TR') === expectedCorrect.toLocaleLowerCase('tr-TR')
+            );
+            return {
+              id: q.id || `milyoner-${idx + 1}`,
+              question: qText,
+              options: opts,
+              correctAnswerIndex: correctIdx >= 0 ? correctIdx : 0,
+            };
+          })
+          .filter((item): item is MiniGameQuestion => item !== null)
+          .slice(0, 10);
 
         return {
           questions,

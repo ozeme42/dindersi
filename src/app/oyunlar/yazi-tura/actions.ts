@@ -26,19 +26,23 @@ export async function getYaziTuraQuestionsAction(params: GetQuizInput): Promise<
         let hard = allResult.filter(q => q.difficulty === 'Zor');
         const medium = allResult.filter(q => q.difficulty === 'Orta' || !q.difficulty);
 
+        const midHalf = Math.ceil(medium.length / 2);
+        if (medium.length > 0) {
+            easy = [...easy, ...medium.slice(0, midHalf)];
+            hard = [...hard, ...medium.slice(midHalf)];
+        }
+
         if (easy.length === 0) {
-            easy = medium.slice(0, Math.ceil(medium.length / 2));
-            if (easy.length === 0) easy = allResult.slice(0, Math.ceil(allResult.length / 2));
+            easy = allResult.slice(0, Math.ceil(allResult.length / 2));
         }
         if (hard.length === 0) {
-            hard = medium.slice(Math.ceil(medium.length / 2));
-            if (hard.length === 0) hard = allResult.slice(Math.ceil(allResult.length / 2));
+            hard = allResult.slice(Math.ceil(allResult.length / 2));
             if (hard.length === 0) hard = allResult;
         }
 
         const data: YaziTuraQuestions = {
-            easy: easy.length > 0 ? easy : allResult,
-            hard: hard.length > 0 ? hard : allResult,
+            easy,
+            hard,
         };
 
         return { questions: JSON.parse(JSON.stringify(data)) };

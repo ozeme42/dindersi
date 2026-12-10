@@ -100,6 +100,12 @@ const ATOLYE_GAME_CONFIG: Record<
     maxScore: 300,
     matchGameTypes: ['Yazı Tura', 'yazi-tura', 'Gol Kralı'],
   },
+  'fetih-oyunu': {
+    gameType: 'Fetih Oyunu',
+    missionGameType: 'fetih-oyunu',
+    maxScore: 300,
+    matchGameTypes: ['Fetih Oyunu', 'fetih-oyunu', 'fetih'],
+  },
 };
 
 export async function submitAtolyeGameScoreAction(

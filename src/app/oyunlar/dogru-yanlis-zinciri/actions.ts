@@ -16,10 +16,14 @@ export async function getDogruYanlisZinciriAction(
 ): Promise<{ questions: Question[]; error?: string }> {
     noStore();
     try {
+        const effectiveTopicId = (topicId && topicId !== unitId && topicId !== 'preview-topic' && topicId !== 'unit-flow' && topicId !== 'all')
+            ? topicId
+            : undefined;
+
         const result = await getQuestionsFromBank({
             courseId,
             unitId,
-            topicId,
+            topicId: effectiveTopicId,
             questionTypes: ['Doğru/Yanlış', 'tf'],
             questionCount: 50
         });
@@ -28,7 +32,7 @@ export async function getDogruYanlisZinciriAction(
         
         if (questions.length < 5) {
             try {
-                const allItems = await getStaticGameData({ courseId, unitId, topicId });
+                const allItems = await getStaticGameData({ courseId, unitId, topicId: effectiveTopicId });
                 const definitions = allItems.filter(it => 'type' in it && it.type === 'definition' && (it as any).content?.term && (it as any).content?.definition && isDefinitionValidAndClean(String((it as any).content.term), String((it as any).content.definition)));
                 
                 definitions.forEach((dItem, idx) => {

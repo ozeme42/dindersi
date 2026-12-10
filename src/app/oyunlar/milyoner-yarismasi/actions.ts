@@ -112,8 +112,9 @@ export async function getMillionaireQuestions({ courseId, unitId, topicId }: { c
         const pickFromPool = (pool: Question[], needed: number) => {
             const shuffled = [...pool].sort(() => 0.5 - Math.random());
             for (const q of shuffled) {
-                if (q.id && !usedIds.has(q.id)) {
-                    usedIds.add(q.id);
+                const key = q.id || String(q.text || q.question || '');
+                if (key && !usedIds.has(key)) {
+                    usedIds.add(key);
                     finalQuestions.push(q);
                     if (finalQuestions.length >= 10 || --needed <= 0) break;
                 }

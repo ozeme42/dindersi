@@ -95,10 +95,10 @@ export function GameEndScreen({
     const fromParam = searchParams?.get('from') || searchParams?.get('source');
     const classIdParam = searchParams?.get('classId');
     const isClassroomSession = Boolean(classIdParam && (isTeacher || isStudent));
-    const isStudentPortalEntry = isStudent && fromParam !== 'home' && fromParam !== 'student';
+    const isStudentPortalEntry = isStudent && fromParam !== 'home';
     const isFromHome = !isClassroomSession && !isMissionMode && !isStudentPortalEntry;
     const resolvedHomeBackUrl = (backUrl && !backUrl.startsWith('/oyunlar')) ? backUrl : '/';
-    const cameFromOyunlarPicker = fromParam === 'oyunlar' && Boolean(gameSlug);
+    const cameFromOyunlarPicker = (fromParam === 'oyunlar' || fromParam === 'student') && Boolean(gameSlug);
 
     const topicSelectionUrl = cameFromOyunlarPicker ? `/oyunlar/${gameSlug}` : resolvedHomeBackUrl;
     const allGamesUrl = '/oyunlar';
@@ -115,7 +115,10 @@ export function GameEndScreen({
         setIsAdvancing(true);
         try {
             if (isStudent && isMissionMode && isPassed && !scoreSaved && onSave) {
-                await onSave();
+                const saveRes = await onSave();
+                if (saveRes === false) {
+                    return;
+                }
             }
             if (!isStudent && targetUrl.startsWith('/student')) {
                 toast({

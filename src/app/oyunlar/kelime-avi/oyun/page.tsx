@@ -22,9 +22,11 @@ import { GameEndScreen } from '@/components/game-end-screen';
 import { GameStatusScreen } from '@/components/game-start-screen';
 import { KelimeAviBoard } from '@/components/games/kelime-avi-board';
 import { getGameBackUrl } from '@/lib/game-navigation';
+import { isStudentGameUser } from '@/lib/game-role';
 
 function WordSearchGame() {
   const { user } = useAuth();
+  const isStudent = isStudentGameUser(user);
   const { toast } = useToast();
   const searchParams = useSearchParams();
   const containerRef = useRef<HTMLDivElement>(null);
@@ -108,6 +110,7 @@ function WordSearchGame() {
 
         if (!result.success) {
           toast({ title: 'Hata', description: result.error || 'Puan kaydedilemedi.', variant: 'destructive' });
+          return false;
         } else if (isAllWordsFound) {
           toast({
             title: 'Görev Başarılı!',
@@ -127,12 +130,15 @@ function WordSearchGame() {
         const result = await submitKelimeAviScoreAction(user.uid, score, gameContext);
         if (!result.success) {
           toast({ title: 'Hata', description: result.error, variant: 'destructive' });
+          return false;
         }
       }
       setIsScoreSaved(true);
+      return true;
     } catch (err) {
       console.error(err);
       toast({ title: 'Hata', description: 'Puan kaydedilemedi.', variant: 'destructive' });
+      return false;
     } finally {
       setIsSaving(false);
     }
@@ -258,7 +264,7 @@ function WordSearchGame() {
             <div className="fixed inset-0 z-50 overflow-y-auto">
               <GameEndScreen
                 score={score}
-                onSave={user ? () => saveScore(score, isAllFound) : undefined}
+                onSave={isStudent ? () => saveScore(score, isAllFound) : undefined}
                 isSaving={isSaving}
                 scoreSaved={isScoreSaved}
                 onRestart={onRestart}

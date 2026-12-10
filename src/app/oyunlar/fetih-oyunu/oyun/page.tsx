@@ -1,7 +1,7 @@
 'use client';
 
 import { AtolyeGameView } from '@/components/games/atolye-game-view';
-import { getQuestionsFromBank } from '@/lib/quiz-actions';
+import { getFetihGameQuestions } from '../actions';
 import type { MiniGameQuestion } from '@/lib/types';
 
 export default function FetihOyunPage() {
@@ -18,16 +18,14 @@ export default function FetihOyunPage() {
           searchParams.get('courseName') ||
           'Fetih Oyunu';
 
-        const result = await getQuestionsFromBank({
+        const result = await getFetihGameQuestions({
           courseId,
           unitId,
           topicId,
           questionCount: 30,
-          difficulty: ['Kolay', 'Orta', 'Zor'],
-          questionTypes: ['mcq', 'tf', 'fitb'],
         });
 
-        if ('error' in result && result.error) {
+        if (result.error && (!result.questions || result.questions.length === 0)) {
           return {
             questions: [],
             topicTitle: topicName,
@@ -36,11 +34,11 @@ export default function FetihOyunPage() {
         }
 
         const rawQuestions = result.questions || [];
-        if (rawQuestions.length < 5) {
+        if (rawQuestions.length < 2) {
           return {
             questions: [],
             topicTitle: topicName,
-            error: 'Fetih Oyunu için bu konuda en az 5 soru gereklidir.',
+            error: result.error || 'Fetih Oyunu için bu konuda en az 2 soru gereklidir.',
           };
         }
 
@@ -58,10 +56,10 @@ export default function FetihOyunPage() {
             ? q.options.map((o: any) => String(o || '').trim()).filter(Boolean)
             : [];
 
-          if (opts.length < 2) {
-            if (q.type === 'Doğru/Yanlış' || q.type === 'tf') {
-              opts = ['Doğru', 'Yanlış'];
-            } else if (correctText) {
+          if (q.type === 'Doğru/Yanlış' || q.type === 'tf') {
+            opts = ['Doğru', 'Yanlış'];
+          } else if (opts.length < 2) {
+            if (correctText) {
               const distractors = answerPool
                 .filter((a) => a.toLocaleLowerCase('tr-TR') !== correctText.toLocaleLowerCase('tr-TR'))
                 .sort(() => Math.random() - 0.5)
@@ -72,7 +70,13 @@ export default function FetihOyunPage() {
             }
           }
 
-          if (correctText && !opts.includes(correctText)) {
+          if (opts.length < 2) {
+            const fallbackAlt = correctText.toLocaleLowerCase('tr-TR') === 'doğru' ? 'Yanlış' : 'Diğer';
+            opts = [opts[0] || correctText || 'Doğru', fallbackAlt];
+          }
+
+          opts = opts.slice(0, 4);
+          if (correctText && !opts.some((o) => o.toLocaleLowerCase('tr-TR') === correctText.toLocaleLowerCase('tr-TR'))) {
             opts = [correctText, ...opts.slice(0, 3)];
           }
 
@@ -81,13 +85,18 @@ export default function FetihOyunPage() {
             [opts[i], opts[j]] = [opts[j], opts[i]];
           }
 
-          const correctIdx = correctText
+          let correctIdx = correctText
             ? opts.findIndex((o) => o.toLocaleLowerCase('tr-TR') === correctText.toLocaleLowerCase('tr-TR'))
-            : 0;
+            : typeof q.correctAnswerIndex === 'number' && q.correctAnswerIndex >= 0 && q.correctAnswerIndex < opts.length
+              ? q.correctAnswerIndex
+              : 0;
+          if ((q.type === 'Doğru/Yanlış' || q.type === 'tf') && q.isTrue === false) {
+            correctIdx = opts.findIndex((o) => o.toLocaleLowerCase('tr-TR') === 'yanlış');
+          }
 
           return {
             id: q.id || `ft-${idx + 1}`,
-            question: String(q.text || 'Soru'),
+            question: String(q.text || q.question || 'Soru'),
             options: opts,
             correctAnswerIndex: correctIdx >= 0 ? correctIdx : 0,
           };

@@ -222,7 +222,8 @@ function ClimbingDuelBoard({
         const question = player === 1 ? p1Question : p2Question;
         if (!question) return <div className="text-white text-center font-bold">Soru Yükleniyor...</div>;
         
-        const options = question.type === 'Doğru/Yanlış' ? ['Doğru', 'Yanlış'] : question.options;
+        const isTF = question.type === 'Doğru/Yanlış' || question.type === 'tf';
+        const options = isTF ? (question.options && question.options.length >= 2 ? question.options : ['Doğru', 'Yanlış']) : question.options;
         
         return options?.map((opt, idx) => (
             <button 
@@ -301,7 +302,7 @@ function ClimbingDuelBoard({
                         <div className="sp11_col">
                             <div className="sp11_ctrl">
                                 <div className="head_p1">
-                                    <div className="sp11_q px-2 text-white">{p1Question?.text}</div>
+                                    <div className="sp11_q px-2 text-white">{p1Question?.text || (p1Question as any)?.question || ''}</div>
                                 </div>
                                 <div className="sp11_options">{renderOptions(1)}</div>
                             </div>
@@ -386,7 +387,7 @@ function ClimbingDuelBoard({
                         <div className="sp11_col">
                             <div className="sp11_ctrl">
                                 <div className="head_p2">
-                                    <div className="sp11_q px-2 text-white">{p2Question?.text}</div>
+                                    <div className="sp11_q px-2 text-white">{p2Question?.text || (p2Question as any)?.question || ''}</div>
                                 </div>
                                 <div className="sp11_options">{renderOptions(2)}</div>
                             </div>
@@ -541,12 +542,16 @@ function ClimbingDuelGameContent() {
         fetchGameData();
     }, [fetchGameData]);
 
+    const p1LockedRef = useRef(false);
+    const p2LockedRef = useRef(false);
+
     // --- OYUN MANTIK ---
     const askQuestion = (player: 1 | 2) => {
         if (questions.length === 0) return;
         const randomQ = questions[Math.floor(Math.random() * questions.length)];
         
-        const shuffledOptions = randomQ.type === 'Çoktan Seçmeli' && randomQ.options 
+        const isMCQ = randomQ.type === 'Çoktan Seçmeli' || randomQ.type === 'mcq';
+        const shuffledOptions = isMCQ && randomQ.options 
             ? [...randomQ.options].sort(() => 0.5 - Math.random()) 
             : randomQ.options;
 
@@ -555,12 +560,19 @@ function ClimbingDuelGameContent() {
             options: shuffledOptions
         };
 
-        if (player === 1) setP1Question(questionWithOptions);
-        else setP2Question(questionWithOptions);
+        if (player === 1) {
+            p1LockedRef.current = false;
+            setP1Question(questionWithOptions);
+        } else {
+            p2LockedRef.current = false;
+            setP2Question(questionWithOptions);
+        }
     };
 
     const startGame = useCallback(() => {
         if (questions.length < 1) return;
+        p1LockedRef.current = false;
+        p2LockedRef.current = false;
         setScores({ p1: 0, p2: 0 });
         setConfetti([]);
         isRaceEndedRef.current = false;
@@ -573,38 +585,54 @@ function ClimbingDuelGameContent() {
 
     const checkAnswer = (player: 1 | 2, choice: string) => {
         if (gameState !== 'playing' || isRaceEndedRef.current) return;
+        const playerLockRef = player === 1 ? p1LockedRef : p2LockedRef;
+        if (playerLockRef.current) return;
+
         const question = player === 1 ? p1Question : p2Question;
         if (!question) return;
 
+        const isTF = question.type === 'Doğru/Yanlış' || question.type === 'tf';
+        const expectedCorrect =
+            typeof question.correctAnswer === 'string' && question.correctAnswer.trim().length > 0
+                ? question.correctAnswer
+                : (typeof (question as any).correctAnswerIndex === 'number' && question.options?.[(question as any).correctAnswerIndex]) || '';
+
+        const normChoice = choice.trim().toLocaleLowerCase('tr-TR');
+        const normExpected = expectedCorrect.trim().toLocaleLowerCase('tr-TR');
+
         let isCorrect = false;
-        if (question.type === 'Doğru/Yanlış') {
-            isCorrect = (choice === "Doğru" && (question.isTrue === true || question.correctAnswer === "Doğru")) ||
-                        (choice === "Yanlış" && (question.isTrue === false || question.correctAnswer === "Yanlış"));
+        if (isTF) {
+            isCorrect = (normChoice === 'doğru' && (question.isTrue === true || normExpected === 'doğru' || normExpected === 'true')) ||
+                        (normChoice === 'yanlış' && (question.isTrue === false || normExpected === 'yanlış' || normExpected === 'false')) ||
+                        (normExpected.length > 0 && normChoice === normExpected);
         } else {
-            isCorrect = choice === question.correctAnswer;
+            isCorrect = normExpected.length > 0 && normChoice === normExpected;
         }
 
-        let newScores = { ...scores };
+        const key = player === 1 ? 'p1' : 'p2';
 
         if (isCorrect) {
+            playerLockRef.current = true;
             sfxCorrect();
-            const newScore = Math.min(100, scores[player === 1 ? 'p1' : 'p2'] + 10);
-            newScores = { ...scores, [player === 1 ? 'p1' : 'p2']: newScore };
-            
-            setScores(newScores);
-            updateSun(Math.max(newScores.p1, newScores.p2));
-
-            if (newScore >= 100) {
-                celebrateWin(player);
-            } else {
-                setTimeout(() => askQuestion(player), 400);
-            }
+            setScores((prev) => {
+                const updatedScore = Math.min(100, prev[key] + 10);
+                const next = { ...prev, [key]: updatedScore };
+                updateSun(Math.max(next.p1, next.p2));
+                if (updatedScore >= 100) {
+                    celebrateWin(player);
+                } else {
+                    setTimeout(() => askQuestion(player), 400);
+                }
+                return next;
+            });
         } else {
             sfxWrong();
-            const newScore = Math.max(0, scores[player === 1 ? 'p1' : 'p2'] - 10);
-            newScores = { ...scores, [player === 1 ? 'p1' : 'p2']: newScore };
-            setScores(newScores);
-            updateSun(Math.max(newScores.p1, newScores.p2));
+            setScores((prev) => {
+                const updatedScore = Math.max(0, prev[key] - 10);
+                const next = { ...prev, [key]: updatedScore };
+                updateSun(Math.max(next.p1, next.p2));
+                return next;
+            });
         }
     };
 

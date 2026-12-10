@@ -58,8 +58,25 @@ function KavramYarismaGame() {
 
     const timerRef = useRef<NodeJS.Timeout | null>(null);
     const [questions, setQuestions] = useState<ConceptQuizQuestion[]>([]);
+    const questionsRef = useRef<ConceptQuizQuestion[]>([]);
+    const currentQIndexRef = useRef(0);
     const baseQuestionsRef = useRef<ConceptQuizQuestion[]>([]);
     const [error, setError] = useState<string | null>(null);
+
+    useEffect(() => {
+        questionsRef.current = questions;
+    }, [questions]);
+
+    useEffect(() => {
+        currentQIndexRef.current = currentQIndex;
+    }, [currentQIndex]);
+
+    useEffect(() => {
+        return () => {
+            if (timerRef.current) clearInterval(timerRef.current);
+            stopSound('timer');
+        };
+    }, []);
 
     const topicName = searchParams.get('topicName') || 'Genel';
     const topicId = searchParams.get('topicId');
@@ -160,6 +177,19 @@ function KavramYarismaGame() {
         resetTurn();
     }, []);
 
+    const handleTimeUp = useCallback(() => {
+        if (timerRef.current) clearInterval(timerRef.current);
+        stopSound('timer');
+        playSound('incorrect');
+        
+        setLeftLocked(true);
+        setRightLocked(true);
+        setShowNextButton(true);
+        setScoreDelta('Süre Bitti');
+
+        setCorrectCard(questionsRef.current[currentQIndexRef.current]?.correctAnswer || null);
+    }, []);
+
     const resetTurn = useCallback(() => {
         setTimeLeft(15);
         setLeftLocked(false);
@@ -176,7 +206,7 @@ function KavramYarismaGame() {
         timerRef.current = setInterval(() => {
             setTimeLeft((prev) => {
                 if (prev <= 1) {
-                    handleTimeUp();
+                    if (timerRef.current) clearInterval(timerRef.current);
                     return 0;
                 }
                 if (prev <= 6 && prev > 1) playSound('timer');
@@ -185,19 +215,11 @@ function KavramYarismaGame() {
         }, 1000);
     }, []);
 
-    const handleTimeUp = useCallback(() => {
-        if (timerRef.current) clearInterval(timerRef.current);
-        stopSound('timer');
-        playSound('incorrect');
-        
-        setLeftLocked(true);
-        setRightLocked(true);
-        setShowNextButton(true);
-        setScoreDelta('Süre Bitti');
-
-        setCorrectCard(questions[currentQIndex]?.correctAnswer || null);
-
-    }, [currentQIndex, questions]);
+    useEffect(() => {
+        if (gameState === 'playing' && timeLeft === 0 && !showNextButton) {
+            handleTimeUp();
+        }
+    }, [gameState, timeLeft, showNextButton, handleTimeUp]);
 
 
     const handleAnswer = (side: 'left' | 'right' | 'single', answer: string) => {
@@ -313,7 +335,7 @@ function KavramYarismaGame() {
             const q = query(
                 collection(db, 'scoreEvents'),
                 where('userId', '==', user.uid),
-                where('gameType', '==', 'kavram-yarismasi')
+                where('gameType', 'in', ['Kavram Yarışması', 'kavram-yarismasi'])
             );
             
             const snapshot = await getDocs(q);
@@ -480,7 +502,14 @@ function KavramYarismaGame() {
                 <Confetti active={showConfetti} config={{ elementCount: 150, spread: 360 }} />
             </div>
 
-            <button onClick={() => setGameState('mode-select')} className="fixed md:absolute top-3 left-3 z-50 p-2 bg-black/40 hover:bg-black/60 rounded-full backdrop-blur-sm transition-colors border border-white/15 group">
+            <button
+                onClick={() => {
+                    if (timerRef.current) clearInterval(timerRef.current);
+                    stopSound('timer');
+                    setGameState('mode-select');
+                }}
+                className="fixed md:absolute top-3 left-3 z-50 p-2 bg-black/40 hover:bg-black/60 rounded-full backdrop-blur-sm transition-colors border border-white/15 group"
+            >
                 <ArrowLeft className="w-5 h-5 text-white/80 group-hover:text-white" />
             </button>
 
@@ -557,14 +586,14 @@ function KavramYarismaGame() {
                         </div>
                     </div>
                     
-                    {leftLocked && (
+                    {leftLocked && !winner && (
                         <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm flex flex-col items-center justify-center z-40 animate-fade-in">
                             <Lock className="w-16 h-16 md:w-24 md:h-24 text-rose-500 mb-4 animate-pulse" />
                             <span className="text-2xl md:text-3xl font-bold text-rose-400">YANLIŞ CEVAP!</span>
                         </div>
                     )}
 
-                    {showNextButton && (
+                    {showNextButton && winner === 'left' && (
                         <div className="fixed inset-0 bg-emerald-900/40 backdrop-blur-[2px] flex flex-col items-center justify-center z-40 animate-fade-in pointer-events-none">
                             <CheckCircle2 className="w-24 h-24 md:w-32 md:h-32 text-emerald-400 mb-4 drop-shadow-[0_0_20px_rgba(52,211,153,0.5)]" />
                             <span className="text-4xl md:text-5xl font-black text-white drop-shadow-md">DOĞRU!</span>

@@ -3873,7 +3873,16 @@ function soruAtla() { const G = OY.g; G.kayit.push({ q: soru(), takim: G.sira, s
 
 function sonucEkrani() {
   oyunDurdur();
-  const G = OY.g, cok = G.takimlar.length > 1, sira = [...G.takimlar].sort((a, b) => b.puan - a.puan), tek = G.takimlar[0];
+  const G = OY.g, cok = G.takimlar.length > 1;
+  const sira = [...G.takimlar].sort((a, b) => {
+    const ai = G.takimlar.indexOf(a), bi = G.takimlar.indexOf(b);
+    if (Number.isInteger(G.kaleFatihi)) {
+      if (ai === G.kaleFatihi) return -1;
+      if (bi === G.kaleFatihi) return 1;
+    }
+    return b.puan - a.puan;
+  });
+  const tek = G.takimlar[0];
   const yanlis = SABLON.tekrarHTML ? G.kayit.filter((k, i, A) => k.sonuc !== "dogru" && k.sonuc !== "atlandi" && A.findIndex(x => x.q === k.q || (x.q.id && x.q.id === k.q.id && x.sonuc !== "dogru" && x.sonuc !== "atlandi")) === i) : [];
   SES.muzikDur(); SES.cal(cok || tek.can > 0 ? "bitti" : "kaybet");
   try {
@@ -3898,7 +3907,7 @@ function sonucEkrani() {
   } catch(_) {}
   const ozetToplam = SABLON.sonucToplam ? SABLON.sonucToplam(G) : G.sorular.length;
   $("#app").innerHTML = `<main class="giris" style="--vurgu:${SABLON.renk}"><div class="giris-kart genis">
-    ${cok ? `<h2>Kazanan: <span style="color:${sira[0].renk}">${esc(sira[0].ad)}</span>${sira[1] && sira[1].puan === sira[0].puan ? " (berabere)" : ""}</h2>
+    ${cok ? `<h2>Kazanan: <span style="color:${sira[0].renk}">${esc(sira[0].ad)}</span>${Number.isInteger(G.kaleFatihi) ? " (kale fethi!)" : (sira[1] && sira[1].puan === sira[0].puan ? " (berabere)" : "")}</h2>
       <div class="podyum">${sira.map((t, i) => `<div class="pod-satir" style="--tr:${t.renk}"><span class="pod-sira">${i + 1}</span><span class="pod-ad">${esc(t.ad)}</span>
         <span class="pod-detay">${t.dogru} doğru · ${t.yanlis} yanlış${t.can <= 0 ? " · elendi" : ""}</span><span class="pod-puan">${fmt(t.puan)}</span></div>`).join("")}</div>`
     : `<h2>${tek.can > 0 ? (SABLON.bitisBasligi || "Tebrikler, oyunu tamamladın!") : "Canların bitti"}</h2>
@@ -3986,6 +3995,15 @@ function coktanTus(e) {
 /* ---------- Kelime gruplarına bölme (eşleştir, hafıza…) ---------- */
 function gruplaraBol(liste, cift, takimSay) {
   const n = liste.length; cift = Math.min(n, Math.max(2, +cift || 5));
+  if (takimSay > 1 && Math.floor(n / 2) < takimSay) {
+    const boy = Math.min(n, Math.max(2, cift));
+    const out = [];
+    for (let i = 0; i < takimSay; i++) {
+      const items = n <= boy ? shuffle([...liste]) : shuffle([...liste]).slice(0, boy);
+      out.push({ items, sure: items.reduce((a, q) => a + (+q.sure || +OY.data.ayar.varsayilanSure || 10), 0) });
+    }
+    return out;
+  }
   let tur = Math.max(1, Math.ceil(n / cift));
   if (takimSay > 1) { tur = Math.max(takimSay, Math.ceil(tur / takimSay) * takimSay); }
   const boy = Math.max(2, Math.floor(n / tur)); tur = Math.min(tur, Math.floor(n / boy));
@@ -10280,7 +10298,7 @@ SABLON_KAYIT["acik-uclu-cevapla"] = (() => {
 const auNorm = s => String(s || "")
   .toLocaleLowerCase("tr")
   .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-  .replace(/[.,/#!$%^&*;:{}=\-_`~()'"?]/g, "")
+  .replace(/[.,/#!$%^&*;:{}=\-_`~()'"?\u2018\u2019\u02BC\u2032\u201C\u201D\u2013\u2014\u2212]/g, "")
   .replace(/\s+/g, " ")
   .trim();
 const SABLON = {
@@ -10391,27 +10409,27 @@ function dkCiz(r) {
   if (!D || !g) return;
   const il = $("#ilerleme");
   if (il) il.textContent = `Soru ${Math.min(D.idx + 1, r.items.length)} / ${r.items.length}`;
-  const q = r.items[D.idx], duello = G.takimlar.length === 2, metin = q?.q || "";
+  const q = r.items[D.idx], duello = G.takimlar.length >= 2, kisiSay = G.takimlar.length, metin = q?.q || "";
   const pistHTML = ti => {
-    const T = G.takimlar[ti], serit = D.serit[ti], geri = D.geri[ti];
+    const T = G.takimlar[ti], serit = D.serit[ti] ?? 0, geri = D.geri[ti], elendi = duello && canVar() && T.can <= 0;
     const modCls = k => !D.gecildi ? (serit === k ? "secili" : "") : (k === D.dogruSerit ? "dogru" : serit === k ? "yanlis" : "");
-    return `<div class="dk-pist">
+    return `<div class="dk-pist" style="${elendi ? "opacity:0.48;pointer-events:none" : ""}">
       <div class="dk-yol"><div class="dk-serit"></div></div>
       ${duello ? `<div class="dk-takim-ust"><span style="color:${T.renk}">${esc(T.ad)}</span><span>${fmt(T.puan)} puan · ${Array.from({ length: 3 }, (_, h) => h < T.can ? "❤️" : "🖤").join("")}</span></div>` : ""}
       ${geri ? `<div class="dk-geri ${geri.iyi ? "iyi" : "kotu"}">${esc(geri.yazi)}</div>` : ""}
       <div class="dk-kapilar">
-        <button type="button" class="dk-kapi ${modCls(0)}" data-act="dkSec" data-t="${ti}" data-s="0">
-          <small>${ti === 0 ? "[A] SOL KAPI" : "[←] SOL KAPI"}</small>
+        <button type="button" class="dk-kapi ${modCls(0)}" ${elendi ? "disabled" : ""} data-act="dkSec" data-t="${ti}" data-s="0">
+          <small>${ti === 0 ? "[A] SOL KAPI" : ti === 1 ? "[←] SOL KAPI" : "SOL KAPI"}</small>
           <span>${esc(D.kapilar[0])}</span>
         </button>
-        <button type="button" class="dk-kapi ${modCls(1)}" data-act="dkSec" data-t="${ti}" data-s="1">
-          <small>${ti === 0 ? "[D] SAĞ KAPI" : "[→] SAĞ KAPI"}</small>
+        <button type="button" class="dk-kapi ${modCls(1)}" ${elendi ? "disabled" : ""} data-act="dkSec" data-t="${ti}" data-s="1">
+          <small>${ti === 0 ? "[D] SAĞ KAPI" : ti === 1 ? "[→] SAĞ KAPI" : "SAĞ KAPI"}</small>
           <span>${esc(D.kapilar[1])}</span>
         </button>
       </div>
       <div class="dk-araclar">
-        <button type="button" class="dk-serit-btn ${serit === 0 ? "on" : ""}" data-act="dkSerit" data-t="${ti}" data-s="0">◀ ${ti === 0 ? "SOL [A]" : "SOL [←]"}</button>
-        <button type="button" class="dk-serit-btn ${serit === 1 ? "on" : ""}" data-act="dkSerit" data-t="${ti}" data-s="1">${ti === 0 ? "SAĞ [D]" : "SAĞ [→]"} ▶</button>
+        <button type="button" class="dk-serit-btn ${serit === 0 ? "on" : ""}" ${elendi ? "disabled" : ""} data-act="dkSerit" data-t="${ti}" data-s="0">◀ ${ti === 0 ? "SOL [A]" : ti === 1 ? "SOL [←]" : "SOL"}</button>
+        <button type="button" class="dk-serit-btn ${serit === 1 ? "on" : ""}" ${elendi ? "disabled" : ""} data-act="dkSerit" data-t="${ti}" data-s="1">${ti === 0 ? "SAĞ [D]" : ti === 1 ? "SAĞ [→]" : "SAĞ"} ▶</button>
       </div>
     </div>`;
   };
@@ -10430,9 +10448,8 @@ function dkCiz(r) {
       <p class="dk-soru ${metin.length > 110 ? "uzun" : ""}">${esc(metin)}</p>
       <div class="dk-cubuk"><i id="dkCubuk" style="width:${Math.max(0, (D.kalan / D.soruSure) * 100).toFixed(1)}%"></i></div>
     </div>
-    <div class="dk-pist-alan" style="--dk-pist-say:${duello ? 2 : 1}">
-      ${pistHTML(0)}
-      ${duello ? pistHTML(1) : ""}
+    <div class="dk-pist-alan" style="--dk-pist-say:${kisiSay}">
+      ${G.takimlar.map((_, ti) => pistHTML(ti)).join("")}
     </div>
   </div>`;
   dkSureYenile(D);
@@ -10442,12 +10459,14 @@ function dkGec() {
   if (!D || !r || G.durum !== "oyun" || D.gecildi || D.bitti) return;
   D.gecildi = true;
   D.kalan = 0;
-  const duello = G.takimlar.length === 2, q = r.items[D.idx];
-  const kisiSay = duello ? 2 : 1;
+  const duello = G.takimlar.length >= 2, q = r.items[D.idx];
+  const kisiSay = G.takimlar.length;
   for (let ti = 0; ti < kisiSay; ti++) {
-    const T = G.takimlar[ti], bildi = D.serit[ti] === D.dogruSerit;
+    const T = G.takimlar[ti];
+    if (duello && canVar() && T.can <= 0) continue;
+    const bildi = (D.serit[ti] ?? 0) === D.dogruSerit;
     if (bildi) {
-      D.seri[ti]++;
+      D.seri[ti] = (D.seri[ti] || 0) + 1;
       T.seri++;
       T.dogru++;
       const bonus = !duello && D.seri[ti] >= 2 ? 5 : 0;
@@ -10469,7 +10488,11 @@ function dkGec() {
   dkCiz(r);
   setTimeout(() => {
     if (OY.g !== G) return;
-    const canBitti = duello ? G.takimlar.some(t => t.can <= 0) : (canVar() && G.takimlar[0].can <= 0);
+    const canBitti = !duello
+      ? (canVar() && G.takimlar[0].can <= 0)
+      : (G.takimlar.length === 2
+          ? G.takimlar.some(t => t.can <= 0)
+          : (canVar() && G.takimlar.filter(t => t.can > 0).length <= 1));
     if (canBitti || D.idx + 1 >= r.items.length) {
       D.bitti = true;
       G.oynanan.add(G.qi);
@@ -10509,9 +10532,9 @@ const SABLON = {
       toplam: r.items.length,
       soruSure: +OY.data.ayar.soruSure || 15,
       kalan: +OY.data.ayar.soruSure || 15,
-      serit: [0, 1],
-      seri: [0, 0],
-      geri: [null, null],
+      serit: G.takimlar.map((_, i) => i % 2),
+      seri: G.takimlar.map(() => 0),
+      geri: G.takimlar.map(() => null),
       gecildi: false,
       bitti: false,
       kapilar: ["", ""],
@@ -10548,7 +10571,7 @@ const SABLON = {
   tus: e => {
     const G = OY.g, D = G?.dk;
     if (!D || D.gecildi || G.durum !== "oyun") return;
-    const duello = G.takimlar.length === 2, k = e.key.toLowerCase();
+    const duello = G.takimlar.length >= 2, k = e.key.toLowerCase();
     if (k === "a") { D.serit[0] = 0; SES.cal("tus"); dkCiz(soru()); }
     else if (k === "d") { D.serit[0] = 1; SES.cal("tus"); dkCiz(soru()); }
     else if (e.key === "ArrowLeft") { e.preventDefault(); D.serit[duello ? 1 : 0] = 0; SES.cal("tus"); dkCiz(soru()); }
@@ -10689,6 +10712,7 @@ function ftYanitla(i) {
     ftCiz();
     if (dusmanUs) {
       F.bitti = true;
+      G.kaleFatihi = G.sira;
       konfeti($("#govde"), 65);
       return setTimeout(() => { if (OY.g === G) sonucEkrani(); }, 900);
     }
@@ -10928,7 +10952,7 @@ function aaCiz() {
   const jk = $("#aaJoker"); if (jk) jk.disabled = kalan <= 1 || G.parca.every((p, i) => !p.harf || G.acik.has(i));
 }
 function aaTahmin(h) {
-  const G = OY.g; if (G.durum !== "oyun" || G.tahmin.has(h) || !HARFLER.includes(h)) return;
+  const G = OY.g; if (!G || G.durum !== "oyun" || G.aaBitti || G.gosterSon || G.tahmin.has(h) || !HARFLER.includes(h)) return;
   G.tahmin.add(h);
   const idx = G.parca.map((p, i) => p.h === h ? i : -1).filter(i => i >= 0);
   if (idx.length) { idx.forEach(i => G.acik.add(i)); SES.cal("harf"); }
@@ -10936,7 +10960,8 @@ function aaTahmin(h) {
   aaCiz(); aaKontrol();
 }
 function aaYanlis() {
-  const G = OY.g; G.yanlis++; SES.cal("patla");
+  const G = OY.g; if (!G || G.aaBitti) return;
+  G.yanlis++; SES.cal("patla");
   const b = $("#aaP" + (OY.data.ayar.hak - G.yanlis));
   if (b) {
     b.classList.add("gitti");
@@ -10947,11 +10972,12 @@ function aaYanlis() {
     else aaPatlat(b, ["#fde047", "#fff", "#facc15"], 12, .8);
   }
   const svg = $(".aa-svg"); if (svg) { svg.classList.remove("sars"); void svg.getBoundingClientRect(); svg.classList.add("sars"); }
-  if (G.yanlis >= OY.data.ayar.hak) { svg?.classList.add("kaybetti"); G.gosterSon = true; aaCiz(); setTimeout(() => turBitti({ dogru: false, neden: "bitti", baslik: aaTema().bitti }), 1100); }
+  if (G.yanlis >= OY.data.ayar.hak) { G.aaBitti = true; svg?.classList.add("kaybetti"); G.gosterSon = true; aaCiz(); setTimeout(() => turBitti({ dogru: false, neden: "bitti", baslik: aaTema().bitti }), 1100); }
 }
 function aaKontrol() {
-  const G = OY.g; if (G.durum !== "oyun") return;
+  const G = OY.g; if (!G || G.durum !== "oyun" || G.aaBitti) return;
   if (G.parca.every((p, i) => !p.harf || G.acik.has(i))) {
+    G.aaBitti = true;
     const kalan = OY.data.ayar.hak - G.yanlis;
     $(".aa-svg")?.classList.add("kazandi");
     aaPatlat($(".aa-figur"), ["#ffd166", "#ff6b8a", "#4cc9f0", "#80ed99", "#c4b5fd", "#fff"], 34, 1.8, "konfeti");
@@ -10989,7 +11015,7 @@ const SABLON = {
   turKur: q => {
     const G = OY.g, a = OY.data.ayar;
     G.tema = aaTemaSec(a);
-    G.parca = kelimeParca(q.cevap); G.tahmin = new Set(); G.acik = new Set(); G.yanlis = 0; G.gosterSon = false;
+    G.parca = kelimeParca(q.cevap); G.tahmin = new Set(); G.acik = new Set(); G.yanlis = 0; G.gosterSon = false; G.aaBitti = false;
     if (a.ilkHarf === "evet") G.parca.forEach((p, i) => { if (p.harf && (i === 0 || G.parca[i - 1].ch === " ")) { G.acik.add(i); } });
     const T = aaTema(); $(".oyun")?.setAttribute("data-tema", G.tema);
     $("#govde").innerHTML = `<div class="aa-ekran tema-${G.tema}">

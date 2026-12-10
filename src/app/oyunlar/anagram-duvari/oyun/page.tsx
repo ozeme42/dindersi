@@ -13,6 +13,9 @@ import { GameEndScreen } from "@/components/game-end-screen";
 import { GameStartScreen, GameStatusScreen } from "@/components/game-start-screen";
 import { useAuth } from "@/context/auth-context";
 import { getGameBackUrl } from "@/lib/game-navigation";
+import { isStudentGameUser } from "@/lib/game-role";
+import { useToast } from "@/hooks/use-toast";
+import { submitAtolyeGameScoreAction } from "@/app/oyunlar/actions/submit-atolye-score";
 
 type AnagramCard = {
     id: string;
@@ -228,6 +231,8 @@ function AnagramWallComponent() {
     const searchParams = useSearchParams();
     const router = useRouter();
     const { user } = useAuth();
+    const { toast } = useToast();
+    const isStudent = isStudentGameUser(user);
     
     const [gameState, setGameState] = useState<'loading' | 'error' | 'intro' | 'playing' | 'finished'>('loading');
     const [cards, setCards] = useState<AnagramCard[]>([]);
@@ -235,8 +240,18 @@ function AnagramWallComponent() {
     const [elapsedSeconds, setElapsedSeconds] = useState(0);
     const [error, setError] = useState<string | null>(null);
     const [showConfetti, setShowConfetti] = useState(false);
+    const [usedRevealAll, setUsedRevealAll] = useState(false);
+    const [isSaving, setIsSaving] = useState(false);
+    const [isScoreSaved, setIsScoreSaved] = useState(false);
 
+    const courseName = searchParams.get('courseName') || 'Genel';
+    const unitName = searchParams.get('unitName') || '';
+    const unitId = searchParams.get('unitId') || '';
+    const topicId = searchParams.get('topicId') || undefined;
     const topicName = searchParams.get('topicName') || 'Anagram Duvarı';
+    const isMission = searchParams.get('mode') === 'mission';
+    const isUnitKarma = (topicId === 'all' || topicName === 'Karma') && Boolean(unitName || unitId);
+    const gameContext = `Anagram Duvarı - ${courseName} > ${isUnitKarma ? `${unitName || unitId} • ${topicName}` : topicName}`;
     const backUrl = getGameBackUrl({ user, searchParams, defaultBackUrl: '/' });
 
     const fetchWords = useCallback(async () => {
@@ -257,17 +272,23 @@ function AnagramWallComponent() {
                 setError("Bu konuya ait kavram bulunamadı. Lütfen başka bir konu seçiniz.");
                 setGameState('error');
             } else {
-                const gameCards: AnagramCard[] = result.words.map((word, index) => ({
-                    id: `word-${index}`,
-                    original: word.toUpperCase(),
-                    scrambled: scrambleWord(word.toUpperCase()),
-                    isSolved: false,
-                    colorIndex: index % 6,
-                }));
+                const gameCards: AnagramCard[] = result.words.map((word, index) => {
+                    const upperWord = word.toLocaleUpperCase('tr-TR');
+                    return {
+                        id: `word-${index}`,
+                        original: upperWord,
+                        scrambled: scrambleWord(upperWord),
+                        isSolved: false,
+                        colorIndex: index % 6,
+                    };
+                });
                 setCards(gameCards.sort(() => Math.random() - 0.5));
                 setGameState('intro');
                 setElapsedSeconds(0);
                 setScore(0);
+                setUsedRevealAll(false);
+                setIsScoreSaved(false);
+                setIsSaving(false);
             }
         } catch (err) {
             setError("Beklenmedik bir hata oluştu.");
@@ -310,12 +331,16 @@ function AnagramWallComponent() {
 
     const revealAll = () => {
         playSound('pop');
+        setUsedRevealAll(true);
         setCards((prev) => prev.map((c) => ({ ...c, isSolved: true })));
     };
 
     const resetGame = () => {
         playSound('start');
         setShowConfetti(false);
+        setUsedRevealAll(false);
+        setIsScoreSaved(false);
+        setIsSaving(false);
         setElapsedSeconds(0);
         setScore(0);
         setCards((prev) =>
@@ -328,6 +353,40 @@ function AnagramWallComponent() {
                 .sort(() => Math.random() - 0.5)
         );
         setGameState('playing');
+    };
+
+    const isAllUserSolved = cards.length > 0 && cards.every((c) => c.isSolved) && !usedRevealAll;
+
+    const handleSaveScore = async (): Promise<boolean> => {
+        if (isSaving) return false;
+        if (isScoreSaved) return true;
+        if (!user || !isStudent) {
+            router.push(backUrl);
+            return true;
+        }
+        setIsSaving(true);
+        try {
+            const targetContext = isMission && topicId ? topicId : gameContext;
+            const res = await submitAtolyeGameScoreAction(
+                user.uid,
+                score,
+                targetContext,
+                'anagram-duvari',
+                isMission ? { isMission: true, completed: isAllUserSolved } : undefined
+            );
+            if (!res.success) {
+                toast({ title: 'Hata', description: res.error || 'Puan kaydedilemedi.', variant: 'destructive' });
+                return false;
+            }
+            setIsScoreSaved(true);
+            toast({ title: 'Başarılı!', description: `${res.awardedPoints ?? score} XP profiline kaydedildi.` });
+            return true;
+        } catch {
+            toast({ title: 'Hata', description: 'Puan kaydedilirken hata oluştu.', variant: 'destructive' });
+            return false;
+        } finally {
+            setIsSaving(false);
+        }
     };
 
     if (gameState === 'loading') {
@@ -364,9 +423,13 @@ function AnagramWallComponent() {
         return (
             <GameEndScreen
                 score={score}
+                onSave={isStudent && (score > 0 || isMission) ? handleSaveScore : undefined}
+                isSaving={isSaving}
+                scoreSaved={isScoreSaved}
                 onRestart={resetGame}
                 backUrl={backUrl}
-                isSuccess={cards.length > 0 && cards.every((c) => c.isSolved)}
+                isSuccess={isAllUserSolved}
+                isMission={isMission}
             />
         );
     }
