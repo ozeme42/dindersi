@@ -255,9 +255,7 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
                 const isQuestions = expectedType === 'questions';
                 const wantConcept = config.filter.includes('concept');
                 const wantDef = config.filter.includes('definition');
-                const allowedTypes = new Set<string>(
-                    wantConcept ? ['concept', 'definition'] : (filterPayload.activityTypes || [])
-                );
+                const allowedTypes = new Set<string>(filterPayload.activityTypes || []);
 
                 // 1) İstemci Firestore doğrudan sorgu (topicId / unitId / courseId)
                 try {
@@ -327,8 +325,8 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
                     }
                 }
 
-                // 3) Konunun Yazılacaklar / Defter Notları kavram tanımları fallback
-                if (combinedItems.length === 0 && !isQuestions && (wantConcept || wantDef) && filters.topicId && filters.topicId !== 'all') {
+                // 3) Konunun Yazılacaklar / Defter Notları kavram tanımları fallback (yalnızca tanım isteniyorsa)
+                if (combinedItems.length === 0 && !isQuestions && wantDef && filters.topicId && filters.topicId !== 'all') {
                     const extraConcepts: { concept: string; definition: string }[] = [];
                     if (filters.courseId && filters.unitId) {
                         try {
@@ -398,9 +396,9 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
 
     const filteredItems = useMemo(() => {
         if (!items || items.length === 0) return [];
-        // Kavram seçildiyse hem 'concept' hem 'definition' kartlarını göster (Bilgi + Anagram + Kavram Kartları için)
-        if (config.filter.includes('concept')) {
-            return items.filter(it => 'type' in it && (it.type === 'concept' || it.type === 'definition'));
+        // Eğer SADECE kavram istenmişse sadece type === 'concept' olanları getir
+        if (config.filter.length === 1 && config.filter.includes('concept')) {
+            return items.filter(it => 'type' in it && it.type === 'concept');
         }
         // SADECE tanım kartı filtresi varsa tanımı dolu 'definition' olanları getir
         if (config.filter.length === 1 && config.filter.includes('definition')) {

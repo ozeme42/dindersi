@@ -42,8 +42,7 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
         let mappedActivityTypes: string[] = [];
         if (filters.activityTypes && filters.activityTypes.length > 0) {
             for (const t of filters.activityTypes) {
-                if (t === 'terms' as any || t === 'term' as any || t === 'concept') {
-                    // Veri Bankası'nda kavramlar hem 'concept' hem 'definition' olarak kaydedilebilir
+                if (t === 'terms' as any || t === 'term' as any) {
                     mappedActivityTypes.push('concept', 'definition');
                 } else if (t === 'sentences' as any || t === 'sentence' as any) {
                     mappedActivityTypes.push('sentence');
@@ -105,9 +104,9 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
             }
         }
 
-        // Kavram / tanım istenmişse ve hâlâ boşsa Yazılacaklar / topic writingContent kaynağını da kontrol et
-        const wantsConceptOrDef = !isQuestions && (mappedActivityTypes.includes('concept') || mappedActivityTypes.includes('definition'));
-        if (wantsConceptOrDef && items.length === 0 && filters.topicId && filters.topicId !== 'all') {
+        // Tanım kartı istenmişse ve hâlâ boşsa Yazılacaklar / topic writingContent kavram tanımlarını kontrol et
+        const wantsDefinition = !isQuestions && mappedActivityTypes.includes('definition');
+        if (wantsDefinition && items.length === 0 && filters.topicId && filters.topicId !== 'all') {
             const extraDefs: { concept: string; definition: string }[] = [];
             try {
                 if (filters.courseId && filters.unitId) {
@@ -159,14 +158,17 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
             }
         }
 
-        // Eğer yalnızca 'definition' istenmişse (Bilgi Kartları / Eşleştirme), tanımı boş olmayan definition öğelerini tut
+        // Eğer yalnızca 'definition' istenmişse tanımı boş olmayan definition öğelerini, yalnızca 'concept' istenmişse sadece concept öğelerini tut
         const onlyDefinitionRequested = filters.activityTypes?.length === 1 && filters.activityTypes.includes('definition');
+        const onlyConceptRequested = filters.activityTypes?.length === 1 && filters.activityTypes.includes('concept');
         if (onlyDefinitionRequested) {
             items = items.filter((item: any) => {
                 if (item.type !== 'definition') return false;
                 const def = item.content?.definition || item.definition;
                 return !!(def && String(def).trim().length > 0);
             });
+        } else if (onlyConceptRequested) {
+            items = items.filter((item: any) => item.type === 'concept');
         }
 
         // Eğer arama kelimesi varsa sunucu tarafında filtrele
