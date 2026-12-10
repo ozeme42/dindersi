@@ -11,7 +11,7 @@ import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
-import { OYUN_ATOLYESI_ARENA_PALETTES, OYUN_ATOLYESI_OPTION_TILES, type OyunAtolyesiArenaPalette } from '@/lib/oyun-atolyesi-palettes';
+import { getEvaluationStepTheme, type EvaluationThemeStyles } from '@/lib/presentation-themes';
 import type { 
     VisualStep, IframeStep, HtmlSlideStep, PdfSlideStep, ActivityLinkStep, 
     FlashcardStep, AnagramFlashcardStep, TrueFalseListStep, ConceptMapStep, 
@@ -53,8 +53,8 @@ const useTeacherMode = () => {
     return user?.role === 'teacher' || user?.role === 'superadmin';
 };
 
-function OyunAtolyesiArena({
-    palette,
+function EvaluationThemeArena({
+    themeStyles,
     badgeIcon,
     badgeLabel,
     isTeacher,
@@ -65,7 +65,7 @@ function OyunAtolyesiArena({
     explanation,
     children,
 }: {
-    palette: OyunAtolyesiArenaPalette;
+    themeStyles: EvaluationThemeStyles;
     badgeIcon: string;
     badgeLabel: string;
     isTeacher: boolean;
@@ -79,21 +79,19 @@ function OyunAtolyesiArena({
     return (
         <div
             className={cn(
-                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 sm:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] overflow-hidden shadow-2xl transition-colors duration-500",
-                palette.arenaBg,
-                palette.arenaBorder
+                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 sm:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl overflow-hidden transition-colors duration-500",
+                themeStyles.arenaClass
             )}
-            style={{ backgroundImage: `radial-gradient(circle at 18% 12%, ${palette.glowColor}, transparent 55%)` }}
+            style={themeStyles.arenaGlow ? { backgroundImage: `radial-gradient(circle at 18% 12%, ${themeStyles.arenaGlow}, transparent 55%)` } : undefined}
         >
             {/* Üst Bilgi Çubuğu */}
             <div className={cn(
-                "flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 rounded-2xl border-2 text-white backdrop-blur-md shrink-0",
-                palette.headerBg,
-                palette.headerBorder
+                "flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 rounded-2xl border-2 backdrop-blur-md shrink-0",
+                themeStyles.headerBarClass
             )}>
                 <div className={cn(
-                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-b-2 text-xs sm:text-sm font-black uppercase tracking-wider shadow",
-                    palette.pillClass
+                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-2 border-b-[3px] text-xs sm:text-sm font-black uppercase tracking-wider shadow",
+                    themeStyles.headerPillClass
                 )}>
                     <span>{badgeIcon}</span>
                     <span>{badgeLabel}</span>
@@ -104,7 +102,10 @@ function OyunAtolyesiArena({
                         <button
                             type="button"
                             onClick={onRetry}
-                            className="px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] border-b-[3px] border-[#b7791f] flex items-center gap-1.5 shadow cursor-pointer active:translate-y-0.5"
+                            className={cn(
+                                "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[3px] flex items-center gap-1.5 shadow cursor-pointer active:translate-y-0.5 transition-all",
+                                themeStyles.retryBtnClass
+                            )}
                         >
                             <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
                         </button>
@@ -112,12 +113,10 @@ function OyunAtolyesiArena({
                 </div>
             </div>
 
-            {/* Krem Parşömen Soru / İfade Kartı */}
+            {/* Soru / İfade Kartı */}
             <div className={cn(
-                "relative rounded-[26px] border-[3px] text-center transition-all flex items-center justify-center",
-                palette.cardBg,
-                palette.cardBorder,
-                palette.cardShadow,
+                "relative rounded-[26px] text-center transition-all flex items-center justify-center",
+                themeStyles.questionCardClass,
                 isTeacher ? "p-6 sm:p-8 md:p-11 min-h-[9rem] md:min-h-[12rem]" : "p-5 sm:p-7 min-h-[7rem]"
             )}>
                 {cardContent}
@@ -130,8 +129,11 @@ function OyunAtolyesiArena({
 
             {/* Açıklama Bandı (Cevap Açıldığında) */}
             {isRevealed && explanation && (
-                <div className="p-4 sm:p-5 rounded-2xl border-2 border-[#f0b429] bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] text-[#1f2a24] shadow-[0_6px_0_#b7791f] text-left animate-in fade-in slide-in-from-bottom-2 duration-300 shrink-0">
-                    <p className="text-xs font-black uppercase tracking-wider text-[#9c6d0a] mb-1">💡 Açıklama</p>
+                <div className={cn(
+                    "p-4 sm:p-5 rounded-2xl border-2 text-left animate-in fade-in slide-in-from-bottom-2 duration-300 shrink-0",
+                    themeStyles.explanationBoxClass
+                )}>
+                    <p className={cn("text-xs font-black uppercase tracking-wider mb-1", themeStyles.explanationLabelClass)}>💡 Açıklama</p>
                     <p className="text-sm sm:text-base md:text-xl font-bold leading-relaxed">{explanation}</p>
                 </div>
             )}
@@ -146,6 +148,7 @@ function McqStepView({
     isTeacher,
     isFullscreen,
     fontSizeScale,
+    presentationTheme,
     stepIndex = 0,
 }: {
     step: McqStep;
@@ -167,7 +170,7 @@ function McqStepView({
 
     const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
     const isRevealed = Boolean(effectiveAnswer);
-    const palette = OYUN_ATOLYESI_ARENA_PALETTES[stepIndex % OYUN_ATOLYESI_ARENA_PALETTES.length];
+    const themeStyles = getEvaluationStepTheme(presentationTheme, stepIndex);
 
     const getMcqQuestionFont = () => {
         if (!isTeacher) return isFullscreen ? "text-xl md:text-3xl" : "text-lg md:text-2xl";
@@ -208,8 +211,8 @@ function McqStepView({
     };
 
     return (
-        <OyunAtolyesiArena
-            palette={palette}
+        <EvaluationThemeArena
+            themeStyles={themeStyles}
             badgeIcon="🎯"
             badgeLabel="Çoktan Seçmeli Soru"
             isTeacher={isTeacher}
@@ -217,7 +220,7 @@ function McqStepView({
             onRetry={handleResetQuestion}
             explanation={step.explanation}
             cardContent={
-                <h3 className={cn("font-black leading-snug tracking-tight text-[#1f2a24]", getMcqQuestionFont())}>
+                <h3 className={cn("font-black leading-snug tracking-tight", themeStyles.questionTextClass, getMcqQuestionFont())}>
                     {step.question}
                 </h3>
             }
@@ -226,7 +229,7 @@ function McqStepView({
                 {step.options.map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
                     const isSelected = effectiveAnswer === option;
-                    const tileTheme = OYUN_ATOLYESI_OPTION_TILES[index % OYUN_ATOLYESI_OPTION_TILES.length];
+                    const tileTheme = themeStyles.optionTiles[index % themeStyles.optionTiles.length];
 
                     return (
                         <motion.div
@@ -235,15 +238,16 @@ function McqStepView({
                             whileTap={!isRevealed ? { scale: 0.985 } : {}}
                             className={cn("w-full h-full", isRevealed && isSelected && !isCorrect && "animate-shake")}
                         >
-                            <Button
-                                variant="default"
+                            <button
+                                type="button"
                                 className={cn(
-                                    "w-full h-full justify-start text-left whitespace-normal rounded-2xl md:rounded-[22px] border-2 border-b-[6px] transition-all duration-200 font-black cursor-pointer",
+                                    "w-full h-full flex items-center justify-start text-left whitespace-normal rounded-2xl md:rounded-[22px] border-2 border-b-[6px] transition-all duration-200 font-black",
+                                    !isRevealed ? "cursor-pointer active:translate-y-0.5" : "cursor-default",
                                     getMcqOptionFont(),
                                     !isRevealed && tileTheme.card,
-                                    isRevealed && isCorrect && "bg-[#22a866] border-[#6ee7b7] border-b-[#12663d] text-white shadow-[0_0_32px_rgba(34,168,102,0.55)]",
-                                    isRevealed && isSelected && !isCorrect && "bg-[#e5484d] border-[#fda4af] border-b-[#8e1f24] text-white shadow-[0_0_28px_rgba(229,72,77,0.5)]",
-                                    isRevealed && !isSelected && !isCorrect && "bg-white/10 border-white/15 border-b-white/10 text-white/40 opacity-45 shadow-none"
+                                    isRevealed && isCorrect && themeStyles.revealedCorrectClass,
+                                    isRevealed && isSelected && !isCorrect && themeStyles.revealedWrongClass,
+                                    isRevealed && !isSelected && !isCorrect && themeStyles.revealedDimmedClass
                                 )}
                                 onClick={() => handleOptionClick(option)}
                                 disabled={isRevealed}
@@ -251,19 +255,19 @@ function McqStepView({
                                 <span className={cn(
                                     "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border-2",
                                     getMcqBadgeSize(),
-                                    !isRevealed ? tileTheme.badge : "bg-white/20 text-white border-white/40"
+                                    !isRevealed ? tileTheme.badge : (isSelected || isCorrect) ? themeStyles.revealedBadgeClass : "bg-black/10 text-current border-current/25"
                                 )}>
                                     {String.fromCharCode(65 + index)}
                                 </span>
                                 <span className="flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug">{option}</span>
                                 {isRevealed && isCorrect && <CheckCircle2 className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
                                 {isRevealed && isSelected && !isCorrect && <XCircle className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
-                            </Button>
+                            </button>
                         </motion.div>
                     );
                 })}
             </div>
-        </OyunAtolyesiArena>
+        </EvaluationThemeArena>
     );
 }
 
@@ -274,6 +278,7 @@ function TfStepView({
     isTeacher,
     isFullscreen,
     fontSizeScale,
+    presentationTheme,
     stepIndex = 0,
 }: {
     step: TfStep;
@@ -296,7 +301,7 @@ function TfStepView({
 
     const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
     const isRevealed = Boolean(effectiveAnswer);
-    const palette = OYUN_ATOLYESI_ARENA_PALETTES[(stepIndex + 1) % OYUN_ATOLYESI_ARENA_PALETTES.length];
+    const themeStyles = getEvaluationStepTheme(presentationTheme, stepIndex + 1);
 
     const getTfQuestionFont = () => {
         if (!isTeacher) return isFullscreen ? "text-xl md:text-3xl" : "text-lg md:text-2xl";
@@ -338,8 +343,8 @@ function TfStepView({
     };
 
     return (
-        <OyunAtolyesiArena
-            palette={palette}
+        <EvaluationThemeArena
+            themeStyles={themeStyles}
             badgeIcon="⚖️"
             badgeLabel="Doğru mu? Yanlış mı?"
             isTeacher={isTeacher}
@@ -347,7 +352,7 @@ function TfStepView({
             onRetry={() => { setRetryAnswer(null); setLocalRetry(true); }}
             explanation={step.explanation}
             cardContent={
-                <h3 className={cn("font-black leading-snug tracking-tight text-[#1f2a24]", getTfQuestionFont())}>
+                <h3 className={cn("font-black leading-snug tracking-tight", themeStyles.questionTextClass, getTfQuestionFont())}>
                     {step.statement}
                 </h3>
             }
@@ -364,15 +369,17 @@ function TfStepView({
                             whileTap={!isRevealed ? { scale: 0.97 } : {}}
                             className={cn("w-full", isRevealed && isSelected && !isCorrect && "animate-shake")}
                         >
-                            <Button
+                            <button
+                                type="button"
                                 className={cn(
-                                    "font-black transition-all duration-200 active:border-b-2 active:translate-y-1 shadow-xl cursor-pointer w-full border-2",
+                                    "font-black transition-all duration-200 shadow-xl w-full border-2 flex items-center justify-center",
+                                    !isRevealed ? "cursor-pointer active:translate-y-1" : "cursor-default",
                                     getTfButtonSize(),
-                                    !isRevealed && isTrue && "bg-[#22a866] hover:bg-[#27bc74] border-[#6ee7b7]/60 border-b-[#12663d] text-white",
-                                    !isRevealed && !isTrue && "bg-[#e5484d] hover:bg-[#f1595e] border-[#fda4af]/60 border-b-[#8e1f24] text-white",
-                                    isRevealed && isCorrect && "bg-[#22a866] border-[#6ee7b7] border-b-[#12663d] text-white shadow-[0_0_38px_rgba(34,168,102,0.75)]",
-                                    isRevealed && isSelected && !isCorrect && "bg-[#e5484d] border-[#fda4af] border-b-[#8e1f24] text-white shadow-[0_0_35px_rgba(229,72,77,0.7)]",
-                                    isRevealed && !isSelected && !isCorrect && "opacity-30 grayscale border-white/20"
+                                    !isRevealed && isTrue && themeStyles.tfTrueClass,
+                                    !isRevealed && !isTrue && themeStyles.tfFalseClass,
+                                    isRevealed && isCorrect && themeStyles.revealedCorrectClass,
+                                    isRevealed && isSelected && !isCorrect && themeStyles.revealedWrongClass,
+                                    isRevealed && !isSelected && !isCorrect && themeStyles.revealedDimmedClass
                                 )}
                                 onClick={() => handleChoice(option)}
                                 disabled={isRevealed}
@@ -381,12 +388,12 @@ function TfStepView({
                                     {isTrue ? <CheckCircle className={getTfIconSize()} /> : <XCircle className={getTfIconSize()} />}
                                     <span>{option}</span>
                                 </div>
-                            </Button>
+                            </button>
                         </motion.div>
                     );
                 })}
             </div>
-        </OyunAtolyesiArena>
+        </EvaluationThemeArena>
     );
 }
 
@@ -397,6 +404,7 @@ function FitbStepView({
     isTeacher,
     isFullscreen,
     fontSizeScale,
+    presentationTheme,
     stepIndex = 0,
 }: {
     step: FitbStep;
@@ -418,7 +426,7 @@ function FitbStepView({
 
     const effectiveAnswer = localRetry ? retryAnswer : answer?.answer;
     const isRevealed = Boolean(effectiveAnswer);
-    const palette = OYUN_ATOLYESI_ARENA_PALETTES[(stepIndex + 2) % OYUN_ATOLYESI_ARENA_PALETTES.length];
+    const themeStyles = getEvaluationStepTheme(presentationTheme, stepIndex + 2);
 
     const getFitbSentenceFont = () => {
         if (!isTeacher) return isFullscreen ? "text-xl md:text-3xl" : "text-lg md:text-2xl";
@@ -457,8 +465,8 @@ function FitbStepView({
     const filledWord = isRevealed ? step.correctAnswer : (effectiveAnswer || '________');
 
     return (
-        <OyunAtolyesiArena
-            palette={palette}
+        <EvaluationThemeArena
+            themeStyles={themeStyles}
             badgeIcon="🧩"
             badgeLabel="Boşluk Doldurma"
             isTeacher={isTeacher}
@@ -466,15 +474,15 @@ function FitbStepView({
             onRetry={() => { setRetryAnswer(null); setLocalRetry(true); }}
             explanation={step.explanation}
             cardContent={
-                <h3 className={cn("font-black leading-relaxed tracking-wide text-[#1f2a24]", getFitbSentenceFont())}>
+                <h3 className={cn("font-black leading-relaxed tracking-wide", themeStyles.questionTextClass, getFitbSentenceFont())}>
                     {sentenceParts.length > 1 ? (
                         <>
                             {sentenceParts[0]}
                             <span className={cn(
-                                "inline-block mx-2 px-4 py-0.5 rounded-xl border-b-4 transition-all",
+                                "inline-block mx-2 px-4 py-0.5 rounded-xl border-2 border-b-4 transition-all",
                                 isRevealed
                                     ? "bg-[#22a866] text-white border-[#12663d]"
-                                    : "bg-[#ffd166] text-[#3d230d] border-[#c49218]"
+                                    : themeStyles.blankUnfilledClass
                             )}>
                                 {filledWord}
                             </span>
@@ -490,7 +498,7 @@ function FitbStepView({
                 {(step.options || []).map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
                     const isSelected = effectiveAnswer === option;
-                    const tileTheme = OYUN_ATOLYESI_OPTION_TILES[index % OYUN_ATOLYESI_OPTION_TILES.length];
+                    const tileTheme = themeStyles.optionTiles[index % themeStyles.optionTiles.length];
 
                     return (
                         <motion.div
@@ -499,15 +507,16 @@ function FitbStepView({
                             whileTap={!isRevealed ? { scale: 0.985 } : {}}
                             className={cn("w-full h-full", isRevealed && isSelected && !isCorrect && "animate-shake")}
                         >
-                            <Button
-                                variant="default"
+                            <button
+                                type="button"
                                 className={cn(
-                                    "w-full h-full justify-start text-left whitespace-normal rounded-2xl md:rounded-[22px] border-2 border-b-[6px] transition-all duration-200 font-black cursor-pointer",
+                                    "w-full h-full flex items-center justify-start text-left whitespace-normal rounded-2xl md:rounded-[22px] border-2 border-b-[6px] transition-all duration-200 font-black",
+                                    !isRevealed ? "cursor-pointer active:translate-y-0.5" : "cursor-default",
                                     getFitbOptionFont(),
                                     !isRevealed && tileTheme.card,
-                                    isRevealed && isCorrect && "bg-[#22a866] border-[#6ee7b7] border-b-[#12663d] text-white shadow-[0_0_32px_rgba(34,168,102,0.55)]",
-                                    isRevealed && isSelected && !isCorrect && "bg-[#e5484d] border-[#fda4af] border-b-[#8e1f24] text-white shadow-[0_0_28px_rgba(229,72,77,0.5)]",
-                                    isRevealed && !isSelected && !isCorrect && "bg-white/10 border-white/15 border-b-white/10 text-white/40 opacity-45 shadow-none"
+                                    isRevealed && isCorrect && themeStyles.revealedCorrectClass,
+                                    isRevealed && isSelected && !isCorrect && themeStyles.revealedWrongClass,
+                                    isRevealed && !isSelected && !isCorrect && themeStyles.revealedDimmedClass
                                 )}
                                 onClick={() => handleOptionClick(option)}
                                 disabled={isRevealed}
@@ -515,19 +524,19 @@ function FitbStepView({
                                 <span className={cn(
                                     "flex shrink-0 items-center justify-center rounded-xl md:rounded-2xl font-black border-2",
                                     getFitbBadgeSize(),
-                                    !isRevealed ? tileTheme.badge : "bg-white/20 text-white border-white/40"
+                                    !isRevealed ? tileTheme.badge : (isSelected || isCorrect) ? themeStyles.revealedBadgeClass : "bg-black/10 text-current border-current/25"
                                 )}>
                                     {String.fromCharCode(65 + index)}
                                 </span>
                                 <span className="flex-1 min-w-0 break-words [overflow-wrap:anywhere] leading-snug">{option}</span>
                                 {isRevealed && isCorrect && <CheckCircle2 className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
                                 {isRevealed && isSelected && !isCorrect && <XCircle className="w-7 h-7 text-white flex-shrink-0 ml-2" />}
-                            </Button>
+                            </button>
                         </motion.div>
                     );
                 })}
             </div>
-        </OyunAtolyesiArena>
+        </EvaluationThemeArena>
     );
 }
 
@@ -871,7 +880,7 @@ export function StepContent({
                     />
                 );
             case 'anagram': 
-                return <AnagramGame step={step as AnagramStep} onAnswer={onAnswer} answer={answer} isAnswerRevealed={!!answer} onCorrectAndNext={isTeacher ? () => {} : onCorrectAndNext} isTeacher={isTeacher} isFullscreen={isFullscreen} paletteIndex={currentStepIndex ?? 0} />;
+                return <AnagramGame step={step as AnagramStep} onAnswer={onAnswer} answer={answer} isAnswerRevealed={!!answer} onCorrectAndNext={isTeacher ? () => {} : onCorrectAndNext} isTeacher={isTeacher} isFullscreen={isFullscreen} paletteIndex={currentStepIndex ?? 0} presentationTheme={presentationTheme} />;
             
             case 'anagramGame': 
             case 'kelimeDahasi': 
@@ -883,7 +892,8 @@ export function StepContent({
                              if (onCorrectAndNext) setTimeout(onCorrectAndNext, 600);
                          }} 
                          isTeacher={isTeacher} 
-                         isFullscreen={isFullscreen} 
+                         isFullscreen={isFullscreen}
+                         presentationTheme={presentationTheme}
                      />
                  );
 

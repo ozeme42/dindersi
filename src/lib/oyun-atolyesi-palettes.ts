@@ -154,19 +154,19 @@ export const OYUN_ATOLYESI_ARENA_PALETTES: OyunAtolyesiArenaPalette[] = [
 // Oyun Atölyesi Çoktan Seçmeli & Şık Butonları (.ct-sik / KAPI_RENK)
 export const OYUN_ATOLYESI_OPTION_TILES = [
     {
-        card: 'bg-[linear-gradient(rgba(255,255,255,0.26),rgba(255,255,255,0.03)_48%,rgba(0,0,0,0.16)),#2f7be8] border-2 border-white/40 text-white shadow-[0_8px_0_#1b4ca0,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#1b4ca0]',
-        badge: 'bg-gradient-to-b from-white to-[#e9e3d3] text-[#1b4ca0] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
+        card: 'bg-[#2f7be8] hover:bg-[#3f8af5] border-2 border-[#7eb4ff] text-white shadow-[0_8px_0_#1b4ca0,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#1b4ca0]',
+        badge: 'bg-[#fffdf6] text-[#1b4ca0] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
     },
     {
-        card: 'bg-[linear-gradient(rgba(255,255,255,0.26),rgba(255,255,255,0.03)_48%,rgba(0,0,0,0.16)),#1f9e66] border-2 border-white/40 text-white shadow-[0_8px_0_#12613e,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#12613e]',
-        badge: 'bg-gradient-to-b from-white to-[#e9e3d3] text-[#12613e] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
+        card: 'bg-[#1f9e66] hover:bg-[#27b576] border-2 border-[#6ee7b7] text-white shadow-[0_8px_0_#12613e,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#12613e]',
+        badge: 'bg-[#fffdf6] text-[#12613e] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
     },
     {
-        card: 'bg-[linear-gradient(rgba(255,255,255,0.28),rgba(255,255,255,0.04)_48%,rgba(0,0,0,0.14)),#e2a400] border-2 border-white/45 text-[#231903] shadow-[0_8px_0_#9b6b00,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#9b6b00]',
-        badge: 'bg-gradient-to-b from-white to-[#e9e3d3] text-[#7a5300] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
+        card: 'bg-[#f0b429] hover:bg-[#f7c44b] border-2 border-[#ffe08a] text-[#231903] shadow-[0_8px_0_#9b6b00,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#9b6b00]',
+        badge: 'bg-[#fffdf6] text-[#7a5300] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
     },
     {
-        card: 'bg-[linear-gradient(rgba(255,255,255,0.26),rgba(255,255,255,0.03)_48%,rgba(0,0,0,0.16)),#e5484d] border-2 border-white/40 text-white shadow-[0_8px_0_#8e1f24,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#8e1f24]',
-        badge: 'bg-gradient-to-b from-white to-[#e9e3d3] text-[#8e1f24] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
+        card: 'bg-[#e5484d] hover:bg-[#f25a5f] border-2 border-[#fda4af] text-white shadow-[0_8px_0_#8e1f24,0_16px_26px_rgba(0,0,0,0.38)] active:shadow-[0_2px_0_#8e1f24]',
+        badge: 'bg-[#fffdf6] text-[#8e1f24] border-0 shadow-[0_3px_0_rgba(0,0,0,0.25)]',
     },
 ];

@@ -22,6 +22,7 @@ import confetti from 'canvas-confetti';
 import { playSound } from '@/lib/audio-service';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
 import { OYUN_ATOLYESI_ARENA_PALETTES } from '@/lib/oyun-atolyesi-palettes';
+import { getEvaluationStepTheme } from '@/lib/presentation-themes';
 
 const useTeacherMode = () => {
     const { user } = useAuth();
@@ -794,11 +795,11 @@ export function InteractiveTrueFalseList({
 
 
 // 7. GÜNCELLENMİŞ AnagramGame
-export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrectAndNext, isTeacher, isFullscreen, paletteIndex = 0 }: { step: AnagramStep, onAnswer: (answer: string) => void, answer: { answer: string, isCorrect: boolean } | null, isAnswerRevealed: boolean, onCorrectAndNext: () => void, isTeacher?: boolean, isFullscreen?: boolean, paletteIndex?: number }) {
+export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrectAndNext, isTeacher, isFullscreen, paletteIndex = 0, presentationTheme }: { step: AnagramStep, onAnswer: (answer: string) => void, answer: { answer: string, isCorrect: boolean } | null, isAnswerRevealed: boolean, onCorrectAndNext: () => void, isTeacher?: boolean, isFullscreen?: boolean, paletteIndex?: number, presentationTheme?: string }) {
     
     const targetWords = useMemo(() => (step.correctAnswer || '').trim().split(/\s+/).filter(Boolean), [step.correctAnswer]);
     const targetStringClean = useMemo(() => (step.correctAnswer || '').replace(/\s+/g, '').toLocaleUpperCase('tr-TR'), [step.correctAnswer]);
-    const activePalette = OYUN_ATOLYESI_ARENA_PALETTES[paletteIndex % OYUN_ATOLYESI_ARENA_PALETTES.length];
+    const themeStyles = getEvaluationStepTheme(presentationTheme, paletteIndex);
 
     type AnagramLetterItem = { id: number; letter: string };
 
@@ -862,30 +863,31 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
     return (
         <div
             className={cn(
-                "relative w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] overflow-hidden transition-colors duration-500",
-                activePalette.arenaBg,
-                activePalette.arenaBorder
+                "relative w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl overflow-hidden transition-colors duration-500",
+                themeStyles.arenaClass
             )}
-            style={{ backgroundImage: `radial-gradient(circle at 20% 15%, ${activePalette.glowColor}, transparent 55%)` }}
+            style={themeStyles.arenaGlow ? { backgroundImage: `radial-gradient(circle at 20% 15%, ${themeStyles.arenaGlow}, transparent 55%)` } : undefined}
         >
-            {/* İPUCU PARŞÖMEN KARTI */}
+            {/* İPUCU KARTI */}
             <div className={cn(
-                "p-5 sm:p-7 md:p-9 rounded-[26px] border-[3px] w-full text-center transition-all",
-                activePalette.cardBg,
-                activePalette.cardBorder,
-                activePalette.cardShadow
+                "p-5 sm:p-7 md:p-9 rounded-[26px] w-full text-center transition-all",
+                themeStyles.questionCardClass
             )}>
-                <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full text-xs sm:text-sm font-black uppercase tracking-wider mb-3 border-b-2 bg-[#ffd166] text-[#3d230d] border-[#c49218]">
+                <div className={cn(
+                    "inline-flex items-center gap-2 px-4 py-1 rounded-full text-xs sm:text-sm font-black uppercase tracking-wider mb-3 border-2 border-b-[3px]",
+                    themeStyles.headerPillClass
+                )}>
                     🧩 İpucu — Kelimeyi Çöz
                 </div>
-                <p className={cn("font-black text-[#1f2a24] break-words", isTeacher ? "text-3xl sm:text-4xl md:text-5xl leading-snug tracking-tight" : "text-xl sm:text-2xl md:text-3xl leading-snug")}>
+                <p className={cn("font-black break-words", themeStyles.questionTextClass, isTeacher ? "text-3xl sm:text-4xl md:text-5xl leading-snug tracking-tight" : "text-xl sm:text-2xl md:text-3xl leading-snug")}>
                     &ldquo;{step.definition}&rdquo;
                 </p>
             </div>
              
             {/* CEVAP ALANI */}
             <div className={cn(
-                "flex flex-wrap justify-center items-center gap-x-3 gap-y-3 sm:gap-x-5 md:gap-x-8 md:gap-y-4 p-4 sm:p-6 md:p-8 rounded-[26px] bg-black/25 border-2 border-white/15 shadow-[inset_0_4px_14px_rgba(0,0,0,0.35)] w-full flex-1", 
+                "flex flex-wrap justify-center items-center gap-x-3 gap-y-3 sm:gap-x-5 md:gap-x-8 md:gap-y-4 p-4 sm:p-6 md:p-8 rounded-[26px] border-2 w-full flex-1", 
+                themeStyles.trayClass,
                 isTeacher ? "min-h-[12rem]" : "min-h-[7rem] sm:min-h-[9rem]"
             )}>
                 {targetWords.map((word, wordIndex) => (
@@ -908,9 +910,13 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
                                                 "active:translate-y-1 active:border-b-2 shadow-lg",
                                                 isAnswerRevealed 
                                                     ? "bg-[#22a866] text-white border-[#12663d]" 
-                                                    : "bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] text-[#1f2a24] border-[#d6c59f]"
+                                                    : themeStyles.isLight
+                                                        ? "bg-white text-slate-950 border-slate-400"
+                                                        : "bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] text-[#1f2a24] border-[#d6c59f]"
                                               )
-                                            : "bg-white/10 border-white/30 text-transparent border-dashed"
+                                            : themeStyles.isLight
+                                                ? "bg-slate-200/70 border-slate-400 text-transparent border-dashed"
+                                                : "bg-white/10 border-white/30 text-transparent border-dashed"
                                     )}
                                 >
                                     {letterObj ? letterObj.letter : (isAnswerRevealed ? char : '')}
@@ -923,30 +929,39 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
 
             {/* BANKA */}
             {!isAnswerRevealed ? (
-                <div className="flex flex-wrap justify-center gap-2.5 md:gap-3.5 p-3 md:p-4 rounded-2xl bg-black/20 border border-white/10">
+                <div className={cn("flex flex-wrap justify-center gap-2.5 md:gap-3.5 p-3 md:p-4 rounded-2xl border", themeStyles.isLight ? "bg-slate-100 border-slate-300" : "bg-black/20 border-white/10")}>
                     {bankLetters.map((item, index) => {
                         const colorClass = letterColors[index % letterColors.length];
                         return (
-                            <Button 
+                            <button
+                                type="button"
                                 key={item.id} 
                                 onClick={() => handleLetterClick(item)} 
                                 className={cn(
-                                    "font-black border-2 border-b-[6px] active:border-b-2 active:translate-y-1 transition-all duration-100 shadow-lg cursor-pointer",
+                                    "font-black border-2 border-b-[6px] active:border-b-2 active:translate-y-1 transition-all duration-100 shadow-lg cursor-pointer flex items-center justify-center",
                                     colorClass,
                                     isTeacher ? "h-20 w-16 text-4xl md:h-24 md:w-20 md:text-5xl rounded-2xl border-b-[8px]" : "h-12 w-10 text-xl md:h-16 md:w-14 md:text-3xl rounded-xl md:rounded-2xl md:border-b-[7px]",
                                     shakingLetterId === item.id && "!bg-red-600 !border-red-900 !text-white animate-shake"
                                 )}
                             >
                                 {item.letter}
-                            </Button>
+                            </button>
                         )
                     })}
                 </div>
             ) : (
                  <div className="text-center animate-in slide-in-from-bottom-4">
-                    <Button onClick={onCorrectAndNext} className={cn("font-black border-2 border-b-[6px] active:translate-y-1 transition-all transform hover:scale-105 shadow-xl cursor-pointer", activePalette.nextBtnClass, isTeacher ? "h-16 px-10 text-2xl rounded-2xl" : "h-12 px-8 text-lg rounded-2xl")}>
+                    <button
+                        type="button"
+                        onClick={onCorrectAndNext}
+                        className={cn(
+                            "inline-flex items-center justify-center font-black border-2 border-b-[6px] active:translate-y-1 transition-all transform hover:scale-105 shadow-xl cursor-pointer",
+                            themeStyles.nextBtnClass,
+                            isTeacher ? "h-16 px-10 text-2xl rounded-2xl" : "h-12 px-8 text-lg rounded-2xl"
+                        )}
+                    >
                         Harika! Sonraki <ArrowRight className="ml-3 h-6 w-6"/>
-                    </Button>
+                    </button>
                  </div>
             )}
         </div>
@@ -954,7 +969,7 @@ export function AnagramGame({ step, onAnswer, answer, isAnswerRevealed, onCorrec
 };
 
 // 7.1 AnagramGamePlayer
-export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen }: { step: AnagramGameStep, onAnswered: () => void, isTeacher: boolean, isFullscreen: boolean }) {
+export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen, presentationTheme }: { step: AnagramGameStep, onAnswered: () => void, isTeacher: boolean, isFullscreen: boolean, presentationTheme?: string }) {
     const [currentCardIndex, setCurrentCardIndex] = useState(0);
     const [answerState, setAnswerState] = useState<{ [cardIndex: number]: { answer: string; isCorrect: boolean } }>({});
     
@@ -972,7 +987,7 @@ export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen }:
 
     const isFinished = currentCardIndex >= step.cards.length;
     const currentCard = step.cards[currentCardIndex];
-    const headerPalette = OYUN_ATOLYESI_ARENA_PALETTES[currentCardIndex % OYUN_ATOLYESI_ARENA_PALETTES.length];
+    const headerTheme = getEvaluationStepTheme(presentationTheme, currentCardIndex);
 
     const handleAnswer = (userAnswer: string) => {
         setAnswerState(prev => ({ ...prev, [currentCardIndex]: { answer: userAnswer, isCorrect: true } }));
@@ -1006,8 +1021,8 @@ export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen }:
 
     return (
         <div className="w-full h-full flex flex-col justify-between gap-3 relative p-1 sm:p-2">
-             <div className={cn("flex justify-between items-center px-4 py-2.5 rounded-2xl border-2 text-white backdrop-blur-md shrink-0", headerPalette.headerBg, headerPalette.headerBorder)}>
-                 <div className={cn("font-black uppercase tracking-widest text-xs md:text-sm px-3.5 py-1 rounded-full border-b-2", headerPalette.pillClass)}>
+             <div className={cn("flex justify-between items-center px-4 py-2.5 rounded-2xl border-2 backdrop-blur-md shrink-0", headerTheme.headerBarClass)}>
+                 <div className={cn("font-black uppercase tracking-widest text-xs md:text-sm px-3.5 py-1 rounded-full border-2 border-b-2", headerTheme.headerPillClass)}>
                     Kelime {currentCardIndex + 1} / {step.cards.length}
                 </div>
                 {isTeacher && !answerState[currentCardIndex] && (
@@ -1032,6 +1047,7 @@ export function AnagramGamePlayer({ step, onAnswered, isTeacher, isFullscreen }:
                     isTeacher={isTeacher}
                     isFullscreen={isFullscreen}
                     paletteIndex={currentCardIndex}
+                    presentationTheme={presentationTheme}
                 />
             </div>
         </div>
@@ -1062,7 +1078,8 @@ export function SentenceScrambleGame({
 }) {
     const authIsTeacher = useTeacherMode();
     const isTeacher = typeof propIsTeacher === 'boolean' ? propIsTeacher : authIsTeacher;
-    const isDarkTheme = presentationTheme === 'cosmic-dark' || presentationTheme === 'vibrant-studio' || presentationTheme === 'game-3d';
+    const isGame3D = presentationTheme === 'game-3d' || !presentationTheme;
+    const themeStyles = getEvaluationStepTheme(presentationTheme, 3);
 
     type ScrambleWordItem = { id: number; word: string };
 
@@ -1188,21 +1205,35 @@ export function SentenceScrambleGame({
 
     return (
         <div
-            className="w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl border-[3px] border-[#8b562b] bg-[#5b3314] text-center overflow-hidden shadow-2xl"
-            style={{ backgroundImage: 'radial-gradient(circle at 50% 0%, rgba(255, 209, 102, 0.22), transparent 60%), linear-gradient(180deg, #623716 0%, #4b280e 100%)' }}
+            className={cn(
+                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 md:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl text-center overflow-hidden shadow-2xl transition-colors duration-300",
+                isGame3D
+                    ? "border-[3px] border-[#8b562b] bg-[#5b3314]"
+                    : themeStyles.arenaClass
+            )}
+            style={isGame3D
+                ? { backgroundImage: 'radial-gradient(circle at 50% 0%, rgba(255, 209, 102, 0.22), transparent 60%), linear-gradient(180deg, #623716 0%, #4b280e 100%)' }
+                : themeStyles.arenaGlow ? { backgroundImage: `radial-gradient(circle at 18% 12%, ${themeStyles.arenaGlow}, transparent 55%)` } : undefined}
         >
-            <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-2xl bg-black/25 border border-[#a87040]/50">
+            <div className={cn(
+                "flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-2xl border-2",
+                isGame3D ? "bg-black/25 border-[#a87040]/50" : themeStyles.headerBarClass
+            )}>
                 <p className={cn(
-                    "font-black rounded-full inline-flex items-center gap-2 border-2 border-b-[4px] bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] text-[#3d230d] border-[#c9b07a] shadow-md",
+                    "font-black rounded-full inline-flex items-center gap-2 border-2 border-b-[4px] shadow-md",
+                    isGame3D ? "bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] text-[#3d230d] border-[#c9b07a]" : themeStyles.headerPillClass,
                     getInstructionClass()
                 )}>
-                    🪵 Kelimeleri doğru sıraya dizerek cümleyi kur!
+                    🧩 Kelimeleri doğru sıraya dizerek cümleyi kur!
                 </p>
                 {!isAnswerRevealed && constructedWords.length > 0 && (
                     <button
                         type="button"
                         onClick={handleResetScramble}
-                        className="px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-black bg-[#f0b429] hover:bg-[#ffd166] text-[#3d230d] border-2 border-[#b7791f] border-b-[5px] active:translate-y-0.5 shadow-lg flex items-center gap-1.5 cursor-pointer"
+                        className={cn(
+                            "px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-black border-2 border-b-[5px] active:translate-y-0.5 shadow-lg flex items-center gap-1.5 cursor-pointer",
+                            themeStyles.retryBtnClass
+                        )}
                         title="Cümleyi sıfırla"
                     >
                         <RotateCcw className="w-4 h-4" /> Sıfırla
@@ -1211,7 +1242,10 @@ export function SentenceScrambleGame({
             </div>
              
              <div className={cn(
-                 "relative flex-1 flex flex-wrap justify-center items-center content-center gap-2.5 sm:gap-4 md:gap-6 bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] border-[3px] border-[#d6c096] shadow-[inset_0_4px_14px_rgba(91,51,20,0.16),0_10px_0_#3a1f09,0_20px_34px_rgba(0,0,0,0.35)] p-5 sm:p-7 md:p-10 rounded-[28px]",
+                 "relative flex-1 flex flex-wrap justify-center items-center content-center gap-2.5 sm:gap-4 md:gap-6 p-5 sm:p-7 md:p-10 rounded-[28px] border-[3px]",
+                 isGame3D
+                    ? "bg-gradient-to-b from-[#fffdf6] to-[#f3ead2] border-[#d6c096] shadow-[inset_0_4px_14px_rgba(91,51,20,0.16),0_10px_0_#3a1f09,0_20px_34px_rgba(0,0,0,0.35)]"
+                    : themeStyles.trayClass,
                  isTeacher ? "min-h-[14rem] md:min-h-[18rem]" : "min-h-[8rem] md:min-h-[13rem]"
              )}>
                 {constructedWords.map((wordObj, idx) => (
@@ -1230,8 +1264,12 @@ export function SentenceScrambleGame({
                     </div>
                 ))}
                 {constructedWords.length === 0 && (
-                    <span className={cn("font-bold italic select-none text-[#8b6f47]", isTeacher ? (fontSizeScale === 'xl' || fontSizeScale === 'huge' ? "text-2xl md:text-4xl" : "text-xl md:text-2xl") : "text-base md:text-2xl")}>
-                        Kelimelere tıklayarak cümleni bu ahşap tepsiye kur...
+                    <span className={cn(
+                        "font-bold italic select-none",
+                        isGame3D ? "text-[#8b6f47]" : themeStyles.emptyTrayTextClass,
+                        isTeacher ? (fontSizeScale === 'xl' || fontSizeScale === 'huge' ? "text-2xl md:text-4xl" : "text-xl md:text-2xl") : "text-base md:text-2xl"
+                    )}>
+                        Kelimelere tıklayarak cümleni bu alana kur...
                     </span>
                 )}
             </div>
@@ -1244,7 +1282,10 @@ export function SentenceScrambleGame({
                     </div>
                 </div>
             ) : (
-                <div className="flex flex-wrap justify-center gap-2.5 sm:gap-4 md:gap-5 p-3 sm:p-4 rounded-2xl bg-black/20 border border-[#a87040]/40">
+                <div className={cn(
+                    "flex flex-wrap justify-center gap-2.5 sm:gap-4 md:gap-5 p-3 sm:p-4 rounded-2xl border",
+                    isGame3D ? "bg-black/20 border-[#a87040]/40" : themeStyles.isLight ? "bg-slate-100 border-slate-300" : "bg-black/25 border-white/15"
+                )}>
                     {bankWords.map((item) => (
                         <div
                             key={item.id}
