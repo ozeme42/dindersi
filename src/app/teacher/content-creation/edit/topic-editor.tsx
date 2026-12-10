@@ -686,7 +686,7 @@ export function TopicEditor({
 
     const handleOpenLibrary = (filter: any[], multiSelect: boolean, stepType: any, atIndex?: number) => {
         setLibraryConfig({ filter, multiSelect, stepType, targetIndex: atIndex });
-        setTimeout(() => setIsLibraryPanelOpen(true), 10);
+        setTimeout(() => setIsLibraryPanelOpen(true), 60);
     };
 
     const handleItemsImportedFromLibrary = (items: any[], stepType: any) => {
@@ -712,15 +712,18 @@ export function TopicEditor({
         } else if (stepType === 'keyConcepts' || stepType === 'conceptExplanation') {
             const concItems = items.map(item => {
                 const act = item as ActivityItem;
-                const concept = act.content?.term || (act as any).term || act.content?.text || (act as any).concept || 'Kavram';
+                const concept = act.content?.term || (act.content as any)?.concept || (act as any).term || act.content?.text || (act as any).concept || (act as any).title || 'Kavram';
                 const definition = act.content?.definition || (act as any).definition || '';
                 return { concept: String(concept).trim(), definition: String(definition).trim() };
-            });
-            generatedSteps = [{
-                type: 'conceptExplanation',
-                title: 'Anahtar Kavramlar',
-                items: concItems
-            }];
+            }).filter(p => p.concept.length > 0);
+            if (concItems.length > 0) {
+                generatedSteps = [{
+                    type: 'conceptExplanation',
+                    title: 'Anahtar Kavramlar',
+                    items: concItems,
+                    isPublished: true
+                }];
+            }
         } else if (stepType === 'flashcard') {
             const cards = items.map(item => {
                 const act = item as ActivityItem;
@@ -802,6 +805,7 @@ export function TopicEditor({
 
         const newStepsWithIds = generatedSteps.map((step, index) => ({
             ...step,
+            isPublished: step.isPublished ?? true,
             id: `step-${Date.now()}-${index}-${Math.random()}`
         }));
 

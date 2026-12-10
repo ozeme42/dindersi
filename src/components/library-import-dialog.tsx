@@ -11,7 +11,8 @@ import type { Question, ActivityItem, LessonStep, Course, Unit, Topic, SchoolCla
 import { Badge } from './ui/badge';
 import { useToast } from '@/hooks/use-toast';
 import { db } from '@/lib/firebase';
-import { collection, getDocs, query, orderBy } from 'firebase/firestore';
+import { collection, getDocs, query, orderBy, where, doc, getDoc } from 'firebase/firestore';
+import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import { Card, CardContent, CardFooter } from './ui/card';
 import { cn, transformGoogleDriveImageUrl } from '@/lib/utils';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
@@ -55,9 +56,14 @@ function LibraryItemCard({ item, onSelect, isSelected }: { item: LibraryItem, on
             switch (actItem.type) {
                 case 'concept': 
                     return (
-                        <div>
+                        <div className="space-y-1">
                             <span className="text-xs font-black uppercase text-blue-400 tracking-wider block mb-1">Kavram</span>
-                            <p className="text-sm font-bold text-white">{actItem.content?.text || (actItem as any).title}</p>
+                            <p className="text-sm font-bold text-white">
+                                {(actItem.content as any)?.term || (actItem.content as any)?.concept || actItem.content?.text || (actItem as any).concept || (actItem as any).title}
+                            </p>
+                            {(actItem.content as any)?.definition && (
+                                <p className="text-xs text-slate-300 line-clamp-2 leading-relaxed">{(actItem.content as any).definition}</p>
+                            )}
                         </div>
                     );
                 case 'definition': 
@@ -162,16 +168,18 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
 
     useEffect(() => {
         if (!isOpen) return;
+        let cancelled = false;
 
-        const initialFilterType = config.filter.includes('questions') ? 'questions' : (config.filter.includes('images') ? 'images' : 'activities');
-        setFilters({
-            type: initialFilterType,
-            classId: null,
+        const targetFilterType = config.filter.includes('questions') ? 'questions' : (config.filter.includes('images') ? 'images' : 'activities');
+        const nextFilters: LibraryFilter = {
+            type: targetFilterType,
+            classId: filters.classId || null,
             courseId: isImageType ? null : context?.courseId || null,
             unitId: isImageType ? null : context?.unitId || null,
             topicId: isImageType ? null : context?.topicId || null,
             searchTerm: '',
-        });
+        };
+        setFilters(nextFilters);
         setSearchTerm('');
         setSelectedItemIds(new Set());
 
@@ -184,6 +192,7 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
                     ]);
                     
                     const classesData = classesSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }) as SchoolClass);
+                    if (cancelled) return;
                     setAllClasses(classesData);
 
                     const coursesData = await Promise.all(coursesSnapshot.docs.map(async (courseDoc) => {
@@ -197,17 +206,36 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
                         }));
                         return course;
                     }));
+                    if (cancelled) return;
                     setAllCourses(coursesData);
+
+                    if (context?.courseId) {
+                        const matchedCourse = coursesData.find(c => c.id === context.courseId);
+                        if (matchedCourse?.classId) {
+                            setFilters(prev => ({ ...prev, classId: matchedCourse.classId || null }));
+                        }
+                    }
                 } catch (e) {
                     console.error("Error fetching filter options:", e);
                 }
             };
             fetchFilterData();
+        } else if (context?.courseId && allCourses.length > 0) {
+            const matchedCourse = allCourses.find(c => c.id === context.courseId);
+            if (matchedCourse?.classId) {
+                setFilters(prev => ({ ...prev, classId: matchedCourse.classId || null }));
+            }
         }
-    }, [isOpen, context, config.filter, isImageType, allClasses.length]);
+        return () => { cancelled = true; };
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [isOpen, context?.courseId, context?.unitId, context?.topicId, config.filter, isImageType]);
     
     useEffect(() => {
         if (!isOpen) return;
+        let cancelled = false;
+        const expectedType = config.filter.includes('questions') ? 'questions' : (config.filter.includes('images') ? 'images' : 'activities');
+        if (filters.type !== expectedType) return;
+
         const fetchItems = async () => {
             setIsLoading(true);
             setError(null);
@@ -219,23 +247,162 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
                 searchTerm,
             };
 
-            const { items: fetchedItems, error: fetchError } = await getLibraryItems(filterPayload);
-            
-            if (fetchError) setError(fetchError);
-            else setItems(fetchedItems);
+            const { items: serverItems, error: fetchError } = await getLibraryItems(filterPayload);
+            let combinedItems: LibraryItem[] = Array.isArray(serverItems) ? [...serverItems] : [];
+
+            // İstemci tarafı yedek okuma (Firestore tek alanlı sorgu + statik JSON + yazilacaklar)
+            if (!isImageType && combinedItems.length === 0) {
+                const isQuestions = expectedType === 'questions';
+                const wantConcept = config.filter.includes('concept');
+                const wantDef = config.filter.includes('definition');
+                const allowedTypes = new Set<string>(
+                    wantConcept ? ['concept', 'definition'] : (filterPayload.activityTypes || [])
+                );
+
+                // 1) İstemci Firestore doğrudan sorgu (topicId / unitId / courseId)
+                try {
+                    const colName = isQuestions ? 'questions' : 'activityItems';
+                    const colRef = collection(db, colName);
+                    const qClient = filters.topicId && filters.topicId !== 'all'
+                        ? query(colRef, where('topicId', '==', filters.topicId))
+                        : filters.unitId && filters.unitId !== 'all'
+                            ? query(colRef, where('unitId', '==', filters.unitId))
+                            : filters.courseId && filters.courseId !== 'all'
+                                ? query(colRef, where('courseId', '==', filters.courseId))
+                                : null;
+                    if (qClient) {
+                        const snap = await getDocs(qClient);
+                        const clientRows = snap.docs.map(d => ({ id: d.id, ...d.data() } as any));
+                        combinedItems = clientRows.filter(it => {
+                            if (isQuestions) {
+                                return !filterPayload.questionTypes?.length || filterPayload.questionTypes.includes(it.type);
+                            }
+                            if (allowedTypes.size > 0 && !allowedTypes.has(it.type)) return false;
+                            if (!wantConcept && wantDef && it.type === 'definition') {
+                                const def = it.content?.definition || it.definition;
+                                return !!(def && String(def).trim().length > 0);
+                            }
+                            return true;
+                        });
+                    }
+                } catch (clientErr) {
+                    console.warn("Client Firestore fallback warning:", clientErr);
+                }
+
+                // 2) Statik JSON dosyalarından HTTP fetch fallback (Vercel uyumlu)
+                if (combinedItems.length === 0 && filters.topicId && filters.topicId !== 'all') {
+                    const urls = isQuestions
+                        ? [`/curriculum/questions/${filters.topicId}.json`]
+                        : [
+                            `/curriculum/activityItems/${filters.topicId}.json`,
+                            `/curriculum/activities/${filters.topicId}.json`,
+                            `/curriculum/activity-items/${filters.topicId}.json`,
+                        ];
+                    for (const u of urls) {
+                        try {
+                            const res = await fetchCurriculumFresh(u);
+                            if (res.ok) {
+                                const data = await res.json();
+                                if (Array.isArray(data) && data.length > 0) {
+                                    const matched = data.filter((it: any) => {
+                                        if (isQuestions) {
+                                            return !filterPayload.questionTypes?.length || filterPayload.questionTypes.includes(it.type);
+                                        }
+                                        if (allowedTypes.size > 0 && !allowedTypes.has(it.type)) return false;
+                                        if (!wantConcept && wantDef && it.type === 'definition') {
+                                            const def = it.content?.definition || it.definition;
+                                            return !!(def && String(def).trim().length > 0);
+                                        }
+                                        return true;
+                                    });
+                                    if (matched.length > 0) {
+                                        combinedItems = matched;
+                                        break;
+                                    }
+                                }
+                            }
+                        } catch {
+                            // sonraki adaya geç
+                        }
+                    }
+                }
+
+                // 3) Konunun Yazılacaklar / Defter Notları kavram tanımları fallback
+                if (combinedItems.length === 0 && !isQuestions && (wantConcept || wantDef) && filters.topicId && filters.topicId !== 'all') {
+                    const extraConcepts: { concept: string; definition: string }[] = [];
+                    if (filters.courseId && filters.unitId) {
+                        try {
+                            const tSnap = await getDoc(doc(db, 'courses', filters.courseId, 'units', filters.unitId, 'topics', filters.topicId));
+                            if (tSnap.exists()) {
+                                const cds = tSnap.data()?.writingContent?.conceptDefinitions;
+                                if (Array.isArray(cds)) {
+                                    cds.forEach((cd: any) => {
+                                        const c = cd?.concept || cd?.term || '';
+                                        const d = cd?.definition || cd?.meaning || '';
+                                        if (c) extraConcepts.push({ concept: String(c).trim(), definition: String(d).trim() });
+                                    });
+                                }
+                            }
+                        } catch {
+                            // yoksay
+                        }
+                    }
+                    if (extraConcepts.length === 0) {
+                        try {
+                            const yRes = await fetchCurriculumFresh(`/curriculum/yazilacaklar/${filters.topicId}.json`);
+                            if (yRes.ok) {
+                                const yData = await yRes.json();
+                                if (Array.isArray(yData?.conceptDefinitions)) {
+                                    yData.conceptDefinitions.forEach((cd: any) => {
+                                        const c = cd?.concept || cd?.term || '';
+                                        const d = cd?.definition || cd?.meaning || '';
+                                        if (c) extraConcepts.push({ concept: String(c).trim(), definition: String(d).trim() });
+                                    });
+                                }
+                            }
+                        } catch {
+                            // yoksay
+                        }
+                    }
+                    if (extraConcepts.length > 0) {
+                        combinedItems = extraConcepts.map((cd, idx) => ({
+                            id: `yaz-def-${idx}`,
+                            type: cd.definition ? 'definition' : 'concept',
+                            courseId: filters.courseId || '',
+                            unitId: filters.unitId || '',
+                            topicId: filters.topicId || '',
+                            content: cd.definition
+                                ? { term: cd.concept, definition: cd.definition }
+                                : { text: cd.concept },
+                        } as unknown as ActivityItem));
+                    }
+                }
+
+                if (searchTerm.trim() && combinedItems.length > 0) {
+                    const qStr = searchTerm.trim().toLowerCase();
+                    combinedItems = combinedItems.filter((it: any) =>
+                        JSON.stringify(it).toLowerCase().includes(qStr)
+                    );
+                }
+            }
+
+            if (cancelled) return;
+            if (fetchError && combinedItems.length === 0) setError(fetchError);
+            else setItems(combinedItems);
             
             setIsLoading(false);
         };
         fetchItems();
-    }, [isOpen, filters, config.filter, searchTerm]);
+        return () => { cancelled = true; };
+    }, [isOpen, filters, config.filter, searchTerm, isImageType]);
 
     const filteredItems = useMemo(() => {
         if (!items || items.length === 0) return [];
-        // Eğer SADECE kavram istenmişse sadece type === 'concept' olanları getir
-        if (config.filter.length === 1 && config.filter.includes('concept')) {
-            return items.filter(it => 'type' in it && it.type === 'concept');
+        // Kavram seçildiyse hem 'concept' hem 'definition' kartlarını göster (Bilgi + Anagram + Kavram Kartları için)
+        if (config.filter.includes('concept')) {
+            return items.filter(it => 'type' in it && (it.type === 'concept' || it.type === 'definition'));
         }
-        // Eğer SADECE tanım kartı filtresi varsa sadece dolu type === 'definition' olanları getir
+        // SADECE tanım kartı filtresi varsa tanımı dolu 'definition' olanları getir
         if (config.filter.length === 1 && config.filter.includes('definition')) {
             return items.filter(it => {
                 if ('type' in it && it.type === 'concept') return false;
@@ -279,18 +446,17 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
     };
 
     const { filteredCourses, filteredUnits, filteredTopics } = useMemo(() => {
-        if (!filters.classId || filters.classId === 'all') {
-            return { filteredCourses: allCourses, filteredUnits: [], filteredTopics: [] };
-        }
-        const fc = allCourses.filter(c => c.classId === filters.classId || !c.classId);
-        
+        const fc = (!filters.classId || filters.classId === 'all')
+            ? allCourses
+            : allCourses.filter(c => c.classId === filters.classId || !c.classId);
+
         if (!filters.courseId || filters.courseId === 'all') {
             return { filteredCourses: fc, filteredUnits: [], filteredTopics: [] };
         }
-        const fu = fc.find(c => c.id === filters.courseId)?.units || [];
+        const fu = (fc.find(c => c.id === filters.courseId) || allCourses.find(c => c.id === filters.courseId))?.units || [];
 
         if (!filters.unitId || filters.unitId === 'all') {
-             return { filteredCourses: fc, filteredUnits: fu, filteredTopics: [] };
+            return { filteredCourses: fc, filteredUnits: fu, filteredTopics: [] };
         }
         const ft = fu.find(u => u.id === filters.unitId)?.topics || [];
 
@@ -317,10 +483,24 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
         }
         if (itemsToRender.length === 0) {
             return (
-                <div className="flex flex-col items-center justify-center py-16 text-slate-500">
-                    <Library className="h-12 w-12 mb-3 opacity-20" />
-                    <p className="text-base font-bold">Kayıtlı veri bulunamadı.</p>
-                    <p className="text-xs text-slate-600 mt-1">Filtreleri veya arama kelimesini değiştirerek tekrar deneyin.</p>
+                <div className="flex flex-col items-center justify-center py-16 text-slate-400">
+                    <Library className="h-12 w-12 mb-3 opacity-25" />
+                    <p className="text-base font-bold text-slate-200">Kayıtlı veri bulunamadı.</p>
+                    <p className="text-xs text-slate-500 mt-1 mb-4">Filtreleri veya arama kelimesini değiştirerek tekrar deneyin.</p>
+                    {(filters.topicId || filters.unitId || filters.courseId || searchTerm) && (
+                        <Button
+                            type="button"
+                            variant="outline"
+                            size="sm"
+                            onClick={() => {
+                                setSearchTerm('');
+                                setFilters(f => ({ ...f, classId: null, courseId: null, unitId: null, topicId: null }));
+                            }}
+                            className="bg-slate-900 border-white/15 text-indigo-300 hover:bg-slate-800 hover:text-white rounded-xl cursor-pointer"
+                        >
+                            Tüm Konularda Göster (Filtreyi Temizle)
+                        </Button>
+                    )}
                 </div>
             );
         }
@@ -389,7 +569,7 @@ export function LibraryImportDialog({ isOpen, onOpenChange, onItemsSelected, con
                                 <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Sınıflar" /></SelectTrigger>
                                 <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Sınıflar</SelectItem>{allClasses.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}</SelectContent>
                             </Select>
-                            <Select value={filters.courseId || 'all'} onValueChange={v => setFilters(f => ({ ...f, courseId: v === 'all' ? null : v, unitId: null, topicId: null }))} disabled={!filters.classId}>
+                            <Select value={filters.courseId || 'all'} onValueChange={v => setFilters(f => ({ ...f, courseId: v === 'all' ? null : v, unitId: null, topicId: null }))} disabled={filteredCourses.length === 0}>
                                 <SelectTrigger className="bg-slate-900 border-white/10 text-xs h-9 rounded-xl"><SelectValue placeholder="Tüm Dersler" /></SelectTrigger>
                                 <SelectContent className="bg-slate-900 border-white/15 text-white"><SelectItem value="all">Tüm Dersler</SelectItem>{filteredCourses.map(c => <SelectItem key={c.id} value={c.id}>{c.title}</SelectItem>)}</SelectContent>
                             </Select>

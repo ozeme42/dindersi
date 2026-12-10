@@ -1,7 +1,7 @@
 'use server';
 
 import { db } from "@/lib/firebase";
-import { collection, getDocs, query, where, orderBy, Query, limit } from "firebase/firestore";
+import { collection, getDocs, query, where, orderBy, Query, limit, doc, getDoc } from "firebase/firestore";
 import type { Question, ActivityItem, ImageAsset } from "@/lib/types";
 
 export type LibraryFilter = {
@@ -29,7 +29,7 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
         
         let q: Query = collection(db, collectionName);
         
-        // Eğer belirli bir topicId varsa doğrudan filtrele
+        // Tek alanlı filtreleme (Bileşik Firestore indeksi hatasını önlemek için type filtresini JS'de uygularız)
         if (filters.topicId && filters.topicId !== 'all') {
             q = query(q, where("topicId", "==", filters.topicId));
         } else if (filters.unitId && filters.unitId !== 'all') {
@@ -42,7 +42,8 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
         let mappedActivityTypes: string[] = [];
         if (filters.activityTypes && filters.activityTypes.length > 0) {
             for (const t of filters.activityTypes) {
-                if (t === 'terms' as any || t === 'term' as any) {
+                if (t === 'terms' as any || t === 'term' as any || t === 'concept') {
+                    // Veri Bankası'nda kavramlar hem 'concept' hem 'definition' olarak kaydedilebilir
                     mappedActivityTypes.push('concept', 'definition');
                 } else if (t === 'sentences' as any || t === 'sentence' as any) {
                     mappedActivityTypes.push('sentence');
@@ -53,22 +54,22 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
             mappedActivityTypes = Array.from(new Set(mappedActivityTypes));
         }
 
-        // Soru / Etkinlik tipi filtresi
-        if (isQuestions && filters.questionTypes && filters.questionTypes.length > 0) {
-            q = query(q, where("type", "in", filters.questionTypes));
-        } else if (!isQuestions && mappedActivityTypes.length > 0) {
-            q = query(q, where("type", "in", mappedActivityTypes));
-        }
-
         let items: (Question | ActivityItem)[] = [];
         try {
             const snapshot = await getDocs(q);
-            items = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() } as Question | ActivityItem));
+            items = snapshot.docs.map(docSnap => ({ id: docSnap.id, ...docSnap.data() } as Question | ActivityItem));
         } catch (queryErr) {
             console.warn("Firestore query failed, will fallback to local json:", queryErr);
         }
 
-        // Local static JSON fallback if Firestore has 0 items
+        // Tip filtresini bellekte uygula
+        if (isQuestions && filters.questionTypes && filters.questionTypes.length > 0) {
+            items = items.filter((it: any) => filters.questionTypes?.includes(it.type));
+        } else if (!isQuestions && mappedActivityTypes.length > 0) {
+            items = items.filter((it: any) => mappedActivityTypes.includes(it.type));
+        }
+
+        // Local static JSON fallback if Firestore has 0 matching items
         if (items.length === 0 && filters.topicId && filters.topicId !== 'all') {
             try {
                 const fs = await import('fs');
@@ -92,8 +93,10 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
                             } else if (isQuestions && filters.questionTypes && filters.questionTypes.length > 0) {
                                 localItems = localItems.filter((it: any) => filters.questionTypes?.includes(it.type));
                             }
-                            items = localItems;
-                            break;
+                            if (localItems.length > 0) {
+                                items = localItems;
+                                break;
+                            }
                         }
                     }
                 }
@@ -102,32 +105,85 @@ export async function getLibraryItems(filters: LibraryFilter): Promise<{ items: 
             }
         }
 
-        // Eğer sadece tanım istenmişse ve kavramlar hariç tutulacaksa
-        if (mappedActivityTypes.length === 1 && mappedActivityTypes.includes('definition')) {
-            items = items.filter(item => {
-                if (item.type === 'concept') return false;
-                if (item.type === 'definition') {
-                    const def = (item as any).content?.definition || (item as any).definition;
-                    return !!(def && String(def).trim().length > 0);
+        // Kavram / tanım istenmişse ve hâlâ boşsa Yazılacaklar / topic writingContent kaynağını da kontrol et
+        const wantsConceptOrDef = !isQuestions && (mappedActivityTypes.includes('concept') || mappedActivityTypes.includes('definition'));
+        if (wantsConceptOrDef && items.length === 0 && filters.topicId && filters.topicId !== 'all') {
+            const extraDefs: { concept: string; definition: string }[] = [];
+            try {
+                if (filters.courseId && filters.unitId) {
+                    const topicSnap = await getDoc(doc(db, 'courses', filters.courseId, 'units', filters.unitId, 'topics', filters.topicId));
+                    if (topicSnap.exists()) {
+                        const wc = topicSnap.data()?.writingContent;
+                        if (Array.isArray(wc?.conceptDefinitions)) {
+                            wc.conceptDefinitions.forEach((cd: any) => {
+                                const c = cd?.concept || cd?.term || '';
+                                const d = cd?.definition || cd?.meaning || '';
+                                if (c) extraDefs.push({ concept: String(c).trim(), definition: String(d).trim() });
+                            });
+                        }
+                    }
                 }
-                return true;
+            } catch {
+                // yoksay
+            }
+            if (extraDefs.length === 0) {
+                try {
+                    const fs = await import('fs');
+                    const path = await import('path');
+                    const yazPath = path.join(process.cwd(), 'public', 'curriculum', 'yazilacaklar', `${filters.topicId}.json`);
+                    if (fs.existsSync(yazPath)) {
+                        const yData = JSON.parse(fs.readFileSync(yazPath, 'utf-8'));
+                        if (Array.isArray(yData?.conceptDefinitions)) {
+                            yData.conceptDefinitions.forEach((cd: any) => {
+                                const c = cd?.concept || cd?.term || '';
+                                const d = cd?.definition || cd?.meaning || '';
+                                if (c) extraDefs.push({ concept: String(c).trim(), definition: String(d).trim() });
+                            });
+                        }
+                    }
+                } catch {
+                    // yoksay
+                }
+            }
+            if (extraDefs.length > 0) {
+                items = extraDefs.map((cd, idx) => ({
+                    id: `yaz-def-${idx}`,
+                    type: cd.definition ? 'definition' : 'concept',
+                    courseId: filters.courseId || '',
+                    unitId: filters.unitId || '',
+                    topicId: filters.topicId || '',
+                    content: cd.definition
+                        ? { term: cd.concept, definition: cd.definition }
+                        : { text: cd.concept },
+                } as unknown as ActivityItem));
+            }
+        }
+
+        // Eğer yalnızca 'definition' istenmişse (Bilgi Kartları / Eşleştirme), tanımı boş olmayan definition öğelerini tut
+        const onlyDefinitionRequested = filters.activityTypes?.length === 1 && filters.activityTypes.includes('definition');
+        if (onlyDefinitionRequested) {
+            items = items.filter((item: any) => {
+                if (item.type !== 'definition') return false;
+                const def = item.content?.definition || item.definition;
+                return !!(def && String(def).trim().length > 0);
             });
-        } else if (mappedActivityTypes.length === 1 && mappedActivityTypes.includes('concept')) {
-            items = items.filter(item => item.type === 'concept');
         }
 
         // Eğer arama kelimesi varsa sunucu tarafında filtrele
         if (filters.searchTerm && filters.searchTerm.trim()) {
             const term = filters.searchTerm.toLowerCase().trim();
-            items = items.filter(item => {
-                if ('text' in item && item.text) {
-                    return item.text.toLowerCase().includes(term);
-                }
-                if ('content' in item && item.content) {
+            items = items.filter((item: any) => {
+                if (item.text && String(item.text).toLowerCase().includes(term)) return true;
+                if (item.title && String(item.title).toLowerCase().includes(term)) return true;
+                if (item.concept && String(item.concept).toLowerCase().includes(term)) return true;
+                if (item.term && String(item.term).toLowerCase().includes(term)) return true;
+                if (item.definition && String(item.definition).toLowerCase().includes(term)) return true;
+                if (item.content) {
                     const c = item.content as any;
-                    return (c.text && c.text.toLowerCase().includes(term)) ||
-                           (c.term && c.term.toLowerCase().includes(term)) ||
-                           (c.definition && c.definition.toLowerCase().includes(term));
+                    return (c.text && String(c.text).toLowerCase().includes(term)) ||
+                           (c.term && String(c.term).toLowerCase().includes(term)) ||
+                           (c.concept && String(c.concept).toLowerCase().includes(term)) ||
+                           (c.definition && String(c.definition).toLowerCase().includes(term));
                 }
                 return false;
             });

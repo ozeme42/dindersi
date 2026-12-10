@@ -66,36 +66,39 @@ export function RegisteredAssetsDrawer({
         async function fetchAssets() {
             setIsLoading(true);
             try {
-                // 1. Fetch Activity Items (concepts & sentences)
-                const actQuery = context.topicId
-                    ? query(collection(db, 'activityItems'), where('topicId', '==', context.topicId), limit(100))
-                    : query(collection(db, 'activityItems'), where('unitId', '==', context.unitId), limit(100));
-                const actSnap = await getDocs(actQuery);
                 const loadedConcepts: { id: string; concept: string; definition: string }[] = [];
                 const loadedSentences: { id: string; correctSentence: string; scrambledSentence: string }[] = [];
 
-                actSnap.docs.forEach(doc => {
-                    const data = doc.data() as ActivityItem;
-                    if (data.type === 'definition' || data.type === 'concept') {
-                        const term = data.content?.term || (data.content as any)?.concept || data.content?.text || (data as any).title || '';
-                        const def = data.content?.definition || (data as any).definition || '';
-                        if (term && def) {
-                            loadedConcepts.push({ id: doc.id, concept: term, definition: def });
+                try {
+                    const actQuery = context.topicId
+                        ? query(collection(db, 'activityItems'), where('topicId', '==', context.topicId), limit(100))
+                        : query(collection(db, 'activityItems'), where('unitId', '==', context.unitId), limit(100));
+                    const actSnap = await getDocs(actQuery);
+
+                    actSnap.docs.forEach(docSnap => {
+                        const data = docSnap.data() as ActivityItem;
+                        if (data.type === 'definition' || data.type === 'concept') {
+                            const term = data.content?.term || (data.content as any)?.concept || data.content?.text || (data as any).term || (data as any).concept || (data as any).title || '';
+                            const def = data.content?.definition || (data as any).definition || '';
+                            if (term && !loadedConcepts.some(c => c.concept.toLowerCase() === String(term).trim().toLowerCase())) {
+                                loadedConcepts.push({ id: docSnap.id, concept: String(term).trim(), definition: def ? String(def).trim() : '' });
+                            }
+                        } else if (data.type === 'sentence') {
+                            const original = data.content?.text || '';
+                            if (original) {
+                                const words = original.trim().split(/\s+/);
+                                const scrambled = [...words].sort(() => Math.random() - 0.5).join(' ');
+                                loadedSentences.push({
+                                    id: docSnap.id,
+                                    correctSentence: original,
+                                    scrambledSentence: scrambled
+                                });
+                            }
                         }
-                    } else if (data.type === 'sentence') {
-                        const original = data.content?.text || '';
-                        if (original) {
-                            // Scramble sentence for sentenceScramble
-                            const words = original.trim().split(/\s+/);
-                            const scrambled = [...words].sort(() => Math.random() - 0.5).join(' ');
-                            loadedSentences.push({
-                                id: doc.id,
-                                correctSentence: original,
-                                scrambledSentence: scrambled
-                            });
-                        }
-                    }
-                });
+                    });
+                } catch (actErr) {
+                    console.warn("Firestore activityItems query fallback:", actErr);
+                }
 
                 // Fallback to static curriculum files & smartboard studio if concepts or sentences are missing
                 if ((loadedConcepts.length === 0 || loadedSentences.length === 0) && context.topicId) {
@@ -148,10 +151,10 @@ export function RegisteredAssetsDrawer({
                                 if (Array.isArray(localData)) {
                                     localData.forEach((item: any, idx: number) => {
                                         if (item.type === 'definition' || item.type === 'concept') {
-                                            const term = item.content?.term || item.content?.text || item.concept || item.term || item.title || '';
+                                            const term = item.content?.term || (item.content as any)?.concept || item.content?.text || item.concept || item.term || item.title || '';
                                             const def = item.content?.definition || item.definition || '';
-                                            if (term && def && !loadedConcepts.some(c => c.concept.toLowerCase() === String(term).toLowerCase())) {
-                                                loadedConcepts.push({ id: `local-def-${idx}-${Date.now()}`, concept: String(term).trim(), definition: String(def).trim() });
+                                            if (term && !loadedConcepts.some(c => c.concept.toLowerCase() === String(term).trim().toLowerCase())) {
+                                                loadedConcepts.push({ id: `local-def-${idx}-${Date.now()}`, concept: String(term).trim(), definition: def ? String(def).trim() : '' });
                                             }
                                         } else if (item.type === 'sentence') {
                                             const original = item.content?.text || item.text || '';
@@ -214,12 +217,17 @@ export function RegisteredAssetsDrawer({
                 setSentences(loadedSentences);
 
                 // 2. Fetch Questions (MCQ, TF, FITB)
-                const qQuery = context.topicId
-                    ? query(collection(db, 'questions'), where('topicId', '==', context.topicId), limit(100))
-                    : query(collection(db, 'questions'), where('unitId', '==', context.unitId), limit(100));
-                const qSnap = await getDocs(qQuery);
-                const loadedQuestions = qSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as Question));
-                setQuestions(loadedQuestions);
+                try {
+                    const qQuery = context.topicId
+                        ? query(collection(db, 'questions'), where('topicId', '==', context.topicId), limit(100))
+                        : query(collection(db, 'questions'), where('unitId', '==', context.unitId), limit(100));
+                    const qSnap = await getDocs(qQuery);
+                    const loadedQuestions = qSnap.docs.map(doc => ({ id: doc.id, ...doc.data() } as Question));
+                    setQuestions(loadedQuestions);
+                } catch (qErr) {
+                    console.warn("Questions query fallback:", qErr);
+                    setQuestions([]);
+                }
 
             } catch (e: any) {
                 console.error("Error loading registered assets:", e);

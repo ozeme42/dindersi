@@ -797,7 +797,7 @@ export function ConceptExplanationPlayer({
                     const clean = it.replace(/<[^>]*>/g, '').trim();
                     return { concept: clean, definition: '' };
                 }
-                const term = (it.concept || it.term || it.title || it.word || it.name || '').replace(/<[^>]*>/g, '').trim();
+                const term = (it.concept || it.term || it.title || it.word || it.name || it.text || '').replace(/<[^>]*>/g, '').trim();
                 return { concept: term, definition: it.definition || it.content || '' };
             }).filter(it => it.concept.length > 0);
         } else if (typeof step?.content === 'string') {
