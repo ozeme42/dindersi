@@ -128,6 +128,7 @@ export function InteractiveTrueFalseList({
     onAllAnswered, 
     fontSizeScale = 'normal', 
     isTeacher: propIsTeacher,
+    presentationTheme,
 }: { 
     step: TrueFalseListStep; 
     isFullscreen: boolean; 
@@ -299,6 +300,10 @@ export function InteractiveTrueFalseList({
     const answeredCount = questions.reduce((acc, _, idx) => acc + (getEffectiveAnswer(idx) !== undefined ? 1 : 0), 0);
     const progressPercent = totalQuestions > 0 ? Math.round((answeredCount / totalQuestions) * 100) : 0;
 
+    const isGame3dTheme = !presentationTheme || presentationTheme === 'game-3d';
+    const themeStyles = getEvaluationStepTheme(presentationTheme || 'game-3d', viewMode === 'single' ? safeIndex : 0);
+    const isLightTheme = themeStyles.isLight;
+
     const activePalette = viewMode === 'single'
         ? OYUN_ATOLYESI_ARENA_PALETTES[safeIndex % OYUN_ATOLYESI_ARENA_PALETTES.length]
         : OYUN_ATOLYESI_ARENA_PALETTES[0];
@@ -310,7 +315,12 @@ export function InteractiveTrueFalseList({
 
     if (totalQuestions === 0) {
         return (
-            <div className="w-full max-w-2xl mx-auto p-8 text-center rounded-3xl bg-[#1c3b2c] text-[#f4ecd8] border-2 border-[#2f6b45] font-bold">
+            <div className={cn(
+                "w-full max-w-2xl mx-auto p-8 text-center rounded-3xl border-2 font-bold",
+                isGame3dTheme
+                    ? "bg-[#1c3b2c] text-[#f4ecd8] border-[#2f6b45]"
+                    : cn(themeStyles.questionCardClass, themeStyles.questionTextClass)
+            )}>
                 Bu adımda henüz Doğru / Yanlış sorusu bulunmuyor.
             </div>
         );
@@ -319,45 +329,60 @@ export function InteractiveTrueFalseList({
     return (
         <div
             className={cn(
-                "relative flex flex-col w-full h-full overflow-hidden select-none transition-colors duration-500 text-[#f4ecd8]",
-                activePalette.arenaBg,
+                "relative flex flex-col w-full h-full overflow-hidden select-none transition-colors duration-500",
+                isGame3dTheme
+                    ? cn("text-[#f4ecd8]", activePalette.arenaBg)
+                    : cn(isLightTheme ? "text-slate-900" : "text-white", themeStyles.arenaClass),
                 isFullscreen
-                    ? "fixed inset-0 z-[100] p-3 sm:p-5 w-full h-full"
-                    : cn("w-full h-full min-h-[calc(100vh-7rem)] rounded-2xl md:rounded-3xl p-3 sm:p-5 md:p-6 border-2 shadow-2xl", activePalette.arenaBorder)
+                    ? "fixed inset-0 z-[100] p-3 sm:p-5 w-full h-full rounded-none"
+                    : cn(
+                        "w-full h-full min-h-[calc(100vh-7rem)] rounded-2xl md:rounded-3xl p-3 sm:p-5 md:p-6 shadow-2xl",
+                        isGame3dTheme && cn("border-2", activePalette.arenaBorder)
+                    )
             )}
         >
-            {/* Oyun Atölyesi Sahne Spotlight Işıltısı (Her Soruda Renk Değişir) */}
+            {/* Sahne Spotlight Işıltısı */}
             <div
                 className="pointer-events-none absolute inset-0 transition-all duration-500"
                 style={{
-                    backgroundImage: `radial-gradient(ellipse 75% 60% at 50% 15%, ${activePalette.glowColor}, transparent 72%), radial-gradient(ellipse 40% 50% at 0% 100%, rgba(34, 168, 102, 0.18), transparent 70%), radial-gradient(ellipse 40% 50% at 100% 100%, rgba(229, 72, 77, 0.18), transparent 70%)`,
+                    backgroundImage: isGame3dTheme
+                        ? `radial-gradient(ellipse 75% 60% at 50% 15%, ${activePalette.glowColor}, transparent 72%), radial-gradient(ellipse 40% 50% at 0% 100%, rgba(34, 168, 102, 0.18), transparent 70%), radial-gradient(ellipse 40% 50% at 100% 100%, rgba(229, 72, 77, 0.18), transparent 70%)`
+                        : themeStyles.arenaGlow
+                            ? `radial-gradient(ellipse 75% 60% at 50% 12%, ${themeStyles.arenaGlow}, transparent 70%)`
+                            : undefined,
                 }}
             />
 
             <div className="relative z-10 flex flex-col w-full h-full gap-3 sm:gap-4 min-h-0">
-                {/* ══ 1. OYUN ATÖLYESİ ÜST İLERLEME & KONTROL ŞERİDİ ══ */}
+                {/* ══ 1. ÜST İLERLEME & KONTROL ŞERİDİ ══ */}
                 <div
                     className={cn(
                         "relative rounded-2xl border backdrop-blur-md shrink-0 w-full overflow-hidden transition-colors duration-500 py-2.5 px-3.5 sm:px-5 shadow-lg",
-                        activePalette.headerBg,
-                        activePalette.headerBorder
+                        isGame3dTheme
+                            ? cn(activePalette.headerBg, activePalette.headerBorder)
+                            : themeStyles.headerBarClass
                     )}
                 >
-                    {/* Altın İlerleme Çizgisi */}
-                    <div className="absolute bottom-0 left-0 h-1.5 w-full bg-black/25">
+                    {/* İlerleme Çizgisi */}
+                    <div className={cn("absolute bottom-0 left-0 h-1.5 w-full", isLightTheme ? "bg-slate-200/80" : "bg-black/25")}>
                         <div
-                            className="h-full bg-[#f0b429] transition-all duration-500"
+                            className={cn(
+                                "h-full transition-all duration-500",
+                                isLightTheme
+                                    ? (presentationTheme === 'editorial-gold' ? "bg-[#c8a24a]" : presentationTheme === 'sketchnote' ? "bg-[#f59e0b]" : "bg-indigo-600")
+                                    : "bg-[#f0b429]"
+                            )}
                             style={{ width: `${progressPercent}%` }}
                         />
                     </div>
 
                     <div className="flex flex-wrap items-center justify-between gap-2.5">
-                        {/* Sol: Oyun Atölyesi Başlık ve Sayaçlar */}
+                        {/* Sol: Başlık ve Sayaçlar */}
                         <div className="flex items-center gap-2 sm:gap-2.5 flex-wrap">
                             <span
                                 className={cn(
                                     "inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs sm:text-sm font-black uppercase tracking-wider border shadow-sm transition-colors duration-500",
-                                    activePalette.pillClass
+                                    isGame3dTheme ? activePalette.pillClass : themeStyles.headerPillClass
                                 )}
                             >
                                 <span>⚖️</span>
@@ -365,13 +390,23 @@ export function InteractiveTrueFalseList({
                             </span>
 
                             {viewMode === 'single' && (
-                                <span className="px-2.5 py-1 rounded-full text-xs sm:text-sm font-black tabular-nums bg-white/15 text-[#faf4e6] border border-white/15">
+                                <span className={cn(
+                                    "px-2.5 py-1 rounded-full text-xs sm:text-sm font-black tabular-nums border",
+                                    isLightTheme
+                                        ? "bg-white text-slate-800 border-slate-300 shadow-xs"
+                                        : "bg-white/15 text-[#faf4e6] border-white/15"
+                                )}>
                                     {safeIndex + 1} / {totalQuestions}
                                 </span>
                             )}
 
                             {answeredCount > 0 && (
-                                <span className="px-2.5 py-1 rounded-full text-xs sm:text-sm font-black bg-[#22a866]/25 text-[#9bf0c2] border border-[#3fcf8e]/40">
+                                <span className={cn(
+                                    "px-2.5 py-1 rounded-full text-xs sm:text-sm font-black border",
+                                    isLightTheme
+                                        ? "bg-emerald-100 text-emerald-800 border-emerald-400"
+                                        : "bg-[#22a866]/25 text-[#9bf0c2] border-[#3fcf8e]/40"
+                                )}>
                                     ✓ {correctCount}/{answeredCount} Doğru
                                 </span>
                             )}
@@ -383,6 +418,7 @@ export function InteractiveTrueFalseList({
                                 {questions.map((_, idx) => {
                                     const ans = getEffectiveAnswer(idx);
                                     const isActive = idx === safeIndex;
+                                    const ringCls = isGame3dTheme ? activePalette.activeRing : "ring-amber-400";
                                     return (
                                         <button
                                             key={idx}
@@ -396,12 +432,16 @@ export function InteractiveTrueFalseList({
                                                 "h-8 sm:h-9 min-w-8 sm:min-w-9 px-2.5 rounded-xl text-xs sm:text-sm font-black transition-all cursor-pointer border-2 flex items-center justify-center tabular-nums",
                                                 ans !== undefined
                                                     ? ans.isCorrect
-                                                        ? "bg-[#22a866] border-[#6ee7b7] text-white shadow-sm"
-                                                        : "bg-[#e5484d] border-[#fda4af] text-white shadow-sm"
+                                                        ? "bg-[#16a34a] border-[#6ee7b7] text-white shadow-sm"
+                                                        : "bg-[#dc2626] border-[#fda4af] text-white shadow-sm"
                                                     : isActive
-                                                        ? cn("bg-white text-[#1f2a24] border-white shadow-md scale-110 ring-2", activePalette.activeRing)
-                                                        : "bg-white/10 border-white/20 text-[#f4ecd8] hover:bg-white/20",
-                                                isActive && ans !== undefined && cn("scale-110 ring-2", activePalette.activeRing)
+                                                        ? isLightTheme
+                                                            ? "bg-slate-900 text-white border-slate-900 shadow-md scale-110 ring-2 ring-amber-400"
+                                                            : cn("bg-white text-[#1f2a24] border-white shadow-md scale-110 ring-2", ringCls)
+                                                        : isLightTheme
+                                                            ? "bg-white border-slate-300 text-slate-800 hover:bg-slate-100"
+                                                            : "bg-white/10 border-white/20 text-[#f4ecd8] hover:bg-white/20",
+                                                isActive && ans !== undefined && cn("scale-110 ring-2", ringCls)
                                             )}
                                         >
                                             {idx + 1}
@@ -417,7 +457,10 @@ export function InteractiveTrueFalseList({
                                 <button
                                     type="button"
                                     onClick={() => handleRetryQuestion(safeIndex)}
-                                    className="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black bg-[#f0b429] hover:bg-[#f7c44b] text-[#1f2a24] border border-[#d89e14] flex items-center gap-1.5 shadow cursor-pointer"
+                                    className={cn(
+                                        "px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black border flex items-center gap-1.5 shadow cursor-pointer",
+                                        themeStyles.retryBtnClass
+                                    )}
                                 >
                                     <RotateCcw className="w-3.5 h-3.5" /> Tekrar Sor
                                 </button>
@@ -427,7 +470,10 @@ export function InteractiveTrueFalseList({
                                 <button
                                     type="button"
                                     onClick={handleRetryAll}
-                                    className="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black bg-[#f0b429] hover:bg-[#f7c44b] text-[#1f2a24] border border-[#d89e14] flex items-center gap-1.5 shadow cursor-pointer"
+                                    className={cn(
+                                        "px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black border flex items-center gap-1.5 shadow cursor-pointer",
+                                        themeStyles.retryBtnClass
+                                    )}
                                 >
                                     <RotateCcw className="w-3.5 h-3.5" /> Tümünü Tekrar Sor
                                 </button>
@@ -439,7 +485,12 @@ export function InteractiveTrueFalseList({
                                     playSound('pop');
                                     setViewMode(prev => prev === 'single' ? 'list' : 'single');
                                 }}
-                                className="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black border border-white/20 bg-white/10 text-[#faf4e6] hover:bg-white/20 flex items-center gap-1.5 transition-all cursor-pointer"
+                                className={cn(
+                                    "px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black border flex items-center gap-1.5 transition-all cursor-pointer",
+                                    isLightTheme
+                                        ? "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 shadow-xs"
+                                        : "border-white/20 bg-white/10 text-[#faf4e6] hover:bg-white/20"
+                                )}
                                 title={viewMode === 'single' ? 'Tüm soruları liste olarak gör' : 'Soruları tek tek büyük göster'}
                             >
                                 {viewMode === 'single' ? <LayoutGrid className="w-4 h-4" /> : <Square className="w-4 h-4" />}
@@ -464,17 +515,17 @@ export function InteractiveTrueFalseList({
                                     isTeacher ? "max-w-6xl" : "max-w-4xl"
                                 )}
                             >
-                                {/* OYUN ATÖLYESİ BÜYÜK CÜMLE KARTI (.dy-cumle tarzı kabartmalı krem kart + soru rengi) */}
+                                {/* TEMAYA UYUMLU BÜYÜK CÜMLE KARTI */}
                                 <div
                                     className={cn(
-                                        "relative w-full rounded-3xl border-[3px] transition-all text-center",
-                                        activePalette.cardBg,
-                                        activePalette.cardBorder,
-                                        activePalette.cardShadow,
+                                        "relative w-full rounded-3xl transition-all text-center",
+                                        isGame3dTheme
+                                            ? cn("border-[3px]", activePalette.cardBg, activePalette.cardBorder, activePalette.cardShadow)
+                                            : themeStyles.questionCardClass,
                                         activeIsAnswered && (
                                             activeIsCorrect
-                                                ? "ring-4 ring-[#3fcf8e]/85"
-                                                : "ring-4 ring-[#e5484d]/85"
+                                                ? "ring-4 ring-emerald-500/85"
+                                                : "ring-4 ring-rose-500/85"
                                         ),
                                         isTeacher ? "mb-6 md:mb-8 p-6 sm:p-10 md:p-14" : "mb-5 sm:mb-7 p-5 sm:p-8 md:p-10"
                                     )}
@@ -483,7 +534,7 @@ export function InteractiveTrueFalseList({
                                         <span
                                             className={cn(
                                                 "inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm md:text-base font-black tracking-wide border shadow-xs transition-colors duration-500",
-                                                activePalette.pillClass
+                                                isGame3dTheme ? activePalette.pillClass : themeStyles.headerPillClass
                                             )}
                                         >
                                             <span>Soru #{safeIndex + 1}</span>
@@ -497,10 +548,10 @@ export function InteractiveTrueFalseList({
                                                 animate={{ scale: 1, rotate: -2, opacity: 1 }}
                                                 transition={{ type: "spring", stiffness: 360, damping: 20 }}
                                                 className={cn(
-                                                    "inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl border-[3px] bg-[#fffdf6] text-xs sm:text-sm md:text-base font-black shadow-md",
+                                                    "inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl border-[3px] bg-white text-xs sm:text-sm md:text-base font-black shadow-md",
                                                     activeIsCorrect
-                                                        ? "border-[#16904f] text-[#16904f]"
-                                                        : "border-[#d0303a] text-[#d0303a]"
+                                                        ? "border-emerald-600 text-emerald-700"
+                                                        : "border-rose-600 text-rose-700"
                                                 )}
                                             >
                                                 {activeIsCorrect ? (
@@ -518,7 +569,8 @@ export function InteractiveTrueFalseList({
 
                                     <h3
                                         className={cn(
-                                            "font-black leading-snug sm:leading-relaxed tracking-tight max-w-5xl mx-auto break-words text-[#1d2a30]",
+                                            "font-black leading-snug sm:leading-relaxed tracking-tight max-w-5xl mx-auto break-words",
+                                            isGame3dTheme ? "text-[#1d2a30]" : themeStyles.questionTextClass,
                                             getSingleStatementFont()
                                         )}
                                     >
@@ -526,7 +578,7 @@ export function InteractiveTrueFalseList({
                                     </h3>
                                 </div>
 
-                                {/* OYUN ATÖLYESİ 3D KABARTMALI DOĞRU / YANLIŞ DÜĞMELERİ (.dy-btn) */}
+                                {/* TEMAYA UYUMLU 3D DOĞRU / YANLIŞ DÜĞMELERİ */}
                                 <div className={cn("w-full grid grid-cols-2 gap-4 sm:gap-6 md:gap-8", isTeacher ? "max-w-5xl" : "max-w-3xl")}>
                                     {[true, false].map((val) => {
                                         const label = val ? "DOĞRU" : "YANLIŞ";
@@ -546,27 +598,50 @@ export function InteractiveTrueFalseList({
                                                     disabled={activeIsAnswered}
                                                     onClick={() => submitQuestionAnswer(safeIndex, val)}
                                                     className={cn(
-                                                        "relative overflow-hidden w-full font-black tracking-[0.06em] text-white border-[3px] border-white/45 flex items-center justify-center gap-3 sm:gap-4 transition-all duration-150 select-none touch-manipulation",
-                                                        !activeIsAnswered && "cursor-pointer active:translate-y-1.5",
+                                                        "relative overflow-hidden w-full font-black tracking-[0.06em] border-2 border-b-[7px] flex items-center justify-center gap-3 sm:gap-4 transition-all duration-150 select-none touch-manipulation shadow-xl",
+                                                        !activeIsAnswered && "cursor-pointer active:translate-y-1",
                                                         activeIsAnswered && "cursor-default",
                                                         getSingleBtnClass(),
-                                                        val
-                                                            ? "bg-[linear-gradient(rgba(255,255,255,0.28),rgba(255,255,255,0)_50%,rgba(0,0,0,0.16)),#22a866] shadow-[0_9px_0_#12663d,0_18px_28px_rgba(0,0,0,0.35)] active:shadow-[0_3px_0_#12663d]"
-                                                            : "bg-[linear-gradient(rgba(255,255,255,0.28),rgba(255,255,255,0)_50%,rgba(0,0,0,0.16)),#e5484d] shadow-[0_9px_0_#8e1f24,0_18px_28px_rgba(0,0,0,0.35)] active:shadow-[0_3px_0_#8e1f24]",
-                                                        activeIsAnswered && isCorrectOption && "ring-[5px] ring-white shadow-[0_0_38px_8px_rgba(63,207,142,0.7),0_9px_0_#12663d]",
-                                                        activeIsAnswered && isSelected && !isCorrectOption && "ring-4 ring-[#ffd166] brightness-90",
-                                                        activeIsAnswered && !isSelected && !isCorrectOption && "opacity-35 grayscale-[60%]"
+                                                        !activeIsAnswered && (
+                                                            isGame3dTheme
+                                                                ? cn(
+                                                                    "text-white border-[3px] border-white/45",
+                                                                    val
+                                                                        ? "bg-[linear-gradient(rgba(255,255,255,0.28),rgba(255,255,255,0)_50%,rgba(0,0,0,0.16)),#22a866] shadow-[0_9px_0_#12663d,0_18px_28px_rgba(0,0,0,0.35)] active:shadow-[0_3px_0_#12663d]"
+                                                                        : "bg-[linear-gradient(rgba(255,255,255,0.28),rgba(255,255,255,0)_50%,rgba(0,0,0,0.16)),#e5484d] shadow-[0_9px_0_#8e1f24,0_18px_28px_rgba(0,0,0,0.35)] active:shadow-[0_3px_0_#8e1f24]"
+                                                                )
+                                                                : (val ? themeStyles.tfTrueClass : themeStyles.tfFalseClass)
+                                                        ),
+                                                        activeIsAnswered && isCorrectOption && cn(
+                                                            themeStyles.revealedCorrectClass,
+                                                            isLightTheme ? "ring-4 ring-emerald-500/70" : "ring-4 ring-white"
+                                                        ),
+                                                        activeIsAnswered && isSelected && !isCorrectOption && cn(
+                                                            themeStyles.revealedWrongClass,
+                                                            "ring-4 ring-amber-300"
+                                                        ),
+                                                        activeIsAnswered && !isSelected && !isCorrectOption && themeStyles.revealedDimmedClass
                                                     )}
-                                                    style={{ textShadow: '0 3px 0 rgba(0,0,0,0.25)' }}
+                                                    style={!(activeIsAnswered && !isSelected && !isCorrectOption) ? { textShadow: '0 2px 0 rgba(0,0,0,0.25)' } : undefined}
                                                 >
-                                                    <span className="inline-flex items-center justify-center rounded-full bg-white/25 p-2 sm:p-2.5 shrink-0">
+                                                    <span className={cn(
+                                                        "inline-flex items-center justify-center rounded-full p-2 sm:p-2.5 shrink-0",
+                                                        activeIsAnswered && !isSelected && !isCorrectOption
+                                                            ? (isLightTheme ? "bg-slate-200 text-slate-600" : "bg-white/10 text-slate-300")
+                                                            : "bg-white/25 text-white"
+                                                    )}>
                                                         {val
                                                             ? <CheckCircle className={getSingleIconClass()} />
                                                             : <XCircle className={getSingleIconClass()} />
                                                         }
                                                     </span>
                                                     <span>{label}</span>
-                                                    <kbd className="hidden md:inline-flex items-center justify-center absolute right-3.5 bottom-2.5 text-xs font-black bg-black/25 text-white/90 rounded-lg px-2 py-0.5 tracking-normal shadow-none">
+                                                    <kbd className={cn(
+                                                        "hidden md:inline-flex items-center justify-center absolute right-3.5 bottom-2.5 text-xs font-black rounded-lg px-2 py-0.5 tracking-normal shadow-none",
+                                                        activeIsAnswered && !isSelected && !isCorrectOption && isLightTheme
+                                                            ? "bg-slate-200 text-slate-700"
+                                                            : "bg-black/25 text-white/95"
+                                                    )}>
                                                         {kbdKey}
                                                     </kbd>
                                                 </button>
@@ -581,11 +656,17 @@ export function InteractiveTrueFalseList({
                                         initial={{ opacity: 0, y: 10 }}
                                         animate={{ opacity: 1, y: 0 }}
                                         className={cn(
-                                            "mt-6 p-4 sm:p-6 rounded-2xl border-2 border-[#d8c08a] bg-[#f1e2bf] text-[#1f2a24] text-left w-full shadow-[0_5px_0_rgba(0,0,0,0.22)]",
+                                            "mt-6 p-4 sm:p-6 rounded-2xl border-2 text-left w-full",
+                                            isGame3dTheme
+                                                ? "border-[#d8c08a] bg-[#f1e2bf] text-[#1f2a24] shadow-[0_5px_0_rgba(0,0,0,0.22)]"
+                                                : themeStyles.explanationBoxClass,
                                             isTeacher ? "max-w-5xl" : "max-w-3xl"
                                         )}
                                     >
-                                        <p className="text-xs sm:text-sm font-black uppercase tracking-wider text-[#2f6b45] mb-1">💡 Açıklama</p>
+                                        <p className={cn(
+                                            "text-xs sm:text-sm font-black uppercase tracking-wider mb-1",
+                                            isGame3dTheme ? "text-[#2f6b45]" : themeStyles.explanationLabelClass
+                                        )}>💡 Açıklama</p>
                                         <p className={cn(
                                             "font-bold leading-relaxed",
                                             isTeacher ? "text-base sm:text-xl md:text-2xl" : "text-sm sm:text-base md:text-lg"
@@ -604,7 +685,12 @@ export function InteractiveTrueFalseList({
                                             playSound('pop');
                                             setActiveIndex(prev => Math.max(0, prev - 1));
                                         }}
-                                        className="px-4 sm:px-6 py-3 sm:py-3.5 rounded-2xl font-black text-sm sm:text-base md:text-lg border-2 border-white/25 bg-white/10 hover:bg-white/20 text-[#faf4e6] flex items-center gap-2 transition-all cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed shadow-md"
+                                        className={cn(
+                                            "px-4 sm:px-6 py-3 sm:py-3.5 rounded-2xl font-black text-sm sm:text-base md:text-lg border-2 flex items-center gap-2 transition-all cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed shadow-md",
+                                            isLightTheme
+                                                ? "border-slate-300 bg-white hover:bg-slate-100 text-slate-800"
+                                                : "border-white/25 bg-white/10 hover:bg-white/20 text-[#faf4e6]"
+                                        )}
                                     >
                                         <ChevronLeft className="w-5 h-5" />
                                         <span>Önceki</span>
@@ -620,8 +706,10 @@ export function InteractiveTrueFalseList({
                                             className={cn(
                                                 "px-5 sm:px-8 py-3 sm:py-3.5 rounded-2xl font-black text-sm sm:text-base md:text-lg border-2 border-b-[5px] flex items-center gap-2 transition-all cursor-pointer active:translate-y-0.5",
                                                 activeIsAnswered
-                                                    ? cn(activePalette.nextBtnClass, "scale-[1.03] shadow-lg")
-                                                    : "bg-white/15 hover:bg-white/25 border-white/25 text-[#faf4e6] shadow-md"
+                                                    ? cn(isGame3dTheme ? activePalette.nextBtnClass : themeStyles.nextBtnClass, "scale-[1.03] shadow-lg")
+                                                    : isLightTheme
+                                                        ? "bg-white hover:bg-slate-100 border-slate-300 text-slate-800 shadow-md"
+                                                        : "bg-white/15 hover:bg-white/25 border-white/25 text-[#faf4e6] shadow-md"
                                             )}
                                         >
                                             <span>Sonraki Soru</span>
@@ -637,8 +725,10 @@ export function InteractiveTrueFalseList({
                                             className={cn(
                                                 "px-5 sm:px-7 py-3 sm:py-3.5 rounded-2xl font-black text-sm sm:text-base md:text-lg border-2 border-b-[5px] flex items-center gap-2 transition-all cursor-pointer",
                                                 allAnswered
-                                                    ? "bg-[#22a866] hover:bg-[#28be74] border-[#12663d] text-white shadow-lg"
-                                                    : "bg-white/15 hover:bg-white/25 border-white/25 text-[#faf4e6] shadow-md"
+                                                    ? "bg-[#16a34a] hover:bg-[#15803d] border-[#14532d] text-white shadow-lg"
+                                                    : isLightTheme
+                                                        ? "bg-white hover:bg-slate-100 border-slate-300 text-slate-800 shadow-md"
+                                                        : "bg-white/15 hover:bg-white/25 border-white/25 text-[#faf4e6] shadow-md"
                                             )}
                                         >
                                             <LayoutGrid className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -683,13 +773,14 @@ export function InteractiveTrueFalseList({
                         </AnimatePresence>
                     </div>
                 ) : (
-                    /* LİSTE GÖRÜNÜMÜ (Her Kart Kendi Oyun Atölyesi Rengiyle) */
-                    <div className={cn("flex-1 min-h-0 w-full overflow-y-auto grid gap-3.5 sm:gap-5 pr-0.5 pb-6 scrollbar-thin", isTeacher ? "grid-cols-1 md:grid-cols-2" : "grid-cols-1 md:grid-cols-2")}>
+                    /* LİSTE GÖRÜNÜMÜ (Aktif Temaya Uyumlu) */
+                    <div className="flex-1 min-h-0 w-full overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-5 pr-0.5 pb-6 scrollbar-thin">
                         {questions.map((q: any, index: number) => {
                             const userAnswer = getEffectiveAnswer(index);
                             const isAnswered = userAnswer !== undefined;
                             const isCorrect = isAnswered && userAnswer.isCorrect;
                             const itemPalette = OYUN_ATOLYESI_ARENA_PALETTES[index % OYUN_ATOLYESI_ARENA_PALETTES.length];
+                            const isCardLightBg = isGame3dTheme || isLightTheme || isAnswered;
 
                             return (
                                 <div
@@ -701,9 +792,15 @@ export function InteractiveTrueFalseList({
                                             : "p-4 sm:p-5 min-h-0",
                                         isAnswered
                                             ? isCorrect
-                                                ? "border-[#16904f] bg-[#e6f4ec] text-[#1c3b2c] shadow-[0_6px_0_#16904f]"
-                                                : "border-[#c8323a] bg-[#fdecec] text-[#42131c] shadow-[0_6px_0_#c8323a]"
-                                            : cn(itemPalette.cardBg, itemPalette.cardBorder, itemPalette.listShadow, "text-[#1d2a30]")
+                                                ? (isLightTheme || isGame3dTheme
+                                                    ? "border-emerald-600 bg-emerald-50 text-emerald-950 shadow-[0_6px_0_#16a34a]"
+                                                    : "border-emerald-400 bg-emerald-950/85 text-emerald-50 shadow-lg")
+                                                : (isLightTheme || isGame3dTheme
+                                                    ? "border-rose-600 bg-rose-50 text-rose-950 shadow-[0_6px_0_#dc2626]"
+                                                    : "border-rose-400 bg-rose-950/85 text-rose-50 shadow-lg")
+                                            : isGame3dTheme
+                                                ? cn(itemPalette.cardBg, itemPalette.cardBorder, itemPalette.listShadow, "text-[#1d2a30]")
+                                                : cn(themeStyles.questionCardClass, themeStyles.questionTextClass)
                                     )}
                                 >
                                     <div className="flex items-start justify-between gap-2.5 mb-3">
@@ -713,9 +810,11 @@ export function InteractiveTrueFalseList({
                                                     "w-9 h-9 md:w-11 md:h-11 rounded-xl flex items-center justify-center font-black text-base md:text-xl shrink-0 tabular-nums shadow-sm border",
                                                     isAnswered
                                                         ? isCorrect
-                                                            ? "bg-[#22a866] text-white border-[#12663d]"
-                                                            : "bg-[#e5484d] text-white border-[#8e1f24]"
-                                                        : itemPalette.pillClass
+                                                            ? "bg-[#16a34a] text-white border-[#14532d]"
+                                                            : "bg-[#dc2626] text-white border-[#7f1d1d]"
+                                                        : isGame3dTheme
+                                                            ? itemPalette.pillClass
+                                                            : themeStyles.headerPillClass
                                                 )}
                                             >
                                                 {index + 1}
@@ -732,15 +831,25 @@ export function InteractiveTrueFalseList({
                                                 setViewMode('single');
                                             }}
                                             title="Bu soruyu ekranda büyüt"
-                                            className="p-2 rounded-xl shrink-0 transition-colors cursor-pointer bg-black/5 hover:bg-black/10 text-[#1d2a30]"
+                                            className={cn(
+                                                "p-2 rounded-xl shrink-0 transition-colors cursor-pointer",
+                                                isCardLightBg && !(!isLightTheme && !isGame3dTheme && isAnswered)
+                                                    ? "bg-black/5 hover:bg-black/10 text-slate-800"
+                                                    : "bg-white/10 hover:bg-white/20 text-white"
+                                            )}
                                         >
                                             <Maximize2 className="w-4 h-4" />
                                         </button>
                                     </div>
 
                                     {isAnswered && q.explanation && (
-                                        <div className="mb-3 px-3.5 py-2.5 rounded-xl border border-[#d8c08a] bg-[#f1e2bf]/85 text-[#1f2a24] text-left text-xs sm:text-sm md:text-base font-bold leading-snug">
-                                            <span className="font-black text-[#2f6b45] mr-1">💡 Açıklama:</span>
+                                        <div className={cn(
+                                            "mb-3 px-3.5 py-2.5 rounded-xl border text-left text-xs sm:text-sm md:text-base font-bold leading-snug",
+                                            isGame3dTheme
+                                                ? "border-[#d8c08a] bg-[#f1e2bf]/85 text-[#1f2a24]"
+                                                : themeStyles.explanationBoxClass
+                                        )}>
+                                            <span className={cn("font-black mr-1", isGame3dTheme ? "text-[#2f6b45]" : themeStyles.explanationLabelClass)}>💡 Açıklama:</span>
                                             {q.explanation}
                                         </div>
                                     )}
@@ -751,15 +860,16 @@ export function InteractiveTrueFalseList({
                                             onClick={() => submitQuestionAnswer(index, true)}
                                             disabled={isAnswered}
                                             className={cn(
-                                                "flex-1 font-black transition-all border-2 border-white/40 flex items-center justify-center gap-2 cursor-pointer",
+                                                "flex-1 font-black transition-all border-2 border-b-[5px] flex items-center justify-center gap-2",
+                                                !isAnswered ? "cursor-pointer active:translate-y-0.5" : "cursor-default",
                                                 getListBtnClass(),
                                                 isAnswered && userAnswer.answer === true
-                                                    ? userAnswer.isCorrect
-                                                        ? "bg-[#22a866] border-[#12663d] text-white ring-2 ring-[#22a866]/50"
-                                                        : "bg-[#e5484d] border-[#8e1f24] text-white ring-2 ring-[#e5484d]/50"
+                                                    ? (userAnswer.isCorrect ? themeStyles.revealedCorrectClass : themeStyles.revealedWrongClass)
                                                     : isAnswered && userAnswer.answer !== true
-                                                        ? "bg-black/10 border-transparent text-slate-500 opacity-40"
-                                                        : "bg-[linear-gradient(rgba(255,255,255,0.25),rgba(255,255,255,0)_50%,rgba(0,0,0,0.14)),#22a866] text-white shadow-[0_5px_0_#12663d] active:translate-y-1 active:shadow-none"
+                                                        ? themeStyles.revealedDimmedClass
+                                                        : isGame3dTheme
+                                                            ? "border-white/40 bg-[linear-gradient(rgba(255,255,255,0.25),rgba(255,255,255,0)_50%,rgba(0,0,0,0.14)),#22a866] text-white shadow-[0_5px_0_#12663d]"
+                                                            : themeStyles.tfTrueClass
                                             )}
                                         >
                                             <CheckCircle className={getListBtnIconClass()} /> Doğru
@@ -769,15 +879,16 @@ export function InteractiveTrueFalseList({
                                             onClick={() => submitQuestionAnswer(index, false)}
                                             disabled={isAnswered}
                                             className={cn(
-                                                "flex-1 font-black transition-all border-2 border-white/40 flex items-center justify-center gap-2 cursor-pointer",
+                                                "flex-1 font-black transition-all border-2 border-b-[5px] flex items-center justify-center gap-2",
+                                                !isAnswered ? "cursor-pointer active:translate-y-0.5" : "cursor-default",
                                                 getListBtnClass(),
                                                 isAnswered && userAnswer.answer === false
-                                                    ? userAnswer.isCorrect
-                                                        ? "bg-[#22a866] border-[#12663d] text-white ring-2 ring-[#22a866]/50"
-                                                        : "bg-[#e5484d] border-[#8e1f24] text-white ring-2 ring-[#e5484d]/50"
+                                                    ? (userAnswer.isCorrect ? themeStyles.revealedCorrectClass : themeStyles.revealedWrongClass)
                                                     : isAnswered && userAnswer.answer !== false
-                                                        ? "bg-black/10 border-transparent text-slate-500 opacity-40"
-                                                        : "bg-[linear-gradient(rgba(255,255,255,0.25),rgba(255,255,255,0)_50%,rgba(0,0,0,0.14)),#e5484d] text-white shadow-[0_5px_0_#8e1f24] active:translate-y-1 active:shadow-none"
+                                                        ? themeStyles.revealedDimmedClass
+                                                        : isGame3dTheme
+                                                            ? "border-white/40 bg-[linear-gradient(rgba(255,255,255,0.25),rgba(255,255,255,0)_50%,rgba(0,0,0,0.14)),#e5484d] text-white shadow-[0_5px_0_#8e1f24]"
+                                                            : themeStyles.tfFalseClass
                                             )}
                                         >
                                             <XCircle className={getListBtnIconClass()} /> Yanlış
