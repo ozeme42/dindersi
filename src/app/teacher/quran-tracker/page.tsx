@@ -48,7 +48,8 @@ import {
     FileSpreadsheet,
     UploadCloud,
     Image as ImageIcon,
-    ArrowUpDown
+    ArrowUpDown,
+    Smartphone
 } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -84,6 +85,7 @@ import {
 } from './actions';
 import { TeacherClassAdventureTracker } from '@/components/elifba-macera/teacher-adventure-panel';
 import { LiveQuranTester } from './live-quran-tester';
+import { useQuranRemoteSession, QuranRemoteDialogOverlay } from './quran-remote-modal';
 import { BookReadingTester } from './book-reading-tester';
 import { StudentLetterReportDialog } from './student-letter-report-dialog';
 import { StudentShareReportDialog } from './student-share-report-dialog';
@@ -155,6 +157,8 @@ export default function QuranTrackerPage() {
     const [isLiveTestOpen, setIsLiveTestOpen] = useState<boolean>(false);
     const [testingStudent, setTestingStudent] = useState<UserProfile | null>(null);
     const [testingStageId, setTestingStageId] = useState<string>('cuz1');
+    const [isRemoteModalOpen, setIsRemoteModalOpen] = useState<boolean>(false);
+    const quranRemote = useQuranRemoteSession(className);
 
     // Cüz Sayfası Hızlı Düzenleme
     const [editingCuzStudentUid, setEditingCuzStudentUid] = useState<string | null>(null);
@@ -459,6 +463,45 @@ export default function QuranTrackerPage() {
         setTestingStageId(resolvedId);
         setIsLiveTestOpen(true);
     };
+
+    // Canlı Test kapalıyken uzaktan kumanda durumunu senkronize et ve "Testi Başlat" komutunu destekle
+    useEffect(() => {
+        if (isLiveTestOpen) return;
+        const firstCandidate = testingStudent || students[0] || null;
+        quranRemote.updateRemoteContext(
+            {
+                testerOpen: false,
+                studentName: firstCandidate?.displayName || '',
+                studentIndex: 0,
+                totalStudents: students.length,
+                className,
+                stageId: 'harfler',
+                stageNumber: 1,
+                stageTitle: 'Elifba & Kur\'an Takibi',
+                currentItemIndex: 1,
+                itemCount: 28,
+                currentItemLabel: '',
+                currentItemLatin: '',
+                currentStatus: null,
+                stats: { total: 0, correct: 0, help: 0, wrong: 0, evaluated: 0, score: 0 },
+                canSaveAndNext: false,
+                canPromoteStage: false,
+                nextStageTitle: '',
+                cardsPerView: 1,
+                mode: 'flashcard',
+            },
+            {
+                onOpenTester: () => {
+                    if (firstCandidate) {
+                        const info = getStudentStageInfo(firstCandidate.uid);
+                        setTestingStudent(firstCandidate);
+                        setTestingStageId(mapLegacyStageIdToDiyanet(info.currentStageId));
+                        setIsLiveTestOpen(true);
+                    }
+                },
+            }
+        );
+    }, [isLiveTestOpen, testingStudent, students, className, quranRemote.updateRemoteContext]);
 
     // Sınıf adına göre otomatik kitap seviyesi belirleme (örn: 5-A ise 5. sınıf)
     useEffect(() => {
@@ -1248,6 +1291,25 @@ export default function QuranTrackerPage() {
                                 <span className="hidden sm:inline">Matris (30 Adım)</span>
                             </button>
                         </div>
+
+                        {/* Telefon QR Kumandası */}
+                        <Button
+                            variant="outline"
+                            size="sm"
+                            onClick={() => setIsRemoteModalOpen(true)}
+                            className={cn(
+                                "h-10 px-3 rounded-2xl border transition-all cursor-pointer flex items-center gap-1.5 font-bold text-xs",
+                                quranRemote.isPhoneConnected
+                                    ? "bg-emerald-600 hover:bg-emerald-500 text-white border-emerald-500 shadow-md"
+                                    : ambianceTheme === 'dark'
+                                        ? "bg-white/6 border-white/12 text-indigo-300 hover:bg-white/12"
+                                        : "bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100"
+                            )}
+                            title="Telefonla uzaktan Doğru / Yardımla / Yanlış işaretlemek için QR Kumanda aç"
+                        >
+                            <Smartphone className="h-4 w-4" />
+                            <span>{quranRemote.isPhoneConnected ? 'Kumanda Bağlı' : 'Kumanda (QR)'}</span>
+                        </Button>
 
                         {/* Aydınlık / Karanlık Tema Değiştirici */}
                         <Button
@@ -3413,7 +3475,41 @@ export default function QuranTrackerPage() {
                 branch={selectedBranch}
                 onProgressSaved={loadTrackerData}
                 ambianceTheme={ambianceTheme}
+                onOpenRemote={() => setIsRemoteModalOpen(true)}
+                isPhoneConnected={quranRemote.isPhoneConnected}
+                onRemoteStateChange={quranRemote.updateRemoteContext}
+                remoteOverlayNode={
+                    <QuranRemoteDialogOverlay
+                        isOpen={isRemoteModalOpen}
+                        onClose={() => setIsRemoteModalOpen(false)}
+                        isLight={ambianceTheme === 'light'}
+                        sessionCode={quranRemote.sessionCode}
+                        qrDataUrl={quranRemote.qrDataUrl}
+                        remoteUrl={quranRemote.remoteUrl}
+                        isPhoneConnected={quranRemote.isPhoneConnected}
+                        lastActionName={quranRemote.lastActionName}
+                        quranState={quranRemote.quranState}
+                        onRegenerateCode={quranRemote.regenerateCode}
+                    />
+                }
             />
+
+            {!isLiveTestOpen && (
+                <QuranRemoteDialogOverlay
+                    isOpen={isRemoteModalOpen}
+                    onClose={() => setIsRemoteModalOpen(false)}
+                    isLight={ambianceTheme === 'light'}
+                    sessionCode={quranRemote.sessionCode}
+                    qrDataUrl={quranRemote.qrDataUrl}
+                    remoteUrl={quranRemote.remoteUrl}
+                    isPhoneConnected={quranRemote.isPhoneConnected}
+                    lastActionName={quranRemote.lastActionName}
+                    quranState={quranRemote.quranState}
+                    onRegenerateCode={quranRemote.regenerateCode}
+                />
+            )}
+
+            {quranRemote.cursorPortal}
 
             {/* 5.B DETAYLI HARF & AŞAMA DEĞERLENDİRME KARNESİ MODALI */}
             <StudentLetterReportDialog

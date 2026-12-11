@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import QRCode from 'qrcode';
 import { 
     Smartphone, X, Check, Copy, ExternalLink, RefreshCw, 
-    Wifi, Moon, ChevronRight, ListFilter, Timer 
+    Moon, ChevronRight, ListFilter, MousePointer2 
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { db } from '@/lib/firebase';
@@ -13,6 +13,13 @@ import {
 } from 'firebase/firestore';
 import { useToast } from '@/hooks/use-toast';
 import { cn } from '@/lib/utils';
+import {
+    generateRemoteSessionCode,
+    resolveTargetAtPercent,
+    simulateRemoteClickAt,
+    simulateRemoteScrollAt,
+} from '@/lib/remote-board-actions';
+import { RemoteCursorOverlay } from '@/components/remote-cursor-overlay';
 
 export interface PresentationRemoteModalProps {
     isOpen: boolean;
@@ -23,6 +30,7 @@ export interface PresentationRemoteModalProps {
     currentStepIndex: number;
     totalStepsCount: number;
     currentStepTitle?: string;
+    currentStepType?: string;
     steps?: { title?: string; type?: string }[];
     onNext: () => void;
     onPrev: () => void;
@@ -34,15 +42,6 @@ export interface PresentationRemoteModalProps {
     presentationTheme?: string;
 }
 
-function generateSessionCode(): string {
-    const chars = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
-    let code = '';
-    for (let i = 0; i < 6; i++) {
-        code += chars.charAt(Math.floor(Math.random() * chars.length));
-    }
-    return code;
-}
-
 export function PresentationRemoteModal({
     isOpen,
     onClose,
@@ -52,6 +51,7 @@ export function PresentationRemoteModal({
     currentStepIndex,
     totalStepsCount,
     currentStepTitle = '',
+    currentStepType,
     steps = [],
     onNext,
     onPrev,
@@ -62,6 +62,7 @@ export function PresentationRemoteModal({
     onStartTimer,
     presentationTheme = 'sketchnote'
 }: PresentationRemoteModalProps) {
+    const resolvedStepType = currentStepType || steps?.[currentStepIndex]?.type || '';
     const isLightUi = presentationTheme === 'clean-light' || presentationTheme === 'sketchnote' || presentationTheme === 'editorial-gold';
     const { toast } = useToast();
     const [sessionCode, setSessionCode] = useState<string>('');
@@ -70,6 +71,8 @@ export function PresentationRemoteModal({
     const [isPhoneConnected, setIsPhoneConnected] = useState<boolean>(false);
     const [lastActionName, setLastActionName] = useState<string>('');
     const [copied, setCopied] = useState<boolean>(false);
+    const [boardCursor, setBoardCursor] = useState<{ x: number; y: number; visible: boolean }>({ x: 50, y: 50, visible: false });
+    const [clickRippleKey, setClickRippleKey] = useState<number>(0);
 
     // Callbacks ref'lerde saklanarak Firestore dinleyicisinin yeniden başlatılması (thrashing) engellenir
     const callbacksRef = useRef({
@@ -109,7 +112,7 @@ export function PresentationRemoteModal({
         } catch {}
 
         if (!code) {
-            code = generateSessionCode();
+            code = generateRemoteSessionCode();
             try {
                 sessionStorage.setItem('dindersi_remote_session', code);
             } catch {}
@@ -147,6 +150,7 @@ export function PresentationRemoteModal({
             currentStepIndex,
             totalStepsCount,
             currentStepTitle,
+            currentStepType: resolvedStepType,
             steps: steps.map((s, idx) => ({
                 index: idx,
                 title: s.title || `Adım ${idx + 1}`,
@@ -170,10 +174,11 @@ export function PresentationRemoteModal({
             currentStepIndex,
             totalStepsCount,
             currentStepTitle,
+            currentStepType: resolvedStepType,
             isBlackout,
             lastBoardUpdate: serverTimestamp()
         }).catch(() => {});
-    }, [sessionCode, currentStepIndex, totalStepsCount, currentStepTitle, isBlackout]);
+    }, [sessionCode, currentStepIndex, totalStepsCount, currentStepTitle, resolvedStepType, isBlackout]);
 
     // 4. İleri / Geri Klavye Olayı Tetikleyici (PDF ve Tüm Slaytlarla %100 Uyumlu)
     const dispatchArrowKey = useCallback((direction: 'next' | 'prev') => {
@@ -206,6 +211,106 @@ export function PresentationRemoteModal({
         }
     }, []);
 
+    // 4b. Ekran İçi Koordinata Tıklama & Kaydırma (HTML Slayt iframe'leri dahil)
+    const simulateRemoteClick = useCallback((xPercent: number, yPercent: number) => {
+        setBoardCursor({ x: xPercent, y: yPercent, visible: true });
+        setClickRippleKey((k) => k + 1);
+        simulateRemoteClickAt(xPercent, yPercent, 'qr-remote-cursor');
+    }, []);
+
+    const simulateRemoteScroll = useCallback((xPercent: number, yPercent: number, deltaY: number) => {
+        simulateRemoteScrollAt(xPercent, yPercent, deltaY, 'qr-remote-cursor');
+    }, []);
+
+    const executeSlideTrigger = useCallback((trigger: string) => {
+        const mainEl = document.querySelector('main') || document.body;
+
+        const findEnabledButtons = () =>
+            Array.from(mainEl.querySelectorAll('button')).filter((btn) => {
+                if (btn.disabled) return false;
+                const rect = btn.getBoundingClientRect();
+                return rect.width > 0 && rect.height > 0;
+            });
+
+        if (trigger === 'tfTrue' || trigger === 'tfFalse') {
+            const isTrueTarget = trigger === 'tfTrue';
+            const btns = findEnabledButtons();
+            const match = btns.find((b) => {
+                const raw = (b.textContent || '').replace(/\s+/g, ' ').trim().toLocaleLowerCase('tr-TR');
+                return isTrueTarget
+                    ? (raw === 'doğru' || raw === 'doğru d' || raw === 'doğrud')
+                    : (raw === 'yanlış' || raw === 'yanlış y' || raw === 'yanlışy');
+            });
+            if (match) {
+                match.click();
+                return;
+            }
+            const key = isTrueTarget ? 'd' : 'y';
+            window.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }));
+            return;
+        }
+
+        if (trigger.startsWith('option')) {
+            const optIdx = Number(trigger.replace('option', ''));
+            const letters = ['A', 'B', 'C', 'D'];
+            const letter = letters[optIdx];
+            if (!letter) return;
+            const btns = findEnabledButtons();
+            const match = btns.find((b) => {
+                const firstBadge = b.querySelector('span');
+                return (firstBadge?.textContent || '').trim() === letter;
+            });
+            if (match) match.click();
+            return;
+        }
+
+        if (trigger === 'flipCard') {
+            const cardBtn = mainEl.querySelector('[data-flashcard], [data-flip-card]') as HTMLElement | null;
+            if (cardBtn) {
+                cardBtn.click();
+                return;
+            }
+            const { el } = resolveTargetAtPercent(50, 50, 'qr-remote-cursor');
+            if (el instanceof HTMLElement) el.click();
+            return;
+        }
+
+        if (trigger === 'innerNext' || trigger === 'innerPrev') {
+            const isNext = trigger === 'innerNext';
+            const iframe = mainEl.querySelector('iframe') as HTMLIFrameElement | null;
+            if (iframe) {
+                try {
+                    const iDoc = iframe.contentDocument;
+                    if (iDoc) {
+                        const iBtns = Array.from(iDoc.querySelectorAll('button')).filter((b) => !b.disabled);
+                        const pattern = isNext ? /^(sonraki|ileri|devam|next|>|▶)/i : /^(önceki|geri|prev|<|◀)/i;
+                        const targetBtn = iBtns.find((b) => pattern.test((b.textContent || '').trim()));
+                        if (targetBtn) {
+                            targetBtn.click();
+                            return;
+                        }
+                    }
+                    iframe.contentWindow?.dispatchEvent(new KeyboardEvent('keydown', {
+                        key: isNext ? 'ArrowRight' : 'ArrowLeft',
+                        bubbles: true,
+                        cancelable: true
+                    }));
+                    return;
+                } catch {}
+            }
+            // HTML slayt yoksa normal slayt içi sonraki soru / sonraki butonunu dene
+            const btns = findEnabledButtons();
+            const pattern = isNext ? /sonraki soru|sonraki kart|devam et/i : /önceki soru|önceki kart/i;
+            const match = btns.find((b) => pattern.test((b.textContent || '').trim()));
+            if (match) match.click();
+            return;
+        }
+
+        if (trigger === 'scrollUp' || trigger === 'scrollDown') {
+            simulateRemoteScroll(50, 50, trigger === 'scrollUp' ? -360 : 360);
+        }
+    }, [simulateRemoteScroll]);
+
     // 5. Telefondan Gelen Komutları Dinleyen Kararlı Dinleyici
     useEffect(() => {
         if (!sessionCode) return;
@@ -219,6 +324,14 @@ export function PresentationRemoteModal({
 
             if (data.phoneConnected !== undefined) {
                 setIsPhoneConnected(Boolean(data.phoneConnected));
+            }
+
+            if (data.cursor && typeof data.cursor.x === 'number' && typeof data.cursor.y === 'number') {
+                setBoardCursor({
+                    x: data.cursor.x,
+                    y: data.cursor.y,
+                    visible: Boolean(data.cursor.visible),
+                });
             }
 
             // Komut Yürütme
@@ -246,13 +359,39 @@ export function PresentationRemoteModal({
                         setLastActionName(callbacksRef.current.isBlackout ? 'Ekran Açıldı' : 'Tahta Karartıldı');
                         break;
                     case 'toggleMenu':
-                        callbacksRef.current.onToggleMenu?.();
+                        if (callbacksRef.current.onToggleMenu) {
+                            callbacksRef.current.onToggleMenu();
+                        } else {
+                            window.dispatchEvent(new KeyboardEvent('keydown', { key: 'v', bubbles: true, cancelable: true }));
+                        }
                         setLastActionName('Alt Menü');
                         break;
                     case 'timer':
                         if (typeof cmd.seconds === 'number') {
                             callbacksRef.current.onStartTimer?.(cmd.seconds);
                             setLastActionName(`Sayaç (${cmd.seconds}s)`);
+                        }
+                        break;
+                    case 'clickAt':
+                        if (typeof cmd.x === 'number' && typeof cmd.y === 'number') {
+                            simulateRemoteClick(cmd.x, cmd.y);
+                            setLastActionName('Ekran Tıklaması');
+                        }
+                        break;
+                    case 'scrollAt':
+                        if (typeof cmd.deltaY === 'number') {
+                            simulateRemoteScroll(
+                                typeof cmd.x === 'number' ? cmd.x : 50,
+                                typeof cmd.y === 'number' ? cmd.y : 50,
+                                cmd.deltaY
+                            );
+                            setLastActionName(cmd.deltaY < 0 ? 'Yukarı Kaydırıldı' : 'Aşağı Kaydırıldı');
+                        }
+                        break;
+                    case 'slideTrigger':
+                        if (typeof cmd.trigger === 'string') {
+                            executeSlideTrigger(cmd.trigger);
+                            setLastActionName('İçerik Etkileşimi');
                         }
                         break;
                     default:
@@ -268,7 +407,20 @@ export function PresentationRemoteModal({
         return () => {
             unsub();
         };
-    }, [sessionCode, dispatchArrowKey]);
+    }, [sessionCode, dispatchArrowKey, simulateRemoteClick, simulateRemoteScroll, executeSlideTrigger]);
+
+    // Aynı tarayıcıda "Test Et" kullanıldığında 0ms anlık imleç aktarımı (BroadcastChannel)
+    useEffect(() => {
+        if (!sessionCode || typeof BroadcastChannel === 'undefined') return;
+        const ch = new BroadcastChannel(`dindersi_remote_${sessionCode}`);
+        ch.onmessage = (ev) => {
+            const msg = ev.data;
+            if (msg?.type === 'cursor' && typeof msg.x === 'number' && typeof msg.y === 'number') {
+                setBoardCursor({ x: msg.x, y: msg.y, visible: Boolean(msg.visible) });
+            }
+        };
+        return () => ch.close();
+    }, [sessionCode]);
 
     const handleCopyLink = async () => {
         if (!remoteUrl) return;
@@ -283,7 +435,7 @@ export function PresentationRemoteModal({
     };
 
     const handleRegenerateCode = () => {
-        const newCode = generateSessionCode();
+        const newCode = generateRemoteSessionCode();
         try {
             sessionStorage.setItem('dindersi_remote_session', newCode);
         } catch {}
@@ -292,10 +444,21 @@ export function PresentationRemoteModal({
         toast({ title: "Yenilendi", description: "Yeni kumanda kodu oluşturuldu." });
     };
 
-    // Modal kapalıysa hiçbir şey çizme (arka planda listener çalışmaya devam eder)
-    if (!isOpen) return null;
+    const cursorPortal = (
+        <RemoteCursorOverlay
+            targetPos={{ x: boardCursor.x, y: boardCursor.y }}
+            visible={boardCursor.visible}
+            clickRippleKey={clickRippleKey}
+            accent="indigo"
+        />
+    );
+
+    // Modal kapalıysa QR penceresini çizme (imleç portalı ve dinleyici arka planda aktif kalır)
+    if (!isOpen) return <>{cursorPortal}</>;
 
     return (
+        <>
+        {cursorPortal}
         <div 
             className={cn(
                 "fixed inset-0 z-[200] flex items-center justify-center p-4 animate-in fade-in duration-200",
@@ -445,22 +608,23 @@ export function PresentationRemoteModal({
                     <div className={cn("p-2.5 rounded-xl border flex flex-col items-center gap-1", isLightUi ? "bg-slate-50 border-slate-200" : "bg-white/5 border-white/5")}>
                         <ChevronRight className="w-4 h-4 text-indigo-500" />
                         <span className={cn("text-[11px] font-bold", isLightUi ? "text-slate-800" : "text-slate-200")}>Slayt Geçişi</span>
-                        <span className={cn("text-[9px]", isLightUi ? "text-slate-500" : "text-slate-400")}>İleri / Geri tuşları</span>
+                        <span className={cn("text-[9px]", isLightUi ? "text-slate-500" : "text-slate-400")}>İleri / Geri & Hızlı Seçim</span>
                     </div>
 
                     <div className={cn("p-2.5 rounded-xl border flex flex-col items-center gap-1", isLightUi ? "bg-slate-50 border-slate-200" : "bg-white/5 border-white/5")}>
-                        <Moon className="w-4 h-4 text-amber-500" />
-                        <span className={cn("text-[11px] font-bold", isLightUi ? "text-slate-800" : "text-slate-200")}>Tahtayı Karart</span>
-                        <span className={cn("text-[9px]", isLightUi ? "text-slate-500" : "text-slate-400")}>Odak modu</span>
+                        <MousePointer2 className="w-4 h-4 text-amber-500" />
+                        <span className={cn("text-[11px] font-bold", isLightUi ? "text-slate-800" : "text-slate-200")}>Touchpad & Tıkla</span>
+                        <span className={cn("text-[9px]", isLightUi ? "text-slate-500" : "text-slate-400")}>İçerikte imleçle tıkla</span>
                     </div>
 
                     <div className={cn("p-2.5 rounded-xl border flex flex-col items-center gap-1", isLightUi ? "bg-slate-50 border-slate-200" : "bg-white/5 border-white/5")}>
                         <ListFilter className="w-4 h-4 text-emerald-500" />
                         <span className={cn("text-[11px] font-bold", isLightUi ? "text-slate-800" : "text-slate-200")}>Adım Listesi</span>
-                        <span className={cn("text-[9px]", isLightUi ? "text-slate-500" : "text-slate-400")}>Slayta atla</span>
+                        <span className={cn("text-[9px]", isLightUi ? "text-slate-500" : "text-slate-400")}>Slayta atla & Karart</span>
                     </div>
                 </div>
             </div>
         </div>
+        </>
     );
 }

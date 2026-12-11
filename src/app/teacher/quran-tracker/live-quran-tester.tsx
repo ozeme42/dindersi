@@ -36,8 +36,10 @@ import {
     Eye,
     EyeOff,
     ArrowRight,
-    ArrowLeftRight
+    ArrowLeftRight,
+    Smartphone
 } from "lucide-react";
+import type { QuranRemoteState, QuranRemoteActionHandlers } from "./quran-remote-modal";
 import { SmartboardStudentBar, SmartboardStudentRosterOverlay } from "./components/smartboard-student-bar";
 import { StagePickerOverlay } from "./components/stage-picker-overlay";
 import { cn } from "@/lib/utils";
@@ -82,6 +84,10 @@ interface LiveQuranTesterProps {
     branch: string;
     onProgressSaved?: () => void;
     ambianceTheme?: 'dark' | 'light';
+    onOpenRemote?: () => void;
+    isPhoneConnected?: boolean;
+    onRemoteStateChange?: (state: QuranRemoteState, handlers: QuranRemoteActionHandlers) => void;
+    remoteOverlayNode?: React.ReactNode;
 }
 
 // Ses Sentezleyici (Doğru / Yanlış / Yardım Efektleri)
@@ -159,7 +165,11 @@ export function LiveQuranTester({
     className,
     branch,
     onProgressSaved,
-    ambianceTheme = 'light'
+    ambianceTheme = 'light',
+    onOpenRemote,
+    isPhoneConnected = false,
+    onRemoteStateChange,
+    remoteOverlayNode
 }: LiveQuranTesterProps) {
     const { toast } = useToast();
     
@@ -751,10 +761,96 @@ export function LiveQuranTester({
         return () => window.removeEventListener('keydown', onAltNav, true);
     }, [isOpen, isStudentPickerOpen, isStagePickerOpen, handlePrevStudent, handleNextStudent]);
 
-    if (!student) return null;
-
     // Aşama / Harf Bilgisi (Zengin Karakter & Mahreç Meta Verisi)
     const letterMeta = getStageItemMeta(currentStage.id, currentItemIndex);
+
+    const latestHandlersRef = useRef<QuranRemoteActionHandlers>({});
+    latestHandlersRef.current = {
+        onMark: handleMark,
+        onPrevItem: handlePrevGroup,
+        onNextItem: handleNextGroup,
+        onPlayAudio: () => playStageAudio(),
+        onSave: handleSaveProgress,
+        onSaveAndNext: handleSaveAndNextStudent,
+        onPromote: handlePromoteToNextStage,
+        onPrevStudent: handlePrevStudent,
+        onNextStudent: handleNextStudent,
+        onRandomStudent: handlePickRandomStudent,
+        onToggleMode: () => setMode(prev => prev === 'flashcard' ? 'grid' : 'flashcard'),
+        onResetCards: () => setCardStatuses({}),
+    };
+
+    const currentItemStatus = cardStatuses[currentItemIndex] || null;
+    useEffect(() => {
+        if (!isOpen || !onRemoteStateChange || !student) return;
+        const label = cardsPerView > 1
+            ? visibleItemIndices.map(n => getStageItemMeta(currentStage.id, n)?.arabic || `#${n}`).join('  •  ')
+            : (letterMeta?.arabic || `#${currentItemIndex}`);
+        const latin = cardsPerView > 1
+            ? visibleItemIndices.map(n => getStageItemMeta(currentStage.id, n)?.name || `#${n}`).join(' | ')
+            : (letterMeta?.name || `${currentStage.shortTitle} #${currentItemIndex}`);
+
+        onRemoteStateChange(
+            {
+                testerOpen: true,
+                studentName: student.displayName || 'İsimsiz Öğrenci',
+                studentIndex: currentStudentIndex,
+                totalStudents: allStudents.length,
+                className,
+                stageId: currentStage.id,
+                stageNumber: currentStage.stepNumber || 1,
+                stageTitle: currentStage.shortTitle || currentStage.title,
+                currentItemIndex,
+                itemCount: currentStage.itemCount,
+                currentItemLabel: label,
+                currentItemLatin: latin,
+                currentStatus: currentItemStatus,
+                stats,
+                canSaveAndNext: currentStudentIndex < allStudents.length - 1,
+                canPromoteStage: Boolean(nextStage && stats.score >= 70),
+                nextStageTitle: nextStage?.shortTitle || '',
+                cardsPerView,
+                mode,
+            },
+            {
+                onMark: (s) => latestHandlersRef.current.onMark?.(s),
+                onPrevItem: () => latestHandlersRef.current.onPrevItem?.(),
+                onNextItem: () => latestHandlersRef.current.onNextItem?.(),
+                onPlayAudio: () => latestHandlersRef.current.onPlayAudio?.(),
+                onSave: () => latestHandlersRef.current.onSave?.(),
+                onSaveAndNext: () => latestHandlersRef.current.onSaveAndNext?.(),
+                onPromote: () => latestHandlersRef.current.onPromote?.(),
+                onPrevStudent: () => latestHandlersRef.current.onPrevStudent?.(),
+                onNextStudent: () => latestHandlersRef.current.onNextStudent?.(),
+                onRandomStudent: () => latestHandlersRef.current.onRandomStudent?.(),
+                onToggleMode: () => latestHandlersRef.current.onToggleMode?.(),
+                onResetCards: () => latestHandlersRef.current.onResetCards?.(),
+            }
+        );
+    }, [
+        isOpen,
+        onRemoteStateChange,
+        student,
+        currentStudentIndex,
+        allStudents.length,
+        className,
+        currentStage.id,
+        currentStage.stepNumber,
+        currentStage.shortTitle,
+        currentStage.title,
+        currentStage.itemCount,
+        currentItemIndex,
+        currentItemStatus,
+        stats,
+        nextStage,
+        cardsPerView,
+        mode,
+        visibleItemIndices,
+        letterMeta?.arabic,
+        letterMeta?.name,
+    ]);
+
+    if (!student) return null;
 
     return (
         <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
@@ -922,6 +1018,25 @@ export function LiveQuranTester({
                             </div>
 
                             <div className={cn("w-px h-5 hidden sm:block", isLight ? "bg-slate-200" : "bg-white/10")} />
+
+                            {onOpenRemote && (
+                                <button
+                                    type="button"
+                                    onClick={onOpenRemote}
+                                    className={cn(
+                                        "h-8 px-2.5 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5",
+                                        isPhoneConnected
+                                            ? "bg-emerald-600 text-white border-emerald-500 shadow-sm"
+                                            : isLight
+                                                ? "bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100"
+                                                : "bg-indigo-500/20 text-indigo-200 border-indigo-400/30 hover:bg-indigo-500/30"
+                                    )}
+                                    title="Telefon Kumandası (QR)"
+                                >
+                                    <Smartphone className="w-3.5 h-3.5" />
+                                    <span className="hidden md:inline">{isPhoneConnected ? 'Kumanda Bağlı' : 'Kumanda'}</span>
+                                </button>
+                            )}
 
                             <button
                                 type="button"
@@ -1785,6 +1900,8 @@ export function LiveQuranTester({
                     studentName={student.displayName}
                     isLight={isLight}
                 />
+
+                {remoteOverlayNode}
 
             </DialogContent>
         </Dialog>

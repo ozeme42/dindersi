@@ -2746,6 +2746,7 @@ function PresentationPageContent() {
                 currentStepIndex={currentStepIndex}
                 totalStepsCount={totalStepsCount}
                 currentStepTitle={(content as any)?.steps?.[currentStepIndex]?.title || ''}
+                currentStepType={(content as any)?.steps?.[currentStepIndex]?.type || ''}
                 steps={(content as any)?.steps || []}
                 onNext={() => setJumpToStep(Math.min((totalStepsCount || 1) - 1, currentStepIndex + 1))}
                 onPrev={() => setJumpToStep(Math.max(0, currentStepIndex - 1))}
