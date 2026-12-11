@@ -773,130 +773,140 @@ export function InteractiveTrueFalseList({
                         </AnimatePresence>
                     </div>
                 ) : (
-                    /* LİSTE GÖRÜNÜMÜ (Aktif Temaya Uyumlu) */
-                    <div className="flex-1 min-h-0 w-full overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-5 pr-0.5 pb-6 scrollbar-thin">
-                        {questions.map((q: any, index: number) => {
-                            const userAnswer = getEffectiveAnswer(index);
-                            const isAnswered = userAnswer !== undefined;
-                            const isCorrect = isAnswered && userAnswer.isCorrect;
-                            const itemPalette = OYUN_ATOLYESI_ARENA_PALETTES[index % OYUN_ATOLYESI_ARENA_PALETTES.length];
-                            const isCardLightBg = isGame3dTheme || isLightTheme || isAnswered;
+                    /* LİSTE / ÖZET GÖRÜNÜMÜ (Aktif Temaya Uyumlu, Taşmasız & Yüksek Kontrastlı) */
+                    <div className="flex-1 min-h-0 w-full overflow-y-auto pr-1 pb-24 scrollbar-thin">
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 items-stretch">
+                            {questions.map((q: any, index: number) => {
+                                const userAnswer = getEffectiveAnswer(index);
+                                const isAnswered = userAnswer !== undefined;
+                                const isCorrect = isAnswered && userAnswer.isCorrect;
+                                const itemPalette = OYUN_ATOLYESI_ARENA_PALETTES[index % OYUN_ATOLYESI_ARENA_PALETTES.length];
+                                const isCardLightBg = isGame3dTheme || isLightTheme;
 
-                            return (
-                                <div
-                                    key={index}
-                                    className={cn(
-                                        "rounded-2xl md:rounded-3xl border-[2.5px] transition-all duration-300 flex flex-col justify-between overflow-hidden",
-                                        isTeacher
-                                            ? (fontSizeScale === 'xl' || fontSizeScale === 'huge' ? "p-6 md:p-8 min-h-[16rem]" : fontSizeScale === 'lg' ? "p-5 md:p-7 min-h-[14rem]" : "p-5 md:p-6 min-h-[12rem]")
-                                            : "p-4 sm:p-5 min-h-0",
-                                        isAnswered
-                                            ? isCorrect
-                                                ? (isLightTheme || isGame3dTheme
-                                                    ? "border-emerald-600 bg-emerald-50 text-emerald-950 shadow-[0_6px_0_#16a34a]"
-                                                    : "border-emerald-400 bg-emerald-950/85 text-emerald-50 shadow-lg")
-                                                : (isLightTheme || isGame3dTheme
-                                                    ? "border-rose-600 bg-rose-50 text-rose-950 shadow-[0_6px_0_#dc2626]"
-                                                    : "border-rose-400 bg-rose-950/85 text-rose-50 shadow-lg")
-                                            : isGame3dTheme
-                                                ? cn(itemPalette.cardBg, itemPalette.cardBorder, itemPalette.listShadow, "text-[#1d2a30]")
-                                                : cn(themeStyles.questionCardClass, themeStyles.questionTextClass)
-                                    )}
-                                >
-                                    <div className="flex items-start justify-between gap-2.5 mb-3">
-                                        <div className="flex gap-3 items-start">
-                                            <span
+                                return (
+                                    <div
+                                        key={index}
+                                        className={cn(
+                                            "rounded-2xl md:rounded-3xl border-[2.5px] transition-all duration-300 flex flex-col justify-between gap-3",
+                                            isTeacher
+                                                ? (fontSizeScale === 'xl' || fontSizeScale === 'huge' ? "p-6 md:p-7" : fontSizeScale === 'lg' ? "p-5 md:p-6" : "p-4 md:p-5")
+                                                : "p-4 sm:p-5",
+                                            isAnswered
+                                                ? isCorrect
+                                                    ? (isLightTheme || isGame3dTheme
+                                                        ? "border-emerald-600 bg-emerald-50 text-emerald-950 shadow-[0_6px_0_#16a34a]"
+                                                        : "border-emerald-400 bg-emerald-950/90 text-emerald-50 shadow-lg")
+                                                    : (isLightTheme || isGame3dTheme
+                                                        ? "border-rose-600 bg-rose-50 text-rose-950 shadow-[0_6px_0_#dc2626]"
+                                                        : "border-rose-400 bg-rose-950/90 text-rose-50 shadow-lg")
+                                                : isGame3dTheme
+                                                    ? cn(itemPalette.cardBg, itemPalette.cardBorder, itemPalette.listShadow, "text-[#1d2a30]")
+                                                    : cn(themeStyles.questionCardClass, themeStyles.questionTextClass)
+                                        )}
+                                    >
+                                        <div className="flex items-start justify-between gap-2.5">
+                                            <div className="flex gap-3 items-start flex-1 min-w-0">
+                                                <span
+                                                    className={cn(
+                                                        "w-9 h-9 md:w-11 md:h-11 rounded-xl flex items-center justify-center font-black text-base md:text-xl shrink-0 tabular-nums shadow-sm border",
+                                                        isAnswered
+                                                            ? isCorrect
+                                                                ? "bg-[#16a34a] text-white border-[#14532d]"
+                                                                : "bg-[#dc2626] text-white border-[#7f1d1d]"
+                                                            : isGame3dTheme
+                                                                ? itemPalette.pillClass
+                                                                : themeStyles.headerPillClass
+                                                    )}
+                                                >
+                                                    {index + 1}
+                                                </span>
+                                                <p className={cn("font-extrabold leading-snug sm:leading-relaxed break-words [overflow-wrap:anywhere] min-w-0 flex-1", getListFontSize())}>
+                                                    {q.statement}
+                                                </p>
+                                            </div>
+                                            <button
+                                                type="button"
+                                                onClick={() => {
+                                                    playSound('pop');
+                                                    setActiveIndex(index);
+                                                    setViewMode('single');
+                                                }}
+                                                title="Bu soruyu ekranda büyüt"
                                                 className={cn(
-                                                    "w-9 h-9 md:w-11 md:h-11 rounded-xl flex items-center justify-center font-black text-base md:text-xl shrink-0 tabular-nums shadow-sm border",
-                                                    isAnswered
-                                                        ? isCorrect
-                                                            ? "bg-[#16a34a] text-white border-[#14532d]"
-                                                            : "bg-[#dc2626] text-white border-[#7f1d1d]"
-                                                        : isGame3dTheme
-                                                            ? itemPalette.pillClass
-                                                            : themeStyles.headerPillClass
+                                                    "p-2 rounded-xl shrink-0 transition-colors cursor-pointer",
+                                                    isCardLightBg
+                                                        ? "bg-black/5 hover:bg-black/10 text-slate-800"
+                                                        : "bg-white/10 hover:bg-white/20 text-white"
                                                 )}
                                             >
-                                                {index + 1}
-                                            </span>
-                                            <p className={cn("font-extrabold leading-snug sm:leading-relaxed break-words min-w-0", getListFontSize())}>
-                                                {q.statement}
-                                            </p>
+                                                <Maximize2 className="w-4 h-4" />
+                                            </button>
                                         </div>
-                                        <button
-                                            type="button"
-                                            onClick={() => {
-                                                playSound('pop');
-                                                setActiveIndex(index);
-                                                setViewMode('single');
-                                            }}
-                                            title="Bu soruyu ekranda büyüt"
-                                            className={cn(
-                                                "p-2 rounded-xl shrink-0 transition-colors cursor-pointer",
-                                                isCardLightBg && !(!isLightTheme && !isGame3dTheme && isAnswered)
-                                                    ? "bg-black/5 hover:bg-black/10 text-slate-800"
-                                                    : "bg-white/10 hover:bg-white/20 text-white"
-                                            )}
-                                        >
-                                            <Maximize2 className="w-4 h-4" />
-                                        </button>
-                                    </div>
 
-                                    {isAnswered && q.explanation && (
-                                        <div className={cn(
-                                            "mb-3 px-3.5 py-2.5 rounded-xl border text-left text-xs sm:text-sm md:text-base font-bold leading-snug",
-                                            isGame3dTheme
-                                                ? "border-[#d8c08a] bg-[#f1e2bf]/85 text-[#1f2a24]"
-                                                : themeStyles.explanationBoxClass
-                                        )}>
-                                            <span className={cn("font-black mr-1", isGame3dTheme ? "text-[#2f6b45]" : themeStyles.explanationLabelClass)}>💡 Açıklama:</span>
-                                            {q.explanation}
-                                        </div>
-                                    )}
+                                        {isAnswered && q.explanation && (
+                                            <div className={cn(
+                                                "px-3.5 py-2.5 rounded-xl border text-left text-xs sm:text-sm md:text-base font-bold leading-snug",
+                                                isGame3dTheme
+                                                    ? "border-[#d8c08a] bg-[#f1e2bf]/90 text-[#1f2a24]"
+                                                    : themeStyles.explanationBoxClass
+                                            )}>
+                                                <span className={cn("font-black mr-1", isGame3dTheme ? "text-[#2f6b45]" : themeStyles.explanationLabelClass)}>💡 Açıklama:</span>
+                                                {q.explanation}
+                                            </div>
+                                        )}
 
-                                    <div className="flex gap-2.5 sm:gap-3 mt-auto">
-                                        <button
-                                            type="button"
-                                            onClick={() => submitQuestionAnswer(index, true)}
-                                            disabled={isAnswered}
-                                            className={cn(
-                                                "flex-1 font-black transition-all border-2 border-b-[5px] flex items-center justify-center gap-2",
-                                                !isAnswered ? "cursor-pointer active:translate-y-0.5" : "cursor-default",
-                                                getListBtnClass(),
-                                                isAnswered && userAnswer.answer === true
-                                                    ? (userAnswer.isCorrect ? themeStyles.revealedCorrectClass : themeStyles.revealedWrongClass)
-                                                    : isAnswered && userAnswer.answer !== true
-                                                        ? themeStyles.revealedDimmedClass
-                                                        : isGame3dTheme
+                                        <div className="flex gap-2.5 sm:gap-3 mt-auto pt-1 shrink-0">
+                                            {[true, false].map((optVal) => {
+                                                const isOptionSelected = isAnswered && userAnswer.answer === optVal;
+                                                const isOptionCorrectAnswer = q.isTrue === optVal;
+
+                                                let btnColorClass = '';
+                                                if (!isAnswered) {
+                                                    btnColorClass = isGame3dTheme
+                                                        ? (optVal
                                                             ? "border-white/40 bg-[linear-gradient(rgba(255,255,255,0.25),rgba(255,255,255,0)_50%,rgba(0,0,0,0.14)),#22a866] text-white shadow-[0_5px_0_#12663d]"
-                                                            : themeStyles.tfTrueClass
-                                            )}
-                                        >
-                                            <CheckCircle className={getListBtnIconClass()} /> Doğru
-                                        </button>
-                                        <button
-                                            type="button"
-                                            onClick={() => submitQuestionAnswer(index, false)}
-                                            disabled={isAnswered}
-                                            className={cn(
-                                                "flex-1 font-black transition-all border-2 border-b-[5px] flex items-center justify-center gap-2",
-                                                !isAnswered ? "cursor-pointer active:translate-y-0.5" : "cursor-default",
-                                                getListBtnClass(),
-                                                isAnswered && userAnswer.answer === false
-                                                    ? (userAnswer.isCorrect ? themeStyles.revealedCorrectClass : themeStyles.revealedWrongClass)
-                                                    : isAnswered && userAnswer.answer !== false
-                                                        ? themeStyles.revealedDimmedClass
-                                                        : isGame3dTheme
-                                                            ? "border-white/40 bg-[linear-gradient(rgba(255,255,255,0.25),rgba(255,255,255,0)_50%,rgba(0,0,0,0.14)),#e5484d] text-white shadow-[0_5px_0_#8e1f24]"
-                                                            : themeStyles.tfFalseClass
-                                            )}
-                                        >
-                                            <XCircle className={getListBtnIconClass()} /> Yanlış
-                                        </button>
+                                                            : "border-white/40 bg-[linear-gradient(rgba(255,255,255,0.25),rgba(255,255,255,0)_50%,rgba(0,0,0,0.14)),#e5484d] text-white shadow-[0_5px_0_#8e1f24]")
+                                                        : cn(optVal ? themeStyles.tfTrueClass : themeStyles.tfFalseClass, "text-white");
+                                                } else if (isOptionCorrectAnswer) {
+                                                    btnColorClass = cn(
+                                                        themeStyles.revealedCorrectClass,
+                                                        "text-white",
+                                                        isOptionSelected && (isCardLightBg ? "ring-2 ring-emerald-700" : "ring-2 ring-white")
+                                                    );
+                                                } else if (isOptionSelected && !isOptionCorrectAnswer) {
+                                                    btnColorClass = cn(themeStyles.revealedWrongClass, "text-white ring-2 ring-amber-300");
+                                                } else {
+                                                    btnColorClass = isCardLightBg
+                                                        ? "bg-white border-slate-300 border-b-slate-400 text-slate-700 shadow-xs"
+                                                        : "bg-slate-800/95 border-slate-600 border-b-slate-950 text-slate-200 shadow-xs";
+                                                }
+
+                                                return (
+                                                    <button
+                                                        key={optVal ? 'true' : 'false'}
+                                                        type="button"
+                                                        onClick={() => submitQuestionAnswer(index, optVal)}
+                                                        disabled={isAnswered}
+                                                        className={cn(
+                                                            "flex-1 font-black transition-all border-2 border-b-[5px] flex items-center justify-center gap-2 px-3",
+                                                            !isAnswered ? "cursor-pointer active:translate-y-0.5" : "cursor-default",
+                                                            getListBtnClass(),
+                                                            btnColorClass
+                                                        )}
+                                                    >
+                                                        {optVal
+                                                            ? <CheckCircle className={getListBtnIconClass()} />
+                                                            : <XCircle className={getListBtnIconClass()} />
+                                                        }
+                                                        <span>{optVal ? 'Doğru' : 'Yanlış'}</span>
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
                                     </div>
-                                </div>
-                            );
-                        })}
+                                );
+                            })}
+                        </div>
                     </div>
                 )}
             </div>
