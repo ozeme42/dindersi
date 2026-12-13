@@ -10,10 +10,7 @@ import { FieldValue } from "firebase-admin/firestore";
 import { commitBatchInChunks, requireTeacher, serializeFirestoreData, type VerifiedServerUser } from "@/lib/server-auth";
 
 const USERNAME_REGEX = /^[a-z0-9_.-]{3,30}$/;
-
-function generateTempPassword(): string {
-    return crypto.randomBytes(4).toString('hex');
-}
+const DEFAULT_STUDENT_PASSWORD = '123456';
 
 function normalizeTrText(val?: string | null): string {
     return (val || '').trim().toLocaleLowerCase('tr');
@@ -244,7 +241,8 @@ export async function saveUser(data: SaveUserData): Promise<{ success: boolean; 
             await userDocRef.update(firestoreUpdate);
 
         } else { // Yeni Kayıt
-            if (!password) {
+            const finalPassword = password || (role === 'student' ? DEFAULT_STUDENT_PASSWORD : '');
+            if (!finalPassword) {
                 return { success: false, error: 'Yeni kullanıcı için şifre zorunludur.' };
             }
             
@@ -253,7 +251,7 @@ export async function saveUser(data: SaveUserData): Promise<{ success: boolean; 
             
             const newUserRecord = await auth.createUser({
                 email: finalEmail,
-                password,
+                password: finalPassword,
                 displayName,
             });
 
@@ -334,7 +332,7 @@ export async function bulkAddStudents(
 
             const generatedUsername = await ensureUniqueUsername(db, finalDisplayName, undefined, takenUsernames);
             const email = `${generatedUsername}@degerleroyunu.com`;
-            const password = generateTempPassword();
+            const password = DEFAULT_STUDENT_PASSWORD;
 
             try {
                 let userRecord;

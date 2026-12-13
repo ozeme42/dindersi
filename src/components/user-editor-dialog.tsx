@@ -96,6 +96,7 @@ export function UserEditorDialog({ isOpen, onOpenChange, user, onSave, isSaving,
                 const [className, branch] = user.class?.split(' - ') || ['', ''];
                 const userClass = classes.find(c => c.name === className);
                 const userSchool = schools.find(s => s.name === user.schoolName);
+                const isNewStudent = !user.uid && (!user.role || user.role === 'student');
                 
                 reset({
                     uid: user.uid,
@@ -107,12 +108,12 @@ export function UserEditorDialog({ isOpen, onOpenChange, user, onSave, isSaving,
                     branch: branch || null,
                     schoolId: userSchool?.id || null,
                     score: user.score || 0,
-                    password: '',
+                    password: isNewStudent ? '123456' : '',
                     newSchoolName: '',
                 });
             } else {
                 reset({
-                    displayName: '', username: '', email: '', role: 'student', classId: null, branch: null, score: 0, password: '', schoolId: null, newSchoolName: '',
+                    displayName: '', username: '', email: '', role: 'student', classId: null, branch: null, score: 0, password: '123456', schoolId: null, newSchoolName: '',
                 });
             }
         }

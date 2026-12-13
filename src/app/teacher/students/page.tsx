@@ -633,7 +633,7 @@ export default function StudentsPage() {
 
         const roleToSave = currentUser?.role === 'teacher' ? 'student' : data.role;
         let passwordToSave = data.password;
-        if (currentUser?.role === 'teacher' && !data.uid) {
+        if (!data.uid && roleToSave === 'student') {
             passwordToSave = '123456';
         }
 
@@ -694,7 +694,7 @@ export default function StudentsPage() {
         });
 
         if (result.success) {
-            toast({title: "Başarılı", description: `${newStudentName} eklendi.`});
+            toast({title: "Başarılı", description: `${newStudentName} eklendi (Şifre: 123456).`});
             setNewStudentName("");
             await fetchAllData();
         } else {
