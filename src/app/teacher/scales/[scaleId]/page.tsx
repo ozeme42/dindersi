@@ -758,6 +758,16 @@ export default function ScaleDetailPage() {
         ? `${course?.title || ''} - ${course?.className || ''} - ${branch}`.replace(/\s+-\s+-/g, ' - ')
         : (course?.title || 'Özel Ölçek');
 
+    const criteriaCount = (scale.type === 'checklist' || scale.type === 'points') ? (scale.columns?.length || 0) : 2;
+    const isVeryDensePrint = criteriaCount > 16;
+    const isMediumDensePrint = criteriaCount > 8 && criteriaCount <= 16;
+    const printFontPt = isVeryDensePrint ? '6.5pt' : isMediumDensePrint ? '8pt' : '9.5pt';
+    const printArabicPt = isVeryDensePrint ? '9.5pt' : isMediumDensePrint ? '11pt' : '13pt';
+    const printCellPad = isVeryDensePrint ? '2px 1.5px' : isMediumDensePrint ? '2.5px 2px' : '3px 4px';
+    const printNameWidth = isVeryDensePrint ? '14%' : '18%';
+    const printScoreWidth = isVeryDensePrint ? '4.5%' : '5.5%';
+    const printNoteWidth = isVeryDensePrint ? '9%' : '12%';
+
     return (
         <TeacherShell
             title={scaleTitleClean}
@@ -806,31 +816,81 @@ export default function ScaleDetailPage() {
                 </div>
             }
         >
-            {/* SAF TABLO YAZDIRMA CSS'İ */}
+            {/* SAF TABLO YAZDIRMA CSS'İ (A4 YATAY TAM SIĞDIRMA) */}
             <style media="print">{`
-                @page { size: portrait; margin: 10mm; }
-                body { background: white !important; color: black !important; }
-                header, nav, .print-hide { display: none !important; }
-                .print-show { display: block !important; color: black !important; text-align: center; }
-                span.print-show { display: inline-block !important; }
-                .min-h-screen, .max-w-\\[98\\%\\] { padding: 0 !important; margin: 0 !important; max-width: 100% !important; min-height: auto !important; background: transparent !important; }
-                .card-wrapper { border: none !important; box-shadow: none !important; border-radius: 0 !important; background: transparent !important; margin: 0 !important; padding: 0 !important; }
-                .table-wrapper { overflow: visible !important; max-height: none !important; background: transparent !important; }
-                table { width: 100% !important; border-collapse: collapse !important; border: 1px solid black !important; margin: 0 !important; }
-                th, td { 
+                @page { size: A4 landscape; margin: 6mm; }
+                html, body { background: white !important; color: black !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
+                header, nav, aside, .print-hide { display: none !important; }
+                .print-show { display: block !important; color: black !important; text-align: left !important; }
+                span.print-show { display: inline-block !important; text-align: center !important; }
+                .min-h-screen, main, [class*="max-w-"] { padding: 0 !important; margin: 0 !important; max-width: 100% !important; width: 100% !important; min-height: auto !important; background: transparent !important; }
+                .card-wrapper { border: none !important; box-shadow: none !important; border-radius: 0 !important; background: transparent !important; margin: 0 !important; padding: 0 !important; width: 100% !important; overflow: visible !important; }
+                .table-wrapper { overflow: visible !important; max-height: none !important; width: 100% !important; background: transparent !important; }
+                h2.print-show { font-size: 11pt !important; margin: 0 0 4px 0 !important; line-height: 1.2 !important; }
+                table.scale-print-table { width: 100% !important; max-width: 100% !important; table-layout: fixed !important; border-collapse: collapse !important; border: 1px solid black !important; margin: 0 !important; }
+                table.scale-print-table thead { display: table-header-group !important; }
+                table.scale-print-table tr { page-break-inside: avoid !important; break-inside: avoid !important; }
+                table.scale-print-table th,
+                table.scale-print-table td { 
+                    min-width: 0 !important;
+                    max-width: none !important;
+                    width: auto !important;
                     border: 1px solid black !important; 
-                    padding: 4px !important; 
+                    padding: ${printCellPad} !important; 
                     color: black !important; 
                     background: transparent !important; 
-                    font-size: 12pt !important; 
+                    font-size: ${printFontPt} !important; 
+                    line-height: 1.15 !important;
                     position: static !important;
                     text-align: center !important;
+                    vertical-align: middle !important;
+                    white-space: normal !important;
+                    overflow-wrap: anywhere !important;
+                    word-break: break-word !important;
                 }
-                th:first-child, td:first-child { text-align: left !important; }
-                th { font-weight: bold !important; }
-                input { border: none !important; background: transparent !important; color: black !important; text-align: center !important; font-size: 12pt !important; font-weight: normal !important; padding: 0 !important; width: 100% !important; }
-                input::placeholder { color: transparent !important; }
-                td input[type="text"] { text-align: left !important; }
+                table.scale-print-table th.scale-name-col,
+                table.scale-print-table td.scale-name-col { width: ${printNameWidth} !important; text-align: left !important; }
+                table.scale-print-table th.scale-score-col,
+                table.scale-print-table td.scale-score-col { width: ${printScoreWidth} !important; }
+                table.scale-print-table th.scale-note-col,
+                table.scale-print-table td.scale-note-col { width: ${printNoteWidth} !important; text-align: left !important; }
+                table.scale-print-table th.scale-tally-col,
+                table.scale-print-table td.scale-tally-col { width: 7% !important; }
+                table.scale-print-table th { font-weight: bold !important; }
+                table.scale-print-table th span {
+                    white-space: normal !important;
+                    word-break: break-word !important;
+                    overflow-wrap: anywhere !important;
+                    font-size: inherit !important;
+                    line-height: 1.1 !important;
+                }
+                table.scale-print-table th span.scale-arabic-col-label {
+                    font-size: ${printArabicPt} !important;
+                    line-height: 1.15 !important;
+                }
+                table.scale-print-table .print-name-text {
+                    white-space: normal !important;
+                    overflow: visible !important;
+                    text-overflow: clip !important;
+                    font-size: ${printFontPt} !important;
+                    line-height: 1.15 !important;
+                    display: block !important;
+                }
+                table.scale-print-table .print-score-text,
+                table.scale-print-table .print-text-black {
+                    font-size: ${printFontPt} !important;
+                    line-height: 1.1 !important;
+                    color: #000 !important;
+                }
+                table.scale-print-table .print-wrapper {
+                    border: none !important;
+                    background: transparent !important;
+                    padding: 0 !important;
+                    gap: 0 !important;
+                }
+                table.scale-print-table input { border: none !important; background: transparent !important; color: black !important; text-align: center !important; font-size: ${printFontPt} !important; font-weight: normal !important; padding: 0 !important; margin: 0 !important; width: 100% !important; min-width: 0 !important; height: auto !important; }
+                table.scale-print-table input::placeholder { color: transparent !important; }
+                table.scale-print-table td input[type="text"] { text-align: left !important; }
                 * { box-shadow: none !important; text-shadow: none !important; border-radius: 0 !important; }
             `}</style>
 
@@ -948,10 +1008,10 @@ export default function ScaleDetailPage() {
                             <h2 className="print-show text-2xl font-bold mb-4 text-left">{scaleTitleClean} - {scaleSubtitle}</h2>
 
                             {filteredStudents.length > 0 ? (
-                                <table className="w-full border-separate border-spacing-0 text-left">
+                                <table className="w-full border-separate border-spacing-0 text-left scale-print-table">
                                     <thead>
                                         <tr>
-                                            <th className="sticky top-0 left-0 z-[60] bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 border-b border-r border-slate-200 min-w-[200px]">
+                                            <th className="scale-name-col sticky top-0 left-0 z-[60] bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 border-b border-r border-slate-200 min-w-[200px]">
                                                 Öğrenci
                                             </th>
                                             
@@ -960,7 +1020,7 @@ export default function ScaleDetailPage() {
                                                     const isColArabic = isArabicText(col.name);
                                                     return (
                                                         <th key={col.id} className={cn(
-                                                            "sticky top-0 z-[50] bg-slate-100 text-center text-slate-700 font-medium px-2 py-2 border-b border-r border-slate-200 group/th",
+                                                            "scale-crit-col sticky top-0 z-[50] bg-slate-100 text-center text-slate-700 font-medium px-2 py-2 border-b border-r border-slate-200 group/th",
                                                             isColArabic ? "min-w-[70px] w-24" : "min-w-[90px] w-28"
                                                         )}>
                                                             <div className="flex flex-col items-center justify-center gap-1">
@@ -968,7 +1028,7 @@ export default function ScaleDetailPage() {
                                                                     "inline-block whitespace-nowrap font-bold",
                                                                     isColArabic
                                                                         ? cn(
-                                                                            "font-serif text-slate-900 leading-none",
+                                                                            "scale-arabic-col-label font-serif text-slate-900 leading-none",
                                                                             headerZoom === 'huge' ? "text-3xl py-1" : headerZoom === 'large' ? "text-2xl py-0.5" : "text-xl"
                                                                           )
                                                                         : cn(
@@ -1016,18 +1076,18 @@ export default function ScaleDetailPage() {
                                             
                                             {scale.type === 'tally' && (
                                                 <>
-                                                    <th className="sticky top-0 z-[50] bg-slate-100 text-center text-emerald-700 px-2 py-2 text-sm border-b border-r border-slate-200 w-20">ARTI +</th>
-                                                    <th className="sticky top-0 z-[50] bg-slate-100 text-center text-rose-700 px-2 py-2 text-sm border-b border-r border-slate-200 w-20">EKSİ -</th>
+                                                    <th className="scale-tally-col sticky top-0 z-[50] bg-slate-100 text-center text-emerald-700 px-2 py-2 text-sm border-b border-r border-slate-200 w-20">ARTI +</th>
+                                                    <th className="scale-tally-col sticky top-0 z-[50] bg-slate-100 text-center text-rose-700 px-2 py-2 text-sm border-b border-r border-slate-200 w-20">EKSİ -</th>
                                                 </>
                                             )}
 
-                                            <th className="sticky top-0 z-[50] bg-slate-100 text-center text-emerald-700 font-black px-2 py-2 text-sm border-b border-r border-slate-200 w-20">
+                                            <th className="scale-score-col sticky top-0 z-[50] bg-slate-100 text-center text-emerald-700 font-black px-2 py-2 text-sm border-b border-r border-slate-200 w-20">
                                                 {scale.type === 'points' ? 'OTURUM' : scale.type === 'tally' ? 'NET' : 'BAŞARI'}
                                             </th>
-                                            <th className="sticky top-0 z-[50] bg-slate-100 text-center text-indigo-700 font-black px-2 py-2 text-sm border-b border-r border-slate-200 w-20">
+                                            <th className="scale-score-col sticky top-0 z-[50] bg-slate-100 text-center text-indigo-700 font-black px-2 py-2 text-sm border-b border-r border-slate-200 w-20">
                                                 GENEL
                                             </th>
-                                            <th className="sticky top-0 z-[50] bg-slate-100 text-slate-700 px-4 py-2 text-sm border-b border-slate-200 min-w-[200px]">
+                                            <th className="scale-note-col sticky top-0 z-[50] bg-slate-100 text-slate-700 px-4 py-2 text-sm border-b border-slate-200 min-w-[200px]">
                                                 Notlar
                                             </th>
                                         </tr>
@@ -1062,11 +1122,11 @@ export default function ScaleDetailPage() {
                                             return (
                                                 <tr key={student.uid} className="hover:bg-slate-50/80 transition-colors group">
                                                     
-                                                    <td className="sticky left-0 z-[40] bg-white border-b border-r border-slate-200 px-4 py-2 group-hover:bg-slate-50 transition-colors">
+                                                    <td className="scale-name-col sticky left-0 z-[40] bg-white border-b border-r border-slate-200 px-4 py-2 group-hover:bg-slate-50 transition-colors">
                                                         <div className="flex items-center gap-3">
                                                             <UserAvatar user={student} className="h-9 w-9 border border-slate-200 print-hide" />
                                                             <div className="flex flex-col min-w-0">
-                                                                <span className="font-bold text-sm sm:text-base text-slate-900 truncate print-text-black">{student.displayName}</span>
+                                                                <span className="font-bold text-sm sm:text-base text-slate-900 truncate print-text-black print-name-text">{student.displayName}</span>
                                                                 <div className="flex items-center gap-2 mt-0.5 print-hide">
                                                                     <span className="text-[10px] text-slate-500 font-mono">{student.class}</span>
                                                                     {studentAvg !== null && (
@@ -1124,23 +1184,23 @@ export default function ScaleDetailPage() {
                                                         </>
                                                     )}
                                                     
-                                                    <td className="text-center p-2 bg-slate-50/70 border-b border-r border-slate-200 font-bold">
+                                                    <td className="scale-score-col text-center p-2 bg-slate-50/70 border-b border-r border-slate-200 font-bold">
                                                         {scale.type === 'points' ? (
-                                                            <span className="text-xl font-black text-indigo-600">{currentSessionTotal}</span>
+                                                            <span className="text-xl font-black text-indigo-600 print-score-text">{currentSessionTotal}</span>
                                                         ) : scale.type === 'checklist' ? (
-                                                            <span className={cn("text-base font-black", currentSessionChecklistPct !== null ? "text-emerald-600" : "text-slate-400")}>
+                                                            <span className={cn("text-base font-black print-score-text", currentSessionChecklistPct !== null ? "text-emerald-600" : "text-slate-400")}>
                                                                 {currentSessionChecklistPct !== null ? `%${currentSessionChecklistPct}` : '-'}
                                                             </span>
                                                         ) : (
-                                                            <span className={cn("text-lg font-black", (currentTallyNet ?? 0) >= 0 ? "text-emerald-600" : "text-rose-600")}>
+                                                            <span className={cn("text-lg font-black print-score-text", (currentTallyNet ?? 0) >= 0 ? "text-emerald-600" : "text-rose-600")}>
                                                                 {currentTallyNet !== null && (sessionData.plus || sessionData.minus) ? (currentTallyNet > 0 ? `+${currentTallyNet}` : currentTallyNet) : '-'}
                                                             </span>
                                                         )}
                                                     </td>
                                                     
-                                                    <td className="text-center p-2 bg-slate-50/90 border-b border-r border-slate-200">
+                                                    <td className="scale-score-col text-center p-2 bg-slate-50/90 border-b border-r border-slate-200">
                                                         <div className="flex flex-col items-center">
-                                                            <span className={cn("text-xl font-black transition-colors", studentAvg !== null ? "text-indigo-600" : "text-slate-400")}>
+                                                            <span className={cn("text-xl font-black transition-colors print-score-text", studentAvg !== null ? "text-indigo-600" : "text-slate-400")}>
                                                                 {studentAvg !== null ? `${studentAvg}${scale.type !== 'points' ? '%' : ''}` : "-"}
                                                             </span>
                                                             {studentAvg !== null && scale.type !== 'points' && (
@@ -1151,7 +1211,7 @@ export default function ScaleDetailPage() {
                                                         </div>
                                                     </td>
                                                     
-                                                    <td className="p-2 border-b border-slate-200">
+                                                    <td className="scale-note-col p-2 border-b border-slate-200">
                                                         <Input 
                                                             type="text" 
                                                             placeholder="Gözlem ve Notlar..." 
