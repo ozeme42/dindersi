@@ -2,6 +2,7 @@
 
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
+import { splitTurkishClozeLines } from '@/lib/utils';
 import type { ClozeBlankItem } from '@/lib/types';
 
 export type ExtractClozeParagraphInput = {
@@ -113,20 +114,8 @@ SADECE aşağıdaki JSON formatında yanıt ver:
 
     const parsed = JSON.parse(cleaned);
 
-    let paragraphWithBlanks = String(parsed?.paragraphWithBlanks || '').replace(/\r\n/g, '\n').trim();
-    if (paragraphWithBlanks && !paragraphWithBlanks.includes('\n')) {
-      paragraphWithBlanks = paragraphWithBlanks
-        .split(/(?<=[.!?])\s+(?=[^\s])/)
-        .map(s => s.trim())
-        .filter(Boolean)
-        .join('\n');
-    } else if (paragraphWithBlanks) {
-      paragraphWithBlanks = paragraphWithBlanks
-        .split('\n')
-        .map(line => line.replace(/^\s*\d+[\.\)\-:]\s+/, '').trim())
-        .filter(Boolean)
-        .join('\n');
-    }
+    const rawParagraph = String(parsed?.paragraphWithBlanks || '').trim();
+    const paragraphWithBlanks = splitTurkishClozeLines(rawParagraph).join('\n');
     const rawBlanks = Array.isArray(parsed?.blanks) ? parsed.blanks : [];
     const rawDistractors = Array.isArray(parsed?.distractors) ? parsed.distractors : [];
 

@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { cn } from '@/lib/utils';
+import { cn, splitTurkishClozeLines } from '@/lib/utils';
 import { playSound } from '@/lib/audio-service';
 import type { ClozeParagraphStep, ClozeBlankItem } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
@@ -117,24 +117,9 @@ export function ClozeParagraphPlayer({
     const paragraphText = step.paragraphWithBlanks || 
         'İslam dininde [1], zengin Müslümanların yılda bir kez yerine getirmesi gereken önemli bir ibadettir.\nBu ibadet dinen [2] hükmünde olup toplumsal dayanışmayı güçlendirir.\nKişinin bu ibadetle yükümlü olması için [3] miktarı mala sahip olması şarttır.';
 
-    // Paragrafı veya satırları numaralı cümle satırlarına ayır (eski tek paragraf kayıtları da otomatik satır satır olur)
+    // Paragrafı veya satırları numaralı cümle satırlarına ayır (kısaltmaları bölmeden ve aynı satırdaki birden çok boşluklu cümleyi ayırarak)
     const sentenceLines = useMemo(() => {
-        const normalized = paragraphText.replace(/\r\n/g, '\n').trim();
-        let lines = normalized
-            .split('\n')
-            .map(line => line.replace(/^\s*\d+[\.\)\-:]\s+/, '').trim())
-            .filter(Boolean);
-
-        if (lines.length <= 1 && normalized) {
-            const sentenceSplit = normalized
-                .split(/(?<=[.!?])\s+(?=[^\s])/)
-                .map(s => s.replace(/^\s*\d+[\.\)\-:]\s+/, '').trim())
-                .filter(Boolean);
-            if (sentenceSplit.length > 1) {
-                lines = sentenceSplit;
-            }
-        }
-        return lines;
+        return splitTurkishClozeLines(paragraphText);
     }, [paragraphText]);
 
     // Kelime havuzunu karıştır ve renklendir

@@ -233,3 +233,115 @@ export function cleanQuestionText(text: string | null | undefined, topicTitle?: 
 
   return cleaned;
 }
+
+const TURKISH_ABBREVIATIONS = new Set([
+  'hz', 'dr', 'prof', 'doç', 'yrd', 'av', 'alb', 'bnb', 'yzb', 'öğr', 'gör', 'arş', 'uzm', 'müh',
+  'vb', 'vd', 'vs', 'bkz', 'örn', 'ör', 'yy', 'sf', 'ss', 'mad', 'no', 'krş', 'çev', 'haz', 'der',
+  'sav', 's.a.v', 'as', 'a.s', 'ra', 'r.a', 'cc', 'c.c', 'ks', 'k.s', 'r.anh', 'r.anha',
+  'mö', 'm.ö', 'ms', 'm.s', 'c', 's', 'b', 'öl', 'ö', 'd', 'v', 'st', 'mah', 'cad', 'sok', 'apt',
+]);
+
+function stripLeadingListPrefix(line: string): string {
+  return line.replace(/^\s*\d+[\.\)\-:]\s+/, '').trim();
+}
+
+/**
+ * Türkçe noktalama kurallarına ve dinî/akademik kısaltmalara (Hz., s.a.v., a.s., vb., dr. vb.)
+ * saygı duyarak bir metni cümlelere ayırır.
+ */
+export function splitTurkishSentences(line: string): string[] {
+  const input = line.trim();
+  if (!input) return [];
+
+  const sentences: string[] = [];
+  let start = 0;
+  let parenDepth = 0;
+
+  for (let i = 0; i < input.length; i++) {
+    const ch = input[i];
+    if (ch === '(') {
+      parenDepth++;
+      continue;
+    }
+    if (ch === ')') {
+      if (parenDepth > 0) parenDepth--;
+      continue;
+    }
+
+    if (ch !== '.' && ch !== '!' && ch !== '?') continue;
+    // Üç nokta veya ardışık nokta (örn. ...) ortasında bölme
+    if (ch === '.' && (input[i - 1] === '.' || input[i + 1] === '.')) continue;
+    // Parantez içi ifadelerde (bkz. ..., s.a.v. vb.) bölme
+    if (parenDepth > 0) continue;
+
+    // Noktalamadan hemen sonra en az 1 boşluk olmalı
+    let wsEnd = i + 1;
+    while (wsEnd < input.length && /\s/.test(input[wsEnd])) wsEnd++;
+    if (wsEnd === i + 1 || wsEnd >= input.length) continue;
+
+    const nextChar = input[wsEnd];
+    // Küçük harfle devam ediyorsa cümle sınırı değildir
+    if (/^[a-zçğıöşü]$/.test(nextChar)) continue;
+
+    if (ch === '.') {
+      // Noktanın hemen solundaki kelime/kısaltma parçasını çıkar
+      let tokStart = i - 1;
+      while (tokStart >= start && /[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû0-9.]/.test(input[tokStart])) {
+        tokStart--;
+      }
+      const token = input.slice(tokStart + 1, i);
+      const tokenLower = token.toLocaleLowerCase('tr-TR');
+
+      if (
+        TURKISH_ABBREVIATIONS.has(tokenLower) ||
+        /^[a-zçğıöşü]{1,3}(\.[a-zçğıöşü]{1,4})+$/i.test(tokenLower) ||
+        /^[A-ZÇĞİÖŞÜ]$/.test(token) ||
+        /^\d{1,2}$/.test(token)
+      ) {
+        continue;
+      }
+    }
+
+    const piece = input.slice(start, i + 1).trim();
+    if (piece) sentences.push(piece);
+    start = wsEnd;
+    i = wsEnd - 1;
+  }
+
+  const tail = input.slice(start).trim();
+  if (tail) sentences.push(tail);
+  return sentences.length > 0 ? sentences : [input];
+}
+
+/**
+ * Boşluk doldurma paragraflarını satırlara böler:
+ * - Satır sonlarını (\n, \r\n, \u2028, \u2029) korur.
+ * - Aynı satırda birden fazla [n] boşluğu varsa veya tüm metin tek satırsa,
+ *   Hz. / s.a.v. / vb. kısaltmaları bölmeden gerçek cümle sonlarından ayırır.
+ */
+export function splitTurkishClozeLines(text: string): string[] {
+  const normalized = (text || '').replace(/\r\n|\r|\u2028|\u2029/g, '\n').trim();
+  if (!normalized) return [];
+
+  const rawLines = normalized
+    .split('\n')
+    .map(stripLeadingListPrefix)
+    .filter(Boolean);
+
+  const result: string[] = [];
+  for (const rawLine of rawLines) {
+    const slotCount = (rawLine.match(/\[\d+\]/g) || []).length;
+    if (rawLines.length <= 1 || slotCount >= 2) {
+      const split = splitTurkishSentences(rawLine)
+        .map(stripLeadingListPrefix)
+        .filter(Boolean);
+      if (split.length > 1) {
+        result.push(...split);
+        continue;
+      }
+    }
+    result.push(rawLine);
+  }
+
+  return result;
+}
