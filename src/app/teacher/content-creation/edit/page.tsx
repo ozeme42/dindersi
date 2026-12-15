@@ -3,12 +3,12 @@
 import { Suspense, useState, useEffect } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { db } from '@/lib/firebase';
-import { doc, getDoc } from 'firebase/firestore';
+import { doc, getDoc, getDocFromServer } from 'firebase/firestore';
 import type { LessonStep, Topic } from '@/lib/types';
 import { Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { updateTopicContent } from './actions';
-import { setCachedSteps } from '@/lib/lesson-cache';
+import { setCachedSteps, setCachedTeacherSteps } from '@/lib/lesson-cache';
 import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
 import { TopicEditor, type DraggableLessonStep } from './topic-editor';
@@ -56,7 +56,7 @@ function TopicEditorWrapper() {
         const load = async () => {
             try {
                 const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                const topicSnap = await getDoc(topicRef);
+                const topicSnap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
                 if (isMounted) {
                     if (topicSnap.exists()) {
                         const topicData = { id: topicSnap.id, ...topicSnap.data() } as Topic;
@@ -113,6 +113,7 @@ function TopicEditorWrapper() {
             const result = await updateTopicContent({ courseId, unitId, topicId, steps: stepsToSave, sourceText, htmlContent });
             if (result?.success) {
                 setCachedSteps(topicId, stepsToSave as any);
+                setCachedTeacherSteps(topicId, stepsToSave as any);
                 invalidateClientCurriculumVersion();
                 setSavedSnapshot(serializeState(steps, sourceText, htmlContent));
                 toast({ title: "Başarılı", description: "Ders akışı başarıyla kaydedildi." });

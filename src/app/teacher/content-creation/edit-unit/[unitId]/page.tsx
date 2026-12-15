@@ -5,12 +5,12 @@
 import { Suspense, useState, useEffect, useCallback } from 'react';
 import { useSearchParams, useRouter, useParams } from 'next/navigation';
 import { db } from '@/lib/firebase';
-import { doc, getDoc } from 'firebase/firestore';
+import { doc, getDoc, getDocFromServer } from 'firebase/firestore';
 import type { Unit, LessonStep } from '@/lib/types';
 import { Loader2, FileText, RefreshCw } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { updateUnitContent, getUnitSourceText } from './actions';
-import { setCachedSteps } from '@/lib/lesson-cache';
+import { setCachedSteps, setCachedTeacherSteps } from '@/lib/lesson-cache';
 import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { TopicEditor } from '@/app/teacher/content-creation/edit/topic-editor'; 
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
@@ -76,7 +76,7 @@ function UnitFlowEditor() {
         setIsLoading(true);
         try {
             const unitRef = doc(db, 'courses', courseId, 'units', unitId);
-            const unitSnap = await getDoc(unitRef);
+            const unitSnap = await getDocFromServer(unitRef).catch(() => getDoc(unitRef));
 
             if (unitSnap.exists()) {
                 const unitData = { id: unitSnap.id, ...unitSnap.data() } as Unit;
@@ -180,6 +180,7 @@ function UnitFlowEditor() {
 
             if (result?.success) {
                 setCachedSteps(unitId, dataToSave.steps as any);
+                setCachedTeacherSteps(unitId, dataToSave.steps as any);
                 invalidateClientCurriculumVersion();
                 setUnit((prev) => prev ? { ...prev, ...dataToSave } : prev);
                 setSavedSnapshot(serializeUnitState(title, steps, sourceText, htmlContent));

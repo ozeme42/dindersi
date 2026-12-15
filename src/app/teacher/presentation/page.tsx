@@ -10,9 +10,9 @@ import {
     Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock,
     Crosshair, Flashlight, Clapperboard
 } from 'lucide-react';
-import { doc, getDoc, collection, query, orderBy, getDocs } from 'firebase/firestore';
+import { doc, getDoc, getDocFromServer, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
-import { getCachedSteps, setCachedSteps } from '@/lib/lesson-cache';
+import { getCachedSteps, setCachedSteps, getCachedTeacherSteps, setCachedTeacherSteps } from '@/lib/lesson-cache';
 import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
 import type { Topic, Unit, LessonStep } from '@/lib/types';
 import { LessonContentViewer, getStepTypeBadge } from '@/components/lesson-content-viewer';
@@ -780,178 +780,107 @@ function PresentationPageContent() {
             return;
         }
 
+        const isTeacherUser = user?.role === 'teacher' || user?.role === 'superadmin';
+        const filterStepsForRole = (rawSteps: LessonStep[]) =>
+            isTeacherUser ? rawSteps : rawSteps.filter((s: any) => s.isPublished ?? true);
+
         try {
             const targetId = topicId || unitId;
-            let contentRef = topicId 
+            const contentRef = topicId
                 ? doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId)
                 : doc(db, 'courses', courseId, 'units', unitId);
 
-            // 0. Check client cache first if topicId is specified
-            if (topicId) {
-                // Also fetch sourceText and live Firestore steps in background for cached topics
-                getDoc(contentRef).then(snap => {
-                    if (snap.exists()) {
-                        const data = snap.data();
-                        const txt = data?.sourceText || '';
-                        setSourceText(txt);
-                        setEditableSourceText(txt);
-
-                        if (Array.isArray(data?.steps) && data.steps.length > 0) {
-                            const liveSteps = data.steps;
-                            setCachedSteps(topicId, liveSteps);
-                            let freshFinal = liveSteps;
-                            if (user?.role !== 'teacher' && user?.role !== 'superadmin') {
-                                freshFinal = liveSteps.filter((s: any) => s.isPublished ?? true);
-                            }
-                            setContent(prev => prev ? { ...prev, steps: freshFinal, title: data.title || prev.title } : { id: topicId, title: data.title || topicName || 'Konu Sunumu', steps: freshFinal });
-                            setTotalStepsCount(freshFinal.length);
-                        }
-                    }
-                }).catch(() => {});
-
-                const cached = getCachedSteps(topicId);
-                if (cached && cached.length > 0) {
-                    let finalSteps = cached;
-                    if (user?.role !== 'teacher' && user?.role !== 'superadmin') {
-                        finalSteps = cached.filter((s: any) => s.isPublished ?? true);
-                    }
-                    setContent({ id: topicId, title: topicName || 'Konu Sunumu', steps: finalSteps });
-                    setTotalStepsCount(finalSteps.length);
-                    setIsLoading(false);
-
-                    // Stale-While-Revalidate: Arka planda statik dosyadaki yenilikleri kontrol et (0 Firestore read)
-                    setTimeout(async () => {
-                        try {
-                            const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`);
-                            if (flowRes.ok) {
-                                const freshSteps = await flowRes.json();
-                                if (Array.isArray(freshSteps) && freshSteps.length > 0) {
-                                    if (JSON.stringify(freshSteps) !== JSON.stringify(cached)) {
-                                        setCachedSteps(topicId, freshSteps);
-                                        let freshFinal = freshSteps;
-                                        if (user?.role !== 'teacher' && user?.role !== 'superadmin') {
-                                            freshFinal = freshSteps.filter((s: any) => s.isPublished ?? true);
-                                        }
-                                        setContent(prev => prev ? { ...prev, steps: freshFinal } : prev);
-                                        setTotalStepsCount(freshFinal.length);
-                                    }
-                                }
-                            }
-                        } catch (e) {}
-                    }, 60);
-
-                    return;
-                }
-            }
-
-            // 1. STATİK ÖNCELİK: /curriculum/flows/${targetId}.json (0ms, 0 Firestore reads)
             let steps: LessonStep[] = [];
             let loadedTitle = topicName || (topicId ? 'Konu Sunumu' : 'Ünite Sunumu');
             let loadedSourceText = '';
 
+            // 1. CANLI FIRESTORE ÖNCELİĞİ (Sunucudan güncel veri çek; yalnızca ağ yoksa yerel cache'e düşer)
             try {
-                const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${targetId}.json`);
+                const contentSnap = await getDocFromServer(contentRef).catch(() => getDoc(contentRef));
+                if (contentSnap.exists()) {
+                    const data = contentSnap.data();
+                    loadedSourceText = data.sourceText || '';
+                    setSourceText(loadedSourceText);
+                    setEditableSourceText(loadedSourceText);
+                    if (data.title) loadedTitle = data.title;
+                    if (Array.isArray(data.steps) && data.steps.length > 0) {
+                        steps = data.steps;
+                    }
+                    if (!topicId && steps.length === 0) {
+                        const topicsSnapshot = await getDocs(query(collection(db, `courses/${courseId}/units/${unitId}/topics`), orderBy("title")));
+                        steps = topicsSnapshot.docs.flatMap(d => (d.data().steps || []));
+                    }
+                }
+            } catch (firestoreErr) {
+                console.warn('Firestore live presentation load failed, falling back:', firestoreErr);
+            }
+
+            if (steps.length > 0) {
+                if (topicId) {
+                    setCachedSteps(topicId, steps);
+                    setCachedTeacherSteps(topicId, steps);
+                }
+                const finalSteps = filterStepsForRole(steps);
+                setContent({ id: targetId, title: loadedTitle, steps: finalSteps });
+                setTotalStepsCount(finalSteps.length);
+                return;
+            }
+
+            // 2. STATİK JSON YEDEĞİ (Firestore'da henüz akış yoksa veya çevrimdışı ise taze sürüm kontrolüyle çek)
+            try {
+                const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${targetId}.json`, undefined, true);
                 if (flowRes.ok) {
                     const staticSteps = await flowRes.json();
                     if (Array.isArray(staticSteps) && staticSteps.length > 0) {
                         steps = staticSteps;
-                        if (topicId) setCachedSteps(topicId, steps);
                     }
                 }
             } catch (e) {}
 
-            // 2. FIRESTORE FALLBACK (Statik dosya yoksa veya ünite genel akışıysa çalışır)
-            if (steps.length === 0) {
-                const contentSnap = await getDoc(contentRef);
-                if (contentSnap.exists()) {
-                    const data = contentSnap.data();
-                    loadedSourceText = data.sourceText || '';
-                    steps = data.steps || [];
-                    if (data.title) loadedTitle = data.title;
-
-                    if (!topicId && steps.length === 0) {
-                        const topicsSnapshot = await getDocs(query(collection(db, `courses/${courseId}/units/${unitId}/topics`), orderBy("title")));
-                        steps = topicsSnapshot.docs.flatMap(doc => (doc.data().steps || []));
-                    }
-                    if (topicId && steps.length > 0) {
-                        setCachedSteps(topicId, steps);
-                    }
-                }
-            } else {
-                // Statik dosya bulunduysa hem sourceText'i hem de güncel Firestore adımlarını arka planda kontrol et (Stale-While-Revalidate)
-                getDoc(contentRef).then(snap => {
-                    if (snap.exists()) {
-                        const data = snap.data();
-                        if (data?.sourceText) {
-                            const txt = data.sourceText;
-                            setSourceText(txt);
-                            setEditableSourceText(txt);
-                        }
-                        if (Array.isArray(data?.steps) && data.steps.length > 0) {
-                            const liveSteps = data.steps;
-                            if (JSON.stringify(liveSteps) !== JSON.stringify(steps)) {
-                                if (topicId) setCachedSteps(topicId, liveSteps);
-                                let freshFinal = liveSteps;
-                                if (user?.role !== 'teacher' && user?.role !== 'superadmin') {
-                                    freshFinal = liveSteps.filter((s: any) => s.isPublished ?? true);
-                                }
-                                setContent(prev => prev ? { ...prev, steps: freshFinal, title: data.title || prev.title } : { id: targetId, title: data.title || loadedTitle, steps: freshFinal });
-                                setTotalStepsCount(freshFinal.length);
-                            }
-                        }
-                    }
-                }).catch(() => {});
-            }
-
+            // 3. BAŞLIK VE ÇEVRİMDIŞI ÖNBELLEK YEDEĞİ
             if (steps.length > 0) {
-                let finalSteps = steps;
-                if (user?.role !== 'teacher' && user?.role !== 'superadmin') {
-                    finalSteps = steps.filter((s: any) => s.isPublished ?? true);
-                }
-                setContent({ id: targetId, title: loadedTitle, steps: finalSteps });
-                setTotalStepsCount(finalSteps.length);
-            } else {
-                // Fallback: Static Manifest & Flow JSON
-                try {
-                    const targetId = topicId || unitId;
-                    let foundTitle = topicId ? 'Konu Sunumu' : 'Ünite Sunumu';
+                if (loadedTitle === 'Konu Sunumu' || loadedTitle === 'Ünite Sunumu') {
                     try {
-                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
+                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json', undefined, true);
                         if (mRes.ok) {
                             const manifest = await mRes.json();
                             for (const g of manifest.classGroups || []) {
                                 for (const c of g.courses || []) {
                                     for (const u of c.units || []) {
-                                        if (u.id === targetId) foundTitle = u.title;
+                                        if (u.id === targetId) loadedTitle = u.title;
                                         for (const t of u.topics || []) {
-                                            if (t.id === targetId) { foundTitle = t.title; break; }
+                                            if (t.id === targetId) { loadedTitle = t.title; break; }
                                         }
                                     }
                                 }
                             }
                         }
                     } catch (mErr) {}
+                }
+                if (topicId) {
+                    setCachedSteps(topicId, steps);
+                    setCachedTeacherSteps(topicId, steps);
+                }
+                const finalSteps = filterStepsForRole(steps);
+                setContent({ id: targetId, title: loadedTitle, steps: finalSteps });
+                setTotalStepsCount(finalSteps.length);
+                return;
+            }
 
-                    const flowRes = await fetchCurriculumFresh(`/curriculum/flows/${targetId}.json`);
-                    if (flowRes.ok) {
-                        const staticSteps = await flowRes.json();
-                        if (staticSteps.length > 0) {
-                            let finalSteps = staticSteps;
-                            if (user?.role !== 'teacher' && user?.role !== 'superadmin') {
-                                finalSteps = staticSteps.filter((s: any) => s.isPublished ?? true);
-                            }
-                            setContent({ id: targetId, title: foundTitle, steps: finalSteps });
-                            setTotalStepsCount(finalSteps.length);
-                        }
-                    }
-                } catch (fallbackErr) {}
+            if (topicId) {
+                const offlineCached = isTeacherUser ? getCachedTeacherSteps(topicId) : getCachedSteps(topicId);
+                if (offlineCached && offlineCached.length > 0) {
+                    const finalSteps = filterStepsForRole(offlineCached);
+                    setContent({ id: targetId, title: loadedTitle, steps: finalSteps });
+                    setTotalStepsCount(finalSteps.length);
+                }
             }
         } catch (error) {
             console.error("Error fetching content for presentation:", error);
         } finally {
             setIsLoading(false);
         }
-    }, [courseId, unitId, topicId, user]);
+    }, [courseId, unitId, topicId, topicName, user?.role]);
 
     useEffect(() => {
         fetchContent();

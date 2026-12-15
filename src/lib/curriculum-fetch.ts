@@ -6,7 +6,7 @@
  * appends `?v=<version>`, and lets the browser cache unchanged JSON/HTML locally with 0 repeated traffic.
  */
 
-const VERSION_COOLDOWN_MS = 30_000;
+const VERSION_COOLDOWN_MS = 5_000;
 const SESSION_KEY = 'dd_curriculum_ver_v1';
 
 let memVersion: number | null = null;
@@ -73,12 +73,12 @@ export async function getClientCurriculumVersion(forceCheck: boolean = false): P
     return inflightPromise;
 }
 
-export async function fetchCurriculumFresh(path: string, init?: RequestInit): Promise<Response> {
+export async function fetchCurriculumFresh(path: string, init?: RequestInit, forceCheck: boolean = false): Promise<Response> {
     const normalized = path.startsWith('/') ? path : `/${path}`;
-    const version = await getClientCurriculumVersion();
+    const version = await getClientCurriculumVersion(forceCheck);
     const separator = normalized.includes('?') ? '&' : '?';
     return fetch(`${normalized}${separator}v=${version}`, {
-        cache: 'default',
+        cache: forceCheck ? 'no-store' : 'default',
         ...init,
     });
 }

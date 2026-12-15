@@ -155,8 +155,24 @@ export function setCachedSteps(
   setCachedData<LessonStep[]>(`flow_${topicId}`, cleanSteps, ttlMs);
 }
 
+export function getCachedTeacherSteps(topicId: string): LessonStep[] | null {
+  const steps = getCachedData<LessonStep[]>(`teacher_flow_${topicId}`);
+  if (!steps || !Array.isArray(steps)) return null;
+  return steps;
+}
+
+export function setCachedTeacherSteps(
+  topicId: string,
+  steps: LessonStep[],
+  ttlMs: number = DEFAULT_TTL_MS
+): void {
+  if (!steps || !Array.isArray(steps)) return;
+  setCachedData<LessonStep[]>(`teacher_flow_${topicId}`, steps, ttlMs);
+}
+
 export function invalidateCachedSteps(topicId: string): void {
   invalidateCachedData(`flow_${topicId}`);
+  invalidateCachedData(`teacher_flow_${topicId}`);
 }
 
 // ═════════ CLEANUP & UTILITIES ═════════

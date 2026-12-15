@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useToast } from "@/hooks/use-toast";
 import { FullscreenToggle } from "@/components/fullscreen-toggle";
-import { doc, getDoc, getDocs, collection, onSnapshot, writeBatch, serverTimestamp, increment, query, orderBy, arrayUnion } from "firebase/firestore";
+import { doc, getDoc, getDocFromServer, getDocs, collection, onSnapshot, writeBatch, serverTimestamp, increment, query, orderBy, arrayUnion } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { CourseSidebar } from "@/components/course-sidebar";
 import { getCachedSteps, setCachedSteps, isGameStep } from "@/lib/lesson-cache";
@@ -92,73 +92,30 @@ function PageContent() {
     }, []);
 
     const fetchStepsForContent = async (contentId: string, unitId?: string): Promise<LessonStep[]> => {
-        // 0. Check client-side memory/localStorage cache (0ms latency, 0 database reads)
-        const cached = getCachedSteps(contentId);
-        if (cached && cached.length > 0) {
-            // Stale-While-Revalidate: Arka planda statik dosya ve Firestore güncellemelerini kontrol et
-            setTimeout(async () => {
-                try {
-                    let freshSteps: LessonStep[] | null = null;
-                    const res = await fetchCurriculumFresh(`/curriculum/flows/${contentId}.json`);
-                    if (res.ok) {
-                        const json = await res.json();
-                        if (Array.isArray(json) && json.length > 0) freshSteps = json;
-                    }
+        const targetUnitId = unitId || unitIdFromUrl;
 
-                    const targetUnitId = unitId || unitIdFromUrl;
-                    if (courseId && targetUnitId) {
-                        try {
-                            const snap = await getDoc(doc(db, 'courses', courseId, 'units', targetUnitId, 'topics', contentId));
-                            if (snap.exists() && Array.isArray(snap.data()?.steps) && snap.data().steps.length > 0) {
-                                freshSteps = snap.data().steps;
-                            }
-                        } catch (e) {}
-                    }
-
-                    if (freshSteps && Array.isArray(freshSteps) && freshSteps.length > 0) {
-                        if (JSON.stringify(freshSteps) !== JSON.stringify(cached)) {
-                            setCachedSteps(contentId, freshSteps);
-                            setActiveContent(curr => {
-                                if (curr && curr.id === contentId) {
-                                    return { ...curr, steps: filterPublishedSteps(freshSteps!) };
-                                }
-                                return curr;
-                            });
-                        }
-                    }
-                } catch (e) {}
-            }, 60);
-
-            return filterPublishedSteps(cached);
+        // 1. CANLI FIRESTORE ÖNCELİĞİ (Sunucudan güncel adımları al; her açılışta son sürüm gelir)
+        try {
+            if (courseId && targetUnitId) {
+                const topicRef = doc(db, 'courses', courseId, 'units', targetUnitId, 'topics', contentId);
+                const topicSnap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
+                if (topicSnap.exists() && Array.isArray(topicSnap.data()?.steps) && topicSnap.data().steps.length > 0) {
+                    const liveSteps = topicSnap.data().steps;
+                    setCachedSteps(contentId, liveSteps);
+                    return filterPublishedSteps(liveSteps);
+                }
+            }
+        } catch (e) {
+            console.warn(`Firestore check for steps ${contentId} failed:`, e);
         }
 
-        // 1. STATİK ÖNCELİK: /curriculum/flows/${contentId}.json (0ms, 0 Firestore reads)
+        // 2. STATİK JSON YEDEĞİ (Firestore'da kayıt yoksa taze sürüm kontrolüyle çek)
         try {
-            const res = await fetchCurriculumFresh(`/curriculum/flows/${contentId}.json`);
+            const res = await fetchCurriculumFresh(`/curriculum/flows/${contentId}.json`, undefined, true);
             if (res.ok) {
                 const steps = await res.json();
                 if (Array.isArray(steps) && steps.length > 0) {
                     setCachedSteps(contentId, steps);
-
-                    // Arka planda Firestore kontrolü (özellikle canlıda yeni güncellenen konular için)
-                    const targetUnitId = unitId || unitIdFromUrl;
-                    if (courseId && targetUnitId) {
-                        getDoc(doc(db, 'courses', courseId, 'units', targetUnitId, 'topics', contentId)).then(snap => {
-                            if (snap.exists()) {
-                                const liveSteps = snap.data()?.steps;
-                                if (Array.isArray(liveSteps) && liveSteps.length > 0 && JSON.stringify(liveSteps) !== JSON.stringify(steps)) {
-                                    setCachedSteps(contentId, liveSteps);
-                                    setActiveContent(curr => {
-                                        if (curr && curr.id === contentId) {
-                                            return { ...curr, steps: filterPublishedSteps(liveSteps) };
-                                        }
-                                        return curr;
-                                    });
-                                }
-                            }
-                        }).catch(() => {});
-                    }
-
                     return filterPublishedSteps(steps);
                 }
             }
@@ -166,20 +123,10 @@ function PageContent() {
             console.warn(`Could not fetch static flow for ${contentId}:`, e);
         }
 
-        // 2. FIRESTORE FALLBACK (Sadece statik dosya bulunamazsa çalışır)
-        try {
-            const targetUnitId = unitId || unitIdFromUrl;
-            if (courseId && targetUnitId) {
-                const topicRef = doc(db, 'courses', courseId, 'units', targetUnitId, 'topics', contentId);
-                const topicSnap = await getDoc(topicRef);
-                if (topicSnap.exists() && Array.isArray(topicSnap.data()?.steps) && topicSnap.data().steps.length > 0) {
-                    const steps = topicSnap.data().steps;
-                    setCachedSteps(contentId, steps);
-                    return filterPublishedSteps(steps);
-                }
-            }
-        } catch (e) {
-            console.warn(`Firestore check for steps ${contentId} failed:`, e);
+        // 3. ÇEVRİMDIŞI ÖNBELLEK YEDEĞİ
+        const cached = getCachedSteps(contentId);
+        if (cached && cached.length > 0) {
+            return filterPublishedSteps(cached);
         }
 
         return [];

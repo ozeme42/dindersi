@@ -53,7 +53,7 @@ import Link from 'next/link';
 import type { YazilacaklarContent } from '@/lib/types';
 import { useAuth } from '@/context/auth-context';
 import { db } from '@/lib/firebase';
-import { doc, getDoc } from 'firebase/firestore';
+import { doc, getDoc, getDocFromServer } from 'firebase/firestore';
 import { loadTopicNotesAndDefinitions } from '@/lib/topic-notes-loader';
 import { WordwallTab } from '@/components/wordwall';
 import { SketchnoteNotesViewer } from '@/components/sketchnote-notes-viewer';
@@ -885,46 +885,30 @@ function TopicPageContent() {
     useEffect(() => {
         let isMounted = true;
         if (!user || !topicId || topicId === 'undefined') return;
-        fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`)
-            .then((res) => (res.ok ? res.json() : null))
-            .then((data) => {
+        const loadFlowCount = async () => {
+            if (courseId && unitId) {
+                try {
+                    const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
+                    const snap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
+                    if (!isMounted) return;
+                    if (snap.exists() && Array.isArray(snap.data()?.steps) && snap.data().steps.length > 0) {
+                        setHasFlow(true);
+                        setFlowStepsCount(snap.data().steps.length);
+                        return;
+                    }
+                } catch {}
+            }
+            try {
+                const res = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`, undefined, true);
+                const data = res.ok ? await res.json() : null;
                 if (!isMounted) return;
                 if (Array.isArray(data) && data.length > 0) {
                     setHasFlow(true);
                     setFlowStepsCount(data.length);
-                } else if (courseId && unitId) {
-                    getDoc(doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId))
-                        .then((snap) => {
-                            if (!isMounted) return;
-                            if (
-                                snap.exists() &&
-                                Array.isArray(snap.data()?.steps) &&
-                                snap.data().steps.length > 0
-                            ) {
-                                setHasFlow(true);
-                                setFlowStepsCount(snap.data().steps.length);
-                            }
-                        })
-                        .catch(() => {});
                 }
-            })
-            .catch(() => {
-                if (courseId && unitId) {
-                    getDoc(doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId))
-                        .then((snap) => {
-                            if (!isMounted) return;
-                            if (
-                                snap.exists() &&
-                                Array.isArray(snap.data()?.steps) &&
-                                snap.data().steps.length > 0
-                            ) {
-                                setHasFlow(true);
-                                setFlowStepsCount(snap.data().steps.length);
-                            }
-                        })
-                        .catch(() => {});
-                }
-            });
+            } catch {}
+        };
+        loadFlowCount();
         return () => {
             isMounted = false;
         };
