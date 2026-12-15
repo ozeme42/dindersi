@@ -3935,7 +3935,58 @@ function sonucEkrani() {
 }
 
 /* ---------- Ortak çoktan seçmeli parçalar ---------- */
-const sikKaristir = q => { if (tipOf(q) !== "coktan" || !q.opts) return q; const idx = shuffle(q.opts.map((_, i) => i)); q.opts = idx.map(i => q.opts[i]); q.dogru = idx.indexOf(q.dogru); return q; };
+const SIK_KONUMSAL_RE = /\b(hepsi|hiçbiri|yukarıdakilerin|aşağıdakilerin|a\s*ve\s*b|b\s*ve\s*c|a\s*ve\s*c|c\s*ve\s*d)\b/i;
+const sikKonumsalMi = q => (q.opts || []).some(o => SIK_KONUMSAL_RE.test(String(o?.t || "")));
+const sikKaristir = (q, yasak1 = -1, yasak2 = -1) => {
+  if (tipOf(q) !== "coktan" || !q.opts || q.opts.length < 2) return q;
+  if (sikKonumsalMi(q)) return q;
+  const n = q.opts.length, cur = typeof q.dogru === "number" ? q.dogru : 0;
+  const yanlislar = shuffle(q.opts.filter((_, i) => i !== cur));
+  let adaylar = Array.from({ length: n }, (_, i) => i).filter(i => i !== yasak1 && (n < 3 || i !== yasak2));
+  if (!adaylar.length) adaylar = Array.from({ length: n }, (_, i) => i).filter(i => i !== yasak1);
+  if (!adaylar.length) adaylar = Array.from({ length: n }, (_, i) => i);
+  const hedef = adaylar[Math.floor(Math.random() * adaylar.length)];
+  const yeni = [...yanlislar];
+  yeni.splice(hedef, 0, q.opts[cur]);
+  q.opts = yeni;
+  q.dogru = hedef;
+  return q;
+};
+const sikKaristirListe = liste => {
+  if (!Array.isArray(liste)) return liste;
+  let onceki = -1, ikiOnceki = -1;
+  const torbaMap = new Map();
+  const sec = (n) => {
+    let torba = torbaMap.get(n) || [];
+    if (!torba.length) torba = shuffle(Array.from({ length: n }, (_, i) => i));
+    let idx = n >= 3 ? torba.findIndex(v => v !== onceki && v !== ikiOnceki) : -1;
+    if (idx === -1) idx = torba.findIndex(v => v !== onceki);
+    if (idx === -1) {
+      const taze = shuffle(Array.from({ length: n }, (_, i) => i));
+      const secilen = taze.find(v => v !== onceki && (n < 3 || v !== ikiOnceki)) ?? taze.find(v => v !== onceki) ?? taze[0];
+      torba.push(...taze.filter(v => v !== secilen));
+      torbaMap.set(n, torba);
+      return secilen;
+    }
+    const [secilen] = torba.splice(idx, 1);
+    torbaMap.set(n, torba);
+    return secilen;
+  };
+  return liste.map(q => {
+    if (tipOf(q) !== "coktan" || !q.opts || q.opts.length < 2) return q;
+    const cur = typeof q.dogru === "number" ? q.dogru : 0;
+    if (sikKonumsalMi(q)) { ikiOnceki = onceki; onceki = cur; return q; }
+    const hedef = sec(q.opts.length);
+    const yanlislar = shuffle(q.opts.filter((_, i) => i !== cur));
+    const yeni = [...yanlislar];
+    yeni.splice(hedef, 0, q.opts[cur]);
+    q.opts = yeni;
+    q.dogru = hedef;
+    ikiOnceki = onceki;
+    onceki = hedef;
+    return q;
+  });
+};
 const perdeSoruHTML = (q, siklar = true) => (siklar = siklar && tipOf(q) === "coktan", `${q.q ? `<p class="perde-soru">${esc(q.q)}</p>` : ""}${q.img ? `<img class="perde-resim" src="${q.img}" alt="Soru görseli">` : ""}
   ${siklar ? `<div class="perde-siklar">${q.opts.map((o, i) => `<div class="perde-sik"><span class="harf" style="background:${KAPI_RENK[i]}">${LETTERS[i]}</span><span>${esc(o.t)}${o.img ? `<img src="${o.img}" alt="">` : ""}</span></div>`).join("")}</div>` : ""}`);
 const dogruSikHTML = q => tipOf(q) !== "coktan" ? tipCevapHTML(q) : `<p class="sonuc-dogru">Doğru cevap: <span class="harf" style="background:${KAPI_RENK[q.dogru]}">${LETTERS[q.dogru]}</span> ${esc(q.opts[q.dogru].t)}${q.opts[q.dogru].img ? `<img src="${q.opts[q.dogru].img}" alt="">` : ""}</p>`;
@@ -4287,7 +4338,7 @@ function bkSonEkrani(o) {
 function bkSorular() {
   const a = OY.data.ayar; let s = gecerliSorular(OY.data).map(q => clone(q));
   if (a.soruKaristir) s = shuffle(s);
-  if (a.sikKaristir) s = s.map(sikKaristir);
+  if (a.sikKaristir) s = sikKaristirListe(s);
   return soruSinirla(s, a);
 }
 function bkSoruAl() {
@@ -5699,7 +5750,7 @@ const SABLON = {
   id: "labirent", muzik: "macera", ad: "Labirent", tur: "coktan", renk: "#2f6b45", varsayilanSure: 30,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2f6b45"/><path d="M7 7h18v6h-6v6h6v6H7v-6h6v-6H7z" fill="none" stroke="#f1e2bf" stroke-width="2.6" stroke-linejoin="round"/></svg>`,
   aciklama: "Takipçilerden kaçarak doğru cevabın kapısına koş.",
-  varsayilanAyar: { can: 3, zorluk: "orta", sikKaristir: false },
+  varsayilanAyar: { can: 3, zorluk: "orta", sikKaristir: true },
   sureNotu: "Labirentte yürümek de zaman aldığı için en az 20-30 saniye önerilir.",
   canVar: () => true,
   girisBilgi: d => [`${heart()} ${d.ayar.can} can`, `${ic("users")} ${(ZORLUK[d.ayar.zorluk] || ZORLUK.orta).ad} seviye`],
@@ -5713,7 +5764,7 @@ const SABLON = {
   ayarPanel: a => `${canAyarHTML(a, "Yanlış kapıya girmek, süreyi doldurmak ya da takipçiye yakalanmak bir can götürür. Takım oyununda her takımın canı ayrıdır.")}
     <section class="kart"><h3>Zorluk</h3>${secimHTML(a, "zorluk", Object.entries(ZORLUK).map(([k, z]) => [k, z.ad, z.aciklama]))}</section>
     <section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   oyunBasladi: G => { G.zor = ZORLUK[OY.data.ayar.zorluk] || ZORLUK.orta; },
   turKur: q => {
     $("#govde").innerHTML = `<div class="oyun-govde">
@@ -5768,7 +5819,7 @@ const SABLON = {
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#6b3fd1"/><path d="M10 7h12v5a6 6 0 0 1-12 0z" fill="#ffd166"/><path d="M10 9H7a3 3 0 0 0 3 4M22 9h3a3 3 0 0 1-3 4" fill="none" stroke="#ffd166" stroke-width="2"/><rect x="14.5" y="17" width="3" height="5" fill="#ffd166"/><rect x="11" y="22" width="10" height="3" rx="1" fill="#ffd166"/></svg>`,
   aciklama: "Süre, can, seri ek puanı ve yarı yarıya jokeriyle bilgi yarışması.",
   tipler: ["coktan", "yazili", "sirala", "eslestir"],
-  varsayilanAyar: { canAcik: "evet", can: 3, seri: "evet", joker: "evet", sikKaristir: false },
+  varsayilanAyar: { canAcik: "evet", can: 3, seri: "evet", joker: "evet", sikKaristir: true },
   canVar: a => a.canAcik === "evet",
   girisBilgi: d => [d.ayar.canAcik === "evet" ? `${heart()} ${d.ayar.can} can` : `${ic("check")} Cansız (herkes sonuna kadar oynar)`, ...(d.ayar.joker === "evet" ? [`${ic("help")} Yarı yarıya jokeri`] : [])],
   nasil: [
@@ -5785,7 +5836,7 @@ const SABLON = {
       ${secimHTML(a, "joker", [["evet", "Yarı yarıya jokeri", "Her takıma 1 tane"], ["hayir", "Joker yok", ""]])}
     </section>
     <section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   oyunBasladi: G => G.takimlar.forEach(t => t.joker = OY.data.ayar.joker === "evet" ? 1 : 0),
   turKur: q => {
     const T = aktifTakim();
@@ -5879,7 +5930,7 @@ const SABLON = {
   id: "kutuyu-ac", muzik: "neseli", ad: "Kutuyu Aç", tur: "coktan", renk: "#d9822b", varsayilanSure: 30, turAdi: "Kutu", kendiSirasi: true,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#d9822b"/><rect x="7" y="13" width="18" height="12" rx="2" fill="#fff3df"/><path d="M6 10h20v4H6z" fill="#ffd166"/><path d="M16 10v15" stroke="#d9822b" stroke-width="2.4"/><path d="M16 10c-3-5-8-3-5 0M16 10c3-5 8-3 5 0" fill="none" stroke="#ffd166" stroke-width="2"/></svg>`,
   aciklama: "Numaralı kutulardan birini seç, içindeki soruyu cevapla. Sürpriz kutulara dikkat!",
-  varsayilanAyar: { surpriz: "evet", sikKaristir: false },
+  varsayilanAyar: { surpriz: "evet", sikKaristir: true },
   girisBilgi: d => d.ayar.surpriz === "evet" ? [`${ic("plus")} Sürpriz kutular var`] : [],
   nasil: [
     "Ekranda numaralı kutular var. Sırası gelen oyuncu ya da takım bir kutu seçer.",
@@ -5892,7 +5943,7 @@ const SABLON = {
       ${secimHTML(a, "surpriz", [["evet", "Sürprizler açık", "Bazı kutular çift puan, bazıları hediye puan"], ["hayir", "Sürpriz yok", "Her kutuda bir soru"]])}</section>
     <section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
   tipler: ["coktan", "yazili", "sirala", "eslestir"],
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   oyunBasladi: G => {
     const n = G.sorular.length, cok = !!(G.takimlar && G.takimlar.length > 1);
     const sur = OY.data.ayar.surpriz === "evet";
@@ -6002,7 +6053,7 @@ const SABLON = {
   id: "carkifelek", muzik: "neseli", ad: "Çarkıfelek", tur: "coktan", renk: "#c4621c", varsayilanSure: 30, sureAyarsiz: true,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4621c"/><g transform="translate(16 17)"><circle r="11" fill="#fff"/><path d="M0 0L0-10A10 10 0 0 1 8.7-5Z" fill="#e4572e"/><path d="M0 0L8.7-5A10 10 0 0 1 8.7 5Z" fill="#f3a712"/><path d="M0 0L8.7 5A10 10 0 0 1 0 10Z" fill="#29a36a"/><path d="M0 0L0 10A10 10 0 0 1-8.7 5Z" fill="#2f7fd1"/><path d="M0 0L-8.7 5A10 10 0 0 1-8.7-5Z" fill="#8e5bd1"/><path d="M0 0L-8.7-5A10 10 0 0 1 0-10Z" fill="#e2447a"/><circle r="2.6" fill="#fff"/></g><path d="M13 3h6l-3 6z" fill="#fff" stroke="#7a4a1c" stroke-width="1"/></svg>`,
   aciklama: "Çarkı çevirin, gelen puan için soruyu cevaplayın. Takımlı oyunda İflas ve Pas dilimleri vardır.",
-  varsayilanAyar: { iflas: "evet", sikKaristir: false },
+  varsayilanAyar: { iflas: "evet", sikKaristir: true },
   sureYok: () => true,
   girisBilgi: d => [`${ic("plus")} Dilim puanı: 50-500`, ...(d.ayar.iflas !== "hayir" ? [`${ic("x")} Takımlı oyunda İflas ve Pas`] : [])],
   nasil: [
@@ -6014,7 +6065,7 @@ const SABLON = {
   takimNotu: () => "Takımlar sırayla çarkı çevirir.",
   ayarPanel: a => `<section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
   tipler: ["coktan", "yazili", "sirala", "eslestir"],
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   oyunBasladi: G => { G.ck = { aci: 0 }; },
   turKur: q => {
     const G = OY.g, T = aktifTakim(), cok = G.takimlar.length > 1, dl = ckDilimler();
@@ -6163,7 +6214,7 @@ const SABLON = {
   id: "penalti", muzik: "yaris", ad: "Penaltı Atışı", tur: "coktan", renk: "#1f8a4c", varsayilanSure: 20,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1f8a4c"/><path d="M4 22V7h24v15" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M6 9h20v13H6z" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width=".8" stroke-dasharray="2 2"/><circle cx="21" cy="24" r="5" fill="#fff" stroke="#222" stroke-width="1"/><path d="M21 21.5l2.3 1.7-.9 2.7h-2.8l-.9-2.7z" fill="#222"/></svg>`,
   aciklama: "Şıklar kalenin köşelerinde yazar. Doğru cevabın olduğu köşeye şut çekin, kaleciyi geçin!",
-  varsayilanAyar: { sikKaristir: false },
+  varsayilanAyar: { sikKaristir: true },
   girisBilgi: d => [`${ic("clock")} Şut başına ${d.ayar.varsayilanSure} sn`, `${ic("users")} Takımlı oyunda penaltı serisi`],
   nasil: [
     "Soru ekranda büyük olarak gösterilir. <b>Başla</b>'ya basınca kale açılır.",
@@ -6173,7 +6224,7 @@ const SABLON = {
   ],
   takimNotu: (d, n) => `Takımlar sırayla penaltı atar; her takım <b>${Math.floor(gecerliSorular(d).length / n)}</b> şut çeker.`,
   ayarPanel: a => `<section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   oyunBasladi: G => G.takimlar.forEach(t => t.gol = 0),
   turKur: q => {
     const G = OY.g, yer = ptYerlesim(q.opts.length);
@@ -6278,7 +6329,7 @@ const SABLON = {
   id: "kule", muzik: "neseli", ad: "Kule Kur", tur: "coktan", renk: "#2f6fd1", varsayilanSure: 25,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2f6fd1"/><path d="M16 2v5" stroke="#fff" stroke-width="1.4"/><rect x="11" y="7" width="10" height="4" rx="1" fill="#ffd166"/><rect x="8" y="14" width="14" height="4.5" rx="1" fill="#3fcf8e"/><rect x="9.5" y="18.5" width="14" height="4.5" rx="1" fill="#ff8a3d"/><rect x="8.5" y="23" width="15" height="4.5" rx="1" fill="#e5484d"/><path d="M4 28h24" stroke="#fff" stroke-width="1.6"/></svg>`,
   aciklama: "Doğru cevap verince vinçteki bloğu kuleye bırakın. Tam üstüne koyan en yüksek kuleyi kurar!",
-  varsayilanAyar: { vincHiz: "orta", sikKaristir: false },
+  varsayilanAyar: { vincHiz: "orta", sikKaristir: true },
   girisBilgi: d => [`${ic("clock")} Soru başına ${d.ayar.varsayilanSure} sn`, `${ic("arrowU")} Vinç hızı: ${({ yavas: "yavaş", orta: "orta", hizli: "hızlı" })[d.ayar.vincHiz] || "orta"}`],
   nasil: [
     "Soruyu cevaplayın: doğru şıkka dokunun ya da <b>1-4</b> / <b>A-D</b> tuşuna basın.",
@@ -6290,7 +6341,7 @@ const SABLON = {
   takimNotu: (d, n) => `Takımlar sırayla soru cevaplar ve kendi kulelerini yükseltir; her takıma <b>${Math.floor(gecerliSorular(d).length / n)}</b> soru düşer.`,
   ayarPanel: a => `<section class="kart"><h3>Vinç hızı</h3>${secimHTML(a, "vincHiz", [["yavas", "Yavaş", "Küçük öğrenciler için"], ["orta", "Orta", ""], ["hizli", "Hızlı", "Usta kule ustaları için"]])}</section>
     <section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   oyunBasladi: G => G.takimlar.forEach(t => { t.kule = null; kkKule(t); }),
   sureYok: () => !!(OY.g && OY.g.kk && (OY.g.kk.vinc || OY.g.kk.secildi)),
   turKur: q => {
@@ -6393,7 +6444,7 @@ const SABLON = {
   id: "kirmizi-isik", muzik: "yaris", ad: "Kırmızı Işık Yeşil Işık", tur: "coktan", renk: "#d23c3c", varsayilanSure: 30,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#d23c3c"/><rect x="11" y="3.5" width="10" height="25" rx="4" fill="#23272e"/><circle cx="16" cy="9" r="3" fill="#ff5a5f"/><circle cx="16" cy="16" r="3" fill="#5a4a1a"/><circle cx="16" cy="23" r="3" fill="#2fd17a"/></svg>`,
   aciklama: "Işık yeşilken doğru cevabı ver, koşucun ilerlesin. Kırmızıda dokunan yakalanır ve geri gider!",
-  varsayilanAyar: { isikHiz: "orta", sikKaristir: false },
+  varsayilanAyar: { isikHiz: "orta", sikKaristir: true },
   girisBilgi: d => [`${ic("clock")} Soru başına ${d.ayar.varsayilanSure} sn`, `${ic("arrowR")} Işık hızı: ${({ yavas: "yavaş", orta: "orta", hizli: "hızlı" })[d.ayar.isikHiz] || "orta"}`],
   nasil: [
     "Soru ekranda büyük olarak gösterilir. <b>Başla</b>'ya basınca şıklar açılır ve ışık yanar.",
@@ -6405,7 +6456,7 @@ const SABLON = {
   takimNotu: (d, n) => `Takımlar sırayla soru cevaplar; her takımın koşucusu kendi kulvarında koşar. Her takıma <b>${Math.floor(gecerliSorular(d).length / n)}</b> soru düşer.`,
   ayarPanel: a => `<section class="kart"><h3>Işık hızı</h3>${secimHTML(a, "isikHiz", [["yavas", "Yavaş", "Yeşil ışık uzun yanar"], ["orta", "Orta", ""], ["hizli", "Hızlı", "Işık sık değişir, heyecan artar"]])}</section>
     <section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   oyunBasladi: G => {
     const kisi = Math.max(1, Math.floor(G.sorular.length / G.takimlar.length));
     G.kiL = Math.max(3, Math.min(10, Math.round(kisi * .7)));
@@ -6541,7 +6592,7 @@ function shBasla() {
   try { localStorage.setItem("lb_shAd", ad); } catch (e) {}
   let sorular = gecerliSorular(OY.data).map(q => clone(q));
   if (a.soruKaristir) sorular = shuffle(sorular);
-  if (a.sikKaristir) sorular = sorular.map(sikKaristir);
+  if (a.sikKaristir) sorular = sikKaristirListe(sorular);
   const adlar = new Set([trUp(ad)]), oyuncular = [{ id: 0, ad, bot: false, kripto: 0, sifre: A.sifre, renk: "#39ff88", dogru: 0, yanlis: 0, hack: 0, kirildi: 0 }];
   for (let i = 1; i <= A.bot; i++) {
     let isim, d = 0; do { isim = `${shSec(SH_SIFAT)} ${shSec(SH_HAYVAN)}`; if (++d > 12) isim += " " + i; } while (adlar.has(trUp(isim)));
@@ -6787,7 +6838,7 @@ const SABLON = {
   id: "kripto-avcilari", muzik: "macera", ad: "Kripto Avcıları", tur: "coktan", renk: "#14a05a", varsayilanSure: 20, sureAyarsiz: true,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f2a1e"/><path d="M5 9h22M5 14h14M5 19h18M5 24h10" stroke="#39ff88" stroke-width="1.6" stroke-linecap="round" opacity=".45"/><rect x="15" y="15" width="12" height="10" rx="2" fill="#39ff88"/><path d="M17.5 15v-3a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="#39ff88" stroke-width="2"/><circle cx="21" cy="20" r="1.6" fill="#0f2a1e"/></svg>`,
   aciklama: "Sanal oyunculara karşı oyna: doğru cevapla, kutu seç, kripto topla, rakiplerin şifresini kır! Sanal oyuncu sayısı, zorluk ve süre sizde.",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dakika: 5, botHack: "evet", sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dakika: 5, botHack: "evet", sikKaristir: true },
   enAz: 3,
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(SH_ZOR[d.ayar.zorluk] || SH_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dakika} dakika (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
@@ -7000,7 +7051,7 @@ const SABLON = {
   id: "altin-avi", muzik: "macera", ad: "Altın Avı", tur: "coktan", renk: "#d99a0b", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#4a2a0c"/><path d="M5 17v-4c0-5 5-7 11-7s11 2 11 7v4z" fill="#c07a3a"/><path d="M5 17h22v9a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" fill="#8a4d1d"/><path d="M5 16h22v2H5z" fill="#ffd34d"/><rect x="14" y="15" width="4" height="6" rx="1" fill="#ffd34d"/><circle cx="24" cy="8" r="3" fill="#ffd34d" stroke="#b8840f"/></svg>`,
   aciklama: "Sanal oyunculara karşı oyna: doğru cevapla, sandık seç! Altın kazan, çal, takas et… ama kayıp sandıklarına dikkat!",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: {
@@ -7217,7 +7268,7 @@ const SABLON = {
   id: "battle-royale", muzik: "yaris", ad: "Son Kalan Kazanır", tur: "coktan", renk: "#7a3fd1", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2a1450"/><path d="M8 24L22 10M10 26l-4-4M22 10l3-3 1 4z" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" fill="#ffd166"/><path d="M24 24L10 10M22 26l4-4M10 10L7 7 6 11z" stroke="#9be7ff" stroke-width="2.4" stroke-linecap="round" fill="#9be7ff"/></svg>`,
   aciklama: "Sanal oyuncularla eleme turnuvası: her turda bir rakiple aynı soruyu cevapla, daha hızlı doğru veren kazanır. Son kalan şampiyon!",
-  varsayilanAyar: { botSay: 15, zorluk: "orta", sn: 20, duello: "tek", sikKaristir: false },
+  varsayilanAyar: { botSay: 15, zorluk: "orta", sn: 20, duello: "tek", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} Soru başına ${d.ayar.sn} sn (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Turnuvayı kur ve başla</button>`,
   botKur: {
@@ -7425,7 +7476,7 @@ const SABLON = {
   id: "caliskan-arilar", muzik: "neseli", ad: "Çalışkan Arılar", tur: "coktan", renk: "#e8a317", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#e8a317"/><path d="M16 4l9 5v10l-9 5-9-5V9z" fill="#ffd34d" stroke="#8a5a00" stroke-width="1.4"/><ellipse cx="16" cy="15" rx="5" ry="4" fill="#ffe066" stroke="#3a2a10"/><path d="M14 11.5v7M18 11.5v7" stroke="#2a1d08" stroke-width="1.6"/><ellipse cx="13" cy="10" rx="3" ry="2" fill="#fff" opacity=".9"/><ellipse cx="19" cy="10" rx="3" ry="2" fill="#fff" opacity=".9"/></svg>`,
   aciklama: "Sanal oyunculara karşı oyna: doğru cevapla bal topla, kovanına güçlü arılar al, rakiplerden bal çal!",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Sanal oyunculara karşı oynanır. Doğru cevapla bal topla, kovanına arı al, en çok balı biriktir!", botMax: 50, botHizli: [3, 5, 10, 20, 30],
@@ -7598,7 +7649,7 @@ const SABLON = {
   id: "pence-makinesi", muzik: "neseli", ad: "Pençe Makinesi", tur: "coktan", renk: "#e2447a", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#e2447a"/><rect x="5" y="4" width="22" height="24" rx="3" fill="#ffe3ee"/><path d="M16 5v8" stroke="#555" stroke-width="1.4"/><path d="M13 13c-2 2-2 4 0 6M19 13c2 2 2 4 0 6" stroke="#6b7682" stroke-width="1.8" fill="none"/><circle cx="11" cy="24" r="3" fill="#4dabf7"/><circle cx="17" cy="24" r="3" fill="#ffd166"/><circle cx="22" cy="23" r="3" fill="#3fcf8e"/></svg>`,
   aciklama: "Doğru cevapla pençe hakkı kazan, pençeyi doğru anda bırak, puanlı topları yakala!",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, penceHiz: "orta", sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, penceHiz: "orta", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Sanal oyunculara karşı oynanır. Doğru cevapla pençe hakkı kazan, en çok puanlı topu yakala!", botMax: 50, botHizli: [3, 5, 10, 20, 30],
@@ -7813,7 +7864,7 @@ const SABLON = {
   id: "mini-maden", muzik: "macera", ad: "Mini Maden", tur: "coktan", renk: "#8a5a2b", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#3a2410"/><path d="M0 16h32v16H0z" fill="#6f7782"/><path d="M8 22l3-3 3 3-3 3zM20 25l2-2 2 2-2 2z" fill="#ffd34d"/><path d="M22 19l2-2 2 2-2 2z" fill="#5ee6ff"/><path d="M6 5c6-3 14-3 20 1" stroke="#cfd6de" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M16 4l-4 14" stroke="#a8733d" stroke-width="3" stroke-linecap="round"/></svg>`,
   aciklama: "Madende kaz: cevher, hazine ve sürpriz kasalar topla. Enerji bitince doğru cevapla devam et!",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Sanal oyuncularla aynı madende kaz! Cevher ve hazine topla, enerji bitince soruyu bil.", botMax: 30, botHizli: [3, 5, 10, 15, 20],
@@ -7986,7 +8037,7 @@ const SABLON = {
   id: "yildiz-avcisi", muzik: "macera", ad: "Yıldız Avcısı", tur: "coktan", renk: "#3b4fc4", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#101a4a"/><circle cx="14" cy="18" r="8" fill="#3fcf8e"/><ellipse cx="14" cy="18" rx="13" ry="3.5" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.4" transform="rotate(-20 14 18)"/><path d="M25 4l1.3 2.8 3 .4-2.2 2 .6 3-2.7-1.5L22.3 12l.6-3-2.2-2 3-.4z" fill="#ffe066"/></svg>`,
   aciklama: "Gezegenini yönet, yıldız topla! Enerji bitince soruyu bil; çarpışmada düelloyu kazanan büyür.",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Gezegenini yönet, yıldız topla, çarpışınca düelloyu kazan!", botMax: 25, botHizli: [3, 5, 8, 12, 20],
@@ -8170,7 +8221,7 @@ const SABLON = {
   id: "lazer-savasi", muzik: "yaris", ad: "Lazer Savaşı", tur: "coktan", renk: "#7a3fd1", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0b0f24"/><path d="M4 26L22 8" stroke="#7dffb5" stroke-width="3" stroke-linecap="round"/><path d="M10 6L28 24" stroke="#ff6b9d" stroke-width="3" stroke-linecap="round" opacity=".9"/><circle cx="24" cy="7" r="3" fill="#7dffb5"/><circle cx="8" cy="5" r="3" fill="#ff6b9d"/></svg>`,
   aciklama: "Neon arenada sanal oyuncularla lazer savaşı! Rakipleri vur, güçlendirme topla; vurulunca soruyu bil ve geri dön.",
-  varsayilanAyar: { botSay: 7, zorluk: "orta", dk: 5, sikKaristir: false },
+  varsayilanAyar: { botSay: 7, zorluk: "orta", dk: 5, sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika (başlarken değiştirilebilir)`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Neon arenada sanal oyunculara karşı lazer savaşı! Vurulunca soruyu bil, arenaya dön.", botMax: 15, botHizli: [3, 5, 7, 10, 15],
@@ -8363,7 +8414,7 @@ const SABLON = {
   id: "kakao-kulubesi", muzik: "sakin", ad: "Kakao Kulübesi", tur: "coktan", renk: "#8a4d2b", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#5b3a2a"/><path d="M7 12h15v8a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6z" fill="#fff"/><path d="M22 14h2a3 3 0 0 1 0 6h-2" fill="none" stroke="#fff" stroke-width="2"/><ellipse cx="14.5" cy="12.5" rx="7" ry="2" fill="#7a4a24"/><rect x="10" y="8" width="4" height="4" rx="1" fill="#fff"/><rect x="15" y="7" width="4" height="4" rx="1" fill="#fff"/></svg>`,
   aciklama: "Takım oyunu: düşen malzemeleri yakala, fincana dökmek için soruyu bil, karıştırma zamanında hızlı dokun!",
-  varsayilanAyar: { botSay: 7, zorluk: "orta", dk: 5, hedef: 400, botSaldiri: "evet", sikKaristir: false },
+  varsayilanAyar: { botSay: 7, zorluk: "orta", dk: 5, hedef: 400, botSaldiri: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} İki takım: Nane ve Tarçın · ${d.ayar.botSay} sanal oyuncu`, `${ic("clock")} ${d.ayar.dk} dakika · hedef ${d.ayar.hedef} puan`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Sen ve sanal takım arkadaşların (Nane Takımı), rakip sanal takıma (Tarçın Takımı) karşı! Sanal oyuncuların yarısı senin takımında olur.", botMax: 19, botHizli: [3, 5, 7, 11, 15],
@@ -8509,7 +8560,7 @@ const myXpModu = () => !!(OY.data && OY.data.ayar && OY.data.ayar.odulTipi === "
 const myOdulYazi = n => fmt(n) + (myXpModu() ? " XP" : " ₺");
 function myBasla() {
   const a = OY.data.ayar; let s = gecerliSorular(OY.data).map(q => clone(q));
-  if (a.soruKaristir) s = shuffle(s); if (a.sikKaristir) s = s.map(sikKaristir);
+  if (a.soruKaristir) s = shuffle(s); if (a.sikKaristir) s = sikKaristirListe(s);
   s = soruSinirla(s, a).slice(0, myXpModu() ? 10 : 15);
   const n = s.length;
   const odul = myXpModu()
@@ -8640,7 +8691,7 @@ const SABLON = {
   id: "milyoner", muzik: "macera", ad: "Milyoner Yarışması", tur: "coktan", renk: "#2b3fa8", varsayilanSure: 30, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0b1650"/><circle cx="16" cy="16" r="11" fill="none" stroke="#ffd34d" stroke-width="2"/><path d="M16 8v16M12 11.5c0-1.6 1.8-2.5 4-2.5s4 .9 4 2.5-1.8 2.3-4 2.8-4 1.2-4 2.9 1.8 2.8 4 2.8 4-1 4-2.6" fill="none" stroke="#ffd34d" stroke-width="2" stroke-linecap="round"/></svg>`,
   aciklama: "Para merdiveninde basamak basamak çık! Üç joker, baraj soruları ve büyük ödül: 1.000.000 ₺.",
-  varsayilanAyar: { soruSure: "0", sonKarar: "evet", sikKaristir: false },
+  varsayilanAyar: { soruSure: "0", sonKarar: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("check")} En çok 15 soru · büyük ödül 1.000.000 ₺`, `${ic("clock")} ${+d.ayar.soruSure ? `Soru başına ${d.ayar.soruSure} sn` : "Süre sınırı yok"}`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="myBasla" ${n >= min ? "" : "disabled"}>${ic("play")} Yarışmaya başla</button>`,
   nasil: [
@@ -8808,7 +8859,7 @@ const SABLON = {
   id: "kale-savunmasi", muzik: "macera", ad: "Kale Savunması", tur: "coktan", renk: "#4a8a2a", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#4a8a2a"/><path d="M6 27V13h4v3h3v-3h6v3h3v-3h4v14z" fill="#cfd6de"/><rect x="14" y="20" width="4" height="7" fill="#5a3a1a"/><path d="M16 4v8M16 4l6 2-6 2" stroke="#fff" fill="#e5484d"/></svg>`,
   aciklama: "Soruları bilip altın kazan, yolun kenarına kule kur, kaleyi düşman dalgalarından koru!",
-  varsayilanAyar: { dalga: 10, soruDurdur: "evet", sikKaristir: false },
+  varsayilanAyar: { dalga: 10, soruDurdur: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("check")} ${d.ayar.dalga} düşman dalgası`, `${ic("help")} Her doğru cevap altın kazandırır`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Savunmayı başlat</button>`,
   botKur: { not: "Kaleyi koru: soru çözerek altın kazan, kule kur ve güçlendir.", botMax: 0, botHizli: [],
@@ -8919,7 +8970,7 @@ const SABLON = {
   id: "kafe", muzik: "neseli", ad: "Kafe", tur: "coktan", renk: "#c0392b", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c0392b"/><path d="M9 12h11l-1.5 13h-8z" fill="#fff"/><path d="M10 16h9" stroke="#c0392b" stroke-width="2"/><path d="M20 15h2a3 3 0 0 1 0 6h-2.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 9c0-2 2-2 2-4M16 9c0-2 2-2 2-4" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>`,
   aciklama: "Kafeni işlet! Soruları bilerek dolabı doldur, müşterilere çay, simit, börek ver; en çok kazanan ol.",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Kafeni işlet: soruları bil, dolabı doldur, müşterilere servis yap!", botMax: 50, botHizli: [3, 5, 10, 20, 30],
@@ -9015,7 +9066,7 @@ const SABLON = {
   id: "fabrika", muzik: "macera", ad: "Fabrika", tur: "coktan", renk: "#5a6b7d", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#3a4654"/><path d="M4 27V15l6 4v-4l6 4v-4l6 4V7h5v20z" fill="#cfd6de"/><rect x="8" y="21" width="3" height="3" fill="#ffd166"/><rect x="14" y="21" width="3" height="3" fill="#ffd166"/><rect x="20" y="21" width="3" height="3" fill="#ffd166"/><circle cx="24" cy="5" r="2" fill="#fff" opacity=".7"/></svg>`,
   aciklama: "Fabrikanı kur! Doğru cevapla para kazan, makine al ve geliştir; makineler her saniye para üretsin.",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Fabrikanı kur: doğru cevapla para kazan, makine al, en zengin fabrika sen ol!", botMax: 50, botHizli: [3, 5, 10, 20, 30],
@@ -9108,7 +9159,7 @@ const SABLON = {
   id: "yaris", muzik: "yaris", ad: "Yarış", tur: "coktan", renk: "#e0582b", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#e0582b"/><path d="M4 20c0-3 2-4 5-5l5-4h8l5 4c3 .5 5 2 5 5v2H4z" fill="#fff"/><circle cx="10" cy="23" r="3" fill="#222"/><circle cx="23" cy="23" r="3" fill="#222"/><path d="M26 4v10M26 4h4v2h-4v2h4v2h-4" stroke="#fff" stroke-width="1.2"/></svg>`,
   aciklama: "Her doğru cevap arabanı ileri götürür! Turbo, muz kabuğu ve kalkanla bitiş çizgisine ilk sen ulaş.",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, hedef: 15, botSaldiri: "evet", sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, hedef: 15, botSaldiri: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("check")} Bitiş: ${d.ayar.hedef} doğru cevap`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Yarışı kur ve başla</button>`,
   botKur: { not: "Her doğru cevap bir adım! Bitiş çizgisine ilk ulaşan kazanır.", botMax: 30, botHizli: [3, 5, 7, 10, 20],
@@ -9223,7 +9274,7 @@ const SABLON = {
   id: "hileker-dinozorlar", muzik: "macera", ad: "Hilekâr Dinozorlar", tur: "coktan", renk: "#4a9a2a", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#4a9a2a"/><path d="M5 22c0-5 4-8 9-8h5l3-5c1-2 5-2 6 0l2 3c1 2-.5 3.5-2.5 3.5h-2v4c0 5-3 7.5-8 7.5H10c-3 0-5-2-5-5z" fill="#c5f07a"/><circle cx="26" cy="10" r="1.3" fill="#111"/><ellipse cx="9" cy="27" rx="5" ry="2.5" fill="#d9c08a"/></svg>`,
   aciklama: "Kayaları kaz, fosil topla! Hile yapıp fosilleri ikiye katla… ama yakalanma. Hilecileri sen yakala!",
-  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: false },
+  varsayilanAyar: { botSay: 8, zorluk: "orta", dk: 5, botSaldiri: "evet", sikKaristir: true },
   girisBilgi: d => [`${ic("users")} Varsayılan: ${d.ayar.botSay} sanal oyuncu · ${(BOT_ZOR[d.ayar.zorluk] || BOT_ZOR.orta).ad}`, `${ic("clock")} ${d.ayar.dk} dakika`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Fosil kazısı başlıyor! Doğru cevapla kaz, istersen hile yap ama yakalanma!", botMax: 30, botHizli: [3, 5, 8, 12, 20],
@@ -9371,7 +9422,7 @@ const SABLON = {
   id: "canavar-savasi", muzik: "yaris", ad: "Canavar Savaşı", tur: "coktan", renk: "#7a2fb0", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2c1a40"/><ellipse cx="16" cy="18" rx="11" ry="9" fill="#7bd96b"/><circle cx="12" cy="16" r="3" fill="#fff"/><circle cx="20" cy="16" r="3" fill="#fff"/><circle cx="12.5" cy="16.5" r="1.4" fill="#111"/><circle cx="20.5" cy="16.5" r="1.4" fill="#111"/><path d="M11 22l2 2 2-2 2 2 2-2 2 2" stroke="#fff" stroke-width="1.4" fill="none"/><path d="M8 10l-2-5 5 3M24 10l2-5-5 3" fill="#7bd96b"/></svg>`,
   aciklama: "Canavar sürülerine karşı hayatta kal! Kristal topla, seviye atla, soruyu bil ve yeni güçler kazan.",
-  varsayilanAyar: { dk: 5, sikKaristir: false },
+  varsayilanAyar: { dk: 5, sikKaristir: true },
   girisBilgi: d => [`${ic("clock")} ${d.ayar.dk} dakika hayatta kal`, `${ic("help")} Her seviyede soru, doğru cevapta yeni güç`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Savaşa başla</button>`,
   botKur: { not: "Canavar sürülerine karşı hayatta kal! Seviye atlayınca soruyu bil, güç seç.", botMax: 0, botHizli: [], gizle: ["bot", "zorluk"],
@@ -9466,7 +9517,7 @@ const SABLON = {
   id: "kahraman-hucumu", muzik: "yaris", ad: "Kahraman Hücumu", tur: "coktan", renk: "#2f6fd1", varsayilanSure: 20, sureAyarsiz: true, enAz: 3,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1c3f7a"/><path d="M16 4l9 4v7c0 6-4 10-9 13-5-3-9-7-9-13V8z" fill="#4dabf7" stroke="#fff" stroke-width="1.5"/><path d="M22 4l-8 16" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round"/><path d="M12 18l4 2" stroke="#a8730a" stroke-width="2.4"/></svg>`,
   aciklama: "Takımınla kaleni koru, rakip kalelere hücum et! Doğru cevap kahraman kazandırır.",
-  varsayilanAyar: { botSay: 11, zorluk: "orta", dk: 5, takim: 3, sikKaristir: false },
+  varsayilanAyar: { botSay: 11, zorluk: "orta", dk: 5, takim: 3, sikKaristir: true },
   girisBilgi: d => [`${ic("users")} ${d.ayar.takim} takım · ${d.ayar.botSay} sanal oyuncu`, `${ic("clock")} ${d.ayar.dk} dakika`],
   girisDugmeHTML: (n, min) => `<button class="btn buyuk ana" data-act="solo" ${n >= min ? "" : "disabled"}>${ic("play")} Oyunu kur ve başla</button>`,
   botKur: { not: "Takımınla kaleni koru, rakip kalelere hücum et! Sanal oyuncular takımlara dağıtılır.", botMax: 31, botHizli: [3, 7, 11, 15, 23],
@@ -9525,7 +9576,7 @@ const SABLON = {
   id: "ucak", muzik: "macera", ad: "Uçak", tur: "coktan", renk: "#2f62b8", varsayilanSure: 20,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2f62b8"/><ellipse cx="23" cy="9" rx="6" ry="2.6" fill="#fff" opacity=".8"/><ellipse cx="8" cy="25" rx="5" ry="2.2" fill="#fff" opacity=".8"/><g transform="translate(3 9) scale(.22)"><path d="M8 28L4 8h10l16 18z" fill="#ffd166"/><path d="M6 30c0-6 12-9 24-9h58c12 0 24 5 28 9-4 4-16 9-28 9H30C18 39 6 36 6 30z" fill="#fff"/><path d="M50 33L36 56h12l24-23z" fill="#ffd166"/><path d="M56 25L46 8h10l18 17z" fill="#ffd166"/></g></svg>`,
   aciklama: "Uçağı doğru şıkkın bulutuna uçurun. Şıkkın şeridine dokunun ya da Yukarı / Aşağı düğmelerini kullanın.",
-  varsayilanAyar: { sikKaristir: false },
+  varsayilanAyar: { sikKaristir: true },
   girisBilgi: d => [`${ic("clock")} Bulutlar ${d.ayar.varsayilanSure} saniyede ulaşır`],
   sureNotu: "Bu oyunda süre, bulutların uçağa ulaşma süresidir.",
   nasil: [
@@ -9535,7 +9586,7 @@ const SABLON = {
     "Doğru buluttan geçerseniz puan kazanırsınız; erken karar verip Hızlı uç'a basmak ek puan getirir."
   ],
   ayarPanel: a => `<section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   turKur: q => {
     const G = OY.g, n = q.opts.length, ar = arenaEkrani(q, "ar-ucak", "Uçağı doğru şıkkın şeridine götürün: şeride dokunun.");
     ar.style.setProperty("--n", n);
@@ -9602,7 +9653,7 @@ const SABLON = {
   id: "kostebek", muzik: "neseli", ad: "Köstebek Vurmaca", tur: "coktan", renk: "#3d8b3d", varsayilanSure: 20,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#3d8b3d"/><ellipse cx="16" cy="25" rx="11" ry="4" fill="#3a2414"/><path d="M8 25v-8c0-5 3.5-8 8-8s8 3 8 8v8z" fill="#8b5a3c"/><ellipse cx="16" cy="16" rx="5" ry="4" fill="#d2a37b"/><circle cx="13.6" cy="14.4" r="1.2" fill="#1b1b1b"/><circle cx="18.4" cy="14.4" r="1.2" fill="#1b1b1b"/><ellipse cx="16" cy="16.6" rx="1.6" ry="1.1" fill="#ff8fa3"/><path d="M5 26h22" stroke="#6fc04e" stroke-width="3" stroke-linecap="round"/></svg>`,
   aciklama: "Köstebekler şıkların harfleriyle yuvadan çıkar. Doğru şıkkın harfini taşıyana vurun.",
-  varsayilanAyar: { hiz: "orta", sikKaristir: false },
+  varsayilanAyar: { hiz: "orta", sikKaristir: true },
   girisBilgi: d => [`${ic("clock")} Soru başına ${d.ayar.varsayilanSure} sn`, `${ic("arrowR")} Hız: ${({ yavas: "yavaş", orta: "orta", hizli: "hızlı" })[d.ayar.hiz] || "orta"}`],
   nasil: [
     "Soru ve şıklar solda durur. <b>Başla</b>'ya basınca köstebekler yuvalardan çıkmaya başlar.",
@@ -9612,7 +9663,7 @@ const SABLON = {
   ],
   ayarPanel: a => `<section class="kart"><h3>Köstebek hızı</h3>${secimHTML(a, "hiz", [["yavas", "Yavaş", "Köstebekler uzun süre dışarıda kalır"], ["orta", "Orta", ""], ["hizli", "Hızlı", "Çabuk saklanırlar"]])}</section>
     <section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   turKur: q => {
     const G = OY.g, ar = arenaEkrani(q, "ar-kostebek", "Doğru şıkkın harfini taşıyan köstebeğe vurun!");
     ar.insertAdjacentHTML("beforeend", `<div class="ks-gunes"></div><div class="ks-tepe"></div><div class="ks-yuvalar">${[0, 1, 2, 3, 4, 5].map(i => `<div class="ks-yuva" data-y="${i}"><div class="ks-cukur"></div><div class="ks-kostebek"></div><div class="ks-on"></div></div>`).join("")}</div>`);
@@ -9664,7 +9715,7 @@ const SABLON = {
   id: "balon", muzik: "neseli", ad: "Balon Patlatma", tur: "coktan", renk: "#b0407a", varsayilanSure: 20,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#b0407a"/><path d="M11 6c-4 0-6.500 3-6.500 6.500 0 4 4 7 6.500 8.200 2.500-1.200 6.500-4.200 6.500-8.200C17.500 9 15 6 11 6z" fill="#ffd166"/><path d="M21 9c-3.600 0-5.800 2.700-5.800 5.800 0 3.600 3.600 6.300 5.800 7.400 2.200-1.100 5.800-3.800 5.800-7.400C26.800 11.700 24.600 9 21 9z" fill="#7cc4ff"/><path d="M11 21c-1 2 1 3 0 6M21 22.500c-1 2 1 2.500 0 5" stroke="#fff" stroke-width="1.2" fill="none"/></svg>`,
   aciklama: "Balonlar şıkların harfleriyle yükselir. Doğru şıkkın harfi yazan balonu patlatın.",
-  varsayilanAyar: { hiz: "orta", sikKaristir: false },
+  varsayilanAyar: { hiz: "orta", sikKaristir: true },
   girisBilgi: d => [`${ic("clock")} Soru başına ${d.ayar.varsayilanSure} sn`, `${ic("arrowR")} Hız: ${({ yavas: "yavaş", orta: "orta", hizli: "hızlı" })[d.ayar.hiz] || "orta"}`],
   nasil: [
     "Soru ve şıklar solda durur. <b>Başla</b>'ya basınca balonlar aşağıdan yükselmeye başlar.",
@@ -9674,7 +9725,7 @@ const SABLON = {
   ],
   ayarPanel: a => `<section class="kart"><h3>Balon hızı</h3>${secimHTML(a, "hiz", [["yavas", "Yavaş", ""], ["orta", "Orta", ""], ["hizli", "Hızlı", ""]])}</section>
     <section class="kart"><h3>Şıklar</h3>${coktanAyarHTML(a)}</section>`,
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   turKur: q => {
     const G = OY.g, ar = arenaEkrani(q, "ar-balon", "Doğru şıkkın harfi yazan balonu patlatın!");
     ar.insertAdjacentHTML("beforeend", `<svg width="0" height="0" style="position:absolute"><defs><radialGradient id="blIsik" cx="32%" cy="26%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></radialGradient></defs></svg>
@@ -9722,8 +9773,8 @@ const SABLON = {
   id: "hedefi-vur", muzik: "macera", ad: "Hedefi Vur", tur: "coktan", renk: "#e11d48", varsayilanSure: 20,
   simge: `<svg viewBox="0 0 32 32" class="p-logo" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#e11d48"/><circle cx="16" cy="16" r="10" fill="#fff"/><circle cx="16" cy="16" r="7" fill="#e11d48"/><circle cx="16" cy="16" r="3.6" fill="#ffd166"/></svg>`,
   aciklama: "Verilen tanıma veya soruya uyan doğru hedef tahtasını vur.",
-  varsayilanAyar: { sikKaristir: false },
-  hazirla: (s, a) => a.sikKaristir ? s.map(sikKaristir) : s,
+  varsayilanAyar: { sikKaristir: true },
+  hazirla: (s, a) => a.sikKaristir ? sikKaristirListe(s) : s,
   nasil: [
     "Üstteki panoda tanım veya soru gösterilir.",
     "Alttaki 4 hedef tahtasından doğru cevabı taşıyana dokunun (veya 1-4 / A-D tuşlarına basın).",
@@ -10650,7 +10701,7 @@ function ftHamleVar(F, ti) {
 function ftBasla(takimlar) {
   let s = gecerliSorular(OY.data).map(q => clone(q));
   if (OY.data.ayar.soruKaristir) s = shuffle(s);
-  if (OY.data.ayar.sikKaristir) s = s.map(sikKaristir);
+  if (OY.data.ayar.sikKaristir) s = sikKaristirListe(s);
   const bolgeler = Array.from({ length: FT_TOP }, (_, i) => ({
     id: i,
     q: s[i % s.length],

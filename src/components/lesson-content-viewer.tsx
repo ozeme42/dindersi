@@ -24,7 +24,7 @@ import type {
     TopicOutlineStep, TopicOutlineItem
 } from "@/lib/types";
 import { useToast } from "@/hooks/use-toast";
-import { cn, transformGoogleDriveImageUrl } from "@/lib/utils";
+import { cn, transformGoogleDriveImageUrl, shuffleQuestionOptionsBalanced } from "@/lib/utils";
 import { AnimatePresence, motion } from "framer-motion";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import Image from "next/image";
@@ -256,7 +256,7 @@ export function LessonContentViewer({
     };
 
     // Steps ve CurrentStep tanımları (öğrencilere oyunlu adımlar HİÇ GELMEZ)
-    const steps = useMemo(() => {
+    const rawSteps = useMemo(() => {
         if (!topic?.steps) return [];
         return topic.steps.filter(s => {
             // Öğrenci modunda veya mobilde oyunlu adımlar ASLA yer almaz (sadece akıllı tahta / öğretmen modunda yer alır)
@@ -267,6 +267,36 @@ export function LessonContentViewer({
             return true;
         });
     }, [topic, isTeacher, isMobile]);
+
+    // Ardışık mcq/fitb adımlarında şıkları dengeli ve üst üste aynı harf (A/B/C/D) gelmeyecek şekilde karıştır
+    const [shuffledStepOptions, setShuffledStepOptions] = useState<Record<number, string[]>>({});
+    useEffect(() => {
+        const quizEntries = rawSteps
+            .map((s, idx) => ({ s, idx }))
+            .filter(({ s }) => (s.type === 'mcq' || s.type === 'fitb') && Array.isArray((s as any).options) && (s as any).options.length >= 2);
+        if (quizEntries.length === 0) {
+            setShuffledStepOptions({});
+            return;
+        }
+        const balanced = shuffleQuestionOptionsBalanced(
+            quizEntries.map(({ s }) => ({
+                options: (s as any).options as string[],
+                correctAnswer: (s as any).correctAnswer as string,
+            }))
+        );
+        const nextMap: Record<number, string[]> = {};
+        quizEntries.forEach(({ idx }, i) => {
+            if (balanced[i]?.options) nextMap[idx] = balanced[i].options!;
+        });
+        setShuffledStepOptions(nextMap);
+    }, [rawSteps]);
+
+    const steps = useMemo(() => {
+        if (Object.keys(shuffledStepOptions).length === 0) return rawSteps;
+        return rawSteps.map((s, idx) =>
+            shuffledStepOptions[idx] ? { ...s, options: shuffledStepOptions[idx] } : s
+        );
+    }, [rawSteps, shuffledStepOptions]);
 
     // Adım sayısı değiştiğinde veya oyunlar filtrelendiğinde taşmayı önle
     useEffect(() => {

@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { cn } from '@/lib/utils';
+import { cn, shuffleQuestionOptionsBalanced } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { getGameRoleMode } from '@/lib/game-role';
 import { getUnitOrTopicGameQuestionsAction } from '@/lib/quiz-actions';
@@ -416,7 +416,16 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       });
     } else {
       // 🎯 Çoktan Seçmeli Test Formatı: { id, q, opts: [{t: '...'}], dogru: index }
-      formattedQuestions = rawQuestions.map((q, idx) => {
+      // Şıklar dengeli ve üst üste aynı harf (A/B/C/D) gelmeyecek şekilde karıştırılır
+      const balancedRaw = shuffleQuestionOptionsBalanced(
+        rawQuestions.map((q) => ({
+          ...q,
+          options: q.options && q.options.length > 0 ? q.options : ['Doğru', 'Yanlış'],
+          correctAnswerIndex: typeof q.correctAnswerIndex === 'number' ? q.correctAnswerIndex : 0,
+        }))
+      );
+
+      formattedQuestions = balancedRaw.map((q, idx) => {
         const opts = (q.options && q.options.length > 0)
           ? q.options.map((opt: any) => ({ t: String(opt || '') }))
           : [{ t: 'Doğru' }, { t: 'Yanlış' }];
@@ -447,6 +456,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       ayar: {
         varsayilanSure: step.timeLimit || 30,
         soruKaristir: activeTemplate !== 'milyoner',
+        sikKaristir: true,
         ileriSay: true, // Saniyeleri ileriye doğru sayar (zaman baskısı yok)
         surpriz: effectiveGameMode === 'takim' ? 'evet' : 'hayir', // Tek kişide sorusuz hediye çıkmasın, her kutu soru olsun
         ipucuGoster: 'evet', // Karışık Harfler ve Adam Asmaca'da kavramın tanımını/sorusunu üstte göster
@@ -467,7 +477,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
       },
       sorular: formattedQuestions
     };
-  }, [step, activeTemplate, gameMode, isMission, isStudent, isGuest, user?.role, isMockQuestions, autoQuestions]);
+  }, [step, activeTemplate, gameMode, isMission, isStudent, isGuest, user?.role, isMockQuestions, autoQuestions, gameKey]);
 
   const bizimKelimeAviWords = useMemo(() => {
     if (activeTemplate !== 'bizim-kelime-avi') return [];

@@ -313,6 +313,112 @@ export function splitTurkishSentences(line: string): string[] {
   return sentences.length > 0 ? sentences : [input];
 }
 
+const POSITIONAL_OPTION_REGEX = /\b(hepsi|hiçbiri|yukarıdakilerin|aşağıdakilerin|a\s*ve\s*b|b\s*ve\s*c|a\s*ve\s*c|c\s*ve\s*d)\b/i;
+
+export function isPositionalMcqOptions(options: string[]): boolean {
+  return options.some((opt) => POSITIONAL_OPTION_REGEX.test(String(opt || '')));
+}
+
+function fisherYatesShuffle<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+/**
+ * Çoktan seçmeli sorulardaki şıkların sırasını karıştırır ve
+ * doğru cevabın art arda aynı harfe (A-A, B-B, C-C, D-D) gelmesini engeller.
+ * "Hepsi / Hiçbiri / Yukarıdakilerin..." gibi konuma bağlı şıkları korur.
+ */
+export function shuffleQuestionOptionsBalanced<
+  T extends { options?: string[]; correctAnswer?: string; correctAnswerIndex?: number }
+>(questions: T[]): T[] {
+  if (!Array.isArray(questions) || questions.length === 0) return questions;
+
+  let prevIdx: number | null = null;
+  let prevPrevIdx: number | null = null;
+  const bagsByLen = new Map<number, number[]>();
+
+  const drawBalancedTarget = (len: number): number => {
+    let bag = bagsByLen.get(len) || [];
+    if (bag.length === 0) {
+      bag = fisherYatesShuffle(Array.from({ length: len }, (_, i) => i));
+    }
+
+    // Üst üste aynı harfi engelleyen adayları bul
+    let candidatePos = -1;
+    if (len >= 3) {
+      candidatePos = bag.findIndex((idx) => idx !== prevIdx && idx !== prevPrevIdx);
+    }
+    if (candidatePos === -1) {
+      candidatePos = bag.findIndex((idx) => idx !== prevIdx);
+    }
+    if (candidatePos === -1) {
+      // Torbadaki kalan tüm elemanlar prevIdx ise taze torba aç
+      const fresh = fisherYatesShuffle(Array.from({ length: len }, (_, i) => i));
+      const picked =
+        fresh.find((idx) => idx !== prevIdx && (len < 3 || idx !== prevPrevIdx)) ??
+        fresh.find((idx) => idx !== prevIdx) ??
+        fresh[0];
+      bag.push(...fresh.filter((idx) => idx !== picked));
+      bagsByLen.set(len, bag);
+      return picked;
+    }
+
+    const [picked] = bag.splice(candidatePos, 1);
+    bagsByLen.set(len, bag);
+    return picked;
+  };
+
+  return questions.map((q) => {
+    const rawOpts = Array.isArray(q.options) ? q.options.map((o) => String(o ?? '')) : [];
+    if (rawOpts.length < 2) {
+      return q;
+    }
+
+    let rawCorrectIdx = -1;
+    if (
+      typeof q.correctAnswerIndex === 'number' &&
+      q.correctAnswerIndex >= 0 &&
+      q.correctAnswerIndex < rawOpts.length
+    ) {
+      rawCorrectIdx = q.correctAnswerIndex;
+    } else if (q.correctAnswer !== undefined) {
+      const targetNorm = String(q.correctAnswer).trim();
+      rawCorrectIdx = rawOpts.findIndex((o) => o.trim() === targetNorm);
+    }
+
+    if (rawCorrectIdx < 0 || rawCorrectIdx >= rawOpts.length) {
+      return q;
+    }
+
+    if (isPositionalMcqOptions(rawOpts)) {
+      prevPrevIdx = prevIdx;
+      prevIdx = rawCorrectIdx;
+      return q;
+    }
+
+    const correctOpt = rawOpts[rawCorrectIdx];
+    const distractors = fisherYatesShuffle(rawOpts.filter((_, i) => i !== rawCorrectIdx));
+    const targetIdx = drawBalancedTarget(rawOpts.length);
+    const newOpts = [...distractors];
+    newOpts.splice(targetIdx, 0, correctOpt);
+
+    prevPrevIdx = prevIdx;
+    prevIdx = targetIdx;
+
+    return {
+      ...q,
+      options: newOpts,
+      ...(typeof q.correctAnswerIndex === 'number' ? { correctAnswerIndex: targetIdx } : {}),
+      ...(q.correctAnswer !== undefined ? { correctAnswer: correctOpt } : {}),
+    };
+  });
+}
+
 /**
  * Boşluk doldurma paragraflarını satırlara böler:
  * - Satır sonlarını (\n, \r\n, \u2028, \u2029) korur.

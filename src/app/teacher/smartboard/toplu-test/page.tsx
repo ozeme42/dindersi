@@ -23,7 +23,7 @@ import { Label } from '@/components/ui/label';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { useToast } from '@/hooks/use-toast';
 import { playSound as playAppSound } from '@/lib/audio-service';
-import { cn } from '@/lib/utils';
+import { cn, shuffleQuestionOptionsBalanced } from '@/lib/utils';
 import confetti from 'canvas-confetti';
 import Link from 'next/link';
 
@@ -227,7 +227,8 @@ export default function SmartboardTopluTestPage() {
     const handleStartTest = async (testId: string) => {
         const res = await getClassTestById(testId);
         if (res.success && res.test) {
-            setActiveTest(res.test);
+            const balancedQuestions = shuffleQuestionOptionsBalanced(res.test.questions || []);
+            setActiveTest({ ...res.test, questions: balancedQuestions });
             setCurrentQuestionIndex(0);
             setTimeLeft(res.test.defaultDurationSeconds > 0 ? res.test.defaultDurationSeconds : 0);
             setIsTimerRunning(res.test.defaultDurationSeconds > 0);
