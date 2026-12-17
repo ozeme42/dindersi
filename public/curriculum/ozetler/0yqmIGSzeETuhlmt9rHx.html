@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Muhacirlerin Dilinden Peygamberimiz — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Peygamberimizin Hayatı</div>
+      <div class="title-area">
+        <div class="title-banner">2. Muhacirlerin Dilinden Peygamberimiz</div>
+        <div class="subtitle-banner">✨ Sahabilerin Peygamber Sevgisi, Sadakat, İstişare ve Fedakârlık Örnekleri</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “Kim Allah&#39;a ve Peygamberi&#39;ne itaat ederse Allah onu, içinde ebedî kalmak üzere altlarından ırmaklar akan cennetlere yerleştirir. İşte en büyük başarı ve kurtuluş budur.” <em>(Nisâ Suresi, 13. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">8 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-green">Muhacir</span>
+                <div>İslam dinini özgürce yaşamak ve tebliğ etmek amacıyla Mekke&#39;den Medine&#39;ye hicret eden Müslümanlara verilen isimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sadakat</span>
+                <div>Dostluk, bağlılık, güven duyma, vefalı olma, sözünde durma ve her zaman doğruyu söyleme durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İstişare</span>
+                <div>Herhangi bir konuda doğru ve isabetli karara ulaşmak için bilgisine ve tecrübesine güvenilen kişilerle <mark>görüş alışverişinde bulunma</mark>ktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Bedevi</span>
+                <div>Çöl veya kırsal bölgelerde göçebe hayatı yaşayan, şehir kültüründen uzak kimseleri tanımlamak için kullanılan bir kavramdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Bilal-i Habeşî (ra)</span>
+                <div>Peygamber Efendimiz&#39;in <mark>ilk müezzin</mark>i olan, ona derin bir sevgi ve bağlılıkla kenetlenen Mekkeli sahabidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Süheyb b. Sinan (ra)</span>
+                <div>Peygamber Efendimiz&#39;e sadakatle bağlılığı sebebiyle hicret ederken Bütün servetini Mekkeli müşriklere bırakmayı göze alan sahabidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Urve</span>
+                <div>Hudeybiye Antlaşması öncesinde Mekkeli müşrikler tarafından elçi olarak gönderilen ve Müslümanların Peygamber Efendimiz&#39;e olan hürmetini hayranlıkla müşriklere aktaran kişidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Zeyd b. Desinne (ra)</span>
+                <div>Müşrikler tarafından esir alındığında dahi Hz. Peygamber&#39;in ayağına bir dikenin batmasına bile rıza göstermeyeceğini ifade ederek sevgisini kanıtlayan sahabidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 1. Mekkeli Sahabilerin Hz. Peygamber&#39;e Bağlılığı ve Saygısı</div>
+        <p class="sec-sub">Sahabilerin Gönlündeki Peygamber Sevgisi ve İtaat Bilinci</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Urve&#39;nin Şahitliği:</strong> Hudeybiye görüşmelerinde elçi olan Urve, Mekke&#39;ye döndüğünde sahabilerin Peygamberimiz&#39;e duyduğu <mark>hürmet</mark>i &#39;Birçok kralın huzuruna çıktım ama Muhammed&#39;in ashabının ona gösterdiği saygıyı hiçbir yerde görmedim&#39; diyerek ifade etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Zeyd b. Desinne&#39;nin İkrarı:</strong> Müşriklerin esiri olan <mark>Zeyd b. Desinne</mark>, idama götürülürken sorulan soru üzerine &#39;Şu an bulunduğum yerde Peygamberimiz&#39;in canını yakacak bir <mark>dikenin batması</mark>nı dahi istemem&#39; diyerek canından öte bir sevgiyi sergilemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Günlük Hayatta Örnek Alma:</strong> Sahabiler Peygamberimiz&#39;e bağlılıklarının gereği olarak onun her davranışını takip etmiş; örneğin hurmayı tek sayılarda yeme alışkanlığını dahi bizzat taklit etmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Edep ve Huzur Dinleme Sünneti:</strong> Mekkeli Müslümanlar Hz. Peygamber konuşurken adeta başları üzerinde birer kuş varmış gibi büyük bir sessizlik ve derin saygıyla onu dinlemişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">5</div>
+                <div class="list-content"><strong>Ebu Süfyan&#39;ın İtirafı:</strong> Hudeybiye Antlaşması&#39;nın bozulması üzerine Medine&#39;ye giden Ebu Süfyan, olumsuz cevap alıp dönünce müşriklere &#39;Hepsinin kalbi <mark>tek bir kalbe bağlı</mark> olan bir kavimden geldim&#39; demek zorunda kalmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. Bilal-i Habeşî (ra) ve Hüzünlü Ezan Hikâyesi</div>
+        <p class="sec-sub">Hz. Peygamber&#39;in Vefatından Sonra Yaşanan Özlem ve Vefa</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Derin Ayrılık Acısı:</strong> Peygamber Efendimiz&#39;in müezzini <mark>Bilal-i Habeşî</mark> (ra), Hz. Peygamber&#39;in vefatının ardından duyduğu <mark>derin hüzün</mark> ve özlem sebebiyle müezzinlik görevine devam etmekte son derece zorlanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Ezanı Tamamlayamama Olayı:</strong> Hz. Ali (ra) ve Ebu Zer (ra) destek vererek <mark>ezan</mark> okumasını rica ettiklerinde çatıya çıkan Bilal, &#39;<mark>Muḥammedürrasûlüllâh</mark>&#39; kısmına geldiğinde gözyaşlarına boğularak tıkanmış ve <mark>ezan</mark>ı tamamlayamamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Medine&#39;den Ayrılış:</strong> Hatıraların hüznüne dayanamayan Bilal-i Habeşî (ra), dönemin halifesi <mark>Hz. Ömer</mark>&#39;den izin alarak Medine&#39;den ayrılmış ve <mark>Şam</mark>&#39;a yerleşmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Ezanın Anlam Boyutu:</strong> Bilal&#39;in bu tavrı, ezanın sadece sesli bir çağrı değil, aynı zamanda içerisinde Peygamber&#39;e duyulan derin <mark>sevgi ve özlem</mark>i barındıran kutsal bir bağ olduğunu gösterir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 3. Sahabilerin Sadakati ve Fedakârlığı</div>
+        <p class="sec-sub">İslam Uğruna Malından ve Canından Vazgeçebilme Şuuru</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Süheyb b. Sinan&#39;ın (ra) Hicreti:</strong> Mekke&#39;den Medine&#39;ye hicret etmek isteyen Süheyb&#39;e müşrikler izin vermeyince, Süheyb servetinin tamamını Mekkelilere bırakarak sadece Hz. Peygamber&#39;in çağrısına uymak üzere hicret etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Bedir Savaşı Öncesindeki Biat:</strong> <mark>Bedir Savaşı</mark> öncesinde sahabiler Hz. Peygamber&#39;e &#39;Sen bize şu denizi gösterip içine dalsan, seninle birlikte biz de dalarız&#39; diyerek her koşulda yanında olacaklarını belirtmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Sadakat Kavramının Anlamı:</strong> <mark>Sadakat</mark>; dostluk, bağlılık, <mark>vefalı olma</mark> ve verilen sözde durma anlamına gelir. Mekkeli muhacirler <mark>sadakat</mark>lerini pratik hayatlarında sergilemişlerdir.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 4. Hz. Peygamber&#39;in İstişareye Verdiği Önem</div>
+        <p class="sec-sub">Ortak Akla Değer Verme ve Sahabiyi Karar Süreçlerine Katma</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İstişare İlkesi ve İlahi Buyruk:</strong> Hz. Peygamber, hakkında vahiy bulunmayan konularda Kur&#39;an-ı Kerim&#39;deki &#39;...iş hakkında <mark>onlara danış</mark>...&#39; buyruğu gereğince ashapla sürekli görüş alışverişinde bulunmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Ebu Hurayra&#39;nın (ra) Gözlemi:</strong> <mark>Ebu Hurayra</mark> (ra), &#39;Resulullah&#39;tan daha fazla ashabıyla istişare eden bir kimse görmedim&#39; diyerek Peygamberimiz&#39;in ortak akla verdiği değeri vurgulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Bedir Savaşı Örneği:</strong> Bedir Savaşı&#39;nda ordunun konuşlanacağı yer konusunda sahabilerin görüşünü alan Hz. Peygamber, orduyu <mark>Bedir Kuyuları</mark>&#39;nın yakınına konumlandırmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Minber Yapılması Kararı:</strong> Cuma namazlarında sesin ve görüntünün cemaate daha iyi ulaşması için yapılan istişare sonucunda yüksekçe bir <mark>minber</mark> inşa edilmesi fikri kabul edilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Hendek Savaşı Örneği:</strong> <mark>Hendek</mark> Savaşı öncesinde uygulacak savunma taktiği hakkında <mark>Selman-ı Farisî</mark>&#39;nin (ra) sunduğu <mark>hendek</mark> kazma teklifi istişare neticesinde uygulamaya konulmuştur.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 5. Hz. Peygamber&#39;in Sabrı, Hoşgörüsü ve Güzel Ahlakı</div>
+        <p class="sec-sub">Zorluklar Karşısında Nezaket ve Yaralayıcı Davranışlara Sabır</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Uhud Savaşı ve Bağışlayıcılık:</strong> <mark>Uhud Savaşı</mark>&#39;nda okçuların emri dinlemeyip tepeyi terk etmesi sonucu ordu zor durumda kalmış, ancak Hz. Peygamber onlara katı davranmamış, sabır ve rahmetle yaklaşmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Bedevinin Kabalığına Sabır:</strong> Bir <mark>bedevi</mark> Hz. Peygamber&#39;in hırkasını sertçe çekip boynunda iz bırakmasına rağmen Efendimiz ona sakin yaklaşmış ve ihtiyaçlarının karşılanmasını emretmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Hz. Aişe&#39;nin (ra) Hadis Tanıklığı:</strong> <mark>Hz. Aişe</mark> (ra) Peygamberimiz&#39;in ahlakını &#39;O, kötü sözlü ve çirkin konuşan biri değildi. Çarşı pazarda bağırıp çağırmaz, kötülüğe kötülükle karşılık vermez, bilakis bağışlar ve hoş görürdü&#39; şeklinde aktarmıştır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Peygamber Efendimiz ve Sahabe İlişkisindeki Temel Kavramlar</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Kavram</th><th>Tanımı / Anlamı</th><th>Öne Çıkan Örnek Olay</th></tr></thead>
+              <tbody><tr><td>Sadakat</td><td>Gönülden bağlılık, vefa ve doğruluk göstermek.</td><td>Süheyb&#39;in (ra) hicret için Mekke&#39;deki bütün servetini bırakması.</td></tr><tr><td>İstişare</td><td>Karar alırken bilgili kişilerin fikrini alıp danışmak.</td><td>Hendek Savaşı&#39;nda Selman-ı Farisî&#39;nin (ra) hendek kazma teklifinin kabulü.</td></tr><tr><td>Sevgi ve Saygı</td><td>Peygamber&#39;e canından çok değer verme ve edebine riayet etme.</td><td>Urve&#39;nin tanıklığı ve Bilal-i Habeşî&#39;nin vefat sonrası ezan okurken tıkanması.</td></tr><tr><td>Hoşgörü ve Sabır</td><td>Kötülüğe iyilikle karşılık verme, hataları bağışlama.</td><td>Uhud&#39;da Okçular Tepesi&#39;ni terk eden sahabiere katı ve kaba davranılmaması.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>İstişare Bir Zayıflık Değil, Sünnettir:</strong> Hz. Peygamber en doğruyu bildiği halde sahabilerle istişare etmiştir. Amaç, sahabiyi karara dahil etmek ve ümmete ortak aklın önemini öğretmektir.</div><div class="trap-card"><strong>Sahabilerin İtaati Korkudan Değil Sevgidendir:</strong> Muhacirlerin Hz. Peygamber&#39;e itaat etmelerinin temel kaynağı baskı veya baskın güç değil; ona duydukları samimi sevgi ve sarsılmaz sadakattir.</div><div class="trap-card"><strong>Bedevi Kavramının Doğru Anlaşılması:</strong> Bedevi terimi çöl ve kırsal bölgede göçebe yaşayan kişileri ifade eder. Kültürel sertliklerine rağmen Efendimiz onlara sabırla rehberlik etmiştir.</div><div class="trap-card"><strong>Ezanın Sadece Bir Çağrı Olmadığı:</strong> Bilal-i Habeşî&#39;nin olayı, ezanın ve ibadetlerin kalbî bir boyutu ve Peygamber sevgisiyle doğrudan bağı olduğunu açıkça gösterir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İlim rütbesi rütbelerin en yücesidir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Peygamberimizin Hayatı","unitTitle":"2.ÜNİTE – Peygamberimizin Mekkeli Arkadaşları","title":"2. Muhacirlerin Dilinden Peygamberimiz","subtitle":"Sahabilerin Peygamber Sevgisi, Sadakat, İstişare ve Fedakârlık Örnekleri","mottoOrQuote":{"label":"Temel İlke","text":"Kim Allah'a ve Peygamberi'ne itaat ederse Allah onu, içinde ebedî kalmak üzere altlarından ırmaklar akan cennetlere yerleştirir. İşte en büyük başarı ve kurtuluş budur.","source":"Nisâ Suresi, 13. Ayet"}},"concepts":[{"term":"Muhacir","definition":"İslam dinini özgürce yaşamak ve tebliğ etmek amacıyla Mekke'den Medine'ye hicret eden Müslümanlara verilen isimdir.","highlightKeyword":"Mekke'den Medine'ye hicret edenler","color":"emerald"},{"term":"Sadakat","definition":"Dostluk, bağlılık, güven duyma, vefalı olma, sözünde durma ve her zaman doğruyu söyleme durumudur.","highlightKeyword":"bağlılık ve doğruluk","color":"amber"},{"term":"İstişare","definition":"Herhangi bir konuda doğru ve isabetli karara ulaşmak için bilgisine ve tecrübesine güvenilen kişilerle görüş alışverişinde bulunmaktır.","highlightKeyword":"görüş alışverişinde bulunma","color":"sky"},{"term":"Bedevi","definition":"Çöl veya kırsal bölgelerde göçebe hayatı yaşayan, şehir kültüründen uzak kimseleri tanımlamak için kullanılan bir kavramdır.","highlightKeyword":"göçebe yaşam","color":"rose"},{"term":"Bilal-i Habeşî (ra)","definition":"Peygamber Efendimiz'in ilk müezzini olan, ona derin bir sevgi ve bağlılıkla kenetlenen Mekkeli sahabidir.","highlightKeyword":"ilk müezzin","color":"violet"},{"term":"Süheyb b. Sinan (ra)","definition":"Peygamber Efendimiz'e sadakatle bağlılığı sebebiyle hicret ederken Bütün servetini Mekkeli müşriklere bırakmayı göze alan sahabidir.","highlightKeyword":"servetini feda eden sahabe","color":"violet"},{"term":"Urve","definition":"Hudeybiye Antlaşması öncesinde Mekkeli müşrikler tarafından elçi olarak gönderilen ve Müslümanların Peygamber Efendimiz'e olan hürmetini hayranlıkla müşriklere aktaran kişidir.","highlightKeyword":"müşrik elçisi","color":"orange"},{"term":"Zeyd b. Desinne (ra)","definition":"Müşrikler tarafından esir alındığında dahi Hz. Peygamber'in ayağına bir dikenin batmasına bile rıza göstermeyeceğini ifade ederek sevgisini kanıtlayan sahabidir.","highlightKeyword":"derin sevgi ve samimiyet","color":"emerald"}],"sections":[{"title":"1. Mekkeli Sahabilerin Hz. Peygamber'e Bağlılığı ve Saygısı","subtitle":"Sahabilerin Gönlündeki Peygamber Sevgisi ve İtaat Bilinci","themeColor":"emerald","items":[{"label":"Urve'nin Şahitliği","text":"Hudeybiye görüşmelerinde elçi olan Urve, Mekke'ye döndüğünde sahabilerin Peygamberimiz'e duyduğu hürmeti 'Birçok kralın huzuruna çıktım ama Muhammed'in ashabının ona gösterdiği saygıyı hiçbir yerde görmedim' diyerek ifade etmiştir.","highlightWords":["Urve'nin Şahitliği","hürmet"]},{"label":"Zeyd b. Desinne'nin İkrarı","text":"Müşriklerin esiri olan Zeyd b. Desinne, idama götürülürken sorulan soru üzerine 'Şu an bulunduğum yerde Peygamberimiz'in canını yakacak bir dikenin batmasını dahi istemem' diyerek canından öte bir sevgiyi sergilemiştir.","highlightWords":["Zeyd b. Desinne","dikenin batması"]},{"label":"Günlük Hayatta Örnek Alma","text":"Sahabiler Peygamberimiz'e bağlılıklarının gereği olarak onun her davranışını takip etmiş; örneğin hurmayı tek sayılarda yeme alışkanlığını dahi bizzat taklit etmişlerdir.","highlightWords":["günlük hayat","takit"]},{"label":"Edep ve Huzur Dinleme Sünneti","text":"Mekkeli Müslümanlar Hz. Peygamber konuşurken adeta başları üzerinde birer kuş varmış gibi büyük bir sessizlik ve derin saygıyla onu dinlemişlerdir.","highlightWords":["başları üzerinde kuş varmış gibi"]},{"label":"Ebu Süfyan'ın İtirafı","text":"Hudeybiye Antlaşması'nın bozulması üzerine Medine'ye giden Ebu Süfyan, olumsuz cevap alıp dönünce müşriklere 'Hepsinin kalbi tek bir kalbe bağlı olan bir kavimden geldim' demek zorunda kalmıştır.","highlightWords":["tek bir kalbe bağlı"]}]},{"title":"2. Bilal-i Habeşî (ra) ve Hüzünlü Ezan Hikâyesi","subtitle":"Hz. Peygamber'in Vefatından Sonra Yaşanan Özlem ve Vefa","themeColor":"indigo","items":[{"label":"Derin Ayrılık Acısı","text":"Peygamber Efendimiz'in müezzini Bilal-i Habeşî (ra), Hz. Peygamber'in vefatının ardından duyduğu derin hüzün ve özlem sebebiyle müezzinlik görevine devam etmekte son derece zorlanmıştır.","highlightWords":["Bilal-i Habeşî","derin hüzün"]},{"label":"Ezanı Tamamlayamama Olayı","text":"Hz. Ali (ra) ve Ebu Zer (ra) destek vererek ezan okumasını rica ettiklerinde çatıya çıkan Bilal, 'Muḥammedürrasûlüllâh' kısmına geldiğinde gözyaşlarına boğularak tıkanmış ve ezanı tamamlayamamıştır.","highlightWords":["Muḥammedürrasûlüllâh","ezan"]},{"label":"Medine'den Ayrılış","text":"Hatıraların hüznüne dayanamayan Bilal-i Habeşî (ra), dönemin halifesi Hz. Ömer'den izin alarak Medine'den ayrılmış ve Şam'a yerleşmiştir.","highlightWords":["Hz. Ömer","Şam"]},{"label":"Ezanın Anlam Boyutu","text":"Bilal'in bu tavrı, ezanın sadece sesli bir çağrı değil, aynı zamanda içerisinde Peygamber'e duyulan derin sevgi ve özlemi barındıran kutsal bir bağ olduğunu gösterir.","highlightWords":["sevgi ve özlem"]}]},{"title":"3. Sahabilerin Sadakati ve Fedakârlığı","subtitle":"İslam Uğruna Malından ve Canından Vazgeçebilme Şuuru","themeColor":"amber","items":[{"label":"Süheyb b. Sinan'ın (ra) Hicreti","text":"Mekke'den Medine'ye hicret etmek isteyen Süheyb'e müşrikler izin vermeyince, Süheyb servetinin tamamını Mekkelilere bırakarak sadece Hz. Peygamber'in çağrısına uymak üzere hicret etmiştir.","highlightWords":["Süheyb b. Sinan","servetinden vazgeçme"]},{"label":"Bedir Savaşı Öncesindeki Biat","text":"Bedir Savaşı öncesinde sahabiler Hz. Peygamber'e 'Sen bize şu denizi gösterip içine dalsan, seninle birlikte biz de dalarız' diyerek her koşulda yanında olacaklarını belirtmişlerdir.","highlightWords":["Bedir Savaşı","koşulsuz destek"]},{"label":"Sadakat Kavramının Anlamı","text":"Sadakat; dostluk, bağlılık, vefalı olma ve verilen sözde durma anlamına gelir. Mekkeli muhacirler sadakatlerini pratik hayatlarında sergilemişlerdir.","highlightWords":["sadakat","vefalı olma"]}]},{"title":"4. Hz. Peygamber'in İstişareye Verdiği Önem","subtitle":"Ortak Akla Değer Verme ve Sahabiyi Karar Süreçlerine Katma","themeColor":"sky","items":[{"label":"İstişare İlkesi ve İlahi Buyruk","text":"Hz. Peygamber, hakkında vahiy bulunmayan konularda Kur'an-ı Kerim'deki '...iş hakkında onlara danış...' buyruğu gereğince ashapla sürekli görüş alışverişinde bulunmuştur.","highlightWords":["onlara danış","istişare"]},{"label":"Ebu Hurayra'nın (ra) Gözlemi","text":"Ebu Hurayra (ra), 'Resulullah'tan daha fazla ashabıyla istişare eden bir kimse görmedim' diyerek Peygamberimiz'in ortak akla verdiği değeri vurgulamıştır.","highlightWords":["Ebu Hurayra","ortak akıl"]},{"label":"Bedir Savaşı Örneği","text":"Bedir Savaşı'nda ordunun konuşlanacağı yer konusunda sahabilerin görüşünü alan Hz. Peygamber, orduyu Bedir Kuyuları'nın yakınına konumlandırmıştır.","highlightWords":["Bedir Kuyuları"]},{"label":"Minber Yapılması Kararı","text":"Cuma namazlarında sesin ve görüntünün cemaate daha iyi ulaşması için yapılan istişare sonucunda yüksekçe bir minber inşa edilmesi fikri kabul edilmiştir.","highlightWords":["minber"]},{"label":"Hendek Savaşı Örneği","text":"Hendek Savaşı öncesinde uygulacak savunma taktiği hakkında Selman-ı Farisî'nin (ra) sunduğu hendek kazma teklifi istişare neticesinde uygulamaya konulmuştur.","highlightWords":["Selman-ı Farisî","hendek"]}]},{"title":"5. Hz. Peygamber'in Sabrı, Hoşgörüsü ve Güzel Ahlakı","subtitle":"Zorluklar Karşısında Nezaket ve Yaralayıcı Davranışlara Sabır","themeColor":"rose","items":[{"label":"Uhud Savaşı ve Bağışlayıcılık","text":"Uhud Savaşı'nda okçuların emri dinlemeyip tepeyi terk etmesi sonucu ordu zor durumda kalmış, ancak Hz. Peygamber onlara katı davranmamış, sabır ve rahmetle yaklaşmıştır.","highlightWords":["Uhud Savaşı","okçular tepesi","yumuşak davranma"]},{"label":"Bedevinin Kabalığına Sabır","text":"Bir bedevi Hz. Peygamber'in hırkasını sertçe çekip boynunda iz bırakmasına rağmen Efendimiz ona sakin yaklaşmış ve ihtiyaçlarının karşılanmasını emretmiştir.","highlightWords":["bedevi","hırka olayı","sabrı"]},{"label":"Hz. Aişe'nin (ra) Hadis Tanıklığı","text":"Hz. Aişe (ra) Peygamberimiz'in ahlakını 'O, kötü sözlü ve çirkin konuşan biri değildi. Çarşı pazarda bağırıp çağırmaz, kötülüğe kötülükle karşılık vermez, bilakis bağışlar ve hoş görürdü' şeklinde aktarmıştır.","highlightWords":["Hz. Aişe","hoşgörü","bağışlama"]}]}],"comparisonTable":{"title":"Peygamber Efendimiz ve Sahabe İlişkisindeki Temel Kavramlar","headers":["Kavram","Tanımı / Anlamı","Öne Çıkan Örnek Olay"],"rows":[["Sadakat","Gönülden bağlılık, vefa ve doğruluk göstermek.","Süheyb'in (ra) hicret için Mekke'deki bütün servetini bırakması."],["İstişare","Karar alırken bilgili kişilerin fikrini alıp danışmak.","Hendek Savaşı'nda Selman-ı Farisî'nin (ra) hendek kazma teklifinin kabulü."],["Sevgi ve Saygı","Peygamber'e canından çok değer verme ve edebine riayet etme.","Urve'nin tanıklığı ve Bilal-i Habeşî'nin vefat sonrası ezan okurken tıkanması."],["Hoşgörü ve Sabır","Kötülüğe iyilikle karşılık verme, hataları bağışlama.","Uhud'da Okçular Tepesi'ni terk eden sahabiere katı ve kaba davranılmaması."]]},"criticalPoints":[{"title":"İstişare Bir Zayıflık Değil, Sünnettir","description":"Hz. Peygamber en doğruyu bildiği halde sahabilerle istişare etmiştir. Amaç, sahabiyi karara dahil etmek ve ümmete ortak aklın önemini öğretmektir."},{"title":"Sahabilerin İtaati Korkudan Değil Sevgidendir","description":"Muhacirlerin Hz. Peygamber'e itaat etmelerinin temel kaynağı baskı veya baskın güç değil; ona duydukları samimi sevgi ve sarsılmaz sadakattir."},{"title":"Bedevi Kavramının Doğru Anlaşılması","description":"Bedevi terimi çöl ve kırsal bölgede göçebe yaşayan kişileri ifade eder. Kültürel sertliklerine rağmen Efendimiz onlara sabırla rehberlik etmiştir."},{"title":"Ezanın Sadece Bir Çağrı Olmadığı","description":"Bilal-i Habeşî'nin olayı, ezanın ve ibadetlerin kalbî bir boyutu ve Peygamber sevgisiyle doğrudan bağı olduğunu açıkça gösterir."}],"notebookNotes":[{"groupTitle":"Muhacirlerin Bağlılığı ve Sadakati","points":["Mekkeli sahabiler Hz. Peygamber'e gönülden bağlılık ve sadakat göstermişlerdir.","Zeyd b. Desinne (ra), canı pahasına Peygamber Efendimiz'e olan sevgisini ve saygısını dile getirmiştir.","Süheyb b. Sinan (ra), Peygamberimiz'in çağrısına uymak için tüm mal varlığını Mekke'de bırakıp hicret etmiştir.","Sahabiler Hz. Peygamber konuşurken 'başları üzerinde kuş varmış gibi' edeple dinlemişlerdir."]},{"groupTitle":"Peygamberimiz'in İstişare Sünneti","points":["İstişare; bir konuda uzman ve güvenilir kişilerle görüş alışverişinde bulunmaktır.","Peygamberimiz Bedir Kuyuları'nın konumlandırılmasında, minber yapımında ve Hendek Savaşı taktiğinde ashapla istişare etmiştir.","Hendek kazma fikri Selman-ı Farisî (ra) tarafından sunulmuş ve kabul edilmiştir."]},{"groupTitle":"Peygamberimiz'in Ahlakı ve Hoşgörüsü","points":["Hz. Peygamber kötülüğe kötülükle karşılık vermez, affeder ve hoş görürdü.","Uhud Savaşı sonrasında Okçular Tepesi'ni terk eden sahabi grubuna kaba davranmamış, rahmet ve sabırla yaklaşmıştır.","Bilal-i Habeşî (ra), Efendimiz'in vefatından sonra derin sevgisi sebebiyle Medine'de ezan okumakta zorlanmış ve Şam'a gitmiştir."]}],"footerQuote":"İlim rütbesi rütbelerin en yücesidir."}</script>
+</body>
+</html>

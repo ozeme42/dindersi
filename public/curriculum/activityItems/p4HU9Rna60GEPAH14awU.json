@@ -1,0 +1,309 @@
+[
+  {
+    "id": "0AO3yRbXoZ0eUqljzX2P",
+    "type": "definition",
+    "content": {
+      "term": "Tebliğ",
+      "definition": "Hz. Peygamber'in insanlara dinî hükümleri ve öğrenecekleri konuları açıklayarak aktarma metodudur."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "0GN6ukKcWSnd3aO1M5U6",
+    "type": "definition",
+    "content": {
+      "term": "İlim",
+      "definition": "Bir şeyi gerçek yönüyle kavrama, bilgi edinme ve bilme anlamına gelen kavramdır."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "0Mjo5M5bhtK9ZhMgkBE1",
+    "type": "concept",
+    "content": {
+      "text": "Tebşir"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "2fJixfWEnnkB3KEcei5z",
+    "type": "concept",
+    "content": {
+      "text": "Temsil"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "3FuZ49Kaa3tisMjbpRps",
+    "type": "sentence",
+    "content": {
+      "text": "İlim öğrenmek her Müslümana farzdır."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "5PxATKiJ5jFtMJBrY0IK",
+    "type": "concept",
+    "content": {
+      "text": "Darülerkâm"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "6i3YnTt1s6w8lWZzJR7Y",
+    "type": "sentence",
+    "content": {
+      "text": "İnzar insanları kötülükten sakındırmaktır."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "BGoIRkkkXibNmv55L7q7",
+    "type": "concept",
+    "content": {
+      "text": "Hoşgörü"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "C6fM1uJHDHOI56FbvXuQ",
+    "type": "sentence",
+    "content": {
+      "text": "Suffe Medine döneminde bir eğitim kurumudur."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "CLZ3IpIDrFndKI7pzVvJ",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz eğitimde eşitliği gözetmiştir."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "DWAYLMgKftTDCkKfQKEG",
+    "type": "concept",
+    "content": {
+      "text": "Tebliğ"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "GKGFKEonwgg5QSfdrhQv",
+    "type": "definition",
+    "content": {
+      "term": "Muallim",
+      "definition": "Hz. Peygamber'in insanlığa doğru bilgiyi ve güzel davranışı öğretmek amacıyla üstlendiği öğretmenlik vasfıdır."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "JD5ILpiSfN0KTdhsArXA",
+    "type": "definition",
+    "content": {
+      "term": "Tebşir",
+      "definition": "Doğru davranışların faydalarına vurgu yaparak inananları cennetle müjdeleme metodudur."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "LLjuY2Qg2DS0UdRQxF7B",
+    "type": "concept",
+    "content": {
+      "text": "Muallim"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "Q4S1xTvTZWAPOyd1l90I",
+    "type": "concept",
+    "content": {
+      "text": "İlim"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "SFikiCG9ONGauLbnpehb",
+    "type": "concept",
+    "content": {
+      "text": "İnzar"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "USnjIE7KdUkCvYlD4DAY",
+    "type": "definition",
+    "content": {
+      "term": "Darülerkâm",
+      "definition": "İslamiyet'in ilk yıllarında Mekke'de Müslümanların gizlice toplanıp dinî eğitim aldıkları evdir."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "WX34ihxoEmR3Xxv15NQz",
+    "type": "definition",
+    "content": {
+      "term": "Hoşgörü",
+      "definition": "Öğrenme ortamında etkili iletişimi kolaylaştıran anlayışlı ve sabırlı yaklaşım tarzıdır."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "eZ2t0LbOT3eDTOYDHH86",
+    "type": "definition",
+    "content": {
+      "term": "Fiilî Sünnet",
+      "definition": "Bir davranışın veya ibadetin önce Hz. Peygamber tarafından bizzat uygulanarak gösterilmesidir."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "fioWirtjuI7qygq4Aeoa",
+    "type": "sentence",
+    "content": {
+      "text": "Hz. Muhammed bir muallim olarak gönderilmiştir."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "gcSEd2zSKnhGjO4TP9Xj",
+    "type": "sentence",
+    "content": {
+      "text": "Tebşir insanları cennetle müjdelemektir."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "hYuok9WaWKSyN0ACvI6Y",
+    "type": "concept",
+    "content": {
+      "text": "Fiilî Sünnet"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "lL722TSK6BflJzhmPAfT",
+    "type": "concept",
+    "content": {
+      "text": "Suffe"
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "sWUlhPQAEOPy9J6YTPbP",
+    "type": "definition",
+    "content": {
+      "term": "Temsil",
+      "definition": "Anlatımlarda insanların gördükleri, tattıkları veya bildikleri şeylerden örnekler verme yöntemidir."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "wQbbwlBbZFR9pam8brv7",
+    "type": "definition",
+    "content": {
+      "term": "İnzar",
+      "definition": "İnsanları yanlış davranışlardan sakındırmak için cehennem azabı ile uyarma metodudur."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "wmL5npDpX1VMIdI6QKpb",
+    "type": "sentence",
+    "content": {
+      "text": "Kur'an'ın ilk emri oku olmuştur."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  },
+  {
+    "id": "z468E3AQmppnCJ5suKdI",
+    "type": "definition",
+    "content": {
+      "term": "Suffe",
+      "definition": "Mescid-i Nebevî'nin bitişiğinde yoksul sahabilerin barındığı ve eğitim gördüğü yatılı kurumdur."
+    },
+    "topicId": "p4HU9Rna60GEPAH14awU",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:23:14.212Z"
+  }
+]

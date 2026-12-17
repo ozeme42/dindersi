@@ -101,28 +101,32 @@
       "definition": "Peygamberlik görevi"
     },
     {
-      "concept": "Ahiret",
-      "definition": "İpucu: Bu kelime \"Ahiret\""
+      "concept": "AHİRET",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\""
     },
     {
-      "concept": "Kur'an-ı Kerim",
-      "definition": "İpucu: Bu kelime \"Kur'an-ı Kerim\""
+      "concept": "KURANI KERİM",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\""
     },
     {
-      "concept": "İnsan",
-      "definition": "İpucu: Bu kelime \"İnsan\""
+      "concept": "İNSAN",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İnsan\""
     },
     {
-      "concept": "İbadet",
-      "definition": "İpucu: Bu kelime \"İbadet\""
+      "concept": "İBADET",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\""
     },
     {
-      "concept": "Allah",
-      "definition": "İpucu: Bu kelime \"Allah\""
+      "concept": "KISSA",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıssa\""
     },
     {
-      "concept": "Dünya",
-      "definition": "İpucu: Bu kelime \"Dünya\""
+      "concept": "ALLAH",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Allah\""
+    },
+    {
+      "concept": "DÜNYA",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dünya\""
     }
   ],
   "2y9CiJBiSgoDWpVW9zjL": [
@@ -271,6 +275,30 @@
     {
       "concept": "Kıyam",
       "definition": "Namazda ayakta durmak."
+    },
+    {
+      "concept": "İSTİKBALİKIBLE",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstikbalikıble\""
+    },
+    {
+      "concept": "CUMA NAMAZI",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cuma Namazı\""
+    },
+    {
+      "concept": "KIRAAT",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıraat\""
+    },
+    {
+      "concept": "TERAVİH NAMAZI",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teravih Namazı\""
+    },
+    {
+      "concept": "CENAZE NAMAZI",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cenaze Namazı\""
+    },
+    {
+      "concept": "KIYAM",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyam\""
     }
   ],
   "4fgyq1e8tIlXt8HCELq5": [
@@ -317,10 +345,6 @@
     {
       "concept": "Dua",
       "definition": "Allah'tan yardım dileme, yalvarma eylemidir."
-    },
-    {
-      "concept": "Müslüman",
-      "definition": "İpucu: Bu kelime \"Müslüman\""
     }
   ],
   "58Th1CNKsmeQCwKM4Gvn": [
@@ -409,6 +433,14 @@
     {
       "concept": "Rızık",
       "definition": "Allah'ın kullarına verdiği her türlü nimettir."
+    },
+    {
+      "concept": "İFTAR DUASI",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftar Duası\""
+    },
+    {
+      "concept": "RIZIK",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rızık\""
     }
   ],
   "5leSpbBjVtIBxyaVqSZM": [
@@ -418,7 +450,7 @@
     },
     {
       "concept": "Asrısaadet",
-      "definition": "Peygamberimizin yaşadığı ve İslam'ın en güzel şekilde yaşandığı dönem"
+      "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri."
     },
     {
       "concept": "Zeyd bin Harise",
@@ -427,10 +459,6 @@
     {
       "concept": "Peygamber",
       "definition": "Allah'ın elçisi"
-    },
-    {
-      "concept": "Merhamet",
-      "definition": "Peygamberimizin hem çocuklara hem de yetimlere karşı duyduğu ve gösterdiği şefkat"
     },
     {
       "concept": "Hasan bin Ali",
@@ -446,11 +474,7 @@
     },
     {
       "concept": "Yetim",
-      "definition": "Annesi veya babası olmayan çocuk"
-    },
-    {
-      "concept": "Sevgi",
-      "definition": "Peygamberimizin çocuklara karşı gösterdiği en önemli duygu"
+      "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk."
     },
     {
       "concept": "Şehit",
@@ -466,7 +490,7 @@
     },
     {
       "concept": "Salavat",
-      "definition": "Peygamberimizin adı anıldığında söylenen dua ifadesi (Sallallahü aleyhi ve sellem)."
+      "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler."
     },
     {
       "concept": "Cafer bin Ebi Talib",
@@ -475,6 +499,22 @@
     {
       "concept": "Üsame bin Zeyd",
       "definition": "Peygamberimizin torunu Hz. Hasan ile birlikte dizine oturtup sevdiği çocuk sahabe."
+    },
+    {
+      "concept": "Sahabi",
+      "definition": "İslam dinini Peygamberimiz hayattayken benimseyen, onun sohbetinde bulunan ve iman üzere vefat eden Müslüman."
+    },
+    {
+      "concept": "Tavaf",
+      "definition": "Kâbe'nin etrafında yedi kez dönmek suretiyle gerçekleştirilen ibadet."
+    },
+    {
+      "concept": "Merhamet",
+      "definition": "Peygamberimizin hem çocuklara hem de yetimlere karşı duyduğu ve gösterdiği şefkat"
+    },
+    {
+      "concept": "Sevgi",
+      "definition": "Peygamberimizin çocuklara karşı gösterdiği en önemli duygu"
     }
   ],
   "5LOROWuGZ4Shxt6HvN87": [
@@ -696,7 +736,7 @@
     },
     {
       "concept": "Ülülazm",
-      "definition": "Zorluklara sabreden beş büyük peygamber."
+      "definition": "İnkar edenlere karşı sergiledikleri büyük sabırları, kararlılıkları ve verdikleri çetin mücadeleler sebebiyle Kur'an-ı Kerim'de özellikle övülen beş büyük peygambere verilen unvandır."
     },
     {
       "concept": "Tevhit",
@@ -704,15 +744,11 @@
     },
     {
       "concept": "Kavim",
-      "definition": "Ortak kültüre sahip insan topluluğu."
+      "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
     },
     {
       "concept": "Beytimukaddes",
-      "definition": "Mescid-i Aksa."
-    },
-    {
-      "concept": "Kıssadan Hisse",
-      "definition": "Olaylardan ders çıkarmak."
+      "definition": "Müslümanların ilk kıblesi olma özelliği taşıyan ve Mescid-i Aksa'nın da içinde bulunduğu kutsal mekândır."
     },
     {
       "concept": "Cudi Dağı",
@@ -724,7 +760,7 @@
     },
     {
       "concept": "Mucize",
-      "definition": "Peygamberliği kanıtlayan olağanüstü olay."
+      "definition": "Peygamberlerin, haklılıklarını ve ilahi destek gördüklerini kanıtlamak amacıyla Allah'ın izniyle gerçekleştirdikleri olağanüstü olaylardır."
     },
     {
       "concept": "Tur Dağı",
@@ -744,7 +780,7 @@
     },
     {
       "concept": "Davet",
-      "definition": "Doğru yola ve İslam'a çağrı."
+      "definition": "İnsanları hak olan yola çağırmak, seslenmek ve ilahi emirleri uygulamaya yönlendirmek amacıyla yapılan çağrıdır."
     },
     {
       "concept": "Hz. İsa",
@@ -752,7 +788,7 @@
     },
     {
       "concept": "Ümmet",
-      "definition": "Bir peygambere inanan topluluk."
+      "definition": "Bir peygamberin tebliğ ettiği dine inanarak arkasından giden topluluktur."
     },
     {
       "concept": "Kâbe",
@@ -772,7 +808,15 @@
     },
     {
       "concept": "Hanif",
-      "definition": "Allah’ın birliğine inanan, şirkten uzak kimse."
+      "definition": "Bâtıl inançlardan uzak durarak doğrudan doğruya hakka bağlanan ve Allah'ın birliğine inanan kimsedir."
+    },
+    {
+      "concept": "Kıssa",
+      "definition": "Geçmişte yaşamış toplulukların başından geçen ibret verici olayları ve peygamberlerin mücadelelerini konu edinen tarihî ve öğüt verici hikâye türüdür."
+    },
+    {
+      "concept": "Kıssadan Hisse",
+      "definition": "Olaylardan ders çıkarmak."
     }
   ],
   "6tZqy926Ef08vFzF22NE": [
@@ -861,6 +905,52 @@
     {
       "concept": "Sahabi",
       "definition": "Peygamberimizi görüp iman eden müminlerdir."
+    }
+  ],
+  "8ksGKCIxQlFDYBi1eFEO": [
+    {
+      "concept": "İman",
+      "definition": "Kalp ile doğrulayıp dil ile söyleyerek İslam'ın inanç esaslarını şüphe duymadan kabullenmek ve bağlanmaktır."
+    },
+    {
+      "concept": "Tasdik",
+      "definition": "Bir düşüncenin veya gerçeğin doğruluğunu kabul etmek, inanmak ve gönülden bağlanmaktır."
+    },
+    {
+      "concept": "Fıtrat",
+      "definition": "İnsanın doğuştan sahip olduğu, Allah'ın varlığını ve birliğini kabul etme ve iyiliğe yönelme eğilimidir."
+    },
+    {
+      "concept": "Salih Amel",
+      "definition": "İyi niyetle yapılan, Allah'ın rızasını kazandıran, topluma ve bireye fayda sağlayan her türlü güzel davranıştır."
+    },
+    {
+      "concept": "Mümin",
+      "definition": "Dini esasları ve inanç ilkelerini kalben onaylayıp diliyle ifade eden kimsedir."
+    },
+    {
+      "concept": "Kâfir",
+      "definition": "İslam'ın temel inanç esaslarını ve ilahi gerçekleri bilerek reddeden kimsedir."
+    },
+    {
+      "concept": "Münafık",
+      "definition": "İçtenlikle inanmadığı hâlde, çevresine inanmış gibi görünerek ikiyüzlü bir tutum sergileyen kimsedir."
+    },
+    {
+      "concept": "Amentü",
+      "definition": "İslam'ın altı temel inanç esasını maddeler hâlinde özetleyen ve ifade eden duadır."
+    },
+    {
+      "concept": "Takva",
+      "definition": "Yüce Yaratıcı'nın emirlerine uyup yasaklarından kaçınarak duyarlı ve bilinçli bir yaşam sürmektir."
+    },
+    {
+      "concept": "MÜNAFIK",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Münafık\""
+    },
+    {
+      "concept": "FITRAT",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıtrat\""
     }
   ],
   "9ndR1mzheXltaAN9NyzF": [
@@ -1083,6 +1173,34 @@
     {
       "concept": "Ahiret",
       "definition": "Dünya hayatındaki son nefesten sonra başlayıp sonsuza kadar sürecek olan ikinci yaşam ve değerlendirme evresi."
+    },
+    {
+      "concept": "HESAP VERME",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hesap Verme\""
+    },
+    {
+      "concept": "KUL HAKKI",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kul Hakkı\""
+    },
+    {
+      "concept": "MELEK",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melek\""
+    },
+    {
+      "concept": "MAĞFİRET",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mağfiret\""
+    },
+    {
+      "concept": "HUZUR",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Huzur\""
+    },
+    {
+      "concept": "MERHAMET",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Merhamet\""
+    },
+    {
+      "concept": "SABIR",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\""
     }
   ],
   "ATyIH6b4IH4jIoJPFBag": [
@@ -1161,6 +1279,60 @@
     {
       "concept": "Besmele",
       "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+    }
+  ],
+  "BpeFac8LEKcwfQ8s1cu3": [
+    {
+      "concept": "İslam",
+      "definition": "Teslim olmak, güven ve emniyette bulunmak anlamlarına gelen, Yüce Allah tarafından Hz. Muhammed aracılığıyla gönderilen son ilahi dindir."
+    },
+    {
+      "concept": "Mümin",
+      "definition": "İlahi çağrıyı özgür iradesiyle kabul eden, Allah’ın var ve bir olduğunu dil ile söyleyip kalbiyle tasdik eden kimisedir."
+    },
+    {
+      "concept": "Kelimeişehadet",
+      "definition": "İnancın dil ile söylenmesi ve kalple onaylanması olup, İslam’a girmenin ilk şartı ve inancın ifadesidir."
+    },
+    {
+      "concept": "Namaz",
+      "definition": "Belirli vakitlerde yerine getirilen, insanı Allah ile bağ kurmaya ve disiplinli yaşamaya yönelten farz ibadettir."
+    },
+    {
+      "concept": "Oruç",
+      "definition": "Ramazan ayı boyunca belli vakitlerde yeme, içme ve nefsi kötü davranışlardan uzak tutarak iradeye hâkim olma becerisidir."
+    },
+    {
+      "concept": "Zekât",
+      "definition": "Dinen zengin sayılan kişilerin mallarının belli bir kısmını her yıl ihtiyaç sahipleriyle paylaşmasıdır."
+    },
+    {
+      "concept": "Hac",
+      "definition": "İmkânı olanların belirli günlerde kutsal mekanları ziyaret ederek kardeşlik ve birlik duygusuyla bir araya gelmesidir."
+    },
+    {
+      "concept": "Ahlak",
+      "definition": "Bir bireyin sergilediği tutum, davranış ve erdemlerin bütünü olup, inancın dışa yansıyan en güzel biçimidir."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "Yaratıcıya duyulan sevgi ve saygının gösterilmesi, O'nun rızasını kazanmak için yapılan her türlü güzel ve hayırlı eylemdir."
+    },
+    {
+      "concept": "Sorumluluk",
+      "definition": "Kişinin yaptığı veya yapmadığı her türlü eylemin neticesini üstlenme ve bilincinde olma durumudur."
+    },
+    {
+      "concept": "Güven",
+      "definition": "İnsanların birbirine karşı dürüst, tutarlı ve zarar vermeyeceğinden emin olunan bir huzur ortamı yaratmasıdır."
+    },
+    {
+      "concept": "Yardımlaşma",
+      "definition": "İmkanları başkalarıyla paylaşarak ihtiyaç sahiplerinin sıkıntılarını giderme ve toplumsal dayanışmayı güçlendirme eylemidir."
+    },
+    {
+      "concept": "YARDIMLAŞMA",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yardımlaşma\""
     }
   ],
   "BPKtRX6eve1zlZ0svzbX": [
@@ -1461,6 +1633,26 @@
     {
       "concept": "Rab",
       "definition": "Yaratıklarını besleyip büyüten, erdiren, terbiye eden ve kurallar koyan Yüce Yaratıcı."
+    },
+    {
+      "concept": "GAYB",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gayb\""
+    },
+    {
+      "concept": "MELEK",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melek\""
+    },
+    {
+      "concept": "AHİRET",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\""
+    },
+    {
+      "concept": "KÖTÜLÜK",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kötülük\""
+    },
+    {
+      "concept": "SIĞINMA",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sığınma\""
     }
   ],
   "dc04iAknMgyOChAQ2VLc": [
@@ -1867,6 +2059,102 @@
       "definition": "İkinci büyük savaş"
     },
     {
+      "concept": "Hira Mağarası",
+      "definition": "Mekke yakınlarındaki Nur Dağı'nda bulunan, Hz. Muhammed'in tefekkür ettiği ve ilk vahyin indirildiği kutsal mağara."
+    },
+    {
+      "concept": "Alak Suresi",
+      "definition": "İlk beş ayeti Hira Mağarası'nda inen ve 'Yaratan Rabbinin adıyla oku!' emriyle başlayan ilk vahiy suresi."
+    },
+    {
+      "concept": "Cebrail (as)",
+      "definition": "Allah'ın vahiylerini, emir ve yasaklarını peygamberlere ulaştırmakla görevli olan dört büyük melekten biri."
+    },
+    {
+      "concept": "Nâmûs-ı Ekber",
+      "definition": "Varaka bin Nevfel'in Cebrail için kullandığı, Allah'ın sırlarını ve vahiylerini peygamberlere taşıyan yüce melek anlamına gelen tabir."
+    },
+    {
+      "concept": "Varaka bin Nevfel",
+      "definition": "Hz. Hatice'nin amcası oğlu olan, Tevrat ve İncil'i bilen, Hz. Muhammed'in son peygamber olduğunu ilk tasdik eden Hanif bilgin."
+    },
+    {
+      "concept": "Fetret-i Vahiy",
+      "definition": "İlk vahiy olan Alak suresinden sonra vahyin bir süreliğine kesintiye uğradığı bekleme dönemi."
+    },
+    {
+      "concept": "Müddessir Suresi",
+      "definition": "'Ey örtüye bürünen! Kalk ve uyar!' ayetleriyle Hz. Peygamber'e açık tebliğ görevini başlatan sure."
+    },
+    {
+      "concept": "Habeşistan Hicreti",
+      "definition": "Müşriklerin ağır zulüm ve işkenceleri sebebiyle 615 ve 616 yıllarında adil hükümdar Necaşi'nin ülkesine yapılan ilk hicretler."
+    },
+    {
+      "concept": "Necaşi (Ashame)",
+      "definition": "Habeşistan'ın Müslüman muhacirleri himaye eden, adaletiyle tanınan ve sonradan İslam'ı kabul eden Hristiyan hükümdarı."
+    },
+    {
+      "concept": "Senetü'l-Hüzn (Hüzün Yılı)",
+      "definition": "620 yılında Peygamberimizin koruyucusu amcası Ebu Talib ile fedakar eşi Hz. Hatice'nin peş peşe vefat ettiği hüzünlü yıl."
+    },
+    {
+      "concept": "Taif Seferi",
+      "definition": "Peygamberimizin İslam'ı anlatmak için gittiği, taşlandığı ancak affedici dua ile Addas'ın Müslüman olduğu şehir yolculuğu."
+    },
+    {
+      "concept": "İsrâ ve Mi'rac",
+      "definition": "Peygamberimizin Mescid-i Haram'dan Kudüs'teki Mescid-i Aksa'ya götürülmesi (İsrâ) ve semaya yükseltilerek 5 vakit namazın farz kılınması (Mi'rac) mucizesi."
+    },
+    {
+      "concept": "Akabe Biatleri",
+      "definition": "621 ve 622 yıllarında Medineli Müslümanların Mekke yakınlarında Hz. Peygamber'e bağlılık ve koruma sözü vererek hicretin yolunu açtığı tarihi antlaşmalar."
+    },
+    {
+      "concept": "Mus'ab bin Umeyr",
+      "definition": "Akabe Biatlerinden sonra İslam'ı öğretmek üzere Medine'ye gönderilen, nezaketi ve ilmiyle şehrin İslamlaşmasını sağlayan ilk öğretmen sahabi."
+    },
+    {
+      "concept": "Kuba Mescidi",
+      "definition": "Hicret esnasında Peygamberimiz tarafından inşa edilen, İslam tarihinde cemaatle namaz kılınan ilk mescit."
+    },
+    {
+      "concept": "Muâhât (Kardeşlik)",
+      "definition": "Peygamberimizin Medine'de Mekkeli Muhacirler ile Medineli Ensar arasında kurduğu, evini ve malını paylaşmaya dayanan eşsiz kardeşlik bağı."
+    },
+    {
+      "concept": "Ashab-ı Suffe",
+      "definition": "Mescid-i Nebevi'nin bitişiğindeki gölgelikte kalarak kendilerini ilme ve ibadete adayan, İslam'ın ilk yatılı üniversite öğrencileri olan sahabiler."
+    },
+    {
+      "concept": "Bedir Savaşı (624)",
+      "definition": "Müslümanların müşriklere karşı kazandığı, hak ile batılın ayrıldığı ilk büyük savunma zaferi."
+    },
+    {
+      "concept": "Uhud Savaşı (625)",
+      "definition": "Okçular Tepesi'ndeki emre itaatsizlik sonucu zor anlar yaşanan, Hz. Hamza'nın şehit olduğu ve istişarenin önemini gösteren savaş."
+    },
+    {
+      "concept": "Hendek Savaşı (627)",
+      "definition": "Selman-ı Farisi'nin önerisiyle şehrin etrafına hendekler kazılarak müttefik müşrik ordularının püskürtüldüğü stratejik savunma savaşı."
+    },
+    {
+      "concept": "Hudeybiye Barış Antlaşması (628)",
+      "definition": "Müslümanlar ile Mekkeli müşrikler arasında imzalanan, müşriklerin Müslümanları resmen tanıdığı 10 yıllık tarihi barış antlaşması."
+    },
+    {
+      "concept": "Mekke'nin Fethi (630)",
+      "definition": "Müşriklerin antlaşmayı bozması üzerine kan dökülmeden kazanılan, Kâbe'nin putlardan temizlendiği ve genel af ilan edilen fetih."
+    },
+    {
+      "concept": "Veda Haccı ve Veda Hutbesi (632)",
+      "definition": "Peygamberimizin son haccında yüz bini aşkın mümine hitaben irad ettiği, can-mal güvenliğini ve insan haklarını temel alan evrensel bildiri."
+    },
+    {
+      "concept": "Ravza-i Mutahhara",
+      "definition": "Medine'de Mescid-i Nebevi içinde yer alan, Hz. Peygamber'in kabri ile minberi arasındaki 'Cennet Bahçesi' olarak nitelendirilen kutsal mekan."
+    },
+    {
       "concept": "Erkam bin Ebilerkam",
       "definition": "İpucu: Bu kelime \"Erkam bin Ebilerkam\""
     },
@@ -1875,16 +2163,8 @@
       "definition": "İpucu: Bu kelime \"Akabe Biatı\""
     },
     {
-      "concept": "Hira Mağarası",
-      "definition": "İpucu: Bu kelime \"Hira Mağarası\""
-    },
-    {
       "concept": "Kâbe Hakemliği",
       "definition": "İpucu: Bu kelime \"Kâbe Hakemliği\""
-    },
-    {
-      "concept": "Alak suresi",
-      "definition": "İpucu: Bu kelime \"Alak suresi\""
     }
   ],
   "E2aSkPn1Md3Hzk5HN0Pw": [
@@ -2037,6 +2317,60 @@
     {
       "concept": "El-Emin",
       "definition": "Hz. Muhammed'e verilen güvenilir lakap nedir?"
+    }
+  ],
+  "GvHbZAFWbl5F18goT47k": [
+    {
+      "concept": "Kur'an-ı Kerim",
+      "definition": "Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, değişmeden günümüze kadar ulaşan ve okunmasıyla ibadet edilen son ilahi kelamdır."
+    },
+    {
+      "concept": "Sünnet",
+      "definition": "Hz. Peygamber’in sözleri, davranışları ve sahabenin yaptığı uygulamaları onaylamasıdır."
+    },
+    {
+      "concept": "Vahiy",
+      "definition": "Yüce Allah’ın emir ve yasaklarını peygamberlere bildirme yoludur."
+    },
+    {
+      "concept": "Mucize",
+      "definition": "İnsanlar tarafından benzeri ortaya konulamayan ve peygamberlerin doğruluklarını kanıtlayan olağanüstü olaydır."
+    },
+    {
+      "concept": "Orta Namaz",
+      "definition": "Kur'an'da aksatılmadan kılınması emredilen ve Peygamberimiz tarafından ikindi vakti olduğu açıklanan namazdır."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "Allah’ın rızasını kazanmak amacıyla yerine getirilen dinî görev ve davranışlardır."
+    },
+    {
+      "concept": "Ahlak",
+      "definition": "İnsanın iyi veya kötü olarak vasıflandırılmasına yol açan manevi nitelikleri ve davranış biçimidir."
+    },
+    {
+      "concept": "İman",
+      "definition": "Allah’ın varlığına, birliğine ve O'nun tarafından bildirilen esaslara kalpten inanıp bunu tasdik etmektir."
+    },
+    {
+      "concept": "Hadis",
+      "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan mübarek sözlü rivayetlerdir."
+    },
+    {
+      "concept": "Besmele",
+      "definition": "Her hayırlı işe başlarken kullanılan, merhamet sahibi Yaratıcının adıyla anma ifadesidir."
+    },
+    {
+      "concept": "Adalet",
+      "definition": "Herkese hakkını vermek, hak ve hukuka uygun hareket etmek, tarafsız ve dürüst davranmaktır."
+    },
+    {
+      "concept": "Nida",
+      "definition": "Metinde günlük hayatında Kur'an ve sünneti kendine rehber edinen genç karakterdir."
+    },
+    {
+      "concept": "KURANI KERİM",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\""
     }
   ],
   "gz5AMuhk1t97DCN0J1zz": [
@@ -2373,6 +2707,10 @@
     {
       "concept": "Azrail",
       "definition": "Eceli gelen canlıların ruhunu teslim almakla görevlendirilen görevli."
+    },
+    {
+      "concept": "VARLIKLAR ÂLEMİ",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Varlıklar Âlemi\""
     }
   ],
   "Jr0SUnFwPus9ylGMDWwe": [
@@ -2663,6 +3001,56 @@
       "definition": "Harfin üzerine konulan ve küçük bir vav harfine benzeyen, ince harfleri 'u-ü', kalın harfleri 'u' sesiyle okutan işarettir."
     }
   ],
+  "MQMk9UpwHeh4cabJVNH6": [
+    {
+      "concept": "İbadet",
+      "definition": "Yüce Allah’ın insanlara emrettiği ve insanların O’na karşı yapmakla yükümlü oldukları; O’nu yüceltmek, sevgi ve saygıyla boyun eğmek amacıyla yapılan her türlü güzel davranış."
+    },
+    {
+      "concept": "Salih Amel",
+      "definition": "İslam’da rıza gözetilerek yapılan, sevap kazanmaya vesile olan her türlü iyi, doğru, faydalı iş ve yararlı fiil."
+    },
+    {
+      "concept": "Namaz",
+      "definition": "Akıl sağlığı yerinde ve ergenlik çağına gelmiş kişilerin günün belirli vakitlerinde yerine getirdiği, tüm ibadetlerin özü kabul edilen temel ibadet."
+    },
+    {
+      "concept": "Oruç",
+      "definition": "Tan yerinin ağarmasından güneşin batışına kadar geçen sürede, yeme ve içme gibi bazı fiziki ihtiyaçlardan uzak durarak gerçekleştirilen irade eğitimi."
+    },
+    {
+      "concept": "Zekât",
+      "definition": "Dinen zengin sayılan kişilerin, mallarının belli bir miktarını yılda bir defa ihtiyaç sahipleriyle paylaşması."
+    },
+    {
+      "concept": "Hac",
+      "definition": "Yılın belli bir vaktinde kutsal mekânların usulüne uygun şekilde ziyaret edilmesiyle gerçekleştirilen mali ve bedeni ibadet."
+    },
+    {
+      "concept": "Kurban",
+      "definition": "Belirli niteliklere sahip hayvanların, bayram günlerinde ibadet niyetiyle usulüne uygun olarak kesilmesi."
+    },
+    {
+      "concept": "Hamt",
+      "definition": "Sayısız lütuf ve güzellikler veren Yüce Yaratıcıyı övmek, yüceltmek ve O’na şükretmek."
+    },
+    {
+      "concept": "Fitre",
+      "definition": "Maddi durumu yerinde olanların, Ramazan ayında fakirlere vermekle yükümlü olduğu ve bu aya ulaşmanın duyduğu şükrün bir ifadesi olan sadaka türü."
+    },
+    {
+      "concept": "Tevhit",
+      "definition": "Yaratıcının bir ve tek olduğuna, O’ndan başka ilah bulunmadığına inanmak ve bu inancı esas almak."
+    },
+    {
+      "concept": "Rızık",
+      "definition": "Yaratıcının evrendeki tüm varlıklara bahşettiği; yenilen, içilen, giyilen ve maddi manevi yararlanılan her türlü nimet."
+    },
+    {
+      "concept": "RIZIK",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rızık\""
+    }
+  ],
   "mtcbvLXOh7qwDBKpV4qf": [
     {
       "concept": "Biat",
@@ -2707,20 +3095,12 @@
   ],
   "mu3fdrEPVeQCgTTaE1FY": [
     {
-      "concept": "Kardeşlik",
-      "definition": "Aynı safta duranların hissettiği güçlü bağdır."
-    },
-    {
       "concept": "Dua",
       "definition": "İstekleri doğrudan Rabbine ulaştırmaktır."
     },
     {
       "concept": "Abdest",
       "definition": "İbadet öncesi yapılan maddi ve manevi temizliktir."
-    },
-    {
-      "concept": "Disiplin",
-      "definition": "Düzenli ve planlı yaşamayı sağlayan ibadettir."
     },
     {
       "concept": "Cami",
@@ -2739,8 +3119,12 @@
       "definition": "Kulun Rabbine en yakın olduğu andır."
     },
     {
-      "concept": "İletişim",
-      "definition": "İpucu: Bu kelime \"İletişim\""
+      "concept": "Kardeşlik",
+      "definition": "Aynı safta duranların hissettiği güçlü bağdır."
+    },
+    {
+      "concept": "Disiplin",
+      "definition": "Düzenli ve planlı yaşamayı sağlayan ibadettir."
     }
   ],
   "nCSko3vdCppLSNyxo3oV": [
@@ -2783,6 +3167,26 @@
     {
       "concept": "Hatim",
       "definition": "Kur'an'ı baştan sona okumak."
+    },
+    {
+      "concept": "Nur",
+      "definition": "İnsanlığın yolunu kıyamete kadar aydınlatacak ışık demektir ve Kur’an’ın isimleri arasındadır."
+    },
+    {
+      "concept": "Şifa",
+      "definition": "Müminlerin kalplerine huzur ve manevi hastalıklara çare olması bakımından Kur’an’ın ismidir."
+    },
+    {
+      "concept": "Zikir",
+      "definition": "İnsana yaratıcısını ve kendini hatırlatan ilahi mesaj anlamında Kur’an’ın isimlerinden biridir."
+    },
+    {
+      "concept": "Durak",
+      "definition": "Ayetlerin bittiğini gösteren ve içlerinde ayet numaralarının yazılı olduğu küçük yuvarlak işaretlerdir."
+    },
+    {
+      "concept": "Cüz Gülü",
+      "definition": "Her cüzün başlangıcında sayfanın kenarında yer alan sembollerdir."
     }
   ],
   "neFq24AqTtndRKqm5P8B": [
@@ -2901,16 +3305,28 @@
       "definition": "Peygamberimizin hicret ettiği şehir"
     },
     {
-      "concept": "Hz. Amine",
-      "definition": "İpucu: Bu kelime \"Hz. Amine\""
+      "concept": "HZ AMİNE",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Amine\""
     },
     {
-      "concept": "Rahip Bahira",
-      "definition": "İpucu: Bu kelime \"Rahip Bahira\""
+      "concept": "RAHİP BAHİRA",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahip Bahira\""
     },
     {
-      "concept": "Ebu Talib",
-      "definition": "İpucu: Bu kelime \"Ebu Talib\""
+      "concept": "EBU TALİB",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebu Talib\""
+    },
+    {
+      "concept": "ŞAM",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şam\""
+    },
+    {
+      "concept": "SADOĞULLARI",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sadoğulları\""
+    },
+    {
+      "concept": "FATIMA HATUN",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fatıma Hatun\""
     }
   ],
   "nrV3kdiYM7TKs46bppjl": [
@@ -2953,6 +3369,44 @@
     {
       "concept": "Ahmed",
       "definition": "Allah'ı herkesten çok öven anlamına gelen ismidir."
+    }
+  ],
+  "O0nU07yfy10AQr7VxBXD": [
+    {
+      "concept": "Esmayıhüsna",
+      "definition": "Yüce Allah'ın en güzel isimlerinin genel adıdır."
+    },
+    {
+      "concept": "Hâdi",
+      "definition": "İnsanlara doğru yolu gösteren, rehberlik eden, zihinleri ve gönülleri aydınlatarak hayır ve mutluluk veren anlamına gelir."
+    },
+    {
+      "concept": "Selam",
+      "definition": "Her türlü eksiklikten uzak olan, yaratmasında kusursuz bulunan ve kullarına güvenlik, barış, esenlik ve sağlık bahşeden demektir."
+    },
+    {
+      "concept": "Vekîl",
+      "definition": "Bütün varlıkların işlerini düzenleyen, onları sevk ve idare eden, yardımını esirgemeden koruyup gözeten ve kullarının rızıklarına kefil olan anlamını taşır."
+    },
+    {
+      "concept": "Tevekkül",
+      "definition": "Bir kişinin üzerine düşen sorumlulukları ve çabayı eksiksiz yerine getirdikten sonra, sonucu Yüce Yaratıcıya bırakıp O'na gönülden güvenmesidir."
+    },
+    {
+      "concept": "Hidayet",
+      "definition": "Doğru yolu bulma, hak olan yola iletilme ve batıl inançlardan uzaklaşarak hakikate ulaşma durumudur."
+    },
+    {
+      "concept": "Esma-i Hüsna",
+      "definition": "Yüce Allah'ın Kur'an-ı Kerim'de ve hadislerde geçen en güzel isimlerinin genel adıdır."
+    },
+    {
+      "concept": "Dua",
+      "definition": "Kulun bütün benliğiyle Yüce Yaratıcıya yönelerek isteklerini, sıkıntılarını arz etmesi, O'ndan yardım ve bağışlanma dilemesidir."
+    },
+    {
+      "concept": "ESMAYIHÜSNA",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\""
     }
   ],
   "o3LstHaGSpErMgGzE6s7": [
@@ -3101,14 +3555,6 @@
       "definition": "Bir kimseye, bir şeye karşı dikkatli, özenli, ölçülü davranmaya sebep olan sevgi duygusu"
     },
     {
-      "concept": "Şefkat",
-      "definition": "Koruma ve esirgeme duygusu ile karışık olan sevgi, sevecenlik"
-    },
-    {
-      "concept": "Güven",
-      "definition": "Korku, çekinme ve kuşku duymadan inanma ve bağlanma duygusu; emniyet, itimat"
-    },
-    {
       "concept": "Ümame",
       "definition": "Peygamberimizin torunu, kendisine hediye edilen kolyeyi taktığı kız çocuğu."
     },
@@ -3127,6 +3573,14 @@
     {
       "concept": "Ebu Mahzure",
       "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk."
+    },
+    {
+      "concept": "Şefkat",
+      "definition": "Koruma ve esirgeme duygusu ile karışık olan sevgi, sevecenlik"
+    },
+    {
+      "concept": "Güven",
+      "definition": "Korku, çekinme ve kuşku duymadan inanma ve bağlanma duygusu; emniyet, itimat"
     },
     {
       "concept": "İletişim",
@@ -3207,6 +3661,44 @@
     {
       "concept": "Kevser Suresi",
       "definition": "Kur’an-ı Kerim’in üç ayetten oluşan en kısa suresi."
+    }
+  ],
+  "PO8dDAk0AkOH8xLER1fC": [
+    {
+      "concept": "İman",
+      "definition": "Yüce Allah'ın varlığına, birliğine, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kaza ve kadere kalpten kesin bir şekilde inanıp tasdik etmektir."
+    },
+    {
+      "concept": "Niyet",
+      "definition": "Yapılacak bir eylemin amacını belirleme, kalben ne için ve kimin rızası için yapılacağına karar verme durumudur."
+    },
+    {
+      "concept": "İhlas",
+      "definition": "Kötü duygulardan, gösterişten ve çıkar düşüncesinden arınarak eylemlerde sadece Allah'ın hoşnutluğunu gözetme samimiyetidir."
+    },
+    {
+      "concept": "Kelime-i Tevhit",
+      "definition": "Yüce Allah’ın birliğini ve Hz. Muhammed’in O’nun kulu ve elçisi olduğunu ilan eden temel inanç esası."
+    },
+    {
+      "concept": "Riya",
+      "definition": "Kulluk vazifelerini sırf insanların övgüsünü kazanmak ve dünyevi çıkar sağlamak amacıyla yapmak, gösterişte bulunmak."
+    },
+    {
+      "concept": "Salih Amel",
+      "definition": "Yüce Allah'ın hoşnutluğunu kazanmak amacıyla yapılan her türlü faydalı, doğru, ahlaki ve güzel davranış."
+    },
+    {
+      "concept": "İbadet",
+      "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun emirlerini yerine getirme, yasaklarından kaçınma ve O'na yönelme çabalarının tümüdür."
+    },
+    {
+      "concept": "İtaat",
+      "definition": "Buyruklara, emirlere ve koyulan kurallara saygıyla uyma, boyun eğme ve içtenlikle bağlılık gösterme tutumudur."
+    },
+    {
+      "concept": "Sünnete Uygunluk",
+      "definition": "Kulluk görevlerinde ve dini uygulamalarda Hz. Muhammed'in (sav) gösterdiği, öğrettiği ve bizzat uyguladığı biçimi esas alma ilkesidir."
     }
   ],
   "PqJ0E2YyurhTaWabauI9": [
@@ -4063,10 +4555,6 @@
       "definition": "Kalbi kötü düşünce ve duygulardan arındırma, günahlardan tövbe etme."
     },
     {
-      "concept": "Temizlik",
-      "definition": "İnsan sağlığı ve sosyal ilişkiler için önemli olan, kirlerden arınma durumu."
-    },
-    {
       "concept": "Misvak",
       "definition": "Peygamberimizin de kullandığı, ağız ve diş temizliği için kullanılan araç."
     },
@@ -4085,6 +4573,10 @@
     {
       "concept": "Abdest",
       "definition": "Namaz gibi ibadetlerden önce alınan, bedenin bazı bölgelerinin yıkanması."
+    },
+    {
+      "concept": "Temizlik",
+      "definition": "İnsan sağlığı ve sosyal ilişkiler için önemli olan, kirlerden arınma durumu."
     },
     {
       "concept": "Kişisel Bakım",
@@ -4166,39 +4658,19 @@
   "W0oWMb2NmbPD9loOa99m": [
     {
       "concept": "Tevazu",
-      "definition": "Kişinin kendi değerini olduğundan aşağı göstermesi, alçakgönüllülük."
+      "definition": "Alçakgönüllü olma, büyüklük taslamama ve insanlara eşit yaklaşma durumu."
     },
     {
       "concept": "Hz. Ali",
       "definition": "Beş yaşından itibaren Peygamberimizin evinde yaşamaya başlayan çocuk sahabe."
     },
     {
-      "concept": "Saygı",
-      "definition": "Bir kişiye veya şeye karşı duyulan değer ve önem verme."
-    },
-    {
       "concept": "Hz. Zeyd bin Harise",
       "definition": "Peygamberimizin hürriyetine kavuşturduğu ve evlat edindiği sahabi."
     },
     {
-      "concept": "Merhamet",
-      "definition": "Acıma, şefkat ve yardım duygularıyla dolu olmak."
-    },
-    {
-      "concept": "Şefkat",
-      "definition": "Başkasının acılarına karşı duyulan üzüntü ve yardım etme isteği."
-    },
-    {
       "concept": "Asrısaadet",
-      "definition": "Hz. Muhammed'in yaşadığı dönem, mutluluk çağı."
-    },
-    {
-      "concept": "Sevgi",
-      "definition": "Bir kişiye veya şeye karşı duyulan derin ilgi ve bağlılık."
-    },
-    {
-      "concept": "Küçük Sırdaş",
-      "definition": "Hz. Enes'in Peygamberimizin sırrını saklaması sebebiyle aldığı isim."
+      "definition": "Hz. Muhammed'in yaşadığı, huzur ve mutluluk devri."
     },
     {
       "concept": "Hicret",
@@ -4213,12 +4685,44 @@
       "definition": "Peygamberin küçük hizmetkârı anlamına gelen, Hz. Enes'e verilen unvan."
     },
     {
+      "concept": "Vahiy",
+      "definition": "Yüce Yaratıcı'nın emir ve yasaklarını peygamberlere ilahi yolla bildirmesi."
+    },
+    {
+      "concept": "Halife",
+      "definition": "Devlet başkanlığı makamında bulunan ve yönetimi devralan lider."
+    },
+    {
+      "concept": "Hadis",
+      "definition": "Son elçinin söz, fiil ve onaylarının bütünü."
+    },
+    {
       "concept": "Hz. Zeyd",
       "definition": "Köle iken Peygamberimiz tarafından özgürlüğüne kavuşturulan ilk Müslüman çocuk sahabe."
     },
     {
+      "concept": "Saygı",
+      "definition": "Bir kişiye veya şeye karşı duyulan değer ve önem verme."
+    },
+    {
       "concept": "Hz. Enes",
       "definition": "Peygamberimizin küçük hizmetkarı olarak bilinen çocuk sahabe."
+    },
+    {
+      "concept": "Merhamet",
+      "definition": "Acıma, şefkat ve yardım duygularıyla dolu olmak."
+    },
+    {
+      "concept": "Şefkat",
+      "definition": "Başkasının acılarına karşı duyulan üzüntü ve yardım etme isteği."
+    },
+    {
+      "concept": "Sevgi",
+      "definition": "Bir kişiye veya şeye karşı duyulan derin ilgi ve bağlılık."
+    },
+    {
+      "concept": "Küçük Sırdaş",
+      "definition": "Hz. Enes'in Peygamberimizin sırrını saklaması sebebiyle aldığı isim."
     },
     {
       "concept": "İslam",
@@ -4353,6 +4857,18 @@
     {
       "concept": "Amel Defteri",
       "definition": "İnsanların dünya hayatında yaptığı tüm eylemlerin yazıldığı kayıt."
+    },
+    {
+      "concept": "KIYAMET",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyamet\""
+    },
+    {
+      "concept": "HAŞİR",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haşir\""
+    },
+    {
+      "concept": "SALİH AMEL",
+      "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Amel\""
     }
   ],
   "xFJRrKv6Pu6LK0Exwgjz": [
@@ -4525,10 +5041,6 @@
       "definition": "Başkalarına karşı saygılı ve kibar davranma"
     },
     {
-      "concept": "Sevgi",
-      "definition": "Birine veya bir şeye karşı duyulan derin ilgi ve bağlılık"
-    },
-    {
       "concept": "Nikah",
       "definition": "Evlilik bağı kurma"
     },
@@ -4547,6 +5059,10 @@
     {
       "concept": "Hz. Aişe",
       "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
+    },
+    {
+      "concept": "Sevgi",
+      "definition": "Birine veya bir şeye karşı duyulan derin ilgi ve bağlılık"
     },
     {
       "concept": "Eş",
@@ -4669,8 +5185,36 @@
       "definition": "Hz. Mariye annemizden olan peygamberimizin oğlu"
     },
     {
+      "concept": "Hilfülfudul (Erdemliler Birliği)",
+      "definition": "Mekke'de zulmü önlemek ve haksızlığa uğrayan yerli ya da yabancı herkesin hakkını korumak amacıyla kurulan, Hz. Peygamber'in de üye olduğu barış cemiyeti."
+    },
+    {
+      "concept": "Ahde Vefa",
+      "definition": "Verilen söze sadık kalmak, yapılan anlaşmaya ve dostluklara her koşulda vefa göstermek."
+    },
+    {
+      "concept": "Nebevi Nezaket",
+      "definition": "Hz. Peygamber'in selamlaşma, tokalaşma, konuşma ve insan ilişkilerinde gösterdiği zarafet, incelik ve hürmet."
+    },
+    {
+      "concept": "Meysere",
+      "definition": "Hz. Hatice'nin ticaret kervanında Hz. Muhammed'e eşlik eden, onun dürüstlüğünü, adaletini ve bereketini müjdeleyen yardımcısı."
+    },
+    {
+      "concept": "Ebü'l-Kasım",
+      "definition": "Arap geleneğinde en büyük erkek evlada nispetle verilen künye uyarınca, Hz. Peygamber'e ilk oğlu Kasım'dan dolayı verilen 'Kasım'ın Babası' unvanı."
+    },
+    {
+      "concept": "Teavün (Dayanışma)",
+      "definition": "Müminlerin tek bir vücut gibi birbirlerinin derdiyle dertlenmesi, sevinciyle sevinmesi ve yardımlaşması."
+    },
+    {
+      "concept": "Emanet",
+      "definition": "Korunması için bir kimseye bırakılan maddi veya manevi değer; emanete hıyanet etmemek İslam ahlakının temelidir."
+    },
+    {
       "concept": "Ahlak",
-      "definition": "Bireyin davranışlarını şekillendiren, iyi ve kötü, doğru ve yanlış gibi değerleri içeren ilkeler bütünüdür."
+      "definition": "İpucu: Bu kelime \"Ahlak\""
     },
     {
       "concept": "Adalet",
@@ -4699,10 +5243,6 @@
     {
       "concept": "Abdullah",
       "definition": "İpucu: Bu kelime \"Abdullah\""
-    },
-    {
-      "concept": "Emanet",
-      "definition": "İpucu: Bu kelime \"Emanet\""
     },
     {
       "concept": "Ümmü Gülsüm",

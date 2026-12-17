@@ -1,0 +1,78 @@
+{
+  "notes": [
+    "1. Cem; toplanmak anlamına gelir ve dede rehberliğinde cemevinde icra edilir.",
+    "2. Cem erkânında On İki İmam'a nispetle yürütülen on iki hizmet bulunur.",
+    "3. Birlik sağlamak için görgü cemi, yola girmek için ikrar cemi, barış için Abdal Musa cemi yapılır.",
+    "4. Gülbankler; 'Bismişah' ile başlayıp 'Hû, Allah Allah' nidalarıyla biten kalıplaşmış dua metinleridir.",
+    "5. Lokma geleneği, paylaşılan yemeklerin duayla bereketlendirilip helalleşilerek yenmesini ifade eder.",
+    "6. Musahiplik; Hz. Peygamber'in ensar-muhacir kardeşleştirmesine dayanan ömür boyu süren yol kardeşliğidir.",
+    "7. Ocak kültürü, Alevi Bektaşi dedelerinin soyunu ve toplumsal rehberlik yapısını temsil eder."
+  ],
+  "concepts": [
+    "Cem",
+    "Cemevi",
+    "Erkân",
+    "Dede",
+    "Görgü Cemi",
+    "İkrar Cemi",
+    "Abdal Musa Cemi",
+    "Gülbank",
+    "Ocak Kültürü",
+    "Musahiplik"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Cem",
+      "definition": "Sözlükte toplanmak ve bir araya gelmek anlamına gelen, manevi önder rehberliğinde topluca icra edilen temel ibadet."
+    },
+    {
+      "concept": "Cemevi",
+      "definition": "Toplu ibadetlerin yapıldığı, yol ve adap kurallarının öğrenilip sosyal etkinliklerin düzenlendiği mekân."
+    },
+    {
+      "concept": "Erkân",
+      "definition": "İbadet ve merasimlerin usulüne, adabına ve kurallarına verilen genel ad."
+    },
+    {
+      "concept": "Dede",
+      "definition": "Topluluğa rehberlik eden, törenleri yöneten ve insanların sorunlarını çözmede hakemlik yapan manevi lider."
+    },
+    {
+      "concept": "Görgü Cemi",
+      "definition": "Yılda bir kez düzenlenen, yola girmiş kişilerin geçmiş bir yılın manevi muhasebesini yaptığı toplantı."
+    },
+    {
+      "concept": "İkrar Cemi",
+      "definition": "Kişinin topluluk ve rehber huzurunda yola girmeyi kabul edip söz verdiği başlangıç merasimi."
+    },
+    {
+      "concept": "Abdal Musa Cemi",
+      "definition": "Toplulukta küs ve dargın olan kişileri barıştırmak, birlik ve beraberliği pekiştirmek amacıyla düzenlenen buluşma."
+    },
+    {
+      "concept": "Gülbank",
+      "definition": "Hayırlı niyetlerle ve genellikle Bismişah ile başlayıp Allah Allah nidalarıyla biten kalıplaşmış dua metinleri."
+    },
+    {
+      "concept": "Musahiplik",
+      "definition": "Ensar ile muhacir kardeşliğine dayanan, yardımlaşma ve dayanışmayı ömür boyu sürdürme esasına bağlı yol kardeşliği."
+    },
+    {
+      "concept": "Ocak Kültürü",
+      "definition": "Manevi önderlerin aile ve soy zincirini niteleyen, dedeye ve Hakk'a bağlılığı ifade eden kurumsal yapı."
+    }
+  ],
+  "activitySentences": [
+    "Cem ibadeti cemevinde dede rehberliğinde yapılır.",
+    "Cem erkânında on iki hizmet bulunur.",
+    "Dargınlar Abdal Musa ceminde barıştırılır.",
+    "Gülbank kalıplaşmış bir dua metnidir.",
+    "Musahiplik kardeşlik ve dayanışmaya dayanır.",
+    "İkrar cemi yola girişte yapılır.",
+    "Görgü ceminde bir yılın muhasebesi yapılır.",
+    "Lokma paylaşımı yemek duası ile tamamlanır.",
+    "Dede ocak kültürünün manevi önderidir.",
+    "Gülbank duaları Bismişah sözleriyle başlar."
+  ],
+  "updatedAt": "2026-12-12T16:54:53.422Z"
+}

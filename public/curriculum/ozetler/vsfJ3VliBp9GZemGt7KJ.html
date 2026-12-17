@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Mahremiyette Ölçümüz — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">1. Mahremiyette Ölçümüz</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “Ey iman edenler! Kendi evlerinizden başka evlere, geldiğinizi fark ettirip ev halkına selam vermedikçe girmeyin. Bu sizin için daha hayırlıdır; herhalde bunu düşünüp anlarsınız.” <em>(en-Nûr Suresi, 27. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mahremiyet</span>
+                <div>Kişinin kendine ve ailesine ait olan, başkalarının görmesini veya bilmesini istemediği özel hayat alanının gizliliği ve dokunulmazlığıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hayâ</span>
+                <div>İnsanın çirkin, ayıp ve günah sayılan davranışlardan kaçınmasını, Yüce Allah&#39;tan ve insanlardan utanmasını sağlayan fıtri ahlaki duygudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İffet</span>
+                <div>Bedenî ve ruhi arzuları aklın ve dinin sınırları içinde tutarak haramdan, günahtan ve aşırılıktan korunma erdemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İstizân</span>
+                <div>Bir kimsenin evine, odasına veya özel mülküne girmeden önce haber vermek, selamlaşmak ve <mark>izin isteme</mark>k anlamına gelen ahlaki kuraldır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tecessüs</span>
+                <div>İnsanların gizli hallerini, kusurlarını, ayıplarını ve özel hayatlarını merak edip araştırmaktır; İslam dini tarafından kesinlikle yasaklanmıştır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Setr-i Avret</span>
+                <div>Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından usulüne uygun şekilde gizlenmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Gadd-ı Basar</span>
+                <div>Harama, mahrem olan veya bakılması yasaklanan yerlere karşı gözü çevirmek, bakışları sakınmak ve kontrol altında tutmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Dijital Mahremiyet</span>
+                <div>Kişilerin internet, akıllı cihazlar ve sosyal medya ortamlarında kendilerine ya da başkalarına ait özel bilgi, ses ve görüntüleri izinsiz paylaşmama ve koruma bilincidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Sır Saklama</span>
+                <div>Kişiye güvenilerek emanet edilen özel bilgi ve durumları başkalarına aktarmamak, korumak ve güvene ihanet etmemektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Özel Hayatın Gizliliği</span>
+                <div>Her bireyin dokunulmaz kabul edilen, başkalarının müdahale edemeyeceği ve rızası olmadan kaydedilemeyecek kişisel yaşam hakkıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 1. Mahremiyet Kavramı ve Mahremiyetin Amacı</div>
+        <p class="sec-sub">Kişilik haklarının korunması ve İslami edep anlayışı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Mahremiyetin Tanımı ve Kapsamı:</strong> Mahremiyet; gizlilik, <mark>dokunulmazlık</mark>, haram ve saygı gösterilmesi gereken <mark>kutsal sınır</mark> anlamlarına gelir. İslam dini insanın şeref ve <mark>haysiyet</mark>ini korumak için mahremiyet ölçüleri koymuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Fıtrata Uygunluk ve Edep:</strong> İnsanın mahremiyet duygusu doğuştan gelen fıtri bir ihtiyaçtır. Mahremiyet duygusu zayıfladığında toplumda ahlak, edep ve <mark>güven ortamı</mark> hızla bozulur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Hayâ ve İffet Temeli:</strong> Peygamber Efendimiz (s.a.v.), &#39;<mark>Hayâ imandandır</mark>.&#39; buyurarak <mark>iç dünyamız</mark>daki ahlaki duyarlılığın mahremiyet bilincinin en güçlü kaynağı olduğunu vurgulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Kişisel Alanın Korunması:</strong> Her bireyin başkaları tarafından izinsiz müdahale edilemeyecek özel bir alanı vardır. İslam, insanların bu <mark>özel alan</mark>larına <mark>saygı</mark> gösterilmesini dinî bir görev kılmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. Beden Mahremiyeti ve Örtünme Ölçümüz</div>
+        <p class="sec-sub">Bedenin korunması, setr-i avret ve bakış adabı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Beden Mahremiyetinin Niteliği:</strong> Beden, Yüce Allah&#39;ın insana bahşettiği en değerli <mark>emanet</mark>lerdendir. Bu <mark>emanet</mark>i yabancı gözlerden korumak ve <mark>ölçülü giyinmek</mark> dinimizin kesin bir emridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Setr-i Avret Sorumluluğu:</strong> İbadetlerde olduğu gibi günlük yaşamda da örtülmesi gereken yerlerin yabancılara gösterilmemesi ve teşhircilikten uzak durulması farzdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Bakışların Sakınılması (Gadd-ı Basar):</strong> Kur&#39;an-ı Kerim, hem mümin erkeklere hem de mümin kadınlara gözlerini haramdan sakınmalarını ve iffetlerini titizlikle korumalarını açıkça emretmektedir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Kişisel Dokunulmazlık ve Sınır Eğitimi:</strong> Her birey <mark>kendi beden sınırları</mark>nı bilmeli, izinsiz dokunmalara veya uygunsuz yaklaşımlara karşı &#39;hayır&#39; diyebilme bilincine sahip olmalıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 3. Mekân ve Konut Mahremiyeti: İstizân Kültürü</div>
+        <p class="sec-sub">Evlerin dokunulmazlığı ve izin isteme kuralları</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Evin Dokunulmazlığı:</strong> <mark>Ev</mark>, bireyin ve ailenin en huzurlu ve mahrem sığınağıdır. Bir kimsenin <mark>ev</mark>ine sahibinin açık izni ve rızası olmadan girmek haramdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İstizânın Adabı:</strong> Başkasının <mark>kapı</mark>sına gelindiğinde <mark>kapı</mark> doğrudan evin içini görecek şekilde açılmamalı, yan tarafta durulmalı, selam verilmeli ve izin istenmelidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Üç Kez İzin Kuralı:</strong> Peygamber Efendimiz (s.a.v.), kapının en fazla üç kez çalınacağını; kapı açılmaz veya &#39;müsait değiliz&#39; cevabı verilirse ısrar edilmeden geri dönülmesi gerektiğini öğretmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Aile İçi Mahremiyet:</strong> Mahremiyet sadece yabancılar için geçerli değildir; anne, baba veya kardeşlerin odalarına girilirken de kapı çalınmalı ve izin alınmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Pencerelerden ve Kapı Aralıklarından Bakmama:</strong> Başkalarının evlerinin içini <mark>gözetlemek</mark>, pencerelerden veya anahtar deliklerinden bakmak <mark>kul hakkı</mark>na giren ağır bir ahlaksızlıktır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 4. Bilgi ve İletişim Mahremiyeti: Tecessüs Yasağı</div>
+        <p class="sec-sub">Özel hayatın korunması, sır saklama ve kusurları örtme</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Tecessüsün Yasaklanması:</strong> <mark>Hucurat Suresi 12</mark>. ayette &#39;Birbirinizin kusurlarını araştırmayın...&#39; buyrularak insanların gizli hallerini kurcalamak kesin olarak men edilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Özel Eşyaların Dokunulmazlığı:</strong> Başkasına ait çanta, <mark>günlük</mark>, cüzdan, telefon, mektup ve <mark>özel mesajlar</mark>ı izinsiz karıştırmak <mark>bilgi mahremiyeti</mark>ni doğrudan çiğnemektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Gizli Konuşmaları Dinlememe:</strong> Başkalarının kendi aralarında kısık sesle konuştukları şeyleri <mark>gizlice dinlemek</mark>, <mark>kapı dinlemek</mark> ya da ses kaydı almak İslam ahlakıyla bağdaşmaz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Sır Saklama Erdemi:</strong> Bize <mark>güven</mark>ilerek paylaşılan <mark>sırlar emanettir</mark>. Dostlarımızın ve ailemizin özel hallerini başkalarına dedikodu malzemesi yapmak <mark>güven</mark>i yok eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Kusurları Örtme Ahlakı:</strong> Müslüman, din kardeşinin ayıbını teşhir etmez; bilakis Peygamberimizin öğrettiği üzere dünyada başkasının kusurunu örter ki Allah da onun kusurlarını örtsün.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Dijital Dünyada Mahremiyet Ölçüsü</div>
+        <p class="sec-sub">Sanal alemde ölçülü davranış ve sosyal medya ahlakı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Sanal Ortamın Gerçekliği:</strong> <mark>Gerçek hayatta günah</mark>, haram ve ayıp olan her tutum; internette, <mark>sosyal medya</mark>da ve dijital ortamlarda da aynen günah ve ayıptır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Fotoğraf ve Video Paylaşımında İzin:</strong> Arkadaşlarımızın veya ailemizin fotoğraflarını, videolarını onların rızasını almadan <mark>sosyal medyada yayımlamak</mark> mahremiyet ihlalidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Özel Hayatı Sergilememe (Teşhirden Kaçınma):</strong> Evimizin içini, yediğimiz yemekleri, ailevi anlarımızı ve özel yazışmalarımızı <mark>beğeni toplamak uğruna</mark> uluorta paylaşmak mahremiyet bilincine aykırıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Sanal Tecessüsten Uzak Durma:</strong> Sosyal medyada <mark>sahte hesaplar</mark>la kişilerin özel hayatlarını takip etmek, şifre kırmak veya izinsiz ekran görüntüsü alıp yaymak <mark>dijital tecessüs</mark>tür.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Mahremiyet Boyutları ve İslam&#39;ın Ölçüleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Mahremiyet Alanı</th><th>Korunması Gereken Unsur</th><th>Yasaklanan Davranış</th><th>Temel İslami İlke</th></tr></thead>
+              <tbody><tr><td>Beden Mahremiyeti</td><td>Kişinin bedeni ve avret bölgeleri</td><td>Açık saçıklık, harama bakmak, izinsiz dokunmak</td><td>Setr-i avret ve gözü haramdan koruma (Gadd-ı basar)</td></tr><tr><td>Mekân Mahremiyeti</td><td>Ev, oda ve kişisel barınma alanları</td><td>İzinsiz eve girmek, pencereden içeriyi gözetlemek</td><td>İstizân (Üç kez izin isteme ve selam verme)</td></tr><tr><td>Bilgi ve İletişim</td><td>Sırlar, mektuplar, günlükler ve özel mesajlar</td><td>Tecessüs (kusur arama), dedikodu, kapı dinleme</td><td>Özel hayatın gizliliği ve emanete riayet</td></tr><tr><td>Dijital Mahremiyet</td><td>Fotoğraflar, çevrim içi yazışmalar ve hesaplar</td><td>İzinsiz paylaşım, şifre çalma, sanal röntgencilik</td><td>Sanal dünyada kul hakkını ve hayâyı koruma</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Merak ile Tecessüs Birbirine Karıştırılmamalıdır:</strong> Faydalı ilim öğrenmek veya hayırlı bir durumu öğrenmek için duyulan merak olumludur; ancak bir insanın gizli hallerini ve kusurlarını öğrenmeye çalışmak haram olan tecessüstür.</div><div class="trap-card"><strong>İstizân Kuralı Sadece Yabancılar İçin Değildir:</strong> Ev halkı, anne-baba veya kardeşler de birbirlerinin odalarına girerken kapıyı tıklatmalı ve izin almalıdır; mahremiyet aile içinde de titizlikle korunur.</div><div class="trap-card"><strong>Dijital Alan Her Şeyin Serbest Olduğu Bir Yer Değildir:</strong> İnternette paylaşılan şeylerin geri dönüşü çok zordur; ekranın arkasında olmak günahları meşrulaştırmaz, orada da kul hakkı ve meleklerin kaydı devam eder.</div><div class="trap-card"><strong>Gözü Haramdan Korumak Her İki Cinsiyet İçin de Farzdır:</strong> Nur Suresi&#39;nde önce erkeklerin sonra kadınların gözlerini haramdan sakınmaları ve iffetlerini korumaları emredilmiştir; mahremiyet tek taraflı değil ortak sorumluluktur.</div><div class="trap-card"><strong>İzin İstenen Yerden &#39;Dönün&#39; Denildiğinde Alınmamalıdır:</strong> Nur Suresi 28. ayette belirtildiği gibi, kapıyı çaldığımızda ev sahibi müsait olmadığını belirtirse kırılmadan, ısrar etmeden geri dönmek Kur&#39;an&#39;ın edep ölçüsüdür.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Hayâ imandandır ve hayâlı olan kimse cennettedir. (Tirmizî, Birr, 65)”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER","title":"1. Mahremiyette Ölçümüz","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Temel İlke","text":"Ey iman edenler! Kendi evlerinizden başka evlere, geldiğinizi fark ettirip ev halkına selam vermedikçe girmeyin. Bu sizin için daha hayırlıdır; herhalde bunu düşünüp anlarsınız.","source":"en-Nûr Suresi, 27. Ayet"}},"concepts":[{"term":"Mahremiyet","definition":"Kişinin kendine ve ailesine ait olan, başkalarının görmesini veya bilmesini istemediği özel hayat alanının gizliliği ve dokunulmazlığıdır.","highlightKeyword":"özel alan","color":"amber"},{"term":"Hayâ","definition":"İnsanın çirkin, ayıp ve günah sayılan davranışlardan kaçınmasını, Yüce Allah'tan ve insanlardan utanmasını sağlayan fıtri ahlaki duygudur.","highlightKeyword":"utanma duygusu","color":"emerald"},{"term":"İffet","definition":"Bedenî ve ruhi arzuları aklın ve dinin sınırları içinde tutarak haramdan, günahtan ve aşırılıktan korunma erdemidir.","highlightKeyword":"namus ve edep","color":"sky"},{"term":"İstizân","definition":"Bir kimsenin evine, odasına veya özel mülküne girmeden önce haber vermek, selamlaşmak ve izin istemek anlamına gelen ahlaki kuraldır.","highlightKeyword":"izin isteme","color":"rose"},{"term":"Tecessüs","definition":"İnsanların gizli hallerini, kusurlarını, ayıplarını ve özel hayatlarını merak edip araştırmaktır; İslam dini tarafından kesinlikle yasaklanmıştır.","highlightKeyword":"kusur arama","color":"rose"},{"term":"Setr-i Avret","definition":"Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından usulüne uygun şekilde gizlenmesidir.","highlightKeyword":"avret yerlerini örtme","color":"orange"},{"term":"Gadd-ı Basar","definition":"Harama, mahrem olan veya bakılması yasaklanan yerlere karşı gözü çevirmek, bakışları sakınmak ve kontrol altında tutmaktır.","highlightKeyword":"gözü sakınma","color":"amber"},{"term":"Dijital Mahremiyet","definition":"Kişilerin internet, akıllı cihazlar ve sosyal medya ortamlarında kendilerine ya da başkalarına ait özel bilgi, ses ve görüntüleri izinsiz paylaşmama ve koruma bilincidir.","highlightKeyword":"sanal mahremiyet","color":"orange"},{"term":"Sır Saklama","definition":"Kişiye güvenilerek emanet edilen özel bilgi ve durumları başkalarına aktarmamak, korumak ve güvene ihanet etmemektir.","highlightKeyword":"emanete riayet","color":"sky"},{"term":"Özel Hayatın Gizliliği","definition":"Her bireyin dokunulmaz kabul edilen, başkalarının müdahale edemeyeceği ve rızası olmadan kaydedilemeyecek kişisel yaşam hakkıdır.","highlightKeyword":"dokunulmazlık","color":"rose"}],"sections":[{"title":"1. Mahremiyet Kavramı ve Mahremiyetin Amacı","subtitle":"Kişilik haklarının korunması ve İslami edep anlayışı","themeColor":"emerald","items":[{"label":"Mahremiyetin Tanımı ve Kapsamı","text":"Mahremiyet; gizlilik, dokunulmazlık, haram ve saygı gösterilmesi gereken kutsal sınır anlamlarına gelir. İslam dini insanın şeref ve haysiyetini korumak için mahremiyet ölçüleri koymuştur.","highlightWords":["dokunulmazlık","kutsal sınır","haysiyet"]},{"label":"Fıtrata Uygunluk ve Edep","text":"İnsanın mahremiyet duygusu doğuştan gelen fıtri bir ihtiyaçtır. Mahremiyet duygusu zayıfladığında toplumda ahlak, edep ve güven ortamı hızla bozulur.","highlightWords":["fıtri ihtiyaç","güven ortamı"]},{"label":"Hayâ ve İffet Temeli","text":"Peygamber Efendimiz (s.a.v.), 'Hayâ imandandır.' buyurarak iç dünyamızdaki ahlaki duyarlılığın mahremiyet bilincinin en güçlü kaynağı olduğunu vurgulamıştır.","highlightWords":["Hayâ imandandır","iç dünyamız"]},{"label":"Kişisel Alanın Korunması","text":"Her bireyin başkaları tarafından izinsiz müdahale edilemeyecek özel bir alanı vardır. İslam, insanların bu özel alanlarına saygı gösterilmesini dinî bir görev kılmıştır.","highlightWords":["özel alan","saygı","dinî görev"]}]},{"title":"2. Beden Mahremiyeti ve Örtünme Ölçümüz","subtitle":"Bedenin korunması, setr-i avret ve bakış adabı","themeColor":"sky","items":[{"label":"Beden Mahremiyetinin Niteliği","text":"Beden, Yüce Allah'ın insana bahşettiği en değerli emanetlerdendir. Bu emaneti yabancı gözlerden korumak ve ölçülü giyinmek dinimizin kesin bir emridir.","highlightWords":["emanet","ölçülü giyinmek"]},{"label":"Setr-i Avret Sorumluluğu","text":"İbadetlerde olduğu gibi günlük yaşamda da örtülmesi gereken yerlerin yabancılara gösterilmemesi ve teşhircilikten uzak durulması farzdır.","highlightWords":["Setr-i avret","teşhircilikten uzak durma"]},{"label":"Bakışların Sakınılması (Gadd-ı Basar)","text":"Kur'an-ı Kerim, hem mümin erkeklere hem de mümin kadınlara gözlerini haramdan sakınmalarını ve iffetlerini titizlikle korumalarını açıkça emretmektedir.","highlightWords":["gözlerini sakınmak","iffetlerini korumak"]},{"label":"Kişisel Dokunulmazlık ve Sınır Eğitimi","text":"Her birey kendi beden sınırlarını bilmeli, izinsiz dokunmalara veya uygunsuz yaklaşımlara karşı 'hayır' diyebilme bilincine sahip olmalıdır.","highlightWords":["kendi beden sınırları","hayır diyebilme"]}]},{"title":"3. Mekân ve Konut Mahremiyeti: İstizân Kültürü","subtitle":"Evlerin dokunulmazlığı ve izin isteme kuralları","themeColor":"indigo","items":[{"label":"Evin Dokunulmazlığı","text":"Ev, bireyin ve ailenin en huzurlu ve mahrem sığınağıdır. Bir kimsenin evine sahibinin açık izni ve rızası olmadan girmek haramdır.","highlightWords":["ev","açık izin","huzurlu sığınak"]},{"label":"İstizânın Adabı","text":"Başkasının kapısına gelindiğinde kapı doğrudan evin içini görecek şekilde açılmamalı, yan tarafta durulmalı, selam verilmeli ve izin istenmelidir.","highlightWords":["kapı","selam vermek","izin istemek"]},{"label":"Üç Kez İzin Kuralı","text":"Peygamber Efendimiz (s.a.v.), kapının en fazla üç kez çalınacağını; kapı açılmaz veya 'müsait değiliz' cevabı verilirse ısrar edilmeden geri dönülmesi gerektiğini öğretmiştir.","highlightWords":["üç kez izin","ısrar etmeden geri dönmek"]},{"label":"Aile İçi Mahremiyet","text":"Mahremiyet sadece yabancılar için geçerli değildir; anne, baba veya kardeşlerin odalarına girilirken de kapı çalınmalı ve izin alınmalıdır.","highlightWords":["aile içi mahremiyet","kapı çalma"]},{"label":"Pencerelerden ve Kapı Aralıklarından Bakmama","text":"Başkalarının evlerinin içini gözetlemek, pencerelerden veya anahtar deliklerinden bakmak kul hakkına giren ağır bir ahlaksızlıktır.","highlightWords":["gözetlemek","kul hakkı"]}]},{"title":"4. Bilgi ve İletişim Mahremiyeti: Tecessüs Yasağı","subtitle":"Özel hayatın korunması, sır saklama ve kusurları örtme","themeColor":"rose","items":[{"label":"Tecessüsün Yasaklanması","text":"Hucurat Suresi 12. ayette 'Birbirinizin kusurlarını araştırmayın...' buyrularak insanların gizli hallerini kurcalamak kesin olarak men edilmiştir.","highlightWords":["Hucurat Suresi 12","kusurları araştırmayın"]},{"label":"Özel Eşyaların Dokunulmazlığı","text":"Başkasına ait çanta, günlük, cüzdan, telefon, mektup ve özel mesajları izinsiz karıştırmak bilgi mahremiyetini doğrudan çiğnemektir.","highlightWords":["günlük","özel mesajlar","bilgi mahremiyeti"]},{"label":"Gizli Konuşmaları Dinlememe","text":"Başkalarının kendi aralarında kısık sesle konuştukları şeyleri gizlice dinlemek, kapı dinlemek ya da ses kaydı almak İslam ahlakıyla bağdaşmaz.","highlightWords":["gizlice dinlemek","kapı dinlemek"]},{"label":"Sır Saklama Erdemi","text":"Bize güvenilerek paylaşılan sırlar emanettir. Dostlarımızın ve ailemizin özel hallerini başkalarına dedikodu malzemesi yapmak güveni yok eder.","highlightWords":["sırlar emanettir","güven"]},{"label":"Kusurları Örtme Ahlakı","text":"Müslüman, din kardeşinin ayıbını teşhir etmez; bilakis Peygamberimizin öğrettiği üzere dünyada başkasının kusurunu örter ki Allah da onun kusurlarını örtsün.","highlightWords":["kusurları örtme","ayıbı teşhir etmeme"]}]},{"title":"5. Dijital Dünyada Mahremiyet Ölçüsü","subtitle":"Sanal alemde ölçülü davranış ve sosyal medya ahlakı","themeColor":"emerald","items":[{"label":"Sanal Ortamın Gerçekliği","text":"Gerçek hayatta günah, haram ve ayıp olan her tutum; internette, sosyal medyada ve dijital ortamlarda da aynen günah ve ayıptır.","highlightWords":["gerçek hayatta günah","sosyal medya"]},{"label":"Fotoğraf ve Video Paylaşımında İzin","text":"Arkadaşlarımızın veya ailemizin fotoğraflarını, videolarını onların rızasını almadan sosyal medyada yayımlamak mahremiyet ihlalidir.","highlightWords":["rıza almadan","sosyal medyada yayımlamak"]},{"label":"Özel Hayatı Sergilememe (Teşhirden Kaçınma)","text":"Evimizin içini, yediğimiz yemekleri, ailevi anlarımızı ve özel yazışmalarımızı beğeni toplamak uğruna uluorta paylaşmak mahremiyet bilincine aykırıdır.","highlightWords":["beğeni toplamak uğruna","teşhirden kaçınma"]},{"label":"Sanal Tecessüsten Uzak Durma","text":"Sosyal medyada sahte hesaplarla kişilerin özel hayatlarını takip etmek, şifre kırmak veya izinsiz ekran görüntüsü alıp yaymak dijital tecessüstür.","highlightWords":["sahte hesaplar","ekran görüntüsü yaymak","dijital tecessüs"]}]}],"comparisonTable":{"title":"Mahremiyet Boyutları ve İslam'ın Ölçüleri","headers":["Mahremiyet Alanı","Korunması Gereken Unsur","Yasaklanan Davranış","Temel İslami İlke"],"rows":[["Beden Mahremiyeti","Kişinin bedeni ve avret bölgeleri","Açık saçıklık, harama bakmak, izinsiz dokunmak","Setr-i avret ve gözü haramdan koruma (Gadd-ı basar)"],["Mekân Mahremiyeti","Ev, oda ve kişisel barınma alanları","İzinsiz eve girmek, pencereden içeriyi gözetlemek","İstizân (Üç kez izin isteme ve selam verme)"],["Bilgi ve İletişim","Sırlar, mektuplar, günlükler ve özel mesajlar","Tecessüs (kusur arama), dedikodu, kapı dinleme","Özel hayatın gizliliği ve emanete riayet"],["Dijital Mahremiyet","Fotoğraflar, çevrim içi yazışmalar ve hesaplar","İzinsiz paylaşım, şifre çalma, sanal röntgencilik","Sanal dünyada kul hakkını ve hayâyı koruma"]]},"criticalPoints":[{"title":"Merak ile Tecessüs Birbirine Karıştırılmamalıdır","description":"Faydalı ilim öğrenmek veya hayırlı bir durumu öğrenmek için duyulan merak olumludur; ancak bir insanın gizli hallerini ve kusurlarını öğrenmeye çalışmak haram olan tecessüstür."},{"title":"İstizân Kuralı Sadece Yabancılar İçin Değildir","description":"Ev halkı, anne-baba veya kardeşler de birbirlerinin odalarına girerken kapıyı tıklatmalı ve izin almalıdır; mahremiyet aile içinde de titizlikle korunur."},{"title":"Dijital Alan Her Şeyin Serbest Olduğu Bir Yer Değildir","description":"İnternette paylaşılan şeylerin geri dönüşü çok zordur; ekranın arkasında olmak günahları meşrulaştırmaz, orada da kul hakkı ve meleklerin kaydı devam eder."},{"title":"Gözü Haramdan Korumak Her İki Cinsiyet İçin de Farzdır","description":"Nur Suresi'nde önce erkeklerin sonra kadınların gözlerini haramdan sakınmaları ve iffetlerini korumaları emredilmiştir; mahremiyet tek taraflı değil ortak sorumluluktur."},{"title":"İzin İstenen Yerden 'Dönün' Denildiğinde Alınmamalıdır","description":"Nur Suresi 28. ayette belirtildiği gibi, kapıyı çaldığımızda ev sahibi müsait olmadığını belirtirse kırılmadan, ısrar etmeden geri dönmek Kur'an'ın edep ölçüsüdür."}],"notebookNotes":[{"groupTitle":"Mahremiyet ve Temel Kavramlar","points":["Mahremiyet, kişinin özel hayatının gizliliği, saygınlığı ve dokunulmazlığı anlamına gelir.","Hayâ utanma duygusudur ve Peygamberimiz hayânın imandan bir parça olduğunu belirtmiştir.","İffet, nefsin kötü arzularını frenleyerek namus ve ahlak sınırları içinde kalmaktır.","Setr-i avret, örtünmesi farz kılınan beden bölgelerini örtmek ve başkalarından korumaktır."]},{"groupTitle":"Mekân Mahremiyeti ve İstizân Adabı","points":["İstizân, başkasının evine veya odasına girmeden önce izin istemek ve selam vermektir.","Kapı doğrudan içeriye bakmayacak şekilde kenarda durularak ve en fazla üç defa çalınır.","Cevap verilmezse veya ev sahibi 'müsait değiliz' derse ısrar edilmeden dönülmelidir.","Aile bireylerinin odalarına girerken de izin istemek temel bir ahlak kuralıdır."]},{"groupTitle":"Tecessüs ve İletişim Mahremiyeti","points":["Tecessüs, insanların gizli taraflarını ve kusurlarını araştırmak olup Hucurat Suresi 12. ayetle yasaklanmıştır.","Başkasına ait mektup, günlük, telefon ve mesajları izinsiz okumak kul hakkıdır.","Bize anlatılan sırlar birer emanettir; sırları ifşa etmek münafıklık alametlerindendir.","İslam, insanların ayıplarını yaymayı değil, tam aksine kusurları örtmeyi tavsiye eder."]},{"groupTitle":"Dijital Mahremiyet İlkeleri","points":["Gerçek hayatta günah olan davranışlar dijital platformlarda da aynen günahtır.","Kişilerin rızası olmadan onların fotoğraf veya videoları sosyal medyada paylaşılamaz.","Sosyal medyada beğeni uğruna özel hayat ve ev ortamı sergilenmemelidir.","Başkalarının hesaplarını kurcalamak ve sahte hesaplarla takip etmek sanal tecessüstür."]}],"footerQuote":"Hayâ imandandır ve hayâlı olan kimse cennettedir. (Tirmizî, Birr, 65)"}</script>
+</body>
+</html>

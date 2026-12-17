@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “İman yetmiş küsur şubedir; hayâ da imandan bir şubedir.” <em>(Müslim, Îmân, 58)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">12 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İrade</span>
+                <div>İnsanın iki veya daha fazla seçenek arasından birini tercih etme, karar verme ve eyleme geçme gücüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Sorumluluk (Mesuliyet)</span>
+                <div>Kişinin kendi özgür iradesiyle gerçekleştirdiği eylemlerin sonuçlarını üstlenmesi ve bunlardan hesaba çekileceğinin bilincinde olmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İlim</span>
+                <div>Varlıkları, olayları ve hakikati gerçeğe uygun biçimde kavrama, anlama ve elde edilen <mark>doğru bilgi</mark>yi hayata aktarma sürecidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Faydalı İlim</span>
+                <div>Kişiyi Allah&#39;a yaklaştıran, ahlakını güzelleştiren, insanlığa hizmet ve yarar sağlayan bilgi türüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hayâ</span>
+                <div>Kişinin çirkin, ayıp, günah ve ahlaka aykırı davranışlardan kaçınmasını sağlayan, fıtrattan gelen manevi <mark>utanma ve edep</mark> duygusudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İffet</span>
+                <div>Nefsin meşru olmayan bedensel ve maddi arzularına karşı irade göstererek namus, şeref ve haysiyeti koruma erdemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Edep</span>
+                <div>Söz, tutum ve davranışlarda ölçülü, terbiyeli, saygılı ve nezaketli olma halidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">el-Muktedir</span>
+                <div>Dilediğini dilediği gibi yapmaya gücü yeten, her şeye tam anlamıyla hâkim olan ve <mark>mutlak kudret</mark> sahibi olan Allah&#39;ın güzel ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">el-Hakîm</span>
+                <div>Bütün işleri hikmetli olan, her şeyi yerli yerinde ve kusursuz yaratan, hüküm ve <mark>hikmet sahibi</mark> Allah&#39;ı ifade eden esmadır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">el-Cemîl</span>
+                <div>Zâtı, sıfatları ve fiilleri mutlak anlamda güzel olan, her türlü güzelliğin kaynağı ve güzelliği seven Allah Teâlâ&#39;nın ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Hikmet</span>
+                <div>Varlıkların yaratılış gayesini kavramak, eşyanın hakikatine vâkıf olmak ve her işi doğru, yerinde ve amacına uygun yapmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Nefis Terbiyesi</span>
+                <div>İnsanın içindeki kötü eğilimleri, bencil arzuları ve aşırılıkları irade gücüyle kontrol altına alıp ahlaken olgunlaşmasıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-orange">
+        <div class="box-title">📌 1. Müslüman İrade Sahibidir</div>
+        <p class="sec-sub">Özgür Tercih, Mesuliyet ve Nefis Terbiyesi</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>İradenin Mahiyeti ve İnsan Hayatındaki Yeri:</strong> İrade, Yüce Allah&#39;ın insana bahşettiği en kıymetli nimetlerden biridir ve insanı diğer canlılardan ayıran temel akli melekedir. İnsan <mark>irade</mark>si sayesinde iyi ile kötüyü, doğru ile yanlışı birbirinden ayırt ederek dilediği yolu <mark>seçme hürriyeti</mark>ne kavuşur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Özgürlük ve Sorumluluk Dengesi:</strong> İslam anlayışına göre özgürlük ile <mark>sorumluluk</mark> birbirinden asla ayrılamaz. İradesiyle tercih yapabilen her akıl baliğ Müslüman, gerçekleştirdiği her söz ve fiilin dünyevi ve <mark>uhrevi sonuçlar</mark>ından bizzat sorumludur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Nefsin Arzularına Karşı İrade Eğitimi:</strong> Müslüman, heva ve heveslerinin esiri olmadan yaşayan kişidir. İbadetler, özellikle <mark>oruç</mark> ve düzenli namaz, kişinin sabır gücünü pekiştirerek nefsani dürtülere karşı iradesini kuvvetlendiren manevi birer eğitim vasıtasıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Niyetin Ameller Üzerindeki Belirleyiciliği:</strong> İradenin en somut kalbi göstergesi <mark>niyet</mark>tir. Peygamber Efendimiz &#39;<mark>Ameller niyetlere göredir</mark>&#39; buyurarak, bir eylemin değerini ve ahlaki niteliğini belirleyen unsurun samimi iradi yöneliş olduğunu beyan etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>Zorluklar Karşısında Azim ve Sebat:</strong> Güçlü bir iradeye sahip Müslüman; haksızlıklar, kötülükler ve hayatın sıkıntıları karşısında kolayca pes etmez. Doğru bildiği yolda <mark>azim</mark>le yürür, <mark>sabır</mark>la iyiliği emredip kötülükten sakındırma görevini sürdürür.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. Müslüman İlim ile Yücelir</div>
+        <p class="sec-sub">Vahiy, Doğru Bilgi ve İlim-Amel Bütünlüğü</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İslam&#39;ın İlme Verdiği Öncelikli Değer:</strong> İslam dini ilim üzerine bina edilmiştir. Kur&#39;an-ı Kerim&#39;in nazil olan ilk ayetlerinin &#39;Yaratan Rabbinin adıyla oku!&#39; emriyle başlaması, <mark>bilgi</mark>nin ve okumanın inananlar için ertelenemez bir vazife olduğunu gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İlim Öğrenmenin Evrenselliği ve Hükmü:</strong> Peygamber Efendimiz &#39;İlim öğrenmek kadın ve erkek her Müslümana <mark>farz</mark>dır&#39; buyurarak, bilgiye ulaşmanın cinsiyet veya yaş farkı gözetmeksizin temel bir dini sorumluluk olduğunu teyit etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Faydalı İlim ve Zararlı Bilgiden Sakınma:</strong> İslam sadece teorik bilgiyi değil, ahlakı arındıran ve insanlığın yararına sunulan &#39;faydalı ilmi&#39; över. Peygamberimiz de &#39;Fayda vermeyen ilimden sana sığınırım Allah&#39;ım&#39; diyerek bilginin pratik ve hayırlı bir amaca hizmet etmesi gerektiğini vurgulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Âlimlerin İslam Medeniyetindeki Seçkin Konumu:</strong> Kur&#39;an&#39;da &#39;Hiç bilenlerle bilmeyenler bir olur mu?&#39; ayetiyle ilim sahiplerinin üstünlüğü beyan edilmiştir. Hadis-i şerifte ise <mark>âlim</mark>ler &#39;<mark>peygamberlerin vârisleri</mark>&#39; olarak nitelendirilerek topluma rehberlik eden meşaleler olarak kabul edilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Tefekkür ve Kâinat Kitabını Okuma Becerisi:</strong> Müslümanın ilim anlayışı sadece dini metinlerle sınırlı kalmaz; göklerin, yerin ve tabiatın işleyişini inceleyen fen ve doğa bilimleri de Allah&#39;ın kudretini anlamaya vesile olan birer <mark>tefekkür</mark> kapısıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 3. Müslüman Hayâ ile Güzelleşir</div>
+        <p class="sec-sub">Ahlaki Zarafet, Utanma Duygusu ve İffet Bilinci</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Hayâ Duygusunun Özü ve Anlamı:</strong> <mark>Hayâ</mark>; insanın <mark>fıtrat</mark>ında var olan, kişiyi günahlardan, edepsizlikten, çirkin söz ve kaba davranışlardan koruyan manevi bir kalkandır. Kalbin diri ve duyarlı olduğunu gösteren ahlaki bir zarafettir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İman ile Hayâ Arasındaki Kopmaz Bağ:</strong> Sevgili Peygamberimiz hayâ ile imanın adeta bir bütünün iki parçası olduğunu bildirmiş, &#39;<mark>Hayâ imandandır</mark>&#39; ve &#39;Hayâ bütünüyle <mark>hayır</mark>dır&#39; hadisleriyle bu faziletin müminin ayrılmaz vasfı olduğunu belirtmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Allah&#39;a Karşı Hayâlı Olmak:</strong> Müslümanın hayâsı öncelikle kendisini her an gören, işiten ve kalbinden geçenleri bilen Yüce Allah&#39;a karşıdır. Hakiki hayâ; tenhada veya kalabalıkta Allah&#39;ın rızasına aykırı adımlar atmaktan çekinmektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Toplumsal İlişkilerde Edep ve Saygı:</strong> İnsanlara karşı gösterilen hayâ; konuşurken kırıcı olmamak, başkalarının <mark>mahremiyet</mark>ine ve sınırlarına saygı duymak, küfürlü ve laubali tavırlardan uzak kalarak saygın bir duruş sergilemektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>İffetin Korunması ve Sosyal Medya Ahlakı:</strong> Hayâ, hem gerçek hayatta hem de dijital ortamlarda <mark>iffet</mark>li davranmayı, gözü haramdan sakınmayı ve teşhircilikten uzak kalmayı gerektirir. <mark>Mahremiyet bilinci</mark> müminin dijital ayak izlerinde de korunmalıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 4. Allah’ın Güzel İsimleri: Muktedir, Hakîm, Cemîl</div>
+        <p class="sec-sub">Kudret, Hikmet ve Kusursuz Güzelliğin İlahî Kaynağı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>el-Muktedir İsminin Manası ve Hayata Yansıması:</strong> <mark>el-Muktedir</mark>; dilediğini dilediği biçimde yapmaya tam güç yetiren, kudretinin önünde hiçbir engelin duramayacağı yüce Yaratıcı demektir. Müslüman bu isme iman ederek sadece Allah&#39;a güvenir ve acziyetini bilip O&#39;na sığınır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>el-Hakîm İsminin Anlamı ve Hikmet Bilinci:</strong> <mark>el-Hakîm</mark>; yarattığı her şeyde, koyduğu her emir ve yasakta derin amaçlar, incelikler ve faydalar bulunan demektir. Kâinatta hiçbir şey tesadüfi veya başıboş değildir; her varlık ilahi <mark>hikmet</mark> terazisiyle yaratılmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>el-Cemîl İsminin Muhtevası ve Estetik Duyarlılık:</strong> <mark>el-Cemîl</mark>; zâtı, sıfatları ve sanatı sonsuz <mark>güzellik</mark>te olan demektir. Peygamberimiz &#39;Şüphesiz Allah güzeldir, güzelliği sever&#39; buyurarak Müslümanları çevresini, davranışlarını, ahlakını ve ibadetlerini güzelleştirmeye teşvik etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Esma-i Hüsna&#39;nın Müminin Şahsiyetine Katkısı:</strong> Muktedir ismini tefekkür eden kul kibirden kurtulur; Hakîm ismini düşünen kul olayların perde arkasındaki hayrı arar; Cemîl ismini kavrayan kul ise sözünde, işinde ve ilişkilerinde nezaketi ve güzelliği ilke edinir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İslam&#39;la Değerlenen Hayatın Üç Temel Taşı: İrade, İlim ve Hayâ</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Temel Değer</th><th>Anlamsal Boyutu</th><th>Kişiye Kazandırdığı Nitelik</th><th>İlgili Temel Referans</th></tr></thead>
+              <tbody><tr><td>İrade</td><td>İyiyi ve kötüyü seçebilme, karar alıp arkasında durabilme gücüdür.</td><td>Sorumluluk bilinci, sabır, kararlılık ve nefsani arzuları denetleme kabiliyeti kazandırır.</td><td>Dinde zorlama yoktur; artık hak ile bâtıl birbirinden ayrılmıştır. (Bakara, 256)</td></tr><tr><td>İlim</td><td>Eşyayı ve hakikati doğru tanıma, cehaletten kurtulup aydınlanma sürecidir.</td><td>Tefekkür yeteneği, basiret, faydalı üretim ve peygamberlerin mirasına sahip çıkma bilinci kazandırır.</td><td>De ki: Hiç bilenlerle bilmeyenler bir olur mu? (Zümer, 9)</td></tr><tr><td>Hayâ</td><td>Çirkinliklerden uzak durmayı sağlayan içsel utanma ve terbiye duygusudur.</td><td>İffet, ahlaki zarafet, başkalarının hakkına hürmet ve Allah&#39;ın huzurunda olduğunu unutmama vakarı kazandırır.</td><td>Hayâ imandandır ve hayâ bütünüyle hayırdır. (Buhârî, Îmân, 16)</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Hayâ ile Çekingenlik/Özgüvensizlik Farkı:</strong> Hayâ; günah, ayıp ve çirkinliklerden utanıp sakınmaktır. Kişinin hakkını savunmaktan aciz olması, meşru ortamlarda kendini ifade edememesi veya ders öğrenmekten çekinmesi hayâ değil, pasiflik ve özgüven eksikliğidir. Hak ve hakikati öğrenmede hayâ engel olmamalıdır.</div><div class="trap-card"><strong>Kuru Bilgi ile &#39;Faydalı İlim&#39; Ayrımı:</strong> Her bilgi insanı yüceltmez. İslam&#39;ın övdüğü ilim; kişiyi kibirden uzaklaştıran, ahlakını güzelleştiren ve toplum yararına amele dönüşen ilimdir. Amelsiz ve ahlaksız bilgi insanı sadece teorik bir yüke boğar.</div><div class="trap-card"><strong>İrade Özgürlüğü ve Kader Dengesi:</strong> Kader, insanın iradesini elinden alan zorlayıcı bir kadercilik (cebriyye) anlayışı değildir. Allah insana cüz&#39;i irade vermiş ve onu bu iradeyle yaptığı seçimlerden mesul tutmuştur; dolayısıyla &#39;kaderim böyleymiş&#39; diyerek günahlar meşrulaştırılamaz.</div><div class="trap-card"><strong>el-Muktedir ve el-Hakîm Birlikteliği:</strong> Allah mutlak güç (Muktedir) sahibidir; ancak O&#39;nun gücü keyfi değil, sınırsız bir hikmet ve adaletle (Hakîm) tecelli eder. Yani her ilahi takdir ve kudret tecellisi mutlak surette hayırlı ve yerli yerindedir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Şüphesiz Allah güzeldir ve güzelliği sever.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"unit","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ","title":"4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Temel İlke","text":"İman yetmiş küsur şubedir; hayâ da imandan bir şubedir.","source":"Müslim, Îmân, 58"}},"concepts":[{"term":"İrade","definition":"İnsanın iki veya daha fazla seçenek arasından birini tercih etme, karar verme ve eyleme geçme gücüdür.","highlightKeyword":"seçme gücü","color":"amber"},{"term":"Sorumluluk (Mesuliyet)","definition":"Kişinin kendi özgür iradesiyle gerçekleştirdiği eylemlerin sonuçlarını üstlenmesi ve bunlardan hesaba çekileceğinin bilincinde olmasıdır.","highlightKeyword":"sonuçları üstlenme","color":"rose"},{"term":"İlim","definition":"Varlıkları, olayları ve hakikati gerçeğe uygun biçimde kavrama, anlama ve elde edilen doğru bilgiyi hayata aktarma sürecidir.","highlightKeyword":"doğru bilgi","color":"sky"},{"term":"Faydalı İlim","definition":"Kişiyi Allah'a yaklaştıran, ahlakını güzelleştiren, insanlığa hizmet ve yarar sağlayan bilgi türüdür.","highlightKeyword":"yararlı bilgi","color":"emerald"},{"term":"Hayâ","definition":"Kişinin çirkin, ayıp, günah ve ahlaka aykırı davranışlardan kaçınmasını sağlayan, fıtrattan gelen manevi utanma ve edep duygusudur.","highlightKeyword":"utanma ve edep","color":"violet"},{"term":"İffet","definition":"Nefsin meşru olmayan bedensel ve maddi arzularına karşı irade göstererek namus, şeref ve haysiyeti koruma erdemidir.","highlightKeyword":"iffet ve namus","color":"orange"},{"term":"Edep","definition":"Söz, tutum ve davranışlarda ölçülü, terbiyeli, saygılı ve nezaketli olma halidir.","highlightKeyword":"nezaket ve terbiye","color":"amber"},{"term":"el-Muktedir","definition":"Dilediğini dilediği gibi yapmaya gücü yeten, her şeye tam anlamıyla hâkim olan ve mutlak kudret sahibi olan Allah'ın güzel ismidir.","highlightKeyword":"mutlak kudret","color":"emerald"},{"term":"el-Hakîm","definition":"Bütün işleri hikmetli olan, her şeyi yerli yerinde ve kusursuz yaratan, hüküm ve hikmet sahibi Allah'ı ifade eden esmadır.","highlightKeyword":"hikmet sahibi","color":"amber"},{"term":"el-Cemîl","definition":"Zâtı, sıfatları ve fiilleri mutlak anlamda güzel olan, her türlü güzelliğin kaynağı ve güzelliği seven Allah Teâlâ'nın ismidir.","highlightKeyword":"mutlak güzellik","color":"rose"},{"term":"Hikmet","definition":"Varlıkların yaratılış gayesini kavramak, eşyanın hakikatine vâkıf olmak ve her işi doğru, yerinde ve amacına uygun yapmaktır.","highlightKeyword":"yerli yerindelik","color":"emerald"},{"term":"Nefis Terbiyesi","definition":"İnsanın içindeki kötü eğilimleri, bencil arzuları ve aşırılıkları irade gücüyle kontrol altına alıp ahlaken olgunlaşmasıdır.","highlightKeyword":"içsel denetim","color":"sky"}],"sections":[{"title":"1. Müslüman İrade Sahibidir","subtitle":"Özgür Tercih, Mesuliyet ve Nefis Terbiyesi","themeColor":"amber","items":[{"label":"İradenin Mahiyeti ve İnsan Hayatındaki Yeri","text":"İrade, Yüce Allah'ın insana bahşettiği en kıymetli nimetlerden biridir ve insanı diğer canlılardan ayıran temel akli melekedir. İnsan iradesi sayesinde iyi ile kötüyü, doğru ile yanlışı birbirinden ayırt ederek dilediği yolu seçme hürriyetine kavuşur.","highlightWords":["irade","seçme hürriyeti","ayırt etme"]},{"label":"Özgürlük ve Sorumluluk Dengesi","text":"İslam anlayışına göre özgürlük ile sorumluluk birbirinden asla ayrılamaz. İradesiyle tercih yapabilen her akıl baliğ Müslüman, gerçekleştirdiği her söz ve fiilin dünyevi ve uhrevi sonuçlarından bizzat sorumludur.","highlightWords":["sorumluluk","uhrevi sonuçlar","hesap bilinci"]},{"label":"Nefsin Arzularına Karşı İrade Eğitimi","text":"Müslüman, heva ve heveslerinin esiri olmadan yaşayan kişidir. İbadetler, özellikle oruç ve düzenli namaz, kişinin sabır gücünü pekiştirerek nefsani dürtülere karşı iradesini kuvvetlendiren manevi birer eğitim vasıtasıdır.","highlightWords":["irade eğitimi","oruç","nefis terbiyesi"]},{"label":"Niyetin Ameller Üzerindeki Belirleyiciliği","text":"İradenin en somut kalbi göstergesi niyettir. Peygamber Efendimiz 'Ameller niyetlere göredir' buyurarak, bir eylemin değerini ve ahlaki niteliğini belirleyen unsurun samimi iradi yöneliş olduğunu beyan etmiştir.","highlightWords":["niyet","ameller niyetlere göredir","ihlâs"]},{"label":"Zorluklar Karşısında Azim ve Sebat","text":"Güçlü bir iradeye sahip Müslüman; haksızlıklar, kötülükler ve hayatın sıkıntıları karşısında kolayca pes etmez. Doğru bildiği yolda azimle yürür, sabırla iyiliği emredip kötülükten sakındırma görevini sürdürür.","highlightWords":["azim","sebat","sabır"]}]},{"title":"2. Müslüman İlim ile Yücelir","subtitle":"Vahiy, Doğru Bilgi ve İlim-Amel Bütünlüğü","themeColor":"sky","items":[{"label":"İslam'ın İlme Verdiği Öncelikli Değer","text":"İslam dini ilim üzerine bina edilmiştir. Kur'an-ı Kerim'in nazil olan ilk ayetlerinin 'Yaratan Rabbinin adıyla oku!' emriyle başlaması, bilginin ve okumanın inananlar için ertelenemez bir vazife olduğunu gösterir.","highlightWords":["oku emri","ilk vahiy","bilgi"]},{"label":"İlim Öğrenmenin Evrenselliği ve Hükmü","text":"Peygamber Efendimiz 'İlim öğrenmek kadın ve erkek her Müslümana farzdır' buyurarak, bilgiye ulaşmanın cinsiyet veya yaş farkı gözetmeksizin temel bir dini sorumluluk olduğunu teyit etmiştir.","highlightWords":["farz","evrensellik","ilim öğrenmek"]},{"label":"Faydalı İlim ve Zararlı Bilgiden Sakınma","text":"İslam sadece teorik bilgiyi değil, ahlakı arındıran ve insanlığın yararına sunulan 'faydalı ilmi' över. Peygamberimiz de 'Fayda vermeyen ilimden sana sığınırım Allah'ım' diyerek bilginin pratik ve hayırlı bir amaca hizmet etmesi gerektiğini vurgulamıştır.","highlightWords":["faydalı ilim","dua","insanlığa yarar"]},{"label":"Âlimlerin İslam Medeniyetindeki Seçkin Konumu","text":"Kur'an'da 'Hiç bilenlerle bilmeyenler bir olur mu?' ayetiyle ilim sahiplerinin üstünlüğü beyan edilmiştir. Hadis-i şerifte ise âlimler 'peygamberlerin vârisleri' olarak nitelendirilerek topluma rehberlik eden meşaleler olarak kabul edilmiştir.","highlightWords":["peygamberlerin vârisleri","âlim","üstünlük"]},{"label":"Tefekkür ve Kâinat Kitabını Okuma Becerisi","text":"Müslümanın ilim anlayışı sadece dini metinlerle sınırlı kalmaz; göklerin, yerin ve tabiatın işleyişini inceleyen fen ve doğa bilimleri de Allah'ın kudretini anlamaya vesile olan birer tefekkür kapısıdır.","highlightWords":["tefekkür","kâinat","fen bilimleri"]}]},{"title":"3. Müslüman Hayâ ile Güzelleşir","subtitle":"Ahlaki Zarafet, Utanma Duygusu ve İffet Bilinci","themeColor":"rose","items":[{"label":"Hayâ Duygusunun Özü ve Anlamı","text":"Hayâ; insanın fıtratında var olan, kişiyi günahlardan, edepsizlikten, çirkin söz ve kaba davranışlardan koruyan manevi bir kalkandır. Kalbin diri ve duyarlı olduğunu gösteren ahlaki bir zarafettir.","highlightWords":["hayâ","manevi kalkan","fıtrat"]},{"label":"İman ile Hayâ Arasındaki Kopmaz Bağ","text":"Sevgili Peygamberimiz hayâ ile imanın adeta bir bütünün iki parçası olduğunu bildirmiş, 'Hayâ imandandır' ve 'Hayâ bütünüyle hayırdır' hadisleriyle bu faziletin müminin ayrılmaz vasfı olduğunu belirtmiştir.","highlightWords":["hayâ imandandır","iman bağı","hayır"]},{"label":"Allah'a Karşı Hayâlı Olmak","text":"Müslümanın hayâsı öncelikle kendisini her an gören, işiten ve kalbinden geçenleri bilen Yüce Allah'a karşıdır. Hakiki hayâ; tenhada veya kalabalıkta Allah'ın rızasına aykırı adımlar atmaktan çekinmektir.","highlightWords":["Allah'a karşı hayâ","murakabe","ihsan şuuru"]},{"label":"Toplumsal İlişkilerde Edep ve Saygı","text":"İnsanlara karşı gösterilen hayâ; konuşurken kırıcı olmamak, başkalarının mahremiyetine ve sınırlarına saygı duymak, küfürlü ve laubali tavırlardan uzak kalarak saygın bir duruş sergilemektir.","highlightWords":["mahremiyet","edep","saygın duruş"]},{"label":"İffetin Korunması ve Sosyal Medya Ahlakı","text":"Hayâ, hem gerçek hayatta hem de dijital ortamlarda iffetli davranmayı, gözü haramdan sakınmayı ve teşhircilikten uzak kalmayı gerektirir. Mahremiyet bilinci müminin dijital ayak izlerinde de korunmalıdır.","highlightWords":["iffet","sosyal medya ahlakı","mahremiyet bilinci"]}]},{"title":"4. Allah’ın Güzel İsimleri: Muktedir, Hakîm, Cemîl","subtitle":"Kudret, Hikmet ve Kusursuz Güzelliğin İlahî Kaynağı","themeColor":"emerald","items":[{"label":"el-Muktedir İsminin Manası ve Hayata Yansıması","text":"el-Muktedir; dilediğini dilediği biçimde yapmaya tam güç yetiren, kudretinin önünde hiçbir engelin duramayacağı yüce Yaratıcı demektir. Müslüman bu isme iman ederek sadece Allah'a güvenir ve acziyetini bilip O'na sığınır.","highlightWords":["el-Muktedir","sonsuz güç","tevekkül"]},{"label":"el-Hakîm İsminin Anlamı ve Hikmet Bilinci","text":"el-Hakîm; yarattığı her şeyde, koyduğu her emir ve yasakta derin amaçlar, incelikler ve faydalar bulunan demektir. Kâinatta hiçbir şey tesadüfi veya başıboş değildir; her varlık ilahi hikmet terazisiyle yaratılmıştır.","highlightWords":["el-Hakîm","hikmet","yaratılış gayesi"]},{"label":"el-Cemîl İsminin Muhtevası ve Estetik Duyarlılık","text":"el-Cemîl; zâtı, sıfatları ve sanatı sonsuz güzellikte olan demektir. Peygamberimiz 'Şüphesiz Allah güzeldir, güzelliği sever' buyurarak Müslümanları çevresini, davranışlarını, ahlakını ve ibadetlerini güzelleştirmeye teşvik etmiştir.","highlightWords":["el-Cemîl","güzellik","estetik"]},{"label":"Esma-i Hüsna'nın Müminin Şahsiyetine Katkısı","text":"Muktedir ismini tefekkür eden kul kibirden kurtulur; Hakîm ismini düşünen kul olayların perde arkasındaki hayrı arar; Cemîl ismini kavrayan kul ise sözünde, işinde ve ilişkilerinde nezaketi ve güzelliği ilke edinir.","highlightWords":["şahsiyet inşası","tevazu","hüsn-i ahlak"]}]}],"comparisonTable":{"title":"İslam'la Değerlenen Hayatın Üç Temel Taşı: İrade, İlim ve Hayâ","headers":["Temel Değer","Anlamsal Boyutu","Kişiye Kazandırdığı Nitelik","İlgili Temel Referans"],"rows":[["İrade","İyiyi ve kötüyü seçebilme, karar alıp arkasında durabilme gücüdür.","Sorumluluk bilinci, sabır, kararlılık ve nefsani arzuları denetleme kabiliyeti kazandırır.","Dinde zorlama yoktur; artık hak ile bâtıl birbirinden ayrılmıştır. (Bakara, 256)"],["İlim","Eşyayı ve hakikati doğru tanıma, cehaletten kurtulup aydınlanma sürecidir.","Tefekkür yeteneği, basiret, faydalı üretim ve peygamberlerin mirasına sahip çıkma bilinci kazandırır.","De ki: Hiç bilenlerle bilmeyenler bir olur mu? (Zümer, 9)"],["Hayâ","Çirkinliklerden uzak durmayı sağlayan içsel utanma ve terbiye duygusudur.","İffet, ahlaki zarafet, başkalarının hakkına hürmet ve Allah'ın huzurunda olduğunu unutmama vakarı kazandırır.","Hayâ imandandır ve hayâ bütünüyle hayırdır. (Buhârî, Îmân, 16)"]]},"criticalPoints":[{"title":"Hayâ ile Çekingenlik/Özgüvensizlik Farkı","description":"Hayâ; günah, ayıp ve çirkinliklerden utanıp sakınmaktır. Kişinin hakkını savunmaktan aciz olması, meşru ortamlarda kendini ifade edememesi veya ders öğrenmekten çekinmesi hayâ değil, pasiflik ve özgüven eksikliğidir. Hak ve hakikati öğrenmede hayâ engel olmamalıdır."},{"title":"Kuru Bilgi ile 'Faydalı İlim' Ayrımı","description":"Her bilgi insanı yüceltmez. İslam'ın övdüğü ilim; kişiyi kibirden uzaklaştıran, ahlakını güzelleştiren ve toplum yararına amele dönüşen ilimdir. Amelsiz ve ahlaksız bilgi insanı sadece teorik bir yüke boğar."},{"title":"İrade Özgürlüğü ve Kader Dengesi","description":"Kader, insanın iradesini elinden alan zorlayıcı bir kadercilik (cebriyye) anlayışı değildir. Allah insana cüz'i irade vermiş ve onu bu iradeyle yaptığı seçimlerden mesul tutmuştur; dolayısıyla 'kaderim böyleymiş' diyerek günahlar meşrulaştırılamaz."},{"title":"el-Muktedir ve el-Hakîm Birlikteliği","description":"Allah mutlak güç (Muktedir) sahibidir; ancak O'nun gücü keyfi değil, sınırsız bir hikmet ve adaletle (Hakîm) tecelli eder. Yani her ilahi takdir ve kudret tecellisi mutlak surette hayırlı ve yerli yerindedir."}],"notebookNotes":[{"groupTitle":"1. Müslüman ve İrade Şeması","points":["İrade, insanın alternatifler arasından tercih yapıp karar verme kudretidir.","Özgür iradenin doğal ve zorunlu sonucu kişisel sorumluluktur (mesuliyettir).","İbadetler (namaz, oruç vb.) iradeyi terbiye ederek kişiye sabır ve otokontrol kazandırır.","İslam'da amellerin değerini belirleyen temel kriter, arkasındaki samimi niyet ve iradedir."]},{"groupTitle":"2. İlim ile Yücelmenin Temel İlkeleri","points":["Kur'an'ın ilk emri 'Oku'dur; bu emir kainatı, insanı ve vahyi anlama çağrısıdır.","İlim öğrenmek kadın ve erkek bütün Müslümanlara farz kılınmıştır.","Faydalı ilim; kişiyi Allah'a yaklaştıran, ahlakı arındıran ve cemiyete hizmet eden bilgidir.","Âlimler, peygamberlerin manevi vârisleri olup toplumu aydınlatan kandillerdir."]},{"groupTitle":"3. Hayâ ve Ahlaki Güzellik Notları","points":["Hayâ, imanın en belirgin şubelerinden biridir; hayâsı olmayanın ahlaki zırhı zayıflar.","Müslüman ilk ve en derin hayâyı kendisini her an gören Allah Teâlâ'ya karşı duyar.","İffet, kişinin bedenini, gözünü ve dilini haramlardan korumasıdır.","Sosyal medyada ve dijital mecralarda da hayâ ve mahremiyet kuralları aynen geçerlidir."]},{"groupTitle":"4. Allah'ın Güzel İsimleri Özeti","points":["el-Muktedir: Her şeye gücü yeten, dilediğini yaratıp yöneten mutlak iktidar ve kudret sahibidir.","el-Hakîm: Her işinde sayısız fayda, amaç ve hikmet bulunan, her şeyi yerli yerinde yaratandır.","el-Cemîl: Mutlak güzellik sahibi olan ve kullarının hem ahlakta hem davranışta güzel olmasını sevendir."]}],"footerQuote":"Şüphesiz Allah güzeldir ve güzelliği sever."}</script>
+</body>
+</html>

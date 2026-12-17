@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Müslüman İlim ile Yücelir — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">2. Müslüman İlim ile Yücelir</div>
+        <div class="subtitle-banner">✨ İlmin Önemi, İslam Medeniyetinde İlim ve Müslümanın İlim Ahlakı</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet-i Kerime:</strong> “De ki: Hiç bilenlerle bilmeyenler bir olur mu? Ancak akıl sahipleri öğüt alır.” <em>(Zümer suresi, 9. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">8 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-green">İlim</span>
+                <div>Gerçeğe uygun <mark>kesin bilgi</mark>, bilgi edinme süreci ve bu süreç sonunda elde edilen zihinsel birikimdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Âlim</span>
+                <div>İlim sahibi olan, derin bilgiye erişmiş, araştırmacı ve öğrendikleriyle hayatına yön veren kimsedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hikmet</span>
+                <div>Varlıkların ve olayların arkasındaki <mark>derin anlam</mark>ı kavrama, eşyayı yerli yerine koyma ve faydalı doğru bilgiye ulaşma yetisidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tefekkür</span>
+                <div>Allah&#39;ın yarattığı evreni, canlıları ve olayları derinlemesine düşünerek ibret alma ibadetidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Amel</span>
+                <div>Öğrenilen ilmin hayata geçirilmesi, eyleme, ibadete ve ahlaki davranışlara dönüştürülmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Sadaka-i Cariye</span>
+                <div>Kişi öldükten sonra da sevabı devam eden faydalı ilmi eserler, talebeler veya hayır kurumları bırakmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Cehalet</span>
+                <div>Gerçeği bilmeme, <mark>bilgisizlik</mark> veya bilmediği halde biliyormuş gibi hareket etme durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Beytülhikme</span>
+                <div>İslam medeniyetinin altın çağında Bağdat&#39;ta kurulan büyük kütüphane, tercüme ve bilimsel araştırma merkezidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. İslam Dininde İlmin Yeri ve Önemi</div>
+        <p class="sec-sub">Kur&#39;an ve Sünnet ışığında bilginin değeri</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İlk Vahyin Mesajı:</strong> İslam dininin Hz. Muhammed&#39;e gönderilen ilk vahyi &#39;<mark>Oku!</mark>&#39; emri ile başlar. Bu durum İslam&#39;ın okumaya, <mark>öğrenmeye</mark> ve araştırmaya verdiği önceliğin açık bir göstergesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İlim Öğrenmenin Hükmü:</strong> Hz. Peygamber, &#39;İlim öğrenmek kadın erkek her Müslümana <mark>farzdır</mark>.&#39; buyurarak bilginin belirli bir kesime değil, <mark>tüm insanlığa</mark> ait olduğunu beyan etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İlim Sahibinin Üstünlüğü:</strong> Kur&#39;an-ı Kerim&#39;de <mark>bilenler</mark> ile bilmeyenlerin bir tutulamayacağı vurgulanmış, alimlerin derecelerinin Allah katında <mark>yüksek</mark> olduğu bildirilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Evreni Tefekkür Etmek:</strong> İslam, insanı göklerin ve yerin yaratılışını incelemeye teşvik eder. Fen bilimleri ve dini ilimler bir <mark>bütün</mark> olarak Yaratıcı&#39;yı tanımaya vesile olur.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 2. Müslümanın İlim Ahlakı ve Sorumlulukları</div>
+        <p class="sec-sub">Bilginin doğru kullanımı ve ahlaki ilkeler</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Faydalı İlim Talebi:</strong> Müslüman, insanlığa fayda sağlayan bilgiye yönelmelidir. Peygamberimiz &#39;Faydasız ilimden Allah&#39;a sığınırım&#39; diyerek bilginin <mark>hayırlı işler</mark>de kullanılmasını tavsiye etmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>İlim ve Amel Bütünlüğü:</strong> Öğrenilen bilgi davranışa dönüşmediği sürece eksik kalır. Müslüman, öğrendiği doğru bilgileri kendi yaşantısında <mark>uygulayan</mark> kişidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Mütevazı Olmak:</strong> İlim arttıkça insanın sorumluluğu ve alçakgönüllülüğü de artmalıdır. İlim sahibi olan kişi <mark>kibirden uzak</mark> durur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>İlmi Cömertçe Paylaşmak:</strong> Bilgi saklanmamalı, başkalarına da öğretilmelidir. İlim öğretmek ve öğrenci yetiştirmek en büyük <mark>hayır yolları</mark>ndan biridir.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. İslam Medeniyetinde İlim Kurumları ve Âlimler</div>
+        <p class="sec-sub">Tarihten günümüze ilmi mirasımız</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Mescid-i Nebevî ve Suffe:</strong> İslam tarihindeki ilk sistemli <mark>eğitim kurumu</mark> Hz. Peygamber döneminde Medine&#39;de Mescid-i Nebevî&#39;nin yanında kurulan <mark>Suffe</mark> mekânıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Medreseler ve Kütüphaneler:</strong> Tarih boyunca kurulan <mark>Nizamiyye Medreseleri</mark> ve <mark>Beytülhikme</mark> gibi merkezler, dönemin en ileri bilimsel araştırmalarına ev sahipliği yapmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Bütüncül Bilim Anlayışı:</strong> İslam medeniyetinde astronomi, tıp, matematik gibi fen bilimleri ile tefsir, hadis, fıkıh gibi dini ilimler bir arada okutulmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Kalıcı İlim Mirası:</strong> <mark>İbn Sina</mark>, Biruni, Harezmi ve Alparslan gibi alimler kaleme aldıkları eserlerle hem İslam dünyasına hem de Batı medeniyetine <mark>ışık tutmuşlardır</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İlim Sahibi ile Cehalet İçinde Olanın Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Özellik</th><th>İlim Sahibi (Âlim)</th><th>Cahil (Bilgisiz Kimse)</th></tr></thead>
+              <tbody><tr><td>Bakış Açısı</td><td>Olayları hakikat, tefekkür ve hikmetle değerlendirir.</td><td>Yüzeysel, kulaktan dolma ve önyargılı bilgilere dayanır.</td></tr><tr><td>Toplumsal Katkı</td><td>Topluma adalet, çözüm, fayda ve yol göstericilik sunar.</td><td>Bilinçsiz hareketleri ve yanlış yönlendirmeleriyle zarara sebep olabilir.</td></tr><tr><td>İnanç ve İbadet</td><td>Allah&#39;ı tanıdıkça sorumluluk bilinci, derinliği ve samimiyeti artar.</td><td>İbadetlerin amacını ve özünü kavramakta zorlanır.</td></tr><tr><td>Bilgiye Yaklaşım</td><td>Öğrenmeye açıktır, mütevazıdır ve bilmediğini kabul eder.</td><td>Her şeyi bildiğini iddia eder, öğrenmeye kapalıdır.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Dini İlimler ve Fen Bilimleri Ayrımı Yoktur:</strong> İslam&#39;da fizik, tıp, matematik gibi ilimler ile tefsir, hadis gibi ilimler arasında çatışma yoktur. Her iki saha da Allah&#39;ın ayetlerini anlamaya yardımcı olur.</div><div class="trap-card"><strong>İlim Tek Başına Yeterli Değildir:</strong> Sadece bilgi sahibi olmak insanı yüceltmez. İlmin ahlak, güzel niyet ve amel ile tamamlanması esastır.</div><div class="trap-card"><strong>İlim Öğrenmede Cinsiyet Ayrımı Bulunmaz:</strong> İlim öğrenmek belirli bir zümreye veya sadece erkeklere değil, kadın-erkek tüm Müslümanlara farz kılınmıştır.</div><div class="trap-card"><strong>Faydasız Bilgiden Kaçınmak Gerekir:</strong> İnsana, çevreye veya ahirete faydası olmayan, aksine zarar veren dedikodu ve batıl bilgilerden uzak durulmalıdır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İlim rütbesi, rütbelerin en yücesidir. - Hz. Ali (r.a.)”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ","title":"2. Müslüman İlim ile Yücelir","subtitle":"İlmin Önemi, İslam Medeniyetinde İlim ve Müslümanın İlim Ahlakı","mottoOrQuote":{"label":"Ayet-i Kerime","text":"De ki: Hiç bilenlerle bilmeyenler bir olur mu? Ancak akıl sahipleri öğüt alır.","source":"Zümer suresi, 9. ayet"}},"concepts":[{"term":"İlim","definition":"Gerçeğe uygun kesin bilgi, bilgi edinme süreci ve bu süreç sonunda elde edilen zihinsel birikimdir.","highlightKeyword":"kesin bilgi","color":"emerald"},{"term":"Âlim","definition":"İlim sahibi olan, derin bilgiye erişmiş, araştırmacı ve öğrendikleriyle hayatına yön veren kimsedir.","highlightKeyword":"ilim sahibi","color":"emerald"},{"term":"Hikmet","definition":"Varlıkların ve olayların arkasındaki derin anlamı kavrama, eşyayı yerli yerine koyma ve faydalı doğru bilgiye ulaşma yetisidir.","highlightKeyword":"derin anlam","color":"amber"},{"term":"Tefekkür","definition":"Allah'ın yarattığı evreni, canlıları ve olayları derinlemesine düşünerek ibret alma ibadetidir.","highlightKeyword":"derin düşünme","color":"rose"},{"term":"Amel","definition":"Öğrenilen ilmin hayata geçirilmesi, eyleme, ibadete ve ahlaki davranışlara dönüştürülmesidir.","highlightKeyword":"hayata geçirme","color":"rose"},{"term":"Sadaka-i Cariye","definition":"Kişi öldükten sonra da sevabı devam eden faydalı ilmi eserler, talebeler veya hayır kurumları bırakmaktır.","highlightKeyword":"kesintisiz sevap","color":"orange"},{"term":"Cehalet","definition":"Gerçeği bilmeme, bilgisizlik veya bilmediği halde biliyormuş gibi hareket etme durumudur.","highlightKeyword":"bilgisizlik","color":"amber"},{"term":"Beytülhikme","definition":"İslam medeniyetinin altın çağında Bağdat'ta kurulan büyük kütüphane, tercüme ve bilimsel araştırma merkezidir.","highlightKeyword":"bilim merkezi","color":"orange"}],"sections":[{"title":"1. İslam Dininde İlmin Yeri ve Önemi","subtitle":"Kur'an ve Sünnet ışığında bilginin değeri","themeColor":"sky","items":[{"label":"İlk Vahyin Mesajı","text":"İslam dininin Hz. Muhammed'e gönderilen ilk vahyi 'Oku!' emri ile başlar. Bu durum İslam'ın okumaya, öğrenmeye ve araştırmaya verdiği önceliğin açık bir göstergesidir.","highlightWords":["Oku!","öğrenmeye"]},{"label":"İlim Öğrenmenin Hükmü","text":"Hz. Peygamber, 'İlim öğrenmek kadın erkek her Müslümana farzdır.' buyurarak bilginin belirli bir kesime değil, tüm insanlığa ait olduğunu beyan etmiştir.","highlightWords":["farzdır","tüm insanlığa"]},{"label":"İlim Sahibinin Üstünlüğü","text":"Kur'an-ı Kerim'de bilenler ile bilmeyenlerin bir tutulamayacağı vurgulanmış, alimlerin derecelerinin Allah katında yüksek olduğu bildirilmiştir.","highlightWords":["bilenler","yüksek"]},{"label":"Evreni Tefekkür Etmek","text":"İslam, insanı göklerin ve yerin yaratılışını incelemeye teşvik eder. Fen bilimleri ve dini ilimler bir bütün olarak Yaratıcı'yı tanımaya vesile olur.","highlightWords":["tefekkür","bütün"]}]},{"title":"2. Müslümanın İlim Ahlakı ve Sorumlulukları","subtitle":"Bilginin doğru kullanımı ve ahlaki ilkeler","themeColor":"emerald","items":[{"label":"Faydalı İlim Talebi","text":"Müslüman, insanlığa fayda sağlayan bilgiye yönelmelidir. Peygamberimiz 'Faydasız ilimden Allah'a sığınırım' diyerek bilginin hayırlı işlerde kullanılmasını tavsiye etmiştir.","highlightWords":["Faydalı ilim","hayırlı işler"]},{"label":"İlim ve Amel Bütünlüğü","text":"Öğrenilen bilgi davranışa dönüşmediği sürece eksik kalır. Müslüman, öğrendiği doğru bilgileri kendi yaşantısında uygulayan kişidir.","highlightWords":["İlim ve Amel","uygulayan"]},{"label":"Mütevazı Olmak","text":"İlim arttıkça insanın sorumluluğu ve alçakgönüllülüğü de artmalıdır. İlim sahibi olan kişi kibirden uzak durur.","highlightWords":["alçakgönüllülük","kibirden uzak"]},{"label":"İlmi Cömertçe Paylaşmak","text":"Bilgi saklanmamalı, başkalarına da öğretilmelidir. İlim öğretmek ve öğrenci yetiştirmek en büyük hayır yollarından biridir.","highlightWords":["Paylaşmak","hayır yolları"]}]},{"title":"3. İslam Medeniyetinde İlim Kurumları ve Âlimler","subtitle":"Tarihten günümüze ilmi mirasımız","themeColor":"violet","items":[{"label":"Mescid-i Nebevî ve Suffe","text":"İslam tarihindeki ilk sistemli eğitim kurumu Hz. Peygamber döneminde Medine'de Mescid-i Nebevî'nin yanında kurulan Suffe mekânıdır.","highlightWords":["Suffe","eğitim kurumu"]},{"label":"Medreseler ve Kütüphaneler","text":"Tarih boyunca kurulan Nizamiyye Medreseleri ve Beytülhikme gibi merkezler, dönemin en ileri bilimsel araştırmalarına ev sahipliği yapmıştır.","highlightWords":["Nizamiyye Medreseleri","Beytülhikme"]},{"label":"Bütüncül Bilim Anlayışı","text":"İslam medeniyetinde astronomi, tıp, matematik gibi fen bilimleri ile tefsir, hadis, fıkıh gibi dini ilimler bir arada okutulmuştur.","highlightWords":["Bütüncül","fen ve dini ilimler"]},{"label":"Kalıcı İlim Mirası","text":"İbn Sina, Biruni, Harezmi ve Alparslan gibi alimler kaleme aldıkları eserlerle hem İslam dünyasına hem de Batı medeniyetine ışık tutmuşlardır.","highlightWords":["İbn Sina","ışık tutmuşlardır"]}]}],"comparisonTable":{"title":"İlim Sahibi ile Cehalet İçinde Olanın Karşılaştırılması","headers":["Özellik","İlim Sahibi (Âlim)","Cahil (Bilgisiz Kimse)"],"rows":[["Bakış Açısı","Olayları hakikat, tefekkür ve hikmetle değerlendirir.","Yüzeysel, kulaktan dolma ve önyargılı bilgilere dayanır."],["Toplumsal Katkı","Topluma adalet, çözüm, fayda ve yol göstericilik sunar.","Bilinçsiz hareketleri ve yanlış yönlendirmeleriyle zarara sebep olabilir."],["İnanç ve İbadet","Allah'ı tanıdıkça sorumluluk bilinci, derinliği ve samimiyeti artar.","İbadetlerin amacını ve özünü kavramakta zorlanır."],["Bilgiye Yaklaşım","Öğrenmeye açıktır, mütevazıdır ve bilmediğini kabul eder.","Her şeyi bildiğini iddia eder, öğrenmeye kapalıdır."]]},"criticalPoints":[{"title":"Dini İlimler ve Fen Bilimleri Ayrımı Yoktur","description":"İslam'da fizik, tıp, matematik gibi ilimler ile tefsir, hadis gibi ilimler arasında çatışma yoktur. Her iki saha da Allah'ın ayetlerini anlamaya yardımcı olur."},{"title":"İlim Tek Başına Yeterli Değildir","description":"Sadece bilgi sahibi olmak insanı yüceltmez. İlmin ahlak, güzel niyet ve amel ile tamamlanması esastır."},{"title":"İlim Öğrenmede Cinsiyet Ayrımı Bulunmaz","description":"İlim öğrenmek belirli bir zümreye veya sadece erkeklere değil, kadın-erkek tüm Müslümanlara farz kılınmıştır."},{"title":"Faydasız Bilgiden Kaçınmak Gerekir","description":"İnsana, çevreye veya ahirete faydası olmayan, aksine zarar veren dedikodu ve batıl bilgilerden uzak durulmalıdır."}],"notebookNotes":[{"groupTitle":"İslam'da İlmin Önemi (Defter Özet Notları)","points":["İlk vahiy 'Oku!' emridir; İslam bilgiye dayalı bir dindir.","İlim öğrenmek kadın ve erkek her Müslümana farzdır.","İslam'da ilim tahsili ibadet sayılır ve insanı Allah'a yakınlaştırır."]},{"groupTitle":"Müslümanın İlim Ahlakı","points":["Müslüman faydalı ilim peşinde koşar ve faydasız bilgiden sakınır.","Öğrenilen bilgi amelle (güzel davranışlarla) taçlandırılmalıdır.","İlim arttıkça alçakgönüllülük artmalı, kibirden uzak durulmalıdır."]},{"groupTitle":"İslam Medeniyeti ve İlim Kurumları","points":["İlk eğitim kurumu Hz. Peygamber dönemindeki Suffe'dir.","Beytülhikme ve medreseler İslam dünyasının ilim merkezleridir.","Dini ilimler ile pozitif fen bilimleri birlikte öğrenilmelidir."]}],"footerQuote":"İlim rütbesi, rütbelerin en yücesidir. - Hz. Ali (r.a.)"}</script>
+</body>
+</html>

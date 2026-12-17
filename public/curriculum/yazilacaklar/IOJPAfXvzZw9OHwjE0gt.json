@@ -1,0 +1,47 @@
+{
+  "notes": [
+    "[BAŞLIK] İRADE VE İNSAN",
+    "1. İrade; dileme, seçme ve özgürce karar verme gücüdür.",
+    "2. İnsanı dinen sorumlu kılan iki temel unsur akıl ve cüzi iradedir.",
+    "[BAŞLIK] İRADE TÜRLERİ",
+    "3. Külli irade: Allah'ın her şeyi kuşatan sınırsız dilemesidir.",
+    "4. Cüzi irade: Allah tarafından insana verilen sınırlı tercih etme yetisidir.",
+    "[BAŞLIK] ÖZGÜRLÜK VE SORUMLULUK",
+    "5. Seçim yapma özgürlüğü olan her birey eylemlerinin sonucuna katlanır.",
+    "6. Müslüman iradesini her zaman iyilik, doğruluk ve adalet yönünde kullanmalıdır."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "İrade",
+      "definition": "Dileme, seçme, karar verme ve tercihte bulunma gücünü ifade eden zihinsel ve manevi yetidir."
+    },
+    {
+      "concept": "Cüzi İrade",
+      "definition": "Allah tarafından insana verilen, insanın kendi eylemlerini seçme ve karar verme imkanı tanıyan sınırlı iradedir."
+    },
+    {
+      "concept": "Külli İrade",
+      "definition": "Yüce Allah'ın her şeyi kuşatan, sınırsız ve mutlak dileme yetisidir."
+    },
+    {
+      "concept": "Akıl",
+      "definition": "İnsanın doğruyu yanlıştan, iyiyi kötüden ayırt edebilmesini sağlayan temel zihinsel kabiliyettir."
+    },
+    {
+      "concept": "Özgürlük (Hürriyet)",
+      "definition": "Bireyin kendi istek ve tercihlerine göre dış baskı olmadan karar verebilme durumudur."
+    },
+    {
+      "concept": "Sorumluluk (Mesuliyet)",
+      "definition": "İnsanın iradeli tercihleri ve kendi eylemlerinin sonuçlarını üstlenmesidir."
+    },
+    {
+      "concept": "Azim ve Kararlılık",
+      "definition": "Bir işi başarma ve iyilikte bulunma yolunda gösterilen sarsılmaz niyet ve çabadır."
+    },
+    {
+      "concept": "Tevekkül",
+      "definition": "Gerekli tüm çabayı gösterip iradeyi sergiledikten sonra sonucu Allah'a bırakıp O'na güvenmektir."
+    }
+  ]
+}

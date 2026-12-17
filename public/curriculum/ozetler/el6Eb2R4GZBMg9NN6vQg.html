@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “O, çok bağışlayandır, çok sevendir; şerefli arşın sahibidir ve dilediği her şeyi hakkıyla yapandır.” <em>(Bürûc Suresi, 14-16. Ayetler)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Esmâ-i Hüsnâ</span>
+                <div>Yüce Allah&#39;ın zâtını, sıfatlarını ve kusursuz kudretini belirten, Kur&#39;an ve hadislerde geçen <mark>en güzel isimler</mark>idir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">El-Hafîz</span>
+                <div>Varlıkları koruyup gözeten, yok olmaktan kurtaran, kâinattaki düzeni muhafaza eden ve hiçbir şeyi unutmayıp zayi etmeyen Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">El-Vedûd</span>
+                <div>Kullarını sonsuz sevgiyle seven, sevilmeye en layık olan ve yarattığı varlıkların kalplerine karşılıksız sevgi ve şefkat yerleştiren Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">El-Kerîm</span>
+                <div>Lütuf, ikram ve ihsanı sınırsız olan, hiçbir karşılık beklemeden cömertçe veren ve keremi sonsuz olan Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">İtidal (Ölçülülük)</span>
+                <div>Hayatın her alanında aşırılıktan ve gevşeklikten uzak durarak dengeli, orta yolu esas alan bir tutum sergilemektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Emanet</span>
+                <div>Kişinin korunması, gözetilmesi ve zamanı geldiğinde sahibine eksiksiz iade edilmesi amacıyla güvenilerek kendisine teslim edilen her türlü değerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İnfak</span>
+                <div>Allah&#39;ın rızasını kazanmak amacıyla O&#39;nun verdiği mal, mülk ve imkânlardan ihtiyaç sahiplerine ölçülü ve karşılıksız olarak harcamada bulunmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Muhabbet</span>
+                <div>Kalpte hissedilen <mark>samimi sevgi</mark>, dostluk ve bağlılık duygusudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Muhafaza</span>
+                <div>Bir şeyi bozulmaktan, zarardan, israftan veya kaybolmaktan <mark>koruma gayreti</mark>dir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Cömertlik</span>
+                <div>İnsanın elindeki imkânları cimrilik ve israfa kaçmadan, ölçülü biçimde başkalarıyla paylaşabilme erdemidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-orange">
+        <div class="box-title">📌 1. Esmâ-i Hüsnâ ve Ahlakımıza Yansımaları</div>
+        <p class="sec-sub">Allah&#39;ı Tanımanın İbadet ve Davranışlara Etkisi</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>İsimlerin Anlamını Kavramak:</strong> Yüce Allah&#39;ı layıkıyla <mark>tanımak</mark>, O&#39;nun güzel isimlerinin anlamlarını öğrenmek ve bu anlamları hayatımıza rehber kılmakla mümkündür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Ahlaki Gelişim:</strong> Mümin bir birey, öğrendiği her bir ilahi ismin gerektirdiği güzellikleri ahlakına taşır; merhameti, sevgiyi, koruyuculuğu ve cömertliği kuşanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Ölçü Bilinciyle Yaşamak:</strong> Hafîz, Vedûd ve Kerîm isimleri, İslam&#39;ın &#39;<mark>ölçülü olma</mark>&#39; ilkesini doğrudan destekleyen, kulun hem Rabbiyle hem de toplumla ilişkilerini <mark>denge</mark>leyen isimlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Dua ve İbadet Hayatı:</strong> Kur&#39;an-ı Kerim&#39;de bildirildiği üzere en güzel isimler Allah&#39;ındır ve müminler O&#39;na bu güzel isimlerle yönelerek <mark>dua</mark> ederler.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. El-Hafîz: Her Şeyi Koruyan ve Gözeten</div>
+        <p class="sec-sub">Kozmik Düzenden Bireysel Sorumluluğa Koruma Bilinci</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İlahi Koruma:</strong> El-Hafîz, kâinattaki mükemmel dengeyi koruyan, gök cisimlerinin çarpışmadan akmasını sağlayan ve canlıları tehlikelerden <mark>muhafaza</mark> eden yüce yaratıcıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Ayetten Mesaj:</strong> <mark>Hûd suresi</mark> 57. ayette &#39;Şüphesiz Rabbim her şeyi hakkıyla <mark>gözetip koruyan</mark>dır.&#39; buyrularak hiçbir şeyin Allah&#39;ın gözetiminden uzak kalmadığı bildirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Beden ve Sağlık Emaneti:</strong> Hafîz isminin tecellisini hayatında gösteren mümin; bedenini, aklını ve sağlığını zararlı maddelerden ve aşırılıklardan korur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Çevre ve Nimetleri Muhafaza:</strong> Doğayı tahrip etmekten, kaynakları tüketip israf etmekten kaçınmak; çevreyi ve ilahi emanetleri Hafîz isminin bilinciyle korumak demektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Sırrı ve Emaneti Gözetmek:</strong> İnsanlarla kurulan ilişkilerde <mark>emanet</mark>e hıyanet etmemek, verilen sırrı saklamak ve güvenilir olmak Hafîz isminden alınan ahlaki bir derstir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 3. El-Vedûd: Sonsuz Muhabbetin Kaynağı</div>
+        <p class="sec-sub">Yaratılanı Yaratandan Ötürü Sevmek ve Sevgide Ölçü</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Sevginin Gerçek Sahibi:</strong> El-Vedûd, mahlûkatı karşılıksız bir sevgiyle yaratan, mümin kullarını seven ve sevilmeye en layık olan mutlak varlıktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Gönüllerdeki Muhabbet:</strong> Anne ile yavrusu arasındaki <mark>şefkat bağı</mark>, dostlar arasındaki samimiyet ve canlıların birbirine <mark>merhamet</mark>le yaklaşması Vedûd isminin birer tecellisidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Sevgide Ölçülü Olmak:</strong> İslam, sevgide de ifrat ve tefritten uzak durarak ölçülü olmayı emreder; hiçbir sevgi <mark>Allah sevgisi</mark>nin ve hakikatin önüne geçirilmemelidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Toplumsal Barış:</strong> Vedûd ismini içselleştiren birey; insanlara karşı kin, nefret ve haset beslemez, çevresine tebessüm, muhabbet ve <mark>nezaket</mark> saçar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Peygamber Tavsiyesi:</strong> Hz. Peygamber, &#39;İman etmedikçe cennete giremezsiniz; birbirinizi sevmedikçe de tam <mark>iman</mark> etmiş olmazsınız.&#39; buyurarak muhabbeti <mark>iman</mark>ın ayrılmaz bir parçası kılmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 4. El-Kerîm: Sınırsız İkram ve Cömertlik Sahibi</div>
+        <p class="sec-sub">Karşılıksız Verme Bilinci ve Cömertlikte Denge</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Tükenmeyen Lütuf:</strong> El-Kerîm, yarattığı tüm varlıklara sayısız rızık ve nimet bahşeden, günahkâr kullar tövbe ettiğinde onları bağışlayan nihayetsiz <mark>kerem sahibi</mark>dir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Ayetten Uyarı:</strong> <mark>İnfitâr suresi</mark> 6. ayette geçen &#39;Ey insan! İhsanı bol Rabbine karşı seni aldatan ne oldu?&#39; ifadesi, ilahi ikramlar karşısında kulun nankörlükten sakınmasını hatırlatır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Cömertlik ve Paylaşma:</strong> Kerîm ismine inanan insan, elindeki maddi ve manevi imkânları ihtiyaç sahipleriyle paylaşır; cömertliği bir hayat tarzı hâline getirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Cömertlikte Ölçü ve İtidal:</strong> Kerîm olmak israf etmek anlamına gelmez; İslam hem cimriliği hem de saçıp savurmayı yasaklayarak infakta dengeli olmayı öğütler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">5</div>
+                <div class="list-content"><strong>Onuru Korumak:</strong> Yapılan iyiliklerin ve yardımların başa kakılmadan, karşı tarafın onur ve haysiyetini zedelemeden yapılması Kerîm isminin ahlakındandır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 5. Üç İsmin Hayatımızdaki Ortak Hedefi: Ölçülü ve Dengeli Mümin</div>
+        <p class="sec-sub">Kişisel ve Sosyal Hayatta İstikamet</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Muhafaza Et, Sev ve İkram Et:</strong> Mümin; Hafîz ismiyle kendini ve çevresini <mark>koru</mark>r, Vedûd ismiyle varlıklara şefkatle bağlanır, Kerîm ismiyle elindekini ölçüyle ikram eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Aşırılıklara Karşı Kalkan:</strong> Hafîz ismi sorumsuzluğu, Vedûd ismi kabalık ve nefreti, Kerîm ismi ise bencillik ve cimriliği ortadan kaldırarak dengeli bir toplum inşa eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Vicdanî Sorumluluk:</strong> Allah&#39;ın her an kendisini koruyup gözettiğini bilen fert, kimsenin olmadığı yerde bile günahlardan uzak durarak ahlakını muhafaza eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Tevekkül ve Tedbir Dengesi:</strong> Hafîz ismine iman etmek <mark>tedbir</mark>siz yaşamak demek değildir; kul elinden gelen <mark>tedbir</mark>i alıp varlığını koruduktan sonra Rabbine <mark>tevekkül</mark> eder.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Hafîz, Vedûd ve Kerîm İsimlerinin Karşılaştırmalı Özeti</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>İlahi İsim</th><th>Temel Sözlük ve Terim Anlamı</th><th>Kâinattaki / Hayattaki Tecellisi</th><th>Mümine Kazandırdığı Ölçülü Ahlak</th></tr></thead>
+              <tbody><tr><td>El-Hafîz</td><td>Koruyan, gözeten, hiçbir şeyi zayi etmeyip muhafaza eden.</td><td>Kozmik dengenin bozulmaması, canlıların korunması ve amellerin kaydedilmesi.</td><td>Bedenini, sağlığını, zamanını ve emanetleri zararlı şeylerden ve israftan korumak.</td></tr><tr><td>El-Vedûd</td><td>Çok seven, sevilmeye en layık olan, muhabbeti yaratan.</td><td>Canlılar arasındaki sevgi, anne şefkati ve kalplerdeki merhamet duygusu.</td><td>İnsanlarla güler yüz ve muhabbetle iletişim kurmak; sevgide aşırılığa kaçmadan dengeli olmak.</td></tr><tr><td>El-Kerîm</td><td>Cömertliği sınırsız olan, karşılıksız ikram eden ve lütfu bol olan.</td><td>Yeryüzündeki tükenmeyen rızıklar, affedilme kapısının açık oluşu.</td><td>İmkânlarını başa kakmadan paylaşmak; ne cimrilik ne de savurganlık yapıp dengeli infakta bulunmak.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Hafîz İsmi ve Tedbir-Tevekkül İlişkisi:</strong> Allah&#39;ın koruyucu olması kulun güvenlik tedbirlerini ihmal etmesi anlamına gelmez. Mümin önce sağlığını, malını ve canını korumak için gerekli tüm tedbirleri alır, ardından sonucu Hafîz olan Allah&#39;a bırakır.</div><div class="trap-card"><strong>Kerîm Olmak ile İsraf Arasındaki İnce Çizgi:</strong> Kerîm ismini örnek alarak cömert davranmak, sınırsızca ve hesapsızca harcamak demek değildir. İslam&#39;a göre cömertlik, cimrilik ile saçıp savurma (israf) arasındaki dengeli orta yoldur.</div><div class="trap-card"><strong>Vedûd İsmi ve Sevgide Ölçü Kuralı:</strong> Bir şeyi haddinden fazla sevmek insanı yanlış kararlara sürükleyebilir. Hz. Peygamber sevgide ve nefrette ölçülü olmayı tavsiye etmiş, hiçbir dünyevi sevginin Allah sevgisinin ve hakikatin üstüne çıkarılmaması gerektiğini bildirmiştir.</div><div class="trap-card"><strong>Hafîz İsminin Amelleri Koruması:</strong> Hafîz ismi yalnızca fiziksel varlıkları korumakla sınırlı değildir. Yüce Allah kulların yaptığı en küçük iyiliği de kötülüğü de zayi etmeden kayıt altına alır ve mükâfatını veya karşılığını korur.</div><div class="trap-card"><strong>İkramı Başa Kakmama Zorunluluğu:</strong> Kerîm olan Allah nimetlerini kullarına lütfederken onları küçük düşürmez ve başa kakmaz. Mümin de birine iyilik yaptığında veya ikramda bulunduğunda asla kibirlenmemeli, karşıdakinin onurunu zedelememelidir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Şüphesiz Allah ölçülü olanları, koruyanları, sevenleri ve iyilikte bulunanları sever.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER","title":"4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Temel İlke","text":"O, çok bağışlayandır, çok sevendir; şerefli arşın sahibidir ve dilediği her şeyi hakkıyla yapandır.","source":"Bürûc Suresi, 14-16. Ayetler"}},"concepts":[{"term":"Esmâ-i Hüsnâ","definition":"Yüce Allah'ın zâtını, sıfatlarını ve kusursuz kudretini belirten, Kur'an ve hadislerde geçen en güzel isimleridir.","highlightKeyword":"en güzel isimler","color":"amber"},{"term":"El-Hafîz","definition":"Varlıkları koruyup gözeten, yok olmaktan kurtaran, kâinattaki düzeni muhafaza eden ve hiçbir şeyi unutmayıp zayi etmeyen Allah'tır.","highlightKeyword":"koruyan ve gözeten","color":"sky"},{"term":"El-Vedûd","definition":"Kullarını sonsuz sevgiyle seven, sevilmeye en layık olan ve yarattığı varlıkların kalplerine karşılıksız sevgi ve şefkat yerleştiren Allah'tır.","highlightKeyword":"çok seven ve sevilen","color":"rose"},{"term":"El-Kerîm","definition":"Lütuf, ikram ve ihsanı sınırsız olan, hiçbir karşılık beklemeden cömertçe veren ve keremi sonsuz olan Allah'tır.","highlightKeyword":"sonsuz cömert","color":"emerald"},{"term":"İtidal (Ölçülülük)","definition":"Hayatın her alanında aşırılıktan ve gevşeklikten uzak durarak dengeli, orta yolu esas alan bir tutum sergilemektir.","highlightKeyword":"denge ve orta yol","color":"violet"},{"term":"Emanet","definition":"Kişinin korunması, gözetilmesi ve zamanı geldiğinde sahibine eksiksiz iade edilmesi amacıyla güvenilerek kendisine teslim edilen her türlü değerdir.","highlightKeyword":"korunan değer","color":"orange"},{"term":"İnfak","definition":"Allah'ın rızasını kazanmak amacıyla O'nun verdiği mal, mülk ve imkânlardan ihtiyaç sahiplerine ölçülü ve karşılıksız olarak harcamada bulunmaktır.","highlightKeyword":"Allah rızası için paylaşma","color":"amber"},{"term":"Muhabbet","definition":"Kalpte hissedilen samimi sevgi, dostluk ve bağlılık duygusudur.","highlightKeyword":"samimi sevgi","color":"rose"},{"term":"Muhafaza","definition":"Bir şeyi bozulmaktan, zarardan, israftan veya kaybolmaktan koruma gayretidir.","highlightKeyword":"koruma gayreti","color":"sky"},{"term":"Cömertlik","definition":"İnsanın elindeki imkânları cimrilik ve israfa kaçmadan, ölçülü biçimde başkalarıyla paylaşabilme erdemidir.","highlightKeyword":"ölçülü paylaşım","color":"emerald"}],"sections":[{"title":"1. Esmâ-i Hüsnâ ve Ahlakımıza Yansımaları","subtitle":"Allah'ı Tanımanın İbadet ve Davranışlara Etkisi","themeColor":"amber","items":[{"label":"İsimlerin Anlamını Kavramak","text":"Yüce Allah'ı layıkıyla tanımak, O'nun güzel isimlerinin anlamlarını öğrenmek ve bu anlamları hayatımıza rehber kılmakla mümkündür.","highlightWords":["Esmâ-i Hüsnâ","tanımak"]},{"label":"Ahlaki Gelişim","text":"Mümin bir birey, öğrendiği her bir ilahi ismin gerektirdiği güzellikleri ahlakına taşır; merhameti, sevgiyi, koruyuculuğu ve cömertliği kuşanır.","highlightWords":["ahlaki gelişim","erdem"]},{"label":"Ölçü Bilinciyle Yaşamak","text":"Hafîz, Vedûd ve Kerîm isimleri, İslam'ın 'ölçülü olma' ilkesini doğrudan destekleyen, kulun hem Rabbiyle hem de toplumla ilişkilerini dengeleyen isimlerdir.","highlightWords":["ölçülü olma","denge"]},{"label":"Dua ve İbadet Hayatı","text":"Kur'an-ı Kerim'de bildirildiği üzere en güzel isimler Allah'ındır ve müminler O'na bu güzel isimlerle yönelerek dua ederler.","highlightWords":["dua","yöneliş"]}]},{"title":"2. El-Hafîz: Her Şeyi Koruyan ve Gözeten","subtitle":"Kozmik Düzenden Bireysel Sorumluluğa Koruma Bilinci","themeColor":"sky","items":[{"label":"İlahi Koruma","text":"El-Hafîz, kâinattaki mükemmel dengeyi koruyan, gök cisimlerinin çarpışmadan akmasını sağlayan ve canlıları tehlikelerden muhafaza eden yüce yaratıcıdır.","highlightWords":["kâinattaki denge","muhafaza"]},{"label":"Ayetten Mesaj","text":"Hûd suresi 57. ayette 'Şüphesiz Rabbim her şeyi hakkıyla gözetip koruyandır.' buyrularak hiçbir şeyin Allah'ın gözetiminden uzak kalmadığı bildirilir.","highlightWords":["Hûd suresi","gözetip koruyan"]},{"label":"Beden ve Sağlık Emaneti","text":"Hafîz isminin tecellisini hayatında gösteren mümin; bedenini, aklını ve sağlığını zararlı maddelerden ve aşırılıklardan korur.","highlightWords":["sağlık emaneti","aşırılıklardan koruma"]},{"label":"Çevre ve Nimetleri Muhafaza","text":"Doğayı tahrip etmekten, kaynakları tüketip israf etmekten kaçınmak; çevreyi ve ilahi emanetleri Hafîz isminin bilinciyle korumak demektir.","highlightWords":["çevre bilinci","israftan kaçınma"]},{"label":"Sırrı ve Emaneti Gözetmek","text":"İnsanlarla kurulan ilişkilerde emanete hıyanet etmemek, verilen sırrı saklamak ve güvenilir olmak Hafîz isminden alınan ahlaki bir derstir.","highlightWords":["güvenilirlik","emanet"]}]},{"title":"3. El-Vedûd: Sonsuz Muhabbetin Kaynağı","subtitle":"Yaratılanı Yaratandan Ötürü Sevmek ve Sevgide Ölçü","themeColor":"rose","items":[{"label":"Sevginin Gerçek Sahibi","text":"El-Vedûd, mahlûkatı karşılıksız bir sevgiyle yaratan, mümin kullarını seven ve sevilmeye en layık olan mutlak varlıktır.","highlightWords":["karşılıksız sevgi","sevilmeye layık"]},{"label":"Gönüllerdeki Muhabbet","text":"Anne ile yavrusu arasındaki şefkat bağı, dostlar arasındaki samimiyet ve canlıların birbirine merhametle yaklaşması Vedûd isminin birer tecellisidir.","highlightWords":["şefkat bağı","merhamet"]},{"label":"Sevgide Ölçülü Olmak","text":"İslam, sevgide de ifrat ve tefritten uzak durarak ölçülü olmayı emreder; hiçbir sevgi Allah sevgisinin ve hakikatin önüne geçirilmemelidir.","highlightWords":["sevgide ölçü","Allah sevgisi"]},{"label":"Toplumsal Barış","text":"Vedûd ismini içselleştiren birey; insanlara karşı kin, nefret ve haset beslemez, çevresine tebessüm, muhabbet ve nezaket saçar.","highlightWords":["kin ve nefretten uzak","nezaket"]},{"label":"Peygamber Tavsiyesi","text":"Hz. Peygamber, 'İman etmedikçe cennete giremezsiniz; birbirinizi sevmedikçe de tam iman etmiş olmazsınız.' buyurarak muhabbeti imanın ayrılmaz bir parçası kılmıştır.","highlightWords":["birbirini sevmek","iman"]}]},{"title":"4. El-Kerîm: Sınırsız İkram ve Cömertlik Sahibi","subtitle":"Karşılıksız Verme Bilinci ve Cömertlikte Denge","themeColor":"emerald","items":[{"label":"Tükenmeyen Lütuf","text":"El-Kerîm, yarattığı tüm varlıklara sayısız rızık ve nimet bahşeden, günahkâr kullar tövbe ettiğinde onları bağışlayan nihayetsiz kerem sahibidir.","highlightWords":["sayısız nimet","kerem sahibi"]},{"label":"Ayetten Uyarı","text":"İnfitâr suresi 6. ayette geçen 'Ey insan! İhsanı bol Rabbine karşı seni aldatan ne oldu?' ifadesi, ilahi ikramlar karşısında kulun nankörlükten sakınmasını hatırlatır.","highlightWords":["İnfitâr suresi","şükür bilinci"]},{"label":"Cömertlik ve Paylaşma","text":"Kerîm ismine inanan insan, elindeki maddi ve manevi imkânları ihtiyaç sahipleriyle paylaşır; cömertliği bir hayat tarzı hâline getirir.","highlightWords":["paylaşma","cömertlik"]},{"label":"Cömertlikte Ölçü ve İtidal","text":"Kerîm olmak israf etmek anlamına gelmez; İslam hem cimriliği hem de saçıp savurmayı yasaklayarak infakta dengeli olmayı öğütler.","highlightWords":["israf yasağı","cimrilikten kaçınma"]},{"label":"Onuru Korumak","text":"Yapılan iyiliklerin ve yardımların başa kakılmadan, karşı tarafın onur ve haysiyetini zedelemeden yapılması Kerîm isminin ahlakındandır.","highlightWords":["insan onuru","başa kakmama"]}]},{"title":"5. Üç İsmin Hayatımızdaki Ortak Hedefi: Ölçülü ve Dengeli Mümin","subtitle":"Kişisel ve Sosyal Hayatta İstikamet","themeColor":"indigo","items":[{"label":"Muhafaza Et, Sev ve İkram Et","text":"Mümin; Hafîz ismiyle kendini ve çevresini korur, Vedûd ismiyle varlıklara şefkatle bağlanır, Kerîm ismiyle elindekini ölçüyle ikram eder.","highlightWords":["koru","sev","ikram et"]},{"label":"Aşırılıklara Karşı Kalkan","text":"Hafîz ismi sorumsuzluğu, Vedûd ismi kabalık ve nefreti, Kerîm ismi ise bencillik ve cimriliği ortadan kaldırarak dengeli bir toplum inşa eder.","highlightWords":["bencilliğe karşı","dengeli toplum"]},{"label":"Vicdanî Sorumluluk","text":"Allah'ın her an kendisini koruyup gözettiğini bilen fert, kimsenin olmadığı yerde bile günahlardan uzak durarak ahlakını muhafaza eder.","highlightWords":["vicdan","ahlakı muhafaza"]},{"label":"Tevekkül ve Tedbir Dengesi","text":"Hafîz ismine iman etmek tedbirsiz yaşamak demek değildir; kul elinden gelen tedbiri alıp varlığını koruduktan sonra Rabbine tevekkül eder.","highlightWords":["tedbir","tevekkül"]}]}],"comparisonTable":{"title":"Hafîz, Vedûd ve Kerîm İsimlerinin Karşılaştırmalı Özeti","headers":["İlahi İsim","Temel Sözlük ve Terim Anlamı","Kâinattaki / Hayattaki Tecellisi","Mümine Kazandırdığı Ölçülü Ahlak"],"rows":[["El-Hafîz","Koruyan, gözeten, hiçbir şeyi zayi etmeyip muhafaza eden.","Kozmik dengenin bozulmaması, canlıların korunması ve amellerin kaydedilmesi.","Bedenini, sağlığını, zamanını ve emanetleri zararlı şeylerden ve israftan korumak."],["El-Vedûd","Çok seven, sevilmeye en layık olan, muhabbeti yaratan.","Canlılar arasındaki sevgi, anne şefkati ve kalplerdeki merhamet duygusu.","İnsanlarla güler yüz ve muhabbetle iletişim kurmak; sevgide aşırılığa kaçmadan dengeli olmak."],["El-Kerîm","Cömertliği sınırsız olan, karşılıksız ikram eden ve lütfu bol olan.","Yeryüzündeki tükenmeyen rızıklar, affedilme kapısının açık oluşu.","İmkânlarını başa kakmadan paylaşmak; ne cimrilik ne de savurganlık yapıp dengeli infakta bulunmak."]]},"criticalPoints":[{"title":"Hafîz İsmi ve Tedbir-Tevekkül İlişkisi","description":"Allah'ın koruyucu olması kulun güvenlik tedbirlerini ihmal etmesi anlamına gelmez. Mümin önce sağlığını, malını ve canını korumak için gerekli tüm tedbirleri alır, ardından sonucu Hafîz olan Allah'a bırakır."},{"title":"Kerîm Olmak ile İsraf Arasındaki İnce Çizgi","description":"Kerîm ismini örnek alarak cömert davranmak, sınırsızca ve hesapsızca harcamak demek değildir. İslam'a göre cömertlik, cimrilik ile saçıp savurma (israf) arasındaki dengeli orta yoldur."},{"title":"Vedûd İsmi ve Sevgide Ölçü Kuralı","description":"Bir şeyi haddinden fazla sevmek insanı yanlış kararlara sürükleyebilir. Hz. Peygamber sevgide ve nefrette ölçülü olmayı tavsiye etmiş, hiçbir dünyevi sevginin Allah sevgisinin ve hakikatin üstüne çıkarılmaması gerektiğini bildirmiştir."},{"title":"Hafîz İsminin Amelleri Koruması","description":"Hafîz ismi yalnızca fiziksel varlıkları korumakla sınırlı değildir. Yüce Allah kulların yaptığı en küçük iyiliği de kötülüğü de zayi etmeden kayıt altına alır ve mükâfatını veya karşılığını korur."},{"title":"İkramı Başa Kakmama Zorunluluğu","description":"Kerîm olan Allah nimetlerini kullarına lütfederken onları küçük düşürmez ve başa kakmaz. Mümin de birine iyilik yaptığında veya ikramda bulunduğunda asla kibirlenmemeli, karşıdakinin onurunu zedelememelidir."}],"notebookNotes":[{"groupTitle":"1. El-Hafîz Hakkında Notlar","points":["El-Hafîz; koruyan, kollayan, gözeten ve hiçbir ameli unutmayıp zayi etmeyen demektir.","Kâinattaki kusursuz intizam ve canlıların korunması Hafîz isminin açık bir göstergesidir.","Mümin kul; canını, aklını, dinini, malını ve namusunu koruyarak Hafîz ismine uygun hareket eder.","Emanete sadakat göstermek ve sırları saklamak da Hafîz ahlakının gereğidir."]},{"groupTitle":"2. El-Vedûd Hakkında Notlar","points":["El-Vedûd; kullarını karşılıksız seven, sevilmeye en layık olan ve sevginin tek kaynağı olan Allah'tır.","Anne ile yavrusu arasındaki merhamet ve canlılardaki şefkat bağı Vedûd isminin tecellisidir.","Mümin, insanlara sevgi ve tebessümle yaklaşmalı; kin, öfke ve nefretten kalbini temiz tutmalıdır.","Sevgide itidal (denge) esastır; hiçbir muhabbet Allah ve Resulü'nün sevgisinin önüne geçirilmez."]},{"groupTitle":"3. El-Kerîm Hakkında Notlar","points":["El-Kerîm; sonsuz cömertlik sahibi olan, karşılıksız lütfeden ve ihsanı bol olan Allah'tır.","İnfitâr suresinde insanın Kerîm olan Rabbine karşı nankörlükten kaçınması emredilir.","Kerîm ahlakı kuşanmak; cimrilikten ve israftan kaçınarak eldeki imkânları cömertçe paylaşmaktır.","Yapılan iyilik ve infaklar, muhatabın onuru gözetilerek ve asla başa kakılmadan yapılmalıdır."]},{"groupTitle":"4. İslam'da Ölçülü Olma (İtidal) Özeti","points":["İslam dini aşırılıklardan uzak, dengeli bir hayat tarzını emreder.","Korumada (Hafîz) tedbirsizlikten ve vesveseden uzak dengeli bir yol izlenir.","Sevgide (Vedûd) aşırılıktan ve nefretten sakınılır, orta yol tutulur.","Cömertlikte (Kerîm) cimrilik ile savurganlık arasında mutedil davranılır."]}],"footerQuote":"Şüphesiz Allah ölçülü olanları, koruyanları, sevenleri ve iyilikte bulunanları sever."}</script>
+</body>
+</html>

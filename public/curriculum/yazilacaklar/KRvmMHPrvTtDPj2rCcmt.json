@@ -1,0 +1,50 @@
+{
+  "notes": [
+    "[BAŞLIK] İSLAM'DA İLMİN ÖNEMİ (DEFTER ÖZET NOTLARI)",
+    "1. İlk vahiy 'Oku!' emridir; İslam bilgiye dayalı bir dindir.",
+    "2. İlim öğrenmek kadın ve erkek her Müslümana farzdır.",
+    "3. İslam'da ilim tahsili ibadet sayılır ve insanı Allah'a yakınlaştırır.",
+    "[BAŞLIK] MÜSLÜMANIN İLİM AHLAKI",
+    "4. Müslüman faydalı ilim peşinde koşar ve faydasız bilgiden sakınır.",
+    "5. Öğrenilen bilgi amelle (güzel davranışlarla) taçlandırılmalıdır.",
+    "6. İlim arttıkça alçakgönüllülük artmalı, kibirden uzak durulmalıdır.",
+    "[BAŞLIK] İSLAM MEDENİYETİ VE İLİM KURUMLARI",
+    "7. İlk eğitim kurumu Hz. Peygamber dönemindeki Suffe'dir.",
+    "8. Beytülhikme ve medreseler İslam dünyasının ilim merkezleridir.",
+    "9. Dini ilimler ile pozitif fen bilimleri birlikte öğrenilmelidir."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "İlim",
+      "definition": "Gerçeğe uygun kesin bilgi, bilgi edinme süreci ve bu süreç sonunda elde edilen zihinsel birikimdir."
+    },
+    {
+      "concept": "Âlim",
+      "definition": "İlim sahibi olan, derin bilgiye erişmiş, araştırmacı ve öğrendikleriyle hayatına yön veren kimsedir."
+    },
+    {
+      "concept": "Hikmet",
+      "definition": "Varlıkların ve olayların arkasındaki derin anlamı kavrama, eşyayı yerli yerine koyma ve faydalı doğru bilgiye ulaşma yetisidir."
+    },
+    {
+      "concept": "Tefekkür",
+      "definition": "Allah'ın yarattığı evreni, canlıları ve olayları derinlemesine düşünerek ibret alma ibadetidir."
+    },
+    {
+      "concept": "Amel",
+      "definition": "Öğrenilen ilmin hayata geçirilmesi, eyleme, ibadete ve ahlaki davranışlara dönüştürülmesidir."
+    },
+    {
+      "concept": "Sadaka-i Cariye",
+      "definition": "Kişi öldükten sonra da sevabı devam eden faydalı ilmi eserler, talebeler veya hayır kurumları bırakmaktır."
+    },
+    {
+      "concept": "Cehalet",
+      "definition": "Gerçeği bilmeme, bilgisizlik veya bilmediği halde biliyormuş gibi hareket etme durumudur."
+    },
+    {
+      "concept": "Beytülhikme",
+      "definition": "İslam medeniyetinin altın çağında Bağdat'ta kurulan büyük kütüphane, tercüme ve bilimsel araştırma merkezidir."
+    }
+  ]
+}

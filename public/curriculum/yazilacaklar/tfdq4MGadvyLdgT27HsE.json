@@ -1,0 +1,82 @@
+{
+  "notes": [
+    "1. Kurban; sözlükte 'Allah'a yakınlaşmaya vesile olan şey' demektir; maddi durumu iyi, akıl sağlığı yerinde ve ergenliğe ermiş mukim Müslümanlara vacip bir ibadettir.",
+    "2. Kurban ibadeti Hicret'in ikinci yılında meşru kılınmış olup İslam'daki şekli Hz. İbrahim ve oğlu Hz. İsmail'in teslimiyet sınavına dayanır.",
+    "3. Kurban kesim vakti Kurban Bayramı'nın ilk üç günüdür (Zilhicce ayının 10, 11 ve 12. günleri); kesim esnasında 'Bismillahi Allahüekber' denilir.",
+    "4. Kurban edilecek koyun ve keçi bir yaşını (1 kişi adına), sığır ve manda iki yaşını (1-7 kişi adına), deve ise beş yaşını (1-7 kişi adına) doldurmuş olmalıdır.",
+    "5. Hz. Peygamber kesilen kurban etinin üçe bölünmesini tavsiye etmiştir: Üçte biri yoksullara, üçte biri akraba ve komşulara dağıtılır, kalanı ise ev halkına ayrılır.",
+    "6. Kur'an-ı Kerim'de kurbanların et ve kanlarının değil, yalnızca kulların samimiyet ve takvasının Allah'a ulaşacağı bildirilmiştir.",
+    "7. Alevi-Bektaşi geleneğinde hayvana tuz ve su verilerek dualar eşliğinde kurban kesilmesine 'kurban tığlama' denilmektedir."
+  ],
+  "concepts": [
+    "Kurban",
+    "Vacip",
+    "Teslimiyet",
+    "Takva",
+    "Hz. İbrahim",
+    "Hz. İsmail",
+    "Kurban Tığlama",
+    "Mukim",
+    "Hicret",
+    "Zilhicce",
+    "Fedakârlık"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Kurban",
+      "definition": "Sözlük anlamı 'kendisiyle Allah'a yakınlaşılan şey' olan; Zilhicce ayının belirli günlerinde ibadet niyetiyle usulüne uygun biçimde belirli hayvanları kesme ibadeti."
+    },
+    {
+      "concept": "Takva",
+      "definition": "Allah'a karşı gelmekten sakınma, O'nun emir ve yasaklarına karşı sorumluluk bilinci taşıma ve O'na gönülden bağlı olma durumu."
+    },
+    {
+      "concept": "Mukim",
+      "definition": "Dinî açıdan yolcu veya seferî durumda olmayan, ikamet ettiği yerde bulunan yerleşik kimse."
+    },
+    {
+      "concept": "Kurban Tığlama",
+      "definition": "Alevi-Bektaşi geleneğinde kurban kesilmeden önce hayvana tuz ve su verilip dualar ve ayetler eşliğinde gerçekleştirilen kesim ritüeli."
+    },
+    {
+      "concept": "Teslimiyet",
+      "definition": "Kulun hiçbir şüphe ve itiraz duymadan Yüce Yaratıcı'nın emir ve iradesine gönülden boyun eğmesi hali."
+    },
+    {
+      "concept": "Vacip",
+      "definition": "Farz kadar kesin olmamakla birlikte yapılması dinen kuvvetle istenen ameller; kurban ibadetinin dinî hükmü."
+    },
+    {
+      "concept": "Zilhicce",
+      "definition": "Hac ibadetinin yerine getirildiği ve Kurban Bayramı'nın ilk üç gününü de barındıran hicri ay."
+    },
+    {
+      "concept": "Fedakârlık",
+      "definition": "Sevilen yüce bir gaye uğruna kişinin kendi menfaatinden, sevdiklerinden veya malından vazgeçebilme erdemi."
+    },
+    {
+      "concept": "Hz. İbrahim",
+      "definition": "Allah'a olan sonsuz teslimiyetiyle bilinen, rüyasında aldığı ilahi emre uyarak oğlunu kurban etme imtihanını başarıyla geçen ve kurban ibadetinin temellerini atan ulu'l-azm peygamber."
+    },
+    {
+      "concept": "Hz. İsmail",
+      "definition": "Babasının Allah'tan aldığı emre tam bir itaat ve teslimiyet göstererek 'Babacığım, sana emrolunanı yap' yanıtını veren ve sabredenlerden olduğunu kanıtlayan peygamber."
+    },
+    {
+      "concept": "Hicret",
+      "definition": "Hz. Muhammed ve ilk Müslümanların Mekke'den Medine'ye yaptıkları dinî göç olayı; kurban ibadeti bu tarihi olayın ikinci yılında emredilmiştir."
+    }
+  ],
+  "activitySentences": [
+    "Kurban mal ile yapılan vacip ibadettir.",
+    "Kurban kesmek Hicretin ikinci yılında emredilmiştir.",
+    "Allah'a kurbanların etleri değil takvamız ulaşır.",
+    "Küçükbaş hayvanlar sadece bir kişi için kesilir.",
+    "Büyükbaş hayvanlara yedi kişiye kadar ortak olunabilir.",
+    "Kurban eti üçe bölünerek ihtiyaç sahipleriyle paylaşılır.",
+    "Kurban bayramın ilk üç gününde kesilir.",
+    "Kurban toplumsal yardımlaşma ve dayanışmayı güçlendirir.",
+    "Alevi geleneğinde kurban kesimine tığlama denir."
+  ],
+  "updatedAt": "2026-12-12T15:42:43.671Z"
+}

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. İbadetin Temel İlkeleri — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">2. İbadetin Temel İlkeleri</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke Hadisi:</strong> “Allah katında amellerin en sevimlisi, az da olsa devamlı olanıdır.” <em>(Hadis-i Şerif)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">9 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-green">İbadet</span>
+                <div>Yüce Allah&#39;ın rızasını ve sevgisini kazanmak amacıyla O&#39;nun emirlerine itaat edip yasaklarından kaçınarak yapılan her türlü güzel, yararlı ve salih ameldir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İman</span>
+                <div>Sözlükte <mark>inanmak ve tasdik</mark> etmek anlamına gelen; terim olarak Allah&#39;a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kaza ve kadere gönülden inanmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Niyet</span>
+                <div>Bir işin hangi amaçla ve kimin için yapıldığını belirleyen, ibadet edecek kişinin hangi ibadeti yapacağına karar verip bunu sadece Allah için yapmayı hedeflemesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İhlas</span>
+                <div>Sözlükte samimi bağlılık, temizlik ve saflık anlamına gelen; ibadet ve davranışlarda yalnızca Allah&#39;ın rızasını ve hoşnutluğunu gözetmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Sünnete Uygunluk</span>
+                <div>İbadet ve amellerin Sevgili Peygamberimiz Hz. Muhammed&#39;in (sav) gösterdiği, bizzat uyguladığı ve açıkladığı şekil ve şartlara uygun olarak yerine getirilmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Riya (Gösteriş)</span>
+                <div>İbadet ve güzel davranışları Allah rızası yerine insanların beğenisini, övgüsünü kazanmak veya dünyevi bir çıkar elde etmek için yapma durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Salih Amel</span>
+                <div>İman temeline dayalı olarak Allah&#39;ın rızasını kazanmak amacıyla yapılan her türlü hayırlı, dürüst ve faydalı davranıştır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Kelime-i Tevhid</span>
+                <div>Allah&#39;ın bir ve tek olduğunu, Hz. Muhammed&#39;in (sav) O&#39;nun kulu ve elçisi olduğunu ilan eden temel inanç beyanıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Devamlılık (İstikrar)</span>
+                <div>İbadetlerin ve güzel işlerin belirli dönemlerle sınırlı kalmayıp az da olsa bir ömür boyu düzenli bir disiplinle sürdürülmesidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 İbadetin Temel İlkelerine Giriş</div>
+        <p class="sec-sub">İbadetlerin kabul şartları ve önemi</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Kabul Şartlarının Varlığı:</strong> Dinimizde ibadetlerin Yüce Allah katında geçerli ve kabul edilebilir olması için uyulması zorunlu birtakım <mark>temel ilkeler</mark> bulunmaktadır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Dört Temel İlke:</strong> Bir Müslümanın yaptığı ibadetin hedefine ulaşması için <mark>iman</mark>, <mark>niyet</mark>, <mark>ihlas</mark> ve <mark>sünnete uygunluk</mark> ilkelerini eksiksiz yerine getirmesi gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>İlkelerin Birbirini Tamamlaması:</strong> Bu dört temel ilke birbirinin ayrılmaz tamamlayıcısıdır; içlerinden biri bile eksik olduğunda ibadet hedeflenen manevi olgunluğa ve maksada ulaşamaz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>İbadette Özen ve Titizlik:</strong> İbadetlerde gösterilen <mark>titizlik</mark> ve özen, kulun Rabbi ile olan bağını güçlendirir, ahlakını güzelleştirir ve kişide <mark>sorumluluk bilinci</mark>ni pekiştirir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 1. Temel İlke: İman</div>
+        <p class="sec-sub">İbadetlerin kabulünün ilk ve en temel zemini</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İmanın Anlamı ve Kapsamı:</strong> İman; <mark>inanmak</mark> ve kalpten <mark>tasdik etmek</mark> demektir; Allah&#39;a, meleklerine, kitaplarına, peygamberlerine, ahirete, kaza ve kadere kesin bir teslimiyetle inanmayı ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İbadetin Ön Şartı Olarak İman:</strong> Yapılan iyi, güzel ve faydalı davranışların Allah katında ibadet olarak değer kazanabilmesi için öncelikle kişinin kalbinde sahih bir imanın bulunması şarttır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Kelime-i Tevhid Esası:</strong> İyi bir kul olmanın ilk adımı, <mark>Kelime-i Tevhid</mark>&#39;de ilan edilen Allah&#39;ın varlığına ve birliğine şüphesiz bir biçimde inanmaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Ayetle Vurgulanan Hidayet Bağı:</strong> <mark>Yunus suresi 9. ayet</mark>te iman edip salih amel işleyenlerin, imanları sebebiyle Rableri tarafından <mark>hidayet</mark>e erdirilecekleri müjdelenmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 2. Temel İlke: Niyet</div>
+        <p class="sec-sub">Amellerin hedefini ve ruhunu belirleyen güç</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Niyetin Tanımı:</strong> Niyet, bir işin hangi gaye için yapıldığını belirler; ibadet yapacak kişinin hangi ibadeti yapacağına karar verip bunu sadece Allah için yapmayı hedeflemesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>İbadetin Geçerlilik Ölçüsü:</strong> İbadetlerin kabulü doğrudan <mark>niyete bağlıdır</mark>; bilinçli bir niyet olmadan yapılan alışkanlık veya taklit niteliğindeki hareketler dini anlamda geçerli sayılmaz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Niyetin Yeri: Kalp ve Dil:</strong> Niyet asıl olarak kalp ile kararlaştırılır, dil ile de söylenerek kalpteki bu azim ve karar desteklenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Dünyevi Çıkarlardan Arınma:</strong> İslam&#39;da ibadetler yalnız Allah rızası ve O&#39;nun emrine itaat için yapılır; gösteriş ya da dünyevi bir çıkar elde etmek amacıyla yapılan fiiller ibadet kıymeti taşımaz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>Peygamberimizin Kalbe Vurgusu:</strong> Sevgili Peygamberimiz &#39;Allah sizin dış görünüşünüze ve mallarınıza bakmaz, ancak <mark>kalplerinize ve amellerinize</mark> bakar.&#39; hadisiyle niyetin önemini ortaya koymuştur.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 3. Temel İlke: İhlas</div>
+        <p class="sec-sub">Kalbin saflığı ve amellerde yalnızca Allah rızasını aramak</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İhlasın Anlamı:</strong> Sözlükte <mark>samimi bağlılık</mark>, <mark>temizlik ve saflık</mark> anlamına gelen ihlas; kulun her türlü söz ve davranışında yalnızca Allah&#39;ın hoşnutluğunu gözetmesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İbadetin Özü ve Samimiyet:</strong> İbadetin gerçek özü, kulun onu içten gelen bir arzu ve <mark>samimiyet</mark>le yerine getirmesidir; kalbin kötü duygulardan ve riyadan temizlenmesini gerektirir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Kur&#39;an-ı Kerim&#39;den Emir:</strong> Zümer suresi 2. ayette &#39;(Resulüm!) Şüphesiz ki Kitab&#39;ı sana hak olarak indirdik. O hâlde sen de <mark>dini Allah&#39;a has kılarak</mark> (ihlas ile) <mark>kulluk</mark> et.&#39; buyrulmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Beyyine Suresi Uyarısı:</strong> <mark>Beyyine suresi 5. ayet</mark>te de insanlara ancak dini Allah&#39;a has kılarak, <mark>hakka yönelen</mark> kimseler olarak O&#39;na kulluk etmelerinin emredildiği hatırlatılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Peygamberlerin En Güzel Örnekliği:</strong> Peygamberler dünyevi makam ve menfaatleri reddetmiş, tüm tebliğ ve kulluk vazifelerini sadece Allah için yerine getirerek ihlasın zirve örneği olmuşlardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">6</div>
+                <div class="list-content"><strong>Karşılıksız İyilik Anlayışı:</strong> <mark>Leyl suresi</mark> 19-20. ayetlerde gerçek müminin hiç kimseden maddi <mark>karşılık beklemeden</mark>, sadece yüce Rabbinin rızasını dileyerek iyilik yaptığı ifade edilir.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 4. Temel İlke: Sünnete Uygunluk ve Devamlılık</div>
+        <p class="sec-sub">İbadetin şeklini ve uygulanışını Peygamberimizden öğrenmek</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Sünnetin Anlamı ve İbadetteki Yeri:</strong> Sünnete uygunluk, işlerde ve ibadetlerde Peygamber Efendimiz Hz. Muhammed&#39;in (sav) uygulamalarını, açıklamalarını ve rehberliğini takip etmektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Peygambere İtaat Allah&#39;a İtaattir:</strong> Nisa suresi 80. ayette Yüce Allah &#39;Kim <mark>peygambere itaat</mark> ederse <mark>Allah&#39;a itaat</mark> etmiş olur...&#39; buyurarak Hz. Peygamber&#39;in izinden gitmenin zorunluluğunu belirtmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İbadetlerin Şekil ve Şartları Değiştirilemez:</strong> İbadetlerin vakitleri, rekat sayıları, rükünleri ve şekil şartları Allah ve Resulü tarafından belirlenmiştir; hiç kimse bunları kendi isteğine göre değiştiremez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Peygamberimizin Açıklayıcı ve Uygulayıcı Rolü:</strong> Sevgili Peygamberimiz namaz, oruç ve hac gibi ibadetleri bizzat kılarak, uygulayarak ve detaylarını tarif ederek ümmetine eksiksiz öğretmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Hadisteki Rehberlik Vurgusu:</strong> Hz. Peygamber bir hadis-i şerifinde &#39;Sözün en güzeli Allah&#39;ın Kitabı&#39;dır. Rehberliğin en güzeli ise <mark>Muhammed&#39;in rehberliği</mark>dir.&#39; buyurmuştur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">6</div>
+                <div class="list-content"><strong>Amellerde Devamlılığın ve Disiplinin Değeri:</strong> İbadetlerin ömür boyu düzenli yapılması disiplin duygusunu geliştirir; Peygamberimiz amellerin en sevimlisi olarak <mark>az da olsa devamlı</mark> yapılanları müjdelemiştir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İbadetin Dört Temel İlkesinin Karşılaştırmalı Özeti</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Temel İlke</th><th>Sözlük Anlamı</th><th>İbadetteki Temel Rolü</th><th>Karşıtı / İlkenin İhlali</th></tr></thead>
+              <tbody><tr><td>İman</td><td>İnanmak, güvenmek ve tasdik etmek</td><td>İbadetlerin kabul edilebilmesi için kalpte bulunması gereken ilk ve zorunlu temel şarttır.</td><td>İnkâr (Küfür) / İmansız yapılan amelin ibadet sayılmaması</td></tr><tr><td>Niyet</td><td>Azmetmek, bir işin yapılış amacını belirlemek</td><td>Hangi amelin kimin rızası için yapıldığını belirler; amellerin manevi değerini ve hedefini tayin eder.</td><td>Gaflet / Bilinçsizce ve gayesizce yapılan eylemler</td></tr><tr><td>İhlas</td><td>Saflık, temizlik, samimiyet, arılık</td><td>İbadeti yalnızca Allah&#39;ın rızasını gözeterek içtenlikle yapmak; kalbi temiz tutmaktır.</td><td>Riya (Gösteriş) / Menfaat ve başkalarının övgüsünü aramak</td></tr><tr><td>Sünnete Uygunluk</td><td>İzlenen yol, Peygamberin söz ve uygulamaları</td><td>İbadetlerin şeklini, vaktini ve şartlarını Peygamberimizden öğrenildiği gibi aynen tatbik etmektir.</td><td>Bid&#39;at / İbadetin şekil ve şartlarını keyfi olarak değiştirmek</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Niyet Sadece Dille Söylenen Bir Kalıp Değildir:</strong> Niyetin asıl yeri kalptir. Kişinin kalbinden neyi hedeflediği esastır; dille söyleyip kalben başka niyet taşımak ibadeti geçerli kılmaz.</div><div class="trap-card"><strong>İhlas Olmadan Yapılan İbadet Sevap Kazandırmaz:</strong> İbadetin şeklen sünnete uygun olması tek başına yetmez. Eğer içerisinde gösteriş (riya) veya dünyevi menfaat varsa Allah katında amelin bir kıymeti kalmaz.</div><div class="trap-card"><strong>İbadetlerde Kendi Kafamıza Göre Şekil Belirleyemeyiz:</strong> Namazın rekatları veya orucun kuralları gibi ibadetlerin şekil ve vakitleri bizzat Allah ve Peygamberimiz tarafından belirlenmiştir; iyi niyetle dahi olsa değiştirilemez.</div><div class="trap-card"><strong>İbadette Süreklilik Miktarından Daha Değerlidir:</strong> Peygamber Efendimiz, bir kere yapılıp terk edilen çok ibadettense, az bile olsa ömür boyu düzenli ve disiplinli sürdürülen ibadeti daha sevimli bulmuştur.</div><div class="trap-card"><strong>Dört İlke Birbirini Tamamlayan Bir Bütündür:</strong> İman temeli olmadan niyet, doğru niyet olmadan ihlas, ihlas olmadan ve sünnete uymadan da makbul bir ibadet gerçekleşemez; bu ilkeler ayrılmaz bir zincirdir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Rehberliğin en güzeli Muhammed&#39;in (sav) rehberliğidir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"2.ÜNİTE - HAYATIMIZ İBADET","title":"2. İbadetin Temel İlkeleri","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Temel İlke Hadisi","text":"Allah katında amellerin en sevimlisi, az da olsa devamlı olanıdır.","source":"Hadis-i Şerif"}},"concepts":[{"term":"İbadet","definition":"Yüce Allah'ın rızasını ve sevgisini kazanmak amacıyla O'nun emirlerine itaat edip yasaklarından kaçınarak yapılan her türlü güzel, yararlı ve salih ameldir.","highlightKeyword":"kulluk görevi","color":"emerald"},{"term":"İman","definition":"Sözlükte inanmak ve tasdik etmek anlamına gelen; terim olarak Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kaza ve kadere gönülden inanmaktır.","highlightKeyword":"inanmak ve tasdik","color":"emerald"},{"term":"Niyet","definition":"Bir işin hangi amaçla ve kimin için yapıldığını belirleyen, ibadet edecek kişinin hangi ibadeti yapacağına karar verip bunu sadece Allah için yapmayı hedeflemesidir.","highlightKeyword":"yapılış amacı","color":"amber"},{"term":"İhlas","definition":"Sözlükte samimi bağlılık, temizlik ve saflık anlamına gelen; ibadet ve davranışlarda yalnızca Allah'ın rızasını ve hoşnutluğunu gözetmektir.","highlightKeyword":"samimiyet","color":"rose"},{"term":"Sünnete Uygunluk","definition":"İbadet ve amellerin Sevgili Peygamberimiz Hz. Muhammed'in (sav) gösterdiği, bizzat uyguladığı ve açıkladığı şekil ve şartlara uygun olarak yerine getirilmesidir.","highlightKeyword":"Peygamberin rehberliği","color":"violet"},{"term":"Riya (Gösteriş)","definition":"İbadet ve güzel davranışları Allah rızası yerine insanların beğenisini, övgüsünü kazanmak veya dünyevi bir çıkar elde etmek için yapma durumudur.","highlightKeyword":"gösteriş","color":"orange"},{"term":"Salih Amel","definition":"İman temeline dayalı olarak Allah'ın rızasını kazanmak amacıyla yapılan her türlü hayırlı, dürüst ve faydalı davranıştır.","highlightKeyword":"hayırlı davranış","color":"amber"},{"term":"Kelime-i Tevhid","definition":"Allah'ın bir ve tek olduğunu, Hz. Muhammed'in (sav) O'nun kulu ve elçisi olduğunu ilan eden temel inanç beyanıdır.","highlightKeyword":"Allah'ın birliği","color":"sky"},{"term":"Devamlılık (İstikrar)","definition":"İbadetlerin ve güzel işlerin belirli dönemlerle sınırlı kalmayıp az da olsa bir ömür boyu düzenli bir disiplinle sürdürülmesidir.","highlightKeyword":"düzenli kulluk","color":"sky"}],"sections":[{"title":"İbadetin Temel İlkelerine Giriş","subtitle":"İbadetlerin kabul şartları ve önemi","themeColor":"emerald","items":[{"label":"Kabul Şartlarının Varlığı","text":"Dinimizde ibadetlerin Yüce Allah katında geçerli ve kabul edilebilir olması için uyulması zorunlu birtakım temel ilkeler bulunmaktadır.","highlightWords":["kabul şartları","temel ilkeler"]},{"label":"Dört Temel İlke","text":"Bir Müslümanın yaptığı ibadetin hedefine ulaşması için iman, niyet, ihlas ve sünnete uygunluk ilkelerini eksiksiz yerine getirmesi gerekir.","highlightWords":["iman","niyet","ihlas","sünnete uygunluk"]},{"label":"İlkelerin Birbirini Tamamlaması","text":"Bu dört temel ilke birbirinin ayrılmaz tamamlayıcısıdır; içlerinden biri bile eksik olduğunda ibadet hedeflenen manevi olgunluğa ve maksada ulaşamaz.","highlightWords":["birbirinin tamamlayıcısı","maksadına ulaşmaz"]},{"label":"İbadette Özen ve Titizlik","text":"İbadetlerde gösterilen titizlik ve özen, kulun Rabbi ile olan bağını güçlendirir, ahlakını güzelleştirir ve kişide sorumluluk bilincini pekiştirir.","highlightWords":["titizlik","sorumluluk bilinci"]}]},{"title":"1. Temel İlke: İman","subtitle":"İbadetlerin kabulünün ilk ve en temel zemini","themeColor":"rose","items":[{"label":"İmanın Anlamı ve Kapsamı","text":"İman; inanmak ve kalpten tasdik etmek demektir; Allah'a, meleklerine, kitaplarına, peygamberlerine, ahirete, kaza ve kadere kesin bir teslimiyetle inanmayı ifade eder.","highlightWords":["inanmak","tasdik etmek"]},{"label":"İbadetin Ön Şartı Olarak İman","text":"Yapılan iyi, güzel ve faydalı davranışların Allah katında ibadet olarak değer kazanabilmesi için öncelikle kişinin kalbinde sahih bir imanın bulunması şarttır.","highlightWords":["ön şart","değer kazanması"]},{"label":"Kelime-i Tevhid Esası","text":"İyi bir kul olmanın ilk adımı, Kelime-i Tevhid'de ilan edilen Allah'ın varlığına ve birliğine şüphesiz bir biçimde inanmaktır.","highlightWords":["Kelime-i Tevhid","Allah'ın varlığı ve birliği"]},{"label":"Ayetle Vurgulanan Hidayet Bağı","text":"Yunus suresi 9. ayette iman edip salih amel işleyenlerin, imanları sebebiyle Rableri tarafından hidayete erdirilecekleri müjdelenmiştir.","highlightWords":["Yunus suresi 9. ayet","hidayet"]}]},{"title":"2. Temel İlke: Niyet","subtitle":"Amellerin hedefini ve ruhunu belirleyen güç","themeColor":"amber","items":[{"label":"Niyetin Tanımı","text":"Niyet, bir işin hangi gaye için yapıldığını belirler; ibadet yapacak kişinin hangi ibadeti yapacağına karar verip bunu sadece Allah için yapmayı hedeflemesidir.","highlightWords":["yapılış amacı","karar verme"]},{"label":"İbadetin Geçerlilik Ölçüsü","text":"İbadetlerin kabulü doğrudan niyete bağlıdır; bilinçli bir niyet olmadan yapılan alışkanlık veya taklit niteliğindeki hareketler dini anlamda geçerli sayılmaz.","highlightWords":["niyete bağlıdır","geçerli değildir"]},{"label":"Niyetin Yeri: Kalp ve Dil","text":"Niyet asıl olarak kalp ile kararlaştırılır, dil ile de söylenerek kalpteki bu azim ve karar desteklenir.","highlightWords":["kalp ile yapılır","dil ile söylenir"]},{"label":"Dünyevi Çıkarlardan Arınma","text":"İslam'da ibadetler yalnız Allah rızası ve O'nun emrine itaat için yapılır; gösteriş ya da dünyevi bir çıkar elde etmek amacıyla yapılan fiiller ibadet kıymeti taşımaz.","highlightWords":["yalnızca Allah rızası","dünyevi çıkar"]},{"label":"Peygamberimizin Kalbe Vurgusu","text":"Sevgili Peygamberimiz 'Allah sizin dış görünüşünüze ve mallarınıza bakmaz, ancak kalplerinize ve amellerinize bakar.' hadisiyle niyetin önemini ortaya koymuştur.","highlightWords":["kalplerinize ve amellerinize","hadis-i şerif"]}]},{"title":"3. Temel İlke: İhlas","subtitle":"Kalbin saflığı ve amellerde yalnızca Allah rızasını aramak","themeColor":"rose","items":[{"label":"İhlasın Anlamı","text":"Sözlükte samimi bağlılık, temizlik ve saflık anlamına gelen ihlas; kulun her türlü söz ve davranışında yalnızca Allah'ın hoşnutluğunu gözetmesidir.","highlightWords":["samimi bağlılık","temizlik ve saflık"]},{"label":"İbadetin Özü ve Samimiyet","text":"İbadetin gerçek özü, kulun onu içten gelen bir arzu ve samimiyetle yerine getirmesidir; kalbin kötü duygulardan ve riyadan temizlenmesini gerektirir.","highlightWords":["içten gelen istek","samimiyet"]},{"label":"Kur'an-ı Kerim'den Emir","text":"Zümer suresi 2. ayette '(Resulüm!) Şüphesiz ki Kitab'ı sana hak olarak indirdik. O hâlde sen de dini Allah'a has kılarak (ihlas ile) kulluk et.' buyrulmuştur.","highlightWords":["dini Allah'a has kılarak","kulluk"]},{"label":"Beyyine Suresi Uyarısı","text":"Beyyine suresi 5. ayette de insanlara ancak dini Allah'a has kılarak, hakka yönelen kimseler olarak O'na kulluk etmelerinin emredildiği hatırlatılır.","highlightWords":["Beyyine suresi 5. ayet","hakka yönelen"]},{"label":"Peygamberlerin En Güzel Örnekliği","text":"Peygamberler dünyevi makam ve menfaatleri reddetmiş, tüm tebliğ ve kulluk vazifelerini sadece Allah için yerine getirerek ihlasın zirve örneği olmuşlardır.","highlightWords":["örnek peygamberler","maddi çıkarları reddetmek"]},{"label":"Karşılıksız İyilik Anlayışı","text":"Leyl suresi 19-20. ayetlerde gerçek müminin hiç kimseden maddi karşılık beklemeden, sadece yüce Rabbinin rızasını dileyerek iyilik yaptığı ifade edilir.","highlightWords":["Leyl suresi","karşılık beklemeden"]}]},{"title":"4. Temel İlke: Sünnete Uygunluk ve Devamlılık","subtitle":"İbadetin şeklini ve uygulanışını Peygamberimizden öğrenmek","themeColor":"indigo","items":[{"label":"Sünnetin Anlamı ve İbadetteki Yeri","text":"Sünnete uygunluk, işlerde ve ibadetlerde Peygamber Efendimiz Hz. Muhammed'in (sav) uygulamalarını, açıklamalarını ve rehberliğini takip etmektir.","highlightWords":["uygulamaları takip etmek","rehberlik"]},{"label":"Peygambere İtaat Allah'a İtaattir","text":"Nisa suresi 80. ayette Yüce Allah 'Kim peygambere itaat ederse Allah'a itaat etmiş olur...' buyurarak Hz. Peygamber'in izinden gitmenin zorunluluğunu belirtmiştir.","highlightWords":["peygambere itaat","Allah'a itaat"]},{"label":"İbadetlerin Şekil ve Şartları Değiştirilemez","text":"İbadetlerin vakitleri, rekat sayıları, rükünleri ve şekil şartları Allah ve Resulü tarafından belirlenmiştir; hiç kimse bunları kendi isteğine göre değiştiremez.","highlightWords":["vakit ve şekil şartları","değiştirilemez"]},{"label":"Peygamberimizin Açıklayıcı ve Uygulayıcı Rolü","text":"Sevgili Peygamberimiz namaz, oruç ve hac gibi ibadetleri bizzat kılarak, uygulayarak ve detaylarını tarif ederek ümmetine eksiksiz öğretmiştir.","highlightWords":["bizzat uygulayarak","öğrettiği şekilde"]},{"label":"Hadisteki Rehberlik Vurgusu","text":"Hz. Peygamber bir hadis-i şerifinde 'Sözün en güzeli Allah'ın Kitabı'dır. Rehberliğin en güzeli ise Muhammed'in rehberliğidir.' buyurmuştur.","highlightWords":["en güzel rehberlik","Muhammed'in rehberliği"]},{"label":"Amellerde Devamlılığın ve Disiplinin Değeri","text":"İbadetlerin ömür boyu düzenli yapılması disiplin duygusunu geliştirir; Peygamberimiz amellerin en sevimlisi olarak az da olsa devamlı yapılanları müjdelemiştir.","highlightWords":["az da olsa devamlı","disiplin ve sorumluluk"]}]}],"comparisonTable":{"title":"İbadetin Dört Temel İlkesinin Karşılaştırmalı Özeti","headers":["Temel İlke","Sözlük Anlamı","İbadetteki Temel Rolü","Karşıtı / İlkenin İhlali"],"rows":[["İman","İnanmak, güvenmek ve tasdik etmek","İbadetlerin kabul edilebilmesi için kalpte bulunması gereken ilk ve zorunlu temel şarttır.","İnkâr (Küfür) / İmansız yapılan amelin ibadet sayılmaması"],["Niyet","Azmetmek, bir işin yapılış amacını belirlemek","Hangi amelin kimin rızası için yapıldığını belirler; amellerin manevi değerini ve hedefini tayin eder.","Gaflet / Bilinçsizce ve gayesizce yapılan eylemler"],["İhlas","Saflık, temizlik, samimiyet, arılık","İbadeti yalnızca Allah'ın rızasını gözeterek içtenlikle yapmak; kalbi temiz tutmaktır.","Riya (Gösteriş) / Menfaat ve başkalarının övgüsünü aramak"],["Sünnete Uygunluk","İzlenen yol, Peygamberin söz ve uygulamaları","İbadetlerin şeklini, vaktini ve şartlarını Peygamberimizden öğrenildiği gibi aynen tatbik etmektir.","Bid'at / İbadetin şekil ve şartlarını keyfi olarak değiştirmek"]]},"criticalPoints":[{"title":"Niyet Sadece Dille Söylenen Bir Kalıp Değildir","description":"Niyetin asıl yeri kalptir. Kişinin kalbinden neyi hedeflediği esastır; dille söyleyip kalben başka niyet taşımak ibadeti geçerli kılmaz."},{"title":"İhlas Olmadan Yapılan İbadet Sevap Kazandırmaz","description":"İbadetin şeklen sünnete uygun olması tek başına yetmez. Eğer içerisinde gösteriş (riya) veya dünyevi menfaat varsa Allah katında amelin bir kıymeti kalmaz."},{"title":"İbadetlerde Kendi Kafamıza Göre Şekil Belirleyemeyiz","description":"Namazın rekatları veya orucun kuralları gibi ibadetlerin şekil ve vakitleri bizzat Allah ve Peygamberimiz tarafından belirlenmiştir; iyi niyetle dahi olsa değiştirilemez."},{"title":"İbadette Süreklilik Miktarından Daha Değerlidir","description":"Peygamber Efendimiz, bir kere yapılıp terk edilen çok ibadettense, az bile olsa ömür boyu düzenli ve disiplinli sürdürülen ibadeti daha sevimli bulmuştur."},{"title":"Dört İlke Birbirini Tamamlayan Bir Bütündür","description":"İman temeli olmadan niyet, doğru niyet olmadan ihlas, ihlas olmadan ve sünnete uymadan da makbul bir ibadet gerçekleşemez; bu ilkeler ayrılmaz bir zincirdir."}],"notebookNotes":[{"groupTitle":"1. İbadetin Temel İlkeleri Nelerdir?","points":["İbadetlerin Allah katında geçerli ve kabul olması için dört temel ilke şarttır: İman, niyet, ihlas ve sünnete uygunluk.","Bu ilkeler birbirini tamamlar; bir tanesi bile eksik olursa ibadet hedefine ulaşamaz.","İbadetlerimizde disiplin ve süreklilik sağlamak Rabbimizle bağımızı pekiştirir."]},{"groupTitle":"2. İman ve Niyetin Önemi","points":["İman; ibadetin ön şartıdır; Allah'a ve inanç esaslarına inanmayan kişinin davranışları ibadet değeri kazanmaz.","Niyet; bir amelin kimin için yapıldığını belirler. İbadetler yalnızca Allah rızası için yapılır.","Niyet kalple yapılır, dil ile söylenmesi kalpteki kararı destekler.","Peygamberimiz amellerin niyetlere göre değer bulacağını bildirmiştir."]},{"groupTitle":"3. İhlas ve Sünnete Uygunluk","points":["İhlas; gösterişten ve çıkardan uzak durarak samimiyetle sadece Allah'ın rızasını dilemektir.","Kur'an-ı Kerim dini yalnızca Allah'a has kılarak kulluk etmemizi emreder.","Peygamberler dünyevi menfaatleri reddederek ihlasın en yüce örnekleri olmuşlardır.","Sünnete uygunluk; ibadetleri Peygamberimiz Hz. Muhammed'in (sav) öğrettiği ve uyguladığı şekilde yapmaktır.","İbadetlerin vakitleri, şekilleri ve şartları insanlar tarafından keyfi olarak değiştirilemez."]}],"footerQuote":"Rehberliğin en güzeli Muhammed'in (sav) rehberliğidir."}</script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+{
+  "version": 2,
+  "summary": {
+    "schema": "dindersi-structured-summary-v2",
+    "version": 2,
+    "type": "unit",
+    "header": {
+      "grade": "5. Sınıf",
+      "courseTitle": "Din Kültürü ve Ahlak Bilgisi",
+      "unitTitle": "3.Kur’an-ı Kerim",
+      "title": "3. Kur’an-ı Kerim (Ünite Özeti)",
+      "subtitle": "Kur’an-ı Kerim’in İç Düzeni, Temel Özellikleri, Ana Konuları ve Kevser Suresi",
+      "mottoOrQuote": {
+        "label": "Altın Kural",
+        "text": "Doğrusu kitabı biz indirdik, onun koruyucusu elbette biziz.",
+        "source": "Hicr suresi, 9. ayet"
+      }
+    },
+    "concepts": [
+      {
+        "term": "Kur'an",
+        "definition": "Toplamak, okumak, bir araya getirmek anlamına gelir; Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, nesilden nesile aktarılan Allah'ın kelamıdır.",
+        "highlightKeyword": "Allah'ın kelamı",
+        "color": "amber"
+      },
+      {
+        "term": "Ayet",
+        "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerdir; durak adı verilen küçük yuvarlak işaretlerle birbirinden ayrılır.",
+        "highlightKeyword": "durak",
+        "color": "emerald"
+      },
+      {
+        "term": "Sure",
+        "definition": "Kur'an-ı Kerim'in ayetlerden oluşan bölümleridir; birbirinden besmeleyle ayrılır ve toplam 114 tane bulunur.",
+        "highlightKeyword": "114 sure",
+        "color": "sky"
+      },
+      {
+        "term": "Cüz",
+        "definition": "Kur'an-ı Kerim'in yirmi sayfadan oluşan her bir bölümüdür; toplam 30 cüz bulunur ve cüz gülü adı verilen sembollerle başlar.",
+        "highlightKeyword": "20 sayfa",
+        "color": "rose"
+      },
+      {
+        "term": "Mekki / Medeni",
+        "definition": "Hz. Muhammed'in hicretten önce Mekke'de indirilen ayetlere Mekki, Medine'de indirilen ayetlere ise Medeni ayet denir.",
+        "highlightKeyword": "hicret",
+        "color": "violet"
+      },
+      {
+        "term": "Hatim",
+        "definition": "Kur'an-ı Kerim'i başından sonuna kadar Arapça olarak okuyup tamamlamaktır.",
+        "highlightKeyword": "baştan sona okumak",
+        "color": "rose"
+      },
+      {
+        "term": "Hafız",
+        "definition": "Kur'an-ı Kerim'in tamamını ezberleyen kişiye verilen isimdir.",
+        "highlightKeyword": "ezberleyen",
+        "color": "amber"
+      },
+      {
+        "term": "Furkan",
+        "definition": "Kur'an'ın güzel isimlerinden biri olup doğru ile yanlışı, iyi ile kötüyü ayıran anlamına gelir.",
+        "highlightKeyword": "ayırt eden",
+        "color": "emerald"
+      },
+      {
+        "term": "Kıssa",
+        "definition": "Kur'an-ı Kerim'de geçmiş peygamberler ve kavimlerle ilgili anlatılan ibret verici olaylardır.",
+        "highlightKeyword": "ibret verici olay",
+        "color": "amber"
+      },
+      {
+        "term": "Kevser",
+        "definition": "Bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması anlamlarına gelir; ayrıca cennetteki bir nehir veya havuzun adıdır.",
+        "highlightKeyword": "bolluk ve bereket",
+        "color": "emerald"
+      }
+    ],
+    "sections": [
+      {
+        "title": "1. Kur’an-ı Kerim’in İç Düzeni",
+        "subtitle": "Ayet, sure ve cüz kavramları ile Kur'an'ın fiziki yapısı",
+        "themeColor": "sky",
+        "items": [
+          {
+            "label": "Kur'an Kelimesinin Anlamı",
+            "text": "Kur’an kelimesi 'toplamak, okumak, bir araya getirmek' anlamlarına gelir. Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan ve okunmasıyla ibadet edilen Allah’ın kelamıdır.",
+            "highlightWords": [
+              "toplamak",
+              "vahiy",
+              "Allah'ın kelamı"
+            ]
+          },
+          {
+            "label": "İniş Süreci ve Dili",
+            "text": "Kur'an-ı Kerim, 610 yılı ramazan ayında indirilmeye başlanmış ve Cebrail aracılığıyla yirmi üç yılda parça parça tamamlanmıştır. Dili Arapçadır çünkü Hz. Muhammed’in yaşadığı toplumun dili Arapçadır.",
+            "highlightWords": [
+              "23 yıl",
+              "Cebrail",
+              "Arapça"
+            ]
+          },
+          {
+            "label": "Kur'an'ın Güzel İsimleri",
+            "text": "Kur'an-ı Kerim'in Furkan (doğruyu yanlıştan ayıran), Nur (karanlıkları aydınlatan), Şifa (kalplere şifa olan), Zikir (hatırlatan) ve Kelam (Allah'ın sözü) gibi güzel isimleri bulunmaktadır.",
+            "highlightWords": [
+              "Furkan",
+              "Nur",
+              "Şifa",
+              "Zikir"
+            ]
+          },
+          {
+            "label": "Ayet ve Durak",
+            "text": "Kur’an surelerini oluşturan cümle veya harflere ayet denir. Ayetler küçük yuvarlak işaretler olan duraklar ile birbirinden ayrılır. En uzun ayet Bakara suresi 255. ayet (Ayetelkürsi) iken, ilk inenler Alak suresinin ilk beş ayetidir.",
+            "highlightWords": [
+              "ayet",
+              "durak",
+              "Ayetelkürsi"
+            ]
+          },
+          {
+            "label": "Mekki ve Medeni Kavramları",
+            "text": "Hz. Muhammed'in Mekke döneminde gelen ayetlere Mekki (daha çok iman, ahiret ve ahlak konuları), Medine döneminde gelen ayetlere ise Medeni ayet (genellikle aile ve toplum düzeni) denir.",
+            "highlightWords": [
+              "Mekki",
+              "Medeni",
+              "iman"
+            ]
+          },
+          {
+            "label": "Sure ve Cüz",
+            "text": "Kur'an'da 114 sure bulunur. En uzun sure 286 ayetle Bakara, en kısa sure ise 3 ayetle Kevser'dir. Kur'an 20'şer sayfalık 30 cüze ayrılmıştır; cüzlerin başlangıcına cüz gülü denir.",
+            "highlightWords": [
+              "114 sure",
+              "30 cüz",
+              "cüz gülü"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. Kur’an-ı Kerim’in Temel Özellikleri",
+        "subtitle": "Kur'an'ın insanlara rehberliği ve temel gayesi",
+        "themeColor": "emerald",
+        "items": [
+          {
+            "label": "İyiye ve Güzele Yönlendirir",
+            "text": "Kur’an-ı Kerim, insanları iyiye, doğruya ve güzele yönlendirir. Salih amel işlemeyi emreder, anne babaya iyilik yapmayı ve ihtiyaç sahiplerini gözetmeyi öğütler.",
+            "highlightWords": [
+              "iyi",
+              "güzel",
+              "salih amel"
+            ]
+          },
+          {
+            "label": "Kötülüklerden Sakındırır",
+            "text": "Yasaklanan tutum ve davranışların neler olduğunu açıklayarak Müslümanların bu zararlı davranışlardan uzak durması gerektiğini vurgular.",
+            "highlightWords": [
+              "kötülük",
+              "sakındırmak"
+            ]
+          },
+          {
+            "label": "Açıklayıcı ve Rehberdir",
+            "text": "İnanç esasları, ibadetler, ahlaki değerler ve kıssalar gibi dünya ve ahiret hayatına dair pek çok konuyu açıklayarak insanlığa hidayet rehberliği yapar.",
+            "highlightWords": [
+              "hidayet",
+              "rehber",
+              "açıklayıcı"
+            ]
+          },
+          {
+            "label": "Akklı Kullanmaya Teşvik Eder",
+            "text": "İnsanı diğer varlıklardan ayıran en önemli özellik olan aklını kullanmaya ve evrendeki mükemmel düzeni düşünmeye çağırır.",
+            "highlightWords": [
+              "akıl",
+              "düşünmek",
+              "evren"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Kur’an-ı Kerim’in Ana Konuları",
+        "subtitle": "İnanç, ibadet, ahlak, sosyal hayat ve kıssalar",
+        "themeColor": "violet",
+        "items": [
+          {
+            "label": "İnanç Esasları",
+            "text": "İnanç; Allah’ın varlığına ve birliğine, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere tereddütsüz inanmaktır.",
+            "highlightWords": [
+              "inanç",
+              "iman",
+              "esaslar"
+            ]
+          },
+          {
+            "label": "İbadet",
+            "text": "Allah’ın emrettiği ve insanların yapmakla yükümlü olduğu namaz, oruç, zekât ve hac gibi davranışların yanı sıra Allah'ın rızasını kazandıran her güzel iş ibadettir.",
+            "highlightWords": [
+              "ibadet",
+              "namaz",
+              "oruç"
+            ]
+          },
+          {
+            "label": "Ahlak",
+            "text": "İnsanı iyi veya kötü olarak niteleyen huylardır. Kur'an adaletle davranmayı, iyilikte yarışmayı emreder; yalan, iftira ve dedikoduyu yasaklar.",
+            "highlightWords": [
+              "ahlak",
+              "adalet",
+              "güzel huylar"
+            ]
+          },
+          {
+            "label": "Sosyal Hayat",
+            "text": "Aile ilişkileri, komşuluk hakları, ticaret ve ölçü-tartıda dürüstlük gibi toplum hayatını düzenleyen kuralları içerir.",
+            "highlightWords": [
+              "sosyal hayat",
+              "aile",
+              "ticaret"
+            ]
+          },
+          {
+            "label": "Kıssalar",
+            "text": "Geçmiş peygamberler ve kavimlerle ilgili ibret verici olayları anlatarak günümüz insanına öğüt ve rehberlik sağlar.",
+            "highlightWords": [
+              "kıssa",
+              "ibret",
+              "peygamberler"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Bir Sure Öğreniyorum: Kevser Suresi",
+        "subtitle": "Kevser suresinin anlamı, nüzul sebebi ve mesajları",
+        "themeColor": "amber",
+        "items": [
+          {
+            "label": "Kevser Suresinin Temel Özellikleri",
+            "text": "Kevser suresi üç ayetten oluşur ve Kur’an-ı Kerim’in en kısa suresidir. Adını ilk ayette geçen kevser kelimesinden alır. İkinci ayette kurbandan söz edildiği için Nahr suresi olarak da anılır.",
+            "highlightWords": [
+              "3 ayet",
+              "en kısa sure",
+              "Nahr"
+            ]
+          },
+          {
+            "label": "Kevser Kelimesinin Anlamı",
+            "text": "Kevser; bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması anlamlarına gelir. Ayrıca Hz. Muhammed’in cennette başında buluşacağı nehir veya havuzun adıdır.",
+            "highlightWords": [
+              "bolluk",
+              "bereket",
+              "cennet nehri"
+            ]
+          },
+          {
+            "label": "Nüzul Sebebi",
+            "text": "Müşrikler Hz. Peygamber’in erkek evladının vefatı üzerine 'nesli kesik' anlamına gelen 'ebter' kelimesini kullanarak onu üzmüşlerdi. Bunun üzerine Kevser suresi inerek Peygamberimize teselli ve müjde vermiştir.",
+            "highlightWords": [
+              "ebter",
+              "teselli",
+              "müjde"
+            ]
+          },
+          {
+            "label": "Surenin Okunuşu ve Anlamı",
+            "text": "Bismillâhirraḥmânirraḥîm. 1. İnnâ e’taynâ kelkevser (Şüphesiz biz sana bitip tükenmez nimetler verdik.) 2. Fesalli lirabbike venḥar (Şimdi sen rabbin için namaz kıl ve kurban kes!) 3. İnne şânieke hüvel ebter (Asıl soyu gelmeyecek olan, sana karşı nefret duyandır.)",
+            "highlightWords": [
+              "nimet",
+              "namaz",
+              "kurban"
+            ]
+          }
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Kur'an-ı Kerim'in Temel Boyutları ve İç Düzeni",
+      "headers": [
+        "Kavram",
+        "Tanımı / Ölçütü",
+        "Örnek / Detay"
+      ],
+      "rows": [
+        [
+          "Ayet",
+          "Kur'an surelerini oluşturan cümleler",
+          "Ayetelkürsi (en uzun ayet)"
+        ],
+        [
+          "Sure",
+          "Ayetlerden oluşan bölümler (Toplam 114)",
+          "Bakara (en uzun), Kevser (en kısa)"
+        ],
+        [
+          "Cüz",
+          "20 sayfadan oluşan bölümler (Toplam 30)",
+          "Cüz gülü sembolüyle başlar"
+        ],
+        [
+          "Mekki / Medeni",
+          "Hicret öncesi ve sonrasına göre inen ayetler",
+          "Mekke: İman / Medine: Toplum"
+        ]
+      ]
+    },
+    "criticalPoints": [
+      {
+        "title": "Sure ve Ayet Karıştırılmamalıdır",
+        "description": "Ayet Kur'an'daki her bir cümle veya ifadedir; sure ise bu ayetlerin bir araya gelmesiyle oluşan bölümlerdir (Kur'an'da 114 sure vardır)."
+      },
+      {
+        "title": "Kevser Suresinin Uzunluğu",
+        "description": "Kevser suresi 3 ayetten oluşur ve Kur'an-ı Kerim'in en kısa suresidir. En uzun sure ise 286 ayetle Bakara suresidir."
+      },
+      {
+        "title": "Mekki ve Medeni Ayrımı",
+        "description": "Mekki ayetlerde daha çok inanç ve ahlak konuları işlenirken, Medeni ayetlerde toplumsal hayat ve ibadetler ağırlıklı olarak yer alır."
+      },
+      {
+        "title": "Cüz ve Sayfa İlişkisi",
+        "description": "Bir cüz tam olarak 20 sayfadan oluşur ve Kur'an-ı Kerim'de toplam 30 cüz bulunmaktadır."
+      }
+    ],
+    "notebookNotes": [
+      {
+        "groupTitle": "Kur'an-ı Kerim'in İç Düzeni",
+        "points": [
+          "Kur'an kelimesi toplamak ve okumak anlamlarına gelir.",
+          "Kur'an'da 114 sure, 30 cüz ve binlerce ayet vardır.",
+          "Her 20 sayfalık bölüme cüz denir ve başlangıcında cüz gülü bulunur."
+        ]
+      },
+      {
+        "groupTitle": "Temel Özellikler ve Ana Konular",
+        "points": [
+          "Kur'an insanları iyiye, doğruya ve güzele yönlendirir, kötülüklerden sakındırır.",
+          "Kur'an'ın ana konuları inanç, ibadet, ahlak, sosyal hayat ve kıssalardır.",
+          "Kıssalar geçmiş peygamberlerin hayatından ibret almamız için anlatılır."
+        ]
+      },
+      {
+        "groupTitle": "Kevser Suresi Notları",
+        "points": [
+          "Kevser suresi 3 ayettir ve Kur'an'ın en kısa suresidir.",
+          "Kevser, bolluk, bereket ve cennetteki bir nehrin adıdır.",
+          "Hz. Peygamber'e teselli amacıyla indirilmiştir."
+        ]
+      }
+    ],
+    "footerQuote": "İlim rütbesi rütbelerin en yücesidir."
+  },
+  "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>3. Kur’an-ı Kerim (Ünite Özeti) — DinDersi Atölyesi</title>\n  <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap\" />\n  <style>\n    @page { size: A4 portrait; margin: 9mm 10mm; }\n    * { box-sizing: border-box; margin: 0; padding: 0; }\n    body {\n      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;\n      color: #1e293b;\n      background: #ffffff;\n      line-height: 1.45;\n      padding: 16px;\n      -webkit-print-color-adjust: exact;\n      print-color-adjust: exact;\n    }\n    .notebook-sheet {\n      max-width: 1120px;\n      margin: 0 auto;\n      background: #ffffff;\n      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);\n      background-size: 22px 22px;\n      border-radius: 20px;\n      padding: 20px 24px 28px;\n    }\n    .sheet-brand-bar {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      border-bottom: 1.5px dashed #cbd5e1;\n      padding-bottom: 10px;\n      margin-bottom: 16px;\n      gap: 8px;\n      flex-wrap: wrap;\n    }\n    .brand-pill {\n      display: inline-flex;\n      align-items: center;\n      gap: 6px;\n      background: #f0f9ff;\n      border: 2px solid #0284c7;\n      border-radius: 999px;\n      padding: 4px 12px;\n      box-shadow: 2px 2px 0 #0284c7;\n      color: #0284c7;\n      font-size: 16px;\n      font-weight: 700;\n    }\n    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }\n    .header {\n      display: grid;\n      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);\n      align-items: center;\n      gap: 14px;\n      border-bottom: 2.5px dashed #94a3b8;\n      padding-bottom: 16px;\n      margin-bottom: 18px;\n      break-inside: avoid;\n    }\n    .badge-grade {\n      background: #fde047;\n      color: #1e293b;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 6px 12px;\n      border: 2.5px solid #1e293b;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      transform: rotate(-2deg);\n      box-shadow: 3px 3px 0 #1e293b;\n      text-align: center;\n    }\n    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }\n    .title-banner {\n      font-family: 'Caveat', cursive;\n      font-size: 31px;\n      font-weight: 700;\n      color: #0f172a;\n      border: 2.5px solid #0284c7;\n      background: #e0f2fe;\n      display: inline-block;\n      padding: 4px 20px;\n      border-radius: 14px;\n      box-shadow: 3px 3px 0 #0284c7;\n      line-height: 1.25;\n    }\n    .subtitle-banner {\n      margin-top: 8px;\n      background: #f472b6;\n      color: #fff;\n      font-size: 15.5px;\n      font-weight: bold;\n      padding: 3px 16px;\n      border-radius: 20px;\n      box-shadow: 2px 2px 0 #be185d;\n      transform: rotate(0.7deg);\n    }\n    .quote-box {\n      font-size: 14px;\n      color: #475569;\n      background: #f8fafc;\n      padding: 8px 10px;\n      border: 1.5px dashed #94a3b8;\n      border-radius: 10px;\n      text-align: right;\n    }\n    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }\n    .box {\n      border: 2.5px solid;\n      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;\n      padding: 16px 20px;\n      margin-bottom: 18px;\n    }\n    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }\n    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }\n    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }\n    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }\n    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }\n    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }\n    .box-title {\n      font-family: 'Caveat', cursive;\n      font-size: 25px;\n      font-weight: 700;\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 12px;\n      break-after: avoid;\n    }\n    .box-yellow .box-title { color: #a16207; }\n    .box-cyan .box-title { color: #0369a1; }\n    .box-pink .box-title { color: #be185d; }\n    .box-purple .box-title { color: #7e22ce; }\n    .box-orange .box-title { color: #c2410c; }\n    .box-green .box-title { color: #15803d; }\n    .tag-highlight {\n      background: #ef4444;\n      color: #fff;\n      font-size: 13px;\n      padding: 2px 10px;\n      border-radius: 12px;\n      font-family: 'Patrick Hand', cursive;\n      box-shadow: 1px 1px 0 #991b1b;\n    }\n    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }\n    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }\n    .concept-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #fde047;\n      border-radius: 12px;\n      padding: 10px 12px;\n      font-size: 16px;\n      line-height: 1.38;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .concept-badge {\n      display: inline-block;\n      font-weight: bold;\n      padding: 1px 10px;\n      border-radius: 20px;\n      font-size: 14.5px;\n      border: 1.5px solid;\n      margin-bottom: 5px;\n    }\n    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }\n    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }\n    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }\n    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }\n    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }\n    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }\n    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }\n    .list-item {\n      display: flex;\n      align-items: flex-start;\n      gap: 9px;\n      background: rgba(255, 255, 255, 0.72);\n      border: 1px solid rgba(15, 23, 42, 0.08);\n      border-radius: 10px;\n      padding: 8px 10px;\n      font-size: 16.5px;\n      line-height: 1.4;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .bullet-num {\n      width: 24px;\n      height: 24px;\n      min-width: 24px;\n      border-radius: 50%;\n      background: #0284c7;\n      color: #fff;\n      font-weight: bold;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      font-size: 13.5px;\n      margin-top: 2px;\n      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);\n    }\n    .bullet-num-pink { background: #ec4899; }\n    .bullet-num-purple { background: #9333ea; }\n    .bullet-num-orange { background: #ea580c; }\n    .bullet-num-green { background: #16a34a; }\n    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }\n    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }\n    table { width: 100%; border-collapse: collapse; font-size: 15px; }\n    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }\n    th { background: #f3e8ff; color: #581c87; font-weight: bold; }\n    tr { break-inside: avoid; }\n    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }\n    .trap-card {\n      background: rgba(255, 255, 255, 0.85);\n      border: 1.5px solid #86efac;\n      border-radius: 12px;\n      padding: 9px 12px;\n      font-size: 15.5px;\n      break-inside: avoid;\n      page-break-inside: avoid;\n    }\n    .trap-card strong { color: #166534; }\n    .footer {\n      border-top: 2px dashed #cbd5e1;\n      padding-top: 10px;\n      display: flex;\n      justify-content: space-between;\n      font-size: 13.5px;\n      color: #64748b;\n      flex-wrap: wrap;\n      gap: 8px;\n    }\n    @media (max-width: 768px) {\n      body { padding: 8px; }\n      .notebook-sheet { padding: 14px 12px 24px; }\n      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }\n      .quote-box { text-align: center; }\n      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }\n    }\n    @media print {\n      body { padding: 0; }\n      .notebook-sheet { padding: 0; border-radius: 0; }\n      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n  </style>\n</head>\n<body>\n  <div class=\"notebook-sheet\" id=\"summaryCard\">\n    <div class=\"sheet-brand-bar\">\n      <div class=\"brand-pill\"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>\n      <div class=\"brand-motto\">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n    </div>\n    <header class=\"header\">\n      <div class=\"badge-grade\">★ 5. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>\n      <div class=\"title-area\">\n        <div class=\"title-banner\">3. Kur’an-ı Kerim (Ünite Özeti)</div>\n        <div class=\"subtitle-banner\">✨ Kur’an-ı Kerim’in İç Düzeni, Temel Özellikleri, Ana Konuları ve Kevser Suresi</div>\n      </div>\n      <div class=\"quote-box\"><strong>🌙 Altın Kural:</strong> “Doğrusu kitabı biz indirdik, onun koruyucusu elbette biziz.” <em>(Hicr suresi, 9. ayet)</em></div>\n    </header>\n    <section class=\"box box-yellow\">\n        <div class=\"box-title\">⭐ KAVRAMLAR KUTUSU <span class=\"tag-highlight\">10 Temel Kavram 🎯</span></div>\n        <div class=\"concepts-grid\">\n          <div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Kur&#39;an</span>\n                <div>Toplamak, okumak, bir araya getirmek anlamına gelir; Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, nesilden nesile aktarılan <mark>Allah&#39;ın kelamı</mark>dır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Ayet</span>\n                <div>Kur&#39;an surelerini oluşturan harf, kelime veya cümlelerdir; <mark>durak</mark> adı verilen küçük yuvarlak işaretlerle birbirinden ayrılır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-cyan\">Sure</span>\n                <div>Kur&#39;an-ı Kerim&#39;in ayetlerden oluşan bölümleridir; birbirinden besmeleyle ayrılır ve toplam 114 tane bulunur.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Cüz</span>\n                <div>Kur&#39;an-ı Kerim&#39;in yirmi sayfadan oluşan her bir bölümüdür; toplam 30 cüz bulunur ve cüz gülü adı verilen sembollerle başlar.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-purple\">Mekki / Medeni</span>\n                <div>Hz. Muhammed&#39;in <mark>hicret</mark>ten önce Mekke&#39;de indirilen ayetlere Mekki, Medine&#39;de indirilen ayetlere ise Medeni ayet denir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-pink\">Hatim</span>\n                <div>Kur&#39;an-ı Kerim&#39;i başından sonuna kadar Arapça olarak okuyup tamamlamaktır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Hafız</span>\n                <div>Kur&#39;an-ı Kerim&#39;in tamamını <mark>ezberleyen</mark> kişiye verilen isimdir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Furkan</span>\n                <div>Kur&#39;an&#39;ın güzel isimlerinden biri olup doğru ile yanlışı, iyi ile kötüyü ayıran anlamına gelir.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-yellow\">Kıssa</span>\n                <div>Kur&#39;an-ı Kerim&#39;de geçmiş peygamberler ve kavimlerle ilgili anlatılan <mark>ibret verici olay</mark>lardır.</div>\n              </div><div class=\"concept-card\">\n                <span class=\"concept-badge badge-c-green\">Kevser</span>\n                <div>Bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması anlamlarına gelir; ayrıca cennetteki bir nehir veya havuzun adıdır.</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-cyan\">\n        <div class=\"box-title\">📌 1. Kur’an-ı Kerim’in İç Düzeni</div>\n        <p class=\"sec-sub\">Ayet, sure ve cüz kavramları ile Kur&#39;an&#39;ın fiziki yapısı</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num \">1</div>\n                <div class=\"list-content\"><strong>Kur&#39;an Kelimesinin Anlamı:</strong> Kur’an kelimesi &#39;<mark>toplamak</mark>, okumak, bir araya getirmek&#39; anlamlarına gelir. Hz. Peygamber’e <mark>vahiy</mark> yoluyla gelen, mushaflarda yazılı olan ve okunmasıyla ibadet edilen Allah’ın kelamıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">2</div>\n                <div class=\"list-content\"><strong>İniş Süreci ve Dili:</strong> Kur&#39;an-ı Kerim, 610 yılı ramazan ayında indirilmeye başlanmış ve <mark>Cebrail</mark> aracılığıyla yirmi üç yılda parça parça tamamlanmıştır. Dili <mark>Arapça</mark>dır çünkü Hz. Muhammed’in yaşadığı toplumun dili <mark>Arapça</mark>dır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">3</div>\n                <div class=\"list-content\"><strong>Kur&#39;an&#39;ın Güzel İsimleri:</strong> Kur&#39;an-ı Kerim&#39;in <mark>Furkan</mark> (doğruyu yanlıştan ayıran), <mark>Nur</mark> (karanlıkları aydınlatan), <mark>Şifa</mark> (kalplere <mark>şifa</mark> olan), <mark>Zikir</mark> (hatırlatan) ve Kelam (Allah&#39;ın sözü) gibi güzel isimleri bulunmaktadır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">4</div>\n                <div class=\"list-content\"><strong>Ayet ve Durak:</strong> Kur’an surelerini oluşturan cümle veya harflere <mark>ayet</mark> denir. <mark>Ayet</mark>ler küçük yuvarlak işaretler olan <mark>durak</mark>lar ile birbirinden ayrılır. En uzun <mark>ayet</mark> Bakara suresi 255. <mark>ayet</mark> (<mark>Ayetelkürsi</mark>) iken, ilk inenler Alak suresinin ilk beş <mark>ayet</mark>idir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">5</div>\n                <div class=\"list-content\"><strong>Mekki ve Medeni Kavramları:</strong> Hz. Muhammed&#39;in Mekke döneminde gelen ayetlere <mark>Mekki</mark> (daha çok <mark>iman</mark>, ahiret ve ahlak konuları), Medine döneminde gelen ayetlere ise <mark>Medeni</mark> ayet (genellikle aile ve toplum düzeni) denir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num \">6</div>\n                <div class=\"list-content\"><strong>Sure ve Cüz:</strong> Kur&#39;an&#39;da <mark>114 sure</mark> bulunur. En uzun sure 286 ayetle Bakara, en kısa sure ise 3 ayetle Kevser&#39;dir. Kur&#39;an 20&#39;şer sayfalık <mark>30 cüz</mark>e ayrılmıştır; cüzlerin başlangıcına <mark>cüz gülü</mark> denir.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-green\">\n        <div class=\"box-title\">📌 2. Kur’an-ı Kerim’in Temel Özellikleri</div>\n        <p class=\"sec-sub\">Kur&#39;an&#39;ın insanlara rehberliği ve temel gayesi</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">1</div>\n                <div class=\"list-content\"><strong>İyiye ve Güzele Yönlendirir:</strong> Kur’an-ı Kerim, insanları <mark>iyi</mark>ye, doğruya ve <mark>güzel</mark>e yönlendirir. <mark>Salih amel</mark> işlemeyi emreder, anne babaya <mark>iyi</mark>lik yapmayı ve ihtiyaç sahiplerini gözetmeyi öğütler.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">2</div>\n                <div class=\"list-content\"><strong>Kötülüklerden Sakındırır:</strong> Yasaklanan tutum ve davranışların neler olduğunu açıklayarak Müslümanların bu zararlı davranışlardan uzak durması gerektiğini vurgular.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">3</div>\n                <div class=\"list-content\"><strong>Açıklayıcı ve Rehberdir:</strong> İnanç esasları, ibadetler, ahlaki değerler ve kıssalar gibi dünya ve ahiret hayatına dair pek çok konuyu açıklayarak insanlığa <mark>hidayet</mark> <mark>rehber</mark>liği yapar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-green\">4</div>\n                <div class=\"list-content\"><strong>Akklı Kullanmaya Teşvik Eder:</strong> İnsanı diğer varlıklardan ayıran en önemli özellik olan aklını kullanmaya ve <mark>evren</mark>deki mükemmel düzeni düşünmeye çağırır.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-purple\">\n        <div class=\"box-title\">📌 3. Kur’an-ı Kerim’in Ana Konuları</div>\n        <p class=\"sec-sub\">İnanç, ibadet, ahlak, sosyal hayat ve kıssalar</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">1</div>\n                <div class=\"list-content\"><strong>İnanç Esasları:</strong> İnanç; Allah’ın varlığına ve birliğine, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere tereddütsüz inanmaktır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">2</div>\n                <div class=\"list-content\"><strong>İbadet:</strong> Allah’ın emrettiği ve insanların yapmakla yükümlü olduğu <mark>namaz</mark>, <mark>oruç</mark>, zekât ve hac gibi davranışların yanı sıra Allah&#39;ın rızasını kazandıran her güzel iş <mark>ibadet</mark>tir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">3</div>\n                <div class=\"list-content\"><strong>Ahlak:</strong> İnsanı iyi veya kötü olarak niteleyen huylardır. Kur&#39;an <mark>adalet</mark>le davranmayı, iyilikte yarışmayı emreder; yalan, iftira ve dedikoduyu yasaklar.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">4</div>\n                <div class=\"list-content\"><strong>Sosyal Hayat:</strong> <mark>Aile</mark> ilişkileri, komşuluk hakları, <mark>ticaret</mark> ve ölçü-tartıda dürüstlük gibi toplum hayatını düzenleyen kuralları içerir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-purple\">5</div>\n                <div class=\"list-content\"><strong>Kıssalar:</strong> Geçmiş <mark>peygamberler</mark> ve kavimlerle ilgili <mark>ibret</mark> verici olayları anlatarak günümüz insanına öğüt ve rehberlik sağlar.</div>\n              </div>\n        </div>\n      </section><section class=\"box box-orange\">\n        <div class=\"box-title\">📌 4. Bir Sure Öğreniyorum: Kevser Suresi</div>\n        <p class=\"sec-sub\">Kevser suresinin anlamı, nüzul sebebi ve mesajları</p>\n        <div class=\"columns-2\">\n          <div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">1</div>\n                <div class=\"list-content\"><strong>Kevser Suresinin Temel Özellikleri:</strong> Kevser suresi üç ayetten oluşur ve Kur’an-ı Kerim’in <mark>en kısa sure</mark>sidir. Adını ilk ayette geçen kevser kelimesinden alır. İkinci ayette kurbandan söz edildiği için <mark>Nahr</mark> suresi olarak da anılır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">2</div>\n                <div class=\"list-content\"><strong>Kevser Kelimesinin Anlamı:</strong> Kevser; <mark>bolluk</mark>, <mark>bereket</mark>, maddi ve manevi çokluk, neslin çoğalması anlamlarına gelir. Ayrıca Hz. Muhammed’in cennette başında buluşacağı nehir veya havuzun adıdır.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">3</div>\n                <div class=\"list-content\"><strong>Nüzul Sebebi:</strong> Müşrikler Hz. Peygamber’in erkek evladının vefatı üzerine &#39;nesli kesik&#39; anlamına gelen &#39;<mark>ebter</mark>&#39; kelimesini kullanarak onu üzmüşlerdi. Bunun üzerine Kevser suresi inerek Peygamberimize <mark>teselli</mark> ve <mark>müjde</mark> vermiştir.</div>\n              </div><div class=\"list-item\">\n                <div class=\"bullet-num bullet-num-orange\">4</div>\n                <div class=\"list-content\"><strong>Surenin Okunuşu ve Anlamı:</strong> Bismillâhirraḥmânirraḥîm. 1. İnnâ e’taynâ kelkevser (Şüphesiz biz sana bitip tükenmez <mark>nimet</mark>ler verdik.) 2. Fesalli lirabbike venḥar (Şimdi sen rabbin için <mark>namaz</mark> kıl ve <mark>kurban</mark> kes!) 3. İnne şânieke hüvel ebter (Asıl soyu gelmeyecek olan, sana karşı nefret duyandır.)</div>\n              </div>\n        </div>\n      </section>\n    <section class=\"box box-purple\">\n          <div class=\"box-title\">📊 Kur&#39;an-ı Kerim&#39;in Temel Boyutları ve İç Düzeni</div>\n          <div class=\"table-wrap\">\n            <table>\n              <thead><tr><th>Kavram</th><th>Tanımı / Ölçütü</th><th>Örnek / Detay</th></tr></thead>\n              <tbody><tr><td>Ayet</td><td>Kur&#39;an surelerini oluşturan cümleler</td><td>Ayetelkürsi (en uzun ayet)</td></tr><tr><td>Sure</td><td>Ayetlerden oluşan bölümler (Toplam 114)</td><td>Bakara (en uzun), Kevser (en kısa)</td></tr><tr><td>Cüz</td><td>20 sayfadan oluşan bölümler (Toplam 30)</td><td>Cüz gülü sembolüyle başlar</td></tr><tr><td>Mekki / Medeni</td><td>Hicret öncesi ve sonrasına göre inen ayetler</td><td>Mekke: İman / Medine: Toplum</td></tr></tbody>\n            </table>\n          </div>\n        </section>\n    <section class=\"box box-green\">\n        <div class=\"box-title\">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>\n        <div class=\"traps-grid\">\n          <div class=\"trap-card\"><strong>Sure ve Ayet Karıştırılmamalıdır:</strong> Ayet Kur&#39;an&#39;daki her bir cümle veya ifadedir; sure ise bu ayetlerin bir araya gelmesiyle oluşan bölümlerdir (Kur&#39;an&#39;da 114 sure vardır).</div><div class=\"trap-card\"><strong>Kevser Suresinin Uzunluğu:</strong> Kevser suresi 3 ayetten oluşur ve Kur&#39;an-ı Kerim&#39;in en kısa suresidir. En uzun sure ise 286 ayetle Bakara suresidir.</div><div class=\"trap-card\"><strong>Mekki ve Medeni Ayrımı:</strong> Mekki ayetlerde daha çok inanç ve ahlak konuları işlenirken, Medeni ayetlerde toplumsal hayat ve ibadetler ağırlıklı olarak yer alır.</div><div class=\"trap-card\"><strong>Cüz ve Sayfa İlişkisi:</strong> Bir cüz tam olarak 20 sayfadan oluşur ve Kur&#39;an-ı Kerim&#39;de toplam 30 cüz bulunmaktadır.</div>\n        </div>\n      </section>\n    <footer class=\"footer\">\n      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>\n      <div>🌱 <em>“İlim rütbesi rütbelerin en yücesidir.”</em></div>\n    </footer>\n  </div>\n  <script id=\"structured-summary-v2\" type=\"application/json\">{\"schema\":\"dindersi-structured-summary-v2\",\"version\":2,\"type\":\"unit\",\"header\":{\"grade\":\"5. Sınıf\",\"courseTitle\":\"Din Kültürü ve Ahlak Bilgisi\",\"unitTitle\":\"3.Kur’an-ı Kerim\",\"title\":\"3. Kur’an-ı Kerim (Ünite Özeti)\",\"subtitle\":\"Kur’an-ı Kerim’in İç Düzeni, Temel Özellikleri, Ana Konuları ve Kevser Suresi\",\"mottoOrQuote\":{\"label\":\"Altın Kural\",\"text\":\"Doğrusu kitabı biz indirdik, onun koruyucusu elbette biziz.\",\"source\":\"Hicr suresi, 9. ayet\"}},\"concepts\":[{\"term\":\"Kur'an\",\"definition\":\"Toplamak, okumak, bir araya getirmek anlamına gelir; Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, nesilden nesile aktarılan Allah'ın kelamıdır.\",\"highlightKeyword\":\"Allah'ın kelamı\",\"color\":\"amber\"},{\"term\":\"Ayet\",\"definition\":\"Kur'an surelerini oluşturan harf, kelime veya cümlelerdir; durak adı verilen küçük yuvarlak işaretlerle birbirinden ayrılır.\",\"highlightKeyword\":\"durak\",\"color\":\"emerald\"},{\"term\":\"Sure\",\"definition\":\"Kur'an-ı Kerim'in ayetlerden oluşan bölümleridir; birbirinden besmeleyle ayrılır ve toplam 114 tane bulunur.\",\"highlightKeyword\":\"114 sure\",\"color\":\"sky\"},{\"term\":\"Cüz\",\"definition\":\"Kur'an-ı Kerim'in yirmi sayfadan oluşan her bir bölümüdür; toplam 30 cüz bulunur ve cüz gülü adı verilen sembollerle başlar.\",\"highlightKeyword\":\"20 sayfa\",\"color\":\"rose\"},{\"term\":\"Mekki / Medeni\",\"definition\":\"Hz. Muhammed'in hicretten önce Mekke'de indirilen ayetlere Mekki, Medine'de indirilen ayetlere ise Medeni ayet denir.\",\"highlightKeyword\":\"hicret\",\"color\":\"violet\"},{\"term\":\"Hatim\",\"definition\":\"Kur'an-ı Kerim'i başından sonuna kadar Arapça olarak okuyup tamamlamaktır.\",\"highlightKeyword\":\"baştan sona okumak\",\"color\":\"rose\"},{\"term\":\"Hafız\",\"definition\":\"Kur'an-ı Kerim'in tamamını ezberleyen kişiye verilen isimdir.\",\"highlightKeyword\":\"ezberleyen\",\"color\":\"amber\"},{\"term\":\"Furkan\",\"definition\":\"Kur'an'ın güzel isimlerinden biri olup doğru ile yanlışı, iyi ile kötüyü ayıran anlamına gelir.\",\"highlightKeyword\":\"ayırt eden\",\"color\":\"emerald\"},{\"term\":\"Kıssa\",\"definition\":\"Kur'an-ı Kerim'de geçmiş peygamberler ve kavimlerle ilgili anlatılan ibret verici olaylardır.\",\"highlightKeyword\":\"ibret verici olay\",\"color\":\"amber\"},{\"term\":\"Kevser\",\"definition\":\"Bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması anlamlarına gelir; ayrıca cennetteki bir nehir veya havuzun adıdır.\",\"highlightKeyword\":\"bolluk ve bereket\",\"color\":\"emerald\"}],\"sections\":[{\"title\":\"1. Kur’an-ı Kerim’in İç Düzeni\",\"subtitle\":\"Ayet, sure ve cüz kavramları ile Kur'an'ın fiziki yapısı\",\"themeColor\":\"sky\",\"items\":[{\"label\":\"Kur'an Kelimesinin Anlamı\",\"text\":\"Kur’an kelimesi 'toplamak, okumak, bir araya getirmek' anlamlarına gelir. Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan ve okunmasıyla ibadet edilen Allah’ın kelamıdır.\",\"highlightWords\":[\"toplamak\",\"vahiy\",\"Allah'ın kelamı\"]},{\"label\":\"İniş Süreci ve Dili\",\"text\":\"Kur'an-ı Kerim, 610 yılı ramazan ayında indirilmeye başlanmış ve Cebrail aracılığıyla yirmi üç yılda parça parça tamamlanmıştır. Dili Arapçadır çünkü Hz. Muhammed’in yaşadığı toplumun dili Arapçadır.\",\"highlightWords\":[\"23 yıl\",\"Cebrail\",\"Arapça\"]},{\"label\":\"Kur'an'ın Güzel İsimleri\",\"text\":\"Kur'an-ı Kerim'in Furkan (doğruyu yanlıştan ayıran), Nur (karanlıkları aydınlatan), Şifa (kalplere şifa olan), Zikir (hatırlatan) ve Kelam (Allah'ın sözü) gibi güzel isimleri bulunmaktadır.\",\"highlightWords\":[\"Furkan\",\"Nur\",\"Şifa\",\"Zikir\"]},{\"label\":\"Ayet ve Durak\",\"text\":\"Kur’an surelerini oluşturan cümle veya harflere ayet denir. Ayetler küçük yuvarlak işaretler olan duraklar ile birbirinden ayrılır. En uzun ayet Bakara suresi 255. ayet (Ayetelkürsi) iken, ilk inenler Alak suresinin ilk beş ayetidir.\",\"highlightWords\":[\"ayet\",\"durak\",\"Ayetelkürsi\"]},{\"label\":\"Mekki ve Medeni Kavramları\",\"text\":\"Hz. Muhammed'in Mekke döneminde gelen ayetlere Mekki (daha çok iman, ahiret ve ahlak konuları), Medine döneminde gelen ayetlere ise Medeni ayet (genellikle aile ve toplum düzeni) denir.\",\"highlightWords\":[\"Mekki\",\"Medeni\",\"iman\"]},{\"label\":\"Sure ve Cüz\",\"text\":\"Kur'an'da 114 sure bulunur. En uzun sure 286 ayetle Bakara, en kısa sure ise 3 ayetle Kevser'dir. Kur'an 20'şer sayfalık 30 cüze ayrılmıştır; cüzlerin başlangıcına cüz gülü denir.\",\"highlightWords\":[\"114 sure\",\"30 cüz\",\"cüz gülü\"]}]},{\"title\":\"2. Kur’an-ı Kerim’in Temel Özellikleri\",\"subtitle\":\"Kur'an'ın insanlara rehberliği ve temel gayesi\",\"themeColor\":\"emerald\",\"items\":[{\"label\":\"İyiye ve Güzele Yönlendirir\",\"text\":\"Kur’an-ı Kerim, insanları iyiye, doğruya ve güzele yönlendirir. Salih amel işlemeyi emreder, anne babaya iyilik yapmayı ve ihtiyaç sahiplerini gözetmeyi öğütler.\",\"highlightWords\":[\"iyi\",\"güzel\",\"salih amel\"]},{\"label\":\"Kötülüklerden Sakındırır\",\"text\":\"Yasaklanan tutum ve davranışların neler olduğunu açıklayarak Müslümanların bu zararlı davranışlardan uzak durması gerektiğini vurgular.\",\"highlightWords\":[\"kötülük\",\"sakındırmak\"]},{\"label\":\"Açıklayıcı ve Rehberdir\",\"text\":\"İnanç esasları, ibadetler, ahlaki değerler ve kıssalar gibi dünya ve ahiret hayatına dair pek çok konuyu açıklayarak insanlığa hidayet rehberliği yapar.\",\"highlightWords\":[\"hidayet\",\"rehber\",\"açıklayıcı\"]},{\"label\":\"Akklı Kullanmaya Teşvik Eder\",\"text\":\"İnsanı diğer varlıklardan ayıran en önemli özellik olan aklını kullanmaya ve evrendeki mükemmel düzeni düşünmeye çağırır.\",\"highlightWords\":[\"akıl\",\"düşünmek\",\"evren\"]}]},{\"title\":\"3. Kur’an-ı Kerim’in Ana Konuları\",\"subtitle\":\"İnanç, ibadet, ahlak, sosyal hayat ve kıssalar\",\"themeColor\":\"violet\",\"items\":[{\"label\":\"İnanç Esasları\",\"text\":\"İnanç; Allah’ın varlığına ve birliğine, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere tereddütsüz inanmaktır.\",\"highlightWords\":[\"inanç\",\"iman\",\"esaslar\"]},{\"label\":\"İbadet\",\"text\":\"Allah’ın emrettiği ve insanların yapmakla yükümlü olduğu namaz, oruç, zekât ve hac gibi davranışların yanı sıra Allah'ın rızasını kazandıran her güzel iş ibadettir.\",\"highlightWords\":[\"ibadet\",\"namaz\",\"oruç\"]},{\"label\":\"Ahlak\",\"text\":\"İnsanı iyi veya kötü olarak niteleyen huylardır. Kur'an adaletle davranmayı, iyilikte yarışmayı emreder; yalan, iftira ve dedikoduyu yasaklar.\",\"highlightWords\":[\"ahlak\",\"adalet\",\"güzel huylar\"]},{\"label\":\"Sosyal Hayat\",\"text\":\"Aile ilişkileri, komşuluk hakları, ticaret ve ölçü-tartıda dürüstlük gibi toplum hayatını düzenleyen kuralları içerir.\",\"highlightWords\":[\"sosyal hayat\",\"aile\",\"ticaret\"]},{\"label\":\"Kıssalar\",\"text\":\"Geçmiş peygamberler ve kavimlerle ilgili ibret verici olayları anlatarak günümüz insanına öğüt ve rehberlik sağlar.\",\"highlightWords\":[\"kıssa\",\"ibret\",\"peygamberler\"]}]},{\"title\":\"4. Bir Sure Öğreniyorum: Kevser Suresi\",\"subtitle\":\"Kevser suresinin anlamı, nüzul sebebi ve mesajları\",\"themeColor\":\"amber\",\"items\":[{\"label\":\"Kevser Suresinin Temel Özellikleri\",\"text\":\"Kevser suresi üç ayetten oluşur ve Kur’an-ı Kerim’in en kısa suresidir. Adını ilk ayette geçen kevser kelimesinden alır. İkinci ayette kurbandan söz edildiği için Nahr suresi olarak da anılır.\",\"highlightWords\":[\"3 ayet\",\"en kısa sure\",\"Nahr\"]},{\"label\":\"Kevser Kelimesinin Anlamı\",\"text\":\"Kevser; bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması anlamlarına gelir. Ayrıca Hz. Muhammed’in cennette başında buluşacağı nehir veya havuzun adıdır.\",\"highlightWords\":[\"bolluk\",\"bereket\",\"cennet nehri\"]},{\"label\":\"Nüzul Sebebi\",\"text\":\"Müşrikler Hz. Peygamber’in erkek evladının vefatı üzerine 'nesli kesik' anlamına gelen 'ebter' kelimesini kullanarak onu üzmüşlerdi. Bunun üzerine Kevser suresi inerek Peygamberimize teselli ve müjde vermiştir.\",\"highlightWords\":[\"ebter\",\"teselli\",\"müjde\"]},{\"label\":\"Surenin Okunuşu ve Anlamı\",\"text\":\"Bismillâhirraḥmânirraḥîm. 1. İnnâ e’taynâ kelkevser (Şüphesiz biz sana bitip tükenmez nimetler verdik.) 2. Fesalli lirabbike venḥar (Şimdi sen rabbin için namaz kıl ve kurban kes!) 3. İnne şânieke hüvel ebter (Asıl soyu gelmeyecek olan, sana karşı nefret duyandır.)\",\"highlightWords\":[\"nimet\",\"namaz\",\"kurban\"]}]}],\"comparisonTable\":{\"title\":\"Kur'an-ı Kerim'in Temel Boyutları ve İç Düzeni\",\"headers\":[\"Kavram\",\"Tanımı / Ölçütü\",\"Örnek / Detay\"],\"rows\":[[\"Ayet\",\"Kur'an surelerini oluşturan cümleler\",\"Ayetelkürsi (en uzun ayet)\"],[\"Sure\",\"Ayetlerden oluşan bölümler (Toplam 114)\",\"Bakara (en uzun), Kevser (en kısa)\"],[\"Cüz\",\"20 sayfadan oluşan bölümler (Toplam 30)\",\"Cüz gülü sembolüyle başlar\"],[\"Mekki / Medeni\",\"Hicret öncesi ve sonrasına göre inen ayetler\",\"Mekke: İman / Medine: Toplum\"]]},\"criticalPoints\":[{\"title\":\"Sure ve Ayet Karıştırılmamalıdır\",\"description\":\"Ayet Kur'an'daki her bir cümle veya ifadedir; sure ise bu ayetlerin bir araya gelmesiyle oluşan bölümlerdir (Kur'an'da 114 sure vardır).\"},{\"title\":\"Kevser Suresinin Uzunluğu\",\"description\":\"Kevser suresi 3 ayetten oluşur ve Kur'an-ı Kerim'in en kısa suresidir. En uzun sure ise 286 ayetle Bakara suresidir.\"},{\"title\":\"Mekki ve Medeni Ayrımı\",\"description\":\"Mekki ayetlerde daha çok inanç ve ahlak konuları işlenirken, Medeni ayetlerde toplumsal hayat ve ibadetler ağırlıklı olarak yer alır.\"},{\"title\":\"Cüz ve Sayfa İlişkisi\",\"description\":\"Bir cüz tam olarak 20 sayfadan oluşur ve Kur'an-ı Kerim'de toplam 30 cüz bulunmaktadır.\"}],\"notebookNotes\":[{\"groupTitle\":\"Kur'an-ı Kerim'in İç Düzeni\",\"points\":[\"Kur'an kelimesi toplamak ve okumak anlamlarına gelir.\",\"Kur'an'da 114 sure, 30 cüz ve binlerce ayet vardır.\",\"Her 20 sayfalık bölüme cüz denir ve başlangıcında cüz gülü bulunur.\"]},{\"groupTitle\":\"Temel Özellikler ve Ana Konular\",\"points\":[\"Kur'an insanları iyiye, doğruya ve güzele yönlendirir, kötülüklerden sakındırır.\",\"Kur'an'ın ana konuları inanç, ibadet, ahlak, sosyal hayat ve kıssalardır.\",\"Kıssalar geçmiş peygamberlerin hayatından ibret almamız için anlatılır.\"]},{\"groupTitle\":\"Kevser Suresi Notları\",\"points\":[\"Kevser suresi 3 ayettir ve Kur'an'ın en kısa suresidir.\",\"Kevser, bolluk, bereket ve cennetteki bir nehrin adıdır.\",\"Hz. Peygamber'e teselli amacıyla indirilmiştir.\"]}],\"footerQuote\":\"İlim rütbesi rütbelerin en yücesidir.\"}</script>\n</body>\n</html>",
+  "updatedAt": "2026-12-03T19:29:21.801Z"
+}

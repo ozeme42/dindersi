@@ -1,10 +1,10 @@
 [
   {
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "isPublished": true,
     "question": "Günde beş vakit Allah'ın huzuruna çıkmak, bir insanın günlük hayatını, davranışlarını ve temizlik alışkanlıklarını nasıl etkiler?",
     "tag": "Merak & Düşünce Sorusu",
     "type": "hookQuestion",
-    "isPublished": true,
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "thoughtStarter": "Sizce namaz kılmadan önce abdest almak bedenimize ve ruhumuza ne kazandırır? Düşüncelerinizi arkadaşlarınızla paylaşın."
   },
   {
@@ -21,16 +21,16 @@
   {
     "items": [
       {
-        "concept": "Niyet",
-        "definition": ""
+        "definition": "",
+        "concept": "Niyet"
       },
       {
         "definition": "",
         "concept": "İstikbalikıble"
       },
       {
-        "concept": "Rükû",
-        "definition": ""
+        "definition": "",
+        "concept": "Rükû"
       },
       {
         "concept": "Secde",
@@ -49,12 +49,12 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Kıraat"
+        "concept": "Kıraat",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Teravih Namazı"
+        "concept": "Teravih Namazı",
+        "definition": ""
       },
       {
         "definition": "",
@@ -69,16 +69,16 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Mesh"
+        "concept": "Mesh",
+        "definition": ""
       },
       {
         "concept": "Cenaze Namazı",
         "definition": ""
       },
       {
-        "concept": "Teyemmüm",
-        "definition": ""
+        "definition": "",
+        "concept": "Teyemmüm"
       },
       {
         "concept": "Kıyam",
@@ -89,25 +89,26 @@
         "concept": "İftitah Tekbiri"
       }
     ],
-    "title": "Anahtar Kavramlar",
-    "type": "conceptExplanation"
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar"
   },
   {
+    "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "activityLabel": "Kelime Avı",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "title": "🎮 Kelime Avı Etkinliği",
     "isPublished": true,
-    "type": "activityLink",
-    "title": "🎮 Kelime Avı Etkinliği"
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "activityLink"
   },
   {
-    "pdfUrl": "https://drive.google.com/file/d/1YjQ2mHH3WbAisbvUJHStiyH1cbrIlVxJ/view?usp=drive_link",
     "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/1YjQ2mHH3WbAisbvUJHStiyH1cbrIlVxJ/view?usp=drive_link",
     "type": "pdfSlide"
   },
   {
+    "tableTitle": "Namazın Farzları ve Cemaatle Kılınan Namazlar",
     "categories": [
       {
         "items": [
@@ -118,12 +119,13 @@
           "Vakit (Kılınacak namazın vaktinin girmesi)",
           "Niyet (Kılınacak namaza zihnen veya dillen karar vermek)"
         ],
-        "name": "Hazırlık Şartları (Dışındaki Farzlar)",
         "color": "emerald",
-        "badge": "Namaza Başlamadan Önce"
+        "badge": "Namaza Başlamadan Önce",
+        "name": "Hazırlık Şartları (Dışındaki Farzlar)"
       },
       {
-        "name": "Kılınış Şartları (İçindeki Farzlar)",
+        "badge": "Namaz Kılarken",
+        "color": "amber",
         "items": [
           "İftitah Tekbiri (Namaza 'Allahüekber' diyerek başlamak)",
           "Kıyam (Namazda ayakta durmak)",
@@ -132,127 +134,33 @@
           "Secde (Alnı, burnu, el ve dizleri yere koyup kapanmak)",
           "Ka'de-i Ahîre (Son oturuşta Tahiyyat okuyacak kadar oturmak)"
         ],
-        "color": "amber",
-        "badge": "Namaz Kılarken"
+        "name": "Kılınış Şartları (İçindeki Farzlar)"
       },
       {
-        "badge": "Birlikte İbadet",
-        "name": "Cemaatle Kılınan Namazlar",
+        "color": "indigo",
         "items": [
           "Cuma Namazı (Haftada bir gün öğle vakti erkeklere farz olan namaz)",
           "Bayram Namazı (Ramazan ve Kurban bayramlarında kılınan vacip namaz)",
           "Cenaze Namazı (Vefat eden Müslüman için yapılan secdesiz dua namazı)",
           "Teravih Namazı (Ramazan gecelerinde kılınan sünnet namaz)"
         ],
-        "color": "indigo"
+        "name": "Cemaatle Kılınan Namazlar",
+        "badge": "Birlikte İbadet"
       }
     ],
+    "isPublished": true,
     "title": "📊 Namazın Şartları ve Kılınış Türleri Tablosu",
-    "tableTitle": "Namazın Farzları ve Cemaatle Kılınan Namazlar",
-    "description": "Namazın geçerli olması için 6'sı hazırlık, 6'sı kılınış olmak üzere toplam 12 farz bulunur.",
-    "isPublished": true,
-    "type": "categoryTable"
+    "type": "categoryTable",
+    "description": "Namazın geçerli olması için 6'sı hazırlık, 6'sı kılınış olmak üzere toplam 12 farz bulunur."
   },
   {
-    "title": "Namazın Farzları ve Çeşitlerini Sınıflandıralım",
-    "items": [
-      {
-        "text": "Hadesten Taharet",
-        "id": "item-1",
-        "categoryId": "cat-1",
-        "hint": "Abdest, gusül veya teyemmüm alarak manevi temizlik yapmaktır."
-      },
-      {
-        "id": "item-2",
-        "text": "Setriavret",
-        "categoryId": "cat-1",
-        "hint": "Namazda vücudun örtülmesi gereken yerlerini örtmektir."
-      },
-      {
-        "hint": "Namaz kılarken Kâbe'ye doğru yönelmektir.",
-        "categoryId": "cat-1",
-        "text": "İstikbal-i Kıble",
-        "id": "item-3"
-      },
-      {
-        "text": "Niyet",
-        "id": "item-4",
-        "categoryId": "cat-1",
-        "hint": "Hangi namazın kılınacağına zihnen veya dille karar vermektir."
-      },
-      {
-        "hint": "Namaza 'Allahüekber' diyerek başlama tekbiridir.",
-        "id": "item-5",
-        "categoryId": "cat-2",
-        "text": "İftitah Tekbiri"
-      },
-      {
-        "text": "Kıyam",
-        "categoryId": "cat-2",
-        "id": "item-6",
-        "hint": "Namazda ayakta durmak anlamına gelen rükündür."
-      },
-      {
-        "id": "item-7",
-        "categoryId": "cat-2",
-        "hint": "Elleri dize koyup öne doğru eğilmektir.",
-        "text": "Rükû"
-      },
-      {
-        "categoryId": "cat-2",
-        "hint": "Alnı, burnu, el ve dizleri yere koyup kapanmaktır.",
-        "id": "item-8",
-        "text": "Secde"
-      },
-      {
-        "id": "item-9",
-        "text": "Cuma Namazı",
-        "categoryId": "cat-3",
-        "hint": "Haftada bir gün öğle vakti erkeklere farz olan namazdır."
-      },
-      {
-        "categoryId": "cat-3",
-        "text": "Bayram Namazı",
-        "hint": "Ramazan ve Kurban bayramlarında kılınan vacip namazdır.",
-        "id": "item-10"
-      },
-      {
-        "categoryId": "cat-3",
-        "id": "item-11",
-        "text": "Teravih Namazı",
-        "hint": "Ramazan gecelerinde kılınan sünnet namazdır."
-      }
-    ],
-    "type": "categorySort",
-    "categories": [
-      {
-        "name": "Hazırlık Şartları (Dışındaki Farzlar)",
-        "color": "emerald",
-        "description": "Namaza başlamadan önce yerine getirilmesi gereken farzlardır.",
-        "badge": "Namaz Öncesi",
-        "id": "cat-1"
-      },
-      {
-        "description": "Namaz kılınırken içinde yapılması gereken rükünlerdir.",
-        "badge": "Namaz Anı",
-        "color": "amber",
-        "id": "cat-2",
-        "name": "Kılınış Şartları (İçindeki Farzlar)"
-      },
-      {
-        "badge": "Toplu İbadet",
-        "color": "indigo",
-        "description": "Birlik ve beraberlik içinde cemaatle eda edilen namazlardır.",
-        "id": "cat-3",
-        "name": "Cemaatle Kılınan Namazlar"
-      }
-    ],
-    "description": "Aşağıda verilen namaz şartlarını ve çeşitlerini sürükleyerek veya dokunarak doğru kategorilere yerleştiriniz:"
+    "type": "htmlSlide",
+    "title": "İnteraktif Sunum",
+    "htmlContent": "<iframe style=\"max-width:100%\" src=\"https://wordwall.net/tr/embed/6e1082fdda514f7baf63475c0104d697?themeId=1&templateId=2&fontStackId=0\" width=\"1500\" height=\"900\" frameborder=\"0\" allowfullscreen></iframe>"
   },
   {
-    "type": "topicOutline",
     "isPublished": true,
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "title": "2. Namazın Kılınışı - Konu Başlıkları",
     "items": [
       {
         "number": 1,
@@ -263,33 +171,92 @@
         "title": "Namazın Kılınış Şartları ve Yapılışı"
       },
       {
-        "title": "Cemaatle Namaz ve Birlik Bilinci",
-        "number": 3
+        "number": 3,
+        "title": "Cemaatle Namaz ve Birlik Bilinci"
       }
     ],
-    "title": "2. Namazın Kılınışı - Konu Başlıkları"
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "type": "topicOutline"
   },
   {
-    "isPublished": true,
-    "type": "content",
     "title": "Namazın Hazırlık Şartları ve Temizlik",
-    "content": "<ul><li>Namaza başlamadan önce yapılması gereken altı hazırlık şartı vardır.</li><li>Maddi ve manevi temizlik için abdest alınır; su yoksa teyemmüm yapılır.</li><li>Namaz kılınacak elbisenin ve alanın temiz olması gerekir.</li><li>Örtünme kurallarına uyulmalı, vakit girince Kıble'ye dönüp niyet edilmelidir.</li></ul>"
-  },
-  {
-    "content": "<ul><li>Namazın içinde yerine getirilmesi gereken altı temel kılınış şartı vardır.</li><li>Namaz 'Allahüekber' tekbiri ile başlar ve ayakta Kur'an okunur.</li><li>Rükûya eğilinir, ardından arka arkaya iki defa secdeye gidilir.</li><li>Son oturuşta dualar okunur ve selam verilerek namaz bitirilir.</li></ul>",
-    "title": "Namazın Kılınış Şartları ve Yapılışı",
+    "content": "<ul><li>Namaza başlamadan önce yapılması gereken altı hazırlık şartı vardır.</li><li>Maddi ve manevi temizlik için abdest alınır; su yoksa teyemmüm yapılır.</li><li>Namaz kılınacak elbisenin ve alanın temiz olması gerekir.</li><li>Örtünme kurallarına uyulmalı, vakit girince Kıble'ye dönüp niyet edilmelidir.</li></ul>",
     "type": "content",
     "isPublished": true
   },
   {
-    "distractors": [
-      "abdest",
-      "ezan"
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "questions": [
+      {
+        "options": [
+          "Dört",
+          "Beş",
+          "Altı",
+          "Yedi"
+        ],
+        "question": "Namaza başlamadan önce yapılması gereken kaç hazırlık şartı vardır?",
+        "correctAnswerIndex": 2,
+        "id": "gen-q-1795334833147-1"
+      },
+      {
+        "options": [
+          "Teyemmüm",
+          "Kıraat",
+          "Süphaneke",
+          "Secde"
+        ],
+        "id": "gen-q-1795334833148-2",
+        "question": "Namaz kılmak için su bulunmadığı durumlarda abdest yerine aşağıdakilerden hangisi yapılır?",
+        "correctAnswerIndex": 0
+      },
+      {
+        "correctAnswerIndex": 1,
+        "question": "Namaz kılarken yönelmemiz gereken yön aşağıdakilerden hangisidir?",
+        "options": [
+          "Kuzey",
+          "Kıble",
+          "Doğu",
+          "Güney"
+        ],
+        "id": "gen-q-1795334833148-3"
+      },
+      {
+        "correctAnswerIndex": 2,
+        "options": [
+          "Niyet",
+          "Dua",
+          "Abdest",
+          "Selam"
+        ],
+        "question": "Namaza başlamadan önce maddi ve manevi temizlik için ___ alınır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795334833148-4"
+      },
+      {
+        "correctAnswerIndex": 0,
+        "question": "Namaz hazırlığında namaz kılınacak alanın yanı sıra ___ temiz olması gerekir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795334833148-5",
+        "options": [
+          "Elbisenin",
+          "Yolun",
+          "Eşyaların",
+          "Sokağın"
+        ]
+      }
     ],
-    "paragraphWithBlanks": "Namaz, 'Allahüekber' denilerek alınan [1] ile başlar. Ayakta Kur'an okunup rükûya eğilindikten sonra peş peşe iki defa [2] yapılır. İbadetin sonunda ise dualar okunur ve iki yana [3] verilerek namaz tamamlanır.",
+    "timeLimit": 30,
+    "gameTemplate": "penalti"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Namazın içinde yerine getirilmesi gereken altı temel kılınış şartı vardır.</li><li>Namaz 'Allahüekber' tekbiri ile başlar ve ayakta Kur'an okunur.</li><li>Rükûya eğilinir, ardından arka arkaya iki defa secdeye gidilir.</li><li>Son oturuşta dualar okunur ve selam verilerek namaz bitirilir.</li></ul>",
+    "title": "Namazın Kılınış Şartları ve Yapılışı",
+    "isPublished": true
+  },
+  {
     "type": "clozeParagraph",
+    "paragraphWithBlanks": "Namaz, 'Allahüekber' denilerek alınan [1] ile başlar. Ayakta Kur'an okunup rükûya eğilindikten sonra peş peşe iki defa [2] yapılır. İbadetin sonunda ise dualar okunur ve iki yana [3] verilerek namaz tamamlanır.",
     "title": "🧩 Paragraf Boşluk Doldurma",
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
     "blanks": [
       {
         "id": "1",
@@ -297,33 +264,70 @@
         "hint": "Namaza başlarken 'Allahüekber' diyerek yerine getirilen başlangıç şartı."
       },
       {
-        "id": "2",
         "targetWord": "secde",
-        "hint": "Rükûdan sonra alnın, burnun ve ellerin yere koyulmasıyla yapılan duruş."
+        "hint": "Rükûdan sonra alnın, burnun ve ellerin yere koyulmasıyla yapılan duruş.",
+        "id": "2"
       },
       {
         "id": "3",
         "targetWord": "selam",
         "hint": "Namazı bitirirken sağa ve sola dönülerek yapılan eylem."
       }
+    ],
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "distractors": [
+      "abdest",
+      "ezan"
     ]
   },
   {
-    "isPublished": true,
-    "content": "<ul><li>Namaz hem tek başına hem de cemaatle kılınabilir.</li><li>Cemaatle kılınan namaz tek kılınandan yirmi yedi kat daha faziletlidir.</li><li>Cuma, bayram ve cenaze namazları cemaatle kılınan önemli ibadetlerdir.</li><li>Cemaatle ibadet etmek toplumsal dayanışmayı ve kardeşliği pekiştirir.</li></ul>",
     "type": "content",
-    "title": "Cemaatle Namaz ve Birlik Bilinci"
+    "isPublished": true,
+    "title": "Cemaatle Namaz ve Birlik Bilinci",
+    "content": "<ul><li>Namaz hem tek başına hem de cemaatle kılınabilir.</li><li>Cemaatle kılınan namaz tek kılınandan yirmi yedi kat daha faziletlidir.</li><li>Cuma, bayram ve cenaze namazları cemaatle kılınan önemli ibadetlerdir.</li><li>Cemaatle ibadet etmek toplumsal dayanışmayı ve kardeşliği pekiştirir.</li></ul>"
   },
   {
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Cemaatle kılınan namaz, tek başına kılınan namazdan yirmi yedi kat daha faziletlidir.",
+        "explanation": "Cemaatle kılınan namazın sevabı, bireysel kılınan namaza kıyasla yirmi yedi kat daha fazladır."
+      },
+      {
+        "isTrue": false,
+        "explanation": "Cuma, bayram ve cenaze namazları cemaatle kılınması gereken toplumsal ibadetlerdir; tek başına kılınmazlar.",
+        "statement": "Cuma ve bayram namazları kişisel ibadetler olduğu için evde tek başına da kılınabilir."
+      },
+      {
+        "statement": "Namaz ibadeti Müslümanlar tarafından durumlarına göre hem tek başına hem de cemaatle kılınabilir.",
+        "isTrue": true,
+        "explanation": "İslam'da namazlar bireysel olarak eda edilebileceği gibi cemaat halinde de kılınabilir."
+      },
+      {
+        "explanation": "Cemaatle ibadet etmek bireysel sevabın yanında Müslümanlar arasındaki toplumsal dayanışmayı ve kardeşliği de pekiştirir.",
+        "statement": "Cemaatle ibadet etmenin yalnızca bireysel sevabı artırma amacı vardır, toplumsal kardeşliğe bir katkısı bulunmaz.",
+        "isTrue": false
+      },
+      {
+        "statement": "Cenaze namazı, Müslümanların bir arada cemaatle yerine getirdiği önemli ibadetlerden biridir.",
+        "isTrue": true,
+        "explanation": "Cenaze namazı, cuma ve bayram namazları gibi cemaatle kılınan önemli toplumsal ibadetler arasında yer alır."
+      }
+    ],
+    "title": "Doğru/Yanlış Alıştırması",
+    "type": "trueFalseList"
+  },
+  {
+    "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Necasetten Taharet",
-        "definition": "Bedenin, elbisenin ve namaz kılınacak yerin temiz olması. Setriavret : Vücudun örtülmesi gereken yerlerini örtmek."
+        "definition": "Bedenin, elbisenin ve namaz kılınacak yerin temiz olması. Setriavret : Vücudun örtülmesi gereken yerlerini örtmek.",
+        "term": "Necasetten Taharet"
       },
       {
-        "definition": "Elleri dizlere koyarak eğilmek, sırtı düz tutmak.",
-        "term": "Rükû"
+        "term": "Rükû",
+        "definition": "Elleri dizlere koyarak eğilmek, sırtı düz tutmak."
       },
       {
         "definition": "Başı önce sağa, sonra sola çevirerek namazı bitirmek.",
@@ -350,16 +354,16 @@
         "term": "Gusül"
       },
       {
-        "term": "Hadesten Taharet",
-        "definition": "Abdest, gusül veya teyemmüm alarak manevi kirlerden temizlenmek."
+        "definition": "Abdest, gusül veya teyemmüm alarak manevi kirlerden temizlenmek.",
+        "term": "Hadesten Taharet"
       },
       {
         "term": "İstikbalikıble",
         "definition": "Namaz kılarken Kıbleye (Kâbe'ye) yönelmek."
       },
       {
-        "term": "Niyet",
-        "definition": "Hangi namazın kılınacağına kalben karar verip niyet etmek."
+        "definition": "Hangi namazın kılınacağına kalben karar verip niyet etmek.",
+        "term": "Niyet"
       },
       {
         "definition": "Erkeklere farz olan, cemaatle kılınan ve hutbe okunan haftalık namaz.",
@@ -374,8 +378,8 @@
         "term": "Vakit"
       },
       {
-        "definition": "Ramazan ayında yatsıdan sonra kılınan sünnet namaz.",
-        "term": "Teravih Namazı"
+        "term": "Teravih Namazı",
+        "definition": "Ramazan ayında yatsıdan sonra kılınan sünnet namaz."
       },
       {
         "term": "İftitah Tekbiri",
@@ -393,26 +397,26 @@
         "term": "Kıyam",
         "definition": "Namazda ayakta durmak."
       }
-    ],
-    "type": "flashcard"
+    ]
   },
   {
+    "type": "anagramFlashcard",
     "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Niyet\"",
         "correctAnswer": "NİYET",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Niyet\"",
         "scrambledWord": "EYTİN"
       },
       {
-        "scrambledWord": "İBTİİKLSKBLAEI",
         "correctAnswer": "İSTİKBALİKIBLE",
+        "scrambledWord": "İBTİİKLSKBLAEI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstikbalikıble\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rükû\"",
         "scrambledWord": "KRÛÜ",
-        "correctAnswer": "RÜKÛ"
+        "correctAnswer": "RÜKÛ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rükû\""
       },
       {
         "correctAnswer": "SECDE",
@@ -420,18 +424,18 @@
         "scrambledWord": "EESDC"
       },
       {
-        "correctAnswer": "KADEİ AHÎRE",
+        "scrambledWord": "EDAİK AHEÎR",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ka'de-i Ahîre\"",
-        "scrambledWord": "EDAİK AHEÎR"
+        "correctAnswer": "KADEİ AHÎRE"
       },
       {
-        "correctAnswer": "GUSÜL",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Gusül\"",
+        "correctAnswer": "GUSÜL",
         "scrambledWord": "GULSÜ"
       },
       {
-        "scrambledWord": "UACM NAMIAZ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cuma Namazı\"",
+        "scrambledWord": "UACM NAMIAZ",
         "correctAnswer": "CUMA NAMAZI"
       },
       {
@@ -440,34 +444,34 @@
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıraat\""
       },
       {
-        "correctAnswer": "TERAVİH NAMAZI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teravih Namazı\"",
-        "scrambledWord": "TEİRHAV NMIZAA"
+        "scrambledWord": "TEİRHAV NMIZAA",
+        "correctAnswer": "TERAVİH NAMAZI"
       },
       {
-        "correctAnswer": "VAKİT",
+        "scrambledWord": "VKAİT",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vakit\"",
-        "scrambledWord": "VKAİT"
+        "correctAnswer": "VAKİT"
       },
       {
-        "correctAnswer": "HADESTEN TAHARET",
+        "scrambledWord": "ETSAHNED ATETRHA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadesten Taharet\"",
-        "scrambledWord": "ETSAHNED ATETRHA"
+        "correctAnswer": "HADESTEN TAHARET"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\"",
         "correctAnswer": "SELAM",
-        "scrambledWord": "ESMLA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\""
+        "scrambledWord": "ESMLA"
       },
       {
-        "correctAnswer": "MESH",
+        "scrambledWord": "HMSE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mesh\"",
-        "scrambledWord": "HMSE"
+        "correctAnswer": "MESH"
       },
       {
-        "scrambledWord": "EZNACE ZMANAI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cenaze Namazı\"",
-        "correctAnswer": "CENAZE NAMAZI"
+        "correctAnswer": "CENAZE NAMAZI",
+        "scrambledWord": "EZNACE ZMANAI"
       },
       {
         "scrambledWord": "TMEÜEYMM",
@@ -475,107 +479,19 @@
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teyemmüm\""
       },
       {
-        "correctAnswer": "KIYAM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyam\"",
         "scrambledWord": "AKMIY",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kıyam\""
+        "correctAnswer": "KIYAM"
       },
       {
-        "scrambledWord": "İAHİFTT EBTİRKİ",
         "correctAnswer": "İFTİTAH TEKBİRİ",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftitah Tekbiri\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İftitah Tekbiri\"",
+        "scrambledWord": "İAHİFTT EBTİRKİ"
       }
-    ],
-    "type": "anagramFlashcard"
-  },
-  {
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "questions": [
-      {
-        "isTrue": true,
-        "statement": "Namazın farzlarından herhangi biri yerine getirilmezse namaz geçersiz olur."
-      },
-      {
-        "statement": "Gusül abdesti sadece suyun olmadığı durumlarda alınır.",
-        "isTrue": false
-      },
-      {
-        "isTrue": true,
-        "statement": "Kıyam, namazda ayakta durmak anlamına gelir."
-      },
-      {
-        "isTrue": false,
-        "statement": "Vitir namazı yatsı namazından sonra kılınan üç rekâtlık farz bir namazdır."
-      }
-    ],
-    "isPublished": true,
-    "type": "trueFalseList"
-  },
-  {
-    "options": [
-      "4",
-      "6",
-      "8",
-      "12"
-    ],
-    "question": "Namazın farzlarından kaç tanesi namaza hazırlanırken yerine getirilmelidir?",
-    "correctAnswer": "6",
-    "isPublished": true,
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 1"
-  },
-  {
-    "isPublished": true,
-    "question": "Aşağıdakilerden hangisi namazın hazırlık şartlarından (dışındaki farzlardan) biridir?",
-    "type": "mcq",
-    "options": [
-      "Rükû",
-      "Kıyam",
-      "İstikbal-i kıble",
-      "Secde"
-    ],
-    "correctAnswer": "İstikbal-i kıble",
-    "title": "❓ Kontrol Sorusu 2"
-  },
-  {
-    "isPublished": true,
-    "question": "Su bulunmadığı veya kullanılamadığı durumlarda toprakla alınan abdestin adı nedir?",
-    "title": "❓ Kontrol Sorusu 3",
-    "correctAnswer": "Teyemmüm",
-    "options": [
-      "Gusül",
-      "Teyemmüm",
-      "Abdest",
-      "Boy abdesti"
-    ],
-    "type": "mcq"
-  },
-  {
-    "type": "fitb",
-    "sentenceWithBlank": "Namaz kılmadan önce abdest alarak manevi temizliğe hazırlanmaya ___ denir.",
-    "title": "✍️ Boşluk Doldurma 1",
-    "correctAnswer": "Hadesten taharet",
-    "options": [
-      "Hadesten taharet",
-      "Necasetten taharet",
-      "Setriavret",
-      "İstikbal-i kıble"
-    ],
-    "isPublished": true
-  },
-  {
-    "correctAnswer": "Rükû",
-    "type": "fitb",
-    "isPublished": true,
-    "sentenceWithBlank": "Namazda elleri dizlere koyarak eğilmeye ___ adı verilir.",
-    "title": "✍️ Boşluk Doldurma 2",
-    "options": [
-      "Kıyam",
-      "Rükû",
-      "Secde",
-      "Ka'de-i ahîre"
     ]
   },
   {
+    "isPublished": true,
     "notes": [
       "Namazın geçerli olması için on iki farzı vardır: Altısı namaz öncesi hazırlık, altısı namaz kılarken yerine getirilir.",
       "Namazın hazırlık şartları (dış farzlar): Abdest veya gusül almak, elbise ve mekan temizliği, avret yerlerini örtmek, kıbleye yönelmek, namaz vaktinin girmesi ve namaza niyet etmektir.",
@@ -586,6 +502,8 @@
       "Farz namazların cemaatle kılınması tek başına kılınmaktan yirmi yedi kat daha faziletlidir; Cuma, Bayram ve Cenaze namazları cemaatle kılınır.",
       "Hz. Peygamber, \"Namazı benden gördüğünüz gibi kılınız\" buyurarak namazın nasıl kılınacağını bizzat öğretmiştir."
     ],
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "type": "notebookNote",
     "suggestedMinutes": 7,
     "conceptDefinitions": [
       {
@@ -593,56 +511,56 @@
         "concept": "Necasetten Taharet"
       },
       {
-        "definition": "Elleri dizlere koyarak eğilmek, sırtı düz tutmak.",
-        "concept": "Rükû"
+        "concept": "Rükû",
+        "definition": "Elleri dizlere koyarak eğilmek, sırtı düz tutmak."
       },
       {
-        "definition": "Başı önce sağa, sonra sola çevirerek namazı bitirmek.",
-        "concept": "Selam"
+        "concept": "Selam",
+        "definition": "Başı önce sağa, sonra sola çevirerek namazı bitirmek."
       },
       {
-        "definition": "Alnı, burnu, elleri, dizleri ve ayakları yere koyarak kapanmak.",
-        "concept": "Secde"
+        "concept": "Secde",
+        "definition": "Alnı, burnu, elleri, dizleri ve ayakları yere koyarak kapanmak."
       },
       {
-        "definition": "Su bulunmadığı durumlarda yapılan temizlik.",
-        "concept": "Teyemmüm"
+        "concept": "Teyemmüm",
+        "definition": "Su bulunmadığı durumlarda yapılan temizlik."
       },
       {
-        "concept": "Kıraat",
-        "definition": "Namazda Kur'an'dan sure veya ayet okumak."
+        "definition": "Namazda Kur'an'dan sure veya ayet okumak.",
+        "concept": "Kıraat"
       },
       {
-        "definition": "Yılda iki kez (Ramazan ve Kurban) kılınan, cemaatle yapılan vacip namaz.",
-        "concept": "Bayram Namazı"
+        "concept": "Bayram Namazı",
+        "definition": "Yılda iki kez (Ramazan ve Kurban) kılınan, cemaatle yapılan vacip namaz."
       },
       {
         "definition": "Tüm vücudun yıkandığı boy abdesti.",
         "concept": "Gusül"
       },
       {
-        "definition": "Abdest, gusül veya teyemmüm alarak manevi kirlerden temizlenmek.",
-        "concept": "Hadesten Taharet"
+        "concept": "Hadesten Taharet",
+        "definition": "Abdest, gusül veya teyemmüm alarak manevi kirlerden temizlenmek."
       },
       {
-        "definition": "Namaz kılarken Kıbleye (Kâbe'ye) yönelmek.",
-        "concept": "İstikbalikıble"
+        "concept": "İstikbalikıble",
+        "definition": "Namaz kılarken Kıbleye (Kâbe'ye) yönelmek."
       },
       {
         "concept": "Niyet",
         "definition": "Hangi namazın kılınacağına kalben karar verip niyet etmek."
       },
       {
-        "concept": "Cuma Namazı",
-        "definition": "Erkeklere farz olan, cemaatle kılınan ve hutbe okunan haftalık namaz."
+        "definition": "Erkeklere farz olan, cemaatle kılınan ve hutbe okunan haftalık namaz.",
+        "concept": "Cuma Namazı"
       },
       {
         "concept": "Ka'de-i Ahîre",
         "definition": "Namazın sonunda (son oturuşta) duaları okuyacak kadar oturmak."
       },
       {
-        "concept": "Vakit",
-        "definition": "Namazı belirlenen zaman dilimi içinde (vaktinde) kılmak."
+        "definition": "Namazı belirlenen zaman dilimi içinde (vaktinde) kılmak.",
+        "concept": "Vakit"
       },
       {
         "definition": "Ramazan ayında yatsıdan sonra kılınan sünnet namaz.",
@@ -653,185 +571,184 @@
         "definition": "\"Allahüekber\" diyerek namaza başlamak."
       },
       {
-        "definition": "Ölen Müslüman için kılınan, rükûsu ve secdesi olmayan, ayakta yapılan dua niteliğindeki namaz.",
-        "concept": "Cenaze Namazı"
+        "concept": "Cenaze Namazı",
+        "definition": "Ölen Müslüman için kılınan, rükûsu ve secdesi olmayan, ayakta yapılan dua niteliğindeki namaz."
       },
       {
         "definition": "Abdest alırken başın dörtte birini ıslak elle silmek.",
         "concept": "Mesh"
       },
       {
-        "definition": "Namazda ayakta durmak.",
-        "concept": "Kıyam"
+        "concept": "Kıyam",
+        "definition": "Namazda ayakta durmak."
       }
     ],
-    "type": "notebookNote",
-    "isPublished": true,
-    "noteTitle": "2. Namazın Kılınışı - Önemli Ders Notları & Anahtar Kavramlar",
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)"
+    "noteTitle": "2. Namazın Kılınışı - Önemli Ders Notları & Anahtar Kavramlar"
   },
   {
-    "title": "🎮 Kavram Avı Etkinliği",
-    "activityLabel": "Kavram Avı",
     "type": "activityLink",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "isPublished": true,
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "activityType": "/oyunlar/kavram-avi/oyun"
-  },
-  {
     "activityType": "/oyunlar/eslestirme/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "isPublished": true,
-    "activityLabel": "Kavram Eşleştirme",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "activityLink",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "title": "🎮 Kavram Eşleştirme Etkinliği"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "isPublished": true,
+    "activityLabel": "Kavram Eşleştirme"
   },
   {
-    "type": "clozeParagraph",
-    "title": "🧩 Paragraf Boşluk Doldurma",
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "paragraphWithBlanks": "Namaz kılarken yerine getirilmesi gereken kılınış şartlarından ayakta durmaya [1], elleri dizlere koyarak öne doğru eğilmeye [2] denir. Alnı, burnu, el ayalarını ve dizleri yere koyarak kapanmaya ise [3] adı verilir ve bu farzlardan biri eksik olursa namaz geçersiz sayılır.",
-    "blanks": [
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "type": "trueFalseList",
+    "isPublished": true,
+    "questions": [
       {
-        "hint": "Namaz kılarken ayakta durmayı ifade eden farzdır.",
-        "targetWord": "kıyam",
-        "id": "1"
+        "isTrue": true,
+        "statement": "Namazın farzlarından herhangi biri yerine getirilmezse namaz geçersiz olur."
       },
       {
-        "targetWord": "rükû",
-        "id": "2",
-        "hint": "Namazda elleri dizlerin üzerine koyarak öne doğru eğilmektir."
+        "isTrue": false,
+        "statement": "Gusül abdesti sadece suyun olmadığı durumlarda alınır."
       },
       {
-        "hint": "Namazda başı ve dizleri yere koyup yere kapanarak yapılan farzdır.",
-        "id": "3",
-        "targetWord": "secde"
+        "isTrue": true,
+        "statement": "Kıyam, namazda ayakta durmak anlamına gelir."
+      },
+      {
+        "statement": "Vitir namazı yatsı namazından sonra kılınan üç rekâtlık farz bir namazdır.",
+        "isTrue": false
       }
-    ],
-    "distractors": [
-      "kıraat",
-      "teyemmüm"
     ]
   },
   {
-    "categories": [
-      {
-        "name": "Namazın Hazırlık Şartları",
-        "description": "Namaza başlamadan önce yerine getirilmesi zorunlu olan hazırlıklardır.",
-        "color": "indigo",
-        "badge": "Dışındaki Farzlar",
-        "id": "cat-1"
-      },
-      {
-        "description": "Namaz kılınırken bizzat namazın içinde yapılan temel eylemlerdir.",
-        "color": "emerald",
-        "name": "Namazın Kılınış Şartları",
-        "badge": "İçindeki Farzlar",
-        "id": "cat-2"
-      }
+    "isPublished": true,
+    "type": "mcq",
+    "question": "Namazın farzlarından kaç tanesi namaza hazırlanırken yerine getirilmelidir?",
+    "title": "❓ Kontrol Sorusu 1",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
     ],
-    "description": "Aşağıdaki farzları, namazın hazırlık şartları (dışındakiler) veya kılınış şartları (içindekiler) kutularına sürükleyiniz ya da dokunarak yerleştiriniz:",
-    "title": "Namazın Farzlarını Sınıflandıralım",
-    "items": [
-      {
-        "hint": "Gerektiğinde gusül veya abdest alarak namaza hazırlıklı olmayı ifade eder.",
-        "id": "item-1",
-        "categoryId": "cat-1",
-        "text": "Hadesten Taharet"
-      },
-      {
-        "text": "Setriavret",
-        "id": "item-2",
-        "hint": "Namaza durmadan önce vücudun örtülmesi gereken yerlerini örtmektir.",
-        "categoryId": "cat-1"
-      },
-      {
-        "text": "İstikbal-i Kıble",
-        "id": "item-3",
-        "categoryId": "cat-1",
-        "hint": "Namaza başlarken yönü Kâbe'ye (kıbleye) doğru çevirmektir."
-      },
-      {
-        "text": "Necasetten Taharet",
-        "categoryId": "cat-1",
-        "id": "item-4",
-        "hint": "Namaz kılınacak yerin ve giyilen elbiselerin temiz olmasını sağlamaktır."
-      },
-      {
-        "categoryId": "cat-2",
-        "id": "item-5",
-        "text": "İftitah Tekbiri",
-        "hint": "Namaza başlarken elleri kaldırıp 'Allahüekber' demektir."
-      },
-      {
-        "categoryId": "cat-2",
-        "hint": "Namazın kılınışı sırasında ayakta durma eylemidir.",
-        "id": "item-6",
-        "text": "Kıyam"
-      },
-      {
-        "id": "item-7",
-        "hint": "Kıraatten sonra elleri dizlere koyarak öne doğru eğilmektir.",
-        "categoryId": "cat-2",
-        "text": "Rükû"
-      },
-      {
-        "hint": "Namazın sonunda en az Tahiyyat duasını okuyacak kadar oturmaktır.",
-        "id": "item-8",
-        "text": "Ka'de-i Ahîre (Son Oturuş)",
-        "categoryId": "cat-2"
-      }
-    ],
-    "type": "categorySort"
+    "correctAnswer": "6"
   },
   {
+    "question": "Aşağıdakilerden hangisi namazın hazırlık şartlarından (dışındaki farzlardan) biridir?",
+    "type": "mcq",
+    "options": [
+      "Rükû",
+      "Kıyam",
+      "İstikbal-i kıble",
+      "Secde"
+    ],
+    "correctAnswer": "İstikbal-i kıble",
+    "title": "❓ Kontrol Sorusu 2",
+    "isPublished": true
+  },
+  {
+    "options": [
+      "Gusül",
+      "Teyemmüm",
+      "Abdest",
+      "Boy abdesti"
+    ],
+    "correctAnswer": "Teyemmüm",
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Su bulunmadığı veya kullanılamadığı durumlarda toprakla alınan abdestin adı nedir?",
+    "type": "mcq",
+    "isPublished": true
+  },
+  {
+    "title": "✍️ Boşluk Doldurma 1",
+    "isPublished": true,
+    "type": "fitb",
+    "correctAnswer": "Hadesten taharet",
+    "options": [
+      "Hadesten taharet",
+      "Necasetten taharet",
+      "Setriavret",
+      "İstikbal-i kıble"
+    ],
+    "sentenceWithBlank": "Namaz kılmadan önce abdest alarak manevi temizliğe hazırlanmaya ___ denir."
+  },
+  {
+    "correctAnswer": "Rükû",
+    "title": "✍️ Boşluk Doldurma 2",
+    "type": "fitb",
+    "isPublished": true,
+    "sentenceWithBlank": "Namazda elleri dizlere koyarak eğilmeye ___ adı verilir.",
+    "options": [
+      "Kıyam",
+      "Rükû",
+      "Secde",
+      "Ka'de-i ahîre"
+    ]
+  },
+  {
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "activityLink",
+    "isPublished": true,
+    "activityLabel": "Kavram Avı",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
+  },
+  {
+    "isPublished": true,
+    "activityLabel": "Kavram Eşleştirme",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "type": "activityLink",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+  },
+  {
+    "title": "Doğru/Yanlış Alıştırması",
+    "type": "trueFalseList",
     "questions": [
       {
-        "explanation": "Namazın hazırlık (dışındaki) şartları; hadesten taharet, necasetten taharet, setriavret, istikbal-i kıble, vakit ve niyet olmak üzere altı tanedir.",
         "statement": "Namazın dışındaki farzlar olarak nitelenen hazırlık şartları altı tanedir.",
-        "isTrue": true
+        "isTrue": true,
+        "explanation": "Namazın hazırlık (dışındaki) şartları; hadesten taharet, necasetten taharet, setriavret, istikbal-i kıble, vakit ve niyet olmak üzere altı tanedir."
       },
       {
         "statement": "Sabah namazının farzı dört rekât olarak kılınır.",
-        "isTrue": false,
-        "explanation": "Sabah namazının farzı dört değil, iki rekâttır."
-      },
-      {
-        "isTrue": true,
-        "statement": "Gusül abdesti, vücutta kuru yer kalmayacak şekilde tepeden tırnağa yıkanmayı ifade eder.",
-        "explanation": "Gusül, akıllı ve ergenlik çağına girmiş Müslümanların bazı durumlarda tüm vücutlarını kuru yer kalmayacak şekilde yıkamasıdır."
-      },
-      {
-        "statement": "Vitir namazı, yatsı namazından sonra kılınan dört rekâtlık farz bir namazdır.",
-        "explanation": "Vitir namazı farz değil, yatsı namazından sonra kılınan üç rekâtlık vacip bir namazdır.",
+        "explanation": "Sabah namazının farzı dört değil, iki rekâttır.",
         "isTrue": false
       },
       {
-        "isTrue": true,
+        "statement": "Gusül abdesti, vücutta kuru yer kalmayacak şekilde tepeden tırnağa yıkanmayı ifade eder.",
+        "explanation": "Gusül, akıllı ve ergenlik çağına girmiş Müslümanların bazı durumlarda tüm vücutlarını kuru yer kalmayacak şekilde yıkamasıdır.",
+        "isTrue": true
+      },
+      {
+        "isTrue": false,
+        "statement": "Vitir namazı, yatsı namazından sonra kılınan dört rekâtlık farz bir namazdır.",
+        "explanation": "Vitir namazı farz değil, yatsı namazından sonra kılınan üç rekâtlık vacip bir namazdır."
+      },
+      {
         "statement": "Cenaze namazı rükû ve secde yapılmadan sadece kıyamda durularak kılınır.",
-        "explanation": "Cenaze namazında rükû ve secde bulunmaz, yalnızca ayakta (kıyamda) kılınır."
+        "explanation": "Cenaze namazında rükû ve secde bulunmaz, yalnızca ayakta (kıyamda) kılınır.",
+        "isTrue": true
       }
-    ],
-    "title": "Doğru/Yanlış Alıştırması",
-    "type": "trueFalseList"
+    ]
   },
   {
     "title": "🎮 Değerlendirme & Test Oyunu",
+    "timeLimit": 30,
+    "type": "miniGame",
     "questions": [
       {
-        "id": "gen-q-1794986632953-1",
-        "question": "Namazın dışındaki farzlar olarak nitelenen hazırlık şartları toplam kaç tanedir?",
-        "correctAnswerIndex": 0,
         "options": [
           "Altı",
           "Dört",
           "Beş",
           "Yedi"
-        ]
+        ],
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1794986632953-1",
+        "question": "Namazın dışındaki farzlar olarak nitelenen hazırlık şartları toplam kaç tanedir?"
       },
       {
         "options": [
@@ -840,33 +757,34 @@
           "Sabah namazı",
           "Yatsı namazı"
         ],
-        "id": "gen-q-1794986632968-2",
         "correctAnswerIndex": 0,
+        "id": "gen-q-1794986632968-2",
         "question": "Rükû ve secde yapılmadan sadece kıyamda durularak kılınan namaz hangisidir?"
       },
       {
         "question": "Vücutta kuru yer kalmayacak şekilde tepeden tırnağa yıkanmayı ifade eden ibadet temizliği hangisidir?",
+        "id": "gen-q-1794986632969-3",
         "options": [
           "Gusül abdesti",
           "Namaz abdesti",
           "Teyemmüm",
           "Mesh"
         ],
-        "id": "gen-q-1794986632969-3",
         "correctAnswerIndex": 0
       },
       {
+        "id": "gen-q-1794986632969-4",
+        "question": "Namazın dışındaki farzlar, namazın ___ şartları olarak nitelendirilir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "options": [
           "hazırlık",
           "kılınış",
           "kıraat",
           "rekât"
         ],
-        "id": "gen-q-1794986632969-4",
-        "question": "Namazın dışındaki farzlar, namazın ___ şartları olarak nitelendirilir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "correctAnswerIndex": 0
       },
       {
+        "correctAnswerIndex": 0,
         "id": "gen-q-1794986632969-5",
         "question": "Cenaze namazı rükû ve secde yapılmadan sadece ___ durularak kılınır. Boşluğa uygun kavram hangisidir?",
         "options": [
@@ -874,12 +792,113 @@
           "oturuşta",
           "rükûda",
           "secdede"
-        ],
-        "correctAnswerIndex": 0
+        ]
       }
     ],
-    "gameTemplate": "penalti",
-    "type": "miniGame",
-    "timeLimit": 30
+    "gameTemplate": "penalti"
+  },
+  {
+    "correctAnswer": "Hadesten Taharet",
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 1",
+    "type": "mcq",
+    "options": [
+      "Necasetten Taharet",
+      "Hadesten Taharet",
+      "İstikbal-i Kıble",
+      "Setriavret"
+    ],
+    "question": "Namaz kılmaya hazırlanırken abdest almak veya gerekiyorsa gusül (boy abdesti) alarak hükmî kirlilikten arınmak gerekir. Namaza hazırlık şartlarından olan bu temizliğe ne ad verilir?"
+  },
+  {
+    "question": "Namazın kılınış şartlarından biri olan ve namazda ayakta dururken Kur'an-ı Kerim'den ayetler veya sureler okumak anlamına gelen farz aşağıdakilerden hangisidir?",
+    "type": "mcq",
+    "isPublished": true,
+    "correctAnswer": "Kıraat",
+    "title": "🔘 Kontrol Sorusu 2",
+    "options": [
+      "Rükû",
+      "Kıraat",
+      "Kıyam",
+      "İftitah Tekbiri"
+    ]
+  },
+  {
+    "question": "Hz. Muhammed (s.a.v.) cemaatle kılınan namazın tek başına kılınan namazdan yirmi yetti kat daha faziletli olduğunu bildirmiştir. Aşağıdaki namazlardan hangisinin akıllı, ergenlik çağına ulaşmış ve sağlıklı erkekler tarafından camide cemaatle kılınması farzdır?",
+    "correctAnswer": "Cuma Namazı",
+    "isPublished": true,
+    "options": [
+      "Teravih Namazı",
+      "Vitir Namazı",
+      "Kuşluk Namazı",
+      "Cuma Namazı"
+    ],
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 3"
+  },
+  {
+    "sentenceWithBlank": "Namaz kılacak kişinin bedeninde, elbisesinde ve namaz kılacağı yerde bulunan gözle görülen pislikleri temizlemesine ___ denir.",
+    "type": "fitb",
+    "isPublished": true,
+    "title": "✏️ Boşluk Doldurma 1",
+    "options": [
+      "Necasetten Taharet",
+      "İstikbal-i Kıble",
+      "Hadesten Taharet",
+      "Setriavret"
+    ],
+    "correctAnswer": "Necasetten Taharet"
+  },
+  {
+    "isPublished": true,
+    "sentenceWithBlank": "Suyun bulunmadığı veya kullanılamadığı durumlarda temiz toprak veya toprak cinsinden bir maddeye eller sürülerek alınan abdeste ___ denir.",
+    "correctAnswer": "Teyemmüm",
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 2",
+    "options": [
+      "Gusül",
+      "Tevbe",
+      "Teyemmüm",
+      "Boy abdesti"
+    ]
+  },
+  {
+    "options": [
+      "Kıyam",
+      "Secde",
+      "Rükû",
+      "Ka'de-i Ahîre"
+    ],
+    "correctAnswer": "Rükû",
+    "sentenceWithBlank": "Namazın kılınış şartlarından olan ve elleri dizlere koyarak öne doğru eğilmek anlamına gelen farz ___ kavramıyla ifade edilir.",
+    "title": "✏️ Boşluk Doldurma 3",
+    "isPublished": true,
+    "type": "fitb"
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 4",
+    "isPublished": true,
+    "correctAnswer": "Teravih",
+    "sentenceWithBlank": "Sadece ramazan ayında yatsı namazından sonra ve vitir namazından önce kılınan sünnet namaza ___ namazı denir.",
+    "options": [
+      "Cuma",
+      "Cenaze",
+      "Teravih",
+      "Bayram"
+    ]
+  },
+  {
+    "isPublished": true,
+    "sentenceWithBlank": "Namazın sonunda Tahiyyat duasını okuyacak kadar oturmaya ___ adı verilir.",
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 5",
+    "correctAnswer": "Ka'de-i Ahîre",
+    "options": [
+      "İftitah Tekbiri",
+      "Ka'de-i Ahîre",
+      "Rükû",
+      "Kıraat"
+    ]
   }
 ]

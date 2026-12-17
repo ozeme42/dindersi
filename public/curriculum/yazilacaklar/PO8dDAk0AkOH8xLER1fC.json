@@ -1,50 +1,57 @@
 {
   "notes": [
-    "1. İslam dininde ibadetlerin geçerli ve makbul olması; iman, niyet, ihlas ve sünnete uygunluk ilkelerine bağlıdır.",
-    "2. Güzel ve hayırlı davranışlarımızın Allah katında ibadet değeri kazanabilmesi için öncelikle iman şarttır.",
-    "3. Niyet, ibadetin yapılış amacını belirler; niyet kalp ile yapılır ve ibadetler sadece Allah rızası için yerine getirilir.",
-    "4. İhlas, kalbi gösteriş ve dünyevi beklentilerden arındırarak Rabbimize samimiyetle ve içtenlikle yönelmektir.",
-    "5. İbadetler, Peygamber Efendimiz'in (sav) gösterdiği ve öğrettiği şekil, vakit ve şartlara (sünnete) uygun olarak yapılmalıdır.",
-    "6. İbadetin temel ilkeleri birbirinin tamamlayıcısıdır; biri eksik olduğunda ibadet hedeflenen manevi gayesine ulaşamaz.",
-    "7. Peygamber Efendimiz, Allah katında amellerin en sevimlisi olanının az da olsa devamlı yapılanı olduğunu bildirmiştir."
+    "[BAŞLIK] 1. İBADETİN TEMEL İLKELERİ NELERDİR?",
+    "1. İbadetlerin Allah katında geçerli ve kabul olması için dört temel ilke şarttır: İman, niyet, ihlas ve sünnete uygunluk.",
+    "2. Bu ilkeler birbirini tamamlar; bir tanesi bile eksik olursa ibadet hedefine ulaşamaz.",
+    "3. İbadetlerimizde disiplin ve süreklilik sağlamak Rabbimizle bağımızı pekiştirir.",
+    "[BAŞLIK] 2. İMAN VE NİYETİN ÖNEMİ",
+    "4. İman; ibadetin ön şartıdır; Allah'a ve inanç esaslarına inanmayan kişinin davranışları ibadet değeri kazanmaz.",
+    "5. Niyet; bir amelin kimin için yapıldığını belirler. İbadetler yalnızca Allah rızası için yapılır.",
+    "6. Niyet kalple yapılır, dil ile söylenmesi kalpteki kararı destekler.",
+    "7. Peygamberimiz amellerin niyetlere göre değer bulacağını bildirmiştir.",
+    "[BAŞLIK] 3. İHLAS VE SÜNNETE UYGUNLUK",
+    "8. İhlas; gösterişten ve çıkardan uzak durarak samimiyetle sadece Allah'ın rızasını dilemektir.",
+    "9. Kur'an-ı Kerim dini yalnızca Allah'a has kılarak kulluk etmemizi emreder.",
+    "10. Peygamberler dünyevi menfaatleri reddederek ihlasın en yüce örnekleri olmuşlardır.",
+    "11. Sünnete uygunluk; ibadetleri Peygamberimiz Hz. Muhammed'in (sav) öğrettiği ve uyguladığı şekilde yapmaktır.",
+    "12. İbadetlerin vakitleri, şekilleri ve şartları insanlar tarafından keyfi olarak değiştirilemez."
   ],
   "conceptDefinitions": [
     {
+      "concept": "İbadet",
+      "definition": "Yüce Allah'ın rızasını ve sevgisini kazanmak amacıyla O'nun emirlerine itaat edip yasaklarından kaçınarak yapılan her türlü güzel, yararlı ve salih ameldir."
+    },
+    {
       "concept": "İman",
-      "definition": "Yüce Allah'ın varlığına, birliğine, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kaza ve kadere kalpten kesin bir şekilde inanıp tasdik etmektir."
+      "definition": "Sözlükte inanmak ve tasdik etmek anlamına gelen; terim olarak Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kaza ve kadere gönülden inanmaktır."
     },
     {
       "concept": "Niyet",
-      "definition": "Yapılacak bir eylemin amacını belirleme, kalben ne için ve kimin rızası için yapılacağına karar verme durumudur."
+      "definition": "Bir işin hangi amaçla ve kimin için yapıldığını belirleyen, ibadet edecek kişinin hangi ibadeti yapacağına karar verip bunu sadece Allah için yapmayı hedeflemesidir."
     },
     {
       "concept": "İhlas",
-      "definition": "Kötü duygulardan, gösterişten ve çıkar düşüncesinden arınarak eylemlerde sadece Allah'ın hoşnutluğunu gözetme samimiyetidir."
-    },
-    {
-      "concept": "Kelime-i Tevhit",
-      "definition": "Yüce Allah’ın birliğini ve Hz. Muhammed’in O’nun kulu ve elçisi olduğunu ilan eden temel inanç esası."
-    },
-    {
-      "concept": "Riya",
-      "definition": "Kulluk vazifelerini sırf insanların övgüsünü kazanmak ve dünyevi çıkar sağlamak amacıyla yapmak, gösterişte bulunmak."
-    },
-    {
-      "concept": "Salih Amel",
-      "definition": "Yüce Allah'ın hoşnutluğunu kazanmak amacıyla yapılan her türlü faydalı, doğru, ahlaki ve güzel davranış."
-    },
-    {
-      "concept": "İbadet",
-      "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun emirlerini yerine getirme, yasaklarından kaçınma ve O'na yönelme çabalarının tümüdür."
-    },
-    {
-      "concept": "İtaat",
-      "definition": "Buyruklara, emirlere ve koyulan kurallara saygıyla uyma, boyun eğme ve içtenlikle bağlılık gösterme tutumudur."
+      "definition": "Sözlükte samimi bağlılık, temizlik ve saflık anlamına gelen; ibadet ve davranışlarda yalnızca Allah'ın rızasını ve hoşnutluğunu gözetmektir."
     },
     {
       "concept": "Sünnete Uygunluk",
-      "definition": "Kulluk görevlerinde ve dini uygulamalarda Hz. Muhammed'in (sav) gösterdiği, öğrettiği ve bizzat uyguladığı biçimi esas alma ilkesidir."
+      "definition": "İbadet ve amellerin Sevgili Peygamberimiz Hz. Muhammed'in (sav) gösterdiği, bizzat uyguladığı ve açıkladığı şekil ve şartlara uygun olarak yerine getirilmesidir."
+    },
+    {
+      "concept": "Riya (Gösteriş)",
+      "definition": "İbadet ve güzel davranışları Allah rızası yerine insanların beğenisini, övgüsünü kazanmak veya dünyevi bir çıkar elde etmek için yapma durumudur."
+    },
+    {
+      "concept": "Salih Amel",
+      "definition": "İman temeline dayalı olarak Allah'ın rızasını kazanmak amacıyla yapılan her türlü hayırlı, dürüst ve faydalı davranıştır."
+    },
+    {
+      "concept": "Kelime-i Tevhid",
+      "definition": "Allah'ın bir ve tek olduğunu, Hz. Muhammed'in (sav) O'nun kulu ve elçisi olduğunu ilan eden temel inanç beyanıdır."
+    },
+    {
+      "concept": "Devamlılık (İstikrar)",
+      "definition": "İbadetlerin ve güzel işlerin belirli dönemlerle sınırlı kalmayıp az da olsa bir ömür boyu düzenli bir disiplinle sürdürülmesidir."
     }
-  ],
-  "updatedAt": "2026-11-29T09:53:51.032Z"
+  ]
 }

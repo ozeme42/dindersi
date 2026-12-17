@@ -1,0 +1,503 @@
+[
+  {
+    "id": "1fQBR1FBgs3WsSUq9RVu",
+    "type": "concept",
+    "content": {
+      "text": "Say"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "3ZmZah01vDaDWm0pnfiD",
+    "type": "definition",
+    "content": {
+      "term": "Zemzem",
+      "definition": "Hz. Hacer'in susuz kalan yavrusu için gösterdiği çaba neticesinde Allah'ın lütfuyla çölde kaynayan ve hacıların içtiği bereketli, kutsal sudur."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "6kq3mCfU55EBk266HEI2",
+    "type": "concept",
+    "content": {
+      "text": "Mina"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "9047ptKIxD3NydWHKk7K",
+    "type": "definition",
+    "content": {
+      "term": "Umre",
+      "definition": "Hac günleri dışında yılın herhangi bir vaktinde ihrama girilerek sadece kutsal mabedin etrafında dönülmesi ve belirlenen iki tepe arasında yürünmesiyle yapılan sünnet ibadettir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "97JNhyl729y48HSz93PB",
+    "type": "concept",
+    "content": {
+      "text": "Tavaf"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "Cv2OTLUmdTXwd5C11htU",
+    "type": "sentence",
+    "content": {
+      "text": "Hac ibadeti yılda bir defa yapılır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "DoiYKKkWUn3FGwzxfovL",
+    "type": "definition",
+    "content": {
+      "term": "Kâbe",
+      "definition": "Mekke'de Mescid-i Haram'ın merkezinde yer alan, yeryüzünde Allah'a ibadet amacıyla yapılan ilk mabet ve Müslümanların namaz kılarken yöneldikleri kıbledir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "DtAUjayCM6Du2SjxdvIh",
+    "type": "definition",
+    "content": {
+      "term": "Hac",
+      "definition": "Maddi ve bedeni imkânı olan Müslümanların Zilhicce ayının belirli günlerinde ihrama girerek kutsal mekânları ziyaret edip ibadetleri yerine getirmesiyle yapılan farz ibadettir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "EPbFQC7lDwbPqmCpPIij",
+    "type": "definition",
+    "content": {
+      "term": "Telbiye",
+      "definition": "Kutsal göreve niyetlenildiğinde 'Lebbeyk Allahümme lebbeyk...' sözleriyle başlayan ve Allah'ın davetine içtenlikle icabet edildiğini bildiren duadır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "FZ063xuKfGghCyxfUJiv",
+    "type": "concept",
+    "content": {
+      "text": "Arafat"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "FtgxfkXlXTFTnMUqN8XP",
+    "type": "definition",
+    "content": {
+      "term": "Tavaf",
+      "definition": "Kutsal mabedin çevresinde saat yönünün tersine doğru toplam yedi dönüş yapılarak icra edilen ibadettir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "Hqd43qGH92EoXiTsuCv2",
+    "type": "concept",
+    "content": {
+      "text": "Müzdelife"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "Idt9QOhe7n7cG4M4E5tt",
+    "type": "concept",
+    "content": {
+      "text": "Şavt"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "JQTkUlcarBLNr2z6sPrM",
+    "type": "concept",
+    "content": {
+      "text": "Telbiye"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "Kg53cZ8Cw7rYYhE1wotT",
+    "type": "concept",
+    "content": {
+      "text": "Zemzem"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "LWXopLRkMuRaIDEdlYl3",
+    "type": "concept",
+    "content": {
+      "text": "Hac"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "LkuPgHpTVoF3JZeIAcMR",
+    "type": "definition",
+    "content": {
+      "term": "Hacerülesved",
+      "definition": "Kutsal mabedin güneydoğu köşesinde yer alan, cennetten geldiğine inanılan, dönüşlerin başlangıç ve bitiş noktasını gösteren parlak koyu renkli taştır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "McTWwNfF5htNwb5xObwg",
+    "type": "definition",
+    "content": {
+      "term": "Mikat",
+      "definition": "Kutsal beldeye ibadet amacıyla gidenlerin, belirlenen yasaklara ve örtülere bürünmek mecburiyetinde oldukları sınır noktalarıdır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "Ngr5Yd2N62PFqbn3pnss",
+    "type": "concept",
+    "content": {
+      "text": "Umre"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "OdeaRiVLhE0aWPCtltkq",
+    "type": "definition",
+    "content": {
+      "term": "Müzdelife",
+      "definition": "Arafat ile Mina arasında yer alan, hacıların akşam ile yatsı namazlarını birleştirerek kıldıkları, şeytan taşlamak için taş toplayıp bayram gecesi duruş yaptıkları kutsal bölgedir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "PKutOHCx2EWSx2r4CxZ0",
+    "type": "sentence",
+    "content": {
+      "text": "Arafat vakfesi haccın farzları arasında yer alır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "PZCHgsKhYMcjMb7EZGQ0",
+    "type": "concept",
+    "content": {
+      "text": "Vakfe"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "QHKqMmFK7dTfiZYn4IRy",
+    "type": "sentence",
+    "content": {
+      "text": "Kâbe etrafında yedi kez dönülür."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "QPHRrppr4FNJJfLltfjt",
+    "type": "definition",
+    "content": {
+      "term": "Arafat",
+      "definition": "Kurban Bayramı'ndan bir gün önce hacıların bir araya gelerek günahlarından arınmak için af dilediği ve duruş farzını yerine getirdiği geniş meydandır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "SWEDYxJ7u7bKlAVLB38P",
+    "type": "definition",
+    "content": {
+      "term": "Mina",
+      "definition": "Kurban kesme, sembolik olarak kötülükleri taşlama ve saç tıraşı olma gibi görevlerin yerine getirildiği bölgedir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "U7BVy02IUsPOF1oFekET",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar ihramla Allah katında eşitlenir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "VsiSX9P7YcZTiMMLGfae",
+    "type": "sentence",
+    "content": {
+      "text": "Umre ibadetinde Arafat vakfesi bulunmaz."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "VytP1bd3hzbbWBrhky4w",
+    "type": "definition",
+    "content": {
+      "term": "Şavt",
+      "definition": "Kutsal mabedin etrafında siyah taştan başlayıp yine aynı noktada tamamlanan her bir tur veya dönüşe verilen addır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "XlZSaWAu0R8hE5fPwP72",
+    "type": "concept",
+    "content": {
+      "text": "Ravza-i Mutahhara"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "XpS1vhmyZFVqaC5jUuWD",
+    "type": "definition",
+    "content": {
+      "term": "Ravza-i Mutahhara",
+      "definition": "Medine'deki Peygamber Mescidi içerisinde, Hz. Muhammed'in kabri ile minberi arasında yer alan son derece faziletli mekândır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "aItIVehulA5Rn3WYkahz",
+    "type": "sentence",
+    "content": {
+      "text": "Umre yapmak Müslümanlar için sünnet bir ibadettir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "aWh2nYg7zryszp88YsfC",
+    "type": "concept",
+    "content": {
+      "text": "Kâbe"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "bfRmSyWmThcJWilxFZH6",
+    "type": "concept",
+    "content": {
+      "text": "Safa ve Merve"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "jcMdHvpAqmhfVizsBeQh",
+    "type": "definition",
+    "content": {
+      "term": "İhram",
+      "definition": "Kutsal yolculuğa niyetlenen kimselere belirli davranışların haram kılınması hali ve erkeklerin bu süre boyunca giydiği dikişsiz beyaz örtüdür."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "lTKgSkGEfxZMpgXzLqwo",
+    "type": "sentence",
+    "content": {
+      "text": "Şeytan taşlama Mina bölgesinde yapılır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "mN26Jqqw1bXszGwzUuYR",
+    "type": "definition",
+    "content": {
+      "term": "Vakfe",
+      "definition": "Hac ibadeti sırasında arife gününden bayram sabahına kadar belirlenmiş kutsal alanda bir müddet durup dua ve yakarışta bulunmaktır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "mdo95FaVEDQejBvDsYbf",
+    "type": "concept",
+    "content": {
+      "text": "Hacerülesved"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "s3uvDJdcjhp8g1CW3O5Z",
+    "type": "sentence",
+    "content": {
+      "text": "Say ibadeti Safa Tepesinde başlar."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "tqYiaDCGWmGJ0Gb01EXo",
+    "type": "concept",
+    "content": {
+      "text": "Mikat"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "vVn2Ls8A6V9s30ocNric",
+    "type": "sentence",
+    "content": {
+      "text": "Hac hem beden hem malla yapılır."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "wnR928wNWy5gLrlYgZmf",
+    "type": "definition",
+    "content": {
+      "term": "Say",
+      "definition": "Kutsal mabedin yanındaki iki tepe arasında dördü gidiş, üçü geliş olmak üzere toplam yedi defa yürünerek yapılan ibadettir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "yJha539408jWI4aVRDiE",
+    "type": "concept",
+    "content": {
+      "text": "İhram"
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "zPnfXoamdq8TXHu2CQiY",
+    "type": "sentence",
+    "content": {
+      "text": "Müzdelife vakfesi haccın vaciplerinden biridir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  },
+  {
+    "id": "zsrDPg3t1DVFoUH9v55D",
+    "type": "definition",
+    "content": {
+      "term": "Safa ve Merve",
+      "definition": "Hz. İsmail'in annesinin su bulmak gayesiyle aralarında koştuğu, günümüzde yürüyüş görevinin yapıldığı kutsal iki tepedir."
+    },
+    "topicId": "b29XqfvRKbGbI48yJakx",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:39:47.834Z"
+  }
+]

@@ -49,7 +49,7 @@
                   "id": "cIzqomHWu06768X8OV0O",
                   "title": "5. Sübhaneke Duası ve Rabbena Duaları ile Anlamları",
                   "hasOzetContent": true,
-                  "hasFlowContent": false,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
@@ -693,7 +693,7 @@
                 {
                   "id": "PO8dDAk0AkOH8xLER1fC",
                   "title": "2. İbadetin Temel İlkeleri",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
@@ -701,16 +701,16 @@
                 {
                   "id": "cuTOCiTPpnW9dTJCIW9n",
                   "title": "3. Hükümlerine Göre İbadetler",
-                  "hasOzetContent": false,
-                  "hasFlowContent": false,
+                  "hasOzetContent": true,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "PA8eC0Fx8GktGkPyOXVL",
                   "title": "4. Allah’ın Güzel İsimleri: Rakib, Şekur, Hamid",
-                  "hasOzetContent": false,
-                  "hasFlowContent": false,
+                  "hasOzetContent": true,
+                  "hasFlowContent": true,
                   "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
@@ -719,39 +719,39 @@
             {
               "id": "KKbAQmIpNNVms2RpfiWv",
               "title": "3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER",
-              "hasUnitOzet": false,
+              "hasUnitOzet": true,
               "hasFlowContent": false,
               "topics": [
                 {
                   "id": "vsfJ3VliBp9GZemGt7KJ",
                   "title": "1. Mahremiyette Ölçümüz",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "YoMLmkPr70B0KAv2TJ4r",
                   "title": "2. Kardeşlikte Ölçümüz",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "x9vppsWdjyPouGmZg9mI",
                   "title": "3. Tasarrufta Ölçümüz",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "el6Eb2R4GZBMg9NN6vQg",
                   "title": "4. Allah’ın Güzel İsimleri: Hafiz, Vedud, Kerim",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -759,39 +759,39 @@
             {
               "id": "Enn74EkE8bG292cW1tr2",
               "title": "4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ",
-              "hasUnitOzet": false,
+              "hasUnitOzet": true,
               "hasFlowContent": false,
               "topics": [
                 {
                   "id": "IOJPAfXvzZw9OHwjE0gt",
                   "title": "1. Müslüman İrade Sahibidir",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "KRvmMHPrvTtDPj2rCcmt",
                   "title": "2. Müslüman İlim ile Yücelir",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "QQtJsGb2w4bmsCFdI73o",
                   "title": "3. Müslüman Hayâ ile Güzelleşir",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "OsufCGxz25iZeewa1IWN",
                   "title": "4. Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1230,7 +1230,7 @@
                   "title": "1. Hac ve Umre İbadeti",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1238,7 +1238,7 @@
                   "title": "2. Kurban İbadeti",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1246,7 +1246,7 @@
                   "title": "3. Hac ve Kurban İbadetinin Kültürümüze Yansımaları",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1254,7 +1254,7 @@
                   "title": "4. Bir Sure Öğreniyorum: Kâfirun Suresi",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1270,7 +1270,7 @@
                   "title": "1. Din Anlayışındaki Yorum Farklılıkları",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1278,7 +1278,7 @@
                   "title": "2. İslam Düşüncesinde Yorum Biçimleri",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1286,7 +1286,7 @@
                   "title": "3. Kültürümüzdeki Tasavvufi Yorumlar",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1294,7 +1294,7 @@
                   "title": "4. Alevilik Bektaşilik ile İlgili Temel Kavramlar ve Cem Erkânları",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1310,7 +1310,7 @@
                   "title": "1. Hz. Muhammed'in (SAV) Daveti: Mekke Dönemi",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1318,7 +1318,7 @@
                   "title": "2. Hicret",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1326,7 +1326,7 @@
                   "title": "3. Hz. Muhammed'in (SAV) Daveti: Medine Dönemi",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1334,7 +1334,7 @@
                   "title": "4. Bir Sure Öğreniyorum: Nasr Suresi",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1350,7 +1350,7 @@
                   "title": "1. Yahudilik",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1358,7 +1358,7 @@
                   "title": "2. Hristiyanlık",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1366,7 +1366,7 @@
                   "title": "3. Hinduizm",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1374,7 +1374,7 @@
                   "title": "4. Budizm",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1396,7 +1396,7 @@
                   "title": "1. Allah'a (cc) Karşı Ahlaki Sorumluluklarımız",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1404,7 +1404,7 @@
                   "title": "2. Peygamberimize (sav) Karşı Ahlaki Sorumluluklarımız  3. Kur'an-ı Kerim'e Karşı Ahlaki Sorumluluklarımız",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1412,7 +1412,7 @@
                   "title": "4. Topluma Karşı Ahlaki Sorumluluklarımız",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1420,7 +1420,7 @@
                   "title": "5. Esmayıhüsnayı Tanıyorum",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1436,7 +1436,7 @@
                   "title": "1. Temizlik İmanın Yarısıdır",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1444,7 +1444,7 @@
                   "title": "2. Temizlik Çeşitleri",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1452,7 +1452,7 @@
                   "title": "3. İbadete Hazırlanıyorum",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1460,7 +1460,7 @@
                   "title": "4. Esmayıhüsnayı Tanıyorum",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1476,7 +1476,7 @@
                   "title": "1. Namazla İlgili Hükümler",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1484,7 +1484,7 @@
                   "title": "2. Sehiv ve Tilavet Secdesi",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1492,7 +1492,7 @@
                   "title": "3. Namazda Okunan Dua ve Tesbihler",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1500,7 +1500,7 @@
                   "title": "4. Allah'ın Evleri: Mescitler",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1508,7 +1508,7 @@
                   "title": "5. Esmayıhüsnayı Tanıyorum",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1524,7 +1524,7 @@
                   "title": "1. İslam Ahlakının Özü: Edep ve Hayâ",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1532,7 +1532,7 @@
                   "title": "2. Dostluk ve Arkadaşlık",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1540,12 +1540,20 @@
                   "title": "3. Nimetlerin Kadrini Bilmek: Şükür",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "zs4IPXFcnbFk1YLeTKzf",
-                  "title": "4. Kul Hakkını Gözetmek  4.5. Esmayıhüsnayı Tanıyorum",
+                  "title": "4. Kul Hakkını Gözetmek ",
+                  "hasOzetContent": false,
+                  "hasFlowContent": false,
+                  "hasYazilacaklarContent": false,
+                  "isPublished": true
+                },
+                {
+                  "id": "u36A76s9GL0hBMkZXxfH",
+                  "title": "5. Esmayıhüsnayı Tanıyorum",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
                   "hasYazilacaklarContent": false,
@@ -1618,15 +1626,15 @@
                   "title": "1. Peygamberimizin Mekkeli Sahabilerle İletişimi",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
                   "id": "0yqmIGSzeETuhlmt9rHx",
                   "title": "2. Muhacirlerin Dilinden Peygamberimiz",
-                  "hasOzetContent": false,
+                  "hasOzetContent": true,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1634,7 +1642,7 @@
                   "title": "3. Peygamberimizin Mekke'deki Yakın Arkadaşları",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1650,7 +1658,7 @@
                   "title": "1. Peygamberimizin Hayatında Sabır",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1658,7 +1666,7 @@
                   "title": "2. Peygamberimizin Hayatında Oruç",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1666,7 +1674,7 @@
                   "title": "3. Peygamberimizin Hayatında İnfak ve Sadaka",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]
@@ -1682,7 +1690,7 @@
                   "title": "1. Peygamberimizin İlme Verdiği Önem",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 },
                 {
@@ -1690,7 +1698,7 @@
                   "title": "2. Peygamberimizin İlme Teşvik Ettiği Sahabiler",
                   "hasOzetContent": false,
                   "hasFlowContent": false,
-                  "hasYazilacaklarContent": false,
+                  "hasYazilacaklarContent": true,
                   "isPublished": true
                 }
               ]

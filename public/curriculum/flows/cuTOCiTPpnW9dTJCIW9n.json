@@ -1,0 +1,735 @@
+[
+  {
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "type": "hookQuestion",
+    "question": "Bir oyunda kuralların ve görevlerin açıkça belirlenmesi oyunu nasıl kolaylaştırıyorsa, dinî sorumluluklarımızın derecelerini bilmek de ibadet hayatımıza nasıl bir düzen sağlar?",
+    "isPublished": true,
+    "thoughtStarter": "Sizce bir Müslümanın hangi ibadete ne kadar öncelik vermesi gerektiğini bilmesi neden önemlidir? Arkadaşlarınızla fikirlerinizi paylaşın."
+  },
+  {
+    "title": "🎯 Öğrenme Hedefleri",
+    "items": [
+      "İslam'da dinî sorumluluk taşıyan <mark>mükellef</mark> kavramını ve şartlarını doğru şekilde açıklayabileceksiniz.",
+      "İbadetlerin hükümleri olan <mark>farz</mark>, <mark>vacip</mark>, <mark>sünnet</mark> ve <mark>müstehap</mark> kavramlarını birbirinden ayırt edebileceksiniz.",
+      "İbadetlerin dinî hükümlere göre sınıflandırılmasının ibadet bilincine katkısını kavrayabileceksiniz."
+    ],
+    "type": "objectiveList",
+    "isPublished": true
+  },
+  {
+    "items": [
+      {
+        "definition": "",
+        "concept": "Sünnet"
+      },
+      {
+        "definition": "",
+        "concept": "Fıtır Sadakası"
+      },
+      {
+        "definition": "",
+        "concept": "Farz"
+      },
+      {
+        "definition": "",
+        "concept": "Müstehap"
+      },
+      {
+        "definition": "",
+        "concept": "Sünnet-i Gayrimüekkede"
+      },
+      {
+        "definition": "",
+        "concept": "Vacip"
+      },
+      {
+        "concept": "Nafile İbadet",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Sünnet-i Müekkede"
+      },
+      {
+        "concept": "Teravih Namazı",
+        "definition": ""
+      },
+      {
+        "concept": "Mükellef",
+        "definition": ""
+      }
+    ],
+    "title": "Anahtar Kavramlar",
+    "type": "conceptExplanation"
+  },
+  {
+    "isPublished": true,
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "type": "activityLink",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "activityType": "/oyunlar/kelime-avi/oyun"
+  },
+  {
+    "pdfUrl": "https://drive.google.com/file/d/1X-eaL_bi0LXW9iAUrYsmgcMSJAty-t9g/view?usp=drive_link",
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı"
+  },
+  {
+    "title": "Cümle Düzeltme",
+    "type": "sentenceScramble",
+    "correctSentence": "Beş vakit namaz kılmak farz olan ibadettir.",
+    "scrambledSentence": "namaz vakit farz kılmak Beş olan ibadettir."
+  },
+  {
+    "items": [
+      {
+        "number": 1,
+        "title": "Dinî Sorumluluk ve Mükellef Kavramı"
+      },
+      {
+        "title": "Farz ve Vacip İbadetler",
+        "number": 2
+      },
+      {
+        "number": 3,
+        "title": "Sünnet ve Müstehap İbadetler"
+      }
+    ],
+    "title": "3. Hükümlerine Göre İbadetler - Konu Başlıkları",
+    "isPublished": true,
+    "type": "topicOutline",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>İslam dininde akli dengesi yerinde olan ve <mark>ergenlik çağına</mark> ulaşan kişilere <mark>mükellef</mark> denir.</li><li>Mükellef olan bir kimse Allah'ın emirlerinden, yasaklarından ve ibadetlerden doğrudan sorumlu olur.</li><li>Mükellef birey hem <mark>bedensel</mark> hem de <mark>zihinsel olgunluğa</mark> erişmiş kişidir.</li></ul>",
+    "title": "1. Dinî Sorumluluk ve Mükellef Kavramı",
+    "isPublished": true
+  },
+  {
+    "timeLimit": 30,
+    "gameTemplate": "penalti",
+    "questions": [
+      {
+        "correctAnswerIndex": 0,
+        "question": "İslam dininde akli dengesi yerinde olan ve ergenlik çağına ulaşan kişilere ne ad verilir?",
+        "options": [
+          "Mükellef",
+          "Müfessir",
+          "Mümin",
+          "Müstahap"
+        ],
+        "id": "gen-q-1796916917202-1"
+      },
+      {
+        "correctAnswerIndex": 1,
+        "options": [
+          "Ruhsal ve duygusal olgunluğa",
+          "Hem bedensel hem de zihinsel olgunluğa",
+          "Sadece bedensel olgunluğa",
+          "Sadece zihinsel olgunluğa"
+        ],
+        "question": "İslam'a göre mükellef kabul edilen bir birey hangi olgunluk seviyelerine erişmiş kimsedir?",
+        "id": "gen-q-1796916917205-2"
+      },
+      {
+        "correctAnswerIndex": 3,
+        "question": "Mükellef olan bir kimse Allah'ın emirlerinden, yasaklarından ve ibadetlerden doğrudan ___ olur. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1796916917205-3",
+        "options": [
+          "muaf",
+          "bağımsız",
+          "uzak",
+          "sorumlu"
+        ]
+      }
+    ],
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "type": "miniGame"
+  },
+  {
+    "title": "2. Farz ve Vacip İbadetler",
+    "type": "content",
+    "isPublished": true,
+    "content": "<ul><li><mark>Farz</mark>, Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetlerdir; terk eden günah işler, inkâr eden dinden çıkar.</li><li>Beş vakit namaz kılmak, Ramazan orucu tutmak, zekât vermek ve hacca gitmek <mark>farz</mark> olan ibadetlerdendir.</li><li><mark>Vacip</mark>, farz kadar kesin olmamakla birlikte yapılması emredilen kuvvetli ibadetlerdir.</li><li>Kurban kesmek, fıtır sadakası vermek, bayram namazı ve vitir namazı kılmak <mark>vacip</mark> ibadetlere örnektir.</li></ul>"
+  },
+  {
+    "description": "Aşağıda verilen ibadetleri dini hükümlerine (Farz veya Vacip) göre doğru kategorilere sürükleyiniz veya dokunarak yerleştiriniz:",
+    "items": [
+      {
+        "id": "item-1",
+        "text": "Beş Vakit Namaz Kılmak",
+        "hint": "Her gün belirli vakitlerde eda edilmesi kesin olarak emredilen ibadettir.",
+        "categoryId": "cat-1"
+      },
+      {
+        "id": "item-2",
+        "categoryId": "cat-1",
+        "text": "Ramazan Orucu Tutmak",
+        "hint": "Ramazan ayında imsak ile akşam arasında yapılan kesin ibadettir."
+      },
+      {
+        "text": "Zekât Vermek",
+        "hint": "Dinen zengin sayılan Müslümanların yılda bir kez vermesi kesin olan ibadettir.",
+        "categoryId": "cat-1",
+        "id": "item-3"
+      },
+      {
+        "hint": "Maddi ve bedeni imkânı olanların ömründe bir defa yapması kesin olan ibadettir.",
+        "text": "Hacca Gitmek",
+        "categoryId": "cat-1",
+        "id": "item-4"
+      },
+      {
+        "hint": "Kurban Bayramı günlerinde ibadet amacıyla hayvan kesmektir.",
+        "text": "Kurban Kesmek",
+        "id": "item-5",
+        "categoryId": "cat-2"
+      },
+      {
+        "id": "item-6",
+        "categoryId": "cat-2",
+        "text": "Fıtır Sadakası (Fitre) Vermek",
+        "hint": "Ramazan ayında fakirlere verilen vacip sadakadır."
+      },
+      {
+        "id": "item-7",
+        "categoryId": "cat-2",
+        "hint": "Yılda iki defa bayram sabahları cemaatle kılınır.",
+        "text": "Bayram Namazı Kılmak"
+      },
+      {
+        "text": "Vitir Namazı Kılmak",
+        "id": "item-8",
+        "hint": "Yatsı namazından sonra kılınan 3 rekatlık ibadettir.",
+        "categoryId": "cat-2"
+      }
+    ],
+    "title": "Hükümlerine Göre İbadetleri Sınıflandıralım",
+    "categories": [
+      {
+        "description": "Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetler.",
+        "id": "cat-1",
+        "color": "emerald",
+        "name": "Farz İbadetler",
+        "badge": "Kesin Emir"
+      },
+      {
+        "description": "Farz kadar kesin olmamakla birlikte yapılması emredilen kuvvetli ibadetler.",
+        "badge": "Kuvvetli Emir",
+        "id": "cat-2",
+        "color": "amber",
+        "name": "Vacip İbadetler"
+      }
+    ],
+    "type": "categorySort"
+  },
+  {
+    "type": "content",
+    "title": "3. Sünnet ve Müstehap İbadetler",
+    "isPublished": true,
+    "content": "<ul><li><mark>Sünnet</mark>, Peygamber Efendimizin farz ve vacipler dışında yaptığı ve tavsiye ettiği ibadetler ile davranışlardır.</li><li>Peygamberimizin devamlı yaptığı sünnetlere <mark>sünnet-i müekkede</mark>, bazen yapıp bazen terk ettiklerine <mark>sünnet-i gayrimüekkede</mark> denir.</li><li><mark>Müstehap</mark>, yapılması güzel karşılanan ama zorunlu tutulmayan, Peygamberimizin ara sıra yaptığı ibadetlerdir.</li><li>Sabah namazını aydınlıkta kılmak ile nafile namaz kılmak ve nafile oruç tutmak <mark>müstehap</mark> kapsamındadır.</li></ul>"
+  },
+  {
+    "cards": [
+      {
+        "term": "Sünnet",
+        "definition": "Peygamber Efendimiz'in zorunlu ibadetler dışında yaptığı ve Müslümanlara da yapmasını tavsiye ettiği davranış ve ibadetler."
+      },
+      {
+        "term": "Mükellef",
+        "definition": "Akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinin emir ve yasaklarından sorumlu tutulan kimse."
+      },
+      {
+        "term": "Nafile İbadet",
+        "definition": "Zorunlu tutulan dinî yükümlülüklerin dışında, kişinin kendi isteğiyle Allah'ın rızasını kazanmak amacıyla ekstra yaptığı kulluk uygulamaları."
+      },
+      {
+        "term": "Sünnet-i Gayrimüekkede",
+        "definition": "Peygamberimizin bazen yapıp bazen terk ettiği, yerine getirenlerin övüldüğü ancak terk edenlerin kınanmadığı davranışlar."
+      },
+      {
+        "term": "Teravih Namazı",
+        "definition": "Ramazan ayına özel olarak yatsı ile vitir arasında kılınan, cemaatle veya tek başına eda edilebilen sünnet kılınışlı gece ibadeti."
+      },
+      {
+        "term": "Fıtır Sadakası",
+        "definition": "Ramazan ayında temel ihtiyaçlarının dışında belli bir birikime sahip olan Müslümanların, bayrama ulaşmanın şükrü olarak yoksullara vermesi gereken vacip mali yardım."
+      },
+      {
+        "definition": "Birinci dereceden emirler kadar kesin olmamakla birlikte yapılması dinen emredilen, terk edilmesi veya inkâr edilmesi günah sayılan kulluk görevleri.",
+        "term": "Vacip"
+      },
+      {
+        "term": "Sünnet-i Müekkede",
+        "definition": "Peygamberimizin devamlı yaptığı ve pek az terk ettiği, yerine getirenlerin övüldüğü, terk edenlerin ise kınandığı fiiller."
+      },
+      {
+        "term": "Farz",
+        "definition": "Yüce Allah'ın yapılmasını kesin olarak emrettiği, terk edilmesi günah, inkâr edilmesi ise dinden çıkmaya sebep olan ibadetler."
+      },
+      {
+        "term": "Müstehap",
+        "definition": "İslam'da yapılması hoş ve güzel karşılanan ama zorunlu tutulmayan, Peygamber Efendimiz'in de ara sıra yaptığı hayırlı işler."
+      }
+    ],
+    "title": "Bilgi Kartları",
+    "type": "flashcard"
+  },
+  {
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları",
+    "cards": [
+      {
+        "correctAnswer": "SÜNNET",
+        "scrambledWord": "NÜNETS",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\""
+      },
+      {
+        "correctAnswer": "FITIR SADAKASI",
+        "scrambledWord": "RIFTI AAISDSAK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıtır Sadakası\""
+      },
+      {
+        "correctAnswer": "FARZ",
+        "scrambledWord": "FAZR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Farz\""
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müstehap\"",
+        "scrambledWord": "TMHSÜAEP",
+        "correctAnswer": "MÜSTEHAP"
+      },
+      {
+        "correctAnswer": "SÜNNETİ GAYRİMÜEKKEDE",
+        "scrambledWord": "İTÜNESN KGAYERÜDİEKEM",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet-i Gayrimüekkede\""
+      },
+      {
+        "scrambledWord": "CAVİP",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vacip\"",
+        "correctAnswer": "VACİP"
+      },
+      {
+        "scrambledWord": "EANFLİ BEDTİA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nafile İbadet\"",
+        "correctAnswer": "NAFİLE İBADET"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet-i Müekkede\"",
+        "correctAnswer": "SÜNNETİ MÜEKKEDE",
+        "scrambledWord": "TNNİSEÜ DEEÜMKKE"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teravih Namazı\"",
+        "correctAnswer": "TERAVİH NAMAZI",
+        "scrambledWord": "İERTHVA NAZIAM"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mükellef\"",
+        "scrambledWord": "ÜLLMKEFE",
+        "correctAnswer": "MÜKELLEF"
+      }
+    ]
+  },
+  {
+    "questions": [
+      {
+        "explanation": "Sünnet, farz ve vacipler dışında Peygamberimizin bizzat yaptığı ve yapılmasını tavsiye ettiği davranışları ifade eder.",
+        "isTrue": true,
+        "statement": "Hz. Muhammed'in (s.a.v.) farz ve vacip ibadetler dışında yaptığı ve Müslümanlara tavsiye ettiği ibadet ile davranışlara sünnet denir."
+      },
+      {
+        "explanation": "Peygamberimizin devamlı yaptığı sünnetlere sünnet-i gayrimüekkede değil, sünnet-i müekkede denir.",
+        "statement": "Peygamber Efendimizin devamlı olarak yaptığı ve çok az terk ettiği ibadet ve davranışlar sünnet-i gayrimüekkede olarak adlandırılır.",
+        "isTrue": false
+      },
+      {
+        "explanation": "Müstehap, yapılması sevap kazandıran fakat zorunlu kılınmayan ve terk edilmesinde sakınca bulunmayan davranışlardır.",
+        "isTrue": true,
+        "statement": "Yapılması İslam dininde güzel karşılanan ancak Müslümanlara zorunlu tutulmayan ibadet ve davranışlara müstehap denir."
+      },
+      {
+        "statement": "Peygamberimizin ara sıra yerine getirdiği nafile namaz kılmak ve nafile oruç tutmak gibi ibadetler müstehap kapsamındadır.",
+        "isTrue": true,
+        "explanation": "Nafile ibadetler Hz. Peygamber'in ara sıra yaptığı ve yapılması güzel karşılanan müstehap ibadetlerdendir."
+      },
+      {
+        "isTrue": false,
+        "explanation": "Sabah namazını aydınlıkta kılmak farz değil, yapılması güzel görülen müstehap bir davranıştır.",
+        "statement": "Sabah namazını ortalık aydınlanırken kılmak dini hüküm bakımından yapılması zorunlu olan farz ibadetler arasında yer alır."
+      }
+    ],
+    "title": "Doğru/Yanlış Alıştırması",
+    "type": "trueFalseList"
+  },
+  {
+    "type": "notebookNote",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "3. Hükümlerine Göre İbadetler - Önemli Ders Notları & Anahtar Kavramlar",
+    "notes": [
+      "1. Akıl sağlığı yerinde ve ergenlik çağına ulaşmış her Müslüman mükelleftir.",
+      "2. Mükellef olan kimse dinin tüm emir ve yasaklarından sorumludur.",
+      "3. Farz: Kesin emirdir (Örn: Beş vakit namaz, Zekât, Hac).",
+      "4. Vacip: Yapılması gerekli olan emirdir (Örn: Kurban, Vitir namazı, Fitre).",
+      "5. Sünnet: Hz. Peygamber'in yaptığı ve tavsiye ettiği davranışlardır (Örn: Teravih, Selamlaşma).",
+      "6. Müstehap: Yapılması güzel ve hoş karşılanan işlerdir (Örn: Nafile oruç ve namazlar).",
+      "7. Hükümleri bilmek ibadetleri bilinçli ve düzenli yapmamızı sağlar.",
+      "8. Hangi ibadete öncelik vermemiz gerektiğini öğrenmemize yardımcı olur."
+    ],
+    "conceptDefinitions": [
+      {
+        "concept": "Mükellef",
+        "definition": "İslam dininde akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinî emir ve yasaklardan sorumlu tutulan kimsedir."
+      },
+      {
+        "concept": "Sorumluluk",
+        "definition": "Kişinin kendi davranışlarının veya yetki alanına giren olayların sonuçlarını üstlenmesi ve üzerine düşen görevleri yapma zorunluluğudur."
+      },
+      {
+        "concept": "Farz",
+        "definition": "Yüce Allah'ın yapılmasını kesin ve bağlayıcı olarak emrettiği dinî ibadet ve kurallardır."
+      },
+      {
+        "concept": "Vacip",
+        "definition": "Farz kadar açık ve kesin olmamakla birlikte yapılmasını emrettiği ibadet ve davranışlardır."
+      },
+      {
+        "concept": "Sünnet",
+        "definition": "Peygamber Efendimizin (s.a.v.) farz ve vacip dışında yaptığı, Müslümanlara da yapmasını tavsiye ettiği ibadet ve davranışlardır."
+      },
+      {
+        "concept": "Sünnet-i Müekkede",
+        "definition": "Peygamberimizin devamlı yaptığı, nadiren terk ettiği kuvvetli sünnetlerdir."
+      },
+      {
+        "concept": "Sünnet-i Gayrimüekkede",
+        "definition": "Peygamberimizin bazen yapıp bazen terk ettiği sünnetlerdir."
+      },
+      {
+        "concept": "Müstehap",
+        "definition": "Yapılması hoş ve güzel karşılanan, zorunlu tutulmayan ve Peygamberimizin de ara sıra yaptığı ibadet veya davranışlardır."
+      },
+      {
+        "concept": "Nafile İbadet",
+        "definition": "Farz ve vacip ibadetlerin dışında, sevap kazanmak amacıyla gönüllü olarak yapılan ek ibadetlerdir."
+      },
+      {
+        "concept": "Fıtır Sadakası (Fitre)",
+        "definition": "Ramazan ayında ihtiyaç sahiplerine verilen, vacip hükmündeki mali bir ibadettir."
+      }
+    ],
+    "suggestedMinutes": 9,
+    "isPublished": true
+  },
+  {
+    "type": "miniGame",
+    "questions": [
+      {
+        "question": "İslam dininde akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinî emir ve yasaklardan sorumlu kişilere ne ad verilir?",
+        "id": "gen-q-1796917091426-1",
+        "correctAnswerIndex": 1,
+        "options": [
+          "Vacip",
+          "Mükellef",
+          "Sünnet",
+          "Müstehap"
+        ]
+      },
+      {
+        "id": "gen-q-1796917091426-2",
+        "question": "Yüce Allah'ın yapılmasını kesin olarak emrettiği ibadetleri inkâr eden bir kimsenin durumu aşağıdakilerden hangisidir?",
+        "options": [
+          "Dinden çıkmış olur",
+          "Sevap kazanmış olur",
+          "Kınanmıştır",
+          "Günahsız sayılır"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "correctAnswerIndex": 1,
+        "question": "Peygamber Efendimiz'in devamlı yaptığı ve nadiren terk ettiği, yerine getirenlerin övüldüğü sünnet türü aşağıdakilerden hangisidir?",
+        "options": [
+          "Sünnet-i gayrimüekkede",
+          "Sünnet-i müekkede",
+          "Müstehap",
+          "Vacip"
+        ],
+        "id": "gen-q-1796917091426-3"
+      },
+      {
+        "question": "\"Farz kadar açık ve kesin olmamakla birlikte yapılması dinimizce emredilen ibadetlere ___ denir.\" Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Vacip",
+          "Müstehap",
+          "Farz",
+          "Sünnet"
+        ],
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1796917091426-4"
+      },
+      {
+        "correctAnswerIndex": 0,
+        "options": [
+          "Müstehap",
+          "Sünnet-i müekkede",
+          "Vacip",
+          "Farz"
+        ],
+        "question": "\"İslam'da yapılması hoş ve güzel karşılanan ama zorunlu tutulmayan, Peygamber Efendimiz'in de ara sıra yaptığı ibadet veya davranışlara ___ denir.\" Boşluğa uygun kavram hangisidir?",
+        "id": "gen-q-1796917091426-5"
+      }
+    ],
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30
+  },
+  {
+    "tableTitle": "İbadet Hükümleri, Tanımları ve Örnekleri",
+    "description": "İslam dininde ibadetler bağlayıcılık durumlarına ve dinî hükümlerine göre 4 temel gruba ayrılır.",
+    "isPublished": true,
+    "categories": [
+      {
+        "badge": "Kesin Dini Emir",
+        "color": "emerald",
+        "name": "Farz İbadetler",
+        "items": [
+          "Günde beş vakit namaz kılmak",
+          "Ramazan ayında oruç tutmak",
+          "Yılda bir kez zekât vermek",
+          "Ömürde bir kez hacca gitmek"
+        ]
+      },
+      {
+        "items": [
+          "Kurban kesmek",
+          "Fıtır sadakası (fitre) vermek",
+          "Ramazan ve Kurban Bayramı namazlarını kılmak",
+          "Vitir namazı kılmak"
+        ],
+        "badge": "Yapılması Emredilen Kuvvetli İbadet",
+        "color": "amber",
+        "name": "Vacip İbadetler"
+      },
+      {
+        "color": "indigo",
+        "badge": "Peygamberimizin Tavsiyesi",
+        "items": [
+          "Sünnet-i Müekkede: Sabah, öğle ve akşam namazlarının sünnetleri",
+          "Sünnet-i Gayrimüekkede: İkindi ve yatsı namazlarının ilk sünnetleri",
+          "Teravih namazı kılmak, sadaka vermek ve selamlaşmak"
+        ],
+        "name": "Sünnet İbadetler"
+      },
+      {
+        "items": [
+          "Sabah namazını ortalık aydınlanıncaya kadar bekletip kılmak",
+          "Akşam namazını vaktin girişinde geciktirmeden kılmak",
+          "Nafile namaz kılmak ve nafile oruç tutmak"
+        ],
+        "name": "Müstehap İbadetler",
+        "badge": "Hoş ve Güzel Karşılanan",
+        "color": "sky"
+      }
+    ],
+    "type": "categoryTable",
+    "title": "📊 Hükümlerine Göre İbadetler Sınıflandırma Tablosu"
+  },
+  {
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "activityLabel": "Kavram Eşleştirme",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "isPublished": true,
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "type": "activityLink"
+  },
+  {
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Avı Etkinliği",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "activityLabel": "Kavram Avı",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "isPublished": true,
+    "title": "🧩 Cümle Kurma 1",
+    "correctSentence": "Mükellef dinî sorumlulukları olan kişiye denir",
+    "type": "sentenceScramble",
+    "scrambledSentence": "denir dinî olan kişiye sorumlulukları Mükellef"
+  },
+  {
+    "title": "🧩 Cümle Kurma 2",
+    "isPublished": true,
+    "correctSentence": "Beş vakit namaz kılmak farz bir ibadettir",
+    "scrambledSentence": "ibadettir vakit namaz farz kılmak Beş",
+    "type": "sentenceScramble"
+  },
+  {
+    "title": "🧩 Cümle Kurma 3",
+    "type": "sentenceScramble",
+    "isPublished": true,
+    "scrambledSentence": "verilebilir kesmek ibadetlere vacip örnek Kurban",
+    "correctSentence": "Kurban kesmek vacip ibadetlere örnek verilebilir"
+  },
+  {
+    "type": "tf",
+    "title": "❓ Doğru / Yanlış 1",
+    "isTrue": true,
+    "statement": "Farz olan ibadetleri inkâr eden bir kimse dinden çıkmış olur.",
+    "isPublished": true
+  },
+  {
+    "statement": "Kurban kesmek ve vitir namazı kılmak farz ibadetler sınıfında yer alır.",
+    "title": "❓ Doğru / Yanlış 2",
+    "isPublished": true,
+    "type": "tf",
+    "isTrue": false
+  },
+  {
+    "title": "❓ Doğru / Yanlış 3",
+    "type": "tf",
+    "isTrue": true,
+    "statement": "Sünnet-i müekkede, Peygamberimizin devamlı yaptığı ve nadiren terk ettiği ibadetlerdir.",
+    "isPublished": true
+  },
+  {
+    "title": "🔘 Kontrol Sorusu 1",
+    "isPublished": true,
+    "correctAnswer": "Mükellef",
+    "type": "mcq",
+    "options": [
+      "Müstahak",
+      "Mükellef",
+      "Gayrimüekked",
+      "Müekked"
+    ],
+    "question": "İslam dininde akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinî emirlerden sorumlu kişilere ne ad verilir?"
+  },
+  {
+    "type": "mcq",
+    "question": "Yüce Allah'ın yapılmasını kesin olarak emrettiği, inkâr edenin dinden çıktığı ibadet hükmü aşağıdakilerden hangisidir?",
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 2",
+    "options": [
+      "Sünnet",
+      "Vacip",
+      "Müstehap",
+      "Farz"
+    ],
+    "correctAnswer": "Farz"
+  },
+  {
+    "options": [
+      "Sünnet-i müekkede",
+      "Müstehap",
+      "Vacip",
+      "Farz"
+    ],
+    "type": "mcq",
+    "correctAnswer": "Vacip",
+    "question": "Farz kadar kesin olmamakla birlikte yapılması emredilen vitir namazı ve kurban kesmek gibi ibadetlerin hükmü aşağıdakilerden hangisidir?",
+    "title": "🔘 Kontrol Sorusu 3",
+    "isPublished": true
+  },
+  {
+    "type": "mcq",
+    "isPublished": true,
+    "question": "Peygamber Efendimizin devamlı yaptığı ve nadiren terk ettiği, sabah ve öğle namazlarının sünnetleri gibi ibadetlere ne ad verilir?",
+    "title": "🔘 Kontrol Sorusu 4",
+    "correctAnswer": "Sünnet-i müekkede",
+    "options": [
+      "Sünnet-i gayrimüekkede",
+      "Sünnet-i müekkede",
+      "Müstehap",
+      "Vacip"
+    ]
+  },
+  {
+    "correctAnswer": "Müstehap",
+    "isPublished": true,
+    "options": [
+      "Müstehap",
+      "Vacip",
+      "Haram",
+      "Farz"
+    ],
+    "question": "İslam'da yapılması hoş ve güzel karşılanan ama zorunlu tutulmayan nafile oruç gibi ibadetlerin hükmü aşağıdakilerden hangisidir?",
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 5"
+  },
+  {
+    "correctAnswer": "mükellef",
+    "options": [
+      "vacip",
+      "müstehap",
+      "mükellef",
+      "sünnet"
+    ],
+    "sentenceWithBlank": "İslam dininde ergenlik çağına ulaşmış ve akıl sağlığı yerinde olan sorumlu kişiye ___ denir.",
+    "isPublished": true,
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 1"
+  },
+  {
+    "isPublished": true,
+    "options": [
+      "vacip",
+      "sünnet",
+      "farz",
+      "müstehap"
+    ],
+    "type": "fitb",
+    "correctAnswer": "farz",
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Ramazan ayında oruç tutmak ve beş vakit namaz kılmak ___ ibadetler arasında yer alır."
+  },
+  {
+    "isPublished": true,
+    "options": [
+      "müstehap",
+      "farz",
+      "sünnet-i gayrimüekkede",
+      "vacip"
+    ],
+    "correctAnswer": "vacip",
+    "title": "✏️ Boşluk Doldurma 3",
+    "type": "fitb",
+    "sentenceWithBlank": "Bayram namazı kılmak ve fıtır sadakası vermek dinimizce ___ olarak hükme bağlanmıştır."
+  },
+  {
+    "sentenceWithBlank": "Peygamberimizin bazen yaptığı bazen de terk ettiği ikindi namazının ilk sünneti ___ olan sünnet türüne örnektir.",
+    "correctAnswer": "sünnet-i gayrimüekkede",
+    "title": "✏️ Boşluk Doldurma 4",
+    "options": [
+      "sünnet-i müekkede",
+      "farz",
+      "sünnet-i gayrimüekkede",
+      "vacip"
+    ],
+    "type": "fitb",
+    "isPublished": true
+  },
+  {
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 5",
+    "sentenceWithBlank": "İslam'da yapılması güzel karşılanan, nafile oruç ve namazlar gibi zorunlu olmayan ibadetlere ___ denir.",
+    "options": [
+      "müstehap",
+      "farz",
+      "sünnet-i müekkede",
+      "vacip"
+    ],
+    "isPublished": true,
+    "correctAnswer": "müstehap"
+  }
+]

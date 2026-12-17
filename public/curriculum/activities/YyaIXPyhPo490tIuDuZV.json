@@ -1,0 +1,378 @@
+[
+  {
+    "id": "3HIvEOtSWxQrn97R1EnK",
+    "type": "sentence",
+    "content": {
+      "text": "Ensar muhacirlere yardım eden Medinelilerdir."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "3JRKPvsLAWt1Plk5AQbB",
+    "type": "concept",
+    "content": {
+      "text": "Ehlibeyt"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "3h7pyDDEoZhDCpIMI8bP",
+    "type": "definition",
+    "content": {
+      "term": "Hudeybiye Antlaşması",
+      "definition": "628 yılında Müslümanlar ile Kureyşliler arasında imzalanan, görünüşte aleyhte gibi dursa da İslamiyet'in yayılmasını hızlandıran ve müşriklerin Müslümanları hukuken tanıdığını gösteren barış metni."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "6hBxJmxZMVmx74MiTH5K",
+    "type": "definition",
+    "content": {
+      "term": "Hendek Savaşı",
+      "definition": "Selman Farisi'nin tavsiyesiyle Medine'nin etrafına hendekler kazılarak yapılan savunma savaşıdır."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "7D5M7o0JOoH1Fk2jHGNU",
+    "type": "concept",
+    "content": {
+      "text": "Bedir Savaşı"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "9Oy5rBC6U38a2ibT0ktb",
+    "type": "concept",
+    "content": {
+      "text": "Mescid-i Nebevi"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "FAgACzxBHZS3u3VhYr2V",
+    "type": "sentence",
+    "content": {
+      "text": "Muhacirler Mekke'den Medine'ye hicret etmiştir."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "HkoacXvAFMbXFRp7Ep8a",
+    "type": "concept",
+    "content": {
+      "text": "Hudeybiye Antlaşması"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "L4DFWjeQb34qd2WbY62v",
+    "type": "sentence",
+    "content": {
+      "text": "Veda Hutbesi evrensel mesajlar içerir."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "M8qjkDlJoAnYpoLNXrDe",
+    "type": "definition",
+    "content": {
+      "term": "Muhacir",
+      "definition": "İnançları uğruna Mekke'deki evlerini, mallarını ve akrabalarını bırakarak Medine'ye göç etmek zorunda kalan Müslümanlar."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "OZmunIlh1YrqfutnfKfE",
+    "type": "concept",
+    "content": {
+      "text": "Muhacir"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "PmUSVunZi2evpwh9MA6u",
+    "type": "concept",
+    "content": {
+      "text": "Hicret"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "R4NnL6Jn8OFYnMIvWHE7",
+    "type": "definition",
+    "content": {
+      "term": "Hicret",
+      "definition": "Müslümanların inançları yüzünden gördükleri baskılar nedeniyle 622 yılında Mekke'den Medine'ye yaptıkları tarihi göç hareketi."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "RRdjDGzWQ2USDw7rMg2t",
+    "type": "sentence",
+    "content": {
+      "text": "Mescid-i Nebevi yedi ayda tamamlandı."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "SXlGkSVpEr5G040bVC7M",
+    "type": "definition",
+    "content": {
+      "term": "Muahat",
+      "definition": "Hz. Muhammed'in Medine'de ensar ile muhacir arasında kurduğu kardeşlik bağıdır."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "TJbgFACllvlUpNRJwwUI",
+    "type": "sentence",
+    "content": {
+      "text": "Bedir Savaşı ilk zaferdir."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "TSkQjEUiqCOLgCsH3vR9",
+    "type": "concept",
+    "content": {
+      "text": "Hendek Savaşı"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "UOuPl3bT6il7HPfzNm9N",
+    "type": "definition",
+    "content": {
+      "term": "Medine Sözleşmesi",
+      "definition": "Peygamberimizin şehirdeki Müslümanlar, Yahudiler ve diğer gruplar arasında toplumsal barışı ve şehir savunmasını sağlamak amacıyla imzaladığı ilk yazılı anayasa niteliğindeki metin."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "VCVkHxinVuUt6xolCrLT",
+    "type": "concept",
+    "content": {
+      "text": "Muahat"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "VMnjS2f7sjuT03ThHYbz",
+    "type": "concept",
+    "content": {
+      "text": "Veda Hutbesi"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "YWQ9aiaA4G2sVrviBNZS",
+    "type": "definition",
+    "content": {
+      "term": "Ensar",
+      "definition": "Mekke'den göç eden din kardeşlerine evlerini açan, mal varlıklarını paylaşan ve onlara yardım eden Medineli Müslümanlar."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "ddv0RlhmDYsZwpTQ3P9d",
+    "type": "definition",
+    "content": {
+      "term": "Ehlibeyt",
+      "definition": "Peygamberimizin ev halkı, kutsal ailesi ve soyunu ifade eden dini kavram."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "jeA04sE4740bZd2WTgad",
+    "type": "concept",
+    "content": {
+      "text": "Suffe"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "kFu7mGyZvBvQWyu6B0BZ",
+    "type": "definition",
+    "content": {
+      "term": "Bedir Savaşı",
+      "definition": "Müslümanlar ile Mekkeli müşrikler arasında gerçekleşen ilk askeri ve başarıyla sonuçlanan savaştır."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "lH23jm56Ae7dTvfuRC2J",
+    "type": "definition",
+    "content": {
+      "term": "Veda Hutbesi",
+      "definition": "Peygamberimizin vefatından önce son haccı esnasında Arafat'ta bütün insanlığa hitaben okuduğu, insan hakları, adalet ve eşitlik ilkelerini içeren evrensel konuşma."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "mNrqqoDcVndzIoDLFzda",
+    "type": "sentence",
+    "content": {
+      "text": "Medine'nin eski adı Yesrib idi."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "ogpd2KWgvn4GR4ZP61pt",
+    "type": "concept",
+    "content": {
+      "text": "Ensar"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "q7qYElMFEYxLl8Q1IXnK",
+    "type": "sentence",
+    "content": {
+      "text": "Hendek Savaşı savunma savaşıdır."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "sFVqFHcijqH9U0TiEvSC",
+    "type": "concept",
+    "content": {
+      "text": "Uhud Savaşı"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "wti6w3iKyMLAXFC4s7tV",
+    "type": "definition",
+    "content": {
+      "term": "Suffe",
+      "definition": "Mescidin bitişiğinde yer alan, evsiz barksız sahabilerin barındığı ve İslam'ın temel esaslarının öğretildiği eğitim bölümü."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "yM1zTGtSI9TKrrLs0KDv",
+    "type": "definition",
+    "content": {
+      "term": "Mescid-i Nebevi",
+      "definition": "Peygamberimizin Medine'ye ulaştıktan sonra inşa ettirdiği; ibadet, eğitim, adalet, sağlık ve yönetim merkezi olarak kullanılan ilk toplumsal yapı."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "zT3cSGuJlhyggpACRJFq",
+    "type": "definition",
+    "content": {
+      "term": "Uhud Savaşı",
+      "definition": "625 yılında Mekkeli müşriklerin Bedir'in intikamını almak istemesi üzerine yapılan, okçuların yerlerini terk etmesi sebebiyle Müslümanların kayıp verdiği ve Hz. Hamza'nın şehit düştüğü askeri mücadele."
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  },
+  {
+    "id": "zvEeyZ4HBZyr67QpytyF",
+    "type": "concept",
+    "content": {
+      "text": "Medine Sözleşmesi"
+    },
+    "topicId": "YyaIXPyhPo490tIuDuZV",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:00:22.771Z"
+  }
+]

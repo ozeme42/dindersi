@@ -1,0 +1,321 @@
+[
+  {
+    "id": "0lYaYihZSMb3WHmti1hz",
+    "type": "definition",
+    "content": {
+      "term": "Oruç",
+      "definition": "İslam'ın beş şartından biri olan, imsak vaktinden akşam ezanına kadar yeme, içme ve nefsi tutulması gereken bazı fiziki arzulardan uzak durarak yapılan ibadettir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "10qz1xmfxAszXq9TaLwS",
+    "type": "concept",
+    "content": {
+      "text": "Sabır"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "2HVh4ZeMSvTDnnIf5Qb8",
+    "type": "concept",
+    "content": {
+      "text": "Oruç"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "4y0CnWVrvxRrQrmjPydW",
+    "type": "concept",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "53cZnMMOvb5su2gKv2xT",
+    "type": "definition",
+    "content": {
+      "term": "Hilfülfudul",
+      "definition": "Arap toplumunda kötülükler karşısında tepkisiz kalmak değil, zayıf ve güçsüzlerin korunması, zulmün önlenmesi gibi amaçlarla kurulan barış birliğidir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "6XxBeWkYZvQm2vSVS0Cs",
+    "type": "concept",
+    "content": {
+      "text": "Musibet"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "8YopIlbSBfyuQbf8MvyY",
+    "type": "sentence",
+    "content": {
+      "text": "Sabır zorluklar karşısında direnç göstermektir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "B8y9HHOXrcN6M4Wrbscd",
+    "type": "sentence",
+    "content": {
+      "text": "Oruç ibadeti sabrın yarısıdır."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "D0POIKSI01Apq0oi5NSn",
+    "type": "concept",
+    "content": {
+      "text": "Taif"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "FHryBNG6YWE5cjhOTwu3",
+    "type": "definition",
+    "content": {
+      "term": "Tevekkül",
+      "definition": "İnsanın, yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "KgjtfPgDydEcA5jGUkMH",
+    "type": "definition",
+    "content": {
+      "term": "Metanet",
+      "definition": "En zorlu ve acı olaylar karşısında bile sarsılmadan, manevi gücü kaybetmeden kararlı ve dirençli durabilme halidir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "Khw1SGypPx7wNgdR4JxB",
+    "type": "definition",
+    "content": {
+      "term": "Taif",
+      "definition": "Mekke yakınlarında bulunan ve İslam'ı yaymak için giden peygamberin taşlandığı yerleşim bölgesidir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "LpwAh8gJZ9peLWacEYec",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz her konuda en güzel örnektir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "R4qv0LGsSeB09jHJQh5o",
+    "type": "sentence",
+    "content": {
+      "text": "Tevekkül edip sonucu Allah'tan bekleriz."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "TGlEpIVKTFVp3RjoDDaX",
+    "type": "definition",
+    "content": {
+      "term": "Musibet",
+      "definition": "İnsanın hayatı boyunca karşılaştığı hastalık, yoksulluk ve sevdiklerinin kaybı gibi zorluklardır."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "V6vM2xkhSRuikaVtv712",
+    "type": "definition",
+    "content": {
+      "term": "Cahiliye Dönemi",
+      "definition": "Allah'a ortak koşulan; bilgi, düzen ve barıştan uzak, güçlülerin haklı görüldüğü, adaletin olmadığı döneme verilen isimdir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "VBUZ8Q9Z6fsIlavFQp1E",
+    "type": "definition",
+    "content": {
+      "term": "Muhammedülemin",
+      "definition": "Güvenilen, hıyanet etmeyen ve sözünde duran anlamlarında Hz. Muhammed'e verilen unvandır."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "XJtl43tq6qEDJ29Vy6cr",
+    "type": "concept",
+    "content": {
+      "text": "Boykot"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "XyP5AJh5UHgHiHJL82Ms",
+    "type": "concept",
+    "content": {
+      "text": "Cahiliye Dönemi"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "Ynoj06QDuF4UfjK7WVK1",
+    "type": "concept",
+    "content": {
+      "text": "Muhammedülemin"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "b0wfB5epUh4hfuHWPJku",
+    "type": "definition",
+    "content": {
+      "term": "Boykot",
+      "definition": "Bir topluluğun veya bireyin siyasi, ekonomik ya da sosyal ilişkileri tamamen keserek tecrit edilmesi ve temel ihtiyaçlarını karşılamasının engellenmesidir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "b6sxO4ygk6li2gi0pJ9n",
+    "type": "concept",
+    "content": {
+      "text": "Hilfülfudul"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "hjASksPwd1tWCiMmz3UG",
+    "type": "definition",
+    "content": {
+      "term": "Sabır",
+      "definition": "Üzüntü, başa gelen sıkıntı ve belalar karşısında direnç göstermek, engellemek, hapsetmek ve güçlü olmak anlamlarına gelir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "i6v9R72evnR3eASt21Qy",
+    "type": "sentence",
+    "content": {
+      "text": "Mümin başına gelen sıkıntıya sabreder."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "ju3S9kXBh4uxqhLg9cTq",
+    "type": "concept",
+    "content": {
+      "text": "Metanet"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "l1KDLB7qCqKfLI6QnnN9",
+    "type": "sentence",
+    "content": {
+      "text": "Es-Sabur Allah'ın güzel isimlerindendir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "mUWdD1xpZMKxUioL99WR",
+    "type": "definition",
+    "content": {
+      "term": "Es-Sabur",
+      "definition": "Günahkarları cezalandırma konusunda acele etmeyip lütfuyla muamele eden, Allah'ın güzel isimlerinden biridir."
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  },
+  {
+    "id": "wHq56chlonPt9sIwbAkc",
+    "type": "concept",
+    "content": {
+      "text": "Es-Sabur"
+    },
+    "topicId": "AdjSdqDPoMsA77JhQQCA",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:07.188Z"
+  }
+]

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Müslüman Hayâ ile Güzelleşir — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">3. Müslüman Hayâ ile Güzelleşir</div>
+        <div class="subtitle-banner">✨ Hayâ Kavramı, Boyutları, Mahremiyet Bilinci ve Ahlaki Güzellikler</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel Hadis:</strong> “Her dinin bir ahlakı vardır; İslam’ın ahlakı da hayâdır.” <em>(İbn Mâce, Zühd, 17)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">9 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hayâ</span>
+                <div>Kişinin kınanacak, çirkin ve günah sayılan söz ve davranışlardan çekinmesi, utanma duygusuyla kötülüklerden uzak durmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Edep</span>
+                <div>Toplumda ve dinin koyduğu sınırlarda uyulması gereken nezaket, saygı, terbiye ve güzel ahlak kurallarının bütünüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İffet</span>
+                <div>Kişinin bedenini, ruhunu, namusunu ve onurunu her türlü haramdan, çirkinlikten ve aşırılıktan koruma erdemidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Mahremiyet</span>
+                <div>Bireyin özel hayatının, gizliliğinin ve sınırlarının başkalarının müdahalesine karşı korunması gereken dokunulmaz alanıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İhsan</span>
+                <div>Allah&#39;ı görüyormuşçasına yaşamak; kul O&#39;nu görmese bile Allah&#39;ın kendisini her an gördüğü bilinciyle hareket etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Murakabe</span>
+                <div>İnsanın kendi iç dünyasını kontrol etmesi ve Yüce Allah&#39;ın her an kendisini denetlediğinin farkında olmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İsti&#39;zân</span>
+                <div>Bir kimsenin evine, odasına veya özel alanına girmeden önce selam verip <mark>izin isteme</mark> kuralıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Setr-i Avret</span>
+                <div>Dinen örtülmesi emredilen beden kısımlarını başkalarının bakışlarından gizleme ilkesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hz. Osman</span>
+                <div>Meleklerin dahi kendisinden hayâ ettiği, üstün edep ve hayâ timsali olan üçüncü halifedir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 1. Hayâ Kavramı ve İslam Ahlakındaki Yeri</div>
+        <p class="sec-sub">İmanın kalbi ve insan fıtratının en kıymetli süsü</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Hayânın Anlamı ve Kapsamı:</strong> Hayâ; insanın <mark>fıtrat</mark>ında var olan, kötü ve çirkin şeylerden rahatsızlık duyup onlardan kaçınmasını sağlayan manevi bir kalkandır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>İman ile Hayânın Bütünlüğü:</strong> Peygamberimiz &#39;Hayâ <mark>iman</mark>dandır.&#39; buyurarak hayânın inançla doğrudan bağlantılı olduğunu ve birinin eksikliğinin diğerini zayıflatacağını bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Peygamberlerin Kadim Mirası:</strong> Hz. Peygamber, ilk peygamberlerden insanlığa ulaşan en temel öğütlerden birinin &#39;<mark>Utanma</mark>dıktan sonra dilediğini yap!&#39; sözü olduğunu açıklamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Sadece Hayır Getiren Bir Haslet:</strong> Hadis-i şerifte açıkça ifade edildiği üzere hayâ, insana ve topluma yalnızca <mark>hayır</mark>, <mark>iyilik</mark> ve güzellik kazandırır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. Hayânın Temel Boyutları</div>
+        <p class="sec-sub">Kulluk bilincinden toplumsal iletişime hayânın üç temel alanı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Allah&#39;a Karşı Hayâ:</strong> Yüce Allah&#39;ın her şeyi gördüğünü, duyduğunu ve kalplerden geçeni bildiğini idrak ederek O&#39;nun emirlerine titizlikle uyup yasaklarından kaçınmaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İnsanlara Karşı Hayâ:</strong> Toplum içerisinde kaba, kırıcı, ahlaka aykırı ve edep dışı söz ve davranışlardan uzak durup başkalarının hak ve duygularını gözetmektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Kişinin Kendisine Karşı Hayâsı:</strong> Müslümanın tek başına kaldığında bile insanlık onuruna ve kulluk vakarına yakışmayan her türlü çirkinlikten sakınarak <mark>öz saygı</mark>sını korumasıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Organların Hayâsı:</strong> Gözü harama bakmaktan, dili yalan ve çirkin sözden, kulağı gıybetten korumak organların hayâsını oluşturur.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Mahremiyet Bilinci ve Hayâ</div>
+        <p class="sec-sub">Özel hayatın korunması ve sınırlara riayet</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Özel Hayatın Gizliliği:</strong> İslam dini, her bireyin dokunulmaz bir özel alanı olduğunu belirtir ve kimsenin gizli hallerinin araştırılmasını yasaklar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>İsti&#39;zân İlkesi (İzin İsteme):</strong> Kur&#39;an-ı Kerim, başkalarının evlerine izin almadan ve ev halkına selam vermeden girilmesini kesinlikle yasaklamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Tecessüs Yasağı:</strong> Hucurât suresinde geçen &#39;Birbirinizin kusurlarını araştırmayın&#39; emri gereğince başkalarının özel kusurlarını araştırmak hayâya aykırıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Kılık Kıyafette Ölçü:</strong> Müslümanın giyim kuşamında aşırılıktan ve beden sınırlarını ihlal etmekten kaçınması, hayânın dış dünyaya yansıyan önemli bir göstergesidir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 4. Dijital Dünyada ve Günlük Yaşamda Hayâ</div>
+        <p class="sec-sub">Sanal ortamlarda edebi ve ahlaki sınırları muhafaza etmek</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Sanal Âlemde Mahremiyet:</strong> Gerçek hayatta günah ve ayıp olan her söz, görüntü ve davranış, internet ve sosyal medya mecralarında da aynı şekilde günahtır ve hayâya aykırıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Paylaşımlarda Seçicilik:</strong> Kişisel ve ailevi mahremiyeti <mark>teşhir</mark> eden, başkalarının <mark>itibar</mark>ını zedeleyen içerikleri paylaşmaktan kaçınmak hayânın bir gereğidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Dijital İletişimde Edep:</strong> Mesajlaşmalarda ve yorumlarda kaba, küfürlü, alaycı ve rencide edici ifadeler yerine saygılı, temiz ve nezih bir üslup kullanılmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Sanal Ayak İzi ve Sorumluluk:</strong> Yazılan her kelimenin ve paylaşılan her görselin <mark>ilahi kayıt</mark>lara geçtiğini unutmamak, dijital ortamda hayânın temel dayanağıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 5. Asr-ı Saadetten Hayâ Örnekleri</div>
+        <p class="sec-sub">Peygamberimiz ve sahabenin hayatından edep sahneleri</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Hz. Peygamber&#39;in Üstün Hayâsı:</strong> Sahabeler, Allah Resûlü&#39;nün örtüsü ardındaki genç bir kızdan daha hayâlı ve edepli olduğunu ifade etmişlerdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Kusurları Yüze Vurmama İnceliği:</strong> Peygamberimiz, bir kimsede yanlış bir davranış gördüğünde o şahsı doğrudan utandırmaz; &#39;Bazı kimselere ne oluyor ki...&#39; diyerek genel uyarıda bulunurdu.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Hz. Osman&#39;ın Eşsiz Hayâsı:</strong> Hz. Peygamber, &#39;Meleklerin bile hayâ ettiği bir kimseden ben hayâ etmeyeyim mi?&#39; buyurarak <mark>Hz. Osman</mark>&#39;ın hayâ konusundaki mümtaz yerini övmüştür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Müslümanın Hayatını Güzelleştiren Ziynet:</strong> Hayâ, Müslümanın <mark>şahsiyet</mark>ini olgunlaştıran, onu kibre düşmekten alıkoyan ve toplumda güvenilir kılan manevi bir süstür.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Hayânın Üç Temel Boyutu ve Yaşamdaki Yansımaları</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Hayânın Boyutu</th><th>Temel İlkesi</th><th>Günlük Hayattaki Örnek Davranış</th></tr></thead>
+              <tbody><tr><td>Allah&#39;a Karşı Hayâ</td><td>İlahi gözetim ve ihsan bilinciyle hareket etmek.</td><td>Gizli ve açıkta günahlardan kaçınmak, ibadetleri huşu içinde samimiyetle yerine getirmek.</td></tr><tr><td>İnsanlara Karşı Hayâ</td><td>Toplumsal nezaket, saygı ve kul hakkına riayet etmek.</td><td>Kötü söz ve gıybetten kaçınmak, başkalarının ayıplarını örtmek, izin isteyerek hareket etmek.</td></tr><tr><td>Kendisine Karşı Hayâ</td><td>Kişinin kendi onurunu koruyup içsel oto-kontrol geliştirmesi.</td><td>Tek başına kaldığında dahi ahlaksızlığa sapmamak, insanlık haysiyetine aykırı fiillerden uzak durmak.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Hayâ ile Pısırıklık / Çekingenlik Arasındaki Fark:</strong> Hayâ; günah, ayıp ve çirkin fiillerden kaçınmaktır. Hakkını savunamamak, iyiliği emredememek veya ilim öğrenmekten utanmak hayâ değil, yersiz çekingenlik ve özgüven eksikliğidir.</div><div class="trap-card"><strong>İlimde ve Hak Arayışında Hayânın Ölçüsü:</strong> Dini ve fenni konularda soru sormak veya hakkı savunmak hayâya aykırı değildir. Sahabe hanımları Peygamberimize dini konuları açık yüreklilikle sormuş ve övgü almışlardır.</div><div class="trap-card"><strong>Hayânın Cinsiyetsiz Bir Erdem Oluşu:</strong> Hayâ duygusu sadece kadınlara mahsus bir özellik değildir; Yüce Allah hem kadınlara hem de erkeklere hayâyı, iffeti ve bakışlarını haramdan korumayı aynı şekilde emretmiştir.</div><div class="trap-card"><strong>Yalnızken Hayâlı Olmanın Önemi:</strong> Hayâ yalnızca insanların önünde ayıplanmaktan korkmak değildir. Asıl olgunluk, kimsenin görmediği yerlerde Yüce Allah&#39;ın huzurunda olduğunu bilerek günahlardan sakınmaktır.</div><div class="trap-card"><strong>Sanal Ortamın Gerçek Hayattan Farklı Olmadığı:</strong> İnternette veya anonim hesapların arkasında olmak hayâ sorumluluğunu ortadan kaldırmaz; ekranda yapılan her fiil amel defterine aynen yazılmaktadır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Hayâ imandandır ve hayâ ancak hayır getirir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ","title":"3. Müslüman Hayâ ile Güzelleşir","subtitle":"Hayâ Kavramı, Boyutları, Mahremiyet Bilinci ve Ahlaki Güzellikler","mottoOrQuote":{"label":"Temel Hadis","text":"Her dinin bir ahlakı vardır; İslam’ın ahlakı da hayâdır.","source":"İbn Mâce, Zühd, 17"}},"concepts":[{"term":"Hayâ","definition":"Kişinin kınanacak, çirkin ve günah sayılan söz ve davranışlardan çekinmesi, utanma duygusuyla kötülüklerden uzak durmasıdır.","highlightKeyword":"utanma ve çekinme","color":"amber"},{"term":"Edep","definition":"Toplumda ve dinin koyduğu sınırlarda uyulması gereken nezaket, saygı, terbiye ve güzel ahlak kurallarının bütünüdür.","highlightKeyword":"terbiye ve nezaket","color":"emerald"},{"term":"İffet","definition":"Kişinin bedenini, ruhunu, namusunu ve onurunu her türlü haramdan, çirkinlikten ve aşırılıktan koruma erdemidir.","highlightKeyword":"haramlardan korunma","color":"sky"},{"term":"Mahremiyet","definition":"Bireyin özel hayatının, gizliliğinin ve sınırlarının başkalarının müdahalesine karşı korunması gereken dokunulmaz alanıdır.","highlightKeyword":"özel hayatın gizliliği","color":"rose"},{"term":"İhsan","definition":"Allah'ı görüyormuşçasına yaşamak; kul O'nu görmese bile Allah'ın kendisini her an gördüğü bilinciyle hareket etmektir.","highlightKeyword":"Allah'ın gözetiminde olma","color":"rose"},{"term":"Murakabe","definition":"İnsanın kendi iç dünyasını kontrol etmesi ve Yüce Allah'ın her an kendisini denetlediğinin farkında olmasıdır.","highlightKeyword":"öz denetim","color":"orange"},{"term":"İsti'zân","definition":"Bir kimsenin evine, odasına veya özel alanına girmeden önce selam verip izin isteme kuralıdır.","highlightKeyword":"izin isteme","color":"amber"},{"term":"Setr-i Avret","definition":"Dinen örtülmesi emredilen beden kısımlarını başkalarının bakışlarından gizleme ilkesidir.","highlightKeyword":"örtünme sorumluluğu","color":"orange"},{"term":"Hz. Osman","definition":"Meleklerin dahi kendisinden hayâ ettiği, üstün edep ve hayâ timsali olan üçüncü halifedir.","highlightKeyword":"hayâ timsali sahabi","color":"sky"}],"sections":[{"title":"1. Hayâ Kavramı ve İslam Ahlakındaki Yeri","subtitle":"İmanın kalbi ve insan fıtratının en kıymetli süsü","themeColor":"emerald","items":[{"label":"Hayânın Anlamı ve Kapsamı","text":"Hayâ; insanın fıtratında var olan, kötü ve çirkin şeylerden rahatsızlık duyup onlardan kaçınmasını sağlayan manevi bir kalkandır.","highlightWords":["fıtrat","manevi kalkan"]},{"label":"İman ile Hayânın Bütünlüğü","text":"Peygamberimiz 'Hayâ imandandır.' buyurarak hayânın inançla doğrudan bağlantılı olduğunu ve birinin eksikliğinin diğerini zayıflatacağını bildirmiştir.","highlightWords":["iman","bütünlük"]},{"label":"Peygamberlerin Kadim Mirası","text":"Hz. Peygamber, ilk peygamberlerden insanlığa ulaşan en temel öğütlerden birinin 'Utanmadıktan sonra dilediğini yap!' sözü olduğunu açıklamıştır.","highlightWords":["kadim miras","utanma"]},{"label":"Sadece Hayır Getiren Bir Haslet","text":"Hadis-i şerifte açıkça ifade edildiği üzere hayâ, insana ve topluma yalnızca hayır, iyilik ve güzellik kazandırır.","highlightWords":["hayır","iyilik"]}]},{"title":"2. Hayânın Temel Boyutları","subtitle":"Kulluk bilincinden toplumsal iletişime hayânın üç temel alanı","themeColor":"sky","items":[{"label":"Allah'a Karşı Hayâ","text":"Yüce Allah'ın her şeyi gördüğünü, duyduğunu ve kalplerden geçeni bildiğini idrak ederek O'nun emirlerine titizlikle uyup yasaklarından kaçınmaktır.","highlightWords":["ihsan bilinci","ilahi murakabe"]},{"label":"İnsanlara Karşı Hayâ","text":"Toplum içerisinde kaba, kırıcı, ahlaka aykırı ve edep dışı söz ve davranışlardan uzak durup başkalarının hak ve duygularını gözetmektir.","highlightWords":["toplumsal edep","nezaket"]},{"label":"Kişinin Kendisine Karşı Hayâsı","text":"Müslümanın tek başına kaldığında bile insanlık onuruna ve kulluk vakarına yakışmayan her türlü çirkinlikten sakınarak öz saygısını korumasıdır.","highlightWords":["öz saygı","yalnızlıkta hayâ"]},{"label":"Organların Hayâsı","text":"Gözü harama bakmaktan, dili yalan ve çirkin sözden, kulağı gıybetten korumak organların hayâsını oluşturur.","highlightWords":["organların korunması","dil ve göz"]}]},{"title":"3. Mahremiyet Bilinci ve Hayâ","subtitle":"Özel hayatın korunması ve sınırlara riayet","themeColor":"violet","items":[{"label":"Özel Hayatın Gizliliği","text":"İslam dini, her bireyin dokunulmaz bir özel alanı olduğunu belirtir ve kimsenin gizli hallerinin araştırılmasını yasaklar.","highlightWords":["dokunulmazlık","mahremiyet"]},{"label":"İsti'zân İlkesi (İzin İsteme)","text":"Kur'an-ı Kerim, başkalarının evlerine izin almadan ve ev halkına selam vermeden girilmesini kesinlikle yasaklamıştır.","highlightWords":["isti'zân","selam vermek"]},{"label":"Tecessüs Yasağı","text":"Hucurât suresinde geçen 'Birbirinizin kusurlarını araştırmayın' emri gereğince başkalarının özel kusurlarını araştırmak hayâya aykırıdır.","highlightWords":["tecessüs","kusur araştırmamak"]},{"label":"Kılık Kıyafette Ölçü","text":"Müslümanın giyim kuşamında aşırılıktan ve beden sınırlarını ihlal etmekten kaçınması, hayânın dış dünyaya yansıyan önemli bir göstergesidir.","highlightWords":["kılık kıyafet","ölçülülük"]}]},{"title":"4. Dijital Dünyada ve Günlük Yaşamda Hayâ","subtitle":"Sanal ortamlarda edebi ve ahlaki sınırları muhafaza etmek","themeColor":"rose","items":[{"label":"Sanal Âlemde Mahremiyet","text":"Gerçek hayatta günah ve ayıp olan her söz, görüntü ve davranış, internet ve sosyal medya mecralarında da aynı şekilde günahtır ve hayâya aykırıdır.","highlightWords":["sanal mahremiyet","sorumluluk"]},{"label":"Paylaşımlarda Seçicilik","text":"Kişisel ve ailevi mahremiyeti teşhir eden, başkalarının itibarını zedeleyen içerikleri paylaşmaktan kaçınmak hayânın bir gereğidir.","highlightWords":["teşhir","itibar"]},{"label":"Dijital İletişimde Edep","text":"Mesajlaşmalarda ve yorumlarda kaba, küfürlü, alaycı ve rencide edici ifadeler yerine saygılı, temiz ve nezih bir üslup kullanılmalıdır.","highlightWords":["nezih üslup","temiz dil"]},{"label":"Sanal Ayak İzi ve Sorumluluk","text":"Yazılan her kelimenin ve paylaşılan her görselin ilahi kayıtlara geçtiğini unutmamak, dijital ortamda hayânın temel dayanağıdır.","highlightWords":["ilahi kayıt","öz denetim"]}]},{"title":"5. Asr-ı Saadetten Hayâ Örnekleri","subtitle":"Peygamberimiz ve sahabenin hayatından edep sahneleri","themeColor":"amber","items":[{"label":"Hz. Peygamber'in Üstün Hayâsı","text":"Sahabeler, Allah Resûlü'nün örtüsü ardındaki genç bir kızdan daha hayâlı ve edepli olduğunu ifade etmişlerdir.","highlightWords":["Peygamber ahlakı","edep örneği"]},{"label":"Kusurları Yüze Vurmama İnceliği","text":"Peygamberimiz, bir kimsede yanlış bir davranış gördüğünde o şahsı doğrudan utandırmaz; 'Bazı kimselere ne oluyor ki...' diyerek genel uyarıda bulunurdu.","highlightWords":["kusur örtmek","nezaket"]},{"label":"Hz. Osman'ın Eşsiz Hayâsı","text":"Hz. Peygamber, 'Meleklerin bile hayâ ettiği bir kimseden ben hayâ etmeyeyim mi?' buyurarak Hz. Osman'ın hayâ konusundaki mümtaz yerini övmüştür.","highlightWords":["Hz. Osman","meleklerin hayâsı"]},{"label":"Müslümanın Hayatını Güzelleştiren Ziynet","text":"Hayâ, Müslümanın şahsiyetini olgunlaştıran, onu kibre düşmekten alıkoyan ve toplumda güvenilir kılan manevi bir süstür.","highlightWords":["şahsiyet","manevi süs"]}]}],"comparisonTable":{"title":"Hayânın Üç Temel Boyutu ve Yaşamdaki Yansımaları","headers":["Hayânın Boyutu","Temel İlkesi","Günlük Hayattaki Örnek Davranış"],"rows":[["Allah'a Karşı Hayâ","İlahi gözetim ve ihsan bilinciyle hareket etmek.","Gizli ve açıkta günahlardan kaçınmak, ibadetleri huşu içinde samimiyetle yerine getirmek."],["İnsanlara Karşı Hayâ","Toplumsal nezaket, saygı ve kul hakkına riayet etmek.","Kötü söz ve gıybetten kaçınmak, başkalarının ayıplarını örtmek, izin isteyerek hareket etmek."],["Kendisine Karşı Hayâ","Kişinin kendi onurunu koruyup içsel oto-kontrol geliştirmesi.","Tek başına kaldığında dahi ahlaksızlığa sapmamak, insanlık haysiyetine aykırı fiillerden uzak durmak."]]},"criticalPoints":[{"title":"Hayâ ile Pısırıklık / Çekingenlik Arasındaki Fark","description":"Hayâ; günah, ayıp ve çirkin fiillerden kaçınmaktır. Hakkını savunamamak, iyiliği emredememek veya ilim öğrenmekten utanmak hayâ değil, yersiz çekingenlik ve özgüven eksikliğidir."},{"title":"İlimde ve Hak Arayışında Hayânın Ölçüsü","description":"Dini ve fenni konularda soru sormak veya hakkı savunmak hayâya aykırı değildir. Sahabe hanımları Peygamberimize dini konuları açık yüreklilikle sormuş ve övgü almışlardır."},{"title":"Hayânın Cinsiyetsiz Bir Erdem Oluşu","description":"Hayâ duygusu sadece kadınlara mahsus bir özellik değildir; Yüce Allah hem kadınlara hem de erkeklere hayâyı, iffeti ve bakışlarını haramdan korumayı aynı şekilde emretmiştir."},{"title":"Yalnızken Hayâlı Olmanın Önemi","description":"Hayâ yalnızca insanların önünde ayıplanmaktan korkmak değildir. Asıl olgunluk, kimsenin görmediği yerlerde Yüce Allah'ın huzurunda olduğunu bilerek günahlardan sakınmaktır."},{"title":"Sanal Ortamın Gerçek Hayattan Farklı Olmadığı","description":"İnternette veya anonim hesapların arkasında olmak hayâ sorumluluğunu ortadan kaldırmaz; ekranda yapılan her fiil amel defterine aynen yazılmaktadır."}],"notebookNotes":[{"groupTitle":"Hayâ Kavramı ve Hadis Notları","points":["Hayâ, insanı kötülükten alıkoyan, çirkin fiillerden utanıp çekinmesini sağlayan ahlaki duygudur.","Peygamberimiz: 'Her dinin bir ahlakı vardır; İslam’ın ahlakı da hayâdır.' buyurmuştur.","İman ile hayâ birbirinden ayrılmaz bir bütündür; hayâ zayıflarsa iman da güç kaybeder.","Hadis: 'Hayâ ancak hayır getirir.' Bu duygu insanı daima iyiliğe sevk eder."]},{"groupTitle":"Hayânın Kapsamı ve Mahremiyet Kuralları","points":["Hayâ üç boyutta yaşanır: Allah'a karşı, insanlara karşı ve kişinin kendi vicdanına karşı.","İsti'zân (izin isteme), bir kimsenin özel alanına veya evine girmeden önce yapılması farz olan edep kuralıdır.","Tecessüs, yani başkalarının gizli hallerini ve ayıplarını araştırmak dinen haram kılınmıştır.","Gözleri, dili, kulağı ve bedeni haramdan korumak hayânın amelî boyutunu oluşturur."]},{"groupTitle":"Sosyal Yaşam ve Dijital Ahlak İlkeleri","points":["Gerçek hayatta haram ve ayıp olan her fiil, sosyal medya ortamında da haram ve ayıptır.","Özel hayatı teşhir etmek ve başkalarının mahremiyetini ifşa etmek hayâsızlıktır.","Hz. Osman, meleklerin bile hayâ ettiği büyük bir edep timsalidir.","Peygamber Efendimiz insanların ayıplarını doğrudan yüzlerine vurmaz, edep ve nezaketle uyarırdı."]}],"footerQuote":"Hayâ imandandır ve hayâ ancak hayır getirir."}</script>
+</body>
+</html>

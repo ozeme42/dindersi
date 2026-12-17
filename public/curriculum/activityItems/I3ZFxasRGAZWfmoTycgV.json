@@ -1,0 +1,193 @@
+[
+  {
+    "id": "3ontpUT9jjC4AuIJvRZq",
+    "type": "sentence",
+    "content": {
+      "text": "Arife günü bayramlık giyenlere arife çiçeği denir."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "6TpUxekNVxuAl8qROmoW",
+    "type": "concept",
+    "content": {
+      "text": "Şükür Kurbanı"
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "A8juSvlnU5A3V5U8lmon",
+    "type": "sentence",
+    "content": {
+      "text": "Hacılar dönüşte zemzem ve hurma ikram eder."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "A9GcJDTJQhtGZmLGs4bN",
+    "type": "concept",
+    "content": {
+      "text": "Adak Kurbanı"
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "ANETTyRoJDi3E6GjIctf",
+    "type": "definition",
+    "content": {
+      "term": "Adak Kurbanı",
+      "definition": "Gerçekleşmesi istenen bir şarta bağlanan, kesilmesi vacip olan ve etinden sahibinin yiyemediği kurban türü."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "ARTlhEkc8eeezwc0vxoB",
+    "type": "sentence",
+    "content": {
+      "text": "Kurban paylaşma ve cömertlik duygularını canlı tutar."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "GmM1UHfcMZgcdIH7rwh1",
+    "type": "definition",
+    "content": {
+      "term": "Akika Kurbanı",
+      "definition": "Yeni doğan çocuk için Allah'a teşekkür mahiyetinde kesilen ve hükmü sünnet olan ibadet."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "KhPawWAtxCoJpyb1xBjk",
+    "type": "sentence",
+    "content": {
+      "text": "Kurban Bayramı toplumda dayanışma bilincini artırır."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "LPzYcjYshYXm124WGu8M",
+    "type": "definition",
+    "content": {
+      "term": "Teşrik Tekbiri",
+      "definition": "Kurban Bayramı'nın arife günü sabahından dördüncü günü ikindisine kadar farz namazların ardından okunan dinî zikir ve övgü sözleri."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "M4DlX8zH1WusCvKvz5X6",
+    "type": "sentence",
+    "content": {
+      "text": "Yeni doğan bebekler için akika kurbanı kesilir."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "RkB38WqEsEMRhvBDSTfi",
+    "type": "sentence",
+    "content": {
+      "text": "Adak kurbanının etini kesen kişi yiyemez."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "THmxaRi9uWVTnwPFTL5H",
+    "type": "definition",
+    "content": {
+      "term": "Şükür Kurbanı",
+      "definition": "Kulun ulaştığı bir nimet veya sevinçli olay sebebiyle Allah'a teşekkür niyetiyle kestiği müstehap ibadet."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "XaB2knLEvSVvlqiX6h5G",
+    "type": "sentence",
+    "content": {
+      "text": "Kutsal yolculuk öncesinde sevdiklerinden helallik alınır."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "mafSNDBIKSICUMkKpE7K",
+    "type": "sentence",
+    "content": {
+      "text": "Bayram namazı erkekler için vacip bir ibadettir."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "pfHJ4Pf1srLLMVyCzctM",
+    "type": "concept",
+    "content": {
+      "text": "Teşrik Tekbiri"
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "qc7efYMJxDLSatcExPQt",
+    "type": "sentence",
+    "content": {
+      "text": "Farz namazların ardından teşrik tekbiri getirilir."
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  },
+  {
+    "id": "zHEdrzI4TiyR8lqmApcX",
+    "type": "concept",
+    "content": {
+      "text": "Akika Kurbanı"
+    },
+    "topicId": "I3ZFxasRGAZWfmoTycgV",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T15:44:41.679Z"
+  }
+]

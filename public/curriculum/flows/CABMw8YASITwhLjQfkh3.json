@@ -1,36 +1,37 @@
 [
   {
     "type": "hookQuestion",
-    "tag": "Merak & Düşünce Sorusu",
-    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "question": "Birisi sizin hatanızı tatlı bir dille uyardığında mı yoksa herkesin içinde azarladığında mı hatanızı düzeltmek istersiniz?",
+    "tag": "Merak & Düşünce Sorusu",
     "thoughtStarter": "Peygamber Efendimiz gençlerle iletişim kurarken her zaman sevgi, merhamet ve anlayışla yaklaşmıştır. Sizce çevremizdeki insanlarla kurduğumuz iletişimde tatlı dilli olmak insan ilişkilerini nasıl etkiler?",
-    "question": "Birisi sizin hatanızı tatlı bir dille uyardığında mı yoksa herkesin içinde azarladığında mı hatanızı düzeltmek istersiniz?"
+    "isPublished": true
   },
   {
-    "type": "objectiveList",
-    "isPublished": true,
     "items": [
       "Hz. Peygamber'in gençlerle kurduğu sevgi, merhamet ve güven temelli iletişimi açıklayabileceksiniz.",
       "İstişare kavramının anlamını ve Hz. Peygamber'in kararlarında danışmaya verdiği önemi kavrayabileceksiniz.",
       "Hz. Peygamber'in gençlere sorumluluk verme biçimini ve ahlaki tavsiyelerini günlük hayatınızla ilişkilendirebileceksiniz."
     ],
-    "title": "🎯 Öğrenme Hedefleri"
+    "title": "🎯 Öğrenme Hedefleri",
+    "type": "objectiveList",
+    "isPublished": true
   },
   {
+    "type": "conceptExplanation",
     "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Cahiliye",
+        "definition": "",
+        "concept": "Cahiliye"
+      },
+      {
+        "concept": "Sünnet",
         "definition": ""
       },
       {
         "definition": "",
-        "concept": "Sünnet"
-      },
-      {
-        "concept": "Tövbe",
-        "definition": ""
+        "concept": "Tövbe"
       },
       {
         "definition": "",
@@ -41,38 +42,36 @@
         "concept": "İstişare"
       },
       {
-        "definition": "",
-        "concept": "Müezzin"
+        "concept": "Müezzin",
+        "definition": ""
       },
       {
-        "concept": "Sahabi",
-        "definition": ""
+        "definition": "",
+        "concept": "Sahabi"
       }
-    ],
-    "type": "conceptExplanation"
+    ]
   },
   {
-    "type": "activityLink",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "isPublished": true,
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "title": "🎮 Kelime Avı Etkinliği",
     "topicId": "CABMw8YASITwhLjQfkh3",
-    "activityLabel": "Kelime Avı"
+    "type": "activityLink",
+    "activityLabel": "Kelime Avı",
+    "isPublished": true,
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/19Aorzs_SCWTqQXiiSu2DWcQDPumaZqps/view?usp=drive_link",
+    "pdfUrl": "https://drive.google.com/file/d/1v7jQqCdZKOMUodP49hJ0we7gdQqI0Eni/view?usp=drive_link",
     "type": "pdfSlide"
   },
   {
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "title": "1. Peygamberimizin Gençlerle İletişimi - Konu Başlıkları",
+    "isPublished": true,
     "items": [
       {
-        "title": "Hz. Peygamber’in Gençlik Yılları ve Ahlakı",
-        "number": 1
+        "number": 1,
+        "title": "Hz. Peygamber’in Gençlik Yılları ve Ahlakı"
       },
       {
         "title": "Hz. Peygamber’in Gençlerle İletişiminde Sevgi ve Merhamet",
@@ -84,67 +83,70 @@
       }
     ],
     "type": "topicOutline",
-    "isPublished": true
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "title": "1. Peygamberimizin Gençlerle İletişimi - Konu Başlıkları"
   },
   {
     "title": "Hz. Peygamber’in Gençlik Yılları ve Ahlakı",
     "isPublished": true,
-    "content": "<ul><li>Hz. Muhammed (sav), gençlik yıllarında çalışkanlığı, dürüstlüğü ve güvenilirliği ile tanınan bir gençti.</li><li>Genç yaşta sahip olduğu üstün ahlak sayesinde çevresindeki herkesin sevgi ve saygısını kazandı.</li><li>Kendi gençlik tecrübeleri, peygamberliği döneminde gençlerin duygularını anlamasını ve onlara empatiyle yaklaşmasını sağladı.</li></ul>",
-    "type": "content"
+    "type": "content",
+    "content": "<ul><li>Hz. Muhammed (sav), gençlik yıllarında çalışkanlığı, dürüstlüğü ve güvenilirliği ile tanınan bir gençti.</li><li>Genç yaşta sahip olduğu üstün ahlak sayesinde çevresindeki herkesin sevgi ve saygısını kazandı.</li><li>Kendi gençlik tecrübeleri, peygamberliği döneminde gençlerin duygularını anlamasını ve onlara empatiyle yaklaşmasını sağladı.</li></ul>"
   },
   {
-    "timeLimit": 30,
-    "title": "🎮 Değerlendirme & Test Oyunu",
-    "type": "miniGame",
-    "gameTemplate": "penalti",
     "questions": [
       {
         "id": "gen-q-1795451422499-1",
+        "correctAnswerIndex": 1,
+        "question": "Hz. Muhammed (sav) gençlik yıllarında hangi özellikleriyle tanınan bir gençti?",
         "options": [
           "Zenginliği ve cömertliğiyle",
           "Çalışkanlığı, dürüstlüğü ve güvenilirliği ile",
           "Yalnızlığı ve sakinliğiyle",
           "Güçlü hitabeti ve cesaretiyle"
-        ],
-        "correctAnswerIndex": 1,
-        "question": "Hz. Muhammed (sav) gençlik yıllarında hangi özellikleriyle tanınan bir gençti?"
+        ]
       },
       {
-        "id": "gen-q-1795451422501-2",
-        "question": "Hz. Muhammed'in genç yaşta sahip olduğu üstün ahlak çevresinde hangi duyguların kazanılmasını sağlamıştır?",
-        "correctAnswerIndex": 0,
         "options": [
           "Sevgi ve saygı",
           "Kıskançlık ve korku",
           "Maddi kazanç ve menfaat",
           "Merak ve hayranlık"
-        ]
+        ],
+        "id": "gen-q-1795451422501-2",
+        "correctAnswerIndex": 0,
+        "question": "Hz. Muhammed'in genç yaşta sahip olduğu üstün ahlak çevresinde hangi duyguların kazanılmasını sağlamıştır?"
       },
       {
-        "question": "Hz. Muhammed'in kendi gençlik tecrübeleri, peygamberliği döneminde gençlerin duygularını anlamasını ve onlara ___ yaklaşmasını sağlamıştır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
-        "correctAnswerIndex": 3,
-        "id": "gen-q-1795451422501-3",
         "options": [
           "mesafeli",
           "şüpheyle",
           "önyargıyla",
           "empatiyle"
-        ]
+        ],
+        "id": "gen-q-1795451422501-3",
+        "correctAnswerIndex": 3,
+        "question": "Hz. Muhammed'in kendi gençlik tecrübeleri, peygamberliği döneminde gençlerin duygularını anlamasını ve onlara ___ yaklaşmasını sağlamıştır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
       }
-    ]
+    ],
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "penalti",
+    "timeLimit": 30,
+    "type": "miniGame"
   },
   {
+    "title": "Hz. Peygamber’in Gençlerle İletişiminde Sevgi ve Merhamet",
     "type": "content",
-    "isPublished": true,
     "content": "<ul><li>Peygamber Efendimiz, tüm insanlığa bir <mark>rahmet</mark> ve merhamet elçisi olarak gönderilmiştir.</li><li>Ebu Mahzure olayında olduğu gibi, kendisiyle alay eden gençleri bile cezalandırmak yerine sevgi ve tatlı dille kazanmıştır.</li><li>Yanında uzun yıllar kalan Enes bin Malik'e (ra) bir kez bile <mark>'Öf!'</mark> dememiş ve hatalarında kırıcı davranmamıştır.</li></ul>",
-    "title": "Hz. Peygamber’in Gençlerle İletişiminde Sevgi ve Merhamet"
+    "isPublished": true
   },
   {
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
     "blanks": [
       {
-        "id": "1",
         "hint": "Peygamberimizin tüm insanlığa gönderiliş amacını belirten temel sıfatıdır.",
-        "targetWord": "rahmet"
+        "targetWord": "rahmet",
+        "id": "1"
       },
       {
         "id": "2",
@@ -152,54 +154,95 @@
         "targetWord": "tatlı dil"
       },
       {
+        "hint": "Enes bin Malik ile ilişkisinde gösterdiği hoşgörülü ve sabırlı yaklaşımı ifade eder.",
         "id": "3",
-        "targetWord": "anlayışlı",
-        "hint": "Enes bin Malik ile ilişkisinde gösterdiği hoşgörülü ve sabırlı yaklaşımı ifade eder."
+        "targetWord": "anlayışlı"
       }
     ],
-    "type": "clozeParagraph",
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
     "distractors": [
       "istişare",
       "sabır"
     ],
-    "paragraphWithBlanks": "Peygamber Efendimiz insanlığa bir [1] elçisi olarak gönderilmiş, kendisiyle alay eden gençleri bile cezalandırmak yerine [2] ile kazanmıştır. Yanında uzun yıllar kalan Enes bin Malik'e (ra) bir kez bile kırıcı davranmamış ve her zaman [3] bir tutum sergilemiştir.",
-    "title": "🧩 Paragraf Boşluk Doldurma"
+    "paragraphWithBlanks": "Peygamber Efendimiz insanlığa bir [1] elçisi olarak gönderilmiştir.\nKendisiyle alay eden gençleri bile cezalandırmak yerine [2] ile kazanmıştır. \nYanında uzun yıllar kalan Enes bin Malik'e (ra) bir kez bile kırıcı davranmamış ve her zaman [3] bir tutum sergilemiştir.",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:"
   },
   {
     "isPublished": true,
-    "type": "content",
+    "title": "Gençlere Sorumluluk Verme ve İstişare Etme",
     "content": "<ul><li>Peygamberimiz önemli kararlar almadan önce çevresindekilerle <mark>istişare</mark> etmiş, gençlerin fikirlerine de değer vermiştir.</li><li>Genç sahabilerin yeteneklerini keşfederek Muaz bin Cebel'i (ra) genç yaşta Yemen'e kadı (yönetici/hâkim) olarak görevlendirmiştir.</li><li>Hata yapan gençlere hatalarını telafi etmeyi ve kötü bir davranışın ardından hemen iyilik yapmayı öğütlemiştir.</li></ul>",
-    "title": "Gençlere Sorumluluk Verme ve İstişare Etme"
+    "type": "content"
   },
   {
-    "tableTitle": "Peygamberimizin Gençlere Yaklaşımı ve Davranış Modelleri",
-    "type": "categoryTable",
+    "type": "miniGame",
+    "questions": [
+      {
+        "correctAnswerIndex": 0,
+        "options": [
+          "Yemen",
+          "Şam",
+          "Medine",
+          "Mekke"
+        ],
+        "id": "gen-q-1795706008268-1",
+        "question": "Peygamberimiz genç yaşta Muaz bin Cebel'i nereye kadı olarak görevlendirmiştir?"
+      },
+      {
+        "question": "Peygamberimiz hata yapan gençlere kötü bir davranışın ardından hemen ne yapmayı öğütlemiştir?",
+        "correctAnswerIndex": 1,
+        "options": [
+          "Tövbe etmeyi",
+          "İyilik yapmayı",
+          "Oruç tutmayı",
+          "Sadaka vermeyi"
+        ],
+        "id": "gen-q-1795706008270-2"
+      },
+      {
+        "options": [
+          "istişare",
+          "müzakere",
+          "müşavere",
+          "muhabbet"
+        ],
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795706008270-3",
+        "question": "Peygamberimiz önemli kararlar almadan önce çevresindekilerle ___ etmiş, gençlerin fikirlerine de değer vermiştir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+      }
+    ],
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "timeLimit": 30,
+    "gameTemplate": "penalti"
+  },
+  {
+    "title": "📊 Hz. Peygamber'in Gençlerle İletişim İlkeleri",
     "isPublished": true,
+    "tableTitle": "Peygamberimizin Gençlere Yaklaşımı ve Davranış Modelleri",
+    "description": "Hz. Muhammed (sav) gençlerle iletişim kurarken merhamet, sorumluluk ve istişare temelli bir yöntem uygulamıştır.",
+    "type": "categoryTable",
     "categories": [
       {
-        "badge": "Ahlaki Yaklaşım",
         "name": "Sevgi ve Merhamet",
-        "color": "emerald",
         "items": [
           "Gençlere ve çocuklara şefkatle yaklaşmak",
           "Hata yapan gençlere yumuşak ve affedici bir dille rehberlik etmek",
           "Gençleri gördüğünde güler yüzlü olmak ve onları dinlemek"
-        ]
+        ],
+        "color": "emerald",
+        "badge": "Ahlaki Yaklaşım"
       },
       {
-        "color": "amber",
-        "badge": "Eğitim ve Gelişim",
         "items": [
           "Genç sahabilerin yeteneklerini keşfedip onları doğru alanlara yönlendirmek",
           "Muaz bin Cebel gibi gençleri öğretmenlik ve kadılık gibi önemli görevlere atamak",
           "Gençlerin potansiyeline güvenerek onlara sorumluluk bilinci kazandırmak"
         ],
+        "color": "amber",
+        "badge": "Eğitim ve Gelişim",
         "name": "Güven ve Sorumluluk"
       },
       {
-        "color": "indigo",
         "badge": "İletişim ve Danışma",
+        "color": "indigo",
         "items": [
           "Önemli kararlar alırken gençlerin ve çevresindekilerin fikirlerine danışmak",
           "Gençlerin duygu, düşünce ve özlemlerini önemsemek",
@@ -207,129 +250,97 @@
         ],
         "name": "İstişare ve Değer Vermek"
       }
-    ],
-    "description": "Hz. Muhammed (sav) gençlerle iletişim kurarken merhamet, sorumluluk ve istişare temelli bir yöntem uygulamıştır.",
-    "title": "📊 Hz. Peygamber'in Gençlerle İletişim İlkeleri"
-  },
-  {
-    "timeLimit": 30,
-    "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "carkifelek",
-    "type": "miniGame",
-    "questions": [
-      {
-        "question": "Bu konuyla ilgili 1. soru metni?",
-        "correctAnswerIndex": 0,
-        "id": "q-1",
-        "options": [
-          "Doğru Seçenek",
-          "Çeldirici A",
-          "Çeldirici B",
-          "Çeldirici C"
-        ]
-      },
-      {
-        "options": [
-          "Doğru Seçenek",
-          "Çeldirici A",
-          "Çeldirici B",
-          "Çeldirici C"
-        ],
-        "correctAnswerIndex": 0,
-        "id": "q-2",
-        "question": "Bu konuyla ilgili 2. soru metni?"
-      },
-      {
-        "correctAnswerIndex": 0,
-        "options": [
-          "Doğru Kavram",
-          "Çeldirici A",
-          "Çeldirici B",
-          "Çeldirici C"
-        ],
-        "id": "q-3",
-        "question": "Konuyla ilgili önemli bir tanımda \"...\" yerine ___ getirilmelidir."
-      }
     ]
   },
   {
     "title": "Bilgi Kartları",
+    "type": "flashcard",
     "cards": [
       {
-        "definition": "İslam öncesi dönemdeki bilgisizlik, ahlaki yozlaşma ve yanlış inanışlar dönemdir.",
-        "term": "Cahiliye"
+        "term": "Cahiliye",
+        "definition": "İslam öncesi dönemdeki bilgisizlik, ahlaki yozlaşma ve yanlış inanışlar dönemdir."
       },
       {
-        "definition": "Hz. Peygamber'in söz, fiil ve onaylarının genel adıdır.",
-        "term": "Sünnet"
+        "term": "Sünnet",
+        "definition": "Hz. Peygamber'in söz, fiil ve onaylarının genel adıdır."
       },
       {
-        "definition": "Camide ezan okuma görevini üstlenen kişidir.",
-        "term": "Müezzin"
+        "term": "Müezzin",
+        "definition": "Camide ezan okuma görevini üstlenen kişidir."
       },
       {
-        "term": "İstişare",
-        "definition": "Önemli kararlar almadan önce başkalarının görüşlerini alma ve fikir alışverişinde bulunma eylemidir."
+        "definition": "Önemli kararlar almadan önce başkalarının görüşlerini alma ve fikir alışverişinde bulunma eylemidir.",
+        "term": "İstişare"
       },
       {
         "definition": "Yapılan bir hatadan veya günahtan pişmanlık duyarak vazgeçme ve af dileme eylemidir.",
         "term": "Tövbe"
       },
       {
-        "term": "Rahmet",
-        "definition": "Allah'ın insanlara gösterdiği merhamet, sevgi ve şefkatin genel adıdır."
+        "definition": "Allah'ın insanlara gösterdiği merhamet, sevgi ve şefkatin genel adıdır.",
+        "term": "Rahmet"
       },
       {
-        "definition": "Hz. Peygamber'i görmüş, ona inanmış ve Müslüman olarak vefat etmiş kişilerdir.",
-        "term": "Sahabi"
+        "term": "Sahabi",
+        "definition": "Hz. Peygamber'i görmüş, ona inanmış ve Müslüman olarak vefat etmiş kişilerdir."
       }
-    ],
-    "type": "flashcard"
+    ]
   },
   {
     "cards": [
       {
-        "scrambledWord": "LCİEHYİA",
         "correctAnswer": "CAHİLİYE",
+        "scrambledWord": "LCİEHYİA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cahiliye\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
         "correctAnswer": "SÜNNET",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sünnet\"",
         "scrambledWord": "TÜNSEN"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\"",
-        "correctAnswer": "TÖVBE",
-        "scrambledWord": "ÖBETV"
+        "scrambledWord": "ÖBETV",
+        "correctAnswer": "TÖVBE"
       },
       {
-        "scrambledWord": "EAHRMT",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\"",
-        "correctAnswer": "RAHMET"
+        "correctAnswer": "RAHMET",
+        "scrambledWord": "EAHRMT"
       },
       {
+        "correctAnswer": "İSTİŞARE",
         "scrambledWord": "ŞİİSETAR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstişare\"",
-        "correctAnswer": "İSTİŞARE"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İstişare\""
       },
       {
+        "scrambledWord": "İZMÜNEZ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Müezzin\"",
-        "correctAnswer": "MÜEZZİN",
-        "scrambledWord": "İZMÜNEZ"
+        "correctAnswer": "MÜEZZİN"
       },
       {
+        "scrambledWord": "ASAHİB",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
-        "correctAnswer": "SAHABİ",
-        "scrambledWord": "ASAHİB"
+        "correctAnswer": "SAHABİ"
       }
     ],
-    "type": "anagramFlashcard",
-    "title": "Anagram Kartları"
+    "title": "Anagram Kartları",
+    "type": "anagramFlashcard"
   },
   {
+    "suggestedMinutes": 6,
     "noteTitle": "1. Peygamberimizin Gençlerle İletişimi - Önemli Ders Notları & Anahtar Kavramlar",
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "notes": [
+      "Hz. Peygamber'in genç sahabileri ona derin saygı duyar, sözlerini dikkatle dinler ve davranışlarını örnek alırlardı.",
+      "Hz. Peygamber, gençlik yıllarından itibaren dürüstlüğü, çalışkanlığı ve olgun tavırlarıyla güvenilen bir lider olmuştur.",
+      "Hz. Muhammed (sav), insanlığa bir rahmet olarak gönderilmiş, düşmanlarına bile merhametle yaklaşmıştır.",
+      "Peygamberimiz gençlerle iletişim kurarken nazik bir dil kullanır, onları bunaltmaz, anlayış ve şefkatle yaklaşırdı.",
+      "Hz. Peygamber gençlerin yeteneklerini keşfeder, onlara güvenir, sorumluluklar verir ve doğru alanlara yönlendirirdi.",
+      "Önemli kararlar alırken gençlerle istişare eder, onların fikirlerine değer verir ve ortak akılla hareket ederdi.",
+      "Hata yapan gençlere karşı affedici olur, onlara hatalarını telafi etme ve ders çıkarma fırsatı sunardı."
+    ],
+    "isPublished": true,
     "type": "notebookNote",
     "conceptDefinitions": [
       {
@@ -349,77 +360,185 @@
         "definition": "Önemli kararlar almadan önce başkalarının görüşlerini alma ve fikir alışverişinde bulunma eylemidir."
       },
       {
-        "concept": "Tövbe",
-        "definition": "Yapılan bir hatadan veya günahtan pişmanlık duyarak vazgeçme ve af dileme eylemidir."
+        "definition": "Yapılan bir hatadan veya günahtan pişmanlık duyarak vazgeçme ve af dileme eylemidir.",
+        "concept": "Tövbe"
       },
       {
-        "definition": "Allah'ın insanlara gösterdiği merhamet, sevgi ve şefkatin genel adıdır.",
-        "concept": "Rahmet"
+        "concept": "Rahmet",
+        "definition": "Allah'ın insanlara gösterdiği merhamet, sevgi ve şefkatin genel adıdır."
       },
       {
-        "definition": "Hz. Peygamber'i görmüş, ona inanmış ve Müslüman olarak vefat etmiş kişilerdir.",
-        "concept": "Sahabi"
+        "concept": "Sahabi",
+        "definition": "Hz. Peygamber'i görmüş, ona inanmış ve Müslüman olarak vefat etmiş kişilerdir."
+      }
+    ]
+  },
+  {
+    "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "isPublished": true,
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "activityLink"
+  },
+  {
+    "isPublished": true,
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "topicId": "CABMw8YASITwhLjQfkh3",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "activityLabel": "Kavram Avı",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "type": "activityLink"
+  },
+  {
+    "timeLimit": 30,
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "questions": [
+      {
+        "options": [
+          "Enes bin Malik",
+          "Üsame bin Şerîk",
+          "Ebu Hüreyre",
+          "Muaz bin Cebel"
+        ],
+        "question": "Hz. Peygamber’in konuştuğunda sahabilerin başlarının üzerinde kuş varmış gibi sessiz ve dikkatli dinlediklerini anlatan sahabî kimdir?",
+        "id": "gen-q-1795706052841-1",
+        "correctAnswerIndex": 1
+      },
+      {
+        "question": "Rahmet kelimesi sözlük manası olarak hangi anlamlara gelir?",
+        "id": "gen-q-1795706052843-2",
+        "options": [
+          "Cömertlik, yardımseverlik ve dürüstlük",
+          "Sabır, metanet ve cesaret",
+          "Adalet, eşitlik ve güç",
+          "Merhamet etmek, sevmek ve şefkat göstermek"
+        ],
+        "correctAnswerIndex": 3
+      },
+      {
+        "options": [
+          "İnfak",
+          "İstişare",
+          "İhlas",
+          "İcma"
+        ],
+        "id": "gen-q-1795706052843-3",
+        "question": "Müslümanların önemli kararlar almadan önce fikir alışverişinde bulunmasına, danışmasına ne denir?",
+        "correctAnswerIndex": 1
+      },
+      {
+        "question": "Kur’an-ı Kerim’i ezbere bilen sayılı sahabilerden biri olan ve Hz. Peygamber tarafından Yemen’e kadı olarak gönderilen genç sahabî kimdir?",
+        "id": "gen-q-1795706052843-4",
+        "options": [
+          "Muaz bin Cebel",
+          "Kab bin Malik",
+          "Ebu Mahzure",
+          "Cerir bin Abdullah"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "question": "Cir’âne bölgesinde Müslümanların okuduğu ezanı alaylı bir şekilde taklit eden ve daha sonra Hz. Peygamber’in şefkatiyle Müslüman olarak Mekke müezzini olan genç kimdir?",
+        "correctAnswerIndex": 2,
+        "options": [
+          "Üsame bin Şerîk",
+          "Bilal Habeşi",
+          "Ebu Mahzure",
+          "Ebu Zer"
+        ],
+        "id": "gen-q-1795706052843-5"
+      },
+      {
+        "id": "gen-q-1795706052843-6",
+        "correctAnswerIndex": 3,
+        "question": "Hudeybiye Antlaşması sonrasında sahabiler kararsızlık yaşayınca Hz. Peygamber hangi eşiyle istişare etmiştir?",
+        "options": [
+          "Hz. Hatice",
+          "Hz. Aişe",
+          "Hz. Fatıma",
+          "Ümmü Seleme"
+        ]
+      },
+      {
+        "correctAnswerIndex": 3,
+        "options": [
+          "Cerir bin Abdullah",
+          "Abdullah bin Mesud",
+          "Ebu Hüreyre",
+          "Enes bin Malik"
+        ],
+        "question": "On sene boyunca Hz. Peygamber’in yanında bulunduğunu ve kendisine bir kez olsun 'Öf!' bile demediğini belirten sahabî ___ olarak bilinen kişidir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795706052843-7"
+      },
+      {
+        "options": [
+          "Ebu Zer",
+          "Bilal Habeşi",
+          "Muaz bin Cebel",
+          "Kab bin Malik"
+        ],
+        "correctAnswerIndex": 3,
+        "id": "gen-q-1795706052843-8",
+        "question": "Zor bir sefer olan Tebük Seferi’ne geç kaldığı için katılamayan ve daha sonra samimi bir şekilde tövbe eden sahabîye ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+      },
+      {
+        "id": "gen-q-1795706052843-9",
+        "question": "Bedir Savaşı’nda ordunun konaklayacağı en uygun yer konusunda stratejik açıdan en doğru öneriyi yaparak Hz. Peygamber’in ordunun yerini değiştirmesini sağlayan sahabîye ___ denir. Boşluğa uygun isim hangisidir?",
+        "options": [
+          "Ebu Mahzure",
+          "Hubab bin Münzir",
+          "Cerir bin Abdullah",
+          "Üsame bin Şerîk"
+        ],
+        "correctAnswerIndex": 1
+      },
+      {
+        "id": "gen-q-1795706052843-10",
+        "options": [
+          "Abdullah bin Mesud",
+          "Bilal Habeşi",
+          "Enes bin Malik",
+          "Muaz bin Cebel"
+        ],
+        "question": "Ebu Zer’in kızgınlıkla ten renginden dolayı aşağıladığı ve durumu Hz. Peygamber’e şikayet eden büyük sahabî ___ olarak bilinmektedir. Boş bırakılan yere hangi sahabinin adı yazılmalıdır?",
+        "correctAnswerIndex": 1
       }
     ],
-    "suggestedMinutes": 6,
-    "notes": [
-      "Hz. Peygamber'in genç sahabileri ona derin saygı duyar, sözlerini dikkatle dinler ve davranışlarını örnek alırlardı.",
-      "Hz. Peygamber, gençlik yıllarından itibaren dürüstlüğü, çalışkanlığı ve olgun tavırlarıyla güvenilen bir lider olmuştur.",
-      "Hz. Muhammed (sav), insanlığa bir rahmet olarak gönderilmiş, düşmanlarına bile merhametle yaklaşmıştır.",
-      "Peygamberimiz gençlerle iletişim kurarken nazik bir dil kullanır, onları bunaltmaz, anlayış ve şefkatle yaklaşırdı.",
-      "Hz. Peygamber gençlerin yeteneklerini keşfeder, onlara güvenir, sorumluluklar verir ve doğru alanlara yönlendirirdi.",
-      "Önemli kararlar alırken gençlerle istişare eder, onların fikirlerine değer verir ve ortak akılla hareket ederdi.",
-      "Hata yapan gençlere karşı affedici olur, onlara hatalarını telafi etme ve ders çıkarma fırsatı sunardı."
-    ],
-    "isPublished": true
-  },
-  {
-    "type": "activityLink",
-    "isPublished": true,
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "activityLabel": "Kavram Eşleştirme",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "title": "🎮 Kavram Eşleştirme Etkinliği"
-  },
-  {
-    "title": "🎮 Kavram Avı Etkinliği",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "isPublished": true,
-    "topicId": "CABMw8YASITwhLjQfkh3",
-    "type": "activityLink",
-    "activityLabel": "Kavram Avı"
+    "type": "miniGame",
+    "gameTemplate": "penalti"
   },
   {
     "timerSeconds": 60,
     "title": "💭 Düşün, Tartış, Keşfet!",
+    "type": "openEndedQuestions",
     "questions": [
       {
-        "modelAnswer": "Peygamberimiz gençlere güvendiğini, onların yeteneklerini takdir ettiğini ve genç yaşta büyük sorumluluklar üstlenebileceklerine inandığını göstermiştir.",
-        "difficulty": "kolay",
         "question": "Hz. Muhammed (s.a.v.), çevresindeki genç sahabilerin yeteneklerini dikkatle incelemiş ve Kur'an-ı Kerim bilgisine güvendiği genç sahabi Muaz b. Cebel'i (r.a.) Yemen'e kadı ve öğretmen olarak görevlendirmiştir. Peygamberimizin bu tutumu, onun gençlere olan bakış açısı hakkında ne gösterir?",
-        "id": "open-q-1795452807289-1",
-        "hint": "Peygamberimizin gençlerin potansiyeline duyduğu inancı ve onlara yüklediği değeri düşününüz.",
         "keywords": [
           "Güven",
           "Sorumluluk",
           "Yetenek"
-        ]
+        ],
+        "difficulty": "kolay",
+        "id": "open-q-1795452807289-1",
+        "hint": "Peygamberimizin gençlerin potansiyeline duyduğu inancı ve onlara yüklediği değeri düşününüz.",
+        "modelAnswer": "Peygamberimiz gençlere güvendiğini, onların yeteneklerini takdir ettiğini ve genç yaşta büyük sorumluluklar üstlenebileceklerine inandığını göstermiştir."
       },
       {
-        "modelAnswer": "Hatalı davranan arkadaşa sert çıkmak yerine sabırla yaklaşılmalı, onun olumlu yönleri ve yetenekleri öne çıkarılarak kazanıcı bir iletişim kurulmalıdır.",
         "question": "Hz. Muhammed (s.a.v.), kendisiyle ve ezanla alay eden Ebu Mahzure isimli genci cezalandırmak yerine onun güzel sesini takdir edip ona tatlı dille ezanı öğretmiş ve onu Mekke'ye müezzin tayin etmiştir. Bir gencin, okul ortamında olumsuz bir davranış sergileyen arkadaşına karşı Hz. Peygamber'in bu yapıcı tutumunu nasıl örnek alabileceğini açıklayınız.",
-        "id": "open-q-1795452807295-2",
-        "difficulty": "orta",
         "keywords": [
           "Hoşgörü",
           "Yapıcı İletişim",
           "Kazanma Bilinci"
         ],
-        "hint": "Hatalara sert tepki vermek yerine kişinin olumlu yönlerini öne çıkararak onu kazanma yöntemini değerlendiriniz."
+        "hint": "Hatalara sert tepki vermek yerine kişinin olumlu yönlerini öne çıkararak onu kazanma yöntemini değerlendiriniz.",
+        "difficulty": "orta",
+        "modelAnswer": "Hatalı davranan arkadaşa sert çıkmak yerine sabırla yaklaşılmalı, onun olumlu yönleri ve yetenekleri öne çıkarılarak kazanıcı bir iletişim kurulmalıdır.",
+        "id": "open-q-1795452807295-2"
       },
       {
         "keywords": [
@@ -427,13 +546,104 @@
           "Vicdan Gelişimi",
           "Toplumsal Barış"
         ],
-        "id": "open-q-1795452807295-3",
-        "difficulty": "zor",
-        "hint": "Pişmanlığın eyleme dönüşmesinin bireyin iç dünyasına ve kırılan insan ilişkilerine olan tamir edici etkisini düşününüz.",
         "question": "Hz. Muhammed (s.a.v.), Muaz b. Cebel'e (r.a.) verdiği bir öğütte 'Yaptığın bir kötülüğün ardından hemen bir iyilik yap ki onu yok etsin!' buyurmuştur. Bir Müslümanın hatasının ardından hemen güzel bir amel işlemesinin bireysel vicdan ve toplumsal barış üzerindeki etkisini açıklayınız.",
-        "modelAnswer": "Hatanın ardından yapılan iyilik bireyin suçluluk duygusunu giderip vicdanını rahatlatır; toplumsal hayatta ise kırılan gönülleri onararak dostluk ve barışı yeniden tesis eder."
+        "id": "open-q-1795452807295-3",
+        "modelAnswer": "Hatanın ardından yapılan iyilik bireyin suçluluk duygusunu giderip vicdanını rahatlatır; toplumsal hayatta ise kırılan gönülleri onararak dostluk ve barışı yeniden tesis eder.",
+        "hint": "Pişmanlığın eyleme dönüşmesinin bireyin iç dünyasına ve kırılan insan ilişkilerine olan tamir edici etkisini düşününüz.",
+        "difficulty": "zor"
       }
+    ]
+  },
+  {
+    "scrambledSentence": "sorumluluk her zaman Hz. Peygamber güvenmiş vermiştir ve gençlere",
+    "isPublished": true,
+    "type": "sentenceScramble",
+    "correctSentence": "Hz. Peygamber gençlere her zaman güvenmiş ve sorumluluk vermiştir",
+    "title": "🧩 Cümle Kurma 1"
+  },
+  {
+    "scrambledSentence": "almayı sağlar istişare doğru kararlar ve etmek isabetli",
+    "isPublished": true,
+    "type": "sentenceScramble",
+    "correctSentence": "istişare etmek doğru ve isabetli kararlar almayı sağlar",
+    "title": "🧩 Cümle Kurma 2"
+  },
+  {
+    "title": "🔘 Kontrol Sorusu 1",
+    "type": "mcq",
+    "correctAnswer": "İstişare",
+    "question": "Hz. Muhammed (sav), önemli kararlar almadan önce çevresindeki insanların ve gençlerin görüşlerine başvurmuştur. Karar alma sürecinde başkalarının fikir ve tecrübelerinden yararlanma anlamına gelen bu kavrama ne ad verilir?",
+    "isPublished": true,
+    "options": [
+      "İstişare",
+      "Tefekkür",
+      "Tevazu",
+      "Hicret"
+    ]
+  },
+  {
+    "correctAnswer": "Yemen",
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 2",
+    "question": "Hz. Peygamber, Kur'an-ı Kerim bilgisini ve yeteneğini takdir ettiği genç sahabi Muaz bin Cebel'i hangi bölgeye kadı ve yönetici olarak görevlendirmiştir?",
+    "type": "mcq",
+    "options": [
+      "Şam",
+      "Yemen",
+      "Mısır",
+      "Habeşistan"
+    ]
+  },
+  {
+    "isPublished": true,
+    "options": [
+      "İnsanları baskıyla dine davet etmeyi",
+      "Yalnızca tanıdık kimselere hoşgörü göstermeyi",
+      "Hatalara karşı yapıcı ve merhametli olmayı",
+      "Kusurları herkesin içinde cezalandırmayı"
     ],
-    "type": "openEndedQuestions"
+    "title": "🔘 Kontrol Sorusu 3",
+    "type": "mcq",
+    "question": "Mekke'nin fethinden sonra ezanla alay eden Ebu Mahzure'ye karşı Hz. Peygamber'in ceza vermek yerine onun güzel sesini takdir edip ezanı öğretmesi, İslam ahlakının hangi temel özelliğini yansıtır?",
+    "correctAnswer": "Hatalara karşı yapıcı ve merhametli olmayı"
+  },
+  {
+    "correctAnswer": "istişare",
+    "isPublished": true,
+    "type": "fitb",
+    "sentenceWithBlank": "Bir konu hakkında görüş alışverişinde bulunmaya, başkalarına fikir danışmaya ___ adı verilir.",
+    "title": "✏️ Boşluk Doldurma 1",
+    "options": [
+      "tevekkül",
+      "ihlas",
+      "istişare",
+      "sadaka"
+    ]
+  },
+  {
+    "title": "✏️ Boşluk Doldurma 2",
+    "type": "fitb",
+    "isPublished": true,
+    "options": [
+      "Kab bin Malik",
+      "Ebu Zer",
+      "Enes bin Malik",
+      "Hubab bin Münzir"
+    ],
+    "sentenceWithBlank": "Hz. Peygamber'e çocukluğundan itibaren on yıl boyunca hizmet eden genç sahabi ___, onun kendisine bir kez bile 'Öf!' demediğini belirtmiştir.",
+    "correctAnswer": "Enes bin Malik"
+  },
+  {
+    "correctAnswer": "Muaz bin Cebel'i",
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3",
+    "sentenceWithBlank": "Hz. Muhammed (sav), genç yaştaki sahabi ___ Kur'an bilgisini takdir etmiş ve onu insanlara din öğretmesi için Yemen'e göndermiştir.",
+    "isPublished": true,
+    "options": [
+      "Bilal Habeşi'yi",
+      "Üsame bin Şerik'i",
+      "Ebu Mahzure'yi",
+      "Muaz bin Cebel'i"
+    ]
   }
 ]

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Kardeşlikte Ölçümüz — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">2. Kardeşlikte Ölçümüz</div>
+        <div class="subtitle-banner">✨ İslam&#39;da Kardeşlik Hukuku, İlişkilerde Ölçülü Olmak ve Ahlaki Sorumluluklarımız</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet-i Kerime:</strong> “Müminler ancak kardeştirler. Öyleyse kardeşlerinizin arasını düzeltin ve Allah&#39;a karşı gelmekten sakının ki size merhamet edilsin.” <em>(Hucurât suresi, 10. ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">8 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-green">Din Kardeşliği</span>
+                <div>Aynı inancı paylaşan müminlerin, soy bağı gözetilmeksizin iman ortaklığı üzerinden kurdukları manevi ve kutsal bağdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İsâr</span>
+                <div>Kendisi ihtiyaç içinde olsa bile din kardeşinin ihtiyacını kendi ihtiyacına tercih etme yüksek fedakarlığıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İtidal (Ölçülülük)</span>
+                <div>Sevgi, öfke ve dostluk dâhil tüm insani ilişkilerde aşırılıktan uzak durup <mark>denge</mark>yi muhafaza etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Gıybet</span>
+                <div>Bir din kardeşinin arkasından, duyduğunda hoşlanmayacağı doğru olan şeyleri konuşarak onu küçük düşürmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Haset</span>
+                <div>Başkasında bulunan maddi veya manevi bir nimetin onun elinden çıkmasını ve yok olmasını isteme kıskançlığıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Teavün</span>
+                <div>Müslümanların iyilik, hayır ve takva hususunda birbiriyle <mark>yardımlaşma</mark>sı ve dayanışma içinde olmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tecessüs</span>
+                <div>İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Muâhât</span>
+                <div>Hz. Peygamber&#39;in Medine&#39;ye hicret sonrasında Mekkeli Muhacirler ile Medineli Ensar arasında kurduğu <mark>tarihi kardeşlik</mark> bağıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 1. İslam&#39;da Kardeşliğin Mahiyeti ve Önemi</div>
+        <p class="sec-sub">İman bağıyla kurulan en köklü insani birliktelik</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>İman İle Kardeşlik Bağı:</strong> İslam dini, inananları birbirine mümin olmaları hasebiyle <mark>kardeş</mark> ilan etmiştir. Bu <mark>kardeş</mark>lik irki ve coğrafi sınırları aşan manevi bir bağdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Bir Bütünün Parçası Olmak:</strong> Sevgili Peygamberimiz müminleri bir <mark>beden organları</mark>na benzetmiştir; organlardan biri rahatsız olduğunda bütün vücut nasıl acı duyarsa müminler de bir kardeşinin derdiyle öyle dertlenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Ensar ve Muhacir Kardeşliği Örneği:</strong> Tarihteki en somut kardeşlik örneği <mark>Muâhât</mark> olayıdır. Medineli Müslümanlar (<mark>Ensar</mark>), Mekke&#39;den göç eden kardeşleriyle (<mark>Muhacir</mark>) evlerini ve mallarını karşılıksız paylaşmışlardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Karşılıksız Sevgi ve Rıza:</strong> Mümin bir kardeşini sırf <mark>Allah rızası</mark> için sevmek, <mark>imanın tadı</mark>na varmanın ve toplumsal huzuru tesis etmenin temel şartıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. Kardeşlik İlişkilerinde Denge ve Ölçü</div>
+        <p class="sec-sub">Sevgi ve kırgınlıklarda itidal ilkelerine uymak</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Sevgide Ölçülü Olmak:</strong> Peygamber Efendimiz, dostumuzu severken aşırıya kaçmamamızı tavsiye etmiştir; zira günün birinde o kişinin durumunun değişebileceği unutulmamalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Öfke ve Kırgınlıkta Ölçü:</strong> Bir Müslüman bir kardeşine darıldığında da düşmanlıkta ileri gitmemeli, <mark>adalet</mark>i ve nezaketi elden bırakmamalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Küs Kalma Süresi:</strong> İslam&#39;da bir Müslümanın din kardeşine <mark>üç gün</mark>den fazla küs kalması helal kılınmamıştır. İlk <mark>selam</mark>ı veren taraf daha hayırlı kabul edilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Özel Hayata Saygı ve Mahremiyet:</strong> Kardeşlik yakınlığı, başkasının özel hayatını ihlal etme hakkı vermez. İlişkilerde <mark>saygı</mark>, sınır ve <mark>mahremiyet</mark> korunmalıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 3. Kardeşlik Bağlarını Güçlendiren Tutumlar</div>
+        <p class="sec-sub">Toplumsal dayanışmayı artıran ahlaki davranışlar</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Selamlaşmak ve Tebessüm Etmek:</strong> Müslümanlar arasında <mark>selam</mark>ı yaymak sevgiyi artırır. Din kardeşine <mark>tebessüm</mark> etmek dahi sadaka sayılmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İsâr (Fedakarlık) Göstermek:</strong> Kendi ihtiyacı varken kardeşinin ihtiyacını öne almak samimi kardeşliğin en üstün göstergesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Kusurları Örtmek:</strong> Din kardeşinin hatasını topluma ifşa etmek yerine yalnızken nazikçe uyarmak ve ayıpları örtmek esastır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Dua ve Yardımlaşma:</strong> Kardeşinin gıyabında (arkasından) yapılan samimi dua reddolunmaz. Zor gününde maddi ve manevi destek olmak kardeşlik borcudur.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 4. Kardeşlik Bağlarını Zedeleyen Davranışlar</div>
+        <p class="sec-sub">Kaçınılması gereken olumsuz tutum ve yasaklar</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Gıybet ve Dedikodu:</strong> Kardeşinin arkasından hoşa gitmeyecek doğruları konuşmak ayette ölmüş kardeşinin etini yemeye benzetilerek kesinlikle <mark>yasak</mark>lanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Haset ve Kıskançlık:</strong> Başkasındaki nimetin yok olmasını istemek ateşin odunu yakıp tükettiği gibi insanın iyiliklerini tüketir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Tecessüs ve Gizli Halleri Araştırmak:</strong> İnsanların <mark>mahrem</mark> alanlarını merak etmek, gizli kusurlarını araştırmak dinen haram kılınmış çirkin bir huydur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Kötü Zanda Bulunmak (Sû-i Zan):</strong> Net bilgiye dayanmadan kardeşleri hakkında olumsuz yargılarda bulunmak <mark>güven</mark> duygusunu sarsar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Kardeşliği Güçlendiren ve Zedeleyen Davranışlar Tablosu</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Kardeşliği Güçlendiren Davranışlar (İslam&#39;ın Emrettiği)</th><th>Kardeşliği Zedeleyen Davranışlar (İslam&#39;ın Yasakladığı)</th></tr></thead>
+              <tbody><tr><td>Selamlaşmak, tebessüm etmek ve hal hatır sormak</td><td>Küs durmak, selamı kesmek ve yüz çevirmek</td></tr><tr><td>İsâr gösterip kardeşini kendine tercih etmek</td><td>Haset edip kardeşinin başarısını kıskanmak</td></tr><tr><td>Kardeşinin ayıbını ve kusurunu gizlice örtmek</td><td>Gıybet etmek ve tecessüsle gizli kusur aramak</td></tr><tr><td>Hüsn-i zan (iyi niyetli düşünce) beslemek</td><td>Sû-i zan (olumsuz ön yargı) beslemek</td></tr><tr><td>Sevgide ve kızgınlıkta dengeli (itidalli) olmak</td><td>Aşırı sevgi veya aşırı nefretle dengesiz davranmak</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Sevgide ve Öfkede İtidal İlkeleri:</strong> Sevgide aşırıya kaçmak dostun yanlışlarını görmeyi engelleyebilir; öfkede aşırıya kaçmak ise haksızlığa yol açabilir. Hadis-i şerifte her iki durumda da denge emredilmiştir.</div><div class="trap-card"><strong>Gıybet ile İftira Arasındaki Ayrım:</strong> Bir kimsenin arkasından konuşulan şey doğru ise gıybet, yalan ve uydurma ise iftira olur. İkisi de büyük günahtır.</div><div class="trap-card"><strong>Haset ile Gıpta (İmrenme) Farkı:</strong> Haset başkasındaki nimetin yok olmasını istemektir ve haramdır. Gıpta ise başkasındaki iyiliğe kıskanmadan imrenip benzerine sahip olmayı istemektir ve caizdir.</div><div class="trap-card"><strong>Dargınlık Süresindeki Sınır:</strong> Müslümanlar arasındaki kırgınlıklarda nefsi öfkeye yenik düşüp 3 günden fazla küs kalmak dinen yasaklanmıştır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Müslüman, Müslümanın kardeşidir; ona zulmetmez, onu tehlikede yalnız bırakmaz.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER","title":"2. Kardeşlikte Ölçümüz","subtitle":"İslam'da Kardeşlik Hukuku, İlişkilerde Ölçülü Olmak ve Ahlaki Sorumluluklarımız","mottoOrQuote":{"label":"Ayet-i Kerime","text":"Müminler ancak kardeştirler. Öyleyse kardeşlerinizin arasını düzeltin ve Allah'a karşı gelmekten sakının ki size merhamet edilsin.","source":"Hucurât suresi, 10. ayet"}},"concepts":[{"term":"Din Kardeşliği","definition":"Aynı inancı paylaşan müminlerin, soy bağı gözetilmeksizin iman ortaklığı üzerinden kurdukları manevi ve kutsal bağdır.","highlightKeyword":"iman bağı","color":"emerald"},{"term":"İsâr","definition":"Kendisi ihtiyaç içinde olsa bile din kardeşinin ihtiyacını kendi ihtiyacına tercih etme yüksek fedakarlığıdır.","highlightKeyword":"fedakarlık","color":"amber"},{"term":"İtidal (Ölçülülük)","definition":"Sevgi, öfke ve dostluk dâhil tüm insani ilişkilerde aşırılıktan uzak durup dengeyi muhafaza etmektir.","highlightKeyword":"denge","color":"sky"},{"term":"Gıybet","definition":"Bir din kardeşinin arkasından, duyduğunda hoşlanmayacağı doğru olan şeyleri konuşarak onu küçük düşürmektir.","highlightKeyword":"arkadan konuşma","color":"rose"},{"term":"Haset","definition":"Başkasında bulunan maddi veya manevi bir nimetin onun elinden çıkmasını ve yok olmasını isteme kıskançlığıdır.","highlightKeyword":"kıskançlık","color":"rose"},{"term":"Teavün","definition":"Müslümanların iyilik, hayır ve takva hususunda birbiriyle yardımlaşması ve dayanışma içinde olmasıdır.","highlightKeyword":"yardımlaşma","color":"emerald"},{"term":"Tecessüs","definition":"İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır.","highlightKeyword":"kusur arama","color":"amber"},{"term":"Muâhât","definition":"Hz. Peygamber'in Medine'ye hicret sonrasında Mekkeli Muhacirler ile Medineli Ensar arasında kurduğu tarihi kardeşlik bağıdır.","highlightKeyword":"tarihi kardeşlik","color":"emerald"}],"sections":[{"title":"1. İslam'da Kardeşliğin Mahiyeti ve Önemi","subtitle":"İman bağıyla kurulan en köklü insani birliktelik","themeColor":"emerald","items":[{"label":"İman İle Kardeşlik Bağı","text":"İslam dini, inananları birbirine mümin olmaları hasebiyle kardeş ilan etmiştir. Bu kardeşlik irki ve coğrafi sınırları aşan manevi bir bağdır.","highlightWords":["iman","kardeş"]},{"label":"Bir Bütünün Parçası Olmak","text":"Sevgili Peygamberimiz müminleri bir beden organlarına benzetmiştir; organlardan biri rahatsız olduğunda bütün vücut nasıl acı duyarsa müminler de bir kardeşinin derdiyle öyle dertlenir.","highlightWords":["beden organları","dertlenmek"]},{"label":"Ensar ve Muhacir Kardeşliği Örneği","text":"Tarihteki en somut kardeşlik örneği Muâhât olayıdır. Medineli Müslümanlar (Ensar), Mekke'den göç eden kardeşleriyle (Muhacir) evlerini ve mallarını karşılıksız paylaşmışlardır.","highlightWords":["Ensar","Muhacir","Muâhât"]},{"label":"Karşılıksız Sevgi ve Rıza","text":"Mümin bir kardeşini sırf Allah rızası için sevmek, imanın tadına varmanın ve toplumsal huzuru tesis etmenin temel şartıdır.","highlightWords":["Allah rızası","imanın tadı"]}]},{"title":"2. Kardeşlik İlişkilerinde Denge ve Ölçü","subtitle":"Sevgi ve kırgınlıklarda itidal ilkelerine uymak","themeColor":"sky","items":[{"label":"Sevgide Ölçülü Olmak","text":"Peygamber Efendimiz, dostumuzu severken aşırıya kaçmamamızı tavsiye etmiştir; zira günün birinde o kişinin durumunun değişebileceği unutulmamalıdır.","highlightWords":["sevgide ölçü","itidal"]},{"label":"Öfke ve Kırgınlıkta Ölçü","text":"Bir Müslüman bir kardeşine darıldığında da düşmanlıkta ileri gitmemeli, adaleti ve nezaketi elden bırakmamalıdır.","highlightWords":["öfke","adalet"]},{"label":"Küs Kalma Süresi","text":"İslam'da bir Müslümanın din kardeşine üç günden fazla küs kalması helal kılınmamıştır. İlk selamı veren taraf daha hayırlı kabul edilmiştir.","highlightWords":["üç gün","selam"]},{"label":"Özel Hayata Saygı ve Mahremiyet","text":"Kardeşlik yakınlığı, başkasının özel hayatını ihlal etme hakkı vermez. İlişkilerde saygı, sınır ve mahremiyet korunmalıdır.","highlightWords":["mahremiyet","saygı"]}]},{"title":"3. Kardeşlik Bağlarını Güçlendiren Tutumlar","subtitle":"Toplumsal dayanışmayı artıran ahlaki davranışlar","themeColor":"indigo","items":[{"label":"Selamlaşmak ve Tebessüm Etmek","text":"Müslümanlar arasında selamı yaymak sevgiyi artırır. Din kardeşine tebessüm etmek dahi sadaka sayılmıştır.","highlightWords":["selam","tebessüm"]},{"label":"İsâr (Fedakarlık) Göstermek","text":"Kendi ihtiyacı varken kardeşinin ihtiyacını öne almak samimi kardeşliğin en üstün göstergesidir.","highlightWords":["isâr","fedakarlık"]},{"label":"Kusurları Örtmek","text":"Din kardeşinin hatasını topluma ifşa etmek yerine yalnızken nazikçe uyarmak ve ayıpları örtmek esastır.","highlightWords":["kusur örtmek","nasihat"]},{"label":"Dua ve Yardımlaşma","text":"Kardeşinin gıyabında (arkasından) yapılan samimi dua reddolunmaz. Zor gününde maddi ve manevi destek olmak kardeşlik borcudur.","highlightWords":["gıyabında dua","yardımlaşma"]}]},{"title":"4. Kardeşlik Bağlarını Zedeleyen Davranışlar","subtitle":"Kaçınılması gereken olumsuz tutum ve yasaklar","themeColor":"rose","items":[{"label":"Gıybet ve Dedikodu","text":"Kardeşinin arkasından hoşa gitmeyecek doğruları konuşmak ayette ölmüş kardeşinin etini yemeye benzetilerek kesinlikle yasaklanmıştır.","highlightWords":["gıybet","yasak"]},{"label":"Haset ve Kıskançlık","text":"Başkasındaki nimetin yok olmasını istemek ateşin odunu yakıp tükettiği gibi insanın iyiliklerini tüketir.","highlightWords":["haset","iyilikleri tüketir"]},{"label":"Tecessüs ve Gizli Halleri Araştırmak","text":"İnsanların mahrem alanlarını merak etmek, gizli kusurlarını araştırmak dinen haram kılınmış çirkin bir huydur.","highlightWords":["tecessüs","mahrem"]},{"label":"Kötü Zanda Bulunmak (Sû-i Zan)","text":"Net bilgiye dayanmadan kardeşleri hakkında olumsuz yargılarda bulunmak güven duygusunu sarsar.","highlightWords":["sû-i zan","güven"]}]}],"comparisonTable":{"title":"Kardeşliği Güçlendiren ve Zedeleyen Davranışlar Tablosu","headers":["Kardeşliği Güçlendiren Davranışlar (İslam'ın Emrettiği)","Kardeşliği Zedeleyen Davranışlar (İslam'ın Yasakladığı)"],"rows":[["Selamlaşmak, tebessüm etmek ve hal hatır sormak","Küs durmak, selamı kesmek ve yüz çevirmek"],["İsâr gösterip kardeşini kendine tercih etmek","Haset edip kardeşinin başarısını kıskanmak"],["Kardeşinin ayıbını ve kusurunu gizlice örtmek","Gıybet etmek ve tecessüsle gizli kusur aramak"],["Hüsn-i zan (iyi niyetli düşünce) beslemek","Sû-i zan (olumsuz ön yargı) beslemek"],["Sevgide ve kızgınlıkta dengeli (itidalli) olmak","Aşırı sevgi veya aşırı nefretle dengesiz davranmak"]]},"criticalPoints":[{"title":"Sevgide ve Öfkede İtidal İlkeleri","description":"Sevgide aşırıya kaçmak dostun yanlışlarını görmeyi engelleyebilir; öfkede aşırıya kaçmak ise haksızlığa yol açabilir. Hadis-i şerifte her iki durumda da denge emredilmiştir."},{"title":"Gıybet ile İftira Arasındaki Ayrım","description":"Bir kimsenin arkasından konuşulan şey doğru ise gıybet, yalan ve uydurma ise iftira olur. İkisi de büyük günahtır."},{"title":"Haset ile Gıpta (İmrenme) Farkı","description":"Haset başkasındaki nimetin yok olmasını istemektir ve haramdır. Gıpta ise başkasındaki iyiliğe kıskanmadan imrenip benzerine sahip olmayı istemektir ve caizdir."},{"title":"Dargınlık Süresindeki Sınır","description":"Müslümanlar arasındaki kırgınlıklarda nefsi öfkeye yenik düşüp 3 günden fazla küs kalmak dinen yasaklanmıştır."}],"notebookNotes":[{"groupTitle":"Kardeşlik Hukukunun Temelleri","points":["İslam'da kardeşliğin temeli ırk veya kan bağı değil, ortak iman bağıdır.","Müminler bir beden gibidir; bir organ rahatsız olsa hepsi etkilenir.","Mekkeli Muhacirler ile Medineli Ensar arasındaki Muâhât en güzel kardeşlik örneğidir."]},{"groupTitle":"İlişkilerde Ölçü ve Denge","points":["Sevgide ve kırgınlıkta aşırılıktan kaçınmalı, ölçülü (itidalli) olunmalıdır.","Din kardeşine üç günden fazla küs kalmak helal değildir.","Kardeşlik yakınlığı başkasının mahremiyetini ihlal etme hakkı vermez."]},{"groupTitle":"Ahlaki Görevlerimiz ve Yasaklar","points":["İsâr: Kardeşinin ihtiyacını kendi ihtiyacına tercih etme fedakarlığıdır.","Gıybet, haset, tecessüs ve sû-i zan kardeşlik bağlarını yok eder.","Selamlaşmak, kusurları örtmek ve hüsn-i zan beslemek kardeşliği güçlendirir."]}],"footerQuote":"Müslüman, Müslümanın kardeşidir; ona zulmetmez, onu tehlikede yalnız bırakmaz."}</script>
+</body>
+</html>

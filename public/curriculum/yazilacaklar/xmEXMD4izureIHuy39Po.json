@@ -1,0 +1,91 @@
+{
+  "notes": [
+    "1. Yahudilik, Allah'ın Hz. Musa aracılığıyla İsrailoğulları'na gönderdiği ilahi bir dindir.",
+    "2. Yahudilikte inanç esasları, 13. yüzyılda İbni Meymun tarafından belirlenmiştir.",
+    "3. Yahudiliğin kutsal metinleri yazılı olan Tanah ve sözlü olan Talmud'dan oluşur.",
+    "4. Yahudi ahlakı, tek Tanrı inancına dayalı tanrısal ve toplumsal boyutlardan oluşur.",
+    "5. Yahudilikte ibadetler bireysel veya cemaatle, sinagog adı verilen mabetlerde yapılır.",
+    "6. Şabat günü, Yahudilikte haftalık dinlenme ve ibadet zamanı olarak kabul edilir.",
+    "7. Yahudilik, hem bir din hem de bir millete mensubiyeti ifade eden bir kimliktir."
+  ],
+  "concepts": [
+    "Yahudilik",
+    "Tevrat",
+    "Talmud",
+    "Tanah",
+    "Haham",
+    "Sinagog",
+    "Şabat",
+    "Menora",
+    "Kipa",
+    "Tallit",
+    "İsrailoğulları",
+    "Batı Duvarı",
+    "On Emir"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Yahudilik",
+      "definition": "Allah'ın Hz. Musa aracılığıyla gönderdiği, dinî kimliğin yanı sıra soy mensubiyetini de esas alan, günümüzde İsrail ve ABD başta olmak üzere çeşitli ülkelerde mensubu bulunan ilahî kaynaklı din."
+    },
+    {
+      "concept": "Tevrat",
+      "definition": "Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanılan, dinin temel esaslarını ve kanunlarını içeren kutsal metinlerin en önemli bölümü."
+    },
+    {
+      "concept": "Tanah",
+      "definition": "Üç ana bölüm ve yirmi dört kitaptan oluşan yazılı kutsal metinler külliyatı."
+    },
+    {
+      "concept": "Talmud",
+      "definition": "Yazılı kutsal metinlerin din bilginleri tarafından yapılan yorum ve açıklamalarından oluşan sözlü gelenek külliyatı."
+    },
+    {
+      "concept": "Şabat",
+      "definition": "Cuma ikindiden sonra başlayıp cumartesi akşamına kadar devam eden, çalışmanın yasak olduğu haftalık kutsal dinlenme ve ibadet zamanı."
+    },
+    {
+      "concept": "Sinagog",
+      "definition": "Mensuplarının toplanarak ibadet ettikleri, dualar okuyup dinî eğitim aldıkları kutsal mekân."
+    },
+    {
+      "concept": "Haham",
+      "definition": "İbadetleri sevk ve idare eden, dinî hükümleri açıklayan ve cemaate rehberlik eden din görevlisi."
+    },
+    {
+      "concept": "Batı Duvarı",
+      "definition": "Tarihî mabedden günümüze ulaşan tek kalıntı olan ve duaların edildiği kutsal mekân."
+    },
+    {
+      "concept": "Menora",
+      "definition": "İnancın başlıca sembollerinden biri olan yedi kollu şamdan."
+    },
+    {
+      "concept": "Kipa",
+      "definition": "Erkeklerin ibadet esnasında veya günlük yaşamda başlarına taktıkları takke benzeri küçük başlık."
+    },
+    {
+      "concept": "Tallit",
+      "definition": "Sabah ritüellerinde erkeklerin omuzlarına örttükleri mavi şeritli beyaz renkli dua şalı."
+    },
+    {
+      "concept": "İsrailoğulları",
+      "definition": "Hz. Yakup'un soyundan gelen, tarihsel süreçte Mısır esaretinden kurtarılıp Kenan diyarına yerleştirilen ve dinî kimliği bir soy bağı ile sürdüren topluluk."
+    },
+    {
+      "concept": "On Emir",
+      "definition": "Kutsal kitapta yer alan; tek Tanrı'ya iman, anne babaya hürmet, hırsızlık ve cinayet yasağı gibi temel dinî ve ahlaki ilkeleri içeren buyruklar."
+    }
+  ],
+  "activitySentences": [
+    "Yahudilik Hz. Musa ile başlamıştır.",
+    "Sinagog Yahudilerin ibadet ettiği yerdir.",
+    "Şabat haftalık kutsal dinlenme günüdür.",
+    "Tevrat Yahudiliğin en önemli kitabıdır.",
+    "Hahamlar Yahudi din görevlileri olurlar.",
+    "Kipa erkeklerin taktığı küçük başlıktır.",
+    "Menora yedi kollu bir şamdandır.",
+    "On Emir kutsal ahlaki kurallardır."
+  ],
+  "updatedAt": "2026-12-12T17:04:49.422Z"
+}

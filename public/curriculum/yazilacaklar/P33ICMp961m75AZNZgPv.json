@@ -1,0 +1,102 @@
+{
+  "notes": [
+    "1. Hinduizm, belirli bir kurucusu olmayan, uzun bir sürede farklı inançların karışımıyla oluşan çok tanrılı bir dindir.",
+    "2. Hindular kendi dinleri için ezeli yasa anlamına gelen 'Sanatana Dharma' ifadesini kullanırlar.",
+    "3. Hinduizm'de Brahma yaratıcı, Vişnu koruyucu, Şiva ise yok edici olarak inanılan üç temel tanrıdır.",
+    "4. Toplumun doğumla belirlenen sınıflara ayrıldığı Kast sistemi, Hinduizm'in en belirgin özelliklerinden biridir.",
+    "5. Ruhun tekrar bedenlenerek dünyaya gelmesi inancına reenkarnasyon veya samsara denir.",
+    "6. Kişinin dünyadaki eylemlerinin gelecekteki yaşamını belirlemesi inancına karma adı verilir.",
+    "7. Vedalar Hinduizm'in en eski ve ilham edilen kutsal metinleri arasında yer alır.",
+    "8. Yoga, zihinsel ve bedensel bağlardan kurtulup ebedi kurtuluşa ulaşmak için yapılan önemli bir ritüeldir."
+  ],
+  "concepts": [
+    "Hinduizm",
+    "Sanatana Dharma",
+    "Brahma",
+    "Vişnu",
+    "Şiva",
+    "Kast Sistemi",
+    "Reenkarnasyon",
+    "Samsara",
+    "Karma",
+    "Vedalar",
+    "Yoga",
+    "Divali",
+    "Holi",
+    "Mandir",
+    "Ganj Nehri"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Sanatana Dharma",
+      "definition": "Ezeli yasa anlamına gelen ve mensuplarının kendi inançları için kullanmayı tercih ettiği ifade."
+    },
+    {
+      "concept": "Brahma",
+      "definition": "Çok tanrılı inanç sisteminde yaratıcı niteliğe sahip olan tanrı."
+    },
+    {
+      "concept": "Vişnu",
+      "definition": "Çok tanrılı inanç sisteminde koruyucu niteliğe sahip olan tanrı."
+    },
+    {
+      "concept": "Şiva",
+      "definition": "Çok tanrılı inanç sisteminde yok edici niteliğe sahip olan tanrı."
+    },
+    {
+      "concept": "Kast Sistemi",
+      "definition": "Toplumun doğumla belirlenen, sınıflar arası geçişe izin vermeyen katı tabakalara ayrıldığı sosyal yapı."
+    },
+    {
+      "concept": "Reenkarnasyon",
+      "definition": "Ruhun ölümden sonra başka bir bedenle dünyaya tekrar tekrar gelme süreci."
+    },
+    {
+      "concept": "Karma",
+      "definition": "Kişinin veya canlının düşünce, söz veya eylem olarak bu dünyada yaptıklarının gelecekteki yaşamını belirlemesi kuralı."
+    },
+    {
+      "concept": "Vedalar",
+      "definition": "Rahiplere ilham edilen ve en eski kutsal metinler olarak kabul edilen yazıtlar."
+    },
+    {
+      "concept": "Yoga",
+      "definition": "Her türlü çile ve meditasyon usullerini içeren, bedeni ve zihni kontrol etme tekniği."
+    },
+    {
+      "concept": "Mandir",
+      "definition": "Tapınaklara verilen isim."
+    },
+    {
+      "concept": "Hinduizm",
+      "definition": "Tarihin belli bir döneminde tek bir kurucu tarafından ortaya konulmayan, çok uzun bir tarihî süreç içerisinde farklı inanç ve kültürlerin birleşmesiyle oluşan ve ezeli yasa olarak kabul edilen Asya kökenli bir din."
+    },
+    {
+      "concept": "Samsara",
+      "definition": "İnsanoğlunun ve diğer tüm canlı varlıkların doğum, ölüm ve yeniden doğum şeklinde aralıksız devam eden döngüsü, ruh göçü süreci."
+    },
+    {
+      "concept": "Divali",
+      "definition": "Ekim ve kasım aylarında kutlanan, ışık bayramı olarak bilinen önemli festival."
+    },
+    {
+      "concept": "Holi",
+      "definition": "Şubat ayında kutlanan, bahar bayramı olarak bilinen geleneksel kutlama."
+    },
+    {
+      "concept": "Ganj Nehri",
+      "definition": "Suları içerisinde yıkanmanın insanı günahlardan arındırdığına inanılan kutsal su kaynağı."
+    }
+  ],
+  "activitySentences": [
+    "Hinduizm tarihte tek bir dönemde ortaya çıkmamıştır.",
+    "Hindular dinleri için Sanatana Dharma ifadesini kullanır.",
+    "Brahma yaratıcı tanrı olarak kabul edilir.",
+    "Kast sisteminde sınıflar arası geçiş yoktur.",
+    "Reenkarnasyon ruh göçü anlamına gelmektedir.",
+    "Karma inancı kişinin eylemlerinin sonucunu belirler.",
+    "Vedalar en eski kutsal metinler arasındadır.",
+    "Yoga zihni ve bedeni kontrol etme tekniğidir."
+  ],
+  "updatedAt": "2026-12-12T17:08:45.741Z"
+}

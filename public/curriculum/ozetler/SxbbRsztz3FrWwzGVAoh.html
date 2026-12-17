@@ -1,1614 +1,195 @@
 <!DOCTYPE html>
-<html lang="tr" class="scroll-smooth">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>5. Sınıf Kur'an-ı Kerim 1. Ünite Genel Tekrar ve Kavram Haritası</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style id="smartboardLiveStyles">
-
-    :root {
-      --paper-bg: #ffffff;
-      --page-bg: #f8fafc;
-      --text-dark: #1e293b;
-      --text-muted: #64748b;
-      
-      --c-yellow-bg: #fefce8;
-      --c-yellow-border: #eab308;
-      --c-yellow-badge: #fde047;
-      
-      --c-pink-bg: #fdf2f8;
-      --c-pink-border: #ec4899;
-      --c-pink-badge: #f472b6;
-      
-      --c-cyan-bg: #f0f9ff;
-      --c-cyan-border: #0284c7;
-      --c-cyan-badge: #38bdf8;
-      
-      --c-green-bg: #f0fdf4;
-      --c-green-border: #16a34a;
-      --c-green-badge: #4ade80;
-      
-      --c-orange-bg: #fff7ed;
-      --c-orange-border: #ea580c;
-      --c-orange-badge: #fb923c;
-      
-      --c-purple-bg: #faf5ff;
-      --c-purple-border: #9333ea;
-      --c-purple-badge: #c084fc;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Kur&#39;an-ı Kerim&#39;i Tanıyorum (Ünite Özeti) — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: var(--paper-bg, #ffffff);
-      color: var(--text-dark);
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: stretch;
-      min-height: 100vh;
-      line-height: 1.45;
-      width: 100%;
-      box-sizing: border-box;
-      overflow-x: hidden;
-    }
-
-    /* Print / Export Bar */
-    .toolbar {
-      width: 100%;
-      max-width: 100%;
-      display: flex;
-      justify-content: flex-end;
-      align-items: center;
-      gap: 12px;
-      padding: 8px 24px;
-      background: #f8fafc;
-      border-bottom: 1px solid #e2e8f0;
-      box-sizing: border-box;
-      margin-bottom: 0;
-    }
-
-    .toolbar-info {
-      font-size: 16px;
-      font-weight: bold;
-      color: #0369a1;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-family: 'Patrick Hand', cursive;
-    }
-
-    .btn {
-      background: #ffffff;
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
       color: #1e293b;
-      border: 2px solid #cbd5e1;
-      padding: 6px 14px;
-      border-radius: 10px;
-      font-family: 'Patrick Hand', cursive !important;
-      font-size: 15px;
-      cursor: pointer;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-      transition: all 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
     }
-    .btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #0284c7;
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
     }
-
-    /* Not Kağıdı (Notebook Sheet Canvas): Sağa sola tam yaslı (Full-Width Edge-to-Edge) */
-    .notebook-sheet, .fasikul-page {
-      width: 100% !important;
-      max-width: 100% !important;
-      background: var(--paper-bg);
-      border: none !important;
-      box-shadow: none !important;
-      border-radius: 0 !important;
-      padding: 24px 32px 48px 32px !important;
-      position: relative;
-      margin: 0 !important;
-      box-sizing: border-box !important;
-    }
-
-    /* ══ MARKA ALANI (DinDersi Atölyesi) ══ */
     .sheet-brand-bar {
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       border-bottom: 1.5px dashed #cbd5e1;
       padding-bottom: 10px;
       margin-bottom: 16px;
-      font-family: 'Patrick Hand', cursive, sans-serif;
-    }
-    .brand-pill {
-      background: #f0f9ff;
-      color: #0369a1;
-      font-weight: bold;
-      font-size: 16px;
-      padding: 4px 14px;
-      border-radius: 14px;
-      border: 2px solid #0284c7;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      box-shadow: 2px 2px 0 #0284c7;
-      letter-spacing: 0.3px;
-    }
-    .brand-pill strong {
-      color: #0284c7;
-      font-size: 17.5px;
-      font-weight: 800;
-    }
-    .brand-motto {
-      font-size: 14px;
-      color: #64748b;
-      font-style: italic;
-      font-weight: 600;
-    }
-
-    @media (max-width: 640px) {
-      .sheet-brand-bar {
-        flex-direction: column;
-        gap: 6px;
-        align-items: center;
-        text-align: center;
-      }
-    }
-
-    /* Başlık Bölümü (Header) - Kesinlikle Tam Ortalanmış & Dengeli 3 Kolonlu Grid */
-    .header, .fasikul-header {
-      display: grid !important;
-      grid-template-columns: minmax(140px, 200px) 1fr minmax(140px, 200px) !important;
-      align-items: center !important;
-      justify-content: center !important;
-      border-bottom: 2.5px dashed #94a3b8;
-      padding-bottom: 20px;
-      margin-bottom: 22px;
-      position: relative;
-      gap: 16px;
-      width: 100%;
-    }
-
-    /* Sol Sınıf/Ders Rozeti */
-    .badge-grade {
-      grid-column: 1 !important;
-      justify-self: start !important;
-      background: #fde047;
-      color: #1e293b;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 6px 14px;
-      border: 2.5px solid #1e293b;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      transform: rotate(-2.5deg);
-      display: inline-block;
-      box-shadow: 3px 3px 0 #1e293b;
-      text-align: center;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      line-height: 1.25;
-      word-break: normal;
-      white-space: normal;
-    }
-
-    /* Orta Başlık Alanı - SAYFANIN TAM MERKEZİNE MATEMATİKSEL OLARAK HİZALANIR */
-    .title-area {
-      grid-column: 2 !important;
-      justify-self: center !important;
-      text-align: center !important;
-      padding: 0 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      max-width: 580px;
-    }
-
-    /* Ana Başlık Kapsülü */
-    .title-banner, .unit-banner {
-      font-family: 'Caveat', cursive;
-      font-size: 32px;
-      font-weight: 700;
-      color: #0f172a;
-      border: 2.5px solid #0284c7;
-      background: #e0f2fe;
-      display: inline-block;
-      padding: 5px 24px;
-      border-radius: 14px;
-      box-shadow: 3px 3px 0 #0284c7;
-      line-height: 1.25;
-      text-align: center;
-      max-width: 100%;
-      word-break: keep-all;
-    }
-
-    /* Alt Başlık Kapsülü */
-    .subtitle-banner {
-      margin-top: 8px;
-      background: #f472b6;
-      color: #fff;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 3px 18px;
-      border-radius: 20px;
-      display: inline-block;
-      box-shadow: 2px 2px 0 #be185d;
-      transform: rotate(0.8deg);
-      text-align: center;
-      max-width: 100%;
-    }
-
-    /* Sağ Taraf: Altın Kural / Önemli İpucu Kutucuğu */
-    .quote-box {
-      grid-column: 3 !important;
-      justify-self: end !important;
-      text-align: right !important;
-      font-size: 14.5px;
-      color: #475569;
-      line-height: 1.35;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      background: #f8fafc;
-      padding: 8px 12px;
-      border: 1.5px dashed #94a3b8;
-      border-radius: 10px;
-    }
-    .quote-box strong {
-      color: #0369a1;
-      display: block;
-      font-size: 15px;
-    }
-
-    @media (max-width: 768px) {
-      .header, .fasikul-header {
-        grid-template-columns: 1fr !important;
-        justify-items: center !important;
-        text-align: center !important;
-        gap: 14px !important;
-      }
-      .badge-grade, .title-area, .quote-box {
-        grid-column: 1 !important;
-        justify-self: center !important;
-        text-align: center !important;
-        max-width: 100% !important;
-      }
-    }
-
-    /* ══ KUTUCUKLAR (Sarı, Mavi, Pembe, Yeşil) ══ */
-    .box, .card-box {
-      border: 2.5px solid;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      padding: 18px 22px;
-      margin-bottom: 20px;
-      position: relative;
-    }
-
-    .box-yellow, .card-yellow { 
-      background: var(--c-yellow-bg); 
-      border-color: var(--c-yellow-border); 
-      box-shadow: 3px 3px 0 var(--c-yellow-border); 
-    }
-    .box-pink, .card-pink { 
-      background: var(--c-pink-bg); 
-      border-color: var(--c-pink-border); 
-      box-shadow: 3px 3px 0 var(--c-pink-border); 
-    }
-    .box-cyan, .box-blue, .card-blue { 
-      background: var(--c-cyan-bg); 
-      border-color: var(--c-cyan-border); 
-      box-shadow: 3px 3px 0 var(--c-cyan-border); 
-    }
-    .box-green, .card-green { 
-      background: var(--c-green-bg); 
-      border-color: var(--c-green-border); 
-      box-shadow: 3px 3px 0 var(--c-green-border); 
-    }
-    .box-orange, .card-orange { 
-      background: var(--c-orange-bg); 
-      border-color: var(--c-orange-border); 
-      box-shadow: 3px 3px 0 var(--c-orange-border); 
-    }
-    .box-purple, .card-purple { 
-      background: var(--c-purple-bg); 
-      border-color: var(--c-purple-border); 
-      box-shadow: 3px 3px 0 var(--c-purple-border); 
-    }
-
-    .box-title, .card-title {
-      font-family: 'Caveat', cursive;
-      font-size: 26px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
       gap: 8px;
-      margin-bottom: 12px;
-      letter-spacing: 0.5px;
-    }
-
-    .box-yellow .box-title { color: #a16207; }
-    .box-pink .box-title { color: #be185d; }
-    .box-cyan .box-title { color: #0369a1; }
-    .box-green .box-title { color: #15803d; }
-    .box-orange .box-title { color: #c2410c; }
-    .box-purple .box-title { color: #7e22ce; }
-
-    /* Vurgu Etiketi */
-    .tag-exam, .tag-highlight {
-      background: #ef4444;
-      color: #fff;
-      font-size: 14px;
-      padding: 2px 10px;
-      border-radius: 12px;
-      font-family: 'Patrick Hand', cursive;
-      margin-left: 8px;
-      box-shadow: 1px 1px 0 #991b1b;
-      display: inline-block;
-    }
-
-    /* Sarı Fosforlu Vurgulama (<mark> ve .highlight) */
-    mark, .highlight, .hl-yellow {
-      background: #fef08a;
-      padding: 1px 6px;
-      border-radius: 4px;
-      font-weight: bold;
-      color: #854d0e;
-      display: inline;
-    }
-
-    /* ══ KAVRAMLAR KUTUSU: SİMETRİK 3x2 GRİD ══ */
-    .concepts-grid {
-      display: grid !important;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-      grid-auto-rows: minmax(min-content, max-content) !important;
-      grid-template-rows: auto !important;
-      gap: 14px !important;
-    }
-
-    @media (max-width: 820px) {
-      .concepts-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      }
-    }
-
-    @media (max-width: 540px) {
-      .concepts-grid {
-        grid-template-columns: 1fr !important;
-      }
-    }
-
-    .concept-card, .concept-item {
-      background: rgba(255, 255, 255, 0.7);
-      border: 1.5px solid #fde047;
-      border-radius: 12px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
-      box-shadow: 1px 2px 4px rgba(0,0,0,0.03);
-      height: auto !important;
-      min-height: fit-content !important;
-      box-sizing: border-box !important;
-    }
-
-    .concept-badge, .c-tag {
-      font-weight: bold;
-      padding: 2px 12px;
-      border-radius: 20px;
-      font-size: 15px;
-      white-space: nowrap;
-      border: 1.5px solid;
-      display: inline-block;
-      align-self: flex-start;
-      margin-bottom: 2px;
-    }
-
-    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
-    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
-    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
-    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
-    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
-    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
-
-    /* ══ İKİ SÜTUNLU DETAY ALANI (1 ile 2 yan yana, 3 ile 4 yan yana) ══ */
-    .columns-2, .grid-2 {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      grid-auto-flow: row !important;
-      columns: auto !important;
-      column-count: auto !important;
-      gap: 18px !important;
-      margin-bottom: 20px !important;
-    }
-
-    @media (max-width: 768px) {
-      .columns-2, .grid-2 { grid-template-columns: 1fr !important; }
-      .header, .fasikul-header { flex-direction: column; gap: 14px; text-align: center; }
-      .quote-box { text-align: center; }
-    }
-
-    .list-item {
-      font-size: 17.5px;
-      line-height: 1.4;
-      margin-bottom: 12px;
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
-      color: #334155;
-    }
-    .list-item strong { color: #0f172a; }
-    .list-item:last-child { margin-bottom: 0; }
-
-    .bullet-num {
-      width: 25px;
-      height: 25px;
-      min-width: 25px;
-      border-radius: 50%;
-      background: #0284c7;
-      color: #fff;
-      font-weight: bold;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      margin-top: 2px;
-      box-shadow: 1px 1px 0 rgba(0,0,0,0.2);
-    }
-    .bullet-num-pink { background: #ec4899; }
-    .bullet-num-green { background: #16a34a; }
-    .bullet-num-orange { background: #ea580c; }
-    .bullet-num-purple { background: #9333ea; }
-
-    /* ══ ALT KUTU (Yeşil Blok - En Çok Karıştırılanlar ve Kritik Noktalar) ══ */
-    .traps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
-    .trap-card {
-      background: rgba(255, 255, 255, 0.75);
-      border: 1.5px solid #86efac;
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
-    }
-    .trap-card strong {
-      color: #15803d;
-      display: block;
-      margin-bottom: 4px;
-      font-family: 'Caveat', cursive;
-      font-size: 20px;
-    }
-
-    /* Zaman Çizelgesi (Timeline) */
-    .timeline {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      position: relative;
-      padding-top: 18px;
-      margin-top: 8px;
-      overflow-x: auto;
-    }
-    .timeline::before {
-      content: "";
-      position: absolute;
-      top: 28px;
-      left: 10px;
-      right: 10px;
-      height: 3px;
-      background: repeating-linear-gradient(90deg, #ea580c, #ea580c 8px, transparent 8px, transparent 14px);
-      z-index: 1;
-    }
-    .timeline-node {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      position: relative;
-      z-index: 2;
-      width: 95px;
-      min-width: 80px;
-      padding: 0 4px;
-    }
-    .t-year {
-      background: #ea580c;
-      color: #fff;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 8px;
-      border-radius: 12px;
-      margin-bottom: 7px;
-      box-shadow: 1px 2px 0 rgba(0,0,0,0.15);
-      white-space: nowrap;
-    }
-    .t-dot {
-      width: 14px;
-      height: 14px;
-      background: #fff;
-      border: 3px solid #ea580c;
-      border-radius: 50%;
-      margin-bottom: 6px;
-      box-shadow: 0 0 0 2px #ffedd5;
-    }
-    .t-desc {
-      font-size: 13.5px;
-      line-height: 1.25;
-      color: #334155;
-    }
-
-    /* Footer */
-    .footer, .fasikul-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1.5px dashed #cbd5e1;
-      padding-top: 14px;
-      margin-top: 16px;
-      font-size: 16px;
-      color: #64748b;
-      gap: 12px;
-    }
-    .footer strong, .fasikul-footer strong { color: #0284c7; }
-
-    /* ══ AKILLI TAHTA ODAK VE BÖLÜM BÜYÜTME SİSTEMİ ══ */
-    .sb-focusable {
-      cursor: pointer !important;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
-      position: relative !important;
-    }
-    .sb-focusable:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1), 3px 3px 0 currentColor !important;
-    }
-
-    .sb-zoom-trigger-btn {
-      position: absolute !important;
-      top: 10px !important;
-      right: 12px !important;
-      z-index: 10 !important;
-      background: #ffffff !important;
-      color: #0284c7 !important;
-      border: 2px solid #0284c7 !important;
-      width: 34px !important;
-      height: 34px !important;
-      padding: 0 !important;
-      border-radius: 10px !important;
-      cursor: pointer !important;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1) !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      transition: all 0.2s ease !important;
-      pointer-events: auto !important;
-    }
-    .sb-zoom-trigger-btn:hover {
-      background: #0284c7 !important;
-      color: #ffffff !important;
-      transform: scale(1.1) !important;
-      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35) !important;
-    }
-    .sb-zoom-trigger-btn:active {
-      transform: scale(0.95) !important;
-    }
-
-    #smartboardFocusOverlay {
-      display: none;
-      position: fixed !important;
-      inset: 0 !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      width: 100vw !important;
-      height: 100vh !important;
-      max-width: 100vw !important;
-      max-height: 100vh !important;
-      z-index: 2147483647 !important;
-      background: rgba(15, 23, 42, 0.97) !important;
-      backdrop-filter: blur(16px) !important;
-      -webkit-backdrop-filter: blur(16px) !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      justify-content: flex-start !important;
-      padding: 10px 14px 14px 14px !important;
-      overflow: hidden !important;
-      box-sizing: border-box !important;
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      zoom: 1 !important;
-      transform: none !important;
-      margin: 0 !important;
-    }
-    #smartboardFocusOverlay.active {
-      display: flex !important;
-      pointer-events: auto !important;
-    }
-
-    .smartboard-toolbar {
-      width: 100% !important;
-      max-width: 100% !important;
-      background: #0f172a !important;
-      border: 2px solid #334155 !important;
-      border-radius: 16px !important;
-      padding: 8px 18px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 12px !important;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
-      color: #fff !important;
-      flex-wrap: wrap !important;
-      margin: 0 0 10px 0 !important;
-      flex-shrink: 0 !important;
-      box-sizing: border-box !important;
-    }
-
-    .sb-info {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .sb-brand-tag {
-      background: #0284c7;
-      color: #ffffff;
-      font-weight: bold;
-      font-size: 13.5px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1px solid #38bdf8;
-      letter-spacing: 0.3px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-    }
-    .sb-tag {
-      background: #fde047;
-      color: #1e293b;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1.5px solid #1e293b;
-    }
-    .sb-title {
-      font-size: 20px;
-      color: #38bdf8;
-      max-width: 420px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      font-family: 'Caveat', cursive;
-    }
-
-    .sb-controls {
-      display: flex;
-      align-items: center;
-      gap: 10px;
       flex-wrap: wrap;
     }
-    .sb-btn-group {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(255,255,255,0.06);
-      padding: 4px 8px;
-      border-radius: 12px;
-      border: 1px solid rgba(255,255,255,0.1);
-    }
-    .sb-label {
-      font-size: 14px;
-      color: #94a3b8;
-      margin-right: 4px;
-    }
-    .sb-zoom-badge {
-      font-size: 14px;
-      font-weight: bold;
-      color: #fde047;
-      min-width: 44px;
-      text-align: center;
-      font-family: monospace;
-    }
-    .sb-btn {
-      background: #1e293b;
-      color: #f8fafc;
-      border: 1.5px solid #475569;
-      padding: 5px 12px;
-      border-radius: 10px;
-      font-size: 15px;
-      font-weight: bold;
-      font-family: 'Patrick Hand', cursive !important;
-      cursor: pointer;
-      transition: all 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      line-height: 1.2;
-    }
-    .sb-btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #38bdf8;
-      transform: translateY(-1px);
-    }
-    .sb-btn-ghost {
-      background: transparent;
-      border-color: transparent;
-      color: #cbd5e1;
-    }
-    .sb-btn-ghost:hover {
-      background: rgba(255,255,255,0.1);
-    }
-    .sb-btn-fullscreen {
-      background: #4338ca;
-      border-color: #6366f1;
-      color: #fff;
-    }
-    .sb-btn-fullscreen:hover {
-      background: #4f46e5;
-    }
-    .sb-btn-close {
-      background: #991b1b;
-      border-color: #ef4444;
-      color: #fff;
-    }
-    .sb-btn-close:hover {
-      background: #b91c1c;
-    }
-
-    .smartboard-stage {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: stretch !important;
-      align-items: stretch !important;
-      padding: 0 !important;
-      margin: 0 !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      background: #ffffff !important;
-      border: 3.5px solid #1e293b !important;
-      border-radius: 24px !important;
-      box-shadow: 0 25px 60px rgba(0,0,0,0.4) !important;
-      padding: 24px 32px 48px 32px !important;
-      box-sizing: border-box !important;
-      color: #1e293b !important;
-      position: relative !important;
-      font-size: calc(21px * var(--sb-scale, 1.3));
-      line-height: 1.55;
-      transition: font-size 0.15s ease;
-      display: flex !important;
-      flex-direction: column !important;
-      overflow-y: auto !important;
-      overflow-x: hidden !important;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar {
-      width: 10px;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar-track {
-      background: rgba(0, 0, 0, 0.05);
-      border-radius: 8px;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar-thumb {
-      background: rgba(14, 165, 233, 0.5);
-      border-radius: 8px;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar-thumb:hover {
-      background: rgba(14, 165, 233, 0.8);
-    }
-    .smartboard-card-wrap .box-title {
-      font-size: calc(30px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 20px !important;
-      border-bottom: 2px dashed rgba(0,0,0,0.15) !important;
-      padding-bottom: 12px !important;
-      flex-shrink: 0 !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      width: 100% !important;
-    }
-    .smartboard-card-wrap #sbCardContent {
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      display: flex !important;
-      flex-direction: column !important;
-      flex: 0 0 auto !important;
-    }
-    .smartboard-card-wrap .concepts-grid {
-      display: grid !important;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-      grid-auto-rows: minmax(min-content, max-content) !important;
-      grid-template-rows: auto !important;
-      gap: calc(18px * var(--sb-scale, 1.3)) !important;
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      flex: 0 0 auto !important;
-      box-sizing: border-box !important;
-      align-content: start !important;
-      align-items: stretch !important;
-      margin-bottom: 30px !important;
-    }
-    @media (max-width: 900px) {
-      .smartboard-card-wrap .concepts-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      }
-    }
-    @media (max-width: 600px) {
-      .smartboard-card-wrap .concepts-grid {
-        grid-template-columns: 1fr !important;
-      }
-    }
-    .smartboard-card-wrap .concept-card,
-    .smartboard-card-wrap .concept-item {
-      padding: calc(14px * var(--sb-scale, 1.3)) calc(18px * var(--sb-scale, 1.3)) !important;
-      height: auto !important;
-      min-height: fit-content !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: flex-start !important;
-      align-items: flex-start !important;
-      gap: calc(8px * var(--sb-scale, 1.3)) !important;
-      border-radius: 16px !important;
-      border: 2px solid rgba(0,0,0,0.12) !important;
-      background: rgba(255,255,255,0.95) !important;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04) !important;
-      box-sizing: border-box !important;
-      overflow: visible !important;
-    }
-    .smartboard-card-wrap .concept-badge,
-    .smartboard-card-wrap .c-tag {
-      font-size: calc(20px * var(--sb-scale, 1.3)) !important;
-      padding: calc(4px * var(--sb-scale, 1.3)) calc(14px * var(--sb-scale, 1.3)) !important;
-      border-radius: 14px !important;
-      display: inline-block !important;
-      width: fit-content !important;
-      max-width: 100% !important;
-      font-weight: bold !important;
-      margin-bottom: calc(6px * var(--sb-scale, 1.3)) !important;
-      flex-shrink: 0 !important;
-      flex-grow: 0 !important;
-      align-self: flex-start !important;
-      white-space: normal !important;
-    }
-    .smartboard-card-wrap .concept-card p,
-    .smartboard-card-wrap .concept-card .concept-desc,
-    .smartboard-card-wrap .concept-card .concept-text,
-    .smartboard-card-wrap .concept-item p,
-    .smartboard-card-wrap .concept-item .concept-desc {
-      font-size: calc(18px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.5 !important;
-      color: #1e293b !important;
-      margin: 0 !important;
-      flex: 1 1 auto !important;
-      width: 100% !important;
-      word-break: normal !important;
-      overflow-wrap: break-word !important;
-    }
-    .smartboard-card-wrap mark {
-      background: #fef08a !important;
-      color: #854d0e !important;
-      padding: 2px 6px !important;
-      border-radius: 6px !important;
-      font-weight: 700 !important;
-    }
-    .smartboard-card-wrap .columns-2,
-    .smartboard-card-wrap .grid-2 {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      grid-auto-flow: row !important;
-      columns: auto !important;
-      column-count: auto !important;
-      grid-template-rows: auto !important;
-      grid-auto-rows: minmax(min-content, max-content) !important;
-      gap: calc(20px * var(--sb-scale, 1.3)) !important;
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      flex: 0 0 auto !important;
-      box-sizing: border-box !important;
-      margin-bottom: 24px !important;
-    }
-    @media (max-width: 768px) {
-      .smartboard-card-wrap .columns-2,
-      .smartboard-card-wrap .grid-2 {
-        grid-template-columns: 1fr !important;
-      }
-    }
-    .smartboard-card-wrap .columns-2 > section,
-    .smartboard-card-wrap .columns-2 > div:not(.list-item),
-    .smartboard-card-wrap .grid-2 > div:not(.list-item) {
-      display: flex !important;
-      flex-direction: column !important;
-      height: auto !important;
-      min-height: min-content !important;
-      padding: 18px 22px !important;
-      border-radius: 16px !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .list-item {
-      font-size: calc(21px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: calc(14px * var(--sb-scale, 1.3)) !important;
-      gap: calc(14px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      display: flex !important;
-      flex-direction: row !important;
-      align-items: flex-start !important;
-      height: auto !important;
-      padding: 6px 8px !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .bullet-num {
-      width: calc(36px * var(--sb-scale, 1.3)) !important;
-      height: calc(36px * var(--sb-scale, 1.3)) !important;
-      min-width: calc(36px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(19px * var(--sb-scale, 1.3)) !important;
-      flex-shrink: 0 !important;
-    }
-    .smartboard-card-wrap .traps-grid {
-      display: grid !important;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)) !important;
-      grid-template-rows: auto !important;
-      gap: 18px !important;
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      flex: 0 0 auto !important;
-      box-sizing: border-box !important;
-      margin-bottom: 24px !important;
-    }
-    .smartboard-card-wrap .trap-card {
-      padding: calc(20px * var(--sb-scale, 1.3)) calc(24px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(21px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      border-radius: 18px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      height: auto !important;
-      min-height: min-content !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .trap-card strong {
-      font-size: calc(25px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 8px !important;
-    }
-
-    /* ══ GÖRSEL DÜZENLEME MODU (WYSIWYG IN-PLACE EDITING) ══ */
-    body.visual-editing-active {
-      cursor: text !important;
-    }
-    body.visual-editing-active .sb-zoom-trigger-btn {
-      display: none !important;
-    }
-    body.visual-editing-active .sheet-brand-bar,
-    body.visual-editing-active .footer,
-    body.visual-editing-active .fasikul-footer,
-    body.visual-editing-active .toolbar {
-      user-select: none !important;
-      -webkit-user-select: none !important;
-      opacity: 0.65;
-    }
-    body.visual-editing-active [contenteditable="true"]:focus,
-    body.visual-editing-active .box:focus-within,
-    body.visual-editing-active .card-box:focus-within {
-      outline: 2.5px solid #6366f1 !important;
-      outline-offset: 3px !important;
-      box-shadow: 0 0 0 5px rgba(99, 102, 241, 0.18) !important;
-    }
-    body.visual-editing-active .box:hover,
-    body.visual-editing-active .card-box:hover,
-    body.visual-editing-active .concept-card:hover,
-    body.visual-editing-active .trap-card:hover {
-      outline: 2px dashed rgba(99, 102, 241, 0.5) !important;
-      outline-offset: 3px !important;
-    }
-
-    /* ══ YAZDIRMA AYARLARI (@media print) ══ */
-    @media print {
-      @page {
-        size: A4 portrait;
-        margin: 12mm 10mm 12mm 10mm;
-      }
-
-      * {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
-
-      html, body {
-        background: #ffffff !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        color: #1e293b !important;
-      }
-
-      /* Yazdırmada gereksiz arayüz butonlarını ve akıllı tahta panellerini gizle */
-      .toolbar,
-      .smartboard-toolbar,
-      .sb-focusable::after,
-      .sb-zoom-trigger-btn,
-      #smartboardFocusOverlay,
-      nav,
-      .navbar,
-      aside,
-      .no-print,
-      .btn-print,
-      button.btn {
-        display: none !important;
-      }
-
-      /* Defter kağıdı tuvali / Fasikül sayfası */
-      .notebook-sheet, .fasikul-page { 
-        border: none !important; 
-        box-shadow: none !important; 
-        width: 100% !important; 
-        max-width: 100% !important; 
-        padding: 0 !important; 
-        margin: 0 0 16px 0 !important;
-        page-break-after: auto;
-        break-after: auto;
-      }
-
-      /* ══ BÖLÜMLERİN İKİ SAYFAYA BÖLÜNMESİNİ KESİN OLARAK ENGELLEYEN KURALLAR ══ */
-      /* Tüm kutucuklar, kartlar, tematik bloklar ve kavramlar bir bütün halinde tek sayfada kalır */
-      .box,
-      .card-box,
-      .box-yellow,
-      .box-pink,
-      .box-cyan,
-      .box-blue,
-      .box-green,
-      .box-orange,
-      .box-purple,
-      .card-yellow,
-      .card-pink,
-      .card-blue,
-      .card-green,
-      .card-orange,
-      .card-purple,
-      .concept-card,
-      .concept-item,
-      .trap-card,
-      .quote-box,
-      .timeline,
-      .timeline-node,
-      .sheet-brand-bar,
-      .header,
-      .fasikul-header,
-      .footer,
-      .fasikul-footer,
-      .section,
-      section,
-      article,
-      .section-card,
-      .content-section,
-      .ozet-section,
-      .card,
-      figure,
-      blockquote,
-      table,
-      tr,
-      .sb-focusable {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-        -webkit-column-break-inside: avoid !important;
-      }
-
-      /* Başlıkların sayfa dibinde tek başına (yetim) kalmasını önle */
-      h1, h2, h3, h4, h5, h6,
-      .box-title,
-      .card-title,
-      .title-banner,
-      .unit-banner {
-        break-after: avoid !important;
-        page-break-after: avoid !important;
-      }
-
-      /* Liste maddelerinin bölünmesini önle */
-      li, .list-item {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-      }
-
-      /* Grid ve Çoklu Kolon Yapılarında İçerik Akışı */
-      .columns-2,
-      .grid-2,
-      .concepts-grid,
-      .traps-grid,
-      .grid {
-        break-inside: auto;
-        page-break-inside: auto;
-      }
-
-      .columns-2 > *,
-      .grid-2 > *,
-      .concepts-grid > *,
-      .traps-grid > * {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-        -webkit-column-break-inside: avoid !important;
-      }
-    }
-
-</style>
-
-<style id="notebookSheetLiveStyles">
-
-    :root {
-      --paper-bg: #ffffff;
-      --page-bg: #f8fafc;
-      --text-dark: #1e293b;
-      --text-muted: #64748b;
-      
-      --c-yellow-bg: #fefce8;
-      --c-yellow-border: #eab308;
-      --c-yellow-badge: #fde047;
-      
-      --c-pink-bg: #fdf2f8;
-      --c-pink-border: #ec4899;
-      --c-pink-badge: #f472b6;
-      
-      --c-cyan-bg: #f0f9ff;
-      --c-cyan-border: #0284c7;
-      --c-cyan-badge: #38bdf8;
-      
-      --c-green-bg: #f0fdf4;
-      --c-green-border: #16a34a;
-      --c-green-badge: #4ade80;
-      
-      --c-orange-bg: #fff7ed;
-      --c-orange-border: #ea580c;
-      --c-orange-badge: #fb923c;
-      
-      --c-purple-bg: #faf5ff;
-      --c-purple-border: #9333ea;
-      --c-purple-badge: #c084fc;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--page-bg);
-      background-image: 
-        radial-gradient(#cbd5e1 1.2px, transparent 1.2px),
-        radial-gradient(#cbd5e1 1.2px, #f8fafc 1.2px);
-      background-size: 24px 24px;
-      color: var(--text-dark);
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      padding: 24px 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-height: 100vh;
-      line-height: 1.45;
-    }
-
-    /* Print / Export Bar */
-    .toolbar {
-      width: 100%;
-      max-width: 940px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .toolbar-info {
-      font-size: 16px;
-      font-weight: bold;
-      color: #0369a1;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-family: 'Patrick Hand', cursive;
-    }
-
-    .btn {
-      background: #ffffff;
-      color: #1e293b;
-      border: 2px solid #cbd5e1;
-      padding: 8px 18px;
-      border-radius: 12px;
-      font-family: 'Patrick Hand', cursive !important;
-      font-size: 17px;
-      cursor: pointer;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-      transition: all 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #0284c7;
-    }
-
-    /* Not Kağıdı (Notebook Sheet Canvas): 3px koyu füme kenarlık (#1e293b), 20px yuvarlatılmış köşe */
-    .notebook-sheet, .fasikul-page {
-      width: 100%;
-      max-width: 940px;
-      background: var(--paper-bg);
-      border: 3px solid #1e293b;
-      box-shadow: 
-        0 15px 35px rgba(0,0,0,0.08),
-        0 4px 12px rgba(0,0,0,0.05);
-      border-radius: 20px;
-      padding: 34px 30px;
-      position: relative;
-      margin-bottom: 24px;
-    }
-
-    /* ══ MARKA ALANI (DinDersi Atölyesi) ══ */
-    .sheet-brand-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1.5px dashed #cbd5e1;
-      padding-bottom: 10px;
-      margin-bottom: 16px;
-      font-family: 'Patrick Hand', cursive, sans-serif;
-    }
     .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       background: #f0f9ff;
-      color: #0369a1;
-      font-weight: bold;
-      font-size: 16px;
-      padding: 4px 14px;
-      border-radius: 14px;
       border: 2px solid #0284c7;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
+      border-radius: 999px;
+      padding: 4px 12px;
       box-shadow: 2px 2px 0 #0284c7;
-      letter-spacing: 0.3px;
-    }
-    .brand-pill strong {
       color: #0284c7;
-      font-size: 17.5px;
-      font-weight: 800;
-    }
-    .brand-motto {
-      font-size: 14px;
-      color: #64748b;
-      font-style: italic;
-      font-weight: 600;
-    }
-
-    @media (max-width: 640px) {
-      .sheet-brand-bar {
-        flex-direction: column;
-        gap: 6px;
-        align-items: center;
-        text-align: center;
-      }
-    }
-
-    /* Başlık Bölümü (Header) - Kesinlikle Tam Ortalanmış & Dengeli 3 Kolonlu Grid */
-    .header, .fasikul-header {
-      display: grid !important;
-      grid-template-columns: minmax(140px, 200px) 1fr minmax(140px, 200px) !important;
-      align-items: center !important;
-      justify-content: center !important;
-      border-bottom: 2.5px dashed #94a3b8;
-      padding-bottom: 20px;
-      margin-bottom: 22px;
-      position: relative;
-      gap: 16px;
-      width: 100%;
-    }
-
-    /* Sol Sınıf/Ders Rozeti */
-    .badge-grade {
-      grid-column: 1 !important;
-      justify-self: start !important;
-      background: #fde047;
-      color: #1e293b;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 6px 14px;
-      border: 2.5px solid #1e293b;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      transform: rotate(-2.5deg);
-      display: inline-block;
-      box-shadow: 3px 3px 0 #1e293b;
-      text-align: center;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      line-height: 1.25;
-      word-break: normal;
-      white-space: normal;
-    }
-
-    /* Orta Başlık Alanı - SAYFANIN TAM MERKEZİNE MATEMATİKSEL OLARAK HİZALANIR */
-    .title-area {
-      grid-column: 2 !important;
-      justify-self: center !important;
-      text-align: center !important;
-      padding: 0 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      max-width: 580px;
-    }
-
-    /* Ana Başlık Kapsülü */
-    .title-banner, .unit-banner {
-      font-family: 'Caveat', cursive;
-      font-size: 32px;
+      font-size: 16px;
       font-weight: 700;
-      color: #0f172a;
-      border: 2.5px solid #0284c7;
-      background: #e0f2fe;
-      display: inline-block;
-      padding: 5px 24px;
-      border-radius: 14px;
-      box-shadow: 3px 3px 0 #0284c7;
-      line-height: 1.25;
-      text-align: center;
-      max-width: 100%;
-      word-break: keep-all;
     }
-
-    /* Alt Başlık Kapsülü */
-    .subtitle-banner {
-      margin-top: 8px;
-      background: #f472b6;
-      color: #fff;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 3px 18px;
-      border-radius: 20px;
-      display: inline-block;
-      box-shadow: 2px 2px 0 #be185d;
-      transform: rotate(0.8deg);
-      text-align: center;
-      max-width: 100%;
-    }
-
-    /* Sağ Taraf: Altın Kural / Önemli İpucu Kutucuğu */
-    .quote-box {
-      grid-column: 3 !important;
-      justify-self: end !important;
-      text-align: right !important;
-      font-size: 14.5px;
-      color: #475569;
-      line-height: 1.35;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      background: #f8fafc;
-      padding: 8px 12px;
-      border: 1.5px dashed #94a3b8;
-      border-radius: 10px;
-    }
-    .quote-box strong {
-      color: #0369a1;
-      display: block;
-      font-size: 15px;
-    }
-
-    @media (max-width: 768px) {
-      .header, .fasikul-header {
-        grid-template-columns: 1fr !important;
-        justify-items: center !important;
-        text-align: center !important;
-        gap: 14px !important;
-      }
-      .badge-grade, .title-area, .quote-box {
-        grid-column: 1 !important;
-        justify-self: center !important;
-        text-align: center !important;
-        max-width: 100% !important;
-      }
-    }
-
-    /* ══ KUTUCUKLAR (Sarı, Mavi, Pembe, Yeşil) ══ */
-    .box, .card-box {
-      border: 2.5px solid;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      padding: 18px 22px;
-      margin-bottom: 20px;
-      position: relative;
-    }
-
-    .box-yellow, .card-yellow { 
-      background: var(--c-yellow-bg); 
-      border-color: var(--c-yellow-border); 
-      box-shadow: 3px 3px 0 var(--c-yellow-border); 
-    }
-    .box-pink, .card-pink { 
-      background: var(--c-pink-bg); 
-      border-color: var(--c-pink-border); 
-      box-shadow: 3px 3px 0 var(--c-pink-border); 
-    }
-    .box-cyan, .box-blue, .card-blue { 
-      background: var(--c-cyan-bg); 
-      border-color: var(--c-cyan-border); 
-      box-shadow: 3px 3px 0 var(--c-cyan-border); 
-    }
-    .box-green, .card-green { 
-      background: var(--c-green-bg); 
-      border-color: var(--c-green-border); 
-      box-shadow: 3px 3px 0 var(--c-green-border); 
-    }
-    .box-orange, .card-orange { 
-      background: var(--c-orange-bg); 
-      border-color: var(--c-orange-border); 
-      box-shadow: 3px 3px 0 var(--c-orange-border); 
-    }
-    .box-purple, .card-purple { 
-      background: var(--c-purple-bg); 
-      border-color: var(--c-purple-border); 
-      box-shadow: 3px 3px 0 var(--c-purple-border); 
-    }
-
-    .box-title, .card-title {
-      font-family: 'Caveat', cursive;
-      font-size: 26px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-      letter-spacing: 0.5px;
-    }
-
-    .box-yellow .box-title { color: #a16207; }
-    .box-pink .box-title { color: #be185d; }
-    .box-cyan .box-title { color: #0369a1; }
-    .box-green .box-title { color: #15803d; }
-    .box-orange .box-title { color: #c2410c; }
-    .box-purple .box-title { color: #7e22ce; }
-
-    /* Vurgu Etiketi */
-    .tag-exam, .tag-highlight {
-      background: #ef4444;
-      color: #fff;
-      font-size: 14px;
-      padding: 2px 10px;
-      border-radius: 12px;
-      font-family: 'Patrick Hand', cursive;
-      margin-left: 8px;
-      box-shadow: 1px 1px 0 #991b1b;
-      display: inline-block;
-    }
-
-    /* Sarı Fosforlu Vurgulama (<mark> ve .highlight) */
-    mark, .highlight, .hl-yellow {
-      background: #fef08a;
-      padding: 1px 6px;
-      border-radius: 4px;
-      font-weight: bold;
-      color: #854d0e;
-      display: inline;
-    }
-
-    /* ══ KAVRAMLAR KUTUSU: SİMETRİK 3x2 GRİD ══ */
-    .concepts-grid {
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
       gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
     }
-
-    @media (max-width: 820px) {
-      .concepts-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
     }
-
-    @media (max-width: 540px) {
-      .concepts-grid {
-        grid-template-columns: 1fr;
-      }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
     }
-
-    .concept-card, .concept-item {
-      background: rgba(255, 255, 255, 0.7);
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
       border: 1.5px solid #fde047;
       border-radius: 12px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
-      box-shadow: 1px 2px 4px rgba(0,0,0,0.03);
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .concept-badge, .c-tag {
-      font-weight: bold;
-      padding: 2px 12px;
-      border-radius: 20px;
-      font-size: 15px;
-      white-space: nowrap;
-      border: 1.5px solid;
+    .concept-badge {
       display: inline-block;
-      align-self: flex-start;
-      margin-bottom: 2px;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
     }
-
     .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
     .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
     .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
     .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
     .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
     .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
-
-    /* ══ İKİ SÜTUNLU DETAY ALANI (Sol: Mavi | Sağ: Pembe) ══ */
-    .columns-2, .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-      margin-bottom: 20px;
-    }
-
-    @media (max-width: 768px) {
-      .columns-2, .grid-2 { grid-template-columns: 1fr; }
-      .header, .fasikul-header { flex-direction: column; gap: 14px; text-align: center; }
-      .quote-box { text-align: center; }
-    }
-
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
     .list-item {
-      font-size: 17.5px;
-      line-height: 1.4;
-      margin-bottom: 12px;
       display: flex;
       align-items: flex-start;
       gap: 9px;
-      color: #334155;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-    .list-item strong { color: #0f172a; }
-    .list-item:last-child { margin-bottom: 0; }
-
     .bullet-num {
-      width: 25px;
-      height: 25px;
-      min-width: 25px;
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
       border-radius: 50%;
       background: #0284c7;
       color: #fff;
@@ -1616,1119 +197,235 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 14px;
+      font-size: 13.5px;
       margin-top: 2px;
-      box-shadow: 1px 1px 0 rgba(0,0,0,0.2);
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
     }
     .bullet-num-pink { background: #ec4899; }
-    .bullet-num-green { background: #16a34a; }
-    .bullet-num-orange { background: #ea580c; }
     .bullet-num-purple { background: #9333ea; }
-
-    /* ══ ALT KUTU (Yeşil Blok - Dikkat Edilecek Noktalar ve Kritik Noktalar) ══ */
-    .traps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .trap-card {
-      background: rgba(255, 255, 255, 0.75);
+      background: rgba(255, 255, 255, 0.85);
       border: 1.5px solid #86efac;
       border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-    .trap-card strong {
-      color: #15803d;
-      display: block;
-      margin-bottom: 4px;
-      font-family: 'Caveat', cursive;
-      font-size: 20px;
-    }
-
-    /* Zaman Çizelgesi (Timeline) */
-    .timeline {
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      position: relative;
-      padding-top: 18px;
-      margin-top: 8px;
-      overflow-x: auto;
-    }
-    .timeline::before {
-      content: "";
-      position: absolute;
-      top: 28px;
-      left: 10px;
-      right: 10px;
-      height: 3px;
-      background: repeating-linear-gradient(90deg, #ea580c, #ea580c 8px, transparent 8px, transparent 14px);
-      z-index: 1;
-    }
-    .timeline-node {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      position: relative;
-      z-index: 2;
-      width: 95px;
-      min-width: 80px;
-      padding: 0 4px;
-    }
-    .t-year {
-      background: #ea580c;
-      color: #fff;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 8px;
-      border-radius: 12px;
-      margin-bottom: 7px;
-      box-shadow: 1px 2px 0 rgba(0,0,0,0.15);
-      white-space: nowrap;
-    }
-    .t-dot {
-      width: 14px;
-      height: 14px;
-      background: #fff;
-      border: 3px solid #ea580c;
-      border-radius: 50%;
-      margin-bottom: 6px;
-      box-shadow: 0 0 0 2px #ffedd5;
-    }
-    .t-desc {
       font-size: 13.5px;
-      line-height: 1.25;
-      color: #334155;
-    }
-
-    /* Footer */
-    .footer, .fasikul-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1.5px dashed #cbd5e1;
-      padding-top: 14px;
-      margin-top: 16px;
-      font-size: 16px;
       color: #64748b;
-      gap: 12px;
-    }
-    .footer strong, .fasikul-footer strong { color: #0284c7; }
-
-    /* ══ AKILLI TAHTA ODAK VE BÖLÜM BÜYÜTME SİSTEMİ ══ */
-    .sb-focusable {
-      cursor: pointer !important;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
-      position: relative !important;
-    }
-    .sb-focusable:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1), 3px 3px 0 currentColor !important;
-    }
-
-    .sb-zoom-trigger-btn {
-      position: absolute !important;
-      top: 10px !important;
-      right: 12px !important;
-      z-index: 10 !important;
-      background: #ffffff !important;
-      color: #0284c7 !important;
-      border: 2px solid #0284c7 !important;
-      width: 34px !important;
-      height: 34px !important;
-      padding: 0 !important;
-      border-radius: 10px !important;
-      cursor: pointer !important;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1) !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      transition: all 0.2s ease !important;
-      pointer-events: auto !important;
-    }
-    .sb-zoom-trigger-btn:hover {
-      background: #0284c7 !important;
-      color: #ffffff !important;
-      transform: scale(1.1) !important;
-      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35) !important;
-    }
-    .sb-zoom-trigger-btn:active {
-      transform: scale(0.95) !important;
-    }
-
-    #smartboardFocusOverlay {
-      display: none;
-      position: fixed !important;
-      inset: 0 !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      width: 100vw !important;
-      height: 100vh !important;
-      max-width: 100vw !important;
-      max-height: 100vh !important;
-      z-index: 2147483647 !important;
-      background: rgba(15, 23, 42, 0.97) !important;
-      backdrop-filter: blur(16px) !important;
-      -webkit-backdrop-filter: blur(16px) !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      justify-content: flex-start !important;
-      padding: 10px 14px 14px 14px !important;
-      overflow: hidden !important;
-      box-sizing: border-box !important;
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      zoom: 1 !important;
-      transform: none !important;
-      margin: 0 !important;
-    }
-    #smartboardFocusOverlay.active {
-      display: flex !important;
-      pointer-events: auto !important;
-    }
-
-    .smartboard-toolbar {
-      width: 100% !important;
-      max-width: 100% !important;
-      background: #0f172a !important;
-      border: 2px solid #334155 !important;
-      border-radius: 16px !important;
-      padding: 8px 18px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 12px !important;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
-      color: #fff !important;
-      flex-wrap: wrap !important;
-      margin: 0 0 10px 0 !important;
-      flex-shrink: 0 !important;
-      box-sizing: border-box !important;
-    }
-
-    .sb-info {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .sb-brand-tag {
-      background: #0284c7;
-      color: #ffffff;
-      font-weight: bold;
-      font-size: 13.5px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1px solid #38bdf8;
-      letter-spacing: 0.3px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-    }
-    .sb-tag {
-      background: #fde047;
-      color: #1e293b;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1.5px solid #1e293b;
-    }
-    .sb-title {
-      font-size: 20px;
-      color: #38bdf8;
-      max-width: 420px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      font-family: 'Caveat', cursive;
-    }
-
-    .sb-controls {
-      display: flex;
-      align-items: center;
-      gap: 10px;
       flex-wrap: wrap;
+      gap: 8px;
     }
-    .sb-btn-group {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(255,255,255,0.06);
-      padding: 4px 8px;
-      border-radius: 12px;
-      border: 1px solid rgba(255,255,255,0.1);
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
     }
-    .sb-label {
-      font-size: 14px;
-      color: #94a3b8;
-      margin-right: 4px;
-    }
-    .sb-zoom-badge {
-      font-size: 14px;
-      font-weight: bold;
-      color: #fde047;
-      min-width: 44px;
-      text-align: center;
-      font-family: monospace;
-    }
-    .sb-btn {
-      background: #1e293b;
-      color: #f8fafc;
-      border: 1.5px solid #475569;
-      padding: 5px 12px;
-      border-radius: 10px;
-      font-size: 15px;
-      font-weight: bold;
-      font-family: 'Patrick Hand', cursive !important;
-      cursor: pointer;
-      transition: all 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      line-height: 1.2;
-    }
-    .sb-btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #38bdf8;
-      transform: translateY(-1px);
-    }
-    .sb-btn-ghost {
-      background: transparent;
-      border-color: transparent;
-      color: #cbd5e1;
-    }
-    .sb-btn-ghost:hover {
-      background: rgba(255,255,255,0.1);
-    }
-    .sb-btn-fullscreen {
-      background: #4338ca;
-      border-color: #6366f1;
-      color: #fff;
-    }
-    .sb-btn-fullscreen:hover {
-      background: #4f46e5;
-    }
-    .sb-btn-close {
-      background: #991b1b;
-      border-color: #ef4444;
-      color: #fff;
-    }
-    .sb-btn-close:hover {
-      background: #b91c1c;
-    }
-
-    .smartboard-stage {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: stretch !important;
-      align-items: stretch !important;
-      padding: 0 !important;
-      margin: 0 !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      background: #ffffff !important;
-      border: 3.5px solid #1e293b !important;
-      border-radius: 24px !important;
-      box-shadow: 0 25px 60px rgba(0,0,0,0.4) !important;
-      padding: 24px 32px !important;
-      box-sizing: border-box !important;
-      color: #1e293b !important;
-      position: relative !important;
-      font-size: calc(21px * var(--sb-scale, 1.3));
-      line-height: 1.55;
-      transition: font-size 0.15s ease;
-      display: flex !important;
-      flex-direction: column !important;
-      overflow-y: auto !important;
-    }
-    .smartboard-card-wrap .box-title {
-      font-size: calc(32px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 16px !important;
-      border-bottom: 2px dashed rgba(0,0,0,0.12) !important;
-      padding-bottom: 10px !important;
-      flex-shrink: 0 !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      width: 100% !important;
-    }
-    .smartboard-card-wrap #sbCardContent {
-      width: 100% !important;
-      height: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      display: flex !important;
-      flex-direction: column !important;
-    }
-    .smartboard-card-wrap .concepts-grid {
-      display: grid !important;
-      grid-template-columns: repeat(3, 1fr) !important;
-      grid-template-rows: 1fr 1fr !important;
-      gap: 16px !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .concept-card,
-    .smartboard-card-wrap .concept-item {
-      padding: calc(16px * var(--sb-scale, 1.3)) calc(20px * var(--sb-scale, 1.3)) !important;
-      height: 100% !important;
-      min-height: 0 !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: flex-start !important;
-      gap: 8px !important;
-      border-radius: 16px !important;
-      border: 2px solid rgba(0,0,0,0.12) !important;
-      background: rgba(255,255,255,0.85) !important;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04) !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .concept-badge,
-    .smartboard-card-wrap .c-tag {
-      font-size: calc(22px * var(--sb-scale, 1.3)) !important;
-      padding: calc(4px * var(--sb-scale, 1.3)) calc(16px * var(--sb-scale, 1.3)) !important;
-      border-radius: 14px !important;
-      display: inline-block !important;
-      width: fit-content !important;
-      font-weight: bold !important;
-      margin-bottom: 6px !important;
-      flex-shrink: 0 !important;
-    }
-    .smartboard-card-wrap .concept-card p,
-    .smartboard-card-wrap .concept-card span,
-    .smartboard-card-wrap .concept-item span,
-    .smartboard-card-wrap .concept-card .concept-text,
-    .smartboard-card-wrap .concept-desc {
-      font-size: calc(21px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.5 !important;
-      color: #1e293b !important;
-      margin: 0 !important;
-      flex: 1 !important;
-    }
-    .smartboard-card-wrap mark {
-      background: #fef08a !important;
-      color: #854d0e !important;
-      padding: 2px 6px !important;
-      border-radius: 6px !important;
-      font-weight: 700 !important;
-    }
-    .smartboard-card-wrap .columns-2,
-    .smartboard-card-wrap .grid-2 {
-      display: grid !important;
-      grid-template-columns: 1fr 1fr !important;
-      gap: 20px !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .columns-2 > section,
-    .smartboard-card-wrap .columns-2 > div,
-    .smartboard-card-wrap .grid-2 > div {
-      display: flex !important;
-      flex-direction: column !important;
-      height: 100% !important;
-      min-height: 0 !important;
-      padding: 16px 20px !important;
-      border-radius: 16px !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .list-item {
-      font-size: calc(22px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: calc(14px * var(--sb-scale, 1.3)) !important;
-      gap: calc(12px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      display: flex !important;
-      align-items: flex-start !important;
-    }
-    .smartboard-card-wrap .bullet-num {
-      width: calc(36px * var(--sb-scale, 1.3)) !important;
-      height: calc(36px * var(--sb-scale, 1.3)) !important;
-      min-width: calc(36px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(19px * var(--sb-scale, 1.3)) !important;
-    }
-    .smartboard-card-wrap .traps-grid {
-      display: grid !important;
-      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)) !important;
-      gap: 18px !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .trap-card {
-      padding: calc(20px * var(--sb-scale, 1.3)) calc(24px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(22px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      border-radius: 18px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      height: 100% !important;
-      min-height: 0 !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .trap-card strong {
-      font-size: calc(26px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 8px !important;
-    }
-
-    /* Print settings: @media print içinde toolbar gizlenir */
     @media print {
-      body { background: #fff !important; padding: 0 !important; }
-      .toolbar { display: none !important; }
-      .sb-focusable::after { display: none !important; }
-      .sb-zoom-trigger-btn { display: none !important; }
-      #smartboardFocusOverlay { display: none !important; }
-      .notebook-sheet, .fasikul-page { 
-        border: none !important; 
-        box-shadow: none !important; 
-        width: 100% !important; 
-        max-width: 100% !important; 
-        padding: 10px !important; 
-        page-break-after: always;
-        break-after: page;
-      }
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
-
-</style>
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased leading-relaxed min-h-screen">
-
-    <!-- Üst Başlık & Header -->
-    <header class="bg-gradient-to-r from-emerald-800 via-teal-700 to-emerald-900 text-white shadow-xl sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 py-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
-            <div class="flex items-center space-x-3">
-                <div class="w-12 h-12 rounded-xl bg-amber-400/20 border border-amber-300/40 flex items-center justify-center text-amber-300 text-2xl shadow-inner">
-                    <i class="fa-solid font-bold fa-book-quran"></i>
-                </div>
-                <div>
-                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-200">MEB Din Kültürü ve İmam Hatip Müfredatı</span>
-                    <h1 class="text-xl sm:text-2xl font-bold tracking-tight">1. TEMA: KUR'AN-I KERİM'İ TANIYORUM</h1>
-                </div>
-            </div>
-            <div class="flex items-center gap-2">
-                <span class="px-3 py-1 rounded-full bg-emerald-700/60 border border-emerald-500/40 text-xs font-medium text-emerald-100"><i class="fa-solid fa-graduation-cap mr-1"></i> 5. Sınıf Ders Kitabı</span>
-                <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-xs font-medium text-amber-200"><i class="fa-solid fa-chalkboard-user mr-1"></i> Ünite Genel Tekrarı</span>
-            </div>
-        </div>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 5. Sınıf<br/>Kur&#39;an-ı Kerim</div>
+      <div class="title-area">
+        <div class="title-banner">1. Kur&#39;an-ı Kerim&#39;i Tanıyorum (Ünite Özeti)</div>
+        <div class="subtitle-banner">✨ Kur&#39;an-ı Kerim&#39;in Önemi, Harfler, Harekeler ve Temel Dualar</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Peygamberimizden Öğüt:</strong> “Sizin en hayırlınız, Kur&#39;an&#39;ı öğrenen ve öğretendir.” <em>(Hadis-i Şerif)</em></div>
     </header>
-
-    <!-- Ana İçerik Konteyneri -->
-    <main class="max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8 space-y-12">
-
-        <!-- 1. HIZLI ERİŞİM VE ÜNİTE KAVRAM HARİTASI (VISUAL FLOW) -->
-        <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80">
-            <div class="flex items-center space-x-3 mb-6 border-b border-slate-100 pb-4">
-                <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg font-bold">
-                    <i class="fa-solid fa-sitemap"></i>
-                </div>
-                <div>
-                    <h2 class="text-lg font-bold text-slate-900">Ünite Genel Şeması & Kavram Haritası</h2>
-                    <p class="text-xs text-slate-500">Ünitenin 5 temel konusunun birbiriyle olan hiyerarşik bağı</p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
-                <!-- Konu 1 Card -->
-                <div class="bg-gradient-to-br from-emerald-50 to-teal-50/50 p-4 rounded-xl border border-emerald-200/60 hover:shadow-md transition">
-                    <div class="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-1">1. KONU</div>
-                    <h3 class="font-bold text-slate-800 text-sm mb-2"><i class="fa-solid fa-heart-pulse text-emerald-600 mr-1"></i> Önemi & Adabı</h3>
-                    <ul class="text-xs text-slate-600 space-y-1">
-                        <li>• İbadet Olarak Okuma</li>
-                        <li>• Abdestli Olmak</li>
-                        <li>• Eûzübesmele Çekmek</li>
-                        <li>• Saygıyla Dinlemek</li>
-                    </ul>
-                </div>
-                <!-- Konu 2 Card -->
-                <div class="bg-gradient-to-br from-teal-50 to-cyan-50/50 p-4 rounded-xl border border-teal-200/60 hover:shadow-md transition">
-                    <div class="text-xs font-bold text-teal-700 uppercase tracking-wider mb-1">2. KONU</div>
-                    <h3 class="font-bold text-slate-800 text-sm mb-2"><i class="fa-solid fa-spell-check text-teal-600 mr-1"></i> Harfler & Özellikleri</h3>
-                    <ul class="text-xs text-slate-600 space-y-1">
-                        <li>• 28 Temel Harf</li>
-                        <li>• İnce & Kalın Harfler</li>
-                        <li>• Peltek Harfler (ث, ذ, ظ)</li>
-                        <li>• Mahreçler (Çıkış Yerleri)</li>
-                    </ul>
-                </div>
-                <!-- Konu 3 Card -->
-                <div class="bg-gradient-to-br from-cyan-50 to-sky-50/50 p-4 rounded-xl border border-cyan-200/60 hover:shadow-md transition">
-                    <div class="text-xs font-bold text-cyan-700 uppercase tracking-wider mb-1">3. KONU</div>
-                    <h3 class="font-bold text-slate-800 text-sm mb-2"><i class="fa-solid fa-pen-nib text-cyan-600 mr-1"></i> Harfleri Yazma</h3>
-                    <ul class="text-xs text-slate-600 space-y-1">
-                        <li>• Başta, Ortada, Sonda</li>
-                        <li>• Birleşmeyen 6 Harf</li>
-                        <li>• Hemze (أ) & Yuvarlak Te (ة)</li>
-                        <li>• Sağdan Sola Yazım</li>
-                    </ul>
-                </div>
-                <!-- Konu 4 Card -->
-                <div class="bg-gradient-to-br from-indigo-50 to-blue-50/50 p-4 rounded-xl border border-indigo-200/60 hover:shadow-md transition">
-                    <div class="text-xs font-bold text-indigo-700 uppercase tracking-wider mb-1">4. KONU</div>
-                    <h3 class="font-bold text-slate-800 text-sm mb-2"><i class="fa-solid fa-language text-indigo-600 mr-1"></i> Harekeler</h3>
-                    <ul class="text-xs text-slate-600 space-y-1">
-                        <li>• Üstün ( َ ) : e / a</li>
-                        <li>• Esre ( ِ ) : i / ı-i</li>
-                        <li>• Ötre ( ُ ) : u-ü / u</li>
-                        <li>• Ünlü Okutucu İşaretler</li>
-                    </ul>
-                </div>
-                <!-- Konu 5 Card -->
-                <div class="bg-gradient-to-br from-amber-50 to-orange-50/50 p-4 rounded-xl border border-amber-200/60 hover:shadow-md transition">
-                    <div class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-1">5. KONU</div>
-                    <h3 class="font-bold text-slate-800 text-sm mb-2"><i class="fa-solid fa-hands-praying text-amber-600 mr-1"></i> Sure ve Dualar</h3>
-                    <ul class="text-xs text-slate-600 space-y-1">
-                        <li>• Sübhaneke Duası</li>
-                        <li>• Rabbena Âtina</li>
-                        <li>• Rabbicalni Duası</li>
-                        <li>• Rabbenağfirli Duası</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. KAVRAMLAR KUTUSU (DICTIONARY CARDS) -->
-        <section class="space-y-4">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg bg-amber-500 text-white flex items-center justify-center text-lg font-bold shadow-md">
-                    <i class="fa-solid fa-key"></i>
-                </div>
-                <div>
-                    <h2 class="text-xl font-bold text-slate-900">Kavram Kutusu</h2>
-                    <p class="text-xs text-slate-500">Ders kitabında geçen temel terimler ve anlamları</p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                <!-- Kur'an -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">Kur'an</span>
-                    <p class="text-xs text-slate-600 mt-2">Arapçada "okumak" anlamına gelen "karae" fiilinden türemiştir. Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed'e (sav) gönderilen vahiylerden oluşan ilahi kitaptır. 114 sureden oluşur, Fâtiha ile başlayıp Nâs ile biter. 610 yılı Kadir Gecesi'nde indirilmeye başlanmış, yaklaşık 23 yılda tamamlanmıştır.</p>
-                </div>
-                <!-- İstiaze -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">İstiaze</span>
-                    <p class="text-xs text-slate-600 mt-2">Sözlükte sığınma, bağlanma, korunma ve güvenme demektir. Terim olarak: Her türlü kötülükten Allah'a sığınıp yalnız O'ndan yardım istemektir. "Eûzü billâhi mineşşeytânirracîm" ("Kovulmuş şeytanın şerrinden Allah'a sığınırım") ifadesidir.</p>
-                </div>
-                <!-- Mahreç -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">Mahreç</span>
-                    <p class="text-xs text-slate-600 mt-2">Harflerin ses yolundan çıktığı yerlere denir. Kur'an-ı Kerim'i doğru okuyabilmek için harflerin mahreçlerine uygun seslendirilmesi gerekir. Çıkış yerleri dil, dudak ve boğaz olmak üzere üçe ayrılır.</p>
-                </div>
-                <!-- Hareke -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">Hareke</span>
-                    <p class="text-xs text-slate-600 mt-2">Harflerin ünlü olarak seslendirilmesine yardımcı olan işaretlerdir. Kur'an'daki temel harekeler üstün ( َ ), esre ( ِ ) ve ötre ( ُ )'dir.</p>
-                </div>
-                <!-- Tespih -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">Tespih</span>
-                    <p class="text-xs text-slate-600 mt-2">Allah'ı (cc) her türlü eksiklikten uzak tutmak; O'nun, yüceliğine layık olmayan kusur ve noksanlıklardan uzak olduğuna kalpten inanmak ve bunu söz ile ifade etmektir (Sübhaneke duasında vurgulanır).</p>
-                </div>
-                <!-- Dua -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">Dua</span>
-                    <p class="text-xs text-slate-600 mt-2">Sözlükte çağırmak, seslenmek, istemek ve yardım talep etmek demektir. Terim olarak: Müminlerin sevgi ve saygıyla Yüce Allah'a isteklerini ileterek O'ndan yardım dilemesidir.</p>
-                </div>
-                <!-- İstiğfar -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">İstiğfar</span>
-                    <p class="text-xs text-slate-600 mt-2">Sözlükte örtme, perdeleme, kirden-pastan korunma, bağışlanma ve af isteğinde bulunma demektir. Müslümanların Allah'a samimi şekilde af ve bağışlanma dilemesidir (Rabbenağfirli duası bir istiğfar duasıdır).</p>
-                </div>
-                <!-- Tevhit -->
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm hover:border-emerald-400 transition">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold">Tevhit</span>
-                    <p class="text-xs text-slate-600 mt-2">Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmaktır. Sübhaneke duasının sonundaki "ve lâ ilâhe ġayruk" ifadesi tevhit inancını vurgular.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. DETAYLI KONU ÖZETLERİ -->
-        <section class="space-y-8">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg bg-teal-600 text-white flex items-center justify-center text-lg font-bold shadow-md">
-                    <i class="fa-solid fa-book-open text-white"></i>
-                </div>
-                <div>
-                    <h2 class="text-xl font-bold text-slate-900">Konu Konu Özet ve Kazanım Rehberi</h2>
-                    <p class="text-xs text-slate-500">Kitaptaki 5 ana konunun detaylı açıklamaları</p>
-                </div>
-            </div>
-
-            <!-- Konu 1 -->
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
-                <h3 class="text-lg font-bold text-emerald-800 flex items-center border-b pb-2">
-                    <span class="w-7 h-7 bg-emerald-100 text-emerald-800 rounded-full flex items-center justify-center text-xs mr-2 font-black">1</span>
-                    1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı
-                </h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
-                    <div class="space-y-2 text-slate-700">
-                        <h4 class="font-bold text-slate-900"><i class="fa-solid fa-star text-amber-500 mr-1"></i> Kur'an-ı Kerim'in Özellikleri ve İndiriliş Amacı:</h4>
-                        <ul class="list-disc pl-5 space-y-1 text-xs">
-                            <li>Kur'an, İslam'ın temel kaynağıdır. Bilinçli her Müslüman onu okumayı öğrenir.</li>
-                            <li>Tüm insanlara doğru yolu gösterir; adaleti, doğruluğu, iyiliği öğütler.</li>
-                            <li>Anne babaya iyi davranmayı, insanlara güzel söz söylemeyi emreder.</li>
-                            <li>Ahiret hayatının varlığını ve dünya işlerinin bir karşılığı olacağını bildirir.</li>
-                            <li>Sadece "okunması" değil, **"üzerinde düşünülmesi ve öğüt alınması"** için indirilmiştir (Sâd suresi, 29).</li>
-                        </ul>
-                    </div>
-                    <div class="space-y-2 text-slate-700">
-                        <h4 class="font-bold text-slate-900"><i class="fa-solid fa-hands-holding-circle text-teal-600 mr-1"></i> Kur'an-ı Kerim Okumanın Adabı:</h4>
-                        <ol class="list-decimal pl-5 space-y-1 text-xs">
-                            <li><strong>Abdestli Olmak:</strong> Okurken ve dokunurken abdestli olmaya özen gösterilir. Bu saygının gereğidir, bedensel ve manevi temizlik sağlar.</li>
-                            <li><strong>Eûzübesmele Çekmek:</strong> Okumaya "İstiaze" (Eûzü...) ve ardından "Besmele" (Bismillahirrahmanirrahim) ile başlanır (Nahl suresi, 98).</li>
-                            <li><strong>Saygı ve İlgiyle Dinlemek:</strong> Kur'an okunduğunda susup dikkatle dinlenmelidir (A'râf suresi, 204).</li>
-                        </ol>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Konu 2 -->
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
-                <h3 class="text-lg font-bold text-teal-800 flex items-center border-b pb-2">
-                    <span class="w-7 h-7 bg-teal-100 text-teal-800 rounded-full flex items-center justify-center text-xs mr-2 font-black">2</span>
-                    2. Harfler ve Özellikleri
-                </h3>
-                <p class="text-xs text-slate-600">Kur'an alfabesi <strong>28 harften</strong> oluşur. Kelimeler <strong>sağdan sola</strong> doğru yazılır ve okunur. (Lâmelif - لا müstakil harf değildir, Lâm ve Elif'in birleşimidir).</p>
-
-                <!-- Harf Sınıflandırma Tablosu -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <!-- Kalın & İnce -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <h4 class="font-bold text-xs uppercase tracking-wider text-slate-700 mb-2 border-b pb-1">Ses Kalınlığına Göre</h4>
-                        <div class="space-y-2 text-xs">
-                            <div>
-                                <span class="font-semibold text-red-700">Kalın Harfler (7 Adet):</span>
-                                <p class="font-arabic text-xl text-red-800 tracking-wide mt-1">خ , ص , ض , ط , ظ , غ , ق</p>
-                            </div>
-                            <div>
-                                <span class="font-semibold text-emerald-700">İnce Harfler (21 Adet):</span>
-                                <p class="font-arabic text-lg text-emerald-800 tracking-wide mt-1">ا , ب , ت , ث , ج , ح , د , ذ , ر , ز , س , ش , ع , ف , ك , ل , م , ن , و , ه , ى</p>
-                            </div>
-                            <p class="text-[11px] text-slate-500 italic mt-1">* <strong>ر (Ra) harfi:</strong> Hareke ve sakinlik durumuna göre ince veya kalın okunur.</p>
-                        </div>
-                    </div>
-
-                    <!-- Peltek & Boğaz -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <h4 class="font-bold text-xs uppercase tracking-wider text-slate-700 mb-2 border-b pb-1">Özel Ses Veren Harfler</h4>
-                        <div class="space-y-2 text-xs">
-                            <div>
-                                <span class="font-semibold text-pink-700">Peltek Harfler (3 Adet):</span>
-                                <p class="text-[11px] text-slate-600">Dil ucu üst ön dişlerin ucuna getirilerek okunur.</p>
-                                <p class="font-arabic text-xl text-pink-800 mt-1">ث (ince), ذ (ince), ظ (kalın)</p>
-                            </div>
-                            <div>
-                                <span class="font-semibold text-amber-700">Boğaz Harfleri (6 Adet):</span>
-                                <p class="text-[11px] text-slate-600">Boğazdan gelen titreşimle telaffuz edilir.</p>
-                                <p class="font-arabic text-xl text-amber-800 mt-1">ا , ح , ع <span class="text-xs text-slate-500">(İnce)</span> | خ , غ <span class="text-xs text-slate-500">(Kalın)</span> | ه</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Mahreç Bölgeleri -->
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <h4 class="font-bold text-xs uppercase tracking-wider text-slate-700 mb-2 border-b pb-1">Mahreç Bölgeleri (Çıkış Yerleri)</h4>
-                        <ul class="text-xs space-y-2">
-                            <li><strong class="text-cyan-700">1. Dil (Diş/Damak) Harfleri:</strong> <span class="font-arabic text-base">ت, ث, ج, د, ذ, ر, ز, س, ش, ص, ض, ط, ظ, ق, ك, ل, ن, ى</span></li>
-                            <li><strong class="text-cyan-700">2. Dudak Harfleri:</strong> <span class="font-arabic text-base text-cyan-900">ب , ف , م , و</span></li>
-                            <li><strong class="text-cyan-700">3. Boğaz Harfleri:</strong> <span class="font-arabic text-base text-cyan-900">ا , ح , خ , ع , غ , ه</span></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Konu 3 -->
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
-                <h3 class="text-lg font-bold text-cyan-800 flex items-center border-b pb-2">
-                    <span class="w-7 h-7 bg-cyan-100 text-cyan-800 rounded-full flex items-center justify-center text-xs mr-2 font-black">3</span>
-                    3. Harfleri Yazma ve Bitişme Kuralları
-                </h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs">
-                    <div class="bg-amber-50/60 p-4 rounded-xl border border-amber-200 space-y-2">
-                        <h4 class="font-bold text-amber-900 text-sm"><i class="fa-solid fa-triangle-exclamation text-amber-600 mr-1"></i> Kendinden Sonra Gelen Harfle BİRLEŞMEYEN 6 Harf:</h4>
-                        <p class="text-slate-700">Bu harfler kendinden önceki harfe birleşebilir fakat kendinden sonraki harfle asla birleşmezler:</p>
-                        <div class="font-arabic text-3xl text-center text-amber-900 py-2 tracking-widest bg-white rounded-lg border border-amber-200">
-                            ا  ,  د  ,  ذ  ,  ر  ,  ز  ,  و
-                        </div>
-                    </div>
-
-                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
-                        <h4 class="font-bold text-slate-800 text-sm"><i class="fa-solid fa-pen-ruler text-teal-600 mr-1"></i> Özel Yazılış Durumları:</h4>
-                        <ul class="space-y-1 text-slate-600">
-                            <li>• <strong>Hemze:</strong> Harekeli Elif (ا) harfi hemze olarak adlandırılır. Yazılış şekilleri: <span class="font-arabic text-lg text-slate-800">أ , إ , ؤ , ئ , ء</span></li>
-                            <li>• <strong>Yuvarlak Te (ة):</strong> Kelime sonunda yer alır. Önceki harfe birleşirse <span class="font-arabic text-lg">ـة</span>, birleşmezse <span class="font-arabic text-lg">ة</span> şeklinde yazılır.</li>
-                            <li>• <strong>Harf Konumları:</strong> Bağımsız (ب), Başta (بـ), Ortada (ـبـ), Sonda (ـب)</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Konu 4 -->
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
-                <h3 class="text-lg font-bold text-indigo-800 flex items-center border-b pb-2">
-                    <span class="w-7 h-7 bg-indigo-100 text-indigo-800 rounded-full flex items-center justify-center text-xs mr-2 font-black">4</span>
-                    4. Harfleri Harekelerle Telaffuz Etme
-                </h3>
-                <p class="text-xs text-slate-600">Hareke, harflerin ünlü ses (sesli harf) alarak okunmasını sağlayan işaretlerdir.</p>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                    <!-- Üstün -->
-                    <div class="p-4 rounded-xl border border-slate-200 bg-emerald-50/40">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="font-bold text-emerald-900 text-sm">ÜSTÜN ( َ )</span>
-                            <span class="px-2 py-0.5 rounded bg-emerald-200 text-emerald-800 font-mono text-[10px]">Harfin Üstünde</span>
-                        </div>
-                        <p class="text-slate-700">İnce harfleri <strong>"e"</strong>, kalın harfleri <strong>"a"</strong> sesiyle okutur.</p>
-                        <div class="mt-3 bg-white p-2 rounded text-center border border-emerald-200">
-                            <span class="text-slate-500">Örnek Kelimeler:</span>
-                            <p class="font-arabic text-xl text-emerald-800 mt-1">كَتَبَ | دَرَسَ | زَرَعَ | غَفَرَ</p>
-                        </div>
-                    </div>
-
-                    <!-- Esre -->
-                    <div class="p-4 rounded-xl border border-slate-200 bg-blue-50/40">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="font-bold text-blue-900 text-sm">ESRE ( ِ )</span>
-                            <span class="px-2 py-0.5 rounded bg-blue-200 text-blue-800 font-mono text-[10px]">Harfin Altında</span>
-                        </div>
-                        <p class="text-slate-700">İnce harfleri <strong>"i"</strong>, kalın harfleri <strong>"ı-i"</strong> arası bir sesle okutur.</p>
-                        <div class="mt-3 bg-white p-2 rounded text-center border border-blue-200">
-                            <span class="text-slate-500">Örnek Kelimeler:</span>
-                            <p class="font-arabic text-xl text-blue-800 mt-1">حَفِظَ | رَحِمَ | بَخِلَ | حَمِدَ</p>
-                        </div>
-                    </div>
-
-                    <!-- Ötre -->
-                    <div class="p-4 rounded-xl border border-slate-200 bg-purple-50/40">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="font-bold text-purple-900 text-sm">ÖTRE ( ُ )</span>
-                            <span class="px-2 py-0.5 rounded bg-purple-200 text-purple-800 font-mono text-[10px]">Harfin Üstünde (Vav şeklinde)</span>
-                        </div>
-                        <p class="text-slate-700">İnce harfleri <strong>"u-ü"</strong> arası, kalın harfleri <strong>"u"</strong> sesiyle okutur.</p>
-                        <div class="mt-3 bg-white p-2 rounded text-center border border-purple-200">
-                            <span class="text-slate-500">Örnek Kelimeler:</span>
-                            <p class="font-arabic text-xl text-purple-800 mt-1">كُتِبَ | ظُلِمَ | طُلِعَ | قُرِئَ</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Konu 5 -->
-            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 space-y-4">
-                <h3 class="text-lg font-bold text-amber-800 flex items-center border-b pb-2">
-                    <span class="w-7 h-7 bg-amber-100 text-amber-800 rounded-full flex items-center justify-center text-xs mr-2 font-black">5</span>
-                    5. Sübhaneke Duası ve Rabbena Duaları ile Anlamları
-                </h3>
-
-                <div class="space-y-6">
-                    <!-- Sübhaneke -->
-                    <div class="bg-amber-50/30 p-5 rounded-xl border border-amber-200/70 space-y-3">
-                        <div class="flex justify-between items-center">
-                            <h4 class="font-bold text-amber-900"><i class="fa-solid fa-hands-praying text-amber-600 mr-2"></i>Sübhaneke Duası</h4>
-                            <span class="text-xs bg-amber-200 text-amber-900 px-2 py-0.5 rounded font-medium">Namaz Başlangıç Duası</span>
-                        </div>
-                        <div class="bg-white p-3 rounded-lg border border-amber-100 text-right">
-                            <p class="font-arabic text-2xl text-slate-800 leading-loose" dir="rtl">
-                                سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالٰى جَدُّكَ (وَجَلَّ ثَنَٓاؤُكَ) وَلَا اِلٰهَ غَيْرُكَ
-                            </p>
-                        </div>
-                        <p class="text-xs text-slate-700"><strong>Türkçe Anlamı:</strong> "Sen eksik sıfatlardan uzaksın Allah’ım! Seni daima böyle tenzih eder ve sana hamdederim. Senin adın mübarektir. İzzet ve celalin yücedir. (Senin şanın yücedir.) Senden başka ilah yoktur."</p>
-                        
-                        <!-- Sübhaneke Okunduğu Yerler -->
-                        <div class="bg-white p-3 rounded-lg border border-slate-200 text-xs space-y-1">
-                            <strong class="text-slate-900 block border-b pb-1 mb-1">📌 Sübhaneke Duasının Okunduğu Yerler:</strong>
-                            <ul class="list-disc pl-5 space-y-0.5 text-slate-600">
-                                <li>Her namazın ilk rekâtında Fatiha'dan önce.</li>
-                                <li>İkindi namazının sünnetinde 3. rekâtın başında Fatiha'dan önce.</li>
-                                <li>Yatsı namazının ilk sünnetinde 3. rekâtın başında Fatiha'dan önce.</li>
-                                <li>Teravih 4 rekâtta bir kılınıyorsa 3. rekâtın başında Fatiha'dan önce.</li>
-                                <li>Cenaze namazında 1. tekbirden sonra <em>"(Ve celle senâük)"</em> cümlesi eklenerek.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <!-- Rabbena Duaları -->
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                        <!-- Rabbena Atina -->
-                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between space-y-2">
-                            <div>
-                                <div class="flex justify-between items-center mb-1">
-                                    <strong class="text-slate-900 font-bold">Rabbena Âtina Duası</strong>
-                                    <span class="text-[10px] text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">Bakara 201</span>
-                                </div>
-                                <p class="font-arabic text-lg text-right text-slate-800 my-2" dir="rtl">رَبَّنَٓا اٰتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
-                                <p class="text-slate-600"><strong>Anlamı:</strong> "Rabbimiz! Bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi ateş azabından koru."</p>
-                            </div>
-                            <span class="text-[11px] text-amber-800 bg-amber-50 p-1.5 rounded border border-amber-200 block">💡 Dünya ve ahiret dengesini vurgular.</span>
-                        </div>
-
-                        <!-- Rabbicalni -->
-                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between space-y-2">
-                            <div>
-                                <div class="flex justify-between items-center mb-1">
-                                    <strong class="text-slate-900 font-bold">Rabbicalni Duası</strong>
-                                    <span class="text-[10px] text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">İbrahim 40</span>
-                                </div>
-                                <p class="font-arabic text-lg text-right text-slate-800 my-2" dir="rtl">رَبِّ اجْعَلْن۪ي مُق۪يمَ الصَّلٰوةِ وَمِنْ ذُرِّيَّت۪ي رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ</p>
-                                <p class="text-slate-600"><strong>Anlamı:</strong> "Rabbim! Beni ve soyumdan gelecek olanları namazı devamlı kılanlardan eyle. Rabbimiz, duamı kabul et."</p>
-                            </div>
-                            <span class="text-[11px] text-amber-800 bg-amber-50 p-1.5 rounded border border-amber-200 block">💡 Hz. İbrahim'in namaz devamlılığı duasıdır.</span>
-                        </div>
-
-                        <!-- Rabbenağfirli -->
-                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between space-y-2">
-                            <div>
-                                <div class="flex justify-between items-center mb-1">
-                                    <strong class="text-slate-900 font-bold">Rabbenağfirli Duası</strong>
-                                    <span class="text-[10px] text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">İbrahim 41</span>
-                                </div>
-                                <p class="font-arabic text-lg text-right text-slate-800 my-2" dir="rtl">رَبَّنَا اغْفِرْ ل۪ي وَلِوَالِدَيَّ وَلِلْمُؤْمِن۪ينَ يَوْمَ يَقُومُ الْحِسَابُ</p>
-                                <p class="text-slate-600"><strong>Anlamı:</strong> "Rabbimiz! Hesap görülecek günde beni, ana babamı ve inananları bağışla."</p>
-                            </div>
-                            <span class="text-[11px] text-amber-800 bg-amber-50 p-1.5 rounded border border-amber-200 block">💡 İstiğfar duasıdır; ana-baba ve tüm müminler için bağışlanma istenir.</span>
-                        </div>
-                    </div>
-                    
-                    <p class="text-xs text-slate-500 italic bg-slate-100 p-2 rounded text-center">
-                        * <strong>Rabbena Âtina ve Rabbenağfirli duaları</strong>, namazların son oturuşunda Tahiyyat, Salli ve Barik dualarından sonra okunur.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. KİLİT AYET VE HADİSLER KARTLARI -->
-        <section class="space-y-4">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg bg-emerald-700 text-white flex items-center justify-center text-lg font-bold shadow-md">
-                    <i class="fa-solid fa-quote-left"></i>
-                </div>
-                <div>
-                    <h2 class="text-xl font-bold text-slate-900">Ünitede Geçen Kilit Ayet ve Hadisler</h2>
-                    <p class="text-xs text-slate-500">öğrenilmesi gereken temel temel naslar</p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-                <!-- Hadis 1 -->
-                <div class="bg-white p-5 rounded-xl border-l-4 border-emerald-600 shadow-sm space-y-2">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold text-[10px]">HADİS-İ ŞERİF</span>
-                    <p class="font-arabic text-xl text-right text-slate-800 leading-relaxed" dir="rtl">اِقْرَءُوا الْقُرْاٰنَ فَاِنَّهُ يَأْت۪ي يَوْمَ الْقِيَامَةِ شَف۪يعًا لِاَصْحَابِه۪</p>
-                    <p class="text-slate-700 font-medium">"Kur'an okuyun! Çünkü Kur'an, kıyamet gününde okuyucusuna şefaatçi olacaktır."</p>
-                </div>
-
-                <!-- Hadis 2 -->
-                <div class="bg-white p-5 rounded-xl border-l-4 border-emerald-600 shadow-sm space-y-2">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold text-[10px]">HADİS-İ ŞERİF</span>
-                    <p class="font-arabic text-xl text-right text-slate-800 leading-relaxed" dir="rtl">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْاٰنَ وَعَلَّمَهُ</p>
-                    <p class="text-slate-700 font-medium">"Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir."</p>
-                </div>
-
-                <!-- Ayet Sad 29 -->
-                <div class="bg-white p-5 rounded-xl border-l-4 border-teal-600 shadow-sm space-y-2">
-                    <div class="flex justify-between">
-                        <span class="px-2 py-0.5 rounded bg-teal-100 text-teal-800 font-bold text-[10px]">AYET-İ KERİME</span>
-                        <span class="text-slate-400">Sâd suresi, 29. ayet</span>
-                    </div>
-                    <p class="font-arabic text-lg text-right text-slate-800 leading-relaxed" dir="rtl">كِتَابٌ اَنْزَلْنَاهُ اِلَيْكَ مُبَارَكٌ لِيَدَّبَّرُوٓا اٰيَاتِه۪ وَلِيَتَذَكَّرَ اُو۬لُوا الْاَلْبَابِ</p>
-                    <p class="text-slate-700">"Bu Kur'an, âyetlerini düşünsünler ve akıl sahipleri öğüt alsınlar diye sana indirdiğimiz mübarek bir kitaptır."</p>
-                </div>
-
-                <!-- Ayet Nahl 98 -->
-                <div class="bg-white p-5 rounded-xl border-l-4 border-teal-600 shadow-sm space-y-2">
-                    <div class="flex justify-between">
-                        <span class="px-2 py-0.5 rounded bg-teal-100 text-teal-800 font-bold text-[10px]">AYET-İ KERİME (İstiaze)</span>
-                        <span class="text-slate-400">Nahl suresi, 98. ayet</span>
-                    </div>
-                    <p class="font-arabic text-lg text-right text-slate-800 leading-relaxed" dir="rtl">فَاِذَا قَرَاْتَ الْقُرْاٰنَ فَاسْتَعِذْ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّج۪يمِ</p>
-                    <p class="text-slate-700">"Kur'an okuduğun zaman kovulmuş şeytandan Allah'a sığın."</p>
-                </div>
-
-                <!-- Ayet A'raf 204 -->
-                <div class="bg-white p-5 rounded-xl border-l-4 border-teal-600 shadow-sm space-y-2">
-                    <div class="flex justify-between">
-                        <span class="px-2 py-0.5 rounded bg-teal-100 text-teal-800 font-bold text-[10px]">AYET-İ KERİME (Dinleme Adabı)</span>
-                        <span class="text-slate-400">A'râf suresi, 204. ayet</span>
-                    </div>
-                    <p class="font-arabic text-lg text-right text-slate-800 leading-relaxed" dir="rtl">وَاِذَا قُرِئَ الْقُرْاٰنُ فَاسْتَمِعُوا لَهُ وَاَنْصِتُوا لَعَلَّكُمْ تُرْحَمُونَ</p>
-                    <p class="text-slate-700">"Kur'an okunduğu zaman onu dinleyin ve susun ki size merhamet edilsin."</p>
-                </div>
-
-                <!-- Ayet Bakara 46 -->
-                <div class="bg-white p-5 rounded-xl border-l-4 border-teal-600 shadow-sm space-y-2">
-                    <div class="flex justify-between">
-                        <span class="px-2 py-0.5 rounded bg-teal-100 text-teal-800 font-bold text-[10px]">AYET-İ KERİME (Ahiret Bilgisi)</span>
-                        <span class="text-slate-400">Bakara suresi, 46. ayet</span>
-                    </div>
-                    <p class="font-arabic text-lg text-right text-slate-800 leading-relaxed" dir="rtl">اَلَّذ۪ينَ يَظُنُّونَ اَنَّهُمْ مُلَاقُوا رَبِّهِمْ وَاَنَّهُمْ اِلَيْهِ رَاجِعُونَ</p>
-                    <p class="text-slate-700">"Onlar, Rablerine kavuşacaklarını ve gerçekten O'na döneceklerini çok iyi bilirler."</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 5. 📌 ÜNİTEYİ BİTİRİRKEN UNUTMA! (GOLD EXAM TIPS) -->
-        <section class="bg-gradient-to-r from-amber-500 via-amber-600 to-orange-600 rounded-2xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
-            <div class="absolute -right-6 -bottom-6 text-amber-400/20 text-9xl font-bold">
-                <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-            
-            <div class="relative z-10 space-y-4">
-                <div class="flex items-center space-x-3">
-                    <div class="w-10 h-10 rounded-xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-white text-xl">
-                        <i class="fa-solid fa-lightbulb"></i>
-                    </div>
-                    <h2 class="text-2xl font-black tracking-tight">📌 Üniteyi Bitirirken Unutma! (Altın Notlar)</h2>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20 space-y-1">
-                        <h3 class="font-bold text-amber-100 flex items-center"><i class="fa-solid fa-check mr-2"></i> Kendinden Sonra Bitişmeyen Harfler:</h3>
-                        <p class="text-amber-50">Toplam 6 tanedir: <strong>Elif (ا), Dal (د), Zel (ذ), Ra (ر), Ze (ز), Vav (و)</strong>. konuda bu harflerin kelime ortasında sonrasıyla birleşmediğini unutma!</p>
-                    </div>
-
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20 space-y-1">
-                        <h3 class="font-bold text-amber-100 flex items-center"><i class="fa-solid fa-check mr-2"></i> Peltek ve Boğaz Harfleri Ayırımı:</h3>
-                        <p class="text-amber-50">Peltekler 3 tanedir: <strong>ث, ذ, ظ</strong>. Peltek ظ kalın, ث ve ذ incedir. Boğaz harfleri 6 tanedir: <strong>ا, ح, خ, ع, غ, ه</strong>.</p>
-                    </div>
-
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20 space-y-1">
-                        <h3 class="font-bold text-amber-100 flex items-center"><i class="fa-solid fa-check mr-2"></i> Sübhaneke Farkı:</h3>
-                        <p class="text-amber-50">Sübhaneke duası sadece <strong>Cenaze Namazında</strong> 1. tekbirden sonra <strong>"(Ve celle senâük)"</strong> cümlesi eklenerek okunur. Diğer namazlarda bu kısım okunmaz.</p>
-                    </div>
-
-                    <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20 space-y-1">
-                        <h3 class="font-bold text-amber-100 flex items-center"><i class="fa-solid fa-check mr-2"></i> Rabbena Duaları İnce Ayrımı:</h3>
-                        <p class="text-amber-50"><strong>Rabbena Âtina:</strong> Dünya-ahiret iyiliği ister. <strong>Rabbicalni:</strong> Namazı devamlı kılma duasıdır (Hz. İbrahim). <strong>Rabbenağfirli:</strong> Anne-baba ve tüm müminler için istiğfar/bağışlanma duasıdır.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-400 py-6 border-t border-slate-800 mt-12 text-center text-xs">
-        <div class="max-w-7xl mx-auto px-4 space-y-2">
-            <p class="font-medium text-slate-300">MEB 5. Sınıf Kur'an-ı Kerim Ders Kitabı Müfredatına Uygun Olarak Hazırlanmıştır.</p>
-            <p class="text-slate-500">Akıllı Tahta, Tablet ve Bireysel Tekrar Çalışmalarına Tam Uyumlu Eğitim Materyali</p>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">13 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-green">Kur&#39;an-ı Kerim</span>
+                <div>Arapçada okumak anlamına gelen karae fiilinden türeyen, Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed&#39;e (sav) vahyedilen <mark>ilahi kitap</mark>tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İstiaze</span>
+                <div>Her türlü kötülükten Yüce Allah&#39;a sığınıp yalnızca O&#39;ndan yardım istemek anlamına gelen &#39;Eûzü billâhi mineşşeytânirracîm&#39; ifadesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Besmele</span>
+                <div>Esirgeyen ve bağışlayan <mark>Allah&#39;ın adıyla</mark> anlamına gelen &#39;Bismillahirrahmanirrahim&#39; cümlesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mahreç</span>
+                <div>Harflerin ses yolunda çıktığı, telaffuz edildiği boğaz, dil ve dudak gibi ses çıkış yerleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Hareke</span>
+                <div>Arap alfabesindeki harflerin sesli/ünlü olarak okunmasını sağlayan üstün, esre ve ötre işaretleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Üstün (Fetha)</span>
+                <div>Harfin üzerine konulan yatık çizgi olup ince harfleri &#39;e&#39;, kalın harfleri &#39;a&#39; sesiyle okutan harekedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Esre (Kesra)</span>
+                <div>Harfin altına konulan yatık çizgi olup ince harfleri &#39;i&#39;, kalın harfleri &#39;ı-i&#39; arası bir sesle okutan harekedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Ötre (Damme)</span>
+                <div>Harfin üzerine konulan ve küçük bir vav harfine benzeyen, ince harfleri &#39;u-ü&#39;, kalın harfleri &#39;u&#39; sesiyle okutan harekedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hemze</span>
+                <div><mark>Harekeli elif</mark> harfine verilen isim olup farklı taşıyıcı harfler üzerinde de yazılabilen ses işaretidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Dua</span>
+                <div>Sözlükte çağırmak ve istemek anlamına gelen; terim olarak müminin sevgi ve saygıyla Yüce Allah&#39;a dileklerini iletip yardım istemesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Tespih</span>
+                <div>Allah&#39;ı her türlü eksiklik ve kusurdan tenzih etmek, O&#39;nun yüceliğini samimiyetle ikrar etmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Tevhit</span>
+                <div>Yüce Allah&#39;ın varlığına, birliğine ve O&#39;ndan başka hiçbir ilah olmadığına inanmaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İstiğfar</span>
+                <div>Hatalardan ötürü Yüce Allah&#39;tan af, bağışlanma ve günahların örtülmesini istemektir.</div>
+              </div>
         </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 1. Kur&#39;an-ı Kerim&#39;i Öğrenmenin Önemi ve Okumanın Adabı</div>
+        <p class="sec-sub">İlahi hitabın indiriliş gayesi, fazileti ve hürmet kuralları</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Kur&#39;an-ı Kerim&#39;in Temel Özellikleri:</strong> Kur&#39;an-ı Kerim 610 yılı Ramazan ayının <mark>Kadir Gecesi</mark>&#39;nde indirilmeye başlanmış, yaklaşık <mark>yirmi üç yılda</mark> tamamlanmıştır. Fâtiha suresi ile başlayıp Nâs suresi ile sona erer ve toplam <mark>yüz on dört sure</mark>den meydana gelir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Kur&#39;an Okumanın ve Öğrenmenin Fazileti:</strong> Peygamberimiz, Kur&#39;an okuyan kişiye kıyamet gününde Kur&#39;an&#39;ın <mark>şefaatçi</mark> olacağını haber vermiş ve insanların en hayırlısının Kur&#39;an&#39;ı öğrenen ve öğreten kimseler olduğunu bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>İndiriliş Gayesi ve Hayata Rehberliği:</strong> Kur&#39;an-ı Kerim sadece okunmak için değil, ayetleri üzerinde etraflıca <mark>düşünülmek</mark>, <mark>öğüt almak</mark> ve emirlerini günlük hayatta yaşamak için indirilmiştir. İnsanlara adaleti, iyiliği, anne babaya hürmeti ve ahiret bilincini aşılar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Kur&#39;an-ı Kerim Okuma Adabı:</strong> Kur&#39;an-ı Kerim okunurken ve ona dokunulurken abdestli olmaya özen gösterilir. Okumaya şeytanın şerrinden Allah&#39;a sığınarak (İstiaze) ve <mark>Besmele</mark> ile başlanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">5</div>
+                <div class="list-content"><strong>Kur&#39;an Okunurken Takınılacak Tavır:</strong> A&#39;râf suresi 204. ayet gereğince Kur&#39;an okunduğu vakit ilahi rahmete kavuşabilmek için tam bir saygı, dikkat ve sükûnet içerisinde dinlenilmelidir.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. Harfler ve Özellikleri</div>
+        <p class="sec-sub">Kur&#39;an alfabesi, harf grupları ve mahreç sistemi</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Kur&#39;an Alfabesinin Yapısı:</strong> Kur&#39;an alfabesinde yirmi sekiz temel harf yer alır. Bu alfabede kelimeler <mark>sağdan sola</mark> doğru yazılır ve okunur. <mark>Lâmelif</mark> müstakil bir harf olmayıp lâm ve elif harflerinin birleşimidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Kalın Harfler:</strong> Seslendirilirken tok ve kalın çıkan yedi temel harf bulunmaktadır. Bunlar خ (hı), ص (sad), ض (dad), ط (tı), ظ (zı), غ (gayn) ve ق (kaf) harfleridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İnce Harfler ve Ra Harfinin Durumu:</strong> Kalın harflerin dışındaki harfler genel olarak ince okunur. Ancak ر (ra) harfi istisnai bir kurala sahiptir; aldığı harekeye ve sükûn durumuna göre bazen kalın bazen ince okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Peltek Harfler:</strong> <mark>Dil ucu</mark>nun üst ön dişlerin arasına hafifçe çıkarılmasıyla seslendirilen harflerdir. ث (se) ve ذ (zel) harfleri ince peltek; ظ (zı) harfi ise kalın peltektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Harflerin Mahreç Bölgeleri:</strong> Harflerin ses yollarından çıktığı <mark>mahreç</mark> bölgeleri üç ana grupta toplanır: <mark>Dil</mark> (diş ve damak dahil), <mark>dudak</mark> harfleri (ب, ف, م, و) ve <mark>boğaz</mark> harfleri (ا, ح, خ, ع, غ, ه).</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 3. Harfleri Yazma</div>
+        <p class="sec-sub">Harflerin kelime başı, ortası ve sonundaki biçimleri</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Konuma Göre Değişen Yazılışlar:</strong> Arap harfleri kelimenin başında, ortasında veya sonunda bulunmalarına göre biçimsel farklılık gösterir. Çoğu harf gövdesinin ana hatlarını koruyarak bitişme çizgileriyle bağlanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Kendinden Sonrasıyla Birleşmeyen Harfler:</strong> Kur&#39;an alfabesinde altı harf kendinden sonra gelen harfle asla bitişmez. Bu harfler: ا (elif), د (dal), ذ (zel), ر (ra), ز (ze) ve و (vav) harfleridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Hemzenin Yazılış Çeşitleri:</strong> Harekeli elif harfi olan <mark>hemze</mark>; bulunduğu kelimedeki ses yapısına göre müstakil olarak (ء) veya elif (أ, إ), vav (ؤ) ve ya (ئ) taşıyıcıları üzerinde yazılabilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Yuvarlak Te (Tâ-i Merbûta):</strong> Kelimelerin sonunda bulunan <mark>yuvarlak te</mark> harfi, kendisinden önceki harf birleşen bir harfse &#39;ـة&#39; şeklinde, birleşmeyen bir harfse müstakil &#39;ة&#39; şeklinde yazılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 4. Harfleri Harekelerle Telaffuz Etme</div>
+        <p class="sec-sub">Üstün, esre ve ötre ile doğru seslendirme</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Harekelerin Görevi:</strong> Arap alfabesinde harfler sessiz kabul edilir; harflerin sesli olarak telaffuz edilmesini sağlayan işaretlere <mark>hareke</mark> denir. Temel üç <mark>hareke</mark> üstün, esre ve ötredir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Üstün Harekeli Okuma:</strong> Harfin <mark>üstün</mark>e konulan yatık çizgidir. Kalın harflere &#39;a&#39;, ince harflere &#39;e&#39; sesi verir. Örneğin كَتَبَ (ketebe), نَظَرَ (naza-ra) şeklinde seslendirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Esre Harekeli Okuma:</strong> Harfin altına konulan yatık çizgidir. İnce harfleri doğrudan &#39;i&#39;, kalın harfleri ise boğaz yapısına uygun olarak &#39;ı-i&#39; arası bir tonla okutur. Örneğin حَفِظَ (hafeza/hafiza), عَلِمَ (&#39;alime) şeklinde okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Ötre Harekeli Okuma:</strong> Harfin üzerine konulan küçük vav şeklindeki işarettir. Kalın harfleri &#39;u&#39;, ince harfleri ise &#39;u-ü&#39; arası dudak yuvarlatılarak bir sesle okutur. Örneğin كُتِبَ (kütibe), خُلِقَ (huliqa) gibi.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 5. Sübhaneke ve Rabbena Duaları ile Anlamları</div>
+        <p class="sec-sub">Namaz dualarının metinleri, mesajları ve okunduğu yerler</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Sübhaneke Duası ve Tevhit Vurgusu:</strong> <mark>Sübhaneke</mark>, Allah&#39;ın her türlü kusurdan yüce olduğunu bildiren ve O&#39;na hamdeden ilk duadır. Son cümlesindeki &#39;Lâ ilâhe gayrük&#39; ifadesiyle <mark>tevhit</mark> inancı kesin olarak vurgulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Sübhaneke Duasının Okunduğu Yerler:</strong> Her namazın ilk rekâtında iftitah tekbirinden sonra Fâtiha&#39;dan önce, ikindi ve yatsının ilk sünnetleri ile teravihin 3. rekât başlarında ve <mark>cenaze namazı</mark>nda birinci tekbirden sonra &#39;Ve celle senâük&#39; ilavesiyle okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Rabbena Âtina Duası:</strong> Bakara suresi 201. ayet olan bu duada Müslümanlar hem bu dünya hem de ahiret için iyilik ve güzellik ister, cehennem azabından Allah&#39;a sığınarak iki cihan dengesini kurarlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Rabbicalni Duası:</strong> İbrahim suresi 40. ayettir. <mark>Hz. İbrahim</mark>&#39;in dilinden aktarılan bu duada mümin hem kendisinin hem de soyundan gelecek olan neslinin namazı devamlı kılanlardan olmasını Yüce Allah&#39;tan niyaz eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Rabbenağfirli Duası ve İstiğfar:</strong> İbrahim suresi 41. ayettir. <mark>Hesap günü</mark>nde kişinin kendisinin, anne ve babasının ve bütün inananların bağışlanmasını talep eden kapsamlı bir istiğfar duasıdır. Namazların <mark>son oturuş</mark>unda Rabbena Âtina ile birlikte okunur.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Ünitede Öğrenilen Temel Duaların Karşılaştırması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Dua Adı</th><th>Kaynağı / Türü</th><th>Temel İçeriği ve Anlamı</th><th>Okunduğu Temel Yerler</th></tr></thead>
+              <tbody><tr><td>Sübhaneke</td><td>Peygamberimizin öğrettiği me&#39;sur dua</td><td>Allah&#39;ı noksan sıfatlardan tenzih etme, O&#39;na hamdetme ve tevhit ikrarı.</td><td>Namazların 1. rekât başlarında, ikindi/yatsı sünnetlerinin 3. rekâtında, cenaze namazında.</td></tr><tr><td>Rabbena Âtina</td><td>Kur&#39;an Ayeti (Bakara, 201)</td><td>Dünyada iyilik, ahirette iyilik ve cehennem azabından korunma talebi.</td><td>Namazların son oturuşunda, kunut dualarında ve her türlü genel duada.</td></tr><tr><td>Rabbicalni</td><td>Kur&#39;an Ayeti (İbrahim, 40)</td><td>Kişinin kendisinin ve zürriyetinin namazı dosdoğru ve devamlı kılması isteği.</td><td>Kişisel ibadet ve niyazlarda, namaz sonrası dualarda.</td></tr><tr><td>Rabbenağfirli</td><td>Kur&#39;an Ayeti (İbrahim, 41)</td><td>Hesap gününde nefsin, anne babanın ve bütün müminlerin affedilmesi (istiğfar).</td><td>Namazların son oturuşunda Salli-Barik dualarından hemen sonra.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Kendinden Sonrasıyla Birleşmeyen Harfler Kuralı:</strong> Elif, dal, zel, ra, ze ve vav (ا, د, ذ, ر, ز, و) harfleri kendinden önceki harfe bağlanabilir ancak kendinden sonra gelen harfle kesinlikle birleşmez. Bu harflerden sonraki harf kelime başı biçiminde yazılır.</div><div class="trap-card"><strong>İnce ve Kalın Peltek Harf Ayrımı:</strong> Arapçada üç peltek harf vardır. ث (se) ve ذ (zel) harfleri ince tonla peltek seslendirilirken, ظ (zı) harfi dili ön dişlerin arasına koyarak kalın ve tok sesle telaffuz edilir.</div><div class="trap-card"><strong>Harekelerin Kalın ve İnce Harflerdeki Farklı Sesleri:</strong> Üstün harekesi ince harfte kesinlikle &#39;e&#39;, kalın harfte &#39;a&#39; okutur. Ötre harekesi ise kalın harfte net bir &#39;u&#39; sesi verirken, ince harflerde dudaklar hafif yuvarlatılarak &#39;u-ü&#39; arasında yumuşak çıkarılmalıdır.</div><div class="trap-card"><strong>Cenaze Namazında Sübhaneke Farkı:</strong> Sübhaneke duası cenaze namazında okunurken parantez içindeki &#39;Ve celle senâük&#39; (Senin şanın yücedir) cümlesi eklenir; günlük beş vakit namazlarda ise bu bölüm okunmaz.</div><div class="trap-card"><strong>İstiaze ile Besmele Arasındaki Anlam Farkı:</strong> İstiaze (Eûzü...) doğrudan şeytanın şerrinden ve kötülüklerden Allah&#39;a sığınmayı ifade ederken; Besmele (Bismillah...) her hayırlı işe Rahman ve Rahim olan Allah&#39;ın adıyla başlamayı ifade eder.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İlim rütbesi rütbelerin en yücesidir.”</em></div>
     </footer>
-
-<script id="smartboardFocusScript">
-
-(function() {
-  if (typeof window === 'undefined') return;
-
-  function balanceHeader() {
-    try {
-      var header = document.querySelector('.header, .fasikul-header');
-      if (!header) return;
-      var badge = header.querySelector('.badge-grade');
-      if (badge && badge.textContent) {
-        badge.textContent = badge.textContent.replace(/Din\\s+Kültürü\\s+ve\\s+Ahlak\\s+Bilgisi/gi, 'Din Kültürü').trim();
-      }
-      var titleBanner = header.querySelector('.title-banner, .unit-banner');
-      if (titleBanner && titleBanner.innerHTML.includes('<br')) {
-        titleBanner.innerHTML = titleBanner.innerHTML.replace(/<br\\s*[\\/]?>/gi, ' ').trim();
-      }
-    } catch(e) {}
-  }
-
-  function ensureBrandWatermark() {
-    try {
-      var sheet = document.querySelector('.notebook-sheet, .fasikul-page');
-      if (sheet && !sheet.querySelector('.sheet-brand-bar')) {
-        var brandBar = document.createElement('div');
-        brandBar.className = 'sheet-brand-bar';
-        brandBar.innerHTML = '<div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div><div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>';
-        sheet.insertBefore(brandBar, sheet.firstChild);
-      }
-      var footer = document.querySelector('.footer, .fasikul-footer');
-      if (footer && !footer.innerHTML.includes('DinDersi Atölyesi')) {
-        var firstDiv = footer.querySelector('div');
-        if (firstDiv) {
-          firstDiv.innerHTML = '🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu';
-        }
-      }
-    } catch(e) {}
-  }
-
-  function initSmartboardFocus() {
-    balanceHeader();
-    ensureBrandWatermark();
-
-    // Query candidate boxes using all known standard classes
-    var rawBoxes = Array.from(document.querySelectorAll(
-      '.box, section.box, div.box, section[class*="box-"], div[class*="box-"], .card-box, .box-yellow, .box-cyan, .box-pink, .box-green, .box-orange, .box-purple'
-    ));
-
-    // Filter to top-level section boxes only (don't select nested inner items or overlay elements)
-    var boxes = rawBoxes.filter(function(el) {
-      if (el.id === 'sbCardWrap' || el.id === 'sbStage' || (el.closest && el.closest('#smartboardFocusOverlay'))) return false;
-      var parentBox = el.parentElement ? el.parentElement.closest('.box, section[class*="box-"], div[class*="box-"], .card-box') : null;
-      return !parentBox;
-    });
-
-    if (!boxes.length) return;
-
-    var overlay = document.getElementById('smartboardFocusOverlay');
-    if (!overlay) {
-      overlay = document.createElement('div');
-      overlay.id = 'smartboardFocusOverlay';
-      overlay.innerHTML = \`
-        <div class="smartboard-toolbar" onclick="event.stopPropagation()">
-          <div class="sb-info">
-            <span class="sb-brand-tag">🕌 DinDersi Atölyesi</span>
-            <span class="sb-tag">📌 <span id="sbSectionStep">1/4</span></span>
-            <strong id="sbSectionName" class="sb-title">Bölüm Detayı</strong>
-          </div>
-          <div class="sb-controls">
-            <div class="sb-btn-group">
-              <span class="sb-label">🔍 Yazı Boyutu:</span>
-              <button type="button" class="sb-btn" id="sbFontDec" title="Yazıyı Küçült (-)">A-</button>
-              <span class="sb-zoom-badge" id="sbZoomLabel">125%</span>
-              <button type="button" class="sb-btn" id="sbFontInc" title="Yazıyı Büyüt (+)">A+</button>
-              <button type="button" class="sb-btn sb-btn-ghost" id="sbFontReset" title="Sıfırla">100%</button>
-            </div>
-            <div class="sb-btn-group">
-              <button type="button" class="sb-btn" id="sbPrevBtn" title="Önceki Bölüm (Sol Ok)">◀ Önceki</button>
-              <button type="button" class="sb-btn" id="sbNextBtn" title="Sonraki Bölüm (Sağ Ok)">Sonraki ▶</button>
-            </div>
-            <div class="sb-btn-group">
-              <button type="button" class="sb-btn sb-btn-fullscreen" id="sbFullscreenBtn" title="Tam Ekran">⛶ Tam Ekran</button>
-              <button type="button" class="sb-btn sb-btn-close" id="sbCloseBtn" title="Kapat (ESC)">✕ Kapat</button>
-            </div>
-          </div>
-        </div>
-        <div class="smartboard-stage" id="sbStage">
-          <div class="smartboard-card-wrap" id="sbCardWrap">
-            <div id="sbCardContent"></div>
-          </div>
-        </div>
-      \
-</script>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"unit","header":{"grade":"5. Sınıf","courseTitle":"Kur'an-ı Kerim","unitTitle":"1. Kur'an-ı Kerim'i Tanıyorum","title":"1. Kur'an-ı Kerim'i Tanıyorum (Ünite Özeti)","subtitle":"Kur'an-ı Kerim'in Önemi, Harfler, Harekeler ve Temel Dualar","mottoOrQuote":{"label":"Peygamberimizden Öğüt","text":"Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir.","source":"Hadis-i Şerif"}},"concepts":[{"term":"Kur'an-ı Kerim","definition":"Arapçada okumak anlamına gelen karae fiilinden türeyen, Yüce Allah tarafından Cebrail (as) aracılığıyla Hz. Muhammed'e (sav) vahyedilen ilahi kitaptır.","highlightKeyword":"ilahi kitap","color":"emerald"},{"term":"İstiaze","definition":"Her türlü kötülükten Yüce Allah'a sığınıp yalnızca O'ndan yardım istemek anlamına gelen 'Eûzü billâhi mineşşeytânirracîm' ifadesidir.","highlightKeyword":"Allah'a sığınma","color":"sky"},{"term":"Besmele","definition":"Esirgeyen ve bağışlayan Allah'ın adıyla anlamına gelen 'Bismillahirrahmanirrahim' cümlesidir.","highlightKeyword":"Allah'ın adıyla","color":"sky"},{"term":"Mahreç","definition":"Harflerin ses yolunda çıktığı, telaffuz edildiği boğaz, dil ve dudak gibi ses çıkış yerleridir.","highlightKeyword":"çıkış yeri","color":"amber"},{"term":"Hareke","definition":"Arap alfabesindeki harflerin sesli/ünlü olarak okunmasını sağlayan üstün, esre ve ötre işaretleridir.","highlightKeyword":"seslendirme işareti","color":"violet"},{"term":"Üstün (Fetha)","definition":"Harfin üzerine konulan yatık çizgi olup ince harfleri 'e', kalın harfleri 'a' sesiyle okutan harekedir.","highlightKeyword":"e / a sesi","color":"rose"},{"term":"Esre (Kesra)","definition":"Harfin altına konulan yatık çizgi olup ince harfleri 'i', kalın harfleri 'ı-i' arası bir sesle okutan harekedir.","highlightKeyword":"i / ı sesi","color":"rose"},{"term":"Ötre (Damme)","definition":"Harfin üzerine konulan ve küçük bir vav harfine benzeyen, ince harfleri 'u-ü', kalın harfleri 'u' sesiyle okutan harekedir.","highlightKeyword":"u / ü sesi","color":"rose"},{"term":"Hemze","definition":"Harekeli elif harfine verilen isim olup farklı taşıyıcı harfler üzerinde de yazılabilen ses işaretidir.","highlightKeyword":"harekeli elif","color":"amber"},{"term":"Dua","definition":"Sözlükte çağırmak ve istemek anlamına gelen; terim olarak müminin sevgi ve saygıyla Yüce Allah'a dileklerini iletip yardım istemesidir.","highlightKeyword":"yardım dilemek","color":"emerald"},{"term":"Tespih","definition":"Allah'ı her türlü eksiklik ve kusurdan tenzih etmek, O'nun yüceliğini samimiyetle ikrar etmektir.","highlightKeyword":"eksiklikten tenzih","color":"violet"},{"term":"Tevhit","definition":"Yüce Allah'ın varlığına, birliğine ve O'ndan başka hiçbir ilah olmadığına inanmaktır.","highlightKeyword":"Allah'ın birliği","color":"emerald"},{"term":"İstiğfar","definition":"Hatalardan ötürü Yüce Allah'tan af, bağışlanma ve günahların örtülmesini istemektir.","highlightKeyword":"bağışlanma dileği","color":"amber"}],"sections":[{"title":"1. Kur'an-ı Kerim'i Öğrenmenin Önemi ve Okumanın Adabı","subtitle":"İlahi hitabın indiriliş gayesi, fazileti ve hürmet kuralları","themeColor":"emerald","items":[{"label":"Kur'an-ı Kerim'in Temel Özellikleri","text":"Kur'an-ı Kerim 610 yılı Ramazan ayının Kadir Gecesi'nde indirilmeye başlanmış, yaklaşık yirmi üç yılda tamamlanmıştır. Fâtiha suresi ile başlayıp Nâs suresi ile sona erer ve toplam yüz on dört sureden meydana gelir.","highlightWords":["Kadir Gecesi","yirmi üç yılda","yüz on dört sure"]},{"label":"Kur'an Okumanın ve Öğrenmenin Fazileti","text":"Peygamberimiz, Kur'an okuyan kişiye kıyamet gününde Kur'an'ın şefaatçi olacağını haber vermiş ve insanların en hayırlısının Kur'an'ı öğrenen ve öğreten kimseler olduğunu bildirmiştir.","highlightWords":["şefaatçi","en hayırlınız"]},{"label":"İndiriliş Gayesi ve Hayata Rehberliği","text":"Kur'an-ı Kerim sadece okunmak için değil, ayetleri üzerinde etraflıca düşünülmek, öğüt almak ve emirlerini günlük hayatta yaşamak için indirilmiştir. İnsanlara adaleti, iyiliği, anne babaya hürmeti ve ahiret bilincini aşılar.","highlightWords":["düşünülmek","öğüt almak","hayata rehberlik"]},{"label":"Kur'an-ı Kerim Okuma Adabı","text":"Kur'an-ı Kerim okunurken ve ona dokunulurken abdestli olmaya özen gösterilir. Okumaya şeytanın şerrinden Allah'a sığınarak (İstiaze) ve Besmele ile başlanır.","highlightWords":["abdestli olmak","istiaze","besmele"]},{"label":"Kur'an Okunurken Takınılacak Tavır","text":"A'râf suresi 204. ayet gereğince Kur'an okunduğu vakit ilahi rahmete kavuşabilmek için tam bir saygı, dikkat ve sükûnet içerisinde dinlenilmelidir.","highlightWords":["saygı ve sükûnet","dinlemek"]}]},{"title":"2. Harfler ve Özellikleri","subtitle":"Kur'an alfabesi, harf grupları ve mahreç sistemi","themeColor":"sky","items":[{"label":"Kur'an Alfabesinin Yapısı","text":"Kur'an alfabesinde yirmi sekiz temel harf yer alır. Bu alfabede kelimeler sağdan sola doğru yazılır ve okunur. Lâmelif müstakil bir harf olmayıp lâm ve elif harflerinin birleşimidir.","highlightWords":["yirmi sekiz harf","sağdan sola","lâmelif"]},{"label":"Kalın Harfler","text":"Seslendirilirken tok ve kalın çıkan yedi temel harf bulunmaktadır. Bunlar خ (hı), ص (sad), ض (dad), ط (tı), ظ (zı), غ (gayn) ve ق (kaf) harfleridir.","highlightWords":["yedi kalın harf","tok ses"]},{"label":"İnce Harfler ve Ra Harfinin Durumu","text":"Kalın harflerin dışındaki harfler genel olarak ince okunur. Ancak ر (ra) harfi istisnai bir kurala sahiptir; aldığı harekeye ve sükûn durumuna göre bazen kalın bazen ince okunur.","highlightWords":["ince harfler","ra harfi kuralı"]},{"label":"Peltek Harfler","text":"Dil ucunun üst ön dişlerin arasına hafifçe çıkarılmasıyla seslendirilen harflerdir. ث (se) ve ذ (zel) harfleri ince peltek; ظ (zı) harfi ise kalın peltektir.","highlightWords":["peltek harfler","dil ucu"]},{"label":"Harflerin Mahreç Bölgeleri","text":"Harflerin ses yollarından çıktığı mahreç bölgeleri üç ana grupta toplanır: Dil (diş ve damak dahil), dudak harfleri (ب, ف, م, و) ve boğaz harfleri (ا, ح, خ, ع, غ, ه).","highlightWords":["mahreç","dil","dudak","boğaz"]}]},{"title":"3. Harfleri Yazma","subtitle":"Harflerin kelime başı, ortası ve sonundaki biçimleri","themeColor":"amber","items":[{"label":"Konuma Göre Değişen Yazılışlar","text":"Arap harfleri kelimenin başında, ortasında veya sonunda bulunmalarına göre biçimsel farklılık gösterir. Çoğu harf gövdesinin ana hatlarını koruyarak bitişme çizgileriyle bağlanır.","highlightWords":["başta","ortada","sonda"]},{"label":"Kendinden Sonrasıyla Birleşmeyen Harfler","text":"Kur'an alfabesinde altı harf kendinden sonra gelen harfle asla bitişmez. Bu harfler: ا (elif), د (dal), ذ (zel), ر (ra), ز (ze) ve و (vav) harfleridir.","highlightWords":["birleşmeyen altı harf","elif, dal, zel, ra, ze, vav"]},{"label":"Hemzenin Yazılış Çeşitleri","text":"Harekeli elif harfi olan hemze; bulunduğu kelimedeki ses yapısına göre müstakil olarak (ء) veya elif (أ, إ), vav (ؤ) ve ya (ئ) taşıyıcıları üzerinde yazılabilir.","highlightWords":["hemze","taşıyıcı harfler"]},{"label":"Yuvarlak Te (Tâ-i Merbûta)","text":"Kelimelerin sonunda bulunan yuvarlak te harfi, kendisinden önceki harf birleşen bir harfse 'ـة' şeklinde, birleşmeyen bir harfse müstakil 'ة' şeklinde yazılır.","highlightWords":["yuvarlak te","tâ-i merbûta"]}]},{"title":"4. Harfleri Harekelerle Telaffuz Etme","subtitle":"Üstün, esre ve ötre ile doğru seslendirme","themeColor":"indigo","items":[{"label":"Harekelerin Görevi","text":"Arap alfabesinde harfler sessiz kabul edilir; harflerin sesli olarak telaffuz edilmesini sağlayan işaretlere hareke denir. Temel üç hareke üstün, esre ve ötredir.","highlightWords":["hareke","sesli telaffuz"]},{"label":"Üstün Harekeli Okuma","text":"Harfin üstüne konulan yatık çizgidir. Kalın harflere 'a', ince harflere 'e' sesi verir. Örneğin كَتَبَ (ketebe), نَظَرَ (naza-ra) şeklinde seslendirilir.","highlightWords":["üstün","fetha","e / a sesi"]},{"label":"Esre Harekeli Okuma","text":"Harfin altına konulan yatık çizgidir. İnce harfleri doğrudan 'i', kalın harfleri ise boğaz yapısına uygun olarak 'ı-i' arası bir tonla okutur. Örneğin حَفِظَ (hafeza/hafiza), عَلِمَ ('alime) şeklinde okunur.","highlightWords":["esre","kesra","i sesi"]},{"label":"Ötre Harekeli Okuma","text":"Harfin üzerine konulan küçük vav şeklindeki işarettir. Kalın harfleri 'u', ince harfleri ise 'u-ü' arası dudak yuvarlatılarak bir sesle okutur. Örneğin كُتِبَ (kütibe), خُلِقَ (huliqa) gibi.","highlightWords":["ötre","damme","u / ü sesi"]}]},{"title":"5. Sübhaneke ve Rabbena Duaları ile Anlamları","subtitle":"Namaz dualarının metinleri, mesajları ve okunduğu yerler","themeColor":"rose","items":[{"label":"Sübhaneke Duası ve Tevhit Vurgusu","text":"Sübhaneke, Allah'ın her türlü kusurdan yüce olduğunu bildiren ve O'na hamdeden ilk duadır. Son cümlesindeki 'Lâ ilâhe gayrük' ifadesiyle tevhit inancı kesin olarak vurgulanır.","highlightWords":["Sübhaneke","tenzih","tevhit"]},{"label":"Sübhaneke Duasının Okunduğu Yerler","text":"Her namazın ilk rekâtında iftitah tekbirinden sonra Fâtiha'dan önce, ikindi ve yatsının ilk sünnetleri ile teravihin 3. rekât başlarında ve cenaze namazında birinci tekbirden sonra 'Ve celle senâük' ilavesiyle okunur.","highlightWords":["namazın başı","üçüncü rekât","cenaze namazı"]},{"label":"Rabbena Âtina Duası","text":"Bakara suresi 201. ayet olan bu duada Müslümanlar hem bu dünya hem de ahiret için iyilik ve güzellik ister, cehennem azabından Allah'a sığınarak iki cihan dengesini kurarlar.","highlightWords":["dünya ve ahiret iyiliği","cehennem azabından korunma"]},{"label":"Rabbicalni Duası","text":"İbrahim suresi 40. ayettir. Hz. İbrahim'in dilinden aktarılan bu duada mümin hem kendisinin hem de soyundan gelecek olan neslinin namazı devamlı kılanlardan olmasını Yüce Allah'tan niyaz eder.","highlightWords":["Hz. İbrahim","namazı devamlı kılmak","nesil duası"]},{"label":"Rabbenağfirli Duası ve İstiğfar","text":"İbrahim suresi 41. ayettir. Hesap gününde kişinin kendisinin, anne ve babasının ve bütün inananların bağışlanmasını talep eden kapsamlı bir istiğfar duasıdır. Namazların son oturuşunda Rabbena Âtina ile birlikte okunur.","highlightWords":["Rabbenağfirli","anne baba ve müminler","hesap günü","son oturuş"]}]}],"comparisonTable":{"title":"Ünitede Öğrenilen Temel Duaların Karşılaştırması","headers":["Dua Adı","Kaynağı / Türü","Temel İçeriği ve Anlamı","Okunduğu Temel Yerler"],"rows":[["Sübhaneke","Peygamberimizin öğrettiği me'sur dua","Allah'ı noksan sıfatlardan tenzih etme, O'na hamdetme ve tevhit ikrarı.","Namazların 1. rekât başlarında, ikindi/yatsı sünnetlerinin 3. rekâtında, cenaze namazında."],["Rabbena Âtina","Kur'an Ayeti (Bakara, 201)","Dünyada iyilik, ahirette iyilik ve cehennem azabından korunma talebi.","Namazların son oturuşunda, kunut dualarında ve her türlü genel duada."],["Rabbicalni","Kur'an Ayeti (İbrahim, 40)","Kişinin kendisinin ve zürriyetinin namazı dosdoğru ve devamlı kılması isteği.","Kişisel ibadet ve niyazlarda, namaz sonrası dualarda."],["Rabbenağfirli","Kur'an Ayeti (İbrahim, 41)","Hesap gününde nefsin, anne babanın ve bütün müminlerin affedilmesi (istiğfar).","Namazların son oturuşunda Salli-Barik dualarından hemen sonra."]]},"criticalPoints":[{"title":"Kendinden Sonrasıyla Birleşmeyen Harfler Kuralı","description":"Elif, dal, zel, ra, ze ve vav (ا, د, ذ, ر, ز, و) harfleri kendinden önceki harfe bağlanabilir ancak kendinden sonra gelen harfle kesinlikle birleşmez. Bu harflerden sonraki harf kelime başı biçiminde yazılır."},{"title":"İnce ve Kalın Peltek Harf Ayrımı","description":"Arapçada üç peltek harf vardır. ث (se) ve ذ (zel) harfleri ince tonla peltek seslendirilirken, ظ (zı) harfi dili ön dişlerin arasına koyarak kalın ve tok sesle telaffuz edilir."},{"title":"Harekelerin Kalın ve İnce Harflerdeki Farklı Sesleri","description":"Üstün harekesi ince harfte kesinlikle 'e', kalın harfte 'a' okutur. Ötre harekesi ise kalın harfte net bir 'u' sesi verirken, ince harflerde dudaklar hafif yuvarlatılarak 'u-ü' arasında yumuşak çıkarılmalıdır."},{"title":"Cenaze Namazında Sübhaneke Farkı","description":"Sübhaneke duası cenaze namazında okunurken parantez içindeki 'Ve celle senâük' (Senin şanın yücedir) cümlesi eklenir; günlük beş vakit namazlarda ise bu bölüm okunmaz."},{"title":"İstiaze ile Besmele Arasındaki Anlam Farkı","description":"İstiaze (Eûzü...) doğrudan şeytanın şerrinden ve kötülüklerden Allah'a sığınmayı ifade ederken; Besmele (Bismillah...) her hayırlı işe Rahman ve Rahim olan Allah'ın adıyla başlamayı ifade eder."}],"notebookNotes":[{"groupTitle":"Kur'an-ı Kerim Hakkında Temel Bilgiler","points":["Kur'an-ı Kerim, 610 yılı Kadir Gecesi'nde indirilmeye başlanmış ve 23 yılda tamamlanmıştır.","Kur'an'da 114 sure bulunur; ilk suresi Fâtiha, son suresi Nâs suresidir.","Kur'an okumaya Eûzü-Besmele ile başlanır ve Mushaf'a abdestli dokunulur.","Kur'an okunduğunda susup saygıyla dinlemek ilahi rahmete vesiledir."]},{"groupTitle":"Harfler, Mahreç ve Yazım Kuralları","points":["Kur'an alfabesi 28 harftir; sağdan sola doğru yazılır ve okunur.","Kalın harfler 7 tanedir: خ , ص , ض , ط , ظ , غ , ق.","Peltek harfler 3 tanedir: ث (ince), ذ (ince), ظ (kalın).","Kendinden sonrakiyle birleşmeyen 6 harf: ا , د , ذ , ر , ز , و.","Mahreç; harflerin ses yolundaki çıkış yeridir (boğaz, dil ve dudak)."]},{"groupTitle":"Harekeler Sistemi","points":["Üstün (َ): Harfin üstündedir; inceye 'e', kalına 'a' sesi verir.","Esre (ِ): Harfin altındadır; inceye 'i', kalına 'ı-i' sesi verir.","Ötre (ُ): Harfin üstündedir; inceye 'u-ü', kalına 'u' sesi verir."]},{"groupTitle":"Dualar ve Mesajları","points":["Sübhaneke namazların başında okunur; Allah'ı tenzih eder ve tevhidi bildirir.","Rabbena Âtina duası ile hem dünya hem de ahiret iyiliği istenir.","Rabbicalni duası ile kişinin kendisi ve soyu için namaz devamlılığı dilenir.","Rabbenağfirli duası ile hesap gününde anne, baba ve müminler için istiğfar edilir."]}],"footerQuote":"İlim rütbesi rütbelerin en yücesidir."}</script>
 </body>
 </html>

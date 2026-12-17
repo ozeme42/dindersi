@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Tasarrufta Ölçümüz — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">3. Tasarrufta Ölçümüz</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 İlahi Ölçü:</strong> “Onlar, harcadıklarında ne israf ne de cimrilik ederler; ikisi arasında orta bir yol tutarlar.” <em>(Furkân Suresi, 67. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Tasarruf</span>
+                <div>Sahip olunan maddi ve manevi imkânları gereksiz yere harcamayıp dikkatli, ölçülü ve yerinde kullanma bilincidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İktisat</span>
+                <div>Harcamalarda ve kaynak kullanımında aşırılıklardan uzak durarak dengeli davranmak ve tutumlu yaşamaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">İsraf (Tebzir)</span>
+                <div>Malı, parayı, zamanı, sağlığı veya herhangi bir nimeti meşru ve gerekli olmayan yerlere ölçüsüzce <mark>saçıp savurma</mark>ktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Cimrilik (Buhl)</span>
+                <div>Kişinin sahip olduğu malı ve imkânları hem kendisinden hem de ihtiyaç sahiplerinden haksız yere esirgemesi durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İtidal</span>
+                <div>Her türlü tutum, davranış ve harcamada iki aşırı uçtan uzak durup <mark>orta yol</mark>u ve dengeyi benimsemektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Kanaat</span>
+                <div>Kişinin meşru yollardan elde ettiği rızka razı olması, açgözlülükten sakınarak elindekinin kıymetini bilmesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Emanet Bilinci</span>
+                <div>Yeryüzündeki tüm nimetlerin gerçek sahibinin Yüce Allah olduğu ve insanın bunlardan sorumlu bir vekil olduğu anlayışıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Nimet</span>
+                <div>Yüce Allah&#39;ın insanlara hayatlarını sürdürmeleri ve mutlu olmaları için lütfettiği maddi ve manevi bütün iyiliklerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Şükür</span>
+                <div>Verilen nimetlerin Allah&#39;tan geldiğini bilip dille övgüde bulunmak ve o nimetleri Allah&#39;ın rızasına uygun şekilde değerlendirmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Tüketim Ahlakı</span>
+                <div>Alışveriş ve tüketim yaparken gösteriş, lüks ve hevesten uzak durup yalnızca gerçek ihtiyaçlara odaklanma prensibidir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 1. Tasarruf ve İktisat Bilinci: İslam&#39;ın Ölçü İlkesi</div>
+        <p class="sec-sub">Kaynakların doğru ve dengeli yönetimi</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Tasarrufun Dini Boyutu:</strong> İslam dininde <mark>tasarruf</mark> yalnızca maddi bir birikim yöntemi değil, aynı zamanda ibadet bilinciyle yerine getirilmesi gereken <mark>ahlaki bir sorumluluk</mark>tur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>İktisat ve Zenginlik İlişkisi:</strong> İktisatlı davranmak yoksulluk göstergesi değildir; aksine varlıklı veya dar gelirli her Müslümanın uyması gereken temel bir <mark>fazilet</mark>tir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Tutumlu Olmanın Bereketi:</strong> Peygamberimiz <mark>tutumlu</mark> davranan kişilerin darlık çekmeyeceğini ifade ederek tasarrufun rızıkta <mark>bereket</mark>e vesile olduğunu müjdelemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Emanet Şuuru:</strong> İnsan kendisine lütfedilen her imkânın bir gün hesabını vereceğini bilerek hareket etmeli ve kaynakları keyfi şekilde tüketmemelidir.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. İki Aşırı Uç: İsraf ve Cimrilik</div>
+        <p class="sec-sub">Kur&#39;an-ı Kerim&#39;in yasakladığı sapmalar ve orta yol</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İsrafın Kötülenmesi:</strong> Yüce Allah Kur&#39;an-ı Kerim&#39;de yiyip içmeyi serbest bırakmış ancak <mark>israf</mark> edenleri asla sevmediğini kesin bir dille bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Şeytanın Kardeşleri Uyarısı:</strong> <mark>İsra Suresi</mark>&#39;nde mallarını ölçüsüzce <mark>saçıp savuranlar</mark>ın şeytanların kardeşleri olduğu vurgulanmış ve hesapsız harcamalar yerilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Cimriliğin Tehlikesi:</strong> <mark>Cimrilik</mark>, insanın hem kendisini hem de ailesini ve muhtaçları temel haklardan mahrum bırakmasıdır; dinimiz cimriliği kalbi karartan büyük bir hastalık saymıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>İdeal Denge (İtidal):</strong> Müslüman harcama yaparken ne elini büsbütün sıkarak cimri olmalı ne de elindekini tamamen tüketerek muhtaç duruma düşmelidir.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 3. Doğal Kaynaklar ve Maddi Nimetlerde Tasarruf</div>
+        <p class="sec-sub">Su, enerji, gıda ve doğanın korunması</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Su Tasarrufu ve Nehir Hadisi:</strong> Peygamberimiz Sa&#39;d bin Ebi Vakkas&#39;a abdest alırken akan bir nehrin kenarında dahi olunsa suyun israf edilmemesi gerektiğini emretmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Gıda ve Ekmek İsrafı:</strong> Yenilebilecek durumdaki yiyeceklerin çöpe atılması hem kul hakkına girmektir hem de dünyadaki açlıkla mücadeleye büyük bir zarardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Enerji ve Tabiat Kaynakları:</strong> Elektrik, doğal gaz ve yakıt gibi <mark>enerji kaynakları</mark>nın gereksiz kullanımı hem aile ve ülke bütçesini sarsar hem de <mark>çevre kirliliği</mark>ne yol açar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Gereksiz Eşya Tüketimi:</strong> Kullanılabilir durumdaki giysi, teknolojik alet ve eşyaları sadece <mark>heves</mark> veya moda uğruna yenileriyle değiştirmek dinimizin uygun görmediği bir lükstür.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Manevi İmkânlarda Tasarruf: Zaman ve Sağlık</div>
+        <p class="sec-sub">Geri getirilemeyen en değerli sermayeler</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>İki Büyük Nimet Hadisi:</strong> Hz. Peygamber insanların çoğunun kıymetini bilmeyip aldandığı iki büyük nimetin <mark>sağlık</mark> ve <mark>boş vakit</mark> olduğunu bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Zamanın İsrafı:</strong> Geri dönüşü olmayan zamanı <mark>faydasız işler</mark>le, zararlı uğraşlarla veya ekran başında ölçüsüzce tüketmek en tehlikeli israf türlerinden biridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Sağlığı Korumak:</strong> Beden insana Allah&#39;ın emanetidir; düzensiz beslenmek, zararlı maddeler tüketmek ve bedeni harap etmek sağlığın israf edilmesidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Gençlik Çağının Değeri:</strong> Ömrün en verimli dönemi olan <mark>gençlik</mark> yıllarını ilim, ahlak ve ibadetle değerlendirmemek geleceğin heba edilmesi anlamına gelir.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 5. Tasarrufun Toplumsal ve Ahlaki Sonuçları</div>
+        <p class="sec-sub">Toplum huzuru, paylaşma ve yardımlaşma</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Paylaşmaya İmkân Tanıması:</strong> İsraftan kaçınan ve tasarruf eden bireyler, artırdıkları imkânları zekât ve <mark>sadaka</mark> yoluyla yoksullarla <mark>paylaşma</mark> gücü bulurlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Toplumsal Adalete Katkı:</strong> Bilinçli tasarruf anlayışı toplumdaki gelir dağılımı uçurumlarını hafifletir ve tüketim çılgınlığının doğurduğu ahlaki yozlaşmayı engeller.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Gelecek Nesillere Saygı:</strong> Bugün yapılan su, enerji ve çevre tasarrufu; <mark>gelecek nesiller</mark>e temiz, yaşanabilir ve bereketli bir dünya bırakmanın temel şartıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Kanaatkâr Yaşam Huzuru:</strong> Açgözlülüğü bırakıp elindekine <mark>kanaat</mark> eden ve tasarruflu yaşayan insanlar stres ve borç yükünden uzak kalarak <mark>huzur</mark>a kavuşurlar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Harcama ve Kaynak Kullanımındaki Üç Temel Tutum</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Özellik</th><th>Cimrilik (Buhl)</th><th>İktisat / Tasarruf (İtidal)</th><th>İsraf (Tebzir)</th></tr></thead>
+              <tbody><tr><td>Temel Tanımı</td><td>Gereken yerde bile malı ve harcamayı kıskançça kısmak.</td><td>İhtiyaç kadar harcayıp her kaynağı ölçülü ve dengeli kullanmak.</td><td>Malı, zamanı veya kaynakları boş ve ölçüsüz yere saçıp savurmak.</td></tr><tr><td>İslam&#39;daki Hükmü</td><td>Kınanmış ve kesin olarak haram kılınmıştır.</td><td>Övülmüş ve farz/sünnet ibadetlerin bir parçası sayılmıştır.</td><td>Haram kılınmış ve şeytani bir davranış olarak nitelenmiştir.</td></tr><tr><td>Toplumsal Sonucu</td><td>Sevgi ve kardeşliği yok eder, bencilliği körükler.</td><td>Toplumda huzur, adalet ve bereket meydana getirir.</td><td>Ahlaki yozlaşmaya, çevre tahribatına ve yoksulluğa yol açar.</td></tr><tr><td>Örnek Davranış</td><td>Muhtaç birine zekât vermekten veya ailesine harcamaktan kaçınmak.</td><td>Nehir kenarında abdest alırken bile musluğu lüzumu kadar açmak.</td><td>Tabağındaki yemeği çöpe dökmek veya ihtiyacı yokken eşya almak.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Tasarruf ile Cimriliğin Birbirinden Ayrılması:</strong> Tasarruf etmek cimrilik demek değildir. Tasarruf, kaynağı gereksiz yere harcamamaktır; cimrilik ise harcanması gereken zorunlu ve meşru yerlere bile harcamaktan kaçınmaktır.</div><div class="trap-card"><strong>İbadet Ederken Bile İsraf Olur mu?:</strong> Evet, olur. Abdest veya gusül gibi en kutsal ibadetleri yerine getirirken bile gereğinden fazla su kullanmak İslam&#39;da israf kabul edilmiştir.</div><div class="trap-card"><strong>Allah Yolunda Harcama ve İsraf İlişkisi:</strong> Hayır ve hasenat yapmak güzeldir; ancak kişi bütün malını rastgele dağıtıp ailesini ve kendisini başkalarına el açacak duruma düşürürse bu da ölçüsüzlüktür.</div><div class="trap-card"><strong>Zaman Tasarrufunun Önemi:</strong> Tasarruf yalnızca para ve eşya ile sınırlı değildir. Kaybedildiğinde asla geri getirilemeyen en kıymetli sermaye zamandır ve zamanın boşa harcanması manevi bir israftır.</div><div class="trap-card"><strong>Nimetin Çokluğu İsraf Hakkı Vermez:</strong> Bir insanın çok zengin olması veya bir kaynağın (örneğin akarsuyun) bol olması ona ölçüsüz harcama hakkı tanımaz; israf miktarla değil davranışın ölçüsüzlüğüyle ilgilidir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İktisat eden kimse asla fakir düşmez.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"3.ÜNİTE - İSLAM ÖLÇÜLÜ OLMAMIZI İSTER","title":"3. Tasarrufta Ölçümüz","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"İlahi Ölçü","text":"Onlar, harcadıklarında ne israf ne de cimrilik ederler; ikisi arasında orta bir yol tutarlar.","source":"Furkân Suresi, 67. Ayet"}},"concepts":[{"term":"Tasarruf","definition":"Sahip olunan maddi ve manevi imkânları gereksiz yere harcamayıp dikkatli, ölçülü ve yerinde kullanma bilincidir.","highlightKeyword":"ölçülü kullanım","color":"sky"},{"term":"İktisat","definition":"Harcamalarda ve kaynak kullanımında aşırılıklardan uzak durarak dengeli davranmak ve tutumlu yaşamaktır.","highlightKeyword":"tutumluluk","color":"emerald"},{"term":"İsraf (Tebzir)","definition":"Malı, parayı, zamanı, sağlığı veya herhangi bir nimeti meşru ve gerekli olmayan yerlere ölçüsüzce saçıp savurmaktır.","highlightKeyword":"saçıp savurma","color":"rose"},{"term":"Cimrilik (Buhl)","definition":"Kişinin sahip olduğu malı ve imkânları hem kendisinden hem de ihtiyaç sahiplerinden haksız yere esirgemesi durumudur.","highlightKeyword":"kıskançça saklama","color":"rose"},{"term":"İtidal","definition":"Her türlü tutum, davranış ve harcamada iki aşırı uçtan uzak durup orta yolu ve dengeyi benimsemektir.","highlightKeyword":"orta yol","color":"emerald"},{"term":"Kanaat","definition":"Kişinin meşru yollardan elde ettiği rızka razı olması, açgözlülükten sakınarak elindekinin kıymetini bilmesidir.","highlightKeyword":"elindekine rıza","color":"amber"},{"term":"Emanet Bilinci","definition":"Yeryüzündeki tüm nimetlerin gerçek sahibinin Yüce Allah olduğu ve insanın bunlardan sorumlu bir vekil olduğu anlayışıdır.","highlightKeyword":"ilahi sorumluluk","color":"amber"},{"term":"Nimet","definition":"Yüce Allah'ın insanlara hayatlarını sürdürmeleri ve mutlu olmaları için lütfettiği maddi ve manevi bütün iyiliklerdir.","highlightKeyword":"ilahi lütuf","color":"emerald"},{"term":"Şükür","definition":"Verilen nimetlerin Allah'tan geldiğini bilip dille övgüde bulunmak ve o nimetleri Allah'ın rızasına uygun şekilde değerlendirmektir.","highlightKeyword":"nimetin karşılığı","color":"violet"},{"term":"Tüketim Ahlakı","definition":"Alışveriş ve tüketim yaparken gösteriş, lüks ve hevesten uzak durup yalnızca gerçek ihtiyaçlara odaklanma prensibidir.","highlightKeyword":"bilinçli tüketim","color":"orange"}],"sections":[{"title":"1. Tasarruf ve İktisat Bilinci: İslam'ın Ölçü İlkesi","subtitle":"Kaynakların doğru ve dengeli yönetimi","themeColor":"emerald","items":[{"label":"Tasarrufun Dini Boyutu","text":"İslam dininde tasarruf yalnızca maddi bir birikim yöntemi değil, aynı zamanda ibadet bilinciyle yerine getirilmesi gereken ahlaki bir sorumluluktur.","highlightWords":["ahlaki bir sorumluluk","tasarruf"]},{"label":"İktisat ve Zenginlik İlişkisi","text":"İktisatlı davranmak yoksulluk göstergesi değildir; aksine varlıklı veya dar gelirli her Müslümanın uyması gereken temel bir fazilettir.","highlightWords":["iktisat","fazilet"]},{"label":"Tutumlu Olmanın Bereketi","text":"Peygamberimiz tutumlu davranan kişilerin darlık çekmeyeceğini ifade ederek tasarrufun rızıkta berekete vesile olduğunu müjdelemiştir.","highlightWords":["tutumlu","bereket"]},{"label":"Emanet Şuuru","text":"İnsan kendisine lütfedilen her imkânın bir gün hesabını vereceğini bilerek hareket etmeli ve kaynakları keyfi şekilde tüketmemelidir.","highlightWords":["emanet","hesap bilinci"]}]},{"title":"2. İki Aşırı Uç: İsraf ve Cimrilik","subtitle":"Kur'an-ı Kerim'in yasakladığı sapmalar ve orta yol","themeColor":"rose","items":[{"label":"İsrafın Kötülenmesi","text":"Yüce Allah Kur'an-ı Kerim'de yiyip içmeyi serbest bırakmış ancak israf edenleri asla sevmediğini kesin bir dille bildirmiştir.","highlightWords":["israf","sevmez"]},{"label":"Şeytanın Kardeşleri Uyarısı","text":"İsra Suresi'nde mallarını ölçüsüzce saçıp savuranların şeytanların kardeşleri olduğu vurgulanmış ve hesapsız harcamalar yerilmiştir.","highlightWords":["saçıp savuranlar","İsra Suresi"]},{"label":"Cimriliğin Tehlikesi","text":"Cimrilik, insanın hem kendisini hem de ailesini ve muhtaçları temel haklardan mahrum bırakmasıdır; dinimiz cimriliği kalbi karartan büyük bir hastalık saymıştır.","highlightWords":["cimrilik","mahrumiyet"]},{"label":"İdeal Denge (İtidal)","text":"Müslüman harcama yaparken ne elini büsbütün sıkarak cimri olmalı ne de elindekini tamamen tüketerek muhtaç duruma düşmelidir.","highlightWords":["itidal","ideal denge"]}]},{"title":"3. Doğal Kaynaklar ve Maddi Nimetlerde Tasarruf","subtitle":"Su, enerji, gıda ve doğanın korunması","themeColor":"sky","items":[{"label":"Su Tasarrufu ve Nehir Hadisi","text":"Peygamberimiz Sa'd bin Ebi Vakkas'a abdest alırken akan bir nehrin kenarında dahi olunsa suyun israf edilmemesi gerektiğini emretmiştir.","highlightWords":["su tasarrufu","nehir hadisi"]},{"label":"Gıda ve Ekmek İsrafı","text":"Yenilebilecek durumdaki yiyeceklerin çöpe atılması hem kul hakkına girmektir hem de dünyadaki açlıkla mücadeleye büyük bir zarardır.","highlightWords":["gıda israfı","ekmek"]},{"label":"Enerji ve Tabiat Kaynakları","text":"Elektrik, doğal gaz ve yakıt gibi enerji kaynaklarının gereksiz kullanımı hem aile ve ülke bütçesini sarsar hem de çevre kirliliğine yol açar.","highlightWords":["enerji kaynakları","çevre kirliliği"]},{"label":"Gereksiz Eşya Tüketimi","text":"Kullanılabilir durumdaki giysi, teknolojik alet ve eşyaları sadece heves veya moda uğruna yenileriyle değiştirmek dinimizin uygun görmediği bir lükstür.","highlightWords":["heves","lüks tüketim"]}]},{"title":"4. Manevi İmkânlarda Tasarruf: Zaman ve Sağlık","subtitle":"Geri getirilemeyen en değerli sermayeler","themeColor":"amber","items":[{"label":"İki Büyük Nimet Hadisi","text":"Hz. Peygamber insanların çoğunun kıymetini bilmeyip aldandığı iki büyük nimetin sağlık ve boş vakit olduğunu bildirmiştir.","highlightWords":["sağlık","boş vakit"]},{"label":"Zamanın İsrafı","text":"Geri dönüşü olmayan zamanı faydasız işlerle, zararlı uğraşlarla veya ekran başında ölçüsüzce tüketmek en tehlikeli israf türlerinden biridir.","highlightWords":["zaman israfı","faydasız işler"]},{"label":"Sağlığı Korumak","text":"Beden insana Allah'ın emanetidir; düzensiz beslenmek, zararlı maddeler tüketmek ve bedeni harap etmek sağlığın israf edilmesidir.","highlightWords":["beden emaneti","sağlık tasarrufu"]},{"label":"Gençlik Çağının Değeri","text":"Ömrün en verimli dönemi olan gençlik yıllarını ilim, ahlak ve ibadetle değerlendirmemek geleceğin heba edilmesi anlamına gelir.","highlightWords":["gençlik","verimli ömür"]}]},{"title":"5. Tasarrufun Toplumsal ve Ahlaki Sonuçları","subtitle":"Toplum huzuru, paylaşma ve yardımlaşma","themeColor":"indigo","items":[{"label":"Paylaşmaya İmkân Tanıması","text":"İsraftan kaçınan ve tasarruf eden bireyler, artırdıkları imkânları zekât ve sadaka yoluyla yoksullarla paylaşma gücü bulurlar.","highlightWords":["paylaşma","sadaka"]},{"label":"Toplumsal Adalete Katkı","text":"Bilinçli tasarruf anlayışı toplumdaki gelir dağılımı uçurumlarını hafifletir ve tüketim çılgınlığının doğurduğu ahlaki yozlaşmayı engeller.","highlightWords":["toplumsal adalet","gelir dengesi"]},{"label":"Gelecek Nesillere Saygı","text":"Bugün yapılan su, enerji ve çevre tasarrufu; gelecek nesillere temiz, yaşanabilir ve bereketli bir dünya bırakmanın temel şartıdır.","highlightWords":["gelecek nesiller","temiz çevre"]},{"label":"Kanaatkâr Yaşam Huzuru","text":"Açgözlülüğü bırakıp elindekine kanaat eden ve tasarruflu yaşayan insanlar stres ve borç yükünden uzak kalarak huzura kavuşurlar.","highlightWords":["kanaat","huzur"]}]}],"comparisonTable":{"title":"Harcama ve Kaynak Kullanımındaki Üç Temel Tutum","headers":["Özellik","Cimrilik (Buhl)","İktisat / Tasarruf (İtidal)","İsraf (Tebzir)"],"rows":[["Temel Tanımı","Gereken yerde bile malı ve harcamayı kıskançça kısmak.","İhtiyaç kadar harcayıp her kaynağı ölçülü ve dengeli kullanmak.","Malı, zamanı veya kaynakları boş ve ölçüsüz yere saçıp savurmak."],["İslam'daki Hükmü","Kınanmış ve kesin olarak haram kılınmıştır.","Övülmüş ve farz/sünnet ibadetlerin bir parçası sayılmıştır.","Haram kılınmış ve şeytani bir davranış olarak nitelenmiştir."],["Toplumsal Sonucu","Sevgi ve kardeşliği yok eder, bencilliği körükler.","Toplumda huzur, adalet ve bereket meydana getirir.","Ahlaki yozlaşmaya, çevre tahribatına ve yoksulluğa yol açar."],["Örnek Davranış","Muhtaç birine zekât vermekten veya ailesine harcamaktan kaçınmak.","Nehir kenarında abdest alırken bile musluğu lüzumu kadar açmak.","Tabağındaki yemeği çöpe dökmek veya ihtiyacı yokken eşya almak."]]},"criticalPoints":[{"title":"Tasarruf ile Cimriliğin Birbirinden Ayrılması","description":"Tasarruf etmek cimrilik demek değildir. Tasarruf, kaynağı gereksiz yere harcamamaktır; cimrilik ise harcanması gereken zorunlu ve meşru yerlere bile harcamaktan kaçınmaktır."},{"title":"İbadet Ederken Bile İsraf Olur mu?","description":"Evet, olur. Abdest veya gusül gibi en kutsal ibadetleri yerine getirirken bile gereğinden fazla su kullanmak İslam'da israf kabul edilmiştir."},{"title":"Allah Yolunda Harcama ve İsraf İlişkisi","description":"Hayır ve hasenat yapmak güzeldir; ancak kişi bütün malını rastgele dağıtıp ailesini ve kendisini başkalarına el açacak duruma düşürürse bu da ölçüsüzlüktür."},{"title":"Zaman Tasarrufunun Önemi","description":"Tasarruf yalnızca para ve eşya ile sınırlı değildir. Kaybedildiğinde asla geri getirilemeyen en kıymetli sermaye zamandır ve zamanın boşa harcanması manevi bir israftır."},{"title":"Nimetin Çokluğu İsraf Hakkı Vermez","description":"Bir insanın çok zengin olması veya bir kaynağın (örneğin akarsuyun) bol olması ona ölçüsüz harcama hakkı tanımaz; israf miktarla değil davranışın ölçüsüzlüğüyle ilgilidir."}],"notebookNotes":[{"groupTitle":"Tasarrufun Temel İlkeleri","points":["İslam dini harcamalarda ve tüketimde 'itidal' yani orta yolu emreder.","Tasarruf, var olan nimetleri bilinçli kullanmak ve gereksiz harcamaları önlemektir.","Cimrilik ile israf iki aşırı uçtur; iktisat ise bu iki ucun arasındaki dengeli yoldur.","A'râf Suresi 31. ayette 'Yiyiniz, içiniz fakat israf etmeyiniz' buyrulmuştur."]},{"groupTitle":"Maddi ve Çevresel Tasarruf","points":["Akan nehir kenarında bile olsa abdestte suyu israf etmek yasaklanmıştır.","Ekmek ve gıda israfı, yeryüzündeki nimetlere nankörlük ve kul hakkı ihlalidir.","Elektrik ve doğal gaz gibi kaynakların gereksiz kullanımı hem çevreye hem aileye zarardır.","Moda veya heves uğruna sağlam eşyaları değiştirmek tüketim çılgınlığıdır."]},{"groupTitle":"Manevi Tasarruf ve Tüketim Ahlakı","points":["Peygamberimiz insanların çoğunun aldandığı iki nimeti sağlık ve boş vakit olarak bildirmiştir.","Geri getirilemeyen tek sermaye olan ömür, hayırlı ve faydalı işlerle değerlendirilmelidir.","Kanaatkâr olmak insanı gereksiz harcamalardan ve borç batağından korur.","Tasarruf edilen her imkân ihtiyaç sahipleriyle paylaşılacak yeni bir berekete dönüşür."]}],"footerQuote":"İktisat eden kimse asla fakir düşmez."}</script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Hükümlerine Göre İbadetler — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">3. Hükümlerine Göre İbadetler</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Hikmetli Söz:</strong> “De ki: Şüphesiz benim namazım, ibadetlerim, hayatım ve ölümüm âlemlerin Rabbi olan Allah içindir.” <em>(En&#39;âm Suresi, 162. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Mükellef</span>
+                <div>İslam dininde akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinî emir ve yasaklardan sorumlu tutulan kimsedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Sorumluluk</span>
+                <div>Kişinin kendi davranışlarının veya yetki alanına giren olayların sonuçlarını üstlenmesi ve üzerine düşen görevleri yapma zorunluluğudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Farz</span>
+                <div>Yüce Allah&#39;ın yapılmasını kesin ve bağlayıcı olarak emrettiği dinî ibadet ve kurallardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Vacip</span>
+                <div>Farz kadar açık ve kesin olmamakla birlikte yapılmasını emrettiği ibadet ve davranışlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Sünnet</span>
+                <div>Peygamber Efendimizin (s.a.v.) farz ve vacip dışında yaptığı, Müslümanlara da yapmasını tavsiye ettiği ibadet ve davranışlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Sünnet-i Müekkede</span>
+                <div>Peygamberimizin devamlı yaptığı, nadiren terk ettiği kuvvetli sünnetlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Sünnet-i Gayrimüekkede</span>
+                <div>Peygamberimizin bazen yapıp bazen terk ettiği sünnetlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Müstehap</span>
+                <div>Yapılması hoş ve güzel karşılanan, zorunlu tutulmayan ve Peygamberimizin de ara sıra yaptığı ibadet veya davranışlardır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Nafile İbadet</span>
+                <div>Farz ve vacip ibadetlerin dışında, sevap kazanmak amacıyla gönüllü olarak yapılan ek ibadetlerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Fıtır Sadakası (Fitre)</span>
+                <div>Ramazan ayında ihtiyaç sahiplerine verilen, vacip hükmündeki mali bir ibadettir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Dinî Sorumluluk ve Mükellefiyet</div>
+        <p class="sec-sub">İbadet etmekle yükümlü olmanın şartları ve sorumluluk kavramı</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Mükellef Olmanın Şartları:</strong> İslam dininde bir insanın dinî sorumluluk taşıyabilmesi için <mark>akli denge</mark>sinin yerinde olması ve <mark>ergenlik çağı</mark>na ulaşmış bulunması gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Gelişim ve Sorumluluk:</strong> Mükellef olan kimse hem bedensel hem de zihinsel olgunluğa erişmiş demektir. Bu sebeple Allah&#39;ın emir ve yasaklarından doğrudan sorumlu tutulur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İbadetlerin Sınıflandırılması:</strong> İslam&#39;da ibadetler bağlayıcılık ve emredilme derecelerine göre <mark>farz</mark>, <mark>vacip</mark>, <mark>sünnet</mark> ve <mark>müstehap</mark> olarak dörde ayrılır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 2. İbadetlerin Hükümleri ve Özellikleri</div>
+        <p class="sec-sub">Farz, Vacip, Sünnet ve Müstehap kavramlarının detaylı açıklamaları</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Farz İbadetler:</strong> Yüce Allah&#39;ın kesin olarak emrettiği fiillerdir. Farzları mazeretsiz terk eden günah işlemiş olur, inkâr eden ise dinden çıkar. <mark>Beş vakit namaz</mark> kılmak, ramazan orucu tutmak, zekât vermek ve hacca gitmek farzdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Vacip İbadetler:</strong> Yapılması kesin delillerle olmasa da açıkça emredilen ibadetlerdir. Vacipleri terk eden veya inkâr eden günahkâr olur. <mark>Kurban kesmek</mark>, <mark>fıtır sadakası</mark> vermek, bayram ve vitir namazları vaciptir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Sünnet İbadetler ve Çeşitleri:</strong> Peygamber Efendimizin tavsiye ettiği davranışlardır. Müekkede (sabah, öğle, akşam sünnetleri) ve gayrimüekkede (ikindi ve yatsının ilk sünnetleri) olmak üzere ikiye ayrılır. Teravih kılmak, sadaka vermek ve <mark>selamlaşmak</mark> sünnettir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Müstehap İbadetler:</strong> Yapılması sevaplı ve güzel bulunan ancak zorunlu olmayan ibadetlerdir. Sabah namazını ortalık aydınlanıncaya kadar bekletmek, akşam namazını geciktirmeden kılmak ve nafile oruç tutmak müstehaptır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 3. Konuyla İlgili Ayet ve Hadis Örnekleri</div>
+        <p class="sec-sub">İbadet hükümlerine kaynaklık eden temel metinler</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Namaz ve Zekâtın Farz Oluşu:</strong> &#39;<mark>Namazı dosdoğru kılın</mark>, zekâtı verin. Kendiniz için her ne iyilik işlemiş olursanız, Allah katında onu bulursunuz...&#39; (Bakara suresi, 110. ayet) ayeti namaz ve zekâtın farz olduğunu gösterir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Kurban İbadeti:</strong> &#39;O hâlde Rabbin için namaz kıl ve <mark>kurban kes</mark>.&#39; (Kevser suresi, 2. ayet) ayeti <mark>kurban kes</mark>menin dinî emrinin dayanağıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Sadaka ve Gece Namazı:</strong> &#39;... Oruç bir kalkandır. <mark>Sadaka suyun ateşi söndürdüğü gibi</mark> hataları söndürür. Ve (hayır kapılarından) biri de kişinin gece kalkıp namaz kılmasıdır.&#39; (Tirmizî, İman, 8) hadisi sadaka ve nafile namazın önemini açıklar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Selamlaşmanın Sünnet Oluşu:</strong> &#39;... Aranızda <mark>selamı yayın</mark>.&#39; (<mark>Müslim</mark>, İman, 93) hadisi toplumsal sevgiyi artıran selamlaşma sünnetine teşvik eder.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 İbadet Hükümlerinin Karşılaştırmalı Özellikleri</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Hüküm Türü</th><th>Emredilme Derecesi</th><th>Yapılmadığında Durum</th><th>Örnekler</th></tr></thead>
+              <tbody><tr><td>Farz</td><td>Kesin ve bağlayıcı emirdir.</td><td>Terk eden günahkâr olur, inkâr eden dinden çıkar.</td><td>Beş vakit namaz, Ramazan orucu, Zekât, Hac</td></tr><tr><td>Vacip</td><td>Farz kadar kesin olmamakla birlikte emredilmiştir.</td><td>Terk eden günahkâr olur, sevabından mahrum kalır.</td><td>Kurban kesmek, Vitir namazı, Fıtır sadakası</td></tr><tr><td>Sünnet</td><td>Peygamberimizin tavsiye ve tatbikatıdır.</td><td>Müekkede terk edilirse kınanır, Gayrimüekkede terk edilirse kınanmaz.</td><td>Teravih namazı, Sadaka vermek, Selamlaşmak</td></tr><tr><td>Müstehap</td><td>Yapılması güzel görülen gönüllü amellerdir.</td><td>Terk edilmesinde hiçbir günah veya kınama yoktur.</td><td>Nafile oruç tutmak, Akşam namazını acele kılmak</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Farz ile Vacip Arasındaki Ayrım:</strong> Farz ibadetlerin delili kesin ve açıktır; inkârı kişiyi dinden çıkarır. Vacip ise farz kadar kesin delile dayanmaz, inkâr eden dinden çıkmaz ancak terk eden günahkâr olur.</div><div class="trap-card"><strong>Sünnet-i Müekkede ve Gayrimüekkede Farkı:</strong> Sünnet-i müekkede Peygamberimizin hemen hemen hiç terk etmediği (sabah namazının sünneti gibi) davranışlardır ve terki kınanır. Gayrimüekkede ise ara sıra terk ettiği (ikindi namazının sünneti gibi) davranışlardır.</div><div class="trap-card"><strong>Mükellef Olma Yaşı ve Şartı:</strong> İbadetlerden sorumlu olmak için sadece büyümek yeterli değildir; hem akıl sağlığının yerinde olması hem de ergenlik çağına girilmiş olması şarttır.</div><div class="trap-card"><strong>Sadaka İbadetinin Hüküm Esnekliği:</strong> Sadaka genel olarak sünnet ve müstehap kapsamına girerken, Ramazan ayında verilen Fıtır Sadakası (Fitre) vacip hükmündedir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İlim rütbesi rütbelerin en yücesidir.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"2.ÜNİTE - HAYATIMIZ İBADET","title":"3. Hükümlerine Göre İbadetler","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Hikmetli Söz","text":"De ki: Şüphesiz benim namazım, ibadetlerim, hayatım ve ölümüm âlemlerin Rabbi olan Allah içindir.","source":"En'âm Suresi, 162. Ayet"}},"concepts":[{"term":"Mükellef","definition":"İslam dininde akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinî emir ve yasaklardan sorumlu tutulan kimsedir.","highlightKeyword":"sorumlu kişi","color":"amber"},{"term":"Sorumluluk","definition":"Kişinin kendi davranışlarının veya yetki alanına giren olayların sonuçlarını üstlenmesi ve üzerine düşen görevleri yapma zorunluluğudur.","highlightKeyword":"görev bilinci","color":"emerald"},{"term":"Farz","definition":"Yüce Allah'ın yapılmasını kesin ve bağlayıcı olarak emrettiği dinî ibadet ve kurallardır.","highlightKeyword":"kesin emir","color":"rose"},{"term":"Vacip","definition":"Farz kadar açık ve kesin olmamakla birlikte yapılmasını emrettiği ibadet ve davranışlardır.","highlightKeyword":"gerekli ibadet","color":"rose"},{"term":"Sünnet","definition":"Peygamber Efendimizin (s.a.v.) farz ve vacip dışında yaptığı, Müslümanlara da yapmasını tavsiye ettiği ibadet ve davranışlardır.","highlightKeyword":"Peygamber tavsiyesi","color":"emerald"},{"term":"Sünnet-i Müekkede","definition":"Peygamberimizin devamlı yaptığı, nadiren terk ettiği kuvvetli sünnetlerdir.","highlightKeyword":"devamlı yapılan sünnet","color":"orange"},{"term":"Sünnet-i Gayrimüekkede","definition":"Peygamberimizin bazen yapıp bazen terk ettiği sünnetlerdir.","highlightKeyword":"bazen yapılan sünnet","color":"amber"},{"term":"Müstehap","definition":"Yapılması hoş ve güzel karşılanan, zorunlu tutulmayan ve Peygamberimizin de ara sıra yaptığı ibadet veya davranışlardır.","highlightKeyword":"hoş görülen","color":"emerald"},{"term":"Nafile İbadet","definition":"Farz ve vacip ibadetlerin dışında, sevap kazanmak amacıyla gönüllü olarak yapılan ek ibadetlerdir.","highlightKeyword":"gönüllü ibadet","color":"sky"},{"term":"Fıtır Sadakası (Fitre)","definition":"Ramazan ayında ihtiyaç sahiplerine verilen, vacip hükmündeki mali bir ibadettir.","highlightKeyword":"ramazan sadakası","color":"amber"}],"sections":[{"title":"1. Dinî Sorumluluk ve Mükellefiyet","subtitle":"İbadet etmekle yükümlü olmanın şartları ve sorumluluk kavramı","themeColor":"sky","items":[{"label":"Mükellef Olmanın Şartları","text":"İslam dininde bir insanın dinî sorumluluk taşıyabilmesi için akli dengesinin yerinde olması ve ergenlik çağına ulaşmış bulunması gerekir.","highlightWords":["akli denge","ergenlik çağı"]},{"label":"Gelişim ve Sorumluluk","text":"Mükellef olan kimse hem bedensel hem de zihinsel olgunluğa erişmiş demektir. Bu sebeple Allah'ın emir ve yasaklarından doğrudan sorumlu tutulur.","highlightWords":["bedensel olgunluk","zihinsel olgunluk"]},{"label":"İbadetlerin Sınıflandırılması","text":"İslam'da ibadetler bağlayıcılık ve emredilme derecelerine göre farz, vacip, sünnet ve müstehap olarak dörde ayrılır.","highlightWords":["farz","vacip","sünnet","müstehap"]}]},{"title":"2. İbadetlerin Hükümleri ve Özellikleri","subtitle":"Farz, Vacip, Sünnet ve Müstehap kavramlarının detaylı açıklamaları","themeColor":"emerald","items":[{"label":"Farz İbadetler","text":"Yüce Allah'ın kesin olarak emrettiği fiillerdir. Farzları mazeretsiz terk eden günah işlemiş olur, inkâr eden ise dinden çıkar. Beş vakit namaz kılmak, ramazan orucu tutmak, zekât vermek ve hacca gitmek farzdır.","highlightWords":["kesin emir","inkâr eden dinden çıkar","beş vakit namaz"]},{"label":"Vacip İbadetler","text":"Yapılması kesin delillerle olmasa da açıkça emredilen ibadetlerdir. Vacipleri terk eden veya inkâr eden günahkâr olur. Kurban kesmek, fıtır sadakası vermek, bayram ve vitir namazları vaciptir.","highlightWords":["kurban kesmek","fıtır sadakası","vitir namazı"]},{"label":"Sünnet İbadetler ve Çeşitleri","text":"Peygamber Efendimizin tavsiye ettiği davranışlardır. Müekkede (sabah, öğle, akşam sünnetleri) ve gayrimüekkede (ikindi ve yatsının ilk sünnetleri) olmak üzere ikiye ayrılır. Teravih kılmak, sadaka vermek ve selamlaşmak sünnettir.","highlightWords":["Sünnet-i Müekkede","Sünnet-i Gayrimüekkede","selamlaşmak"]},{"label":"Müstehap İbadetler","text":"Yapılması sevaplı ve güzel bulunan ancak zorunlu olmayan ibadetlerdir. Sabah namazını ortalık aydınlanıncaya kadar bekletmek, akşam namazını geciktirmeden kılmak ve nafile oruç tutmak müstehaptır.","highlightWords":["nafile ibadetler","hoş karşılanan"]}]},{"title":"3. Konuyla İlgili Ayet ve Hadis Örnekleri","subtitle":"İbadet hükümlerine kaynaklık eden temel metinler","themeColor":"amber","items":[{"label":"Namaz ve Zekâtın Farz Oluşu","text":"'Namazı dosdoğru kılın, zekâtı verin. Kendiniz için her ne iyilik işlemiş olursanız, Allah katında onu bulursunuz...' (Bakara suresi, 110. ayet) ayeti namaz ve zekâtın farz olduğunu gösterir.","highlightWords":["Bakara suresi 110. ayet","Namazı dosdoğru kılın"]},{"label":"Kurban İbadeti","text":"'O hâlde Rabbin için namaz kıl ve kurban kes.' (Kevser suresi, 2. ayet) ayeti kurban kesmenin dinî emrinin dayanağıdır.","highlightWords":["Kevser suresi 2. ayet","kurban kes"]},{"label":"Sadaka ve Gece Namazı","text":"'... Oruç bir kalkandır. Sadaka suyun ateşi söndürdüğü gibi hataları söndürür. Ve (hayır kapılarından) biri de kişinin gece kalkıp namaz kılmasıdır.' (Tirmizî, İman, 8) hadisi sadaka ve nafile namazın önemini açıklar.","highlightWords":["Sadaka suyun ateşi söndürdüğü gibi","gece kalkıp namaz kılmak"]},{"label":"Selamlaşmanın Sünnet Oluşu","text":"'... Aranızda selamı yayın.' (Müslim, İman, 93) hadisi toplumsal sevgiyi artıran selamlaşma sünnetine teşvik eder.","highlightWords":["selamı yayın","Müslim"]}]}],"comparisonTable":{"title":"İbadet Hükümlerinin Karşılaştırmalı Özellikleri","headers":["Hüküm Türü","Emredilme Derecesi","Yapılmadığında Durum","Örnekler"],"rows":[["Farz","Kesin ve bağlayıcı emirdir.","Terk eden günahkâr olur, inkâr eden dinden çıkar.","Beş vakit namaz, Ramazan orucu, Zekât, Hac"],["Vacip","Farz kadar kesin olmamakla birlikte emredilmiştir.","Terk eden günahkâr olur, sevabından mahrum kalır.","Kurban kesmek, Vitir namazı, Fıtır sadakası"],["Sünnet","Peygamberimizin tavsiye ve tatbikatıdır.","Müekkede terk edilirse kınanır, Gayrimüekkede terk edilirse kınanmaz.","Teravih namazı, Sadaka vermek, Selamlaşmak"],["Müstehap","Yapılması güzel görülen gönüllü amellerdir.","Terk edilmesinde hiçbir günah veya kınama yoktur.","Nafile oruç tutmak, Akşam namazını acele kılmak"]]},"criticalPoints":[{"title":"Farz ile Vacip Arasındaki Ayrım","description":"Farz ibadetlerin delili kesin ve açıktır; inkârı kişiyi dinden çıkarır. Vacip ise farz kadar kesin delile dayanmaz, inkâr eden dinden çıkmaz ancak terk eden günahkâr olur."},{"title":"Sünnet-i Müekkede ve Gayrimüekkede Farkı","description":"Sünnet-i müekkede Peygamberimizin hemen hemen hiç terk etmediği (sabah namazının sünneti gibi) davranışlardır ve terki kınanır. Gayrimüekkede ise ara sıra terk ettiği (ikindi namazının sünneti gibi) davranışlardır."},{"title":"Mükellef Olma Yaşı ve Şartı","description":"İbadetlerden sorumlu olmak için sadece büyümek yeterli değildir; hem akıl sağlığının yerinde olması hem de ergenlik çağına girilmiş olması şarttır."},{"title":"Sadaka İbadetinin Hüküm Esnekliği","description":"Sadaka genel olarak sünnet ve müstehap kapsamına girerken, Ramazan ayında verilen Fıtır Sadakası (Fitre) vacip hükmündedir."}],"notebookNotes":[{"groupTitle":"Mükellef ve Sorumluluk","points":["Akıl sağlığı yerinde ve ergenlik çağına ulaşmış her Müslüman mükelleftir.","Mükellef olan kimse dinin tüm emir ve yasaklarından sorumludur."]},{"groupTitle":"İbadet Hükümleri Özet Listesi","points":["Farz: Kesin emirdir (Örn: Beş vakit namaz, Zekât, Hac).","Vacip: Yapılması gerekli olan emirdir (Örn: Kurban, Vitir namazı, Fitre).","Sünnet: Hz. Peygamber'in yaptığı ve tavsiye ettiği davranışlardır (Örn: Teravih, Selamlaşma).","Müstehap: Yapılması güzel ve hoş karşılanan işlerdir (Örn: Nafile oruç ve namazlar)."]},{"groupTitle":"İbadet Hükümlerini Bilmenin Önemi","points":["Hükümleri bilmek ibadetleri bilinçli ve düzenli yapmamızı sağlar.","Hangi ibadete öncelik vermemiz gerektiğini öğrenmemize yardımcı olur."]}],"footerQuote":"İlim rütbesi rütbelerin en yücesidir."}</script>
+</body>
+</html>

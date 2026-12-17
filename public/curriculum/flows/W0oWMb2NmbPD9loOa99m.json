@@ -1,425 +1,571 @@
 [
   {
-    "type": "objectiveList",
-    "title": "Öğrenme Hedefleri",
+    "question": "Eğer çocuk olsaydınız ve peygamberimizle aynı evde yaşama şansınız olsaydı, onun en çok hangi davranışını örnek alırdınız?",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "tag": "Merak & Düşünce Sorusu",
+    "type": "hookQuestion",
+    "thoughtStarter": "Sizce bir çocuğun peygamberimizle büyümesi onun hayatını nasıl değiştirirdi? Arkadaşlarınızla paylaşın."
+  },
+  {
     "items": [
-      "Peygamberimizin Yanında Yetişen Çocuklar konusunun temel kavramlarını ve anlamını açıklayabileceksiniz.",
-      "Peygamberimizin Yanında Yetişen Çocuklar ile ilgili dini, ahlaki ve toplumsal ilkeleri tanımlayabileceksiniz.",
-      "Peygamberimizin Çevresindeki Çocuklar çerçevesinde öğrenilen bilgileri günlük yaşamla ilişkilendirebileceksiniz.",
-      "Konuyla ilgili temel kavram ve terimleri kavrayabileceksiniz.",
-      "İslam, Tevazu, Hz. Ali kavramlarının önemini değerlendirebileceksiniz."
-    ]
-  },
-  {
-    "type": "content",
-    "title": "Anahtar Kavramlar (Veri Bankası)",
-    "content": "<ul><li>İslam</li><li>Tevazu</li><li>Hz. Ali</li><li>Sahabi</li><li>Kabile</li><li>Küçük Sırdaş</li><li>Hicret</li><li>Hz. Zeyd bin Harise</li><li>Saygı</li><li>Kureyş</li><li>Merhamet</li><li>Şefkat</li></ul>"
-  },
-  {
-    "type": "content",
-    "title": "Peygamberimizin Yanında Yetişen Çocuklar - Önemli Bilgiler (1)",
-    "content": "<ul><li>Peygamberimizin yanında Hz. Ali, Hz. Zeyd bin Harise ve Hz. Enes bin Malik gibi çocuklar yetişmiştir.</li><li>Hz. Ali, beş yaşından itibaren Peygamberimizin himayesinde büyüdü ve İslam'ı ilk kabul eden çocuklardan biri oldu.</li><li>Hz. Zeyd bin Harise, ailesiyle gitmek yerine Peygamberimizin yanında kalmayı tercih etmiş, Peygamberimiz onu azat edip evlat edinmiştir.</li></ul>"
-  },
-  {
-    "type": "content",
-    "title": "Peygamberimizin Yanında Yetişen Çocuklar - Önemli Bilgiler (2)",
-    "content": "<ul><li>Hz. Enes bin Malik, on yıl boyunca Peygamberimize hizmet etti ve onun nezaketini, sabrını yakından tecrübe etti.</li><li>Peygamberimiz, çocuklarla iletişiminde sevgi, şefkat ve anlayışı esas alarak onları en güzel şekilde yetiştirmeye önem vermiştir.</li><li>Hz. Ali, Hicret esnasında Peygamberimizin yatağına yatarak hayatını tehlikeye atmış, büyük bir fedakarlık örneği göstermiştir.</li></ul>"
-  },
-  {
-    "type": "content",
-    "title": "Peygamberimizin Yanında Yetişen Çocuklar - Önemli Bilgiler (3)",
-    "content": "<ul><li>Hz. Zeyd, Taif'te Peygamberimizi taşlardan korumak için kendini siper etmiş, sadakatin en güzel örneklerinden birini sergilemiştir.</li><li>Hz. Enes, Peygamberimizin sırdaşı olmuş ve verilen görevleri unuttuğunda bile ona hoşgörüyle davranıldığını belirtmiştir.</li><li>Bu çocuklar, Peygamberimize duydukları sevgi ve sadakati davranışlarıyla göstererek tüm Müslümanlar için örnek teşkil etmişlerdir.</li></ul>"
+      "Peygamberimizin çocuklarla olan iletişimini ve sevgisini açıklayabileceksiniz.",
+      "Hz. Ali, Hz. Zeyd ve Hz. Enes'in hayatlarındaki önemli olayları kavrayabileceksiniz.",
+      "Çocuk sahabilerin Peygamberimizi nasıl rehber edindiklerini fark edebileceksiniz."
+    ],
+    "title": "🎯 Öğrenme Hedefleri",
+    "type": "objectiveList",
+    "isPublished": true
   },
   {
     "type": "conceptExplanation",
-    "title": "Kavram Açıklamaları",
     "items": [
       {
-        "concept": "Tevazu",
-        "definition": "Kişinin kendi değerini olduğundan aşağı göstermesi, alçakgönüllülük."
+        "definition": "",
+        "concept": "Hâdimü’n-nebi"
+      },
+      {
+        "definition": "",
+        "concept": "Hadis"
       },
       {
         "concept": "Hz. Ali",
-        "definition": "Beş yaşından itibaren Peygamberimizin evinde yaşamaya başlayan çocuk sahabe."
+        "definition": ""
       },
       {
-        "concept": "Saygı",
-        "definition": "Bir kişiye veya şeye karşı duyulan değer ve önem verme."
+        "definition": "",
+        "concept": "Halife"
       },
       {
-        "concept": "Hz. Zeyd bin Harise",
-        "definition": "Peygamberimizin hürriyetine kavuşturduğu ve evlat edindiği sahabi."
+        "definition": "",
+        "concept": "Asrısaadet"
       },
       {
-        "concept": "Merhamet",
-        "definition": "Acıma, şefkat ve yardım duygularıyla dolu olmak."
+        "concept": "Vahiy",
+        "definition": ""
       },
       {
-        "concept": "Şefkat",
-        "definition": "Başkasının acılarına karşı duyulan üzüntü ve yardım etme isteği."
-      },
-      {
-        "concept": "Asrısaadet",
-        "definition": "Hz. Muhammed'in yaşadığı dönem, mutluluk çağı."
-      },
-      {
-        "concept": "Sevgi",
-        "definition": "Bir kişiye veya şeye karşı duyulan derin ilgi ve bağlılık."
-      },
-      {
-        "concept": "Küçük Sırdaş",
-        "definition": "Hz. Enes'in Peygamberimizin sırrını saklaması sebebiyle aldığı isim."
+        "concept": "Tevazu",
+        "definition": ""
       },
       {
         "concept": "Hicret",
-        "definition": "Müslümanların 622 yılında Mekke’den Medine’ye yaptıkları göç."
+        "definition": ""
       },
       {
         "concept": "Hz. Enes bin Malik",
-        "definition": "Peygamberimize on yıl hizmet eden, onun terbiyesinde yetişen çocuk."
+        "definition": ""
       },
       {
-        "concept": "Hâdimü’n-nebi",
-        "definition": "Peygamberin küçük hizmetkârı anlamına gelen, Hz. Enes'e verilen unvan."
+        "definition": "",
+        "concept": "Hz. Zeyd bin Harise"
       }
-    ]
+    ],
+    "title": "Anahtar Kavramlar"
   },
   {
-    "type": "flashcard",
-    "title": "Bilgi Kartları (Veri Bankası)",
-    "cards": [
-      {
-        "term": "Tevazu",
-        "definition": "Kişinin kendi değerini olduğundan aşağı göstermesi, alçakgönüllülük."
-      },
-      {
-        "term": "Hz. Ali",
-        "definition": "Beş yaşından itibaren Peygamberimizin evinde yaşamaya başlayan çocuk sahabe."
-      },
-      {
-        "term": "Saygı",
-        "definition": "Bir kişiye veya şeye karşı duyulan değer ve önem verme."
-      },
-      {
-        "term": "Hz. Zeyd bin Harise",
-        "definition": "Peygamberimizin hürriyetine kavuşturduğu ve evlat edindiği sahabi."
-      },
-      {
-        "term": "Merhamet",
-        "definition": "Acıma, şefkat ve yardım duygularıyla dolu olmak."
-      },
-      {
-        "term": "Şefkat",
-        "definition": "Başkasının acılarına karşı duyulan üzüntü ve yardım etme isteği."
-      },
-      {
-        "term": "Asrısaadet",
-        "definition": "Hz. Muhammed'in yaşadığı dönem, mutluluk çağı."
-      },
-      {
-        "term": "Sevgi",
-        "definition": "Bir kişiye veya şeye karşı duyulan derin ilgi ve bağlılık."
-      },
-      {
-        "term": "Küçük Sırdaş",
-        "definition": "Hz. Enes'in Peygamberimizin sırrını saklaması sebebiyle aldığı isim."
-      },
-      {
-        "term": "Hicret",
-        "definition": "Müslümanların 622 yılında Mekke’den Medine’ye yaptıkları göç."
-      },
-      {
-        "term": "Hz. Enes bin Malik",
-        "definition": "Peygamberimize on yıl hizmet eden, onun terbiyesinde yetişen çocuk."
-      },
-      {
-        "term": "Hâdimü’n-nebi",
-        "definition": "Peygamberin küçük hizmetkârı anlamına gelen, Hz. Enes'e verilen unvan."
-      }
-    ]
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "activityLabel": "Kelime Avı",
+    "isPublished": true,
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği"
   },
   {
-    "type": "anagramFlashcard",
-    "title": "Anagram Kartları (Veri Bankası)",
-    "cards": [
+    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1T6FlA7hMaxeU2CWaOSHg7tutENNZJ3ac/view?usp=drive_link",
+    "title": "PDF / Sunu Slaytı"
+  },
+  {
+    "type": "topicOutline",
+    "items": [
       {
-        "correctAnswer": "İslam",
-        "scrambledWord": "İASLM",
-        "definition": "İpucu: Bu kelime \"İslam\""
+        "number": 1,
+        "title": "Peygamberimizin Yanındaki Çocuklar"
       },
       {
-        "correctAnswer": "Tevazu",
-        "scrambledWord": "TAEVUZ",
-        "definition": "İpucu: Bu kelime \"Tevazu\""
+        "title": "İlk Müslüman Çocuk: Hz. Ali",
+        "number": 2
       },
       {
-        "correctAnswer": "Hz. Ali",
-        "scrambledWord": ".ZLHİ A",
-        "definition": "İpucu: Bu kelime \"Hz. Ali\""
-      },
-      {
-        "correctAnswer": "Sahabi",
-        "scrambledWord": "ABHİAS",
-        "definition": "İpucu: Bu kelime \"Sahabi\""
-      },
-      {
-        "correctAnswer": "Kabile",
-        "scrambledWord": "LBAKEİ",
-        "definition": "İpucu: Bu kelime \"Kabile\""
-      },
-      {
-        "correctAnswer": "Küçük Sırdaş",
-        "scrambledWord": "SKRIŞAÜ DÜÇK",
-        "definition": "İpucu: Bu kelime \"Küçük Sırdaş\""
-      },
-      {
-        "correctAnswer": "Hicret",
-        "scrambledWord": "RECİHT",
-        "definition": "İpucu: Bu kelime \"Hicret\""
-      },
-      {
-        "correctAnswer": "Saygı",
-        "scrambledWord": "IGAYS",
-        "definition": "İpucu: Bu kelime \"Saygı\""
-      },
-      {
-        "correctAnswer": "Kureyş",
-        "scrambledWord": "ŞYRUKE",
-        "definition": "İpucu: Bu kelime \"Kureyş\""
-      },
-      {
-        "correctAnswer": "Merhamet",
-        "scrambledWord": "HETRAEMM",
-        "definition": "İpucu: Bu kelime \"Merhamet\""
-      },
-      {
-        "correctAnswer": "Şefkat",
-        "scrambledWord": "TAFEKŞ",
-        "definition": "İpucu: Bu kelime \"Şefkat\""
-      },
-      {
-        "correctAnswer": "Asrısaadet",
-        "scrambledWord": "SSRDAAATIE",
-        "definition": "İpucu: Bu kelime \"Asrısaadet\""
+        "number": 3,
+        "title": "Hz. Zeyd bin Harise ve Hz. Enes bin Malik"
       }
-    ]
+    ],
+    "title": "3. Peygamberimizin Yanında Yetişen Çocuklar - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "isPublished": true
+  },
+  {
+    "title": "Peygamberimizin Yanındaki Çocuklar",
+    "isPublished": true,
+    "type": "content",
+    "content": "<ul><li>Asrısaadet döneminde bazı çocuklar Peygamberimizin yanında yetişti ve onunla aynı evi paylaştı.</li><li>Peygamberimiz çevresindeki çocukların her biriyle tek tek ilgilendi.</li><li>Çocukların Peygamberimizle ilgili anıları onların sevgisini ve bağlılığını gösterir.</li></ul>"
+  },
+  {
+    "distractors": [
+      "Suffe",
+      "Sünnet"
+    ],
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "paragraphWithBlanks": "[1] döneminde bazı çocuklar Peygamberimizin yanında yetişti ve onunla aynı evi paylaştı. Peygamberimiz çevresindeki çocukların her biriyle tek tek ilgilendi. Çocukların Peygamberimizle ilgili [2], onların sevgisini ve [3] gösterir.",
+    "blanks": [
+      {
+        "targetWord": "Asrısaadet",
+        "hint": "Peygamber Efendimizin yaşadığı saadet çağını ifade eden kavramdır.",
+        "id": "1"
+      },
+      {
+        "targetWord": "anıları",
+        "hint": "Çocukların geçmişte Peygamberimizle yaşadıkları ve aktardıkları hatıralardır.",
+        "id": "2"
+      },
+      {
+        "targetWord": "bağlılığını",
+        "id": "3",
+        "hint": "Çocukların Peygamberimize duyduğu sadakat ve gönülden bağlanma duygusudur."
+      }
+    ],
+    "type": "clozeParagraph",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:"
+  },
+  {
+    "title": "İlk Müslüman Çocuk: Hz. Ali",
+    "type": "content",
+    "content": "<ul><li>Hz. Ali beş yaşından itibaren Peygamberimizin yanında yaşamaya başladı.</li><li>Kendi tercihiyle İslam'ı seçti ve ilk Müslüman çocuk oldu.</li><li>Hicret gecesi Hz. Muhammed'in yatağına yatarak büyük bir fedakarlık gösterdi.</li></ul>",
+    "isPublished": true
   },
   {
     "type": "trueFalseList",
     "title": "Doğru/Yanlış Alıştırması",
     "questions": [
       {
-        "statement": "Hz. Ali, savaşlarda büyük kahramanlıklar göstermiştir.",
+        "statement": "Hz. Ali, kendi hür iradesi ve tercihiyle İslam'ı kabul eden ilk çocuk Müslümandır.",
+        "explanation": "Hz. Ali, Hz. Peygamber'in davetini dinledikten sonra kendi özgür tercihiyle İslam'ı seçmiş ve ilk çocuk Müslüman olmuştur.",
         "isTrue": true
       },
       {
-        "statement": "Hz. Zeyd bin Harise, aslen Mekkeliydi.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Hz. Ali, Hz. Peygamber'in yanında gençlik yıllarından itibaren, yani 18 yaşından sonra yaşamaya başlamıştır.",
+        "explanation": "Hz. Ali gençlik yıllarında değil, henüz beş yaşındayken Hz. Peygamber'in yanında yaşamaya ve yetişmeye başlamıştır."
       },
       {
-        "statement": "Hz. Ali, Hicret’ten sonra Medine’ye hicret etmiştir.",
-        "isTrue": true
+        "statement": "Mekke'den Medine'ye hicret edileceği gece Hz. Peygamber'in yatağına yatarak büyük bir fedakârlık gösteren sahabi Hz. Ali'dir.",
+        "isTrue": true,
+        "explanation": "Hz. Ali, Müşriklerin tehlikesine rağmen Hicret gecesi Hz. Peygamber'in yatağına yatarak canını tehlikeye atmış ve büyük bir sadakat örneği sergilemiştir."
       },
       {
-        "statement": "Peygamberimizin yanında yetişen çocukların onunla kurdukları iletişim, sadece o döneme özgü olup günümüz Müslümanları için bir örnek teşkil etmez.",
-        "isTrue": false
+        "isTrue": false,
+        "explanation": "Hz. Ali herhangi bir baskı veya zorlama altında kalmadan, tamamen kendi iradesi ve tercihiyle Müslüman olmuştur.",
+        "statement": "Hz. Ali, çocuk yaşta olduğu için İslam dinini kendi isteğiyle değil, çevresinin zorlaması ve baskısıyla kabul etmiştir."
       },
       {
-        "statement": "Hz. Zeyd, İslam davasında her zaman Peygamberimizin yanındaydı.",
-        "isTrue": true
-      },
-      {
-        "statement": "Hz. Ali'nin on yaşında Müslüman olması ve genç yaşına rağmen Peygamberimize tam destek vermesi, onun İslam'a olan derin inancını ve cesaretini gösterir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Hz. Enes'in on yıl boyunca Peygamberimize hizmet etmesi ve Peygamberimizin ona karşı sergilediği hoşgörülü ve anlayışlı tutum, İslam'ın eğitim ve insan ilişkilerindeki temel prensiplerini yansıtır.",
-        "isTrue": true
-      },
-      {
-        "statement": "Hz. Ali, Hicret’in ikinci yılında Peygamberimizin kızı Hz. Fatıma ile evlenmiştir.",
-        "isTrue": true
+        "statement": "Hz. Ali, İslam tarih kaynaklarında ilk yetişkin erkek Müslüman olarak yer almaktadır.",
+        "isTrue": false,
+        "explanation": "Hz. Ali 'ilk yetişkin erkek' değil, 'ilk çocuk' Müslümandır; ilk yetişkin erkek Müslüman Hz. Ebubekir'dir."
       }
     ]
   },
   {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Hz. Ali, Hz. Zeyd bin Harise ve Hz. Enes bin Malik, Peygamberimizin yanında yetişen önemli çocuk sahabelerdendir.",
-    "scrambledSentence": "Zeyd sahabelerdendir. Malik, Hz. bin önemli çocuk Peygamberimizin ve bin Harise yanında yetişen Enes Ali, Hz. Hz."
+    "type": "content",
+    "content": "<ul><li>Hz. Zeyd ailesi yerine Peygamberimizi seçti ve onun tarafından evlat edinildi.</li><li>Hz. Enes on yıl boyunca Peygamberimize hizmet etti ve onun sevgisini kazandı.</li><li>Bu çocuk sahabiler Peygamberimize karşı her zaman sevgi ve sadakat gösterdiler.</li></ul>",
+    "isPublished": true,
+    "title": "Hz. Zeyd bin Harise ve Hz. Enes bin Malik"
   },
   {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Peygamberimiz, çocuklara sevgi, şefkat ve merhametle yaklaşmıştır.",
-    "scrambledSentence": "çocuklara merhametle sevgi, Peygamberimiz, yaklaşmıştır. şefkat ve"
-  },
-  {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Peygamberimizin yanında yetişen çocuklar, Müslümanlar için örnek teşkil etmektedir.",
-    "scrambledSentence": "Müslümanlar etmektedir. yetişen Peygamberimizin çocuklar, teşkil örnek yanında için"
-  },
-  {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Asrısaadet dönemi, Hz. Muhammed'in yaşadığı ve İslam'ın yayılmaya başladığı dönemdir.",
-    "scrambledSentence": "dönemdir. dönemi, İslam'ın ve Hz. Muhammed'in yaşadığı yayılmaya başladığı Asrısaadet"
-  },
-  {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Hz. Zeyd, İslam davasında her zaman Peygamberimizin yanındaydı. Peygamberimiz Taiflileri İslam’a davet etmek için Taif’e gittiğinde yanında Hz. ___ vardı.",
-    "options": [
-      "Ali",
-      "Ebu Bekir",
-      "Zeyd",
-      "Ömer"
+    "questions": [
+      {
+        "correctAnswerIndex": 0,
+        "options": [
+          "Hz. Ali",
+          "Hz. Zeyd bin Harise",
+          "Hz. Enes bin Malik",
+          "Hz. Cafer"
+        ],
+        "question": "Peygamberimize iman eden ilk Müslüman çocuk sahabe aşağıdakilerden hangisidir?",
+        "id": "gen-q-1795342166735-1"
+      },
+      {
+        "id": "gen-q-1795342166735-2",
+        "options": [
+          "Hz. Zeyd bin Harise",
+          "Hz. Ali",
+          "Hz. Enes bin Malik",
+          "Hz. Ebu Bekir"
+        ],
+        "question": "Kur'an-ı Kerim'de ismi açıkça geçen tek sahabi aşağıdakilerden hangisidir?",
+        "correctAnswerIndex": 0
+      },
+      {
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795342166735-3",
+        "options": [
+          "Hz. Enes bin Malik",
+          "Hz. Ali",
+          "Hz. Zeyd bin Harise",
+          "Hz. Abdullah bin Revaha"
+        ],
+        "question": "Peygamberimizin Medine'ye hicretinden itibaren ona on yıl boyunca hizmet eden ve 'Hâdimü’n-Nebi' (Peygamber’in küçük hizmetkârı) olarak anılan sahabi kimdir?"
+      },
+      {
+        "question": "Mekke'den Medine'ye hicret gecesinde müşrikleri oyalamak amacıyla Peygamberimizin hırkasını giyerek onun yatağına yatan sahabi kimdir?",
+        "correctAnswerIndex": 0,
+        "options": [
+          "Hz. Ali",
+          "Hz. Zeyd bin Harise",
+          "Hz. Enes bin Malik",
+          "Hz. Hamza"
+        ],
+        "id": "gen-q-1795342166735-4"
+      },
+      {
+        "options": [
+          "Asrısaadet",
+          "Hicret",
+          "Cahiliye",
+          "Mute"
+        ],
+        "question": "Hz. Muhammed'in (sav) yaşadığı zamana ve saadet asrına ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795342166735-5"
+      },
+      {
+        "options": [
+          "Zeyd",
+          "Enes",
+          "Ali",
+          "Abbas"
+        ],
+        "question": "Peygamberimiz İslam’ı anlatmak için Taif'e gittiğinde yanında bulunan ve Taiflilerin attığı taşlara karşı kendisini Peygamberimize siper eden sahabi ___ bin Harise'dir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795342166735-6",
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795342166735-7",
+        "options": [
+          "Ümmü Süleym",
+          "Hz. Fatıma",
+          "Hz. Hatice",
+          "Suda"
+        ],
+        "correctAnswerIndex": 0,
+        "question": "Hz. Enes bin Malik'i Peygamberimize hizmet etmesi ve onun yanında yetişmesi için getiren annesinin adı ___'dir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+      }
     ],
-    "correctAnswer": "Zeyd"
+    "timeLimit": 30,
+    "gameTemplate": "penalti",
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu"
   },
   {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Hz. Enes, Peygamberimizden dua alan Hz. Enes uzun bir ömür yaşadı. Onun evlatları ve malları çoğaldı. O, en çok hadis rivayet eden ve en uzun yaşayan sahabilerden ___.",
-    "options": [
-      "biriydi",
-      "değildi",
-      "en kısasıydı",
-      "en fakiriydi"
+    "cards": [
+      {
+        "term": "Vahiy",
+        "definition": "Yüce Yaratıcı'nın emir ve yasaklarını peygamberlere ilahi yolla bildirmesi."
+      },
+      {
+        "term": "Hz. Enes bin Malik",
+        "definition": "Peygamberimize on yıl hizmet eden, onun terbiyesinde yetişen çocuk."
+      },
+      {
+        "definition": "Peygamberin küçük hizmetkârı anlamına gelen, Hz. Enes'e verilen unvan.",
+        "term": "Hâdimü’n-nebi"
+      },
+      {
+        "term": "Tevazu",
+        "definition": "Alçakgönüllü olma, büyüklük taslamama ve insanlara eşit yaklaşma durumu."
+      },
+      {
+        "term": "Asrısaadet",
+        "definition": "Hz. Muhammed'in yaşadığı, huzur ve mutluluk devri."
+      },
+      {
+        "term": "Hz. Ali",
+        "definition": "Beş yaşından itibaren Peygamberimizin evinde yaşamaya başlayan çocuk sahabe."
+      },
+      {
+        "term": "Hz. Zeyd bin Harise",
+        "definition": "Peygamberimizin hürriyetine kavuşturduğu ve evlat edindiği sahabi."
+      },
+      {
+        "definition": "Müslümanların 622 yılında Mekke’den Medine’ye yaptıkları göç.",
+        "term": "Hicret"
+      },
+      {
+        "definition": "Devlet başkanlığı makamında bulunan ve yönetimi devralan lider.",
+        "term": "Halife"
+      },
+      {
+        "definition": "Son elçinin söz, fiil ve onaylarının bütünü.",
+        "term": "Hadis"
+      }
     ],
-    "correctAnswer": "biriydi"
+    "title": "Bilgi Kartları",
+    "type": "flashcard"
   },
   {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Hz. Zeyd'in ailesine karşı Peygamberimizi tercih etmesi, onun Peygamberimize olan derin ___ ve bağlılığını ortaya koyar.",
-    "options": [
-      "nefretini",
-      "sevgisini",
-      "korkusunu",
-      "endişesini"
+    "cards": [
+      {
+        "correctAnswer": "HÂDİMÜNNEBİ",
+        "scrambledWord": "EİHBÜÂDNMİN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hâdimü’n-nebi\""
+      },
+      {
+        "scrambledWord": "SİAHD",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadis\"",
+        "correctAnswer": "HADİS"
+      },
+      {
+        "correctAnswer": "HZ ALİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Ali\"",
+        "scrambledWord": "ZH LİA"
+      },
+      {
+        "correctAnswer": "HALİFE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Halife\"",
+        "scrambledWord": "AFHLİE"
+      },
+      {
+        "correctAnswer": "ASRISAADET",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Asrısaadet\"",
+        "scrambledWord": "DAIEARSATS"
+      },
+      {
+        "correctAnswer": "VAHİY",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
+        "scrambledWord": "VHAYİ"
+      },
+      {
+        "correctAnswer": "TEVAZU",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tevazu\"",
+        "scrambledWord": "TZUVEA"
+      },
+      {
+        "scrambledWord": "HRİECT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
+        "correctAnswer": "HİCRET"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Enes bin Malik\"",
+        "correctAnswer": "HZ ENES BİN MALİK",
+        "scrambledWord": "ZH NEES NİB MAKLİ"
+      },
+      {
+        "scrambledWord": "ZH DYZE BNİ HSEARİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hz. Zeyd bin Harise\"",
+        "correctAnswer": "HZ ZEYD BİN HARİSE"
+      }
     ],
-    "correctAnswer": "sevgisini"
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları"
   },
   {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Hz. Zeyd; başta Bedir, Uhud ve Hendek Savaşları olmak üzere pek çok savaşa katıldı. Bedir’deki zaferin müjdesini Medine’ye o ___.",
-    "options": [
-      "getirmedi",
-      "ulaştırdı",
-      "sakladı",
-      "unuttu"
+    "title": "📊 Peygamberimizin Yanında Yetişen Çocuk Sahabiler Tablosu",
+    "type": "categoryTable",
+    "categories": [
+      {
+        "items": [
+          "Beş yaşından itibaren Peygamberimizin himayesinde yaşadı.",
+          "Hicret gecesi Peygamberimizin yatağına yatarak fedakarlık gösterdi.",
+          "İlimle dolu bir hayat sürdü ve dördüncü halife oldu."
+        ],
+        "name": "Hz. Ali",
+        "color": "emerald",
+        "badge": "İlk Müslüman Çocuk"
+      },
+      {
+        "badge": "İlk Azad Edilen Köle",
+        "color": "amber",
+        "name": "Hz. Zeyd bin Harise",
+        "items": [
+          "Ailesi yerine Peygamberimizi tercih eden sadık bir sahabidir.",
+          "Taif'te taşlanırken Peygamberimize kendini siper etti.",
+          "Kur'an-ı Kerim'de adı geçen tek sahabidir."
+        ]
+      },
+      {
+        "color": "indigo",
+        "badge": "Peygamber'in Hizmetkârı",
+        "items": [
+          "On yıl boyunca Peygamberimize hizmet etti ve sevgisini kazandı.",
+          "Peygamberimizin kendisine hiç azarlamadığını ve kırıcı konuşmadığını belirtti.",
+          "En çok hadis rivayet eden ve uzun yaşayan sahabilerdendir."
+        ],
+        "name": "Hz. Enes bin Malik"
+      }
     ],
-    "correctAnswer": "ulaştırdı"
+    "description": "Peygamberimizin yanında yetişen ve İslam tarihine adını yazdıran öncü çocuklar üç ana grupta incelenir.",
+    "tableTitle": "Öncü Çocuk Sahabiler, Özellikleri ve Hayatları",
+    "isPublished": true
   },
   {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Hz. Zeyd, köle iken Hz. Peygamber tarafından hürriyetine kavuşturulmuş Müslümanların ___ oldu.",
-    "options": [
-      "sonuncusu",
-      "ikincisi",
-      "ilki",
-      "üçüncüsü"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "type": "activityLink",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "isPublished": true,
+    "activityLabel": "Kavram Eşleştirme"
+  },
+  {
+    "type": "trueFalseList",
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "isPublished": true,
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Hz. Ali, beş yaşından itibaren Hz. Muhammed ile yaşamaya başlamıştır."
+      },
+      {
+        "statement": "Hz. Zeyd bin Harise, babası onu götürmek istediğinde ailesini seçmiştir.",
+        "isTrue": false
+      },
+      {
+        "statement": "Hz. Enes bin Malik, Peygamberimiz tarafından 'Peygamber'in küçük hizmetkârı' olarak anılmıştır.",
+        "isTrue": true
+      },
+      {
+        "isTrue": false,
+        "statement": "Hz. Peygamber, hata yapan çocuklara karşı her zaman sert ve cezalandırıcı davranmıştır."
+      }
+    ]
+  },
+  {
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "isPublished": true,
+    "title": "🎮 Kavram Avı Etkinliği",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "type": "activityLink",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "activityLabel": "Kavram Avı"
+  },
+  {
+    "type": "notebookNote",
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "suggestedMinutes": 8,
+    "notes": [
+      "Peygamberimizin yanında Hz. Ali, Hz. Zeyd bin Harise ve Hz. Enes bin Malik gibi çocuklar yetişmiştir.",
+      "Hz. Ali, beş yaşından itibaren Peygamberimizin himayesinde büyüdü ve İslam'ı ilk kabul eden çocuklardan biri oldu.",
+      "Hz. Zeyd bin Harise, ailesiyle gitmek yerine Peygamberimizin yanında kalmayı tercih etmiş, Peygamberimiz onu azat edip evlat edinmiştir.",
+      "Hz. Enes bin Malik, on yıl boyunca Peygamberimize hizmet etti ve onun nezaketini, sabrını yakından tecrübe etti.",
+      "Peygamberimiz, çocuklarla iletişiminde sevgi, şefkat ve anlayışı esas alarak onları en güzel şekilde yetiştirmeye önem vermiştir.",
+      "Hz. Ali, Hicret esnasında Peygamberimizin yatağına yatarak hayatını tehlikeye atmış, büyük bir fedakarlık örneği göstermiştir.",
+      "Hz. Zeyd, Taif'te Peygamberimizi taşlardan korumak için kendini siper etmiş, sadakatin en güzel örneklerinden birini sergilemiştir.",
+      "Hz. Enes, Peygamberimizin sırdaşı olmuş ve verilen görevleri unuttuğunda bile ona hoşgörüyle davranıldığını belirtmiştir.",
+      "Bu çocuklar, Peygamberimize duydukları sevgi ve sadakati davranışlarıyla göstererek tüm Müslümanlar için örnek teşkil etmişlerdir."
     ],
-    "correctAnswer": "ilki"
+    "conceptDefinitions": [
+      {
+        "concept": "Tevazu",
+        "definition": "Alçakgönüllü olma, büyüklük taslamama ve insanlara eşit yaklaşma durumu."
+      },
+      {
+        "concept": "Hz. Ali",
+        "definition": "Beş yaşından itibaren Peygamberimizin evinde yaşamaya başlayan çocuk sahabe."
+      },
+      {
+        "concept": "Hz. Zeyd bin Harise",
+        "definition": "Peygamberimizin hürriyetine kavuşturduğu ve evlat edindiği sahabi."
+      },
+      {
+        "definition": "Hz. Muhammed'in yaşadığı, huzur ve mutluluk devri.",
+        "concept": "Asrısaadet"
+      },
+      {
+        "concept": "Hicret",
+        "definition": "Müslümanların 622 yılında Mekke’den Medine’ye yaptıkları göç."
+      },
+      {
+        "definition": "Peygamberimize on yıl hizmet eden, onun terbiyesinde yetişen çocuk.",
+        "concept": "Hz. Enes bin Malik"
+      },
+      {
+        "definition": "Peygamberin küçük hizmetkârı anlamına gelen, Hz. Enes'e verilen unvan.",
+        "concept": "Hâdimü’n-nebi"
+      },
+      {
+        "definition": "Yüce Yaratıcı'nın emir ve yasaklarını peygamberlere ilahi yolla bildirmesi.",
+        "concept": "Vahiy"
+      },
+      {
+        "definition": "Devlet başkanlığı makamında bulunan ve yönetimi devralan lider.",
+        "concept": "Halife"
+      },
+      {
+        "concept": "Hadis",
+        "definition": "Son elçinin söz, fiil ve onaylarının bütünü."
+      }
+    ],
+    "noteTitle": "3. Peygamberimizin Yanında Yetişen Çocuklar - Önemli Ders Notları & Anahtar Kavramlar"
   },
   {
     "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Enes'in Peygamberimize on yıl hizmet etmesi ve 'Yaptığım bir işten dolayı 'Niye böyle yaptın?', yapmadığım bir işten dolayı da 'Niçin böyle yapmadın?' dediğini hatırlamıyorum.' demesi, Peygamberimizin hangi özelliğini gösterir?",
-    "options": [
-      "Sadece hoşgörüsünü",
-      "Sadece sabrını",
-      "Yüksek ahlakını, anlayışını ve insanlara karşı nazik tutumunu",
-      "Sadece liderlik vasfını"
-    ],
-    "correctAnswer": "Yüksek ahlakını, anlayışını ve insanlara karşı nazik tutumunu"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Ali, Peygamberimizin kızı Hz. Fatıma ile ne zaman evlenmiştir?",
-    "options": [
-      "Hicret'ten önce",
-      "Hicret'in birinci yılında",
-      "Hicret'in ikinci yılında",
-      "Hicret'in üçüncü yılında"
-    ],
-    "correctAnswer": "Hicret'in ikinci yılında"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Enes, Peygamberimizin küçük sırdaşı olarak anılmasının sebebi nedir?",
-    "options": [
-      "Çok konuşkan olması",
-      "Peygamberimizin verdiği sırrı saklaması",
-      "Çok meraklı olması",
-      "Peygamberimizin ona her şeyi anlatması"
-    ],
-    "correctAnswer": "Peygamberimizin verdiği sırrı saklaması"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Ali'nin, İslam'ı anlatmak için akrabalarına davet veren Peygamberimize 'Buradakilerin en küçüğü benim ama ben sana yardımcı olurum.' demesi, onun hangi özelliğini vurgular?",
-    "options": [
-      "Sadece cesaretini",
-      "Sadece yaşının küçüklüğünü",
-      "İslam'a olan bağlılığını ve Peygamberimize desteğini",
-      "Sadece akrabalık bağını"
-    ],
-    "correctAnswer": "İslam'a olan bağlılığını ve Peygamberimize desteğini"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Köle iken hürriyetine kavuşturulmuş ilk Müslüman kimdir?",
+    "isPublished": true,
+    "question": "Hz. Peygamber’in himayesinde yetişen ve ilk Müslüman çocuk kimdir?",
+    "title": "❓ Kontrol Sorusu 1",
+    "correctAnswer": "Hz. Ali",
     "options": [
       "Hz. Ali",
       "Hz. Enes bin Malik",
       "Hz. Zeyd bin Harise",
-      "Hz. Bilal"
-    ],
-    "correctAnswer": "Hz. Zeyd bin Harise"
+      "Hz. Ebubekir"
+    ]
   },
   {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Enes bin Malik, 'Hâdimü'n-Nebi' olarak anılırdı. Bu ne anlama gelir?",
+    "correctAnswer": "10 yıl",
     "options": [
-      "Peygamberin dostu",
-      "Peygamberin küçük hizmetkârı",
-      "Peygamberin komutanı",
-      "Peygamberin sırdaşı"
+      "5 yıl",
+      "10 yıl",
+      "15 yıl",
+      "20 yıl"
     ],
-    "correctAnswer": "Peygamberin küçük hizmetkârı"
+    "isPublished": true,
+    "type": "mcq",
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Hz. Enes bin Malik, Peygamberimize kaç yıl hizmet etmiştir?"
   },
   {
+    "correctAnswer": "Mekke'de doğmuştur.",
+    "title": "❓ Kontrol Sorusu 3",
+    "question": "Hz. Zeyd bin Harise ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+    "isPublished": true,
     "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Ali, kaç yaşında Peygamberimizin himayesine alınmıştır?",
     "options": [
-      "Üç",
-      "Beş",
-      "Yedi",
-      "On"
-    ],
-    "correctAnswer": "Beş"
+      "Aslen Yemenlidir.",
+      "Köleyken hürriyetine kavuşmuştur.",
+      "Kur'an-ı Kerim'de adı geçen tek sahabidir.",
+      "Mekke'de doğmuştur."
+    ]
   },
   {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "İlk Müslüman çocuk kimdir?",
+    "type": "fitb",
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Hz. Enes bin Malik, Medine'ye hicret edildiğinde ___ yaşındaydı.",
     "options": [
-      "Hz. Zeyd",
-      "Hz. Enes",
-      "Hz. Ali",
-      "Hz. Cafer"
+      "on",
+      "beş",
+      "yedi",
+      "sekiz"
     ],
-    "correctAnswer": "Hz. Ali"
+    "correctAnswer": "on",
+    "isPublished": true
+  },
+  {
+    "correctAnswer": "sır",
+    "type": "fitb",
+    "title": "✍️ Boşluk Doldurma 2",
+    "isPublished": true,
+    "options": [
+      "sır",
+      "oyun",
+      "emanet",
+      "şaka"
+    ],
+    "sentenceWithBlank": "Hz. Peygamber, Hz. Enes'e görev verdiğinde burası bir ___ olduğunu söylemiştir."
   }
 ]

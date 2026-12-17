@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İslam Ölçülü Olmamızı İster — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">İslam Ölçülü Olmamızı İster</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Temel İlke:</strong> “Şüphesiz biz her şeyi bir ölçüye (bir düzene, takdire) göre yarattık.” <em>(Kamer Suresi, 49. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">13 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İtidal</span>
+                <div>Her türlü aşırılıktan ve gevşeklikten uzak durarak dengeli, adaletli ve ölçülü hareket etme durumudur.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Mahremiyet</span>
+                <div>Kişinin kendine ve ailesine ait olan, başkalarının izinsiz görmemesi, duymaması ve müdahale etmemesi gereken özel yaşam alanıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">İsti&#39;zan</span>
+                <div>Başkasına ait bir eve ya da özel bir odaya girmeden önce selam verip <mark>izin isteme</mark> edebidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Tecessüs</span>
+                <div>İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır; İslam&#39;da kesinlikle haram kılınmıştır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Gıybet</span>
+                <div>Bir müminin arkasından, duyduğu zaman hoşlanmayacağı doğru olan kusurlarını söyleyerek onu çekiştirmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Uhuvvet</span>
+                <div>İman bağıyla birbirine kenetlenen müminler arasındaki sarsılmaz <mark>din kardeşliği</mark>dir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İsar</span>
+                <div>Kişinin kendisi ihtiyaç içinde olsa bile, sahip olduğu imkânları öncelikle din kardeşinin yararına sunması, fedakarlık yapmasıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Tasarruf</span>
+                <div>Sahip olunan maddi ve manevi kaynakları yerli yerinde, gereksiz harcamalardan kaçınarak verimli kullanma bilincidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">İsraf</span>
+                <div>Sahip olunan mal, zaman, enerji ve sağlığı gereksiz yere, ölçüsüzce ve boş yere harcamaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Cimrilik (Buhul)</span>
+                <div>Harcama yapılması gereken meşru yerlerde malını sakınmak, ihtiyaç sahiplerine yardım etmemek ve <mark>aşırı kısma</mark>ktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">el-Hafîz</span>
+                <div>Evrendeki her şeyi <mark>koruyup gözeten</mark>, hiçbir şeyi unutmayan ve kullarının amellerini eksiksiz muhafaza eden Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">el-Vedûd</span>
+                <div>İyiliği ve kullarını çok seven, sevilmeye en çok layık olan ve sevgiyi yaratan yüce Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">el-Kerîm</span>
+                <div>Lütuf ve ihsanı bol olan, karşılıksız veren ve affediciliği sonsuz olan kerem sahibi Allah&#39;tır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-pink">
+        <div class="box-title">📌 1. Mahremiyette Ölçümüz</div>
+        <p class="sec-sub">Özel Hayata Saygı ve Korunması Gereken Sınırlar</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Mahremiyet Bilinci:</strong> İslam dini <mark>bireyin dokunulmazlığı</mark>na, saygınlığına ve <mark>özel yaşam</mark>ına büyük önem verir; kişinin kendine ait özel sınırlarını korumasını emreder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>İsti&#39;zan (İzin İsteme) Kuralı:</strong> Başkalarının evine girerken <mark>selam verip</mark> üç defaya kadar <mark>izin istenmelidir</mark>; eğer kapı açılmaz veya müsaade edilmezse geri dönülmelidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Tecessüs Yasağı:</strong> Hucurât Suresi 12. ayette &#39;Birbirinizin kusurlarını araştırmayın&#39; buyrularak insanların gizli hallerini ve ayıplarını merak etmek kesin bir dille yasaklanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Dijital Mahremiyet:</strong> <mark>Sosyal medya</mark> ve internet ortamında başkalarının fotoğraflarını, kişisel bilgilerini veya yazışmalarını <mark>izinsiz paylaşmamak</mark> da modern mahremiyet ölçüsüdür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>Bakışlarda Ölçü:</strong> Kur&#39;an-ı Kerim hem mümin erkeklere hem de mümin kadınlara gözlerini haramdan sakınmalarını ve <mark>iffet</mark>lerini korumalarını emretmiştir.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 2. Kardeşlikte Ölçümüz</div>
+        <p class="sec-sub">İslam Kardeşliğinin Sorumlulukları ve Hakları</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Müminler Ancak Kardeştir:</strong> İslamiyet kan bağının ötesinde <mark>iman bağı</mark>yla kurulan bir kardeşlik tesis etmiştir ve aralarında anlaşmazlık çıkan kardeşlerin arasını bulmayı emreder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Kardeşlik Görevleri:</strong> Peygamberimiz müminin mümin üzerindeki haklarını <mark>selamını almak</mark>, davetine icabet etmek, nasihat istediğinde samimi öğüt vermek, aksırdığında dua etmek, hastalandığında ziyaret etmek ve vefat ettiğinde cenazesine katılmak olarak sıralamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Kardeşliğe Zarar Veren Davranışlar:</strong> <mark>Gıybet</mark>, iftira, <mark>suizan</mark> (kötü zanda bulunmak), <mark>haset</mark>, kibir, alay etmek ve lakap takmak din kardeşliğinin ruhunu zedeleyen kötü ahlaki tutumlardır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Öfke ve Kırgınlıkta Sınır:</strong> Peygamber Efendimiz bir müminin diğer mümin kardeşine <mark>üç günden fazla</mark> dargın durmasının helal olmadığını bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">5</div>
+                <div class="list-content"><strong>İsar ve Yardımlaşma:</strong> Asr-ı Saadet&#39;te Ensar&#39;ın Muhacir kardeşlerine gösterdiği <mark>fedakarlık</mark> olan <mark>isar</mark> ruhu, kardeşlikteki en yüce ahlaki erdemdir.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 3. Tasarrufta Ölçümüz</div>
+        <p class="sec-sub">Nimetlerin Kullanımında Denge: İsraf ve Cimrilikten Kaçınma</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Harcamalarda Orta Yol:</strong> İslamiyet maddi ve manevi tüm harcamalarda <mark>denge</mark>yi esas alır; Furkân Suresi 67. ayette müminlerin harcadıklarında ne israf ne de cimrilik yapıp ikisi arasında <mark>denge</mark>li oldukları vurgulanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>İsrafın Hükmü ve Zararları:</strong> İsraf edenler Kur&#39;an-ı Kerim&#39;de <mark>şeytanların kardeşleri</mark> olarak nitelendirilmiş ve &#39;Yiyiniz, içiniz fakat <mark>israf etmeyiniz</mark>&#39; buyrularak nimetin boşa harcanması yasaklanmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Su ve Kaynak Tasarrufu:</strong> Hz. Peygamber, <mark>abdest</mark> alırken dahi &#39;Akan bir nehir kenarında olsanız bile <mark>suyu israf etmeyiniz</mark>&#39; buyurarak doğal kaynakların bilinçli tüketilmesini tembihlemiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Zaman ve Sağlık Tasarrufu:</strong> İnsanların çoğunun aldandığı iki büyük nimet olan <mark>sağlık</mark> ve <mark>boş vakit</mark>, boşa harcanmaması gereken en değerli emanetlerdendir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Cimrilikten Uzak Durma:</strong> Tasarruf etmek kesinlikle cimri olmak demek değildir; dinimiz zekat ve <mark>infak</mark> gibi emirlerle malın muhtaçlarla paylaşılmasını zorunlu kılmıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Allah&#39;ın Güzel İsimleri: el-Hafîz, el-Vedûd, el-Kerîm</div>
+        <p class="sec-sub">Esma-i Hüsna ve Hayatımıza Yansımaları</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>el-Hafîz İsminin Anlamı:</strong> Her şeyi sapasağlam <mark>koruyan</mark>, <mark>gözeten</mark>, kaybolmaktan ve yok olmaktan <mark>koruyan</mark> anlamına gelir. Evrendeki muazzam nizam bu ismin tecellisidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>el-Hafîz İsminin Ahlaki Boyutu:</strong> Mümin kişi bu ismi idrak ederek bedenini, dilini, aklını ve dinin emirlerini korur; kötülüklerden uzak durarak emanetlere sahip çıkar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>el-Vedûd İsminin Anlamı:</strong> Kullarını <mark>çok seven</mark>, onlara sevgi kapılarını açan ve sevilmeye layık olan tek varlık demektir. Sevginin asıl kaynağı Allah&#39;tır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>el-Vedûd İsminin Ahlaki Boyutu:</strong> İnsanlar arasında <mark>sevgiyi yaymak</mark>, yaratılanı Yaradan&#39;dan ötürü sevmek ve kalbinde kin barındırmamak el-Vedûd isminin mümin kalbindeki yansımasıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>el-Kerîm İsminin Anlamı ve Yansıması:</strong> İkramı, ihsanı ve cömertliği sonsuz olan Allah demektir. Mümin de bu ismin gereği olarak cömert olmalı, elindeki nimetleri muhtaçlarla paylaşmalıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Harcamalarda Üç Temel Tutum</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tutum</th><th>Anlamı</th><th>İslam&#39;ın Bakışı</th><th>Ayet / Hadis Dayanağı</th></tr></thead>
+              <tbody><tr><td>İsraf</td><td>Nimetleri haddinden fazla, lüzumsuz ve savurganca harcamak.</td><td>Kesinlikle haram ve yasaktır.</td><td>A&#39;râf Suresi 31: &#39;...Yiyin için fakat israf etmeyin...&#39;</td></tr><tr><td>İtidal (Tasarruf)</td><td>Nimetleri yerli yerinde, dengeli, ihtiyaç kadar ve verimli kullanmak.</td><td>Övülen ve emredilen ideal mümin tutumudur.</td><td>Furkân Suresi 67: &#39;...İkisi arasında orta bir yol tutarlar.&#39;</td></tr><tr><td>Cimrilik (Buhul)</td><td>Zorunlu harcamaları ve infakı yapmaktan kaçınmak, malı sakınmak.</td><td>Kınanmış ve ahlaken yerilmiş bir davranıştır.</td><td>İsrâ Suresi 29: &#39;Elini boynuna asıp bağlama (cimri olma)...&#39;</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Tasarruf ile Cimrilik Arasındaki Fark:</strong> Tasarruf nimetleri yerli yerinde ve ölçülü kullanmaktır, infakı engellemez. Cimrilik ise meşru ihtiyaçlarda bile harcamaktan kaçınmak ve başkasına faydalı olmamaktır.</div><div class="trap-card"><strong>Tecessüs ile Tedbir Arasındaki Fark:</strong> Tecessüs insanların özel hayatını ve gizli ayıplarını merak edip araştırmaktır. Toplumsal güvenlik veya eğitim amacıyla yapılan meşru gözetimler tecessüs kapsamına girmez.</div><div class="trap-card"><strong>Gıybet ile Nasihat / Şikayet Ayrımı:</strong> Gıybet bir kimsenin arkasından onu küçültücü sözler söylemektir. Ancak bir haksızlığı gidermek için hak arama merciine başvurmak veya doğrudan muhataba usulünce öğüt vermek gıybet değildir.</div><div class="trap-card"><strong>Mahremiyetin Sadece Mekanla Sınırlı Olmaması:</strong> Mahremiyet sadece evimizin içi değil; bedenimiz, telefonumuz, mesajlaşmalarımız, defterlerimiz ve kişisel verilerimizin tamamını kapsar.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İşlerin en hayırlısı, orta ve dengeli olanıdır.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"unit","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"3. Ünite: İslam Ölçülü Olmamızı İster","title":"İslam Ölçülü Olmamızı İster","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Temel İlke","text":"Şüphesiz biz her şeyi bir ölçüye (bir düzene, takdire) göre yarattık.","source":"Kamer Suresi, 49. Ayet"}},"concepts":[{"term":"İtidal","definition":"Her türlü aşırılıktan ve gevşeklikten uzak durarak dengeli, adaletli ve ölçülü hareket etme durumudur.","highlightKeyword":"denge ve ölçü","color":"sky"},{"term":"Mahremiyet","definition":"Kişinin kendine ve ailesine ait olan, başkalarının izinsiz görmemesi, duymaması ve müdahale etmemesi gereken özel yaşam alanıdır.","highlightKeyword":"özel alan","color":"rose"},{"term":"İsti'zan","definition":"Başkasına ait bir eve ya da özel bir odaya girmeden önce selam verip izin isteme edebidir.","highlightKeyword":"izin isteme","color":"amber"},{"term":"Tecessüs","definition":"İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır; İslam'da kesinlikle haram kılınmıştır.","highlightKeyword":"kusur araştırma","color":"rose"},{"term":"Gıybet","definition":"Bir müminin arkasından, duyduğu zaman hoşlanmayacağı doğru olan kusurlarını söyleyerek onu çekiştirmektir.","highlightKeyword":"arkadan konuşma","color":"violet"},{"term":"Uhuvvet","definition":"İman bağıyla birbirine kenetlenen müminler arasındaki sarsılmaz din kardeşliğidir.","highlightKeyword":"din kardeşliği","color":"emerald"},{"term":"İsar","definition":"Kişinin kendisi ihtiyaç içinde olsa bile, sahip olduğu imkânları öncelikle din kardeşinin yararına sunması, fedakarlık yapmasıdır.","highlightKeyword":"kardeşini önceleme","color":"emerald"},{"term":"Tasarruf","definition":"Sahip olunan maddi ve manevi kaynakları yerli yerinde, gereksiz harcamalardan kaçınarak verimli kullanma bilincidir.","highlightKeyword":"verimli kullanım","color":"emerald"},{"term":"İsraf","definition":"Sahip olunan mal, zaman, enerji ve sağlığı gereksiz yere, ölçüsüzce ve boş yere harcamaktır.","highlightKeyword":"aşırı harcama","color":"orange"},{"term":"Cimrilik (Buhul)","definition":"Harcama yapılması gereken meşru yerlerde malını sakınmak, ihtiyaç sahiplerine yardım etmemek ve aşırı kısmaktır.","highlightKeyword":"aşırı kısma","color":"orange"},{"term":"el-Hafîz","definition":"Evrendeki her şeyi koruyup gözeten, hiçbir şeyi unutmayan ve kullarının amellerini eksiksiz muhafaza eden Allah'tır.","highlightKeyword":"koruyup gözeten","color":"violet"},{"term":"el-Vedûd","definition":"İyiliği ve kullarını çok seven, sevilmeye en çok layık olan ve sevgiyi yaratan yüce Allah'tır.","highlightKeyword":"çok seven ve sevilen","color":"orange"},{"term":"el-Kerîm","definition":"Lütuf ve ihsanı bol olan, karşılıksız veren ve affediciliği sonsuz olan kerem sahibi Allah'tır.","highlightKeyword":"cömert ve lütufkâr","color":"amber"}],"sections":[{"title":"1. Mahremiyette Ölçümüz","subtitle":"Özel Hayata Saygı ve Korunması Gereken Sınırlar","themeColor":"rose","items":[{"label":"Mahremiyet Bilinci","text":"İslam dini bireyin dokunulmazlığına, saygınlığına ve özel yaşamına büyük önem verir; kişinin kendine ait özel sınırlarını korumasını emreder.","highlightWords":["bireyin dokunulmazlığı","özel yaşam"]},{"label":"İsti'zan (İzin İsteme) Kuralı","text":"Başkalarının evine girerken selam verip üç defaya kadar izin istenmelidir; eğer kapı açılmaz veya müsaade edilmezse geri dönülmelidir.","highlightWords":["selam verip","izin istenmelidir"]},{"label":"Tecessüs Yasağı","text":"Hucurât Suresi 12. ayette 'Birbirinizin kusurlarını araştırmayın' buyrularak insanların gizli hallerini ve ayıplarını merak etmek kesin bir dille yasaklanmıştır.","highlightWords":["tecessüs","kusurları araştırmayın"]},{"label":"Dijital Mahremiyet","text":"Sosyal medya ve internet ortamında başkalarının fotoğraflarını, kişisel bilgilerini veya yazışmalarını izinsiz paylaşmamak da modern mahremiyet ölçüsüdür.","highlightWords":["sosyal medya","izinsiz paylaşmamak"]},{"label":"Bakışlarda Ölçü","text":"Kur'an-ı Kerim hem mümin erkeklere hem de mümin kadınlara gözlerini haramdan sakınmalarını ve iffetlerini korumalarını emretmiştir.","highlightWords":["gözlerini sakınmak","iffet"]}]},{"title":"2. Kardeşlikte Ölçümüz","subtitle":"İslam Kardeşliğinin Sorumlulukları ve Hakları","themeColor":"emerald","items":[{"label":"Müminler Ancak Kardeştir","text":"İslamiyet kan bağının ötesinde iman bağıyla kurulan bir kardeşlik tesis etmiştir ve aralarında anlaşmazlık çıkan kardeşlerin arasını bulmayı emreder.","highlightWords":["iman bağı","arasını bulmak"]},{"label":"Kardeşlik Görevleri","text":"Peygamberimiz müminin mümin üzerindeki haklarını selamını almak, davetine icabet etmek, nasihat istediğinde samimi öğüt vermek, aksırdığında dua etmek, hastalandığında ziyaret etmek ve vefat ettiğinde cenazesine katılmak olarak sıralamıştır.","highlightWords":["selamını almak","hasta ziyareti","cenazeye katılmak"]},{"label":"Kardeşliğe Zarar Veren Davranışlar","text":"Gıybet, iftira, suizan (kötü zanda bulunmak), haset, kibir, alay etmek ve lakap takmak din kardeşliğinin ruhunu zedeleyen kötü ahlaki tutumlardır.","highlightWords":["gıybet","suizan","haset"]},{"label":"Öfke ve Kırgınlıkta Sınır","text":"Peygamber Efendimiz bir müminin diğer mümin kardeşine üç günden fazla dargın durmasının helal olmadığını bildirmiştir.","highlightWords":["üç günden fazla","dargın durmamak"]},{"label":"İsar ve Yardımlaşma","text":"Asr-ı Saadet'te Ensar'ın Muhacir kardeşlerine gösterdiği fedakarlık olan isar ruhu, kardeşlikteki en yüce ahlaki erdemdir.","highlightWords":["isar","fedakarlık"]}]},{"title":"3. Tasarrufta Ölçümüz","subtitle":"Nimetlerin Kullanımında Denge: İsraf ve Cimrilikten Kaçınma","themeColor":"sky","items":[{"label":"Harcamalarda Orta Yol","text":"İslamiyet maddi ve manevi tüm harcamalarda dengeyi esas alır; Furkân Suresi 67. ayette müminlerin harcadıklarında ne israf ne de cimrilik yapıp ikisi arasında dengeli oldukları vurgulanır.","highlightWords":["orta yol","denge"]},{"label":"İsrafın Hükmü ve Zararları","text":"İsraf edenler Kur'an-ı Kerim'de şeytanların kardeşleri olarak nitelendirilmiş ve 'Yiyiniz, içiniz fakat israf etmeyiniz' buyrularak nimetin boşa harcanması yasaklanmıştır.","highlightWords":["israf etmeyiniz","şeytanların kardeşleri"]},{"label":"Su ve Kaynak Tasarrufu","text":"Hz. Peygamber, abdest alırken dahi 'Akan bir nehir kenarında olsanız bile suyu israf etmeyiniz' buyurarak doğal kaynakların bilinçli tüketilmesini tembihlemiştir.","highlightWords":["abdest","suyu israf etmeyiniz"]},{"label":"Zaman ve Sağlık Tasarrufu","text":"İnsanların çoğunun aldandığı iki büyük nimet olan sağlık ve boş vakit, boşa harcanmaması gereken en değerli emanetlerdendir.","highlightWords":["sağlık","boş vakit"]},{"label":"Cimrilikten Uzak Durma","text":"Tasarruf etmek kesinlikle cimri olmak demek değildir; dinimiz zekat ve infak gibi emirlerle malın muhtaçlarla paylaşılmasını zorunlu kılmıştır.","highlightWords":["cimrilik","infak"]}]},{"title":"4. Allah'ın Güzel İsimleri: el-Hafîz, el-Vedûd, el-Kerîm","subtitle":"Esma-i Hüsna ve Hayatımıza Yansımaları","themeColor":"amber","items":[{"label":"el-Hafîz İsminin Anlamı","text":"Her şeyi sapasağlam koruyan, gözeten, kaybolmaktan ve yok olmaktan koruyan anlamına gelir. Evrendeki muazzam nizam bu ismin tecellisidir.","highlightWords":["koruyan","gözeten"]},{"label":"el-Hafîz İsminin Ahlaki Boyutu","text":"Mümin kişi bu ismi idrak ederek bedenini, dilini, aklını ve dinin emirlerini korur; kötülüklerden uzak durarak emanetlere sahip çıkar.","highlightWords":["emanetlere sahip çıkmak","dili korumak"]},{"label":"el-Vedûd İsminin Anlamı","text":"Kullarını çok seven, onlara sevgi kapılarını açan ve sevilmeye layık olan tek varlık demektir. Sevginin asıl kaynağı Allah'tır.","highlightWords":["çok seven","sevginin kaynağı"]},{"label":"el-Vedûd İsminin Ahlaki Boyutu","text":"İnsanlar arasında sevgiyi yaymak, yaratılanı Yaradan'dan ötürü sevmek ve kalbinde kin barındırmamak el-Vedûd isminin mümin kalbindeki yansımasıdır.","highlightWords":["sevgiyi yaymak","yaratılanı sevmek"]},{"label":"el-Kerîm İsminin Anlamı ve Yansıması","text":"İkramı, ihsanı ve cömertliği sonsuz olan Allah demektir. Mümin de bu ismin gereği olarak cömert olmalı, elindeki nimetleri muhtaçlarla paylaşmalıdır.","highlightWords":["sonsuz cömertlik","paylaşmak"]}]}],"comparisonTable":{"title":"Harcamalarda Üç Temel Tutum","headers":["Tutum","Anlamı","İslam'ın Bakışı","Ayet / Hadis Dayanağı"],"rows":[["İsraf","Nimetleri haddinden fazla, lüzumsuz ve savurganca harcamak.","Kesinlikle haram ve yasaktır.","A'râf Suresi 31: '...Yiyin için fakat israf etmeyin...'"],["İtidal (Tasarruf)","Nimetleri yerli yerinde, dengeli, ihtiyaç kadar ve verimli kullanmak.","Övülen ve emredilen ideal mümin tutumudur.","Furkân Suresi 67: '...İkisi arasında orta bir yol tutarlar.'"],["Cimrilik (Buhul)","Zorunlu harcamaları ve infakı yapmaktan kaçınmak, malı sakınmak.","Kınanmış ve ahlaken yerilmiş bir davranıştır.","İsrâ Suresi 29: 'Elini boynuna asıp bağlama (cimri olma)...'"]]},"criticalPoints":[{"title":"Tasarruf ile Cimrilik Arasındaki Fark","description":"Tasarruf nimetleri yerli yerinde ve ölçülü kullanmaktır, infakı engellemez. Cimrilik ise meşru ihtiyaçlarda bile harcamaktan kaçınmak ve başkasına faydalı olmamaktır."},{"title":"Tecessüs ile Tedbir Arasındaki Fark","description":"Tecessüs insanların özel hayatını ve gizli ayıplarını merak edip araştırmaktır. Toplumsal güvenlik veya eğitim amacıyla yapılan meşru gözetimler tecessüs kapsamına girmez."},{"title":"Gıybet ile Nasihat / Şikayet Ayrımı","description":"Gıybet bir kimsenin arkasından onu küçültücü sözler söylemektir. Ancak bir haksızlığı gidermek için hak arama merciine başvurmak veya doğrudan muhataba usulünce öğüt vermek gıybet değildir."},{"title":"Mahremiyetin Sadece Mekanla Sınırlı Olmaması","description":"Mahremiyet sadece evimizin içi değil; bedenimiz, telefonumuz, mesajlaşmalarımız, defterlerimiz ve kişisel verilerimizin tamamını kapsar."}],"notebookNotes":[{"groupTitle":"Mahremiyet İlkeleri","points":["Başkalarının evine girerken selam verip üç defaya kadar izin istenir (isti'zan).","İnsanların gizli hallerini ve ayıplarını araştırmak (tecessüs) dinen haramdır.","Sosyal medyada izinsiz fotoğraf ve bilgi paylaşımı mahremiyet ihlalidir.","Gözleri ve bedeni haramdan korumak farzdır."]},{"groupTitle":"Kardeşlik Hukuku","points":["Müminler iman bağı ile birbirine kardeş kılınmıştır.","Bir müminin diğerine üç günden fazla dargın kalması helal değildir.","Gıybet, iftira, suizan ve alay etmek kardeşlik bağını koparır.","İsar, kişinin kardeşini kendi nefsine tercih ederek fedakarlık yapmasıdır."]},{"groupTitle":"Tasarruf ve Denge","points":["İslam ne israfı ne de cimriliği onaylar; orta yolu emreder.","Akan nehir kenarında bile olunsa su israf edilmemelidir.","Sağlık ve boş zaman kıymeti bilinmesi gereken büyük emanetlerdir."]},{"groupTitle":"Allah'ın İsimleri (Esma-i Hüsna)","points":["el-Hafîz: Her şeyi koruyan, gözeten ve amelleri zayi etmeyen Allah.","el-Vedûd: Çok seven, sevilmeye en layık olan ve sevgiyi bağışlayan Allah.","el-Kerîm: Cömertliği ve ihsanı bol olan, karşılıksız ikram eden Allah."]}],"footerQuote":"İşlerin en hayırlısı, orta ve dengeli olanıdır."}</script>
+</body>
+</html>

@@ -1,0 +1,526 @@
+[
+  {
+    "id": "0bhhrHsPnUcwB8Dpv5G0",
+    "type": "concept",
+    "content": {
+      "text": "Sema"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "1fU5BAW65C5JMMuF94Yd",
+    "type": "concept",
+    "content": {
+      "text": "Hanefilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "29zvEERHcsVrP788XSn4",
+    "type": "concept",
+    "content": {
+      "text": "Hanbelilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "3SinYfN6NTv8HaladKtk",
+    "type": "definition",
+    "content": {
+      "term": "Tasavvuf",
+      "definition": "İnsana kulluk bilinci kazandırmayı hedefleyen, nefis terbiyesini ve dinin manevi/ahlaki yönünü öne çıkaran yorum biçimi."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "3lg1hn7MILt1V7HbttVM",
+    "type": "definition",
+    "content": {
+      "term": "Alevilik Bektaşilik",
+      "definition": "Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Hacı Bektaş Veli'nin ilkeleriyle şekillenip Anadolu ve Balkanlar'da yayılan tasavvufi anlayış."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "4tsLYFZa1nl6UAY74H93",
+    "type": "definition",
+    "content": {
+      "term": "Eşarilik",
+      "definition": "İnanç konularında vahyi ön plana çıkaran, iyi ve kötünün akılla değil ancak Allah'ın bildirmesiyle bilinebileceğini savunan itikadi ekol."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "5oqG0dQphrl16CfXeGZo",
+    "type": "sentence",
+    "content": {
+      "text": "Fıkhi yorumlar ibadetlerin yapılışını açıklar."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "65PZ1YKod6iolzMpUQvA",
+    "type": "sentence",
+    "content": {
+      "text": "İnançla ilgili yorumlara itikadi mezhep denir."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "6QQCqnUHdjaeQqJaWHnj",
+    "type": "definition",
+    "content": {
+      "term": "Mevlevilik",
+      "definition": "Sevgi ve hoşgörüyü merkeze alıp musiki eşliğinde yapılan dönme ibadetini (zikri) barındıran manevi anlayış."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "8CKTwhtkOGrsdjdlcojV",
+    "type": "concept",
+    "content": {
+      "text": "Yesevilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "CVue560ZH73385jGRzDy",
+    "type": "sentence",
+    "content": {
+      "text": "Mevlevilikte sema musiki eşliğinde yapılır."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "CuKV5Q6fJFewqmfZHbMI",
+    "type": "sentence",
+    "content": {
+      "text": "Eşarilik ve Matüridilik itikadi yorumlardandır."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "E5WqONDjOy4d1keyN9KD",
+    "type": "concept",
+    "content": {
+      "text": "Kadirilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "EOEN9v4HufAPkL9hrEaI",
+    "type": "concept",
+    "content": {
+      "text": "Nakşibendilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "EfndwQL2A8AGo91FLONE",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar ibadetlerde Peygamberimizi örnek alırlar."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "EkqQlIuTo6WdnbG5xYNg",
+    "type": "definition",
+    "content": {
+      "term": "Nakşibendilik",
+      "definition": "Kalbi kötü duygulardan temizlemeyi, sessiz zikri ve sünnete titizlikle uymayı esas alan tasavvufi yorum biçimi."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "G4FLFEA5b02GX9jc6KmZ",
+    "type": "definition",
+    "content": {
+      "term": "Hanbelilik",
+      "definition": "Dini hükümler ortaya koyarken hadis ilmini ve rivayetleri temel esas olarak benimseyen fıkhi ekol."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "GFV5MHsQDTtgrHGUDOuV",
+    "type": "concept",
+    "content": {
+      "text": "Eşarilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "Ha30EaXncAFxioTRoIga",
+    "type": "definition",
+    "content": {
+      "term": "Sema",
+      "definition": "Musiki eşliğinde belirli bir düzen içerisinde dönerek Allah'ı anma ibadeti ve zikir biçimi."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "MmM8keSiT6RwiKTrX3GP",
+    "type": "sentence",
+    "content": {
+      "text": "Tasavvuf güzel ahlakı kazanmayı amaçlar."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "Pk6iiovwpl3Hp4MUdEWJ",
+    "type": "definition",
+    "content": {
+      "term": "İtikat",
+      "definition": "Gönülden bağlanma, kesin karar verme ve samimi olarak inanma anlamına gelen, dinin inanç esaslarını kapsayan terim."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "PnmQiDGiA9OeHXMEhH63",
+    "type": "definition",
+    "content": {
+      "term": "Fıkıh",
+      "definition": "İnananların Allah'a, insanlara ve diğer varlıklara karşı hak ve sorumluluklarını ayrıntılı biçimde ele alan İslam ilmi."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "S1KBbDx0YYQU0wOH4T6P",
+    "type": "definition",
+    "content": {
+      "term": "Kadirilik",
+      "definition": "Abdülkadir Geylani'nin görüşlerine dayanan; cömertliği, alçakgönüllülüğü ve Allah'ı çokça zikretmeyi esas alan tasavvufi ekol."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "SBvH6h9L5Yutu1jINQDu",
+    "type": "concept",
+    "content": {
+      "text": "Mezhep"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "VFYwJoIHLn7NYE74I4bY",
+    "type": "sentence",
+    "content": {
+      "text": "Mezhepler din alanındaki görüş zenginlikleridir."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "WhrSNFmhviKz3xD1vcXT",
+    "type": "concept",
+    "content": {
+      "text": "Matüridilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "ZP5eejJAxMnaBma66SM6",
+    "type": "definition",
+    "content": {
+      "term": "Şafiilik",
+      "definition": "Mekke, Medine ve Bağdat gibi dönemin büyük ilim merkezlerindeki birikimle şekillenen fıkhi yorum biçimi."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "Zxm0mSxWJAFgI7rKpJjP",
+    "type": "definition",
+    "content": {
+      "term": "Çile",
+      "definition": "Kişinin kendini eğitmek ve ahlakını güzelleştirmek amacıyla belirli bir süre küçük bir mekâna çekilip ibadetle meşgul olması."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "aDwALBsSilS3d1OBZQ2o",
+    "type": "concept",
+    "content": {
+      "text": "Alevilik Bektaşilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "bf8ZaHXO31DgY7A0qLZv",
+    "type": "definition",
+    "content": {
+      "term": "Yesevilik",
+      "definition": "Düşüncelerini 'hikmet' adı verilen şiirlerle aktaran, Anadolu ve Türkistan coğrafyasının İslamlaşmasında büyük rol oynayan tasavvufi yol."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "bsL0ATtraccix5beoSEK",
+    "type": "concept",
+    "content": {
+      "text": "Şafiilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "bzU5ad3QdOU2K0HicMMD",
+    "type": "concept",
+    "content": {
+      "text": "Tasavvuf"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "c4DOgadOJUDQlPJfMKWB",
+    "type": "definition",
+    "content": {
+      "term": "Malikilik",
+      "definition": "Fıkhi hükümlerde Medine halkının uygulamalarını ve yaşayışını önemli bir kaynak olarak kabul eden ibadet ve hukuk mezhebi."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "cIhFesJO5H3l1LQFm3mS",
+    "type": "sentence",
+    "content": {
+      "text": "İslam düşüncesi üç ana yoruma ayrılır."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "ejgZhtSsLkOMsR4KkdKy",
+    "type": "sentence",
+    "content": {
+      "text": "Hanefilik ve Şafiilik fıkhi mezheplerdendir."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "fOT9PHchFIhdauJzNpOm",
+    "type": "definition",
+    "content": {
+      "term": "Mevlevihane",
+      "definition": "Belirli tasavvufi geleneğe mensup kişilerin bir araya gelerek eğitim aldıkları ve zikir yaptıkları mekân."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "gVKTaNUaMridVYUMn43u",
+    "type": "definition",
+    "content": {
+      "term": "Matüridilik",
+      "definition": "İnanç esaslarının anlaşılmasında ve açıklanmasında akli delilleri ön planda tutan itikadi yorum biçimi."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "gbVjFyP6fMbRNzKj2GOl",
+    "type": "concept",
+    "content": {
+      "text": "Mevlevilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "iPNGuhQvzjhJfICfPaRK",
+    "type": "definition",
+    "content": {
+      "term": "Hanefilik",
+      "definition": "Numan bin Sabit'in (İmam-ı Azam) görüşlerine dayanan, dini sorunlara pratik ve akılcı çözümler üretmeyi esas alan fıkhi ekol."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "jsSd4SYsITUtDfSKGQzz",
+    "type": "concept",
+    "content": {
+      "text": "Malikilik"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "mS5MhurFk4HkBqiVwrGV",
+    "type": "definition",
+    "content": {
+      "term": "Mezhep",
+      "definition": "Gidilecek yol, takip edilen yöntem anlamına gelen; âlimlerin dinin ayrıntılarına ilişkin konularda kendine özgü kural ve metotlarla oluşturdukları görüşler toplamı."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "nkrLWSrvIdFtGhyP32hs",
+    "type": "concept",
+    "content": {
+      "text": "İtikat"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "p6U3TcyZqIrO4PZvZ2x0",
+    "type": "concept",
+    "content": {
+      "text": "Fıkıh"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "px7iuAqpFpoTrUmtGYyM",
+    "type": "concept",
+    "content": {
+      "text": "Mevlevihane"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "toIN50XBQ7Yy31eDyL6C",
+    "type": "concept",
+    "content": {
+      "text": "Çile"
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  },
+  {
+    "id": "zDGXgWv8s3PPJPHByq98",
+    "type": "sentence",
+    "content": {
+      "text": "Ahmed Yesevi hikmet adlı şiirler yazmıştır."
+    },
+    "topicId": "Nmp2t05Kz9AZGyXbPHEz",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:46:01.988Z"
+  }
+]

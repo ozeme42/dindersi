@@ -1,13 +1,13 @@
 {
-  "version": 1796318335863,
-  "updatedAt": "2026-12-03T17:18:55.863Z",
+  "version": 1797535763666,
+  "updatedAt": "2026-12-17T19:29:23.666Z",
   "stats": {
-    "questions": 6070,
-    "steps": 2390,
-    "ozetler": 142,
-    "notes": 726,
-    "activities": 7375,
-    "definitions": 1998
+    "questions": 6068,
+    "steps": 2637,
+    "ozetler": 150,
+    "notes": 801,
+    "activities": 8125,
+    "definitions": 2130
   },
   "files": {
     "manifest": "/curriculum/manifest.json",

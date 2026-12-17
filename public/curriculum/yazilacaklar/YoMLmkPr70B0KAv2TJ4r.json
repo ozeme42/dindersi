@@ -1,0 +1,50 @@
+{
+  "notes": [
+    "[BAŞLIK] KARDEŞLİK HUKUKUNUN TEMELLERİ",
+    "1. İslam'da kardeşliğin temeli ırk veya kan bağı değil, ortak iman bağıdır.",
+    "2. Müminler bir beden gibidir; bir organ rahatsız olsa hepsi etkilenir.",
+    "3. Mekkeli Muhacirler ile Medineli Ensar arasındaki Muâhât en güzel kardeşlik örneğidir.",
+    "[BAŞLIK] İLİŞKİLERDE ÖLÇÜ VE DENGE",
+    "4. Sevgide ve kırgınlıkta aşırılıktan kaçınmalı, ölçülü (itidalli) olunmalıdır.",
+    "5. Din kardeşine üç günden fazla küs kalmak helal değildir.",
+    "6. Kardeşlik yakınlığı başkasının mahremiyetini ihlal etme hakkı vermez.",
+    "[BAŞLIK] AHLAKİ GÖREVLERİMİZ VE YASAKLAR",
+    "7. İsâr: Kardeşinin ihtiyacını kendi ihtiyacına tercih etme fedakarlığıdır.",
+    "8. Gıybet, haset, tecessüs ve sû-i zan kardeşlik bağlarını yok eder.",
+    "9. Selamlaşmak, kusurları örtmek ve hüsn-i zan beslemek kardeşliği güçlendirir."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Din Kardeşliği",
+      "definition": "Aynı inancı paylaşan müminlerin, soy bağı gözetilmeksizin iman ortaklığı üzerinden kurdukları manevi ve kutsal bağdır."
+    },
+    {
+      "concept": "İsâr",
+      "definition": "Kendisi ihtiyaç içinde olsa bile din kardeşinin ihtiyacını kendi ihtiyacına tercih etme yüksek fedakarlığıdır."
+    },
+    {
+      "concept": "İtidal (Ölçülülük)",
+      "definition": "Sevgi, öfke ve dostluk dâhil tüm insani ilişkilerde aşırılıktan uzak durup dengeyi muhafaza etmektir."
+    },
+    {
+      "concept": "Gıybet",
+      "definition": "Bir din kardeşinin arkasından, duyduğunda hoşlanmayacağı doğru olan şeyleri konuşarak onu küçük düşürmektir."
+    },
+    {
+      "concept": "Haset",
+      "definition": "Başkasında bulunan maddi veya manevi bir nimetin onun elinden çıkmasını ve yok olmasını isteme kıskançlığıdır."
+    },
+    {
+      "concept": "Teavün",
+      "definition": "Müslümanların iyilik, hayır ve takva hususunda birbiriyle yardımlaşması ve dayanışma içinde olmasıdır."
+    },
+    {
+      "concept": "Tecessüs",
+      "definition": "İnsanların gizli hallerini, ayıp ve kusurlarını merak edip araştırmaktır."
+    },
+    {
+      "concept": "Muâhât",
+      "definition": "Hz. Peygamber'in Medine'ye hicret sonrasında Mekkeli Muhacirler ile Medineli Ensar arasında kurduğu tarihi kardeşlik bağıdır."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "notes": [
+    "1. İslam düşüncesindeki yorum biçimleri ele aldıkları konulara göre itikadi, fıkhi ve tasavvufi yorumlar olmak üzere üçe ayrılır.",
+    "2. Dinimizin inanç esaslarını daha iyi anlamak için yapılan yorumlara itikadi yorumlar denir; en bilinenleri Eşarilik ve Matüridiliktir.",
+    "3. İbadetlerin şartları, hükümleri ve nasıl yapılacağını açıklayan fıkhi yorumlar Hanefilik, Malikilik, Şafiilik ve Hanbeliliktir.",
+    "4. İslam'ın ahlak ve maneviyat boyutunu geliştirmeyi amaçlayan başlıca tasavvufi yorumlar Yesevilik, Kadirilik, Mevlevilik, Nakşibendilik ve Alevilik Bektaşiliktir.",
+    "5. Matüridilik inanç konularında aklı ön plana çıkarırken, Eşarilik vahyin rehberliğini merkeze almıştır.",
+    "6. Mezhepler İslam'ın temel inanç esaslarında değil, uygulama ve ayrıntılara dair konularda ortaya çıkan zenginliklerdir.",
+    "7. Tasavvufi yorumların temel gayesi kötülüklerden uzaklaşarak Hz. Peygamber'in ahlakını davranış haline getirmektir."
+  ],
+  "concepts": [
+    "Mezhep",
+    "İtikat",
+    "Fıkıh",
+    "Tasavvuf",
+    "Eşarilik",
+    "Matüridilik",
+    "Hanefilik",
+    "Şafiilik",
+    "Malikilik",
+    "Hanbelilik",
+    "Yesevilik",
+    "Kadirilik",
+    "Mevlevilik",
+    "Nakşibendilik",
+    "Alevilik Bektaşilik",
+    "Sema",
+    "Çile",
+    "Mevlevihane"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Mezhep",
+      "definition": "Gidilecek yol, takip edilen yöntem anlamına gelen; âlimlerin dinin ayrıntılarına ilişkin konularda kendine özgü kural ve metotlarla oluşturdukları görüşler toplamı."
+    },
+    {
+      "concept": "İtikat",
+      "definition": "Gönülden bağlanma, kesin karar verme ve samimi olarak inanma anlamına gelen, dinin inanç esaslarını kapsayan terim."
+    },
+    {
+      "concept": "Fıkıh",
+      "definition": "İnananların Allah'a, insanlara ve diğer varlıklara karşı hak ve sorumluluklarını ayrıntılı biçimde ele alan İslam ilmi."
+    },
+    {
+      "concept": "Tasavvuf",
+      "definition": "İnsana kulluk bilinci kazandırmayı hedefleyen, nefis terbiyesini ve dinin manevi/ahlaki yönünü öne çıkaran yorum biçimi."
+    },
+    {
+      "concept": "Matüridilik",
+      "definition": "İnanç esaslarının anlaşılmasında ve açıklanmasında akli delilleri ön planda tutan itikadi yorum biçimi."
+    },
+    {
+      "concept": "Eşarilik",
+      "definition": "İnanç konularında vahyi ön plana çıkaran, iyi ve kötünün akılla değil ancak Allah'ın bildirmesiyle bilinebileceğini savunan itikadi ekol."
+    },
+    {
+      "concept": "Hanefilik",
+      "definition": "Numan bin Sabit'in (İmam-ı Azam) görüşlerine dayanan, dini sorunlara pratik ve akılcı çözümler üretmeyi esas alan fıkhi ekol."
+    },
+    {
+      "concept": "Sema",
+      "definition": "Musiki eşliğinde belirli bir düzen içerisinde dönerek Allah'ı anma ibadeti ve zikir biçimi."
+    },
+    {
+      "concept": "Çile",
+      "definition": "Kişinin kendini eğitmek ve ahlakını güzelleştirmek amacıyla belirli bir süre küçük bir mekâna çekilip ibadetle meşgul olması."
+    },
+    {
+      "concept": "Mevlevihane",
+      "definition": "Belirli tasavvufi geleneğe mensup kişilerin bir araya gelerek eğitim aldıkları ve zikir yaptıkları mekân."
+    },
+    {
+      "concept": "Malikilik",
+      "definition": "Fıkhi hükümlerde Medine halkının uygulamalarını ve yaşayışını önemli bir kaynak olarak kabul eden ibadet ve hukuk mezhebi."
+    },
+    {
+      "concept": "Şafiilik",
+      "definition": "Mekke, Medine ve Bağdat gibi dönemin büyük ilim merkezlerindeki birikimle şekillenen fıkhi yorum biçimi."
+    },
+    {
+      "concept": "Hanbelilik",
+      "definition": "Dini hükümler ortaya koyarken hadis ilmini ve rivayetleri temel esas olarak benimseyen fıkhi ekol."
+    },
+    {
+      "concept": "Yesevilik",
+      "definition": "Düşüncelerini 'hikmet' adı verilen şiirlerle aktaran, Anadolu ve Türkistan coğrafyasının İslamlaşmasında büyük rol oynayan tasavvufi yol."
+    },
+    {
+      "concept": "Kadirilik",
+      "definition": "Abdülkadir Geylani'nin görüşlerine dayanan; cömertliği, alçakgönüllülüğü ve Allah'ı çokça zikretmeyi esas alan tasavvufi ekol."
+    },
+    {
+      "concept": "Mevlevilik",
+      "definition": "Sevgi ve hoşgörüyü merkeze alıp musiki eşliğinde yapılan dönme ibadetini (zikri) barındıran manevi anlayış."
+    },
+    {
+      "concept": "Nakşibendilik",
+      "definition": "Kalbi kötü duygulardan temizlemeyi, sessiz zikri ve sünnete titizlikle uymayı esas alan tasavvufi yorum biçimi."
+    },
+    {
+      "concept": "Alevilik Bektaşilik",
+      "definition": "Hz. Ali ve Ehlibeyt sevgisini merkeze alan, Hacı Bektaş Veli'nin ilkeleriyle şekillenip Anadolu ve Balkanlar'da yayılan tasavvufi anlayış."
+    }
+  ],
+  "activitySentences": [
+    "Mezhepler din alanındaki görüş zenginlikleridir.",
+    "İnançla ilgili yorumlara itikadi mezhep denir.",
+    "Fıkhi yorumlar ibadetlerin yapılışını açıklar.",
+    "Tasavvuf güzel ahlakı kazanmayı amaçlar.",
+    "Eşarilik ve Matüridilik itikadi yorumlardandır.",
+    "Hanefilik ve Şafiilik fıkhi mezheplerdendir.",
+    "Mevlevilikte sema musiki eşliğinde yapılır.",
+    "Ahmed Yesevi hikmet adlı şiirler yazmıştır.",
+    "İslam düşüncesi üç ana yoruma ayrılır.",
+    "Müslümanlar ibadetlerde Peygamberimizi örnek alırlar."
+  ],
+  "updatedAt": "2026-12-12T16:46:01.988Z"
+}

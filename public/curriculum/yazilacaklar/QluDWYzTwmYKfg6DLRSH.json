@@ -1,0 +1,90 @@
+{
+  "notes": [
+    "1. Hristiyanlık, Allah'ın Hz. İsa aracılığıyla gönderdiği ilahi dinin zamanla Asli Günah ve Pavlus'un öğretileriyle biçimlenmiş halidir.",
+    "2. Hristiyanlıktaki tanrı inancı Baba (Tanrı), Oğul (Hz. İsa) ve Kutsal Ruh'tan oluşan 'teslis' (üçleme) anlayışına dayanır.",
+    "3. Hz. İsa'nın mesajlarını yaymasında ona yardımcı olan on iki kişiye 'havari' adı verilir.",
+    "4. Hristiyanlığın kutsal kitabı Eski Ahit ve Yeni Ahit bölümlerinden oluşan Kitab-ı Mukaddes'tir. Günümüzde kabul edilen dört İncil: Matta, Markos, Luka ve Yuhanna'dır.",
+    "5. Hristiyan inancına göre her insan doğuştan günahkârdır ve bu günahtan arınmak için doğumdan hemen sonra vaftiz edilirler.",
+    "6. İbadet mekânlarına kilise (veya katedral/şapel), din adamlarının dünyadan çekilip yaşadığı yerlere ise manastır adı verilir."
+  ],
+  "concepts": [
+    "Hristiyanlık",
+    "Teslis",
+    "Havari",
+    "Vaftiz",
+    "Kitab-ı Mukaddes",
+    "İncil",
+    "Ruhbanlık",
+    "Manastır",
+    "Misyonerlik",
+    "Noel",
+    "Paskalya",
+    "Kilise",
+    "Haç"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Teslis",
+      "definition": "Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığına inanılan üçleme anlayışıdır."
+    },
+    {
+      "concept": "Havari",
+      "definition": "Bir peygamberin üç yıllık görevi süresince inananlar arasından kendisine yardımcı olması için seçtiği on iki kişiye verilen isim."
+    },
+    {
+      "concept": "Vaftiz",
+      "definition": "Yeni doğan bebeğin veya sonradan din değiştiren kişinin suya daldırılması ya da üzerine su serpilmesi suretiyle günahlardan arındırıldığına inanılan ritüel."
+    },
+    {
+      "concept": "Misyonerlik",
+      "definition": "Bir dini yaymak ve insanları o dine kazandırmak amacıyla yürütülen her türlü faaliyettir."
+    },
+    {
+      "concept": "Ruhbanlık",
+      "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır."
+    },
+    {
+      "concept": "Kitab-ı Mukaddes",
+      "definition": "Eski Ahit ve Yeni Ahit olmak üzere iki ana bölümden oluşan kutsal metinler bütünüdür."
+    },
+    {
+      "concept": "Manastır",
+      "definition": "Rahiplerin dünya işlerinden uzaklaşarak içerisinde yaşadıkları ve mensuplarına dinî eğitim verdikleri yapı."
+    },
+    {
+      "concept": "Kilise",
+      "definition": "Hristiyanların günlük, haftalık ayinlerini ve ibadetlerini gerçekleştirdikleri, ilahilerin söylenip vaazların verildiği mabet."
+    },
+    {
+      "concept": "Hristiyanlık",
+      "definition": "Allah’ın bir peygamber aracılığıyla insanlığa göndermiş olduğu, inananların Mesih yanlısı olarak kabul edildiği ilahi din."
+    },
+    {
+      "concept": "İncil",
+      "definition": "Bir peygambere verilen, onun hayatı, öğretileri ve havarilerin yazdığı metinleri içeren ilahi kitabın ikinci bölümü."
+    },
+    {
+      "concept": "Noel",
+      "definition": "Bir peygamberin doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayram."
+    },
+    {
+      "concept": "Paskalya",
+      "definition": "Hristiyanlar tarafından kutlanan ve yılın belirli günlerinde idrak edilen önemli bayramlardan biridir."
+    },
+    {
+      "concept": "Haç",
+      "definition": "Bir peygamberin çarmıha gerilmesini sembolize eden, farklı şekil ve türleri bulunan dinî işaret."
+    }
+  ],
+  "activitySentences": [
+    "Hz. İsa insanlara sevgi ve barışı anlatmıştır.",
+    "Hristiyanlıkta üçleme anlayışına teslis adı verilir.",
+    "Hz. İsa kendisine on iki havari seçmiştir.",
+    "Hristiyanlığın kutsal kitabına Kitab-ı Mukaddes denir.",
+    "Vaftiz töreni insanı doğuştan gelen günahtan arındırır.",
+    "Hristiyanlar haftalık ayinlerini pazar günü yaparlar.",
+    "Sümela Manastırı ülkemizde yer alan bir yapıdır.",
+    "Hristiyanların ibadethanelerine genel olarak kilise adı verilir."
+  ],
+  "updatedAt": "2026-12-12T17:06:49.314Z"
+}

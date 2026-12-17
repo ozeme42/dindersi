@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Temel Dini Bilgiler 1</div>
+      <div class="title-area">
+        <div class="title-banner">4. Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Günün Ayeti:</strong> “O, yaratan, var eden, şekil veren Allah&#39;tır. En güzel isimler O&#39;nundur. Göklerde ve yerde olanlar O&#39;nun şanını yüceltirler. O; galiptir, hüküm ve hikmet sahibidir.” <em>(Haşr Suresi, 24. Ayet)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">8 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Esmâ-i Hüsnâ</span>
+                <div>Yüce Allah&#39;ın yüceliğini, kudretini ve yetkinliğini ifade eden en güzel isimlerine verilen addır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">el-Muktedir</span>
+                <div>Her şeye gücü yeten, kudreti sınırsız olan ve dilediğini dilediği biçimde gerçekleştirmeye muktedir olan Yüce Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">el-Hakîm</span>
+                <div>Her işinde bir hikmet, amaç ve fayda bulunan, her şeyi yerli yerince ve kusursuz bir düzenle yaratan Yüce Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">el-Cemîl</span>
+                <div><mark>Mutlak güzellik</mark> sahibi olan, zatı, sıfatları ve fiilleri en güzel bulunan ve yarattıklarına güzellik bahşeden Yüce Allah&#39;tır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Kudret</span>
+                <div>Allah Teâlâ&#39;nın zâtî ve subûtî sıfatlarından biri olup her şeye güç yetirebilme yetkinliğini temsil eder.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hikmet</span>
+                <div>Bir işin doğru, yerinde, amaca uygun ve faydalı şekilde gerçekleştirilmesi, derin kavrayış ve gaye bilincidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tezekkür</span>
+                <div>Allah&#39;ın isim ve sıfatlarını düşünerek hatırlamak ve bu idrakle O&#39;na şükürle yönelmektir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">İhsan</span>
+                <div>Yaptığı her işi en güzel, en doğru ve özenli biçimde yerine getirme ahlakıdır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-green">
+        <div class="box-title">📌 1. Esmâ-i Hüsnâ&#39;yı Tanımanın Önemi</div>
+        <p class="sec-sub">Allah&#39;ı Tanımak ve O&#39;na İbadet Etmek</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>İman Bilincinin Temeli:</strong> Müminler, Yüce Allah&#39;ı O&#39;nun bize bildirdiği isimleri ve sıfatları vasıtasıyla tanır, sever ve O&#39;na hakkıyla <mark>kulluk</mark> ederler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Dua ve İbadetlerde İsimlerin Rolü:</strong> Kur&#39;an-ı Kerim&#39;de Allah&#39;ın <mark>en güzel isimler</mark>e sahip olduğu ve O&#39;na bu güzel isimlerle <mark>dua</mark> edilmesi gerektiği açıkça emredilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Ahlaka Yansıyan Boyut:</strong> Allah&#39;ın isimlerini öğrenmek sadece ezberlemekten ibaret değildir; bu isimlerin <mark>tecelliler</mark>ini hayata aktarmak ve <mark>ahlak</mark>ı güzelleştirmek esastır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Kalbi Huzur ve Güven:</strong> Yaratıcısının kudretini, hikmetini ve güzelliğini idrak eden insan, hayatın zorlukları karşısında sarsılmaz bir <mark>teslimiyet</mark> kazanır.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 2. el-Muktedir İsmi ve Hayatımıza Yansımaları</div>
+        <p class="sec-sub">Sonsuz Kudret ve İrade Sahibi Allah</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İsmin Kapsamı ve Anlamı:</strong> <mark>el-Muktedir</mark>; gücü her şeyi kuşatan, hiçbir varlığın O&#39;nun iradesine sınır koyamayacağı ve her şeyi kolaylıkla var edip yok edebilen demektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Kâinattaki Kudret Tecellileri:</strong> Devasa <mark>gök cisimleri</mark>nin yörüngelerinde dönmesi, mevsimlerin ardı ardına gelmesi ve hayatın devamı Muktedir olan Allah&#39;ın <mark>kudret</mark>inin birer kanıtıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İnsana Kazandırdığı Bilinç:</strong> İnsan ne kadar güçlü ve zengin olursa olsun aciz bir kul olduğunu anlar; <mark>kibir</mark> ve böbürlenmeden uzaklaşarak <mark>tevazu</mark>a bürünür.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Zorluklarda Güven Kaynağı:</strong> Karşılaşılan sıkıntılarda her şeye gücü yeten bir Yaratıcıya sığınmak, mümine tükenmez bir <mark>umut</mark> ve <mark>sabır</mark> aşılar.</div>
+              </div>
+        </div>
+      </section><section class="box box-cyan">
+        <div class="box-title">📌 3. el-Hakîm İsmi ve Hayatımıza Yansımaları</div>
+        <p class="sec-sub">Kusursuz Hikmet ve Fayda Sahibi Allah</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>İsmin Kapsamı ve Anlamı:</strong> <mark>el-Hakîm</mark>; yaptığı her işte bir <mark>hikmet</mark>, amaç ve derin anlam bulunan, abes ve boş şey yaratmaktan münezzeh olan demektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Evrendeki Eşsiz Denge:</strong> Canlıların anatomisinden atmosferdeki gaz dengesine kadar her varlık, Hakîm isminin bir eseri olarak ince bir <mark>plan</mark> dahilinde yaratılmıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>İbadet ve Hükümlerdeki Hikmet:</strong> Yüce Allah&#39;ın koyduğu dini <mark>emir ve yasaklar</mark>, insanın hem dünyada hem de ahirette <mark>huzur</mark> ve esenliğe kavuşmasını amaçlar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Müminin Hayatına Etkisi:</strong> Başına gelen olayların ardında ilahi bir hikmet bulunduğunu bilen mümin, isyan etmek yerine <mark>tevekkül</mark> eder ve <mark>hayır</mark> yönünü görmeye çalışır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 4. el-Cemîl İsmi ve Hayatımıza Yansımaları</div>
+        <p class="sec-sub">Mutlak Güzellik ve Zarafet Sahibi Allah</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>İsmin Kapsamı ve Anlamı:</strong> <mark>el-Cemîl</mark>; zatında, sıfatlarında ve fiillerinde hiçbir eksiklik bulunmayan, mutlak ve kusursuz güzelliğe sahip olan demektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Peygamber Efendimizin Hadisi:</strong> Hz. Peygamber (s.a.v.) bir <mark>hadis</mark>inde &#39;Şüphesiz ki Allah güzeldir, <mark>güzelliği sever</mark>&#39; buyurarak bu ismin hakikatini vurgulamıştır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Yaratılıştaki Estetik ve Sanat:</strong> Rengarenk çiçekler, kelebek kanatlarındaki nakışlar ve <mark>tabiat</mark>ın büyüleyici ahengi Cemîl isminin <mark>tabiat</mark>a yansıyan tecellileridir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Müminin Yaşam Tarzı:</strong> Mümin; sözünde, davranışlarında, kılık kıyafetinde ve çevresinde temizliğe ve güzelliğe önem vererek Cemîl isminin ahlakıyla bezenir.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Muktedir, Hakîm ve Cemîl İsimlerinin Karşılaştırmalı Özeti</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>İlahi İsim</th><th>Temel Anlamı</th><th>Kâinattaki Belirgin Tecellisi</th><th>Mümine Kazandırdığı Temel Ahlak</th></tr></thead>
+              <tbody><tr><td>el-Muktedir</td><td>Her şeye gücü yeten, mutlak kudret sahibi.</td><td>Kozmik düzenin sürdürülmesi ve canlıların var edilişi.</td><td>Kibirden kaçınma, tevazu ve Yaratıcıya güven.</td></tr><tr><td>el-Hakîm</td><td>Her işi hikmetli, faydalı ve yerli yerinde olan.</td><td>Varlıklar arasındaki kusursuz nizam, denge ve gaye.</td><td>Sabır, tevekkül, ölçülü ve adaletli davranma bilinci.</td></tr><tr><td>el-Cemîl</td><td>Mutlak güzellik sahibi, güzeli seven ve var eden.</td><td>Tabiattaki estetik, renkler ve mükemmel tasarım.</td><td>Güzel söz, zarafet, temizlik ve güzel ahlak kuşanma.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Muktedir ve Kâdir İsimleri Arasındaki İnce Fark:</strong> Kâdir ismi gücü yetmeyi ifade ederken; Muktedir ismi kudretin mutlaklığını, fiile dönüşme gücünü ve hiçbir engelin bu iradeyi durduramayacağını pekiştiren bir anlam taşır.</div><div class="trap-card"><strong>Hakîm ile Hâkim İsimlerinin Karıştırılmaması:</strong> Hakîm (حكيم) hikmet sahibi, her işi anlamlı ve yerinde yapan demektir; Hâkim (حاكم) ise hükmeden, yönetici ve yargılayan anlamına gelir. İki isim aynı kökten gelse de vurguladıkları manalar farklıdır.</div><div class="trap-card"><strong>Cemîl İsminin Sadece Dış Görünüşe İndirgenmemesi:</strong> Cemîl ismi sadece fiziki ve görsel güzelliği değil; kalbi güzelliği, ahlaki asaleti, niyetlerin temizliğini ve yapılan işin en doğru şekilde (ihsanla) yapılmasını da kapsar.</div><div class="trap-card"><strong>Hikmet Kavramının Şer Olarak Görülen Olaylardaki Yeri:</strong> İnsanın ilk bakışta olumsuz veya acı verici gördüğü bazı durumlarda, Hakîm olan Allah&#39;ın bildiği fakat insanın idrak edemediği pek çok gizli hayır ve fayda bulunabilir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Şüphesiz Allah güzeldir, güzelliği sever.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"topic","header":{"grade":"6. Sınıf","courseTitle":"Temel Dini Bilgiler 1","unitTitle":"4.ÜNİTE - İSLAM’LA DEĞERLENEN HAYATIMIZ","title":"4. Allah’ın Güzel İsimleri: Muktedir, Hakim, Cemil","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Günün Ayeti","text":"O, yaratan, var eden, şekil veren Allah'tır. En güzel isimler O'nundur. Göklerde ve yerde olanlar O'nun şanını yüceltirler. O; galiptir, hüküm ve hikmet sahibidir.","source":"Haşr Suresi, 24. Ayet"}},"concepts":[{"term":"Esmâ-i Hüsnâ","definition":"Yüce Allah'ın yüceliğini, kudretini ve yetkinliğini ifade eden en güzel isimlerine verilen addır.","highlightKeyword":"En Güzel İsimler","color":"amber"},{"term":"el-Muktedir","definition":"Her şeye gücü yeten, kudreti sınırsız olan ve dilediğini dilediği biçimde gerçekleştirmeye muktedir olan Yüce Allah'tır.","highlightKeyword":"Sonsuz Güç","color":"sky"},{"term":"el-Hakîm","definition":"Her işinde bir hikmet, amaç ve fayda bulunan, her şeyi yerli yerince ve kusursuz bir düzenle yaratan Yüce Allah'tır.","highlightKeyword":"Hikmet ve Adalet","color":"sky"},{"term":"el-Cemîl","definition":"Mutlak güzellik sahibi olan, zatı, sıfatları ve fiilleri en güzel bulunan ve yarattıklarına güzellik bahşeden Yüce Allah'tır.","highlightKeyword":"Mutlak Güzellik","color":"rose"},{"term":"Kudret","definition":"Allah Teâlâ'nın zâtî ve subûtî sıfatlarından biri olup her şeye güç yetirebilme yetkinliğini temsil eder.","highlightKeyword":"Güç Yetirme","color":"emerald"},{"term":"Hikmet","definition":"Bir işin doğru, yerinde, amaca uygun ve faydalı şekilde gerçekleştirilmesi, derin kavrayış ve gaye bilincidir.","highlightKeyword":"Gaye ve Düzen","color":"amber"},{"term":"Tezekkür","definition":"Allah'ın isim ve sıfatlarını düşünerek hatırlamak ve bu idrakle O'na şükürle yönelmektir.","highlightKeyword":"Hatırlama ve Anma","color":"amber"},{"term":"İhsan","definition":"Yaptığı her işi en güzel, en doğru ve özenli biçimde yerine getirme ahlakıdır.","highlightKeyword":"Güzellikle Yapmak","color":"emerald"}],"sections":[{"title":"1. Esmâ-i Hüsnâ'yı Tanımanın Önemi","subtitle":"Allah'ı Tanımak ve O'na İbadet Etmek","themeColor":"emerald","items":[{"label":"İman Bilincinin Temeli","text":"Müminler, Yüce Allah'ı O'nun bize bildirdiği isimleri ve sıfatları vasıtasıyla tanır, sever ve O'na hakkıyla kulluk ederler.","highlightWords":["tanımak","kulluk"]},{"label":"Dua ve İbadetlerde İsimlerin Rolü","text":"Kur'an-ı Kerim'de Allah'ın en güzel isimlere sahip olduğu ve O'na bu güzel isimlerle dua edilmesi gerektiği açıkça emredilmiştir.","highlightWords":["en güzel isimler","dua"]},{"label":"Ahlaka Yansıyan Boyut","text":"Allah'ın isimlerini öğrenmek sadece ezberlemekten ibaret değildir; bu isimlerin tecellilerini hayata aktarmak ve ahlakı güzelleştirmek esastır.","highlightWords":["tecelliler","ahlak"]},{"label":"Kalbi Huzur ve Güven","text":"Yaratıcısının kudretini, hikmetini ve güzelliğini idrak eden insan, hayatın zorlukları karşısında sarsılmaz bir teslimiyet kazanır.","highlightWords":["teslimiyet","huzur"]}]},{"title":"2. el-Muktedir İsmi ve Hayatımıza Yansımaları","subtitle":"Sonsuz Kudret ve İrade Sahibi Allah","themeColor":"sky","items":[{"label":"İsmin Kapsamı ve Anlamı","text":"el-Muktedir; gücü her şeyi kuşatan, hiçbir varlığın O'nun iradesine sınır koyamayacağı ve her şeyi kolaylıkla var edip yok edebilen demektir.","highlightWords":["el-Muktedir","sonsuz güç"]},{"label":"Kâinattaki Kudret Tecellileri","text":"Devasa gök cisimlerinin yörüngelerinde dönmesi, mevsimlerin ardı ardına gelmesi ve hayatın devamı Muktedir olan Allah'ın kudretinin birer kanıtıdır.","highlightWords":["gök cisimleri","kudret"]},{"label":"İnsana Kazandırdığı Bilinç","text":"İnsan ne kadar güçlü ve zengin olursa olsun aciz bir kul olduğunu anlar; kibir ve böbürlenmeden uzaklaşarak tevazua bürünür.","highlightWords":["tevazu","kibir"]},{"label":"Zorluklarda Güven Kaynağı","text":"Karşılaşılan sıkıntılarda her şeye gücü yeten bir Yaratıcıya sığınmak, mümine tükenmez bir umut ve sabır aşılar.","highlightWords":["umut","sabır"]}]},{"title":"3. el-Hakîm İsmi ve Hayatımıza Yansımaları","subtitle":"Kusursuz Hikmet ve Fayda Sahibi Allah","themeColor":"indigo","items":[{"label":"İsmin Kapsamı ve Anlamı","text":"el-Hakîm; yaptığı her işte bir hikmet, amaç ve derin anlam bulunan, abes ve boş şey yaratmaktan münezzeh olan demektir.","highlightWords":["el-Hakîm","hikmet"]},{"label":"Evrendeki Eşsiz Denge","text":"Canlıların anatomisinden atmosferdeki gaz dengesine kadar her varlık, Hakîm isminin bir eseri olarak ince bir plan dahilinde yaratılmıştır.","highlightWords":["eşsiz denge","plan"]},{"label":"İbadet ve Hükümlerdeki Hikmet","text":"Yüce Allah'ın koyduğu dini emir ve yasaklar, insanın hem dünyada hem de ahirette huzur ve esenliğe kavuşmasını amaçlar.","highlightWords":["emir ve yasaklar","huzur"]},{"label":"Müminin Hayatına Etkisi","text":"Başına gelen olayların ardında ilahi bir hikmet bulunduğunu bilen mümin, isyan etmek yerine tevekkül eder ve hayır yönünü görmeye çalışır.","highlightWords":["tevekkül","hayır"]}]},{"title":"4. el-Cemîl İsmi ve Hayatımıza Yansımaları","subtitle":"Mutlak Güzellik ve Zarafet Sahibi Allah","themeColor":"rose","items":[{"label":"İsmin Kapsamı ve Anlamı","text":"el-Cemîl; zatında, sıfatlarında ve fiillerinde hiçbir eksiklik bulunmayan, mutlak ve kusursuz güzelliğe sahip olan demektir.","highlightWords":["el-Cemîl","mutlak güzellik"]},{"label":"Peygamber Efendimizin Hadisi","text":"Hz. Peygamber (s.a.v.) bir hadisinde 'Şüphesiz ki Allah güzeldir, güzelliği sever' buyurarak bu ismin hakikatini vurgulamıştır.","highlightWords":["güzelliği sever","hadis"]},{"label":"Yaratılıştaki Estetik ve Sanat","text":"Rengarenk çiçekler, kelebek kanatlarındaki nakışlar ve tabiatın büyüleyici ahengi Cemîl isminin tabiata yansıyan tecellileridir.","highlightWords":["estetik","tabiat"]},{"label":"Müminin Yaşam Tarzı","text":"Mümin; sözünde, davranışlarında, kılık kıyafetinde ve çevresinde temizliğe ve güzelliğe önem vererek Cemîl isminin ahlakıyla bezenir.","highlightWords":["temizlik","güzel ahlak"]}]}],"comparisonTable":{"title":"Muktedir, Hakîm ve Cemîl İsimlerinin Karşılaştırmalı Özeti","headers":["İlahi İsim","Temel Anlamı","Kâinattaki Belirgin Tecellisi","Mümine Kazandırdığı Temel Ahlak"],"rows":[["el-Muktedir","Her şeye gücü yeten, mutlak kudret sahibi.","Kozmik düzenin sürdürülmesi ve canlıların var edilişi.","Kibirden kaçınma, tevazu ve Yaratıcıya güven."],["el-Hakîm","Her işi hikmetli, faydalı ve yerli yerinde olan.","Varlıklar arasındaki kusursuz nizam, denge ve gaye.","Sabır, tevekkül, ölçülü ve adaletli davranma bilinci."],["el-Cemîl","Mutlak güzellik sahibi, güzeli seven ve var eden.","Tabiattaki estetik, renkler ve mükemmel tasarım.","Güzel söz, zarafet, temizlik ve güzel ahlak kuşanma."]]},"criticalPoints":[{"title":"Muktedir ve Kâdir İsimleri Arasındaki İnce Fark","description":"Kâdir ismi gücü yetmeyi ifade ederken; Muktedir ismi kudretin mutlaklığını, fiile dönüşme gücünü ve hiçbir engelin bu iradeyi durduramayacağını pekiştiren bir anlam taşır."},{"title":"Hakîm ile Hâkim İsimlerinin Karıştırılmaması","description":"Hakîm (حكيم) hikmet sahibi, her işi anlamlı ve yerinde yapan demektir; Hâkim (حاكم) ise hükmeden, yönetici ve yargılayan anlamına gelir. İki isim aynı kökten gelse de vurguladıkları manalar farklıdır."},{"title":"Cemîl İsminin Sadece Dış Görünüşe İndirgenmemesi","description":"Cemîl ismi sadece fiziki ve görsel güzelliği değil; kalbi güzelliği, ahlaki asaleti, niyetlerin temizliğini ve yapılan işin en doğru şekilde (ihsanla) yapılmasını da kapsar."},{"title":"Hikmet Kavramının Şer Olarak Görülen Olaylardaki Yeri","description":"İnsanın ilk bakışta olumsuz veya acı verici gördüğü bazı durumlarda, Hakîm olan Allah'ın bildiği fakat insanın idrak edemediği pek çok gizli hayır ve fayda bulunabilir."}],"notebookNotes":[{"groupTitle":"Esmâ-i Hüsnâ Temel Bilgileri","points":["Esmâ-i Hüsnâ, Yüce Allah'ın Kur'an ve hadislerde zikredilen en güzel isimleridir.","Müminler Allah'ı bu isimlerle anar, dualarında bu isimleri vesile kılar.","İlahi isimleri bilmek, kulun Allah'a olan sevgi, saygı ve bağlılığını pekiştirir."]},{"groupTitle":"Muktedir İsminin Notları","points":["Muktedir; sonsuz kudret ve kuvvet sahibi, hiçbir şey karşısında aciz kalmayan demektir.","İnsan kendi acizliğini bilip kibre düşmemeli, her işinde Allah'ın kudretine sığınmalıdır."]},{"groupTitle":"Hakîm İsminin Notları","points":["Hakîm; her şeyi yerli yerinde, bir amaca ve faydaya uygun olarak yaratan demektir.","Kâinatta hiçbir şey tesadüf veya boş yere yaratılmamıştır; her varlığın bir gayesi vardır.","Mümin hayatında karşılaştığı olayları hikmet gözüyle değerlendirir ve tevekkül eder."]},{"groupTitle":"Cemîl İsminin Notları","points":["Cemîl; mutlak güzellik sahibi olan ve yarattığı her varlığa güzellik bahşeden demektir.","Peygamberimiz: 'Allah güzeldir, güzelliği sever' buyurmuştur.","Müslüman; kılık kıyafetinde, sözlerinde, ibadetlerinde ve ahlakında daima güzelliği hedefler."]}],"footerQuote":"Şüphesiz Allah güzeldir, güzelliği sever."}</script>
+</body>
+</html>

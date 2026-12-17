@@ -1,0 +1,66 @@
+{
+  "notes": [
+    "[BAŞLIK] MAHREMİYET VE TEMEL KAVRAMLAR",
+    "1. Mahremiyet, kişinin özel hayatının gizliliği, saygınlığı ve dokunulmazlığı anlamına gelir.",
+    "2. Hayâ utanma duygusudur ve Peygamberimiz hayânın imandan bir parça olduğunu belirtmiştir.",
+    "3. İffet, nefsin kötü arzularını frenleyerek namus ve ahlak sınırları içinde kalmaktır.",
+    "4. Setr-i avret, örtünmesi farz kılınan beden bölgelerini örtmek ve başkalarından korumaktır.",
+    "[BAŞLIK] MEKÂN MAHREMİYETİ VE İSTİZÂN ADABI",
+    "5. İstizân, başkasının evine veya odasına girmeden önce izin istemek ve selam vermektir.",
+    "6. Kapı doğrudan içeriye bakmayacak şekilde kenarda durularak ve en fazla üç defa çalınır.",
+    "7. Cevap verilmezse veya ev sahibi 'müsait değiliz' derse ısrar edilmeden dönülmelidir.",
+    "8. Aile bireylerinin odalarına girerken de izin istemek temel bir ahlak kuralıdır.",
+    "[BAŞLIK] TECESSÜS VE İLETİŞİM MAHREMİYETİ",
+    "9. Tecessüs, insanların gizli taraflarını ve kusurlarını araştırmak olup Hucurat Suresi 12. ayetle yasaklanmıştır.",
+    "10. Başkasına ait mektup, günlük, telefon ve mesajları izinsiz okumak kul hakkıdır.",
+    "11. Bize anlatılan sırlar birer emanettir; sırları ifşa etmek münafıklık alametlerindendir.",
+    "12. İslam, insanların ayıplarını yaymayı değil, tam aksine kusurları örtmeyi tavsiye eder.",
+    "[BAŞLIK] DİJİTAL MAHREMİYET İLKELERİ",
+    "13. Gerçek hayatta günah olan davranışlar dijital platformlarda da aynen günahtır.",
+    "14. Kişilerin rızası olmadan onların fotoğraf veya videoları sosyal medyada paylaşılamaz.",
+    "15. Sosyal medyada beğeni uğruna özel hayat ve ev ortamı sergilenmemelidir.",
+    "16. Başkalarının hesaplarını kurcalamak ve sahte hesaplarla takip etmek sanal tecessüstür."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Mahremiyet",
+      "definition": "Kişinin kendine ve ailesine ait olan, başkalarının görmesini veya bilmesini istemediği özel hayat alanının gizliliği ve dokunulmazlığıdır."
+    },
+    {
+      "concept": "Hayâ",
+      "definition": "İnsanın çirkin, ayıp ve günah sayılan davranışlardan kaçınmasını, Yüce Allah'tan ve insanlardan utanmasını sağlayan fıtri ahlaki duygudur."
+    },
+    {
+      "concept": "İffet",
+      "definition": "Bedenî ve ruhi arzuları aklın ve dinin sınırları içinde tutarak haramdan, günahtan ve aşırılıktan korunma erdemidir."
+    },
+    {
+      "concept": "İstizân",
+      "definition": "Bir kimsenin evine, odasına veya özel mülküne girmeden önce haber vermek, selamlaşmak ve izin istemek anlamına gelen ahlaki kuraldır."
+    },
+    {
+      "concept": "Tecessüs",
+      "definition": "İnsanların gizli hallerini, kusurlarını, ayıplarını ve özel hayatlarını merak edip araştırmaktır; İslam dini tarafından kesinlikle yasaklanmıştır."
+    },
+    {
+      "concept": "Setr-i Avret",
+      "definition": "Dinen örtülmesi emredilen vücut bölgelerinin başkalarının bakışlarından usulüne uygun şekilde gizlenmesidir."
+    },
+    {
+      "concept": "Gadd-ı Basar",
+      "definition": "Harama, mahrem olan veya bakılması yasaklanan yerlere karşı gözü çevirmek, bakışları sakınmak ve kontrol altında tutmaktır."
+    },
+    {
+      "concept": "Dijital Mahremiyet",
+      "definition": "Kişilerin internet, akıllı cihazlar ve sosyal medya ortamlarında kendilerine ya da başkalarına ait özel bilgi, ses ve görüntüleri izinsiz paylaşmama ve koruma bilincidir."
+    },
+    {
+      "concept": "Sır Saklama",
+      "definition": "Kişiye güvenilerek emanet edilen özel bilgi ve durumları başkalarına aktarmamak, korumak ve güvene ihanet etmemektir."
+    },
+    {
+      "concept": "Özel Hayatın Gizliliği",
+      "definition": "Her bireyin dokunulmaz kabul edilen, başkalarının müdahale edemeyeceği ve rızası olmadan kaydedilemeyecek kişisel yaşam hakkıdır."
+    }
+  ]
+}

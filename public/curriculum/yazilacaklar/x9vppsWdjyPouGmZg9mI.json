@@ -1,0 +1,61 @@
+{
+  "notes": [
+    "[BAŞLIK] TASARRUFUN TEMEL İLKELERİ",
+    "1. İslam dini harcamalarda ve tüketimde 'itidal' yani orta yolu emreder.",
+    "2. Tasarruf, var olan nimetleri bilinçli kullanmak ve gereksiz harcamaları önlemektir.",
+    "3. Cimrilik ile israf iki aşırı uçtur; iktisat ise bu iki ucun arasındaki dengeli yoldur.",
+    "4. A'râf Suresi 31. ayette 'Yiyiniz, içiniz fakat israf etmeyiniz' buyrulmuştur.",
+    "[BAŞLIK] MADDİ VE ÇEVRESEL TASARRUF",
+    "5. Akan nehir kenarında bile olsa abdestte suyu israf etmek yasaklanmıştır.",
+    "6. Ekmek ve gıda israfı, yeryüzündeki nimetlere nankörlük ve kul hakkı ihlalidir.",
+    "7. Elektrik ve doğal gaz gibi kaynakların gereksiz kullanımı hem çevreye hem aileye zarardır.",
+    "8. Moda veya heves uğruna sağlam eşyaları değiştirmek tüketim çılgınlığıdır.",
+    "[BAŞLIK] MANEVİ TASARRUF VE TÜKETİM AHLAKI",
+    "9. Peygamberimiz insanların çoğunun aldandığı iki nimeti sağlık ve boş vakit olarak bildirmiştir.",
+    "10. Geri getirilemeyen tek sermaye olan ömür, hayırlı ve faydalı işlerle değerlendirilmelidir.",
+    "11. Kanaatkâr olmak insanı gereksiz harcamalardan ve borç batağından korur.",
+    "12. Tasarruf edilen her imkân ihtiyaç sahipleriyle paylaşılacak yeni bir berekete dönüşür."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Tasarruf",
+      "definition": "Sahip olunan maddi ve manevi imkânları gereksiz yere harcamayıp dikkatli, ölçülü ve yerinde kullanma bilincidir."
+    },
+    {
+      "concept": "İktisat",
+      "definition": "Harcamalarda ve kaynak kullanımında aşırılıklardan uzak durarak dengeli davranmak ve tutumlu yaşamaktır."
+    },
+    {
+      "concept": "İsraf (Tebzir)",
+      "definition": "Malı, parayı, zamanı, sağlığı veya herhangi bir nimeti meşru ve gerekli olmayan yerlere ölçüsüzce saçıp savurmaktır."
+    },
+    {
+      "concept": "Cimrilik (Buhl)",
+      "definition": "Kişinin sahip olduğu malı ve imkânları hem kendisinden hem de ihtiyaç sahiplerinden haksız yere esirgemesi durumudur."
+    },
+    {
+      "concept": "İtidal",
+      "definition": "Her türlü tutum, davranış ve harcamada iki aşırı uçtan uzak durup orta yolu ve dengeyi benimsemektir."
+    },
+    {
+      "concept": "Kanaat",
+      "definition": "Kişinin meşru yollardan elde ettiği rızka razı olması, açgözlülükten sakınarak elindekinin kıymetini bilmesidir."
+    },
+    {
+      "concept": "Emanet Bilinci",
+      "definition": "Yeryüzündeki tüm nimetlerin gerçek sahibinin Yüce Allah olduğu ve insanın bunlardan sorumlu bir vekil olduğu anlayışıdır."
+    },
+    {
+      "concept": "Nimet",
+      "definition": "Yüce Allah'ın insanlara hayatlarını sürdürmeleri ve mutlu olmaları için lütfettiği maddi ve manevi bütün iyiliklerdir."
+    },
+    {
+      "concept": "Şükür",
+      "definition": "Verilen nimetlerin Allah'tan geldiğini bilip dille övgüde bulunmak ve o nimetleri Allah'ın rızasına uygun şekilde değerlendirmektir."
+    },
+    {
+      "concept": "Tüketim Ahlakı",
+      "definition": "Alışveriş ve tüketim yaparken gösteriş, lüks ve hevesten uzak durup yalnızca gerçek ihtiyaçlara odaklanma prensibidir."
+    }
+  ]
+}

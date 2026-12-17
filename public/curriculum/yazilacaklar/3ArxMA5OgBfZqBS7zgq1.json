@@ -1,0 +1,68 @@
+{
+  "notes": [
+    "1. Hz. Muhammed ilme büyük önem vermiş ve sahabileri sürekli öğrenmeye ve öğretmeye teşvik etmiştir.",
+    "2. Hz. Aişe; zekâsı, güçlü hafızası ve dinî ilimlerdeki yetkinliği sayesinde özellikle kadın sahabilere İslam'ı öğretmede önemli rol oynamıştır.",
+    "3. Abdullah bin Mesud, Kur'an-ı Kerim'i en iyi anlayan ve yorumlayan hafız sahabelerden olup Kufe şehrinin ilim hayatına büyük katkı sağlamıştır.",
+    "4. Zeyd bin Sabit; yabancı dilleri bilmesi, vahiy kâtipliği yapması ve miras hukuku alanındaki bilgisiyle öne çıkmıştır.",
+    "5. Zeyd bin Sabit, Hz. Ebubekir döneminde Kur'an ayetlerinin Mushaf hâline getirilmesi komisyonuna başkanlık etmiştir.",
+    "6. İslam dini bilgiye, okumaya, araştırmaya ve öğrenmeye büyük bir değer vermektedir."
+  ],
+  "concepts": [
+    "Sahabi",
+    "İlim",
+    "Hz. Aişe",
+    "Abdullah bin Mesud",
+    "Zeyd bin Sabit",
+    "Tefsir",
+    "Hadis",
+    "Mushaf",
+    "Vahiy Katibi"
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Hz. Aişe",
+      "definition": "Güçlü hafızası, zekâsı ve dinî ilimlerdeki yetkinliğiyle öne çıkan, pek çok öğrenci yetiştiren ve hadis rivayet eden müminlerin annesi."
+    },
+    {
+      "concept": "Abdullah bin Mesud",
+      "definition": "Kur'an-ı Kerim'i en iyi anlayanlardan biri olan, Kufe şehrinde yoğun ilmî faaliyetlerde bulunup çok sayıda öğrenci yetiştiren önde gelen hafız."
+    },
+    {
+      "concept": "Zeyd bin Sabit",
+      "definition": "Peygamber'in tercümanlığını ve vahiy katipliğini yapan, mushafın kitap hâline getirilmesi ile çoğaltılması komisyonlarına başkanlık eden bilgin."
+    },
+    {
+      "concept": "Mushaf",
+      "definition": "Surelerin ve ayetlerin iki kapak arasında belirli bir tertibe göre toplanmasından meydana gelen kutsal kitap."
+    },
+    {
+      "concept": "Tefsir",
+      "definition": "Kur’an-ı Kerim ayetlerinin doğru anlaşılması, açıklanması ve yorumlanması ilmidir."
+    },
+    {
+      "concept": "Sahabi",
+      "definition": "İslam Peygamberi'ni hayattayken görmüş, onun sohbetinde bulunmuş ve iman ederek bu dini benimsemiş kimse."
+    },
+    {
+      "concept": "İlim",
+      "definition": "Gerçeği bilmek, evreni, olayları ve dinî esasları akıl ve delil yoluyla kavrayarak elde edilen sistemli bilgi birikimi."
+    },
+    {
+      "concept": "Hadis",
+      "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan dinî ve ahlaki rehber niteliğindeki açıklamalar bütünü."
+    },
+    {
+      "concept": "Vahiy Katibi",
+      "definition": "İlahi mesajları ve ayetleri geleneksel yazım araçlarıyla parşömen, deri veya kemik üzerine kaydeden görevli kişi."
+    }
+  ],
+  "activitySentences": [
+    "Peygamberimiz sahabileri sürekli ilme teşvik etmiştir.",
+    "Hz Aişe ilim meclisleri kurmuştur.",
+    "Abdullah bin Mesud Kurani Kerimi ezberlemiştir.",
+    "Zeyd bin Sabit vahiy kâtipliği yapmıştır.",
+    "İslam dini bilgiye ve öğrenmeye değer verir.",
+    "Miras hukukunu en iyi bilen Zeyd idi."
+  ],
+  "updatedAt": "2026-12-12T17:25:44.200Z"
+}

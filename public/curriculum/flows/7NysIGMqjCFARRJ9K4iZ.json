@@ -1,53 +1,237 @@
 [
   {
-    "type": "objectiveList",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "thoughtStarter": "Hz. Ali'nin Peygamber sevgisini anlatırken verdiği bu örneği düşününüz. Gerçek sevgi ve sadakat, bir gencin hayatını ve kararlarını nasıl etkiler? Fikirlerinizi paylaşınız.",
+    "type": "hookQuestion",
+    "question": "Bir insanı ailesinden, malından ve hatta çöl sıcağında içilen bir yudum soğuk sudan bile daha değerli ve sevgili kılan şey ne olabilir?",
+    "isPublished": true,
+    "tag": "Merak & Düşünce Sorusu"
+  },
+  {
+    "isPublished": true,
     "items": [
-      "Hz. Peygamber ile genç sahabiler arasındaki sevgi ve bağlılığın önemini açıklayabileceksiniz.",
-      "Asrısaadet'teki gençlerin Hz. Peygamber'e olan vefa ve sadakatlerinin sebeplerini yorumlayabileceksiniz.",
-      "Hz. Muhammed'in (sav) asıl miras olarak bıraktığı değerleri (Kur'an, namaz, ilim) kavrayabileceksiniz.",
-      "\"Şehadet\" kavramının terim anlamlarını, şartlarını ve önemini analiz edebileceksiniz.",
-      "Hz. Peygamber'in İslam'ı anlama ve yaşama konusundaki rehberliğini açıklayabileceksiniz.",
-      "\"Cihat\" kavramının farklı yönlerini ve genç sahabilerin cihat anlayışını değerlendirebileceksiniz.",
-      "Hz. Peygamber'in gençlere uygun görevler vermesinin ve onları teşvik etmesinin örneklerini sıralayabileceksiniz.",
-      "Tebliğin cihat yöntemlerinden biri olarak önemini açıklayabileceksiniz.",
-      "Hz. Peygamber'e duyulan sevgi ve saygının günlük hayattaki yansımalarını örneklendirebileceksiniz."
+      "Asrısaadet döneminde yaşayan gençlerin Peygamber Efendimiz'e olan derin sevgi, saygı ve bağlılıklarının sebeplerini açıklayabileceksiniz.",
+      "Peygamberimizin dünya malı yerine Kur'an, namaz ve ilimden oluşan manevi bir miras bıraktığını kavrayabileceksiniz.",
+      "Şehadet kavramının sözlük ve terim anlamını öğrenerek, şehadetin temel şartlarını sıralayabileceksiniz.",
+      "Cihat kavramının sadece savaştan ibaret olmadığını; nefisle mücadele, tebliğ ve anne-babaya hizmet gibi geniş boyutlarını ayırt edebileceksiniz.",
+      "Genç sahabilerin ilim, tebliğ ve ibadet konusundaki gayretlerini günlük hayatınızda örnek davranışlarla ilişkilendirebileceksiniz."
     ],
-    "title": "Öğrenme Hedefleri"
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri"
+  },
+  {
+    "title": "Anahtar Kavramlar",
+    "type": "conceptExplanation",
+    "items": [
+      {
+        "definition": "",
+        "concept": "Tebliğ"
+      },
+      {
+        "concept": "Salatüselam",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Asrısaadet"
+      },
+      {
+        "concept": "Şehadet",
+        "definition": ""
+      },
+      {
+        "concept": "Sahabi",
+        "definition": ""
+      },
+      {
+        "concept": "Miras",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Cihat"
+      }
+    ]
+  },
+  {
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "activityLink",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "isPublished": true,
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "activityLabel": "Kelime Avı",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+  },
+  {
+    "title": "PDF / Sunu Slaytı",
+    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1RzZcAfta40FyZJi6p9yPwFh_MHahimk0/view?usp=drive_link"
+  },
+  {
+    "scrambledSentence": "gösterdi. Sahabiler, bağlılık peygamberimize",
+    "type": "sentenceScramble",
+    "correctSentence": "Sahabiler, peygamberimize bağlılık gösterdi.",
+    "title": "Cümle Düzeltme"
+  },
+  {
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "type": "topicOutline",
+    "title": "2. Gençlerin Dünyasında Peygamberimiz - Konu Başlıkları",
+    "items": [
+      {
+        "title": "Asrısaadet'te Gençlerin Peygamber Sevgisi ve Vefası",
+        "number": 1
+      },
+      {
+        "number": 2,
+        "title": "Peygamberimizin Asıl Mirası: İlim, Namaz ve Kur'an"
+      },
+      {
+        "number": 3,
+        "title": "Şehadet Kavramı ve İman Şahitliği"
+      },
+      {
+        "number": 4,
+        "title": "Cihat, Tebliğ ve Gençlerin İslami Mücadelesi"
+      }
+    ],
+    "isPublished": true
   },
   {
     "type": "content",
-    "content": "<ul><li>Tebliğ</li><li>Salatüselam</li><li>Asrısaadet</li><li>Şehadet</li><li>Sahabi</li><li>Miras</li><li>Cihat</li></ul>",
-    "title": "Anahtar Kavramlar (Veri Bankası)"
+    "content": "<ul><li>Hz. Muhammed'in (sav) peygamberlik görevini yerine getirdiği aydınlık döneme <mark>Asrısaadet</mark> denir.</li><li>Genç sahabiler; Peygamberimizi mallarından, ailelerinden ve susadıklarında soğuk suya duydukları sevgiden daha çok sevmişlerdir.</li><li>Hz. Peygamber, gençlerin yeteneklerini doğru keşfetmiş ve onlara kişiliklerine uygun <mark>sorumluluklar</mark> vermiştir.</li><li>Sahabilerin gösterdiği derin saygı ve bağlılık, çevredeki diğer insanların da İslam'ı seçmesinde etkili olmuştur.</li></ul>",
+    "title": "Asrısaadet'te Gençlerin Peygamber Sevgisi ve Vefası",
+    "isPublished": true
   },
   {
-    "content": "<li>Hz. Ali, Peygamber Efendimizi bütün mal varlıklarından, çocuklarından, anne-babalarından ve susuzluk anında soğuk sudan daha çok sevdiklerini ifade etmiştir.</li><li>Ebu Hüreyre'nin Medine pazarındaki olayı, genç sahabilerin Peygamberimizin manevi mirasına (Kur'an, namaz, ilim) verdikleri değeri ve bu mirası nasıl sahiplendiklerini göstermiştir.</li><li>Urve bin Mesud gibi kişiler, sahabilerin Hz. Peygamber'e duyduğu derin saygı ve itaatten etkilenerek Müslüman olmuşlardır.</li>",
-    "title": "Genç Sahabilerin Peygamber Sevgisi ve Bağlılığı",
+    "timeLimit": 30,
+    "gameTemplate": "penalti",
+    "questions": [
+      {
+        "id": "gen-q-1795900955231-1",
+        "correctAnswerIndex": 3,
+        "options": [
+          "Lale Devri",
+          "Fetret Devri",
+          "Cahiliye Dönemi",
+          "Asrısaadet"
+        ],
+        "question": "Hz. Muhammed'in (sav) peygamberlik görevini yerine getirdiği aydınlık döneme ne ad verilir?"
+      },
+      {
+        "correctAnswerIndex": 1,
+        "question": "Hz. Peygamber'in gençlerin yeteneklerini keşfederek onlara yönelik sergilediği tutum aşağıdakilerden hangisidir?",
+        "options": [
+          "Yalnızca ibadetle ilgilenmelerini sağlamak",
+          "Kişiliklerine uygun sorumluluklar vermek",
+          "Ticari ortaklıklar kurmak",
+          "Toplumdan uzak durmalarını istemek"
+        ],
+        "id": "gen-q-1795900955237-2"
+      },
+      {
+        "id": "gen-q-1795900955237-3",
+        "question": "Genç sahabilerin Hz. Peygamber'e gösterdiği derin saygı ve bağlılık, çevredeki diğer insanların ___ etkili olmuştur. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "ticarete atılmasında",
+          "yeni diller öğrenmesinde",
+          "İslam'ı seçmesinde",
+          "şehirden göç etmesinde"
+        ],
+        "correctAnswerIndex": 2
+      }
+    ],
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "type": "miniGame"
+  },
+  {
+    "type": "content",
+    "title": "Peygamberimizin Asıl Mirası: İlim, Namaz ve Kur'an",
+    "content": "<ul><li>Peygamberimiz vefat ettiğinde geride maddi bir servet değil, büyük bir <mark>manevi miras</mark> bırakmıştır.</li><li>Genç sahabi <mark>Ebu Hüreyre</mark>, insanlara çarşı-pazardaki geçici mallar yerine mescitteki Kur'an, namaz ve ilim meclislerine yönelmelerini hatırlatmıştır.</li><li>Peygamberimize olan vefa ve sadakat, onun bıraktığı Kur'an ve sünnet mirasını yaşatarak gösterilir.</li><li>Namazın nasıl kılınacağını ve zekâtın nasıl verileceğini Müslümanlar doğrudan Sevgili Peygamberimizden öğrenmiştir.</li></ul>",
+    "isPublished": true
+  },
+  {
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "paragraphWithBlanks": "Peygamberimiz vefat ettiğinde geride maddi bir servet değil, büyük bir [1] bırakmıştır. \nPeygamberimize olan vefa ve sadakat, onun bıraktığı Kur'an ve [2] mirasını yaşatarak gösterilir. \nMüslümanlar namazın nasıl kılınacağını ve [3] nasıl verileceğini doğrudan Sevgili Peygamberimizden öğrenmiştir.",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "distractors": [
+      "sadaka",
+      "hadis"
+    ],
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "manevi miras",
+        "hint": "Peygamberimizin geride bıraktığı dinî ve ahlaki değerlerin tamamı."
+      },
+      {
+        "hint": "Hz. Peygamber'in sözleri, fiilleri ve onayladığı davranışlar bütünü.",
+        "id": "2",
+        "targetWord": "sünnet"
+      },
+      {
+        "id": "3",
+        "targetWord": "zekâtın",
+        "hint": "İslam'ın beş şartından biri olan belirli miktardaki zorunlu mali ibadet."
+      }
+    ],
+    "type": "clozeParagraph"
+  },
+  {
+    "isPublished": true,
+    "content": "<ul><li><mark>Şehadet</mark>, bir şeyin doğruluğuna yürekten inanmak ve buna Allah'ın huzurundaymış gibi tanıklık etmektir.</li><li>Peygamberimiz genç sahabi <mark>Muaz bin Cebel</mark>'e, samimiyetle kelime-i şehadet getiren kimseye Allah'ın cehennemi haram kılacağını müjdelemiştir.</li><li>Şehadetin geçerli olması için kişinin doğru sözlü olması, manasını bilmesi ve bunu <mark>içtenlikle</mark> tasdik etmesi şarttır.</li><li>Yüce Allah yolunda canını feda edenlere, inançlarına en büyük şahitliği yaptıkları için <mark>şehit</mark> denir.</li></ul>",
+    "title": "Şehadet Kavramı ve İman Şahitliği",
     "type": "content"
   },
   {
-    "type": "content",
-    "content": "<li>Şehadet, Allah'tan başka ilah olmadığına ve Hz. Muhammed'in Allah'ın Resulü olduğuna kalpten tasdik ederek tanıklık etmektir.</li><li>Muaz bin Cebel'in hikayesinde vurgulandığı gibi, bu kavram aynı zamanda Allah yolunda canını feda etmeyi de içerir.</li><li>Şehadetin şartları arasında doğru sözlü olmak, manasını bilmek, samimiyetle kabul etmek ve akıllı olmak bulunmaktadır.</li><li>Peygamberimiz, 'Kıyamet gününde insanların bana en yakın olanı üzerime en çok salatüselam okuyanıdır.' buyurarak manevi yakınlığın önemini belirtmiştir.</li>",
-    "title": "Şehadet Kavramının Anlamı ve Kapsamı"
-  },
-  {
-    "content": "<li>Genç sahabiler, cihadın sadece savaş meydanlarında değil, kişinin nefsiyle (kötü arzu ve istekleriyle) mücadelesi olduğunu da kavramışlardır.</li><li>Tebliğ, yani insanları hakka davet etmek ve İslam'ın güzelliklerini anlatmak, önemli bir cihat yöntemi olarak benimsenmiştir.</li><li>Hz. Peygamber, gençlere yeteneklerine uygun görevler vererek onları teşvik etmiş, onlar da itaat ve mücadelede örnek olmuşlardır.</li>",
-    "type": "content",
-    "title": "Cihat ve Tebliğin Gençlerin Hayatındaki Yeri"
-  },
-  {
-    "type": "content",
-    "content": "<li>Hz. Peygamber, gençlerin fikirlerine değer vermiş, örneğin ezanın belirlenmesi konusunda sahabelerin rüyalarını dikkate almıştır.</li><li>İbni Abbas için 'Allah'ım onu dinde anlayış sahibi kıl, ona hikmeti öğret' diye dua ederek gençlerin ilim öğrenmesini teşvik etmiştir.</li><li>Abdullah bin Amr'ın cihad isteğine karşılık, anne babaya hizmet etmenin de bir cihat olduğunu belirterek gençlere farklı sorumluluklar yüklemiştir.</li><li>Kur'an-ı Kerim'in anlaşılması ve hayata geçirilmesinde Hz. Peygamber'in sözleri ve davranışları genç sahabelere rehberlik etmiştir.</li>",
-    "title": "Hz. Peygamber'in Gençlere Rehberliği ve Eğitimi"
-  },
-  {
-    "cards": [
+    "questions": [
       {
-        "definition": "Allah'ın birliğine kalben inanıp dile getirmektir.",
-        "term": "Şehadet"
+        "explanation": "Şehadetin geçerli olması; kişinin doğru sözlü olmasına, manasını bilmesine ve bunu yürekten onaylamasına bağlıdır.",
+        "isTrue": true,
+        "statement": "Kelime-i şehadetin geçerli bir iman tanıklığı sayılması için kişinin onun anlamını bilmesi ve içtenlikle tasdik etmesi şarttır."
       },
       {
-        "definition": "Peygamberimizin manevi öğretilerine verilen isim.",
-        "term": "Miras"
+        "statement": "Kelime-i şehadet getirmek sadece dille yapılan bir telaffuzdan ibaret olup kişinin kalben inanması veya anlamını bilmesi gerekmez.",
+        "explanation": "Şehadet sadece dille söylemek değildir; manasını bilmek, doğru sözlü olmak ve içtenlikle tasdik etmek şarttır.",
+        "isTrue": false
+      },
+      {
+        "isTrue": true,
+        "explanation": "Peygamberimiz samimiyet ve ihlasla getirilen şehadetin müjdesini Muaz bin Cebel aracılığıyla bildirmiştir.",
+        "statement": "Hz. Peygamber, genç sahabi Muaz bin Cebel'e samimiyetle kelime-i şehadet getiren bir kimseye Allah'ın cehennemi haram kılacağını müjdelemiştir."
+      },
+      {
+        "isTrue": false,
+        "explanation": "Allah yolunda canını verenlere inançlarına en büyük şahitliği ve tanıklığı yaptıkları için 'şehit' denir.",
+        "statement": "İslam dininde Allah yolunda canını feda edenlere 'şehit' denilmesinin kelime-i şehadet veya inanca şahitlik etmekle anlamsal bir bağı yoktur."
+      },
+      {
+        "statement": "Şehadet kavramı, bir şeyin doğruluğuna yürekten inanmayı ve buna Allah'ın huzurundaymış gibi tanıklık etmeyi ifade eder.",
+        "isTrue": true,
+        "explanation": "Şehadet, hem kalbî bir samimiyeti hem de Allah'ın huzurunda bulunuyor bilinciyle tanıklık etmeyi kapsar."
+      }
+    ],
+    "title": "Doğru/Yanlış Alıştırması",
+    "type": "trueFalseList"
+  },
+  {
+    "isPublished": true,
+    "title": "Cihat, Tebliğ ve Gençlerin İslami Mücadelesi",
+    "type": "content",
+    "content": "<ul><li><mark>Cihat</mark>, yalnızca savaşmak değil; İslam'ı yüceltmek, güzelce yaşamak ve kötülüklere karşı gayret göstermektir.</li><li>Peygamberimiz asıl cihadın kişinin kendi <mark>nefsiyle</mark> yani kötü istekleriyle mücadelesi olduğunu ifade etmiştir.</li><li>Bakıma muhtaç anne ve babaya hizmet etmek, dinimizde çok değerli bir <mark>cihat</mark> olarak kabul edilmiştir.</li><li>Peygamberlerin ilahi emirleri insanlara eksiksiz aktarmasına <mark>tebliğ</mark> denir ve sahabiler bu görevi ciddiyetle yürütmüştür.</li><li>İlim aşığı genç sahabi <mark>İbni Abbas</mark>, Kur'an'ı en güzel şekilde açıkladığı için 'Tercümânü'l-Kur'ân' olarak anılmıştır.</li><li>Medine'de namaza çağrı için istişareyle ezan kabul edilmiş ve bu şerefli görev güzel sesli <mark>Hz. Bilal</mark>'e verilmiştir.</li></ul>"
+  },
+  {
+    "type": "flashcard",
+    "title": "Bilgi Kartları",
+    "cards": [
+      {
+        "term": "Şehadet",
+        "definition": "Allah'ın birliğine kalben inanıp dile getirmektir."
+      },
+      {
+        "term": "Miras",
+        "definition": "Peygamberimizin manevi öğretilerine verilen isim."
       },
       {
         "term": "Asrısaadet",
@@ -58,8 +242,8 @@
         "definition": "Allah yolunda her türlü gayreti göstermektir."
       },
       {
-        "definition": "Vahiyleri insanlara eksiksiz ulaştırmaktır.",
-        "term": "Tebliğ"
+        "term": "Tebliğ",
+        "definition": "Vahiyleri insanlara eksiksiz ulaştırmaktır."
       },
       {
         "term": "Salatüselam",
@@ -69,311 +253,337 @@
         "term": "Sahabi",
         "definition": "Peygamberimizi görüp iman eden müminlerdir."
       }
-    ],
-    "title": "Bilgi Kartları (Veri Bankası)",
-    "type": "flashcard"
+    ]
   },
   {
     "type": "anagramFlashcard",
-    "title": "Anagram Kartları (Veri Bankası)",
+    "title": "Anagram Kartları",
     "cards": [
       {
-        "definition": "İpucu: Bu kelime \"Tebliğ\"",
-        "correctAnswer": "Tebliğ",
-        "scrambledWord": "LEĞTBİ"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
+        "correctAnswer": "TEBLİĞ",
+        "scrambledWord": "LİBTEĞ"
       },
       {
-        "definition": "İpucu: Bu kelime \"Salatüselam\"",
-        "scrambledWord": "ALMSÜAAETLS",
-        "correctAnswer": "Salatüselam"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salatüselam\"",
+        "correctAnswer": "SALATÜSELAM",
+        "scrambledWord": "ASTESAÜLMAL"
       },
       {
-        "correctAnswer": "Asrısaadet",
-        "scrambledWord": "TEASAISDAR",
-        "definition": "İpucu: Bu kelime \"Asrısaadet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Asrısaadet\"",
+        "correctAnswer": "ASRISAADET",
+        "scrambledWord": "EDIARSASAT"
       },
       {
-        "correctAnswer": "Şehadet",
-        "scrambledWord": "EEAHTDŞ",
-        "definition": "İpucu: Bu kelime \"Şehadet\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şehadet\"",
+        "correctAnswer": "ŞEHADET",
+        "scrambledWord": "EATŞDHE"
       },
       {
-        "scrambledWord": "İASHBA",
-        "correctAnswer": "Sahabi",
-        "definition": "İpucu: Bu kelime \"Sahabi\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
+        "correctAnswer": "SAHABİ",
+        "scrambledWord": "BASAHİ"
       },
       {
-        "definition": "İpucu: Bu kelime \"Miras\"",
-        "correctAnswer": "Miras",
-        "scrambledWord": "İMASR"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Miras\"",
+        "correctAnswer": "MİRAS",
+        "scrambledWord": "MİASR"
       },
       {
-        "definition": "İpucu: Bu kelime \"Cihat\"",
-        "scrambledWord": "CATİH",
-        "correctAnswer": "Cihat"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cihat\"",
+        "correctAnswer": "CİHAT",
+        "scrambledWord": "HATİC"
       }
     ]
   },
   {
+    "type": "miniGame",
+    "timeLimit": 30,
+    "gameTemplate": "carkifelek",
     "questions": [
       {
-        "statement": "Hz. Ali, Resulullah'ı bütün mal varlığından, çocuklarından, babalarından ve annelerinden daha çok sevdiğini belirtmiştir.",
-        "isTrue": true
+        "id": "gen-q-1795936158562-1",
+        "question": "Hz. Muhammed'in (sav) peygamberlik görevini yerine getirdiği döneme İslam tarihinde ne ad verilmektedir?",
+        "correctAnswerIndex": 2,
+        "options": [
+          "Fetret Devri",
+          "Cahiliye Dönemi",
+          "Asrısaadet",
+          "Hulafayı Raşidin"
+        ]
       },
       {
-        "statement": "Peygamberimizin vefatından sonra Ebu Hüreyre, mescitte dağıtılan mirasın sadece maddi mallar olduğunu düşünmüştür.",
-        "isTrue": false
+        "question": "Hz. Peygamber'den ilim öğrenmek için sürekli yanında bulunan ve 'Tercümânü’l Kur’ân' (Kur'an'ın çevirmeni) unvanıyla anılan genç sahabe kimdir?",
+        "correctAnswerIndex": 3,
+        "id": "gen-q-1795936158564-2",
+        "options": [
+          "Ebu Hüreyre",
+          "Muaz bin Cebel",
+          "Urve bin Mesud",
+          "İbni Abbas"
+        ]
       },
       {
-        "isTrue": true,
-        "statement": "Asrısaadet, Hz. Muhammed'in peygamberlik görevini yerine getirdiği döneme verilen isimdir."
+        "id": "gen-q-1795936158564-3",
+        "correctAnswerIndex": 1,
+        "question": "Hz. Peygamber, Müslümanların ezanla namaza çağrılması kararlaştırıldıktan sonra ezan okuması için ilk olarak hangi sahabeyi görevlendirmiştir?",
+        "options": [
+          "Hz. Ebu Bekir",
+          "Hz. Bilal",
+          "Hz. Ali",
+          "Hz. Muaz"
+        ]
       },
       {
-        "isTrue": false,
-        "statement": "Şehadet kavramı yalnızca Allah yolunda savaşarak canını feda etmek anlamına gelir."
+        "id": "gen-q-1795936158564-4",
+        "correctAnswerIndex": 0,
+        "options": [
+          "Üzerine en çok salatüselam okuyanlar",
+          "Ticaretle uğraşıp başarılı olanlar",
+          "Mescitte sürekli bekleyenler",
+          "Çok zengin olup bağış yapanlar"
+        ],
+        "question": "Hz. Peygamber bir hadis-i şerifinde kıyamet gününde insanların kendisine en yakın olanının kimler olacağını müjdelemiştir?"
       },
       {
-        "statement": "Peygamber Efendimiz, namazın kaç rekât olduğunu ve nasıl kılınacağını sahabelerine açıklamıştır.",
-        "isTrue": true
+        "question": "Peygamberlerin, Allah’ın kendilerine indirmiş olduğu vahiyleri insanlara eksiksiz olarak bildirmesine ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795936158564-5",
+        "options": [
+          "Tebliğ",
+          "Cihat",
+          "İbadet",
+          "Şehadet"
+        ],
+        "correctAnswerIndex": 0
       },
       {
-        "isTrue": false,
-        "statement": "Cihat, sadece savaş meydanlarında düşmanla mücadele etmek demektir."
+        "options": [
+          "Nefsiyle",
+          "Malıyla",
+          "Ailesi",
+          "Düşmanıyla"
+        ],
+        "correctAnswerIndex": 0,
+        "question": "Hz. Peygamber bir hadis-i şerifinde '(Asıl) Cihad, kişinin kendi ___ ile olandır.' buyurmuştur. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795936158564-6"
       },
       {
-        "statement": "İbni Abbas (ra), Hz. Peygamber'den sonra bilgi ve zekâsıyla insanları yönlendirdiği için 'Tercümânü'l Kur'ân' olarak anılmıştır.",
-        "isTrue": true
+        "options": [
+          "Şehadet",
+          "Tebliğ",
+          "Hicret",
+          "Cihat"
+        ],
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795936158564-7",
+        "question": "Kendisinden tanıklık istenen kişinin bir olayı Allah’ın huzurunda bulunuyor gibi dosdoğru haber vermesi ve şahitlik yapmasına ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
       }
     ],
-    "type": "trueFalseList",
-    "title": "Doğru/Yanlış Alıştırması"
+    "title": "🎮 Değerlendirme & Test Oyunu"
   },
   {
-    "correctSentence": "Sahabiler, peygamberimize bağlılık gösterdi.",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "type": "sentenceScramble",
-    "scrambledSentence": "Sahabiler, gösterdi. peygamberimize bağlılık"
-  },
-  {
-    "type": "sentenceScramble",
-    "scrambledSentence": "anlamına dönem Asrısaadet, kutlu gelir.",
-    "correctSentence": "Asrısaadet, kutlu dönem anlamına gelir.",
-    "title": "Cümle Düzeltme (Veri Bankası)"
-  },
-  {
-    "correctSentence": "Peygamberimiz gençlere görevler verdi.",
-    "scrambledSentence": "verdi. gençlere Peygamberimiz görevler",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "type": "sentenceScramble"
-  },
-  {
-    "scrambledSentence": "mücadele Cihat, nefisle etmektir.",
-    "type": "sentenceScramble",
-    "correctSentence": "Cihat, nefisle mücadele etmektir.",
-    "title": "Cümle Düzeltme (Veri Bankası)"
-  },
-  {
-    "options": [
-      "Cahiliye Dönemi",
-      "Asrısaadet",
-      "Hilafet Dönemi",
-      "Fetret Devri"
+    "title": "📊 Asrısaadet Gençlerinin Peygamberimize Bağlılık ve Hizmet Boyutları",
+    "categories": [
+      {
+        "badge": "Bilgi ve İbadet",
+        "name": "Manevi Miras ve İlim Alanı",
+        "color": "emerald",
+        "items": [
+          "Hz. Peygamber'in Kur'an, namaz ve ilim mirasına sahip çıkıp yaşatmak (Ebu Hüreyre)",
+          "Ayetleri derinlemesine öğrenerek 'Tercümânü'l-Kur'ân' unvanını almak (İbni Abbas)",
+          "Mescitlerde helal ve haram konularını araştırıp ilim müzakerelerine katılmak"
+        ]
+      },
+      {
+        "name": "İnanç ve Şehadet Bilinci",
+        "badge": "İtikat ve İkrar",
+        "items": [
+          "Allah'ın birliğini ve Hz. Muhammed'in elçiliğini kalple onaylayıp dille açıklamak",
+          "Peygamberimizin öğütlerini pürdikkat dinleyip hayata aktarmak (Muaz bin Cebel)",
+          "Allah yolunda değerlerini savunurken gerektiğinde canını feda ederek şahitlik yapmak"
+        ],
+        "color": "amber"
+      },
+      {
+        "badge": "Ahlak ve Mücadele",
+        "name": "Geniş Anlamıyla Cihat ve Tebliğ",
+        "items": [
+          "Kişinin kendi kötü istek ve hevesleriyle kararlılıkla mücadele etmesi (Nefis cihadı)",
+          "İslam'ın güzel ahlakını insanlara eksiksiz bildirmek ve hakka çağırmak (Tebliğ)",
+          "Yaşlı anne ve babaya hürmet edip onların ihtiyaçlarını görerek hizmet etmek"
+        ],
+        "color": "indigo"
+      }
     ],
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Hz. Muhammed’in (sav) peygamberlik görevini yerine getirdiği döneme ___ denmektedir.",
+    "isPublished": true,
+    "tableTitle": "Genç Sahabilerin İslami Sorumluluk ve Hizmet Alanları",
+    "description": "Asrısaadet'teki genç sahabiler, Peygamber sevgisini hayatın farklı alanlarında yerine getirdikleri sorumluluklarla göstermişlerdir.",
+    "type": "categoryTable"
+  },
+  {
+    "conceptDefinitions": [
+      {
+        "definition": "Allah'ın birliğine kalben inanıp dile getirmektir.",
+        "concept": "Şehadet"
+      },
+      {
+        "definition": "Peygamberimizin manevi öğretilerine verilen isim.",
+        "concept": "Miras"
+      },
+      {
+        "concept": "Asrısaadet",
+        "definition": "Peygamberimizin görev yaptığı kutlu döneme ne ad verilir?"
+      },
+      {
+        "definition": "Allah yolunda her türlü gayreti göstermektir.",
+        "concept": "Cihat"
+      },
+      {
+        "concept": "Tebliğ",
+        "definition": "Vahiyleri insanlara eksiksiz ulaştırmaktır."
+      },
+      {
+        "concept": "Salatüselam",
+        "definition": "Peygamber Efendimize gönderilen dualardır."
+      },
+      {
+        "concept": "Sahabi",
+        "definition": "Peygamberimizi görüp iman eden müminlerdir."
+      }
+    ],
+    "suggestedMinutes": 7,
+    "notes": [
+      "Genç sahabeler, Hz. Peygamber'e (sav) canlarından, ailelerinden ve tüm varlıklarından daha fazla sevgi ve bağlılık duyuyorlardı.",
+      "Hz. Peygamber'in (sav) gerçek mirası, Kur'an, namaz, ilim ve İslam'ı öğrenmektir; sahabiler bu mirasa vefa ile sahip çıktılar.",
+      "Peygamber Efendimiz (sav), gençlerin kişilik özelliklerini iyi bildiği için onlara uygun görevler verir ve başarılı olmaları için teşvik ederdi.",
+      "Sahabiler, Hz. Peygamber'in (sav) emirlerine koşarak itaat eder, ona büyük saygı gösterir ve seslerini alçaltırlardı.",
+      "Cihat, sadece savaş meydanlarında değil; nefisle mücadele etmek, İslam'ı tebliğ etmek ve anne-babaya hizmet etmek gibi farklı yönleri de kapsar.",
+      "\"Şehadet\" kavramı, Allah'ın (cc) birliğine ve Hz. Muhammed'in (sav) elçiliğine kalpten inanmak ve bu inanç uğrunda canını feda etmektir.",
+      "Kur'an-ı Kerim'i anlamak ve hayatımıza uygulamak için Hz. Peygamber'in (sav) sözleri ve davranışları (sünneti) temel bir rehberdir.",
+      "Kıyamet günü Hz. Peygamber'e (sav) en yakın olmak için ona çokça salavat ve selam okunmalıdır."
+    ],
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "noteTitle": "2. Gençlerin Dünyasında Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "type": "notebookNote",
+    "isPublished": true
+  },
+  {
+    "type": "activityLink",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
+    "isPublished": true
+  },
+  {
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "isPublished": true,
+    "title": "🎮 Kavram Avı Etkinliği",
+    "type": "activityLink",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "activityLabel": "Kavram Avı",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "activityType": "/oyunlar/kavram-avi/oyun"
+  },
+  {
+    "type": "sentenceScramble",
+    "title": "🧩 Cümle Kurma 1",
+    "scrambledSentence": "döneme Asrısaadet peygamberlik denir Hz. Muhammed'in yaptığı",
+    "correctSentence": "Hz. Muhammed'in peygamberlik yaptığı döneme Asrısaadet denir",
+    "isPublished": true
+  },
+  {
+    "title": "🧩 Cümle Kurma 2",
+    "scrambledSentence": "en büyük Peygamberimizin ve Kur'an'dır mirası ilim manevi",
+    "correctSentence": "Peygamberimizin en büyük manevi mirası ilim ve Kur'an'dır",
+    "type": "sentenceScramble",
+    "isPublished": true
+  },
+  {
+    "correctSentence": "Asıl cihat kişinin kendi nefsiyle mücadele etmesidir",
+    "scrambledSentence": "cihat nefsiyle etmesidir kişinin mücadele kendi Asıl",
+    "title": "🧩 Cümle Kurma 3",
+    "type": "sentenceScramble",
+    "isPublished": true
+  },
+  {
+    "correctAnswer": "Kur'an, ibadet ve ilim",
+    "options": [
+      "Toprak ve mülk",
+      "Kur'an, ibadet ve ilim",
+      "Ticaret kervanları",
+      "Dünya malı ve zenginlik"
+    ],
+    "question": "Hz. Peygamber’in vefatından sonra Medine pazarındaki insanlara seslenen Hz. Ebu Hüreyre, mescitte toplanan sahabelerin ibadet ve ilimle uğraştığını hatırlatarak Peygamberimizin asıl mirasının ne olduğunu açıklamıştır?",
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 1",
+    "type": "mcq"
+  },
+  {
+    "question": "Bir kimsenin Allah’ın birliğini ve Hz. Muhammed’in O’nun kulu ve elçisi olduğunu kalbiyle tasdik edip diliyle ikrar etmesine, bu gerçeğe tanıklık etmesine ne ad verilir?",
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 2",
+    "options": [
+      "Kıyam",
+      "Şehadet",
+      "Hicret",
+      "Tefekkür"
+    ],
+    "type": "mcq",
+    "correctAnswer": "Şehadet"
+  },
+  {
+    "title": "🔘 Kontrol Sorusu 3",
+    "options": [
+      "Toplumsal görevleri ve ahlaki sorumlulukları aksatması",
+      "Kişinin nefsiyle mücadele etmesi ve anne babasına hizmet etmesi",
+      "İnsanlardan uzaklaşarak tek başına bir hayat sürmesi",
+      "Kişinin yalnızca dünya zenginliği peşinde koşması"
+    ],
+    "type": "mcq",
+    "isPublished": true,
+    "correctAnswer": "Kişinin nefsiyle mücadele etmesi ve anne babasına hizmet etmesi",
+    "question": "İslam dini cihat kavramını sadece savaş meydanlarıyla sınırlı tutmamıştır. Peygamberimizin hadis-i şerifleri doğrultusunda aşağıdakilerden hangisi cihat kapsamında değerlendirilen davranışlardandır?"
+  },
+  {
+    "title": "✏️ Boşluk Doldurma 1",
+    "isPublished": true,
     "type": "fitb",
+    "options": [
+      "Lale Devri",
+      "Asrısaadet",
+      "Fetih Devri",
+      "Cahiliye"
+    ],
+    "sentenceWithBlank": "Hz. Peygamber'in yaşadığı ve peygamberlik görevini yerine getirdiği mutluluk çağına ___ denir.",
     "correctAnswer": "Asrısaadet"
   },
   {
-    "title": "Boşluk Doldurma",
     "type": "fitb",
-    "correctAnswer": "ilim",
+    "isPublished": true,
     "options": [
-      "servet",
-      "makam",
-      "ilim",
-      "iktidar"
-    ],
-    "sentenceWithBlank": "Ebu Hüreyre (ra), Peygamber Efendimiz’e olan vefa ve sadakatini Hz. Muhammed’in (sav) Kur’an, namaz, ___ gibi manevi miraslarına sahip çıkarak göstermiştir."
-  },
-  {
-    "options": [
-      "biat",
-      "şehadet",
-      "dua",
-      "iman"
-    ],
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Kim, kalbiyle tasdik ederek Yüce Allah’tan başka ilah olmadığına ve Hz. Muhammed’in Allah’ın Resulü olduğuna ___ ederse Allah ona cehennemi haram kılar.",
-    "correctAnswer": "şehadet",
-    "type": "fitb"
-  },
-  {
-    "title": "Boşluk Doldurma",
-    "correctAnswer": "rahmet",
-    "options": [
-      "azap",
-      "ilim",
-      "rahmet",
-      "bereket"
-    ],
-    "sentenceWithBlank": "Yüce Allah, Hz. Peygamber'i âlemlere ___ olarak göndermiştir.",
-    "type": "fitb"
-  },
-  {
-    "correctAnswer": "tebliğ",
-    "options": [
-      "tahrim",
-      "tesbih",
       "tebliğ",
-      "tefekkür"
+      "isnat",
+      "icma",
+      "kıraat"
     ],
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Peygamberlerin Allah'tan aldıkları ilahi vahiyleri insanlara eksiksiz olarak bildirmesine ___ denir.",
+    "correctAnswer": "tebliğ"
+  },
+  {
     "type": "fitb",
-    "sentenceWithBlank": "Peygamberlerin, Allah’ın kendilerine indirmiş olduğu vahiyleri insanlara eksiksiz olarak bildirmesine ___ denir.",
-    "title": "Boşluk Doldurma"
-  },
-  {
-    "sentenceWithBlank": "Hz. Peygamber’den sonra da bilgi ve zekâsı ile insanları yönlendiren İbni Abbas (ra), Kur’an’ın çevirmeni anlamına gelen “___” olarak anılmıştır.",
-    "title": "Boşluk Doldurma",
-    "type": "fitb",
-    "correctAnswer": "Tercümânü’l Kur’ân",
     "options": [
-      "Seyfüllah",
-      "Eminü'l Ümme",
-      "Tercümânü’l Kur’ân",
-      "Faruk"
-    ]
-  },
-  {
-    "sentenceWithBlank": "Bir sahabinin cihada katılmak için izin istemesi üzerine Hz. Peygamber, eğer anne babası hayattaysa onlara hizmet etmenin de bir ___ olduğunu belirtmiştir.",
-    "title": "Boşluk Doldurma",
-    "correctAnswer": "cihat",
-    "options": [
-      "sünnet",
-      "cihat",
-      "farz",
-      "sadaka"
+      "Bilal-i Habeşi",
+      "İbni Abbas",
+      "Muaz bin Cebel",
+      "Ebu Hüreyre"
     ],
-    "type": "fitb"
-  },
-  {
-    "title": "Çoktan Seçmeli",
-    "type": "mcq",
-    "correctAnswer": "Bütün mal varlıklarından, çocuklarından, babalarından, analarından ve susadıklarında soğuk suya duydukları sevgiden",
-    "question": "Hz. Ali'nin sözlerine göre, sahabiler Hz. Peygamber'i en çok neyden daha fazla severlerdi?",
-    "options": [
-      "Kral ve yöneticilerden",
-      "Sadece kendi ailelerinden",
-      "Sıcak yemekten",
-      "Bütün mal varlıklarından, çocuklarından, babalarından, analarından ve susadıklarında soğuk suya duydukları sevgiden"
-    ]
-  },
-  {
-    "type": "mcq",
-    "question": "Hz. Muhammed’in (sav) peygamberlik görevini yerine getirdiği döneme ne ad verilir?",
-    "options": [
-      "Asrısaadet",
-      "Cahiliye Dönemi",
-      "Fetret Dönemi",
-      "Hilafet Dönemi"
-    ],
-    "correctAnswer": "Asrısaadet",
-    "title": "Çoktan Seçmeli"
-  },
-  {
-    "correctAnswer": "Kur’an, namaz, ilim",
-    "question": "Ebu Hüreyre’nin Medine pazarına giderek insanlara hatırlattığına göre, Hz. Muhammed’in (sav) asıl mirası aşağıdakilerden hangisidir?",
-    "title": "Çoktan Seçmeli",
-    "type": "mcq",
-    "options": [
-      "Kur’an, namaz, ilim",
-      "Maddi zenginlikler",
-      "Silahlar ve savaş ganimetleri",
-      "Makamsal güç"
-    ]
-  },
-  {
-    "correctAnswer": "Şehadet getirecek kişinin zengin olması",
-    "type": "mcq",
-    "question": "Metne göre, “şehadet” kavramının şartları arasında aşağıdakilerden hangisi bulunmamaktadır?",
-    "options": [
-      "Şehadet getirecek kişinin akıllı olması",
-      "Şehadet getirecek kişinin zengin olması",
-      "Şehadeti, samimi ve içten bir şekilde kabul ederek söylemesi",
-      "Şehadet edecek kişinin doğru sözlü olması"
-    ],
-    "title": "Çoktan Seçmeli"
-  },
-  {
-    "options": [
-      "Yeni ayetler yazmıştır.",
-      "Ayetleri açıklamış ve hayatında uygulamıştır.",
-      "Ticaret yapmayı öğretmiştir.",
-      "Sadece savaşlara komuta etmek"
-    ],
-    "correctAnswer": "Ayetleri açıklamış ve hayatında uygulamıştır.",
-    "title": "Çoktan Seçmeli",
-    "question": "Kur’an-ı Kerim’in anlaşılması ve hayatımıza uygulanması konusunda Hz. Peygamber’in en önemli rolü nedir?",
-    "type": "mcq"
-  },
-  {
-    "options": [
-      "En çok namaz kılanlar",
-      "Üzerine en çok salatüselam okuyanlar",
-      "En çok oruç tutanlar",
-      "En çok sadaka verenler"
-    ],
-    "correctAnswer": "Üzerine en çok salatüselam okuyanlar",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Peygamber, kıyamet gününde kendisine en yakın olanların kimler olduğunu müjdelemiştir?",
-    "type": "mcq"
-  },
-  {
-    "correctAnswer": "Kayser, Kisra ve Necaşi gibi krallara gösterilen saygıdan",
-    "question": "Urve bin Mesud’un ifadelerine göre, sahabilerin Hz. Peygamber’e gösterdiği saygı hangi krallara gösterilen saygıdan bile üstündü?",
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "options": [
-      "Kayser, Kisra ve Necaşi gibi krallara gösterilen saygıdan",
-      "Sadece kendi kabilesinin liderlerine",
-      "Sadece Ebu Bekir ve Ömer gibi halifelere",
-      "Komşu ülkelerin liderlerine"
-    ]
-  },
-  {
-    "options": [
-      "Kişinin kendi nefsiyle (kötü arzu ve istekleriyle) olandır.",
-      "Sadece savaş meydanlarında düşmanla çarpışmak",
-      "Seyahat etmek ve yeni yerler keşfetmek",
-      "Zengin olmak için çalışmak"
-    ],
-    "title": "Çoktan Seçmeli",
-    "correctAnswer": "Kişinin kendi nefsiyle (kötü arzu ve istekleriyle) olandır.",
-    "type": "mcq",
-    "question": "Metinde geçen hadise göre (Asıl) Cihad ne anlama gelmektedir?"
-  },
-  {
-    "title": "Çoktan Seçmeli",
-    "options": [
-      "Çan çalınması teklifini",
-      "Ateş yakılması teklifini",
-      "Sahabilerin rüyalarında işittikleri ezan sözlerini",
-      "Boruya üflenmesi teklifini"
-    ],
-    "type": "mcq",
-    "correctAnswer": "Sahabilerin rüyalarında işittikleri ezan sözlerini",
-    "question": "Müslümanların namaza nasıl çağrılacağı konusunda Hz. Peygamber, sahabilerin hangi önerisini dinleyerek karar vermiştir?"
-  },
-  {
-    "options": [
-      "Ebu Hüreyre (ra)",
-      "İbni Abbas (ra)",
-      "Hz. Bilal (ra)",
-      "Muaz bin Cebel (ra)"
-    ],
-    "title": "Çoktan Seçmeli",
-    "type": "mcq",
-    "question": "Hz. Peygamber’in “Allah’ım onu dinde anlayış sahibi kıl, ona hikmeti öğret.” diye dua ettiği ve daha sonra “Tercümânü’l Kur’ân” olarak anılan genç sahabi kimdir?",
-    "correctAnswer": "İbni Abbas (ra)"
+    "title": "✏️ Boşluk Doldurma 3",
+    "isPublished": true,
+    "correctAnswer": "İbni Abbas",
+    "sentenceWithBlank": "Hz. Peygamber'den ilim öğrenmek için büyük gayret gösteren ve Kur'an tefsirindeki bilgisiyle 'Tercümânü'l-Kur'ân' olarak anılan genç sahabi ___'tır."
   }
 ]
