@@ -49,13 +49,17 @@ export function StagePickerOverlay({
             <div
                 onClick={e => e.stopPropagation()}
                 className={cn(
-                    'w-full max-w-5xl max-h-[88vh] rounded-3xl border shadow-2xl flex flex-col overflow-hidden',
+                    'relative w-full max-w-5xl max-h-[90vh] rounded-3xl border shadow-2xl flex flex-col overflow-hidden',
                     isLight ? 'bg-white border-slate-200 text-slate-900' : 'bg-[#0d1424] border-white/15 text-white'
                 )}
             >
+                <span
+                    aria-hidden
+                    className="pointer-events-none absolute inset-x-0 top-0 z-10 h-1.5 bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-500"
+                />
                 <div
                     className={cn(
-                        'p-4 sm:p-5 border-b flex items-center justify-between gap-2 shrink-0',
+                        'p-4 sm:p-5 pt-5 sm:pt-6 border-b flex items-center justify-between gap-2 shrink-0',
                         isLight ? 'bg-slate-50/90 border-slate-200' : 'bg-white/5 border-white/10'
                     )}
                 >
@@ -78,7 +82,7 @@ export function StagePickerOverlay({
                         variant="ghost"
                         onClick={onClose}
                         className={cn(
-                            'h-10 w-10 rounded-2xl p-0 cursor-pointer shrink-0',
+                            'h-11 w-11 rounded-2xl p-0 cursor-pointer shrink-0 touch-manipulation active:scale-95',
                             isLight ? 'hover:bg-slate-200 text-slate-600' : 'hover:bg-white/10 text-slate-300'
                         )}
                     >
@@ -116,9 +120,9 @@ export function StagePickerOverlay({
                                                     onClose();
                                                 }}
                                                 className={cn(
-                                                    'p-3 rounded-2xl border-2 text-left transition-all flex items-center justify-between gap-2 cursor-pointer active:scale-[0.98]',
+                                                    'min-h-[64px] p-3.5 rounded-2xl border-2 border-b-4 text-left transition-all flex items-center justify-between gap-2 cursor-pointer touch-manipulation active:translate-y-[1px] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
                                                     isSelected
-                                                        ? 'bg-gradient-to-r from-emerald-600 to-teal-600 border-emerald-400 text-white shadow-md ring-2 ring-emerald-300/60'
+                                                        ? 'bg-gradient-to-r from-emerald-600 to-teal-600 border-emerald-400 border-b-emerald-800 text-white shadow-md ring-2 ring-emerald-300/60'
                                                         : passed
                                                           ? isLight
                                                               ? 'bg-emerald-50/70 border-emerald-200 hover:border-emerald-400 text-emerald-950'
@@ -182,9 +186,9 @@ export function StagePickerOverlay({
                                                 onClose();
                                             }}
                                             className={cn(
-                                                'p-3 rounded-2xl border-2 text-left transition-all flex items-center justify-between gap-2 cursor-pointer active:scale-[0.98]',
+                                                'min-h-[62px] p-3.5 rounded-2xl border-2 border-b-4 text-left transition-all flex items-center justify-between gap-2 cursor-pointer touch-manipulation active:translate-y-[1px] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
                                                 isSelected
-                                                    ? 'bg-gradient-to-r from-rose-600 to-pink-600 border-rose-400 text-white shadow-md'
+                                                    ? 'bg-gradient-to-r from-rose-600 to-pink-600 border-rose-400 border-b-rose-800 text-white shadow-md ring-2 ring-rose-300/50'
                                                     : passed
                                                       ? isLight
                                                           ? 'bg-emerald-50/70 border-emerald-200 text-emerald-950'

@@ -1,12 +1,4 @@
 {
-  "notes": [
-    "1. Hz. Muhammed (sav) insanlarla iletişim kurarken her zaman sade, anlaşılır, açık ve akıcı bir üslup kullanmıştır.",
-    "2. Peygamberimiz, sahabilerin öğrenme isteklerini canlı tutmak için konuları bazen üç defa tekrar etmiş ve belli günlerde sohbet etmiştir.",
-    "3. Efendimiz iletişim kurarken sözlü ifadelerin yanı sıra jest ve mimik gibi beden dilinden de etkili bir şekilde yararlanmıştır.",
-    "4. Hz. Peygamber, muhatapların yaşını, konumunu ve ihtiyaçlarını gözeterek kişiye özel ve hikmetli cevaplar vermiştir.",
-    "5. Çocuklarla iletişimde onların seviyesine inmiş, dünyalarına girerek sevgi ve şefkat dolu bir yaklaşım benimsemiştir.",
-    "6. Peygamberimiz Mekke toplumunda 'Emin' sıfatıyla tanınmış, müşriklerin emanetlerini bile tehlikeli anlarda sahiplerine ulaştırmıştır."
-  ],
   "concepts": [
     "Sahabi",
     "Ashap",
@@ -21,56 +13,6 @@
     "Güven",
     "Emanet"
   ],
-  "conceptDefinitions": [
-    {
-      "concept": "Sahabi",
-      "definition": "Peygamber Efendimizi görmüş, onun sohbetinde bulunmuş ve Müslüman olarak ölmüş kimselere verilen addır."
-    },
-    {
-      "concept": "Emin",
-      "definition": "Güvenilir, kendisine inandığı ve emniyet edildiği için her türlü emanetin rahatlıkla teslim edildiği kimsedir."
-    },
-    {
-      "concept": "İletişim",
-      "definition": "İnsanların duygu, düşünce veya bilgilerini akla gelebilecek her türlü yolla karşılıklı olarak aktarma sürecidir."
-    },
-    {
-      "concept": "Samimiyet",
-      "definition": "Gösterişten uzak, içten ve yapmacıksız davranışlarla sevgi gösterme durumudur."
-    },
-    {
-      "concept": "Beden Dili",
-      "definition": "Konuşma sırasında kullanılan jest, mimik ve yüz ifadelerini kapsayan sözsüz iletişim yoludur."
-    },
-    {
-      "concept": "İtimat",
-      "definition": "Kişilere duyulan güven ve emniyet duygusu anlamına gelir."
-    },
-    {
-      "concept": "Ashap",
-      "definition": "İslam Peygamberi'ni dünya gözüyle görmüş, onun sohbetinde bulunmuş ve Müslüman olarak hayatını tamamlamış olan kimseler topluluğudur."
-    },
-    {
-      "concept": "Mekke",
-      "definition": "İslam dininin en kutsal kabul edilen şehirlerinden biri olup, Kabe'nin bulunduğu ve son elçinin doğup tebliğe başladığı coğrafi yerleşim yeridir."
-    },
-    {
-      "concept": "Ebu Umeyr",
-      "definition": "Son elçinin ev halkından olan, kuş beslemeyi seven ve kendisine kuşunun durumu hakkında hal hatır sorulan küçük yaştaki çocuk sahabidir."
-    },
-    {
-      "concept": "Enes bin Malik",
-      "definition": "Peygamber Efendimiz'in önemli konuların iyi anlaşılması için sözleri genellikle üçer defa tekrar ettiğini rivayet eden kıymetli sahabidir."
-    },
-    {
-      "concept": "Güven",
-      "definition": "İnsanlar arasında dostluğun, yardımlaşmanın ve sağlıklı ilişkilerin temelini oluşturan, korku ve kuşku duyulmaksızın inanma duygusudur."
-    },
-    {
-      "concept": "Emanet",
-      "definition": "Korunmak veya sahibine verilmek üzere geçici olarak bir kimseye teslim edilen değerli eşya ya da sorumluluktur."
-    }
-  ],
   "activitySentences": [
     "Peygamberimiz daima sade bir üslup kullandı.",
     "Hz. Muhammed insanlara karşı son derece güvenilirdi.",
@@ -79,5 +21,50 @@
     "Müşrikler en değerli mallarını ona emanet ederdi.",
     "Samimi davranışlar insanlar arasındaki bağı kuvvetlendirir."
   ],
-  "updatedAt": "2026-12-12T17:11:03.564Z"
+  "updatedAt": "2026-12-12T17:11:03.564Z",
+  "notes": [
+    "[BAŞLIK] HZ. PEYGAMBER'İN İLETİŞİM YÖNTEMLERİ VE ÖZELLİKLERİ",
+    "1. Konuşmaları son derece sade, net ve tane tanedir.",
+    "2. Önemli konuların iyi anlaşılması için ifadelerini 3 kez tekrar ederdi.",
+    "3. Muhataplarını bıktırmamak için öğrenme zamanlarını planlardı.",
+    "4. Konuşurken jest ve mimiklerini (beden dilini) etkili şekilde kullanırdı.",
+    "[BAŞLIK] İNSAN İLİŞKİLERİNDE ÖRNEK TUTUMLAR",
+    "5. Karşılaştığı kişilere mutlaka tebessüm eder, selam verir ve dua ederdi.",
+    "6. Sorulan soruları muhatabın kişisel ihtiyacına göre cevaplardı.",
+    "7. Hataları incitmeden, azarlamadan ve samimiyetle düzeltirdi.",
+    "8. Çocukların dünyasına girer, onların önem verdiği şeylere değer verirdi (Örn: Ebu Umeyr ve kuşu).",
+    "[BAŞLIK] GÜVEN, DOSTLUK VE TOPLUMSAL ÖDEVLER",
+    "9. Müslümanların birbirleri üzerindeki 5 hakkı: Selam almak, hastayı ziyaret etmek, cenazeye katılmak, davete gitmek ve hapşırana rahmet dilemektir.",
+    "10. El-Emin sıfatıyla bilinen Peygamberimiz, Hicret ederken dahi müşriklerin emanetlerini Hz. Ali vasıtasıyla sahiplerine teslim etmiştir."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "İletişim",
+      "definition": "İnsanların duygu, düşünce veya bilgilerinin akla gelebilecek her türlü yolla başkalarına aktarılması sürecidir."
+    },
+    {
+      "concept": "Ashab / Sahabe",
+      "definition": "Arkadaş anlamına gelen 'sahip' kelimesinin çoğuludur; Hz. Peygamber'i gören, ona inanan ve Müslüman olarak vefat eden kimselere verilen addır."
+    },
+    {
+      "concept": "İtimat (Güven)",
+      "definition": "Birine tam bir emniyetle inanma, güvenme ve tereddütsüz teslimiyet gösterme durumudur."
+    },
+    {
+      "concept": "Dost",
+      "definition": "Birini gösterişsiz, çıkar gözetmeksizin ve samimi duygularla seven, her bakımdan kendisine güvenilen kimsedir."
+    },
+    {
+      "concept": "Beden Dili (Jest ve Mimik)",
+      "definition": "Konuşmayı destekleyen el, kol, yüz hareketleri ve jestlerle duyguların dışa yansıtılması yöntemidir."
+    },
+    {
+      "concept": "Yerhamükellah",
+      "definition": "Hapşıran bir Müslüman 'Elhamdülillah' dediğinde ona karşılık olarak söylenen ve 'Allah sana rahmetiyle muamele etsin' anlamına gelen dua cümlesidir."
+    },
+    {
+      "concept": "Muhataba Göre İletişim",
+      "definition": "İletişim kurulan kişinin yaşını, bilgi düzeyini, ruh halini ve bireysel ihtiyaçlarını dikkate alarak mesaj verme ilkesidir."
+    }
+  ]
 }

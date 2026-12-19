@@ -563,6 +563,59 @@ html.perf-mode .animate-bounce,
 }
 
 /* ==========================================================================
+   Akıllı Tahta Modu (board-mode)
+   Öğretmen panelinde tek dokunuşla açılır; tercih localStorage'da saklanır.
+   Büyük ekran/dokunmatik için yazı ölçeğini büyütür, ağır efektleri azaltır.
+   ========================================================================== */
+html.board-mode {
+  font-size: 112.5%; /* 16px -> 18px: tüm rem tabanlı yazılar bir kademe büyür */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Dokunmatik gecikmesini azalt: kaydırma/basma tepkileri anında olsun */
+html.board-mode button,
+html.board-mode a {
+  touch-action: manipulation;
+}
+
+/* Ağır bulanıklık efektlerini kapat (Pardus / ETAP / düşük GPU'lu tahtalar) */
+html.board-mode *,
+html.board-mode *::before,
+html.board-mode *::after {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Gereksiz sürekli animasyonları durdur; yükleme göstergeleri çalışmaya devam eder */
+html.board-mode .animate-pulse,
+html.board-mode .animate-ping,
+html.board-mode .animate-bounce {
+  animation: none !important;
+}
+
+/* Dekoratif büyük blur'ları hafiflet (düşük GPU'lu tahtalarda akıcılık) */
+html.board-mode .blur-3xl {
+  filter: blur(22px) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.board-mode *,
+  html.board-mode *::before,
+  html.board-mode *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Geniş akıllı tahtalarda sık kullanılan araçları 5 kolona yay */
+@media (min-width: 1280px) {
+  html.board-mode .teacher-frequent-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.875rem;
+  }
+}
+
+/* ==========================================================================
    Apple Keynote & Gamma Düzeyinde Sinematik Sunum Sahnesi & Tipografi
    ========================================================================== */
 

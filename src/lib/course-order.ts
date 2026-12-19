@@ -6,11 +6,12 @@ export function normalizeTurkishCourseText(value: string = ''): string {
 }
 
 /**
- * Ders sıralama önceliği:
+ * Ders sıralama önceliği (her zaman sabit):
  * 0: Din Kültürü ve Ahlak Bilgisi (DKAB)
  * 1: Siyer / Peygamberimizin Hayatı
- * 2: Kur'an-ı Kerim
- * 3: Diğer dersler (Temel Dini Bilgiler vb.)
+ * 2: Temel Dini Bilgiler
+ * 3: Kur'an-ı Kerim (Kuran)
+ * 4: Diğer dersler
  */
 export function getCourseSortPriority(title: string = ''): number {
   const norm = normalizeTurkishCourseText(title);
@@ -28,10 +29,13 @@ export function getCourseSortPriority(title: string = ''): number {
   ) {
     return 1;
   }
-  if (norm.includes('kuran')) {
+  if (norm.includes('temel dini')) {
     return 2;
   }
-  return 3;
+  if (norm.includes('kuran')) {
+    return 3;
+  }
+  return 4;
 }
 
 export function getCourseDisplayInfo(name: string = ''): { full: string; short: string } {
@@ -44,7 +48,7 @@ export function getCourseDisplayInfo(name: string = ''): { full: string; short: 
   if (priority === 1) {
     return { full: 'Peygamberimizin Hayatı', short: 'Siyer' };
   }
-  if (priority === 2) {
+  if (priority === 3) {
     return { full: "Kur'an-ı Kerim", short: "Kur'an-ı Kerim" };
   }
   return { full: name, short: name };

@@ -39,6 +39,32 @@ const TEMPLATE_META: Record<string, { label: string; icon: any; color: string; b
     'Unjumble': { label: 'Cümle Oluştur', icon: Shuffle, color: 'bg-emerald-500 hover:bg-emerald-600 border-emerald-300 text-white', badge: 'SIRALA' },
 };
 
+// Wordwall dizini: hangi konuların kendi etkinlik dosyası olduğunu tek istekle öğrenir.
+// Böylece konu dosyası olmayan konular için boşuna 404 isteği atılmaz.
+type WordwallIndex = Set<string>;
+
+let wordwallIndexPromise: Promise<WordwallIndex | null> | null = null;
+
+function loadWordwallIndex(): Promise<WordwallIndex | null> {
+    if (!wordwallIndexPromise) {
+        wordwallIndexPromise = fetch('/curriculum/wordwall/index.json')
+            .then(res => (res.ok ? res.json() : null))
+            .then((data): WordwallIndex | null => {
+                const ids: unknown = Array.isArray(data)
+                    ? data
+                    : (data && typeof data === 'object' ? (data as { topics?: unknown }).topics : null);
+                if (!Array.isArray(ids)) return null;
+                return new Set(ids.map(String));
+            })
+            .catch(() => {
+                // Index okunamazsa eski davranışa (doğrudan konu dosyasını denemeye) düş
+                wordwallIndexPromise = null;
+                return null;
+            });
+    }
+    return wordwallIndexPromise;
+}
+
 export function WordwallTab({
     topicId,
     topicName,
@@ -101,19 +127,23 @@ export function WordwallTab({
             let list: WordwallActivityItem[] = [];
             let resolvedLevel: 'topic' | 'class' | 'sukas' = 'topic';
 
-            // 1. ADIM: Konuya özel JSON dosyasını dene
+            // 1. ADIM: Konuya özel JSON dosyasını dene (dizinde varsa)
             if (topicId && topicId !== 'all') {
-                try {
-                    const res = await fetch(`/curriculum/wordwall/${topicId}.json?v=${Date.now()}`);
-                    if (res.ok) {
-                        const data = await res.json();
-                        if (Array.isArray(data) && data.length > 0) {
-                            list = data;
-                            resolvedLevel = 'topic';
+                const availableTopics = await loadWordwallIndex();
+                const hasTopicFile = availableTopics ? availableTopics.has(topicId) : true;
+                if (hasTopicFile) {
+                    try {
+                        const res = await fetch(`/curriculum/wordwall/${topicId}.json?v=${Date.now()}`);
+                        if (res.ok) {
+                            const data = await res.json();
+                            if (Array.isArray(data) && data.length > 0) {
+                                list = data;
+                                resolvedLevel = 'topic';
+                            }
                         }
+                    } catch (e) {
+                        // Konu bulunamazsa fallback'e geç
                     }
-                } catch (e) {
-                    // Konu bulunamazsa fallback'e geç
                 }
             }
 

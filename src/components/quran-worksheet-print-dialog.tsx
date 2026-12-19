@@ -162,6 +162,39 @@ export function QuranWorksheetPrintDialog({
         [singleStudent, progressMap]
     );
 
+    const singleStudentActiveStage = useMemo(
+        () => ALL_ELIFBA_STAGES.find(s => s.id === singleStudentActiveStageId) || null,
+        [singleStudentActiveStageId]
+    );
+
+    const isOnSingleStudentActiveStep = singleStepId === singleStudentActiveStageId;
+
+    const applyStudentActiveStep = useCallback(
+        (uid: string) => {
+            const activeStageId = getStudentActiveStageId(progressMap[uid]);
+            setMode('single');
+            setSingleStepId(activeStageId);
+            setPreviewPageIndex(0);
+        },
+        [progressMap]
+    );
+
+    const handleStudentSelect = useCallback(
+        (uid: string) => {
+            setSelectedStudentUid(uid);
+            applyStudentActiveStep(uid);
+        },
+        [applyStudentActiveStep]
+    );
+
+    // Diyalog her açıldığında tek öğrenci modundaysa öğrencinin kaldığı adımı tazele
+    useEffect(() => {
+        if (!isOpen || scope !== 'single_student') return;
+        const uid = selectedStudentUid || students[0]?.uid;
+        if (uid) applyStudentActiveStep(uid);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [isOpen]);
+
     const singleStudentStageStats = useMemo(() => {
         if (!singleStudent) return null;
         const stageRec = progressMap[singleStudent.uid]?.stages?.[singleStepId];
@@ -443,6 +476,13 @@ export function QuranWorksheetPrintDialog({
                                             onClick={() => {
                                                 setScope(opt.id);
                                                 setPreviewPageIndex(0);
+                                                if (opt.id === 'single_student') {
+                                                    const uid = selectedStudentUid || students[0]?.uid || '';
+                                                    if (uid) {
+                                                        if (uid !== selectedStudentUid) setSelectedStudentUid(uid);
+                                                        applyStudentActiveStep(uid);
+                                                    }
+                                                }
                                             }}
                                             className={cn(
                                                 'p-2 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-0.5 disabled:opacity-40 disabled:cursor-not-allowed',
@@ -469,7 +509,7 @@ export function QuranWorksheetPrintDialog({
                             {scope === 'single_student' && students.length > 0 && (
                                 <div className="space-y-2 pt-1.5 border-t border-slate-200 dark:border-white/10">
                                     <div className="flex items-center gap-1.5">
-                                        <Select value={selectedStudentUid} onValueChange={setSelectedStudentUid}>
+                                        <Select value={selectedStudentUid} onValueChange={handleStudentSelect}>
                                             <SelectTrigger
                                                 className={cn(
                                                     'flex-1 text-xs font-bold h-9 rounded-xl',
@@ -498,7 +538,7 @@ export function QuranWorksheetPrintDialog({
                                             variant="outline"
                                             onClick={() => {
                                                 setMode('single');
-                                                setSingleStepId(singleStudentActiveStageId);
+                                                if (singleStudent) applyStudentActiveStep(singleStudent.uid);
                                             }}
                                             className={cn(
                                                 'h-9 px-2.5 rounded-xl text-[11px] font-black shrink-0 cursor-pointer',
@@ -509,9 +549,34 @@ export function QuranWorksheetPrintDialog({
                                             title="Bu öğrencinin kaldığı adımı otomatik seç"
                                         >
                                             <Target className="w-3.5 h-3.5 mr-1" />
-                                            Kaldığı Adım
+                                            {isOnSingleStudentActiveStep ? 'Kaldığı Adım' : 'Kaldığı Adıma Dön'}
                                         </Button>
                                     </div>
+
+                                    {singleStudent && (
+                                        <div
+                                            className={cn(
+                                                'flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-xl border text-[11px] font-bold',
+                                                isOnSingleStudentActiveStep
+                                                    ? isLight
+                                                        ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
+                                                        : 'bg-emerald-500/10 border-emerald-500/30 text-emerald-300'
+                                                    : isLight
+                                                      ? 'bg-amber-50 border-amber-200 text-amber-800'
+                                                      : 'bg-amber-500/10 border-amber-500/30 text-amber-300'
+                                            )}
+                                        >
+                                            <span className="flex items-center gap-1.5 min-w-0">
+                                                <Target className="w-3.5 h-3.5 shrink-0" />
+                                                <span className="truncate">
+                                                    Kaldığı Adım: {singleStudentActiveStage?.title || singleStudentActiveStageId}
+                                                </span>
+                                            </span>
+                                            <span className="text-[10px] font-black shrink-0">
+                                                {isOnSingleStudentActiveStep ? '✓ Otomatik Seçildi' : 'Farklı adım seçili'}
+                                            </span>
+                                        </div>
+                                    )}
 
                                     {singleStudentStageStats && (
                                         <div
@@ -1037,8 +1102,8 @@ export function QuranWorksheetPrintDialog({
 
                                 <div className="flex items-center justify-between gap-2">
                                     <div>
-                                        <Label className={titleTextClass}>Okunuş İpuçları (Türkçe Adı)</Label>
-                                        <p className={descTextClass}>Harf/kelime isimlerini kutunun altında göster</p>
+                                        <Label className={titleTextClass}>Okunuş İpuçları (Türkçe Okunuş)</Label>
+                                        <p className={descTextClass}>Kelime ve duaların Türkçe okunuşlarını kutunun altında göster</p>
                                     </div>
                                     <Switch
                                         checked={preset === 'quiz' ? false : showPronunciationHints}
@@ -1436,7 +1501,7 @@ export function QuranWorksheetPrintDialog({
                                                         ) : previewHints ? (
                                                             <div className="w-full border-t border-slate-200 pt-0.5 text-center">
                                                                 <span className="text-[7.5px] font-black text-slate-800 truncate block">
-                                                                    {item.name}
+                                                                    {item.reading || item.name}
                                                                 </span>
                                                             </div>
                                                         ) : preset === 'quiz' ? (

@@ -41,7 +41,7 @@ export function SmartboardStudentBar({
     return (
         <div
             className={cn(
-                'px-3 sm:px-5 py-1.5 border-b flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 transition-colors',
+                'px-3 sm:px-5 py-[5px] border-b flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 transition-colors',
                 isLight
                     ? 'bg-gradient-to-r from-indigo-50/90 via-white to-emerald-50/90 border-slate-200'
                     : 'bg-white/[0.05] border-white/10'
@@ -54,10 +54,10 @@ export function SmartboardStudentBar({
                 disabled={!prevStudent}
                 title={prevStudent ? `Önceki: ${prevStudent.displayName} [Alt + ←]` : 'İlk Öğrenci'}
                 className={cn(
-                    'order-2 sm:order-1 flex items-center justify-center gap-1 h-9 sm:h-10 px-2.5 sm:px-3.5 rounded-xl border-2 transition-all shrink-0 cursor-pointer active:scale-95 disabled:opacity-30 disabled:cursor-not-allowed',
+                    'order-2 sm:order-1 flex h-[44px] touch-manipulation items-center justify-center gap-1.5 px-3 sm:px-4 rounded-2xl border-2 border-b-[3px] transition-all shrink-0 cursor-pointer active:translate-y-[1px] active:scale-95 disabled:opacity-30 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
                     isLight
-                        ? 'bg-white border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/70 text-slate-800 shadow-xs'
-                        : 'bg-white/8 border-white/15 hover:border-indigo-400/50 hover:bg-white/15 text-white'
+                        ? 'bg-white border-slate-200 border-b-slate-300 hover:border-indigo-400 hover:bg-indigo-50/70 text-slate-800 shadow-sm'
+                        : 'bg-white/8 border-white/15 border-b-white/5 hover:border-indigo-400/50 hover:bg-white/15 text-white'
                 )}
             >
                 <ChevronLeft className="w-5 h-5 shrink-0 text-indigo-500" />
@@ -82,14 +82,14 @@ export function SmartboardStudentBar({
                 onClick={onOpenPicker}
                 title="Sınıf listesinden öğrenci seç"
                 className={cn(
-                    'order-1 sm:order-2 w-full sm:w-auto sm:flex-1 min-w-0 min-h-[42px] sm:min-h-[46px] px-3 sm:px-4 py-1 rounded-xl border-2 flex items-center justify-between gap-2 transition-all cursor-pointer group active:scale-[0.99]',
+                    'order-1 sm:order-2 w-full sm:w-auto sm:flex-1 min-w-0 min-h-[48px] px-3 sm:px-4 py-[4px] rounded-2xl border-2 border-b-[3px] flex items-center justify-between gap-2 transition-all cursor-pointer group touch-manipulation active:translate-y-[1px] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
                     isLight
-                        ? 'bg-white border-indigo-200/90 hover:border-indigo-500 hover:shadow-md text-slate-900 shadow-xs'
-                        : 'bg-white/10 border-white/20 hover:border-cyan-400/60 hover:bg-white/15 text-white'
+                        ? 'bg-white border-indigo-200/90 border-b-indigo-300 hover:border-indigo-500 hover:shadow-md text-slate-900 shadow-sm'
+                        : 'bg-white/10 border-white/20 border-b-white/5 hover:border-cyan-400/60 hover:bg-white/15 text-white'
                 )}
             >
-                <div className="flex items-center gap-2.5 min-w-0 flex-1">
-                    <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-br from-violet-600 via-indigo-600 to-cyan-500 text-white flex items-center justify-center text-sm sm:text-base font-black shadow-sm shrink-0 border border-white/30">
+                <div className="flex items-center gap-3 min-w-0 flex-1">
+                    <div className="w-[32px] h-[32px] sm:w-[36px] sm:h-[36px] rounded-xl bg-gradient-to-br from-violet-600 via-indigo-600 to-cyan-500 text-white flex items-center justify-center text-sm sm:text-base font-black shadow-md shrink-0 border border-white/30 ring-1 ring-white/20">
                         {student.displayName?.charAt(0)?.toLocaleUpperCase('tr') || 'Ö'}
                     </div>
                     <div className="flex flex-col items-start text-left min-w-0 flex-1">
@@ -135,7 +135,7 @@ export function SmartboardStudentBar({
                     </Badge>
                     <span
                         className={cn(
-                            'inline-flex items-center gap-1 text-xs font-extrabold px-2 py-1 rounded-lg border transition-colors',
+                            'inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold px-2.5 py-1.5 rounded-xl border transition-colors',
                             isLight
                                 ? 'bg-slate-100 border-slate-200 text-slate-700 group-hover:bg-indigo-600 group-hover:text-white group-hover:border-indigo-600'
                                 : 'bg-white/10 border-white/15 text-slate-200 group-hover:bg-indigo-500 group-hover:text-white'
@@ -156,10 +156,10 @@ export function SmartboardStudentBar({
                         onClick={onPickRandom}
                         title="Sınıftan rastgele öğrenci seç"
                         className={cn(
-                            'h-9 sm:h-10 px-2.5 sm:px-3 rounded-xl border-2 flex items-center justify-center gap-1.5 font-black text-xs sm:text-sm transition-all cursor-pointer active:scale-95',
+                            'h-[44px] px-3 sm:px-3.5 rounded-2xl border-2 border-b-[3px] flex items-center justify-center gap-1.5 font-black text-xs sm:text-sm transition-all cursor-pointer touch-manipulation active:translate-y-[1px] active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
                             isLight
-                                ? 'bg-amber-50 border-amber-300 hover:bg-amber-100 text-amber-900 shadow-xs'
-                                : 'bg-amber-500/15 border-amber-400/35 hover:bg-amber-500/25 text-amber-200'
+                                ? 'bg-amber-50 border-amber-300 border-b-amber-400 hover:bg-amber-100 text-amber-900 shadow-sm'
+                                : 'bg-amber-500/15 border-amber-400/35 border-b-amber-500/40 hover:bg-amber-500/25 text-amber-200'
                         )}
                     >
                         <Dices className="w-4 h-4 sm:w-5 sm:h-5 text-amber-500 shrink-0" />
@@ -173,10 +173,10 @@ export function SmartboardStudentBar({
                     disabled={!nextStudent}
                     title={nextStudent ? `Sonraki: ${nextStudent.displayName} [Alt + →]` : 'Son Öğrenci'}
                     className={cn(
-                        'flex items-center justify-center gap-1 h-9 sm:h-10 px-2.5 sm:px-3.5 rounded-xl border-2 transition-all cursor-pointer active:scale-95 disabled:opacity-30 disabled:cursor-not-allowed',
+                        'flex items-center justify-center gap-1.5 h-[44px] px-3 sm:px-4 rounded-2xl border-2 border-b-[3px] transition-all cursor-pointer touch-manipulation active:translate-y-[1px] active:scale-95 disabled:opacity-30 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
                         isLight
-                            ? 'bg-emerald-50/80 border-emerald-300 hover:border-emerald-500 hover:bg-emerald-100/80 text-emerald-950 shadow-xs'
-                            : 'bg-emerald-500/15 border-emerald-400/35 hover:border-emerald-400 hover:bg-emerald-500/25 text-white'
+                            ? 'bg-emerald-50/80 border-emerald-300 border-b-emerald-400 hover:border-emerald-500 hover:bg-emerald-100/80 text-emerald-950 shadow-sm'
+                            : 'bg-emerald-500/15 border-emerald-400/35 border-b-emerald-500/40 hover:border-emerald-400 hover:bg-emerald-500/25 text-white'
                     )}
                 >
                     <div className="flex flex-col items-end text-right">
@@ -280,7 +280,7 @@ export function SmartboardStudentRosterOverlay({
                                         onPickRandom();
                                         onClose();
                                     }}
-                                    className="h-10 px-4 rounded-2xl font-black text-xs sm:text-sm bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-white cursor-pointer"
+                                    className="h-11 px-4 rounded-2xl font-black text-xs sm:text-sm bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-white cursor-pointer touch-manipulation active:scale-95"
                                 >
                                     <Dices className="w-4 h-4 mr-1.5" /> Rastgele Seç
                                 </Button>
@@ -290,7 +290,7 @@ export function SmartboardStudentRosterOverlay({
                                 variant="ghost"
                                 onClick={onClose}
                                 className={cn(
-                                    'h-10 w-10 rounded-2xl p-0 cursor-pointer',
+                                    'h-11 w-11 rounded-2xl p-0 cursor-pointer touch-manipulation active:scale-95',
                                     isLight ? 'hover:bg-slate-200 text-slate-600' : 'hover:bg-white/10 text-slate-300'
                                 )}
                                 title="Kapat"

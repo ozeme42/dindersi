@@ -61,6 +61,7 @@ export interface RenderedWorksheetItem {
     img: string;
     arabic: string;
     name: string;
+    reading?: string;
     status?: '+' | 'o' | '-';
 }
 
@@ -242,6 +243,7 @@ export function buildWorksheetPages(
                     img: item.img || '',
                     arabic: meta?.arabic || '',
                     name: meta?.name || item.alt || `Öğe #${item.index}`,
+                    reading: meta?.reading || undefined,
                     status: statusVal === '+' || statusVal === 'o' || statusVal === '-' ? statusVal : undefined
                 };
             });
@@ -435,7 +437,7 @@ export function renderWorksheetPrintHtml(
                         const bottomLine = config.showPracticeLines
                             ? `<div class="practice-line"></div>`
                             : showHints
-                              ? `<div class="card-bottom"><span class="card-name">${escapeHtml(item.name)}</span></div>`
+                              ? `<div class="card-bottom"><span class="card-name">${escapeHtml(item.reading || item.name)}</span></div>`
                               : config.preset === 'quiz'
                                 ? `<div class="card-bottom quiz-blank"><span class="quiz-prompt">Okunuşu: ................</span></div>`
                                 : '';

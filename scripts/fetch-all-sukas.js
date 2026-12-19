@@ -25,6 +25,17 @@ function cleanTitle(s) {
     .trim();
 }
 
+function writeWordwallIndex(outDir) {
+  const files = fs.readdirSync(outDir)
+    .filter(f => f.endsWith('.json'))
+    .map(f => f.slice(0, -5))
+    .filter(name => name !== 'index' && name !== 'sukas-default' && !/^(class|grade)-\d+$/.test(name))
+    .sort();
+  fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify(files, null, 2), 'utf8');
+  console.log(`Saved index.json with ${files.length} topic wordwall files.`);
+  return files;
+}
+
 async function loadFolder(folderId) {
   const url = `https://wordwall.net/myactivitiesajax/loadfolder?folderId=${folderId}&authorUserId=518166&myActivitiesVariation=1&firstLoad=true`;
   return await fetchUrl(url);
@@ -186,6 +197,8 @@ async function run() {
 
   fs.writeFileSync(path.join(outDir, 'sukas-default.json'), JSON.stringify(masterList, null, 2), 'utf8');
   console.log(`Saved sukas-default.json with ${masterList.length} total activities!`);
+
+  writeWordwallIndex(outDir);
 }
 
 run().catch(console.error);

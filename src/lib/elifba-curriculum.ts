@@ -890,8 +890,11 @@ export const STAGE_ITEM_META_REGISTRY: Record<string, Record<number, { name: str
  * (Arapça karakter, ad, mahreç açıklaması, resim ve ses bağlantıları)
  * ASLA geçersiz "Elif" kalıntısı döndürmez!
  */
+import { getStageItemReading } from './elifba-stage-readings';
+
 export function getStageItemMeta(stageId: string, itemIndex: number): {
     name: string;
+    reading?: string;
     arabic?: string;
     desc?: string;
     img?: string;
@@ -899,6 +902,7 @@ export function getStageItemMeta(stageId: string, itemIndex: number): {
 } {
     const resolvedId = mapLegacyStageIdToDiyanet(stageId);
     const asset = getStageItemAssetUrls(resolvedId, itemIndex);
+    const reading = getStageItemReading(resolvedId, itemIndex) ?? getStageItemReading(stageId, itemIndex);
 
     // 1. Aşama özel kayıt tablosundan zengin meta kontrolü
     const stageMetaTable = STAGE_ITEM_META_REGISTRY[resolvedId] || STAGE_ITEM_META_REGISTRY[stageId];
@@ -927,7 +931,7 @@ export function getStageItemMeta(stageId: string, itemIndex: number): {
 
     // 3. Genel aşamalar için güvenli başlık ve temiz fallback
     const stageObj = DIYANET_ELIFBA_STAGES.find(s => s.id === resolvedId || s.id === stageId);
-    let resolvedName = asset?.name;
+    let resolvedName = reading || asset?.name;
     // Eğer asset.name 'Elif' ise ve aşama cuz1'in ilk harfi değilse, kesinlikle hatalı kalıntı veridir!
     if (!resolvedName || (resolvedName === 'Elif' && (resolvedId !== 'cuz1' || itemIndex > 1))) {
         resolvedName = stageObj ? `${stageObj.shortTitle} • #${itemIndex}` : `Örnek #${itemIndex}`;
@@ -935,6 +939,7 @@ export function getStageItemMeta(stageId: string, itemIndex: number): {
 
     return {
         name: resolvedName,
+        reading,
         img: asset?.img,
         audio: asset?.audio
     };

@@ -5,6 +5,7 @@ import { db } from "@/lib/firebase";
 import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import type { SchoolClass, Course, Unit, Topic } from "@/lib/types";
 import { ensureContainerCurriculumFresh } from "@/lib/live-curriculum-sync";
+import { sortCoursesByPriority } from "@/lib/course-order";
 import fs from 'fs/promises';
 import path from 'path';
 
@@ -64,7 +65,7 @@ export async function getActivitiesPageData(): Promise<EnrichedClass[]> {
                     name: `${cg.name}. Sınıf`
                 };
 
-                const courses: EnrichedCourse[] = (cg.courses || []).map((c: any) => ({
+                const courses: EnrichedCourse[] = sortCoursesByPriority((cg.courses || []).map((c: any) => ({
                     id: c.id,
                     title: c.title,
                     classId: mappedClass.id,
@@ -80,7 +81,7 @@ export async function getActivitiesPageData(): Promise<EnrichedClass[]> {
                             unitId: u.id,
                         }))
                     }))
-                }));
+                })));
 
                 return {
                     id: mappedClass.id,
@@ -109,7 +110,9 @@ export async function getActivitiesPageData(): Promise<EnrichedClass[]> {
             const classData = { id: classDoc.id, ...classDoc.data() } as SchoolClass;
             const enrichedClass: EnrichedClass = { ...classData, courses: [] };
 
-            const coursesForThisClass = allCourses.filter(course => course.classId === classData.id || !course.classId);
+            const coursesForThisClass = sortCoursesByPriority(
+                allCourses.filter(course => course.classId === classData.id || !course.classId)
+            );
 
             for (const courseData of coursesForThisClass) {
                 const enrichedCourse: EnrichedCourse = { ...courseData, units: [] };

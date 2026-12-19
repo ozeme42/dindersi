@@ -49,7 +49,10 @@ import {
     UploadCloud,
     Image as ImageIcon,
     ArrowUpDown,
-    Smartphone
+    Smartphone,
+    Monitor,
+    Maximize2,
+    Minimize2
 } from 'lucide-react';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -58,6 +61,7 @@ import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { cn } from '@/lib/utils';
+import { isBoardModeEnabled, setBoardMode } from '@/lib/board-mode';
 import { 
     ELIFBA_STAGES, 
     DIYANET_ELIFBA_STAGES, 
@@ -148,10 +152,74 @@ export default function QuranTrackerPage() {
         });
     }, []);
 
+    // Akıllı Tahta Modu + Tam Ekran + "/" arama kısayolu
+    const [boardMode, setBoardModeState] = useState<boolean>(false);
+    const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+    const studentSearchRef = React.useRef<HTMLInputElement | null>(null);
+
+    useEffect(() => {
+        setBoardModeState(isBoardModeEnabled());
+
+        const syncFullscreen = () => setIsFullscreen(!!document.fullscreenElement);
+        syncFullscreen();
+        document.addEventListener('fullscreenchange', syncFullscreen);
+
+        const onKey = (e: KeyboardEvent) => {
+            const target = e.target as HTMLElement | null;
+            const typing = !!target && (
+                target.tagName === 'INPUT' ||
+                target.tagName === 'TEXTAREA' ||
+                target.tagName === 'SELECT' ||
+                target.isContentEditable
+            );
+            if (e.key === '/' && !typing) {
+                e.preventDefault();
+                studentSearchRef.current?.focus();
+            }
+            if (e.key === 'Escape' && document.activeElement === studentSearchRef.current) {
+                studentSearchRef.current?.blur();
+            }
+        };
+        window.addEventListener('keydown', onKey);
+
+        return () => {
+            document.removeEventListener('fullscreenchange', syncFullscreen);
+            window.removeEventListener('keydown', onKey);
+        };
+    }, []);
+
+    const toggleBoardMode = () => {
+        const next = !boardMode;
+        setBoardModeState(next);
+        setBoardMode(next);
+    };
+
+    const toggleFullscreen = async () => {
+        try {
+            if (document.fullscreenElement) await document.exitFullscreen();
+            else await document.documentElement.requestFullscreen();
+        } catch {}
+    };
+
+    // Akıllı tahta için hızlı sınıf seçimi: şube tek ise otomatik seçilir.
+    const selectClass = (classId: string) => {
+        setSelectedClassId(classId);
+        const cls = allClasses.find(c => c.id === classId);
+        const branches = cls?.branches || [];
+        if (branches.length === 1) {
+            setSelectedBranch(branches[0]);
+        } else if (branches.length > 1) {
+            setSelectedBranch('');
+        } else {
+            setSelectedBranch('all');
+        }
+    };
+
     // Filtre & Arama
     const [searchTerm, setSearchTerm] = useState<string>('');
     const [statusFilter, setStatusFilter] = useState<'all' | 'quran' | 'advanced' | 'cezm_med' | 'letters'>('all');
     const [matrixSection, setMatrixSection] = useState<'all' | 'section1' | 'section2' | 'section3' | 'section4'>('all');
+    const [stepFilter, setStepFilter] = useState<'all' | number>('all');
 
     // Canlı Test Modalı State
     const [isLiveTestOpen, setIsLiveTestOpen] = useState<boolean>(false);
@@ -1075,6 +1143,36 @@ export default function QuranTrackerPage() {
         return groups;
     }, [filteredStudents, getStudentStageInfo, getLastAssessedInfo, progressMap, sortBy]);
 
+    // 30 Adımlı Yol Haritası: her adımda kaç öğrenci var?
+    const stepBuckets = useMemo(() => {
+        const occupied = new Map(stepGroups.map(g => [g.stepNumber, g]));
+        return [...DIYANET_ELIFBA_STAGES]
+            .sort((a, b) => a.stepNumber - b.stepNumber)
+            .map(stage => {
+                const group = occupied.get(stage.stepNumber);
+                const level: 'letters' | 'cezm_med' | 'advanced' | 'dualar' | 'quran' = group?.level || (
+                    stage.category === 'quran' ? 'quran'
+                        : stage.category === 'tanwin' || stage.category === 'advanced' || stage.category === 'dualar' ? 'advanced'
+                            : stage.category === 'med' || stage.category === 'rules' ? 'cezm_med'
+                                : 'letters'
+                );
+                return {
+                    stepNumber: stage.stepNumber,
+                    stageId: stage.id,
+                    shortTitle: (stage.shortTitle || stage.title || '').replace(/^Adım\s+\d+:\s*/i, ''),
+                    title: group?.title || stage.title,
+                    sectionTitle: stage.sectionTitle,
+                    level,
+                    count: group?.items.length || 0,
+                };
+            });
+    }, [stepGroups]);
+
+    const visibleStepGroups = useMemo(
+        () => (stepFilter === 'all' ? stepGroups : stepGroups.filter(g => g.stepNumber === stepFilter)),
+        [stepGroups, stepFilter]
+    );
+
     // Matris için filtrelenmiş aşama sütunları
     const matrixStages = useMemo(() => {
         if (matrixSection === 'all') {
@@ -1083,12 +1181,44 @@ export default function QuranTrackerPage() {
         return DIYANET_ELIFBA_STAGES.filter(s => s.section === matrixSection && s.category !== 'quran');
     }, [matrixSection]);
 
+    const hasBranches = !!(currentClass && currentClass.branches && currentClass.branches.length > 0);
+    const selectionReady = !!selectedClassId && !!selectedBranch;
+    const selectionLabel = !selectedClassId
+        ? 'Sınıf bekleniyor'
+        : hasBranches && !selectedBranch
+            ? 'Şube bekleniyor'
+            : `${currentClass?.name || 'Sınıf'}${selectedBranch === 'all' ? ' • Tüm Şubeler' : selectedBranch ? ` • ${selectedBranch} Şubesi` : ''}`;
+
+    const stepLevelGradient = (level: string) =>
+        level === 'quran' ? 'from-emerald-500 via-teal-500 to-cyan-600'
+            : level === 'advanced' || level === 'dualar' ? 'from-amber-500 via-orange-500 to-rose-500'
+                : level === 'cezm_med' ? 'from-sky-500 via-blue-500 to-indigo-600'
+                    : 'from-violet-500 via-purple-500 to-fuchsia-600';
+
+    // Yol haritasından adım seç: o adımdaki öğrencilere odaklan
+    const handleSelectStepFilter = (stepNumber: number) => {
+        const next = stepFilter === stepNumber ? 'all' : stepNumber;
+        setStepFilter(next);
+        if (next !== 'all') {
+            requestAnimationFrame(() => {
+                document.getElementById('step-groups-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        }
+    };
+
+    const handleBackToRoadmap = () => {
+        setStepFilter('all');
+        requestAnimationFrame(() => {
+            document.getElementById('step-roadmap')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    };
+
     return (
         <div className={cn(
             "min-h-screen font-sans transition-colors duration-300 relative overflow-hidden",
             ambianceTheme === 'dark'
-                ? "bg-gradient-to-br from-violet-950 via-indigo-950 to-slate-950 text-slate-100"
-                : "bg-[#f8fafc] text-slate-900"
+                ? "bg-gradient-to-br from-indigo-950 via-[#150a30] to-fuchsia-950/90 text-slate-100"
+                : "bg-[#F3F4FB] text-slate-900"
         )}>
             
             {/* SAF TABLO YAZDIRMA CSS */}
@@ -1102,339 +1232,490 @@ export default function QuranTrackerPage() {
                 th:first-child, td:first-child { text-align: left !important; }
             `}</style>
 
-            {/* Sadece Karanlık Modda Canlı Glow Efektleri */}
-            {ambianceTheme === 'dark' && (
-                <div className="fixed inset-0 pointer-events-none z-0 print-hide overflow-hidden">
-                    <div className="absolute top-[-20%] left-[-10%] w-[800px] h-[800px] rounded-full blur-[160px] bg-violet-600/20" />
-                    <div className="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] rounded-full blur-[140px] bg-pink-600/15" />
-                    <div className="absolute bottom-[-15%] right-[-10%] w-[700px] h-[700px] rounded-full blur-[150px] bg-cyan-600/15" />
-                    <div className="absolute bottom-[0%] left-[-5%] w-[600px] h-[600px] rounded-full blur-[140px] bg-emerald-600/10" />
-                    <div className="absolute top-[40%] left-[35%] w-[500px] h-[500px] rounded-full blur-[130px] bg-indigo-500/10" />
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.06)_1px,transparent_0)] bg-[size:28px_28px] opacity-30 pointer-events-none" />
-                </div>
-            )}
+            {/* Premium renkli zemin ışıkları */}
+            <div aria-hidden className="fixed inset-0 z-0 print-hide overflow-hidden pointer-events-none">
+                {ambianceTheme === 'dark' ? (
+                    <>
+                        <div className="absolute top-[-20%] left-[-10%] w-[800px] h-[800px] rounded-full blur-[160px] bg-violet-600/25" />
+                        <div className="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] rounded-full blur-[140px] bg-fuchsia-600/20" />
+                        <div className="absolute bottom-[-15%] right-[-10%] w-[700px] h-[700px] rounded-full blur-[150px] bg-cyan-600/15" />
+                        <div className="absolute bottom-[0%] left-[-5%] w-[600px] h-[600px] rounded-full blur-[140px] bg-emerald-600/10" />
+                        <div className="absolute top-[40%] left-[35%] w-[500px] h-[500px] rounded-full blur-[130px] bg-indigo-500/10" />
+                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.06)_1px,transparent_0)] bg-[size:28px_28px] opacity-30" />
+                    </>
+                ) : (
+                    <>
+                        <div className="absolute -top-40 right-[-8rem] h-[560px] w-[560px] rounded-full bg-fuchsia-300/30 blur-3xl" />
+                        <div className="absolute top-1/4 left-[-10rem] h-[520px] w-[520px] rounded-full bg-indigo-300/30 blur-3xl" />
+                        <div className="absolute bottom-[-12rem] left-1/3 h-[520px] w-[520px] rounded-full bg-amber-200/35 blur-3xl" />
+                        <div className="absolute top-[45%] right-1/4 h-[420px] w-[420px] rounded-full bg-cyan-200/25 blur-3xl" />
+                    </>
+                )}
+            </div>
 
             <div className="max-w-[1750px] mx-auto p-3 sm:p-6 md:p-8 relative z-10 space-y-6">
 
                 {/* ──────────────────────────────────────────────────────────── */}
                 {/* 1. ÜST GEZİNME, BAŞLIK VE KONTROLLER */}
                 {/* ──────────────────────────────────────────────────────────── */}
-                <div className={cn(
-                    "p-4 sm:p-5 rounded-3xl border transition-all shadow-xl flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b-4 print-hide",
-                    ambianceTheme === 'dark'
-                        ? "bg-white/6 border-white/12 border-b-violet-700/40 shadow-black/50 ring-1 ring-white/5 backdrop-blur-2xl"
-                        : "bg-white border-slate-200 border-b-violet-500 shadow-sm"
-                )}>
-                    {/* Sol: Geri Butonu + Logo + Başlık */}
-                    <div className="flex items-center gap-3.5">
-                        <Button
-                            asChild
-                            variant="ghost"
-                            size="icon"
-                            className={cn(
-                                "rounded-2xl h-11 w-11 border transition-all hover:scale-105 shrink-0",
-                                ambianceTheme === 'dark'
-                                    ? "text-slate-400 hover:text-white bg-white/5 border-white/10"
-                                    : "text-slate-600 hover:text-slate-900 bg-slate-100 border-slate-300"
-                            )}
-                        >
-                            <Link href="/teacher/scales" title="Ölçekler Paneline Dön">
-                                <ArrowLeft className="h-5 w-5" />
-                            </Link>
-                        </Button>
+                <header className="relative overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-indigo-950 via-indigo-800 to-fuchsia-900 text-white shadow-[0_22px_50px_-24px_rgba(49,46,129,0.75)] ring-1 ring-white/10 print-hide">
+                    <div aria-hidden className="pointer-events-none absolute -top-24 right-10 h-64 w-64 rounded-full bg-fuchsia-500/35 blur-3xl" />
+                    <div aria-hidden className="pointer-events-none absolute -bottom-28 left-1/4 h-64 w-64 rounded-full bg-cyan-400/25 blur-3xl" />
+                    <div aria-hidden className="pointer-events-none absolute top-0 left-1/3 h-40 w-40 rounded-full bg-amber-300/20 blur-3xl" />
+                    <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-200/70 to-transparent" />
 
-                        <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-violet-500 via-purple-500 to-pink-500 text-white flex items-center justify-center shadow-lg shadow-violet-500/40 shrink-0 border border-white/30">
-                            <BookOpen className="h-6 w-6" />
+                    <div className="relative z-10 flex flex-col gap-4 p-4 sm:p-5">
+                        <div className="flex flex-wrap items-start justify-between gap-4">
+                            {/* Sol: Geri Butonu + Logo + Başlık */}
+                            <div className="flex min-w-0 items-center gap-3.5">
+                                <Link
+                                    href="/teacher/scales"
+                                    title="Ölçekler Paneline Dön"
+                                    aria-label="Ölçekler Paneline Dön"
+                                    className="flex h-12 w-12 shrink-0 touch-manipulation items-center justify-center rounded-2xl border border-white/15 bg-white/10 text-white transition-all hover:bg-white/20 active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                >
+                                    <ArrowLeft className="h-6 w-6" />
+                                </Link>
+
+                                <div className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-400 via-teal-500 to-indigo-500 text-white shadow-lg shadow-teal-500/30 ring-1 ring-white/30 sm:flex">
+                                    <BookOpen className="h-6 w-6" />
+                                </div>
+
+                                <div className="min-w-0">
+                                    <div className="flex flex-wrap items-center gap-2">
+                                        <h1 className="font-headline text-xl font-black leading-tight tracking-tight text-white sm:text-2xl md:text-3xl">
+                                            Kur&apos;an-ı Kerim &amp; Elifba Takip Merkezi
+                                        </h1>
+                                        <Badge className="border-0 bg-gradient-to-r from-emerald-400 to-teal-500 px-2.5 py-0.5 text-[11px] font-black text-emerald-950 shadow-sm">
+                                            Diyanet 30 Adım Müfredatı
+                                        </Badge>
+                                        <Badge className={cn(
+                                            "border-0 px-2.5 py-0.5 text-[11px] font-black text-white shadow-sm",
+                                            activeModule === 'elifba_macera'
+                                                ? "bg-gradient-to-r from-sky-500 to-indigo-600"
+                                                : "bg-gradient-to-r from-fuchsia-500 to-purple-600"
+                                        )}>
+                                            {activeModule === 'elifba_macera' ? 'Kayıtlı Öğrenciler' : 'Sanal Öğrenciler'}
+                                        </Badge>
+                                        {className && (
+                                            <Badge variant="outline" className="border-white/25 bg-white/10 font-mono text-xs font-bold text-amber-200">
+                                                {className}
+                                            </Badge>
+                                        )}
+                                    </div>
+                                    <p className="mt-1 max-w-3xl text-xs font-medium text-indigo-100/85 sm:text-sm">
+                                        Diyanet İşleri Başkanlığı Elifba basamakları ile sanal öğrencilerin adım adım canlı sözlü test ve gelişim takibi
+                                    </p>
+                                </div>
+                            </div>
+
+                            {/* Sağ üst: Tahta Modu + Tam Ekran + Tema */}
+                            <div className="flex flex-wrap items-center gap-2">
+                                <button
+                                    type="button"
+                                    onClick={toggleBoardMode}
+                                    title="Akıllı Tahta Modu: yazıları büyütür ve animasyonları azaltır"
+                                    aria-label="Akıllı Tahta Modu"
+                                    aria-pressed={boardMode}
+                                    className={cn(
+                                        "inline-flex h-12 touch-manipulation items-center gap-2 rounded-2xl border-2 border-b-[3px] px-3.5 text-xs font-extrabold transition-all active:translate-y-[1px] sm:px-4 sm:text-sm focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                        boardMode
+                                            ? "border-amber-500/70 border-b-amber-600 bg-gradient-to-b from-amber-300 to-amber-400 text-amber-950 shadow-lg shadow-amber-500/25"
+                                            : "border-white/15 border-b-white/25 bg-white/10 text-white hover:bg-white/20"
+                                    )}
+                                >
+                                    <Monitor className="h-5 w-5" />
+                                    <span className="hidden sm:inline">Tahta Modu</span>
+                                </button>
+
+                                <button
+                                    type="button"
+                                    onClick={toggleFullscreen}
+                                    aria-label={isFullscreen ? 'Tam ekrandan çık' : 'Tam ekran yap'}
+                                    title={isFullscreen ? 'Tam Ekrandan Çık' : 'Tam Ekran (Akıllı Tahta)'}
+                                    className="flex h-12 w-12 touch-manipulation items-center justify-center rounded-2xl border border-white/15 bg-white/10 text-white transition-all hover:bg-white/20 active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                >
+                                    {isFullscreen ? <Minimize2 className="h-5 w-5" /> : <Maximize2 className="h-5 w-5" />}
+                                </button>
+
+                                <button
+                                    type="button"
+                                    onClick={toggleAmbianceTheme}
+                                    aria-label="Aydınlık / Karanlık Tema"
+                                    title="Akıllı Tahta / Aydınlık Sınıf Teması"
+                                    className="flex h-12 w-12 touch-manipulation items-center justify-center rounded-2xl border border-white/15 bg-white/10 text-amber-300 transition-all hover:bg-white/20 active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                >
+                                    {ambianceTheme === 'dark' ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
+                                </button>
+                            </div>
                         </div>
 
-                        <div>
-                            <div className="flex items-center flex-wrap gap-2">
-                                <h1 className={cn(
-                                    "text-xl sm:text-2xl md:text-3xl font-black tracking-tight",
-                                    ambianceTheme === 'dark' ? "text-white" : "text-slate-900"
-                                )}>
-                                    Kur&apos;an-ı Kerim &amp; Elifba Takip Merkezi
-                                </h1>
-                                <Badge className="bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-black text-[11px] px-2.5 py-0.5 shadow-sm border-0">
-                                    Diyanet 30 Adım Müfredatı
-                                </Badge>
-                                <Badge className={cn(
-                                    "text-white font-black text-[11px] px-2.5 py-0.5 shadow-sm border-0",
-                                    activeModule === 'elifba_macera'
-                                        ? "bg-gradient-to-r from-sky-500 to-indigo-600"
-                                        : "bg-gradient-to-r from-purple-500 to-indigo-500"
-                                )}>
-                                    {activeModule === 'elifba_macera' ? 'Kayıtlı Öğrenciler' : 'Sanal Öğrenciler'}
-                                </Badge>
-                                {className && (
-                                    <Badge variant="outline" className={cn(
-                                        "font-mono font-bold text-xs",
-                                        ambianceTheme === 'dark' ? "border-emerald-500/40 text-emerald-400" : "border-emerald-500 text-emerald-700 bg-emerald-50"
-                                    )}>
-                                        {className}
-                                    </Badge>
-                                )}
+                        {/* Kontrol çubuğu: sınıf/şube, görünüm, kumanda ve yazdırma */}
+                        <div className="flex flex-wrap items-center gap-2.5 rounded-2xl border border-white/10 bg-white/[0.07] p-2.5 backdrop-blur-sm">
+                            {/* Görünüm Modu Değiştirici: Pano vs Adım Grupları vs Matris */}
+                            <div className="flex items-center gap-1 rounded-2xl border border-white/10 bg-white/[0.06] p-1">
+                                <button
+                                    type="button"
+                                    onClick={() => setViewMode('cards')}
+                                    aria-pressed={viewMode === 'cards'}
+                                    className={cn(
+                                        "inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                        viewMode === 'cards'
+                                            ? "bg-gradient-to-r from-violet-500 to-indigo-600 text-white shadow-md shadow-violet-900/40"
+                                            : "text-indigo-100/80 hover:bg-white/10 hover:text-white"
+                                    )}
+                                    title="Kart / Pano Görünümü"
+                                >
+                                    <LayoutGrid className="w-3.5 h-3.5" />
+                                    <span className="hidden sm:inline">Pano</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => setViewMode('groups')}
+                                    aria-pressed={viewMode === 'groups'}
+                                    className={cn(
+                                        "inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                        viewMode === 'groups'
+                                            ? "bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow-md shadow-emerald-900/40"
+                                            : "text-indigo-100/80 hover:bg-white/10 hover:text-white"
+                                    )}
+                                    title="Kimin hangi adımda kaldığını gruplar halinde gör"
+                                >
+                                    <Layers className="w-3.5 h-3.5" />
+                                    <span className="hidden sm:inline">Adımlara Göre</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => setViewMode('matrix')}
+                                    aria-pressed={viewMode === 'matrix'}
+                                    className={cn(
+                                        "inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                        viewMode === 'matrix'
+                                            ? "bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-md shadow-cyan-900/40"
+                                            : "text-indigo-100/80 hover:bg-white/10 hover:text-white"
+                                    )}
+                                    title="Kuşbakışı Detaylı Tablo Görünümü"
+                                >
+                                    <Table2 className="w-3.5 h-3.5" />
+                                    <span className="hidden sm:inline">Matris (30 Adım)</span>
+                                </button>
                             </div>
-                            <p className={cn("text-xs sm:text-sm mt-0.5", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600")}>
-                                Diyanet İşleri Başkanlığı Elifba basamakları ile sanal öğrencilerin adım adım canlı sözlü test ve gelişim takibi
-                            </p>
+
+                            {/* Telefon QR Kumandası */}
+                            <button
+                                type="button"
+                                onClick={() => setIsRemoteModalOpen(true)}
+                                className={cn(
+                                    "inline-flex h-11 touch-manipulation items-center gap-1.5 rounded-2xl border px-3 text-xs font-bold transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                    quranRemote.isPhoneConnected
+                                        ? "border-emerald-400/60 bg-emerald-500 text-white shadow-md shadow-emerald-900/30"
+                                        : "border-white/15 bg-white/10 text-indigo-100 hover:bg-white/20"
+                                )}
+                                title="Telefonla uzaktan Doğru / Yardımla / Yanlış işaretlemek için QR Kumanda aç"
+                            >
+                                <Smartphone className="h-4 w-4" />
+                                <span>{quranRemote.isPhoneConnected ? 'Kumanda Bağlı' : 'Kumanda (QR)'}</span>
+                            </button>
+
+                            {/* Toplu Sınıf Listesi & Raporu Butonu */}
+                            <button
+                                type="button"
+                                onClick={() => setIsClassReportOpen(true)}
+                                className="inline-flex h-11 touch-manipulation items-center gap-1.5 rounded-2xl bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-500 px-3.5 text-xs font-black text-white shadow-lg shadow-emerald-900/30 transition-all hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                title="Tüm sınıfın takip çizelgesini, harf hatalarını, Excel çıktısını ve A4 resmi belgesini aç"
+                            >
+                                <FileSpreadsheet className="h-4 w-4" />
+                                <span>Toplu Sınıf Listesi &amp; Raporu</span>
+                            </button>
+
+                            {/* Kur'an / Elifba Adım Çalışma Kağıdı Yazdırma Butonu */}
+                            <button
+                                type="button"
+                                onClick={() => setIsWorksheetPrintOpen(true)}
+                                className="inline-flex h-11 touch-manipulation items-center gap-1.5 rounded-2xl bg-gradient-to-r from-amber-400 via-orange-400 to-rose-500 px-3.5 text-xs font-black text-slate-950 shadow-lg shadow-amber-900/30 transition-all hover:-translate-y-0.5 hover:brightness-110 active:translate-y-0 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                title="Öğrencilerin evde veya derste çalışması için tekli veya çoklu Kur'an / Elifba adımlarını A4 çalışma kağıdı olarak yazdır"
+                            >
+                                <Printer className="h-4 w-4" />
+                                <span>Çalışma Kağıdı Yazdır</span>
+                            </button>
                         </div>
                     </div>
+                </header>
 
-                    {/* Sağ: Sınıf / Şube Seçicileri + Görünüm Modu + Yazdır */}
-                    <div className="flex items-center flex-wrap gap-2.5">
-                        
-                        {/* Sınıf Seçici */}
-                        <Select
-                            value={selectedClassId || undefined}
-                            onValueChange={(val) => {
-                                setSelectedClassId(val);
-                                const cls = allClasses.find(c => c.id === val);
-                                if (cls && cls.branches && cls.branches.length > 0) {
-                                    setSelectedBranch('');
-                                } else {
-                                    setSelectedBranch('all');
-                                }
-                            }}
-                            disabled={isLoadingClasses}
-                        >
-                            <SelectTrigger className={cn(
-                                "w-[150px] sm:w-[170px] h-10 rounded-2xl font-bold text-xs border transition-all",
-                                ambianceTheme === 'dark'
-                                    ? "bg-white/8 border-white/15 text-white backdrop-blur-sm"
-                                    : "bg-white border-slate-300 text-slate-900"
-                            )}>
-                                <SelectValue placeholder="Sınıf Seçiniz" />
-                            </SelectTrigger>
-                            <SelectContent className={ambianceTheme === 'dark'
-                                ? "bg-indigo-950 border-white/15 text-white"
-                                : "bg-white border-slate-200 text-slate-900 shadow-xl"
-                            }>
-                                {allClasses.map(c => (
-                                    <SelectItem key={c.id} value={c.id} className="font-semibold text-xs cursor-pointer">
-                                        {c.name}
-                                    </SelectItem>
-                                ))}
-                            </SelectContent>
-                        </Select>
+                {/* ──────────────────────────────────────────────────────────── */}
+                {/* 1.B AKILLI TAHTA SINIF & ŞUBE HIZLI SEÇİM PANELİ */}
+                {/* ──────────────────────────────────────────────────────────── */}
+                <section
+                    aria-label="Sınıf ve şube seçimi"
+                    className={cn(
+                        "relative overflow-hidden rounded-3xl border p-4 shadow-[0_18px_45px_-30px_rgba(79,70,229,0.45)] backdrop-blur-sm sm:p-5 print-hide",
+                        ambianceTheme === 'dark'
+                            ? "border-white/10 bg-white/[0.06] ring-1 ring-white/5"
+                            : "border-slate-200/80 bg-white/90"
+                    )}
+                >
+                    <span aria-hidden className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-indigo-500 via-fuchsia-500 to-amber-400" />
 
-                        {/* Şube Seçici */}
-                        {currentClass && currentClass.branches && currentClass.branches.length > 0 && (
-                            <Select value={selectedBranch || undefined} onValueChange={setSelectedBranch}>
-                                <SelectTrigger className={cn(
-                                    "w-[130px] sm:w-[150px] h-10 rounded-2xl font-bold text-xs border transition-all",
-                                    ambianceTheme === 'dark'
-                                        ? "bg-white/8 border-white/15 text-white backdrop-blur-sm"
-                                        : "bg-white border-slate-300 text-slate-900"
-                                )}>
-                                    <SelectValue placeholder="Şube Seçiniz" />
-                                </SelectTrigger>
-                                <SelectContent className={ambianceTheme === 'dark'
-                                    ? "bg-indigo-950 border-white/15 text-white"
-                                    : "bg-white border-slate-200 text-slate-900 shadow-xl"
-                                }>
-                                    <SelectItem value="all" className="font-semibold text-xs cursor-pointer">Tüm Şubeler</SelectItem>
-                                    {currentClass.branches.map(b => (
-                                        <SelectItem key={b} value={b} className="font-semibold text-xs cursor-pointer">
-                                            {b} Şubesi
-                                        </SelectItem>
-                                    ))}
-                                </SelectContent>
-                            </Select>
-                        )}
+                    <div className="space-y-4">
+                        <div className="flex flex-wrap items-center justify-between gap-3">
+                            <div className="flex items-center gap-3">
+                                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 via-purple-500 to-fuchsia-600 text-white shadow-lg shadow-indigo-500/30 ring-1 ring-white/25">
+                                    <GraduationCap className="h-5 w-5" />
+                                </span>
+                                <div>
+                                    <h2 className={cn("font-headline text-base font-black tracking-tight sm:text-lg", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                        Sınıf &amp; Şube Seçimi
+                                    </h2>
+                                    <p className={cn("text-xs font-medium sm:text-sm", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                        Akıllı tahtada tek dokunuşla sınıf ve şube seçin
+                                    </p>
+                                </div>
+                            </div>
 
-                        {/* Görünüm Modu Değiştirici: Pano vs Adım Grupları vs Matris */}
+                            <div
+                                aria-live="polite"
+                                className={cn(
+                                    "inline-flex min-h-[44px] max-w-full items-center gap-2 rounded-2xl border px-4 text-xs font-extrabold sm:text-sm",
+                                    selectionReady
+                                        ? "border-emerald-400/40 bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-md shadow-emerald-900/20"
+                                        : ambianceTheme === 'dark'
+                                            ? "border-amber-400/40 bg-amber-400/15 text-amber-200"
+                                            : "border-amber-300 bg-amber-50 text-amber-800"
+                                )}
+                            >
+                                {selectionReady ? <Check className="h-4 w-4 shrink-0" /> : <Sparkles className="h-4 w-4 shrink-0" />}
+                                <span className="truncate">{selectionLabel}</span>
+                            </div>
+                        </div>
+
+                        <div className="space-y-4">
+                            {/* 1. Sınıf */}
+                            <div className="space-y-2.5">
+                                <div className="flex items-center gap-2">
+                                    <span className="flex h-6 w-6 items-center justify-center rounded-full bg-indigo-600 text-[11px] font-black text-white shadow-sm">1</span>
+                                    <span className={cn("text-xs font-extrabold uppercase tracking-wider", ambianceTheme === 'dark' ? "text-indigo-200" : "text-indigo-700")}>
+                                        Sınıf Seçin
+                                    </span>
+                                </div>
+
+                                {isLoadingClasses ? (
+                                    <div className={cn(
+                                        "flex min-h-[64px] items-center justify-center gap-2 rounded-2xl border-2 border-dashed text-sm font-bold",
+                                        ambianceTheme === 'dark' ? "border-white/10 text-slate-400" : "border-slate-200 text-slate-400"
+                                    )}>
+                                        <Loader2 className="h-4 w-4 animate-spin" /> Sınıflar yükleniyor...
+                                    </div>
+                                ) : allClasses.length === 0 ? (
+                                    <div className={cn(
+                                        "flex min-h-[64px] items-center justify-center rounded-2xl border-2 border-dashed px-4 text-center text-sm font-bold",
+                                        ambianceTheme === 'dark' ? "border-white/10 text-slate-400" : "border-slate-200 text-slate-400"
+                                    )}>
+                                        Kayıtlı sınıf bulunamadı
+                                    </div>
+                                ) : (
+                                    <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+                                        {allClasses.map((c, i) => {
+                                            const active = selectedClassId === c.id;
+                                            const gradients = [
+                                                'from-indigo-500 via-purple-500 to-fuchsia-600 shadow-indigo-500/30',
+                                                'from-emerald-500 via-teal-500 to-cyan-600 shadow-teal-500/30',
+                                                'from-violet-500 via-purple-600 to-indigo-600 shadow-violet-500/30',
+                                                'from-amber-500 via-orange-500 to-rose-500 shadow-orange-500/30',
+                                                'from-sky-500 via-blue-500 to-indigo-600 shadow-blue-500/30',
+                                                'from-rose-500 via-pink-500 to-fuchsia-600 shadow-pink-500/30',
+                                            ];
+                                            return (
+                                                <button
+                                                    key={c.id}
+                                                    type="button"
+                                                    onClick={() => selectClass(c.id)}
+                                                    aria-pressed={active}
+                                                    className={cn(
+                                                        "inline-flex min-h-[64px] w-full touch-manipulation items-center justify-center gap-2.5 rounded-2xl border-2 border-b-4 px-4 text-lg font-black transition-all duration-200 active:translate-y-[2px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:text-xl",
+                                                        active
+                                                            ? cn("border-transparent border-b-black/20 bg-gradient-to-br text-white shadow-lg", gradients[i % gradients.length])
+                                                            : ambianceTheme === 'dark'
+                                                                ? "border-white/10 border-b-white/5 bg-white/[0.06] text-slate-100 hover:border-indigo-400/50 hover:bg-white/10"
+                                                                : "border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-indigo-300 hover:bg-indigo-50/70"
+                                                    )}
+                                                >
+                                                    {active && (
+                                                        <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-white/25">
+                                                            <Check className="h-4 w-4" />
+                                                        </span>
+                                                    )}
+                                                    {c.name}
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
+                                )}
+                            </div>
+
+                            {/* 2. Şube */}
+                            <div className={cn("space-y-2.5 border-t pt-4", ambianceTheme === 'dark' ? "border-white/10" : "border-slate-200/70")}>
+                                <div className="flex items-center gap-2">
+                                    <span className="flex h-6 w-6 items-center justify-center rounded-full bg-fuchsia-600 text-[11px] font-black text-white shadow-sm">2</span>
+                                    <span className={cn("text-xs font-extrabold uppercase tracking-wider", ambianceTheme === 'dark' ? "text-fuchsia-200" : "text-fuchsia-700")}>
+                                        Şube Seçin
+                                    </span>
+                                </div>
+
+                                {!currentClass ? (
+                                    <div className={cn(
+                                        "flex min-h-[64px] items-center justify-center rounded-2xl border-2 border-dashed px-4 text-center text-sm font-bold",
+                                        ambianceTheme === 'dark' ? "border-white/10 text-slate-400" : "border-slate-200 text-slate-400"
+                                    )}>
+                                        Önce yukarıdan bir sınıf seçin
+                                    </div>
+                                ) : hasBranches ? (
+                                    <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
+                                        <button
+                                            type="button"
+                                            onClick={() => setSelectedBranch('all')}
+                                            aria-pressed={selectedBranch === 'all'}
+                                            className={cn(
+                                                "inline-flex min-h-[60px] w-full touch-manipulation items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-3 text-base font-black transition-all duration-200 active:translate-y-[2px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                                selectedBranch === 'all'
+                                                    ? "border-transparent border-b-black/20 bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-fuchsia-500 text-white shadow-lg shadow-fuchsia-500/25"
+                                                    : ambianceTheme === 'dark'
+                                                        ? "border-white/10 border-b-white/5 bg-white/[0.06] text-slate-100 hover:border-fuchsia-400/50 hover:bg-white/10"
+                                                        : "border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-fuchsia-300 hover:bg-fuchsia-50/70"
+                                            )}
+                                        >
+                                            <Users className="h-5 w-5" />
+                                            Tüm Şubeler
+                                        </button>
+
+                                        {(currentClass.branches || []).map((b) => {
+                                            const active = selectedBranch === b;
+                                            return (
+                                                <button
+                                                    key={b}
+                                                    type="button"
+                                                    onClick={() => setSelectedBranch(b)}
+                                                    aria-pressed={active}
+                                                    className={cn(
+                                                        "inline-flex min-h-[60px] w-full touch-manipulation items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-3 text-base font-black transition-all duration-200 active:translate-y-[2px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                                        active
+                                                            ? "border-transparent border-b-black/20 bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-fuchsia-500 text-white shadow-lg shadow-fuchsia-500/25"
+                                                            : ambianceTheme === 'dark'
+                                                                ? "border-white/10 border-b-white/5 bg-white/[0.06] text-slate-100 hover:border-fuchsia-400/50 hover:bg-white/10"
+                                                                : "border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-fuchsia-300 hover:bg-fuchsia-50/70"
+                                                    )}
+                                                >
+                                                    {active && <Check className="h-5 w-5" />}
+                                                    {b} Şubesi
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
+                                ) : (
+                                    <div className={cn(
+                                        "flex min-h-[64px] items-center justify-center gap-2 rounded-2xl border-2 border-dashed px-4 text-center text-sm font-bold",
+                                        ambianceTheme === 'dark' ? "border-emerald-400/30 text-emerald-300" : "border-emerald-300 bg-emerald-50/60 text-emerald-700"
+                                    )}>
+                                        <Check className="h-4 w-4 shrink-0" /> Bu sınıfta şube ayrımı yok — tüm öğrenciler seçildi
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                {/* ──────────────────────────────────────────────────────────── */}
+                {/* MODÜL GEÇİŞ SEKMELERİ: ELİFBA & DİYANET vs MEB vs MACERA */}
+                {/* ──────────────────────────────────────────────────────────── */}
+                <div className="flex flex-col gap-3 print-hide">
+                    <div className="flex flex-col gap-3 xl:flex-row xl:items-center xl:justify-between">
                         <div className={cn(
-                            "flex items-center p-1 rounded-2xl border transition-all",
-                            ambianceTheme === 'dark' ? "bg-white/6 border-white/12" : "bg-slate-100 border-slate-300"
+                            "inline-flex w-full flex-wrap items-center gap-1.5 rounded-2xl border p-1.5 shadow-[0_18px_45px_-30px_rgba(79,70,229,0.45)] backdrop-blur-sm xl:w-auto",
+                            ambianceTheme === 'dark' ? "border-white/10 bg-white/5" : "border-slate-200/80 bg-white/85"
                         )}>
                             <button
                                 type="button"
-                                onClick={() => setViewMode('cards')}
+                                onClick={() => setActiveModule('elifba')}
+                                aria-pressed={activeModule === 'elifba'}
                                 className={cn(
-                                    "px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer",
-                                    viewMode === 'cards'
-                                        ? "bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-md shadow-violet-900/40"
-                                        : ambianceTheme === 'dark' ? "text-slate-400 hover:text-white" : "text-slate-600 hover:text-slate-900"
+                                    "inline-flex min-h-[52px] touch-manipulation items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-black transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:text-sm",
+                                    activeModule === 'elifba'
+                                        ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-lg shadow-emerald-900/40 ring-1 ring-white/20"
+                                        : ambianceTheme === 'dark' ? "text-slate-300 hover:bg-white/10 hover:text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                                 )}
-                                title="Kart / Pano Görünümü"
                             >
-                                <LayoutGrid className="w-3.5 h-3.5" />
-                                <span className="hidden sm:inline">Pano</span>
+                                <Sparkles className="h-4 w-4 text-emerald-300" />
+                                <span>Elifba &amp; Diyanet Takibi (30 Adım)</span>
                             </button>
+
                             <button
                                 type="button"
-                                onClick={() => setViewMode('groups')}
+                                onClick={() => setActiveModule('elifba_macera')}
+                                aria-pressed={activeModule === 'elifba_macera'}
                                 className={cn(
-                                    "px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer",
-                                    viewMode === 'groups'
-                                        ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-900/40"
-                                        : ambianceTheme === 'dark' ? "text-slate-400 hover:text-white" : "text-slate-600 hover:text-slate-900"
+                                    "inline-flex min-h-[52px] touch-manipulation items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-black transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:text-sm",
+                                    activeModule === 'elifba_macera'
+                                        ? "bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-600 text-white shadow-lg shadow-sky-900/40 ring-1 ring-white/20"
+                                        : ambianceTheme === 'dark' ? "text-slate-300 hover:bg-white/10 hover:text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                                 )}
-                                title="Kimin hangi adımda kaldığını gruplar halinde gör"
                             >
-                                <Layers className="w-3.5 h-3.5" />
-                                <span className="hidden sm:inline">Adım Grupları</span>
+                                <span>🗺️</span>
+                                <span>Elifba Macerası (Kayıtlı Öğrenciler)</span>
+                                <Badge className={cn(
+                                    "border font-mono text-[10px] px-1.5 py-0",
+                                    activeModule === 'elifba_macera'
+                                        ? "border-white/30 bg-white/20 text-white"
+                                        : ambianceTheme === 'dark' ? "border-sky-400/40 bg-sky-400/20 text-sky-300" : "border-sky-200 bg-sky-100 text-sky-800"
+                                )}>
+                                    30 Diyanet Adımı
+                                </Badge>
                             </button>
+
                             <button
                                 type="button"
-                                onClick={() => setViewMode('matrix')}
+                                onClick={() => setActiveModule('book_readings')}
+                                aria-pressed={activeModule === 'book_readings'}
                                 className={cn(
-                                    "px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer",
-                                    viewMode === 'matrix'
-                                        ? "bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-md shadow-cyan-900/40"
-                                        : ambianceTheme === 'dark' ? "text-slate-400 hover:text-white" : "text-slate-600 hover:text-slate-900"
+                                    "inline-flex min-h-[52px] touch-manipulation items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-black transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:text-sm",
+                                    activeModule === 'book_readings'
+                                        ? "bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 text-white shadow-lg shadow-purple-900/40 ring-1 ring-white/20"
+                                        : ambianceTheme === 'dark' ? "text-slate-300 hover:bg-white/10 hover:text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                                 )}
-                                title="Kuşbakışı Detaylı Tablo Görünümü"
                             >
-                                <Table2 className="w-3.5 h-3.5" />
-                                <span className="hidden sm:inline">Matris (30 Adım)</span>
+                                <BookOpen className="h-4 w-4 text-purple-300" />
+                                <span>Ders Kitabı Okuma Sayfaları (MEB)</span>
+                                <Badge className={cn(
+                                    "border font-mono text-[10px] px-1.5 py-0",
+                                    activeModule === 'book_readings'
+                                        ? "border-white/30 bg-white/20 text-white"
+                                        : ambianceTheme === 'dark' ? "border-amber-400/40 bg-amber-400/20 text-amber-300" : "border-amber-200 bg-amber-100 text-amber-800"
+                                )}>
+                                    10 Kriterli Rubrik
+                                </Badge>
                             </button>
                         </div>
 
-                        {/* Telefon QR Kumandası */}
-                        <Button
-                            variant="outline"
-                            size="sm"
-                            onClick={() => setIsRemoteModalOpen(true)}
-                            className={cn(
-                                "h-10 px-3 rounded-2xl border transition-all cursor-pointer flex items-center gap-1.5 font-bold text-xs",
-                                quranRemote.isPhoneConnected
-                                    ? "bg-emerald-600 hover:bg-emerald-500 text-white border-emerald-500 shadow-md"
-                                    : ambianceTheme === 'dark'
-                                        ? "bg-white/6 border-white/12 text-indigo-300 hover:bg-white/12"
-                                        : "bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100"
+                        {/* Hızlı Bilgi Rozeti */}
+                        <div className={cn(
+                            "flex items-center gap-2 self-start rounded-2xl border px-3.5 py-2 text-xs font-semibold xl:self-auto",
+                            ambianceTheme === 'dark' ? "border-white/10 bg-white/5 text-slate-300" : "border-slate-200/80 bg-white/85 text-slate-600"
+                        )}>
+                            {activeModule === 'elifba' ? (
+                                <span className="flex items-center gap-1.5">
+                                    <span className="h-2 w-2 rounded-full bg-emerald-400" />
+                                    30 basamaklı Diyanet müfredatı üzerinden harf, tecvid ve cüz takibi
+                                </span>
+                            ) : activeModule === 'elifba_macera' ? (
+                                <span className="flex items-center gap-1.5">
+                                    <span className="h-2 w-2 rounded-full bg-sky-400" />
+                                    Kayıtlı öğrencilerin Diyanet 30 Adım Macerası (bağımsız + tek tıkla eşitleme)
+                                </span>
+                            ) : (
+                                <span className="flex items-center gap-1.5">
+                                    <span className="h-2 w-2 rounded-full bg-purple-400" />
+                                    5, 6, 7 ve 8. Sınıf Kur&apos;an ders kitabı okuma sayfaları &amp; akıllı tahta tilavet sınavı
+                                </span>
                             )}
-                            title="Telefonla uzaktan Doğru / Yardımla / Yanlış işaretlemek için QR Kumanda aç"
-                        >
-                            <Smartphone className="h-4 w-4" />
-                            <span>{quranRemote.isPhoneConnected ? 'Kumanda Bağlı' : 'Kumanda (QR)'}</span>
-                        </Button>
-
-                        {/* Aydınlık / Karanlık Tema Değiştirici */}
-                        <Button
-                            variant="outline"
-                            size="icon"
-                            onClick={toggleAmbianceTheme}
-                            className={cn(
-                                "h-10 w-10 rounded-2xl border transition-all cursor-pointer",
-                                ambianceTheme === 'dark'
-                                    ? "bg-white/6 border-white/12 text-amber-300 hover:bg-white/12 hover:border-amber-400/40"
-                                    : "bg-white border-slate-300 text-slate-700 hover:bg-slate-100"
-                            )}
-                            title="Akıllı Tahta / Aydınlık Sınıf Teması"
-                        >
-                            {ambianceTheme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-                        </Button>
-
-                        {/* Toplu Sınıf Listesi & Raporu Butonu */}
-                        <Button
-                            size="sm"
-                            onClick={() => setIsClassReportOpen(true)}
-                            className="h-10 px-3.5 rounded-2xl font-black text-xs bg-gradient-to-r from-emerald-600 via-teal-600 to-indigo-600 hover:from-emerald-500 hover:to-indigo-500 text-white shadow-md shadow-emerald-900/30 flex items-center gap-1.5 cursor-pointer"
-                            title="Tüm sınıfın takip çizelgesini, harf hatalarını, Excel çıktısını ve A4 resmi belgesini aç"
-                        >
-                            <FileSpreadsheet className="h-4 w-4" />
-                            <span>Toplu Sınıf Listesi &amp; Raporu</span>
-                        </Button>
-
-                        {/* Kur'an / Elifba Adım Çalışma Kağıdı Yazdırma Butonu */}
-                        <Button
-                            size="sm"
-                            onClick={() => setIsWorksheetPrintOpen(true)}
-                            className="h-10 px-3.5 rounded-2xl font-black text-xs bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-400 hover:to-rose-500 text-white shadow-md shadow-amber-950/30 flex items-center gap-1.5 cursor-pointer transition-all hover:scale-105 active:scale-95"
-                            title="Öğrencilerin evde veya derste çalışması için tekli veya çoklu Kur'an / Elifba adımlarını A4 çalışma kağıdı olarak yazdır"
-                        >
-                            <Printer className="h-4 w-4" />
-                            <span>Çalışma Kağıdı Yazdır</span>
-                        </Button>
-
-                    </div>
-                </div>
-
-                {/* ──────────────────────────────────────────────────────────── */}
-                {/* MODÜL GEÇİŞ SEKMELERİ: ELİFBA & DİYANET vs MEB vs MACERA     */}
-                {/* ──────────────────────────────────────────────────────────── */}
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 print-hide">
-                    <div className={cn(
-                        "flex items-center flex-wrap p-1.5 rounded-2xl border transition-all shadow-xl gap-2",
-                        ambianceTheme === 'dark' ? "bg-white/6 border-white/12 backdrop-blur-xl" : "bg-white border-slate-200 shadow-sm"
-                    )}>
-                        <button
-                            type="button"
-                            onClick={() => setActiveModule('elifba')}
-                            className={cn(
-                                "flex items-center gap-2 px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer",
-                                activeModule === 'elifba'
-                                    ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-lg shadow-emerald-900/40 ring-1 ring-white/20"
-                                    : ambianceTheme === 'dark' ? "text-slate-400 hover:text-white hover:bg-white/5" : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
-                            )}
-                        >
-                            <Sparkles className="w-4 h-4 text-emerald-400" />
-                            <span>Elifba &amp; Diyanet Takibi (30 Adım)</span>
-                        </button>
-
-                        <button
-                            type="button"
-                            onClick={() => setActiveModule('elifba_macera')}
-                            className={cn(
-                                "flex items-center gap-2 px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer",
-                                activeModule === 'elifba_macera'
-                                    ? "bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-600 text-white shadow-lg shadow-sky-900/40 ring-1 ring-white/20"
-                                    : ambianceTheme === 'dark' ? "text-slate-400 hover:text-white hover:bg-white/5" : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
-                            )}
-                        >
-                            <span>🗺️</span>
-                            <span>Elifba Macerası (Kayıtlı Öğrenciler)</span>
-                            <Badge className={cn(
-                                "font-mono text-[10px] px-1.5 py-0",
-                                activeModule === 'elifba_macera'
-                                    ? "bg-white/20 text-white border-white/30"
-                                    : ambianceTheme === 'dark' ? "bg-sky-400/20 text-sky-300 border-sky-400/40" : "bg-sky-100 text-sky-800 border-sky-200"
-                            )}>
-                                30 Diyanet Adımı
-                            </Badge>
-                        </button>
-
-                        <button
-                            type="button"
-                            onClick={() => setActiveModule('book_readings')}
-                            className={cn(
-                                "flex items-center gap-2 px-4 py-2.5 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer",
-                                activeModule === 'book_readings'
-                                    ? "bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 text-white shadow-lg shadow-purple-900/40 ring-1 ring-white/20"
-                                    : ambianceTheme === 'dark' ? "text-slate-400 hover:text-white hover:bg-white/5" : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
-                            )}
-                        >
-                            <BookOpen className="w-4 h-4 text-purple-400" />
-                            <span>Ders Kitabı Okuma Sayfaları (MEB)</span>
-                            <Badge className={cn(
-                                "font-mono text-[10px] px-1.5 py-0",
-                                ambianceTheme === 'dark' ? "bg-amber-400/20 text-amber-300 border-amber-400/40" : "bg-amber-100 text-amber-800 border-amber-200"
-                            )}>
-                                10 Kriterli Rubrik
-                            </Badge>
-                        </button>
-                    </div>
-
-                    {/* Hızlı Bilgi Rozeti */}
-                    <div className={cn("hidden lg:flex items-center gap-2 text-xs font-semibold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600")}>
-                        {activeModule === 'elifba' ? (
-                            <span className="flex items-center gap-1.5">
-                                <span className="w-2 h-2 rounded-full bg-emerald-400" />
-                                30 basamaklı Diyanet müfredatı üzerinden harf, tecvid ve cüz takibi
-                            </span>
-                        ) : activeModule === 'elifba_macera' ? (
-                            <span className="flex items-center gap-1.5">
-                                <span className="w-2 h-2 rounded-full bg-sky-400" />
-                                Kayıtlı öğrencilerin Diyanet 30 Adım Macerası (bağımsız + tek tıkla eşitleme)
-                            </span>
-                        ) : (
-                            <span className="flex items-center gap-1.5">
-                                <span className="w-2 h-2 rounded-full bg-purple-400" />
-                                5, 6, 7 ve 8. Sınıf Kur&apos;an ders kitabı okuma sayfaları &amp; akıllı tahta tilavet sınavı
-                            </span>
-                        )}
+                        </div>
                     </div>
                 </div>
 
@@ -1443,197 +1724,183 @@ export default function QuranTrackerPage() {
                         {/* ──────────────────────────────────────────────────────────── */}
                         {/* 2. DİYANET 30 ADIM İSTATİSTİK ŞERİDİ */}
                         {/* ──────────────────────────────────────────────────────────── */}
-                        <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4 print-hide">
-                    {/* 1. Toplam Öğrenci */}
-                    <div className={cn(
-                        "p-4 rounded-3xl border shadow-xl flex items-center gap-3.5",
-                        ambianceTheme === 'dark'
-                            ? "border-white/15 bg-gradient-to-br from-violet-600/25 via-purple-600/15 to-violet-900/20 ring-1 ring-violet-500/20 backdrop-blur-sm"
-                            : "border-slate-200 bg-white shadow-sm ring-1 ring-slate-100"
-                    )}>
-                        <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-500 to-purple-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-violet-500/40">
-                            <Users className="w-5 h-5" />
+                        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5 print-hide">
+                            {([
+                                { key: 'total', label: 'Toplam Öğrenci', icon: Users, grad: 'from-violet-500 to-purple-600', bar: 'from-violet-400 via-purple-500 to-fuchsia-500', value: stats.total },
+                                { key: 'letters', label: 'Harf & Harekeler (1-8)', icon: Award, grad: 'from-emerald-500 to-teal-600', bar: 'from-emerald-400 via-teal-500 to-cyan-500', value: stats.lettersCount },
+                                { key: 'cezm', label: 'Cezm/Med/Şedde (9-19)', icon: GraduationCap, grad: 'from-sky-500 to-blue-600', bar: 'from-sky-400 via-blue-500 to-indigo-500', value: stats.cezmMedCount },
+                                { key: 'advanced', label: 'Tenvin/Kaideler (20-29)', icon: Sparkles, grad: 'from-amber-500 to-orange-600', bar: 'from-amber-400 via-orange-500 to-rose-500', value: stats.advancedCount },
+                                {
+                                    key: 'quran',
+                                    label: "Kur'an / Cüz (30)",
+                                    icon: BookOpen,
+                                    grad: 'from-cyan-500 to-teal-600',
+                                    bar: 'from-cyan-400 via-teal-500 to-emerald-500',
+                                    value: (
+                                        <>
+                                            {stats.quranCount}{' '}
+                                            <span className="font-mono text-xs font-bold opacity-80">({stats.quranPercent}%)</span>
+                                        </>
+                                    ),
+                                },
+                            ] as { key: string; label: string; icon: React.ComponentType<{ className?: string }>; grad: string; bar: string; value: React.ReactNode }[]).map((s) => {
+                                const Icon = s.icon;
+                                return (
+                                    <div
+                                        key={s.key}
+                                        className={cn(
+                                            "group relative overflow-hidden rounded-3xl border p-4 shadow-[0_16px_40px_-28px_rgba(79,70,229,0.5)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_22px_45px_-24px_rgba(79,70,229,0.55)] active:translate-y-0",
+                                            s.key === 'quran' && "col-span-2 lg:col-span-1",
+                                            ambianceTheme === 'dark'
+                                                ? "border-white/12 bg-white/[0.06] text-white ring-1 ring-white/5 backdrop-blur-sm"
+                                                : "border-slate-200/80 bg-white text-slate-900"
+                                        )}
+                                    >
+                                        <span aria-hidden className={cn("absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r", s.bar)} />
+                                        <span aria-hidden className={cn("pointer-events-none absolute -right-8 -top-8 h-24 w-24 rounded-full bg-gradient-to-br opacity-15 blur-2xl transition-opacity group-hover:opacity-25", s.grad)} />
+                                        <div className="flex items-center gap-3.5">
+                                            <div className={cn(
+                                                "flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ring-1 ring-white/25 transition-transform group-hover:scale-105",
+                                                s.grad
+                                            )}>
+                                                <Icon className="h-5 w-5" />
+                                            </div>
+                                            <div className="min-w-0">
+                                                <div className={cn(
+                                                    "text-[11px] font-extrabold uppercase tracking-wide",
+                                                    ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-500"
+                                                )}>
+                                                    {s.label}
+                                                </div>
+                                                <div className="text-xl font-black sm:text-2xl">{s.value}</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                );
+                            })}
                         </div>
-                        <div className="min-w-0">
-                            <div className={cn("text-[11px] font-bold", ambianceTheme === 'dark' ? "text-violet-300" : "text-violet-700")}>Toplam Öğrenci</div>
-                            <div className={cn("text-xl sm:text-2xl font-black", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>{stats.total}</div>
-                        </div>
-                    </div>
-
-                    {/* 2. Harfler & Harekeler (Adım 1 - 8) */}
-                    <div className={cn(
-                        "p-4 rounded-3xl border shadow-xl flex items-center gap-3.5",
-                        ambianceTheme === 'dark'
-                            ? "border-white/15 bg-gradient-to-br from-emerald-600/25 via-teal-600/15 to-emerald-900/20 ring-1 ring-emerald-500/20 backdrop-blur-sm"
-                            : "border-slate-200 bg-white shadow-sm ring-1 ring-slate-100"
-                    )}>
-                        <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-emerald-500/40">
-                            <Award className="w-5 h-5" />
-                        </div>
-                        <div className="min-w-0">
-                            <div className={cn("text-[11px] font-bold", ambianceTheme === 'dark' ? "text-emerald-300" : "text-emerald-700")}>Harf &amp; Harekeler (1-8)</div>
-                            <div className={cn("text-xl sm:text-2xl font-black", ambianceTheme === 'dark' ? "text-emerald-100" : "text-slate-900")}>{stats.lettersCount}</div>
-                        </div>
-                    </div>
-
-                    {/* 3. Cezm, Med & Şedde (Adım 9 - 19) */}
-                    <div className={cn(
-                        "p-4 rounded-3xl border shadow-xl flex items-center gap-3.5",
-                        ambianceTheme === 'dark'
-                            ? "border-white/15 bg-gradient-to-br from-sky-600/25 via-blue-600/15 to-sky-900/20 ring-1 ring-sky-500/20 backdrop-blur-sm"
-                            : "border-slate-200 bg-white shadow-sm ring-1 ring-slate-100"
-                    )}>
-                        <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-500 to-blue-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-sky-500/40">
-                            <GraduationCap className="w-5 h-5" />
-                        </div>
-                        <div className="min-w-0">
-                            <div className={cn("text-[11px] font-bold", ambianceTheme === 'dark' ? "text-sky-300" : "text-sky-700")}>Cezm/Med/Şedde (9-19)</div>
-                            <div className={cn("text-xl sm:text-2xl font-black", ambianceTheme === 'dark' ? "text-sky-100" : "text-slate-900")}>{stats.cezmMedCount}</div>
-                        </div>
-                    </div>
-
-                    {/* 4. Tenvin & Kaideler (Adım 20 - 29) */}
-                    <div className={cn(
-                        "p-4 rounded-3xl border shadow-xl flex items-center gap-3.5",
-                        ambianceTheme === 'dark'
-                            ? "border-white/15 bg-gradient-to-br from-amber-600/25 via-orange-600/15 to-amber-900/20 ring-1 ring-amber-500/20 backdrop-blur-sm"
-                            : "border-slate-200 bg-white shadow-sm ring-1 ring-slate-100"
-                    )}>
-                        <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-amber-500/40">
-                            <Sparkles className="w-5 h-5" />
-                        </div>
-                        <div className="min-w-0">
-                            <div className={cn("text-[11px] font-bold", ambianceTheme === 'dark' ? "text-amber-300" : "text-amber-700")}>Tenvin/Kaideler (20-29)</div>
-                            <div className={cn("text-xl sm:text-2xl font-black", ambianceTheme === 'dark' ? "text-amber-100" : "text-slate-900")}>{stats.advancedCount}</div>
-                        </div>
-                    </div>
-
-                    {/* 5. Kur'an-ı Kerim / Cüz (Adım 30) */}
-                    <div className={cn(
-                        "p-4 rounded-3xl border shadow-xl flex items-center gap-3.5 col-span-2 lg:col-span-1",
-                        ambianceTheme === 'dark'
-                            ? "border-white/15 bg-gradient-to-br from-cyan-600/25 via-teal-600/15 to-cyan-900/20 ring-1 ring-cyan-500/20 backdrop-blur-sm"
-                            : "border-slate-200 bg-white shadow-sm ring-1 ring-slate-100"
-                    )}>
-                        <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-cyan-500 to-teal-600 text-white flex items-center justify-center shrink-0 shadow-lg shadow-cyan-500/40">
-                            <BookOpen className="w-5 h-5" />
-                        </div>
-                        <div className="min-w-0">
-                            <div className={cn("text-[11px] font-bold", ambianceTheme === 'dark' ? "text-cyan-300" : "text-cyan-700")}>Kur&apos;an / Cüz (30)</div>
-                            <div className={cn("text-xl sm:text-2xl font-black", ambianceTheme === 'dark' ? "text-cyan-100" : "text-slate-900")}>
-                                {stats.quranCount} <span className={cn("text-xs font-mono font-bold", ambianceTheme === 'dark' ? "text-cyan-400" : "text-cyan-600")}>({stats.quranPercent}%)</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
 
                 {/* ──────────────────────────────────────────────────────────── */}
                 {/* 3. ARAMA VE SEVİYE FİLTRELERİ */}
                 {/* ──────────────────────────────────────────────────────────── */}
                 <div className={cn(
-                    "p-3 sm:p-4 rounded-3xl border transition-all shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-3 print-hide",
+                    "space-y-3 rounded-3xl border p-3 shadow-[0_18px_45px_-30px_rgba(79,70,229,0.45)] backdrop-blur-sm transition-all sm:p-4 print-hide",
                     ambianceTheme === 'dark'
-                        ? "bg-white/5 border-white/10 ring-1 ring-white/5 backdrop-blur-sm"
-                        : "bg-white border-slate-200 shadow-sm"
+                        ? "border-white/10 bg-white/5 ring-1 ring-white/5"
+                        : "border-slate-200/80 bg-white/85"
                 )}>
-                    {/* Sol: İsim / No Arama + Akıllı Sıralama */}
-                    <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 flex-1 max-w-2xl">
-                        <div className="relative w-full sm:flex-1">
-                            <Search className="absolute left-3 top-2.5 h-4 w-4 text-violet-500" />
-                            <Input
-                                placeholder="Öğrenci adı veya okul no ile ara..."
-                                value={searchTerm}
-                                onChange={(e) => setSearchTerm(e.target.value)}
-                                className={cn(
-                                    "h-9 pl-9 pr-8 text-xs rounded-xl font-medium border",
-                                    ambianceTheme === 'dark'
-                                        ? "bg-white/8 border-white/15 text-white placeholder:text-slate-400"
-                                        : "bg-slate-50 border-slate-200 text-slate-900 placeholder:text-slate-400 focus:bg-white"
+                    <div className="flex flex-col gap-3 xl:flex-row xl:items-center xl:justify-between">
+                        {/* Sol: İsim / No Arama + Akıllı Sıralama */}
+                        <div className="flex max-w-2xl flex-1 flex-col gap-2 sm:flex-row sm:items-center">
+                            <div className="relative w-full sm:flex-1">
+                                <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-indigo-500" />
+                                <Input
+                                    ref={studentSearchRef}
+                                    placeholder="Öğrenci adı veya okul no ile ara..."
+                                    aria-label="Öğrenci ara"
+                                    value={searchTerm}
+                                    onChange={(e) => setSearchTerm(e.target.value)}
+                                    className={cn(
+                                        "h-11 rounded-2xl border pl-10 pr-10 text-sm font-medium shadow-sm transition-shadow focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-500/25",
+                                        ambianceTheme === 'dark'
+                                            ? "border-white/15 bg-white/8 text-white placeholder:text-slate-400"
+                                            : "border-slate-200 bg-slate-50 text-slate-900 placeholder:text-slate-400 focus:bg-white"
+                                    )}
+                                />
+                                {searchTerm ? (
+                                    <button
+                                        type="button"
+                                        onClick={() => setSearchTerm('')}
+                                        aria-label="Aramayı temizle"
+                                        className="absolute right-1.5 top-1/2 flex h-8 w-8 -translate-y-1/2 touch-manipulation items-center justify-center rounded-xl text-sm font-bold text-slate-400 transition-colors hover:bg-slate-200/70 hover:text-slate-700"
+                                    >
+                                        ✕
+                                    </button>
+                                ) : (
+                                    <kbd className="pointer-events-none absolute right-3 top-1/2 hidden -translate-y-1/2 rounded-lg border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-bold text-slate-400 lg:block">
+                                        /
+                                    </kbd>
                                 )}
-                            />
-                            {searchTerm && (
-                                <button
-                                    onClick={() => setSearchTerm('')}
-                                    className="absolute right-2.5 top-2 text-xs text-slate-400 hover:text-slate-600 cursor-pointer"
+                            </div>
+
+                            <Select value={sortBy} onValueChange={(v) => setSortBy(v as any)}>
+                                <SelectTrigger
+                                    className={cn(
+                                        "h-11 w-full shrink-0 rounded-2xl border text-xs font-bold transition-all sm:w-[235px]",
+                                        sortBy !== 'name'
+                                            ? (ambianceTheme === 'dark'
+                                                ? "border-amber-400/50 bg-amber-500/20 text-amber-200"
+                                                : "border-amber-400 bg-amber-50 text-amber-900")
+                                            : (ambianceTheme === 'dark'
+                                                ? "border-white/15 bg-white/8 text-white"
+                                                : "border-slate-200 bg-slate-50 text-slate-800")
+                                    )}
                                 >
-                                    ✕
-                                </button>
-                            )}
+                                    <div className="flex items-center gap-1.5 truncate">
+                                        <ArrowUpDown className="h-3.5 w-3.5 shrink-0 opacity-80" />
+                                        <SelectValue placeholder="Sıralama" />
+                                    </div>
+                                </SelectTrigger>
+                                <SelectContent
+                                    className={
+                                        ambianceTheme === 'dark'
+                                            ? "border-white/15 bg-indigo-950 text-white"
+                                            : "border-slate-200 bg-white text-slate-900 shadow-xl"
+                                    }
+                                >
+                                    <SelectItem value="name" className="cursor-pointer text-xs font-bold">
+                                        🔤 İsme Göre (A → Z)
+                                    </SelectItem>
+                                    <SelectItem value="stale_first" className="cursor-pointer text-xs font-bold">
+                                        🕒 En Uzun Okutulmayan Üstte
+                                    </SelectItem>
+                                    <SelectItem value="step_asc" className="cursor-pointer text-xs font-bold">
+                                        🐢 En Gerideki Adım Üstte
+                                    </SelectItem>
+                                    <SelectItem value="step_desc" className="cursor-pointer text-xs font-bold">
+                                        🚀 En İleri Adım Üstte
+                                    </SelectItem>
+                                </SelectContent>
+                            </Select>
                         </div>
 
-                        <Select value={sortBy} onValueChange={(v) => setSortBy(v as any)}>
-                            <SelectTrigger
-                                className={cn(
-                                    "w-full sm:w-[235px] h-9 rounded-xl font-bold text-xs border shrink-0 transition-all",
-                                    sortBy !== 'name'
-                                        ? (ambianceTheme === 'dark'
-                                            ? "bg-amber-500/20 border-amber-400/50 text-amber-200"
-                                            : "bg-amber-50 border-amber-400 text-amber-900")
-                                        : (ambianceTheme === 'dark'
-                                            ? "bg-white/8 border-white/15 text-white"
-                                            : "bg-slate-50 border-slate-200 text-slate-800")
-                                )}
-                            >
-                                <div className="flex items-center gap-1.5 truncate">
-                                    <ArrowUpDown className="w-3.5 h-3.5 shrink-0 opacity-80" />
-                                    <SelectValue placeholder="Sıralama" />
-                                </div>
-                            </SelectTrigger>
-                            <SelectContent
-                                className={
-                                    ambianceTheme === 'dark'
-                                        ? "bg-indigo-950 border-white/15 text-white"
-                                        : "bg-white border-slate-200 text-slate-900 shadow-xl"
-                                }
-                            >
-                                <SelectItem value="name" className="font-bold text-xs cursor-pointer">
-                                    🔤 İsme Göre (A → Z)
-                                </SelectItem>
-                                <SelectItem value="stale_first" className="font-bold text-xs cursor-pointer">
-                                    🕒 En Uzun Okutulmayan Üstte
-                                </SelectItem>
-                                <SelectItem value="step_asc" className="font-bold text-xs cursor-pointer">
-                                    🐢 En Gerideki Adım Üstte
-                                </SelectItem>
-                                <SelectItem value="step_desc" className="font-bold text-xs cursor-pointer">
-                                    🚀 En İleri Adım Üstte
-                                </SelectItem>
-                            </SelectContent>
-                        </Select>
+                        {/* Orta: Seviye Filtre Butonları */}
+                        <div className="flex items-center gap-1.5 overflow-x-auto custom-scrollbar pb-0.5 text-xs">
+                            {([
+                                { val: 'all', label: `Tümü (${stats.total})`, active: 'from-violet-600 to-indigo-600' },
+                                { val: 'quran', label: `📖 Kur'an (${stats.quranCount})`, active: 'from-cyan-600 to-teal-600' },
+                                { val: 'advanced', label: `🌟 Tenvin (${stats.advancedCount})`, active: 'from-amber-600 to-orange-600' },
+                                { val: 'cezm_med', label: `⚡ Cezm/Med (${stats.cezmMedCount})`, active: 'from-sky-600 to-blue-600' },
+                                { val: 'letters', label: `🔤 Harfler (${stats.lettersCount})`, active: 'from-emerald-600 to-teal-600' },
+                            ] as { val: typeof statusFilter; label: string; active: string }[]).map(f => (
+                                <button
+                                    key={f.val}
+                                    type="button"
+                                    onClick={() => setStatusFilter(f.val)}
+                                    aria-pressed={statusFilter === f.val}
+                                    className={cn(
+                                        "inline-flex min-h-[44px] shrink-0 touch-manipulation items-center rounded-2xl border px-3.5 py-2 text-xs font-bold transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                        statusFilter === f.val
+                                            ? "border-transparent bg-gradient-to-r text-white shadow-md " + f.active
+                                            : ambianceTheme === 'dark'
+                                                ? "border-white/10 bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white"
+                                                : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                                    )}
+                                >
+                                    {f.label}
+                                </button>
+                            ))}
+                        </div>
                     </div>
 
-                    {/* Orta: Seviye Filtre Butonları */}
-                    <div className="flex items-center gap-1 overflow-x-auto custom-scrollbar text-xs">
-                        {([
-                            { val: 'all', label: `Tümü (${stats.total})`, active: 'bg-gradient-to-r from-violet-600 to-indigo-600' },
-                            { val: 'quran', label: `📖 Kur'an (${stats.quranCount})`, active: 'bg-gradient-to-r from-cyan-600 to-teal-600' },
-                            { val: 'advanced', label: `🌟 Tenvin (${stats.advancedCount})`, active: 'bg-gradient-to-r from-amber-600 to-orange-600' },
-                            { val: 'cezm_med', label: `⚡ Cezm/Med (${stats.cezmMedCount})`, active: 'bg-gradient-to-r from-sky-600 to-blue-600' },
-                            { val: 'letters', label: `🔤 Harfler (${stats.lettersCount})`, active: 'bg-gradient-to-r from-emerald-600 to-teal-600' },
-                        ] as { val: typeof statusFilter; label: string; active: string }[]).map(f => (
-                            <button
-                                key={f.val}
-                                type="button"
-                                onClick={() => setStatusFilter(f.val)}
-                                className={cn(
-                                    "px-3 py-1.5 rounded-xl font-bold transition-all shrink-0 cursor-pointer text-xs border",
-                                    statusFilter === f.val
-                                        ? f.active + " text-white shadow-md border-transparent"
-                                        : ambianceTheme === 'dark'
-                                            ? "bg-white/6 border-white/10 text-slate-400 hover:text-white hover:bg-white/12"
-                                            : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100 hover:text-slate-900"
-                                )}
-                            >
-                                {f.label}
-                            </button>
-                        ))}
-                    </div>
-
-                    {/* Sağ: Lejant Rozetleri */}
-                    <div className={cn("hidden xl:flex items-center gap-3 text-xs font-semibold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600")}>
-                        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-emerald-500 shadow-sm" /> Tamamlandı</span>
-                        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse shadow-sm" /> Çalışıyor</span>
-                        <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-slate-400" /> Bekliyor</span>
+                    {/* Lejant Rozetleri */}
+                    <div className={cn(
+                        "flex flex-wrap items-center gap-3 border-t pt-2.5 text-[11px] font-semibold sm:text-xs",
+                        ambianceTheme === 'dark' ? "border-white/10 text-slate-400" : "border-slate-100 text-slate-600"
+                    )}>
+                        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-emerald-500 shadow-sm" /> Tamamlandı</span>
+                        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 animate-pulse rounded-full bg-amber-500 shadow-sm" /> Çalışıyor</span>
+                        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-full bg-slate-400" /> Bekliyor</span>
                     </div>
                 </div>
 
@@ -1641,9 +1908,13 @@ export default function QuranTrackerPage() {
                 {/* 4. GÖRÜNÜM ALANI (KARTLAR VEYA MATRİS) */}
                 {/* ──────────────────────────────────────────────────────────── */}
                 {isLoadingData ? (
-                    <div className="flex flex-col items-center justify-center py-28 gap-4">
-                        <Loader2 className="w-12 h-12 animate-spin text-violet-400" />
-                        <span className="text-sm text-slate-400 font-bold">Öğrenci okuma kayıtları yükleniyor...</span>
+                    <div className="flex flex-col items-center justify-center gap-4 py-28">
+                        <div className="flex h-16 w-16 items-center justify-center rounded-3xl bg-gradient-to-br from-indigo-500 to-fuchsia-600 text-white shadow-lg shadow-indigo-500/30">
+                            <Loader2 className="h-8 w-8 animate-spin" />
+                        </div>
+                        <span className={cn("text-sm font-bold", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-500")}>
+                            Öğrenci okuma kayıtları yükleniyor...
+                        </span>
                     </div>
                 ) : !selectedClassId ? (
                     <div className={cn(
@@ -1706,73 +1977,322 @@ export default function QuranTrackerPage() {
                     /* ──────────────────────────────────────────────────────────── */
                     /* 4.A İNTERAKTİF ÖĞRENCİ KARTLARI (PANO MODU) */
                     /* ──────────────────────────────────────────────────────────── */
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                    <div className={cn(
+                        "grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2",
+                        boardMode ? "xl:grid-cols-3" : "lg:grid-cols-3 xl:grid-cols-4"
+                    )}>
                         {filteredStudents.map((student, idx) => {
                             const prog = progressMap[student.uid];
                             const cuzPage = prog?.cuzPage;
                             const stageInfo = getStudentStageInfo(student.uid);
                             const lastInfo = getLastAssessedInfo(student.uid);
+                            const isQuranStage = !!(cuzPage && cuzPage > 0);
+                            const level = isQuranStage ? 'quran' : stageInfo.level;
+
+                            const stageGrad =
+                                level === 'quran'
+                                    ? {
+                                        bar: 'from-emerald-500 via-teal-500 to-cyan-500',
+                                        avatar: 'from-emerald-500 via-teal-500 to-cyan-600',
+                                        strong: ambianceTheme === 'dark' ? 'text-emerald-300' : 'text-emerald-700',
+                                        panel: ambianceTheme === 'dark'
+                                            ? "border-emerald-400/25 bg-emerald-500/[0.08]"
+                                            : "border-emerald-200 bg-emerald-50/80",
+                                    }
+                                    : level === 'advanced' || level === 'dualar'
+                                        ? {
+                                            bar: 'from-amber-500 via-orange-500 to-rose-500',
+                                            avatar: 'from-amber-500 via-orange-500 to-rose-500',
+                                            strong: ambianceTheme === 'dark' ? 'text-amber-300' : 'text-amber-700',
+                                            panel: ambianceTheme === 'dark'
+                                                ? "border-amber-400/25 bg-amber-500/[0.08]"
+                                                : "border-amber-200 bg-amber-50/80",
+                                        }
+                                        : level === 'cezm_med'
+                                            ? {
+                                                bar: 'from-sky-500 via-blue-500 to-indigo-500',
+                                                avatar: 'from-sky-500 via-blue-500 to-indigo-600',
+                                                strong: ambianceTheme === 'dark' ? 'text-sky-300' : 'text-sky-700',
+                                                panel: ambianceTheme === 'dark'
+                                                    ? "border-sky-400/25 bg-sky-500/[0.08]"
+                                                    : "border-sky-200 bg-sky-50/80",
+                                            }
+                                            : {
+                                                bar: 'from-violet-500 via-purple-500 to-fuchsia-500',
+                                                avatar: 'from-indigo-500 via-violet-500 to-fuchsia-600',
+                                                strong: ambianceTheme === 'dark' ? 'text-violet-200' : 'text-violet-700',
+                                                panel: ambianceTheme === 'dark'
+                                                    ? "border-violet-400/25 bg-violet-500/[0.08]"
+                                                    : "border-violet-200 bg-violet-50/80",
+                                            };
+
+                            const currentStageProg = prog?.stages?.[stageInfo.currentStageId];
+                            const statuses = currentStageProg?.itemStatuses || {};
+                            const correctCount = Object.values(statuses).filter(s => s === '+').length;
+                            const helpCount = Object.values(statuses).filter(s => s === 'o').length;
+                            const repeatCount = Object.values(statuses).filter(s => s === '-').length;
+                            const totalEvaluated = Object.keys(statuses).length;
+
+                            const secondaryBtn = cn(
+                                "inline-flex touch-manipulation items-center justify-center gap-1.5 rounded-2xl border-2 border-b-[3px] px-2 font-extrabold transition-all active:translate-y-[1px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                boardMode ? "min-h-[56px] text-sm" : "min-h-[48px] text-xs"
+                            );
 
                             return (
                                 <Card
                                     key={student.uid}
                                     className={cn(
-                                        "rounded-3xl border transition-all duration-300 flex flex-col justify-between p-4 sm:p-5 shadow-xl hover:shadow-2xl hover:-translate-y-1.5 relative select-none group",
+                                        "group relative flex select-none flex-col overflow-hidden rounded-[1.75rem] border transition-all duration-300 hover:-translate-y-1",
+                                        boardMode ? "p-5 sm:p-6" : "p-4 sm:p-5",
                                         ambianceTheme === 'dark'
-                                            ? "bg-white/5 border-white/10 hover:border-violet-400/40 hover:bg-white/8 ring-1 ring-white/5 hover:ring-violet-500/20 hover:shadow-violet-900/30 backdrop-blur-sm text-white"
-                                            : "bg-white border-slate-200/90 shadow-md hover:border-violet-300 hover:shadow-lg text-slate-900"
+                                            ? "border-white/10 bg-white/[0.06] text-white shadow-[0_20px_50px_-32px_rgba(139,92,246,0.65)] ring-1 ring-white/5 hover:border-violet-400/45 hover:bg-white/[0.09] hover:shadow-[0_26px_60px_-30px_rgba(139,92,246,0.7)]"
+                                            : "border-slate-200/90 bg-white text-slate-900 shadow-[0_18px_40px_-30px_rgba(79,70,229,0.45)] hover:border-violet-300 hover:shadow-[0_24px_48px_-28px_rgba(79,70,229,0.5)]"
                                     )}
                                 >
-                                    {/* Kart Üst Bilgisi: Avatar + İsim + No + Popover */}
-                                    <div className="space-y-3">
-                                        <div className="flex items-start justify-between gap-2">
-                                            <div className="flex items-center gap-3 min-w-0">
-                                                {/* Avatar */}
-                                                <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-600 text-white font-black text-sm flex items-center justify-center shadow-md shadow-indigo-950/40 shrink-0 border border-white/20">
-                                                    {student.displayName?.charAt(0) || 'Ö'}
+                                    {/* Üst seviye renk şeridi */}
+                                    <span aria-hidden className={cn("absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r", stageGrad.bar)} />
+
+                                    {/* 1. KİMLİK: Avatar + İsim + No + Son Değerlendirme */}
+                                    <div className="flex items-start justify-between gap-3">
+                                        <div className="flex min-w-0 items-center gap-3">
+                                            <div className={cn(
+                                                "flex shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br font-black text-white shadow-lg ring-1 ring-white/25",
+                                                stageGrad.avatar,
+                                                boardMode ? "h-14 w-14 text-xl" : "h-12 w-12 text-lg"
+                                            )}>
+                                                {student.displayName?.charAt(0) || 'Ö'}
+                                            </div>
+
+                                            <div className="min-w-0">
+                                                <h3 className={cn(
+                                                    "truncate font-black leading-tight",
+                                                    boardMode ? "text-lg sm:text-xl" : "text-base sm:text-lg",
+                                                    ambianceTheme === 'dark' ? "text-white" : "text-slate-900"
+                                                )}>
+                                                    {student.displayName}
+                                                </h3>
+                                                <div className={cn(
+                                                    "mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-semibold sm:text-xs",
+                                                    ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500"
+                                                )}>
+                                                    <span className="font-mono font-bold">No: {student.studentNumber || '-'}</span>
+                                                    <span className={cn(
+                                                        "inline-flex items-center gap-1 rounded-lg border px-1.5 py-0.5 text-[10px] font-extrabold",
+                                                        lastInfo.tone === 'fresh'
+                                                            ? (ambianceTheme === 'dark' ? "border-emerald-500/30 bg-emerald-500/15 text-emerald-300" : "border-emerald-200 bg-emerald-50 text-emerald-700")
+                                                            : lastInfo.tone === 'warm'
+                                                                ? (ambianceTheme === 'dark' ? "border-amber-500/30 bg-amber-500/15 text-amber-300" : "border-amber-200 bg-amber-50 text-amber-800")
+                                                                : (ambianceTheme === 'dark' ? "border-rose-500/35 bg-rose-500/15 text-rose-300" : "border-rose-200 bg-rose-50 text-rose-700")
+                                                    )}>
+                                                        <Clock className="h-3 w-3" />
+                                                        {lastInfo.label}
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <span className={cn(
+                                            "shrink-0 rounded-xl border px-2 py-1 font-mono text-[10px] font-black",
+                                            ambianceTheme === 'dark' ? "border-white/10 bg-white/5 text-slate-400" : "border-slate-200 bg-slate-50 text-slate-400"
+                                        )} title="Liste sırası">
+                                            #{idx + 1}
+                                        </span>
+                                    </div>
+
+                                    {/* 2. ODAK ALANI: Güncel Adım / Kur'an Sayfası + İlerleme */}
+                                    <div className={cn(
+                                        "relative mt-4 flex-1 overflow-hidden rounded-2xl border",
+                                        boardMode ? "p-4 sm:p-5" : "p-4",
+                                        stageGrad.panel
+                                    )}>
+                                        <span aria-hidden className={cn("pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-br opacity-20 blur-2xl", stageGrad.avatar)} />
+
+                                        <div className="relative flex items-center justify-between gap-2">
+                                            <span className={cn("inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider", stageGrad.strong)}>
+                                                {isQuranStage ? <BookOpen className="h-4 w-4" /> : <Award className="h-4 w-4" />}
+                                                {isQuranStage ? "Kur'an-ı Kerim" : `Diyanet Adım ${stageInfo.stepNumber} / 30`}
+                                            </span>
+                                            <span className={cn(
+                                                "rounded-lg border px-2 py-0.5 font-mono text-[11px] font-black",
+                                                ambianceTheme === 'dark' ? "border-white/10 bg-black/20 text-slate-200" : "border-black/5 bg-white/70 text-slate-700"
+                                            )}>
+                                                {stageInfo.completedCount} / 30
+                                            </span>
+                                        </div>
+
+                                        {isQuranStage ? (
+                                            <div className="relative mt-3 flex items-end justify-between gap-3">
+                                                <div className="min-w-0">
+                                                    <div className={cn("font-black leading-none tracking-tight", boardMode ? "text-4xl" : "text-3xl", stageGrad.strong)}>
+                                                        {cuzPage}. <span className={cn("font-extrabold", boardMode ? "text-lg" : "text-base")}>Sayfa</span>
+                                                    </div>
+                                                    <p className={cn("mt-1.5 text-[11px] font-bold sm:text-xs", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-600")}>
+                                                        Kur&apos;an-ı Kerim okuma sayfası
+                                                    </p>
                                                 </div>
 
-                                                {/* İsim ve No */}
-                                                <div className="min-w-0">
-                                                    <h3 className={cn(
-                                                        "font-black text-sm sm:text-base leading-tight truncate transition-colors",
-                                                        ambianceTheme === 'dark' ? "text-white group-hover:text-emerald-400" : "text-slate-900 group-hover:text-violet-700"
-                                                    )}>
-                                                        {student.displayName}
-                                                    </h3>
-                                                    <div className={cn("flex flex-wrap items-center gap-1.5 mt-0.5 text-[11px] font-mono font-bold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
-                                                        <span>No: {student.studentNumber || '-'}</span>
-                                                        <span>•</span>
-                                                        <span className="text-violet-500">#{idx + 1}</span>
-                                                        <span className={cn(
-                                                            "inline-flex items-center gap-1 px-1.5 py-0.2 rounded-md font-sans text-[10px] font-extrabold border",
-                                                            lastInfo.tone === 'fresh'
-                                                                ? (ambianceTheme === 'dark' ? "bg-emerald-500/15 border-emerald-500/30 text-emerald-300" : "bg-emerald-50 border-emerald-200 text-emerald-700")
-                                                                : lastInfo.tone === 'warm'
-                                                                    ? (ambianceTheme === 'dark' ? "bg-amber-500/15 border-amber-500/30 text-amber-300" : "bg-amber-50 border-amber-200 text-amber-800")
-                                                                    : (ambianceTheme === 'dark' ? "bg-rose-500/15 border-rose-500/35 text-rose-300" : "bg-rose-50 border-rose-200 text-rose-700")
-                                                        )}>
-                                                            <Clock className="w-2.5 h-2.5" />
-                                                            {lastInfo.label}
+                                                {/* Hızlı Sayfa Butonları [-] [+] */}
+                                                <div className={cn(
+                                                    "flex shrink-0 items-center gap-1.5 rounded-2xl border p-1.5",
+                                                    ambianceTheme === 'dark' ? "bg-black/30 border-emerald-500/25" : "bg-white/80 border-emerald-200"
+                                                )}>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => handleQuickChangeCuzPage(student, -1)}
+                                                        className={cn(
+                                                            "flex touch-manipulation items-center justify-center rounded-xl border-2 border-b-[3px] font-black transition-all active:translate-y-[1px] active:scale-[0.96] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                                            boardMode ? "h-12 w-12" : "h-11 w-11",
+                                                            ambianceTheme === 'dark'
+                                                                ? "border-emerald-400/25 border-b-emerald-500/40 bg-emerald-500/15 text-emerald-200 hover:bg-emerald-500/25"
+                                                                : "border-emerald-200 border-b-emerald-300 bg-white text-emerald-800 hover:bg-emerald-100"
+                                                        )}
+                                                        title="Önceki Sayfa [-1]"
+                                                        aria-label="Önceki sayfa"
+                                                    >
+                                                        <Minus className={boardMode ? "h-5 w-5" : "h-4 w-4"} />
+                                                    </button>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => handleQuickChangeCuzPage(student, +1)}
+                                                        className={cn(
+                                                            "flex touch-manipulation items-center justify-center rounded-xl border-2 border-b-[3px] font-black text-white transition-all active:translate-y-[1px] active:scale-[0.96] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                                            boardMode ? "h-12 w-12" : "h-11 w-11",
+                                                            "border-emerald-300 border-b-emerald-700 bg-gradient-to-br from-emerald-500 to-teal-600 shadow-md shadow-emerald-900/25 hover:brightness-110"
+                                                        )}
+                                                        title="Sonraki Sayfa [+1]"
+                                                        aria-label="Sonraki sayfa"
+                                                    >
+                                                        <Plus className={boardMode ? "h-5 w-5" : "h-4 w-4"} />
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <>
+                                                <div className="relative mt-2 flex items-end justify-between gap-3">
+                                                    <div className="min-w-0">
+                                                        <div className={cn("font-black leading-none tracking-tight", boardMode ? "text-4xl" : "text-3xl", stageGrad.strong)}>
+                                                            {stageInfo.stepNumber}
+                                                            <span className={cn("ml-1 font-extrabold opacity-60", boardMode ? "text-lg" : "text-base")}>/ 30</span>
+                                                        </div>
+                                                        <p
+                                                            className={cn("mt-1.5 truncate text-sm font-extrabold sm:text-base", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}
+                                                            title={stageInfo.currentTitle}
+                                                        >
+                                                            {stageInfo.currentTitle}
+                                                        </p>
+                                                    </div>
+                                                    <div className="flex shrink-0 flex-col items-end">
+                                                        <span className={cn("font-mono font-black leading-none", boardMode ? "text-2xl" : "text-xl", stageGrad.strong)}>
+                                                            %{stageInfo.percent}
+                                                        </span>
+                                                        <span className={cn("mt-1 text-[9px] font-extrabold uppercase tracking-wide", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                                            Tamamlandı
                                                         </span>
                                                     </div>
                                                 </div>
-                                            </div>
 
-                                            {/* Aşama Yönetimi Popover Tetikleyici (Diyanet 4 Bölüm) */}
+                                                {/* 30 Adımlı İlerleme Çubuğu */}
+                                                <div className={cn("relative mt-3 flex items-center gap-[3px]", boardMode && "mt-4 gap-1")}>
+                                                    {Array.from({ length: 30 }, (_, i) => i + 1).map(step => {
+                                                        const isCompleted = step <= stageInfo.completedCount;
+                                                        const isCurrent = step === stageInfo.stepNumber;
+                                                        return (
+                                                            <div
+                                                                key={step}
+                                                                className={cn(
+                                                                    "flex-1 rounded-sm transition-all",
+                                                                    boardMode ? "h-2" : "h-1.5",
+                                                                    isCompleted
+                                                                        ? "bg-emerald-500"
+                                                                        : isCurrent
+                                                                            ? "bg-amber-400"
+                                                                            : ambianceTheme === 'dark' ? "bg-white/10" : "bg-slate-300"
+                                                                )}
+                                                                title={`Adım ${step}`}
+                                                            />
+                                                        );
+                                                    })}
+                                                </div>
+                                            </>
+                                        )}
+
+                                        {/* Aktif Aşama Harf Değerlendirme Özeti */}
+                                        {totalEvaluated > 0 && (
+                                            <div className={cn(
+                                                "relative mt-3 flex flex-wrap items-center justify-between gap-2 border-t pt-3",
+                                                ambianceTheme === 'dark' ? "border-white/10" : "border-black/5"
+                                            )}>
+                                                <span className={cn(
+                                                    "inline-flex items-center gap-1 text-[10px] font-extrabold uppercase tracking-wider",
+                                                    ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500"
+                                                )}>
+                                                    <GraduationCap className="h-3.5 w-3.5" />
+                                                    Harf Analizi
+                                                </span>
+                                                <div className="flex items-center gap-1.5 font-mono text-[11px] font-black">
+                                                    <span
+                                                        className={cn(
+                                                            "inline-flex items-center gap-1 rounded-lg border px-1.5 py-0.5",
+                                                            ambianceTheme === 'dark' ? "border-emerald-500/30 bg-emerald-500/15 text-emerald-300" : "border-emerald-200 bg-emerald-50 text-emerald-700"
+                                                        )}
+                                                        title="Doğru"
+                                                    >
+                                                        ✓ {correctCount}
+                                                    </span>
+                                                    <span
+                                                        className={cn(
+                                                            "inline-flex items-center gap-1 rounded-lg border px-1.5 py-0.5",
+                                                            ambianceTheme === 'dark' ? "border-amber-500/30 bg-amber-500/15 text-amber-300" : "border-amber-200 bg-amber-50 text-amber-800"
+                                                        )}
+                                                        title="Yardımla"
+                                                    >
+                                                        ◎ {helpCount}
+                                                    </span>
+                                                    <span
+                                                        className={cn(
+                                                            "inline-flex items-center gap-1 rounded-lg border px-1.5 py-0.5",
+                                                            repeatCount > 0
+                                                                ? (ambianceTheme === 'dark' ? "border-rose-500/35 bg-rose-500/15 text-rose-300" : "border-rose-200 bg-rose-50 text-rose-700")
+                                                                : (ambianceTheme === 'dark' ? "border-white/10 bg-white/5 text-slate-400" : "border-slate-200 bg-slate-50 text-slate-500")
+                                                        )}
+                                                        title="Tekrar Gereken"
+                                                    >
+                                                        ✗ {repeatCount}
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        )}
+                                    </div>
+
+                                    {/* 3. EYLEMLER: Ana CTA + Adımlar / Karne / Cüz */}
+                                    <div className="mt-4 space-y-2.5">
+                                        <Button
+                                            onClick={() => handleStartLiveTest(student)}
+                                            className={cn(
+                                                "w-full touch-manipulation rounded-2xl bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 font-black text-white shadow-lg shadow-violet-900/35 transition-all hover:from-violet-500 hover:to-pink-500 hover:brightness-110 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                                boardMode ? "h-14 gap-2 text-base sm:text-lg" : "h-12 gap-2 text-sm sm:text-base"
+                                            )}
+                                        >
+                                            <Play className={cn("fill-white", boardMode ? "h-5 w-5" : "h-4 w-4")} />
+                                            <span>Canlı Test Et</span>
+                                        </Button>
+
+                                        <div className="grid grid-cols-3 gap-2">
+                                            {/* Adım Yönetimi Popover Tetikleyici (Diyanet 4 Bölüm) */}
                                             <Popover>
                                                 <PopoverTrigger asChild>
                                                     <button
                                                         type="button"
                                                         className={cn(
-                                                            "w-7 h-7 rounded-xl flex items-center justify-center border transition-all cursor-pointer",
+                                                            secondaryBtn,
                                                             ambianceTheme === 'dark'
-                                                                ? "border-white/10 text-slate-400 hover:text-white hover:bg-white/10"
-                                                                : "border-slate-200 text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                                                                ? "border-white/10 border-b-white/5 bg-white/[0.05] text-slate-200 hover:bg-white/10"
+                                                                : "border-slate-200 border-b-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100"
                                                         )}
                                                         title="30 Diyanet Adımını Doğrudan İşaretle"
                                                     >
-                                                        <SlidersHorizontal className="w-3.5 h-3.5" />
+                                                        <SlidersHorizontal className="h-4 w-4 shrink-0" />
+                                                        <span className="truncate">Adımlar</span>
                                                     </button>
                                                 </PopoverTrigger>
                                                 <PopoverContent className={cn(
@@ -1833,240 +2353,88 @@ export default function QuranTrackerPage() {
                                                     </div>
                                                 </PopoverContent>
                                             </Popover>
-                                        </div>
 
-                                        {/* KART GÖVDESİ: DİYANET ADIMI VEYA CÜZ SAYFASI */}
-                                        <div className={cn(
-                                            "p-3 rounded-2xl border transition-all",
-                                            cuzPage && cuzPage > 0
-                                                ? (ambianceTheme === 'dark' ? "bg-emerald-500/10 border-emerald-500/30" : "bg-emerald-50 border-emerald-200")
-                                                : stageInfo.level === 'advanced'
-                                                ? (ambianceTheme === 'dark' ? "bg-amber-500/10 border-amber-500/30" : "bg-amber-50 border-amber-200")
-                                                : stageInfo.level === 'cezm_med'
-                                                ? (ambianceTheme === 'dark' ? "bg-sky-500/10 border-sky-500/30" : "bg-sky-50 border-sky-200")
-                                                : (ambianceTheme === 'dark' ? "bg-violet-500/10 border-violet-500/30" : "bg-violet-50 border-violet-200")
-                                        )}>
-                                            <div className="flex items-center justify-between text-xs font-black mb-1">
-                                                <span className="flex items-center gap-1.5">
-                                                    {cuzPage && cuzPage > 0 ? (
-                                                        <span className={cn("flex items-center gap-1 font-bold", ambianceTheme === 'dark' ? "text-emerald-400" : "text-emerald-800")}>
-                                                            <BookOpen className="w-3.5 h-3.5" /> Kur&apos;an-ı Kerim
-                                                        </span>
-                                                    ) : (
-                                                        <span className={cn(
-                                                            "flex items-center gap-1 font-bold",
-                                                            stageInfo.level === 'advanced' ? (ambianceTheme === 'dark' ? "text-amber-400" : "text-amber-800") :
-                                                            stageInfo.level === 'cezm_med' ? (ambianceTheme === 'dark' ? "text-sky-400" : "text-sky-800") :
-                                                            (ambianceTheme === 'dark' ? "text-violet-400" : "text-violet-900")
-                                                        )}>
-                                                            <Award className="w-3.5 h-3.5" /> Diyanet Adım {stageInfo.stepNumber} / 30
-                                                        </span>
-                                                    )}
-                                                </span>
+                                            {/* Harf Değerlendirme Karnesi */}
+                                            <button
+                                                type="button"
+                                                onClick={() => handleOpenLetterReport(student, stageInfo.currentStageId)}
+                                                className={cn(
+                                                    secondaryBtn,
+                                                    ambianceTheme === 'dark'
+                                                        ? "border-violet-400/25 border-b-violet-500/40 bg-violet-500/10 text-violet-200 hover:bg-violet-500/20"
+                                                        : "border-violet-200 border-b-violet-300 bg-violet-50 text-violet-700 hover:bg-violet-100"
+                                                )}
+                                                title="Detaylı Harf Değerlendirme Karnesini Aç"
+                                            >
+                                                <Eye className="h-4 w-4 shrink-0" />
+                                                <span className="truncate">Karne</span>
+                                            </button>
 
-                                                <span className={cn("font-mono text-[10px]", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-600 font-semibold")}>
-                                                    {stageInfo.completedCount} / 30 Adım
-                                                </span>
-                                            </div>
-
-                                            {/* Cüz Sayfası Düzenleyici & +/- Hızlı Butonlar */}
-                                            {cuzPage && cuzPage > 0 ? (
-                                                <div className="flex items-center justify-between pt-1">
-                                                    <span className={cn(
-                                                        "text-base sm:text-lg font-black tracking-tight",
-                                                        ambianceTheme === 'dark' ? "text-emerald-300" : "text-emerald-800"
-                                                    )}>
-                                                        {cuzPage}. Sayfa
-                                                    </span>
-
-                                                    {/* Hızlı Sayfa Butonları [-] [+] */}
-                                                    <div className={cn(
-                                                        "flex items-center gap-1 p-0.5 rounded-xl border",
-                                                        ambianceTheme === 'dark' ? "bg-black/40 border-emerald-500/20" : "bg-emerald-100/70 border-emerald-300/70"
-                                                    )}>
-                                                        <button
-                                                            type="button"
-                                                            onClick={() => handleQuickChangeCuzPage(student, -1)}
-                                                            className={cn(
-                                                                "w-7 h-7 rounded-lg font-bold flex items-center justify-center transition-all cursor-pointer",
-                                                                ambianceTheme === 'dark'
-                                                                    ? "bg-emerald-500/10 hover:bg-emerald-500/30 text-emerald-300"
-                                                                    : "bg-white hover:bg-emerald-200 text-emerald-800 shadow-sm"
-                                                            )}
-                                                            title="Önceki Sayfa [-1]"
-                                                        >
-                                                            <Minus className="w-3.5 h-3.5" />
-                                                        </button>
-                                                        <button
-                                                            type="button"
-                                                            onClick={() => handleQuickChangeCuzPage(student, +1)}
-                                                            className={cn(
-                                                                "w-7 h-7 rounded-lg font-bold flex items-center justify-center transition-all cursor-pointer",
-                                                                ambianceTheme === 'dark'
-                                                                    ? "bg-emerald-500/20 hover:bg-emerald-500/40 text-emerald-300"
-                                                                    : "bg-white hover:bg-emerald-200 text-emerald-800 shadow-sm"
-                                                            )}
-                                                            title="Sonraki Sayfa [+1]"
-                                                        >
-                                                            <Plus className="w-3.5 h-3.5" />
-                                                        </button>
-                                                    </div>
-                                                </div>
-                                            ) : (
-                                                <div className="space-y-1.5 pt-1">
-                                                    <div className="flex items-center justify-between text-xs font-bold">
-                                                        <span className={cn(
-                                                            "truncate max-w-[170px]",
-                                                            ambianceTheme === 'dark' ? "text-white" : "text-slate-900 font-bold"
-                                                        )}>
-                                                            {stageInfo.currentTitle}
-                                                        </span>
-                                                        <span className={cn("font-mono text-[11px] font-black shrink-0", ambianceTheme === 'dark' ? "text-emerald-400" : "text-emerald-700")}>
-                                                            %{stageInfo.percent}
-                                                        </span>
-                                                    </div>
-
-                                                    {/* 30 Parçalı Mini Milestone Göstergesi */}
-                                                    <div className="flex items-center gap-[2px] w-full pt-0.5">
-                                                        {Array.from({ length: 30 }, (_, i) => i + 1).map(step => {
-                                                            const isCompleted = step <= stageInfo.completedCount;
-                                                            const isCurrent = step === stageInfo.stepNumber;
-                                                            return (
-                                                                <div
-                                                                    key={step}
-                                                                    className={cn(
-                                                                        "h-1.5 flex-1 rounded-sm transition-all",
-                                                                        isCompleted
-                                                                            ? "bg-emerald-500"
-                                                                            : isCurrent
-                                                                            ? "bg-amber-500 animate-pulse"
-                                                                            : ambianceTheme === 'dark' ? "bg-white/10" : "bg-slate-300"
-                                                                    )}
-                                                                    title={`Adım ${step}`}
-                                                                />
-                                                            );
-                                                        })}
-                                                    </div>
-                                                </div>
-                                            )}
-
-                                            {/* Aktif Aşama Harf Değerlendirme Özeti */}
-                                            {(() => {
-                                                const currentStageProg = prog?.stages?.[stageInfo.currentStageId];
-                                                const statuses = currentStageProg?.itemStatuses || {};
-                                                const correctCount = Object.values(statuses).filter(s => s === '+').length;
-                                                const helpCount = Object.values(statuses).filter(s => s === 'o').length;
-                                                const repeatCount = Object.values(statuses).filter(s => s === '-').length;
-                                                const totalEvaluated = Object.keys(statuses).length;
-
-                                                if (totalEvaluated === 0) return null;
-
-                                                return (
-                                                    <div className={cn(
-                                                        "mt-2 pt-2 border-t flex items-center justify-between text-[11px] font-bold",
-                                                        ambianceTheme === 'dark' ? "border-white/10" : "border-slate-200"
-                                                    )}>
-                                                        <span className="flex items-center gap-1 opacity-75 text-[10px]">
-                                                            <GraduationCap className="w-3 h-3 text-violet-400" />
-                                                            <span>Harf Analizi:</span>
-                                                        </span>
-                                                        <div className="flex items-center gap-1.5 font-mono text-[10px]">
-                                                            <span className="text-emerald-400" title="Doğru">✓{correctCount}</span>
-                                                            <span className="text-amber-400" title="Yardımla">◎{helpCount}</span>
-                                                            <span className={cn(repeatCount > 0 ? "text-rose-400 font-black animate-pulse" : "text-slate-400")} title="Tekrar Gereken">✗{repeatCount}</span>
-                                                        </div>
-                                                    </div>
-                                                );
-                                            })()}
-                                        </div>
-                                    </div>
-
-                                    {/* Kart Alt Eylemleri: Doğrudan Canlı Test Butonu */}
-                                    <div className={cn("pt-3 mt-3 flex items-center gap-2", ambianceTheme === 'dark' ? "border-t border-white/8" : "border-t border-slate-100")}>
-                                        <Button
-                                            onClick={() => handleStartLiveTest(student)}
-                                            className="flex-1 h-9 rounded-xl font-black text-xs transition-all shadow-md bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white shadow-violet-900/40 active:scale-95 cursor-pointer flex items-center justify-center gap-1.5"
-                                        >
-                                            <Play className="w-3.5 h-3.5 fill-white" />
-                                            <span>Canlı Test Et</span>
-                                        </Button>
-
-                                        {/* Harf Değerlendirme Karnesi */}
-                                        <button
-                                            type="button"
-                                            onClick={() => handleOpenLetterReport(student, stageInfo.currentStageId)}
-                                            className={cn(
-                                                "h-9 px-2.5 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1 shrink-0",
-                                                ambianceTheme === 'dark'
-                                                    ? "bg-white/6 border-white/12 text-violet-300 hover:text-white hover:bg-white/10"
-                                                    : "bg-violet-50 border-violet-200 text-violet-700 hover:bg-violet-100"
-                                            )}
-                                            title="Detaylı Harf Değerlendirme Karnesini Aç"
-                                        >
-                                            <Eye className="w-3.5 h-3.5" />
-                                            <span className="hidden sm:inline">Karne</span>
-                                        </button>
-
-                                        {/* Hızlı Cüz Sayfası Belirle */}
-                                        <Popover
-                                            open={editingCuzStudentUid === student.uid}
-                                            onOpenChange={(open) => {
-                                                if (open) {
-                                                    setEditingCuzStudentUid(student.uid);
-                                                    setTempCuzPage(cuzPage ? cuzPage.toString() : '');
-                                                } else if (editingCuzStudentUid === student.uid) {
-                                                    setEditingCuzStudentUid(null);
-                                                }
-                                            }}
-                                        >
-                                            <PopoverTrigger asChild>
-                                                <button
-                                                    type="button"
-                                                    className={cn(
-                                                        "h-9 px-2.5 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1",
-                                                        cuzPage && cuzPage > 0
-                                                            ? (ambianceTheme === 'dark' ? "bg-emerald-500/15 border-emerald-500/40 text-emerald-300 hover:bg-emerald-500/25" : "bg-emerald-100 border-emerald-300 text-emerald-800 hover:bg-emerald-200")
-                                                            : (ambianceTheme === 'dark' ? "bg-white/6 border-white/12 text-slate-400 hover:text-white hover:bg-white/10" : "bg-slate-100 border-slate-200 text-slate-700 hover:bg-slate-200")
-                                                    )}
-                                                    title="Kur'an-ı Kerim Sayfasını Belirle"
-                                                >
-                                                    <BookOpen className="w-3.5 h-3.5" />
-                                                    <span>{cuzPage && cuzPage > 0 ? `${cuzPage}p` : 'Cüz'}</span>
-                                                </button>
-                                            </PopoverTrigger>
-                                            <PopoverContent className={cn(
-                                                "w-52 p-3 rounded-2xl border shadow-xl space-y-2",
-                                                ambianceTheme === 'dark'
-                                                    ? "bg-indigo-950/95 border-white/15 text-white backdrop-blur-xl"
-                                                    : "bg-white border-slate-200 text-slate-900 shadow-xl"
-                                            )}>
-                                                <span className="text-xs font-bold block">Kur&apos;an Sayfası Ata (1-604)</span>
-                                                <div className="flex items-center gap-1.5">
-                                                    <Input
-                                                        type="number"
-                                                        min={0}
-                                                        max={604}
-                                                        value={editingCuzStudentUid === student.uid ? tempCuzPage : (cuzPage ? cuzPage.toString() : '')}
-                                                        onChange={(e) => setTempCuzPage(e.target.value)}
-                                                        onKeyDown={(e) => e.key === 'Enter' && handleSaveCuzPage(student)}
-                                                        placeholder="Sayfa No (1-604)"
+                                            {/* Hızlı Cüz Sayfası Belirle */}
+                                            <Popover
+                                                open={editingCuzStudentUid === student.uid}
+                                                onOpenChange={(open) => {
+                                                    if (open) {
+                                                        setEditingCuzStudentUid(student.uid);
+                                                        setTempCuzPage(cuzPage ? cuzPage.toString() : '');
+                                                    } else if (editingCuzStudentUid === student.uid) {
+                                                        setEditingCuzStudentUid(null);
+                                                    }
+                                                }}
+                                            >
+                                                <PopoverTrigger asChild>
+                                                    <button
+                                                        type="button"
                                                         className={cn(
-                                                            "h-8 text-xs font-bold rounded-xl border",
-                                                            ambianceTheme === 'dark'
-                                                                ? "bg-white/8 border-white/15 text-white"
-                                                                : "bg-slate-50 border-slate-300 text-slate-900"
+                                                            secondaryBtn,
+                                                            cuzPage && cuzPage > 0
+                                                                ? (ambianceTheme === 'dark'
+                                                                    ? "border-emerald-400/30 border-b-emerald-500/45 bg-emerald-500/15 text-emerald-200 hover:bg-emerald-500/25"
+                                                                    : "border-emerald-200 border-b-emerald-300 bg-emerald-50 text-emerald-800 hover:bg-emerald-100")
+                                                                : (ambianceTheme === 'dark'
+                                                                    ? "border-white/10 border-b-white/5 bg-white/[0.05] text-slate-200 hover:bg-white/10"
+                                                                    : "border-slate-200 border-b-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100")
                                                         )}
-                                                    />
-                                                    <Button
-                                                        size="sm"
-                                                        onClick={() => handleSaveCuzPage(student)}
-                                                        className="h-8 px-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold cursor-pointer"
+                                                        title="Kur'an-ı Kerim Sayfasını Belirle"
                                                     >
-                                                        Kaydet
-                                                    </Button>
-                                                </div>
-                                            </PopoverContent>
-                                        </Popover>
+                                                        <BookOpen className="h-4 w-4 shrink-0" />
+                                                        <span className="truncate">{cuzPage && cuzPage > 0 ? `${cuzPage}. Sayfa` : 'Cüz'}</span>
+                                                    </button>
+                                                </PopoverTrigger>
+                                                <PopoverContent className={cn(
+                                                    "w-52 p-3 rounded-2xl border shadow-xl space-y-2",
+                                                    ambianceTheme === 'dark'
+                                                        ? "bg-indigo-950/95 border-white/15 text-white backdrop-blur-xl"
+                                                        : "bg-white border-slate-200 text-slate-900 shadow-xl"
+                                                )}>
+                                                    <span className="text-xs font-bold block">Kur&apos;an Sayfası Ata (1-604)</span>
+                                                    <div className="flex items-center gap-1.5">
+                                                        <Input
+                                                            type="number"
+                                                            min={0}
+                                                            max={604}
+                                                            value={editingCuzStudentUid === student.uid ? tempCuzPage : (cuzPage ? cuzPage.toString() : '')}
+                                                            onChange={(e) => setTempCuzPage(e.target.value)}
+                                                            onKeyDown={(e) => e.key === 'Enter' && handleSaveCuzPage(student)}
+                                                            placeholder="Sayfa No (1-604)"
+                                                            className={cn(
+                                                                "h-9 text-xs font-bold rounded-xl border",
+                                                                ambianceTheme === 'dark'
+                                                                    ? "bg-white/8 border-white/15 text-white"
+                                                                    : "bg-slate-50 border-slate-300 text-slate-900"
+                                                            )}
+                                                        />
+                                                        <Button
+                                                            size="sm"
+                                                            onClick={() => handleSaveCuzPage(student)}
+                                                            className="h-9 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold cursor-pointer"
+                                                        >
+                                                            Kaydet
+                                                        </Button>
+                                                    </div>
+                                                </PopoverContent>
+                                            </Popover>
+                                        </div>
                                     </div>
                                 </Card>
                             );
@@ -2076,208 +2444,388 @@ export default function QuranTrackerPage() {
                 ) : viewMode === 'groups' ? (
 
                     /* ──────────────────────────────────────────────────────────── */
-                    /* 4.A2 ADIMLARA GÖRE GRUPLU GÖRÜNÜM (KİM HANGİ ADIMDA?)        */
+                    /* 4.A2 ADIMLARA GÖRE GÖRÜNÜM (ADIM YOL HARİTASI + ÖĞRENCİLER)  */
                     /* ──────────────────────────────────────────────────────────── */
                     <div className="space-y-4">
-                        {/* Hızlı Adım Atlama Şeridi */}
-                        <div className={cn(
-                            "p-3.5 sm:p-4 rounded-3xl border shadow-lg space-y-2.5",
-                            ambianceTheme === 'dark' ? "bg-white/5 border-white/10 backdrop-blur-sm" : "bg-white border-slate-200 shadow-sm"
-                        )}>
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                                <div className="flex items-center gap-2">
-                                    <Layers className="w-4 h-4 text-emerald-500" />
-                                    <span className={cn("text-xs sm:text-sm font-black", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
-                                        Sınıfın Adım Dağılımı ({stepGroups.length} farklı adım • {filteredStudents.length} öğrenci)
+                        {/* ÜST: 30 Adım Yol Haritası — her adımda kaç öğrenci var */}
+                        <div
+                            id="step-roadmap"
+                            className={cn(
+                                "relative scroll-mt-6 overflow-hidden rounded-3xl border p-4 shadow-[0_18px_45px_-30px_rgba(79,70,229,0.45)] sm:p-5",
+                                ambianceTheme === 'dark'
+                                    ? "border-white/10 bg-white/[0.05] ring-1 ring-white/5"
+                                    : "border-slate-200/80 bg-white"
+                            )}
+                        >
+                            <span aria-hidden className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-indigo-500 via-fuchsia-500 to-amber-400" />
+
+                            <div className="flex flex-wrap items-start justify-between gap-3">
+                                <div className="flex min-w-0 items-center gap-3">
+                                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-500 via-violet-500 to-fuchsia-600 text-white shadow-lg shadow-indigo-500/30 ring-1 ring-white/25">
+                                        <Layers className="h-6 w-6" />
                                     </span>
+                                    <div className="min-w-0">
+                                        <div className="flex flex-wrap items-center gap-2">
+                                            <h2 className={cn("font-headline text-base font-black tracking-tight sm:text-lg", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                                Adım Yol Haritası
+                                            </h2>
+                                            <Badge className="border-0 bg-gradient-to-r from-indigo-500 to-fuchsia-600 px-2 py-0.5 text-[10px] font-black text-white">
+                                                30 Adım
+                                            </Badge>
+                                        </div>
+                                        <p className={cn("mt-0.5 text-[11px] font-medium sm:text-xs", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                            Öğrenciler ilerlemelerine göre adımların içinde yer alır. Bir adıma dokunun, o adımdaki öğrencileri görün.
+                                        </p>
+                                    </div>
                                 </div>
-                                <span className={cn("text-[11px] font-semibold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
-                                    İlgili adıma atlamak için rozete tıklayın
-                                </span>
+
+                                <div className="flex flex-wrap items-center gap-2">
+                                    <span className={cn(
+                                        "inline-flex min-h-[40px] items-center gap-1.5 rounded-2xl border px-3 text-xs font-extrabold",
+                                        ambianceTheme === 'dark' ? "border-white/10 bg-white/5 text-slate-200" : "border-slate-200 bg-slate-50 text-slate-700"
+                                    )}>
+                                        <Users className="h-3.5 w-3.5 text-indigo-500" />
+                                        {filteredStudents.length} öğrenci
+                                        <span className="opacity-40">•</span>
+                                        {stepBuckets.filter(b => b.count > 0).length} adımda dağılım
+                                    </span>
+                                    {stepFilter !== 'all' && (
+                                        <button
+                                            type="button"
+                                            onClick={() => setStepFilter('all')}
+                                            className="inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-2xl border-2 border-b-[3px] border-amber-300 border-b-amber-400 bg-amber-50 px-3 text-xs font-black text-amber-900 transition-all hover:bg-amber-100 active:translate-y-[1px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                        >
+                                            <RotateCcw className="h-3.5 w-3.5" />
+                                            Tüm Adımlar
+                                        </button>
+                                    )}
+                                </div>
                             </div>
 
-                            <div className="flex flex-wrap items-center gap-1.5">
-                                {stepGroups.map(g => (
-                                    <button
-                                        key={g.stepNumber}
-                                        type="button"
-                                        onClick={() => {
-                                            document.getElementById(`step-group-${g.stepNumber}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                                        }}
-                                        className={cn(
-                                            "inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-black border transition-all hover:scale-105 cursor-pointer",
-                                            g.level === 'quran'
-                                                ? (ambianceTheme === 'dark' ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-200" : "bg-emerald-50 border-emerald-300 text-emerald-800")
-                                                : g.level === 'advanced' || g.level === 'dualar'
-                                                    ? (ambianceTheme === 'dark' ? "bg-amber-500/20 border-amber-400/40 text-amber-200" : "bg-amber-50 border-amber-300 text-amber-900")
-                                                    : g.level === 'cezm_med'
-                                                        ? (ambianceTheme === 'dark' ? "bg-sky-500/20 border-sky-400/40 text-sky-200" : "bg-sky-50 border-sky-300 text-sky-800")
-                                                        : (ambianceTheme === 'dark' ? "bg-violet-500/20 border-violet-400/40 text-violet-200" : "bg-violet-50 border-violet-300 text-violet-800")
-                                        )}
-                                    >
-                                        <span>Adım {g.stepNumber}</span>
-                                        <span className="opacity-75 font-bold">· {g.shortTitle}</span>
-                                        <span className="px-1.5 py-0.2 rounded-full bg-black/15 dark:bg-white/15 font-mono text-[11px]">
-                                            {g.items.length}
-                                        </span>
-                                    </button>
-                                ))}
+                            <div className="mt-4 space-y-3.5">
+                                {DIYANET_SECTIONS.map(sec => {
+                                    const tiles = stepBuckets.filter(b => b.stepNumber >= sec.stepRange[0] && b.stepNumber <= sec.stepRange[1]);
+                                    if (tiles.length === 0) return null;
+                                    const sectionTotal = tiles.reduce((sum, t) => sum + t.count, 0);
+                                    return (
+                                        <div key={sec.id} className="space-y-1.5">
+                                            <div className="flex flex-wrap items-center justify-between gap-2">
+                                                <div className="flex min-w-0 items-center gap-2">
+                                                    <span className={cn("h-2.5 w-2.5 shrink-0 rounded-full bg-gradient-to-r", sec.badgeColor)} />
+                                                    <span className={cn("truncate text-[11px] font-black uppercase tracking-wider sm:text-xs", ambianceTheme === 'dark' ? "text-slate-200" : "text-slate-700")}>
+                                                        {sec.title}
+                                                    </span>
+                                                    <span className={cn("hidden truncate text-[11px] font-semibold sm:inline", ambianceTheme === 'dark' ? "text-slate-500" : "text-slate-400")}>
+                                                        · {sec.subtitle}
+                                                    </span>
+                                                </div>
+                                                <span className={cn(
+                                                    "shrink-0 rounded-lg px-2 py-0.5 font-mono text-[11px] font-black",
+                                                    sectionTotal > 0
+                                                        ? (ambianceTheme === 'dark' ? "bg-white/10 text-slate-200" : "bg-slate-100 text-slate-700")
+                                                        : (ambianceTheme === 'dark' ? "text-slate-500" : "text-slate-400")
+                                                )}>
+                                                    {sectionTotal} öğrenci
+                                                </span>
+                                            </div>
+
+                                            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 xl:grid-cols-11">
+                                                {tiles.map(tile => {
+                                                    const isSelected = stepFilter === tile.stepNumber;
+                                                    const hasStudents = tile.count > 0;
+                                                    return (
+                                                        <button
+                                                            key={tile.stepNumber}
+                                                            type="button"
+                                                            onClick={() => handleSelectStepFilter(tile.stepNumber)}
+                                                            aria-pressed={isSelected}
+                                                            title={`${tile.title} — ${tile.count} öğrenci`}
+                                                            className={cn(
+                                                                "group/tile relative flex min-h-[92px] touch-manipulation flex-col items-start justify-between gap-2 rounded-2xl border-2 border-b-4 p-2.5 text-left transition-all duration-150 active:translate-y-[1px] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                                                boardMode && "min-h-[104px] p-3",
+                                                                isSelected
+                                                                    ? "border-transparent bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 text-white shadow-lg shadow-violet-900/35 ring-4 ring-amber-400"
+                                                                    : hasStudents
+                                                                        ? (ambianceTheme === 'dark'
+                                                                            ? "border-white/10 border-b-white/5 bg-white/[0.06] text-white hover:border-indigo-400/50 hover:bg-white/10"
+                                                                            : "border-slate-200 border-b-slate-300 bg-white text-slate-900 hover:border-violet-300 hover:bg-violet-50/70")
+                                                                        : (ambianceTheme === 'dark'
+                                                                            ? "border-white/[0.06] border-b-white/[0.03] bg-white/[0.02] text-slate-400 hover:border-white/15 hover:bg-white/[0.05]"
+                                                                            : "border-slate-200/70 border-b-slate-200 bg-slate-50/70 text-slate-500 hover:border-slate-300 hover:bg-slate-100/70")
+                                                            )}
+                                                        >
+                                                            <span className={cn(
+                                                                "flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br text-sm font-black text-white shadow-sm ring-1 ring-white/20",
+                                                                stepLevelGradient(tile.level),
+                                                                isSelected && "bg-none bg-white/20 shadow-none",
+                                                                !hasStudents && !isSelected && "opacity-60 saturate-50"
+                                                            )}>
+                                                                {tile.stepNumber}
+                                                            </span>
+
+                                                            <span className="block w-full min-w-0">
+                                                                <span className={cn(
+                                                                    "flex items-center gap-1 text-[11px] font-black leading-none sm:text-xs",
+                                                                    isSelected
+                                                                        ? "text-white"
+                                                                        : hasStudents
+                                                                            ? (ambianceTheme === 'dark' ? "text-emerald-300" : "text-emerald-700")
+                                                                            : (ambianceTheme === 'dark' ? "text-slate-500" : "text-slate-400")
+                                                                )}>
+                                                                    <Users className="h-3 w-3 shrink-0" />
+                                                                    {tile.count} öğrenci
+                                                                </span>
+                                                                <span className={cn(
+                                                                    "mt-1 block truncate text-[10px] font-bold leading-tight sm:text-[11px]",
+                                                                    isSelected
+                                                                        ? "text-white/90"
+                                                                        : hasStudents
+                                                                            ? (ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-600")
+                                                                            : (ambianceTheme === 'dark' ? "text-slate-500" : "text-slate-400")
+                                                                )}>
+                                                                    {tile.shortTitle}
+                                                                </span>
+                                                            </span>
+                                                        </button>
+                                                    );
+                                                })}
+                                            </div>
+                                        </div>
+                                    );
+                                })}
                             </div>
                         </div>
 
-                        {/* Her Aktif Adım İçin Grup Kartı */}
-                        <div className="space-y-4">
-                            {stepGroups.map(group => (
-                                <div
-                                    key={group.stepNumber}
-                                    id={`step-group-${group.stepNumber}`}
-                                    className={cn(
-                                        "rounded-3xl border overflow-hidden shadow-lg transition-all",
-                                        ambianceTheme === 'dark'
-                                            ? "bg-white/5 border-white/12 text-white backdrop-blur-sm"
-                                            : "bg-white border-slate-200 text-slate-900 shadow-sm"
-                                    )}
-                                >
-                                    {/* Grup Başlığı */}
-                                    <div
+                        {/* ALT: Seçili adıma (veya tüm adımlara) göre öğrenci listesi */}
+                        <div id="step-groups-list" className="scroll-mt-4 space-y-4">
+                            {stepFilter !== 'all' && (
+                                <div className={cn(
+                                    "flex flex-wrap items-center justify-between gap-2 rounded-2xl border px-4 py-3",
+                                    ambianceTheme === 'dark' ? "border-indigo-400/25 bg-indigo-500/10" : "border-indigo-200 bg-indigo-50/70"
+                                )}>
+                                    <span className={cn("text-xs font-black sm:text-sm", ambianceTheme === 'dark' ? "text-indigo-100" : "text-indigo-900")}>
+                                        Adım {stepFilter} gösteriliyor
+                                        <span className="ml-1.5 font-bold opacity-70">
+                                            ({stepBuckets.find(b => b.stepNumber === stepFilter)?.count ?? 0} öğrenci)
+                                        </span>
+                                    </span>
+                                    <button
+                                        type="button"
+                                        onClick={handleBackToRoadmap}
                                         className={cn(
-                                            "px-4 sm:px-5 py-3.5 border-b flex flex-wrap items-center justify-between gap-2",
-                                            group.level === 'quran'
-                                                ? (ambianceTheme === 'dark' ? "bg-emerald-950/50 border-emerald-500/30" : "bg-emerald-50/90 border-emerald-200")
-                                                : group.level === 'advanced' || group.level === 'dualar'
-                                                    ? (ambianceTheme === 'dark' ? "bg-amber-950/40 border-amber-500/30" : "bg-amber-50/90 border-amber-200")
-                                                    : group.level === 'cezm_med'
-                                                        ? (ambianceTheme === 'dark' ? "bg-sky-950/40 border-sky-500/30" : "bg-sky-50/90 border-sky-200")
-                                                        : (ambianceTheme === 'dark' ? "bg-violet-950/40 border-violet-500/30" : "bg-violet-50/90 border-violet-200")
+                                            "inline-flex min-h-[40px] touch-manipulation items-center gap-1.5 rounded-xl border px-3 text-xs font-extrabold transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                            ambianceTheme === 'dark'
+                                                ? "border-white/15 bg-white/10 text-white hover:bg-white/20"
+                                                : "border-indigo-200 bg-white text-indigo-800 hover:bg-indigo-100"
                                         )}
                                     >
-                                        <div className="flex items-center gap-3 min-w-0">
+                                        <RotateCcw className="h-3.5 w-3.5" />
+                                        Tüm Adımlara Dön
+                                    </button>
+                                </div>
+                            )}
+
+                            {visibleStepGroups.length === 0 ? (
+                                <div className={cn(
+                                    "rounded-3xl border px-6 py-12 text-center",
+                                    ambianceTheme === 'dark' ? "border-white/10 bg-white/5" : "border-slate-200 bg-white"
+                                )}>
+                                    <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-3xl bg-gradient-to-br from-indigo-500 via-violet-500 to-fuchsia-600 text-white shadow-lg shadow-indigo-500/30">
+                                        <Layers className="h-8 w-8" />
+                                    </div>
+                                    <h3 className={cn("text-lg font-black sm:text-xl", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                        Adım {typeof stepFilter === 'number' ? stepFilter : ''}: Henüz öğrenci yok
+                                    </h3>
+                                    <p className={cn("mx-auto mt-2 max-w-md text-sm font-medium leading-relaxed", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                        Bu adımda henüz öğrenci bulunmuyor. Öğrenciler adımı tamamladıkça otomatik olarak buraya yerleşir; geride kalmamaları için onları Canlı Test Et ile ilerletebilirsiniz.
+                                    </p>
+                                    <button
+                                        type="button"
+                                        onClick={handleBackToRoadmap}
+                                        className="mt-5 inline-flex min-h-[48px] touch-manipulation items-center gap-2 rounded-2xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-5 text-sm font-black text-white shadow-lg shadow-violet-900/30 transition-all hover:brightness-110 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                    >
+                                        <RotateCcw className="h-4 w-4" />
+                                        Tüm Adımları Göster
+                                    </button>
+                                </div>
+                            ) : (
+                                visibleStepGroups.map(group => {
+                                    const nextStage = group.stepNumber < 30 ? getDiyanetStageByStep(group.stepNumber + 1) : null;
+                                    const nextShort = nextStage
+                                        ? (nextStage.shortTitle || nextStage.title || '').replace(/^Adım\s+\d+:\s*/i, '')
+                                        : '';
+                                    const groupBadgeBg =
+                                        group.level === 'quran' ? "bg-emerald-600 text-white" :
+                                        group.level === 'advanced' || group.level === 'dualar' ? "bg-amber-600 text-white" :
+                                        group.level === 'cezm_med' ? "bg-sky-600 text-white" : "bg-violet-600 text-white";
+                                    const groupNumBg =
+                                        group.level === 'quran' ? "bg-emerald-600" :
+                                        group.level === 'advanced' || group.level === 'dualar' ? "bg-amber-600" :
+                                        group.level === 'cezm_med' ? "bg-sky-600" : "bg-violet-600";
+                                    return (
+                                        <div
+                                            key={group.stepNumber}
+                                            id={`step-group-${group.stepNumber}`}
+                                            className={cn(
+                                                "overflow-hidden rounded-3xl border shadow-lg transition-all",
+                                                ambianceTheme === 'dark'
+                                                    ? "border-white/12 bg-white/5 text-white backdrop-blur-sm"
+                                                    : "border-slate-200 bg-white text-slate-900 shadow-sm"
+                                            )}
+                                        >
+                                            {/* Grup Başlığı */}
                                             <div
                                                 className={cn(
-                                                    "w-10 h-10 rounded-2xl flex items-center justify-center font-black text-sm shrink-0 shadow-sm text-white",
-                                                    group.level === 'quran' ? "bg-emerald-600" :
-                                                    group.level === 'advanced' || group.level === 'dualar' ? "bg-amber-600" :
-                                                    group.level === 'cezm_med' ? "bg-sky-600" : "bg-violet-600"
+                                                    "flex flex-wrap items-center justify-between gap-2 border-b px-4 py-3.5 sm:px-5",
+                                                    group.level === 'quran'
+                                                        ? (ambianceTheme === 'dark' ? "border-emerald-500/30 bg-emerald-950/50" : "border-emerald-200 bg-emerald-50/90")
+                                                        : group.level === 'advanced' || group.level === 'dualar'
+                                                            ? (ambianceTheme === 'dark' ? "border-amber-500/30 bg-amber-950/40" : "border-amber-200 bg-amber-50/90")
+                                                            : group.level === 'cezm_med'
+                                                                ? (ambianceTheme === 'dark' ? "border-sky-500/30 bg-sky-950/40" : "border-sky-200 bg-sky-50/90")
+                                                                : (ambianceTheme === 'dark' ? "border-violet-500/30 bg-violet-950/40" : "border-violet-200 bg-violet-50/90")
                                                 )}
                                             >
-                                                {group.stepNumber}
-                                            </div>
-                                            <div className="min-w-0">
-                                                <h3 className={cn("font-black text-sm sm:text-base truncate", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
-                                                    {group.title}
-                                                </h3>
-                                                <p className={cn("text-[11px] font-semibold truncate", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-600")}>
-                                                    {group.sectionTitle}
-                                                </p>
-                                            </div>
-                                        </div>
-
-                                        <Badge className={cn(
-                                            "font-black text-xs px-3 py-1 border-0",
-                                            group.level === 'quran' ? "bg-emerald-600 text-white" :
-                                            group.level === 'advanced' || group.level === 'dualar' ? "bg-amber-600 text-white" :
-                                            group.level === 'cezm_med' ? "bg-sky-600 text-white" : "bg-violet-600 text-white"
-                                        )}>
-                                            {group.items.length} Öğrenci Bu Adımda
-                                        </Badge>
-                                    </div>
-
-                                    {/* Bu Adımdaki Öğrenciler Izgarası */}
-                                    <div className="p-3 sm:p-4 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-2.5 sm:gap-3">
-                                        {group.items.map(({ student, lastInfo, cuzPage }) => {
-                                            const currentStageProg = progressMap[student.uid]?.stages?.[group.stageId];
-                                            const statuses = currentStageProg?.itemStatuses || {};
-                                            const repeatCount = Object.values(statuses).filter(s => s === '-').length;
-
-                                            return (
-                                                <div
-                                                    key={student.uid}
-                                                    className={cn(
-                                                        "p-3 rounded-2xl border flex items-center justify-between gap-2.5 transition-all",
-                                                        ambianceTheme === 'dark'
-                                                            ? "bg-white/[0.04] border-white/10 hover:bg-white/[0.08]"
-                                                            : "bg-slate-50/90 border-slate-200 hover:bg-white hover:border-violet-300 hover:shadow-sm"
-                                                    )}
-                                                >
-                                                    <div className="flex items-center gap-2.5 min-w-0">
-                                                        <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-purple-600 text-white font-black text-xs flex items-center justify-center shrink-0 shadow-sm">
-                                                            {student.displayName?.charAt(0) || 'Ö'}
-                                                        </div>
-                                                        <div className="min-w-0">
-                                                            <div className={cn("font-black text-xs sm:text-sm truncate", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
-                                                                {student.displayName}
-                                                            </div>
-                                                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5 text-[10px]">
-                                                                <span className={cn("font-mono font-bold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
-                                                                    #{student.studentNumber || '-'}
-                                                                </span>
-                                                                {cuzPage && cuzPage > 0 && (
-                                                                    <span className="px-1.5 py-0.2 rounded bg-emerald-600 text-white font-black">
-                                                                        Sayfa {cuzPage}
-                                                                    </span>
-                                                                )}
-                                                                <span
-                                                                    className={cn(
-                                                                        "inline-flex items-center gap-1 px-1.5 py-0.2 rounded font-extrabold border",
-                                                                        lastInfo.tone === 'fresh'
-                                                                            ? (ambianceTheme === 'dark' ? "bg-emerald-500/15 border-emerald-500/30 text-emerald-300" : "bg-emerald-50 border-emerald-200 text-emerald-700")
-                                                                            : lastInfo.tone === 'warm'
-                                                                                ? (ambianceTheme === 'dark' ? "bg-amber-500/15 border-amber-500/30 text-amber-300" : "bg-amber-50 border-amber-200 text-amber-800")
-                                                                                : (ambianceTheme === 'dark' ? "bg-rose-500/15 border-rose-500/35 text-rose-300" : "bg-rose-50 border-rose-200 text-rose-700")
-                                                                    )}
-                                                                >
-                                                                    <Clock className="w-2.5 h-2.5" />
-                                                                    {lastInfo.label}
-                                                                </span>
-                                                                {repeatCount > 0 && (
-                                                                    <span className="text-rose-500 font-black">
-                                                                        ✗{repeatCount}
-                                                                    </span>
-                                                                )}
-                                                            </div>
-                                                        </div>
-                                                    </div>
-
-                                                    {/* Hızlı Eylemler: Test Et, Karne, Adımı Geçti ✓ */}
-                                                    <div className="flex items-center gap-1.5 shrink-0">
-                                                        {group.stepNumber < 30 && (
-                                                            <button
-                                                                type="button"
-                                                                onClick={() => handleSetStageStatus(student, group.stageId, 'completed')}
-                                                                className="h-8 w-8 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center shadow-sm transition-all cursor-pointer"
-                                                                title={`Adım ${group.stepNumber} tamamlandı olarak işaretle`}
-                                                            >
-                                                                <Check className="w-4 h-4" />
-                                                            </button>
+                                                <div className="flex min-w-0 items-center gap-3">
+                                                    <div
+                                                        className={cn(
+                                                            "flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl text-sm font-black text-white shadow-sm",
+                                                            groupNumBg
                                                         )}
-                                                        <button
-                                                            type="button"
-                                                            onClick={() => handleOpenLetterReport(student, group.stageId)}
-                                                            className={cn(
-                                                                "h-8 w-8 rounded-xl border flex items-center justify-center transition-all cursor-pointer",
-                                                                ambianceTheme === 'dark'
-                                                                    ? "bg-white/6 border-white/15 text-violet-300 hover:bg-white/12"
-                                                                    : "bg-violet-50 border-violet-200 text-violet-700 hover:bg-violet-100"
-                                                            )}
-                                                            title="Harf Karnesini Aç"
-                                                        >
-                                                            <Eye className="w-3.5 h-3.5" />
-                                                        </button>
-                                                        <Button
-                                                            size="sm"
-                                                            onClick={() => handleStartLiveTest(student, group.stageId)}
-                                                            className="h-8 px-2.5 rounded-xl font-black text-xs bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white shadow cursor-pointer flex items-center gap-1"
-                                                        >
-                                                            <Play className="w-3 h-3 fill-white" />
-                                                            <span>Test Et</span>
-                                                        </Button>
+                                                    >
+                                                        {group.stepNumber}
+                                                    </div>
+                                                    <div className="min-w-0">
+                                                        <h3 className={cn("truncate text-sm font-black sm:text-base", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                                            {group.title}
+                                                        </h3>
+                                                        <p className={cn("truncate text-[11px] font-semibold", ambianceTheme === 'dark' ? "text-slate-300" : "text-slate-600")}>
+                                                            {group.sectionTitle}
+                                                        </p>
                                                     </div>
                                                 </div>
-                                            );
-                                        })}
-                                    </div>
-                                </div>
-                            ))}
+
+                                                <div className="flex flex-wrap items-center gap-2">
+                                                    <span className={cn(
+                                                        "hidden items-center gap-1 rounded-xl border px-2.5 py-1.5 text-[11px] font-bold lg:inline-flex",
+                                                        ambianceTheme === 'dark' ? "border-white/10 bg-white/5 text-slate-300" : "border-slate-200 bg-white/70 text-slate-600"
+                                                    )}>
+                                                        {group.stepNumber < 30 ? (
+                                                            <>
+                                                                <ChevronRight className="h-3 w-3" />
+                                                                Sıradaki: Adım {group.stepNumber + 1} · {nextShort}
+                                                            </>
+                                                        ) : (
+                                                            <>🎉 Son adım</>
+                                                        )}
+                                                    </span>
+                                                    <Badge className={cn("border-0 px-3.5 py-1.5 text-xs font-black sm:text-sm", groupBadgeBg)}>
+                                                        {group.items.length} Öğrenci Bu Adımda
+                                                    </Badge>
+                                                </div>
+                                            </div>
+
+                                            {/* Bu Adımdaki Öğrenciler Izgarası */}
+                                            <div className={cn(
+                                                "grid grid-cols-1 gap-2.5 p-3 sm:gap-3 sm:p-4 md:grid-cols-2",
+                                                boardMode ? "xl:grid-cols-2" : "xl:grid-cols-3"
+                                            )}>
+                                                {group.items.map(({ student, lastInfo, cuzPage }) => {
+                                                    const currentStageProg = progressMap[student.uid]?.stages?.[group.stageId];
+                                                    const statuses = currentStageProg?.itemStatuses || {};
+                                                    const repeatCount = Object.values(statuses).filter(s => s === '-').length;
+
+                                                    return (
+                                                        <div
+                                                            key={student.uid}
+                                                            className={cn(
+                                                                "flex min-h-[76px] flex-wrap items-center justify-between gap-3 rounded-2xl border p-3.5 transition-all sm:flex-nowrap sm:p-4",
+                                                                ambianceTheme === 'dark'
+                                                                    ? "border-white/10 bg-white/[0.04] hover:bg-white/[0.08]"
+                                                                    : "border-slate-200 bg-slate-50/90 hover:border-violet-300 hover:bg-white hover:shadow-sm"
+                                                            )}
+                                                        >
+                                                            <div className="flex min-w-0 items-center gap-2.5">
+                                                                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 text-sm font-black text-white shadow-md shadow-indigo-900/25 ring-1 ring-white/20">
+                                                                    {student.displayName?.charAt(0) || 'Ö'}
+                                                                </div>
+                                                                <div className="min-w-0">
+                                                                    <div className={cn("truncate text-sm font-black sm:text-base", ambianceTheme === 'dark' ? "text-white" : "text-slate-900")}>
+                                                                        {student.displayName}
+                                                                    </div>
+                                                                    <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[11px]">
+                                                                        <span className={cn("font-mono font-bold", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                                                            #{student.studentNumber || '-'}
+                                                                        </span>
+                                                                        {cuzPage && cuzPage > 0 && (
+                                                                            <span className="rounded bg-emerald-600 px-1.5 py-0.2 font-black text-white">
+                                                                                Sayfa {cuzPage}
+                                                                            </span>
+                                                                        )}
+                                                                        <span
+                                                                            className={cn(
+                                                                                "inline-flex items-center gap-1 rounded border px-1.5 py-0.2 font-extrabold",
+                                                                                lastInfo.tone === 'fresh'
+                                                                                    ? (ambianceTheme === 'dark' ? "border-emerald-500/30 bg-emerald-500/15 text-emerald-300" : "border-emerald-200 bg-emerald-50 text-emerald-700")
+                                                                                    : lastInfo.tone === 'warm'
+                                                                                        ? (ambianceTheme === 'dark' ? "border-amber-500/30 bg-amber-500/15 text-amber-300" : "border-amber-200 bg-amber-50 text-amber-800")
+                                                                                        : (ambianceTheme === 'dark' ? "border-rose-500/35 bg-rose-500/15 text-rose-300" : "border-rose-200 bg-rose-50 text-rose-700")
+                                                                            )}
+                                                                        >
+                                                                            <Clock className="h-2.5 w-2.5" />
+                                                                            {lastInfo.label}
+                                                                        </span>
+                                                                        {repeatCount > 0 && (
+                                                                            <span className="font-black text-rose-500">
+                                                                                ✗{repeatCount}
+                                                                            </span>
+                                                                        )}
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+
+                                                            {/* Hızlı Eylemler: Test Et, Karne, Adımı Geçti ✓ */}
+                                                            <div className="flex shrink-0 items-center gap-1.5">
+                                                                {group.stepNumber < 30 && (
+                                                                    <button
+                                                                        type="button"
+                                                                        onClick={() => handleSetStageStatus(student, group.stageId, 'completed')}
+                                                                        className="flex h-11 w-11 shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-[3px] border-emerald-700 bg-emerald-600 text-white shadow-md shadow-emerald-900/25 transition-all hover:bg-emerald-500 active:translate-y-[1px] active:scale-95"
+                                                                        title={`Adım ${group.stepNumber} tamamlandı olarak işaretle`}
+                                                                    >
+                                                                        <Check className="h-4 w-4" />
+                                                                    </button>
+                                                                )}
+                                                                <button
+                                                                    type="button"
+                                                                    onClick={() => handleOpenLetterReport(student, group.stageId)}
+                                                                    className={cn(
+                                                                        "flex h-11 w-11 shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-[3px] transition-all active:translate-y-[1px] active:scale-95",
+                                                                        ambianceTheme === 'dark'
+                                                                            ? "border-white/15 bg-white/6 text-violet-300 hover:bg-white/12"
+                                                                            : "border-violet-200 bg-violet-50 text-violet-700 hover:bg-violet-100"
+                                                                    )}
+                                                                    title="Harf Karnesini Aç"
+                                                                >
+                                                                    <Eye className="h-3.5 w-3.5" />
+                                                                </button>
+                                                                <Button
+                                                                    size="sm"
+                                                                    onClick={() => handleStartLiveTest(student, group.stageId)}
+                                                                    className="flex h-11 shrink-0 touch-manipulation cursor-pointer items-center gap-1.5 rounded-2xl bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 px-4 text-sm font-black text-white shadow-md shadow-violet-900/30 transition-all hover:from-violet-500 hover:to-pink-500 active:scale-95"
+                                                                >
+                                                                    <Play className="h-3 w-3 fill-white" />
+                                                                    <span>Test Et</span>
+                                                                </Button>
+                                                            </div>
+                                                        </div>
+                                                    );
+                                                })}
+                                            </div>
+                                        </div>
+                                    );
+                                })
+                            )}
                         </div>
                     </div>
 
@@ -2294,7 +2842,7 @@ export default function QuranTrackerPage() {
                     )}>
                         {/* Matris Bölüm Filtre Sekmeleri */}
                         <div className={cn(
-                            "p-3 border-b flex items-center justify-between flex-wrap gap-2",
+                            "flex flex-wrap items-center justify-between gap-2 border-b p-3 sm:p-4",
                             ambianceTheme === 'dark' ? "border-white/10 bg-white/5" : "border-slate-200 bg-slate-50"
                         )}>
                             <div className="flex items-center gap-1.5 overflow-x-auto custom-scrollbar text-xs">
@@ -2302,7 +2850,7 @@ export default function QuranTrackerPage() {
                                     type="button"
                                     onClick={() => setMatrixSection('all')}
                                     className={cn(
-                                        "px-3 py-1.5 rounded-xl font-black transition-all cursor-pointer text-xs shrink-0",
+                                        "inline-flex min-h-[44px] shrink-0 touch-manipulation items-center rounded-xl px-4 py-2 text-xs font-black transition-all active:scale-[0.98] cursor-pointer sm:text-sm",
                                         matrixSection === 'all'
                                             ? "bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-sm"
                                             : ambianceTheme === 'dark' ? "bg-white/6 border border-white/10 text-slate-400 hover:text-white" : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 hover:text-slate-900"
@@ -2316,7 +2864,7 @@ export default function QuranTrackerPage() {
                                         type="button"
                                         onClick={() => setMatrixSection(sec.id)}
                                         className={cn(
-                                            "px-3 py-1.5 rounded-xl font-bold transition-all cursor-pointer text-xs shrink-0",
+                                            "inline-flex min-h-[44px] shrink-0 touch-manipulation items-center rounded-xl px-4 py-2 text-xs font-bold transition-all active:scale-[0.98] cursor-pointer sm:text-sm",
                                             matrixSection === sec.id
                                                 ? "bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-sm"
                                                 : ambianceTheme === 'dark' ? "bg-white/6 border border-white/10 text-slate-400 hover:text-white" : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 hover:text-slate-900"
@@ -2352,7 +2900,7 @@ export default function QuranTrackerPage() {
                                     <tr>
                                         {/* Sabit Sol Sütun: Öğrenci Adı */}
                                         <th className={cn(
-                                            "sticky top-0 left-0 z-40 font-black text-xs px-4 py-3.5 border-b border-r min-w-[220px] shadow-sm",
+                                            "sticky top-0 left-0 z-40 min-w-[260px] border-b border-r px-4 py-4 text-sm font-black shadow-sm",
                                             ambianceTheme === 'dark'
                                                 ? "bg-indigo-950 text-white border-white/15"
                                                 : "bg-slate-100 text-slate-900 border-slate-200"
@@ -2415,18 +2963,18 @@ export default function QuranTrackerPage() {
                                             >
                                                 {/* Sabit Öğrenci İsmi */}
                                                 <td className={cn(
-                                                    "sticky left-0 z-20 font-black text-xs px-4 py-3 border-r flex items-center gap-2.5",
+                                                    "sticky left-0 z-20 flex items-center gap-3 border-r px-4 py-3.5 text-sm font-black",
                                                     ambianceTheme === 'dark'
                                                         ? "bg-indigo-950/90 group-hover:bg-indigo-900/70 text-white border-white/10"
                                                         : "bg-white group-hover:bg-slate-50 text-slate-900 border-slate-200"
                                                 )}>
-                                                    <span className={cn("font-mono text-[10px] w-5 text-right", ambianceTheme === 'dark' ? "text-slate-500" : "text-slate-400")}>{sIdx + 1}.</span>
-                                                    <div className="w-6 h-6 rounded-lg bg-gradient-to-br from-violet-500 to-pink-600 text-white font-black flex items-center justify-center text-[10px] shrink-0 shadow-sm shadow-violet-900/40">
+                                                    <span className={cn("w-6 text-right font-mono text-[11px]", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>{sIdx + 1}.</span>
+                                                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-violet-500 to-pink-600 text-sm font-black text-white shadow-md shadow-violet-900/30 ring-1 ring-white/20">
                                                         {student.displayName?.charAt(0) || 'Ö'}
                                                     </div>
                                                     <div className="truncate min-w-0">
-                                                        <span className="truncate block max-w-[150px]">{student.displayName}</span>
-                                                        <div className="flex items-center gap-1.5 text-[10px] font-normal">
+                                                        <span className="block max-w-[200px] truncate">{student.displayName}</span>
+                                                        <div className="mt-0.5 flex items-center gap-1.5 text-[11px] font-semibold">
                                                             <span className={cn("font-mono", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>#{student.studentNumber || '-'}</span>
                                                             <span className={cn(
                                                                 "font-bold",
@@ -2505,7 +3053,7 @@ export default function QuranTrackerPage() {
                                                                     <button
                                                                         type="button"
                                                                         className={cn(
-                                                                            "w-11 h-8 rounded-xl font-black text-xs transition-all border inline-flex flex-col items-center justify-center cursor-pointer shadow-sm",
+                                                                            "inline-flex h-10 w-12 touch-manipulation flex-col items-center justify-center rounded-xl border text-xs font-black shadow-sm transition-all active:scale-95 cursor-pointer",
                                                                             isComp
                                                                                 ? (ambianceTheme === 'dark'
                                                                                     ? "bg-emerald-500/20 border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/30 shadow-emerald-950/20"
@@ -2686,9 +3234,9 @@ export default function QuranTrackerPage() {
                                                     <Button
                                                         size="sm"
                                                         onClick={() => handleStartLiveTest(student)}
-                                                        className="h-8 px-3 rounded-xl font-bold text-xs bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 hover:from-violet-500 hover:to-pink-500 text-white shadow-md shadow-violet-900/40 cursor-pointer"
+                                                        className="h-11 touch-manipulation rounded-2xl bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 px-4 text-sm font-black text-white shadow-md shadow-violet-900/40 transition-all hover:from-violet-500 hover:to-pink-500 active:scale-95 cursor-pointer"
                                                     >
-                                                        <Play className="w-3 h-3 mr-1 fill-white" /> Sına
+                                                        <Play className="w-4 h-4 mr-1.5 fill-white" /> Test Et
                                                     </Button>
                                                 </td>
                                             </tr>

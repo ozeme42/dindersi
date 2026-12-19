@@ -8,6 +8,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useAuth } from "@/context/auth-context";
 import { getCurriculumForSelection, type EnrichedCourse } from './actions/get-curriculum-for-selection';
+import { sortCoursesByPriority } from '@/lib/course-order';
 
 // Type Definitions
 type Topic = { id: string; title: string; };
@@ -131,7 +132,8 @@ export function TopicSelectionClient({ pageTitle, pageIcon: PageIcon, targetPath
         if (!user) return;
         setIsLoading(true);
         const { classGroups, error: fetchError } = await getCurriculumForSelection(dataType, true, user.uid);
-        const courses = (classGroups || []).flatMap(cg => cg.courses || []);
+        const rawCourses = (classGroups || []).flatMap(cg => cg.courses || []);
+        const courses = sortCoursesByPriority(rawCourses);
         const enrichedCourses: Course[] = courses.map((c: any, i: number) => ({
             ...c,
             icon: ICONS[i % ICONS.length],

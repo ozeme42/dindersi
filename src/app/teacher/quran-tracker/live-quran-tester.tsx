@@ -8,7 +8,6 @@ import {
     DialogTitle,
     DialogDescription
 } from "@/components/ui/dialog";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
     Volume2,
@@ -230,6 +229,16 @@ export function LiveQuranTester({
     // Tam Ekran Durumu
     const [isFullscreen, setIsFullscreen] = useState(false);
     const modalRef = useRef<HTMLDivElement | null>(null);
+
+    // Akıllı Tahta Modu (html.board-mode) — dokunmatik hedefleri ve yerleşimi uyarlar
+    const [boardMode, setBoardMode] = useState(false);
+    useEffect(() => {
+        const syncBoardMode = () => setBoardMode(document.documentElement.classList.contains('board-mode'));
+        syncBoardMode();
+        const observer = new MutationObserver(syncBoardMode);
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+        return () => observer.disconnect();
+    }, []);
 
     const toggleFullscreen = useCallback(() => {
         if (!document.fullscreenElement) {
@@ -856,18 +865,23 @@ export function LiveQuranTester({
         <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
             <DialogContent
                 ref={modalRef}
+                overlayClassName="bg-slate-950/80"
                 className={cn(
                     "p-0 gap-0 overflow-hidden flex flex-col shadow-2xl transition-all duration-300 select-none [&>button:last-child]:hidden",
                     isLight
-                        ? "bg-[#f8fafc] text-slate-900 border-slate-200"
-                        : "bg-gradient-to-br from-violet-950 via-indigo-950 to-slate-900 text-slate-100",
-                    isFullscreen
-                        ? "fixed inset-0 w-screen h-screen max-w-none max-h-none rounded-none border-none z-[100]"
-                        : isLight
-                            ? "w-[98vw] max-w-[1700px] h-[96vh] max-h-[96vh] rounded-[2rem] border border-slate-200"
-                            : "w-[98vw] max-w-[1700px] h-[96vh] max-h-[96vh] rounded-[2rem] border border-white/15"
+                        ? "bg-gradient-to-br from-[#f7f8ff] via-white to-[#eef2ff] text-slate-900 border-slate-200"
+                        : "bg-gradient-to-br from-indigo-950 via-[#150a30] to-fuchsia-950/95 text-slate-100 border-white/15",
+                    isFullscreen || boardMode
+                        ? "fixed inset-0 left-0 top-0 w-screen h-screen max-w-none max-h-none translate-x-0 translate-y-0 rounded-none border-none z-[100]"
+                        : "w-[99vw] max-w-[1800px] h-[calc(100dvh-8px)] max-h-[calc(100dvh-8px)] rounded-[2rem] border"
                 )}
             >
+                {/* Üst Premium Aksan Çizgisi */}
+                <span
+                    aria-hidden
+                    className="pointer-events-none absolute inset-x-0 top-0 z-30 h-1.5 bg-gradient-to-r from-indigo-500 via-fuchsia-500 to-amber-400"
+                />
+
                 {/* Erişilebilirlik ve Radix UI gereksinimi için DialogTitle & Description */}
                 <DialogHeader className="sr-only">
                     <DialogTitle>Canlı Kur&apos;an &amp; Harf Testi - {student.displayName}</DialogTitle>
@@ -876,57 +890,72 @@ export function LiveQuranTester({
                     </DialogDescription>
                 </DialogHeader>
 
-                {/* Canlı Çok Renkli Ambient Glow Efektleri (Yalnızca Karanlık Modda) */}
-                {!isLight && (
-                    <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
-                        <div className="absolute top-[-20%] left-[-10%] w-[700px] h-[700px] bg-violet-600/25 rounded-full blur-[160px]" />
-                        <div className="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] bg-pink-600/15 rounded-full blur-[140px]" />
-                        <div className="absolute bottom-[-20%] right-[-10%] w-[600px] h-[600px] bg-cyan-600/15 rounded-full blur-[150px]" />
-                        <div className="absolute bottom-[10%] left-[-5%] w-[400px] h-[400px] bg-emerald-600/10 rounded-full blur-[130px]" />
-                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-500/8 rounded-full blur-[120px]" />
+                {/* Premium Ambient Işık Küreleri (Tahta Modunda GPU Dostu Olarak Kapatılır) */}
+                {!boardMode && (
+                    <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+                        {isLight ? (
+                            <>
+                                <div className="absolute -left-[10%] -top-[22%] h-[520px] w-[520px] rounded-full bg-indigo-300/30 blur-3xl" />
+                                <div className="absolute -right-[8%] -top-[12%] h-[420px] w-[420px] rounded-full bg-fuchsia-300/25 blur-3xl" />
+                                <div className="absolute -bottom-[24%] left-[22%] h-[460px] w-[460px] rounded-full bg-cyan-200/30 blur-3xl" />
+                            </>
+                        ) : (
+                            <>
+                                <div className="absolute left-[-10%] top-[-20%] h-[700px] w-[700px] rounded-full bg-violet-600/25 blur-[160px]" />
+                                <div className="absolute right-[-5%] top-[-10%] h-[500px] w-[500px] rounded-full bg-pink-600/15 blur-[140px]" />
+                                <div className="absolute bottom-[-20%] right-[-10%] h-[600px] w-[600px] rounded-full bg-cyan-600/15 blur-[150px]" />
+                                <div className="absolute bottom-[10%] left-[-5%] h-[400px] w-[400px] rounded-full bg-emerald-600/10 blur-[130px]" />
+                            </>
+                        )}
                     </div>
                 )}
 
                 {/* ════════════════════════════════════════════════════════════ */}
                 {/* HEADER & AKILLI TAHTA ÖĞRENCİ SPOTLIGHT ÇUBUĞU               */}
                 {/* ════════════════════════════════════════════════════════════ */}
-                <div className={cn(
-                    "relative z-10 shrink-0 backdrop-blur-2xl transition-colors",
-                    isLight ? "bg-white/95 text-slate-900 shadow-sm" : "bg-white/8 text-white"
-                )}>
+                <div
+                    className={cn(
+                        "relative z-10 shrink-0 border-b backdrop-blur-2xl transition-colors",
+                        isLight
+                            ? "border-slate-200/80 bg-white/90 text-slate-900 shadow-sm"
+                            : "border-white/10 bg-[#140a2e]/75 text-white"
+                    )}
+                >
                     {/* 1. ÜST ARAÇ ÇUBUĞU: Aşama Seçici + Yan Yana + Görünüm + Tahta Araçları */}
-                    <div className={cn(
-                        "flex items-center justify-between px-3 sm:px-5 py-1.5 gap-2 border-b flex-wrap",
-                        isLight ? "border-slate-200/80" : "border-white/10"
-                    )}>
+                    <div className="flex flex-wrap items-center justify-between gap-1.5 px-3 py-1 sm:px-5">
                         {/* Sol: Aşama / Adım Seçici Butonu (Tam Ekran Uyumlu) */}
-                        <div className="flex items-center gap-2 min-w-[200px] flex-1">
+                        <div className="flex min-w-[150px] flex-1 items-center gap-2">
                             <button
                                 type="button"
                                 onClick={() => setIsStagePickerOpen(true)}
                                 title="Müfredat aşamasını değiştir"
                                 className={cn(
-                                    "flex items-center gap-2 px-3 py-1 rounded-xl border font-bold text-xs sm:text-sm transition-all cursor-pointer min-w-0 max-w-full hover:scale-[1.01]",
+                                    "flex min-h-[44px] min-w-0 max-w-full touch-manipulation cursor-pointer items-center gap-2 rounded-2xl border-2 border-b-[3px] px-2.5 py-[4px] text-left font-bold transition-all active:translate-y-[1px] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:px-3",
+                                    boardMode && "min-h-[48px]",
                                     isLight
-                                        ? "bg-emerald-50 hover:bg-emerald-100 border-emerald-300 text-emerald-950"
-                                        : "bg-emerald-500/15 hover:bg-emerald-500/25 border-emerald-400/30 text-emerald-100"
+                                        ? "border-slate-200 border-b-slate-300 bg-white text-slate-900 shadow-sm hover:border-indigo-300 hover:bg-indigo-50/70"
+                                        : "border-white/10 border-b-white/5 bg-white/[0.07] text-white hover:border-indigo-400/50 hover:bg-white/[0.12]"
                                 )}
                             >
-                                <GraduationCap className={cn("w-4 h-4 shrink-0", isLight ? "text-emerald-700" : "text-emerald-400")} />
-                                <span className="font-mono font-black shrink-0 whitespace-nowrap">
+                                <span className="flex h-[32px] w-[32px] shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 via-violet-500 to-fuchsia-600 text-white shadow-md shadow-indigo-900/30 ring-1 ring-white/25 sm:h-[36px] sm:w-[36px]">
+                                    <GraduationCap className="h-4 w-4 sm:h-5 sm:w-5" />
+                                </span>
+                                <span className="hidden shrink-0 whitespace-nowrap font-mono text-xs font-black xl:inline sm:text-sm">
                                     Adım {currentStage.stepNumber || 1}/30
                                 </span>
-                                <span className="opacity-40 shrink-0">•</span>
-                                <span className="truncate font-black">{currentStage.title}</span>
-                                <ChevronDown className="w-4 h-4 shrink-0 opacity-70" />
+                                <span className="hidden shrink-0 opacity-40 xl:inline">•</span>
+                                <span className="truncate text-xs font-black sm:text-sm">{currentStage.title}</span>
+                                <ChevronDown className="h-4 w-4 shrink-0 opacity-70" />
                             </button>
 
                             {className && (
                                 <Badge
                                     variant="outline"
                                     className={cn(
-                                        "hidden sm:inline-flex font-mono font-bold text-xs shrink-0",
-                                        isLight ? "border-slate-300 text-slate-700 bg-slate-50" : "border-white/15 text-slate-300"
+                                        "hidden shrink-0 border-2 font-mono text-xs font-black xl:inline-flex",
+                                        isLight
+                                            ? "border-slate-200 bg-slate-50 text-slate-700"
+                                            : "border-white/15 bg-white/5 text-slate-200"
                                     )}
                                 >
                                     {className}
@@ -935,18 +964,21 @@ export function LiveQuranTester({
                         </div>
 
                         {/* Sağ: Yan Yana Seçici (1..4) + Görünüm Modu + Tahta Kontrol İkonları */}
-                        <div className="flex items-center justify-between sm:justify-end flex-wrap w-full sm:w-auto gap-1.5 shrink-0">
+                        <div className="flex w-full flex-wrap items-center justify-between gap-1.5 sm:w-auto sm:justify-end">
                             {/* Hızlı Okuyucular İçin Yan Yana 1 / 2 / 3 / 4 Kelime Seçicisi */}
                             {mode === 'flashcard' && (
                                 <div
                                     className={cn(
-                                        "flex items-center p-0.5 rounded-xl border text-xs",
-                                        isLight ? "bg-indigo-50/90 border-indigo-200" : "bg-white/5 border-white/10"
+                                        "flex items-center gap-0.5 rounded-2xl border p-0.5 text-xs",
+                                        isLight ? "border-indigo-200 bg-indigo-50/90" : "border-white/10 bg-white/[0.06]"
                                     )}
                                     title="Hızlı okuyan öğrenciler için yan yana gösterilecek kelime sayısı"
                                 >
-                                    <span className={cn("hidden md:inline text-[11px] font-black px-2 select-none", isLight ? "text-indigo-800" : "text-indigo-300")}>
-                                        Yan yana:
+                                    <span className={cn(
+                                        "hidden select-none px-1.5 text-[11px] font-black xl:inline",
+                                        isLight ? "text-indigo-800" : "text-indigo-300"
+                                    )}>
+                                        Yan yana
                                     </span>
                                     {([1, 2, 3, 4] as const).map(cnt => (
                                         <button
@@ -954,10 +986,13 @@ export function LiveQuranTester({
                                             type="button"
                                             onClick={() => handleChangeCardsPerView(cnt)}
                                             className={cn(
-                                                "px-2.5 py-1 rounded-lg font-black transition-all cursor-pointer text-xs",
+                                                "flex h-[40px] min-w-[40px] touch-manipulation cursor-pointer items-center justify-center rounded-xl px-2 text-xs font-black transition-all active:scale-95 sm:text-sm",
+                                                boardMode && "h-[44px] min-w-[44px]",
                                                 cardsPerView === cnt
-                                                    ? "bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-sm"
-                                                    : isLight ? "text-slate-600 hover:text-slate-900 hover:bg-white/80" : "text-slate-300 hover:text-white"
+                                                    ? "bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 text-white shadow-md shadow-indigo-900/30"
+                                                    : isLight
+                                                        ? "text-slate-600 hover:bg-white hover:text-slate-900"
+                                                        : "text-slate-300 hover:bg-white/10 hover:text-white"
                                             )}
                                             title={`${cnt} kelime yan yana göster`}
                                         >
@@ -969,72 +1004,84 @@ export function LiveQuranTester({
                                             type="button"
                                             onClick={toggleReadingDirection}
                                             className={cn(
-                                                "ml-0.5 px-2 py-1 rounded-lg font-black text-[11px] flex items-center gap-1 transition-all cursor-pointer border",
+                                                "flex h-[40px] touch-manipulation cursor-pointer items-center gap-1 rounded-xl border px-2 text-[11px] font-black transition-all active:scale-95",
+                                                boardMode && "h-[44px]",
                                                 isLight
-                                                    ? "bg-white border-indigo-200 text-indigo-800 hover:bg-indigo-100"
-                                                    : "bg-white/10 border-white/15 text-indigo-200 hover:bg-white/20"
+                                                    ? "border-indigo-200 bg-white text-indigo-800 hover:bg-indigo-100"
+                                                    : "border-white/15 bg-white/10 text-indigo-200 hover:bg-white/20"
                                             )}
                                             title="Okuma yönünü değiştir: Sağdan Sola (Kur'an) / Soldan Sağa"
                                         >
-                                            <ArrowLeftRight className="w-3 h-3" />
-                                            <span>{readingDirection === 'rtl' ? 'Sağ←Sol' : 'Sol→Sağ'}</span>
+                                            <ArrowLeftRight className="h-3.5 w-3.5" />
+                                            <span className="hidden xl:inline">
+                                                {readingDirection === 'rtl' ? 'Sağ←Sol' : 'Sol→Sağ'}
+                                            </span>
                                         </button>
                                     )}
                                 </div>
                             )}
 
                             <div className={cn(
-                                "flex items-center p-0.5 rounded-xl border text-xs",
-                                isLight ? "bg-slate-100 border-slate-200" : "bg-white/5 border-white/8"
+                                "flex items-center gap-0.5 rounded-2xl border p-0.5 text-xs",
+                                isLight ? "border-slate-200 bg-slate-100" : "border-white/10 bg-white/[0.06]"
                             )}>
                                 <button
                                     type="button"
                                     onClick={() => setMode('flashcard')}
                                     className={cn(
-                                        "px-2.5 py-1 rounded-lg font-bold transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap",
+                                        "flex h-[40px] touch-manipulation cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 text-xs font-black transition-all active:scale-95 sm:px-3 sm:text-sm",
+                                        boardMode && "h-[44px]",
                                         mode === 'flashcard'
-                                            ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-sm"
-                                            : isLight ? "text-slate-600 hover:text-slate-900" : "text-slate-400 hover:text-white"
+                                            ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-900/25"
+                                            : isLight
+                                                ? "text-slate-600 hover:bg-white hover:text-slate-900"
+                                                : "text-slate-400 hover:bg-white/10 hover:text-white"
                                     )}
                                     title="Flaş Kart Modu [P]"
                                 >
-                                    <BookOpen className="w-3.5 h-3.5" />
+                                    <BookOpen className="h-4 w-4" />
                                     <span className="hidden sm:inline">Kart</span>
                                 </button>
                                 <button
                                     type="button"
                                     onClick={() => setMode('grid')}
                                     className={cn(
-                                        "px-2.5 py-1 rounded-lg font-bold transition-all flex items-center gap-1.5 cursor-pointer whitespace-nowrap",
+                                        "flex h-[40px] touch-manipulation cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 text-xs font-black transition-all active:scale-95 sm:px-3 sm:text-sm",
+                                        boardMode && "h-[44px]",
                                         mode === 'grid'
-                                            ? "bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-sm"
-                                            : isLight ? "text-slate-600 hover:text-slate-900" : "text-slate-400 hover:text-white"
+                                            ? "bg-gradient-to-r from-cyan-600 to-blue-600 text-white shadow-md shadow-cyan-900/25"
+                                            : isLight
+                                                ? "text-slate-600 hover:bg-white hover:text-slate-900"
+                                                : "text-slate-400 hover:bg-white/10 hover:text-white"
                                     )}
                                     title="Pano Modu [G]"
                                 >
-                                    <LayoutGrid className="w-3.5 h-3.5" />
+                                    <LayoutGrid className="h-4 w-4" />
                                     <span className="hidden sm:inline">Pano</span>
                                 </button>
                             </div>
 
-                            <div className={cn("w-px h-5 hidden sm:block", isLight ? "bg-slate-200" : "bg-white/10")} />
+                            <div className={cn("hidden h-6 w-px sm:block", isLight ? "bg-slate-200" : "bg-white/10")} />
 
                             {onOpenRemote && (
                                 <button
                                     type="button"
                                     onClick={onOpenRemote}
                                     className={cn(
-                                        "h-8 px-2.5 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5",
+                                        "flex h-[44px] touch-manipulation cursor-pointer items-center gap-1.5 rounded-2xl border-2 border-b-[3px] px-3 text-xs font-black transition-all active:translate-y-[1px] active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                        boardMode && "h-[48px]",
                                         isPhoneConnected
-                                            ? "bg-emerald-600 text-white border-emerald-500 shadow-sm"
+                                            ? "border-emerald-400 border-b-emerald-700 bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-900/25"
                                             : isLight
-                                                ? "bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100"
-                                                : "bg-indigo-500/20 text-indigo-200 border-indigo-400/30 hover:bg-indigo-500/30"
+                                                ? "border-indigo-200 border-b-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100"
+                                                : "border-indigo-400/30 border-b-indigo-500/40 bg-indigo-500/20 text-indigo-200 hover:bg-indigo-500/30"
                                     )}
                                     title="Telefon Kumandası (QR)"
                                 >
-                                    <Smartphone className="w-3.5 h-3.5" />
-                                    <span className="hidden md:inline">{isPhoneConnected ? 'Kumanda Bağlı' : 'Kumanda'}</span>
+                                    <Smartphone className="h-4 w-4 shrink-0" />
+                                    <span className="hidden md:inline">
+                                        {isPhoneConnected ? 'Kumanda Bağlı' : 'Kumanda'}
+                                    </span>
                                 </button>
                             )}
 
@@ -1042,70 +1089,87 @@ export function LiveQuranTester({
                                 type="button"
                                 onClick={() => setCardTheme(prev => prev === 'dark' ? 'light' : 'dark')}
                                 className={cn(
-                                    "h-8 w-8 rounded-xl border transition-all cursor-pointer flex items-center justify-center",
+                                    "flex h-[44px] w-[44px] shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-[3px] transition-all active:translate-y-[1px] active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                    boardMode && "h-[46px] w-[46px]",
                                     isLight
-                                        ? "bg-amber-100 text-amber-900 border-amber-300 hover:bg-amber-200"
-                                        : "bg-indigo-500/15 text-indigo-300 border-indigo-500/30 hover:bg-indigo-500/25"
+                                        ? "border-amber-300 border-b-amber-400 bg-amber-100 text-amber-900 hover:bg-amber-200"
+                                        : "border-indigo-400/30 border-b-indigo-500/40 bg-indigo-500/15 text-indigo-200 hover:bg-indigo-500/25"
                                 )}
                                 title="Temayı Değiştir [T]"
                             >
-                                {isLight ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+                                {isLight ? <Sun className="h-4 w-4 sm:h-5 sm:w-5" /> : <Moon className="h-4 w-4 sm:h-5 sm:w-5" />}
                             </button>
 
                             <button
                                 type="button"
                                 onClick={toggleHideHints}
                                 className={cn(
-                                    "h-8 w-8 rounded-xl border transition-all cursor-pointer flex items-center justify-center",
+                                    "flex h-[44px] w-[44px] shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-[3px] transition-all active:translate-y-[1px] active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                    boardMode && "h-[46px] w-[46px]",
                                     hideHints
-                                        ? (isLight ? "bg-rose-100 text-rose-800 border-rose-300 hover:bg-rose-200" : "bg-rose-500/15 text-rose-300 border-rose-500/30 hover:bg-rose-500/25")
-                                        : (isLight ? "bg-emerald-100 text-emerald-800 border-emerald-300 hover:bg-emerald-200" : "bg-emerald-500/10 text-emerald-400 border-emerald-500/20 hover:bg-emerald-500/20")
+                                        ? (isLight
+                                            ? "border-rose-300 border-b-rose-400 bg-rose-100 text-rose-800 hover:bg-rose-200"
+                                            : "border-rose-400/30 border-b-rose-500/40 bg-rose-500/15 text-rose-300 hover:bg-rose-500/25")
+                                        : (isLight
+                                            ? "border-emerald-300 border-b-emerald-400 bg-emerald-100 text-emerald-800 hover:bg-emerald-200"
+                                            : "border-emerald-400/25 border-b-emerald-500/35 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20")
                                 )}
                                 title="İpuçları Gizle / Göster [H]"
                             >
-                                {hideHints ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                                {hideHints ? <EyeOff className="h-4 w-4 sm:h-5 sm:w-5" /> : <Eye className="h-4 w-4 sm:h-5 sm:w-5" />}
                             </button>
 
                             <button
                                 type="button"
                                 onClick={() => setSoundEnabled(prev => !prev)}
                                 className={cn(
-                                    "h-8 w-8 rounded-xl border transition-all cursor-pointer flex items-center justify-center",
+                                    "flex h-[44px] w-[44px] shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-[3px] transition-all active:translate-y-[1px] active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                    boardMode && "h-[46px] w-[46px]",
                                     soundEnabled
-                                        ? (isLight ? "bg-cyan-100 text-cyan-800 border-cyan-300 hover:bg-cyan-200" : "bg-cyan-500/10 text-cyan-400 border-cyan-500/20 hover:bg-cyan-500/20")
-                                        : (isLight ? "bg-slate-100 text-slate-500 border-slate-200 hover:bg-slate-200" : "bg-white/5 text-slate-500 border-white/10 hover:bg-white/10")
+                                        ? (isLight
+                                            ? "border-cyan-300 border-b-cyan-400 bg-cyan-100 text-cyan-800 hover:bg-cyan-200"
+                                            : "border-cyan-400/30 border-b-cyan-500/40 bg-cyan-500/15 text-cyan-300 hover:bg-cyan-500/25")
+                                        : (isLight
+                                            ? "border-slate-200 border-b-slate-300 bg-slate-100 text-slate-500 hover:bg-slate-200"
+                                            : "border-white/10 border-b-white/5 bg-white/5 text-slate-400 hover:bg-white/10")
                                 )}
                                 title="Zil Sesleri [M]"
                             >
-                                {soundEnabled ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
+                                {soundEnabled ? <Volume2 className="h-4 w-4 sm:h-5 sm:w-5" /> : <VolumeX className="h-4 w-4 sm:h-5 sm:w-5" />}
                             </button>
 
                             <button
                                 type="button"
                                 onClick={toggleFullscreen}
                                 className={cn(
-                                    "h-8 w-8 rounded-xl border transition-all cursor-pointer flex items-center justify-center",
+                                    "flex h-[44px] w-[44px] shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-[3px] transition-all active:translate-y-[1px] active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400",
+                                    boardMode && "h-[46px] w-[46px]",
                                     isFullscreen
-                                        ? (isLight ? "bg-indigo-100 text-indigo-800 border-indigo-300" : "bg-indigo-500/20 text-indigo-300 border-indigo-500/40")
-                                        : (isLight ? "bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200 hover:text-slate-900" : "bg-white/5 text-slate-400 border-white/10 hover:bg-white/10 hover:text-white")
+                                        ? (isLight
+                                            ? "border-indigo-300 border-b-indigo-400 bg-indigo-100 text-indigo-800"
+                                            : "border-indigo-400/50 border-b-indigo-500/60 bg-indigo-500/25 text-indigo-200")
+                                        : (isLight
+                                            ? "border-slate-200 border-b-slate-300 bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900"
+                                            : "border-white/10 border-b-white/5 bg-white/5 text-slate-300 hover:bg-white/10 hover:text-white")
                                 )}
                                 title="Tam Ekran [F]"
                             >
-                                {isFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
+                                {isFullscreen ? <Minimize2 className="h-4 w-4 sm:h-5 sm:w-5" /> : <Maximize2 className="h-4 w-4 sm:h-5 sm:w-5" />}
                             </button>
 
                             <button
                                 type="button"
                                 onClick={onClose}
                                 className={cn(
-                                    "h-8 w-8 rounded-xl border cursor-pointer flex items-center justify-center transition-all",
+                                    "flex h-[44px] w-[44px] shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-[3px] transition-all active:translate-y-[1px] active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-rose-400",
+                                    boardMode && "h-[46px] w-[46px]",
                                     isLight
-                                        ? "bg-slate-100 text-slate-600 hover:text-rose-600 hover:bg-rose-100 hover:border-rose-300 border-slate-200"
-                                        : "bg-white/5 text-slate-400 hover:text-white hover:bg-rose-500/20 hover:border-rose-500/40 border-white/10"
+                                        ? "border-slate-200 border-b-slate-300 bg-slate-100 text-slate-600 hover:border-rose-300 hover:bg-rose-100 hover:text-rose-700"
+                                        : "border-white/10 border-b-white/5 bg-white/5 text-slate-300 hover:border-rose-500/40 hover:bg-rose-500/20 hover:text-rose-200"
                                 )}
                                 title="Kapat [ESC]"
                             >
-                                <X className="w-4 h-4" />
+                                <X className="h-4 w-4 sm:h-5 sm:w-5" />
                             </button>
                         </div>
                     </div>
@@ -1126,49 +1190,47 @@ export function LiveQuranTester({
                 {/* ════════════════════════════════════════════════════════════ */}
                 {/* ANA İÇERİK                                                   */}
                 {/* ════════════════════════════════════════════════════════════ */}
-                <div className="relative z-10 flex-1 flex flex-col min-h-0 overflow-hidden">
+                <div className="relative z-10 flex min-h-0 flex-1 flex-col overflow-hidden">
                     {mode === 'flashcard' ? (
 
-                        /* ── FLAŞ KART MODU (ODAK KELİME & YAN YANA 1-4 KELİME OKUMA) ── */
-                        <div className="flex-1 min-h-0 flex flex-col px-3 sm:px-5 pt-2 pb-1.5 gap-2">
+                        /* ── FLAŞ KART MODU (DEV OKUMA SAHNESİ & YAN YANA 1-4 KELİME) ── */
+                        <div className="flex min-h-0 flex-1 flex-col gap-1.5 px-2.5 pb-1 pt-1 sm:gap-1.5 sm:px-4">
 
-                            {/* İlerleme İstatistik Çubuğu (Kompakt) */}
-                            <div className="shrink-0 space-y-1">
-                                <div className="flex items-center justify-between text-xs flex-wrap gap-2">
-                                    <div className="flex items-center gap-3 font-extrabold">
-                                        <span className={cn("flex items-center gap-1", isLight ? "text-emerald-700" : "text-emerald-400")}>
-                                            <CheckCircle2 className="w-3.5 h-3.5" />
-                                            {stats.correct} Doğru
-                                        </span>
-                                        <span className={cn("flex items-center gap-1", isLight ? "text-amber-700" : "text-amber-400")}>
-                                            <HelpCircle className="w-3.5 h-3.5" />
-                                            {stats.help} Yardımla
-                                        </span>
-                                        <span className={cn("flex items-center gap-1", isLight ? "text-rose-700" : "text-rose-400")}>
-                                            <XCircle className="w-3.5 h-3.5" />
-                                            {stats.wrong} Tekrar
-                                        </span>
-                                    </div>
-                                    <div className="flex items-center gap-2">
-                                        <span className={cn("font-mono font-bold text-xs", isLight ? "text-slate-600" : "text-slate-400")}>
-                                            {cardsPerView === 1
-                                                ? `Kart ${currentItemIndex} / ${currentStage.itemCount}`
-                                                : `Kart ${visibleItemIndices[0]}-${visibleItemIndices[visibleItemIndices.length - 1]} / ${currentStage.itemCount}`}
-                                        </span>
-                                        <span className={cn(
-                                            "font-black text-xs sm:text-sm px-2.5 py-0.5 rounded-lg font-mono border",
-                                            stats.score >= 70
-                                                ? (isLight ? "text-emerald-800 bg-emerald-100 border-emerald-300" : "text-emerald-300 bg-emerald-500/15 border-emerald-500/30")
-                                                : (isLight ? "text-indigo-800 bg-indigo-100 border-indigo-300" : "text-indigo-300 bg-indigo-500/15 border-indigo-500/30")
-                                        )}>
-                                            %{stats.score}
-                                        </span>
-                                    </div>
+                            {/* Kompakt Premium İstatistik Şeridi */}
+                            <div className="flex shrink-0 flex-wrap items-center gap-x-3 gap-y-1">
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                    <span className={cn(
+                                        "inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-0.5 text-[11px] font-black sm:text-xs",
+                                        isLight
+                                            ? "border-emerald-200 bg-emerald-50 text-emerald-800"
+                                            : "border-emerald-400/25 bg-emerald-500/15 text-emerald-200"
+                                    )}>
+                                        <CheckCircle2 className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                                        {stats.correct} Doğru
+                                    </span>
+                                    <span className={cn(
+                                        "inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-0.5 text-[11px] font-black sm:text-xs",
+                                        isLight
+                                            ? "border-amber-200 bg-amber-50 text-amber-800"
+                                            : "border-amber-400/25 bg-amber-500/15 text-amber-200"
+                                    )}>
+                                        <HelpCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                                        {stats.help} Yardımla
+                                    </span>
+                                    <span className={cn(
+                                        "inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-0.5 text-[11px] font-black sm:text-xs",
+                                        isLight
+                                            ? "border-rose-200 bg-rose-50 text-rose-800"
+                                            : "border-rose-400/25 bg-rose-500/15 text-rose-200"
+                                    )}>
+                                        <XCircle className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                                        {stats.wrong} Tekrar
+                                    </span>
                                 </div>
-                                {/* Segmentli Renkli Progress Bar */}
+
                                 <div className={cn(
-                                    "h-1.5 w-full rounded-full overflow-hidden flex gap-px",
-                                    isLight ? "bg-slate-200" : "bg-white/8"
+                                    "flex h-2 min-w-[110px] flex-1 basis-32 gap-px overflow-hidden rounded-full sm:h-2.5",
+                                    isLight ? "bg-slate-200" : "bg-white/10"
                                 )}>
                                     {Array.from({ length: currentStage.itemCount }, (_, i) => {
                                         const st = cardStatuses[i + 1];
@@ -1182,71 +1244,138 @@ export function LiveQuranTester({
                                                     st === 'o' ? "bg-amber-500" :
                                                     st === '-' ? "bg-rose-500" :
                                                     inVisibleGroup ? (isLight ? "bg-cyan-500" : "bg-cyan-400/80") :
-                                                    isLight ? "bg-slate-200" : "bg-white/10"
+                                                    isLight ? "bg-slate-300/70" : "bg-white/10"
                                                 )}
                                             />
                                         );
                                     })}
                                 </div>
+
+                                <div className="flex shrink-0 items-center gap-1.5">
+                                    <span className={cn(
+                                        "rounded-xl border px-2.5 py-0.5 font-mono text-[11px] font-black sm:text-xs",
+                                        isLight
+                                            ? "border-slate-200 bg-white text-slate-600"
+                                            : "border-white/10 bg-white/[0.06] text-slate-300"
+                                    )}>
+                                        {cardsPerView === 1
+                                            ? `Kart ${currentItemIndex} / ${currentStage.itemCount}`
+                                            : `Kart ${visibleItemIndices[0]}-${visibleItemIndices[visibleItemIndices.length - 1]} / ${currentStage.itemCount}`}
+                                    </span>
+                                    <span className={cn(
+                                        "rounded-xl border px-2.5 py-0.5 font-mono text-xs font-black sm:text-sm",
+                                        stats.score >= 70
+                                            ? (isLight
+                                                ? "border-emerald-300 bg-emerald-100 text-emerald-800"
+                                                : "border-emerald-400/30 bg-emerald-500/15 text-emerald-300")
+                                            : (isLight
+                                                ? "border-indigo-300 bg-indigo-100 text-indigo-800"
+                                                : "border-indigo-400/30 bg-indigo-500/15 text-indigo-300")
+                                    )}>
+                                        %{stats.score}
+                                    </span>
+                                </div>
                             </div>
 
-                            {/* MERKEZ ODAK ALANI: TEK DEV KELİME veya YAN YANA 2/3/4 KELİME */}
+                            {/* MERKEZ OKUMA SAHNESİ: TEK DEV KELİME veya YAN YANA 2/3/4 KELİME */}
                             {cardsPerView === 1 ? (
                                 <div
                                     key={currentItemIndex}
                                     className={cn(
-                                        "flex-1 min-h-0 w-full max-w-5xl mx-auto rounded-2xl border-2 flex flex-col overflow-hidden shadow-2xl animate-in fade-in-0 slide-in-from-right-3 duration-200 border-b-[6px]",
+                                        "relative mx-auto flex min-h-0 w-full flex-1 flex-col overflow-hidden rounded-[1.75rem] border-2 border-b-[6px] shadow-2xl animate-in fade-in-0 slide-in-from-right-3 duration-200",
+                                        (isFullscreen || boardMode) ? "max-w-[1700px]" : "max-w-[1500px]",
                                         cardTheme === 'light'
                                             ? `bg-white ${currentCardTheme.border} ${currentCardTheme.glow}`
-                                            : "bg-slate-900 border-slate-700/80 border-b-slate-950 shadow-2xl"
+                                            : "border-slate-700/80 border-b-slate-950 bg-slate-900 shadow-2xl"
                                     )}
                                 >
-                                    {/* Kompakt Kart Üst Şeridi */}
-                                    <div className={cn(
-                                        "w-full h-8 px-4 flex items-center justify-between shadow-sm shrink-0 font-black text-xs sm:text-sm",
-                                        cardTheme === 'light'
-                                            ? currentCardTheme.headerGradient
-                                            : "bg-gradient-to-r from-violet-800 to-indigo-800 text-white"
-                                    )}>
-                                        <div className="flex items-center gap-2 min-w-0">
-                                            <span className="text-xs opacity-75 font-mono shrink-0">#{currentItemIndex}</span>
-                                            <span className="font-black truncate">
-                                                {hideHints
-                                                    ? `${currentStage.shortTitle} #${currentItemIndex}`
-                                                    : (letterMeta ? (letterMeta.arabic ? `${letterMeta.name} (${letterMeta.arabic})` : letterMeta.name) : `${currentStage.shortTitle} #${currentItemIndex}`)
-                                                }
-                                            </span>
-                                        </div>
-
-                                        {currentAsset?.audio ? (
-                                            <button
-                                                type="button"
-                                                onClick={() => playStageAudio()}
-                                                className="flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-white/25 hover:bg-white/35 text-white font-black text-xs transition-all cursor-pointer hover:scale-105 active:scale-95 shrink-0"
-                                                title="Sesi Dinle [Boşluk]"
-                                            >
-                                                <Volume2 className="w-3.5 h-3.5" />
-                                                <span>Dinle</span>
-                                            </button>
-                                        ) : (
-                                            <span className="text-[11px] opacity-75 truncate">{currentStage.title}</span>
+                                    {/* Üst Renk Aksanı */}
+                                    <span
+                                        aria-hidden
+                                        className={cn(
+                                            "pointer-events-none absolute inset-x-0 top-0 z-20 h-1.5",
+                                            cardTheme === 'light'
+                                                ? currentCardTheme.headerGradient
+                                                : "bg-gradient-to-r from-violet-600 via-indigo-500 to-cyan-500"
                                         )}
-                                    </div>
+                                    />
 
-                                    {/* DEVASA ARAPÇA KELİME ODAK TUVALİ */}
+                                    {/* TAM ALANI KAPLAYAN OKUMA TUVALİ */}
                                     <div
                                         onClick={() => playStageAudio()}
                                         className={cn(
-                                            "flex-1 min-h-0 w-full flex items-center justify-center px-12 sm:px-20 py-1 sm:py-2 relative overflow-hidden cursor-pointer",
-                                            cardTheme === 'light' ? "bg-gradient-to-b from-white to-slate-50/70" : "bg-slate-950/70"
+                                            "relative flex h-full min-h-0 w-full flex-1 cursor-pointer items-center justify-center overflow-hidden p-0.5 sm:p-1",
+                                            cardTheme === 'light'
+                                                ? "bg-gradient-to-b from-white via-white to-slate-50/80"
+                                                : "bg-slate-950/70"
                                         )}
                                     >
                                         <div className={cn(
-                                            "absolute inset-0 pointer-events-none",
+                                            "pointer-events-none absolute inset-0",
                                             cardTheme === 'light'
-                                                ? "bg-radial from-amber-100/25 via-transparent to-transparent"
-                                                : "bg-radial from-indigo-900/20 via-transparent to-transparent"
+                                                ? "bg-radial from-amber-100/30 via-transparent to-transparent"
+                                                : "bg-radial from-indigo-900/25 via-transparent to-transparent"
                                         )} />
+
+                                        <div className={cn(
+                                            "flex h-full w-full items-center justify-center overflow-hidden rounded-2xl transition-all duration-200",
+                                            cardTheme === 'light'
+                                                ? "bg-white"
+                                                : "bg-white shadow-[0_8px_30px_rgba(0,0,0,0.45)] ring-4 ring-white/10"
+                                        )}>
+                                            {currentAsset?.img ? (
+                                                <img
+                                                    src={currentAsset.img}
+                                                    alt={`Kart ${currentItemIndex}`}
+                                                    style={{
+                                                        filter: 'contrast(1.1) brightness(1.0)',
+                                                        imageRendering: isFullscreen ? 'auto' : '-webkit-optimize-contrast'
+                                                    }}
+                                                    className="h-full max-h-full w-full max-w-full object-contain pointer-events-none select-none p-0.5"
+                                                />
+                                            ) : (
+                                                <div className="p-6 text-center text-slate-500">
+                                                    <BookOpen className="mx-auto mb-2 h-16 w-16 text-emerald-400 opacity-30" />
+                                                    <p className="text-xl font-black text-slate-300">
+                                                        {currentStage.title} - #{currentItemIndex}
+                                                    </p>
+                                                </div>
+                                            )}
+                                        </div>
+
+                                        {/* Sol Üst: Kart Bilgisi Rozeti */}
+                                        <div className="pointer-events-none absolute left-2.5 top-3 z-20 flex max-w-[calc(100%-11rem)] items-center gap-1.5 sm:left-4 sm:top-4">
+                                            <span className="flex h-8 shrink-0 items-center rounded-xl bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-2.5 font-mono text-xs font-black text-white shadow-md ring-1 ring-white/25 sm:h-9 sm:px-3 sm:text-sm">
+                                                #{currentItemIndex}
+                                            </span>
+                                            <span className="truncate rounded-xl border border-slate-200/90 bg-white/95 px-2.5 py-1.5 text-xs font-black text-slate-800 shadow-md backdrop-blur-sm sm:px-3 sm:py-2 sm:text-sm">
+                                                {hideHints
+                                                    ? `${currentStage.shortTitle} #${currentItemIndex}`
+                                                    : (letterMeta
+                                                        ? (letterMeta.arabic ? `${letterMeta.name} (${letterMeta.arabic})` : letterMeta.name)
+                                                        : `${currentStage.shortTitle} #${currentItemIndex}`)}
+                                            </span>
+                                        </div>
+
+                                        {/* Sağ Üst: Dinle Butonu */}
+                                        {currentAsset?.audio ? (
+                                            <button
+                                                type="button"
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    playStageAudio();
+                                                }}
+                                                className="absolute right-2.5 top-3 z-20 flex h-10 touch-manipulation cursor-pointer items-center gap-1.5 rounded-2xl border-2 border-b-[3px] border-cyan-300 border-b-cyan-500 bg-white/95 px-3 text-xs font-black text-cyan-800 shadow-md backdrop-blur-sm transition-all hover:bg-cyan-50 active:translate-y-[1px] active:scale-95 sm:right-4 sm:top-4 sm:h-11 sm:px-4 sm:text-sm"
+                                                title="Sesi Dinle [Boşluk]"
+                                            >
+                                                <Volume2 className="h-4 w-4 shrink-0 sm:h-5 sm:w-5" />
+                                                <span>Dinle</span>
+                                            </button>
+                                        ) : (
+                                            <span className="absolute right-3 top-4 z-20 hidden text-[11px] font-bold text-slate-400 sm:right-4 sm:inline">
+                                                {currentStage.title}
+                                            </span>
+                                        )}
 
                                         {/* Yüzen Sol Buton */}
                                         <button
@@ -1256,33 +1385,16 @@ export function LiveQuranTester({
                                                 handlePrevGroup();
                                             }}
                                             disabled={currentItemIndex <= 1}
-                                            className="absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 z-20 w-10 h-16 sm:w-12 sm:h-24 rounded-2xl bg-black/6 hover:bg-black/15 active:scale-95 flex items-center justify-center backdrop-blur-sm border border-black/8 shadow-sm transition-all cursor-pointer group/nav disabled:opacity-0"
+                                            className={cn(
+                                                "absolute left-2 top-1/2 z-20 flex h-20 w-11 -translate-y-1/2 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 shadow-md backdrop-blur-sm transition-all active:scale-95 disabled:pointer-events-none disabled:opacity-0 sm:left-3 sm:h-24 sm:w-14",
+                                                cardTheme === 'light'
+                                                    ? "border-slate-200 border-b-slate-300 bg-white/90 text-slate-600 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700"
+                                                    : "border-white/10 border-b-white/5 bg-white/10 text-white/80 hover:bg-white/20 hover:text-white"
+                                            )}
                                             title="Önceki [←]"
                                         >
-                                            <ChevronLeft className="w-6 h-6 sm:w-7 sm:h-7 text-slate-500 group-hover/nav:text-amber-600 transition-colors" />
+                                            <ChevronLeft className="h-7 w-7 sm:h-8 sm:w-8" />
                                         </button>
-
-                                        {currentAsset?.img ? (
-                                            <div className={cn(
-                                                "w-full h-full flex items-center justify-center rounded-2xl overflow-hidden transition-all duration-200",
-                                                cardTheme === 'light' ? "bg-white/90" : "bg-white shadow-[0_8px_30px_rgba(0,0,0,0.4)] ring-4 ring-white/10"
-                                            )}>
-                                                <img
-                                                    src={currentAsset.img}
-                                                    alt={`Kart ${currentItemIndex}`}
-                                                    style={{
-                                                        filter: 'contrast(1.1) brightness(1.0)',
-                                                        imageRendering: isFullscreen ? 'auto' : '-webkit-optimize-contrast'
-                                                    }}
-                                                    className="h-full max-h-full w-auto max-w-full object-contain pointer-events-none select-none p-1 sm:p-2"
-                                                />
-                                            </div>
-                                        ) : (
-                                            <div className="text-center p-6 text-slate-500">
-                                                <BookOpen className="w-16 h-16 mx-auto mb-2 opacity-30 text-emerald-400" />
-                                                <p className="text-xl font-black text-slate-300">{currentStage.title} - #{currentItemIndex}</p>
-                                            </div>
-                                        )}
 
                                         {/* Yüzen Sağ Buton */}
                                         <button
@@ -1292,87 +1404,98 @@ export function LiveQuranTester({
                                                 handleNextGroup();
                                             }}
                                             disabled={currentItemIndex >= currentStage.itemCount}
-                                            className="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 z-20 w-10 h-16 sm:w-12 sm:h-24 rounded-2xl bg-black/6 hover:bg-black/15 active:scale-95 flex items-center justify-center backdrop-blur-sm border border-black/8 shadow-sm transition-all cursor-pointer group/nav disabled:opacity-0"
+                                            className={cn(
+                                                "absolute right-2 top-1/2 z-20 flex h-20 w-11 -translate-y-1/2 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 shadow-md backdrop-blur-sm transition-all active:scale-95 disabled:pointer-events-none disabled:opacity-0 sm:right-3 sm:h-24 sm:w-14",
+                                                cardTheme === 'light'
+                                                    ? "border-slate-200 border-b-slate-300 bg-white/90 text-slate-600 hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-700"
+                                                    : "border-white/10 border-b-white/5 bg-white/10 text-white/80 hover:bg-white/20 hover:text-white"
+                                            )}
                                             title="Sonraki [→]"
                                         >
-                                            <ChevronRight className="w-6 h-6 sm:w-7 sm:h-7 text-slate-500 group-hover/nav:text-emerald-600 transition-colors" />
+                                            <ChevronRight className="h-7 w-7 sm:h-8 sm:w-8" />
                                         </button>
 
-                                        {/* Değerlendirme Rozeti */}
+                                        {/* Sol Alt: İpucu / Gizle Rozeti */}
+                                        <button
+                                            type="button"
+                                            onClick={(e) => {
+                                                e.stopPropagation();
+                                                toggleHideHints();
+                                            }}
+                                            title={`${hideHints
+                                                ? 'Okunuş ipucu gizli — göstermek için dokunun [H]'
+                                                : (letterMeta?.desc ? `${letterMeta.name} — ${letterMeta.desc}` : (letterMeta?.name || `${currentStage.title} · #${currentItemIndex}`)) + ' — gizlemek için dokunun [H]'}`}
+                                            className={cn(
+                                                "absolute bottom-2.5 left-2.5 z-20 flex h-10 max-w-[calc(100%-7rem)] touch-manipulation cursor-pointer items-center gap-2 rounded-2xl border-2 border-b-[3px] px-3 text-xs font-black shadow-md backdrop-blur-sm transition-all active:translate-y-[1px] active:scale-[0.98] sm:bottom-4 sm:left-4 sm:h-11 sm:px-4 sm:text-sm",
+                                                hideHints
+                                                    ? "border-rose-300 border-b-rose-400 bg-rose-50/95 text-rose-800 hover:bg-rose-100"
+                                                    : "border-slate-200 border-b-slate-300 bg-white/95 text-slate-700 hover:border-indigo-300 hover:bg-indigo-50"
+                                            )}
+                                        >
+                                            {hideHints
+                                                ? <EyeOff className="h-4 w-4 shrink-0 text-rose-500 sm:h-5 sm:w-5" />
+                                                : <Eye className="h-4 w-4 shrink-0 text-indigo-500 sm:h-5 sm:w-5" />}
+                                            <span className="truncate">
+                                                {hideHints
+                                                    ? 'Okunuş Gizlendi — Öğrenci Okuyor'
+                                                    : (letterMeta?.desc
+                                                        ? `${letterMeta.name} — ${letterMeta.desc}`
+                                                        : (letterMeta?.name || `${currentStage.title} · #${currentItemIndex}`))}
+                                            </span>
+                                            <span className="hidden shrink-0 rounded-lg border border-slate-200 bg-white/80 px-1.5 py-0.5 font-mono text-[10px] text-slate-500 sm:inline">
+                                                [H]
+                                            </span>
+                                        </button>
+
+                                        {/* Sağ Alt: Değerlendirme Rozeti */}
                                         {cardStatuses[currentItemIndex] && (
-                                            <div className="absolute top-2.5 right-3 z-20 animate-in zoom-in-75 duration-200">
+                                            <div className="pointer-events-none absolute bottom-2.5 right-2.5 z-20 animate-in zoom-in-75 duration-200 sm:bottom-4 sm:right-4">
                                                 {cardStatuses[currentItemIndex] === '+' && (
-                                                    <div className="flex items-center gap-1 bg-emerald-500 text-white font-black px-2.5 py-0.5 rounded-full text-xs shadow-md">
-                                                        <CheckCircle2 className="w-3.5 h-3.5" /> Doğru
+                                                    <div className="flex h-10 items-center gap-1.5 rounded-2xl border-2 border-b-[3px] border-emerald-300 border-b-emerald-500 bg-emerald-50/95 px-3 text-xs font-black text-emerald-800 shadow-md backdrop-blur-sm sm:h-11 sm:px-4 sm:text-sm">
+                                                        <CheckCircle2 className="h-4 w-4 sm:h-5 sm:w-5" /> Doğru
                                                     </div>
                                                 )}
                                                 {cardStatuses[currentItemIndex] === 'o' && (
-                                                    <div className="flex items-center gap-1 bg-amber-500 text-slate-900 font-black px-2.5 py-0.5 rounded-full text-xs shadow-md">
-                                                        <HelpCircle className="w-3.5 h-3.5" /> Yardımla
+                                                    <div className="flex h-10 items-center gap-1.5 rounded-2xl border-2 border-b-[3px] border-amber-300 border-b-amber-500 bg-amber-50/95 px-3 text-xs font-black text-amber-900 shadow-md backdrop-blur-sm sm:h-11 sm:px-4 sm:text-sm">
+                                                        <HelpCircle className="h-4 w-4 sm:h-5 sm:w-5" /> Yardımla
                                                     </div>
                                                 )}
                                                 {cardStatuses[currentItemIndex] === '-' && (
-                                                    <div className="flex items-center gap-1 bg-rose-500 text-white font-black px-2.5 py-0.5 rounded-full text-xs shadow-md">
-                                                        <XCircle className="w-3.5 h-3.5" /> Tekrar
+                                                    <div className="flex h-10 items-center gap-1.5 rounded-2xl border-2 border-b-[3px] border-rose-300 border-b-rose-500 bg-rose-50/95 px-3 text-xs font-black text-rose-800 shadow-md backdrop-blur-sm sm:h-11 sm:px-4 sm:text-sm">
+                                                        <XCircle className="h-4 w-4 sm:h-5 sm:w-5" /> Tekrar
                                                     </div>
                                                 )}
                                             </div>
                                         )}
                                     </div>
-
-                                    {/* Kompakt Kart Alt Şeridi */}
-                                    <div
-                                        onClick={toggleHideHints}
-                                        className={cn(
-                                            "px-4 py-1.5 flex items-center justify-between shrink-0 border-t text-xs font-bold transition-all cursor-pointer",
-                                            cardTheme === 'light'
-                                                ? `${currentCardTheme.footerBg} border-slate-200 text-slate-700`
-                                                : "bg-violet-950/50 border-violet-500/20 text-violet-200"
-                                        )}
-                                        title="İpucunu gizlemek veya açmak için tıklayın [H]"
-                                    >
-                                        <div className="flex items-center gap-2 truncate min-w-0">
-                                            {hideHints ? (
-                                                <div className="flex items-center gap-2 text-rose-500 font-extrabold">
-                                                    <EyeOff className="w-3.5 h-3.5 shrink-0" />
-                                                    <span className="text-xs tracking-wide truncate">Okunuş Gizlendi — Öğrenci Okuyor</span>
-                                                </div>
-                                            ) : (
-                                                <span className="font-black text-xs sm:text-sm truncate" style={{ color: cardTheme === 'light' ? '#0f172a' : '#e2e8f0' }}>
-                                                    {letterMeta?.desc ? `${letterMeta.name} — ${letterMeta.desc}` : (letterMeta?.name || `${currentStage.title} · #${currentItemIndex}`)}
-                                                </span>
-                                            )}
-                                        </div>
-                                        <span className="text-[10px] font-mono text-slate-500 hidden md:inline shrink-0 ml-2">
-                                            {hideHints ? 'GİZLİ [H]' : '[H] gizle • [Boşluk] ses'}
-                                        </span>
-                                    </div>
                                 </div>
                             ) : (
                                 /* YAN YANA 2 / 3 / 4 KELİME HIZLI OKUMA SAHNESİ */
-                                <div className="flex-1 min-h-0 w-full max-w-[1600px] mx-auto relative flex items-center gap-2">
+                                <div className="relative mx-auto flex min-h-0 w-full max-w-[1700px] flex-1 items-center gap-2 sm:gap-3">
                                     {/* Grup Önceki Butonu */}
                                     <button
                                         type="button"
                                         onClick={handlePrevGroup}
                                         disabled={currentItemIndex <= 1}
                                         className={cn(
-                                            "h-24 sm:h-32 w-9 sm:w-11 rounded-2xl border flex items-center justify-center shrink-0 transition-all cursor-pointer active:scale-95 disabled:opacity-25 disabled:cursor-not-allowed",
-                                            isLight ? "bg-white border-slate-200 hover:bg-slate-100 text-slate-700 shadow-sm" : "bg-white/8 border-white/15 hover:bg-white/15 text-white"
+                                            "flex h-24 w-11 shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 shadow-md transition-all active:scale-95 disabled:cursor-not-allowed disabled:opacity-25 sm:h-32 sm:w-14",
+                                            isLight
+                                                ? "border-slate-200 border-b-slate-300 bg-white text-slate-700 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700"
+                                                : "border-white/15 border-b-white/5 bg-white/[0.08] text-white hover:bg-white/15"
                                         )}
                                         title={`Önceki ${cardsPerView} kelime [←]`}
                                     >
-                                        <ChevronLeft className="w-6 h-6" />
+                                        <ChevronLeft className="h-7 w-7 sm:h-8 sm:w-8" />
                                     </button>
 
                                     <div
                                         key={`${currentItemIndex}-${cardsPerView}-${readingDirection}`}
                                         dir={readingDirection}
                                         className={cn(
-                                            "flex-1 min-w-0 h-full grid gap-2 sm:gap-3 animate-in fade-in-0 duration-200",
+                                            "grid h-full min-w-0 flex-1 gap-2.5 animate-in fade-in-0 duration-200 sm:gap-3",
                                             cardsPerView === 2 && "grid-cols-1 sm:grid-cols-2",
                                             cardsPerView === 3 && "grid-cols-1 sm:grid-cols-3",
-                                            cardsPerView === 4 && "grid-cols-2 grid-rows-2"
+                                            cardsPerView === 4 && "grid-cols-2 grid-rows-2 gap-2 sm:gap-2.5"
                                         )}
                                     >
                                         {visibleItemIndices.map(itemNum => {
@@ -1386,35 +1509,59 @@ export function LiveQuranTester({
                                                     key={itemNum}
                                                     dir="ltr"
                                                     className={cn(
-                                                        "h-full min-h-0 rounded-2xl border-2 flex flex-col overflow-hidden shadow-xl border-b-[4px] transition-all",
+                                                        "relative flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border-2 border-b-4 shadow-xl transition-all sm:rounded-3xl",
                                                         st === '+'
-                                                            ? (isLight ? "bg-emerald-50/70 border-emerald-500 ring-2 ring-emerald-300" : "bg-emerald-950/40 border-emerald-400")
+                                                            ? (isLight
+                                                                ? "border-emerald-500 border-b-emerald-600 bg-emerald-50/70 ring-2 ring-emerald-300"
+                                                                : "border-emerald-400 border-b-emerald-600 bg-emerald-950/40")
                                                             : st === 'o'
-                                                            ? (isLight ? "bg-amber-50/70 border-amber-500 ring-2 ring-amber-300" : "bg-amber-950/40 border-amber-400")
+                                                            ? (isLight
+                                                                ? "border-amber-500 border-b-amber-600 bg-amber-50/70 ring-2 ring-amber-300"
+                                                                : "border-amber-400 border-b-amber-600 bg-amber-950/40")
                                                             : st === '-'
-                                                            ? (isLight ? "bg-rose-50/70 border-rose-500 ring-2 ring-rose-300" : "bg-rose-950/40 border-rose-400")
+                                                            ? (isLight
+                                                                ? "border-rose-500 border-b-rose-600 bg-rose-50/70 ring-2 ring-rose-300"
+                                                                : "border-rose-400 border-b-rose-600 bg-rose-950/40")
                                                             : cardTheme === 'light'
                                                                 ? `bg-white ${themeColor.border}`
-                                                                : "bg-slate-900 border-slate-700"
+                                                                : "border-slate-700 bg-slate-900"
                                                     )}
                                                 >
-                                                    {/* Kart Mini Başlık + Dinle */}
+                                                    {/* Kart Mini Başlık + Dinle (4'lü düzende görselin üstünde yüzen rozetler) */}
                                                     <div className={cn(
-                                                        "px-3 flex items-center justify-between gap-2 shrink-0 text-xs font-black",
-                                                        cardsPerView === 4 ? "h-7" : "h-8",
-                                                        cardTheme === 'light' ? themeColor.headerGradient : "bg-indigo-800 text-white"
+                                                        "flex items-center justify-between gap-2 font-black",
+                                                        cardsPerView === 4
+                                                            ? "pointer-events-none absolute inset-x-0 top-0 z-10 p-1.5 text-[10px]"
+                                                            : cn(
+                                                                "min-h-9 shrink-0 px-2.5 py-1 text-xs sm:px-3",
+                                                                cardTheme === 'light'
+                                                                    ? themeColor.headerGradient
+                                                                    : "bg-gradient-to-r from-indigo-800 to-violet-800 text-white"
+                                                            )
                                                     )}>
-                                                        <span className="truncate">
-                                                            #{itemNum} {!hideHints && meta?.name ? `• ${meta.name}` : ''}
+                                                        <span className={cn(
+                                                            "truncate",
+                                                            cardsPerView === 4 &&
+                                                                "rounded-lg bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-2 py-[3px] text-[10px] text-white shadow-md ring-1 ring-white/30"
+                                                        )}>
+                                                            #{itemNum}{!hideHints && meta?.name && cardsPerView !== 4 ? ` • ${meta.name}` : ''}
                                                         </span>
                                                         {asset?.audio && (
                                                             <button
                                                                 type="button"
-                                                                onClick={() => playStageAudio(itemNum)}
-                                                                className="h-5 px-2 rounded-full bg-white/25 hover:bg-white/35 text-white flex items-center gap-1 cursor-pointer shrink-0 text-[11px]"
+                                                                onClick={(e) => {
+                                                                    e.stopPropagation();
+                                                                    playStageAudio(itemNum);
+                                                                }}
+                                                                className={cn(
+                                                                    "flex shrink-0 touch-manipulation cursor-pointer items-center justify-center transition-all active:scale-95",
+                                                                    cardsPerView === 4
+                                                                        ? "pointer-events-auto h-[30px] w-[30px] rounded-xl bg-indigo-600/90 text-white shadow-md ring-1 ring-white/40 hover:bg-indigo-700"
+                                                                        : "h-7 w-7 rounded-lg bg-white/25 text-white hover:bg-white/40"
+                                                                )}
                                                                 title="Sesi Dinle"
                                                             >
-                                                                <Volume2 className="w-3 h-3" />
+                                                                <Volume2 className="h-3.5 w-3.5" />
                                                             </button>
                                                         )}
                                                     </div>
@@ -1423,9 +1570,13 @@ export function LiveQuranTester({
                                                     <div
                                                         onClick={() => playStageAudio(itemNum)}
                                                         className={cn(
-                                                            "flex-1 min-h-0 w-full flex items-center justify-center cursor-pointer overflow-hidden",
-                                                            cardsPerView === 4 ? "p-1 sm:p-1.5" : "p-2",
-                                                            cardTheme === 'light' ? "bg-white" : "bg-white m-1.5 rounded-xl"
+                                                            "flex min-h-0 w-full flex-1 cursor-pointer items-center justify-center overflow-hidden",
+                                                            cardsPerView === 4 ? "p-1" : "p-2",
+                                                            cardTheme === 'light'
+                                                                ? "bg-white"
+                                                                : cardsPerView === 4
+                                                                    ? "m-1 rounded-xl bg-white"
+                                                                    : "m-1.5 rounded-xl bg-white"
                                                         )}
                                                     >
                                                         {asset?.img ? (
@@ -1433,7 +1584,7 @@ export function LiveQuranTester({
                                                                 src={asset.img}
                                                                 alt={`Kart ${itemNum}`}
                                                                 style={{ filter: 'contrast(1.1) brightness(1.0)' }}
-                                                                className="h-full max-h-full w-auto max-w-full object-contain pointer-events-none select-none"
+                                                                className="h-full max-h-full w-full max-w-full object-contain pointer-events-none select-none"
                                                             />
                                                         ) : (
                                                             <span className="text-2xl font-black text-slate-400">#{itemNum}</span>
@@ -1442,51 +1593,57 @@ export function LiveQuranTester({
 
                                                     {/* Her Kelime İçin Hızlı Bireysel İşaret Çubuğu */}
                                                     <div className={cn(
-                                                        "px-2 border-t flex items-center justify-center gap-1.5 shrink-0",
-                                                        cardsPerView === 4 ? "py-1" : "py-1.5",
-                                                        isLight ? "bg-slate-50 border-slate-200" : "bg-slate-950/60 border-white/10"
+                                                        "flex shrink-0 items-center justify-center gap-1.5 border-t px-2",
+                                                        cardsPerView === 4 ? "py-[3px]" : "py-1.5",
+                                                        isLight ? "border-slate-200 bg-slate-50" : "border-white/10 bg-slate-950/60"
                                                     )}>
                                                         <button
                                                             type="button"
                                                             onClick={() => handleMarkSingleCard(itemNum, '+')}
                                                             className={cn(
-                                                                "flex-1 rounded-xl font-black text-xs flex items-center justify-center gap-1 transition-all cursor-pointer border",
-                                                                cardsPerView === 4 ? "h-7" : "h-8",
+                                                                "flex flex-1 touch-manipulation cursor-pointer items-center justify-center gap-1 rounded-xl border text-xs font-black transition-all active:scale-95",
+                                                                cardsPerView === 4 ? "h-[40px]" : boardMode ? "h-[44px]" : "h-[40px]",
                                                                 st === '+'
-                                                                    ? "bg-emerald-600 border-emerald-500 text-white shadow-sm"
-                                                                    : isLight ? "bg-white border-emerald-200 text-emerald-700 hover:bg-emerald-50" : "bg-white/5 border-white/10 text-emerald-300 hover:bg-emerald-500/20"
+                                                                    ? "border-emerald-500 bg-emerald-600 text-white shadow-sm"
+                                                                    : isLight
+                                                                        ? "border-emerald-200 bg-white text-emerald-700 hover:bg-emerald-50"
+                                                                        : "border-white/10 bg-white/5 text-emerald-300 hover:bg-emerald-500/20"
                                                             )}
                                                             title={`#${itemNum} Doğru`}
                                                         >
-                                                            <Check className="w-3.5 h-3.5" />
+                                                            <Check className="h-4 w-4" />
                                                         </button>
                                                         <button
                                                             type="button"
                                                             onClick={() => handleMarkSingleCard(itemNum, 'o')}
                                                             className={cn(
-                                                                "flex-1 rounded-xl font-black text-xs flex items-center justify-center gap-1 transition-all cursor-pointer border",
-                                                                cardsPerView === 4 ? "h-7" : "h-8",
+                                                                "flex flex-1 touch-manipulation cursor-pointer items-center justify-center gap-1 rounded-xl border text-xs font-black transition-all active:scale-95",
+                                                                cardsPerView === 4 ? "h-[40px]" : boardMode ? "h-[44px]" : "h-[40px]",
                                                                 st === 'o'
-                                                                    ? "bg-amber-500 border-amber-400 text-slate-950 shadow-sm"
-                                                                    : isLight ? "bg-white border-amber-200 text-amber-700 hover:bg-amber-50" : "bg-white/5 border-white/10 text-amber-300 hover:bg-amber-500/20"
+                                                                    ? "border-amber-400 bg-amber-500 text-slate-950 shadow-sm"
+                                                                    : isLight
+                                                                        ? "border-amber-200 bg-white text-amber-700 hover:bg-amber-50"
+                                                                        : "border-white/10 bg-white/5 text-amber-300 hover:bg-amber-500/20"
                                                             )}
                                                             title={`#${itemNum} Yardımla`}
                                                         >
-                                                            <HelpCircle className="w-3.5 h-3.5" />
+                                                            <HelpCircle className="h-4 w-4" />
                                                         </button>
                                                         <button
                                                             type="button"
                                                             onClick={() => handleMarkSingleCard(itemNum, '-')}
                                                             className={cn(
-                                                                "flex-1 rounded-xl font-black text-xs flex items-center justify-center gap-1 transition-all cursor-pointer border",
-                                                                cardsPerView === 4 ? "h-7" : "h-8",
+                                                                "flex flex-1 touch-manipulation cursor-pointer items-center justify-center gap-1 rounded-xl border text-xs font-black transition-all active:scale-95",
+                                                                cardsPerView === 4 ? "h-[40px]" : boardMode ? "h-[44px]" : "h-[40px]",
                                                                 st === '-'
-                                                                    ? "bg-rose-600 border-rose-500 text-white shadow-sm"
-                                                                    : isLight ? "bg-white border-rose-200 text-rose-700 hover:bg-rose-50" : "bg-white/5 border-white/10 text-rose-300 hover:bg-rose-500/20"
+                                                                    ? "border-rose-500 bg-rose-600 text-white shadow-sm"
+                                                                    : isLight
+                                                                        ? "border-rose-200 bg-white text-rose-700 hover:bg-rose-50"
+                                                                        : "border-white/10 bg-white/5 text-rose-300 hover:bg-rose-500/20"
                                                             )}
                                                             title={`#${itemNum} Tekrar`}
                                                         >
-                                                            <X className="w-3.5 h-3.5" />
+                                                            <X className="h-4 w-4" />
                                                         </button>
                                                     </div>
                                                 </div>
@@ -1500,34 +1657,38 @@ export function LiveQuranTester({
                                         onClick={handleNextGroup}
                                         disabled={currentItemIndex + cardsPerView > currentStage.itemCount}
                                         className={cn(
-                                            "h-24 sm:h-32 w-9 sm:w-11 rounded-2xl border flex items-center justify-center shrink-0 transition-all cursor-pointer active:scale-95 disabled:opacity-25 disabled:cursor-not-allowed",
-                                            isLight ? "bg-white border-slate-200 hover:bg-slate-100 text-slate-700 shadow-sm" : "bg-white/8 border-white/15 hover:bg-white/15 text-white"
+                                            "flex h-24 w-11 shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-2xl border-2 border-b-4 shadow-md transition-all active:scale-95 disabled:cursor-not-allowed disabled:opacity-25 sm:h-32 sm:w-14",
+                                            isLight
+                                                ? "border-slate-200 border-b-slate-300 bg-white text-slate-700 hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-700"
+                                                : "border-white/15 border-b-white/5 bg-white/[0.08] text-white hover:bg-white/15"
                                         )}
                                         title={`Sonraki ${cardsPerView} kelime [→]`}
                                     >
-                                        <ChevronRight className="w-6 h-6" />
+                                        <ChevronRight className="h-7 w-7 sm:h-8 sm:w-8" />
                                     </button>
                                 </div>
                             )}
 
-                            {/* KOMPAKT YATAY DEĞERLENDİRME BUTONLARI */}
-                            <div className="flex items-stretch gap-2 sm:gap-3 shrink-0 max-w-5xl w-full mx-auto">
+                            {/* BÜYÜK DOKUNMATİK DEĞERLENDİRME BUTONLARI */}
+                            <div className="mx-auto flex w-full max-w-[1500px] shrink-0 items-stretch gap-2 sm:gap-3">
                                 {/* DOĞRU */}
                                 <button
                                     type="button"
                                     onClick={() => handleMark('+')}
                                     className={cn(
-                                        "flex-1 py-2 sm:py-2.5 px-3 rounded-xl font-black flex items-center justify-center gap-2 transition-all duration-150 active:translate-y-0.5 cursor-pointer select-none text-white",
+                                        "relative flex flex-1 touch-manipulation select-none cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-2xl border-2 border-b-4 px-3 py-1.5 text-white transition-all duration-150 active:translate-y-[2px] active:border-b-2 sm:gap-2.5 sm:py-2.5",
+                                        boardMode ? "min-h-[52px]" : "min-h-[44px] sm:min-h-[48px]",
                                         cardsPerView === 1 && cardStatuses[currentItemIndex] === '+'
-                                            ? "bg-gradient-to-b from-emerald-400 via-emerald-500 to-green-600 border-2 border-emerald-300 border-b-[4px] border-b-emerald-900 shadow-lg ring-2 ring-emerald-300/80"
-                                            : "bg-gradient-to-b from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 border-2 border-emerald-400 border-b-[4px] border-b-emerald-800 shadow-md"
+                                            ? "border-emerald-300 border-b-emerald-800 bg-gradient-to-b from-emerald-400 via-emerald-500 to-green-600 shadow-lg shadow-emerald-900/25 ring-4 ring-emerald-300/60"
+                                            : "border-emerald-400 border-b-emerald-800 bg-gradient-to-b from-emerald-500 to-emerald-600 shadow-md shadow-emerald-900/25 hover:from-emerald-400 hover:to-emerald-500"
                                     )}
                                 >
-                                    <CheckCircle2 className="w-5 h-5 shrink-0 drop-shadow" />
-                                    <span className="text-sm sm:text-base tracking-wide font-black">
+                                    <span className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/25 to-transparent" />
+                                    <CheckCircle2 className="relative h-5 w-5 shrink-0 drop-shadow sm:h-6 sm:w-6" />
+                                    <span className="relative text-sm font-black tracking-wide sm:text-base">
                                         {cardsPerView > 1 ? `HEPSİ DOĞRU (${visibleItemIndices.length})` : 'DOĞRU'}
                                     </span>
-                                    <kbd className="hidden sm:inline-block text-[11px] font-black font-mono px-2 py-0.5 rounded bg-black/25 text-emerald-100 border border-emerald-300/40">1</kbd>
+                                    <kbd className="relative hidden rounded-md border border-white/30 bg-black/20 px-2 py-0.5 font-mono text-[11px] font-black text-white/90 sm:inline-block">1</kbd>
                                 </button>
 
                                 {/* YARDIMLA */}
@@ -1535,15 +1696,17 @@ export function LiveQuranTester({
                                     type="button"
                                     onClick={() => handleMark('o')}
                                     className={cn(
-                                        "flex-1 py-2 sm:py-2.5 px-3 rounded-xl font-black flex items-center justify-center gap-2 transition-all duration-150 active:translate-y-0.5 cursor-pointer select-none text-slate-950",
+                                        "relative flex flex-1 touch-manipulation select-none cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-2xl border-2 border-b-4 px-3 py-1.5 text-slate-950 transition-all duration-150 active:translate-y-[2px] active:border-b-2 sm:gap-2.5 sm:py-2.5",
+                                        boardMode ? "min-h-[52px]" : "min-h-[44px] sm:min-h-[48px]",
                                         cardsPerView === 1 && cardStatuses[currentItemIndex] === 'o'
-                                            ? "bg-gradient-to-b from-yellow-300 via-amber-400 to-amber-500 border-2 border-yellow-200 border-b-[4px] border-b-amber-800 shadow-lg ring-2 ring-amber-300/90"
-                                            : "bg-gradient-to-b from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 border-2 border-amber-300 border-b-[4px] border-b-amber-700 shadow-md"
+                                            ? "border-yellow-200 border-b-amber-800 bg-gradient-to-b from-yellow-300 via-amber-400 to-amber-500 shadow-lg shadow-amber-900/20 ring-4 ring-amber-300/70"
+                                            : "border-amber-300 border-b-amber-700 bg-gradient-to-b from-amber-400 to-amber-500 shadow-md shadow-amber-900/20 hover:from-amber-300 hover:to-amber-400"
                                     )}
                                 >
-                                    <HelpCircle className="w-5 h-5 shrink-0" />
-                                    <span className="text-sm sm:text-base tracking-wide font-black">YARDIMLA</span>
-                                    <kbd className="hidden sm:inline-block text-[11px] font-black font-mono px-2 py-0.5 rounded bg-black/15 text-slate-950 border border-amber-600/30">2</kbd>
+                                    <span className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/30 to-transparent" />
+                                    <HelpCircle className="relative h-5 w-5 shrink-0 sm:h-6 sm:w-6" />
+                                    <span className="relative text-sm font-black tracking-wide sm:text-base">YARDIMLA</span>
+                                    <kbd className="relative hidden rounded-md border border-amber-700/30 bg-black/10 px-2 py-0.5 font-mono text-[11px] font-black text-slate-900 sm:inline-block">2</kbd>
                                 </button>
 
                                 {/* TEKRAR */}
@@ -1551,15 +1714,17 @@ export function LiveQuranTester({
                                     type="button"
                                     onClick={() => handleMark('-')}
                                     className={cn(
-                                        "flex-1 py-2 sm:py-2.5 px-3 rounded-xl font-black flex items-center justify-center gap-2 transition-all duration-150 active:translate-y-0.5 cursor-pointer select-none text-white",
+                                        "relative flex flex-1 touch-manipulation select-none cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-2xl border-2 border-b-4 px-3 py-1.5 text-white transition-all duration-150 active:translate-y-[2px] active:border-b-2 sm:gap-2.5 sm:py-2.5",
+                                        boardMode ? "min-h-[52px]" : "min-h-[44px] sm:min-h-[48px]",
                                         cardsPerView === 1 && cardStatuses[currentItemIndex] === '-'
-                                            ? "bg-gradient-to-b from-rose-400 via-rose-500 to-red-600 border-2 border-rose-300 border-b-[4px] border-b-rose-900 shadow-lg ring-2 ring-rose-300/80"
-                                            : "bg-gradient-to-b from-rose-500 to-rose-600 hover:from-rose-400 hover:to-rose-500 border-2 border-rose-400 border-b-[4px] border-b-rose-800 shadow-md"
+                                            ? "border-rose-300 border-b-rose-900 bg-gradient-to-b from-rose-400 via-rose-500 to-red-600 shadow-lg shadow-rose-900/25 ring-4 ring-rose-300/60"
+                                            : "border-rose-400 border-b-rose-800 bg-gradient-to-b from-rose-500 to-rose-600 shadow-md shadow-rose-900/25 hover:from-rose-400 hover:to-rose-500"
                                     )}
                                 >
-                                    <XCircle className="w-5 h-5 shrink-0 drop-shadow" />
-                                    <span className="text-sm sm:text-base tracking-wide font-black">TEKRAR</span>
-                                    <kbd className="hidden sm:inline-block text-[11px] font-black font-mono px-2 py-0.5 rounded bg-black/25 text-rose-100 border border-rose-300/40">3</kbd>
+                                    <span className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/25 to-transparent" />
+                                    <XCircle className="relative h-5 w-5 shrink-0 drop-shadow sm:h-6 sm:w-6" />
+                                    <span className="relative text-sm font-black tracking-wide sm:text-base">TEKRAR</span>
+                                    <kbd className="relative hidden rounded-md border border-white/30 bg-black/20 px-2 py-0.5 font-mono text-[11px] font-black text-white/90 sm:inline-block">3</kbd>
                                 </button>
                             </div>
                         </div>
@@ -1567,29 +1732,30 @@ export function LiveQuranTester({
                     ) : (
 
                         /* ── PANO / IZGARA MODU ── */
-                        <div className="space-y-3 w-full flex-1 flex flex-col min-h-0 px-3 sm:px-5 pt-3 pb-2">
+                        <div className="flex min-h-0 w-full flex-1 flex-col gap-2 px-3 pb-1.5 pt-1.5 sm:gap-2.5 sm:px-5">
 
                             {/* Filtre ve Toplu İşlem Çubuğu */}
-                            <div className="flex flex-wrap items-center justify-between gap-2.5 shrink-0 w-full">
-                                <div className="flex items-center gap-1.5 overflow-x-auto custom-scrollbar text-xs">
+                            <div className="flex w-full shrink-0 flex-wrap items-center justify-between gap-2">
+                                <div className="custom-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 text-xs">
                                     {([
-                                        { val: 'all' as const, label: `Tümü (${currentStage.itemCount})`, active: 'bg-indigo-600 text-white border-indigo-500' },
-                                        { val: '+' as const, label: `✓ Doğru (${stats.correct})`, active: 'bg-emerald-600 text-white border-emerald-500' },
-                                        { val: 'o' as const, label: `◎ Yardım (${stats.help})`, active: 'bg-amber-600 text-white border-amber-500' },
-                                        { val: '-' as const, label: `✗ Tekrar (${stats.wrong})`, active: 'bg-rose-600 text-white border-rose-500' },
-                                        { val: 'empty' as const, label: `Kalan (${currentStage.itemCount - stats.evaluated})`, active: 'bg-slate-700 text-white border-slate-600' },
+                                        { val: 'all' as const, label: `Tümü (${currentStage.itemCount})`, active: "border-indigo-500 border-b-indigo-700 bg-gradient-to-b from-indigo-500 to-indigo-600 text-white" },
+                                        { val: '+' as const, label: `✓ Doğru (${stats.correct})`, active: "border-emerald-500 border-b-emerald-700 bg-gradient-to-b from-emerald-500 to-emerald-600 text-white" },
+                                        { val: 'o' as const, label: `◎ Yardım (${stats.help})`, active: "border-amber-500 border-b-amber-700 bg-gradient-to-b from-amber-500 to-amber-600 text-white" },
+                                        { val: '-' as const, label: `✗ Tekrar (${stats.wrong})`, active: "border-rose-500 border-b-rose-700 bg-gradient-to-b from-rose-500 to-rose-600 text-white" },
+                                        { val: 'empty' as const, label: `Kalan (${currentStage.itemCount - stats.evaluated})`, active: "border-slate-600 border-b-slate-800 bg-gradient-to-b from-slate-600 to-slate-700 text-white" },
                                     ] as { val: typeof gridFilter; label: string; active: string }[]).map(f => (
                                         <button
                                             key={f.val}
                                             type="button"
                                             onClick={() => setGridFilter(f.val)}
                                             className={cn(
-                                                "px-3 py-1 rounded-xl font-bold transition-all cursor-pointer shrink-0 text-xs border",
+                                                "inline-flex h-10 shrink-0 touch-manipulation cursor-pointer items-center rounded-xl border-2 border-b-[3px] px-3 text-xs font-black transition-all active:translate-y-[1px] active:scale-[0.98] sm:text-sm",
+                                                boardMode && "h-11",
                                                 gridFilter === f.val
-                                                    ? f.active + " shadow-sm"
+                                                    ? f.active + " shadow-md"
                                                     : isLight
-                                                        ? "bg-slate-100 border-slate-200 text-slate-700 hover:text-slate-900 hover:bg-slate-200"
-                                                        : "bg-white/5 border-white/10 text-slate-400 hover:text-white hover:bg-white/10"
+                                                        ? "border-slate-200 border-b-slate-300 bg-white text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                                                        : "border-white/10 border-b-white/5 bg-white/[0.05] text-slate-300 hover:bg-white/10 hover:text-white"
                                             )}
                                         >
                                             {f.label}
@@ -1598,10 +1764,9 @@ export function LiveQuranTester({
                                 </div>
 
                                 {/* Toplu Eylemler */}
-                                <div className="flex items-center gap-2 shrink-0 ml-auto">
-                                    <Button
-                                        size="sm"
-                                        variant="outline"
+                                <div className="ml-auto flex shrink-0 items-center gap-1.5">
+                                    <button
+                                        type="button"
                                         onClick={() => {
                                             const newMap: { [index: number]: '+' } = {};
                                             for (let i = 1; i <= currentStage.itemCount; i++) {
@@ -1611,32 +1776,35 @@ export function LiveQuranTester({
                                             if (soundEnabled) playFeedbackChime('correct');
                                         }}
                                         className={cn(
-                                            "h-7 text-xs font-bold cursor-pointer border",
+                                            "inline-flex h-10 touch-manipulation cursor-pointer items-center gap-1.5 rounded-xl border-2 border-b-[3px] px-3 text-xs font-black transition-all active:translate-y-[1px] active:scale-[0.98] sm:text-sm",
+                                            boardMode && "h-11",
                                             isLight
-                                                ? "border-emerald-300 text-emerald-800 bg-emerald-50 hover:bg-emerald-600 hover:text-white"
-                                                : "border-emerald-500/40 text-emerald-300 hover:bg-emerald-600 hover:text-white"
+                                                ? "border-emerald-300 border-b-emerald-400 bg-emerald-50 text-emerald-800 hover:bg-emerald-100"
+                                                : "border-emerald-400/35 border-b-emerald-500/45 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20"
                                         )}
                                     >
-                                        <Check className="w-3 h-3 mr-1" /> Tümünü Doğru
-                                    </Button>
-                                    <Button
-                                        size="sm"
-                                        variant="ghost"
+                                        <Check className="h-4 w-4" /> Tümünü Doğru
+                                    </button>
+                                    <button
+                                        type="button"
                                         onClick={() => setCardStatuses({})}
                                         className={cn(
-                                            "h-7 text-xs cursor-pointer",
-                                            isLight ? "text-slate-600 hover:text-red-600 hover:bg-red-50" : "text-slate-400 hover:text-red-400 hover:bg-red-500/10"
+                                            "inline-flex h-10 touch-manipulation cursor-pointer items-center gap-1.5 rounded-xl border-2 border-b-[3px] px-3 text-xs font-black transition-all active:translate-y-[1px] active:scale-[0.98] sm:text-sm",
+                                            boardMode && "h-11",
+                                            isLight
+                                                ? "border-rose-200 border-b-rose-300 bg-white text-rose-700 hover:bg-rose-50"
+                                                : "border-white/10 border-b-white/5 bg-white/[0.05] text-rose-300 hover:bg-rose-500/15"
                                         )}
                                     >
-                                        <Trash2 className="w-3 h-3 mr-1" /> Temizle
-                                    </Button>
+                                        <Trash2 className="h-4 w-4" /> Temizle
+                                    </button>
                                 </div>
                             </div>
 
                             {/* Pano Harf Izgarası */}
                             <div className={cn(
-                                "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7 2xl:grid-cols-8 gap-2.5 overflow-y-auto pr-1 custom-scrollbar flex-1 min-h-0 w-full",
-                                isFullscreen ? "max-h-none py-1" : "max-h-[60vh]"
+                                "custom-scrollbar grid min-h-0 w-full flex-1 grid-cols-2 gap-2.5 overflow-y-auto pb-1 pr-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7 2xl:grid-cols-8",
+                                isFullscreen && "py-1"
                             )}>
                                 {filteredGridItems.map(num => {
                                     const asset = getStageItemAssetUrls(currentStage.id, num);
@@ -1663,49 +1831,56 @@ export function LiveQuranTester({
                                                 }
                                             }}
                                             className={cn(
-                                                "border-2 rounded-2xl transition-all flex flex-col items-center justify-between p-2.5 sm:p-3 select-none hover:scale-[1.04] active:scale-[0.97] shadow-md hover:shadow-xl group cursor-pointer border-b-4",
-                                                isFullscreen ? "min-h-[160px] sm:min-h-[190px]" : "min-h-[125px] sm:min-h-[140px]",
+                                                "group flex cursor-pointer select-none flex-col items-center justify-between gap-1.5 rounded-2xl border-2 border-b-4 p-2.5 shadow-md transition-all hover:-translate-y-0.5 hover:shadow-xl active:scale-[0.97] sm:rounded-3xl sm:p-3",
+                                                boardMode ? "min-h-[150px] sm:min-h-[172px]" : "min-h-[132px] sm:min-h-[150px]",
+                                                isFullscreen && "min-h-[160px] sm:min-h-[180px]",
                                                 st === '+'
                                                     ? (cardTheme === 'light'
-                                                        ? "bg-emerald-50/95 border-emerald-500 shadow-md ring-2 ring-emerald-400/50 text-emerald-950 border-b-emerald-600"
-                                                        : "bg-emerald-950/60 border-emerald-400 shadow-[0_4px_16px_rgba(16,185,129,0.3)] ring-2 ring-emerald-400/50 text-emerald-100 border-b-emerald-500")
+                                                        ? "border-emerald-500 border-b-emerald-600 bg-emerald-50/95 text-emerald-950 ring-2 ring-emerald-400/50 shadow-md"
+                                                        : "border-emerald-400 border-b-emerald-500 bg-emerald-950/60 text-emerald-100 shadow-[0_4px_16px_rgba(16,185,129,0.3)] ring-2 ring-emerald-400/50")
                                                     : st === '-'
                                                     ? (cardTheme === 'light'
-                                                        ? "bg-rose-50/95 border-rose-500 shadow-md ring-2 ring-rose-400/50 text-rose-950 border-b-rose-600"
-                                                        : "bg-rose-950/60 border-rose-400 shadow-[0_4px_16px_rgba(244,63,94,0.3)] ring-2 ring-rose-400/50 text-rose-100 border-b-rose-500")
+                                                        ? "border-rose-500 border-b-rose-600 bg-rose-50/95 text-rose-950 ring-2 ring-rose-400/50 shadow-md"
+                                                        : "border-rose-400 border-b-rose-500 bg-rose-950/60 text-rose-100 shadow-[0_4px_16px_rgba(244,63,94,0.3)] ring-2 ring-rose-400/50")
                                                     : st === 'o'
                                                     ? (cardTheme === 'light'
-                                                        ? "bg-amber-50/95 border-amber-500 shadow-md ring-2 ring-amber-400/50 text-amber-950 border-b-amber-600"
-                                                        : "bg-amber-950/60 border-amber-400 shadow-[0_4px_16px_rgba(245,158,11,0.3)] ring-2 ring-amber-400/50 text-amber-100 border-b-amber-500")
+                                                        ? "border-amber-500 border-b-amber-600 bg-amber-50/95 text-amber-950 ring-2 ring-amber-400/50 shadow-md"
+                                                        : "border-amber-400 border-b-amber-500 bg-amber-950/60 text-amber-100 shadow-[0_4px_16px_rgba(245,158,11,0.3)] ring-2 ring-amber-400/50")
                                                     : cardTheme === 'light'
-                                                    ? "bg-white border-slate-200 text-slate-800 hover:border-indigo-400"
-                                                    : "bg-slate-800/90 border-slate-700 text-slate-200 hover:border-indigo-500/40 hover:bg-slate-800"
+                                                    ? "border-slate-200 border-b-slate-300 bg-white text-slate-800 hover:border-indigo-400"
+                                                    : "border-slate-700 border-b-slate-900 bg-slate-800/90 text-slate-200 hover:border-indigo-500/40 hover:bg-slate-800"
                                             )}
                                         >
                                             {/* Üst Satır: Numara & Durum */}
-                                            <div className="w-full flex items-center justify-between text-[11px] font-mono font-bold">
+                                            <div className="flex w-full items-center justify-between font-mono text-[11px] font-bold">
                                                 <span className={cn(
-                                                    "px-1.5 py-0.5 rounded-md text-[10px]",
-                                                    st === '+' ? (cardTheme === 'light' ? "bg-emerald-100 text-emerald-800 font-black" : "bg-emerald-500/20 text-emerald-300") :
-                                                    st === '-' ? (cardTheme === 'light' ? "bg-rose-100 text-rose-800 font-black" : "bg-rose-500/20 text-rose-300") :
-                                                    st === 'o' ? (cardTheme === 'light' ? "bg-amber-100 text-amber-800 font-black" : "bg-amber-500/20 text-amber-300") :
+                                                    "rounded-lg px-2 py-0.5 text-[10px] font-black",
+                                                    st === '+' ? (cardTheme === 'light' ? "bg-emerald-100 text-emerald-800" : "bg-emerald-500/20 text-emerald-300") :
+                                                    st === '-' ? (cardTheme === 'light' ? "bg-rose-100 text-rose-800" : "bg-rose-500/20 text-rose-300") :
+                                                    st === 'o' ? (cardTheme === 'light' ? "bg-amber-100 text-amber-800" : "bg-amber-500/20 text-amber-300") :
                                                     (cardTheme === 'light' ? "bg-slate-100 text-slate-600" : "bg-white/10 text-slate-400")
-                                                )}>#{num}</span>
+                                                )}>
+                                                    #{num}
+                                                </span>
                                                 <span>
-                                                    {st === '+' && <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />}
-                                                    {st === '-' && <XCircle className="w-3.5 h-3.5 text-rose-400" />}
-                                                    {st === 'o' && <HelpCircle className="w-3.5 h-3.5 text-amber-400" />}
-                                                    {!st && <span className="text-[9px] text-slate-400 font-normal">tıkla</span>}
+                                                    {st === '+' && <CheckCircle2 className="h-4 w-4 text-emerald-500" />}
+                                                    {st === '-' && <XCircle className="h-4 w-4 text-rose-500" />}
+                                                    {st === 'o' && <HelpCircle className="h-4 w-4 text-amber-500" />}
+                                                    {!st && (
+                                                        <span className="text-[9px] font-normal text-slate-400">
+                                                            {cardTheme === 'light' ? 'tıkla' : 'dokun'}
+                                                        </span>
+                                                    )}
                                                 </span>
                                             </div>
 
-                                            {/* Harf Görseli — Temiz Beyaz Kartta Asla Kararmaz */}
+                                            {/* Harf Görseli — Her Temada Temiz Beyaz Kart */}
                                             {asset?.img ? (
-                                                <div className="w-full flex items-center justify-center p-1.5 my-auto min-h-0 bg-white rounded-xl shadow-sm border border-slate-100">
+                                                <div className="flex w-full items-center justify-center rounded-2xl border border-slate-100 bg-white p-1.5 shadow-sm">
                                                     <img
                                                         src={asset.img}
                                                         alt={`Harf ${num}`}
-                                                        className="max-h-full max-w-full object-contain pointer-events-none transition-transform group-hover:scale-105"
+                                                        className="h-auto max-h-full w-full max-w-full object-contain pointer-events-none transition-transform duration-200 group-hover:scale-105"
                                                         style={{
                                                             filter: 'contrast(1.08) brightness(1.0)',
                                                             imageRendering: isFullscreen ? 'auto' : '-webkit-optimize-contrast'
@@ -1713,19 +1888,22 @@ export function LiveQuranTester({
                                                     />
                                                 </div>
                                             ) : (
-                                                <div className="w-full flex items-center justify-center font-black my-auto text-2xl">
+                                                <div className="flex w-full items-center justify-center text-2xl font-black">
                                                     #{num}
                                                 </div>
                                             )}
 
                                             {/* Alt Satır */}
-                                            <div className={cn("w-full flex items-center justify-between pt-1.5 border-t", cardTheme === 'light' ? "border-slate-200/80" : "border-white/10")}>
+                                            <div className={cn(
+                                                "flex w-full items-center justify-between border-t pt-1.5",
+                                                cardTheme === 'light' ? "border-slate-200/80" : "border-white/10"
+                                            )}>
                                                 <div className={cn(
-                                                    "w-1.5 h-1.5 rounded-full",
+                                                    "h-2 w-2 rounded-full",
                                                     st === '+' ? "bg-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.8)]" :
                                                     st === '-' ? "bg-rose-400 shadow-[0_0_6px_rgba(251,113,133,0.8)]" :
                                                     st === 'o' ? "bg-amber-400 shadow-[0_0_6px_rgba(251,191,36,0.8)]" :
-                                                    "bg-white/15"
+                                                    cardTheme === 'light' ? "bg-slate-300" : "bg-white/15"
                                                 )} />
 
                                                 {asset?.audio && (
@@ -1736,14 +1914,15 @@ export function LiveQuranTester({
                                                             playStageAudio(num);
                                                         }}
                                                         className={cn(
-                                                            "h-5 w-5 rounded-md flex items-center justify-center transition-all cursor-pointer",
+                                                            "flex h-9 w-9 touch-manipulation cursor-pointer items-center justify-center rounded-xl border-2 border-b-[3px] transition-all active:translate-y-[1px] active:scale-95",
+                                                            boardMode && "h-10 w-10",
                                                             cardTheme === 'light'
-                                                                ? "bg-slate-100 text-slate-700 hover:bg-cyan-600 hover:text-white"
-                                                                : "bg-white/10 text-slate-300 hover:bg-cyan-600 hover:text-white"
+                                                                ? "border-slate-200 border-b-slate-300 bg-slate-50 text-slate-700 hover:border-cyan-300 hover:bg-cyan-100 hover:text-cyan-800"
+                                                                : "border-white/10 border-b-white/5 bg-white/10 text-slate-300 hover:border-cyan-400/40 hover:bg-cyan-500/25 hover:text-white"
                                                         )}
                                                         title="Sesi Dinle"
                                                     >
-                                                        <Volume2 className="w-3 h-3" />
+                                                        <Volume2 className="h-4 w-4" />
                                                     </button>
                                                 )}
                                             </div>
@@ -1759,33 +1938,40 @@ export function LiveQuranTester({
                 {/* FOOTER                                                       */}
                 {/* ════════════════════════════════════════════════════════════ */}
                 <div className={cn(
-                    "relative z-10 px-3 sm:px-5 pt-1.5 pb-2 border-t shrink-0 space-y-1.5 transition-colors",
-                    isLight ? "border-slate-200 bg-white text-slate-900 shadow-sm" : "border-white/10 bg-white/6 backdrop-blur-2xl text-slate-100"
+                    "relative z-10 shrink-0 space-y-1 border-t px-3 pb-[5px] pt-[4px] transition-colors sm:px-5",
+                    isLight
+                        ? "border-slate-200 bg-white/95 text-slate-900 shadow-[0_-8px_30px_-22px_rgba(15,23,42,0.35)]"
+                        : "border-white/10 bg-[#12082b]/80 text-slate-100 backdrop-blur-2xl"
                 )}>
 
                     {/* İlerleme Rayı (yalnızca flaş kart modunda) */}
                     {mode === 'flashcard' && (
-                        <div className="flex items-center gap-1 overflow-x-auto custom-scrollbar pb-0.5">
+                        <div className="custom-scrollbar flex items-center gap-1 overflow-x-auto">
                             {Array.from({ length: currentStage.itemCount }, (_, i) => i + 1).map(num => {
                                 const st = cardStatuses[num];
                                 const isCurrent = visibleItemIndices.includes(num);
                                 return (
                                     <button
                                         key={num}
+                                        type="button"
                                         onClick={() => setCurrentItemIndex(num)}
                                         title={`Kart ${num}`}
                                         className={cn(
-                                            "h-4 flex-shrink-0 rounded-full font-black text-[10px] flex items-center justify-center transition-all cursor-pointer border",
+                                            "flex h-[18px] min-w-[18px] shrink-0 touch-manipulation cursor-pointer items-center justify-center rounded-full border font-mono text-[10px] font-black transition-all active:scale-95",
                                             isCurrent
-                                                ? (isLight ? "w-6 border-cyan-500 bg-cyan-100 text-cyan-900" : "w-6 border-cyan-400 bg-cyan-500/25 text-cyan-200")
-                                                : "w-4 border-transparent",
-                                            !isCurrent && st === '+' && "bg-emerald-500/80 text-white",
-                                            !isCurrent && st === 'o' && "bg-amber-500/80 text-white",
-                                            !isCurrent && st === '-' && "bg-rose-500/80 text-white",
-                                            !isCurrent && !st && (isLight ? "bg-slate-100 text-slate-600 hover:bg-slate-200 border-slate-200" : "bg-white/10 hover:bg-white/20")
+                                                ? (isLight
+                                                    ? "min-w-[28px] border-cyan-500 bg-cyan-100 text-cyan-900 shadow-sm"
+                                                    : "min-w-[28px] border-cyan-400 bg-cyan-500/30 text-cyan-100 shadow-[0_0_12px_rgba(34,211,238,0.35)]")
+                                                : "border-transparent",
+                                            !isCurrent && st === '+' && "border-emerald-400/40 bg-emerald-500/80 text-white",
+                                            !isCurrent && st === 'o' && "border-amber-400/40 bg-amber-500/80 text-white",
+                                            !isCurrent && st === '-' && "border-rose-400/40 bg-rose-500/80 text-white",
+                                            !isCurrent && !st && (isLight
+                                                ? "border-slate-200 bg-slate-100 text-slate-500 hover:bg-slate-200"
+                                                : "border-white/10 bg-white/10 text-slate-400 hover:bg-white/20")
                                         )}
                                     >
-                                        {isCurrent && <span>{num}</span>}
+                                        <span className={isCurrent ? "" : "opacity-75"}>{num}</span>
                                     </button>
                                 );
                             })}
@@ -1793,18 +1979,22 @@ export function LiveQuranTester({
                     )}
 
                     {/* Aksiyon Çubuğu (Her zaman tek satır) */}
-                    <div className="flex flex-nowrap items-center justify-between gap-1.5 sm:gap-2 overflow-x-auto custom-scrollbar">
+                    <div className="custom-scrollbar flex flex-nowrap items-center justify-between gap-2 overflow-x-auto">
                         {/* Sol Yardımcı Butonlar */}
-                        <div className="flex flex-nowrap items-center gap-1.5 shrink-0">
-                            <Button variant="ghost" size="sm"
+                        <div className="flex shrink-0 flex-nowrap items-center gap-1.5">
+                            <button
+                                type="button"
                                 onClick={() => setCardStatuses({})}
                                 className={cn(
-                                    "h-9 px-2.5 text-xs font-bold cursor-pointer whitespace-nowrap shrink-0",
-                                    isLight ? "text-slate-600 hover:text-slate-900 hover:bg-slate-100" : "text-slate-400 hover:text-white"
+                                    "inline-flex h-[44px] shrink-0 touch-manipulation cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-xl border-2 border-b-[3px] px-3 text-xs font-black transition-all active:translate-y-[1px] active:scale-95 sm:text-sm",
+                                    isLight
+                                        ? "border-slate-200 border-b-slate-300 bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                                        : "border-white/10 border-b-white/5 bg-white/[0.06] text-slate-300 hover:bg-white/10 hover:text-white"
                                 )}
+                                title="Tüm değerlendirmeleri sıfırla"
                             >
-                                <RotateCcw className="w-3.5 h-3.5 mr-1 shrink-0" /> Sıfırla
-                            </Button>
+                                <RotateCcw className="h-4 w-4 shrink-0" /> Sıfırla
+                            </button>
 
                             {/* Otomatik Ses (flaş kart modunda) */}
                             {mode === 'flashcard' && (
@@ -1812,68 +2002,77 @@ export function LiveQuranTester({
                                     type="button"
                                     onClick={() => setAutoPlayAudio(prev => !prev)}
                                     className={cn(
-                                        "h-9 px-2.5 sm:px-3 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap shrink-0",
+                                        "inline-flex h-[44px] shrink-0 touch-manipulation cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-xl border-2 border-b-[3px] px-3 text-xs font-black transition-all active:translate-y-[1px] active:scale-95 sm:text-sm",
                                         autoPlayAudio
-                                            ? (isLight ? "bg-cyan-100 text-cyan-900 border-cyan-300" : "bg-cyan-500/15 text-cyan-300 border-cyan-500/30")
-                                            : (isLight ? "bg-slate-100 text-slate-600 border-slate-200 hover:bg-slate-200 hover:text-slate-900" : "bg-white/5 text-slate-400 border-white/10 hover:text-white hover:bg-white/10")
+                                            ? (isLight
+                                                ? "border-cyan-300 border-b-cyan-400 bg-cyan-100 text-cyan-900"
+                                                : "border-cyan-400/35 border-b-cyan-500/45 bg-cyan-500/15 text-cyan-200")
+                                            : (isLight
+                                                ? "border-slate-200 border-b-slate-300 bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                                                : "border-white/10 border-b-white/5 bg-white/[0.06] text-slate-300 hover:bg-white/10 hover:text-white")
                                     )}
                                     title="Her yeni harfte telaffuz sesini otomatik çal"
                                 >
-                                    <Volume2 className="w-3.5 h-3.5 shrink-0" />
+                                    <Volume2 className="h-4 w-4 shrink-0" />
                                     <span>{autoPlayAudio ? 'Oto Ses: Açık' : 'Oto Ses'}</span>
                                 </button>
                             )}
                         </div>
 
                         {/* Sağ Ana Kaydet / Geç Aksiyonları */}
-                        <div className="flex flex-nowrap items-center gap-1.5 sm:gap-2 ml-auto shrink-0">
+                        <div className="ml-auto flex shrink-0 flex-nowrap items-center gap-2">
                             {/* Sonraki Adıma Terfi Butonu */}
                             {nextStage && stats.score >= 70 && (
-                                <Button
+                                <button
                                     type="button"
                                     onClick={handlePromoteToNextStage}
                                     disabled={isSaving}
-                                    className="h-9 px-2.5 sm:px-3.5 font-black text-xs rounded-xl shadow-md cursor-pointer bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-white border-0 flex items-center gap-1.5 shadow-amber-900/30 whitespace-nowrap shrink-0"
+                                    className={cn(
+                                        "inline-flex min-h-[44px] shrink-0 touch-manipulation cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-2xl border-2 border-amber-300 border-b-4 border-b-amber-600 bg-gradient-to-r from-amber-500 to-orange-500 px-3.5 text-xs font-black text-white shadow-md shadow-amber-900/25 transition-all hover:from-amber-400 hover:to-orange-400 active:translate-y-[1px] active:scale-95 disabled:cursor-not-allowed disabled:opacity-60 sm:text-sm",
+                                        boardMode && "min-h-[48px]"
+                                    )}
                                     title={`Öğrenciyi sonraki aşamaya geçir: ${nextStage.title}`}
                                 >
-                                    <Sparkles className="w-3.5 h-3.5 shrink-0" />
+                                    <Sparkles className="h-4 w-4 shrink-0" />
                                     <span>Sonraki Adım ({nextStage.shortTitle}) ➔</span>
-                                </Button>
+                                </button>
                             )}
 
                             {/* Kaydet Butonu */}
-                            <Button
+                            <button
                                 type="button"
                                 onClick={handleSaveProgress}
                                 disabled={isSaving}
                                 className={cn(
-                                    "h-9 px-3 sm:px-3.5 font-black text-xs sm:text-sm rounded-xl shadow-md transition-all cursor-pointer border-0 whitespace-nowrap shrink-0",
+                                    "inline-flex min-h-[44px] shrink-0 touch-manipulation cursor-pointer items-center gap-2 whitespace-nowrap rounded-2xl border-2 border-b-4 px-4 text-sm font-black text-white shadow-md transition-all active:translate-y-[1px] active:scale-95 disabled:cursor-not-allowed disabled:opacity-60 sm:px-5 sm:text-base",
+                                    boardMode && "min-h-[48px]",
                                     stats.score >= 70
-                                        ? "bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-emerald-900/40"
-                                        : "bg-indigo-600 hover:bg-indigo-500 text-white"
+                                        ? "border-emerald-300 border-b-emerald-700 bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 shadow-emerald-900/30 hover:brightness-110"
+                                        : "border-indigo-400 border-b-indigo-800 bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 shadow-indigo-900/30 hover:brightness-110"
                                 )}
                                 title={stats.score >= 70 ? `Geçti — Kaydet (%${stats.score})` : `Kaydet (%${stats.score})`}
                             >
-                                {isSaving ? (
-                                    <Loader2 className="w-4 h-4 mr-1.5 animate-spin shrink-0" />
-                                ) : (
-                                    <Save className="w-4 h-4 mr-1.5 shrink-0" />
-                                )}
+                                {isSaving
+                                    ? <Loader2 className="h-4 w-4 shrink-0 animate-spin" />
+                                    : <Save className="h-4 w-4 shrink-0" />}
                                 {isSaving ? 'Kaydediliyor...' : `Kaydet (%${stats.score})`}
-                            </Button>
+                            </button>
 
                             {/* Kaydet & Sıradaki Öğrenciye Geç (Sınıfta Hızlı Akış) */}
                             {currentStudentIndex < allStudents.length - 1 && (
-                                <Button
+                                <button
                                     type="button"
                                     onClick={handleSaveAndNextStudent}
                                     disabled={isSaving}
-                                    className="h-9 px-3 sm:px-3.5 font-black text-xs sm:text-sm rounded-xl shadow-md transition-all cursor-pointer border-0 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white flex items-center gap-1.5 whitespace-nowrap shrink-0"
+                                    className={cn(
+                                        "inline-flex min-h-[44px] shrink-0 touch-manipulation cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-2xl border-2 border-violet-300 border-b-4 border-b-violet-800 bg-gradient-to-r from-violet-600 to-indigo-600 px-4 text-sm font-black text-white shadow-md shadow-violet-900/30 transition-all hover:brightness-110 active:translate-y-[1px] active:scale-95 disabled:cursor-not-allowed disabled:opacity-60 sm:text-base",
+                                        boardMode && "min-h-[48px]"
+                                    )}
                                     title="Bu öğrencinin puanını kaydet ve sıradaki öğrenciye geç"
                                 >
                                     <span>Kaydet &amp; Geç</span>
-                                    <ArrowRight className="w-4 h-4 shrink-0" />
-                                </Button>
+                                    <ArrowRight className="h-4 w-4 shrink-0" />
+                                </button>
                             )}
                         </div>
                     </div>
