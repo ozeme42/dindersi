@@ -57,11 +57,13 @@ export function TopicHistoryDialog({
     const [entries, setEntries] = useState<TopicHistoryEntryMeta[]>([]);
     const [loadError, setLoadError] = useState<string | null>(null);
     const [restoringId, setRestoringId] = useState<string | null>(null);
+    const [confirmingId, setConfirmingId] = useState<string | null>(null);
 
     const loadHistory = useCallback(async () => {
         if (!courseId || !unitId || !topicId) return;
         setIsLoading(true);
         setLoadError(null);
+        setConfirmingId(null);
         try {
             const result = await listTopicHistory({ courseId, unitId, topicId });
             if (result.success) {
@@ -81,6 +83,8 @@ export function TopicHistoryDialog({
     useEffect(() => {
         if (open) {
             void loadHistory();
+        } else {
+            setConfirmingId(null);
         }
     }, [open, loadHistory]);
 
@@ -115,6 +119,7 @@ export function TopicHistoryDialog({
             });
         } finally {
             setRestoringId(null);
+            setConfirmingId(null);
         }
     };
 
@@ -202,6 +207,14 @@ export function TopicHistoryDialog({
                                                     {formatDateTime(entry.savedAt)}
                                                 </span>
                                             </div>
+                                            {entry.title && (
+                                                <p
+                                                    className="mt-1 truncate text-xs font-bold text-slate-800"
+                                                    title={entry.title}
+                                                >
+                                                    {entry.title}
+                                                </p>
+                                            )}
                                             <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-[10px] font-bold">
                                                 <span className="inline-flex items-center gap-1 rounded-md border border-indigo-200 bg-indigo-50 px-1.5 py-0.5 text-indigo-700">
                                                     <Layers className="h-3 w-3" /> {entry.stepCount} adım
@@ -223,21 +236,52 @@ export function TopicHistoryDialog({
                                                 )}
                                             </div>
                                         </div>
-                                        <Button
-                                            type="button"
-                                            size="sm"
-                                            variant="outline"
-                                            disabled={restoringId !== null}
-                                            onClick={() => void handleRestore(entry)}
-                                            className="h-9 shrink-0 rounded-xl border-indigo-200 bg-white px-3 text-[11px] font-black text-indigo-700 hover:bg-indigo-50"
-                                        >
-                                            {restoringId === entry.id ? (
-                                                <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" />
-                                            ) : (
+                                        {confirmingId === entry.id ? (
+                                            <div className="flex shrink-0 flex-col gap-1.5 rounded-xl border border-amber-200 bg-amber-50/80 p-2 sm:w-56">
+                                                <p className="flex items-start gap-1.5 text-[10px] font-bold leading-snug text-amber-900">
+                                                    <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-600" />
+                                                    Mevcut taslağın üzerine yazılacak. Yayınlanan içerik değişmez.
+                                                </p>
+                                                <div className="flex gap-1.5">
+                                                    <Button
+                                                        type="button"
+                                                        size="sm"
+                                                        variant="outline"
+                                                        disabled={restoringId !== null}
+                                                        onClick={() => setConfirmingId(null)}
+                                                        className="h-8 flex-1 rounded-xl border-slate-200 bg-white px-2 text-[11px] font-black text-slate-700 hover:bg-slate-50"
+                                                    >
+                                                        Vazgeç
+                                                    </Button>
+                                                    <Button
+                                                        type="button"
+                                                        size="sm"
+                                                        disabled={restoringId !== null}
+                                                        onClick={() => void handleRestore(entry)}
+                                                        className="h-8 flex-1 rounded-xl bg-amber-500 px-2 text-[11px] font-black text-white hover:bg-amber-600"
+                                                    >
+                                                        {restoringId === entry.id ? (
+                                                            <Loader2 className="mr-1 h-3.5 w-3.5 animate-spin" />
+                                                        ) : (
+                                                            <RotateCcw className="mr-1 h-3.5 w-3.5" />
+                                                        )}
+                                                        Yükle
+                                                    </Button>
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <Button
+                                                type="button"
+                                                size="sm"
+                                                variant="outline"
+                                                disabled={restoringId !== null}
+                                                onClick={() => setConfirmingId(entry.id)}
+                                                className="h-9 shrink-0 rounded-xl border-indigo-200 bg-white px-3 text-[11px] font-black text-indigo-700 hover:bg-indigo-50"
+                                            >
                                                 <RotateCcw className="mr-1.5 h-3.5 w-3.5" />
-                                            )}
-                                            Taslağa Yükle
-                                        </Button>
+                                                Taslağa Yükle
+                                            </Button>
+                                        )}
                                     </div>
                                 ))}
                             </div>
