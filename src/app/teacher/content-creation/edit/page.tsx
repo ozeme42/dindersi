@@ -38,6 +38,8 @@ function TopicEditorWrapper() {
     const { toast } = useToast();
 
     const [title, setTitle] = useState('');
+    const [courseName, setCourseName] = useState('');
+    const [unitName, setUnitName] = useState('');
     const [steps, setSteps] = useState<DraggableLessonStep[]>([]);
     const [sourceText, setSourceText] = useState('');
     const [htmlContent, setHtmlContent] = useState('');
@@ -101,7 +103,16 @@ function TopicEditorWrapper() {
         const load = async () => {
             try {
                 const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                const topicSnap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
+                const [topicSnap, unitSnap, courseSnap] = await Promise.all([
+                    getDocFromServer(topicRef).catch(() => getDoc(topicRef)),
+                    getDoc(doc(db, 'courses', courseId, 'units', unitId)).catch(() => null),
+                    getDoc(doc(db, 'courses', courseId)).catch(() => null),
+                ]);
+                if (isMounted) {
+                    // Üst bağlam adları (stüdyo başlığındaki yol gösterici için) — başarısız olursa sessizce boş kalır
+                    setCourseName(courseSnap?.exists() ? String((courseSnap.data() as any)?.title || '') : '');
+                    setUnitName(unitSnap?.exists() ? String((unitSnap.data() as any)?.title || '') : '');
+                }
                 if (!topicSnap.exists()) {
                     if (isMounted) {
                         toast({ title: "Hata", description: "Konu bulunamadı.", variant: "destructive" });
@@ -434,6 +445,7 @@ function TopicEditorWrapper() {
         <>
             <TopicEditor
                 title={title} setTitle={setTitle}
+                courseName={courseName} unitName={unitName}
                 steps={steps} setSteps={setSteps}
                 sourceText={sourceText} setSourceText={setSourceText}
                 htmlContent={htmlContent} setHtmlContent={setHtmlContent}

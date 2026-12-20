@@ -59,7 +59,7 @@ export function TopicEditor({
     title, setTitle, steps, setSteps, sourceText, setSourceText, htmlContent, setHtmlContent,
     onSave, onPublish, isSaving, isPublishing = false, hasUnsavedChanges = false, isUnitFlow = false, onOpenAi, onOpenAIGeneration, children,
     hasUnpublishedChanges = false, draftStatus, onDiscardDraft, isDiscardingDraft = false, onRestoreHistory,
-    courseId: propCourseId, unitId: propUnitId, topicId: propTopicId
+    courseId: propCourseId, unitId: propUnitId, topicId: propTopicId, courseName, unitName
 }: { 
     title: string, setTitle: (t: string) => void,
     steps: DraggableLessonStep[], setSteps: (s: DraggableLessonStep[] | ((prev: DraggableLessonStep[]) => DraggableLessonStep[])) => void,
@@ -85,6 +85,9 @@ export function TopicEditor({
     courseId?: string;
     unitId?: string;
     topicId?: string;
+    /** Üst bağlam adları — başlık üstünde yol gösterici olarak gösterilir. */
+    courseName?: string;
+    unitName?: string;
 }) {
     const [viewMode, setViewMode] = useState<'studio' | 'list'>('studio');
     const [selectedStepIndex, setSelectedStepIndex] = useState<number>(0);
@@ -1173,10 +1176,27 @@ export function TopicEditor({
                                     </Badge>
                                 )}
                             </div>
+                            {(courseName || unitName) && (
+                                <div
+                                    className="mb-0.5 flex items-center gap-1 truncate text-[10px] font-bold text-slate-500"
+                                    title={[courseName, unitName].filter(Boolean).join(' / ')}
+                                >
+                                    <GraduationCap className="h-3 w-3 shrink-0 text-indigo-500" />
+                                    {courseName && (
+                                        <span className="max-w-[160px] truncate sm:max-w-[240px]">{courseName}</span>
+                                    )}
+                                    {courseName && unitName && (
+                                        <span className="shrink-0 text-slate-300">/</span>
+                                    )}
+                                    {unitName && (
+                                        <span className="max-w-[160px] truncate sm:max-w-[240px]">{unitName}</span>
+                                    )}
+                                </div>
+                            )}
                             <Input
                                 value={title}
                                 onChange={(e) => setTitle(e.target.value)}
-                                placeholder="Ders Başlığı..."
+                                placeholder={isUnitFlow ? 'Ünite Adı...' : 'Ders Başlığı...'}
                                 className="text-base sm:text-xl font-black bg-transparent border-0 p-0 h-auto text-slate-900 focus-visible:ring-0 focus-visible:ring-offset-0 placeholder:text-slate-400"
                             />
                         </div>

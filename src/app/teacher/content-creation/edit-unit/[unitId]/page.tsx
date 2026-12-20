@@ -44,6 +44,7 @@ function UnitFlowEditor() {
     const courseId = searchParams.get('courseId');
 
     const [unit, setUnit] = useState<Unit | null>(null);
+    const [courseName, setCourseName] = useState('');
     const [isLoading, setIsLoading] = useState(true);
     const [isSaving, setIsSaving] = useState(false);
     const [isRefreshingSource, setIsRefreshingSource] = useState(false);
@@ -76,7 +77,13 @@ function UnitFlowEditor() {
         setIsLoading(true);
         try {
             const unitRef = doc(db, 'courses', courseId, 'units', unitId);
-            const unitSnap = await getDocFromServer(unitRef).catch(() => getDoc(unitRef));
+            const [unitSnap, courseSnap] = await Promise.all([
+                getDocFromServer(unitRef).catch(() => getDoc(unitRef)),
+                getDoc(doc(db, 'courses', courseId)).catch(() => null),
+            ]);
+            if (courseSnap?.exists()) {
+                setCourseName(String((courseSnap.data() as any)?.title || ''));
+            }
 
             if (unitSnap.exists()) {
                 const unitData = { id: unitSnap.id, ...unitSnap.data() } as Unit;
@@ -220,6 +227,8 @@ function UnitFlowEditor() {
             <TopicEditor
                 courseId={courseId || undefined}
                 unitId={unitId || undefined}
+                courseName={courseName}
+                unitName={title || unit.title}
                 title={title}
                 setTitle={setTitle}
                 steps={steps}
