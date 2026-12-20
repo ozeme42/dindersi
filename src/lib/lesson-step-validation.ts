@@ -213,13 +213,27 @@ function collectExternalLinks(step: any): string[] {
     return links;
 }
 
-function estimateStepMinutes(step: any): number {
+/** Adımın türüne göre varsayılan süre tahmini (dk). */
+export function getDefaultStepMinutes(step: any): number {
     const type = String(step?.type || '');
     if (type === 'notebookNote') {
         const suggested = Number(step?.suggestedMinutes);
         return Number.isFinite(suggested) && suggested > 0 ? Math.min(suggested, 15) : 4;
     }
     return MINUTE_ESTIMATES[type] ?? 2;
+}
+
+/**
+ * Adım için kullanılacak planlanan süre (dk):
+ * Öğretmen özel süre girdiyse (`durationMinutes`) o kullanılır, yoksa tür varsayılanı.
+ */
+export function getStepPlannedMinutes(step: any): number {
+    const raw = step?.durationMinutes;
+    if (raw !== undefined && raw !== null && raw !== '') {
+        const custom = Number(raw);
+        if (Number.isFinite(custom) && custom > 0) return Math.min(custom, 240);
+    }
+    return getDefaultStepMinutes(step);
 }
 
 /* ------------------------------------------------------------------ */
@@ -263,7 +277,7 @@ export function validateLessonSteps(steps: LessonStep[] | null | undefined): Les
         const step: any = rawStep || {};
         const type = String(step.type || 'unknown');
         typeCounts[type] = (typeCounts[type] || 0) + 1;
-        estimatedMinutes += estimateStepMinutes(step);
+        estimatedMinutes += getStepPlannedMinutes(step);
         if (step.isPublished === false) hiddenSteps += 1;
 
         collectExternalLinks(step).forEach(link => externalLinks.add(link));
@@ -289,6 +303,21 @@ export function validateLessonSteps(steps: LessonStep[] | null | undefined): Les
 
         if (step.isPublished === false) {
             push(index, step, 'info', 'hidden-step', 'Bu adım yayınlanmamış (gizli); öğrenci ekranında görünmez.');
+        }
+
+        // ---- Öğretmen alanları (HUD notu & planlanan süre) ----
+        if (step.teacherNote !== undefined && step.teacherNote !== null && typeof step.teacherNote !== 'string') {
+            push(index, step, 'warning', 'invalid-teacher-note', 'Öğretmen notu metin biçiminde değil.', 'Adım düzenleyiciden notu yeniden yaz.');
+        } else if (typeof step.teacherNote === 'string' && step.teacherNote.trim().length > 600) {
+            push(index, step, 'info', 'long-teacher-note', `Öğretmen notu çok uzun (${step.teacherNote.trim().length} karakter).`, 'Sunum HUD\'ında okumayı kolaylaştırmak için kısalt.');
+        }
+        if (step.durationMinutes !== undefined && step.durationMinutes !== null && step.durationMinutes !== '') {
+            const customDuration = Number(step.durationMinutes);
+            if (!Number.isFinite(customDuration) || customDuration <= 0) {
+                push(index, step, 'warning', 'invalid-duration', 'Planlanan süre geçersiz; pozitif bir dakika değeri gir.', 'Örn: 3, 5 veya 8.');
+            } else if (customDuration > 45) {
+                push(index, step, 'warning', 'long-duration', `Bu adım için ${customDuration} dk planlanmış; tek slayt için oldukça uzun.`, 'Adımı ikiye bölmeyi veya süreyi kısaltmayı dene.');
+            }
         }
 
         // ---- Tipe özel kurallar ----

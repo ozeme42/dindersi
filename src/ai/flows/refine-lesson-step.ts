@@ -140,12 +140,14 @@ SADECE aşağıdaki JSON formatında yanıt ver:
       throw new Error('Yapay zekâ adımı güncellerken geçerli bir şema oluşturamadı.');
     }
 
-    // Preserve ID and isPublished status
+    // Preserve ID, publish visibility and teacher-only metadata
     const finalizedStep: LessonStep = {
       ...(input.currentStep as any),
       ...updatedStep,
       id: (input.currentStep as any)?.id || (updatedStep as any)?.id,
-      isPublished: true,
+      isPublished: (input.currentStep as any)?.isPublished ?? true,
+      teacherNote: updatedStep.teacherNote ?? (input.currentStep as any)?.teacherNote,
+      durationMinutes: updatedStep.durationMinutes ?? (input.currentStep as any)?.durationMinutes,
     };
 
     // Soruları "Metne göre" kalıplarından arındır

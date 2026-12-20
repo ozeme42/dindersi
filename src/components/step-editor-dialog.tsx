@@ -50,6 +50,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Checkbox } from "./ui/checkbox";
 import { db } from "@/lib/firebase";
 import { collection, query, getDocs, orderBy, doc, getDoc } from 'firebase/firestore';
+import { getDefaultStepMinutes } from '@/lib/lesson-step-validation';
 
 const getInitialFormData = (item: Partial<LessonStep> | null): LessonStep | null => {
     if (!item) return null;
@@ -4715,6 +4716,51 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                                     className="bg-slate-950 border-white/10 h-11 text-base font-bold text-white focus:border-indigo-500"
                                     placeholder="Örn: 1. Konu Anlatımı veya Anahtar Kavramlar"
                                 />
+                            </div>
+
+                            {/* Öğretmen HUD alanları: yalnızca sunumdaki öğretmen rehberinde görünür */}
+                            <div className="grid grid-cols-1 gap-3 rounded-2xl border border-amber-400/20 bg-gradient-to-br from-amber-500/[0.07] via-slate-900/60 to-indigo-500/[0.08] p-3.5 sm:grid-cols-[170px_1fr]">
+                                <div className="space-y-1.5">
+                                    <Label htmlFor="step-duration" className="flex items-center gap-1.5 text-xs font-bold text-amber-200/90 uppercase tracking-wider">
+                                        <Clock className="h-3.5 w-3.5" /> Planlanan Süre (dk)
+                                    </Label>
+                                    <Input
+                                        id="step-duration"
+                                        type="number"
+                                        min={0}
+                                        max={90}
+                                        step={1}
+                                        value={editedStep.durationMinutes ?? ''}
+                                        onChange={(e) => {
+                                            const raw = e.target.value;
+                                            handleValueChange('durationMinutes', raw === '' ? undefined : Number(raw));
+                                        }}
+                                        className="bg-slate-950 border-white/10 h-10 text-sm font-black text-white focus:border-amber-400/60"
+                                        placeholder={`Otomatik (~${getDefaultStepMinutes(editedStep)} dk)`}
+                                    />
+                                    <p className="text-[10px] leading-snug text-slate-400">
+                                        Boş bırakılırsa adım türüne göre otomatik hesaplanır.
+                                    </p>
+                                </div>
+                                <div className="space-y-1.5">
+                                    <Label htmlFor="step-teacher-note" className="flex flex-wrap items-center gap-1.5 text-xs font-bold text-amber-200/90 uppercase tracking-wider">
+                                        <Lightbulb className="h-3.5 w-3.5" /> Öğretmen Notu
+                                        <span className="rounded-full border border-amber-400/25 bg-amber-400/10 px-1.5 py-0.5 text-[9px] font-black normal-case tracking-normal text-amber-200">
+                                            Sadece sunum HUD'u
+                                        </span>
+                                    </Label>
+                                    <Textarea
+                                        id="step-teacher-note"
+                                        value={editedStep.teacherNote || ''}
+                                        onChange={(e) => handleValueChange('teacherNote', e.target.value)}
+                                        rows={2}
+                                        className="min-h-[72px] resize-y bg-slate-950 border-white/10 text-xs leading-relaxed text-white placeholder:text-slate-500 focus:border-amber-400/60"
+                                        placeholder="Örn: Bu slaytta öğrencilere soruyu sormadan önce kısa bir örnek ver; tahtaya 3 anahtar kelime yaz..."
+                                    />
+                                    <p className="text-[10px] leading-snug text-slate-400">
+                                        Öğrenci ekranında görünmez; yayınlanan adımla birlikte saklanır.
+                                    </p>
+                                </div>
                             </div>
 
                             {renderEditorFields()}

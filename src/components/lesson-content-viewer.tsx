@@ -66,6 +66,8 @@ export type LessonContentViewerProps = {
     jumpToStep?: number | null;
     onJumpDone?: () => void;
     onStepIndexChange?: (index: number, total: number) => void;
+    /** Görünen (filtrelenmiş/sıralanmış) aktif adımı ve bir sonrakini bildirir. */
+    onVisibleStepChange?: (step: LessonStep | null, nextStep: LessonStep | null) => void;
     onOpenTools?: () => void;
     onOpenWheel?: () => void;
     showWheelButton?: boolean;
@@ -145,6 +147,7 @@ export function LessonContentViewer({
     jumpToStep,
     onJumpDone,
     onStepIndexChange,
+    onVisibleStepChange,
     onOpenTools,
     onOpenWheel,
     showWheelButton,
@@ -258,13 +261,20 @@ export function LessonContentViewer({
     // Steps ve CurrentStep tanımları (öğrencilere oyunlu adımlar HİÇ GELMEZ)
     const rawSteps = useMemo(() => {
         if (!topic?.steps) return [];
-        return topic.steps.filter(s => {
+        const visible = topic.steps.filter(s => {
             // Öğrenci modunda veya mobilde oyunlu adımlar ASLA yer almaz (sadece akıllı tahta / öğretmen modunda yer alır)
             if (!isTeacher && isGameStep(s)) return false;
             if (isMobile && isGameStep(s)) return false;
             const isPublished = (s.isPublished ?? true) || isTeacher;
             if (!isPublished) return false;
             return true;
+        });
+        // Öğretmen alanları (teacherNote / durationMinutes) öğrenci tarafına asla taşınmaz
+        if (isTeacher) return visible;
+        return visible.map(s => {
+            if ((s as any).teacherNote === undefined && (s as any).durationMinutes === undefined) return s;
+            const { teacherNote: _teacherNote, durationMinutes: _durationMinutes, ...rest } = s as any;
+            return rest as LessonStep;
         });
     }, [topic, isTeacher, isMobile]);
 
@@ -329,6 +339,15 @@ export function LessonContentViewer({
     }, [currentStepIndex, steps.length]);
 
     const currentStep = useMemo(() => steps[currentStepIndex], [steps, currentStepIndex]);
+
+    // Üst katman (ör. öğretmen HUD'u) görünen adımlarla birebir eşleşsin diye aktif + sıradaki adımı bildir
+    const onVisibleStepChangeRef = useRef(onVisibleStepChange);
+    useEffect(() => {
+        onVisibleStepChangeRef.current = onVisibleStepChange;
+    }, [onVisibleStepChange]);
+    useEffect(() => {
+        onVisibleStepChangeRef.current?.(steps[currentStepIndex] || null, steps[currentStepIndex + 1] || null);
+    }, [steps, currentStepIndex]);
 
     // Görsel veya HTML Slide adımı mı?
     const isImmersiveStep = ['visual', 'htmlSlide', 'pdfSlide'].includes(currentStep?.type || '');

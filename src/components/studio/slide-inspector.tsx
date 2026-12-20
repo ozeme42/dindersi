@@ -15,13 +15,14 @@ import { Textarea } from '@/components/ui/textarea';
 import { Badge } from '@/components/ui/badge';
 import { 
     Sparkles, Loader2, Send, PlusCircle, Trash2, ChevronUp, 
-    ChevronDown, CheckCircle2, XCircle, FileText, Wand2, Lightbulb,
+    ChevronDown, CheckCircle2, XCircle, FileText, Wand2, Lightbulb, Clock,
     Eye, EyeOff, Layers, HelpCircle, BookOpen, Brain, Shuffle, Puzzle, Lock, Users
 } from 'lucide-react';
 import { cn, cleanForAnagram, scrambleAnagramWord, scrambleSentenceWords } from '@/lib/utils';
 import { refineLessonStep } from '@/ai/flows/refine-lesson-step';
 import { generateLessonContent } from '@/ai/flows/generate-lesson-content';
 import { useToast } from '@/hooks/use-toast';
+import { getDefaultStepMinutes } from '@/lib/lesson-step-validation';
 import { getStepTypeMeta } from './slide-filmstrip';
 
 export type SlideInspectorProps = {
@@ -255,6 +256,50 @@ export function SlideInspector({
                         placeholder="Slayt başlığı girin..."
                         className="bg-slate-50 border-slate-200 text-slate-900 font-bold text-sm h-10 rounded-xl focus:bg-white focus:border-indigo-500"
                     />
+                </div>
+
+                {/* Öğretmen HUD alanları: planlanan süre + sadece sunumda görünen not */}
+                <div className="space-y-2.5 rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50/90 via-white to-indigo-50/70 p-3">
+                    <div className="flex items-center justify-between gap-2">
+                        <span className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-900">
+                            <Lightbulb className="h-3.5 w-3.5 text-amber-600" /> Öğretmen HUD
+                        </span>
+                        <span className="rounded-full border border-amber-200 bg-white/80 px-2 py-0.5 text-[9px] font-black text-amber-700">
+                            Öğrenciye görünmez
+                        </span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                        <Label htmlFor="inspector-duration" className="flex shrink-0 items-center gap-1 text-[10px] font-black uppercase tracking-wider text-slate-500">
+                            <Clock className="h-3 w-3" /> Süre (dk)
+                        </Label>
+                        <Input
+                            id="inspector-duration"
+                            type="number"
+                            min={0}
+                            max={90}
+                            step={1}
+                            value={step.durationMinutes ?? ''}
+                            onChange={(e) => {
+                                const raw = e.target.value;
+                                handleFieldChange('durationMinutes', raw === '' ? undefined : Number(raw));
+                            }}
+                            placeholder={`Otomatik (~${getDefaultStepMinutes(step)} dk)`}
+                            className="h-8 rounded-lg border-slate-200 bg-white text-xs font-bold text-slate-900 focus:border-amber-400"
+                        />
+                    </div>
+                    <div className="space-y-1">
+                        <Label htmlFor="inspector-teacher-note" className="text-[10px] font-black uppercase tracking-wider text-slate-500">
+                            Sunum Notu
+                        </Label>
+                        <Textarea
+                            id="inspector-teacher-note"
+                            value={step.teacherNote || ''}
+                            onChange={(e) => handleFieldChange('teacherNote', e.target.value)}
+                            rows={2}
+                            placeholder="Sunum sırasında sadece öğretmen HUD'unda görünecek hatırlatma..."
+                            className="min-h-[58px] resize-y rounded-xl border-slate-200 bg-white text-xs leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-amber-400"
+                        />
+                    </div>
                 </div>
 
                 {/* ══ SLAYT GÖRÜNÜRLÜĞÜ (ÖĞRENCİ vs SADECE ÖĞRETMEN) ══ */}

@@ -366,7 +366,17 @@ export type MiniGameStep = {
   isPublished?: boolean;
 };
 
-export type LessonStep = 
+/**
+ * Tüm ders adımlarında ortak, isteğe bağlı öğretmen alanları.
+ * - `teacherNote`: Yalnızca öğretmen sunumundaki HUD'da görünür; öğrenci ekranına basılmaz.
+ * - `durationMinutes`: Öğretmenin bu adım için planladığı süre (dk). İçerik sağlığı tahmininde ve HUD'da kullanılır.
+ */
+export type LessonStepTeacherMeta = {
+    teacherNote?: string;
+    durationMinutes?: number;
+};
+
+export type LessonStep = (
   | ContentStep 
   | ObjectiveListStep
   | HookQuestionStep
@@ -397,7 +407,8 @@ export type LessonStep =
   | MiniGameStep
   | OpenEndedQuestionsStep
   | ClozeParagraphStep
-  | CategorySortStep;
+  | CategorySortStep
+) & LessonStepTeacherMeta;
 
 export type CategorizationGameData = {
     title: string;

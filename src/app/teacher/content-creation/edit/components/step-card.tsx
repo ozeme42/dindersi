@@ -10,6 +10,7 @@ import {
     Brain,
     ChevronDown,
     ChevronUp,
+    Clock,
     Copy,
     Eye,
     EyeOff,
@@ -25,6 +26,7 @@ import {
     Puzzle,
     Shuffle,
     Sparkles,
+    StickyNote,
     Trash2,
     Video
 } from 'lucide-react';
@@ -350,6 +352,21 @@ export function StepCard({
                             <Badge variant="outline" className={cn('text-[10px] font-bold px-2 py-0 border', meta.color)}>
                                 {meta.label}
                             </Badge>
+                            {typeof step.durationMinutes === 'number' && step.durationMinutes > 0 && (
+                                <Badge variant="outline" className="text-[10px] font-bold px-2 py-0 border-amber-200 bg-amber-50 text-amber-800 gap-1">
+                                    <Clock className="w-2.5 h-2.5" /> {step.durationMinutes} dk
+                                </Badge>
+                            )}
+                            {step.teacherNote?.trim() && (
+                                <Badge
+                                    variant="outline"
+                                    title={step.teacherNote.trim()}
+                                    className="text-[10px] font-bold px-2 py-0 border-indigo-200 bg-indigo-50 text-indigo-700 gap-1 max-w-[140px]"
+                                >
+                                    <StickyNote className="w-2.5 h-2.5 shrink-0" />
+                                    <span className="truncate">HUD Notu</span>
+                                </Badge>
+                            )}
                             {!isPublished && (
                                 <Badge className="text-[10px] font-bold px-2 py-0 bg-amber-100 border border-amber-300 text-amber-800 gap-1 flex items-center">
                                     <EyeOff className="w-2.5 h-2.5" /> Öğrencide Gizli
