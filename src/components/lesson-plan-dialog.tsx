@@ -8,6 +8,7 @@ import {
     Copy,
     Layers,
     Printer,
+    RotateCcw,
     StickyNote,
     Target,
     Wand2,
@@ -135,6 +136,8 @@ export type LessonPlanDialogProps = {
     onSelectStep?: (index: number) => void;
     /** Verilirse hedef süreye göre adım sürelerini dağıtma düğmesi gösterilir. */
     onApplyDurations?: (durations: number[]) => void;
+    /** Verilirse özel süreleri temizleyip otomatik tahminlere dönme düğmesi gösterilir. */
+    onResetDurations?: () => void;
 };
 
 /**
@@ -151,6 +154,7 @@ export function LessonPlanDialog({
     unitTitle,
     onSelectStep,
     onApplyDurations,
+    onResetDurations,
 }: LessonPlanDialogProps) {
     const { toast } = useToast();
     const [targetMinutes, setTargetMinutes] = useState<number>(DEFAULT_TARGET_MINUTES);
@@ -209,6 +213,15 @@ export function LessonPlanDialog({
             description: `${durations.length} adım ${targetMinutes} dk hedefine göre planlandı. Düzenleyicide Ctrl+Z ile geri alabilirsin.`,
         });
     }, [onApplyDurations, steps, targetMinutes, plan.steps.length, toast]);
+
+    const handleResetDurations = useCallback(() => {
+        if (!onResetDurations) return;
+        onResetDurations();
+        toast({
+            title: 'Otomatik sürelere dönüldü',
+            description: `${plan.totalSteps} adımın süresi türüne göre otomatik tahminlere bırakıldı. Düzenleyicide Ctrl+Z ile geri alabilirsin.`,
+        });
+    }, [onResetDurations, plan.totalSteps, toast]);
 
     const handleCopy = useCallback(async () => {
         const text = formatLessonPlanText(plan);
@@ -353,6 +366,17 @@ export function LessonPlanDialog({
                                 >
                                     {targetStatus}
                                 </span>
+                                {onResetDurations && plan.customDurationSteps > 0 && (
+                                    <button
+                                        type="button"
+                                        onClick={handleResetDurations}
+                                        title="Özel süreleri temizle ve adım türüne göre otomatik tahminlere dön (Ctrl+Z ile geri alınabilir)"
+                                        className="inline-flex h-7 cursor-pointer items-center gap-1 rounded-lg border border-slate-200 bg-white px-2 text-[10px] font-black text-slate-600 transition-all hover:border-slate-300 hover:bg-slate-50 active:scale-95"
+                                    >
+                                        <RotateCcw className="h-3 w-3" />
+                                        Otomatik Süreler
+                                    </button>
+                                )}
                                 {onApplyDurations && stepCount > 0 && (
                                     <button
                                         type="button"

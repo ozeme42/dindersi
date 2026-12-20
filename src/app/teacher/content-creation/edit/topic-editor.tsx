@@ -1956,6 +1956,15 @@ export function TopicEditor({
                             )
                         );
                     }}
+                    onResetDurations={() => {
+                        applyStepsWithHistory((prev) =>
+                            prev.map((step) => {
+                                if ((step as any).durationMinutes === undefined) return step;
+                                const { durationMinutes: _durationMinutes, ...rest } = step as any;
+                                return rest as DraggableLessonStep;
+                            })
+                        );
+                    }}
                 />
 
                 <ContentHealthPanel
