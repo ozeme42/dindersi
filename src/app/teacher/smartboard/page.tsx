@@ -41,7 +41,7 @@ import { syncSmartboardDataToFilesAction } from './sync-actions';
 import { TeacherShell } from '@/components/teacher-shell';
 import { isBoardModeEnabled, setBoardMode } from '@/lib/board-mode';
 
-type ToolCategory = 'all' | 'competitions' | 'presentations';
+type ToolCategory = 'all' | 'competitions' | 'presentations' | 'favorites';
 
 type SmartboardToolCard = {
     key: string;
@@ -408,39 +408,40 @@ export default function SmartboardPage() {
     };
 
     const q = query.trim().toLocaleLowerCase('tr-TR');
+    const matchesCategory = (card: SmartboardToolCard) => {
+        if (category === 'all') return true;
+        if (category === 'competitions') return COMPETITIONS.some((item) => item.key === card.key);
+        if (category === 'presentations') return PRESENTATIONS.some((item) => item.key === card.key);
+        return favoriteKeys.includes(card.key);
+    };
     const matches = (card: SmartboardToolCard) =>
-        !q || `${card.title} ${card.description}`.toLocaleLowerCase('tr-TR').includes(q);
-    const filteredCompetitions = category === 'presentations' ? [] : COMPETITIONS.filter(matches);
-    const filteredPresentations = category === 'competitions' ? [] : PRESENTATIONS.filter(matches);
+        matchesCategory(card) &&
+        (!q || `${card.title} ${card.description}`.toLocaleLowerCase('tr-TR').includes(q));
+    const filteredCompetitions = COMPETITIONS.filter(matches);
+    const filteredPresentations = PRESENTATIONS.filter(matches);
     const hasActiveFilter = q.length > 0 || category !== 'all';
     const hasNoResult = hasActiveFilter && filteredCompetitions.length === 0 && filteredPresentations.length === 0;
     const filteredResultCount = filteredCompetitions.length + filteredPresentations.length;
+    const noFavorites = category === 'favorites' && favoriteKeys.length === 0 && !q;
     const recentTools = q
         ? []
         : recentKeys
               .map((key) => ALL_TOOLS.find((tool) => tool.key === key))
               .filter((tool): tool is SmartboardToolCard => Boolean(tool))
-              .filter((tool) => {
-                  if (category === 'all') return true;
-                  if (category === 'competitions') return COMPETITIONS.some((item) => item.key === tool.key);
-                  return PRESENTATIONS.some((item) => item.key === tool.key);
-              });
+              .filter(matchesCategory);
 
-    const favoriteTools = q
+    const favoriteTools = q || category === 'favorites'
         ? []
         : favoriteKeys
               .map((key) => ALL_TOOLS.find((tool) => tool.key === key))
               .filter((tool): tool is SmartboardToolCard => Boolean(tool))
-              .filter((tool) => {
-                  if (category === 'all') return true;
-                  if (category === 'competitions') return COMPETITIONS.some((item) => item.key === tool.key);
-                  return PRESENTATIONS.some((item) => item.key === tool.key);
-              });
+              .filter(matchesCategory);
 
     const categoryOptions: { key: ToolCategory; label: string; count: number; icon: React.ElementType }[] = [
         { key: 'all', label: 'Tümü', count: ALL_TOOLS.length, icon: Sparkles },
         { key: 'competitions', label: 'Yarışma Modları', count: COMPETITIONS.length, icon: Trophy },
         { key: 'presentations', label: 'Sunum & Tahta', count: PRESENTATIONS.length, icon: MonitorPlay },
+        { key: 'favorites', label: 'Favoriler', count: favoriteKeys.length, icon: Star },
     ];
 
     const clearAllFilters = () => {
@@ -731,21 +732,25 @@ export default function SmartboardPage() {
                 {hasNoResult ? (
                     <div className="rounded-3xl border-2 border-dashed border-slate-200 bg-white/75 px-6 py-14 text-center">
                         <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 text-slate-400">
-                            <Search className="h-7 w-7" />
+                            {noFavorites ? <Star className="h-7 w-7" /> : <Search className="h-7 w-7" />}
                         </div>
-                        <p className="font-headline text-lg font-bold text-slate-700">Araç bulunamadı</p>
+                        <p className="font-headline text-lg font-bold text-slate-700">
+                            {noFavorites ? 'Henüz favori aracın yok' : 'Araç bulunamadı'}
+                        </p>
                         <p className="mt-1 text-sm text-slate-500">
-                            {q
-                                ? `“${query.trim()}” için sonuç yok. Farklı bir kelime deneyin.`
-                                : 'Bu kategoride kullanılabilir araç yok.'}
+                            {noFavorites
+                                ? 'Kartlardaki yıldız düğmesine dokunarak sık kullandığın araçları favorilere ekle.'
+                                : q
+                                    ? `“${query.trim()}” için sonuç yok. Farklı bir kelime deneyin.`
+                                    : 'Bu kategoride kullanılabilir araç yok.'}
                         </p>
                         <button
                             type="button"
-                            onClick={clearAllFilters}
+                            onClick={noFavorites ? () => setCategory('all') : clearAllFilters}
                             className="mt-4 inline-flex h-10 touch-manipulation items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-4 text-xs font-black text-indigo-700 transition-all hover:bg-indigo-100 active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
                         >
-                            <X className="h-3.5 w-3.5" />
-                            Filtreleri Temizle
+                            {noFavorites ? <Sparkles className="h-3.5 w-3.5" /> : <X className="h-3.5 w-3.5" />}
+                            {noFavorites ? 'Tüm Araçları Gör' : 'Filtreleri Temizle'}
                         </button>
                     </div>
                 ) : (
