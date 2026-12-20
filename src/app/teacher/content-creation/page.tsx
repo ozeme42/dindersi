@@ -124,12 +124,13 @@ type DeleteDialogState = {
     item: { id: string; name: string; path: string };
 };
 
-type TopicQuickFilter = 'all' | 'draft' | 'issues' | 'hidden';
+type TopicQuickFilter = 'all' | 'draft' | 'issues' | 'hidden' | 'empty';
 
 function topicPassesQuickFilter(topic: EnrichedTopic, filter: TopicQuickFilter): boolean {
     if (filter === 'all') return true;
     if (filter === 'draft') return Boolean(topic.hasDraft);
     if (filter === 'hidden') return (topic.isPublished ?? true) === false;
+    if (filter === 'empty') return (topic.steps || []).length === 0;
     if (filter === 'issues') {
         const steps = topic.steps || [];
         if (steps.length === 0) return false;
@@ -402,13 +403,14 @@ export default function ContentCreationPage() {
     }, [searchQuery, topicFilter, displayedUnits]);
 
     const topicFilterCounts = useMemo(() => {
-        const counts = { all: 0, draft: 0, issues: 0, hidden: 0 };
+        const counts = { all: 0, draft: 0, issues: 0, hidden: 0, empty: 0 };
         for (const unit of selectedCourse?.units || []) {
             for (const topic of unit.topics || []) {
                 counts.all += 1;
                 if (topic.hasDraft) counts.draft += 1;
                 if ((topic.isPublished ?? true) === false) counts.hidden += 1;
                 const steps = topic.steps || [];
+                if (steps.length === 0) counts.empty += 1;
                 if (steps.length > 0) {
                     const report = validateLessonSteps(steps as any);
                     if (report.errorCount > 0 || report.warningCount > 0) counts.issues += 1;
@@ -822,6 +824,7 @@ export default function ContentCreationPage() {
                                     { key: 'draft' as const, label: 'Taslaklı', count: topicFilterCounts.draft },
                                     { key: 'issues' as const, label: 'Sorunlu', count: topicFilterCounts.issues },
                                     { key: 'hidden' as const, label: 'Gizli', count: topicFilterCounts.hidden },
+                                    { key: 'empty' as const, label: 'İçeriksiz', count: topicFilterCounts.empty },
                                 ]).map(option => {
                                     const active = topicFilter === option.key;
                                     const activeTone = option.key === 'draft'
@@ -830,7 +833,9 @@ export default function ContentCreationPage() {
                                             ? 'bg-rose-600 border-rose-600 text-white shadow-xs'
                                             : option.key === 'hidden'
                                                 ? 'bg-slate-700 border-slate-700 text-white shadow-xs'
-                                                : 'bg-indigo-600 border-indigo-600 text-white shadow-xs';
+                                                : option.key === 'empty'
+                                                    ? 'bg-sky-600 border-sky-600 text-white shadow-xs'
+                                                    : 'bg-indigo-600 border-indigo-600 text-white shadow-xs';
                                     return (
                                         <button
                                             key={option.key}
@@ -871,6 +876,9 @@ export default function ContentCreationPage() {
                             
                             <span className="text-xs font-bold text-slate-700 bg-slate-100 px-3 py-2 rounded-xl border border-slate-200">
                                 Toplam {selectedCourse?.units?.length || 0} Ünite • {selectedCourse?.units?.reduce((acc, u) => acc + (u.topics?.length || 0), 0) || 0} Konu
+                                {topicFilterCounts.draft > 0 && (
+                                    <span className="ml-1.5 text-amber-700"> • {topicFilterCounts.draft} taslak</span>
+                                )}
                             </span>
 
                             {healthTopics.length > 0 && (
@@ -1102,6 +1110,11 @@ export default function ContentCreationPage() {
                                                         const editUrl = `/teacher/content-creation/edit?courseId=${selectedCourse.id}&unitId=${unit.id}&topicId=${topic.id}`;
                                                         const presentationUrl = `/teacher/presentation?courseId=${selectedCourse.id}&unitId=${unit.id}&topicId=${topic.id}&courseName=${encodeURIComponent(selectedCourse.title)}&unitName=${encodeURIComponent(unit.title)}&topicName=${encodeURIComponent(topic.title)}`;
                                                         const topicHealth = stepCount > 0 ? validateLessonSteps(topic.steps || []) : null;
+                                                        const draftMeta = [
+                                                            typeof topic.draftStepCount === 'number' ? `${topic.draftStepCount} adım` : null,
+                                                            topic.draftUpdatedBy?.name ? `Düzenleyen: ${topic.draftUpdatedBy.name}` : null,
+                                                            topic.draftSavedAt ? new Date(topic.draftSavedAt).toLocaleString('tr-TR') : null,
+                                                        ].filter(Boolean).join(' • ');
 
                                                         return (
                                                             <div
@@ -1145,11 +1158,11 @@ export default function ContentCreationPage() {
                                                                             )}
                                                                             {topic.hasDraft && (
                                                                                 <span
-                                                                                    title={topic.draftSavedAt ? `Yayınlanmamış taslak: ${new Date(topic.draftSavedAt).toLocaleString('tr-TR')}` : 'Yayınlanmamış taslak var'}
+                                                                                    title={draftMeta ? `Yayınlanmamış taslak • ${draftMeta}` : 'Yayınlanmamış taslak var'}
                                                                                     className="inline-flex items-center gap-1 rounded-md border border-amber-300 bg-amber-100 px-1.5 py-0.5 text-[10px] font-black text-amber-800"
                                                                                 >
                                                                                     <span className="h-1.5 w-1.5 rounded-full bg-amber-500" />
-                                                                                    Taslak
+                                                                                    Taslak{typeof topic.draftStepCount === 'number' && topic.draftStepCount > 0 ? ` (${topic.draftStepCount})` : ''}
                                                                                 </span>
                                                                             )}
                                                                             {!isTopicPublished && (
