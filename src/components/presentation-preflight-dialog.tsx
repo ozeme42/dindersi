@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useMemo, useState } from 'react';
+import Link from 'next/link';
 import {
     AlertTriangle,
     ArrowRight,
@@ -8,6 +9,7 @@ import {
     ClipboardCheck,
     Clock,
     EyeOff,
+    FilePenLine,
     Info,
     Layers,
     ShieldAlert,
@@ -41,7 +43,14 @@ export type PresentationPreflightDialogProps = {
     courseTitle?: string;
     unitTitle?: string;
     onJumpToStep?: (index: number) => void;
+    /** Verilirse her sorun satırından ilgili adımı stüdyoda açan bağlantı gösterilir. */
+    editHref?: string;
 };
+
+function withStepParam(href: string, stepIndex: number): string {
+    const separator = href.includes('?') ? '&' : '?';
+    return `${href}${separator}step=${stepIndex}`;
+}
 
 type SeverityFilter = 'all' | StepIssueSeverity;
 
@@ -84,6 +93,7 @@ export function PresentationPreflightDialog({
     courseTitle,
     unitTitle,
     onJumpToStep,
+    editHref,
 }: PresentationPreflightDialogProps) {
     const [filter, setFilter] = useState<SeverityFilter>('all');
 
@@ -308,19 +318,35 @@ export function PresentationPreflightDialog({
                                                 </p>
                                             )}
                                         </div>
-                                        {onJumpToStep && (
-                                            <button
-                                                type="button"
-                                                onClick={() => {
-                                                    onJumpToStep(issue.stepIndex);
-                                                    onOpenChange(false);
-                                                }}
-                                                className="mt-0.5 inline-flex h-8 shrink-0 cursor-pointer items-center gap-1 rounded-xl border border-indigo-200 bg-indigo-50 px-2 text-[10px] font-black text-indigo-700 transition-all hover:bg-indigo-100 active:scale-95"
-                                                title="Bu adımı sunumda aç"
-                                            >
-                                                Adıma Git
-                                                <ArrowRight className="h-3 w-3" />
-                                            </button>
+                                        {(onJumpToStep || editHref) && (
+                                            <div className="mt-0.5 flex shrink-0 items-center gap-1.5">
+                                                {onJumpToStep && (
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => {
+                                                            onJumpToStep(issue.stepIndex);
+                                                            onOpenChange(false);
+                                                        }}
+                                                        className="inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border border-indigo-200 bg-indigo-50 px-2 text-[10px] font-black text-indigo-700 transition-all hover:bg-indigo-100 active:scale-95"
+                                                        title="Bu adımı sunumda aç"
+                                                    >
+                                                        Adıma Git
+                                                        <ArrowRight className="h-3 w-3" />
+                                                    </button>
+                                                )}
+                                                {editHref && (
+                                                    <Link
+                                                        href={withStepParam(editHref, issue.stepIndex)}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        aria-label={`${issue.stepIndex + 1}. adımı stüdyoda düzenle`}
+                                                        title="Stüdyoda Düzelt (yeni sekme)"
+                                                        className="inline-flex h-8 w-8 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 transition-all hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700 active:scale-95"
+                                                    >
+                                                        <FilePenLine className="h-3.5 w-3.5" />
+                                                    </Link>
+                                                )}
+                                            </div>
                                         )}
                                     </div>
                                 );

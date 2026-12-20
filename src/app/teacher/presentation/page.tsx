@@ -2916,6 +2916,11 @@ function PresentationPageContent() {
                 courseTitle={courseName || ''}
                 unitTitle={unitName || ''}
                 onJumpToStep={(index) => setJumpToStep(index)}
+                editHref={
+                    courseId && unitId && topicId
+                        ? `/teacher/content-creation/edit?courseId=${encodeURIComponent(courseId)}&unitId=${encodeURIComponent(unitId)}&topicId=${encodeURIComponent(topicId)}`
+                        : undefined
+                }
             />
 
             {/* ══ 12. DERS PLANI & ZAMAN ÇİZELGESİ ══ */}
