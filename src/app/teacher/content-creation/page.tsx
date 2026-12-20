@@ -208,6 +208,7 @@ export default function ContentCreationPage() {
     const [bulkText, setBulkText] = useState('');
     const [isAIGenOpen, setIsAIGenOpen] = useState(false);
     const [isHealthOpen, setIsHealthOpen] = useState(false);
+    const [healthTopicFocusId, setHealthTopicFocusId] = useState<string | null>(null);
     const [planTopic, setPlanTopic] = useState<{ title: string; unitTitle: string; steps: LessonStep[] } | null>(null);
 
     // Müfredat Verisini Çek
@@ -885,7 +886,10 @@ export default function ContentCreationPage() {
                                 <Button
                                     size="sm"
                                     variant="outline"
-                                    onClick={() => setIsHealthOpen(true)}
+                                    onClick={() => {
+                                        setHealthTopicFocusId(null);
+                                        setIsHealthOpen(true);
+                                    }}
                                     className={cn(
                                         "text-xs font-black h-9 px-3 rounded-xl bg-white shadow-xs cursor-pointer",
                                         healthOverview.errors > 0
@@ -1154,7 +1158,13 @@ export default function ContentCreationPage() {
                                                                                 </button>
                                                                             )}
                                                                             {topicHealth && (
-                                                                                <ContentHealthBadge report={topicHealth} />
+                                                                                <ContentHealthBadge
+                                                                                    report={topicHealth}
+                                                                                    onClick={() => {
+                                                                                        setHealthTopicFocusId(`${unit.id}:${topic.id}`);
+                                                                                        setIsHealthOpen(true);
+                                                                                    }}
+                                                                                />
                                                                             )}
                                                                             {topic.hasDraft && (
                                                                                 <span
@@ -1477,8 +1487,12 @@ export default function ContentCreationPage() {
 
             <CurriculumHealthDialog
                 open={isHealthOpen}
-                onOpenChange={setIsHealthOpen}
+                onOpenChange={(open) => {
+                    setIsHealthOpen(open);
+                    if (!open) setHealthTopicFocusId(null);
+                }}
                 topics={healthTopics}
+                initialTopicId={healthTopicFocusId}
             />
 
             <LessonPlanDialog

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
     ShieldCheck, ShieldAlert, ShieldX, AlertTriangle, Info,
@@ -164,7 +164,7 @@ export function ContentHealthBadge({
                 event.stopPropagation();
                 onClick();
             }}
-            title={`İçerik sağlığı: ${tone.label} (${report.score}/100) · ${report.errorCount} hata, ${report.warningCount} uyarı`}
+            title={`İçerik sağlığı: ${tone.label} (${report.score}/100) · ${report.errorCount} hata, ${report.warningCount} uyarı · Ayrıntılar için tıkla`}
             className={cn(
                 'inline-flex items-center gap-1 rounded-md border px-1.5 py-0.5 text-[10px] font-black cursor-pointer transition-transform hover:scale-105 active:scale-95',
                 tone.chip,
@@ -489,14 +489,25 @@ export function CurriculumHealthDialog({
     open,
     onOpenChange,
     topics,
+    initialTopicId,
 }: {
     open: boolean;
     onOpenChange: (open: boolean) => void;
     topics: HealthTopicEntry[];
+    /** Dialog açıldığında doğrudan bu konunun detayını gösterir. */
+    initialTopicId?: string | null;
 }) {
     const [selectedId, setSelectedId] = useState<string | null>(null);
     const [topicQuery, setTopicQuery] = useState('');
     const [topicFilter, setTopicFilter] = useState<'all' | 'issues' | 'errors' | 'clean'>('all');
+
+    useEffect(() => {
+        if (open) {
+            setSelectedId(initialTopicId || null);
+            setTopicQuery('');
+            setTopicFilter('all');
+        }
+    }, [open, initialTopicId]);
 
     const rows = useMemo(
         () =>
