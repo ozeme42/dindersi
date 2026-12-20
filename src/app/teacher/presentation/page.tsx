@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useEffect, useState, useRef, useCallback } from 'react';
+import { Suspense, useEffect, useState, useRef, useCallback, useMemo } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { 
     Loader2, ArrowLeft, Presentation, Settings, Smartphone, Sun, Moon, LayoutList, 
@@ -8,7 +8,7 @@ import {
     RotateCcw, Sparkles, BookOpen, HelpCircle, CheckCircle2, ChevronRight, 
     ChevronDown, ChevronUp, Check, Trophy, Volume2, VolumeX, Shuffle, Pencil, Minus, Plus,
     Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock,
-    Crosshair, Flashlight, Clapperboard, Monitor
+    Crosshair, Flashlight, Clapperboard, Monitor, ShieldCheck
 } from 'lucide-react';
 import { doc, getDoc, getDocFromServer, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
@@ -36,6 +36,8 @@ import { PresentationDrawingBoard } from '@/components/presentation-drawing-boar
 import { PresentationWheelModal } from '@/components/presentation-wheel-modal';
 import { PresentationRemoteModal } from '@/components/presentation-remote-modal';
 import { PresentationShortcutsDialog } from '@/components/presentation-shortcuts-dialog';
+import { PresentationPreflightDialog } from '@/components/presentation-preflight-dialog';
+import { validateLessonSteps, formatLessonMinutes } from '@/lib/lesson-step-validation';
 import { PresentationSceneBackground, EditorialIlluminationBackground } from '@/components/presentation-scenes';
 import { PresentationWoodenHeader } from '@/components/presentation-wooden-header';
 import { PresentationLaserSpotlight, type StagePointerMode } from '@/components/presentation-laser-spotlight';
@@ -259,6 +261,13 @@ function PresentationPageContent() {
     const [isToolsOpen, setIsToolsOpen] = useState(false);
     const [toolsTab, setToolsTab] = useState<'tools' | 'display'>('tools');
     const [isShortcutsOpen, setIsShortcutsOpen] = useState(false);
+    const [isPreflightOpen, setIsPreflightOpen] = useState(false);
+
+    const presentationSteps = useMemo<LessonStep[]>(
+        () => (Array.isArray((content as any)?.steps) ? ((content as any).steps as LessonStep[]) : []),
+        [content]
+    );
+    const preflightReport = useMemo(() => validateLessonSteps(presentationSteps), [presentationSteps]);
     const [isBoardMode, setIsBoardMode] = useState<boolean>(false);
 
     useEffect(() => {
@@ -709,8 +718,12 @@ function PresentationPageContent() {
                 return;
             }
 
-            if (isShortcutsOpen) {
-                if (e.key === 'Escape' || e.key === '?') {
+            if (isShortcutsOpen || isPreflightOpen) {
+                if (e.key === 'Escape') {
+                    e.preventDefault();
+                    setIsShortcutsOpen(false);
+                    setIsPreflightOpen(false);
+                } else if (e.key === '?' && isShortcutsOpen) {
                     e.preventDefault();
                     setIsShortcutsOpen(false);
                 }
@@ -790,7 +803,7 @@ function PresentationPageContent() {
 
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [cycleTheme, cycleFont, cycleBgPattern, toggleHeaderPinned, isShortcutsOpen]);
+    }, [cycleTheme, cycleFont, cycleBgPattern, toggleHeaderPinned, isShortcutsOpen, isPreflightOpen]);
 
     useEffect(() => {
         const handleFullscreenChange = () => {
@@ -1915,6 +1928,46 @@ function PresentationPageContent() {
                                             </div>
                                         </div>
 
+                                        {/* Sunum Öncesi Kontrol */}
+                                        <button
+                                            type="button"
+                                            onClick={() => { setIsPreflightOpen(true); setIsToolsOpen(false); }}
+                                            className={cn(
+                                                "flex w-full items-center justify-between gap-2 rounded-2xl border px-3.5 py-2.5 text-left text-xs font-bold transition-all cursor-pointer active:scale-[0.99]",
+                                                isLightUi
+                                                    ? "bg-emerald-50/80 hover:bg-emerald-100 border-emerald-200 text-emerald-900"
+                                                    : "bg-emerald-500/10 hover:bg-emerald-500/20 border-emerald-500/25 text-emerald-100"
+                                            )}
+                                        >
+                                            <span className="flex items-center gap-2">
+                                                <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-xs">
+                                                    <ShieldCheck className="h-3.5 w-3.5" />
+                                                </span>
+                                                <span>
+                                                    <span className="block text-xs font-black">Sunum Öncesi Kontrol</span>
+                                                    <span className={cn("block text-[10px] font-medium", isLightUi ? "text-emerald-700/80" : "text-emerald-200/70")}>
+                                                        {presentationSteps.length} adım • {formatLessonMinutes(preflightReport.estimatedMinutes)}
+                                                        {preflightReport.errorCount + preflightReport.warningCount > 0
+                                                            ? ` • ${preflightReport.errorCount + preflightReport.warningCount} uyarı`
+                                                            : ' • sorun yok'}
+                                                    </span>
+                                                </span>
+                                            </span>
+                                            {preflightReport.errorCount > 0 ? (
+                                                <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-rose-500 px-1.5 text-[10px] font-black text-white tabular-nums">
+                                                    {preflightReport.errorCount}
+                                                </span>
+                                            ) : preflightReport.warningCount > 0 ? (
+                                                <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-amber-500 px-1.5 text-[10px] font-black text-slate-950 tabular-nums">
+                                                    {preflightReport.warningCount}
+                                                </span>
+                                            ) : (
+                                                <span className="inline-flex h-6 items-center justify-center rounded-full bg-emerald-500 px-2 text-[10px] font-black text-white">
+                                                    Hazır
+                                                </span>
+                                            )}
+                                        </button>
+
                                         {/* Klavye Kısayolları & Dokunmatik Kılavuz */}
                                         <button
                                             type="button"
@@ -2768,6 +2821,17 @@ function PresentationPageContent() {
             <PresentationShortcutsDialog
                 open={isShortcutsOpen}
                 onOpenChange={setIsShortcutsOpen}
+            />
+
+            {/* ══ 11. SUNUM ÖNCESİ KONTROL (DERS SAĞLIĞI) ══ */}
+            <PresentationPreflightDialog
+                open={isPreflightOpen}
+                onOpenChange={setIsPreflightOpen}
+                title={(content as any)?.title || topicName || 'Ders'}
+                steps={presentationSteps}
+                courseTitle={courseName || ''}
+                unitTitle={unitName || ''}
+                onJumpToStep={(index) => setJumpToStep(index)}
             />
         </main>
     );
