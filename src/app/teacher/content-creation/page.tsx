@@ -35,6 +35,7 @@ import {
     Settings,
     MoreVertical,
     ShieldCheck,
+    Clock,
 } from 'lucide-react';
 import {
     saveCurriculumItem,
@@ -47,7 +48,7 @@ import {
     CurriculumHealthDialog,
     type HealthTopicEntry,
 } from '@/components/content-health-panel';
-import { validateLessonSteps } from '@/lib/lesson-step-validation';
+import { validateLessonSteps, formatLessonMinutes } from '@/lib/lesson-step-validation';
 import { Button } from '@/components/ui/button';
 import {
     Dialog,
@@ -996,6 +997,7 @@ export default function ContentCreationPage() {
                                                         const isTopicPublished = topic.isPublished ?? true;
                                                         const stepCount = (topic.steps || []).length;
                                                         const editUrl = `/teacher/content-creation/edit?courseId=${selectedCourse.id}&unitId=${unit.id}&topicId=${topic.id}`;
+                                                        const presentationUrl = `/teacher/presentation?courseId=${selectedCourse.id}&unitId=${unit.id}&topicId=${topic.id}&courseName=${encodeURIComponent(selectedCourse.title)}&unitName=${encodeURIComponent(unit.title)}&topicName=${encodeURIComponent(topic.title)}`;
                                                         const topicHealth = stepCount > 0 ? validateLessonSteps(topic.steps || []) : null;
 
                                                         return (
@@ -1018,6 +1020,15 @@ export default function ContentCreationPage() {
                                                                             {stepCount > 0 && (
                                                                                 <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2 py-0.5 rounded-md">
                                                                                     {stepCount} Slayt
+                                                                                </span>
+                                                                            )}
+                                                                            {topicHealth && topicHealth.estimatedMinutes > 0 && (
+                                                                                <span
+                                                                                    title="Tahmini toplam sunum süresi"
+                                                                                    className="inline-flex items-center gap-1 text-[10px] font-bold text-slate-600 bg-slate-50 border border-slate-200 px-1.5 py-0.5 rounded-md"
+                                                                                >
+                                                                                    <Clock className="w-2.5 h-2.5 text-slate-400" />
+                                                                                    ~{formatLessonMinutes(topicHealth.estimatedMinutes)}
                                                                                 </span>
                                                                             )}
                                                                             {topicHealth && (
@@ -1063,6 +1074,25 @@ export default function ContentCreationPage() {
                                                                             Stüdyo
                                                                         </Link>
                                                                     </Button>
+
+                                                                    {stepCount > 0 && (
+                                                                        <Button
+                                                                            size="icon"
+                                                                            variant="outline"
+                                                                            asChild
+                                                                            className="h-8 w-8 border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 hover:text-emerald-800 rounded-xl cursor-pointer"
+                                                                            title="Sunumu Başlat (yeni sekme)"
+                                                                        >
+                                                                            <Link
+                                                                                href={presentationUrl}
+                                                                                target="_blank"
+                                                                                rel="noopener noreferrer"
+                                                                                aria-label={`${topic.title} sunumunu başlat`}
+                                                                            >
+                                                                                <Play className="h-3.5 w-3.5 fill-current" />
+                                                                            </Link>
+                                                                        </Button>
+                                                                    )}
 
                                                                     <div className="flex items-center gap-1">
                                                                         <Button
