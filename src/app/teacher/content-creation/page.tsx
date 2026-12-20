@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
@@ -125,6 +125,39 @@ type DeleteDialogState = {
 };
 
 type TopicQuickFilter = 'all' | 'draft' | 'issues' | 'hidden' | 'empty';
+
+const CREATION_STATE_STORAGE_KEY = 'dindersi_content_creation_state_v1';
+const QUICK_FILTERS: TopicQuickFilter[] = ['all', 'draft', 'issues', 'hidden', 'empty'];
+
+type StoredCreationState = {
+    classId?: string;
+    courseId?: string;
+    topicFilter?: TopicQuickFilter;
+    searchQuery?: string;
+    expandedUnitIds?: string[];
+};
+
+/** Son kaldığı sınıf/ders/filtre durumunu localStorage'dan güvenli biçimde okur. */
+function readStoredCreationState(): StoredCreationState {
+    if (typeof window === 'undefined') return {};
+    try {
+        const raw = window.localStorage.getItem(CREATION_STATE_STORAGE_KEY);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object') return {};
+        return {
+            classId: typeof parsed.classId === 'string' ? parsed.classId : undefined,
+            courseId: typeof parsed.courseId === 'string' ? parsed.courseId : undefined,
+            topicFilter: QUICK_FILTERS.includes(parsed.topicFilter) ? parsed.topicFilter : undefined,
+            searchQuery: typeof parsed.searchQuery === 'string' ? parsed.searchQuery : undefined,
+            expandedUnitIds: Array.isArray(parsed.expandedUnitIds)
+                ? parsed.expandedUnitIds.filter((value: unknown): value is string => typeof value === 'string')
+                : undefined,
+        };
+    } catch {
+        return {};
+    }
+}
 
 function topicPassesQuickFilter(topic: EnrichedTopic, filter: TopicQuickFilter): boolean {
     if (filter === 'all') return true;
@@ -310,17 +343,34 @@ export default function ContentCreationPage() {
     }, []);
 
     // Sınıf ve Ders Varsayılan Seçimi (Sayfa açıldığında 5. Sınıf doğrudan seçili gelir)
+    // Stüdyodan dönüldüğünde son kaldığı sınıf/ders/filtre durumu geri yüklenir.
+    const pendingExpandedRef = useRef<{ courseId: string; unitIds: string[] } | null>(null);
+
     useEffect(() => {
         if (curriculum.length === 0) return;
 
         // Seçili sınıf geçerli mi?
         const currentClassExists = curriculum.some(c => c.id === selectedClassId);
         if (!selectedClassId || !currentClassExists) {
-            // Öncelikli olarak 5. sınıfı seç, yoksa ilk sınıfı
+            const stored = readStoredCreationState();
+            const storedClass = stored.classId ? curriculum.find(c => c.id === stored.classId) : undefined;
+            const storedCourse = storedClass && stored.courseId
+                ? storedClass.courses?.find(c => c.id === stored.courseId)
+                : undefined;
+
+            // Öncelik: kayıtlı sınıf → 5. sınıf → ilk sınıf
             const grade5 = curriculum.find(c => c.name.includes('5'));
-            const initialClass = grade5 || curriculum[0];
+            const initialClass = storedClass || grade5 || curriculum[0];
             setSelectedClassId(initialClass.id);
-            if (initialClass.courses && initialClass.courses.length > 0) {
+
+            if (storedCourse) {
+                setSelectedCourseId(storedCourse.id);
+                if (stored.topicFilter) setTopicFilter(stored.topicFilter);
+                if (stored.searchQuery) setSearchQuery(stored.searchQuery);
+                if (stored.expandedUnitIds && stored.expandedUnitIds.length > 0) {
+                    pendingExpandedRef.current = { courseId: storedCourse.id, unitIds: stored.expandedUnitIds };
+                }
+            } else if (initialClass.courses && initialClass.courses.length > 0) {
                 setSelectedCourseId(initialClass.courses[0].id);
             } else {
                 setSelectedCourseId('');
@@ -352,9 +402,36 @@ export default function ContentCreationPage() {
 
     // Ders değiştikçe veya sayfa açıldığında üniteler varsayılan olarak kapalı gelsin
     useEffect(() => {
+        const pending = pendingExpandedRef.current;
+        if (pending) {
+            if (selectedCourse?.id && pending.courseId === selectedCourse.id) {
+                pendingExpandedRef.current = null;
+                setExpandedUnitIds(pending.unitIds);
+                return;
+            }
+            if (!selectedCourse?.id) return; // ders henüz seçilmedi
+            pendingExpandedRef.current = null;
+        }
         setExpandedUnitIds([]);
         setTopicFilter('all');
     }, [selectedCourse?.id]);
+
+    // Seçili sınıf/ders/filtreleri hatırla (stüdyodan dönüşte kaldığın yerden devam)
+    useEffect(() => {
+        if (isLoading || !selectedCourse) return;
+        try {
+            window.localStorage.setItem(
+                CREATION_STATE_STORAGE_KEY,
+                JSON.stringify({
+                    classId: selectedClassId,
+                    courseId: selectedCourse.id,
+                    topicFilter,
+                    searchQuery,
+                    expandedUnitIds,
+                })
+            );
+        } catch {}
+    }, [isLoading, selectedClassId, selectedCourse, topicFilter, searchQuery, expandedUnitIds]);
 
     // Sıralı ve Arama + Hızlı Filtre Uygulanmış Üniteler & Konular
     const displayedUnits = useMemo(() => {
