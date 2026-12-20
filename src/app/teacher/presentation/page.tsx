@@ -35,6 +35,7 @@ import { isBoardModeEnabled, setBoardMode } from '@/lib/board-mode';
 import { PresentationDrawingBoard } from '@/components/presentation-drawing-board';
 import { PresentationWheelModal } from '@/components/presentation-wheel-modal';
 import { PresentationRemoteModal } from '@/components/presentation-remote-modal';
+import { PresentationShortcutsDialog } from '@/components/presentation-shortcuts-dialog';
 import { PresentationSceneBackground, EditorialIlluminationBackground } from '@/components/presentation-scenes';
 import { PresentationWoodenHeader } from '@/components/presentation-wooden-header';
 import { PresentationLaserSpotlight, type StagePointerMode } from '@/components/presentation-laser-spotlight';
@@ -257,6 +258,7 @@ function PresentationPageContent() {
 
     const [isToolsOpen, setIsToolsOpen] = useState(false);
     const [toolsTab, setToolsTab] = useState<'tools' | 'display'>('tools');
+    const [isShortcutsOpen, setIsShortcutsOpen] = useState(false);
     const [isBoardMode, setIsBoardMode] = useState<boolean>(false);
 
     useEffect(() => {
@@ -707,6 +709,14 @@ function PresentationPageContent() {
                 return;
             }
 
+            if (isShortcutsOpen) {
+                if (e.key === 'Escape' || e.key === '?') {
+                    e.preventDefault();
+                    setIsShortcutsOpen(false);
+                }
+                return;
+            }
+
             if (e.key === 'b' || e.key === 'B') {
                 e.preventDefault();
                 setIsBlackout(prev => !prev);
@@ -761,6 +771,9 @@ function PresentationPageContent() {
             } else if (e.key === 'c' || e.key === 'C') {
                 e.preventDefault();
                 setIsCoverOpen(prev => !prev);
+            } else if (e.key === '?') {
+                e.preventDefault();
+                setIsShortcutsOpen(true);
             } else if (e.key === 'Escape') {
                 setPointerMode('off');
                 setIsCoverOpen(false);
@@ -777,7 +790,7 @@ function PresentationPageContent() {
 
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [cycleTheme, cycleFont, cycleBgPattern, toggleHeaderPinned]);
+    }, [cycleTheme, cycleFont, cycleBgPattern, toggleHeaderPinned, isShortcutsOpen]);
 
     useEffect(() => {
         const handleFullscreenChange = () => {
@@ -1901,6 +1914,38 @@ function PresentationPageContent() {
                                                 </div>
                                             </div>
                                         </div>
+
+                                        {/* Klavye Kısayolları & Dokunmatik Kılavuz */}
+                                        <button
+                                            type="button"
+                                            onClick={() => { setIsShortcutsOpen(true); setIsToolsOpen(false); }}
+                                            className={cn(
+                                                "flex w-full items-center justify-between gap-2 rounded-2xl border px-3.5 py-2.5 text-left text-xs font-bold transition-all cursor-pointer active:scale-[0.99]",
+                                                isLightUi
+                                                    ? "bg-white hover:bg-indigo-50 border-slate-200 text-slate-800"
+                                                    : "bg-white/5 hover:bg-white/10 border-white/10 text-slate-200"
+                                            )}
+                                        >
+                                            <span className="flex items-center gap-2">
+                                                <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-xs">
+                                                    <HelpCircle className="h-3.5 w-3.5" />
+                                                </span>
+                                                <span>
+                                                    <span className="block text-xs font-black">Klavye Kısayolları &amp; Dokunmatik Kılavuz</span>
+                                                    <span className={cn("block text-[10px] font-medium", mutedTone)}>
+                                                        Tüm kısayolları tek ekranda gör
+                                                    </span>
+                                                </span>
+                                            </span>
+                                            <kbd className={cn(
+                                                "inline-flex h-6 w-6 items-center justify-center rounded-lg border text-[11px] font-black",
+                                                isLightUi
+                                                    ? "border-slate-300 border-b-[3px] bg-slate-50 text-slate-600"
+                                                    : "border-white/20 border-b-white/30 bg-white/10 text-slate-200"
+                                            )}>
+                                                ?
+                                            </kbd>
+                                        </button>
                                     </>
                                 ) : (
                                     <>
@@ -2717,6 +2762,12 @@ function PresentationPageContent() {
                     setIsTimerOpen(true);
                 }}
                 presentationTheme={presentationTheme}
+            />
+
+            {/* ══ 10. KLAVYE KISAYOLLARI & DOKUNMATİK KILAVUZ (?) ══ */}
+            <PresentationShortcutsDialog
+                open={isShortcutsOpen}
+                onOpenChange={setIsShortcutsOpen}
             />
         </main>
     );
