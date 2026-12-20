@@ -447,6 +447,15 @@ export type Topic = {
     isPublished?: boolean;
     hasFlowContent?: boolean;
     itemCount?: number;
+    /** Yayınlanmamış taslak meta bilgisi (taslak içeriği topics/{id}/drafts/current altındadır). */
+    hasDraft?: boolean;
+    draftSavedAt?: string;
+    draftStepCount?: number;
+    draftUpdatedBy?: { uid?: string; name?: string } | null;
+    updatedAt?: any;
+    updatedBy?: { uid?: string; name?: string } | null;
+    publishedAt?: any;
+    publishedBy?: { uid?: string; name?: string } | null;
     [key: string]: any;
 };
 

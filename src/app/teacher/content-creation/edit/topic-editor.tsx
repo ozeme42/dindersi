@@ -11,7 +11,8 @@ import {
     Loader2, BookOpen, Save, ArrowLeft, Sparkles, 
     Eye, Upload, Gamepad2, Shuffle, 
     Puzzle, Video, FileText, Image as ImageIcon, GraduationCap, HelpCircle,
-    ChevronDown, Plus, Wand2, Send, Layers, Undo2, Redo2, ExternalLink, CheckCircle2, AlertCircle
+    ChevronDown, Plus, Wand2, Send, Layers, Undo2, Redo2, ExternalLink, CheckCircle2, AlertCircle,
+    History, Trash2, AlertTriangle, CloudUpload
 } from 'lucide-react';
 import {
     Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle
@@ -44,6 +45,7 @@ import { cn, cleanForAnagram, scrambleAnagramWord } from "@/lib/utils";
 import { Badge } from '@/components/ui/badge';
 import { Monitor, ListFilter } from 'lucide-react';
 import { ContentHealthBadge, ContentHealthPanel } from '@/components/content-health-panel';
+import { TopicHistoryDialog } from '@/components/topic-history-dialog';
 import { validateLessonSteps } from '@/lib/lesson-step-validation';
 import { StepCard } from './components/step-card';
 import { InsertStepDivider } from './components/insert-step-divider';
@@ -54,7 +56,8 @@ export type { DraggableLessonStep };
 // ══ ANA KONU DÜZENLEYİCİ BİLEŞENİ ══
 export function TopicEditor({ 
     title, setTitle, steps, setSteps, sourceText, setSourceText, htmlContent, setHtmlContent,
-    onSave, isSaving, hasUnsavedChanges = false, isUnitFlow = false, onOpenAi, onOpenAIGeneration, children,
+    onSave, onPublish, isSaving, isPublishing = false, hasUnsavedChanges = false, isUnitFlow = false, onOpenAi, onOpenAIGeneration, children,
+    hasUnpublishedChanges = false, draftStatus, onDiscardDraft, isDiscardingDraft = false, onRestoreHistory,
     courseId: propCourseId, unitId: propUnitId, topicId: propTopicId
 }: { 
     title: string, setTitle: (t: string) => void,
@@ -62,8 +65,18 @@ export function TopicEditor({
     sourceText: string, setSourceText: (t: string) => void,
     htmlContent?: string, setHtmlContent?: (c: string) => void,
     onSave: () => Promise<void>,
+    /** Verilmişse "Yayınla" akışı etkinleşir; onSave taslak kaydı yapar. */
+    onPublish?: () => Promise<void>,
     isSaving: boolean,
+    isPublishing?: boolean,
     hasUnsavedChanges?: boolean,
+    /** Ekrandaki içerik son yayınlanan içerikten farklı mı? */
+    hasUnpublishedChanges?: boolean,
+    /** Taslak durumu: sunucudaki son taslak zamanı ve geri yükleme kaynağı. */
+    draftStatus?: { savedAt: string | null; restoredFrom: 'server' | 'local' | null },
+    onDiscardDraft?: () => Promise<void> | void,
+    isDiscardingDraft?: boolean,
+    onRestoreHistory?: (entry: { steps: LessonStep[]; sourceText: string; htmlContent: string }) => void,
     isUnitFlow?: boolean,
     onOpenAi?: (targetIndex?: number) => void;
     onOpenAIGeneration?: (type?: any) => void;
@@ -82,6 +95,9 @@ export function TopicEditor({
     const [isRegisteredAssetsOpen, setIsRegisteredAssetsOpen] = useState(false);
     const [isSourceDialogOpen, setIsSourceDialogOpen] = useState(false);
     const [isHealthOpen, setIsHealthOpen] = useState(false);
+    const [isPublishDialogOpen, setIsPublishDialogOpen] = useState(false);
+    const [isDiscardDialogOpen, setIsDiscardDialogOpen] = useState(false);
+    const [isHistoryOpen, setIsHistoryOpen] = useState(false);
     const [insertAtIndex, setInsertAtIndex] = useState<number | undefined>(undefined);
     const [libraryConfig, setLibraryConfig] = useState<{ filter: any[]; multiSelect: boolean; stepType: any; targetIndex?: number }>({ filter: [], multiSelect: false, stepType: 'content' });
     
@@ -647,7 +663,12 @@ export function TopicEditor({
             return newSteps;
         });
         setEditingStep(null);
-        toast({ title: "Adım Güncellendi", description: "Değişiklikleri kalıcı yapmak için ana 'Kaydet' butonuna basınız." });
+        toast({
+            title: "Adım Güncellendi",
+            description: typeof onPublish === 'function'
+                ? "Değişiklikler taslak olarak otomatik kaydedilir; öğrencilere yansıtmak için 'Yayınla'ya bas."
+                : "Değişiklikleri kalıcı yapmak için ana 'Kaydet' butonuna basınız."
+        });
     };
 
     const handleAddSteps = (newSteps: LessonStep[]) => {
@@ -1061,6 +1082,26 @@ export function TopicEditor({
 
     const healthReport = useMemo(() => validateLessonSteps(steps), [steps]);
 
+    const supportsPublish = typeof onPublish === 'function';
+    const publishErrors = useMemo(() => healthReport.issues.filter(issue => issue.severity === 'error'), [healthReport]);
+    const publishWarnings = useMemo(() => healthReport.issues.filter(issue => issue.severity === 'warning'), [healthReport]);
+
+    const formatDraftTime = (iso?: string | null): string => {
+        if (!iso) return '';
+        const date = new Date(iso);
+        if (Number.isNaN(date.getTime())) return '';
+        try {
+            return date.toLocaleString('tr-TR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+        } catch {
+            return date.toISOString();
+        }
+    };
+
+    const jumpToStepIndex = (index: number) => {
+        setSelectedStepIndex(index);
+        if (steps[index]) handleOpenEditor(index);
+    };
+
     return (
         <div className="min-h-screen bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 pb-16">
             <div className="w-full px-3 sm:px-4 lg:px-6 pt-3 space-y-4">
@@ -1261,22 +1302,154 @@ export function TopicEditor({
                             <Sparkles className="mr-1.5 h-3.5 w-3.5 text-yellow-200" /> AI Stüdyosu
                         </Button>
 
-                        <Button 
-                            onClick={onSave} 
-                            disabled={isSaving}
-                            title="Değişiklikleri Kaydet (Ctrl+S)"
-                            className={cn(
-                                "text-white font-black rounded-xl shadow-sm cursor-pointer disabled:opacity-40 text-xs px-4 h-9 transition-all",
-                                hasUnsavedChanges
-                                    ? "bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-500 hover:to-green-500 ring-2 ring-emerald-500/30"
-                                    : "bg-emerald-600 hover:bg-emerald-500"
-                            )}
-                        >
-                            {isSaving ? <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" /> : <Save className="mr-1.5 h-3.5 w-3.5" />}
-                            Kaydet
-                        </Button>
+                        {supportsPublish && (
+                            <span
+                                className="hidden lg:inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-500 px-1"
+                                title="Değişiklikler otomatik olarak taslak kaydedilir; öğrencilere yansıması için Yayınla'ya bas."
+                            >
+                                {isSaving ? (
+                                    <>
+                                        <Loader2 className="h-3.5 w-3.5 animate-spin text-indigo-500" />
+                                        Taslak kaydediliyor...
+                                    </>
+                                ) : hasUnsavedChanges ? (
+                                    <>
+                                        <CloudUpload className="h-3.5 w-3.5 text-amber-500" />
+                                        Taslak bekliyor
+                                    </>
+                                ) : draftStatus?.savedAt ? (
+                                    <>
+                                        <CheckCircle2 className="h-3.5 w-3.5 text-emerald-500" />
+                                        Taslak: {formatDraftTime(draftStatus.savedAt)}
+                                    </>
+                                ) : null}
+                            </span>
+                        )}
+
+                        {supportsPublish && courseId && unitId && topicId && (
+                            <Button
+                                type="button"
+                                variant="outline"
+                                size="sm"
+                                onClick={() => setIsHistoryOpen(true)}
+                                title="Yayınlanan sürüm geçmişi"
+                                className="border-slate-200 bg-white text-slate-700 hover:text-slate-900 hover:bg-slate-50 rounded-xl text-xs font-bold h-9 cursor-pointer"
+                            >
+                                <History className="h-3.5 w-3.5 text-indigo-600 sm:mr-1.5" />
+                                <span className="hidden sm:inline">Geçmiş</span>
+                            </Button>
+                        )}
+
+                        {supportsPublish ? (
+                            <>
+                                <Button
+                                    type="button"
+                                    variant="outline"
+                                    onClick={onSave}
+                                    disabled={isSaving}
+                                    title="Taslak olarak kaydet (Ctrl+S)"
+                                    className={cn(
+                                        "font-black rounded-xl shadow-xs cursor-pointer disabled:opacity-40 text-xs px-3.5 h-9 transition-all border-2",
+                                        hasUnsavedChanges
+                                            ? "bg-amber-50 border-amber-300 text-amber-900 hover:bg-amber-100"
+                                            : "bg-white border-slate-200 text-slate-700 hover:bg-slate-50"
+                                    )}
+                                >
+                                    {isSaving ? <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" /> : <Save className="mr-1.5 h-3.5 w-3.5 text-indigo-600" />}
+                                    Taslak Kaydet
+                                </Button>
+
+                                <Button
+                                    type="button"
+                                    onClick={() => setIsPublishDialogOpen(true)}
+                                    disabled={isPublishing || isSaving || !hasUnpublishedChanges}
+                                    title={hasUnpublishedChanges ? "İçeriği öğrenci ve tahta sunumuna yayınla" : "Yayınlanacak değişiklik yok"}
+                                    className={cn(
+                                        "font-black rounded-xl shadow-sm cursor-pointer disabled:cursor-default text-xs px-4 h-9 transition-all border-0",
+                                        hasUnpublishedChanges
+                                            ? "bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 hover:from-emerald-500 hover:via-teal-500 hover:to-cyan-500 text-white ring-2 ring-emerald-500/30"
+                                            : "bg-emerald-50 text-emerald-700 border border-emerald-200 disabled:opacity-100"
+                                    )}
+                                >
+                                    {isPublishing ? (
+                                        <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" />
+                                    ) : hasUnpublishedChanges ? (
+                                        <Send className="mr-1.5 h-3.5 w-3.5" />
+                                    ) : (
+                                        <CheckCircle2 className="mr-1.5 h-3.5 w-3.5" />
+                                    )}
+                                    {hasUnpublishedChanges ? 'Yayınla' : 'Yayında'}
+                                </Button>
+                            </>
+                        ) : (
+                            <Button 
+                                onClick={onSave} 
+                                disabled={isSaving}
+                                title="Değişiklikleri Kaydet (Ctrl+S)"
+                                className={cn(
+                                    "text-white font-black rounded-xl shadow-sm cursor-pointer disabled:opacity-40 text-xs px-4 h-9 transition-all",
+                                    hasUnsavedChanges
+                                        ? "bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-500 hover:to-green-500 ring-2 ring-emerald-500/30"
+                                        : "bg-emerald-600 hover:bg-emerald-500"
+                                )}
+                            >
+                                {isSaving ? <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" /> : <Save className="mr-1.5 h-3.5 w-3.5" />}
+                                Kaydet
+                            </Button>
+                        )}
                     </div>
                 </div>
+
+                {/* Yayınlanmamış taslak / geri yüklenen taslak bilgi şeridi */}
+                {supportsPublish && (hasUnpublishedChanges || draftStatus?.restoredFrom) && (
+                    <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 rounded-2xl border-2 border-amber-200 bg-amber-50/80 px-4 py-3 shadow-xs">
+                        <div className="flex items-start gap-2.5 min-w-0">
+                            <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-amber-200 bg-amber-100 text-amber-700">
+                                <AlertTriangle className="h-4 w-4" />
+                            </div>
+                            <div className="min-w-0">
+                                <p className="text-xs sm:text-sm font-black text-amber-900">
+                                    {draftStatus?.restoredFrom ? 'Yayınlanmamış taslak geri yüklendi' : 'Yayınlanmamış değişiklikler var'}
+                                </p>
+                                <p className="text-[11px] sm:text-xs font-medium text-amber-800/80 leading-snug">
+                                    {draftStatus?.restoredFrom === 'local'
+                                        ? 'Bu içerik cihazdaki yerel yedekten kurtarıldı. '
+                                        : draftStatus?.restoredFrom === 'server'
+                                            ? `Sunucudaki taslak ${formatDraftTime(draftStatus.savedAt)} tarihinde kaydedilmişti. `
+                                            : draftStatus?.savedAt
+                                                ? `Taslak ${formatDraftTime(draftStatus.savedAt)} tarihinde kaydedildi. `
+                                                : ''}
+                                    Öğrenci ekranı ve akıllı tahta sunumunda hâlâ son yayınlanan içerik görünüyor.
+                                </p>
+                            </div>
+                        </div>
+                        <div className="flex items-center gap-2 shrink-0">
+                            <Button
+                                type="button"
+                                size="sm"
+                                onClick={() => setIsPublishDialogOpen(true)}
+                                disabled={isPublishing || isSaving || !hasUnpublishedChanges}
+                                className="h-9 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-xs font-black hover:from-emerald-500 hover:to-teal-500 disabled:opacity-40"
+                            >
+                                {isPublishing ? <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" /> : <Send className="mr-1.5 h-3.5 w-3.5" />}
+                                Yayınla
+                            </Button>
+                            {onDiscardDraft && (
+                                <Button
+                                    type="button"
+                                    size="sm"
+                                    variant="outline"
+                                    onClick={() => setIsDiscardDialogOpen(true)}
+                                    disabled={isDiscardingDraft || isSaving}
+                                    className="h-9 rounded-xl border-amber-300 bg-white text-amber-800 text-xs font-black hover:bg-amber-50"
+                                >
+                                    {isDiscardingDraft ? <Loader2 className="mr-1.5 h-3.5 w-3.5 animate-spin" /> : <Trash2 className="mr-1.5 h-3.5 w-3.5" />}
+                                    Taslağı At
+                                </Button>
+                            )}
+                        </div>
+                    </div>
+                )}
 
                 {children}
 
@@ -1667,7 +1840,7 @@ export function TopicEditor({
                                 )}
                             </DialogTitle>
                             <DialogDescription className="text-xs text-slate-500">
-                                Yapay zeka slayt ve soru üretiminde bu metni esas alır. Değişiklik sonrası üstten Kaydet (Ctrl+S) yapmayı unutmayın.
+                                Yapay zeka slayt ve soru üretiminde bu metni esas alır. Değişiklikler taslak olarak otomatik kaydedilir; öğrencilere yansıtmak için üstten Yayınla'ya basmayı unutmayın.
                             </DialogDescription>
                         </DialogHeader>
                         <Textarea
@@ -1746,11 +1919,203 @@ export function TopicEditor({
                     steps={steps}
                     title={title}
                     subtitle="Yayın öncesi otomatik içerik kontrolü"
-                    onJumpToStep={(index) => {
-                        setSelectedStepIndex(index);
-                        if (steps[index]) handleOpenEditor(index);
-                    }}
+                    onJumpToStep={jumpToStepIndex}
                 />
+
+                {supportsPublish && (
+                    <>
+                        {/* Yayınlama onayı */}
+                        <Dialog open={isPublishDialogOpen} onOpenChange={setIsPublishDialogOpen}>
+                            <DialogContent className="max-h-[92vh] w-[calc(100vw-1rem)] overflow-hidden rounded-3xl border-0 bg-white p-0 sm:max-w-xl [&>button]:text-white/80 [&>button]:hover:bg-white/10 [&>button]:hover:text-white [&>button]:rounded-xl">
+                                <DialogTitle className="sr-only">İçeriği Yayınla</DialogTitle>
+                                <DialogDescription className="sr-only">
+                                    İçerik sağlığı kontrolünden geçen ders akışını öğrenci ve tahta sunumuna yayınlar.
+                                </DialogDescription>
+
+                                <div className="relative overflow-hidden bg-gradient-to-br from-emerald-700 via-teal-700 to-indigo-900 px-5 pb-5 pt-6 sm:px-7">
+                                    <div className="pointer-events-none absolute -right-10 -top-16 h-40 w-40 rounded-full bg-amber-300/20 blur-2xl" />
+                                    <div className="pointer-events-none absolute -bottom-16 left-10 h-36 w-36 rounded-full bg-cyan-300/20 blur-2xl" />
+                                    <div className="relative">
+                                        <div className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-2.5 py-1 text-[10px] font-black uppercase tracking-widest text-amber-200 backdrop-blur">
+                                            <Send className="h-3 w-3" /> Yayınlama Onayı
+                                        </div>
+                                        <h2 className="mt-2 text-lg font-black text-white sm:text-xl">İçeriği Yayınla</h2>
+                                        <p className="mt-0.5 text-xs font-medium text-emerald-50/85">
+                                            Yayınlandığında öğrenci ekranı ve akıllı tahta sunumu bu içerikle güncellenir; önceki sürüm Sürüm Geçmişi'ne eklenir.
+                                        </p>
+                                        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                                            <span className="inline-flex items-center gap-1 rounded-lg bg-white/10 px-2 py-1 text-[10px] font-bold text-white/90">
+                                                <Layers className="h-3 w-3" /> {healthReport.totalSteps} adım
+                                            </span>
+                                            <span className="inline-flex items-center gap-1 rounded-lg bg-white/10 px-2 py-1 text-[10px] font-bold text-white/90">
+                                                ~{healthReport.estimatedMinutes} dk
+                                            </span>
+                                            <span className={cn(
+                                                "inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[10px] font-black",
+                                                healthReport.score >= 75 ? "bg-emerald-400/25 text-emerald-50" : "bg-amber-400/25 text-amber-100"
+                                            )}>
+                                                Sağlık {healthReport.score}/100
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="max-h-[calc(92vh-20rem)] overflow-y-auto px-4 py-4 space-y-3 sm:px-5">
+                                    {publishErrors.length > 0 ? (
+                                        <div className="rounded-2xl border-2 border-rose-200 bg-rose-50/80 p-3.5">
+                                            <div className="flex items-start gap-2">
+                                                <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-600" />
+                                                <div className="min-w-0">
+                                                    <p className="text-xs font-black text-rose-800">
+                                                        {publishErrors.length} hata yayınlamayı engelliyor
+                                                    </p>
+                                                    <p className="mt-0.5 text-[11px] font-medium text-rose-700/80">
+                                                        Öğrenci ekranında kırık görünecek adımları düzeltmeden yayınlayamazsın.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div className="mt-2.5 space-y-1.5">
+                                                {publishErrors.map((issue, idx) => (
+                                                    <div key={`${issue.code}-${issue.stepIndex}-${idx}`} className="flex items-center justify-between gap-2 rounded-xl border border-rose-200 bg-white px-2.5 py-2">
+                                                        <div className="min-w-0">
+                                                            <p className="text-[11px] font-black text-slate-800">
+                                                                {issue.stepIndex + 1}. adım · {issue.stepTitle}
+                                                            </p>
+                                                            <p className="text-[11px] font-medium text-slate-600 leading-snug">{issue.message}</p>
+                                                        </div>
+                                                        <Button
+                                                            type="button"
+                                                            size="sm"
+                                                            variant="outline"
+                                                            onClick={() => {
+                                                                setIsPublishDialogOpen(false);
+                                                                jumpToStepIndex(issue.stepIndex);
+                                                            }}
+                                                            className="h-8 shrink-0 rounded-xl border-rose-200 bg-white px-2.5 text-[11px] font-black text-rose-700 hover:bg-rose-50"
+                                                        >
+                                                            Düzelt
+                                                        </Button>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    ) : (
+                                        <div className="flex items-start gap-2.5 rounded-2xl border-2 border-emerald-200 bg-emerald-50/70 p-3.5">
+                                            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+                                            <div>
+                                                <p className="text-xs font-black text-emerald-800">Yayına hazır görünüyor</p>
+                                                <p className="mt-0.5 text-[11px] font-medium text-emerald-700/80">
+                                                    Yapısal hata bulunmadı. Yayınladıktan sonra tahta sunumunda kontrol etmeyi unutma.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    )}
+
+                                    {publishWarnings.length > 0 && (
+                                        <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-3.5">
+                                            <div className="flex items-start justify-between gap-2">
+                                                <div className="flex items-start gap-2">
+                                                    <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
+                                                    <div>
+                                                        <p className="text-xs font-black text-amber-900">{publishWarnings.length} uyarı var (engellemez)</p>
+                                                        <ul className="mt-1 space-y-1">
+                                                            {publishWarnings.slice(0, 4).map((issue, idx) => (
+                                                                <li key={`${issue.code}-${issue.stepIndex}-${idx}`} className="text-[11px] font-medium text-amber-800/90 leading-snug">
+                                                                    <span className="font-black">{issue.stepIndex + 1}. adım:</span> {issue.message}
+                                                                </li>
+                                                            ))}
+                                                            {publishWarnings.length > 4 && (
+                                                                <li className="text-[11px] font-bold text-amber-700">+ {publishWarnings.length - 4} uyarı daha</li>
+                                                            )}
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <button
+                                                type="button"
+                                                onClick={() => {
+                                                    setIsPublishDialogOpen(false);
+                                                    setIsHealthOpen(true);
+                                                }}
+                                                className="mt-2 ml-6 text-[11px] font-black text-amber-800 underline underline-offset-2 hover:text-amber-950 cursor-pointer"
+                                            >
+                                                Tüm raporu gör
+                                            </button>
+                                        </div>
+                                    )}
+                                </div>
+
+                                <div className="flex flex-wrap items-center justify-end gap-2 border-t border-slate-100 bg-slate-50/70 px-4 py-3 sm:px-5">
+                                    <Button
+                                        type="button"
+                                        variant="outline"
+                                        onClick={() => setIsPublishDialogOpen(false)}
+                                        className="h-10 rounded-xl border-slate-200 bg-white text-xs font-bold text-slate-700 hover:bg-slate-50"
+                                    >
+                                        Vazgeç
+                                    </Button>
+                                    <Button
+                                        type="button"
+                                        disabled={publishErrors.length > 0 || isPublishing || isSaving}
+                                        onClick={async () => {
+                                            setIsPublishDialogOpen(false);
+                                            await onPublish?.();
+                                        }}
+                                        className="h-10 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 px-5 text-xs font-black text-white shadow-sm hover:from-emerald-500 hover:to-teal-500 disabled:opacity-40"
+                                    >
+                                        {isPublishing ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin" /> : <Send className="mr-1.5 h-4 w-4" />}
+                                        Yayınla
+                                    </Button>
+                                </div>
+                            </DialogContent>
+                        </Dialog>
+
+                        {/* Taslağı atma onayı */}
+                        <Dialog open={isDiscardDialogOpen} onOpenChange={setIsDiscardDialogOpen}>
+                            <DialogContent className="rounded-3xl border-2 border-rose-100 bg-white text-slate-900 sm:max-w-md">
+                                <DialogHeader>
+                                    <DialogTitle className="text-lg font-black text-slate-900">Taslağı atmak istediğine emin misin?</DialogTitle>
+                                    <DialogDescription className="text-xs font-medium leading-relaxed text-slate-600">
+                                        Yayınlanmamış tüm değişiklikler ve kaydedilmiş taslak silinir; editör son yayınlanan içeriğe döner. Bu işlem geri alınamaz.
+                                    </DialogDescription>
+                                </DialogHeader>
+                                <DialogFooter className="gap-2">
+                                    <Button
+                                        type="button"
+                                        variant="outline"
+                                        onClick={() => setIsDiscardDialogOpen(false)}
+                                        className="h-10 rounded-xl border-slate-200 bg-white text-xs font-bold text-slate-700 hover:bg-slate-50"
+                                    >
+                                        Vazgeç
+                                    </Button>
+                                    <Button
+                                        type="button"
+                                        disabled={isDiscardingDraft || isSaving}
+                                        onClick={async () => {
+                                            setIsDiscardDialogOpen(false);
+                                            await onDiscardDraft?.();
+                                        }}
+                                        className="h-10 rounded-xl bg-rose-600 text-xs font-black text-white hover:bg-rose-500 disabled:opacity-40"
+                                    >
+                                        {isDiscardingDraft ? <Loader2 className="mr-1.5 h-4 w-4 animate-spin" /> : <Trash2 className="mr-1.5 h-4 w-4" />}
+                                        Taslağı At
+                                    </Button>
+                                </DialogFooter>
+                            </DialogContent>
+                        </Dialog>
+                    </>
+                )}
+
+                {supportsPublish && courseId && unitId && topicId && (
+                    <TopicHistoryDialog
+                        open={isHistoryOpen}
+                        onOpenChange={setIsHistoryOpen}
+                        courseId={courseId}
+                        unitId={unitId}
+                        topicId={topicId}
+                        onRestore={(entry) => onRestoreHistory?.(entry)}
+                    />
+                )}
             </div>
         </div>
     );

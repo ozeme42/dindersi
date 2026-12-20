@@ -1023,6 +1023,15 @@ export default function ContentCreationPage() {
                                                                             {topicHealth && (
                                                                                 <ContentHealthBadge report={topicHealth} />
                                                                             )}
+                                                                            {topic.hasDraft && (
+                                                                                <span
+                                                                                    title={topic.draftSavedAt ? `Yayınlanmamış taslak: ${new Date(topic.draftSavedAt).toLocaleString('tr-TR')}` : 'Yayınlanmamış taslak var'}
+                                                                                    className="inline-flex items-center gap-1 rounded-md border border-amber-300 bg-amber-100 px-1.5 py-0.5 text-[10px] font-black text-amber-800"
+                                                                                >
+                                                                                    <span className="h-1.5 w-1.5 rounded-full bg-amber-500" />
+                                                                                    Taslak
+                                                                                </span>
+                                                                            )}
                                                                             {!isTopicPublished && (
                                                                                 <span className="text-[10px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-1.5 py-0.5 rounded-md">
                                                                                     Gizli
