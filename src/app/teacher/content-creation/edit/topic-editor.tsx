@@ -1104,6 +1104,19 @@ export function TopicEditor({
         if (steps[index]) handleOpenEditor(index);
     };
 
+    // Dış bağlantılardan (içerik sağlığı raporu vb.) ?step=N ile gelindiğinde
+    // ilgili adımı seçip düzenleyiciyi açar.
+    const requestedStepParam = Number.parseInt(searchParams.get('step') || '', 10);
+    const initialStepAppliedRef = useRef(false);
+    useEffect(() => {
+        if (initialStepAppliedRef.current) return;
+        if (!Number.isFinite(requestedStepParam) || requestedStepParam < 0) return;
+        if (steps.length === 0) return;
+        initialStepAppliedRef.current = true;
+        jumpToStepIndex(Math.min(requestedStepParam, steps.length - 1));
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [requestedStepParam, steps.length]);
+
     return (
         <div className="min-h-screen bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 pb-16">
             <div className="w-full px-3 sm:px-4 lg:px-6 pt-3 space-y-4">

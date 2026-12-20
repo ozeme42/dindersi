@@ -475,6 +475,12 @@ export function ContentHealthPanel({
 /* Müfredat geneli rapor                                              */
 /* ------------------------------------------------------------------ */
 
+function withStepParam(href: string, stepIndex?: number | null): string {
+    if (typeof stepIndex !== 'number' || stepIndex < 0) return href;
+    const separator = href.includes('?') ? '&' : '?';
+    return `${href}${separator}step=${stepIndex}`;
+}
+
 export type HealthTopicEntry = {
     id: string;
     title: string;
@@ -664,7 +670,7 @@ export function CurriculumHealthDialog({
                                             </Link>
                                         )}
                                         <Link
-                                            href={selected.topic.editHref}
+                                            href={withStepParam(selected.topic.editHref, selected.report.issues[0]?.stepIndex)}
                                             className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 px-2.5 py-1.5 text-[11px] font-black text-white transition-colors hover:bg-indigo-500"
                                         >
                                             Konuyu Düzenle
@@ -808,7 +814,7 @@ export function CurriculumHealthDialog({
                                                         asChild
                                                         className="h-8 rounded-xl bg-indigo-600 px-2.5 text-[11px] font-black text-white hover:bg-indigo-500"
                                                     >
-                                                        <Link href={topic.editHref}>
+                                                        <Link href={withStepParam(topic.editHref, report.issues[0]?.stepIndex)}>
                                                             Düzelt
                                                             <ArrowRight className="ml-1 h-3 w-3" />
                                                         </Link>
