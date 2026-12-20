@@ -8,7 +8,7 @@ import {
     RotateCcw, Sparkles, BookOpen, HelpCircle, CheckCircle2, ChevronRight, 
     ChevronDown, ChevronUp, Check, Trophy, Volume2, VolumeX, Shuffle, Pencil, Minus, Plus,
     Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock,
-    Crosshair, Flashlight, Clapperboard, Monitor, ShieldCheck, AlertTriangle
+    Crosshair, Flashlight, Clapperboard, Monitor, ShieldCheck, AlertTriangle, ClipboardList
 } from 'lucide-react';
 import { doc, getDoc, getDocFromServer, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
@@ -37,6 +37,7 @@ import { PresentationWheelModal } from '@/components/presentation-wheel-modal';
 import { PresentationRemoteModal } from '@/components/presentation-remote-modal';
 import { PresentationShortcutsDialog } from '@/components/presentation-shortcuts-dialog';
 import { PresentationPreflightDialog } from '@/components/presentation-preflight-dialog';
+import { LessonPlanDialog } from '@/components/lesson-plan-dialog';
 import { validateLessonSteps, formatLessonMinutes, getStepPlannedMinutes } from '@/lib/lesson-step-validation';
 import { PresentationSceneBackground, EditorialIlluminationBackground } from '@/components/presentation-scenes';
 import { PresentationWoodenHeader } from '@/components/presentation-wooden-header';
@@ -262,6 +263,7 @@ function PresentationPageContent() {
     const [toolsTab, setToolsTab] = useState<'tools' | 'display'>('tools');
     const [isShortcutsOpen, setIsShortcutsOpen] = useState(false);
     const [isPreflightOpen, setIsPreflightOpen] = useState(false);
+    const [isPlanOpen, setIsPlanOpen] = useState(false);
 
     const presentationSteps = useMemo<LessonStep[]>(
         () => (Array.isArray((content as any)?.steps) ? ((content as any).steps as LessonStep[]) : []),
@@ -718,11 +720,12 @@ function PresentationPageContent() {
                 return;
             }
 
-            if (isShortcutsOpen || isPreflightOpen) {
+            if (isShortcutsOpen || isPreflightOpen || isPlanOpen) {
                 if (e.key === 'Escape') {
                     e.preventDefault();
                     setIsShortcutsOpen(false);
                     setIsPreflightOpen(false);
+                    setIsPlanOpen(false);
                 } else if (e.key === '?' && isShortcutsOpen) {
                     e.preventDefault();
                     setIsShortcutsOpen(false);
@@ -803,7 +806,7 @@ function PresentationPageContent() {
 
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [cycleTheme, cycleFont, cycleBgPattern, toggleHeaderPinned, isShortcutsOpen, isPreflightOpen]);
+    }, [cycleTheme, cycleFont, cycleBgPattern, toggleHeaderPinned, isShortcutsOpen, isPreflightOpen, isPlanOpen]);
 
     useEffect(() => {
         const handleFullscreenChange = () => {
@@ -1928,6 +1931,31 @@ function PresentationPageContent() {
                                             </div>
                                         </div>
 
+                                        {/* Ders Planı & Zaman Çizelgesi */}
+                                        <button
+                                            type="button"
+                                            onClick={() => { setIsPlanOpen(true); setIsToolsOpen(false); }}
+                                            className={cn(
+                                                "flex w-full items-center justify-between gap-2 rounded-2xl border px-3.5 py-2.5 text-left text-xs font-bold transition-all cursor-pointer active:scale-[0.99]",
+                                                isLightUi
+                                                    ? "bg-amber-50/80 hover:bg-amber-100 border-amber-200 text-amber-900"
+                                                    : "bg-amber-500/10 hover:bg-amber-500/20 border-amber-500/25 text-amber-100"
+                                            )}
+                                        >
+                                            <span className="flex items-center gap-2">
+                                                <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-amber-500 text-slate-950 shadow-xs">
+                                                    <ClipboardList className="h-3.5 w-3.5" />
+                                                </span>
+                                                <span>
+                                                    <span className="block text-xs font-black">Ders Planı &amp; Zaman Çizelgesi</span>
+                                                    <span className={cn("block text-[10px] font-medium", isLightUi ? "text-amber-800/80" : "text-amber-200/70")}>
+                                                        {presentationSteps.length} adım • {formatLessonMinutes(preflightReport.estimatedMinutes)} • öğretmen notları
+                                                    </span>
+                                                </span>
+                                            </span>
+                                            <Clock className="h-3.5 w-3.5 opacity-60" />
+                                        </button>
+
                                         {/* Sunum Öncesi Kontrol */}
                                         <button
                                             type="button"
@@ -2888,6 +2916,20 @@ function PresentationPageContent() {
                 courseTitle={courseName || ''}
                 unitTitle={unitName || ''}
                 onJumpToStep={(index) => setJumpToStep(index)}
+            />
+
+            {/* ══ 12. DERS PLANI & ZAMAN ÇİZELGESİ ══ */}
+            <LessonPlanDialog
+                open={isPlanOpen}
+                onOpenChange={setIsPlanOpen}
+                topicTitle={(content as any)?.title || topicName || 'Ders Planı'}
+                steps={presentationSteps}
+                courseTitle={courseName || ''}
+                unitTitle={unitName || ''}
+                onSelectStep={(index) => {
+                    setIsPlanOpen(false);
+                    setJumpToStep(index);
+                }}
             />
         </main>
     );
