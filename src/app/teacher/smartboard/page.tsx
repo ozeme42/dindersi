@@ -33,6 +33,7 @@ import {
     Minimize2,
     History,
     Trash2,
+    Star,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
@@ -196,58 +197,93 @@ const PRESENTATIONS: SmartboardToolCard[] = [
 const ALL_TOOLS: SmartboardToolCard[] = [...COMPETITIONS, ...PRESENTATIONS];
 const RECENT_STORAGE_KEY = 'dindersi_smartboard_recent_v1';
 const RECENT_LIMIT = 6;
+const FAVORITES_STORAGE_KEY = 'dindersi_smartboard_favorites_v1';
 
-function readRecentToolKeys(): string[] {
+function readStoredToolKeys(storageKey: string, limit?: number): string[] {
     if (typeof window === 'undefined') return [];
     try {
-        const raw = window.localStorage.getItem(RECENT_STORAGE_KEY);
+        const raw = window.localStorage.getItem(storageKey);
         if (!raw) return [];
         const parsed = JSON.parse(raw);
         if (!Array.isArray(parsed)) return [];
-        return parsed
+        const keys = parsed
             .filter((value): value is string => typeof value === 'string')
-            .filter(key => ALL_TOOLS.some(tool => tool.key === key))
-            .slice(0, RECENT_LIMIT);
+            .filter(key => ALL_TOOLS.some(tool => tool.key === key));
+        return typeof limit === 'number' ? keys.slice(0, limit) : keys;
     } catch {
         return [];
     }
 }
 
+function readRecentToolKeys(): string[] {
+    return readStoredToolKeys(RECENT_STORAGE_KEY, RECENT_LIMIT);
+}
+
+function readFavoriteToolKeys(): string[] {
+    return readStoredToolKeys(FAVORITES_STORAGE_KEY);
+}
+
 function SmartboardCard({
     card,
     onOpen,
+    isFavorite,
+    onToggleFavorite,
 }: {
     card: SmartboardToolCard;
     onOpen?: () => void;
+    isFavorite?: boolean;
+    onToggleFavorite?: () => void;
 }) {
     const Icon = card.icon;
     return (
-        <Link
-            href={card.href}
-            onClick={onOpen}
-            className="group relative flex touch-manipulation flex-col overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-4 shadow-[0_10px_28px_-20px_rgba(15,23,42,0.4)] transition-all duration-200 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-[0_22px_45px_-22px_rgba(79,70,229,0.45)] active:translate-y-0 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:p-5"
-        >
+        <div className="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-4 shadow-[0_10px_28px_-20px_rgba(15,23,42,0.4)] transition-all duration-200 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-[0_22px_45px_-22px_rgba(79,70,229,0.45)] active:translate-y-0 active:scale-[0.98] focus-within:ring-4 focus-within:ring-amber-400 sm:p-5">
+            <Link
+                href={card.href}
+                onClick={onOpen}
+                aria-label={card.title}
+                className="absolute inset-0 z-10 cursor-pointer rounded-3xl focus:outline-none"
+            />
+
             {/* Renkli üst aksan */}
             <span
                 aria-hidden
-                className={cn('absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r', card.gradient)}
+                className={cn('pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r', card.gradient)}
             />
 
             <div className="flex items-start justify-between gap-3">
                 <span
                     className={cn(
-                        'flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ring-1 ring-white/25 transition-transform duration-200 group-hover:scale-105',
+                        'pointer-events-none flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ring-1 ring-white/25 transition-transform duration-200 group-hover:scale-105',
                         card.gradient
                     )}
                 >
                     <Icon className="h-6 w-6" />
                 </span>
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-400 transition-colors group-hover:border-slate-900 group-hover:bg-slate-900 group-hover:text-white">
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                </span>
+                <div className="relative z-20 flex items-center gap-1.5">
+                    {onToggleFavorite && (
+                        <button
+                            type="button"
+                            onClick={onToggleFavorite}
+                            aria-pressed={Boolean(isFavorite)}
+                            aria-label={isFavorite ? `${card.title} favorilerden çıkar` : `${card.title} favorilere ekle`}
+                            title={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                            className={cn(
+                                'flex h-9 w-9 touch-manipulation items-center justify-center rounded-xl border transition-all active:scale-90 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
+                                isFavorite
+                                    ? 'border-amber-300 bg-amber-50 text-amber-600 shadow-xs'
+                                    : 'border-slate-200 bg-slate-50 text-slate-400 hover:border-amber-200 hover:bg-amber-50 hover:text-amber-600'
+                            )}
+                        >
+                            <Star className={cn('h-4 w-4', isFavorite && 'fill-amber-400')} />
+                        </button>
+                    )}
+                    <span className="pointer-events-none flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 text-slate-400 transition-colors group-hover:border-slate-900 group-hover:bg-slate-900 group-hover:text-white">
+                        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    </span>
+                </div>
             </div>
 
-            <div className="mt-4">
+            <div className="pointer-events-none mt-4">
                 <h3 className="font-headline text-base font-black leading-snug tracking-tight text-slate-900 transition-colors group-hover:text-indigo-700 sm:text-lg">
                     {card.title}
                 </h3>
@@ -255,7 +291,7 @@ function SmartboardCard({
                     {card.description}
                 </p>
             </div>
-        </Link>
+        </div>
     );
 }
 
@@ -266,12 +302,14 @@ export default function SmartboardPage() {
     const [boardMode, setBoardModeState] = useState(false);
     const [isFullscreen, setIsFullscreen] = useState(false);
     const [recentKeys, setRecentKeys] = useState<string[]>([]);
+    const [favoriteKeys, setFavoriteKeys] = useState<string[]>([]);
     const searchRef = useRef<HTMLInputElement>(null);
     const { toast } = useToast();
 
     useEffect(() => {
         setBoardModeState(isBoardModeEnabled());
         setRecentKeys(readRecentToolKeys());
+        setFavoriteKeys(readFavoriteToolKeys());
 
         const sync = () => setIsFullscreen(!!document.fullscreenElement);
         sync();
@@ -321,6 +359,20 @@ export default function SmartboardPage() {
         } catch {}
     };
 
+    const toggleFavoriteTool = (key: string) => {
+        const exists = favoriteKeys.includes(key);
+        const next = exists ? favoriteKeys.filter((item) => item !== key) : [key, ...favoriteKeys];
+        setFavoriteKeys(next);
+        try {
+            window.localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(next));
+        } catch {}
+        const tool = ALL_TOOLS.find((item) => item.key === key);
+        toast({
+            title: exists ? 'Favorilerden çıkarıldı' : 'Favorilere eklendi',
+            description: tool?.title,
+        });
+    };
+
     const toggleFullscreen = async () => {
         try {
             if (document.fullscreenElement) await document.exitFullscreen();
@@ -366,6 +418,17 @@ export default function SmartboardPage() {
     const recentTools = q
         ? []
         : recentKeys
+              .map((key) => ALL_TOOLS.find((tool) => tool.key === key))
+              .filter((tool): tool is SmartboardToolCard => Boolean(tool))
+              .filter((tool) => {
+                  if (category === 'all') return true;
+                  if (category === 'competitions') return COMPETITIONS.some((item) => item.key === tool.key);
+                  return PRESENTATIONS.some((item) => item.key === tool.key);
+              });
+
+    const favoriteTools = q
+        ? []
+        : favoriteKeys
               .map((key) => ALL_TOOLS.find((tool) => tool.key === key))
               .filter((tool): tool is SmartboardToolCard => Boolean(tool))
               .filter((tool) => {
@@ -537,6 +600,73 @@ export default function SmartboardPage() {
                     </span>
                 </section>
 
+                {/* Favori araçlar */}
+                {favoriteTools.length > 0 && (
+                    <section className="rounded-3xl border border-amber-200/80 bg-gradient-to-br from-amber-50/80 via-white to-white p-4 shadow-[0_18px_45px_-30px_rgba(217,119,6,0.45)] sm:p-5">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div className="flex items-center gap-2.5">
+                                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white shadow-md shadow-amber-500/25">
+                                    <Star className="h-5 w-5 fill-white" />
+                                </span>
+                                <div>
+                                    <h2 className="font-headline text-base font-black tracking-tight text-slate-900 sm:text-lg">
+                                        Favori Araçlar
+                                    </h2>
+                                    <p className="text-xs font-medium text-slate-500">
+                                        Sık kullandığın araçlara tek dokunuşla eriş
+                                    </p>
+                                </div>
+                            </div>
+                            <span className="rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-extrabold text-amber-800">
+                                {favoriteTools.length} favori
+                            </span>
+                        </div>
+                        <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+                            {favoriteTools.map((card) => {
+                                const Icon = card.icon;
+                                return (
+                                    <div
+                                        key={card.key}
+                                        className="group relative flex min-h-[56px] items-center gap-2 rounded-2xl border border-amber-200/70 bg-white px-3 py-2.5 transition-all hover:-translate-y-0.5 hover:border-amber-300 hover:shadow-[0_14px_30px_-22px_rgba(217,119,6,0.55)] focus-within:ring-4 focus-within:ring-amber-400"
+                                    >
+                                        <Link
+                                            href={card.href}
+                                            onClick={() => recordRecentTool(card.key)}
+                                            aria-label={card.title}
+                                            className="absolute inset-0 z-10 cursor-pointer rounded-2xl focus:outline-none"
+                                        />
+                                        <span
+                                            className={cn(
+                                                'pointer-events-none flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br text-white shadow-sm',
+                                                card.gradient
+                                            )}
+                                        >
+                                            <Icon className="h-4 w-4" />
+                                        </span>
+                                        <span className="pointer-events-none min-w-0 flex-1">
+                                            <span className="block truncate text-xs font-black text-slate-900 transition-colors group-hover:text-indigo-700">
+                                                {card.title}
+                                            </span>
+                                            <span className="block truncate text-[10px] font-medium text-slate-500">
+                                                {card.description}
+                                            </span>
+                                        </span>
+                                        <button
+                                            type="button"
+                                            onClick={() => toggleFavoriteTool(card.key)}
+                                            aria-label={`${card.title} favorilerden çıkar`}
+                                            title="Favorilerden çıkar"
+                                            className="relative z-20 flex h-8 w-8 shrink-0 touch-manipulation items-center justify-center rounded-xl border border-amber-200 bg-amber-50 text-amber-600 transition-all hover:bg-amber-100 active:scale-90 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                        >
+                                            <Star className="h-3.5 w-3.5 fill-amber-400" />
+                                        </button>
+                                    </div>
+                                );
+                            })}
+                        </div>
+                    </section>
+                )}
+
                 {/* Son kullanılan araçlar */}
                 {recentTools.length > 0 && (
                     <section className="rounded-3xl border border-slate-200/80 bg-white/85 p-4 shadow-[0_18px_45px_-30px_rgba(79,70,229,0.45)] backdrop-blur-sm sm:p-5">
@@ -646,6 +776,8 @@ export default function SmartboardPage() {
                                             key={card.key}
                                             card={card}
                                             onOpen={() => recordRecentTool(card.key)}
+                                            isFavorite={favoriteKeys.includes(card.key)}
+                                            onToggleFavorite={() => toggleFavoriteTool(card.key)}
                                         />
                                     ))}
                                 </div>
@@ -678,6 +810,8 @@ export default function SmartboardPage() {
                                             key={card.key}
                                             card={card}
                                             onOpen={() => recordRecentTool(card.key)}
+                                            isFavorite={favoriteKeys.includes(card.key)}
+                                            onToggleFavorite={() => toggleFavoriteTool(card.key)}
                                         />
                                     ))}
                                 </div>
