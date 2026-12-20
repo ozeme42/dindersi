@@ -163,8 +163,8 @@ function UnitFlowEditor() {
         }
     };
 
-    const handleSave = async () => {
-        if (!courseId || !unitId || !unit) return;
+    const handleSave = async (): Promise<boolean> => {
+        if (!courseId || !unitId || !unit) return false;
         
         setIsSaving(true);
         
@@ -185,11 +185,14 @@ function UnitFlowEditor() {
                 setUnit((prev) => prev ? { ...prev, ...dataToSave } : prev);
                 setSavedSnapshot(serializeUnitState(title, steps, sourceText, htmlContent));
                 toast({ title: "Başarılı", description: "Ünite akışı kaydedildi." });
+                return true;
             } else {
                 toast({ title: "Hata", description: result?.error || "Ünite akışı kaydedilemedi.", variant: "destructive" });
+                return false;
             }
         } catch (error) {
             toast({ title: "Hata", description: "Kaydetme sırasında beklenmedik hata.", variant: "destructive" });
+            return false;
         } finally {
             setIsSaving(false);
         }

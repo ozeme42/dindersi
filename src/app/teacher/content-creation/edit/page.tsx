@@ -290,7 +290,7 @@ function TopicEditorWrapper() {
     }, [courseId, unitId, topicId, steps, sourceText, htmlContent, currentSnapshot, localDraftKey, toast]);
 
     const handleManualSave = useCallback(async () => {
-        await handleSaveDraft(false);
+        return handleSaveDraft(false);
     }, [handleSaveDraft]);
 
     // Otomatik taslak: yerel yedek hemen (~1.2 sn), sunucu taslağı ~12 sn sonra

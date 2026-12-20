@@ -65,7 +65,7 @@ export function TopicEditor({
     steps: DraggableLessonStep[], setSteps: (s: DraggableLessonStep[] | ((prev: DraggableLessonStep[]) => DraggableLessonStep[])) => void,
     sourceText: string, setSourceText: (t: string) => void,
     htmlContent?: string, setHtmlContent?: (c: string) => void,
-    onSave: () => Promise<void>,
+    onSave: () => Promise<boolean | void>,
     /** Verilmişse "Yayınla" akışı etkinleşir; onSave taslak kaydı yapar. */
     onPublish?: () => Promise<void>,
     isSaving: boolean,
@@ -100,6 +100,8 @@ export function TopicEditor({
     const [isDiscardDialogOpen, setIsDiscardDialogOpen] = useState(false);
     const [isHistoryOpen, setIsHistoryOpen] = useState(false);
     const [isPlanOpen, setIsPlanOpen] = useState(false);
+    const [isLeaveDialogOpen, setIsLeaveDialogOpen] = useState(false);
+    const [isLeaving, setIsLeaving] = useState(false);
     const [insertAtIndex, setInsertAtIndex] = useState<number | undefined>(undefined);
     const [libraryConfig, setLibraryConfig] = useState<{ filter: any[]; multiSelect: boolean; stepType: any; targetIndex?: number }>({ filter: [], multiSelect: false, stepType: 'content' });
     
@@ -164,6 +166,7 @@ export function TopicEditor({
     }, [setSteps]);
 
     const { toast } = useToast();
+    const router = useRouter();
     const searchParams = useSearchParams();
     const params = useParams();
     const routeUnitId = (params?.unitId as string) || undefined;
@@ -1124,11 +1127,21 @@ export function TopicEditor({
                 {/* ══ STÜDYO ÜST ARAÇ ÇUBUĞU ══ */}
                 <div className="flex flex-col xl:flex-row justify-between items-start xl:items-center gap-3 bg-white/95 backdrop-blur-xl border-2 border-slate-200 p-3.5 sm:p-4 rounded-3xl shadow-sm sticky top-3 z-40">
                     <div className="flex items-center gap-3 w-full xl:w-auto min-w-0">
-                        <Link href="/teacher/content-creation">
-                            <Button variant="outline" size="icon" className="h-10 w-10 bg-slate-50 border-slate-200 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-2xl shrink-0 cursor-pointer" title="İçerik Yönetimine Dön">
-                                <ArrowLeft className="h-5 w-5" />
-                            </Button>
-                        </Link>
+                        <button
+                            type="button"
+                            onClick={() => {
+                                if (hasUnsavedChanges) {
+                                    setIsLeaveDialogOpen(true);
+                                } else {
+                                    router.push('/teacher/content-creation');
+                                }
+                            }}
+                            className="h-10 w-10 bg-slate-50 border-2 border-slate-200 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-2xl shrink-0 cursor-pointer inline-flex items-center justify-center transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                            title="İçerik Yönetimine Dön"
+                            aria-label="İçerik Yönetimine Dön"
+                        >
+                            <ArrowLeft className="h-5 w-5" />
+                        </button>
                         <div className="flex-1 min-w-0">
                             <div className="flex items-center gap-2 flex-wrap">
                                 <span className="text-[10px] font-black uppercase text-indigo-600 tracking-wider">
@@ -2183,6 +2196,75 @@ export function TopicEditor({
                         onRestore={(entry) => onRestoreHistory?.(entry)}
                     />
                 )}
+
+                {/* Kaydedilmemiş değişiklikle sayfadan ayrılma onayı */}
+                <Dialog
+                    open={isLeaveDialogOpen}
+                    onOpenChange={(nextOpen) => {
+                        if (!isLeaving && !isSaving) setIsLeaveDialogOpen(nextOpen);
+                    }}
+                >
+                    <DialogContent className="rounded-3xl border-2 border-amber-100 bg-white text-slate-900 sm:max-w-md">
+                        <DialogHeader>
+                            <DialogTitle className="flex items-center gap-2 text-lg font-black text-slate-900">
+                                <AlertTriangle className="h-5 w-5 text-amber-500" />
+                                Kaydedilmemiş değişiklikler var
+                            </DialogTitle>
+                            <DialogDescription className="text-xs font-medium leading-relaxed text-slate-600">
+                                {isUnitFlow
+                                    ? 'Bu ünite akışındaki değişiklikler henüz kaydedilmedi. Çıkmadan önce kaydetmek ister misin?'
+                                    : 'Taslağa henüz yazılmamış değişiklikler var. Çıkmadan önce kaydetmek ister misin?'}
+                            </DialogDescription>
+                        </DialogHeader>
+                        <DialogFooter className="flex flex-col-reverse gap-2 sm:flex-row sm:flex-wrap sm:justify-end">
+                            <Button
+                                type="button"
+                                variant="outline"
+                                disabled={isLeaving || isSaving}
+                                onClick={() => setIsLeaveDialogOpen(false)}
+                                className="h-10 rounded-xl border-slate-200 bg-white text-xs font-bold text-slate-700 hover:bg-slate-50"
+                            >
+                                Sayfada Kal
+                            </Button>
+                            <Button
+                                type="button"
+                                variant="ghost"
+                                disabled={isLeaving || isSaving}
+                                onClick={() => {
+                                    setIsLeaveDialogOpen(false);
+                                    router.push('/teacher/content-creation');
+                                }}
+                                className="h-10 rounded-xl text-xs font-black text-rose-600 hover:bg-rose-50 hover:text-rose-700"
+                            >
+                                Kaydetmeden Çık
+                            </Button>
+                            <Button
+                                type="button"
+                                disabled={isLeaving || isSaving}
+                                onClick={async () => {
+                                    if (isLeaving || isSaving) return;
+                                    setIsLeaving(true);
+                                    try {
+                                        const result = await onSave();
+                                        if (result === false) return;
+                                        setIsLeaveDialogOpen(false);
+                                        router.push('/teacher/content-creation');
+                                    } finally {
+                                        setIsLeaving(false);
+                                    }
+                                }}
+                                className="h-10 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 text-xs font-black text-white shadow-sm hover:from-emerald-500 hover:to-teal-500 disabled:opacity-40"
+                            >
+                                {isLeaving || isSaving ? (
+                                    <Loader2 className="mr-1.5 h-4 w-4 animate-spin" />
+                                ) : (
+                                    <Save className="mr-1.5 h-4 w-4" />
+                                )}
+                                Kaydet ve Çık
+                            </Button>
+                        </DialogFooter>
+                    </DialogContent>
+                </Dialog>
             </div>
         </div>
     );
