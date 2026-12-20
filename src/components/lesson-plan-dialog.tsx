@@ -34,6 +34,8 @@ import {
 } from '@/lib/lesson-plan';
 
 const TARGET_OPTIONS = [30, 40, 45, 60];
+const MIN_TARGET_MINUTES = 15;
+const MAX_TARGET_MINUTES = 180;
 const TARGET_STORAGE_KEY = 'dindersi_lesson_plan_target_minutes';
 const DEFAULT_TARGET_MINUTES = 40;
 
@@ -41,7 +43,7 @@ function readStoredTarget(): number {
     if (typeof window === 'undefined') return DEFAULT_TARGET_MINUTES;
     try {
         const stored = Number(window.localStorage.getItem(TARGET_STORAGE_KEY));
-        if (Number.isFinite(stored) && stored >= 15 && stored <= 180) {
+        if (Number.isFinite(stored) && stored >= MIN_TARGET_MINUTES && stored <= MAX_TARGET_MINUTES) {
             return Math.round(stored);
         }
     } catch {}
@@ -158,10 +160,13 @@ export function LessonPlanDialog({
 }: LessonPlanDialogProps) {
     const { toast } = useToast();
     const [targetMinutes, setTargetMinutes] = useState<number>(DEFAULT_TARGET_MINUTES);
+    const [targetDraft, setTargetDraft] = useState<string>(String(DEFAULT_TARGET_MINUTES));
 
     useEffect(() => {
         if (open) {
-            setTargetMinutes(readStoredTarget());
+            const stored = readStoredTarget();
+            setTargetMinutes(stored);
+            setTargetDraft(String(stored));
         }
     }, [open]);
 
@@ -189,12 +194,43 @@ export function LessonPlanDialog({
         plan.customDurationSteps === stepCount &&
         Math.abs(plan.totalMinutes - targetMinutes) < 0.01;
 
-    const handleSelectTarget = (value: number) => {
+    const persistTarget = useCallback((value: number) => {
         setTargetMinutes(value);
+        setTargetDraft(String(value));
         try {
             window.localStorage.setItem(TARGET_STORAGE_KEY, String(value));
         } catch {}
+    }, []);
+
+    const handleSelectTarget = (value: number) => {
+        persistTarget(value);
     };
+
+    const handleTargetInputChange = (raw: string) => {
+        setTargetDraft(raw);
+        const parsed = Number(raw);
+        if (raw.trim() === '' || !Number.isFinite(parsed)) return;
+        if (parsed < MIN_TARGET_MINUTES || parsed > MAX_TARGET_MINUTES) return;
+        const rounded = Math.round(parsed);
+        if (rounded !== targetMinutes) {
+            setTargetMinutes(rounded);
+            try {
+                window.localStorage.setItem(TARGET_STORAGE_KEY, String(rounded));
+            } catch {}
+        }
+    };
+
+    const commitTargetDraft = () => {
+        const parsed = Number(targetDraft);
+        if (targetDraft.trim() === '' || !Number.isFinite(parsed)) {
+            setTargetDraft(String(targetMinutes));
+            return;
+        }
+        const clamped = Math.min(MAX_TARGET_MINUTES, Math.max(MIN_TARGET_MINUTES, Math.round(parsed)));
+        persistTarget(clamped);
+    };
+
+    const isPresetTarget = TARGET_OPTIONS.includes(targetMinutes);
 
     const handleDistribute = useCallback(() => {
         if (!onApplyDurations) return;
@@ -306,26 +342,61 @@ export function LessonPlanDialog({
                             <span className="inline-flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-slate-500">
                                 <Target className="h-3.5 w-3.5 text-indigo-500" /> Ders Süresi Hedefi
                             </span>
-                            <div className="flex items-center gap-0.5 rounded-xl border border-slate-200 bg-white p-0.5" role="group" aria-label="Hedef ders süresi">
-                                {TARGET_OPTIONS.map((option) => {
-                                    const active = targetMinutes === option;
-                                    return (
-                                        <button
-                                            key={option}
-                                            type="button"
-                                            onClick={() => handleSelectTarget(option)}
-                                            aria-pressed={active}
-                                            className={cn(
-                                                'h-7 rounded-lg px-2.5 text-[11px] font-black transition-all cursor-pointer',
-                                                active
-                                                    ? 'bg-gradient-to-r from-indigo-600 to-fuchsia-600 text-white shadow-xs'
-                                                    : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
-                                            )}
-                                        >
-                                            {option} dk
-                                        </button>
-                                    );
-                                })}
+                            <div className="flex flex-wrap items-center justify-end gap-1.5">
+                                <div className="flex items-center gap-0.5 rounded-xl border border-slate-200 bg-white p-0.5" role="group" aria-label="Hedef ders süresi">
+                                    {TARGET_OPTIONS.map((option) => {
+                                        const active = targetMinutes === option;
+                                        return (
+                                            <button
+                                                key={option}
+                                                type="button"
+                                                onClick={() => handleSelectTarget(option)}
+                                                aria-pressed={active}
+                                                className={cn(
+                                                    'h-7 rounded-lg px-2.5 text-[11px] font-black transition-all cursor-pointer',
+                                                    active
+                                                        ? 'bg-gradient-to-r from-indigo-600 to-fuchsia-600 text-white shadow-xs'
+                                                        : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                                                )}
+                                            >
+                                                {option} dk
+                                            </button>
+                                        );
+                                    })}
+                                </div>
+                                <div
+                                    className={cn(
+                                        'flex items-center gap-1 rounded-xl border px-1.5 py-0.5 transition-colors',
+                                        isPresetTarget
+                                            ? 'border-slate-200 bg-white'
+                                            : 'border-indigo-300 bg-indigo-50'
+                                    )}
+                                >
+                                    <label
+                                        htmlFor="lesson-plan-custom-target"
+                                        className="pl-1 text-[10px] font-bold text-slate-500"
+                                    >
+                                        Özel
+                                    </label>
+                                    <input
+                                        id="lesson-plan-custom-target"
+                                        type="number"
+                                        inputMode="numeric"
+                                        min={MIN_TARGET_MINUTES}
+                                        max={MAX_TARGET_MINUTES}
+                                        step={1}
+                                        value={targetDraft}
+                                        onChange={(e) => handleTargetInputChange(e.target.value)}
+                                        onBlur={commitTargetDraft}
+                                        onKeyDown={(e) => {
+                                            if (e.key === 'Enter') e.currentTarget.blur();
+                                        }}
+                                        aria-label={`Özel hedef süre (${MIN_TARGET_MINUTES}–${MAX_TARGET_MINUTES} dakika)`}
+                                        title={`Özel hedef süre (${MIN_TARGET_MINUTES}–${MAX_TARGET_MINUTES} dk)`}
+                                        className="h-7 w-11 rounded-md bg-transparent text-center text-[11px] font-black text-slate-900 outline-none tabular-nums [appearance:textfield] focus:bg-white focus:ring-2 focus:ring-indigo-200 [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+                                    />
+                                    <span className="pr-1 text-[10px] font-bold text-slate-500">dk</span>
+                                </div>
                             </div>
                         </div>
                         <div className="mt-2.5">
