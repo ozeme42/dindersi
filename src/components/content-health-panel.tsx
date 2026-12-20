@@ -5,7 +5,7 @@ import Link from 'next/link';
 import {
     ShieldCheck, ShieldAlert, ShieldX, AlertTriangle, Info,
     ArrowRight, CheckCircle2, XCircle, ChevronLeft, Clock,
-    Layers, Sparkles, ExternalLink, Filter
+    Layers, Sparkles, ExternalLink, Filter, Search, X
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
@@ -495,6 +495,8 @@ export function CurriculumHealthDialog({
     topics: HealthTopicEntry[];
 }) {
     const [selectedId, setSelectedId] = useState<string | null>(null);
+    const [topicQuery, setTopicQuery] = useState('');
+    const [topicFilter, setTopicFilter] = useState<'all' | 'issues' | 'errors' | 'clean'>('all');
 
     const rows = useMemo(
         () =>
@@ -509,6 +511,44 @@ export function CurriculumHealthDialog({
     );
 
     const selected = rows.find(row => row.topic.id === selectedId) || null;
+
+    const filterCounts = useMemo(
+        () => ({
+            all: rows.length,
+            issues: rows.filter(row => row.report.errorCount > 0 || row.report.warningCount > 0 || row.report.infoCount > 0).length,
+            errors: rows.filter(row => row.report.errorCount > 0).length,
+            clean: rows.filter(row => row.report.errorCount === 0 && row.report.warningCount === 0).length,
+        }),
+        [rows]
+    );
+
+    const normalizedQuery = topicQuery.trim().toLocaleLowerCase('tr-TR');
+    const visibleRows = useMemo(
+        () =>
+            rows.filter(({ topic, report }) => {
+                if (topicFilter === 'issues' && !(report.errorCount > 0 || report.warningCount > 0 || report.infoCount > 0)) {
+                    return false;
+                }
+                if (topicFilter === 'errors' && report.errorCount === 0) return false;
+                if (topicFilter === 'clean' && (report.errorCount > 0 || report.warningCount > 0)) return false;
+                if (!normalizedQuery) return true;
+                const haystack = `${topic.title} ${topic.unitTitle || ''}`.toLocaleLowerCase('tr-TR');
+                return haystack.includes(normalizedQuery);
+            }),
+        [rows, topicFilter, normalizedQuery]
+    );
+
+    const topicFilterOptions: { key: typeof topicFilter; label: string; count: number; activeTone: string }[] = [
+        { key: 'all', label: 'Tümü', count: filterCounts.all, activeTone: 'border-slate-900 bg-slate-900 text-white' },
+        { key: 'issues', label: 'Sorunlu', count: filterCounts.issues, activeTone: 'border-amber-500 bg-amber-500 text-white' },
+        { key: 'errors', label: 'Hatalı', count: filterCounts.errors, activeTone: 'border-rose-600 bg-rose-600 text-white' },
+        { key: 'clean', label: 'Temiz', count: filterCounts.clean, activeTone: 'border-emerald-600 bg-emerald-600 text-white' },
+    ];
+
+    const resetTopicFilters = () => {
+        setTopicQuery('');
+        setTopicFilter('all');
+    };
 
     const totals = useMemo(
         () => ({
@@ -530,7 +570,11 @@ export function CurriculumHealthDialog({
         <Dialog
             open={open}
             onOpenChange={(next) => {
-                if (!next) setSelectedId(null);
+                if (!next) {
+                    setSelectedId(null);
+                    setTopicQuery('');
+                    setTopicFilter('all');
+                }
                 onOpenChange(next);
             }}
         >
@@ -591,13 +635,32 @@ export function CurriculumHealthDialog({
                     <div className="flex-1 overflow-y-auto px-4 py-3 sm:px-5">
                         {selected ? (
                             <div className="space-y-3">
-                                <button
-                                    type="button"
-                                    onClick={() => setSelectedId(null)}
-                                    className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-black text-slate-700 hover:bg-slate-50 cursor-pointer"
-                                >
-                                    <ChevronLeft className="h-3.5 w-3.5" /> Tüm konular
-                                </button>
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                    <button
+                                        type="button"
+                                        onClick={() => setSelectedId(null)}
+                                        className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-black text-slate-700 hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <ChevronLeft className="h-3.5 w-3.5" /> Tüm konular
+                                    </button>
+                                    <div className="flex flex-wrap items-center gap-1.5">
+                                        {selected.topic.presentationHref && (
+                                            <Link
+                                                href={selected.topic.presentationHref}
+                                                className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-black text-slate-700 transition-colors hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700"
+                                            >
+                                                <ExternalLink className="h-3.5 w-3.5" /> Sunumu Aç
+                                            </Link>
+                                        )}
+                                        <Link
+                                            href={selected.topic.editHref}
+                                            className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 px-2.5 py-1.5 text-[11px] font-black text-white transition-colors hover:bg-indigo-500"
+                                        >
+                                            Konuyu Düzenle
+                                            <ArrowRight className="h-3.5 w-3.5" />
+                                        </Link>
+                                    </div>
+                                </div>
                                 <IssueList
                                     issues={selected.report.issues}
                                     emptyMessage="Bu konuda sorun bulunmadı. Harika!"
@@ -609,9 +672,78 @@ export function CurriculumHealthDialog({
                                 <p className="text-xs font-bold text-slate-600">Taranacak konu bulunamadı.</p>
                             </div>
                         ) : (
-                            <div className="space-y-2">
-                                {rows.map(({ topic, report }) => {
-                                    const rowTone = scoreTone(report.score);
+                            <div className="space-y-3">
+                                <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                                    <div className="relative min-w-0 flex-1 sm:max-w-xs">
+                                        <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+                                        <input
+                                            type="search"
+                                            value={topicQuery}
+                                            onChange={(e) => setTopicQuery(e.target.value)}
+                                            placeholder="Konu veya ünite ara"
+                                            aria-label="Konu veya ünite ara"
+                                            className="h-9 w-full rounded-xl border border-slate-200 bg-white pl-9 pr-8 text-xs font-semibold text-slate-900 outline-none transition-colors placeholder:font-medium placeholder:text-slate-400 focus:border-indigo-300 focus:ring-2 focus:ring-indigo-100"
+                                        />
+                                        {topicQuery && (
+                                            <button
+                                                type="button"
+                                                onClick={() => setTopicQuery('')}
+                                                aria-label="Aramayı temizle"
+                                                className="absolute right-2 top-1/2 flex h-6 w-6 -translate-y-1/2 cursor-pointer items-center justify-center rounded-lg text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700"
+                                            >
+                                                <X className="h-3.5 w-3.5" />
+                                            </button>
+                                        )}
+                                    </div>
+                                    <div className="flex flex-wrap items-center gap-1.5">
+                                        {topicFilterOptions.map(option => {
+                                            const active = topicFilter === option.key;
+                                            return (
+                                                <button
+                                                    key={option.key}
+                                                    type="button"
+                                                    onClick={() => setTopicFilter(option.key)}
+                                                    aria-pressed={active}
+                                                    className={cn(
+                                                        'inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border px-2.5 text-[11px] font-black transition-colors active:scale-95',
+                                                        active
+                                                            ? option.activeTone
+                                                            : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                                                    )}
+                                                >
+                                                    {option.label}
+                                                    <span
+                                                        className={cn(
+                                                            'rounded-md px-1 py-0.5 text-[10px]',
+                                                            active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
+                                                        )}
+                                                    >
+                                                        {option.count}
+                                                    </span>
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
+                                </div>
+
+                                {visibleRows.length === 0 ? (
+                                    <div className="flex flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-slate-300 bg-slate-50 py-10 text-center">
+                                        <Search className="h-7 w-7 text-slate-300" />
+                                        <p className="text-xs font-bold text-slate-600">
+                                            Bu filtrede konu bulunamadı.
+                                        </p>
+                                        <button
+                                            type="button"
+                                            onClick={resetTopicFilters}
+                                            className="mt-1 inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border border-indigo-200 bg-white px-3 text-[11px] font-black text-indigo-700 transition-colors hover:bg-indigo-50"
+                                        >
+                                            Filtreleri Temizle
+                                        </button>
+                                    </div>
+                                ) : (
+                                    <div className="space-y-2">
+                                        {visibleRows.map(({ topic, report }) => {
+                                            const rowTone = scoreTone(report.score);
                                     return (
                                         <div
                                             key={topic.id}
@@ -674,7 +806,9 @@ export function CurriculumHealthDialog({
                                             </div>
                                         </div>
                                     );
-                                })}
+                                        })}
+                                    </div>
+                                )}
                             </div>
                         )}
                     </div>
