@@ -40,6 +40,8 @@ import { syncSmartboardDataToFilesAction } from './sync-actions';
 import { TeacherShell } from '@/components/teacher-shell';
 import { isBoardModeEnabled, setBoardMode } from '@/lib/board-mode';
 
+type ToolCategory = 'all' | 'competitions' | 'presentations';
+
 type SmartboardToolCard = {
     key: string;
     href: string;
@@ -260,6 +262,7 @@ function SmartboardCard({
 export default function SmartboardPage() {
     const [isSyncing, setIsSyncing] = useState(false);
     const [query, setQuery] = useState('');
+    const [category, setCategory] = useState<ToolCategory>('all');
     const [boardMode, setBoardModeState] = useState(false);
     const [isFullscreen, setIsFullscreen] = useState(false);
     const [recentKeys, setRecentKeys] = useState<string[]>([]);
@@ -355,14 +358,32 @@ export default function SmartboardPage() {
     const q = query.trim().toLocaleLowerCase('tr-TR');
     const matches = (card: SmartboardToolCard) =>
         !q || `${card.title} ${card.description}`.toLocaleLowerCase('tr-TR').includes(q);
-    const filteredCompetitions = COMPETITIONS.filter(matches);
-    const filteredPresentations = PRESENTATIONS.filter(matches);
-    const hasNoResult = q.length > 0 && filteredCompetitions.length === 0 && filteredPresentations.length === 0;
+    const filteredCompetitions = category === 'presentations' ? [] : COMPETITIONS.filter(matches);
+    const filteredPresentations = category === 'competitions' ? [] : PRESENTATIONS.filter(matches);
+    const hasActiveFilter = q.length > 0 || category !== 'all';
+    const hasNoResult = hasActiveFilter && filteredCompetitions.length === 0 && filteredPresentations.length === 0;
+    const filteredResultCount = filteredCompetitions.length + filteredPresentations.length;
     const recentTools = q
         ? []
         : recentKeys
               .map((key) => ALL_TOOLS.find((tool) => tool.key === key))
-              .filter((tool): tool is SmartboardToolCard => Boolean(tool));
+              .filter((tool): tool is SmartboardToolCard => Boolean(tool))
+              .filter((tool) => {
+                  if (category === 'all') return true;
+                  if (category === 'competitions') return COMPETITIONS.some((item) => item.key === tool.key);
+                  return PRESENTATIONS.some((item) => item.key === tool.key);
+              });
+
+    const categoryOptions: { key: ToolCategory; label: string; count: number; icon: React.ElementType }[] = [
+        { key: 'all', label: 'Tümü', count: ALL_TOOLS.length, icon: Sparkles },
+        { key: 'competitions', label: 'Yarışma Modları', count: COMPETITIONS.length, icon: Trophy },
+        { key: 'presentations', label: 'Sunum & Tahta', count: PRESENTATIONS.length, icon: MonitorPlay },
+    ];
+
+    const clearAllFilters = () => {
+        setQuery('');
+        setCategory('all');
+    };
 
     return (
         <TeacherShell
@@ -472,6 +493,50 @@ export default function SmartboardPage() {
                     </div>
                 </section>
 
+                {/* Kategori filtreleri */}
+                <section className="flex flex-wrap items-center justify-between gap-2">
+                    <div
+                        className="flex flex-wrap items-center gap-1 rounded-2xl border border-slate-200 bg-white/85 p-1.5 shadow-sm backdrop-blur"
+                        role="group"
+                        aria-label="Araç kategorisi"
+                    >
+                        {categoryOptions.map((option) => {
+                            const Icon = option.icon;
+                            const active = category === option.key;
+                            return (
+                                <button
+                                    key={option.key}
+                                    type="button"
+                                    onClick={() => setCategory(option.key)}
+                                    aria-pressed={active}
+                                    className={cn(
+                                        'inline-flex h-10 touch-manipulation items-center gap-1.5 rounded-xl px-3 text-xs font-black transition-all active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400',
+                                        active
+                                            ? 'bg-gradient-to-r from-indigo-600 to-fuchsia-600 text-white shadow-md shadow-indigo-500/25'
+                                            : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                                    )}
+                                >
+                                    <Icon className={cn('h-4 w-4', active ? 'text-amber-200' : 'text-slate-400')} />
+                                    {option.label}
+                                    <span
+                                        className={cn(
+                                            'rounded-md px-1.5 py-0.5 text-[10px] font-black tabular-nums',
+                                            active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
+                                        )}
+                                    >
+                                        {option.count}
+                                    </span>
+                                </button>
+                            );
+                        })}
+                    </div>
+                    <span className="px-1 text-xs font-bold text-slate-500">
+                        {q
+                            ? `“${query.trim()}” için ${filteredResultCount} sonuç`
+                            : `${filteredResultCount} araç görüntüleniyor`}
+                    </span>
+                </section>
+
                 {/* Son kullanılan araçlar */}
                 {recentTools.length > 0 && (
                     <section className="rounded-3xl border border-slate-200/80 bg-white/85 p-4 shadow-[0_18px_45px_-30px_rgba(79,70,229,0.45)] backdrop-blur-sm sm:p-5">
@@ -540,8 +605,18 @@ export default function SmartboardPage() {
                         </div>
                         <p className="font-headline text-lg font-bold text-slate-700">Araç bulunamadı</p>
                         <p className="mt-1 text-sm text-slate-500">
-                            &ldquo;{query.trim()}&rdquo; için sonuç yok. Farklı bir kelime deneyin.
+                            {q
+                                ? `“${query.trim()}” için sonuç yok. Farklı bir kelime deneyin.`
+                                : 'Bu kategoride kullanılabilir araç yok.'}
                         </p>
+                        <button
+                            type="button"
+                            onClick={clearAllFilters}
+                            className="mt-4 inline-flex h-10 touch-manipulation items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-4 text-xs font-black text-indigo-700 transition-all hover:bg-indigo-100 active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                        >
+                            <X className="h-3.5 w-3.5" />
+                            Filtreleri Temizle
+                        </button>
                     </div>
                 ) : (
                     <>
