@@ -93,6 +93,7 @@ import { cn } from '@/lib/utils';
 import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { Badge } from '@/components/ui/badge';
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
+import { LessonPlanDialog } from '@/components/lesson-plan-dialog';
 import { TeacherShell } from '@/components/teacher-shell';
 
 type EnrichedTopic = Topic & { questionCount?: number; steps?: any[] };
@@ -206,6 +207,7 @@ export default function ContentCreationPage() {
     const [bulkText, setBulkText] = useState('');
     const [isAIGenOpen, setIsAIGenOpen] = useState(false);
     const [isHealthOpen, setIsHealthOpen] = useState(false);
+    const [planTopic, setPlanTopic] = useState<{ title: string; unitTitle: string; steps: LessonStep[] } | null>(null);
 
     // Müfredat Verisini Çek
     const fetchCurriculum = async (forceRefresh = false) => {
@@ -1124,13 +1126,19 @@ export default function ContentCreationPage() {
                                                                                 </span>
                                                                             )}
                                                                             {topicHealth && topicHealth.estimatedMinutes > 0 && (
-                                                                                <span
-                                                                                    title="Tahmini toplam sunum süresi"
-                                                                                    className="inline-flex items-center gap-1 text-[10px] font-bold text-slate-600 bg-slate-50 border border-slate-200 px-1.5 py-0.5 rounded-md"
+                                                                                <button
+                                                                                    type="button"
+                                                                                    onClick={() => setPlanTopic({
+                                                                                        title: topic.title,
+                                                                                        unitTitle: unit.title,
+                                                                                        steps: (topic.steps || []) as LessonStep[],
+                                                                                    })}
+                                                                                    title="Ders planı & zaman çizelgesini aç"
+                                                                                    className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 transition-colors hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700 active:scale-95"
                                                                                 >
                                                                                     <Clock className="w-2.5 h-2.5 text-slate-400" />
                                                                                     ~{formatLessonMinutes(topicHealth.estimatedMinutes)}
-                                                                                </span>
+                                                                                </button>
                                                                             )}
                                                                             {topicHealth && (
                                                                                 <ContentHealthBadge report={topicHealth} />
@@ -1458,6 +1466,17 @@ export default function ContentCreationPage() {
                 open={isHealthOpen}
                 onOpenChange={setIsHealthOpen}
                 topics={healthTopics}
+            />
+
+            <LessonPlanDialog
+                open={Boolean(planTopic)}
+                onOpenChange={(open) => {
+                    if (!open) setPlanTopic(null);
+                }}
+                topicTitle={planTopic?.title || ''}
+                steps={planTopic?.steps || []}
+                courseTitle={selectedCourse?.title || ''}
+                unitTitle={planTopic?.unitTitle || ''}
             />
         </TeacherShell>
     );
