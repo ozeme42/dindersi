@@ -43,6 +43,8 @@ import { ResizableStudioLayout } from '@/components/studio/resizable-studio-layo
 import { cn, cleanForAnagram, scrambleAnagramWord } from "@/lib/utils";
 import { Badge } from '@/components/ui/badge';
 import { Monitor, ListFilter } from 'lucide-react';
+import { ContentHealthBadge, ContentHealthPanel } from '@/components/content-health-panel';
+import { validateLessonSteps } from '@/lib/lesson-step-validation';
 import { StepCard } from './components/step-card';
 import { InsertStepDivider } from './components/insert-step-divider';
 import { extractTextFromStep, type DraggableLessonStep } from './components/step-helpers';
@@ -79,6 +81,7 @@ export function TopicEditor({
     const [isGameSelectorOpen, setIsGameSelectorOpen] = useState(false);
     const [isRegisteredAssetsOpen, setIsRegisteredAssetsOpen] = useState(false);
     const [isSourceDialogOpen, setIsSourceDialogOpen] = useState(false);
+    const [isHealthOpen, setIsHealthOpen] = useState(false);
     const [insertAtIndex, setInsertAtIndex] = useState<number | undefined>(undefined);
     const [libraryConfig, setLibraryConfig] = useState<{ filter: any[]; multiSelect: boolean; stepType: any; targetIndex?: number }>({ filter: [], multiSelect: false, stepType: 'content' });
     
@@ -1056,6 +1059,8 @@ export function TopicEditor({
         [sourceText]
     );
 
+    const healthReport = useMemo(() => validateLessonSteps(steps), [steps]);
+
     return (
         <div className="min-h-screen bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] text-slate-900 pb-16">
             <div className="w-full px-3 sm:px-4 lg:px-6 pt-3 space-y-4">
@@ -1219,6 +1224,24 @@ export function TopicEditor({
                                 </Link>
                             </Button>
                         )}
+
+                        <Button
+                            variant="outline"
+                            size="sm"
+                            onClick={() => setIsHealthOpen(true)}
+                            className={cn(
+                                "rounded-xl text-xs font-bold h-9 cursor-pointer bg-white border-slate-200 hover:bg-slate-50",
+                                healthReport.errorCount > 0
+                                    ? "text-rose-700 border-rose-200 hover:border-rose-300"
+                                    : healthReport.warningCount > 0
+                                        ? "text-amber-700 border-amber-200 hover:border-amber-300"
+                                        : "text-emerald-700 border-emerald-200 hover:border-emerald-300"
+                            )}
+                            title="İçerik Sağlığı Raporu — eksik/hatalı adımları listele"
+                        >
+                            <ContentHealthBadge report={healthReport} />
+                            <span className="hidden sm:inline ml-1.5">İçerik Sağlığı</span>
+                        </Button>
 
                         <Button 
                             variant="outline" 
@@ -1715,6 +1738,18 @@ export function TopicEditor({
                     topicTitle={title}
                     courseId={courseId}
                     unitId={unitId}
+                />
+
+                <ContentHealthPanel
+                    open={isHealthOpen}
+                    onOpenChange={setIsHealthOpen}
+                    steps={steps}
+                    title={title}
+                    subtitle="Yayın öncesi otomatik içerik kontrolü"
+                    onJumpToStep={(index) => {
+                        setSelectedStepIndex(index);
+                        if (steps[index]) handleOpenEditor(index);
+                    }}
                 />
             </div>
         </div>

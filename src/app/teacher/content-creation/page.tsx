@@ -33,7 +33,8 @@ import {
     ChevronRight,
     Play,
     Settings,
-    MoreVertical
+    MoreVertical,
+    ShieldCheck,
 } from 'lucide-react';
 import {
     saveCurriculumItem,
@@ -41,6 +42,12 @@ import {
     bulkAddCurriculumItems,
     togglePublishState,
 } from './actions';
+import {
+    ContentHealthBadge,
+    CurriculumHealthDialog,
+    type HealthTopicEntry,
+} from '@/components/content-health-panel';
+import { validateLessonSteps } from '@/lib/lesson-step-validation';
 import { Button } from '@/components/ui/button';
 import {
     Dialog,
@@ -181,6 +188,7 @@ export default function ContentCreationPage() {
     const [sourceText, setSourceText] = useState('');
     const [bulkText, setBulkText] = useState('');
     const [isAIGenOpen, setIsAIGenOpen] = useState(false);
+    const [isHealthOpen, setIsHealthOpen] = useState(false);
 
     // Müfredat Verisini Çek
     const fetchCurriculum = async (forceRefresh = false) => {
@@ -367,6 +375,38 @@ export default function ContentCreationPage() {
     }, [selectedCourse, searchQuery]);
 
     // Tümünü Aç / Kapat Toggle
+    // Seçili dersteki tüm konuların içerik sağlığı taraması
+    const healthTopics = useMemo<HealthTopicEntry[]>(() => {
+        if (!selectedCourse?.units) return [];
+        const entries: HealthTopicEntry[] = [];
+        for (const unit of selectedCourse.units) {
+            for (const topic of (unit.topics || [])) {
+                entries.push({
+                    id: `${unit.id}:${topic.id}`,
+                    title: topic.title,
+                    unitTitle: unit.title,
+                    courseTitle: selectedCourse.title,
+                    steps: (topic.steps || []) as HealthTopicEntry['steps'],
+                    editHref: `/teacher/content-creation/edit?courseId=${selectedCourse.id}&unitId=${unit.id}&topicId=${topic.id}`,
+                });
+            }
+        }
+        return entries;
+    }, [selectedCourse]);
+
+    const healthOverview = useMemo(() => {
+        let errors = 0;
+        let warnings = 0;
+        let riskyTopics = 0;
+        for (const topic of healthTopics) {
+            const report = validateLessonSteps(topic.steps);
+            errors += report.errorCount;
+            warnings += report.warningCount;
+            if (report.errorCount > 0 || report.warningCount > 0) riskyTopics += 1;
+        }
+        return { errors, warnings, riskyTopics, total: healthTopics.length };
+    }, [healthTopics]);
+
     const handleToggleExpandAll = () => {
         if (!selectedCourse?.units) return;
         if (expandedUnitIds.length === selectedCourse.units.length) {
@@ -743,6 +783,40 @@ export default function ContentCreationPage() {
                             <span className="text-xs font-bold text-slate-700 bg-slate-100 px-3 py-2 rounded-xl border border-slate-200">
                                 Toplam {selectedCourse?.units?.length || 0} Ünite • {selectedCourse?.units?.reduce((acc, u) => acc + (u.topics?.length || 0), 0) || 0} Konu
                             </span>
+
+                            {healthTopics.length > 0 && (
+                                <Button
+                                    size="sm"
+                                    variant="outline"
+                                    onClick={() => setIsHealthOpen(true)}
+                                    className={cn(
+                                        "text-xs font-black h-9 px-3 rounded-xl bg-white shadow-xs cursor-pointer",
+                                        healthOverview.errors > 0
+                                            ? "border-rose-200 text-rose-700 hover:bg-rose-50 hover:border-rose-300"
+                                            : healthOverview.warnings > 0
+                                                ? "border-amber-200 text-amber-700 hover:bg-amber-50 hover:border-amber-300"
+                                                : "border-emerald-200 text-emerald-700 hover:bg-emerald-50 hover:border-emerald-300"
+                                    )}
+                                    title="Seçili dersteki tüm konuların içerik sağlığını tara"
+                                >
+                                    <ShieldCheck className="w-3.5 h-3.5 mr-1.5" />
+                                    İçerik Sağlığı
+                                    <span className={cn(
+                                        "ml-1.5 rounded-md px-1.5 py-0.5 text-[10px] font-black",
+                                        healthOverview.errors > 0
+                                            ? "bg-rose-100 text-rose-700"
+                                            : healthOverview.warnings > 0
+                                                ? "bg-amber-100 text-amber-700"
+                                                : "bg-emerald-100 text-emerald-700"
+                                    )}>
+                                        {healthOverview.errors > 0
+                                            ? `${healthOverview.errors} hata`
+                                            : healthOverview.warnings > 0
+                                                ? `${healthOverview.warnings} uyarı`
+                                                : "Temiz"}
+                                    </span>
+                                </Button>
+                            )}
                         </div>
                     </div>
 
@@ -922,6 +996,7 @@ export default function ContentCreationPage() {
                                                         const isTopicPublished = topic.isPublished ?? true;
                                                         const stepCount = (topic.steps || []).length;
                                                         const editUrl = `/teacher/content-creation/edit?courseId=${selectedCourse.id}&unitId=${unit.id}&topicId=${topic.id}`;
+                                                        const topicHealth = stepCount > 0 ? validateLessonSteps(topic.steps || []) : null;
 
                                                         return (
                                                             <div
@@ -944,6 +1019,9 @@ export default function ContentCreationPage() {
                                                                                 <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 px-2 py-0.5 rounded-md">
                                                                                     {stepCount} Slayt
                                                                                 </span>
+                                                                            )}
+                                                                            {topicHealth && (
+                                                                                <ContentHealthBadge report={topicHealth} />
                                                                             )}
                                                                             {!isTopicPublished && (
                                                                                 <span className="text-[10px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-1.5 py-0.5 rounded-md">
@@ -1234,6 +1312,12 @@ export default function ContentCreationPage() {
                 context={null}
                 onStepsGenerated={() => {}}
                 generationType={'anlatim'}
+            />
+
+            <CurriculumHealthDialog
+                open={isHealthOpen}
+                onOpenChange={setIsHealthOpen}
+                topics={healthTopics}
             />
         </TeacherShell>
     );
