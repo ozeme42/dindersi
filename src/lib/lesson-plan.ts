@@ -672,7 +672,7 @@ export function formatLessonPlanHtml(plan: LessonPlan, meta: LessonPlanPrintMeta
         <div class="stat warn">
             <div class="stat-label">Öğretmen Notu</div>
             <div class="stat-value">${plan.noteCount}</div>
-            <div class="stat-note">Sunum HUD'unda görünür</div>
+            <div class="stat-note">Ders planında görünür</div>
         </div>
         <div class="stat">
             <div class="stat-label">Süre Kaynağı</div>

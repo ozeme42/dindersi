@@ -4718,7 +4718,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                                 />
                             </div>
 
-                            {/* Öğretmen HUD alanları: yalnızca sunumdaki öğretmen rehberinde görünür */}
+                            {/* Öğretmen alanları: ders planında ve içerik sağlığında kullanılır */}
                             <div className="grid grid-cols-1 gap-3 rounded-2xl border border-amber-400/20 bg-gradient-to-br from-amber-500/[0.07] via-slate-900/60 to-indigo-500/[0.08] p-3.5 sm:grid-cols-[170px_1fr]">
                                 <div className="space-y-1.5">
                                     <Label htmlFor="step-duration" className="flex items-center gap-1.5 text-xs font-bold text-amber-200/90 uppercase tracking-wider">
@@ -4746,7 +4746,7 @@ export function StepEditorDialog({ isOpen, onOpenChange, step, onSave, isSaving,
                                     <Label htmlFor="step-teacher-note" className="flex flex-wrap items-center gap-1.5 text-xs font-bold text-amber-200/90 uppercase tracking-wider">
                                         <Lightbulb className="h-3.5 w-3.5" /> Öğretmen Notu
                                         <span className="rounded-full border border-amber-400/25 bg-amber-400/10 px-1.5 py-0.5 text-[9px] font-black normal-case tracking-normal text-amber-200">
-                                            Sadece sunum HUD'u
+                                            Sadece ders planı &amp; öğretmen
                                         </span>
                                     </Label>
                                     <Textarea

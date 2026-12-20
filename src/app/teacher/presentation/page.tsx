@@ -39,7 +39,6 @@ import { PresentationWoodenHeader } from '@/components/presentation-wooden-heade
 import { PresentationLaserSpotlight, type StagePointerMode } from '@/components/presentation-laser-spotlight';
 import { PresentationTeamScoreboard, DEFAULT_CLASSROOM_TEAMS, type ClassroomTeam } from '@/components/presentation-team-scoreboard';
 import { PresentationCoverSlide } from '@/components/presentation-cover-slide';
-import { PresentationTeacherHud } from '@/components/presentation-teacher-hud';
 import { SourceTextDrawer } from './components/source-text-drawer';
 import {
     PRESENTATION_THEMES_META,
@@ -87,12 +86,6 @@ function PresentationPageContent() {
     const courseName = searchParams.get('courseName');
     const unitName = searchParams.get('unitName');
     const topicName = searchParams.get('topicName');
-    const isTeacherRole = user?.role === 'teacher' || user?.role === 'superadmin';
-    const [hudStep, setHudStep] = useState<{ current: LessonStep | null; next: LessonStep | null }>({ current: null, next: null });
-    const handleVisibleStepChange = useCallback((step: LessonStep | null, nextStep: LessonStep | null) => {
-        setHudStep({ current: step, next: nextStep });
-    }, []);
-
     const [content, setContent] = useState<(Topic | Unit) & { steps?: LessonStep[] } | null>(null);
     const [isLoading, setIsLoading] = useState(true);
     const mainContentRef = useRef<HTMLElement>(null);
@@ -1516,7 +1509,6 @@ function PresentationPageContent() {
                     jumpToStep={jumpToStep}
                     onJumpDone={() => setJumpToStep(null)}
                     onStepIndexChange={handleStepIndexChange}
-                    onVisibleStepChange={handleVisibleStepChange}
                     onOpenTools={() => setIsToolsOpen(prev => !prev)}
                     onOpenWheel={handleOpenWheel}
                     showWheelButton={isWheelQuickActive}
@@ -2605,18 +2597,6 @@ function PresentationPageContent() {
                     </motion.div>
                 )}
             </AnimatePresence>
-
-            {/* ══ ÖĞRETMEN HUD'U: adım notu, planlanan süre ve kalan süre (N) ══ */}
-            {isTeacherRole && (
-                <PresentationTeacherHud
-                    step={hudStep.current}
-                    nextStep={hudStep.next}
-                    stepIndex={currentStepIndex}
-                    totalSteps={totalStepsCount || ((content as any)?.steps?.length ?? 0)}
-                    presentationTheme={presentationTheme}
-                    hidden={isBlackout || isCoverOpen}
-                />
-            )}
 
             {/* ══ 6. KAYNAK METİN & ÖZET ÇEKMECESİ (K) — ARAMA, SESLİ OKUMA & OKUMA BOYUTU ══ */}
             <SourceTextDrawer

@@ -258,11 +258,11 @@ export function SlideInspector({
                     />
                 </div>
 
-                {/* Öğretmen HUD alanları: planlanan süre + sadece sunumda görünen not */}
+                {/* Öğretmen alanları: planlanan süre + ders planında görünen not */}
                 <div className="space-y-2.5 rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50/90 via-white to-indigo-50/70 p-3">
                     <div className="flex items-center justify-between gap-2">
                         <span className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-900">
-                            <Lightbulb className="h-3.5 w-3.5 text-amber-600" /> Öğretmen HUD
+                            <Lightbulb className="h-3.5 w-3.5 text-amber-600" /> Öğretmen Notu &amp; Süre
                         </span>
                         <span className="rounded-full border border-amber-200 bg-white/80 px-2 py-0.5 text-[9px] font-black text-amber-700">
                             Öğrenciye görünmez
@@ -289,14 +289,14 @@ export function SlideInspector({
                     </div>
                     <div className="space-y-1">
                         <Label htmlFor="inspector-teacher-note" className="text-[10px] font-black uppercase tracking-wider text-slate-500">
-                            Sunum Notu
+                            Öğretmen Notu
                         </Label>
                         <Textarea
                             id="inspector-teacher-note"
                             value={step.teacherNote || ''}
                             onChange={(e) => handleFieldChange('teacherNote', e.target.value)}
                             rows={2}
-                            placeholder="Sunum sırasında sadece öğretmen HUD'unda görünecek hatırlatma..."
+                            placeholder="Ders planında ve öğretmen notlarında görünecek hatırlatma..."
                             className="min-h-[58px] resize-y rounded-xl border-slate-200 bg-white text-xs leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-amber-400"
                         />
                     </div>

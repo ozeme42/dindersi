@@ -66,8 +66,6 @@ export type LessonContentViewerProps = {
     jumpToStep?: number | null;
     onJumpDone?: () => void;
     onStepIndexChange?: (index: number, total: number) => void;
-    /** Görünen (filtrelenmiş/sıralanmış) aktif adımı ve bir sonrakini bildirir. */
-    onVisibleStepChange?: (step: LessonStep | null, nextStep: LessonStep | null) => void;
     onOpenTools?: () => void;
     onOpenWheel?: () => void;
     showWheelButton?: boolean;
@@ -147,7 +145,6 @@ export function LessonContentViewer({
     jumpToStep,
     onJumpDone,
     onStepIndexChange,
-    onVisibleStepChange,
     onOpenTools,
     onOpenWheel,
     showWheelButton,
@@ -339,15 +336,6 @@ export function LessonContentViewer({
     }, [currentStepIndex, steps.length]);
 
     const currentStep = useMemo(() => steps[currentStepIndex], [steps, currentStepIndex]);
-
-    // Üst katman (ör. öğretmen HUD'u) görünen adımlarla birebir eşleşsin diye aktif + sıradaki adımı bildir
-    const onVisibleStepChangeRef = useRef(onVisibleStepChange);
-    useEffect(() => {
-        onVisibleStepChangeRef.current = onVisibleStepChange;
-    }, [onVisibleStepChange]);
-    useEffect(() => {
-        onVisibleStepChangeRef.current?.(steps[currentStepIndex] || null, steps[currentStepIndex + 1] || null);
-    }, [steps, currentStepIndex]);
 
     // Görsel veya HTML Slide adımı mı?
     const isImmersiveStep = ['visual', 'htmlSlide', 'pdfSlide'].includes(currentStep?.type || '');

@@ -364,7 +364,7 @@ export function StepCard({
                                     className="text-[10px] font-bold px-2 py-0 border-indigo-200 bg-indigo-50 text-indigo-700 gap-1 max-w-[140px]"
                                 >
                                     <StickyNote className="w-2.5 h-2.5 shrink-0" />
-                                    <span className="truncate">HUD Notu</span>
+                                    <span className="truncate">Öğretmen Notu</span>
                                 </Badge>
                             )}
                             {!isPublished && (

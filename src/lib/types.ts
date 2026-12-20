@@ -368,8 +368,8 @@ export type MiniGameStep = {
 
 /**
  * Tüm ders adımlarında ortak, isteğe bağlı öğretmen alanları.
- * - `teacherNote`: Yalnızca öğretmen sunumundaki HUD'da görünür; öğrenci ekranına basılmaz.
- * - `durationMinutes`: Öğretmenin bu adım için planladığı süre (dk). İçerik sağlığı tahmininde ve HUD'da kullanılır.
+ * - `teacherNote`: Yalnızca öğretmen tarafında (ders planı/öğretmen notları) görünür; öğrenci ekranına basılmaz.
+ * - `durationMinutes`: Öğretmenin bu adım için planladığı süre (dk). İçerik sağlığı ve ders planı tahmininde kullanılır.
  */
 export type LessonStepTeacherMeta = {
     teacherNote?: string;

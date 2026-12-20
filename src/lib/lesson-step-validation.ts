@@ -305,11 +305,11 @@ export function validateLessonSteps(steps: LessonStep[] | null | undefined): Les
             push(index, step, 'info', 'hidden-step', 'Bu adım yayınlanmamış (gizli); öğrenci ekranında görünmez.');
         }
 
-        // ---- Öğretmen alanları (HUD notu & planlanan süre) ----
+        // ---- Öğretmen alanları (öğretmen notu & planlanan süre) ----
         if (step.teacherNote !== undefined && step.teacherNote !== null && typeof step.teacherNote !== 'string') {
             push(index, step, 'warning', 'invalid-teacher-note', 'Öğretmen notu metin biçiminde değil.', 'Adım düzenleyiciden notu yeniden yaz.');
         } else if (typeof step.teacherNote === 'string' && step.teacherNote.trim().length > 600) {
-            push(index, step, 'info', 'long-teacher-note', `Öğretmen notu çok uzun (${step.teacherNote.trim().length} karakter).`, 'Sunum HUD\'ında okumayı kolaylaştırmak için kısalt.');
+            push(index, step, 'info', 'long-teacher-note', `Öğretmen notu çok uzun (${step.teacherNote.trim().length} karakter).`, 'Ders planında okumayı kolaylaştırmak için kısalt.');
         }
         if (step.durationMinutes !== undefined && step.durationMinutes !== null && step.durationMinutes !== '') {
             const customDuration = Number(step.durationMinutes);

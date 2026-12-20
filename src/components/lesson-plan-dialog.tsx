@@ -231,7 +231,7 @@ export function LessonPlanDialog({
                                 Ders Planı
                             </DialogTitle>
                             <DialogDescription className="text-xs font-medium text-indigo-100/80">
-                                Adım süreleri, öğretmen notları ve toplam zaman dengesi. Öğretmen notları yalnızca bu planda ve sunum HUD'unda görünür.
+                                Adım süreleri, öğretmen notları ve toplam zaman dengesi. Öğretmen notları yalnızca bu planda ve içerik yönetiminde görünür.
                             </DialogDescription>
                         </DialogHeader>
                         <p className="mt-2.5 truncate text-sm font-black text-white">
