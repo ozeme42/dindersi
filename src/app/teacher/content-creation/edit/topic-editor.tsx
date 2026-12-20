@@ -12,7 +12,7 @@ import {
     Eye, Upload, Gamepad2, Shuffle, 
     Puzzle, Video, FileText, Image as ImageIcon, GraduationCap, HelpCircle,
     ChevronDown, Plus, Wand2, Send, Layers, Undo2, Redo2, ExternalLink, CheckCircle2, AlertCircle,
-    History, Trash2, AlertTriangle, CloudUpload
+    History, Trash2, AlertTriangle, CloudUpload, ClipboardList, Clock
 } from 'lucide-react';
 import {
     Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle
@@ -46,7 +46,8 @@ import { Badge } from '@/components/ui/badge';
 import { Monitor, ListFilter } from 'lucide-react';
 import { ContentHealthBadge, ContentHealthPanel } from '@/components/content-health-panel';
 import { TopicHistoryDialog } from '@/components/topic-history-dialog';
-import { validateLessonSteps } from '@/lib/lesson-step-validation';
+import { LessonPlanDialog } from '@/components/lesson-plan-dialog';
+import { validateLessonSteps, formatLessonMinutes } from '@/lib/lesson-step-validation';
 import { StepCard } from './components/step-card';
 import { InsertStepDivider } from './components/insert-step-divider';
 import { extractTextFromStep, type DraggableLessonStep } from './components/step-helpers';
@@ -98,6 +99,7 @@ export function TopicEditor({
     const [isPublishDialogOpen, setIsPublishDialogOpen] = useState(false);
     const [isDiscardDialogOpen, setIsDiscardDialogOpen] = useState(false);
     const [isHistoryOpen, setIsHistoryOpen] = useState(false);
+    const [isPlanOpen, setIsPlanOpen] = useState(false);
     const [insertAtIndex, setInsertAtIndex] = useState<number | undefined>(undefined);
     const [libraryConfig, setLibraryConfig] = useState<{ filter: any[]; multiSelect: boolean; stepType: any; targetIndex?: number }>({ filter: [], multiSelect: false, stepType: 'content' });
     
@@ -1122,6 +1124,17 @@ export function TopicEditor({
                                 <Badge variant="outline" className="text-[10px] bg-indigo-50 border-indigo-200 text-indigo-700 font-bold">
                                     {steps.length} Slayt
                                 </Badge>
+                                {steps.length > 0 && (
+                                    <button
+                                        type="button"
+                                        onClick={() => setIsPlanOpen(true)}
+                                        title="Ders Planı & Zaman Çizelgesi'ni aç"
+                                        className="hidden sm:inline-flex items-center gap-1 rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-bold text-amber-800 transition-colors hover:bg-amber-100 cursor-pointer"
+                                    >
+                                        <Clock className="h-3 w-3 text-amber-600" />
+                                        ~{formatLessonMinutes(healthReport.estimatedMinutes)}
+                                    </button>
+                                )}
                                 {hasUnsavedChanges ? (
                                     <Badge variant="outline" className="text-[10px] bg-amber-50 border-amber-300 text-amber-800 font-bold gap-1">
                                         <AlertCircle className="w-3 h-3 text-amber-600" />
@@ -1265,6 +1278,18 @@ export function TopicEditor({
                                 </Link>
                             </Button>
                         )}
+
+                        <Button
+                            type="button"
+                            variant="outline"
+                            size="sm"
+                            onClick={() => setIsPlanOpen(true)}
+                            className="rounded-xl border-indigo-200 bg-indigo-50/70 text-xs font-bold text-indigo-800 hover:border-indigo-300 hover:bg-indigo-100 hover:text-indigo-900 cursor-pointer h-9"
+                            title="Ders Planı & Zaman Çizelgesi — Adım süreleri, öğretmen notları, yazdırma/PDF"
+                        >
+                            <ClipboardList className="h-3.5 w-3.5 text-indigo-600" />
+                            <span className="hidden md:inline ml-1.5">Ders Planı</span>
+                        </Button>
 
                         <Button
                             variant="outline"
@@ -1911,6 +1936,17 @@ export function TopicEditor({
                     topicTitle={title}
                     courseId={courseId}
                     unitId={unitId}
+                />
+
+                <LessonPlanDialog
+                    open={isPlanOpen}
+                    onOpenChange={setIsPlanOpen}
+                    topicTitle={title || 'Ders Planı'}
+                    steps={steps}
+                    onSelectStep={(index) => {
+                        setIsPlanOpen(false);
+                        jumpToStepIndex(index);
+                    }}
                 />
 
                 <ContentHealthPanel
