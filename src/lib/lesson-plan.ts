@@ -344,6 +344,60 @@ export function buildLessonPlan(
     };
 }
 
+/**
+ * Mevcut planlanan süreleri oran koruyarak hedef toplam süreye dağıtır.
+ * Her adıma en az 1 dakika düşer; hedef adım sayısından azsa boş dizi döner.
+ * Dönen dizi, girdi adımlarıyla aynı sırada `durationMinutes` değerleridir.
+ */
+export function distributeLessonMinutes(
+    stepsInput: LessonStep[] | null | undefined,
+    targetMinutes: number
+): number[] {
+    const list = Array.isArray(stepsInput) ? stepsInput : [];
+    const total = Math.round(Number(targetMinutes));
+    if (list.length === 0 || !Number.isFinite(total) || total < list.length) {
+        return [];
+    }
+
+    const weights = list.map(step => Math.max(1, getStepPlannedMinutes(step)));
+    const weightSum = weights.reduce((acc, value) => acc + value, 0);
+    const exact = weights.map(weight => (total * weight) / weightSum);
+    const result = exact.map(value => Math.max(1, Math.floor(value)));
+    let allocated = result.reduce((acc, value) => acc + value, 0);
+
+    if (allocated < total) {
+        const order = exact
+            .map((value, index) => ({
+                index,
+                fraction: value - Math.floor(value),
+                weight: weights[index],
+            }))
+            .sort((a, b) => b.fraction - a.fraction || b.weight - a.weight);
+        let cursor = 0;
+        while (allocated < total) {
+            result[order[cursor % order.length].index] += 1;
+            allocated += 1;
+            cursor += 1;
+        }
+    } else if (allocated > total) {
+        const order = result
+            .map((value, index) => ({ index, value }))
+            .sort((a, b) => b.value - a.value);
+        let cursor = 0;
+        const maxTries = order.length * (allocated - total + 1) + order.length;
+        while (allocated > total && cursor < maxTries) {
+            const idx = order[cursor % order.length].index;
+            if (result[idx] > 1) {
+                result[idx] -= 1;
+                allocated -= 1;
+            }
+            cursor += 1;
+        }
+    }
+
+    return result;
+}
+
 /** Panoya kopyalama için düz metin ders planı. */
 export function formatLessonPlanText(plan: LessonPlan): string {
     const lines: string[] = [];

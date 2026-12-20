@@ -10,6 +10,7 @@ import {
     Printer,
     StickyNote,
     Target,
+    Wand2,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
@@ -24,6 +25,7 @@ import { cn } from '@/lib/utils';
 import type { LessonStep } from '@/lib/types';
 import {
     buildLessonPlan,
+    distributeLessonMinutes,
     formatLessonPlanHtml,
     formatLessonPlanText,
     formatPlanMinutes,
@@ -131,6 +133,8 @@ export type LessonPlanDialogProps = {
     courseTitle?: string;
     unitTitle?: string;
     onSelectStep?: (index: number) => void;
+    /** Verilirse hedef süreye göre adım sürelerini dağıtma düğmesi gösterilir. */
+    onApplyDurations?: (durations: number[]) => void;
 };
 
 /**
@@ -146,6 +150,7 @@ export function LessonPlanDialog({
     courseTitle,
     unitTitle,
     onSelectStep,
+    onApplyDurations,
 }: LessonPlanDialogProps) {
     const { toast } = useToast();
     const [targetMinutes, setTargetMinutes] = useState<number>(DEFAULT_TARGET_MINUTES);
@@ -173,12 +178,37 @@ export function LessonPlanDialog({
             ? 'Tam hedefte'
             : `${formatPlanMinutes(delta)} kaldı`;
 
+    const stepCount = plan.steps.length;
+    const canDistribute = Boolean(onApplyDurations) && stepCount > 0 && targetMinutes >= stepCount;
+    const isBalancedToTarget =
+        stepCount > 0 &&
+        plan.customDurationSteps === stepCount &&
+        Math.abs(plan.totalMinutes - targetMinutes) < 0.01;
+
     const handleSelectTarget = (value: number) => {
         setTargetMinutes(value);
         try {
             window.localStorage.setItem(TARGET_STORAGE_KEY, String(value));
         } catch {}
     };
+
+    const handleDistribute = useCallback(() => {
+        if (!onApplyDurations) return;
+        const durations = distributeLessonMinutes(steps, targetMinutes);
+        if (durations.length !== plan.steps.length) {
+            toast({
+                title: 'Süreler dağıtılamadı',
+                description: 'Hedef süre adım sayısından az olamaz. Daha yüksek bir hedef seç.',
+                variant: 'destructive',
+            });
+            return;
+        }
+        onApplyDurations(durations);
+        toast({
+            title: 'Süreler hedefe dağıtıldı',
+            description: `${durations.length} adım ${targetMinutes} dk hedefine göre planlandı. Düzenleyicide Ctrl+Z ile geri alabilirsin.`,
+        });
+    }, [onApplyDurations, steps, targetMinutes, plan.steps.length, toast]);
 
     const handleCopy = useCallback(async () => {
         const text = formatLessonPlanText(plan);
@@ -323,6 +353,29 @@ export function LessonPlanDialog({
                                 >
                                     {targetStatus}
                                 </span>
+                                {onApplyDurations && stepCount > 0 && (
+                                    <button
+                                        type="button"
+                                        onClick={handleDistribute}
+                                        disabled={!canDistribute || isBalancedToTarget}
+                                        title={
+                                            targetMinutes < stepCount
+                                                ? `Hedef süre (${targetMinutes} dk) adım sayısından (${stepCount}) az; her adıma en az 1 dk gerekir.`
+                                                : isBalancedToTarget
+                                                    ? 'Tüm adımlar hedef süreye göre zaten planlandı.'
+                                                    : `Mevcut süre oranlarını koruyarak ${targetMinutes} dk hedefine dağıt (Ctrl+Z ile geri alınabilir).`
+                                        }
+                                        className={cn(
+                                            'inline-flex h-7 cursor-pointer items-center gap-1 rounded-lg border px-2 text-[10px] font-black transition-all active:scale-95 disabled:cursor-not-allowed disabled:opacity-50',
+                                            isBalancedToTarget
+                                                ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                                                : 'border-indigo-200 bg-indigo-50 text-indigo-700 hover:border-indigo-300 hover:bg-indigo-100'
+                                        )}
+                                    >
+                                        <Wand2 className="h-3 w-3" />
+                                        {isBalancedToTarget ? 'Hedefe Uygun' : 'Süreleri Hedefe Dağıt'}
+                                    </button>
+                                )}
                             </div>
                         </div>
                     </div>

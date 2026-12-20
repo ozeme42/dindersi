@@ -1947,6 +1947,15 @@ export function TopicEditor({
                         setIsPlanOpen(false);
                         jumpToStepIndex(index);
                     }}
+                    onApplyDurations={(durations) => {
+                        applyStepsWithHistory((prev) =>
+                            prev.map((step, index) =>
+                                typeof durations[index] === 'number'
+                                    ? { ...step, durationMinutes: durations[index] }
+                                    : step
+                            )
+                        );
+                    }}
                 />
 
                 <ContentHealthPanel
