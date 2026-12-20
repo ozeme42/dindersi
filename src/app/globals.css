@@ -572,10 +572,36 @@ html.board-mode {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Dokunmatik kaydırma ve çift dokunma gecikmesini azalt */
+html.board-mode body {
+  touch-action: manipulation;
+  -webkit-overflow-scrolling: touch;
+}
+
 /* Dokunmatik gecikmesini azalt: kaydırma/basma tepkileri anında olsun */
 html.board-mode button,
 html.board-mode a {
   touch-action: manipulation;
+}
+
+/* Dokunmatik tahtada alt sunum çubuğu: geniş hedefler, belirgin odak halkası */
+html.board-mode .presentation-dock button,
+html.board-mode .presentation-dock a {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  font-size: 0.9rem;
+}
+
+html.board-mode .presentation-dock {
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+html.board-mode .presentation-dock button:focus-visible,
+html.board-mode .presentation-dock a:focus-visible {
+  outline: 3px solid #fbbf24;
+  outline-offset: 2px;
 }
 
 /* Ağır bulanıklık efektlerini kapat (Pardus / ETAP / düşük GPU'lu tahtalar) */

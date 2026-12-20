@@ -85,6 +85,7 @@ const useTeacherMode = () => {
 // --- MODÜLER BİLEŞEN VE YARDIMCI İÇERİKLER (src/components/lesson-viewer/) ---
 export * from './lesson-viewer';
 import { StepContent, DrawingCanvas } from './lesson-viewer';
+import { StepShell } from './lesson-viewer/step-shell';
 import { PresentationWoodenTray } from './presentation-wooden-tray';
 
 export function getStepTypeBadge(type?: string): string {
@@ -1074,6 +1075,15 @@ export function LessonContentViewer({
                         (isTeacher || isFullWidthStep) ? "h-full" : "min-h-full flex-1"
                     )}
                 >
+                  <StepShell
+                    key={`step-shell-${currentStepIndex}`}
+                    stepIndex={currentStepIndex}
+                    totalSteps={steps.length}
+                    stepTitle={currentStep?.title}
+                    isTeacher={isTeacher}
+                    presentationTheme={presentationTheme}
+                    onNextStep={handleNext}
+                  >
                   <StepContent 
                     step={currentStep}
                     answer={internalProgress.answers[currentStepIndex]}
@@ -1114,6 +1124,7 @@ export function LessonContentViewer({
                         setCurrentStepIndex(stepIdx);
                     } : undefined}
                   />
+                  </StepShell>
                 </motion.div>
                     );
                 })()}

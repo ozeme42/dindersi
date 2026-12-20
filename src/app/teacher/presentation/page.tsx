@@ -8,7 +8,7 @@ import {
     RotateCcw, Sparkles, BookOpen, HelpCircle, CheckCircle2, ChevronRight, 
     ChevronDown, ChevronUp, Check, Trophy, Volume2, VolumeX, Shuffle, Pencil, Minus, Plus,
     Copy, Lock, Gauge, LogOut, Palette, Type, Pin, PinOff, Mic, Bell, Award, Search, SlidersHorizontal, Clock,
-    Crosshair, Flashlight, Clapperboard
+    Crosshair, Flashlight, Clapperboard, Monitor
 } from 'lucide-react';
 import { doc, getDoc, getDocFromServer, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
@@ -31,6 +31,7 @@ import {
     type TtsEngineStatus
 } from '@/components/lesson-viewer/tts-helper';
 import { FullscreenToggle } from '@/components/fullscreen-toggle';
+import { isBoardModeEnabled, setBoardMode } from '@/lib/board-mode';
 import { PresentationDrawingBoard } from '@/components/presentation-drawing-board';
 import { PresentationWheelModal } from '@/components/presentation-wheel-modal';
 import { PresentationRemoteModal } from '@/components/presentation-remote-modal';
@@ -256,6 +257,12 @@ function PresentationPageContent() {
 
     const [isToolsOpen, setIsToolsOpen] = useState(false);
     const [toolsTab, setToolsTab] = useState<'tools' | 'display'>('tools');
+    const [isBoardMode, setIsBoardMode] = useState<boolean>(false);
+
+    useEffect(() => {
+        setIsBoardMode(isBoardModeEnabled());
+    }, []);
+
     const [timerLabel, setTimerLabel] = useState<string>('Etkinlik Süresi');
     const [isTimerFinishedAlert, setIsTimerFinishedAlert] = useState<boolean>(false);
     const [blackoutMessage, setBlackoutMessage] = useState<string>('Dikkat Öğretmende 👨‍🏫');
@@ -265,6 +272,17 @@ function PresentationPageContent() {
     const [sourceSearchQuery, setSourceSearchQuery] = useState<string>('');
     const [isSpeakingSource, setIsSpeakingSource] = useState<boolean>(false);
     const { toast } = useToast();
+
+    const handleToggleBoardMode = useCallback((checked: boolean) => {
+        setIsBoardMode(checked);
+        setBoardMode(checked);
+        toast({
+            title: checked ? 'Akıllı Tahta Modu Açık' : 'Akıllı Tahta Modu Kapalı',
+            description: checked
+                ? 'Yazılar büyütüldü, ağır bulanıklık efektleri kapatıldı ve dokunmatik hedefler genişletildi.'
+                : 'Standart görünüm ve efektler geri yüklendi.',
+        });
+    }, [toast]);
     const [sourceText, setSourceText] = useState<string>('');
     const [isSourceTextOpen, setIsSourceTextOpen] = useState(false);
     const [isEditingSourceText, setIsEditingSourceText] = useState(false);
@@ -2066,6 +2084,17 @@ function PresentationPageContent() {
                                                     Üst Menü Çubuğunu Sabitle (H)
                                                 </Label>
                                                 <Switch checked={isHeaderPinned} onCheckedChange={toggleHeaderPinned} />
+                                            </div>
+
+                                            <div className="flex items-center justify-between">
+                                                <Label className={cn("text-xs font-bold flex items-center gap-1.5", labelTone)}>
+                                                    <Monitor className="w-3.5 h-3.5 text-sky-500" />
+                                                    Akıllı Tahta Modu (Büyük Yazı + Dokunmatik)
+                                                </Label>
+                                                <Switch
+                                                    checked={isBoardMode}
+                                                    onCheckedChange={handleToggleBoardMode}
+                                                />
                                             </div>
 
                                             <div className="flex items-center justify-between">
