@@ -123,6 +123,21 @@ type DeleteDialogState = {
     item: { id: string; name: string; path: string };
 };
 
+type TopicQuickFilter = 'all' | 'draft' | 'issues' | 'hidden';
+
+function topicPassesQuickFilter(topic: EnrichedTopic, filter: TopicQuickFilter): boolean {
+    if (filter === 'all') return true;
+    if (filter === 'draft') return Boolean(topic.hasDraft);
+    if (filter === 'hidden') return (topic.isPublished ?? true) === false;
+    if (filter === 'issues') {
+        const steps = topic.steps || [];
+        if (steps.length === 0) return false;
+        const report = validateLessonSteps(steps as any);
+        return report.errorCount > 0 || report.warningCount > 0;
+    }
+    return true;
+}
+
 // Ders Seçici Açık Tema Renkleri
 const courseGradients = [
     { active: 'bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm border-purple-600', idle: 'bg-purple-50/80 text-purple-800 border-purple-200 hover:bg-purple-100/80 hover:border-purple-300' },
@@ -171,6 +186,7 @@ export default function ContentCreationPage() {
     const [selectedCourseId, setSelectedCourseId] = useState<string>('');
     const [expandedUnitIds, setExpandedUnitIds] = useState<string[]>([]);
     const [searchQuery, setSearchQuery] = useState<string>('');
+    const [topicFilter, setTopicFilter] = useState<TopicQuickFilter>('all');
 
     // Diyalog Durumları
     const [dialogState, setDialogState] = useState<DialogState>({
@@ -333,47 +349,75 @@ export default function ContentCreationPage() {
     // Ders değiştikçe veya sayfa açıldığında üniteler varsayılan olarak kapalı gelsin
     useEffect(() => {
         setExpandedUnitIds([]);
+        setTopicFilter('all');
     }, [selectedCourse?.id]);
 
-    // Sıralı ve Arama Filtreli Üniteler & Konular
+    // Sıralı ve Arama + Hızlı Filtre Uygulanmış Üniteler & Konular
     const displayedUnits = useMemo(() => {
         if (!selectedCourse?.units) return [];
 
         const sortedUnits = [...selectedCourse.units].sort((a, b) => compareTitles(a.title, b.title));
         const queryClean = searchQuery.trim().toLowerCase();
 
-        if (!queryClean) {
-            return sortedUnits.map(unit => ({
-                ...unit,
-                topics: [...(unit.topics || [])].sort((a, b) => compareTitles(a.title, b.title))
-            }));
-        }
-
         return sortedUnits
             .map(unit => {
-                const unitMatch = unit.title.toLowerCase().includes(queryClean);
-                const matchedTopics = (unit.topics || [])
-                    .filter(t => t.title.toLowerCase().includes(queryClean))
+                const unitMatchesQuery = Boolean(queryClean) && unit.title.toLowerCase().includes(queryClean);
+                const allTopics = unit.topics || [];
+                const matchedTopics = allTopics
+                    .filter(topic => {
+                        if (!topicPassesQuickFilter(topic, topicFilter)) return false;
+                        if (!queryClean) return true;
+                        return unitMatchesQuery || topic.title.toLowerCase().includes(queryClean);
+                    })
                     .sort((a, b) => compareTitles(a.title, b.title));
 
-                if (unitMatch) {
-                    return {
-                        ...unit,
-                        topics: [...(unit.topics || [])].sort((a, b) => compareTitles(a.title, b.title))
-                    };
+                if (matchedTopics.length > 0) {
+                    return { ...unit, topics: matchedTopics };
                 }
 
-                if (matchedTopics.length > 0) {
+                // Hiç filtre yokken boş üniteler de görünmeye devam etsin
+                if (!queryClean && topicFilter === 'all') {
+                    return { ...unit, topics: [] };
+                }
+
+                // Ünite başlığı eşleştiyse ve konu filtresi yoksa üniteyi boş/olduğu gibi göster
+                if (unitMatchesQuery && topicFilter === 'all') {
                     return {
                         ...unit,
-                        topics: matchedTopics
+                        topics: [...allTopics].sort((a, b) => compareTitles(a.title, b.title))
                     };
                 }
 
                 return null;
             })
             .filter(Boolean) as EnrichedUnit[];
-    }, [selectedCourse, searchQuery]);
+    }, [selectedCourse, searchQuery, topicFilter]);
+
+    // Arama veya hızlı filtre aktifken eşleşen üniteleri otomatik aç
+    useEffect(() => {
+        if (!searchQuery.trim() && topicFilter === 'all') return;
+        setExpandedUnitIds(displayedUnits.map(unit => unit.id));
+    }, [searchQuery, topicFilter, displayedUnits]);
+
+    const topicFilterCounts = useMemo(() => {
+        const counts = { all: 0, draft: 0, issues: 0, hidden: 0 };
+        for (const unit of selectedCourse?.units || []) {
+            for (const topic of unit.topics || []) {
+                counts.all += 1;
+                if (topic.hasDraft) counts.draft += 1;
+                if ((topic.isPublished ?? true) === false) counts.hidden += 1;
+                const steps = topic.steps || [];
+                if (steps.length > 0) {
+                    const report = validateLessonSteps(steps as any);
+                    if (report.errorCount > 0 || report.warningCount > 0) counts.issues += 1;
+                }
+            }
+        }
+        return counts;
+    }, [selectedCourse]);
+
+    const allUnitsExpanded = Boolean(selectedCourse?.units?.length) &&
+        selectedCourse!.units.every(unit => expandedUnitIds.includes(unit.id));
 
     // Tümünü Aç / Kapat Toggle
     // Seçili dersteki tüm konuların içerik sağlığı taraması
@@ -410,7 +454,7 @@ export default function ContentCreationPage() {
 
     const handleToggleExpandAll = () => {
         if (!selectedCourse?.units) return;
-        if (expandedUnitIds.length === selectedCourse.units.length) {
+        if (allUnitsExpanded) {
             setExpandedUnitIds([]);
         } else {
             setExpandedUnitIds(selectedCourse.units.map(u => u.id));
@@ -749,23 +793,65 @@ export default function ContentCreationPage() {
                 <div className="space-y-4">
                     {/* Arama & Hızlı Araç Çubuğu */}
                     <div className="p-3.5 rounded-2xl bg-white border-2 border-slate-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                        <div className="relative flex-1 max-w-md">
-                            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
-                            <Input
-                                value={searchQuery}
-                                onChange={(e) => setSearchQuery(e.target.value)}
-                                placeholder="Ünite veya konu adı ile filtrele..."
-                                className="pl-10 h-10 bg-slate-50 border-slate-200 text-xs text-slate-900 rounded-xl placeholder:text-slate-400 focus:bg-white focus:border-purple-400"
-                            />
-                            {searchQuery && (
-                                <button
-                                    type="button"
-                                    onClick={() => setSearchQuery('')}
-                                    className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700"
-                                >
-                                    <X className="h-4 w-4" />
-                                </button>
-                            )}
+                        <div className="flex flex-col sm:flex-row sm:items-center gap-2 flex-1 max-w-2xl">
+                            <div className="relative flex-1 max-w-md">
+                                <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+                                <Input
+                                    value={searchQuery}
+                                    onChange={(e) => setSearchQuery(e.target.value)}
+                                    placeholder="Ünite veya konu adı ile filtrele..."
+                                    className="pl-10 h-10 bg-slate-50 border-slate-200 text-xs text-slate-900 rounded-xl placeholder:text-slate-400 focus:bg-white focus:border-purple-400"
+                                />
+                                {searchQuery && (
+                                    <button
+                                        type="button"
+                                        onClick={() => setSearchQuery('')}
+                                        className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 cursor-pointer"
+                                    >
+                                        <X className="h-4 w-4" />
+                                    </button>
+                                )}
+                            </div>
+
+                            {/* Hızlı Konu Filtreleri */}
+                            <div className="flex items-center gap-1 flex-wrap">
+                                {([
+                                    { key: 'all' as const, label: 'Tümü', count: topicFilterCounts.all },
+                                    { key: 'draft' as const, label: 'Taslaklı', count: topicFilterCounts.draft },
+                                    { key: 'issues' as const, label: 'Sorunlu', count: topicFilterCounts.issues },
+                                    { key: 'hidden' as const, label: 'Gizli', count: topicFilterCounts.hidden },
+                                ]).map(option => {
+                                    const active = topicFilter === option.key;
+                                    const activeTone = option.key === 'draft'
+                                        ? 'bg-amber-500 border-amber-500 text-white shadow-xs'
+                                        : option.key === 'issues'
+                                            ? 'bg-rose-600 border-rose-600 text-white shadow-xs'
+                                            : option.key === 'hidden'
+                                                ? 'bg-slate-700 border-slate-700 text-white shadow-xs'
+                                                : 'bg-indigo-600 border-indigo-600 text-white shadow-xs';
+                                    return (
+                                        <button
+                                            key={option.key}
+                                            type="button"
+                                            onClick={() => setTopicFilter(option.key)}
+                                            className={cn(
+                                                'inline-flex h-8 cursor-pointer items-center gap-1 rounded-xl border px-2.5 text-[11px] font-black transition-all active:scale-95',
+                                                active
+                                                    ? activeTone
+                                                    : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50'
+                                            )}
+                                        >
+                                            {option.label}
+                                            <span className={cn(
+                                                'rounded-md px-1 text-[10px] tabular-nums',
+                                                active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'
+                                            )}>
+                                                {option.count}
+                                            </span>
+                                        </button>
+                                    );
+                                })}
+                            </div>
                         </div>
 
                         <div className="flex items-center gap-2 flex-wrap">
@@ -777,7 +863,7 @@ export default function ContentCreationPage() {
                                     className="text-xs font-bold text-slate-700 hover:text-slate-900 bg-white border-slate-200 hover:bg-slate-50 h-9 px-3 rounded-xl"
                                 >
                                     <Layers className="w-3.5 h-3.5 mr-1.5 text-purple-600" />
-                                    {expandedUnitIds.length === selectedCourse.units.length ? 'Tümünü Kapat' : 'Tümünü Aç'}
+                                    {allUnitsExpanded ? 'Tümünü Kapat' : 'Tümünü Aç'}
                                 </Button>
                             )}
                             
@@ -847,15 +933,30 @@ export default function ContentCreationPage() {
                         <div className="text-center py-20 border-2 border-dashed border-slate-300 rounded-3xl bg-white p-6">
                             <Library className="h-14 w-14 mx-auto mb-3 text-slate-300" />
                             <p className="text-lg font-bold text-slate-900 mb-1">
-                                {searchQuery ? 'Aramanızla eşleşen ünite veya konu bulunamadı.' : 'Bu derste henüz ünite bulunmuyor.'}
+                                {searchQuery.trim() || topicFilter !== 'all'
+                                    ? 'Seçili arama veya filtreyle eşleşen konu bulunamadı.'
+                                    : 'Bu derste henüz ünite bulunmuyor.'}
                             </p>
-                            <p className="text-xs text-slate-500 mb-5">Yeni ünite ekleyerek ders akışlarını yapılandırabilirsiniz.</p>
-                            <Button
-                                onClick={() => openDialog('add', 'Ünite', undefined, selectedCourse.id)}
-                                className="bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs rounded-xl"
-                            >
-                                <Plus className="h-4 w-4 mr-1" /> Yeni Ünite Ekle
-                            </Button>
+                            <p className="text-xs text-slate-500 mb-5">
+                                {searchQuery.trim() || topicFilter !== 'all'
+                                    ? 'Farklı bir arama yapabilir veya filtreleri temizleyebilirsin.'
+                                    : 'Yeni ünite ekleyerek ders akışlarını yapılandırabilirsiniz.'}
+                            </p>
+                            {searchQuery.trim() || topicFilter !== 'all' ? (
+                                <Button
+                                    onClick={() => { setSearchQuery(''); setTopicFilter('all'); }}
+                                    className="bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs rounded-xl cursor-pointer"
+                                >
+                                    <X className="h-4 w-4 mr-1" /> Filtreleri Temizle
+                                </Button>
+                            ) : (
+                                <Button
+                                    onClick={() => openDialog('add', 'Ünite', undefined, selectedCourse.id)}
+                                    className="bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs rounded-xl cursor-pointer"
+                                >
+                                    <Plus className="h-4 w-4 mr-1" /> Yeni Ünite Ekle
+                                </Button>
+                            )}
                         </div>
                     ) : (
                         /* Üniteler ve Konular Akordiyonu */
