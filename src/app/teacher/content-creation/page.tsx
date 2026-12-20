@@ -243,6 +243,28 @@ export default function ContentCreationPage() {
     const [isHealthOpen, setIsHealthOpen] = useState(false);
     const [healthTopicFocusId, setHealthTopicFocusId] = useState<string | null>(null);
     const [planTopic, setPlanTopic] = useState<{ title: string; unitTitle: string; steps: LessonStep[] } | null>(null);
+    const searchInputRef = useRef<HTMLInputElement>(null);
+
+    // "/" kısayolu arama alanına odaklanır, Escape odaktan çıkarır
+    useEffect(() => {
+        const onKeyDown = (e: KeyboardEvent) => {
+            const target = e.target as HTMLElement | null;
+            const typing =
+                !!target &&
+                (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable);
+            if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) {
+                if (document.querySelector('[role="dialog"]')) return;
+                e.preventDefault();
+                searchInputRef.current?.focus();
+                searchInputRef.current?.select();
+            }
+            if (e.key === 'Escape' && document.activeElement === searchInputRef.current) {
+                searchInputRef.current?.blur();
+            }
+        };
+        window.addEventListener('keydown', onKeyDown);
+        return () => window.removeEventListener('keydown', onKeyDown);
+    }, []);
 
     // Müfredat Verisini Çek
     const fetchCurriculum = async (forceRefresh = false) => {
@@ -879,19 +901,27 @@ export default function ContentCreationPage() {
                             <div className="relative flex-1 max-w-md">
                                 <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
                                 <Input
+                                    ref={searchInputRef}
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
                                     placeholder="Ünite veya konu adı ile filtrele..."
-                                    className="pl-10 h-10 bg-slate-50 border-slate-200 text-xs text-slate-900 rounded-xl placeholder:text-slate-400 focus:bg-white focus:border-purple-400"
+                                    aria-label="Ünite veya konu ara"
+                                    className="pl-10 pr-10 h-10 bg-slate-50 border-slate-200 text-xs text-slate-900 rounded-xl placeholder:text-slate-400 focus:bg-white focus:border-purple-400"
                                 />
-                                {searchQuery && (
+                                {searchQuery ? (
                                     <button
                                         type="button"
                                         onClick={() => setSearchQuery('')}
-                                        className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 cursor-pointer"
+                                        aria-label="Aramayı temizle"
+                                        title="Aramayı temizle"
+                                        className="absolute right-2.5 top-1/2 -translate-y-1/2 cursor-pointer rounded-lg p-1 text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700 active:scale-90"
                                     >
                                         <X className="h-4 w-4" />
                                     </button>
+                                ) : (
+                                    <kbd className="pointer-events-none absolute right-3 top-1/2 hidden -translate-y-1/2 rounded-md border border-slate-200 bg-white px-1.5 py-0.5 text-[10px] font-bold text-slate-400 sm:block">
+                                        /
+                                    </kbd>
                                 )}
                             </div>
 
@@ -1060,6 +1090,14 @@ export default function ContentCreationPage() {
                             {displayedUnits.map((unit, unitIdx) => {
                                 const unitPath = `courses/${selectedCourse.id}/units/${unit.id}`;
                                 const isUnitPublished = unit.isPublished ?? true;
+                                const unitTopics = unit.topics || [];
+                                const unitDraftCount = unitTopics.filter(topic => topic.hasDraft).length;
+                                const unitIssueCount = unitTopics.reduce((count, topic) => {
+                                    const steps = topic.steps || [];
+                                    if (steps.length === 0) return count;
+                                    const report = validateLessonSteps(steps as any);
+                                    return report.errorCount > 0 || report.warningCount > 0 ? count + 1 : count;
+                                }, 0);
 
                                 return (
                                     <AccordionItem
@@ -1089,6 +1127,24 @@ export default function ContentCreationPage() {
                                                             {unit.hasFlowContent && (
                                                                 <Badge variant="outline" className="bg-amber-50 text-amber-700 border-amber-200 text-[10px] px-2 py-0">
                                                                     Ünite Akışı
+                                                                </Badge>
+                                                            )}
+                                                            {unitDraftCount > 0 && (
+                                                                <Badge
+                                                                    variant="outline"
+                                                                    className="bg-amber-50 text-amber-700 border-amber-200 text-[10px] px-2 py-0"
+                                                                    title={`${unitDraftCount} konuda yayınlanmamış taslak var`}
+                                                                >
+                                                                    {unitDraftCount} Taslak
+                                                                </Badge>
+                                                            )}
+                                                            {unitIssueCount > 0 && (
+                                                                <Badge
+                                                                    variant="outline"
+                                                                    className="bg-rose-50 text-rose-700 border-rose-200 text-[10px] px-2 py-0"
+                                                                    title={`${unitIssueCount} konuda içerik sağlığı sorunu var`}
+                                                                >
+                                                                    {unitIssueCount} Sorun
                                                                 </Badge>
                                                             )}
                                                             {!isUnitPublished && (
