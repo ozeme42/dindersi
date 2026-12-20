@@ -31,6 +31,8 @@ import {
     Monitor,
     Maximize2,
     Minimize2,
+    History,
+    Trash2,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
@@ -189,11 +191,38 @@ const PRESENTATIONS: SmartboardToolCard[] = [
     },
 ];
 
-function SmartboardCard({ card }: { card: SmartboardToolCard }) {
+const ALL_TOOLS: SmartboardToolCard[] = [...COMPETITIONS, ...PRESENTATIONS];
+const RECENT_STORAGE_KEY = 'dindersi_smartboard_recent_v1';
+const RECENT_LIMIT = 6;
+
+function readRecentToolKeys(): string[] {
+    if (typeof window === 'undefined') return [];
+    try {
+        const raw = window.localStorage.getItem(RECENT_STORAGE_KEY);
+        if (!raw) return [];
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed)) return [];
+        return parsed
+            .filter((value): value is string => typeof value === 'string')
+            .filter(key => ALL_TOOLS.some(tool => tool.key === key))
+            .slice(0, RECENT_LIMIT);
+    } catch {
+        return [];
+    }
+}
+
+function SmartboardCard({
+    card,
+    onOpen,
+}: {
+    card: SmartboardToolCard;
+    onOpen?: () => void;
+}) {
     const Icon = card.icon;
     return (
         <Link
             href={card.href}
+            onClick={onOpen}
             className="group relative flex touch-manipulation flex-col overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-4 shadow-[0_10px_28px_-20px_rgba(15,23,42,0.4)] transition-all duration-200 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-[0_22px_45px_-22px_rgba(79,70,229,0.45)] active:translate-y-0 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400 sm:p-5"
         >
             {/* Renkli üst aksan */}
@@ -233,11 +262,13 @@ export default function SmartboardPage() {
     const [query, setQuery] = useState('');
     const [boardMode, setBoardModeState] = useState(false);
     const [isFullscreen, setIsFullscreen] = useState(false);
+    const [recentKeys, setRecentKeys] = useState<string[]>([]);
     const searchRef = useRef<HTMLInputElement>(null);
     const { toast } = useToast();
 
     useEffect(() => {
         setBoardModeState(isBoardModeEnabled());
+        setRecentKeys(readRecentToolKeys());
 
         const sync = () => setIsFullscreen(!!document.fullscreenElement);
         sync();
@@ -268,6 +299,23 @@ export default function SmartboardPage() {
         const next = !boardMode;
         setBoardModeState(next);
         setBoardMode(next);
+    };
+
+    const recordRecentTool = (key: string) => {
+        setRecentKeys((prev) => {
+            const next = [key, ...prev.filter((item) => item !== key)].slice(0, RECENT_LIMIT);
+            try {
+                window.localStorage.setItem(RECENT_STORAGE_KEY, JSON.stringify(next));
+            } catch {}
+            return next;
+        });
+    };
+
+    const clearRecentTools = () => {
+        setRecentKeys([]);
+        try {
+            window.localStorage.removeItem(RECENT_STORAGE_KEY);
+        } catch {}
     };
 
     const toggleFullscreen = async () => {
@@ -310,6 +358,11 @@ export default function SmartboardPage() {
     const filteredCompetitions = COMPETITIONS.filter(matches);
     const filteredPresentations = PRESENTATIONS.filter(matches);
     const hasNoResult = q.length > 0 && filteredCompetitions.length === 0 && filteredPresentations.length === 0;
+    const recentTools = q
+        ? []
+        : recentKeys
+              .map((key) => ALL_TOOLS.find((tool) => tool.key === key))
+              .filter((tool): tool is SmartboardToolCard => Boolean(tool));
 
     return (
         <TeacherShell
@@ -419,6 +472,67 @@ export default function SmartboardPage() {
                     </div>
                 </section>
 
+                {/* Son kullanılan araçlar */}
+                {recentTools.length > 0 && (
+                    <section className="rounded-3xl border border-slate-200/80 bg-white/85 p-4 shadow-[0_18px_45px_-30px_rgba(79,70,229,0.45)] backdrop-blur-sm sm:p-5">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div className="flex items-center gap-2.5">
+                                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-slate-700 to-slate-900 text-white shadow-md">
+                                    <History className="h-5 w-5" />
+                                </span>
+                                <div>
+                                    <h2 className="font-headline text-base font-black tracking-tight text-slate-900 sm:text-lg">
+                                        Son Kullanılanlar
+                                    </h2>
+                                    <p className="text-xs font-medium text-slate-500">
+                                        Kaldığın yerden hızlıca devam et
+                                    </p>
+                                </div>
+                            </div>
+                            <button
+                                type="button"
+                                onClick={clearRecentTools}
+                                title="Son kullanılanlar listesini temizle"
+                                className="inline-flex h-9 touch-manipulation items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-[11px] font-black text-slate-600 transition-all hover:border-rose-200 hover:bg-rose-50 hover:text-rose-700 active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                            >
+                                <Trash2 className="h-3.5 w-3.5" />
+                                Temizle
+                            </button>
+                        </div>
+                        <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
+                            {recentTools.map((card) => {
+                                const Icon = card.icon;
+                                return (
+                                    <Link
+                                        key={card.key}
+                                        href={card.href}
+                                        onClick={() => recordRecentTool(card.key)}
+                                        className="group flex min-h-[56px] touch-manipulation items-center gap-2.5 rounded-2xl border border-slate-200 bg-white px-3 py-2.5 transition-all hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-[0_14px_30px_-22px_rgba(79,70,229,0.55)] active:translate-y-0 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400"
+                                    >
+                                        <span
+                                            className={cn(
+                                                'flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br text-white shadow-sm',
+                                                card.gradient
+                                            )}
+                                        >
+                                            <Icon className="h-4 w-4" />
+                                        </span>
+                                        <span className="min-w-0 flex-1">
+                                            <span className="block truncate text-xs font-black text-slate-900 transition-colors group-hover:text-indigo-700">
+                                                {card.title}
+                                            </span>
+                                            <span className="block truncate text-[10px] font-medium text-slate-500">
+                                                {card.description}
+                                            </span>
+                                        </span>
+                                        <ArrowRight className="h-3.5 w-3.5 shrink-0 text-slate-300 transition-all group-hover:translate-x-0.5 group-hover:text-indigo-600" />
+                                    </Link>
+                                );
+                            })}
+                        </div>
+                    </section>
+                )}
+
                 {hasNoResult ? (
                     <div className="rounded-3xl border-2 border-dashed border-slate-200 bg-white/75 px-6 py-14 text-center">
                         <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-slate-100 text-slate-400">
@@ -453,7 +567,11 @@ export default function SmartboardPage() {
                                 </div>
                                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                                     {filteredCompetitions.map((card) => (
-                                        <SmartboardCard key={card.key} card={card} />
+                                        <SmartboardCard
+                                            key={card.key}
+                                            card={card}
+                                            onOpen={() => recordRecentTool(card.key)}
+                                        />
                                     ))}
                                 </div>
                             </section>
@@ -481,7 +599,11 @@ export default function SmartboardPage() {
                                 </div>
                                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                                     {filteredPresentations.map((card) => (
-                                        <SmartboardCard key={card.key} card={card} />
+                                        <SmartboardCard
+                                            key={card.key}
+                                            card={card}
+                                            onOpen={() => recordRecentTool(card.key)}
+                                        />
                                     ))}
                                 </div>
                             </section>
