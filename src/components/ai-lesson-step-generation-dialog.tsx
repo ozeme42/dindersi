@@ -116,6 +116,118 @@ export const ALL_ACTIVITY_OPTIONS: ActivityOption[] = [
 
 const DEFAULT_MODULES: { [key: string]: boolean } = {};
 
+type LessonPresetKey = 'tamDers' | 'anlatim' | 'sorular' | 'defter' | 'hizliTekrar' | 'oyun';
+
+type LessonPreset = {
+  key: LessonPresetKey;
+  title: string;
+  badge: string;
+  description: string;
+  modules: string[];
+  targetTab: 'anlatim' | 'degerlendirme';
+  cardClass: string;
+  titleHoverClass: string;
+  badgeClass: string;
+};
+
+const LESSON_PRESETS: LessonPreset[] = [
+  {
+    key: 'tamDers',
+    title: '🌟 Tam Ders',
+    badge: '9 Adım',
+    description: 'Giriş, Not, Kavram, Boşluk, Oyun, Test',
+    modules: [
+      'hookQuestion',
+      'notebookNote',
+      'categoryTable',
+      'conceptExplanations',
+      'clozeParagraph',
+      'categorySort',
+      'openEndedQuestions',
+      'multipleChoiceQuestions',
+      'trueFalseQuestions',
+    ],
+    targetTab: 'anlatim',
+    cardClass: 'bg-gradient-to-br from-indigo-950/60 to-purple-950/60 border-indigo-500/40 hover:border-indigo-400',
+    titleHoverClass: 'group-hover:text-indigo-300',
+    badgeClass: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/30',
+  },
+  {
+    key: 'anlatim',
+    title: '📖 Konu Anlatımı',
+    badge: '6 Adım',
+    description: 'Giriş, Not, Kategori, Süreç, Kavram, Özet',
+    modules: [
+      'hookQuestion',
+      'notebookNote',
+      'categoryTable',
+      'processFlow',
+      'conceptExplanations',
+      'keyTakeaways',
+    ],
+    targetTab: 'anlatim',
+    cardClass: 'bg-gradient-to-br from-blue-950/60 to-cyan-950/60 border-blue-500/40 hover:border-blue-400',
+    titleHoverClass: 'group-hover:text-cyan-300',
+    badgeClass: 'bg-blue-500/20 text-blue-300 border-blue-500/30',
+  },
+  {
+    key: 'sorular',
+    title: '🎯 Soru & Oyunlar',
+    badge: '5 Adım',
+    description: 'Açık Uçlu, Boşluk, Kategori, Test, D/Y',
+    modules: [
+      'openEndedQuestions',
+      'clozeParagraph',
+      'categorySort',
+      'multipleChoiceQuestions',
+      'trueFalseQuestions',
+    ],
+    targetTab: 'degerlendirme',
+    cardClass: 'bg-gradient-to-br from-purple-950/60 to-pink-950/60 border-purple-500/40 hover:border-purple-400',
+    titleHoverClass: 'group-hover:text-purple-300',
+    badgeClass: 'bg-purple-500/20 text-purple-300 border-purple-500/30',
+  },
+  {
+    key: 'defter',
+    title: '✏️ Defter & Kavram',
+    badge: '4 Adım',
+    description: 'Defter Notu, Kategori, Kavram & 3D Kart',
+    modules: ['notebookNote', 'categoryTable', 'conceptExplanations', 'flashcards'],
+    targetTab: 'anlatim',
+    cardClass: 'bg-gradient-to-br from-emerald-950/60 to-teal-950/60 border-emerald-500/40 hover:border-emerald-400',
+    titleHoverClass: 'group-hover:text-emerald-300',
+    badgeClass: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30',
+  },
+  {
+    key: 'hizliTekrar',
+    title: '⚡ Hızlı Tekrar',
+    badge: '5 Adım',
+    description: 'Giriş, 3D Kart, Özet, D/Y, Tartışma',
+    modules: ['hookQuestion', 'flashcards', 'keyTakeaways', 'trueFalseQuestions', 'openEndedQuestions'],
+    targetTab: 'anlatim',
+    cardClass: 'bg-gradient-to-br from-rose-950/60 to-orange-950/60 border-rose-500/40 hover:border-rose-400',
+    titleHoverClass: 'group-hover:text-rose-300',
+    badgeClass: 'bg-rose-500/20 text-rose-300 border-rose-500/30',
+  },
+  {
+    key: 'oyun',
+    title: '🎮 Oyun Arenası',
+    badge: '5 Adım',
+    description: 'Test, Kategori, Anagram, Cümle, D/Y',
+    modules: [
+      'multipleChoiceQuestions',
+      'categorySort',
+      'anagramQuestions',
+      'sentenceScrambleQuestions',
+      'trueFalseQuestions',
+    ],
+    targetTab: 'degerlendirme',
+    cardClass: 'bg-gradient-to-br from-amber-950/60 to-yellow-950/60 border-amber-500/40 hover:border-amber-400',
+    titleHoverClass: 'group-hover:text-amber-300',
+    badgeClass: 'bg-amber-500/20 text-amber-300 border-amber-500/30',
+  },
+];
+
 type AiLessonStepGenerationDialogProps = {
   isOpen: boolean;
   onOpenChange: (open: boolean) => void;
@@ -242,45 +354,22 @@ export function AiLessonStepGenerationDialog({
   };
 
   // Hızlı Hazır Paketler
-  const applyPreset = (preset: 'tamDers' | 'anlatim' | 'sorular' | 'defter' | 'all' | 'clear') => {
-    const modules: { [key: string]: boolean } = {};
+  const applyPreset = (preset: LessonPresetKey | 'all' | 'clear') => {
     if (preset === 'all') {
+        const modules: { [key: string]: boolean } = {};
         ALL_ACTIVITY_OPTIONS.forEach(opt => modules[opt.id] = true);
-    } else if (preset === 'clear') {
-        // Boş bırak
-    } else if (preset === 'tamDers') {
-        modules['hookQuestion'] = true;
-        modules['notebookNote'] = true;
-        modules['categoryTable'] = true;
-        modules['conceptExplanations'] = true;
-        modules['clozeParagraph'] = true;
-        modules['categorySort'] = true;
-        modules['openEndedQuestions'] = true;
-        modules['multipleChoiceQuestions'] = true;
-        modules['trueFalseQuestions'] = true;
-        setActiveTab('anlatim');
-    } else if (preset === 'anlatim') {
-        modules['hookQuestion'] = true;
-        modules['notebookNote'] = true;
-        modules['categoryTable'] = true;
-        modules['processFlow'] = true;
-        modules['conceptExplanations'] = true;
-        modules['keyTakeaways'] = true;
-        setActiveTab('anlatim');
-    } else if (preset === 'sorular') {
-        modules['openEndedQuestions'] = true;
-        modules['clozeParagraph'] = true;
-        modules['categorySort'] = true;
-        modules['multipleChoiceQuestions'] = true;
-        modules['trueFalseQuestions'] = true;
-        setActiveTab('degerlendirme');
-    } else if (preset === 'defter') {
-        modules['notebookNote'] = true;
-        modules['categoryTable'] = true;
-        modules['conceptExplanations'] = true;
-        modules['flashcards'] = true;
-        setActiveTab('anlatim');
+        setSelectedModules(modules);
+        return;
     }
+    if (preset === 'clear') {
+        setSelectedModules({});
+        return;
+    }
+    const definition = LESSON_PRESETS.find(item => item.key === preset);
+    if (!definition) return;
+    const modules: { [key: string]: boolean } = {};
+    definition.modules.forEach(id => { modules[id] = true; });
+    setActiveTab(definition.targetTab);
     setSelectedModules(modules);
   };
 
@@ -1253,66 +1342,31 @@ export function AiLessonStepGenerationDialog({
                 </div>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
-                {/* 1. Tam Ders Paketi */}
-                <button
-                    type="button"
-                    onClick={() => applyPreset('tamDers')}
-                    className="p-2.5 rounded-2xl bg-gradient-to-br from-indigo-950/60 to-purple-950/60 border border-indigo-500/40 hover:border-indigo-400 text-left transition-all hover:scale-[1.02] shadow-sm group cursor-pointer"
-                >
-                    <div className="flex items-center justify-between mb-1">
-                        <span className="text-xs font-black text-white group-hover:text-indigo-300">🌟 Tam Ders</span>
-                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">6 Adım</span>
-                    </div>
-                    <p className="text-[10px] text-slate-400 line-clamp-1 leading-tight">
-                        Giriş, Not, Kategori, Kavram, Test, D/Y
-                    </p>
-                </button>
-
-                {/* 2. Konu Anlatımı Paketi */}
-                <button
-                    type="button"
-                    onClick={() => applyPreset('anlatim')}
-                    className="p-2.5 rounded-2xl bg-gradient-to-br from-blue-950/60 to-cyan-950/60 border border-blue-500/40 hover:border-blue-400 text-left transition-all hover:scale-[1.02] shadow-sm group cursor-pointer"
-                >
-                    <div className="flex items-center justify-between mb-1">
-                        <span className="text-xs font-black text-white group-hover:text-cyan-300">📖 Konu Anlatımı</span>
-                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">5 Adım</span>
-                    </div>
-                    <p className="text-[10px] text-slate-400 line-clamp-1 leading-tight">
-                        Giriş, Not, Kategori, Süreç, Kavramlar
-                    </p>
-                </button>
-
-                {/* 3. Soru & Alıştırma Paketi */}
-                <button
-                    type="button"
-                    onClick={() => applyPreset('sorular')}
-                    className="p-2.5 rounded-2xl bg-gradient-to-br from-purple-950/60 to-pink-950/60 border border-purple-500/40 hover:border-purple-400 text-left transition-all hover:scale-[1.02] shadow-sm group cursor-pointer"
-                >
-                    <div className="flex items-center justify-between mb-1">
-                        <span className="text-xs font-black text-white group-hover:text-purple-300">🎯 Soru & Oyunlar</span>
-                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">5 Adım</span>
-                    </div>
-                    <p className="text-[10px] text-slate-400 line-clamp-1 leading-tight">
-                        Test (MCQ), D/Y, Boşluk, Anagram, Cümle
-                    </p>
-                </button>
-
-                {/* 4. Defter & Kavram Paketi */}
-                <button
-                    type="button"
-                    onClick={() => applyPreset('defter')}
-                    className="p-2.5 rounded-2xl bg-gradient-to-br from-emerald-950/60 to-teal-950/60 border border-emerald-500/40 hover:border-emerald-400 text-left transition-all hover:scale-[1.02] shadow-sm group cursor-pointer"
-                >
-                    <div className="flex items-center justify-between mb-1">
-                        <span className="text-xs font-black text-white group-hover:text-emerald-300">✏️ Defter & Kavram</span>
-                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">4 Adım</span>
-                    </div>
-                    <p className="text-[10px] text-slate-400 line-clamp-1 leading-tight">
-                        Defter Notu, Kategori, Kavram & 3D Kart
-                    </p>
-                </button>
+            <div className="grid grid-cols-2 gap-2 md:grid-cols-3 xl:grid-cols-6">
+                {LESSON_PRESETS.map(preset => (
+                    <button
+                        key={preset.key}
+                        type="button"
+                        onClick={() => applyPreset(preset.key)}
+                        title={`${preset.title} (${preset.badge}): ${preset.description}`}
+                        className={cn(
+                            'p-2.5 rounded-2xl text-left transition-all hover:scale-[1.02] shadow-sm group cursor-pointer border',
+                            preset.cardClass
+                        )}
+                    >
+                        <div className="flex items-center justify-between mb-1 gap-1">
+                            <span className={cn('text-xs font-black text-white', preset.titleHoverClass)}>
+                                {preset.title}
+                            </span>
+                            <span className={cn('text-[9px] font-bold px-1.5 py-0.5 rounded-full border whitespace-nowrap', preset.badgeClass)}>
+                                {preset.badge}
+                            </span>
+                        </div>
+                        <p className="text-[10px] text-slate-400 line-clamp-1 leading-tight">
+                            {preset.description}
+                        </p>
+                    </button>
+                ))}
             </div>
         </div>
 
