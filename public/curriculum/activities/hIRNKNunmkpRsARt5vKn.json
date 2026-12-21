@@ -1,297 +1,297 @@
 [
   {
     "id": "0q2W64WG8zUZ8xvWlelU",
-    "type": "definition",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "term": "Kültür",
       "definition": "Bir toplumun tarihsel süreç içinde ürettiği, benimsediği ve kuşaktan kuşağa aktardığı maddi ve manevi değerler ile yaşam tarzının tamamı."
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "definition"
   },
   {
     "id": "1BWOJLFFggj8CiCn5Bde",
-    "type": "sentence",
     "content": {
       "text": "Farklı yorumlar toplum için büyük bir zenginliktir."
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "type": "sentence",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "topicId": "hIRNKNunmkpRsARt5vKn"
   },
   {
     "id": "2KX569bbQ8Jt0b9iGNld",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "type": "definition",
     "content": {
-      "term": "Fıkıh",
-      "definition": "İbadetler, hukuk ve günlük yaşamla ilgili pratik ameli hükümleri detaylıca inceleyen bilim dalıdır."
+      "definition": "İbadetler, hukuk ve günlük yaşamla ilgili pratik ameli hükümleri detaylıca inceleyen bilim dalıdır.",
+      "term": "Fıkıh"
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "topicId": "hIRNKNunmkpRsARt5vKn"
   },
   {
     "id": "CiJlWJ6qSD2vJmbP2WaQ",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Farklı anlayışlar ilim dallarının doğmasını sağlamıştır."
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   },
   {
     "id": "HHAq9bVwxQcUYQRs3k3h",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "type": "sentence",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "content": {
       "text": "Yorum farklılıkları düşünce özgürlüğüne katkı sağlar."
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "IavTGm8XjJqOExdyfwh7",
-    "type": "definition",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "term": "Tasavvuf",
       "definition": "Ahlak, ruh dünyası, nefs terbiyesi ve kalbi arınma boyutunu ön plana çıkaran düşünce ve yaşam biçimidir."
     },
     "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "P2ZFHaoSswSKsH6g6kRF",
-    "type": "concept",
     "content": {
       "text": "Kelam"
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
     "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "concept",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "topicId": "hIRNKNunmkpRsARt5vKn"
   },
   {
     "id": "QAhKhEPaLSvkmMX04OHi",
-    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Din anlayışı insana ve zamana göre değişebilir."
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "sentence",
+    "topicId": "hIRNKNunmkpRsARt5vKn"
   },
   {
     "id": "QxMDYPuz5r1m47mPkDNR",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "type": "concept",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Tasavvuf"
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   },
   {
     "id": "S3J902LgvdIMseJHi9P6",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "type": "sentence",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Müslümanlar karşılaştıkları sorunları âlimlere sormuştur."
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   },
   {
     "id": "Vl6inMLtMpeGHlkpeMFl",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "type": "concept",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "content": {
       "text": "Vahiy"
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   },
   {
     "id": "XatmfHFGwOQnc9EFAxHu",
     "type": "sentence",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "content": {
       "text": "İslam dini farklı coğrafyalarda hızla yayılmıştır."
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   },
   {
     "id": "Yn94pSR9bpvO7soOJNOx",
-    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "content": {
       "text": "Temel kaynaklarımız Kur’an-ı Kerim ve sünnettir."
     },
     "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "sentence",
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "Z4rZByxFD7zaMT8uYp6Q",
-    "type": "definition",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "content": {
-      "term": "Din",
-      "definition": "Allah tarafından peygamberler aracılığıyla insanları kendi özgür iradeleriyle iyiye ve doğru olana yöneltmeyi amaçlayan ilahi kurallar bütünü."
+      "definition": "Allah tarafından peygamberler aracılığıyla insanları kendi özgür iradeleriyle iyiye ve doğru olana yöneltmeyi amaçlayan ilahi kurallar bütünü.",
+      "term": "Din"
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "definition",
+    "topicId": "hIRNKNunmkpRsARt5vKn"
   },
   {
     "id": "fGObLuWYaqHuGiYIsyIo",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Din"
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   },
   {
     "id": "fZoOF1r8CD3DTNaE3Z3R",
-    "type": "definition",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Din Anlayışı",
       "definition": "İnsanların ilahi mesajı kendi bilgi, tecrübe ve yaşam çevrelerine göre algılama, anlama ve yorumlama sürecinde ortaya koydukları farklı görüşler bütünü."
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "definition"
   },
   {
     "id": "gJYou9rncJN1m1dly7QL",
     "type": "concept",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Kültür"
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   },
   {
     "id": "nKNqnMvrFDxMHWpzS5lQ",
-    "type": "concept",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "content": {
       "text": "Fıkıh"
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "nMblMOOVAlqO9muRFaoE",
-    "type": "concept",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "content": {
       "text": "Sünnet"
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:40:35.950Z"
   },
   {
     "id": "nzL9utYeZL2GBUZrHPpb",
     "type": "definition",
-    "content": {
-      "term": "Sahabe",
-      "definition": "Hz. Peygamber'i sağlığında gören, ona inanan ve bu inanç üzere vefat eden ilk Müslüman nesildir."
-    },
     "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "content": {
+      "definition": "Hz. Peygamber'i sağlığında gören, ona inanan ve bu inanç üzere vefat eden ilk Müslüman nesildir.",
+      "term": "Sahabe"
+    },
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "ojmWHHzbOXUF0iODlAFK",
+    "createdAt": "2026-12-12T16:40:35.950Z",
     "type": "concept",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
     "content": {
       "text": "Sahabe"
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "qOk8BkK95nwf1RrxA1G5",
-    "type": "definition",
-    "content": {
-      "term": "Sünnet",
-      "definition": "Hz. Peygamber'in sözleri, davranışları ve sahabelerin yapmış olduğu olumlu tutumları onaylamasıyla oluşan ilkelere dayalı örnek yaşam modeli."
-    },
     "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "content": {
+      "definition": "Hz. Peygamber'in sözleri, davranışları ve sahabelerin yapmış olduğu olumlu tutumları onaylamasıyla oluşan ilkelere dayalı örnek yaşam modeli.",
+      "term": "Sünnet"
+    },
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "ryQMiC3izabMu5KqMioT",
-    "type": "definition",
-    "content": {
-      "term": "Vahiy",
-      "definition": "Yüce Allah'ın insanlara iletmek istediği mesajları, emir ve yasakları peygamberlerine doğrudan veya elçi vasıtasıyla bildirmesi."
-    },
     "topicId": "hIRNKNunmkpRsARt5vKn",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "type": "definition",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "content": {
+      "definition": "Yüce Allah'ın insanlara iletmek istediği mesajları, emir ve yasakları peygamberlerine doğrudan veya elçi vasıtasıyla bildirmesi.",
+      "term": "Vahiy"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "ujejS3l2VaSXoYqQM8W1",
-    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Din ilahi kurallardan oluşan sarsılmaz bütündür."
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "sentence"
   },
   {
     "id": "xKHAnGMaWGOK101aVNaN",
-    "type": "concept",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Din Anlayışı"
     },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    "type": "concept",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "topicId": "hIRNKNunmkpRsARt5vKn"
   },
   {
     "id": "yNb5hGU27YoqWGkRLyLX",
+    "createdAt": "2026-12-12T16:40:35.950Z",
+    "topicId": "hIRNKNunmkpRsARt5vKn",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Kelam",
       "definition": "İnanç esaslarını akli ve nakli delillerle açıklayan, yorumlayan ve savunan bilim dalıdır."
-    },
-    "topicId": "hIRNKNunmkpRsARt5vKn",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:40:35.950Z"
+    }
   }
 ]

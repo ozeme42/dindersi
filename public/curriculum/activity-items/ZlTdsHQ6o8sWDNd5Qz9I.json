@@ -1,0 +1,364 @@
+[
+  {
+    "id": "2enpKpgiaurauLirzuYH",
+    "createdAt": "2026-09-12T10:47:07.871Z",
+    "type": "sentence",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Toplam yüz yirmi hizip vardır."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "6tOLboRtqFL7Qpa1d05p",
+    "content": {
+      "text": "Kur'an insanlığa barış ve huzur getirir."
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:47:07.870Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I"
+  },
+  {
+    "id": "C1TOJo7OcQ0Y8VKgmkyn",
+    "content": {
+      "text": "Vahiy"
+    },
+    "createdAt": "2026-09-12T10:47:07.862Z",
+    "type": "concept",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "EWnCTwdr4BRqKzvKQAmN",
+    "content": {
+      "text": "Kur'an Allah'ın koruması altındadır."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "sentence",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.871Z"
+  },
+  {
+    "id": "Igjwj3tQWSYqmJPGek7l",
+    "content": {
+      "text": "Kur'an otuz cüzden oluşur."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:47:07.871Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "type": "sentence"
+  },
+  {
+    "id": "JQAnMpqYwPXnCb46NiNN",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.865Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "definition": "Okuma yaparken cümlelerin bittiğini ve diğerinin başladığını gösteren yuvarlak işaretler.",
+      "term": "Ayet Durağı"
+    }
+  },
+  {
+    "id": "O8EpRoWizb9EXQi35gnd",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "concept",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Cüz"
+    },
+    "createdAt": "2026-09-12T10:47:07.861Z"
+  },
+  {
+    "id": "OylxUArpAj7w0yK2FYkW",
+    "content": {
+      "text": "Besmele"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "concept",
+    "createdAt": "2026-09-12T10:47:07.864Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I"
+  },
+  {
+    "id": "PR6LgsjSAYGEJT60ywme",
+    "content": {
+      "text": "Kur'an'da yüz on dört sure vardır."
+    },
+    "createdAt": "2026-09-12T10:47:07.867Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I"
+  },
+  {
+    "id": "S6HZxO95tPLrkVguTIiX",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.863Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Kur'an-ı Kerim"
+    }
+  },
+  {
+    "id": "UXsFEpQObEzW04O9i03f",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Ayetler sureleri oluşturan cümlelerdir."
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:47:07.868Z"
+  },
+  {
+    "id": "Ucx481Px3E6cQU6zXI2T",
+    "createdAt": "2026-09-12T10:47:07.864Z",
+    "content": {
+      "text": "Hizip"
+    },
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "VGfd1WZpHbPuRKE3CudF",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.869Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Kur'an son ilahi kitaptır."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "WcpjEUVYdWoVl4g6THo9",
+    "type": "sentence",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.869Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Her cüz yirmi sayfadır."
+    }
+  },
+  {
+    "id": "YsoFMIOWw1aJqoquwQ7v",
+    "createdAt": "2026-09-12T10:47:07.868Z",
+    "type": "sentence",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Vahiy getiren melek Hz. Cebrail'dir."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "ZNGBviF11W1VDTtXNLET",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "content": {
+      "term": "Ayet",
+      "definition": "İlahi kitabımızın surelerini oluşturan, özel işaretlerle ayrılmış her bir cümle."
+    },
+    "createdAt": "2026-09-12T10:47:07.867Z"
+  },
+  {
+    "id": "ZySlS1Ujf0Xnaqf4qtoj",
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan melek.",
+      "term": "Cebrail"
+    },
+    "createdAt": "2026-09-12T10:47:07.865Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "eCnJw7UIpOi2pSxLLBpk",
+    "createdAt": "2026-09-12T10:47:07.871Z",
+    "content": {
+      "text": "Peygamberimiz ayetleri vahiy kâtiplerine yazdırmıştır."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "type": "sentence",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "gD0fzpon2uvRadfHHxfU",
+    "type": "definition",
+    "content": {
+      "term": "Vahiy Kâtibi",
+      "definition": "İndirilen ilahi sözleri Peygamberimizin emriyle yazıya geçiren görevliler."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:47:07.867Z"
+  },
+  {
+    "id": "gKQ1Q6eIegIm8SRJg5XZ",
+    "type": "definition",
+    "content": {
+      "definition": "İlahi kitabımızın yirmi sayfadan oluşan otuz eşit bölümünden her biri.",
+      "term": "Cüz"
+    },
+    "createdAt": "2026-09-12T10:47:07.866Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "gjoRowgVXLq9c2DpYSJc",
+    "type": "concept",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.864Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Sure"
+    }
+  },
+  {
+    "id": "jgBqmHKmcLRGvfTH5VyV",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "definition": "Yüce Allah tarafından Hz. Muhammed'e indirilen son ilahi kitap.",
+      "term": "Kur'an-ı Kerim"
+    },
+    "createdAt": "2026-09-12T10:47:07.866Z"
+  },
+  {
+    "id": "mib2NX5oeDTCcjFBmFUU",
+    "content": {
+      "text": "Ayet Durağı"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "concept",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.862Z"
+  },
+  {
+    "id": "oN8yQxJR8mUPm9fAw6Zp",
+    "type": "concept",
+    "content": {
+      "text": "Vahiy Kâtibi"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.865Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "pvmurAqJstSO6sL4Ukvl",
+    "createdAt": "2026-09-12T10:47:07.868Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "type": "sentence",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hizip beş sayfalık bölümdür."
+    }
+  },
+  {
+    "id": "tIOGglfe8vy0O2Prn8xO",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept",
+    "content": {
+      "text": "Ayet"
+    },
+    "createdAt": "2026-09-12T10:47:07.862Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "tfjLsC0SkKsrZE3CPWt2",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "content": {
+      "definition": "Allah'ın buyruk, yasak ve öğütlerini özel yollarla peygamberlerine iletmesi.",
+      "term": "Vahiy"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:47:07.865Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I"
+  },
+  {
+    "id": "v7iyLQpXbJgDIV1NakzK",
+    "content": {
+      "term": "Hizip",
+      "definition": "İlahi kitabımızın her cüzünün beş sayfalık bölümü."
+    },
+    "createdAt": "2026-09-12T10:47:07.866Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I"
+  },
+  {
+    "id": "wtlvy3IK1i3NTqMsgHfB",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "createdAt": "2026-09-12T10:47:07.866Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "definition": "Her hayırlı işe başlarken okunan, Rahman ve Rahim olan Allah'ın adıyla ifadesi.",
+      "term": "Besmele"
+    }
+  },
+  {
+    "id": "yRZAv0ACya0iXbhxtSen",
+    "type": "concept",
+    "content": {
+      "text": "Cebrail"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:47:07.863Z",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I"
+  },
+  {
+    "id": "ztAiFdSNTo2EUJNavpRU",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:47:07.870Z",
+    "content": {
+      "text": "Kur'an-ı Kerim yirmi üç yılda indirildi."
+    }
+  },
+  {
+    "id": "zxjgHfVq87kJcYpo50YR",
+    "topicId": "ZlTdsHQ6o8sWDNd5Qz9I",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "definition": "İlahi kitapta bulunan, belirli sayıda cümleleri içeren yüz on dört ana bölümden her biri.",
+      "term": "Sure"
+    },
+    "type": "definition",
+    "createdAt": "2026-09-12T10:47:07.866Z"
+  }
+]

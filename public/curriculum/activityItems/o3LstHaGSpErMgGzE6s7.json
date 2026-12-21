@@ -1,275 +1,275 @@
 [
   {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_0",
-    "type": "concept",
+    "id": "3ilSINNarZtJwERa3Gj0",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "o3LstHaGSpErMgGzE6s7",
     "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-26T10:06:49.128Z",
+    "type": "definition",
+    "content": {
+      "definition": "Allah'ın bir ve tek olduğunu ifade eden isimdir.",
+      "term": "Ehad"
+    }
+  },
+  {
+    "id": "AawGH5wvgNT4O8Bef5Qy",
+    "content": {
+      "text": "İhlas suresi samimiyeti öğretir."
+    },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "createdAt": "2026-09-26T10:06:49.129Z"
+  },
+  {
+    "id": "As3oNvJYwiJc7TpTHKg6",
+    "type": "concept",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Samed"
     },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
+    "createdAt": "2026-09-26T10:06:49.120Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "o3LstHaGSpErMgGzE6s7"
   },
   {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_1",
-    "type": "concept",
+    "id": "BEEHfXi4myDVj6HYljNH",
+    "createdAt": "2026-09-26T10:06:49.128Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "o3LstHaGSpErMgGzE6s7",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Rahim"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_2",
-    "type": "concept",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Samimiyet"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_3",
-    "type": "concept",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Şirk"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_4",
-    "type": "concept",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "İhlas"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_5",
-    "type": "concept",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Tevhid"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_6",
-    "type": "concept",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "İhlas Suresi"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_7",
-    "type": "concept",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Ehad"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "concept_o3LstHaGSpErMgGzE6s7_8",
-    "type": "concept",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Rahman"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_0",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Samed",
-      "definition": "Yüce Allah’ın hiçbir şeye muhtaç olmayıp bütün varlıkların kendisine\nmuhtaç olduğunu ifade eden güzel ismidir."
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_1",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Rahim",
-      "definition": "Allah'ın merhamet edici olduğunu ifade eden sıfatıdır."
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_2",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Samimiyet",
-      "definition": "Doğruluk, temizlik ve saflık anlamlarına gelir; iki yüzlülükten uzaktır."
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_3",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Şirk",
-      "definition": "Allah'a ortak koşmak anlamına gelir; İhlas suresi buna karşıdır."
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_4",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "İhlas",
-      "definition": "Samimiyet, doğruluk, temizlik ve saflık demektir"
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_5",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Tevhid",
-      "definition": "Allah'ın birliğini vurgulayan temel İslam ilkesidir."
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_6",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "term": "İhlas Suresi",
       "definition": "Kur'an-ı Kerim'de yer alan kısa bir suredir, samimiyeti vurgular."
     },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
+    "type": "definition"
   },
   {
-    "id": "def_o3LstHaGSpErMgGzE6s7_7",
-    "type": "definition",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "id": "BHCPRm5Y2QTvD6MKLdRb",
     "content": {
-      "term": "Ehad",
-      "definition": "Allah'ın bir ve tek olduğunu ifade eden isimdir."
+      "text": "Şirk"
     },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "def_o3LstHaGSpErMgGzE6s7_8",
-    "type": "definition",
     "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Rahman",
-      "definition": "Allah'ın merhametinin sonsuz olduğunu ifade eden sıfatıdır."
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
+    "createdAt": "2026-09-26T10:06:49.122Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "concept"
   },
   {
-    "id": "sentence_o3LstHaGSpErMgGzE6s7_0",
+    "id": "D3CO53k1W0LeCYIp1gT5",
     "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-26T10:06:49.130Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "content": {
+      "text": "Allah'ın dengi yoktur."
+    }
+  },
+  {
+    "id": "EcwybfOTkVJEVb3H4lJA",
+    "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-26T10:06:49.130Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "content": {
+      "text": "Her şey Allah'a muhtaçtır."
+    }
+  },
+  {
+    "id": "M2YiiUJupIdoR8CDAcaR",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "type": "definition",
+    "content": {
+      "definition": "Samimiyet, doğruluk, temizlik ve saflık demektir",
+      "term": "İhlas"
+    },
+    "createdAt": "2026-09-26T10:06:49.127Z"
+  },
+  {
+    "id": "TZHYttm6A7kJOhWkC3Ul",
+    "createdAt": "2026-09-26T10:06:49.121Z",
+    "content": {
+      "text": "Samimiyet"
+    },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "type": "concept"
+  },
+  {
+    "id": "URRc4nkiv7kZMfMv21ro",
+    "createdAt": "2026-09-26T10:06:49.126Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "content": {
+      "term": "Samimiyet",
+      "definition": "Doğruluk, temizlik ve saflık anlamlarına gelir; iki yüzlülükten uzaktır."
+    },
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "aLWlZbdaYGw6CMcABfaF",
+    "type": "concept",
+    "content": {
+      "text": "Tevhid"
+    },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "createdAt": "2026-09-26T10:06:49.123Z"
+  },
+  {
+    "id": "d6pHUVuaIPa3zNL96IO2",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "content": {
+      "definition": "Allah'a ortak koşmak anlamına gelir; İhlas suresi buna karşıdır.",
+      "term": "Şirk"
+    },
+    "createdAt": "2026-09-26T10:06:49.127Z",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "eBPuwUUaQPdstJa80qnh",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "content": {
+      "text": "İhlas Suresi"
+    },
+    "createdAt": "2026-09-26T10:06:49.124Z"
+  },
+  {
+    "id": "exYDqAgnkK2yLv6x2dUr",
+    "createdAt": "2026-09-26T10:06:49.129Z",
     "topicId": "o3LstHaGSpErMgGzE6s7",
     "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "sentence",
+    "content": {
+      "text": "Allah hiçbir şeye muhtaç değildir."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "fAmcgEu3ch6G0DA0zxrH",
+    "createdAt": "2026-09-26T10:06:49.122Z",
+    "content": {
+      "text": "İhlas"
+    },
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "unitId": "jjotqKbHyi504QHH40ko"
+  },
+  {
+    "id": "l4vHHSCoYoQYLpGdih0A",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "concept",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Rahman"
+    },
+    "createdAt": "2026-09-26T10:06:49.125Z"
+  },
+  {
+    "id": "mLhOhyZgnms4ZiB0ER1h",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "concept",
+    "content": {
+      "text": "Ehad"
+    },
+    "createdAt": "2026-09-26T10:06:49.124Z"
+  },
+  {
+    "id": "mdbOxyMy39O7UrP2a3o1",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-26T10:06:49.126Z",
+    "content": {
+      "definition": "Allah'ın merhamet edici olduğunu ifade eden sıfatıdır.",
+      "term": "Rahim"
+    }
+  },
+  {
+    "id": "oAcgaOq7lWhwR96QDMjo",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "type": "sentence",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "İhlas, doğruluk ve saflıktır."
     },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
+    "createdAt": "2026-09-26T10:06:49.129Z"
   },
   {
-    "id": "sentence_o3LstHaGSpErMgGzE6s7_1",
-    "type": "sentence",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "id": "oDNN0lpFwIcgoTevj80O",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "İhlas suresi samimiyeti öğretir."
-    },
-    "updatedAt": "2026-09-26T10:06:48.833Z"
-  },
-  {
-    "id": "sentence_o3LstHaGSpErMgGzE6s7_2",
-    "type": "sentence",
     "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Allah hiçbir şeye muhtaç değildir."
-    },
-    "updatedAt": "2026-09-26T10:06:48.834Z"
-  },
-  {
-    "id": "sentence_o3LstHaGSpErMgGzE6s7_3",
     "type": "sentence",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Allah'ın dengi yoktur."
-    },
-    "updatedAt": "2026-09-26T10:06:48.834Z"
-  },
-  {
-    "id": "sentence_o3LstHaGSpErMgGzE6s7_4",
-    "type": "sentence",
-    "topicId": "o3LstHaGSpErMgGzE6s7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Allah bir ve tektir."
     },
-    "updatedAt": "2026-09-26T10:06:48.834Z"
+    "createdAt": "2026-09-26T10:06:49.130Z"
   },
   {
-    "id": "sentence_o3LstHaGSpErMgGzE6s7_5",
-    "type": "sentence",
+    "id": "qmEk0UP3He1g7RCP6C1H",
+    "type": "definition",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-26T10:06:49.127Z",
     "topicId": "o3LstHaGSpErMgGzE6s7",
+    "content": {
+      "term": "Tevhid",
+      "definition": "Allah'ın birliğini vurgulayan temel İslam ilkesidir."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "uTCTeEnLlcxBdOLDAlfi",
+    "createdAt": "2026-09-26T10:06:49.125Z",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "content": {
+      "definition": "Yüce Allah’ın hiçbir şeye muhtaç olmayıp bütün varlıkların kendisine\nmuhtaç olduğunu ifade eden güzel ismidir.",
+      "term": "Samed"
+    },
+    "type": "definition"
+  },
+  {
+    "id": "wRBBidkQRG61H3ZkQHok",
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-26T10:06:49.128Z",
+    "type": "definition",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "content": {
+      "definition": "Allah'ın merhametinin sonsuz olduğunu ifade eden sıfatıdır.",
+      "term": "Rahman"
+    }
+  },
+  {
+    "id": "ww8IrJT2URbzCFnbZ5T9",
+    "type": "concept",
+    "content": {
+      "text": "Rahim"
+    },
     "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Her şey Allah'a muhtaçtır."
-    },
-    "updatedAt": "2026-09-26T10:06:48.834Z"
+    "topicId": "o3LstHaGSpErMgGzE6s7",
+    "createdAt": "2026-09-26T10:06:49.121Z"
   }
 ]

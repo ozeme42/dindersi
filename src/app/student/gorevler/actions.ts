@@ -20,19 +20,15 @@ import path from "path";
 import type { Course, Unit, Topic, UserProgress } from "@/lib/types";
 import { getRegisteredStudioItemsForGame, getQuestionsFromBank } from "@/lib/quiz-actions";
 import { filterStudioWordList, prepareStudioDefinitionPairs } from "@/lib/studio-game-helpers";
-
-let MANIFEST_CACHE: any = null;
+import { ensureContainerCurriculumFresh, readCurriculumManifestCached } from "@/lib/live-curriculum-sync";
 
 // 1. Öğrencinin sınıfına ait dersleri ve içeriklerini getir (STATİK MANIFEST ÖNCELİKLİ - 0 KOTA MALİYETİ)
 export async function getStudentCurriculum(classId: string, className?: string) {
+  await ensureContainerCurriculumFresh();
   try {
     // 1. Statik Manifest Önceliği (0 Firestore Okuması):
     try {
-      if (!MANIFEST_CACHE) {
-        const manifestPath = path.join(process.cwd(), "public", "curriculum", "manifest.json");
-        const content = await fs.readFile(manifestPath, "utf-8");
-        MANIFEST_CACHE = JSON.parse(content);
-      }
+      const MANIFEST_CACHE = await readCurriculumManifestCached();
 
       if (MANIFEST_CACHE && MANIFEST_CACHE.classGroups) {
         const cleanName = className ? className.replace(/[^0-9]/g, "") || className : "";

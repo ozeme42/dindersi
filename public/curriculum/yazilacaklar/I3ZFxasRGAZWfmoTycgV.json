@@ -1,4 +1,15 @@
 {
+  "activitySentences": [
+    "Hacılar dönüşte zemzem ve hurma ikram eder.",
+    "Kutsal yolculuk öncesinde sevdiklerinden helallik alınır.",
+    "Arife günü bayramlık giyenlere arife çiçeği denir.",
+    "Bayram namazı erkekler için vacip bir ibadettir.",
+    "Kurban paylaşma ve cömertlik duygularını canlı tutar.",
+    "Yeni doğan bebekler için akika kurbanı kesilir.",
+    "Adak kurbanının etini kesen kişi yiyemez.",
+    "Farz namazların ardından teşrik tekbiri getirilir.",
+    "Kurban Bayramı toplumda dayanışma bilincini artırır."
+  ],
   "notes": [
     "1. Hac ve kurban ibadetleri; milletimizin yardımlaşma, kaynaşma ve birlik duygularını geliştiren pek çok kültürel geleneğe zemin hazırlamıştır.",
     "2. Kutsal yolculuğa çıkacak hacı adayları çevreleriyle helalleşir; dönüşlerinde ise tebrik için gelenlere zemzem ve hurma ikram edilir.",
@@ -8,6 +19,7 @@
     "6. Yeni doğan bebek için akika, gerçekleşen bir dilek için adak, bir nimete teşekkür amacıyla ise şükür kurbanı kesilir.",
     "7. Kesilen kurban etlerinin yoksullarla ve komşularla paylaşılması, toplumda cömertlik ve dayanışma kültürünü yaşatır."
   ],
+  "updatedAt": "2026-12-12T15:44:41.679Z",
   "concepts": [
     "Teşrik Tekbiri",
     "Akika Kurbanı",
@@ -31,17 +43,5 @@
       "concept": "Şükür Kurbanı",
       "definition": "Kulun ulaştığı bir nimet veya sevinçli olay sebebiyle Allah'a teşekkür niyetiyle kestiği müstehap ibadet."
     }
-  ],
-  "activitySentences": [
-    "Hacılar dönüşte zemzem ve hurma ikram eder.",
-    "Kutsal yolculuk öncesinde sevdiklerinden helallik alınır.",
-    "Arife günü bayramlık giyenlere arife çiçeği denir.",
-    "Bayram namazı erkekler için vacip bir ibadettir.",
-    "Kurban paylaşma ve cömertlik duygularını canlı tutar.",
-    "Yeni doğan bebekler için akika kurbanı kesilir.",
-    "Adak kurbanının etini kesen kişi yiyemez.",
-    "Farz namazların ardından teşrik tekbiri getirilir.",
-    "Kurban Bayramı toplumda dayanışma bilincini artırır."
-  ],
-  "updatedAt": "2026-12-12T15:44:41.679Z"
+  ]
 }

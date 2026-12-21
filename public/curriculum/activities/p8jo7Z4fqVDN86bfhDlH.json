@@ -1,319 +1,319 @@
 [
   {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_0",
-    "type": "concept",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Yetim"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_1",
-    "type": "concept",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Merhamet"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_2",
-    "type": "concept",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Ümame"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_3",
-    "type": "concept",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Ebu Mahzure"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_4",
-    "type": "concept",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "04yE1zNUbmJFcYf5lwkg",
+    "createdAt": "2026-10-05T19:08:37.550Z",
     "content": {
       "text": "Ebu Umeyr (Kuş Babası)"
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_5",
     "type": "concept",
     "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj"
+  },
+  {
+    "id": "7nUKnzfjqb8PCium46BZ",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "content": {
+      "text": "Yetimlerin ve kadınların korunmasını önemserdi."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:08:37.556Z",
+    "type": "sentence"
+  },
+  {
+    "id": "HHDncZBoskusKnHzvA2e",
+    "createdAt": "2026-10-05T19:08:37.552Z",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "type": "definition",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "term": "Merhamet",
+      "definition": "Bir insanı başka insanlar ve diğer canlıların sıkıntıları karşısında duyarlı olmaya ve yardım etmeye sevk eden acıma duygusu"
+    }
+  },
+  {
+    "id": "I8jFtZnTeXjv1Ue432n1",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Hürmet"
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_6",
-    "type": "concept",
     "topicId": "p8jo7Z4fqVDN86bfhDlH",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
+    "createdAt": "2026-10-05T19:08:37.551Z"
+  },
+  {
+    "id": "IGZ6QEWo6NGeujOFurfd",
+    "type": "concept",
     "content": {
       "text": "Tevazu"
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_7",
-    "type": "concept",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "createdAt": "2026-10-05T19:08:37.551Z",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH"
+  },
+  {
+    "id": "J0dMj3DyN9gTee7EUaW5",
+    "type": "concept",
+    "createdAt": "2026-10-05T19:08:37.549Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "text": "Merhamet"
+    }
+  },
+  {
+    "id": "K6XRvFtaR3LUm4p7brkr",
     "content": {
       "text": "Adalet"
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "concept_p8jo7Z4fqVDN86bfhDlH_8",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "type": "concept",
+    "createdAt": "2026-10-05T19:08:37.551Z",
     "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Muhabbet"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_0",
-    "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Yetim",
-      "definition": "Babası ölmüş olan çocuk"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_1",
-    "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Merhamet",
-      "definition": "Bir insanı başka insanlar ve diğer canlıların sıkıntıları karşısında duyarlı olmaya ve yardım etmeye sevk eden acıma duygusu"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_2",
-    "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Ebu Umeyr (Kuş Babası)",
-      "definition": "Peygamberimizin kuşu öldüğü için teselli etmeye gittiği çocuk sahabe."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_3",
-    "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hürmet",
-      "definition": "Bir kimseye, bir şeye karşı dikkatli, özenli, ölçülü davranmaya sebep olan sevgi duygusu"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_4",
-    "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "id": "LgG565w8BYeduYY0JN6K",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "Ümame",
       "definition": "Peygamberimizin torunu, kendisine hediye edilen kolyeyi taktığı kız çocuğu."
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_5",
+    "createdAt": "2026-10-05T19:08:37.553Z",
     "type": "definition",
     "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Adalet",
-      "definition": "Hak ve hukuka uygun davranma, hakkı gözetme, herkese kendi hakkı olanı verme"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
+    "unitId": "cUF2X2vchdqDFkcWMNkj"
   },
   {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_6",
+    "id": "NdbhQ3tO5qXhECZb3cnT",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
     "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:08:37.554Z",
     "content": {
-      "term": "Muhabbet",
-      "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten duygu"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
+      "definition": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması",
+      "term": "Tevazu"
+    }
   },
   {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_7",
-    "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Tevazu",
-      "definition": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması"
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "def_p8jo7Z4fqVDN86bfhDlH_8",
-    "type": "definition",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Ebu Mahzure",
-      "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_0",
+    "id": "Po9lgub01uYXkCpB5T5Y",
     "type": "sentence",
     "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Çocuklara güzel terbiye verilmesini ve onlara şefkatle davranılmasını isterdi."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_1",
-    "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, kız ve erkek çocukları arasında ayrım yapmazdı."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_2",
-    "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "İnancına bakmaksızın tüm çocuklara sevgisini gösterirdi."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_3",
-    "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Çocuklar Peygamberimizi çok sever ve onun mescidinde toplanırlardı."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_4",
-    "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Yetimlerin ve kadınların korunmasını önemserdi."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_5",
-    "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Muhammed (sav) çocuklara sevgi ve merhametle yaklaşırdı."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
-  },
-  {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_6",
-    "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "createdAt": "2026-10-05T19:08:37.557Z",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Peygamberimiz çocuklarla oyunlar oynar, onlara değer verirdi."
-    },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
+    }
   },
   {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_7",
-    "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "id": "UEtxl3w54x60H7JXNWMe",
+    "type": "definition",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:08:37.554Z",
     "content": {
-      "text": "Peygamberimiz çocuklara nasihatte bulunur, onlara iyi davranışlar öğretirdi."
+      "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk.",
+      "term": "Ebu Mahzure"
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH"
   },
   {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_8",
+    "id": "VaXNZgWyorUzCeuNEvEv",
     "type": "sentence",
-    "topicId": "p8jo7Z4fqVDN86bfhDlH",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Peygamberimiz, çocukların mescide gelmelerine ve sohbetlere katılmalarına izin verirdi."
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:08:37.557Z",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "unitId": "cUF2X2vchdqDFkcWMNkj"
   },
   {
-    "id": "sentence_p8jo7Z4fqVDN86bfhDlH_9",
+    "id": "Vskb3lN1DyHOg1MhgPb7",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "text": "Çocuklara güzel terbiye verilmesini ve onlara şefkatle davranılmasını isterdi."
+    },
     "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "createdAt": "2026-10-05T19:08:37.555Z"
+  },
+  {
+    "id": "VxSKqrY3wpNfDK9msPep",
+    "createdAt": "2026-10-05T19:08:37.553Z",
+    "type": "definition",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "content": {
+      "term": "Hürmet",
+      "definition": "Bir kimseye, bir şeye karşı dikkatli, özenli, ölçülü davranmaya sebep olan sevgi duygusu"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "XLTQh0GnTXKgCvIIP2G0",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "content": {
+      "text": "Ümame"
+    },
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:08:37.549Z"
+  },
+  {
+    "id": "YX6ICFKLUmPqv3aIO00g",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Ebu Mahzure"
+    },
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "createdAt": "2026-10-05T19:08:37.550Z",
+    "type": "concept",
+    "unitId": "cUF2X2vchdqDFkcWMNkj"
+  },
+  {
+    "id": "YboUdfbqIuCJdQH9lYWf",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:08:37.554Z",
+    "content": {
+      "term": "Muhabbet",
+      "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten duygu"
+    }
+  },
+  {
+    "id": "bNSqNMXblo4AxucGHBru",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Peygamberimiz, kız ve erkek çocukları arasında ayrım yapmazdı."
+    },
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "type": "sentence",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:08:37.555Z"
+  },
+  {
+    "id": "bQpBXRsm01oCeBIkK2RG",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:08:37.552Z",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
+      "term": "Ebu Umeyr (Kuş Babası)",
+      "definition": "Peygamberimizin kuşu öldüğü için teselli etmeye gittiği çocuk sahabe."
+    }
+  },
+  {
+    "id": "dAdBp1mZdqX4qYjizC1d",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:08:37.558Z",
+    "type": "sentence",
+    "content": {
       "text": "Hz. Muhammed, çocuklara karşı anlayışlı ve hoşgörülüydü."
     },
-    "updatedAt": "2026-10-05T19:08:37.366Z"
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH"
+  },
+  {
+    "id": "dekOs3IuCEUuHto3O3bf",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:08:37.551Z",
+    "content": {
+      "text": "Muhabbet"
+    }
+  },
+  {
+    "id": "eAn0qOjayJH5Wx0b4vIm",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "text": "İnancına bakmaksızın tüm çocuklara sevgisini gösterirdi."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:08:37.556Z",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH"
+  },
+  {
+    "id": "fKDS0HnOhhjx2Zol6DON",
+    "createdAt": "2026-10-05T19:08:37.556Z",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "content": {
+      "text": "Çocuklar Peygamberimizi çok sever ve onun mescidinde toplanırlardı."
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence"
+  },
+  {
+    "id": "hfpg75TCVQcFfTnSNF3O",
+    "content": {
+      "text": "Hz. Muhammed (sav) çocuklara sevgi ve merhametle yaklaşırdı."
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:08:37.557Z",
+    "type": "sentence",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH"
+  },
+  {
+    "id": "lX60PCveE7RH70OJ8Tp0",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz çocuklara nasihatte bulunur, onlara iyi davranışlar öğretirdi."
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "createdAt": "2026-10-05T19:08:37.557Z"
+  },
+  {
+    "id": "qvZ11jQnszTiPKso3sRa",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Yetim"
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "type": "concept",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "createdAt": "2026-10-05T19:08:37.549Z"
+  },
+  {
+    "id": "uAvyCAwFdrnp5knPBfX8",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "term": "Yetim",
+      "definition": "Babası ölmüş olan çocuk"
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:08:37.552Z",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "type": "definition"
+  },
+  {
+    "id": "ukEfyeSyXHjkuKRgAqzB",
+    "type": "definition",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:08:37.553Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "p8jo7Z4fqVDN86bfhDlH",
+    "content": {
+      "term": "Adalet",
+      "definition": "Hak ve hukuka uygun davranma, hakkı gözetme, herkese kendi hakkı olanı verme"
+    }
   }
 ]

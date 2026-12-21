@@ -15,129 +15,220 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 
+function serialize(value) {
+  if (value === null || value === undefined) return value;
+  if (Array.isArray(value)) return value.map(serialize);
+  if (typeof value?.toDate === 'function') return value.toDate().toISOString();
+  if (value instanceof Date) return value.toISOString();
+  if (typeof value === 'object' && Object.prototype.toString.call(value) === '[object Object]') {
+    const out = {};
+    for (const [k, v] of Object.entries(value)) out[k] = serialize(v);
+    return out;
+  }
+  return value;
+}
+
+function writeJson(filePath, data) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf8');
+}
+
+function writeText(filePath, text) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  fs.writeFileSync(filePath, text, 'utf8');
+}
+
+function cleanStaleFiles(dir, keepIds) {
+  if (!fs.existsSync(dir)) return 0;
+  let removed = 0;
+  for (const file of fs.readdirSync(dir)) {
+    if (!file.endsWith('.json') && !file.endsWith('.html')) continue;
+    if (file === 'index.json') continue;
+    const id = file.replace(/\.(json|html)$/, '');
+    if (!keepIds.has(id)) {
+      try {
+        fs.unlinkSync(path.join(dir, file));
+        removed++;
+      } catch {}
+    }
+  }
+  return removed;
+}
+
+function trCompare(a, b) {
+  return String(a || '').localeCompare(String(b || ''), 'tr', { numeric: true });
+}
+
+function makeSummary(test) {
+  const questions = Array.isArray(test.questions) ? test.questions : [];
+  return {
+    id: test.id,
+    title: test.title || 'İsimsiz Test',
+    description: test.description || '',
+    className: test.className || '',
+    courseName: test.courseName || '',
+    defaultDurationSeconds: test.defaultDurationSeconds || 0,
+    questionCount: questions.length,
+    mcqCount: questions.filter(q => q.type === 'mcq').length,
+    openEndedCount: questions.filter(q => q.type === 'open_ended').length,
+    createdAt: test.createdAt || new Date().toISOString(),
+  };
+}
+
 async function syncAll() {
   console.log('🚀 Firestore verilerini yerel dosyalara senkronize etme başlatılıyor...');
-  
-  const repoDir = process.cwd();
-  const curriculumDir = path.join(repoDir, 'public', 'curriculum');
+
+  const curriculumDir = path.join(process.cwd(), 'public', 'curriculum');
   const activitiesDir = path.join(curriculumDir, 'activities');
   const activityItemsDir = path.join(curriculumDir, 'activityItems');
+  const activityItemsLegacyDir = path.join(curriculumDir, 'activity-items');
   const questionsDir = path.join(curriculumDir, 'questions');
+  const flowsDir = path.join(curriculumDir, 'flows');
+  const ozetlerDir = path.join(curriculumDir, 'ozetler');
+  const yazilacaklarDir = path.join(curriculumDir, 'yazilacaklar');
   const extraPagesDir = path.join(curriculumDir, 'extra-pages');
+  const classTestsDir = path.join(curriculumDir, 'class-tests');
 
-  if (!fs.existsSync(curriculumDir)) fs.mkdirSync(curriculumDir, { recursive: true });
-  if (!fs.existsSync(activitiesDir)) fs.mkdirSync(activitiesDir, { recursive: true });
-  if (!fs.existsSync(activityItemsDir)) fs.mkdirSync(activityItemsDir, { recursive: true });
-  if (!fs.existsSync(questionsDir)) fs.mkdirSync(questionsDir, { recursive: true });
-  if (!fs.existsSync(extraPagesDir)) fs.mkdirSync(extraPagesDir, { recursive: true });
+  for (const dir of [curriculumDir, activitiesDir, activityItemsDir, activityItemsLegacyDir, questionsDir, flowsDir, ozetlerDir, yazilacaklarDir, extraPagesDir, classTestsDir]) {
+    fs.mkdirSync(dir, { recursive: true });
+  }
 
-  // 1. SANAL ÖĞRENCİLER (role === 'guest')
+  const stats = {
+    questions: 0,
+    steps: 0,
+    ozetler: 0,
+    notes: 0,
+    activities: 0,
+    definitions: 0,
+  };
+
+  // 1. SANAL ÖĞRENCİLER
   console.log('👤 Sanal öğrenciler (role === guest) çekiliyor...');
-  const guestQuery = query(collection(db, 'users'), where('role', '==', 'guest'));
-  const guestSnap = await getDocs(guestQuery);
-  const guestStudents = guestSnap.docs.map(doc => {
-    const data = doc.data();
-    return {
-      uid: doc.id,
-      displayName: data.displayName || 'Öğrenci',
-      class: data.class || '',
-      role: 'guest',
-      avatar: data.avatar || null,
-      score: data.score || 0,
-      createdAt: data.createdAt?.toDate ? data.createdAt.toDate().toISOString() : data.createdAt || null
-    };
-  });
+  try {
+    const guestSnap = await getDocs(query(collection(db, 'users'), where('role', '==', 'guest')));
+    const seen = new Set();
+    const guestStudents = [];
+    for (const docSnap of guestSnap.docs) {
+      const data = serialize(docSnap.data());
+      const student = {
+        uid: docSnap.id,
+        displayName: data.displayName || 'Öğrenci',
+        class: data.class || '',
+        role: 'guest',
+        avatar: data.avatar || null,
+        score: data.score || 0,
+        createdAt: data.createdAt || null,
+      };
+      const key = `${String(student.displayName).trim().toLocaleLowerCase('tr-TR')}|${String(student.class).trim().toLocaleLowerCase('tr-TR')}`;
+      if (seen.has(student.uid) || seen.has(key)) continue;
+      seen.add(student.uid);
+      seen.add(key);
+      guestStudents.push(student);
+    }
+    writeJson(path.join(curriculumDir, 'guest-students.json'), guestStudents);
+    console.log(`✅ ${guestStudents.length} adet sanal öğrenci kaydedildi.`);
+  } catch (err) {
+    console.warn('⚠️ Sanal öğrenciler çekilirken hata:', err.message);
+  }
 
-  const guestStudentsPath = path.join(curriculumDir, 'guest-students.json');
-  fs.writeFileSync(guestStudentsPath, JSON.stringify(guestStudents, null, 2), 'utf8');
-  console.log(`✅ ${guestStudents.length} adet sanal öğrenci '${guestStudentsPath}' dosyasına kaydedildi.`);
-
-  // 2. SINIFLAR (classes)
+  // 2. SINIFLAR
   console.log('🏫 Sınıf listesi çekiliyor...');
+  let classesList = [];
   try {
     const classSnap = await getDocs(collection(db, 'classes'));
-    const classes = classSnap.docs.map(doc => ({
-      id: doc.id,
-      ...doc.data()
-    }));
-    if (classes.length > 0) {
-      const classesPath = path.join(curriculumDir, 'classes.json');
-      fs.writeFileSync(classesPath, JSON.stringify(classes, null, 2), 'utf8');
-      console.log(`✅ ${classes.length} adet sınıf '${classesPath}' dosyasına kaydedildi.`);
-    }
+    classesList = classSnap.docs.map(docSnap => ({ id: docSnap.id, ...serialize(docSnap.data()) }));
+    writeJson(path.join(curriculumDir, 'classes.json'), classesList);
+    console.log(`✅ ${classesList.length} adet sınıf kaydedildi.`);
   } catch (err) {
     console.warn('⚠️ Sınıflar çekilirken hata:', err.message);
   }
 
-  // 3. ETKİNLİKLER (activityItems)
+  // 3. ETKİNLİKLER
   console.log('📦 Etkinlik verileri çekiliyor...');
-  const actSnap = await getDocs(collection(db, 'activityItems'));
-  console.log(`📦 Toplam ${actSnap.size} adet etkinlik verisi bulundu.`);
+  try {
+    const actSnap = await getDocs(collection(db, 'activityItems'));
+    console.log(`📦 Toplam ${actSnap.size} adet etkinlik verisi bulundu.`);
+    const actByTopic = {};
+    let definitionsCount = 0;
+    actSnap.forEach(docSnap => {
+      const data = { id: docSnap.id, ...serialize(docSnap.data()) };
+      const topicId = data.topicId;
+      if (!topicId) return;
+      if (!actByTopic[topicId]) actByTopic[topicId] = [];
+      actByTopic[topicId].push(data);
+      if (data.type === 'definition' || data.type === 'concept') definitionsCount++;
+    });
 
-  const actByTopic = {};
-  actSnap.forEach(doc => {
-    const data = doc.data();
-    const topicId = data.topicId;
-    if (!topicId) return;
-    if (!actByTopic[topicId]) actByTopic[topicId] = [];
-    actByTopic[topicId].push({ id: doc.id, ...data });
-  });
-
-  let actCount = 0;
-  for (const [topicId, items] of Object.entries(actByTopic)) {
-    const jsonStr = JSON.stringify(items, null, 2);
-    fs.writeFileSync(path.join(activitiesDir, `${topicId}.json`), jsonStr, 'utf8');
-    fs.writeFileSync(path.join(activityItemsDir, `${topicId}.json`), jsonStr, 'utf8');
-    actCount++;
+    const activityCounts = {};
+    const keepTopicIds = new Set();
+    for (const [topicId, items] of Object.entries(actByTopic)) {
+      keepTopicIds.add(topicId);
+      const jsonStr = JSON.stringify(items, null, 2);
+      writeText(path.join(activitiesDir, `${topicId}.json`), jsonStr);
+      writeText(path.join(activityItemsDir, `${topicId}.json`), jsonStr);
+      writeText(path.join(activityItemsLegacyDir, `${topicId}.json`), jsonStr);
+      activityCounts[topicId] = items.length;
+      stats.activities += items.length;
+    }
+    stats.definitions = definitionsCount;
+    writeJson(path.join(curriculumDir, 'activity-counts.json'), activityCounts);
+    const removedAct = cleanStaleFiles(activitiesDir, keepTopicIds)
+      + cleanStaleFiles(activityItemsDir, keepTopicIds)
+      + cleanStaleFiles(activityItemsLegacyDir, keepTopicIds);
+    console.log(`✅ ${Object.keys(actByTopic).length} konu için etkinlik dosyaları güncellendi (silinen: ${removedAct}).`);
+  } catch (err) {
+    console.warn('⚠️ Etkinlikler çekilirken hata:', err.message);
   }
-  console.log(`✅ ${actCount} farklı konu için etkinlik dosyaları güncellendi.`);
 
-  // 4. SORULAR (questions)
+  // 4. SORULAR
   console.log('❓ Soru verileri çekiliyor...');
-  const qSnap = await getDocs(collection(db, 'questions'));
-  console.log(`❓ Toplam ${qSnap.size} adet soru verisi bulundu.`);
+  try {
+    const qSnap = await getDocs(collection(db, 'questions'));
+    console.log(`❓ Toplam ${qSnap.size} adet soru verisi bulundu.`);
+    const qByTopic = {};
+    qSnap.forEach(docSnap => {
+      const data = { id: docSnap.id, ...serialize(docSnap.data()) };
+      const topicId = data.topicId;
+      if (!topicId) return;
+      if (!qByTopic[topicId]) qByTopic[topicId] = [];
+      qByTopic[topicId].push(data);
+    });
 
-  const qByTopic = {};
-  qSnap.forEach(doc => {
-    const data = doc.data();
-    const topicId = data.topicId;
-    if (!topicId) return;
-    if (!qByTopic[topicId]) qByTopic[topicId] = [];
-    qByTopic[topicId].push({ id: doc.id, ...data });
-  });
-
-  let qCount = 0;
-  for (const [topicId, questions] of Object.entries(qByTopic)) {
-    const jsonStr = JSON.stringify(questions, null, 2);
-    fs.writeFileSync(path.join(questionsDir, `${topicId}.json`), jsonStr, 'utf8');
-    qCount++;
+    const questionCounts = {};
+    const keepTopicIds = new Set();
+    for (const [topicId, questions] of Object.entries(qByTopic)) {
+      keepTopicIds.add(topicId);
+      writeJson(path.join(questionsDir, `${topicId}.json`), questions);
+      questionCounts[topicId] = questions.length;
+      stats.questions += questions.length;
+    }
+    writeJson(path.join(curriculumDir, 'question-counts.json'), questionCounts);
+    const removedQ = cleanStaleFiles(questionsDir, keepTopicIds);
+    console.log(`✅ ${Object.keys(qByTopic).length} konu için soru dosyaları güncellendi (silinen: ${removedQ}).`);
+  } catch (err) {
+    console.warn('⚠️ Sorular çekilirken hata:', err.message);
   }
-  console.log(`✅ ${qCount} farklı konu için soru dosyaları güncellendi.`);
 
-  // 5. EKSTRA SAYFALAR (extraPages)
+  // 5. EKSTRA SAYFALAR
   console.log('📄 Ekstra sayfalar (extraPages) çekiliyor...');
   try {
     const extraSnap = await getDocs(collection(db, 'extraPages'));
-    console.log(`📄 Toplam ${extraSnap.size} adet ekstra sayfa bulundu.`);
-    
     const allExtraPages = [];
-    extraSnap.forEach(doc => {
-      const data = doc.data();
+    const keepIds = new Set();
+    for (const docSnap of extraSnap.docs) {
+      const data = serialize(docSnap.data());
       const pageData = {
-        id: doc.id,
+        id: docSnap.id,
         title: data.title || 'İsimsiz Sayfa',
         category: data.category || 'Genel',
         description: data.description || '',
         isPublished: data.isPublished !== undefined ? data.isPublished : true,
         htmlContent: data.htmlContent || '',
-        createdAt: data.createdAt?.toDate ? data.createdAt.toDate().toISOString() : data.createdAt || null,
-        updatedAt: data.updatedAt?.toDate ? data.updatedAt.toDate().toISOString() : data.updatedAt || null,
+        createdAt: data.createdAt || null,
+        updatedAt: data.updatedAt || null,
       };
-
-      // Tekil döküman dosyası
-      fs.writeFileSync(path.join(extraPagesDir, `${doc.id}.json`), JSON.stringify(pageData, null, 2), 'utf8');
-
-      // Index için (büyük html içeriği yerine link/özet)
+      keepIds.add(docSnap.id);
+      writeJson(path.join(extraPagesDir, `${docSnap.id}.json`), pageData);
       const isExternalLink = typeof pageData.htmlContent === 'string' && pageData.htmlContent.startsWith('URL::');
       allExtraPages.push({
         id: pageData.id,
@@ -149,146 +240,203 @@ async function syncAll() {
         createdAt: pageData.createdAt,
         updatedAt: pageData.updatedAt,
       });
-    });
-
-    // Tarihe göre sırala
+    }
     allExtraPages.sort((a, b) => {
       const dateA = a.createdAt ? new Date(a.createdAt).getTime() : 0;
       const dateB = b.createdAt ? new Date(b.createdAt).getTime() : 0;
       return dateB - dateA;
     });
-
-    const extraIndexPath = path.join(extraPagesDir, 'index.json');
-    fs.writeFileSync(extraIndexPath, JSON.stringify(allExtraPages, null, 2), 'utf8');
-    console.log(`✅ ${allExtraPages.length} adet ekstra sayfa '${extraPagesDir}' klasörüne kaydedildi.`);
-  } catch (extraErr) {
-    console.warn('⚠️ Ekstra sayfalar senkronize edilirken hata:', extraErr.message);
+    writeJson(path.join(extraPagesDir, 'index.json'), allExtraPages);
+    const removedExtra = cleanStaleFiles(extraPagesDir, keepIds);
+    console.log(`✅ ${allExtraPages.length} ekstra sayfa kaydedildi (silinen: ${removedExtra}).`);
+  } catch (err) {
+    console.warn('⚠️ Ekstra sayfalar senkronize edilirken hata:', err.message);
   }
 
-  // 6. DERS AKIŞLARI (flows), ÖZETLER (ozetler) VE YAZILACAKLAR (yazilacaklar)
-  console.log('📚 Konu ders akışları (flows), özetler ve notlar Firestore üzerinden çekiliyor...');
-  const flowsDir = path.join(curriculumDir, 'flows');
-  const ozetlerDir = path.join(curriculumDir, 'ozetler');
-  const yazilacaklarDir = path.join(curriculumDir, 'yazilacaklar');
-  if (!fs.existsSync(flowsDir)) fs.mkdirSync(flowsDir, { recursive: true });
-  if (!fs.existsSync(ozetlerDir)) fs.mkdirSync(ozetlerDir, { recursive: true });
-  if (!fs.existsSync(yazilacaklarDir)) fs.mkdirSync(yazilacaklarDir, { recursive: true });
-
-  let flowsCount = 0;
-  let ozetCount = 0;
-  let yazilacaklarCount = 0;
-  const topicFlags = new Map();
-  const unitFlags = new Map();
-
+  // 6. TOPLU TESTLER
+  console.log('📝 Toplu testler (class_tests) çekiliyor...');
   try {
+    const testsSnap = await getDocs(collection(db, 'class_tests'));
+    const index = [];
+    const keepIds = new Set();
+    for (const docSnap of testsSnap.docs) {
+      const test = { ...serialize(docSnap.data()), id: docSnap.id };
+      keepIds.add(docSnap.id);
+      writeJson(path.join(classTestsDir, `${docSnap.id}.json`), test);
+      index.push(makeSummary(test));
+    }
+    index.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+    writeJson(path.join(classTestsDir, 'index.json'), index);
+    const removedTests = cleanStaleFiles(classTestsDir, keepIds);
+    console.log(`✅ ${index.length} toplu test kaydedildi (silinen: ${removedTests}).`);
+  } catch (err) {
+    console.warn('⚠️ Toplu testler çekilirken hata:', err.message);
+  }
+
+  // 7. DERS / ÜNİTE / KONU: akışlar, özetler, yazılacaklar, kaynak metinler ve manifest
+  console.log('📚 Ders akışları, özetler, notlar ve manifest Firestore üzerinden çekiliyor...');
+  try {
+    const gradeToClass = new Map();
+    for (const c of classesList) {
+      const rawName = String(c.name || '');
+      const numeric = rawName.replace(/[^0-9]/g, '');
+      const grade = numeric || rawName.trim() || c.id;
+      if (grade && !gradeToClass.has(grade)) gradeToClass.set(grade, c);
+    }
+
+    const newClassGroups = [];
+    for (const [grade] of gradeToClass.entries()) {
+      newClassGroups.push({ name: grade, courses: [] });
+    }
+    newClassGroups.sort((a, b) => Number(a.name) - Number(b.name) || trCompare(a.name, b.name));
+
+    const sourceData = { topics: {}, units: {} };
+    const writtenFlows = new Set();
+    const writtenOzetler = new Set();
+    const writtenYazilacaklar = new Set();
+
     const coursesSnap = await getDocs(collection(db, 'courses'));
     for (const courseDoc of coursesSnap.docs) {
+      const courseData = serialize(courseDoc.data());
+      const classObj = classesList.find(c => c.id === courseData.classId);
+      let grade = '';
+      if (classObj) {
+        for (const [g, cls] of gradeToClass.entries()) {
+          if (cls.id === classObj.id) { grade = g; break; }
+        }
+      }
+      const classGroup = newClassGroups.find(g => g.name === grade) || null;
+
       const unitsSnap = await getDocs(collection(db, 'courses', courseDoc.id, 'units'));
-      for (const unitDoc of unitsSnap.docs) {
-        const unitData = unitDoc.data();
-        const unitId = unitDoc.id;
-        const unitHasFlow = Array.isArray(unitData.steps) && unitData.steps.some(s => s?.isPublished !== false);
-        const unitHasOzet = !!(unitData.htmlContent && typeof unitData.htmlContent === 'string' && unitData.htmlContent.trim().length > 0);
+      const unitsData = unitsSnap.docs.map(d => ({ id: d.id, ...serialize(d.data()) }));
+      unitsData.sort((a, b) => trCompare(a.title, b.title));
 
-        if (Array.isArray(unitData.steps) && unitData.steps.length > 0) {
-          fs.writeFileSync(path.join(flowsDir, `${unitId}.json`), JSON.stringify(unitData.steps, null, 2), 'utf8');
+      const courseUnits = [];
+      for (const unitData of unitsData) {
+        const unitId = unitData.id;
+
+        if (typeof unitData.sourceText === 'string' && unitData.sourceText.trim()) {
+          sourceData.units[unitId] = unitData.sourceText.trim();
         }
+
+        const unitHasFlow = Array.isArray(unitData.steps) && unitData.steps.length > 0;
+        if (unitHasFlow) {
+          writeJson(path.join(flowsDir, `${unitId}.json`), unitData.steps);
+          writtenFlows.add(unitId);
+          stats.steps += unitData.steps.length;
+        }
+
+        const unitHasOzet = typeof unitData.htmlContent === 'string' && unitData.htmlContent.trim().length > 0;
         if (unitHasOzet) {
-          fs.writeFileSync(path.join(ozetlerDir, `${unitId}.html`), unitData.htmlContent, 'utf8');
+          writeText(path.join(ozetlerDir, `${unitId}.html`), unitData.htmlContent);
+          writtenOzetler.add(unitId);
+          stats.ozetler++;
         }
-        unitFlags.set(unitId, {
-          hasFlowContent: unitHasFlow,
-          hasUnitOzet: unitHasOzet,
-        });
 
-        const topicsSnap = await getDocs(collection(db, 'courses', courseDoc.id, 'units', unitDoc.id, 'topics'));
-        for (const topicDoc of topicsSnap.docs) {
-          const data = topicDoc.data();
-          const topicId = topicDoc.id;
+        if (unitData.writingContent && typeof unitData.writingContent === 'object') {
+          const hasNotes = Array.isArray(unitData.writingContent.notes) && unitData.writingContent.notes.length > 0;
+          const hasDefs = Array.isArray(unitData.writingContent.conceptDefinitions) && unitData.writingContent.conceptDefinitions.length > 0;
+          if (hasNotes || hasDefs) {
+            writeJson(path.join(yazilacaklarDir, `${unitId}.json`), unitData.writingContent);
+            writtenYazilacaklar.add(unitId);
+            stats.notes += Array.isArray(unitData.writingContent.notes) ? unitData.writingContent.notes.length : 0;
+          }
+        }
 
-          // 1. Ders Akışı (steps)
-          const hasSteps = Array.isArray(data.steps) && data.steps.length > 0;
-          const hasPublishedFlow = Array.isArray(data.steps) && data.steps.some(s => s?.isPublished !== false);
+        const topicsSnap = await getDocs(collection(db, 'courses', courseDoc.id, 'units', unitId, 'topics'));
+        const topicsData = topicsSnap.docs.map(d => ({ id: d.id, ...serialize(d.data()) }));
+        topicsData.sort((a, b) => trCompare(a.title, b.title));
+
+        const unitTopics = [];
+        for (const topicData of topicsData) {
+          const topicId = topicData.id;
+
+          if (typeof topicData.sourceText === 'string' && topicData.sourceText.trim()) {
+            sourceData.topics[topicId] = topicData.sourceText.trim();
+          }
+
+          const hasSteps = Array.isArray(topicData.steps) && topicData.steps.length > 0;
           if (hasSteps) {
-            fs.writeFileSync(path.join(flowsDir, `${topicId}.json`), JSON.stringify(data.steps, null, 2), 'utf8');
-            flowsCount++;
+            writeJson(path.join(flowsDir, `${topicId}.json`), topicData.steps);
+            writtenFlows.add(topicId);
+            stats.steps += topicData.steps.length;
           }
 
-          // 2. Özet HTML içeriği
-          const hasOzet = !!(data.htmlContent && typeof data.htmlContent === 'string' && data.htmlContent.trim().length > 0);
+          const hasOzet = typeof topicData.htmlContent === 'string' && topicData.htmlContent.trim().length > 0;
           if (hasOzet) {
-            fs.writeFileSync(path.join(ozetlerDir, `${topicId}.html`), data.htmlContent, 'utf8');
-            ozetCount++;
+            writeText(path.join(ozetlerDir, `${topicId}.html`), topicData.htmlContent);
+            writtenOzetler.add(topicId);
+            stats.ozetler++;
           }
 
-          // 3. Yazılacaklar / Notlar & Kavramlar
           let hasYazilacaklar = false;
-          if (data.writingContent && typeof data.writingContent === 'object') {
-            const hasNotes = Array.isArray(data.writingContent.notes) && data.writingContent.notes.length > 0;
-            const hasDefs = Array.isArray(data.writingContent.conceptDefinitions) && data.writingContent.conceptDefinitions.length > 0;
+          if (topicData.writingContent && typeof topicData.writingContent === 'object') {
+            const hasNotes = Array.isArray(topicData.writingContent.notes) && topicData.writingContent.notes.length > 0;
+            const hasDefs = Array.isArray(topicData.writingContent.conceptDefinitions) && topicData.writingContent.conceptDefinitions.length > 0;
             if (hasNotes || hasDefs) {
-              fs.writeFileSync(path.join(yazilacaklarDir, `${topicId}.json`), JSON.stringify(data.writingContent, null, 2), 'utf8');
-              yazilacaklarCount++;
+              writeJson(path.join(yazilacaklarDir, `${topicId}.json`), topicData.writingContent);
+              writtenYazilacaklar.add(topicId);
               hasYazilacaklar = true;
+              stats.notes += Array.isArray(topicData.writingContent.notes) ? topicData.writingContent.notes.length : 0;
             }
           }
-          if (!hasYazilacaklar && fs.existsSync(path.join(yazilacaklarDir, `${topicId}.json`))) {
-            hasYazilacaklar = true;
-          }
 
-          topicFlags.set(topicId, {
-            hasFlowContent: hasPublishedFlow,
-            hasOzetContent: hasOzet,
-            hasYazilacaklarContent: hasYazilacaklar,
+          unitTopics.push({
+            id: topicId,
+            title: topicData.title || 'İsimsiz Konu',
+            hasOzetContent: hasOzet || topicData.hasOzetContent === true,
+            hasFlowContent: hasSteps || topicData.hasFlowContent === true,
+            hasYazilacaklarContent: hasYazilacaklar || topicData.hasYazilacaklarContent === true || (typeof topicData.sourceText === 'string' && topicData.sourceText.trim().length > 0),
+            isPublished: topicData.isPublished ?? true,
           });
         }
-      }
-    }
-    console.log(`✅ ${flowsCount} ders akışı (flows), ${ozetCount} özet (ozetler) ve ${yazilacaklarCount} yazılacaklar dosyası güncellendi.`);
 
-    // manifest.json bayraklarını da senkronize et
-    const manifestPath = path.join(curriculumDir, 'manifest.json');
-    if (fs.existsSync(manifestPath)) {
-      const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-      let manifestModified = false;
-      for (const cg of manifest.classGroups || []) {
-        for (const c of cg.courses || []) {
-          for (const u of c.units || []) {
-            const uFlags = unitFlags.get(u.id);
-            if (uFlags) {
-              u.hasFlowContent = uFlags.hasFlowContent;
-              u.hasUnitOzet = uFlags.hasUnitOzet;
-              manifestModified = true;
-            }
-            for (const t of u.topics || []) {
-              const tFlags = topicFlags.get(t.id);
-              if (tFlags) {
-                t.hasFlowContent = tFlags.hasFlowContent;
-                t.hasOzetContent = tFlags.hasOzetContent;
-                t.hasYazilacaklarContent = tFlags.hasYazilacaklarContent;
-                manifestModified = true;
-              }
-            }
-          }
-        }
+        courseUnits.push({
+          id: unitId,
+          title: unitData.title || 'İsimsiz Ünite',
+          hasUnitOzet: unitHasOzet || unitData.hasUnitOzet === true,
+          hasFlowContent: unitHasFlow || unitData.hasFlowContent === true || unitTopics.some(t => t.hasFlowContent),
+          topics: unitTopics,
+        });
       }
-      if (manifestModified) {
-        manifest.generatedAt = new Date().toISOString();
-        fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2), 'utf8');
-        console.log('✅ manifest.json bayrakları (hasFlowContent, hasOzetContent, hasYazilacaklarContent) güncellendi.');
+
+      if (classGroup) {
+        classGroup.courses.push({
+          id: courseDoc.id,
+          title: courseData.title || 'Ders',
+          units: courseUnits,
+        });
       }
     }
-  } catch (flowErr) {
-    console.warn('⚠️ Ders akışları senkronize edilirken hata:', flowErr.message);
+
+    writeJson(path.join(curriculumDir, 'source-texts.json'), sourceData);
+    writeJson(path.join(curriculumDir, 'manifest.json'), { classGroups: newClassGroups });
+
+    const removedFlows = cleanStaleFiles(flowsDir, writtenFlows);
+    const removedOzetler = cleanStaleFiles(ozetlerDir, writtenOzetler);
+    const removedYazilacaklar = cleanStaleFiles(yazilacaklarDir, writtenYazilacaklar);
+    console.log(`✅ ${writtenFlows.size} akış, ${writtenOzetler.size} özet, ${writtenYazilacaklar.size} yazılacaklar dosyası ve manifest.json güncellendi (silinen: ${removedFlows + removedOzetler + removedYazilacaklar}).`);
+  } catch (err) {
+    console.warn('⚠️ Ders/ünite/konu senkronize edilirken hata:', err.message);
   }
 
-  // version.json güncelle
+  // 8. version.json
   const versionPath = path.join(curriculumDir, 'version.json');
-  fs.writeFileSync(versionPath, JSON.stringify({
-    version: Date.now(),
-    updatedAt: new Date().toISOString(),
-  }, null, 2), 'utf8');
-  console.log(`✅ version.json güncellendi.`);
+  let existingVersion = {};
+  try {
+    existingVersion = JSON.parse(fs.readFileSync(versionPath, 'utf8'));
+  } catch {}
+
+  const now = Math.max(Date.now(), (typeof existingVersion.version === 'number' ? existingVersion.version + 1 : 0));
+  const nextVersion = {
+    ...existingVersion,
+    version: now,
+    syncVersion: now,
+    updatedAt: new Date(now).toISOString(),
+    stats,
+  };
+  writeJson(versionPath, nextVersion);
+  console.log(`✅ version.json güncellendi (v${now}).`);
 
   console.log('\n🎉 Tüm Akıllı Tahta verileri başarıyla yerel dosyalara aktarıldı!');
   process.exit(0);

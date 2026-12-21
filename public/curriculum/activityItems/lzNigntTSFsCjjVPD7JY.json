@@ -1,369 +1,273 @@
 [
   {
     "id": "1UL6QjAO7BIcLFYOP6m3",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "lzNigntTSFsCjjVPD7JY",
+    "type": "definition",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "definition": "Kulağa hoş gelen sesler bütünüdür.",
       "term": "Musiki"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "type": "definition",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+    "createdAt": "2026-01-02T15:34:16.706Z"
   },
   {
     "id": "2O0s77LPJVQNkWZy3PvN",
     "topicId": "lzNigntTSFsCjjVPD7JY",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "type": "concept",
     "content": {
       "text": "İlahi"
     },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "type": "concept"
+    "createdAt": "2026-01-02T15:34:16.706Z"
   },
   {
     "id": "4oluVu7Q0YFDik4VHlQW",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "type": "sentence",
     "topicId": "lzNigntTSFsCjjVPD7JY",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Kur'an-ı Kerim makamlarla okunur."
     }
   },
   {
     "id": "8zLAVm1zG4WjdcSKzN2U",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "content": {
       "text": "Ezan, namaz vaktini haber verir."
-    }
-  },
-  {
-    "id": "EzgdHEjAXj2kXGIxuIUT",
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "content": {
-      "text": "Ezan"
     },
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "type": "concept",
-    "courseId": "r5TWTCIlp018sP37lPL3"
-  },
-  {
-    "id": "LUrm61jVqBGdtNt0IbQE",
-    "content": {
-      "text": "Kamet"
-    },
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "type": "concept",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    }
-  },
-  {
-    "id": "M5RDeTHBDt2kzuGVT4Bd",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "type": "sentence",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "content": {
-      "text": "İlahiler, Allah'a dua içerir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
     "topicId": "lzNigntTSFsCjjVPD7JY"
   },
   {
-    "id": "NKotwhWWu16mr39rNZCw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
+    "id": "EzgdHEjAXj2kXGIxuIUT",
+    "type": "concept",
+    "content": {
+      "text": "Ezan"
+    },
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+  },
+  {
+    "id": "LUrm61jVqBGdtNt0IbQE",
+    "type": "concept",
+    "content": {
+      "text": "Kamet"
     },
     "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "topicId": "lzNigntTSFsCjjVPD7JY",
+    "createdAt": "2026-01-02T15:34:16.706Z"
+  },
+  {
+    "id": "M5RDeTHBDt2kzuGVT4Bd",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "type": "sentence",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "content": {
+      "text": "İlahiler, Allah'a dua içerir."
+    }
+  },
+  {
+    "id": "NKotwhWWu16mr39rNZCw",
+    "type": "definition",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "term": "Bilal Habeşi",
       "definition": "İlk defa ezan okuyan kişidir."
-    },
-    "type": "definition"
+    }
   },
   {
     "id": "NfA40eciRnJXjK3BlCfS",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "topicId": "lzNigntTSFsCjjVPD7JY",
     "type": "sentence",
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "content": {
       "text": "Kültürümüzde dini eserler çoktur."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    }
   },
   {
     "id": "P4SEFJHNFGSqDJ8aoEZw",
-    "topicId": "lzNigntTSFsCjjVPD7JY",
     "content": {
-      "definition": "Peygambere saygı ve dua içeren sözlerdir.",
-      "term": "Salavat"
+      "term": "Salavat",
+      "definition": "Peygambere saygı ve dua içeren sözlerdir."
     },
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "topicId": "lzNigntTSFsCjjVPD7JY"
   },
   {
     "id": "Q4prJTwTAQe21hvowFBc",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "concept",
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "content": {
       "text": "Musiki"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "topicId": "lzNigntTSFsCjjVPD7JY"
   },
   {
     "id": "YJV2jL7x3Y8TBLeaohOj",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
+    "type": "sentence",
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "content": {
       "text": "Itri, önemli bir bestekarımızdır."
     },
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "type": "sentence",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "adG8W1W8Ax0GmvvXtjw6",
     "type": "concept",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
     "content": {
       "text": "Bilal Habeşi"
     },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "topicId": "lzNigntTSFsCjjVPD7JY"
   },
   {
     "id": "gHUvkWgPs5InEmzXtNBC",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "topicId": "lzNigntTSFsCjjVPD7JY",
     "content": {
       "text": "Din, musikiyi derinden etkilemiştir."
-    }
-  },
-  {
-    "id": "gekioYbO41KvmRWgZGKW",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
     },
-    "type": "concept",
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "content": {
-      "text": "Tekbir"
-    },
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "lzNigntTSFsCjjVPD7JY"
   },
   {
-    "id": "jBBGP8T3UvgNtPb97Idp",
+    "id": "gekioYbO41KvmRWgZGKW",
+    "content": {
+      "text": "Tekbir"
+    },
     "type": "concept",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+  },
+  {
+    "id": "jBBGP8T3UvgNtPb97Idp",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "content": {
       "text": "Sela"
     },
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    }
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "concept",
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "topicId": "lzNigntTSFsCjjVPD7JY"
   },
   {
     "id": "la5qYnfw6JRHmuD64KDK",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
     "content": {
-      "term": "İlahi",
-      "definition": "Allah'ı öven, bestelenmiş dini şiirlerdir."
+      "definition": "Allah'ı öven, bestelenmiş dini şiirlerdir.",
+      "term": "İlahi"
     },
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
     "type": "definition"
   },
   {
     "id": "mg53z66SiD6SJHqV70oN",
     "type": "sentence",
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Musiki insanları rahatlatan bir sanattır."
-    },
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+    }
   },
   {
     "id": "nBe0DDYJCkT84d5FbzIP",
-    "type": "definition",
-    "content": {
-      "definition": "Namaz vaktini duyuran kutsal çağrıdır.",
-      "term": "Ezan"
-    },
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "topicId": "lzNigntTSFsCjjVPD7JY",
+    "type": "definition",
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "content": {
+      "term": "Ezan",
+      "definition": "Namaz vaktini duyuran kutsal çağrıdır."
+    }
   },
   {
     "id": "oVg2E7mbCFJyzXZD8oBH",
-    "type": "definition",
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "topicId": "lzNigntTSFsCjjVPD7JY",
-    "content": {
-      "definition": "Farz namazdan hemen önce yapılan özel çağrıdır.",
-      "term": "Kamet"
-    },
     "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "content": {
+      "term": "Kamet",
+      "definition": "Farz namazdan hemen önce yapılan özel çağrıdır."
     },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "type": "definition"
   },
   {
     "id": "rMnAQ6tgAQ5q7RBucOtg",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "concept",
     "content": {
       "text": "Salavat"
     },
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "topicId": "lzNigntTSFsCjjVPD7JY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
-    "type": "concept",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
+    "createdAt": "2026-01-02T15:34:16.706Z"
   },
   {
     "id": "rl2UaaEYUFelaLzS3tXu",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "content": {
       "text": "Güzel sesler insanlara huzur verir."
     },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "lzNigntTSFsCjjVPD7JY",
     "type": "sentence",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk"
+    "topicId": "lzNigntTSFsCjjVPD7JY"
   },
   {
     "id": "sb6b4UvIilbn7fcxEbLX",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "lzNigntTSFsCjjVPD7JY",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "definition",
+    "createdAt": "2026-01-02T15:34:16.706Z",
+    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
     "content": {
       "term": "Tekbir",
       "definition": "Allah'ın yüceliğini ifade eden sözlerdir."
-    },
-    "type": "definition",
-    "unitId": "bYhBIoJ6Fe9QnpweyMtk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
     }
   },
   {
     "id": "vtYHNDJdrCKtfk7hQlLS",
-    "topicId": "lzNigntTSFsCjjVPD7JY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767368056,
-      "nanoseconds": 706000000
-    },
+    "createdAt": "2026-01-02T15:34:16.706Z",
     "content": {
       "term": "Sela",
       "definition": "Cenaze namazı öncesi okunan duadır."
     },
     "type": "definition",
+    "topicId": "lzNigntTSFsCjjVPD7JY",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "bYhBIoJ6Fe9QnpweyMtk"
   }

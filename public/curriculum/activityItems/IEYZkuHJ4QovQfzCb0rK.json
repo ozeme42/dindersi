@@ -1,611 +1,451 @@
 [
   {
     "id": "0nwG1Ue8aFC0dAeFAUmf",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.117Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "type": "definition",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "term": "Semî'",
-      "definition": "Her şeyi işiten Allah'ın ismi nedir?"
-    },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 117000000
+      "definition": "Her şeyi işiten Allah'ın ismi nedir?",
+      "term": "Semî'"
     }
   },
   {
     "id": "3K9mfnq9nsHMjZcEKWj6",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "createdAt": "2026-09-08T14:12:04.121Z",
+    "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Allah, kendisinden başka ilah olmayandır. En güzel isimler O’na mahsustur."
     },
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 121000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "4HEitFToqyygEBCIsDFf",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "En güzel isimler Allah’ındır, bu güzel isimlerle O’na dua edin."
     },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 126000000
-    },
-    "type": "sentence"
+    "type": "sentence",
+    "createdAt": "2026-09-08T14:12:04.126Z"
   },
   {
     "id": "53yET5pu1kIK6kRTZAPh",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "definition",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 119000000
-    },
     "content": {
       "definition": "Gizli ve açık ne varsa her şeyi bilen Allah'ın ismi nedir?",
       "term": "Âlim"
     },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK"
-  },
-  {
-    "id": "5VZTO4G3pyPEXKOhmdGq",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 118000000
-    },
-    "content": {
-      "definition": "Bütün yaratılmışlara şefkat gösteren, merhamet eden, sürekli nimetler veren, rahmeti sonsuz olan Allah'ın ismi nedir?",
-      "term": "Rahman"
-    },
-    "type": "definition"
-  },
-  {
-    "id": "8apVGRRjvMRC3X4B5qQQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 123000000
-    },
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Âlim her şeyi bilir."
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK"
-  },
-  {
-    "id": "Glp9lZEx37N5qARVmd7E",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "content": {
-      "text": "Besmele"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 115000000
-    },
-    "type": "concept"
-  },
-  {
-    "id": "J1tUVehoEBDj7IRA3WLK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 113000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "(sav)"
-    },
-    "type": "concept",
+    "createdAt": "2026-09-08T14:12:04.119Z",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
-    "id": "KyoNyKgiNteUlOConBic",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 120000000
+    "id": "5VZTO4G3pyPEXKOhmdGq",
+    "content": {
+      "definition": "Bütün yaratılmışlara şefkat gösteren, merhamet eden, sürekli nimetler veren, rahmeti sonsuz olan Allah'ın ismi nedir?",
+      "term": "Rahman"
+    },
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.118Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "definition"
+  },
+  {
+    "id": "8apVGRRjvMRC3X4B5qQQ",
+    "content": {
+      "text": "Âlim her şeyi bilir."
+    },
+    "type": "sentence",
+    "createdAt": "2026-09-08T14:12:04.123Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "Glp9lZEx37N5qARVmd7E",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "type": "concept",
+    "createdAt": "2026-09-08T14:12:04.115Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "content": {
+      "text": "Besmele"
+    }
+  },
+  {
+    "id": "J1tUVehoEBDj7IRA3WLK",
+    "type": "concept",
+    "content": {
+      "text": "(sav)"
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.113Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
+  },
+  {
+    "id": "KyoNyKgiNteUlOConBic",
+    "createdAt": "2026-09-08T14:12:04.120Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Allah'ın 99 güzel ismi vardır ve bunlara Esmâyıhüsnâ denir."
     },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "type": "sentence"
   },
   {
     "id": "L1Eh7fpg1i5MUsquSUcI",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 121000000
-    },
+    "createdAt": "2026-09-08T14:12:04.121Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Rahman ve Rahîm, Allah'ın merhametini ifade eden isimlerdir."
-    },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK"
+    }
   },
   {
     "id": "M1FRayhL7mOzg2GOjXYN",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 123000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "content": {
       "text": "Basir her şeyi görür."
     },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.123Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "type": "sentence"
   },
   {
     "id": "MA9vmzcUO46dAUza7Agl",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 124000000
-    },
     "content": {
       "text": "Esmayıhüsna Allah'ı anlatır."
     },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
+    "createdAt": "2026-09-08T14:12:04.124Z",
     "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "MGqXXisb61uIc3rDDuGn",
-    "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 122000000
-    },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "content": {
-      "text": "Kadir her şeye gücü yeter."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "NTWrjQOHsgKcKCY4p3kE",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 121000000
-    },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "createdAt": "2026-09-08T14:12:04.122Z",
     "content": {
-      "text": "Allah'ın ilmi sonsuzdur."
+      "text": "Kadir her şeye gücü yeter."
     },
     "type": "sentence"
   },
   {
-    "id": "NvwZvegc3FtFRxg5vPwe",
+    "id": "NTWrjQOHsgKcKCY4p3kE",
+    "createdAt": "2026-09-08T14:12:04.121Z",
+    "content": {
+      "text": "Allah'ın ilmi sonsuzdur."
+    },
+    "type": "sentence",
     "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 117000000
-    },
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
+  },
+  {
+    "id": "NvwZvegc3FtFRxg5vPwe",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "definition",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir.",
       "term": "(sav)"
     },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK"
+    "createdAt": "2026-09-08T14:12:04.117Z"
   },
   {
     "id": "OrK2qMM4o84n8MWMKPdS",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Allah'ın isimleri anlamlıdır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 125000000
-    },
     "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.125Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "TOcyTQ9du6M0bsCxnK1x",
     "type": "sentence",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 120000000
-    },
     "content": {
       "text": "Allah’ın bilgisi olmadan ne bir yaprak düşer ne de yerin karanlıklarında bir tane saklı kalır."
     },
     "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.120Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "Vr1iAWJimOdOw7z3Lgq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 113000000
-    },
     "content": {
       "text": "Esmâyıhüsnâ"
     },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "type": "concept",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.113Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "WWlGfFMjU6P7TirYYeha",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 126000000
-    },
-    "type": "sentence",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "content": {
       "text": "Kadîr, Allah'ın her şeye gücünün yettiğini anlatır."
     },
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.126Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "Z87N8cYle9QVilMw6Vqs",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "createdAt": "2026-09-08T14:12:04.114Z",
+    "type": "concept",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Semî'"
     },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 114000000
-    }
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "ZwSGBAb2pDE1gjNQoqWz",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.119Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade.",
       "term": "Besmele"
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 119000000
-    },
-    "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "bKh96SQGw8m0MVC2veBa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 123000000
-    },
+    "type": "sentence",
+    "createdAt": "2026-09-08T14:12:04.123Z",
     "content": {
       "text": "Göklerdeki her şeyi, yerdeki her şeyi de bilir. Allah her şeye hakkıyla gücü yetendir."
     },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence"
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "iEP8uMyVuiRmCu0tkiKa",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 119000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Besmele, Rahman ve Rahîm isimlerini içerir ve günlük hayatta sıkça kullanılır."
     },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "type": "sentence"
+    "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.119Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "iNl7wvEgnv6O37Qlh7Od",
     "type": "definition",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "content": {
       "term": "Esmâyıhüsnâ",
       "definition": "Allah'ın en güzel isimleri."
     },
     "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.117Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 117000000
-    }
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "irWdWm077VcREKOgoe2V",
+    "createdAt": "2026-09-08T14:12:04.119Z",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "type": "definition",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Her şeyi gören Allah'ın ismi nedir?",
       "term": "Basîr"
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 119000000
-    },
-    "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "kqf23FE6S5pbDWO2nne9",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Allah'ın gücü sınırsızdır."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.124Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 124000000
-    },
     "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "lMWh3ColTSG2PLD9KLor",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.118Z",
+    "type": "definition",
     "content": {
       "definition": "Her şeye gücü yeten Allah'ın ismi nedir?",
       "term": "Kadîr"
     },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 118000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition"
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "lbun8sTnnEp4fscynrhC",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "createdAt": "2026-09-08T14:12:04.118Z",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "definition",
     "content": {
-      "term": "Rahîm",
-      "definition": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, koruyan, esirgeyen, bağışlayan ve merhamet eden, ahirette inanan kullarına şefkat eden ve onları ödüllendiren Allah'ın ismi nedir?"
+      "definition": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, koruyan, esirgeyen, bağışlayan ve merhamet eden, ahirette inanan kullarına şefkat eden ve onları ödüllendiren Allah'ın ismi nedir?",
+      "term": "Rahîm"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 118000000
-    }
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
   },
   {
     "id": "m2tehWvH596r5myGhadA",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "createdAt": "2026-09-08T14:12:04.126Z",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Yaratan bilmez olur mu? O, bütün inceliklerin farkındadır ve her şeyden haberdardır."
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 126000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "mKI1pHaCh2GX8ESxyfk0",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.116Z",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 116000000
-    },
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "content": {
       "text": "Âlim"
     },
     "type": "concept",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "mZYZTVFurMwOlxkk8XzV",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.123Z",
     "content": {
       "text": "Allah'ı güzel isimleriyle anmak ve O'na dua etmek önemlidir."
     },
+    "type": "sentence",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 123000000
-    },
-    "type": "sentence"
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "nC2CHzOemJ0utx4qUOzF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 114000000
-    },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.114Z",
+    "type": "concept",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "content": {
       "text": "Kadîr"
     },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "oDiln04VMOFzDXlq9VzP",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 124000000
+    "content": {
+      "text": "Semi her şeyi işitir."
     },
     "type": "sentence",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "content": {
-      "text": "Semi her şeyi işitir."
-    }
+    "createdAt": "2026-09-08T14:12:04.124Z"
   },
   {
     "id": "ohnsiDTBwhBIbtu0wYtH",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "type": "sentence",
+    "createdAt": "2026-09-08T14:12:04.126Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Âlim, Allah'ın her şeyi bildiğini, Basîr her şeyi gördüğünü, Semî' ise her şeyi işittiğini ifade eder."
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 126000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "pzkaMte5eir4JdJ9uAgl",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-08T14:12:04.114Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
     "content": {
       "text": "Rahman"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 114000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko"
-  },
-  {
-    "id": "q4Jd8MkgwDyFuEpI3n64",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "content": {
-      "text": "Basîr"
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 116000000
-    },
-    "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "raSDrpe3tkJsUcKeoQ0S",
-    "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "content": {
-      "text": "Esmayıhüsna, Allah'ın gücünü, mükemmelliğini ve benzersizliğini anlatan isimlerdir."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 120000000
     }
   },
   {
-    "id": "t1fkc7CttbZECgdslf0s",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "id": "q4Jd8MkgwDyFuEpI3n64",
+    "content": {
+      "text": "Basîr"
+    },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "concept",
+    "createdAt": "2026-09-08T14:12:04.116Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
+  },
+  {
+    "id": "raSDrpe3tkJsUcKeoQ0S",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "content": {
+      "text": "Esmayıhüsna, Allah'ın gücünü, mükemmelliğini ve benzersizliğini anlatan isimlerdir."
+    },
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-08T14:12:04.120Z",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK"
+  },
+  {
+    "id": "t1fkc7CttbZECgdslf0s",
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "createdAt": "2026-09-08T14:12:04.115Z",
     "content": {
       "text": "Rahîm"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 115000000
-    },
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
-    "type": "concept"
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "unngMR82XlzGaBhYiO7P",
     "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 125000000
-    },
+    "createdAt": "2026-09-08T14:12:04.125Z",
     "content": {
       "text": "Besmele Rahman ve Rahîm'dir."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "yu0Yp2YgEaSheCotMtj3",
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1788876724,
-      "nanoseconds": 125000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "IEYZkuHJ4QovQfzCb0rK",
     "content": {
       "text": "Rahman, Rahîm merhamettir."
-    }
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "sentence",
+    "topicId": "IEYZkuHJ4QovQfzCb0rK",
+    "createdAt": "2026-09-08T14:12:04.125Z"
   }
 ]

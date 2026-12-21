@@ -1,22 +1,13 @@
 {
-  "notes": [
-    "1. Din, Allah tarafından gönderilen ilahi ilkelerdir; zaman ve mekâna göre kesinlikle değişmez.",
-    "2. Din anlayışı, insanların dinî kaynakları yorumlama biçimidir ve kişiden kişiye değişkenlik gösterebilir.",
-    "3. İnsanın yapısı, kültürel çevre ve metinlerin farklı anlaşılabilmesi yorum farklılıklarının temel sebeplerindendir.",
-    "4. Hz. Peygamber’in vefatından sonra İslam’ın farklı coğrafyalara yayılması yeni yorumların ortaya çıkmasını sağlamıştır.",
-    "5. Dinî yorum farklılıkları Müslümanlar arasında bir ayrılık değil, düşünsel ve kültürel bir zenginliktir.",
-    "6. İslam düşüncesindeki yorumlar fıkıh, kelam ve tasavvuf gibi ilmî alanların doğmasına katkı sağlamıştır."
-  ],
-  "concepts": [
-    "Din",
-    "Din Anlayışı",
-    "Vahiy",
-    "Sünnet",
-    "Sahabe",
-    "Fıkıh",
-    "Kelam",
-    "Tasavvuf",
-    "Kültür"
+  "activitySentences": [
+    "Din ilahi kurallardan oluşan sarsılmaz bütündür.",
+    "Din anlayışı insana ve zamana göre değişebilir.",
+    "Temel kaynaklarımız Kur’an-ı Kerim ve sünnettir.",
+    "Farklı yorumlar toplum için büyük bir zenginliktir.",
+    "Müslümanlar karşılaştıkları sorunları âlimlere sormuştur.",
+    "Yorum farklılıkları düşünce özgürlüğüne katkı sağlar.",
+    "İslam dini farklı coğrafyalarda hızla yayılmıştır.",
+    "Farklı anlayışlar ilim dallarının doğmasını sağlamıştır."
   ],
   "conceptDefinitions": [
     {
@@ -32,20 +23,20 @@
       "definition": "Hz. Peygamber'in sözleri, davranışları ve sahabelerin yapmış olduğu olumlu tutumları onaylamasıyla oluşan ilkelere dayalı örnek yaşam modeli."
     },
     {
-      "concept": "Vahiy",
-      "definition": "Yüce Allah'ın insanlara iletmek istediği mesajları, emir ve yasakları peygamberlerine doğrudan veya elçi vasıtasıyla bildirmesi."
+      "definition": "Yüce Allah'ın insanlara iletmek istediği mesajları, emir ve yasakları peygamberlerine doğrudan veya elçi vasıtasıyla bildirmesi.",
+      "concept": "Vahiy"
     },
     {
-      "concept": "Fıkıh",
-      "definition": "İbadetler, hukuk ve günlük yaşamla ilgili pratik ameli hükümleri detaylıca inceleyen bilim dalıdır."
+      "definition": "İbadetler, hukuk ve günlük yaşamla ilgili pratik ameli hükümleri detaylıca inceleyen bilim dalıdır.",
+      "concept": "Fıkıh"
     },
     {
-      "concept": "Tasavvuf",
-      "definition": "Ahlak, ruh dünyası, nefs terbiyesi ve kalbi arınma boyutunu ön plana çıkaran düşünce ve yaşam biçimidir."
+      "definition": "Ahlak, ruh dünyası, nefs terbiyesi ve kalbi arınma boyutunu ön plana çıkaran düşünce ve yaşam biçimidir.",
+      "concept": "Tasavvuf"
     },
     {
-      "concept": "Kelam",
-      "definition": "İnanç esaslarını akli ve nakli delillerle açıklayan, yorumlayan ve savunan bilim dalıdır."
+      "definition": "İnanç esaslarını akli ve nakli delillerle açıklayan, yorumlayan ve savunan bilim dalıdır.",
+      "concept": "Kelam"
     },
     {
       "concept": "Sahabe",
@@ -56,15 +47,24 @@
       "definition": "Bir toplumun tarihsel süreç içinde ürettiği, benimsediği ve kuşaktan kuşağa aktardığı maddi ve manevi değerler ile yaşam tarzının tamamı."
     }
   ],
-  "activitySentences": [
-    "Din ilahi kurallardan oluşan sarsılmaz bütündür.",
-    "Din anlayışı insana ve zamana göre değişebilir.",
-    "Temel kaynaklarımız Kur’an-ı Kerim ve sünnettir.",
-    "Farklı yorumlar toplum için büyük bir zenginliktir.",
-    "Müslümanlar karşılaştıkları sorunları âlimlere sormuştur.",
-    "Yorum farklılıkları düşünce özgürlüğüne katkı sağlar.",
-    "İslam dini farklı coğrafyalarda hızla yayılmıştır.",
-    "Farklı anlayışlar ilim dallarının doğmasını sağlamıştır."
+  "updatedAt": "2026-12-12T16:40:35.950Z",
+  "concepts": [
+    "Din",
+    "Din Anlayışı",
+    "Vahiy",
+    "Sünnet",
+    "Sahabe",
+    "Fıkıh",
+    "Kelam",
+    "Tasavvuf",
+    "Kültür"
   ],
-  "updatedAt": "2026-12-12T16:40:35.950Z"
+  "notes": [
+    "1. Din, Allah tarafından gönderilen ilahi ilkelerdir; zaman ve mekâna göre kesinlikle değişmez.",
+    "2. Din anlayışı, insanların dinî kaynakları yorumlama biçimidir ve kişiden kişiye değişkenlik gösterebilir.",
+    "3. İnsanın yapısı, kültürel çevre ve metinlerin farklı anlaşılabilmesi yorum farklılıklarının temel sebeplerindendir.",
+    "4. Hz. Peygamber’in vefatından sonra İslam’ın farklı coğrafyalara yayılması yeni yorumların ortaya çıkmasını sağlamıştır.",
+    "5. Dinî yorum farklılıkları Müslümanlar arasında bir ayrılık değil, düşünsel ve kültürel bir zenginliktir.",
+    "6. İslam düşüncesindeki yorumlar fıkıh, kelam ve tasavvuf gibi ilmî alanların doğmasına katkı sağlamıştır."
+  ]
 }

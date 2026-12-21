@@ -1,0 +1,210 @@
+[
+  {
+    "question": "Eğer senin doğduğun şehirde sevgi, dürüstlük ve adalet yerine zorbalık, putperestlik ve haksızlık hâkim olsaydı, sen bu düzene ayak uydurmadan nasıl dürüst kalabilirdin?",
+    "tag": "Merak & Düşünce Sorusu",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "type": "hookQuestion",
+    "thoughtStarter": "Sizce bir insanın doğduğu çevrenin olumsuz şartlarından etkilenmeyip örnek bir insan olması neye bağlıdır? Arkadaşlarınızla fikirlerinizi paylaşın."
+  },
+  {
+    "type": "objectiveList",
+    "isPublished": true,
+    "items": [
+      "Peygamberimizin doğduğu dönemin sosyal, dinî ve kültürel özelliklerini açıklayabileceksiniz.",
+      "Fil Vakası'nın oluşumunu ve dinî tarihteki önemini kavrayabileceksiniz.",
+      "Peygamberimizin çocukluk yıllarındaki aile bireylerini ve başından geçen olayları sıralayabileceksiniz.",
+      "Peygamberimizin örnek ahlâkî özelliklerini kendi hayatınızla ilişkilendirebileceksiniz."
+    ],
+    "title": "🎯 Öğrenme Hedefleri"
+  },
+  {
+    "isPublished": true,
+    "categories": [
+      {
+        "name": "Aile Büyükleri ve Yakınları",
+        "items": [
+          "Babası Abdullah: Ticaretle uğraşmış, Peygamberimiz doğmadan vefat etmiştir.",
+          "Annesi Amine: Peygamberimizi sevgiyle büyütmüş, Medine dönüşü Ebva'da vefat etmiştir.",
+          "Dedesi Abdülmuttalib: Kureyş'in lideri olup, vefatına kadar Hz. Muhammed'e bakmıştır.",
+          "Amcası Ebu Talib: Peygamberimizi koruyup kollamış ve ticaret yolculuklarına götürmüştür."
+        ],
+        "color": "emerald",
+        "badge": "Aile Bağları"
+      },
+      {
+        "items": [
+          "Sütannesi Halime Hatun: Sadoğulları kabilesinden olup Peygamberimize sütannelik yapmıştır.",
+          "Süt Kardeşleri: Abdullah, Üneyse ve Şeyma'dır.",
+          "Amcası Hz. Hamza: İlk sütannesi Süveybe sayesinde Hz. Muhammed'in süt kardeşidir."
+        ],
+        "badge": "Sütanne Ocağı",
+        "color": "amber",
+        "name": "Sütannesi ve Süt Kardeşleri"
+      },
+      {
+        "color": "indigo",
+        "badge": "Tarihî Mekânlar",
+        "items": [
+          "Mekke (Ümmülkura): Kâbe'nin bulunduğu, peygamberimizin doğduğu şehir.",
+          "Fil Vakası: Ebrehe'nin Kâbe'yi yıkma girişiminin ebabil kuşlarıyla engellenmesi.",
+          "Cahiliye Dönemi: İslam öncesi putperestlik, haksızlık ve yanlış inançların hâkim olduğu dönem."
+        ],
+        "name": "Önemli Yerler ve Olaylar"
+      }
+    ],
+    "description": "Sevgili Peygamberimiz Hz. Muhammed’in (sav) doğduğu ve büyüdüğü çevre, ailesi ve yakınları belirli kişi, yer ve olaylardan oluşur.",
+    "tableTitle": "Peygamberimizin Hayatındaki Önemli Kişiler ve Yerler",
+    "title": "📊 Peygamberimizin Çocukluk Dönemindeki Yakın Çevresi ve Ailesi",
+    "type": "categoryTable"
+  },
+  {
+    "title": "1. Çocukluk Yıllarında Peygamberimiz - Konu Başlıkları",
+    "isPublished": true,
+    "type": "topicOutline",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "title": "Peygamberimizin Doğduğu Çevre ve Fil Vakası",
+        "number": 1
+      },
+      {
+        "number": 2,
+        "title": "Cahiliye Dönemi ve Toplumsal Yapı"
+      },
+      {
+        "title": "Peygamberimizin Çocukluk Yılları ve Ailesi",
+        "number": 3
+      },
+      {
+        "number": 4,
+        "title": "Peygamberimizin Ahlakî Özellikleri"
+      }
+    ]
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "Peygamberimizin Doğduğu Çevre ve Fil Vakası",
+    "content": "<ul><li>Peygamberimiz Hz. Muhammed (sav) 571 yılında Mekke şehrinde dünyaya gelmiştir.</li><li>Mekke'de Müslümanların kıblesi olan Kâbe yer almaktadır.</li><li>Yemen Valisi Ebrehe, fillerden oluşan ordusuyla Kâbe'yi yıkmak istemiştir.</li><li>Allah'ın gönderdiği ebabil kuşları Ebrehe'nin ordusunu bozguna uğratmıştır.</li><li>Bu olay İslam tarihinde Fil Vakası, gerçekleştiği yıl ise Fil Yılı olarak adlandırılmıştır.</li></ul>"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>İslamiyet'ten önceki döneme, yanlış inanç ve davranışlar yüzünden Cahiliye Dönemi denir.</li><li>Arap toplumunda putperestlik yaygındı ve insanlar kendi yaptıkları putlara taparlardı.</li><li>Toplumda soy üstünlüğü anlayışı vardı, güçlüler zayıfları ezerdi.</li><li>Kölelik yaygındı ve kadınlara hak ettikleri değer verilmezdi.</li><li>Bunun yanında Hz. İbrahim'in tevhit inancını sürdüren Hanifler de bulunuyordu.</li></ul>",
+    "isPublished": true,
+    "title": "Cahiliye Dönemi ve Toplumsal Yapı"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Peygamberimizin babası Abdullah o doğmadan önce vefat etmiştir.</li><li>Sağlıklı büyütülmesi için geleneklere göre Sadoğulları kabilesinden Halime Hatun'a sütanne olarak verilmiştir.</li><li>Dört yaşına kadar sütannesinin yanında kalan Peygamberimiz daha sonra annesine dönmüştür.</li><li>Altı yaşındayken annesi Amine ile Medine'ye gitmiş, dönüşte annesi Ebva'da vefat etmiştir.</li><li>Annesinin vefatından sonra dedesi Abdülmuttalib'in, onun vefatından sonra ise amcası Ebu Talib'in yanında kalmıştır.</li></ul>",
+    "isPublished": true,
+    "title": "Peygamberimizin Çocukluk Yılları ve Ailesi"
+  },
+  {
+    "content": "<ul><li>Peygamberimiz çocukluğundan itibaren dürüst, güvenilir ve adil bir kişiliğe sahipti.</li><li>Hiçbir zaman Cahiliye Dönemi'nin kötü âdetlerine uymamıştır.</li><li>Ailesine ve büyüklerine her zaman yardımcı olmuş, çobanlık yaparak katkı sağlamıştır.</li><li>İnsanlara, çocuklara ve hayvanlara karşı çok merhametliydi.</li><li>Yüce ahlakı Kur'an-ı Kerim'de övülmüştür.</li></ul>",
+    "title": "Peygamberimizin Ahlakî Özellikleri",
+    "isPublished": true,
+    "type": "content"
+  },
+  {
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "type": "trueFalseList",
+    "isPublished": true,
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Peygamberimizin doğduğu dönemde Arap Yarımadası'nda putperestlik en yaygın inanç biçimiydi."
+      },
+      {
+        "isTrue": false,
+        "statement": "Fil Vakası, Peygamberimiz doğduktan sonra gerçekleşmiştir."
+      },
+      {
+        "isTrue": true,
+        "statement": "Peygamberimiz dedesi Abdülmuttalib'in vefatından sonra amcası Ebu Talib'in yanında kalmıştır."
+      },
+      {
+        "statement": "Cahiliye Dönemi, Hz. Muhammed'in peygamberliğinden sonraki huzur dolu döneme denir.",
+        "isTrue": false
+      }
+    ]
+  },
+  {
+    "isPublished": true,
+    "question": "Peygamber Efendimiz Hz. Muhammed (sav) hangi yıl ve şehirde dünyaya gelmiştir?",
+    "correctAnswer": "571 - Mekke",
+    "options": [
+      "571 - Mekke",
+      "632 - Medine",
+      "571 - Medine",
+      "610 - Mekke"
+    ],
+    "title": "❓ Kontrol Sorusu 1",
+    "type": "mcq"
+  },
+  {
+    "options": [
+      "Güvercinler",
+      "Ebabil kuşları",
+      "Kargalar",
+      "Şahinler"
+    ],
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 2",
+    "type": "mcq",
+    "question": "Ebrehe’nin Kâbe’yi yıkmak için hazırladığı büyük ordusunu bozguna uğratan kuşlar aşağıdakilerden hangisidir?",
+    "correctAnswer": "Ebabil kuşları"
+  },
+  {
+    "options": [
+      "Sadoğulları yurdu",
+      "Yesrib",
+      "Taif",
+      "Busra"
+    ],
+    "correctAnswer": "Sadoğulları yurdu",
+    "question": "Peygamberimizin çocukluk yıllarında sütannesi Halime Hatun ile birlikte yaşadığı yurdun adı nedir?",
+    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3"
+  },
+  {
+    "options": [
+      "Ebrehe",
+      "Bahira",
+      "Abdülmuttalib",
+      "Ebu Talib"
+    ],
+    "question": "Peygamberimizin çocukluk döneminde Şam yolculuğu sırasında onu konuk eden ve amcasına onun son peygamber olabileceğini söyleyen rahip kimdir?",
+    "type": "mcq",
+    "isPublished": true,
+    "correctAnswer": "Bahira",
+    "title": "❓ Kontrol Sorusu 4"
+  },
+  {
+    "isPublished": true,
+    "type": "fitb",
+    "correctAnswer": "Abdullah",
+    "options": [
+      "Abdullah",
+      "Ebu Talib",
+      "Abdülmuttalib",
+      "Hamza"
+    ],
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "Peygamberimizin babasının adı ___, annesinin adı ise Amine'dir."
+  },
+  {
+    "correctAnswer": "Haram",
+    "sentenceWithBlank": "İslamiyet'ten önce savaşmanın yasak olduğu aylara ___ aylar denirdi.",
+    "title": "✍️ Boşluk Doldurma 2",
+    "type": "fitb",
+    "isPublished": true,
+    "options": [
+      "Haram",
+      "Mübarek",
+      "Kutsal",
+      "Bayram"
+    ]
+  }
+]

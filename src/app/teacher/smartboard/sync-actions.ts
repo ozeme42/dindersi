@@ -8,7 +8,7 @@ import { revalidatePath } from 'next/cache';
 import { requireTeacher } from '@/lib/server-auth';
 
 import { deduplicateStudents } from '@/lib/utils';
-import { bumpCurriculumFileVersion } from '@/lib/live-curriculum-sync';
+import { ensureContainerCurriculumFresh, recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 
 const GUEST_STUDENTS_FILE_PATH = path.join(process.cwd(), 'public', 'curriculum', 'guest-students.json');
 const CLASSES_FILE_PATH = path.join(process.cwd(), 'public', 'curriculum', 'classes.json');
@@ -18,6 +18,7 @@ const CLASSES_FILE_PATH = path.join(process.cwd(), 'public', 'curriculum', 'clas
  */
 export async function getLocalGuestStudents(): Promise<UserProfile[]> {
     try {
+        await ensureContainerCurriculumFresh();
         const content = await fs.readFile(GUEST_STUDENTS_FILE_PATH, 'utf-8');
         return deduplicateStudents(JSON.parse(content));
     } catch (e) {
@@ -55,7 +56,7 @@ export async function saveLocalGuestStudent(student: UserProfile): Promise<boole
 
         students = deduplicateStudents(students);
         await fs.writeFile(GUEST_STUDENTS_FILE_PATH, JSON.stringify(students, null, 2), 'utf-8');
-        await bumpCurriculumFileVersion();
+        await recordCurriculumUpdate({ guestStudents: true });
         return true;
     } catch (err) {
         console.error('saveLocalGuestStudent error:', err);
@@ -78,7 +79,7 @@ export async function removeLocalGuestStudent(uid: string): Promise<boolean> {
 
         students = students.filter(s => s.uid !== uid);
         await fs.writeFile(GUEST_STUDENTS_FILE_PATH, JSON.stringify(students, null, 2), 'utf-8');
-        await bumpCurriculumFileVersion();
+        await recordCurriculumUpdate({ guestStudents: true });
         return true;
     } catch (err) {
         console.error('removeLocalGuestStudent error:', err);
@@ -140,7 +141,7 @@ export async function syncSmartboardDataToFilesAction(): Promise<{ success: bool
         revalidatePath('/teacher/smartboard/takim');
         revalidatePath('/teacher/smartboard/fetih-oyunu');
         revalidatePath('/teacher/smartboard/carkifelek');
-        await bumpCurriculumFileVersion();
+        await recordCurriculumUpdate({ guestStudents: true, classes: true, manifest: true });
 
         return { 
             success: true, 

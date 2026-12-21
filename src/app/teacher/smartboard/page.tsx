@@ -40,6 +40,7 @@ import { useToast } from '@/hooks/use-toast';
 import { syncSmartboardDataToFilesAction } from './sync-actions';
 import { TeacherShell } from '@/components/teacher-shell';
 import { isBoardModeEnabled, setBoardMode } from '@/lib/board-mode';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 
 type ToolCategory = 'all' | 'competitions' | 'presentations' | 'favorites';
 
@@ -385,6 +386,7 @@ export default function SmartboardPage() {
         try {
             const res = await syncSmartboardDataToFilesAction();
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 toast({
                     title: 'Veriler Dosyalara Aktarıldı',
                     description: `${res.studentCount || 0} sanal öğrenci ve sınıflar önbelleğe kaydedildi.`,

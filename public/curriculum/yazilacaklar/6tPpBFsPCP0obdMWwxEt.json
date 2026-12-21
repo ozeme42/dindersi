@@ -19,28 +19,28 @@
       "definition": "Ateşte yanmayan, Kâbe’yi yapan peygamber."
     },
     {
-      "concept": "İncil",
-      "definition": "Hz. İsa’ya indirilen kitap."
+      "definition": "Hz. İsa’ya indirilen kitap.",
+      "concept": "İncil"
     },
     {
-      "concept": "Hz. Nuh",
-      "definition": "Tufan mucizesi yaşayan peygamber."
+      "definition": "Tufan mucizesi yaşayan peygamber.",
+      "concept": "Hz. Nuh"
     },
     {
-      "concept": "Hz. Musa",
-      "definition": "Asasıyla denizi yaran peygamber."
+      "definition": "Asasıyla denizi yaran peygamber.",
+      "concept": "Hz. Musa"
     },
     {
-      "concept": "Hz. İsmail",
-      "definition": "Hz. İbrahim’in oğlu."
+      "definition": "Hz. İbrahim’in oğlu.",
+      "concept": "Hz. İsmail"
     },
     {
       "concept": "Firavun",
       "definition": "Hz. Musa dönemindeki zalim kral."
     },
     {
-      "concept": "Sabır",
-      "definition": "Zorluklara karşı direnç göstermek."
+      "definition": "Zorluklara karşı direnç göstermek.",
+      "concept": "Sabır"
     },
     {
       "concept": "Nil Nehri",
@@ -55,28 +55,28 @@
       "definition": "Hz. İsa’nın annesi."
     },
     {
-      "concept": "Ülülazm",
-      "definition": "İnkar edenlere karşı sergiledikleri büyük sabırları, kararlılıkları ve verdikleri çetin mücadeleler sebebiyle Kur'an-ı Kerim'de özellikle övülen beş büyük peygambere verilen unvandır."
+      "definition": "İnkar edenlere karşı sergiledikleri büyük sabırları, kararlılıkları ve verdikleri çetin mücadeleler sebebiyle Kur'an-ı Kerim'de özellikle övülen beş büyük peygambere verilen unvandır.",
+      "concept": "Ülülazm"
     },
     {
-      "concept": "Tevhit",
-      "definition": "Allah’ın birliğine inanmak."
+      "definition": "Allah’ın birliğine inanmak.",
+      "concept": "Tevhit"
     },
     {
       "concept": "Kavim",
       "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
     },
     {
-      "concept": "Beytimukaddes",
-      "definition": "Müslümanların ilk kıblesi olma özelliği taşıyan ve Mescid-i Aksa'nın da içinde bulunduğu kutsal mekândır."
+      "definition": "Müslümanların ilk kıblesi olma özelliği taşıyan ve Mescid-i Aksa'nın da içinde bulunduğu kutsal mekândır.",
+      "concept": "Beytimukaddes"
     },
     {
-      "concept": "Cudi Dağı",
-      "definition": "Nuh’un gemisinin oturduğu dağ."
+      "definition": "Nuh’un gemisinin oturduğu dağ.",
+      "concept": "Cudi Dağı"
     },
     {
-      "concept": "Hz. Yahya",
-      "definition": "Hz. Meryem’in akrabası olan peygamber."
+      "definition": "Hz. Meryem’in akrabası olan peygamber.",
+      "concept": "Hz. Yahya"
     },
     {
       "concept": "Mucize",
@@ -95,32 +95,32 @@
       "definition": "Hz. Musa’nın kardeşi ve yardımcısı."
     },
     {
-      "concept": "Put",
-      "definition": "Allah’tan başka tapınılan nesne."
+      "definition": "Allah’tan başka tapınılan nesne.",
+      "concept": "Put"
     },
     {
-      "concept": "Davet",
-      "definition": "İnsanları hak olan yola çağırmak, seslenmek ve ilahi emirleri uygulamaya yönlendirmek amacıyla yapılan çağrıdır."
+      "definition": "İnsanları hak olan yola çağırmak, seslenmek ve ilahi emirleri uygulamaya yönlendirmek amacıyla yapılan çağrıdır.",
+      "concept": "Davet"
     },
     {
       "concept": "Hz. İsa",
       "definition": "Babasız doğan peygamber."
     },
     {
-      "concept": "Ümmet",
-      "definition": "Bir peygamberin tebliğ ettiği dine inanarak arkasından giden topluluktur."
+      "definition": "Bir peygamberin tebliğ ettiği dine inanarak arkasından giden topluluktur.",
+      "concept": "Ümmet"
     },
     {
       "concept": "Kâbe",
       "definition": "Hz. İbrahim’in inşa ettiği kutsal yapı."
     },
     {
-      "concept": "Hz. Zekeriyya",
-      "definition": "Hz. Meryem’i koruyan peygamber."
+      "definition": "Hz. Meryem’i koruyan peygamber.",
+      "concept": "Hz. Zekeriyya"
     },
     {
-      "concept": "Şirk",
-      "definition": "Allah’a ortak koşmak."
+      "definition": "Allah’a ortak koşmak.",
+      "concept": "Şirk"
     },
     {
       "concept": "Medyen",
@@ -131,9 +131,8 @@
       "definition": "Bâtıl inançlardan uzak durarak doğrudan doğruya hakka bağlanan ve Allah'ın birliğine inanan kimsedir."
     },
     {
-      "concept": "Kıssa",
-      "definition": "Geçmişte yaşamış toplulukların başından geçen ibret verici olayları ve peygamberlerin mücadelelerini konu edinen tarihî ve öğüt verici hikâye türüdür."
+      "definition": "Geçmişte yaşamış toplulukların başından geçen ibret verici olayları ve peygamberlerin mücadelelerini konu edinen tarihî ve öğüt verici hikâye türüdür.",
+      "concept": "Kıssa"
     }
-  ],
-  "updatedAt": "2026-10-05T18:58:30.355Z"
+  ]
 }

@@ -1,37 +1,28 @@
 {
-  "notes": [
-    "Hz. Muhammed (sav) 571 yılında Mekke'de doğmuştur.",
-    "Peygamberimizin babası Abdullah, annesi ise Amine'dir. Babası Peygamberimiz doğmadan vefat etmiştir.",
-    "Peygamberimizin doğduğu gece, Fil Vakası'nın yaşandığı yılın Rebiyülevvel ayının on ikinci gecesidir ve Mevlit Kandili olarak kutlanır.",
-    "Dedesinin adı Abdülmuttalib'dir ve Peygamberimize yerde ve gökte övülmesi için Muhammed adını vermiştir.",
-    "Peygamberimizi ilk olarak annesi emzirdikten sonra Süveybe kısa bir süre emzirmiştir.",
-    "Mekke'nin iklim şartları ve salgın hastalıklar nedeniyle Peygamberimiz, Taif yakınlarındaki Sadoğulları kabilesinden Halime Hatun'a sütanne olarak verilmiştir.",
-    "Peygamberimiz çocukluğunun ilk iki yılını ve sonrasında bir süre daha sütannesi Halime Hatun'un yanında geçirmiştir."
-  ],
   "conceptDefinitions": [
     {
-      "concept": "Sadoğulları",
-      "definition": "Peygamberimizin sütannesinin ait olduğu kabile"
+      "definition": "Peygamberimizin sütannesinin ait olduğu kabile",
+      "concept": "Sadoğulları"
     },
     {
-      "concept": "Abdullah",
-      "definition": "Peygamberimizin babasının adı"
+      "definition": "Peygamberimizin babasının adı",
+      "concept": "Abdullah"
     },
     {
-      "concept": "Mevlit Kandili",
-      "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece."
+      "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece.",
+      "concept": "Mevlit Kandili"
     },
     {
-      "concept": "571",
-      "definition": "Peygamberimizin doğduğu yıl"
+      "definition": "Peygamberimizin doğduğu yıl",
+      "concept": "571"
     },
     {
-      "concept": "Halime",
-      "definition": "Peygamberimizin sütannesinin adı"
+      "definition": "Peygamberimizin sütannesinin adı",
+      "concept": "Halime"
     },
     {
-      "concept": "Amine",
-      "definition": "Peygamberimizin annesinin adı"
+      "definition": "Peygamberimizin annesinin adı",
+      "concept": "Amine"
     },
     {
       "concept": "Mekke",
@@ -42,21 +33,29 @@
       "definition": "Peygamberimizin dedesinin adı"
     },
     {
-      "concept": "Süveybe",
-      "definition": "Peygamberimizi kısa bir süre emziren, Hz. Hamza’nın da sütannesi olan hanım."
+      "definition": "Peygamberimizi kısa bir süre emziren, Hz. Hamza’nın da sütannesi olan hanım.",
+      "concept": "Süveybe"
     },
     {
-      "concept": "Halime Hatun",
-      "definition": "Sadoğulları kabilesinden olan, İslam peygamberini bebeklik ve çocukluk döneminin ilk yıllarında emzirip büyüten göçebe kadın."
+      "definition": "Sadoğulları kabilesinden olan, İslam peygamberini bebeklik ve çocukluk döneminin ilk yıllarında emzirip büyüten göçebe kadın.",
+      "concept": "Halime Hatun"
     },
     {
-      "concept": "Fil Vakası",
-      "definition": "İslam peygamberinin doğduğu yıl Kâbe'yi yıkmak amacıyla Mekke'ye gelen ordunun mucizevi bir şekilde hezimete uğradığı tarihi olay."
+      "definition": "İslam peygamberinin doğduğu yıl Kâbe'yi yıkmak amacıyla Mekke'ye gelen ordunun mucizevi bir şekilde hezimete uğradığı tarihi olay.",
+      "concept": "Fil Vakası"
     },
     {
       "concept": "Kâbe",
       "definition": "Mekke'de bulunan, Müslümanların ibadet ederken yöneldikleri ve yeryüzünde inşa edilen ilk kutsal ibadethane."
     }
   ],
-  "updatedAt": "2026-09-21T20:32:54.714Z"
+  "notes": [
+    "Hz. Muhammed (sav) 571 yılında Mekke'de doğmuştur.",
+    "Peygamberimizin babası Abdullah, annesi ise Amine'dir. Babası Peygamberimiz doğmadan vefat etmiştir.",
+    "Peygamberimizin doğduğu gece, Fil Vakası'nın yaşandığı yılın Rebiyülevvel ayının on ikinci gecesidir ve Mevlit Kandili olarak kutlanır.",
+    "Dedesinin adı Abdülmuttalib'dir ve Peygamberimize yerde ve gökte övülmesi için Muhammed adını vermiştir.",
+    "Peygamberimizi ilk olarak annesi emzirdikten sonra Süveybe kısa bir süre emzirmiştir.",
+    "Mekke'nin iklim şartları ve salgın hastalıklar nedeniyle Peygamberimiz, Taif yakınlarındaki Sadoğulları kabilesinden Halime Hatun'a sütanne olarak verilmiştir.",
+    "Peygamberimiz çocukluğunun ilk iki yılını ve sonrasında bir süre daha sütannesi Halime Hatun'un yanında geçirmiştir."
+  ]
 }

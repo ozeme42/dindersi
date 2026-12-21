@@ -1,0 +1,320 @@
+[
+  {
+    "id": "2uz9PMIZCQiT2yQxtKKL",
+    "type": "sentence",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "content": {
+      "text": "Beş vakit namaz kılmak farz olan ibadettir."
+    }
+  },
+  {
+    "id": "4SIPO3fB7mLOkWURXYw0",
+    "type": "sentence",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Farz ibadetlerin yapılması kesin olarak emredilmiştir."
+    }
+  },
+  {
+    "id": "5MPYRtItQzaSXqkCmpI2",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "type": "concept",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Sünnet"
+    }
+  },
+  {
+    "id": "5iGlFRH71aTth4ovf1qo",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Peygamberimizin sürekli yaptığı davranışlara sünnet denir."
+    },
+    "type": "sentence",
+    "createdAt": "2026-11-29T17:22:58.421Z"
+  },
+  {
+    "id": "5wbkB1fzThJdtIui6JWh",
+    "content": {
+      "term": "Sünnet",
+      "definition": "Peygamber Efendimiz'in zorunlu ibadetler dışında yaptığı ve Müslümanlara da yapmasını tavsiye ettiği davranış ve ibadetler."
+    },
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n"
+  },
+  {
+    "id": "AlyTD43GZ3jyNhQOv76s",
+    "content": {
+      "definition": "Akli dengesi yerinde olan ve ergenlik çağına ulaşmış, dinin emir ve yasaklarından sorumlu tutulan kimse.",
+      "term": "Mükellef"
+    },
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n"
+  },
+  {
+    "id": "BgdFhnLiVabe0sGk2H8G",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Teravih namazı kılmak sünnet olan bir ibadettir."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "EBOJT0GG2g62ecIrKfOf",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "content": {
+      "definition": "Zorunlu tutulan dinî yükümlülüklerin dışında, kişinin kendi isteğiyle Allah'ın rızasını kazanmak amacıyla ekstra yaptığı kulluk uygulamaları.",
+      "term": "Nafile İbadet"
+    },
+    "type": "definition"
+  },
+  {
+    "id": "Eu1dP5dnzn9xSS9mgjNv",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "term": "Sünnet-i Gayrimüekkede",
+      "definition": "Peygamberimizin bazen yapıp bazen terk ettiği, yerine getirenlerin övüldüğü ancak terk edenlerin kınanmadığı davranışlar."
+    },
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n"
+  },
+  {
+    "id": "HrzpC9HpB0MOOHPpNQe7",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Akli dengesi yerinde olan ergen mükellef sayılır."
+    }
+  },
+  {
+    "id": "I7wtO6ECrVbx4FJDJ71m",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition",
+    "content": {
+      "definition": "Ramazan ayına özel olarak yatsı ile vitir arasında kılınan, cemaatle veya tek başına eda edilebilen sünnet kılınışlı gece ibadeti.",
+      "term": "Teravih Namazı"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "JNvJHjj5zuC0ZEyJ1rKe",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "content": {
+      "text": "Fıtır sadakası vermek vacip hükmünde bir ibadettir."
+    }
+  },
+  {
+    "id": "JWTzfe2Bajp4c1htTP52",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "content": {
+      "text": "Kurban kesmek vacip ibadetler arasında yer alır."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "Lf9FMZ6L9qZDk9KnO6ZD",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Fıtır Sadakası"
+    },
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "type": "concept",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "MxyFbOXGSs6eZAcVXK6y",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "content": {
+      "text": "Farz"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept"
+  },
+  {
+    "id": "NfdlzEhUtyfaW9YjfuMl",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "Ramazan ayında temel ihtiyaçlarının dışında belli bir birikime sahip olan Müslümanların, bayrama ulaşmanın şükrü olarak yoksullara vermesi gereken vacip mali yardım.",
+      "term": "Fıtır Sadakası"
+    },
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition"
+  },
+  {
+    "id": "OEUuFBKgfvsBgWpOpB4Z",
+    "content": {
+      "text": "Müstehap"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n"
+  },
+  {
+    "id": "OSz5Jgu2XKN0LGBKKMee",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "type": "definition",
+    "content": {
+      "term": "Vacip",
+      "definition": "Birinci dereceden emirler kadar kesin olmamakla birlikte yapılması dinen emredilen, terk edilmesi veya inkâr edilmesi günah sayılan kulluk görevleri."
+    },
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "PzbqMS2FgiDK5Yc5bGw8",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Sünnet-i Gayrimüekkede"
+    },
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "type": "concept",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "SSRiApLilhFPMTWVRiay",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Vacip"
+    }
+  },
+  {
+    "id": "Wut7YcoH4taQW5ZqtFvh",
+    "type": "concept",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "content": {
+      "text": "Nafile İbadet"
+    }
+  },
+  {
+    "id": "aA92PVsDvb1fV4aXpVnM",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Sünnet-i Müekkede"
+    }
+  },
+  {
+    "id": "dmCRuscvXE3Vy3x4GtBN",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "content": {
+      "text": "Teravih Namazı"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-29T17:22:58.421Z"
+  },
+  {
+    "id": "hZhLScxJgl7YLD7VGxW9",
+    "content": {
+      "text": "Mükellef"
+    },
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "type": "concept",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "iZLcsqztcTCv5709Vozn",
+    "content": {
+      "term": "Sünnet-i Müekkede",
+      "definition": "Peygamberimizin devamlı yaptığı ve pek az terk ettiği, yerine getirenlerin övüldüğü, terk edenlerin ise kınandığı fiiller."
+    },
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "lm0VuJ0X2g5ZS6hfcDYr",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "definition": "Yüce Allah'ın yapılmasını kesin olarak emrettiği, terk edilmesi günah, inkâr edilmesi ise dinden çıkmaya sebep olan ibadetler.",
+      "term": "Farz"
+    },
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n"
+  },
+  {
+    "id": "n9zPC4DMcjxO78RYnSH0",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T17:22:58.421Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Yapılması hoş karşılanan güzel davranışlara müstehap denir."
+    }
+  },
+  {
+    "id": "zWmODFG9OziBAaBkyKiW",
+    "topicId": "cuTOCiTPpnW9dTJCIW9n",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "term": "Müstehap",
+      "definition": "İslam'da yapılması hoş ve güzel karşılanan ama zorunlu tutulmayan, Peygamber Efendimiz'in de ara sıra yaptığı hayırlı işler."
+    },
+    "createdAt": "2026-11-29T17:22:58.421Z"
+  }
+]

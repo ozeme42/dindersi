@@ -15,6 +15,7 @@ import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 
 const ACTIVITIES_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activities');
 const ACTIVITY_ITEMS_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
+const ACTIVITY_ITEMS_LEGACY_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activity-items');
 const ACTIVITY_COUNTS_PATH = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
 
 let activityCountsWriteQueue: Promise<void> = Promise.resolve();
@@ -80,6 +81,7 @@ export async function syncTopicActivityFiles(
         await Promise.all([
             fs.mkdir(ACTIVITIES_DIR, { recursive: true }),
             fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true }),
+            fs.mkdir(ACTIVITY_ITEMS_LEGACY_DIR, { recursive: true }),
         ]);
 
         const updatedCounts: Record<string, number> = {};
@@ -93,6 +95,7 @@ export async function syncTopicActivityFiles(
                 await Promise.all([
                     fs.writeFile(path.join(ACTIVITIES_DIR, `${safeTopicId}.json`), jsonStr, 'utf-8'),
                     fs.writeFile(path.join(ACTIVITY_ITEMS_DIR, `${safeTopicId}.json`), jsonStr, 'utf-8'),
+                    fs.writeFile(path.join(ACTIVITY_ITEMS_LEGACY_DIR, `${safeTopicId}.json`), jsonStr, 'utf-8'),
                 ]);
 
                 updatedCounts[safeTopicId] = allItems.length;

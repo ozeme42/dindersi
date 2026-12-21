@@ -1,294 +1,218 @@
 [
   {
     "id": "4C1vHNku8YacBf91cvM7",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "9ndR1mzheXltaAN9NyzF",
+    "createdAt": "2025-09-27T21:07:05.407Z",
+    "type": "sentence",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Dünya hayatı bir imtihan yeridir."
     },
-    "type": "sentence"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "FJd0rxJ9K3aLsqR3oo79",
+    "createdAt": "2025-09-27T21:07:05.407Z",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "definition",
+    "topicId": "9ndR1mzheXltaAN9NyzF",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
     "content": {
       "definition": "Dünya hayatının geçici bir deneme olduğunu ifade eder.",
       "term": "İmtihan"
     },
-    "topicId": "9ndR1mzheXltaAN9NyzF"
+    "type": "definition"
   },
   {
     "id": "H11SwSst8Q8m7bfoNmeo",
+    "topicId": "9ndR1mzheXltaAN9NyzF",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "createdAt": "2025-09-27T21:07:05.407Z",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Sorumluluk"
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "9ndR1mzheXltaAN9NyzF",
-    "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
     }
   },
   {
     "id": "KSg4KGpnTnKLHChOxZ2D",
+    "topicId": "9ndR1mzheXltaAN9NyzF",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-09-21T12:15:00.576Z",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758456900,
-      "nanoseconds": 576000000
-    },
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Dünyadaki seçimlerimiz ahiretimizi belirler."
-    },
-    "topicId": "9ndR1mzheXltaAN9NyzF",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "NIjAurf7DTxIK2AvKCq3",
     "content": {
-      "term": "Diriliş",
-      "definition": "Ölümden sonra yeniden hayata dönmektir."
+      "definition": "Ölümden sonra yeniden hayata dönmektir.",
+      "term": "Diriliş"
     },
     "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
+    "createdAt": "2025-09-27T21:07:05.407Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "9ndR1mzheXltaAN9NyzF",
-    "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "type": "definition"
   },
   {
     "id": "NMqTcTL9chS9tj9j2LYU",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
+    "type": "concept",
+    "createdAt": "2025-09-27T21:07:05.407Z",
     "content": {
       "text": "Tövbe"
     },
-    "topicId": "9ndR1mzheXltaAN9NyzF",
-    "type": "concept"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "9ndR1mzheXltaAN9NyzF"
   },
   {
     "id": "PiLoHHvgr3TmlDveVTDX",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
     "content": {
       "definition": "Ölümden sonraki sonsuz yaşamın adıdır.",
       "term": "Ahiret"
     },
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "9ndR1mzheXltaAN9NyzF",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-09-27T21:07:05.407Z"
   },
   {
     "id": "Ti7kc221j798vDbRYmqd",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Her canlı, ölümü tadar. Bir deneme olarak sizi hayırla da şerle de imtihan ederiz. Ve siz, ancak bize döndürüleceksiniz."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758456900,
-      "nanoseconds": 576000000
-    },
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "9ndR1mzheXltaAN9NyzF",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "createdAt": "2025-09-21T12:15:00.576Z"
   },
   {
     "id": "V8p1fPJNL3v2EUB8C43o",
-    "content": {
-      "text": "Ahiret"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "topicId": "9ndR1mzheXltaAN9NyzF",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-09-27T21:07:05.407Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "topicId": "9ndR1mzheXltaAN9NyzF",
+    "content": {
+      "text": "Ahiret"
+    }
   },
   {
     "id": "Xc6QB4vdpMCoZ0fm9431",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
-      "term": "Merhamet",
-      "definition": "Yüce Yaratıcı'nın kullarına gösterdiği şefkat duygusudur."
+      "definition": "Yüce Yaratıcı'nın kullarına gösterdiği şefkat duygusudur.",
+      "term": "Merhamet"
     },
     "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "createdAt": "2025-09-27T21:07:05.407Z",
     "topicId": "9ndR1mzheXltaAN9NyzF"
   },
   {
     "id": "Y9nG69NisuJs5ZEyVwxK",
-    "topicId": "9ndR1mzheXltaAN9NyzF",
-    "content": {
-      "definition": "Günahlarından pişman olup af dilemek eylemidir.",
-      "term": "Tövbe"
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-09-27T21:07:05.407Z",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
+    "topicId": "9ndR1mzheXltaAN9NyzF",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Tövbe",
+      "definition": "Günahlarından pişman olup af dilemek eylemidir."
     },
     "type": "definition"
   },
   {
     "id": "ZHUgok5NA7BQ5XWg1OvR",
-    "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "topicId": "9ndR1mzheXltaAN9NyzF",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Adalet"
-    }
+    },
+    "type": "concept",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-09-27T21:07:05.407Z",
+    "topicId": "9ndR1mzheXltaAN9NyzF"
   },
   {
     "id": "b8nEnQ3ntDx6IMpAFqEF",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "topicId": "9ndR1mzheXltaAN9NyzF",
     "content": {
       "term": "Sorumluluk",
       "definition": "Seçimlerinin sonuçlarını üstlenme yükümlülüğüdür."
-    }
+    },
+    "createdAt": "2025-09-27T21:07:05.407Z",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "9ndR1mzheXltaAN9NyzF",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "eVgzBodpVuak9cPdHMhX",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "9ndR1mzheXltaAN9NyzF",
-    "type": "sentence",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-09-21T12:15:00.576Z",
     "content": {
       "text": "Allah’ım! Bize dünyada iyilik ver, ahirette de iyilik ver ve bizi cehennem azabından koru!"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758456900,
-      "nanoseconds": 576000000
-    }
+    "type": "sentence"
   },
   {
     "id": "eaxKmvovcuruOzFehT29",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
+    "createdAt": "2025-09-27T21:07:05.407Z",
     "content": {
       "text": "Merhamet"
     },
     "topicId": "9ndR1mzheXltaAN9NyzF",
-    "type": "concept"
+    "type": "concept",
+    "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "pQWt8PfUTHyaY74eERWo",
-    "type": "definition",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "9ndR1mzheXltaAN9NyzF",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
-      "term": "Adalet",
-      "definition": "Hak edenin karşılığını mutlaka bulacağı hükümdür."
+      "definition": "Hak edenin karşılığını mutlaka bulacağı hükümdür.",
+      "term": "Adalet"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "type": "definition",
+    "createdAt": "2025-09-27T21:07:05.407Z"
   },
   {
     "id": "tdj9stI1djsSWHBRQU7f",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
     "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "9ndR1mzheXltaAN9NyzF",
     "content": {
       "text": "Diriliş"
-    }
+    },
+    "type": "concept",
+    "createdAt": "2025-09-27T21:07:05.407Z"
   },
   {
     "id": "vJvUL8tRubOEJtAAmlhi",
-    "type": "sentence",
+    "createdAt": "2025-09-27T21:07:05.407Z",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "9ndR1mzheXltaAN9NyzF",
+    "type": "sentence",
     "content": {
       "text": "Ahirete iman davranışları etkiler."
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    }
   },
   {
     "id": "vuY5Ph7E7D06fXZN8m5P",
-    "topicId": "9ndR1mzheXltaAN9NyzF",
     "content": {
       "text": "İmtihan"
     },
     "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759007225,
-      "nanoseconds": 407000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "topicId": "9ndR1mzheXltaAN9NyzF",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-09-27T21:07:05.407Z",
+    "unitId": "UxthoHWEf7GS47946uOO"
   }
 ]

@@ -2,306 +2,226 @@
   {
     "id": "17BkWLwYogvx5TaibHb4",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 669000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "concept",
     "content": {
       "text": "Dua"
     },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:46:04.669Z",
+    "type": "concept",
     "topicId": "cIzqomHWu06768X8OV0O"
   },
   {
     "id": "4PnEYSOO9FWfaaUGR7iy",
-    "type": "definition",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "term": "Tespih",
       "definition": "Yüce Allah'ı her türlü eksiklikten uzak tutmak ve O'nun yüceliğini sözle ifade etmektir."
     },
+    "createdAt": "2026-09-12T10:46:04.671Z",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicId": "cIzqomHWu06768X8OV0O",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 671000000
-    }
+    "type": "definition",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "cIzqomHWu06768X8OV0O"
   },
   {
     "id": "6cjE7kk40CIXtiJpOTZ6",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topicId": "cIzqomHWu06768X8OV0O",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 672000000
-    },
+    "type": "definition",
+    "createdAt": "2026-09-12T10:46:04.672Z",
     "content": {
       "term": "Sübhaneke",
       "definition": "Namazların başında tekbirden sonra okunan, Allah'ın yüceliğini öven duadır."
-    },
-    "type": "definition",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    }
   },
   {
     "id": "7gW6Jwr1KrdQnjOY1Are",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "definition",
     "topicId": "cIzqomHWu06768X8OV0O",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 671000000
-    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "definition": "Allah'ın bir ve tek olduğuna, O'ndan başka ilah bulunmadığına inanmaktır.",
       "term": "Tevhit"
     },
-    "type": "definition",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "createdAt": "2026-09-12T10:46:04.671Z"
   },
   {
     "id": "9VQhvwsjUNrT7XTVZ0Oe",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 672000000
-    },
     "content": {
       "text": "Dua Allah ile iletişim kurmanın en güzel yoludur."
     },
-    "topicId": "cIzqomHWu06768X8OV0O",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "sentence"
-  },
-  {
-    "id": "9noTGh2R8ew90YZY1pxB",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 674000000
-    },
-    "type": "sentence",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "content": {
-      "text": "Rabbenağfirli duası anne ve baba için okunur."
-    },
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T10:46:04.672Z",
     "topicId": "cIzqomHWu06768X8OV0O"
   },
   {
+    "id": "9noTGh2R8ew90YZY1pxB",
+    "content": {
+      "text": "Rabbenağfirli duası anne ve baba için okunur."
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "createdAt": "2026-09-12T10:46:04.674Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence"
+  },
+  {
     "id": "EqkGZ7TN9YBzNBB6Zulh",
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "type": "concept",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:46:04.670Z",
     "content": {
       "text": "İstiğfar"
-    },
-    "topicId": "cIzqomHWu06768X8OV0O",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 670000000
-    },
-    "type": "concept"
+    }
   },
   {
     "id": "KpwMkB826ItlhgrAuTtH",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "createdAt": "2026-09-12T10:46:04.672Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Sübhaneke duası namazların ilk rekâtında okunur."
     },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicId": "cIzqomHWu06768X8OV0O",
-    "type": "sentence",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 672000000
-    }
+    "type": "sentence"
   },
   {
     "id": "LkMee7hwSeVqcrHqlR2U",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 669000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Tevhit"
     },
-    "topicId": "cIzqomHWu06768X8OV0O"
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "type": "concept",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:46:04.669Z"
   },
   {
     "id": "O5s9zD4BpeJUaxPyUwWp",
-    "topicId": "cIzqomHWu06768X8OV0O",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 671000000
-    },
     "content": {
       "text": "Namaz"
     },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "type": "concept",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
-  },
-  {
-    "id": "Y8R1232IimwzbjpFTvbv",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "definition",
-    "content": {
-      "definition": "Yüce Allah'tan bağışlanma, af ve kirden korunma isteğinde bulunmaktır.",
-      "term": "İstiğfar"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 672000000
-    },
-    "topicId": "cIzqomHWu06768X8OV0O",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
-  },
-  {
-    "id": "Y8SvXpMwvBLPWTShPOSe",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 673000000
-    },
-    "content": {
-      "text": "Allah her türlü noksan ve eksiklikten uzaktır."
-    },
-    "type": "sentence",
+    "createdAt": "2026-09-12T10:46:04.671Z",
     "topicId": "cIzqomHWu06768X8OV0O"
   },
   {
-    "id": "eQVBfZ1vTlxJZQe8wuJy",
-    "type": "definition",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 671000000
-    },
-    "topicId": "cIzqomHWu06768X8OV0O",
+    "id": "Y8R1232IimwzbjpFTvbv",
     "content": {
-      "definition": "Müminlerin sevgi ve saygıyla Yüce Allah'a isteklerini ileterek O'ndan yardım dilemesidir.",
-      "term": "Dua"
+      "term": "İstiğfar",
+      "definition": "Yüce Allah'tan bağışlanma, af ve kirden korunma isteğinde bulunmaktır."
     },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "createdAt": "2026-09-12T10:46:04.672Z",
+    "type": "definition"
   },
   {
-    "id": "m0SUTysSdDK1LzeANFEW",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 673000000
-    },
+    "id": "Y8SvXpMwvBLPWTShPOSe",
     "content": {
-      "text": "Tevhit Allah'ın bir ve tek olduğuna inanmaktır."
+      "text": "Allah her türlü noksan ve eksiklikten uzaktır."
     },
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "topicId": "cIzqomHWu06768X8OV0O",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:46:04.673Z"
+  },
+  {
+    "id": "eQVBfZ1vTlxJZQe8wuJy",
+    "content": {
+      "term": "Dua",
+      "definition": "Müminlerin sevgi ve saygıyla Yüce Allah'a isteklerini ileterek O'ndan yardım dilemesidir."
+    },
+    "type": "definition",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "createdAt": "2026-09-12T10:46:04.671Z"
+  },
+  {
+    "id": "m0SUTysSdDK1LzeANFEW",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:46:04.673Z",
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "content": {
+      "text": "Tevhit Allah'ın bir ve tek olduğuna inanmaktır."
+    }
   },
   {
     "id": "oUyexGzyJ1byA12EoKW0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 669000000
-    },
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Tespih"
     },
-    "topicId": "cIzqomHWu06768X8OV0O",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "concept",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "createdAt": "2026-09-12T10:46:04.669Z"
   },
   {
     "id": "qP1qrmwukSoV0D4o0nJy",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 670000000
-    },
-    "type": "concept",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicId": "cIzqomHWu06768X8OV0O",
     "content": {
       "text": "Sübhaneke"
-    }
+    },
+    "type": "concept",
+    "createdAt": "2026-09-12T10:46:04.670Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "cIzqomHWu06768X8OV0O"
   },
   {
     "id": "spxmXBs8ZUFZTUoVQzDk",
+    "createdAt": "2026-09-12T10:46:04.670Z",
     "topicId": "cIzqomHWu06768X8OV0O",
     "content": {
       "text": "Hz. İbrahim"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 670000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "type": "concept",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
   },
   {
     "id": "txl3SloGYPfi6wscrzxI",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "sentence",
+    "topicId": "cIzqomHWu06768X8OV0O",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T10:46:04.673Z",
     "content": {
       "text": "Hz. İbrahim neslinin namaz kılmasını istemiştir."
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "cIzqomHWu06768X8OV0O",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 673000000
     }
   },
   {
     "id": "uaDZVTY55v0KObjVo31L",
     "topicId": "cIzqomHWu06768X8OV0O",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "İstiğfar Allah'tan bağışlanma ve af dilemektir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 673000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "sentence",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    "createdAt": "2026-09-12T10:46:04.673Z"
   },
   {
     "id": "yFKXVTuKEaR8RYFfNnl7",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topicId": "cIzqomHWu06768X8OV0O",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Müslümanlar dünya ve ahiret dengesini korumalıdır."
     },
+    "createdAt": "2026-09-12T10:46:04.673Z",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209964,
-      "nanoseconds": 673000000
-    }
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
   }
 ]

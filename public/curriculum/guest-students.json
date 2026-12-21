@@ -90,15 +90,6 @@
     "createdAt": "2026-09-15T14:15:44.114Z"
   },
   {
-    "uid": "7xNvO5uicyOqbFSwkIGh",
-    "displayName": "EMAD ARABZADE",
-    "class": "5 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:12:54.544Z"
-  },
-  {
     "uid": "92oyh22LwSyiqcaDnDym",
     "displayName": "KHALYD KAHLO",
     "class": "5 - A",
@@ -153,15 +144,6 @@
     "createdAt": "2026-09-15T14:12:54.544Z"
   },
   {
-    "uid": "BZ3T4uVHRLOyfzGxQgc8",
-    "displayName": "SALİH BERBER",
-    "class": "6 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:13:52.411Z"
-  },
-  {
     "uid": "CDoXXz4KVTWoOWUUG7m7",
     "displayName": "MUHAMMED ELMUHAMMED",
     "class": "8 - A",
@@ -196,15 +178,6 @@
     "avatar": null,
     "score": 0,
     "createdAt": "2026-09-15T14:15:44.114Z"
-  },
-  {
-    "uid": "FVWH2XQ6wtdJTuXpYBYn",
-    "displayName": "HÜSEYİN ÇETİNKAYA",
-    "class": "6 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:13:52.411Z"
   },
   {
     "uid": "Fl672byUvyj9cAMVRnag",
@@ -286,6 +259,15 @@
     "avatar": null,
     "score": 0,
     "createdAt": "2026-09-15T14:14:30.451Z"
+  },
+  {
+    "uid": "JziI5hWkYeyWRYVO5j14",
+    "displayName": "MUHAMMED EL UVEYYED(133)",
+    "class": "6 - B",
+    "role": "guest",
+    "avatar": null,
+    "score": 0,
+    "createdAt": "2026-11-23T20:01:58.345Z"
   },
   {
     "uid": "Kad0vCTKYDNyfoM0OPst",
@@ -387,15 +369,6 @@
     "createdAt": "2026-09-15T14:12:54.544Z"
   },
   {
-    "uid": "O5azeAYYOrJAWi2kCxx7",
-    "displayName": "EYMEN ALTUNTAŞ",
-    "class": "6 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:13:52.411Z"
-  },
-  {
     "uid": "OPJqKZlvdQNQK0Fsi9FP",
     "displayName": "FEVZİ HASAN",
     "class": "8 - A",
@@ -434,15 +407,6 @@
   {
     "uid": "P7vBTZClfqlpNWpQOdj7",
     "displayName": "BİLAL EMİR SAPMAZ",
-    "class": "6 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:13:52.411Z"
-  },
-  {
-    "uid": "Pc4Sl4cubKtjhdyDEqMu",
-    "displayName": "BURAK UYANIK",
     "class": "6 - A",
     "role": "guest",
     "avatar": null,
@@ -538,15 +502,6 @@
     "avatar": null,
     "score": 0,
     "createdAt": "2026-09-15T14:12:54.544Z"
-  },
-  {
-    "uid": "YPSyNbtejpSOfOsSZXis",
-    "displayName": "HÜZEYFE YAMAN UZUN",
-    "class": "6 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:13:52.411Z"
   },
   {
     "uid": "ZYkRTm956v9uJ5aFOmdh",
@@ -729,6 +684,15 @@
     "createdAt": "2026-09-15T14:15:09.780Z"
   },
   {
+    "uid": "iyli2J2N18fQa0nY4DTY",
+    "displayName": "MUHAMMED İKBAL GÜNGÖR",
+    "class": "6 - B",
+    "role": "guest",
+    "avatar": null,
+    "score": 0,
+    "createdAt": "2026-11-23T20:01:58.345Z"
+  },
+  {
     "uid": "jnUn9YNy36CkFVzYq4Rn",
     "displayName": "SALİH MAHZUM",
     "class": "5 - A",
@@ -772,6 +736,15 @@
     "avatar": null,
     "score": 0,
     "createdAt": "2026-09-15T14:15:44.114Z"
+  },
+  {
+    "uid": "nZChCMNmGUZgXSv6Dkhl",
+    "displayName": "ABDÜLAZİZ ELMUHAMMED",
+    "class": "6 - A",
+    "role": "guest",
+    "avatar": null,
+    "score": 0,
+    "createdAt": "2026-12-18T11:33:59.415Z"
   },
   {
     "uid": "oFAjkeUZ1bW4or4L1FC8",
@@ -828,15 +801,6 @@
     "createdAt": "2026-09-15T14:15:44.114Z"
   },
   {
-    "uid": "q83dcX19Pd5n2BooiHSW",
-    "displayName": "RAMAZAN KELEŞ",
-    "class": "5 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:12:54.544Z"
-  },
-  {
     "uid": "qG1G74Lui7MRXTI84TbP",
     "displayName": "MUHAMMED EL ÖMER",
     "class": "5 - A",
@@ -855,13 +819,13 @@
     "createdAt": "2026-09-15T14:13:52.411Z"
   },
   {
-    "uid": "qiogg93IXYlpQ7xvxEFI",
-    "displayName": "SEYYİT BAKİ ARABACI",
+    "uid": "rZPQ7LJaY1nofoqMtkEO",
+    "displayName": "Rüzgar Yunus ÇELİK",
     "class": "6 - B",
     "role": "guest",
     "avatar": null,
     "score": 0,
-    "createdAt": "2026-09-15T14:14:30.451Z"
+    "createdAt": "2026-09-29T08:08:18.356Z"
   },
   {
     "uid": "sWvD6PdmxzpehOVkpQlp",
@@ -927,6 +891,15 @@
     "createdAt": "2026-09-15T14:15:09.780Z"
   },
   {
+    "uid": "vsT7co7UyDZjPIc6ZyEt",
+    "displayName": "MAHMUD ELHASAN",
+    "class": "5 - A",
+    "role": "guest",
+    "avatar": null,
+    "score": 0,
+    "createdAt": "2026-11-09T06:09:49.938Z"
+  },
+  {
     "uid": "wIjk6Hf3foLgBlQIoFtc",
     "displayName": "HASAN HÜSEYİN ÇETİNER",
     "class": "7 - A",
@@ -954,26 +927,17 @@
     "createdAt": "2026-09-15T14:15:09.780Z"
   },
   {
-    "uid": "xJffuStjjwUTNj01QmrH",
-    "displayName": "ALİ HOMED",
+    "uid": "xRCMPrCsazNjhNVhKZcO",
+    "displayName": "HALİT EL UVEYYED",
     "class": "5 - A",
     "role": "guest",
     "avatar": null,
     "score": 0,
-    "createdAt": "2026-09-15T14:12:54.544Z"
+    "createdAt": "2026-11-23T19:50:56.379Z"
   },
   {
     "uid": "xWup8gjfei7BendmVJki",
     "displayName": "HAZİM ASSAD",
-    "class": "6 - A",
-    "role": "guest",
-    "avatar": null,
-    "score": 0,
-    "createdAt": "2026-09-15T14:13:52.411Z"
-  },
-  {
-    "uid": "xY1hTiBahvJ52RyPTI1A",
-    "displayName": "OMER İBRAHİM",
     "class": "6 - A",
     "role": "guest",
     "avatar": null,

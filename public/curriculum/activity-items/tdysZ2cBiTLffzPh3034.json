@@ -1,0 +1,389 @@
+[
+  {
+    "id": "0TIvMdA3l6Q1n9NliDfo",
+    "createdAt": "2026-09-14T15:43:59.775Z",
+    "type": "definition",
+    "content": {
+      "term": "Alak Suresi",
+      "definition": "İlk vahiy"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034"
+  },
+  {
+    "id": "0fN7YWriPN1vkDGuOqW0",
+    "type": "concept",
+    "content": {
+      "text": "Açık Davet"
+    },
+    "createdAt": "2026-09-14T15:43:59.767Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034"
+  },
+  {
+    "id": "141YOs7Tiiq1LpMULCAn",
+    "content": {
+      "text": "Hz. Hatice"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "concept",
+    "createdAt": "2026-09-14T15:43:59.768Z",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "1hbjmJjnSYr1dtSUCbQC",
+    "createdAt": "2026-09-14T15:43:59.771Z",
+    "type": "definition",
+    "content": {
+      "term": "Fetretülvahiy",
+      "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem."
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "3SLckWjuRj7f0bm9HR5N",
+    "content": {
+      "text": "İlk vahiy Alak suresi ile indirilmiştir."
+    },
+    "type": "sentence",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T15:43:59.775Z"
+  },
+  {
+    "id": "3xnk1WfXrvaFg7KLrSce",
+    "createdAt": "2026-09-14T15:43:59.775Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "content": {
+      "definition": "Vahiy meleğidir.",
+      "term": "Cebrail"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition"
+  },
+  {
+    "id": "4KP65sesEffcFMAud4fS",
+    "type": "concept",
+    "content": {
+      "text": "Cebrail"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.770Z"
+  },
+  {
+    "id": "6inEsYUPp4binMPDzf2r",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.767Z",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Boykot"
+    }
+  },
+  {
+    "id": "6nEb6uRkPfpo5vGaejtI",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Ebu Talib Peygamberimizi her zaman korumuştur."
+    },
+    "type": "sentence",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.776Z"
+  },
+  {
+    "id": "7iJ9TwPB7LykktYyCbcH",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "term": "Tebliğ",
+      "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi"
+    },
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "type": "definition",
+    "createdAt": "2026-09-14T15:43:59.771Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "7wbqeQ3u2G1Z6wNvyYvK",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Alak Suresi"
+    },
+    "createdAt": "2026-09-14T15:43:59.770Z",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "BotMuEmM0shoLxqoWEZc",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T15:43:59.774Z",
+    "type": "definition",
+    "content": {
+      "definition": "İlk vahyin geldiği yer",
+      "term": "Hira Mağarası"
+    }
+  },
+  {
+    "id": "DJQ069LNztNfq0f3eYQ8",
+    "createdAt": "2026-09-14T15:43:59.776Z",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "type": "sentence",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Müşrikler Müslümanlara üç yıl boykot uyguladı."
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "GWquIVgTzooYPPqn5yi2",
+    "content": {
+      "term": "Gizli Davet",
+      "definition": "Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç."
+    },
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T15:43:59.771Z",
+    "type": "definition"
+  },
+  {
+    "id": "Hkhs77XtiS1dSQKaPItt",
+    "type": "definition",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "content": {
+      "definition": "Peygamberimize ilk iman eden yüce ahlaklı eşidir.",
+      "term": "Hz. Hatice"
+    },
+    "createdAt": "2026-09-14T15:43:59.772Z"
+  },
+  {
+    "id": "N5e8AmgU8InImZ0lTgUz",
+    "content": {
+      "definition": "Mekkeli müşriklerin Müslümanları dinlerinden vazgeçirmek amacıyla üç yıl boyunca onlarla ticareti, evliliği, konuşmayı ve her türlü yardımlaşmayı yasakladığı toplumsal tecrit.",
+      "term": "Boykot"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "createdAt": "2026-09-14T15:43:59.772Z",
+    "topicId": "tdysZ2cBiTLffzPh3034"
+  },
+  {
+    "id": "Q8c4R1tyxERyfutX4Lbr",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.777Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "sentence",
+    "content": {
+      "text": "Hüzün Yılında iki büyük kayıp yaşandı."
+    }
+  },
+  {
+    "id": "QBptjCkYQvh2T8zhnzF9",
+    "createdAt": "2026-09-14T15:43:59.769Z",
+    "content": {
+      "text": "Hz. Ebu Bekir"
+    },
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "Re3rNOQR6TTrChcCyO8u",
+    "type": "definition",
+    "createdAt": "2026-09-14T15:43:59.772Z",
+    "content": {
+      "definition": "İlahi emir doğrultusunda inancın önce yakın akrabalara, ardından Safa Tepesi'nde tüm Mekke halkına alenen duyurulmaya başlandığı dönem.",
+      "term": "Açık Davet"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "Xfe3YuML5nnstDij04nD",
+    "content": {
+      "term": "Hz. Ali",
+      "definition": "Peygamberimizin amcasının oğlu olup çocuk yaşta Müslüman olan ilk kişidir."
+    },
+    "type": "definition",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.773Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "Y9z8MY7JrykSpKKWEEUB",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "definition": "Peygamberimizin en yakın dostu ve aile dışından ilk Müslüman erkek.",
+      "term": "Hz. Ebu Bekir"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.774Z",
+    "type": "definition"
+  },
+  {
+    "id": "cRe9SXhrE2vS1H7w2n7G",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "sentence",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T15:43:59.777Z",
+    "content": {
+      "text": "Peygamberimiz davasında her zaman kararlı olmuştur."
+    }
+  },
+  {
+    "id": "cpD6Cs64OHdSFgvnxi2A",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "sentence",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "İslam'a ilk iman eden kişi Hz. Hatice'dir."
+    },
+    "createdAt": "2026-09-14T15:43:59.775Z"
+  },
+  {
+    "id": "dm0XCbkP4YAgpDlqWoxH",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.767Z",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Gizli Davet"
+    }
+  },
+  {
+    "id": "ft66A3z74SIWsQ21NI4E",
+    "type": "concept",
+    "content": {
+      "text": "Hz. Ali"
+    },
+    "createdAt": "2026-09-14T15:43:59.768Z",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "h8peNU88xHouzYPXBiwn",
+    "type": "concept",
+    "content": {
+      "text": "Zeyd bin Harise"
+    },
+    "createdAt": "2026-09-14T15:43:59.769Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "jE2OceP3TRhVMDSfJOPR",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Gizli davet dönemi üç yıl sürmüştür."
+    },
+    "createdAt": "2026-09-14T15:43:59.776Z",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "sentence"
+  },
+  {
+    "id": "kQEWSLIBSlxO9Uy6ufKb",
+    "content": {
+      "text": "Hira Mağarası"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "concept",
+    "createdAt": "2026-09-14T15:43:59.770Z",
+    "topicId": "tdysZ2cBiTLffzPh3034"
+  },
+  {
+    "id": "lTz3WLJ0Q4TE11IDZEui",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Hüzün Yılı"
+    },
+    "createdAt": "2026-09-14T15:43:59.768Z",
+    "type": "concept"
+  },
+  {
+    "id": "nkb2jU8HnxuGQ9FW3HEP",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.766Z",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Fetretülvahiy"
+    }
+  },
+  {
+    "id": "svQ3EuSaX6xCYULosTD4",
+    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Peygamberimiz insanları Safa Tepesi'nde toplamıştır."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "createdAt": "2026-09-14T15:43:59.776Z"
+  },
+  {
+    "id": "tgrqyMTx1QdcSW3MmYbH",
+    "content": {
+      "text": "Tebliğ"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T15:43:59.766Z",
+    "topicId": "tdysZ2cBiTLffzPh3034"
+  },
+  {
+    "id": "wb7kE2BzAWWKNgecNykd",
+    "type": "definition",
+    "content": {
+      "term": "Hüzün Yılı",
+      "definition": "Hz. Hatice ile amcası Ebu Talib'in peş peşe vefat ettiği zaman dilimi."
+    },
+    "createdAt": "2026-09-14T15:43:59.772Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tdysZ2cBiTLffzPh3034"
+  },
+  {
+    "id": "x9tXgUZJ7qydypUSouba",
+    "createdAt": "2026-09-14T15:43:59.773Z",
+    "content": {
+      "definition": "Peygamberimizin evlatlığı ve ilk Müslüman olan azatlı köledir.",
+      "term": "Zeyd bin Harise"
+    },
+    "topicId": "tdysZ2cBiTLffzPh3034",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "definition"
+  }
+]

@@ -6,6 +6,7 @@ import { getAdminDb } from '@/lib/firebase-admin';
 import { FieldValue } from 'firebase-admin/firestore';
 import { revalidatePath } from 'next/cache';
 import { requireTeacher, sanitizePathSegment } from '@/lib/server-auth';
+import { ensureContainerCurriculumFresh, recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 
 export type ExtraPage = {
   id?: string;
@@ -27,6 +28,10 @@ async function ensureDir() {
   } catch {}
 }
 
+async function notifyExtraPagesChanged() {
+  await recordCurriculumUpdate({ extraPages: true }).catch(() => {});
+}
+
 function serializeDoc(data: any) {
   if (!data) return data;
   const serialized = { ...data };
@@ -40,6 +45,7 @@ function serializeDoc(data: any) {
 
 export async function getExtraPages(onlyPublished: boolean = false, includeFullHtml: boolean = true) {
   try {
+    await ensureContainerCurriculumFresh();
     await ensureDir();
     let pages: any[] = [];
 
@@ -116,6 +122,7 @@ export async function getExtraPages(onlyPublished: boolean = false, includeFullH
 
 export async function getExtraPage(id: string) {
   try {
+    await ensureContainerCurriculumFresh();
     const safeId = sanitizePathSegment(id);
     await ensureDir();
     const docPath = path.join(EXTRA_PAGES_DIR, `${safeId}.json`);
@@ -244,6 +251,7 @@ export async function saveExtraPage(id: string | null, data: any) {
       console.warn('Firestore backup sync warning:', fsErr);
     }
 
+    await notifyExtraPagesChanged();
     revalidatePath('/extra');
     revalidatePath('/teacher/extra-pages');
     revalidatePath(`/extra/${targetId}`);
@@ -279,6 +287,7 @@ export async function deleteExtraPage(id: string) {
       console.warn('Firestore delete sync warning:', fsErr);
     }
 
+    await notifyExtraPagesChanged();
     revalidatePath('/extra');
     revalidatePath('/teacher/extra-pages');
     revalidatePath(`/extra/${safeId}`);
@@ -328,6 +337,7 @@ export async function moveExtraPage(id: string, newCategory: string) {
       console.warn('Firestore move sync warning:', fsErr);
     }
 
+    await notifyExtraPagesChanged();
     revalidatePath('/extra');
     revalidatePath('/teacher/extra-pages');
     revalidatePath(`/extra/${safeId}`);
@@ -391,6 +401,7 @@ export async function renameExtraPageCategory(oldName: string, newName: string) 
           console.warn('Firestore rename category warning:', fsErr);
         }
 
+        await notifyExtraPagesChanged();
         revalidatePath('/extra');
         revalidatePath('/teacher/extra-pages');
         return { success: true, count: affectedIds.length };
@@ -452,6 +463,7 @@ export async function deleteExtraPageCategory(categoryName: string) {
           console.warn('Firestore delete category warning:', fsErr);
         }
 
+        await notifyExtraPagesChanged();
         revalidatePath('/extra');
         revalidatePath('/teacher/extra-pages');
         return { success: true, count: affectedIds.length };

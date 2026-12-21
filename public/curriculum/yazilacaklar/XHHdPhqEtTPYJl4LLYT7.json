@@ -1,4 +1,15 @@
 {
+  "updatedAt": "2026-12-12T16:51:43.420Z",
+  "activitySentences": [
+    "Tasavvuf güzel ahlaklı bireyler yetiştirmeyi amaçlar.",
+    "Mevlevilik ekolünde sema gösterileri öne çıkar.",
+    "Ahmed Yesevi Divan-ı Hikmet isimli eseri yazmıştır.",
+    "Hacı Bektaş Veli Makalat isimli eserin yazarıdır.",
+    "Şebiarus kelimesi düğün gecesi anlamına gelmektedir.",
+    "Mevlana ölümü Allah'a kavuşma zamanı kabul etmiştir.",
+    "Dergâhlar toplumda sosyal dayanışmayı ve yardımlaşmayı güçlendirmiştir.",
+    "Semah Alevilik Bektaşilik kültüründeki tasavvufi bir uygulamadır."
+  ],
   "notes": [
     "1. Tasavvuf; kalbi kötü duygu ve düşüncelerden temizlemeyi, Allah'a sevgi ve samimiyetle bağlanmayı amaçlayan ahlaki bir yorum biçimidir.",
     "2. Kültürümüzde Yesevilik, Kadirilik, Mevlevilik, Nakşibendilik ve Alevilik-Bektaşilik gibi tasavvufi yorumlar öne çıkmaktadır.",
@@ -7,6 +18,72 @@
     "5. Mesnevi, Divan-ı Hikmet ve Makalat gibi edebî eserler toplumda ahlaki değerlerin yerleşmesine katkıda bulunmuştur.",
     "6. Tekke, zaviye ve dergâh gibi kurumlar ahlak eğitiminin yanı sıra aşevi ve misafirhane işleviyle sosyal dayanışmayı güçlendirmiştir.",
     "7. Mevlana'nın ölüm gecesini Allah'a kavuşma günü olarak gördüğü Şebiarus törenleri her yıl 17 Aralık'ta Mevlana Haftası kapsamında düzenlenir."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "Tasavvuf",
+      "definition": "İnsanın kalbini kötü duygu ve düşüncelerden arındırarak Allah'a sevgi, ihlas ve samimiyetle bağlanmasını amaçlayan dinî ve ahlaki yorum biçimi."
+    },
+    {
+      "definition": "İslam'ın ahlaki değerlerini ön plana çıkaran, insanları kötülüklerden uzaklaştırıp güzel ahlaka yönlendirmeye çalışan maneviyat önderi.",
+      "concept": "Mutasavvıf"
+    },
+    {
+      "concept": "Sema",
+      "definition": "Mevlevilik kültüründe musiki eşliğinde icra edilen dönme ritüeli."
+    },
+    {
+      "concept": "Semah",
+      "definition": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama."
+    },
+    {
+      "concept": "Şebiarus",
+      "definition": "Mevlana Celaleddin Rumi'nin ölümünü dünyevi ayrılık değil Allah'a kavuşma anı olarak kabul ettiği ve 'düğün gecesi' anlamına gelen vuslat gecesi."
+    },
+    {
+      "definition": "Tasavvufi düşüncelerin öğretildiği, ahlak kurallarının işlendiği ve ihtiyaç sahiplerine yardım edilen mekân.",
+      "concept": "Dergâh"
+    },
+    {
+      "concept": "Mesnevi",
+      "definition": "Mevlana Celaleddin Rumi'nin ahlaki ve tasavvufi öğütler içeren en ünlü eseri."
+    },
+    {
+      "concept": "Divan-ı Hikmet",
+      "definition": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eser."
+    },
+    {
+      "definition": "Hacı Bektaş Veli'nin temel düşüncelerini ve tasavvufi ilkelerini anlatan eseri.",
+      "concept": "Makalat"
+    },
+    {
+      "concept": "Yesevilik",
+      "definition": "Divan-ı Hikmet adlı eserin rehberliğinde şekillenen, Türk dünyasında ve Anadolu'nun İslamlaşmasında öncü rol oynayan ilk Türk tasavvuf ekolü."
+    },
+    {
+      "concept": "Kadirilik",
+      "definition": "Fütûhu'l-Gayb adlı eserin sahibinin düşüncelerine dayanan, ahlak eğitimini ve toplu sesli anma uygulamalarını önemseyen yaygın tasavvufi hareket."
+    },
+    {
+      "definition": "Konya merkezli gelişen, Mesnevi'deki ahlaki öğütleri ve ney eşliğindeki dönüş ritüelini merkeze alan, hoşgörü ve sevgi temelli tasavvufi yol.",
+      "concept": "Mevlevilik"
+    },
+    {
+      "concept": "Nakşibendilik",
+      "definition": "Gönlü ilahi sevgiden başka her şeyden temizlemeyi ve kalpten yapılan gizli anma yöntemini esas alan köklü tasavvufi ekol."
+    },
+    {
+      "definition": "Makalat adlı eserdeki ilkeleri benimseyen, sevgi, barış ve kardeşliği temel alan, cem ve dönüş hareketleriyle icra edilen kültürel ve tasavvufi gelenek.",
+      "concept": "Alevilik-Bektaşilik"
+    },
+    {
+      "concept": "Zikir",
+      "definition": "Yüce Allah'ı unutmamak, O'nun yüce isimlerini dille ve kalple sürekli tekrar ederek manevi huzura kavuşmak amacıyla yapılan anma eylemi."
+    },
+    {
+      "definition": "Manevi terbiye ve adap kurallarının öğretildiği, yoksullara aşevi ve barınma hizmeti sunarak toplumsal dayanışmayı güçlendiren tasavvuf mekânı.",
+      "concept": "Tekke"
+    }
   ],
   "concepts": [
     "Tasavvuf",
@@ -25,82 +102,5 @@
     "Dergâh",
     "Tekke",
     "Yesevilik"
-  ],
-  "conceptDefinitions": [
-    {
-      "concept": "Tasavvuf",
-      "definition": "İnsanın kalbini kötü duygu ve düşüncelerden arındırarak Allah'a sevgi, ihlas ve samimiyetle bağlanmasını amaçlayan dinî ve ahlaki yorum biçimi."
-    },
-    {
-      "concept": "Mutasavvıf",
-      "definition": "İslam'ın ahlaki değerlerini ön plana çıkaran, insanları kötülüklerden uzaklaştırıp güzel ahlaka yönlendirmeye çalışan maneviyat önderi."
-    },
-    {
-      "concept": "Sema",
-      "definition": "Mevlevilik kültüründe musiki eşliğinde icra edilen dönme ritüeli."
-    },
-    {
-      "concept": "Semah",
-      "definition": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama."
-    },
-    {
-      "concept": "Şebiarus",
-      "definition": "Mevlana Celaleddin Rumi'nin ölümünü dünyevi ayrılık değil Allah'a kavuşma anı olarak kabul ettiği ve 'düğün gecesi' anlamına gelen vuslat gecesi."
-    },
-    {
-      "concept": "Dergâh",
-      "definition": "Tasavvufi düşüncelerin öğretildiği, ahlak kurallarının işlendiği ve ihtiyaç sahiplerine yardım edilen mekân."
-    },
-    {
-      "concept": "Mesnevi",
-      "definition": "Mevlana Celaleddin Rumi'nin ahlaki ve tasavvufi öğütler içeren en ünlü eseri."
-    },
-    {
-      "concept": "Divan-ı Hikmet",
-      "definition": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eser."
-    },
-    {
-      "concept": "Makalat",
-      "definition": "Hacı Bektaş Veli'nin temel düşüncelerini ve tasavvufi ilkelerini anlatan eseri."
-    },
-    {
-      "concept": "Yesevilik",
-      "definition": "Divan-ı Hikmet adlı eserin rehberliğinde şekillenen, Türk dünyasında ve Anadolu'nun İslamlaşmasında öncü rol oynayan ilk Türk tasavvuf ekolü."
-    },
-    {
-      "concept": "Kadirilik",
-      "definition": "Fütûhu'l-Gayb adlı eserin sahibinin düşüncelerine dayanan, ahlak eğitimini ve toplu sesli anma uygulamalarını önemseyen yaygın tasavvufi hareket."
-    },
-    {
-      "concept": "Mevlevilik",
-      "definition": "Konya merkezli gelişen, Mesnevi'deki ahlaki öğütleri ve ney eşliğindeki dönüş ritüelini merkeze alan, hoşgörü ve sevgi temelli tasavvufi yol."
-    },
-    {
-      "concept": "Nakşibendilik",
-      "definition": "Gönlü ilahi sevgiden başka her şeyden temizlemeyi ve kalpten yapılan gizli anma yöntemini esas alan köklü tasavvufi ekol."
-    },
-    {
-      "concept": "Alevilik-Bektaşilik",
-      "definition": "Makalat adlı eserdeki ilkeleri benimseyen, sevgi, barış ve kardeşliği temel alan, cem ve dönüş hareketleriyle icra edilen kültürel ve tasavvufi gelenek."
-    },
-    {
-      "concept": "Zikir",
-      "definition": "Yüce Allah'ı unutmamak, O'nun yüce isimlerini dille ve kalple sürekli tekrar ederek manevi huzura kavuşmak amacıyla yapılan anma eylemi."
-    },
-    {
-      "concept": "Tekke",
-      "definition": "Manevi terbiye ve adap kurallarının öğretildiği, yoksullara aşevi ve barınma hizmeti sunarak toplumsal dayanışmayı güçlendiren tasavvuf mekânı."
-    }
-  ],
-  "activitySentences": [
-    "Tasavvuf güzel ahlaklı bireyler yetiştirmeyi amaçlar.",
-    "Mevlevilik ekolünde sema gösterileri öne çıkar.",
-    "Ahmed Yesevi Divan-ı Hikmet isimli eseri yazmıştır.",
-    "Hacı Bektaş Veli Makalat isimli eserin yazarıdır.",
-    "Şebiarus kelimesi düğün gecesi anlamına gelmektedir.",
-    "Mevlana ölümü Allah'a kavuşma zamanı kabul etmiştir.",
-    "Dergâhlar toplumda sosyal dayanışmayı ve yardımlaşmayı güçlendirmiştir.",
-    "Semah Alevilik Bektaşilik kültüründeki tasavvufi bir uygulamadır."
-  ],
-  "updatedAt": "2026-12-12T16:51:43.420Z"
+  ]
 }

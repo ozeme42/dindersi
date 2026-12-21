@@ -1,7 +1,6 @@
 [
   {
     "title": "Öğrenme Hedefleri",
-    "type": "objectiveList",
     "items": [
       "Kur'an-ı Kerim'in ana konularını (inanç, ibadet, ahlak, sosyal hayat ve kıssalar) listeleyebileceksiniz.",
       "Kur'an-ı Kerim'in inançla ilgili temel esaslarını (Allah'a, peygamberlere, ilahi kitaplara, meleklere ve ahirete iman) açıklayabileceksiniz.",
@@ -9,58 +8,59 @@
       "Kur'an-ı Kerim'de yer alan ahlaki değerleri (adalet, iyilik, sabır, dürüstlük vb.) ve yasaklanan davranışları belirleyebileceksiniz.",
       "Kur'an-ı Kerim'in bireysel ve toplumsal hayata dair düzenlemelerini (aile ilişkileri, alışverişte dürüstlük vb.) örneklendirebileceksiniz.",
       "Kur'an-ı Kerim'deki kıssaların (geçmiş peygamber ve kavimlerin hikayeleri) amacını ve ibret verici yönlerini açıklayabileceksiniz."
-    ]
+    ],
+    "type": "objectiveList"
   },
   {
     "title": "Video",
-    "url": "https://vimeo.com/1165711837?share=copy&fl=sv&fe=ci",
     "content": {
-      "term": "",
+      "text": "",
       "definition": "",
-      "title": "",
       "items": [],
-      "categories": [],
-      "text": ""
+      "title": "",
+      "term": "",
+      "categories": []
     },
+    "url": "https://vimeo.com/1165711837?share=copy&fl=sv&fe=ci",
     "type": "video"
   },
   {
-    "type": "htmlSlide",
+    "title": "İnteraktif Sunum",
     "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHBlzbmHwU/XUWT1lTtG1xqLbIl5_iZ4Q/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>",
     "content": {
-      "categories": [],
-      "text": "",
       "term": "",
       "definition": "",
       "title": "",
+      "text": "",
+      "categories": [],
       "items": []
     },
-    "title": "İnteraktif Sunum"
+    "type": "htmlSlide"
   },
   {
     "type": "content",
-    "title": "Anahtar Kavramlar",
-    "content": "<ul><li>Sure</li><li>Sosyal Hayat</li><li>Salih Amel</li><li>Kur’an-ı Kerim</li><li>Ahlak</li><li>Melek</li><li>Ahiret</li><li>İnanç (İtikat)</li><li>İbadet</li><li>Kıssa</li>"
+    "content": "<ul><li>Sure</li><li>Sosyal Hayat</li><li>Salih Amel</li><li>Kur’an-ı Kerim</li><li>Ahlak</li><li>Melek</li><li>Ahiret</li><li>İnanç (İtikat)</li><li>İbadet</li><li>Kıssa</li>",
+    "title": "Anahtar Kavramlar"
   },
   {
     "title": "Kur'an-ı Kerim'in Rehberliği",
-    "content": "<ul><ul><li>Kur'an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir.</li><li>İnsanın bireysel ve toplumsal hayatında rehberlik eder.</li><li>İnsanın Allah'a (cc), yaşadığı topluma ve çevresine karşı görev ve sorumluluklarını bildirir.</li><li>İnanç, ibadet, ahlak, bireysel ve toplumsal hayatla ilgili düzenlemeler ve kıssalar gibi pek çok konuyu ele alır.</li></ul></ul>",
-    "type": "content"
+    "type": "content",
+    "content": "<ul><ul><li>Kur'an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir.</li><li>İnsanın bireysel ve toplumsal hayatında rehberlik eder.</li><li>İnsanın Allah'a (cc), yaşadığı topluma ve çevresine karşı görev ve sorumluluklarını bildirir.</li><li>İnanç, ibadet, ahlak, bireysel ve toplumsal hayatla ilgili düzenlemeler ve kıssalar gibi pek çok konuyu ele alır.</li></ul></ul>"
   },
   {
-    "title": "İnanç Esasları",
     "content": "<ul><ul><li>İnanç, Yüce Allah'ın peygamberleri aracılığıyla bildirdiği esasları tereddütsüz kabul etmek ve gönülden inanmaktır.</li><li>İslam dininin altı temel inanç esası vardır ve bunların temeli Allah'ın (cc) varlığına ve birliğine imandır.</li><li>Peygamberlere, ilahi kitaplara, meleklere ve ahiret gününe iman, diğer önemli inanç esaslarındandır.</li><li>Müslümanlar, bu esasları hiçbir şüphe taşımadan kabul eder ve hayatlarına yansıtırlar.</li></ul></ul>",
-    "type": "content"
-  },
-  {
-    "title": "İbadet ve Önemi",
-    "content": "<ul><ul><li>İbadet, Allah'ın (cc) insanlara emrettiği ve insanların yapmakla yükümlü olduğu tüm davranışlardır.</li><li>Kur'an-ı Kerim'de namaz, oruç, zekât ve hac gibi temel ibadetlerle ilgili pek çok ayet bulunur.</li><li>Anne babaya iyi davranmak, sadaka vermek, kurban kesmek, Kur'an okumak ve dua etmek de ibadet kapsamındadır.</li><li>Allah'ın (cc) rızasını kazanma amacı taşıyan her hareket ve düşünce ibadet sayılır, ahlaki değerlerin pekişmesine yardımcı olur.</li></ul></ul>",
+    "title": "İnanç Esasları",
     "type": "content"
   },
   {
     "type": "content",
+    "content": "<ul><ul><li>İbadet, Allah'ın (cc) insanlara emrettiği ve insanların yapmakla yükümlü olduğu tüm davranışlardır.</li><li>Kur'an-ı Kerim'de namaz, oruç, zekât ve hac gibi temel ibadetlerle ilgili pek çok ayet bulunur.</li><li>Anne babaya iyi davranmak, sadaka vermek, kurban kesmek, Kur'an okumak ve dua etmek de ibadet kapsamındadır.</li><li>Allah'ın (cc) rızasını kazanma amacı taşıyan her hareket ve düşünce ibadet sayılır, ahlaki değerlerin pekişmesine yardımcı olur.</li></ul></ul>",
+    "title": "İbadet ve Önemi"
+  },
+  {
+    "title": "Ahlak ve Sosyal Hayat",
     "content": "<ul><ul><li>Ahlak, insanı iyi veya kötü olarak niteleyen özellikler ve bunların etkisiyle ortaya çıkan davranışlardır.</li><li>Kur'an-ı Kerim, adaletle davranmayı, iyilik yapmayı, merhametli olmayı emrederken; hayasızlığı, fenalığı ve haddi aşmayı yasaklar.</li><li>İslam dininin temel amacı, insanların güzel ahlaka sahip olmasını sağlamaktır.</li><li>Kur'an, aile ilişkileri, dürüst ticaret gibi sosyal hayatı düzenleyen ayetler içerir ve toplumsal bağların önemini vurgular.</li></ul></ul>",
-    "title": "Ahlak ve Sosyal Hayat"
+    "type": "content"
   },
   {
     "title": "Kıssalar ve İbret Dersleri",
@@ -72,87 +72,78 @@
     "cards": [
       {
         "scrambledWord": "SUER",
-        "correctAnswer": "Sure",
-        "definition": "İpucu: Bu kelime \"Sure\""
+        "definition": "İpucu: Bu kelime \"Sure\"",
+        "correctAnswer": "Sure"
       },
       {
+        "scrambledWord": "YH ASLAOTASY",
         "definition": "İpucu: Bu kelime \"Sosyal Hayat\"",
-        "correctAnswer": "Sosyal Hayat",
-        "scrambledWord": "YH ASLAOTASY"
+        "correctAnswer": "Sosyal Hayat"
       },
       {
-        "correctAnswer": "Salih Amel",
         "scrambledWord": "SAELLİMH A",
+        "correctAnswer": "Salih Amel",
         "definition": "İpucu: Bu kelime \"Salih Amel\""
       },
       {
+        "correctAnswer": "Kur’an-ı Kerim",
         "definition": "İpucu: Bu kelime \"Kur’an-ı Kerim\"",
-        "scrambledWord": "EK-KMIN’AR UİR",
-        "correctAnswer": "Kur’an-ı Kerim"
+        "scrambledWord": "EK-KMIN’AR UİR"
       },
       {
         "correctAnswer": "Ahlak",
-        "scrambledWord": "LAAHK",
-        "definition": "İpucu: Bu kelime \"Ahlak\""
+        "definition": "İpucu: Bu kelime \"Ahlak\"",
+        "scrambledWord": "LAAHK"
       },
       {
-        "correctAnswer": "Melek",
+        "definition": "İpucu: Bu kelime \"Melek\"",
         "scrambledWord": "KEMEL",
-        "definition": "İpucu: Bu kelime \"Melek\""
+        "correctAnswer": "Melek"
       },
       {
+        "scrambledWord": "ATREHİ",
         "definition": "İpucu: Bu kelime \"Ahiret\"",
-        "correctAnswer": "Ahiret",
-        "scrambledWord": "ATREHİ"
+        "correctAnswer": "Ahiret"
       },
       {
+        "scrambledWord": ") NNT(ÇAKİİAİT",
         "definition": "İpucu: Bu kelime \"İnanç (İtikat)\"",
-        "correctAnswer": "İnanç (İtikat)",
-        "scrambledWord": ") NNT(ÇAKİİAİT"
+        "correctAnswer": "İnanç (İtikat)"
       },
       {
+        "scrambledWord": "EDİTAB",
         "definition": "İpucu: Bu kelime \"İbadet\"",
-        "correctAnswer": "İbadet",
-        "scrambledWord": "EDİTAB"
+        "correctAnswer": "İbadet"
       },
       {
+        "scrambledWord": "SAIKS",
         "definition": "İpucu: Bu kelime \"Kıssa\"",
-        "correctAnswer": "Kıssa",
-        "scrambledWord": "SAIKS"
+        "correctAnswer": "Kıssa"
       }
     ],
     "title": "Veri Bankası Anagram Kartları"
   },
   {
-    "type": "anagramGame",
-    "content": {
-      "items": [],
-      "title": "",
-      "term": "",
-      "categories": [],
-      "definition": "",
-      "text": ""
-    },
     "cards": [
       {
-        "scrambledWord": "İTDAEB",
         "correctAnswer": "İBADET",
-        "definition": "Allah’a boyun eğmek, itaat etmek ve saygı duymak."
+        "definition": "Allah’a boyun eğmek, itaat etmek ve saygı duymak.",
+        "scrambledWord": "İTDAEB"
       },
       {
-        "scrambledWord": "TEAİHR",
+        "correctAnswer": "AHİRET",
         "definition": "Dünya hayatındaki davranışların karşılığının görüleceği ölüm sonrası hayat.",
-        "correctAnswer": "AHİRET"
+        "scrambledWord": "TEAİHR"
       },
       {
+        "definition": "İnsanların birbirleriyle, aileleriyle ve toplumla olan ilişkilerini düzenleyen alan.",
         "correctAnswer": "SOSYAL HAYAT",
-        "scrambledWord": "YSTHLYAOSAA",
-        "definition": "İnsanların birbirleriyle, aileleriyle ve toplumla olan ilişkilerini düzenleyen alan."
+        "scrambledWord": "YSTHLYAOSAA"
       },
       {
         "correctAnswer": "İTİKAT",
-        "scrambledWord": "TİİKAT",
-        "definition": "Allah’ın peygamberleri aracılığıyla bildirdiği esasları tereddütsüz kabul etmek."
+        "definition": "Allah’ın peygamberleri aracılığıyla bildirdiği esasları tereddütsüz kabul etmek.",
+        "scrambledWord": "TİİKAT"
       },
       {
         "definition": "İnsana rehberlik eden, inanç, ibadet ve ahlakı öğreten ilahi kitap.",
@@ -160,9 +151,9 @@
         "correctAnswer": "KURANI KERİM"
       },
       {
+        "scrambledWord": "LHKAA",
         "correctAnswer": "AHLAK",
-        "definition": "İnsanın huy, mizaç ve karakterini oluşturan davranışlar bütünü.",
-        "scrambledWord": "LHKAA"
+        "definition": "İnsanın huy, mizaç ve karakterini oluşturan davranışlar bütünü."
       },
       {
         "scrambledWord": "LLSİHAMEA",
@@ -170,9 +161,9 @@
         "correctAnswer": "SALİH AMEL"
       },
       {
-        "scrambledWord": "URES",
+        "definition": "Kur’an-ı Kerim’in ayetlerden oluşan her bir bölümü.",
         "correctAnswer": "SURE",
-        "definition": "Kur’an-ı Kerim’in ayetlerden oluşan her bir bölümü."
+        "scrambledWord": "URES"
       },
       {
         "correctAnswer": "MELEK",
@@ -180,131 +171,140 @@
         "scrambledWord": "EEMLK"
       },
       {
-        "definition": "Kur’an’da anlatılan geçmiş peygamberler ve toplulukların ibret verici hikâyeleri.",
         "correctAnswer": "KISSA",
+        "definition": "Kur’an’da anlatılan geçmiş peygamberler ve toplulukların ibret verici hikâyeleri.",
         "scrambledWord": "KSSAI"
       }
     ],
-    "title": "Kelime Dehası"
+    "title": "Kelime Dehası",
+    "content": {
+      "term": "",
+      "categories": [],
+      "title": "",
+      "text": "",
+      "definition": "",
+      "items": []
+    },
+    "type": "anagramGame"
   },
   {
     "scrambledSentence": "edilmelidir. duyulmadan kabul esasları şüphe İnanç",
     "correctSentence": "İnanç esasları şüphe duyulmadan kabul edilmelidir.",
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme"
-  },
-  {
-    "scrambledSentence": "Kur’an alanda eder. rehberlik insanlara her",
-    "type": "sentenceScramble",
-    "correctSentence": "Kur’an insanlara her alanda rehberlik eder.",
-    "title": "Cümle Düzeltme"
+    "title": "Cümle Düzeltme",
+    "type": "sentenceScramble"
   },
   {
     "title": "Cümle Düzeltme",
-    "type": "sentenceScramble",
+    "correctSentence": "Kur’an insanlara her alanda rehberlik eder.",
+    "scrambledSentence": "Kur’an alanda eder. rehberlik insanlara her",
+    "type": "sentenceScramble"
+  },
+  {
     "scrambledSentence": "yolu gösterir. Kur'an doğru insanlara",
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
     "correctSentence": "Kur'an insanlara doğru yolu gösterir."
   },
   {
+    "type": "tf",
     "isTrue": true,
-    "statement": "Kur’an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir ve hem bireysel hem de toplumsal hayatta rehberlik eder.",
     "title": "Doğru/Yanlış",
-    "type": "tf"
-  },
-  {
-    "statement": "Kur’an-ı Kerim’in ana konuları sadece inanç ve ibadet ile sınırlıdır.",
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "isTrue": false
+    "statement": "Kur’an-ı Kerim, insanlara doğru yolu gösteren mesajlar içerir ve hem bireysel hem de toplumsal hayatta rehberlik eder."
   },
   {
     "type": "tf",
+    "title": "Doğru/Yanlış",
+    "isTrue": false,
+    "statement": "Kur’an-ı Kerim’in ana konuları sadece inanç ve ibadet ile sınırlıdır."
+  },
+  {
+    "title": "Doğru/Yanlış",
     "statement": "İbadet, sadece namaz, oruç, zekât ve hac gibi belirli ritüellerden ibarettir; anne babaya iyi davranmak ibadet sayılmaz.",
     "isTrue": false,
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "isTrue": true,
-    "type": "tf",
-    "statement": "Ahlak, insanı iyi veya kötü olarak niteleyen özellikler, huylar ve bunların etkisiyle ortaya çıkan davranışlardır.",
-    "title": "Doğru/Yanlış"
-  },
-  {
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "statement": "Kur’an’daki kıssalar sadece geçmiş olayları haber vermekle kalmaz, aynı zamanda yaşadığımız döneme de ışık tutar ve Müslümanlara kılavuzluk eder.",
     "type": "tf"
   },
   {
+    "type": "tf",
+    "statement": "Ahlak, insanı iyi veya kötü olarak niteleyen özellikler, huylar ve bunların etkisiyle ortaya çıkan davranışlardır.",
+    "title": "Doğru/Yanlış",
+    "isTrue": true
+  },
+  {
+    "type": "tf",
+    "title": "Doğru/Yanlış",
+    "isTrue": true,
+    "statement": "Kur’an’daki kıssalar sadece geçmiş olayları haber vermekle kalmaz, aynı zamanda yaşadığımız döneme de ışık tutar ve Müslümanlara kılavuzluk eder."
+  },
+  {
+    "question": "Kur'an-ı Kerim'in ana konularından hangisi, \"itikat, iman, birine duyulan güven\" anlamlarına gelir ve Allah'ın peygamberleri aracılığıyla bildirdiği esasları tereddütsüz kabul etmeyi ifade eder?",
+    "correctAnswer": "İnanç",
+    "type": "mcq",
+    "title": "Kontrol Sorusu",
     "options": [
       "İbadet",
       "Kıssa",
       "İnanç",
       "Ahlak"
-    ],
-    "title": "Kontrol Sorusu",
-    "type": "mcq",
-    "correctAnswer": "İnanç",
-    "question": "Kur'an-ı Kerim'in ana konularından hangisi, \"itikat, iman, birine duyulan güven\" anlamlarına gelir ve Allah'ın peygamberleri aracılığıyla bildirdiği esasları tereddütsüz kabul etmeyi ifade eder?"
+    ]
   },
   {
-    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'de ibadet olarak sayılan davranışlardan biri değildir?",
-    "correctAnswer": "Dedikodu yapmak",
-    "type": "mcq",
     "options": [
       "Dedikodu yapmak",
       "Kurban kesmek",
       "Anne babaya iyi davranmak",
       "Sadaka vermek"
     ],
+    "type": "mcq",
+    "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'de ibadet olarak sayılan davranışlardan biri değildir?",
+    "correctAnswer": "Dedikodu yapmak",
     "title": "Kontrol Sorusu"
   },
   {
+    "correctAnswer": "Ahlak",
+    "title": "Kontrol Sorusu",
     "type": "mcq",
+    "question": "\"Allah şüphesiz adaleti, iyilik yapmayı, yakınlara bakmayı emreder; hayasızlığı, fenalığı ve haddi aşmayı yasak eder...\" (Nahl 16/90) ayeti Kur'an'ın hangi ana konusuyla doğrudan ilgilidir?",
     "options": [
       "İbadet",
       "Sosyal Hayat",
       "Ahlak",
       "Kıssalar"
-    ],
-    "title": "Kontrol Sorusu",
-    "question": "\"Allah şüphesiz adaleti, iyilik yapmayı, yakınlara bakmayı emreder; hayasızlığı, fenalığı ve haddi aşmayı yasak eder...\" (Nahl 16/90) ayeti Kur'an'ın hangi ana konusuyla doğrudan ilgilidir?",
-    "correctAnswer": "Ahlak"
+    ]
   },
   {
-    "title": "Kontrol Sorusu",
-    "correctAnswer": "Kıssalar",
+    "type": "mcq",
     "options": [
       "Ahlaki İlkeler",
       "Kıssalar",
       "İnanç Esasları",
       "Sosyal Hükümler"
     ],
-    "type": "mcq",
-    "question": "Kur'an-ı Kerim'de Nuh Peygamber'in tufandan kurtuluşu, İbrahim Peygamber'in ateşte yanmaması ve Yunus Peygamber'in balığın karnından kurtarılışı gibi olayların anlatıldığı bölüme ne ad verilir?"
+    "title": "Kontrol Sorusu",
+    "question": "Kur'an-ı Kerim'de Nuh Peygamber'in tufandan kurtuluşu, İbrahim Peygamber'in ateşte yanmaması ve Yunus Peygamber'in balığın karnından kurtarılışı gibi olayların anlatıldığı bölüme ne ad verilir?",
+    "correctAnswer": "Kıssalar"
   },
   {
-    "type": "mcq",
-    "question": "\"Ey iman edenler! Allah'a, Peygamberine, Peygamberine indirdiği kitaba ve daha önce indirdiği kitaba iman edin...\" (Nisa 4/136) ayetinde, Kur'an'ın ana konularından hangisi vurgulanmaktadır?",
     "correctAnswer": "İlahi kitaplara iman",
-    "title": "Kontrol Sorusu",
     "options": [
       "Ahirete iman",
       "İlahi kitaplara iman",
       "Kaza ve kadere iman",
       "Meleklere iman"
-    ]
+    ],
+    "title": "Kontrol Sorusu",
+    "type": "mcq",
+    "question": "\"Ey iman edenler! Allah'a, Peygamberine, Peygamberine indirdiği kitaba ve daha önce indirdiği kitaba iman edin...\" (Nisa 4/136) ayetinde, Kur'an'ın ana konularından hangisi vurgulanmaktadır?"
   },
   {
     "title": "Kontrol Sorusu",
+    "question": "İslam dininin temel amacı, insanların güzel ahlaka sahip olmasını sağlamaktır. Aşağıdaki davranışlardan hangisi Kur'an-ı Kerim'de yasaklanan davranışlar arasında sayılmaktadır?",
+    "type": "mcq",
+    "correctAnswer": "İsraf etmek",
     "options": [
       "Yardımlaşmak",
       "Adaletli olmak",
       "İsraf etmek",
       "Güzel söz söylemek"
-    ],
-    "correctAnswer": "İsraf etmek",
-    "type": "mcq",
-    "question": "İslam dininin temel amacı, insanların güzel ahlaka sahip olmasını sağlamaktır. Aşağıdaki davranışlardan hangisi Kur'an-ı Kerim'de yasaklanan davranışlar arasında sayılmaktadır?"
+    ]
   }
 ]

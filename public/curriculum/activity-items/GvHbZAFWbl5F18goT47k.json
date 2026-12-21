@@ -1,0 +1,321 @@
+[
+  {
+    "id": "0XP9NWuEGTapuLcmZRpj",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "İman",
+      "definition": "Allah’ın varlığına, birliğine ve O'nun tarafından bildirilen esaslara kalpten inanıp bunu tasdik etmektir."
+    },
+    "createdAt": "2026-11-01T16:42:51.950Z"
+  },
+  {
+    "id": "4o6jgjkXWzym0lfcrd4y",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "Ahlak",
+      "definition": "İnsanın iyi veya kötü olarak vasıflandırılmasına yol açan manevi nitelikleri ve davranış biçimidir."
+    },
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-11-01T16:42:51.949Z"
+  },
+  {
+    "id": "Ahh0AtNU3w7SgF1WMAop",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "sentence",
+    "content": {
+      "text": "Kur'an Allah'ın gönderdiği son ilahi kitaptır."
+    },
+    "createdAt": "2026-11-01T16:42:51.951Z"
+  },
+  {
+    "id": "BAvzMmIUptRO0zrlhv8q",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "createdAt": "2026-11-01T16:42:51.950Z",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "Her hayırlı işe başlarken kullanılan, merhamet sahibi Yaratıcının adıyla anma ifadesidir.",
+      "term": "Besmele"
+    }
+  },
+  {
+    "id": "EGlvfpAhCVYKf2rpqZc8",
+    "createdAt": "2026-11-01T16:42:51.938Z",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept",
+    "content": {
+      "text": "Kur'an-ı Kerim"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "EsHh3kv9e02Xc2ruia6Q",
+    "type": "concept",
+    "createdAt": "2026-11-01T16:42:51.940Z",
+    "content": {
+      "text": "Orta Namaz"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "GvHbZAFWbl5F18goT47k"
+  },
+  {
+    "id": "HcWLnAYFzYfF8twGuGmv",
+    "content": {
+      "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan mübarek sözlü rivayetlerdir.",
+      "term": "Hadis"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.950Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "topicId": "GvHbZAFWbl5F18goT47k"
+  },
+  {
+    "id": "Jlgm8vKmrx8JA7YwZc8H",
+    "content": {
+      "term": "Vahiy",
+      "definition": "Yüce Allah’ın emir ve yasaklarını peygamberlere bildirme yoludur."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "createdAt": "2026-11-01T16:42:51.944Z"
+  },
+  {
+    "id": "LNJ5Z5K6ffZB3kH3ef4m",
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "text": "Hadis"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.942Z",
+    "topicId": "GvHbZAFWbl5F18goT47k"
+  },
+  {
+    "id": "LdR8EppLtDm95KVs8UHD",
+    "content": {
+      "definition": "Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, değişmeden günümüze kadar ulaşan ve okunmasıyla ibadet edilen son ilahi kelamdır.",
+      "term": "Kur'an-ı Kerim"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-11-01T16:42:51.943Z"
+  },
+  {
+    "id": "Lkv2NG057IhtUsOU3Tnt",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "Adalet",
+      "definition": "Herkese hakkını vermek, hak ve hukuka uygun hareket etmek, tarafsız ve dürüst davranmaktır."
+    },
+    "createdAt": "2026-11-01T16:42:51.950Z",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "OFPtjFXut9GQ3rz3uVYN",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Besmele"
+    },
+    "createdAt": "2026-11-01T16:42:51.942Z",
+    "type": "concept"
+  },
+  {
+    "id": "YCnfZDsP8cQ0LK659wta",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.941Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "text": "İman"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "YjIorgp48m3GAQQDoOus",
+    "content": {
+      "definition": "Kur'an'da aksatılmadan kılınması emredilen ve Peygamberimiz tarafından ikindi vakti olduğu açıklanan namazdır.",
+      "term": "Orta Namaz"
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "createdAt": "2026-11-01T16:42:51.948Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "GvHbZAFWbl5F18goT47k"
+  },
+  {
+    "id": "ZLlFdZCjMrlLXkPfLB96",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "concept",
+    "content": {
+      "text": "İbadet"
+    },
+    "createdAt": "2026-11-01T16:42:51.941Z",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "b7gnW2SB23bfFfdKPvbF",
+    "createdAt": "2026-11-01T16:42:51.939Z",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept",
+    "content": {
+      "text": "Sünnet"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "cSySdAbyHbjlB0CVC66I",
+    "type": "concept",
+    "content": {
+      "text": "Mucize"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.939Z",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "d4L2NYEQiOOXUe0N452k",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "text": "Adalet"
+    },
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.943Z"
+  },
+  {
+    "id": "eJKt6OJUtegkZZf7sq74",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Peygamberimiz insanlara her zaman adaletle davranmıştır."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-11-01T16:42:51.953Z",
+    "type": "sentence",
+    "topicId": "GvHbZAFWbl5F18goT47k"
+  },
+  {
+    "id": "fqfuwWSxS0l46ho34Oyx",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.943Z",
+    "type": "definition",
+    "content": {
+      "term": "Sünnet",
+      "definition": "Hz. Peygamber’in sözleri, davranışları ve sahabenin yaptığı uygulamaları onaylamasıdır."
+    }
+  },
+  {
+    "id": "gxui9tffRKfT2ZuPG1qK",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Ahlak"
+    },
+    "type": "concept",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "createdAt": "2026-11-01T16:42:51.941Z",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "ht82ocdUDE3VoUPuiOKB",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.952Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "text": "Namazın nasıl kılınacağı sünnet ile öğrenilir."
+    }
+  },
+  {
+    "id": "nJdbEnnkIdBpJvwsMA4G",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "sentence",
+    "createdAt": "2026-11-01T16:42:51.952Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Kur'an ve sünnet dinimizin iki temel kaynağıdır."
+    }
+  },
+  {
+    "id": "ntLOoT1XcD2ncM0EfFH9",
+    "type": "concept",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "text": "Vahiy"
+    },
+    "createdAt": "2026-11-01T16:42:51.939Z"
+  },
+  {
+    "id": "qD0Jdd3nqVLm9T9rZe0H",
+    "content": {
+      "term": "İbadet",
+      "definition": "Allah’ın rızasını kazanmak amacıyla yerine getirilen dinî görev ve davranışlardır."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "createdAt": "2026-11-01T16:42:51.949Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition"
+  },
+  {
+    "id": "qV3FG40tecvxE6UDtTmR",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "İnsanlar tarafından benzeri ortaya konulamayan ve peygamberlerin doğruluklarını kanıtlayan olağanüstü olaydır.",
+      "term": "Mucize"
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "createdAt": "2026-11-01T16:42:51.944Z"
+  },
+  {
+    "id": "qdw5MIwy2FVJGSSCJniT",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "text": "Doğruluk insanı iyiliğe ve cennete götürür."
+    },
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-01T16:42:51.953Z",
+    "topicId": "GvHbZAFWbl5F18goT47k"
+  },
+  {
+    "id": "tDF1Pbo4y5nCADgcyH7W",
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "sentence",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-11-01T16:42:51.951Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Sünnet peygamberimizin örnek hayatını bize açıklar."
+    }
+  }
+]

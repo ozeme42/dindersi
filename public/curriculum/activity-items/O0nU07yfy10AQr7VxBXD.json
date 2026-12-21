@@ -1,0 +1,252 @@
+[
+  {
+    "id": "2gsY3IozyVRTyCVBBa9H",
+    "content": {
+      "text": "Tevekkül edip sonucu Allah'a bırakmalıyız."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "sentence",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "createdAt": "2026-10-02T16:36:55.655Z"
+  },
+  {
+    "id": "4xZ31FnQudfOI5fvw3sH",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:36:55.653Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "content": {
+      "definition": "Kulun bütün benliğiyle Yüce Yaratıcıya yönelerek isteklerini, sıkıntılarını arz etmesi, O'ndan yardım ve bağışlanma dilemesidir.",
+      "term": "Dua"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "6pri6KMrkHQZSnwi72kP",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "sentence",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "createdAt": "2026-10-02T16:36:55.655Z",
+    "content": {
+      "text": "Müslümanlar birbirlerine selam verirler."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "9tTquzbNwSoFgZJsq6gq",
+    "content": {
+      "text": "Selam kullarına güven ve esenlik verir."
+    },
+    "type": "sentence",
+    "createdAt": "2026-10-02T16:36:55.654Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "O0nU07yfy10AQr7VxBXD"
+  },
+  {
+    "id": "CsQhuOwICsWlyJqYkxtf",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Dua"
+    },
+    "createdAt": "2026-10-02T16:36:55.651Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "GHTAP2CHtXiAL93bGAsh",
+    "content": {
+      "text": "Hidayet"
+    },
+    "createdAt": "2026-10-02T16:36:55.651Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "topicId": "O0nU07yfy10AQr7VxBXD"
+  },
+  {
+    "id": "Gz2RWz0H1EA5wV4X65VE",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "createdAt": "2026-10-02T16:36:55.651Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "O0nU07yfy10AQr7VxBXD"
+  },
+  {
+    "id": "J4MtusIQVxATVABaZnf1",
+    "content": {
+      "text": "Hâdi doğru yolu gösteren demektir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "createdAt": "2026-10-02T16:36:55.654Z"
+  },
+  {
+    "id": "Ns3Bweq2QzVwfqt5hZDz",
+    "content": {
+      "term": "Esma-i Hüsna",
+      "definition": "Yüce Allah'ın Kur'an-ı Kerim'de ve hadislerde geçen en güzel isimlerinin genel adıdır."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:36:55.653Z"
+  },
+  {
+    "id": "TS5piMkH4NMiBPCkz7aQ",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "term": "Esmayıhüsna",
+      "definition": "Yüce Allah'ın en güzel isimlerinin genel adıdır."
+    },
+    "createdAt": "2026-10-02T16:36:55.652Z"
+  },
+  {
+    "id": "VCUYaph6OGE1zE3XVdai",
+    "createdAt": "2026-10-02T16:36:55.653Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "definition": "Bir kişinin üzerine düşen sorumlulukları ve çabayı eksiksiz yerine getirdikten sonra, sonucu Yüce Yaratıcıya bırakıp O'na gönülden güvenmesidir.",
+      "term": "Tevekkül"
+    }
+  },
+  {
+    "id": "XQHlsR94zwMEaREJT9Q0",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "createdAt": "2026-10-02T16:36:55.654Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "text": "Vekîl işleri düzenleyen ve koruyandır."
+    }
+  },
+  {
+    "id": "cj0PbzAlVMdH85PdlLLK",
+    "createdAt": "2026-10-02T16:36:55.653Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "Doğru yolu bulma, hak olan yola iletilme ve batıl inançlardan uzaklaşarak hakikate ulaşma durumudur.",
+      "term": "Hidayet"
+    }
+  },
+  {
+    "id": "daUkY61qgqBzeRH79XXb",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "definition": "Her türlü eksiklikten uzak olan, yaratmasında kusursuz bulunan ve kullarına güvenlik, barış, esenlik ve sağlık bahşeden demektir.",
+      "term": "Selam"
+    },
+    "createdAt": "2026-10-02T16:36:55.652Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "gfgl2YiBHzK0bOmYadT6",
+    "content": {
+      "text": "Esma-i Hüsna"
+    },
+    "createdAt": "2026-10-02T16:36:55.652Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "koFDwiS7guklmQObVtFL",
+    "content": {
+      "text": "Esmayıhüsna"
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:36:55.649Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "concept"
+  },
+  {
+    "id": "oWQ4zU0UwRSWlgAEkceX",
+    "content": {
+      "term": "Hâdi",
+      "definition": "İnsanlara doğru yolu gösteren, rehberlik eden, zihinleri ve gönülleri aydınlatarak hayır ve mutluluk veren anlamına gelir."
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-10-02T16:36:55.652Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "qNab2IhAd3cO3SOVED1c",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:36:55.650Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Hâdi"
+    }
+  },
+  {
+    "id": "rYCf05PadeNFne5z0RvT",
+    "content": {
+      "text": "Vekîl"
+    },
+    "createdAt": "2026-10-02T16:36:55.651Z",
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "toc1B0ujAKBZ4CnGUj66",
+    "type": "definition",
+    "content": {
+      "term": "Vekîl",
+      "definition": "Bütün varlıkların işlerini düzenleyen, onları sevk ve idare eden, yardımını esirgemeden koruyup gözeten ve kullarının rızıklarına kefil olan anlamını taşır."
+    },
+    "createdAt": "2026-10-02T16:36:55.652Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "xHh5Z5v91dL9XYwU0AdQ",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Allah en güzel isimlerin sahibidir."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "sentence",
+    "createdAt": "2026-10-02T16:36:55.653Z",
+    "topicId": "O0nU07yfy10AQr7VxBXD"
+  },
+  {
+    "id": "yEE5ecH6ZGazVpbAaAGU",
+    "type": "concept",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "createdAt": "2026-10-02T16:36:55.650Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Selam"
+    }
+  }
+]

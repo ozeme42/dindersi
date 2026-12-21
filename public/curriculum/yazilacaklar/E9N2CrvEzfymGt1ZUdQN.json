@@ -10,37 +10,36 @@
   ],
   "conceptDefinitions": [
     {
-      "concept": "Mütevazı",
-      "definition": "Gösterişsiz, alçakgönüllü"
+      "definition": "Gösterişsiz, alçakgönüllü",
+      "concept": "Mütevazı"
     },
     {
-      "concept": "İsraf",
-      "definition": "İhtiyaçtan fazla tüketim"
+      "definition": "İhtiyaçtan fazla tüketim",
+      "concept": "İsraf"
     },
     {
       "concept": "İtidal",
       "definition": "Yeme içme ve giyim kuşamda dengeli ve ölçülü olmaktır."
     },
     {
-      "concept": "Tesettür",
-      "definition": "Dinen örtülmesi gereken yerleri kapatmaktır."
+      "definition": "Dinen örtülmesi gereken yerleri kapatmaktır.",
+      "concept": "Tesettür"
     },
     {
       "concept": "Tasarruf",
       "definition": "Kaynakları bilinçli ve dikkatli kullanmaktır."
     },
     {
-      "concept": "Taharet",
-      "definition": "İslami kaynaklarda temizlik anlamında kullanılan kavramdır."
+      "definition": "İslami kaynaklarda temizlik anlamında kullanılan kavramdır.",
+      "concept": "Taharet"
     },
     {
-      "concept": "Sadaka",
-      "definition": "İhtiyaç sahiplerine yapılan maddi ve manevi yardıma denir."
+      "definition": "İhtiyaç sahiplerine yapılan maddi ve manevi yardıma denir.",
+      "concept": "Sadaka"
     },
     {
       "concept": "Kibir",
       "definition": "Kendini başkalarından üstün görmektir."
     }
-  ],
-  "updatedAt": "2026-10-05T19:15:13.097Z"
+  ]
 }

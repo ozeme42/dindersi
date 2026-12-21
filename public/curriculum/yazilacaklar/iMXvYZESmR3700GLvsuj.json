@@ -10,8 +10,8 @@
   ],
   "conceptDefinitions": [
     {
-      "definition": "Göz önünde olmayan, duyularla algılanamayan, varlığı ancak vahiy yoluyla bilinebilen gizli âlem ve bilgiler.",
-      "concept": "Gayb"
+      "concept": "Gayb",
+      "definition": "Göz önünde olmayan, duyularla algılanamayan, varlığı ancak vahiy yoluyla bilinebilen gizli âlem ve bilgiler."
     },
     {
       "concept": "Melek",
@@ -30,16 +30,16 @@
       "concept": "Azrail"
     },
     {
-      "concept": "Mikâil",
-      "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık."
+      "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık.",
+      "concept": "Mikâil"
     },
     {
-      "definition": "Kıyametin kopması ve kıyametten sonra diriliş anında meşhur boruyu üflemekle görevli ulvi varlık.",
-      "concept": "İsrafil"
+      "concept": "İsrafil",
+      "definition": "Kıyametin kopması ve kıyametten sonra diriliş anında meşhur boruyu üflemekle görevli ulvi varlık."
     },
     {
-      "definition": "İnsanın sağında ve solunda bulunarak onun sevap ve günahlarını amel defterine kaydetmekle görevli değerli kâtipler.",
-      "concept": "Kiramen Kâtibin"
+      "concept": "Kiramen Kâtibin",
+      "definition": "İnsanın sağında ve solunda bulunarak onun sevap ve günahlarını amel defterine kaydetmekle görevli değerli kâtipler."
     },
     {
       "concept": "Münker ve Nekir",
@@ -50,20 +50,20 @@
       "concept": "Şeytan"
     },
     {
-      "concept": "Varlıklar Âlemi",
-      "definition": "Allah’ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün mevcudatın oluşturduğu kapsayıcı bütün."
+      "definition": "Allah’ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün mevcudatın oluşturduğu kapsayıcı bütün.",
+      "concept": "Varlıklar Âlemi"
     },
     {
-      "concept": "İblis",
-      "definition": "Büyüklük taslayarak Yüce Yaratan'ın emrine karşı gelen, ateşten yaratılmış ve cennetten kovularak insanlara düşman olan varlık."
+      "definition": "Büyüklük taslayarak Yüce Yaratan'ın emrine karşı gelen, ateşten yaratılmış ve cennetten kovularak insanlara düşman olan varlık.",
+      "concept": "İblis"
     },
     {
-      "concept": "Halife",
-      "definition": "Yeryüzünde Allah'ın emir ve yasaklarını uygulayan, adaleti sağlayan ve orayı imar etmekle görevlendirilen temsilci varlık."
+      "definition": "Yeryüzünde Allah'ın emir ve yasaklarını uygulayan, adaleti sağlayan ve orayı imar etmekle görevlendirilen temsilci varlık.",
+      "concept": "Halife"
     },
     {
-      "concept": "Sûr",
-      "definition": "Kıyametin kopması ve öldükten sonra yeniden diriliş esnasında üflenecek olan özel boru veya vasıta."
+      "definition": "Kıyametin kopması ve öldükten sonra yeniden diriliş esnasında üflenecek olan özel boru veya vasıta.",
+      "concept": "Sûr"
     }
   ]
 }

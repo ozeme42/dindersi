@@ -7,6 +7,7 @@
     "5. Hristiyan inancına göre her insan doğuştan günahkârdır ve bu günahtan arınmak için doğumdan hemen sonra vaftiz edilirler.",
     "6. İbadet mekânlarına kilise (veya katedral/şapel), din adamlarının dünyadan çekilip yaşadığı yerlere ise manastır adı verilir."
   ],
+  "updatedAt": "2026-12-12T17:06:49.314Z",
   "concepts": [
     "Hristiyanlık",
     "Teslis",
@@ -28,20 +29,20 @@
       "definition": "Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığına inanılan üçleme anlayışıdır."
     },
     {
-      "concept": "Havari",
-      "definition": "Bir peygamberin üç yıllık görevi süresince inananlar arasından kendisine yardımcı olması için seçtiği on iki kişiye verilen isim."
+      "definition": "Bir peygamberin üç yıllık görevi süresince inananlar arasından kendisine yardımcı olması için seçtiği on iki kişiye verilen isim.",
+      "concept": "Havari"
     },
     {
-      "concept": "Vaftiz",
-      "definition": "Yeni doğan bebeğin veya sonradan din değiştiren kişinin suya daldırılması ya da üzerine su serpilmesi suretiyle günahlardan arındırıldığına inanılan ritüel."
+      "definition": "Yeni doğan bebeğin veya sonradan din değiştiren kişinin suya daldırılması ya da üzerine su serpilmesi suretiyle günahlardan arındırıldığına inanılan ritüel.",
+      "concept": "Vaftiz"
     },
     {
       "concept": "Misyonerlik",
       "definition": "Bir dini yaymak ve insanları o dine kazandırmak amacıyla yürütülen her türlü faaliyettir."
     },
     {
-      "concept": "Ruhbanlık",
-      "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır."
+      "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır.",
+      "concept": "Ruhbanlık"
     },
     {
       "concept": "Kitab-ı Mukaddes",
@@ -52,24 +53,24 @@
       "definition": "Rahiplerin dünya işlerinden uzaklaşarak içerisinde yaşadıkları ve mensuplarına dinî eğitim verdikleri yapı."
     },
     {
-      "concept": "Kilise",
-      "definition": "Hristiyanların günlük, haftalık ayinlerini ve ibadetlerini gerçekleştirdikleri, ilahilerin söylenip vaazların verildiği mabet."
+      "definition": "Hristiyanların günlük, haftalık ayinlerini ve ibadetlerini gerçekleştirdikleri, ilahilerin söylenip vaazların verildiği mabet.",
+      "concept": "Kilise"
     },
     {
       "concept": "Hristiyanlık",
       "definition": "Allah’ın bir peygamber aracılığıyla insanlığa göndermiş olduğu, inananların Mesih yanlısı olarak kabul edildiği ilahi din."
     },
     {
-      "concept": "İncil",
-      "definition": "Bir peygambere verilen, onun hayatı, öğretileri ve havarilerin yazdığı metinleri içeren ilahi kitabın ikinci bölümü."
+      "definition": "Bir peygambere verilen, onun hayatı, öğretileri ve havarilerin yazdığı metinleri içeren ilahi kitabın ikinci bölümü.",
+      "concept": "İncil"
     },
     {
       "concept": "Noel",
       "definition": "Bir peygamberin doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayram."
     },
     {
-      "concept": "Paskalya",
-      "definition": "Hristiyanlar tarafından kutlanan ve yılın belirli günlerinde idrak edilen önemli bayramlardan biridir."
+      "definition": "Hristiyanlar tarafından kutlanan ve yılın belirli günlerinde idrak edilen önemli bayramlardan biridir.",
+      "concept": "Paskalya"
     },
     {
       "concept": "Haç",
@@ -85,6 +86,5 @@
     "Hristiyanlar haftalık ayinlerini pazar günü yaparlar.",
     "Sümela Manastırı ülkemizde yer alan bir yapıdır.",
     "Hristiyanların ibadethanelerine genel olarak kilise adı verilir."
-  ],
-  "updatedAt": "2026-12-12T17:06:49.314Z"
+  ]
 }

@@ -1,4 +1,14 @@
 {
+  "conceptDefinitions": [
+    {
+      "definition": "Harflerin ses yolundan çıktığı, seslendirildiği yere verilen isimdir.",
+      "concept": "Mahreç"
+    },
+    {
+      "concept": "Peltek Harfler",
+      "definition": "Dil ucunun üst ön dişlerin ucuna getirilerek seslendirildiği, yumuşak okunan ses grubudur."
+    }
+  ],
   "notes": [
     "1. Kur'an-ı Kerim alfabesi yirmi sekiz harften oluşur ve sağdan sola doğru okunur.",
     "2. Lâmelif müstakil bir harf olmayıp, lâm ve elif harflerinin birleşmesiyle oluşur.",
@@ -7,15 +17,5 @@
     "5. Peltek harfler okunurken dil ucu üst ön dişlerin ucuna hafifçe değdirilir.",
     "6. Harflerin yanlış seslendirilmesi kelimelerin anlamlarının değişmesine yol açabilir.",
     "7. Rı harfi aldığı harekeye göre bazen ince bazen de kalın okunur."
-  ],
-  "conceptDefinitions": [
-    {
-      "definition": "Harflerin ses yolundan çıktığı, seslendirildiği yere verilen isimdir.",
-      "concept": "Mahreç"
-    },
-    {
-      "definition": "Dil ucunun üst ön dişlerin ucuna getirilerek seslendirildiği, yumuşak okunan ses grubudur.",
-      "concept": "Peltek Harfler"
-    }
   ]
 }

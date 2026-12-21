@@ -1,109 +1,81 @@
 [
   {
     "id": "1SoRXJ3OdFVaVXlLNAdQ",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761672260,
-      "nanoseconds": 265000000
-    },
-    "type": "concept",
-    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "createdAt": "2025-10-28T17:24:20.265Z",
     "content": {
       "text": "Tevekkül"
     },
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
     "unitId": "cl2EvUjXPPI922VAJMbq"
   },
   {
     "id": "RQLZrGkiZKzvGQMKWKYd",
+    "type": "sentence",
     "content": {
       "text": "Gitmeye gücü yetenin o evi ziyaret etmesi, Allah’ın insanlar üzerinde bir hakkıdır."
     },
-    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "I7Vz4s8Jx5JUdgawb9xV",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761672260,
-      "nanoseconds": 265000000
-    },
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "unitId": "cl2EvUjXPPI922VAJMbq"
   },
   {
     "id": "jD8kef0BDjlEoxIoIqN8",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "I7Vz4s8Jx5JUdgawb9xV",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761672260,
-      "nanoseconds": 265000000
-    },
     "content": {
       "definition": "Sıkıntılar karşısında isyan etmek yerine Allah’a (cc) güvenme ve dayanma hali.",
       "term": "Tevekkül"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "type": "definition"
+    "type": "definition",
+    "unitId": "cl2EvUjXPPI922VAJMbq"
   },
   {
     "id": "nF5rvPhgKhYxvFHSJzkd",
-    "type": "concept",
     "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
     "content": {
       "text": "Hac"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761672260,
-      "nanoseconds": 265000000
-    },
-    "unitId": "cl2EvUjXPPI922VAJMbq"
-  },
-  {
-    "id": "ozA3bjzE5dW76MHsOMuk",
-    "type": "sentence",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761672260,
-      "nanoseconds": 265000000
-    },
-    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
-    "content": {
-      "text": "Allah tarafından kabul edilmiş haccın karşılığı ancak cennettir."
-    },
+    "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
-    "id": "t1BeaIInD0GrriwZRml1",
+    "id": "ozA3bjzE5dW76MHsOMuk",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
     "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Allah tarafından kabul edilmiş haccın karşılığı ancak cennettir."
+    },
     "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "createdAt": "2025-10-28T17:24:20.265Z"
+  },
+  {
+    "id": "t1BeaIInD0GrriwZRml1",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hacıların tüm gayret ve çabası, Yüce Allah’ın rızasını kazanmaktır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761672260,
-      "nanoseconds": 265000000
-    },
-    "unitId": "cl2EvUjXPPI922VAJMbq"
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "type": "sentence",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV"
   },
   {
     "id": "yXHAGjbey07SXgsniuLa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761672260,
-      "nanoseconds": 265000000
-    },
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "type": "definition",
     "content": {
       "definition": "Bazı özellikleri taşıyan Müslümanların belirli bir vakitte, belirli kutsal mekânları usulüne uygun bir şekilde ziyaret etmesidir.",
       "term": "Hac"
     },
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "I7Vz4s8Jx5JUdgawb9xV"
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "type": "definition"
   }
 ]

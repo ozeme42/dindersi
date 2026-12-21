@@ -10,6 +10,7 @@ import path from 'path';
 import { clearStaticGameCache } from '@/lib/quiz-actions';
 import { clearCurriculumSelectionCache } from '@/components/actions/get-curriculum-for-selection';
 import { clearQuestionBankCache } from '@/app/student/soru-bankasi/actions';
+import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
 
 // ==========================================
 // KULLANICI VE OKUL YÖNETİMİ
@@ -131,7 +132,7 @@ export async function exportStaticAdvanced(
     const adminDb = getAdminDb();
     const publicPath = path.join(process.cwd(), 'public');
     const curriculumPath = path.join(publicPath, 'curriculum');
-    const dirs = ['ozetler', 'yazilacaklar', 'flows', 'questions', 'activityItems'];
+    const dirs = ['ozetler', 'yazilacaklar', 'flows', 'questions', 'activityItems', 'activities', 'activity-items'];
     await fs.mkdir(curriculumPath, { recursive: true });
     for (const d of dirs) {
       await fs.mkdir(path.join(curriculumPath, d), { recursive: true });
@@ -170,10 +171,13 @@ export async function exportStaticAdvanced(
 
     const addFile = (folder: string, filename: string, content: any) => {
       const finalContent = typeof content === 'string' ? content : JSON.stringify(content, null, 2);
-      allDocsToWrite.push({
-        path: path.join(curriculumPath, folder, filename),
-        content: finalContent
-      });
+      const folders = folder === 'activityItems' ? ['activityItems', 'activities', 'activity-items'] : [folder];
+      for (const f of folders) {
+        allDocsToWrite.push({
+          path: path.join(curriculumPath, f, filename),
+          content: finalContent
+        });
+      }
     };
 
     if (types.includes('manifest')) {
@@ -279,6 +283,7 @@ export async function exportStaticAdvanced(
     clearStaticGameCache();
     clearCurriculumSelectionCache();
     clearQuestionBankCache();
+    await invalidateAllCurriculumCaches();
 
     return { 
       success: true, 

@@ -1,0 +1,320 @@
+[
+  {
+    "id": "16YqTjLLpTD1TmssXYUG",
+    "content": {
+      "definition": "Allah'ın (cc) var ve bir olduğuna, ortağı ve denginin bulunmadığına inanmayı ifade eden en temel İslam ilkesi.",
+      "term": "Tevhit"
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T10:55:49.131Z"
+  },
+  {
+    "id": "1GXaN5ANJBbskJghT0jP",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "content": {
+      "text": "Şahitlik"
+    },
+    "createdAt": "2026-09-12T10:55:49.129Z"
+  },
+  {
+    "id": "67JfKymvdBBorW0x1rHf",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "Resul"
+    },
+    "createdAt": "2026-09-12T10:55:49.129Z"
+  },
+  {
+    "id": "6XHOUMnlrzoZzOxP6mrt",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "createdAt": "2026-09-12T10:55:49.130Z",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "content": {
+      "text": "Peygamber"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "8eL6jJIEjVw1uZ3CWGMj",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "content": {
+      "term": "Kul",
+      "definition": "Yaratıcısına ibadet eden, O'nun emir ve yasaklarına uyan insanı ifade eden kavramdır."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:55:49.131Z"
+  },
+  {
+    "id": "8zjOSL5LT3epX9c3XaNF",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:55:49.130Z",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Kul"
+    }
+  },
+  {
+    "id": "CXbc9b2hzHkIN0UKUVbv",
+    "type": "definition",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T10:55:49.132Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "definition": "Allah (cc) tarafından insanlara emir ve yasakları bildirmek, onları uyarmak ve doğru yola iletmek üzere seçilmiş elçi.",
+      "term": "Peygamber"
+    }
+  },
+  {
+    "id": "H7erjsCDLLUAk1wQYrZx",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "content": {
+      "text": "Hz. Muhammed gönderilen son peygamberdir."
+    },
+    "createdAt": "2026-09-12T10:55:49.134Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k"
+  },
+  {
+    "id": "HmFQmpzcriWL3Dy2VgIJ",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "content": {
+      "text": "Şahitlik etmek inanılan şeyi onaylamaktır."
+    },
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:55:49.134Z"
+  },
+  {
+    "id": "JLF7zV1OxYgY4Fxc8NCe",
+    "createdAt": "2026-09-12T10:55:49.135Z",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "type": "sentence",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Hz. Muhammed Allah'ın kulu ve elçisidir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "JwI8noWkqnpY6k3dVu3U",
+    "content": {
+      "text": "İhlas"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T10:55:49.130Z"
+  },
+  {
+    "id": "K90CKI7NNP8ny3l2Vh1S",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Tevhit"
+    },
+    "createdAt": "2026-09-12T10:55:49.129Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k"
+  },
+  {
+    "id": "N91iXLriD5eZTx4MXGlP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:55:49.132Z",
+    "content": {
+      "term": "Kelimeişehadet",
+      "definition": "Allah'ın (cc) birliğine ve Hz. Muhammed'in (sav) O'nun kulu ve elçisi olduğuna şahitlik edildiğini bildiren sözlü beyan."
+    },
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "type": "definition",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "SWnPk3s8J2BQVQ5GAngR",
+    "createdAt": "2026-09-12T10:55:49.131Z",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "definition": "Duyularla idrak edilemeyen, varlığı kabul edilen ve kendisine ibadet edilen yüce varlık.",
+      "term": "İlah"
+    },
+    "type": "definition"
+  },
+  {
+    "id": "VPEXZpijqc5NZCqrV2tN",
+    "content": {
+      "definition": "Dinî ibadet ve davranışlarda gösterişten uzak durarak yalnızca Allah'ın (cc) rızasını gözetme, samimiyet ve içtenlik hâli.",
+      "term": "İhlas"
+    },
+    "createdAt": "2026-09-12T10:55:49.133Z",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "YLNKEA050G26FrJk4kiA",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "Kelimeitevhit",
+      "definition": "Allah'tan (cc) başka ilah olmadığını ve Hz. Muhammed'in (sav) O'nun elçisi olduğunu belirten 'Lâ ilâhe illallah / Muḥammedürrasulüllâh' cümlesi."
+    },
+    "type": "definition",
+    "createdAt": "2026-09-12T10:55:49.132Z"
+  },
+  {
+    "id": "auIlPoFu3RbJwWhqvGNi",
+    "createdAt": "2026-09-12T10:55:49.128Z",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "Kelimeitevhit"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "du9E6asNIUDZSuR9xvqM",
+    "content": {
+      "text": "İlah"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T10:55:49.129Z"
+  },
+  {
+    "id": "f7PwHC6TNpdYuDJd6Lra",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Allah'ın hiçbir ortağı ve dengi yoktur."
+    },
+    "createdAt": "2026-09-12T10:55:49.133Z",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k"
+  },
+  {
+    "id": "oll9coBjmdiTf7mV8MJN",
+    "createdAt": "2026-09-12T10:55:49.128Z",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Kelimeişehadet"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "opOxrMei0mRxSrOFv6qQ",
+    "content": {
+      "text": "İnancı kalpten inanarak söylemek gerekir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:55:49.135Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "type": "sentence"
+  },
+  {
+    "id": "q99gDmzi7L17yLFl8AkM",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Allah her şeye gücü yeten yaratıcıdır."
+    },
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:55:49.135Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k"
+  },
+  {
+    "id": "rAYjM8nwY4fxH1g3JiOh",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "content": {
+      "definition": "Allah'ın varlığına, birliğine ve gönderdiği dinin esaslarına kalpten inanıp güvenen kimsedir.",
+      "term": "Mümin"
+    },
+    "createdAt": "2026-09-12T10:55:49.132Z",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "smebPeYHE8qhnViE9sj4",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Mümin"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T10:55:49.130Z"
+  },
+  {
+    "id": "tqMdWLgVUyscwZq5MHE0",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "content": {
+      "text": "Kelimeitevhit İslam inancının özünü oluşturur."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "createdAt": "2026-09-12T10:55:49.133Z"
+  },
+  {
+    "id": "ug9d6Q9fxaSxf80dbcXj",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "definition": "Allah (cc) tarafından kendisine yeni bir kitap gönderilen elçi.",
+      "term": "Resul"
+    },
+    "createdAt": "2026-09-12T10:55:49.131Z",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "vBJNSCaWm50oldDD4hJ8",
+    "content": {
+      "term": "Şahitlik",
+      "definition": "Bir şeyin doğruluğunu kabul edip onaylamak, inancını diliyle açıkça beyan ederek tanıklık etmektir."
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:55:49.131Z",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k"
+  },
+  {
+    "id": "xdABZ9mRSp4si1K63Phk",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:55:49.134Z",
+    "content": {
+      "text": "Peygamberler insanları uyarmak için gönderilmiştir."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "IBbQYMuXD3s3GnK6RC3k"
+  }
+]

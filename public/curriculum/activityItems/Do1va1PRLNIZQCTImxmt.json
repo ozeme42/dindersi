@@ -1,268 +1,268 @@
 [
   {
     "id": "0iVdVDnLboceK4W3ukDp",
-    "type": "definition",
     "content": {
-      "term": "Vajra",
-      "definition": "Meditasyon sırasında odaklanmayı ve zihinsel gücü artırmak için kullanılan geleneksel alet."
+      "definition": "Meditasyon sırasında odaklanmayı ve zihinsel gücü artırmak için kullanılan geleneksel alet.",
+      "term": "Vajra"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "18TM478T9V9vz9xVbZr2",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "sentence",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "content": {
       "text": "Budizm'in kutsal metinlerine Tripitaka denir."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "5on9g3DBZeOe9IuHKSDB",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "sentence",
     "content": {
       "text": "Budizm MÖ altıncı yüzyılda ortaya çıkmıştır."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "6urnjr72pH19t4brWhGf",
-    "type": "definition",
-    "content": {
-      "term": "Nirvana",
-      "definition": "İnsanın tüm acılardan, isteklerden ve yeniden doğum döngüsünden kurtularak ulaştığı nihai kurtuluş ve huzur durumu."
-    },
     "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "İnsanın tüm acılardan, isteklerden ve yeniden doğum döngüsünden kurtularak ulaştığı nihai kurtuluş ve huzur durumu.",
+      "term": "Nirvana"
+    },
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "9zLuYzARZOMQ0X6RGWqz",
-    "type": "concept",
-    "content": {
-      "text": "Svastika"
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "concept",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "content": {
+      "text": "Svastika"
+    }
   },
   {
     "id": "DAFXxfBQzOwq7rUgzuIN",
-    "type": "sentence",
     "content": {
       "text": "Yoga Budizm'in ritüellerinden biridir."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "EKSZ76ky2hXSbKT3nHDq",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "type": "definition",
     "content": {
       "term": "Siddharta Gautama",
       "definition": "MÖ 6. yüzyılda Hindistan'da kast sistemindeki kşatriyalar sınıfında dünyaya gelen, saray hayatını terk ederek aydınlanmaya ulaştığına inanılan ve sonradan bu dinin kurucusu kabul edilen prens."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "EiPUAPKEarsPv0oRIvow",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "type": "definition",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "term": "Mandala",
       "definition": "Evrenin başlangıcının ve sonunun olmadığını, kozmik düzeni ve bütünlüğü anlatan dairesel geometrik çizim veya sembol."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "GJul0RHO8jC0cECV2c8N",
-    "type": "definition",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "content": {
-      "term": "Dört Temel Hakikat",
-      "definition": "Acı ve dünyanın sıkıntılarının temel özelliğini, nedenlerini ve bunların aşılma yollarını açıklayan temel öğretiler."
+      "definition": "Acı ve dünyanın sıkıntılarının temel özelliğini, nedenlerini ve bunların aşılma yollarını açıklayan temel öğretiler.",
+      "term": "Dört Temel Hakikat"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "H82ntuEICezx1rxPimYM",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "type": "definition",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Sekiz Dilimli Yol",
       "definition": "Doğru bilgi, doğru çaba ve doğru davranış gibi aşamalardan oluşan, arzu ve isteklerin sona erdirilmesini sağlayan ahlak ve eylem yolu."
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "KYZfVYJmG7xiOQrIfmcB",
-    "type": "definition",
-    "content": {
-      "term": "Sangha",
-      "definition": "Kurucusunun oluşturduğu, öğretilerin geniş bir alana yayılmasını sağlayan rahipler topluluğu."
-    },
     "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "definition": "Kurucusunun oluşturduğu, öğretilerin geniş bir alana yayılmasını sağlayan rahipler topluluğu.",
+      "term": "Sangha"
+    }
   },
   {
     "id": "LmLEjtwwfdFWGbXYdwEw",
-    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Buda'nın asıl adı Siddharta Gautama'dır."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "M34Bx4IW7kSngOEurtt3",
-    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "term": "Tripitaka",
       "definition": "Kurucusunun ölümünün ardından sözlerinin muhafaza edilmesi için yazılan \"üç sepet\" anlamına gelen kutsal metinler bütünü."
     },
+    "type": "definition",
     "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "MIxFXwpAeKwIUmAvWVLA",
-    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "content": {
       "term": "Triratna",
       "definition": "Buda'ya, öğretilerine ve rahipler topluluğuna sığınmayı ifade eden üç iman esası."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "type": "definition"
   },
   {
     "id": "MLI4S7FWT1RHAHy67aO7",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Bodi",
       "definition": "Aydınlanma ağacını ve bu olayın hatırasını kutlamak amacıyla yılın farklı zamanlarında gerçekleştirilen uluslararası festivallerden biri."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "NHPluo0ISGd78HXkM4dW",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "sentence",
     "content": {
       "text": "Karma bireyin ahlaki sonuçlarına göre belirlenir."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "NJ1BzdYr0KSaKSdgoKjs",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "text": "Sekiz Dilimli Yol"
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "PRB1Vs59vXvZ5dq2lnWQ",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "sentence",
     "content": {
       "text": "Nirvana acılardan kurtulmayı sembolize eder."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "PzwR0gKCt9bcNqxAezjO",
-    "type": "concept",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Tripitaka"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "concept"
   },
   {
     "id": "QZszknZdIYRulYH1fNFA",
     "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "content": {
       "text": "Nirvana"
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "SJpSWClbRQLYf92MwEZz",
-    "type": "definition",
-    "content": {
-      "term": "Pagoda",
-      "definition": "Uzak Doğu'da yaygın olarak görülen, çok katlı ve genellikle sivri çatılarıyla dikkat çeken kule şeklindeki ibadet ve anıt yapısı."
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Uzak Doğu'da yaygın olarak görülen, çok katlı ve genellikle sivri çatılarıyla dikkat çeken kule şeklindeki ibadet ve anıt yapısı.",
+      "term": "Pagoda"
+    },
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "SlChMD8zCHvoTygGH5be",
-    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "content": {
       "term": "Vesak",
       "definition": "Dünya genelinde kutlanan, kurucusunun doğumunu, aydınlanmasını ve ölümünü anmak için düzenlenen üç büyük festivalden biri."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "definition"
   },
   {
     "id": "TdpMY17P6ImhD8Rn8ctc",
-    "type": "concept",
     "content": {
       "text": "Buda"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "type": "concept"
   },
   {
     "id": "Tjtg1KQhTMZ1p91O09mz",
@@ -270,270 +270,270 @@
     "content": {
       "text": "Vihara"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "WWcyleac8JMvJ3Jhg2El",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Stupa"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "Wgx5MnRcKxQbsx4VZvqd",
-    "type": "concept",
     "content": {
       "text": "Mandala"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "concept",
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "YDKP0J3f572RavA9qdC4",
-    "type": "concept",
     "content": {
       "text": "Dharma"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "type": "concept",
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "Zq9YPheLhPNx7FDdHDLJ",
     "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "content": {
       "term": "Dharma",
       "definition": "Budizm inancında Buda'nın öğretilerini ifade eden kavramdır."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "bAr3BPXpe94pzDfWR51U",
-    "type": "definition",
     "content": {
-      "term": "Stupa",
-      "definition": "Kutsal kalıntıların saklandığı, kubbe biçimindeki anıtsal ve saygı duyulan yapı."
+      "definition": "Kutsal kalıntıların saklandığı, kubbe biçimindeki anıtsal ve saygı duyulan yapı.",
+      "term": "Stupa"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "definition",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "cQ3ybH4gmyZvSEIkaCgh",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "type": "definition",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Yoga",
       "definition": "Beden ve zihni kontrol altında tutmak, meditasyon yapmak ve iç huzura ulaşmak amacıyla uygulanan fiziksel ve zihinsel disiplin."
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "cSUHxlxsagBvyzT6vfoY",
-    "type": "concept",
-    "content": {
-      "text": "Karma"
-    },
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "topicId": "Do1va1PRLNIZQCTImxmt",
+    "type": "concept",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "content": {
+      "text": "Karma"
+    }
   },
   {
     "id": "eLYEwTmE6orZ9FyGZy2N",
-    "type": "definition",
-    "content": {
-      "term": "Karma",
-      "definition": "Bireyin dünyadaki varoluşunun ahlaki davranış sonuçlarına göre belirlendiğini, kaderin insan iradesiyle çizildiğini savunan inanç."
-    },
     "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "definition": "Bireyin dünyadaki varoluşunun ahlaki davranış sonuçlarına göre belirlendiğini, kaderin insan iradesiyle çizildiğini savunan inanç.",
+      "term": "Karma"
+    }
   },
   {
     "id": "fXFpH9cAu79qROTfp1gw",
-    "type": "concept",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Triratna"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "foYzJwifDqcGlC0D8mrj",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
     "content": {
       "text": "Vesak"
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "hDjWhRUKykvupWtsAaeS",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "text": "Pagoda"
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "ihacmpejtLUOFNmyQsGN",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "concept",
     "content": {
       "text": "Sangha"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "kCyUavpeq9CyTvwyx218",
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
     "content": {
       "text": "Bodi"
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "kId3fi7UidH9d6iRGqCp",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Dharmaçakra"
     },
+    "type": "concept",
     "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "lCCkinnxx2JBbzdi1lq9",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "concept",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Vajra"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "lbs9x5FKAnBr4cKeP1v7",
-    "type": "concept",
     "content": {
       "text": "Dört Temel Hakikat"
     },
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "ly62RMNn7yQ0qUx95cyf",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "type": "concept",
     "content": {
       "text": "Siddharta Gautama"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "nNnqL6Vp3qpm0ZVQeDUM",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "text": "Sangha rahipler topluluğunu ifade eder."
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "topicId": "Do1va1PRLNIZQCTImxmt"
   },
   {
     "id": "p2PH52gxIAYFEmOgFdzh",
-    "type": "definition",
-    "content": {
-      "term": "Buda",
-      "definition": "Uyanmış veya aydınlanmış anlamına gelen, incir ağacı altında düşünce halindeyken gerçeği bulduğu rivayet edilen kurucuya verilen unvan."
-    },
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "definition",
+    "content": {
+      "definition": "Uyanmış veya aydınlanmış anlamına gelen, incir ağacı altında düşünce halindeyken gerçeği bulduğu rivayet edilen kurucuya verilen unvan.",
+      "term": "Buda"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "sSSCi4cB3fWmkrSRoe45",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Yoga"
     },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "slYwNrP9Pbmsuws5gfhL",
     "type": "definition",
-    "content": {
-      "term": "Dharmaçakra",
-      "definition": "Sekiz dilimli yolu simgeleyen, tekerlek biçimindeki temel sembol."
-    },
     "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "definition": "Sekiz dilimli yolu simgeleyen, tekerlek biçimindeki temel sembol.",
+      "term": "Dharmaçakra"
+    },
     "createdAt": "2026-12-12T17:09:48.077Z"
   },
   {
     "id": "v3So4YCzWyaRmS8VXrM1",
+    "topicId": "Do1va1PRLNIZQCTImxmt",
     "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:09:48.077Z",
     "content": {
       "term": "Vihara",
       "definition": "Bu inanca ait ibadetlerin yapıldığı ve dinî yapıların genellikle adlandırıldığı mekân."
-    },
-    "topicId": "Do1va1PRLNIZQCTImxmt",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    }
   },
   {
     "id": "yLgd53JG93djXKdJbbKt",
-    "type": "definition",
-    "content": {
-      "term": "Svastika",
-      "definition": "Tarihsel olarak iyi şans, refah ve kutsallık anlamları taşıyan, bu geleneğin de aralarında bulunduğu birçok kültürde kullanılan eski bir sembol."
-    },
+    "createdAt": "2026-12-12T17:09:48.077Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Do1va1PRLNIZQCTImxmt",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:09:48.077Z"
+    "type": "definition",
+    "content": {
+      "definition": "Tarihsel olarak iyi şans, refah ve kutsallık anlamları taşıyan, bu geleneğin de aralarında bulunduğu birçok kültürde kullanılan eski bir sembol.",
+      "term": "Svastika"
+    }
   }
 ]

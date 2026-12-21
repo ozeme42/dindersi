@@ -1,153 +1,113 @@
 [
   {
     "id": "3OLqjeW0GhWqmp0zJXW9",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topicId": "1VIQKtssFCd6ZSghGOdo",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 495000000
-    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T10:42:41.495Z",
+    "type": "sentence",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Arapça harfler kelime içinde şekil değiştirir."
-    },
-    "type": "sentence"
+    }
   },
   {
     "id": "DnggWgjJ87bq7nNuaR2z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 496000000
-    },
+    "topicId": "1VIQKtssFCd6ZSghGOdo",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:42:41.496Z",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Harekeli elif harfine hemze adı verilir."
-    },
-    "type": "sentence",
-    "topicId": "1VIQKtssFCd6ZSghGOdo"
+    }
   },
   {
     "id": "HwRXC9RaOYZKslGz4cWr",
     "type": "sentence",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Altı harf kendinden sonrakiyle birleşmez."
     },
+    "createdAt": "2026-09-12T10:42:41.496Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "topicId": "1VIQKtssFCd6ZSghGOdo",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 496000000
-    }
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
   },
   {
     "id": "Q7bSu8xNr79CNzwK5D5T",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 495000000
-    },
-    "content": {
-      "definition": "Harekeli elif harfine verilen isimdir; farklı şekillerde (أ , إ , ؤ , ئ , ء) yazılabilir.",
-      "term": "Hemze"
-    },
     "topicId": "1VIQKtssFCd6ZSghGOdo",
-    "type": "definition"
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "definition",
+    "createdAt": "2026-09-12T10:42:41.495Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "content": {
+      "term": "Hemze",
+      "definition": "Harekeli elif harfine verilen isimdir; farklı şekillerde (أ , إ , ؤ , ئ , ء) yazılabilir."
+    }
   },
   {
     "id": "VkahJQBFJzhbdL2ArkJu",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "sentence",
+    "topicId": "1VIQKtssFCd6ZSghGOdo",
+    "createdAt": "2026-09-12T10:42:41.497Z",
     "content": {
       "text": "Harfleri yazarken ok yönlerine dikkat edilmelidir."
     },
-    "topicId": "1VIQKtssFCd6ZSghGOdo",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 497000000
-    }
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
   },
   {
     "id": "ZkJOFneQOI2Ax04IcOU3",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 497000000
-    },
     "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topicId": "1VIQKtssFCd6ZSghGOdo",
+    "createdAt": "2026-09-12T10:42:41.497Z",
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Her harfin kelimede farklı yazılışları vardır."
-    },
-    "type": "sentence"
+    }
   },
   {
     "id": "eENO1fJzTMyfNHABDRUM",
-    "type": "sentence",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:42:41.496Z",
+    "topicId": "1VIQKtssFCd6ZSghGOdo",
     "content": {
       "text": "Yuvarlak te kelimelerin sonunda yer alır."
     },
-    "topicId": "1VIQKtssFCd6ZSghGOdo",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 496000000
-    }
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence"
   },
   {
     "id": "ng2Tc0rnA8owftR4z9xl",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 495000000
-    },
+    "topicId": "1VIQKtssFCd6ZSghGOdo",
     "type": "concept",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T10:42:41.495Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Hemze"
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "1VIQKtssFCd6ZSghGOdo"
-  },
-  {
-    "id": "nmaJS8j5oT5IsaRIFOSi",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "sentence",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "1VIQKtssFCd6ZSghGOdo",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 498000000
-    },
-    "content": {
-      "text": "Kur'an harfleri sağdan sola doğru yazılır."
     }
   },
   {
+    "id": "nmaJS8j5oT5IsaRIFOSi",
+    "content": {
+      "text": "Kur'an harfleri sağdan sola doğru yazılır."
+    },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:42:41.498Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "1VIQKtssFCd6ZSghGOdo",
+    "type": "sentence"
+  },
+  {
     "id": "wTEwIRdtEjHtxXSxwJyo",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T10:42:41.498Z",
+    "type": "sentence",
     "content": {
       "text": "Kılavuz harfler doğru yazmayı kolaylaştırır."
     },
     "topicId": "1VIQKtssFCd6ZSghGOdo",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789209761,
-      "nanoseconds": 498000000
-    },
-    "type": "sentence"
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
   }
 ]

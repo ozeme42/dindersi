@@ -15,6 +15,8 @@ import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
 import { TeacherShell } from '@/components/teacher-shell';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { useCurriculumAutoRefresh } from '@/hooks/use-curriculum-auto-refresh';
 
 type EnrichedCourse = Course & { units: (Unit & { topics: Topic[] })[] };
 
@@ -61,6 +63,7 @@ export default function VeriEditoruPage() {
         try {
             const res = await syncFirestoreToJson();
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 toast({
                     title: "Senkronizasyon Başarılı!",
                     description: res.message || `${res.syncedQuestions || 0} soru ve ${res.syncedActivities || 0} etkinlik JSON paketine eklendi. Artık %100 ücretsiz kota ile çalışacaktır.`,
@@ -83,17 +86,25 @@ export default function VeriEditoruPage() {
         }
     };
 
+    const loadCurriculum = async (silent = false) => {
+        if (!silent) setIsLoading(true);
+        const data = await getExamCreationData();
+        if (!data.error) {
+            setAllClasses(data.classes);
+            setAllCourses(data.courses);
+        }
+        if (!silent) setIsLoading(false);
+    };
+
     useEffect(() => {
-        const fetchCurriculum = async () => {
-            const data = await getExamCreationData();
-            if (!data.error) {
-                setAllClasses(data.classes);
-                setAllCourses(data.courses);
-            }
-            setIsLoading(false);
-        };
-        fetchCurriculum();
+        loadCurriculum();
     }, []);
+
+    // Başka sekmede veri değişince müfredat ağacını sessizce yenile; editör açıkken duraklat.
+    useCurriculumAutoRefresh(
+        () => loadCurriculum(true),
+        { enabled: !isEditorActive && !isSyncing && !isDataLoading }
+    );
 
     const handleBack = () => {
         if (activeData !== null) {
@@ -183,13 +194,21 @@ export default function VeriEditoruPage() {
                         <TextDataEditor
                             fileName={`${selectionName} (${dataType})`}
                             initialContent={activeData}
-                            saveAction={(content) => saveStaticHtmlContent(dataType, activeDataId, content)}
+                            saveAction={async (content) => {
+                                const res = await saveStaticHtmlContent(dataType, activeDataId, content);
+                                if (res.success) invalidateClientCurriculumVersion();
+                                return res;
+                            }}
                         />
                     ) : (
                         <JsonDataEditor 
                             fileName={`${selectionName} (${dataType})`}
                             initialData={activeData}
-                            saveAction={(data) => saveStaticData(dataType!, activeDataId, data)}
+                            saveAction={async (data) => {
+                                const res = await saveStaticData(dataType!, activeDataId, data);
+                                if (res.success) invalidateClientCurriculumVersion();
+                                return res;
+                            }}
                         />
                     )}
                 </div>

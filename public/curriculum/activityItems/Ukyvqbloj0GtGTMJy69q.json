@@ -1,388 +1,292 @@
 [
   {
     "id": "0e3blBRiqwUapRTFiZxB",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "sourceText": "",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "content": {
-      "definition": "",
-      "text": "Ahiret",
-      "title": "",
-      "items": [],
       "term": "",
-      "categories": []
+      "definition": "",
+      "items": [],
+      "text": "Ahiret",
+      "categories": [],
+      "title": ""
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764055,
-      "nanoseconds": 186000000
-    },
-    "topicTitle": "1.Görülen ve Görülemeyen Varlıklar"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:40:55.186Z",
+    "type": "concept",
+    "sourceText": "",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicTitle": "1.Görülen ve Görülemeyen Varlıklar",
+    "topicId": "Ukyvqbloj0GtGTMJy69q"
   },
   {
     "id": "4DL0J4HfHOYtnjbP04mA",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "createdAt": "2025-07-29T04:33:45.327Z",
     "content": {
       "term": "Âlem",
       "definition": "Allah dışındaki, akıl ve duyularla bilinebilen veya düşünülebilen tüm varlıklar."
-    }
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "5fHY9SR3IoWqSbnvMc3h",
     "type": "definition",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "createdAt": "2025-07-29T04:33:45.327Z",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "definition": "İnsanı saptırmaya çalışan ruhani varlık. Hz. Âdem'e secde etmeyi reddetmiş, kıyamete kadar yaşama izni almıştır.",
       "term": "Şeytan"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    }
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "6vBHkJzwLpv4jVy6fvoJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763857,
-      "nanoseconds": 536000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Melek"
     },
     "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept"
+    "createdAt": "2025-07-29T04:37:37.536Z",
+    "type": "concept",
+    "topicId": "Ukyvqbloj0GtGTMJy69q"
   },
   {
     "id": "7B90WNfR82ZiWeTQIlO1",
-    "topicTitle": "1.Görülen ve Görülemeyen Varlıklar",
-    "type": "definition",
-    "sourceText": "",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763972,
-      "nanoseconds": 256000000
-    },
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
-      "definition": "Ölümden sonraki sonsuz yaşam, dünya hayatının son bulmasından sonra başlayacak olan ebedi hayat.",
-      "title": "",
-      "text": "",
       "items": [],
+      "text": "",
+      "categories": [],
+      "title": "",
       "term": "Ahiret",
-      "categories": []
-    }
+      "definition": "Ölümden sonraki sonsuz yaşam, dünya hayatının son bulmasından sonra başlayacak olan ebedi hayat."
+    },
+    "type": "definition",
+    "topicTitle": "1.Görülen ve Görülemeyen Varlıklar",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-07-29T04:39:32.256Z",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "sourceText": ""
   },
   {
     "id": "8Kb65NDkYXggjLOQtN6r",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Gayb"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763857,
-      "nanoseconds": 536000000
-    },
     "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:37:37.536Z"
   },
   {
     "id": "8VPsdPHYHg0ccyrJeuIK",
+    "type": "sentence",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "Ukyvqbloj0GtGTMJy69q",
     "content": {
       "text": "İnsanların ve cinlerin yaratılış amacı kulluktur."
     },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
-    "type": "sentence"
+    "createdAt": "2025-07-29T04:49:10.743Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "APQ54a1u2POVGlCSjQk5",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
-    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "content": {
       "text": "Cinler, ateşten yaratılmış, duyularla görülmeyen varlıklardır."
     },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "createdAt": "2025-07-29T04:49:10.743Z",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "sentence"
   },
   {
     "id": "ARjDWkkY11WTn1QVuxcO",
-    "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "term": "Gayb",
       "definition": "Akıl ve duyularla bilgi edinilemeyen, duyuların ötesindeki varlık alanı."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "createdAt": "2025-07-29T04:33:45.327Z",
+    "topicId": "Ukyvqbloj0GtGTMJy69q"
   },
   {
     "id": "CB7BOSGGDDfWF28fWLBe",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763857,
-      "nanoseconds": 536000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
     "type": "concept",
+    "createdAt": "2025-07-29T04:37:37.536Z",
     "content": {
       "text": "Şeytan"
     },
-    "topicId": "Ukyvqbloj0GtGTMJy69q"
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "DeFGDM3IyIdtLrtn6cJa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-07-29T04:49:10.743Z",
     "content": {
       "text": "Cinler, gaybı bilmezler ve gelecekten haber veremezler."
     },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "sentence"
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "type": "sentence",
+    "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "FnhrZrojtImBYMRTqgsn",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
     "content": {
       "text": "Âlem"
     },
     "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763857,
-      "nanoseconds": 536000000
-    },
-    "type": "concept"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:37:37.536Z"
   },
   {
     "id": "J5Tdn3eJu8QE85yMbrrk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
     "content": {
       "text": "Şeytan, insanı saptırmaya çalışan bir ruhani varlıktır."
     },
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "type": "sentence",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "createdAt": "2025-07-29T04:49:10.743Z",
+    "topicId": "Ukyvqbloj0GtGTMJy69q"
   },
   {
     "id": "Jb3KWL3qe4euUSTsrmPK",
-    "content": {
-      "text": "Korunma yolları ile cin ve şeytanın şerrinden uzak durulur."
-    },
     "topicId": "Ukyvqbloj0GtGTMJy69q",
     "type": "sentence",
+    "createdAt": "2025-07-29T04:49:10.743Z",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Korunma yolları ile cin ve şeytanın şerrinden uzak durulur."
+    }
   },
   {
     "id": "KQOvJByFa3jPfPmGd3Zy",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763857,
-      "nanoseconds": 536000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:37:37.536Z",
     "content": {
       "text": "Cin"
-    },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    }
   },
   {
     "id": "KSUY4VNbQPrmexXnhF1w",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "content": {
       "text": "Gayb, duyularla algılanamayan sır dolu bir alandır."
     },
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
+    "createdAt": "2025-07-29T04:49:10.743Z",
     "type": "sentence"
   },
   {
     "id": "KUYfAQH01OmdyKvUzHcQ",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "term": "Kulluk",
       "definition": "Cin ve insanların Allah'a ibadet etme ve emirlerine uyma amacı."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    },
-    "type": "definition"
+    "type": "definition",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "createdAt": "2025-07-29T04:33:45.327Z"
   },
   {
     "id": "PshNOtKJlwsOQolJikT4",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "unitId": "UxthoHWEf7GS47946uOO",
     "type": "sentence",
     "content": {
       "text": "Şeytan, Hz. Âdem'e secde etmeyi reddetmiştir."
     },
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    }
+    "createdAt": "2025-07-29T04:49:10.743Z"
   },
   {
     "id": "RhPmgalhNQ7WEgM5sRD6",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    },
-    "type": "definition",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "content": {
       "term": "Cin",
       "definition": "Duyularla idrak edilemeyen, ateşten yaratılmış, ilahi emirlere tabi ruhani varlık. Gaybı bilmezler ve Allah izni olmadan zarar veremezler."
-    }
+    },
+    "type": "definition",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:33:45.327Z"
   },
   {
     "id": "U2VJfsoTQBM3EeR2xcy8",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
-    "type": "sentence",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Ayet el-Kürsi, Felak ve Nâs sureleri korunma yollarındandır."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Ukyvqbloj0GtGTMJy69q"
+    "type": "sentence",
+    "createdAt": "2025-07-29T04:49:10.743Z"
   },
   {
     "id": "UbAKhlwn9zlmD3cnGvrY",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "sentence",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "createdAt": "2025-07-29T04:49:10.743Z",
     "content": {
       "text": "Ahiret, dünya hayatından sonraki sonsuz yaşamdır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "ZpMac35nKvq0fIjeuMOR",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "Ukyvqbloj0GtGTMJy69q",
     "type": "sentence",
     "content": {
       "text": "Varlık hem görünen hem de görülmeyen her şeyi kapsar."
     },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    }
+    "createdAt": "2025-07-29T04:49:10.743Z"
   },
   {
     "id": "hEGHFaclMYkpiTZmjtax",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    },
     "content": {
-      "term": "Varlık",
-      "definition": "Duyularla algılanan veya algılanamayan her şey."
+      "definition": "Duyularla algılanan veya algılanamayan her şey.",
+      "term": "Varlık"
     },
-    "type": "definition",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "type": "definition",
+    "createdAt": "2025-07-29T04:33:45.327Z",
+    "topicId": "Ukyvqbloj0GtGTMJy69q"
   },
   {
     "id": "k1klFXIBkBXm2AahtDqn",
     "content": {
-      "categories": [
-        "Görülen Varlıklar",
-        "Görülmeyen Varlıklar"
-      ],
       "items": [
         {
-          "category": "Görülen Varlıklar",
-          "text": "Lamba"
+          "text": "Lamba",
+          "category": "Görülen Varlıklar"
         },
         {
-          "category": "Görülmeyen Varlıklar",
-          "text": "Melek"
+          "text": "Melek",
+          "category": "Görülmeyen Varlıklar"
         },
         {
-          "category": "Görülmeyen Varlıklar",
-          "text": "Soğuk"
+          "text": "Soğuk",
+          "category": "Görülmeyen Varlıklar"
         },
         {
           "text": "Sevinç",
@@ -397,32 +301,32 @@
           "text": "Dergi"
         },
         {
-          "category": "Görülen Varlıklar",
-          "text": "Tablo"
+          "text": "Tablo",
+          "category": "Görülen Varlıklar"
         },
         {
           "category": "Görülmeyen Varlıklar",
           "text": "Cin"
         },
         {
-          "text": "Rüzgâr",
-          "category": "Görülmeyen Varlıklar"
+          "category": "Görülmeyen Varlıklar",
+          "text": "Rüzgâr"
         },
         {
           "text": "İnsan",
           "category": "Görülen Varlıklar"
         },
         {
-          "category": "Görülmeyen Varlıklar",
-          "text": "Şeytan"
-        },
-        {
-          "category": "Görülen Varlıklar",
-          "text": "Ağaç"
-        },
-        {
-          "text": "Ses",
+          "text": "Şeytan",
           "category": "Görülmeyen Varlıklar"
+        },
+        {
+          "text": "Ağaç",
+          "category": "Görülen Varlıklar"
+        },
+        {
+          "category": "Görülmeyen Varlıklar",
+          "text": "Ses"
         },
         {
           "text": "Koku",
@@ -437,191 +341,151 @@
           "category": "Görülmeyen Varlıklar"
         },
         {
-          "text": "Su",
-          "category": "Görülen Varlıklar"
-        },
-        {
-          "text": "Ruh",
-          "category": "Görülmeyen Varlıklar"
-        },
-        {
           "category": "Görülen Varlıklar",
-          "text": "Güneş"
+          "text": "Su"
         },
         {
           "category": "Görülmeyen Varlıklar",
-          "text": "Gayb"
+          "text": "Ruh"
+        },
+        {
+          "text": "Güneş",
+          "category": "Görülen Varlıklar"
+        },
+        {
+          "text": "Gayb",
+          "category": "Görülmeyen Varlıklar"
         }
+      ],
+      "categories": [
+        "Görülen Varlıklar",
+        "Görülmeyen Varlıklar"
       ],
       "title": "Görülen ve Görülmeyen Varlıklar"
     },
+    "createdAt": "2025-07-29T04:42:41.762Z",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "type": "categorization",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764161,
-      "nanoseconds": 762000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Ukyvqbloj0GtGTMJy69q"
   },
   {
     "id": "lIQuyFVsZ8Xt8giFhcB9",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:49:10.743Z",
     "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "sentence",
     "content": {
       "text": "Âlem, Allah dışındaki tüm varlıkları ifade eder."
-    }
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "m2N1HtSKWWRi50PPP3yn",
+    "createdAt": "2025-07-29T04:37:37.536Z",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "concept",
     "content": {
       "text": "Kulluk"
-    },
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763857,
-      "nanoseconds": 536000000
-    },
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "nZSnCQDDLyrIbbhSVWi9",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "content": {
       "text": "Yüce Allah'ın izni olmadan cinler kimseye zarar veremez."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "UxthoHWEf7GS47946uOO",
     "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "createdAt": "2025-07-29T04:49:10.743Z"
   },
   {
     "id": "oXK1l9gEEn5tLIb8btoX",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    },
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
-      "term": "Yüce Allah",
-      "definition": "Tüm varlıkları yaratan tek Yaratıcı."
+      "definition": "Tüm varlıkları yaratan tek Yaratıcı.",
+      "term": "Yüce Allah"
     },
     "type": "definition",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "createdAt": "2025-07-29T04:33:45.327Z"
   },
   {
     "id": "pD8vMWdBxfT41J9Y2jJy",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
     "content": {
       "text": "Tüm varlıkları Yüce Allah yaratmıştır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
     "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "createdAt": "2025-07-29T04:49:10.743Z",
+    "type": "sentence"
   },
   {
     "id": "qXXDChZ7ZZMXX9jnNV01",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758045589,
-      "nanoseconds": 704000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
+      "categories": [],
+      "term": "",
+      "items": [],
       "definition": "",
       "text": "Varlık",
-      "items": [],
-      "term": "",
-      "categories": [],
       "title": ""
     },
     "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "topicTitle": "1.Görülen ve Görülemeyen Varlıklar",
+    "createdAt": "2025-09-16T17:59:49.704Z",
     "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "sourceText": "oru-Yorum\nGayb ve âlem kavramları arasında nasıl bir fark vardır? Yorumlayınız.\nGÖRÜLEN VE GÖRÜLEMEYEN VARLIKLAR Beş duyu organıyla algılanan her şey varlık kapsamına girmektedir. Ancak hiçbir duyu organının algılayamadığı varlıklar da bulunmaktadır. Bütün bunları Yüce Allah yaratmıştır. Allah’ın (cc)* dışında, akıl ve duyu organlarıyla bilinebilen veya varlığı düşünülebilen bütün varlıklar âlem olarak adlandırılır.1 Bir şeyin varlığına inanmak için onun mutlaka duyularla algılanması şart değildir. Beş duyu organının algılayamadığı melek, cin, şeytan gibi varlıkların olduğu insanlara ayet ve hadislerle bildirilmiştir. Akıl ve duyular yoluyla hakkında bilgi edinilemeyen varlık alanı gayb olarak tanımlanmaktadır.2 Bu nedenle duyuların algısı dışında kalan varlıklar gayb alanına girer. Duyularla idrak edilemeyen ve insanlar gibi ilahi emirlere uymakla yükümlü tutulan varlık türüne cin denir.3 Cinler, ateşten yaratılmışlardır. Gaybı bilmezler ve gelecekten insanlara haber veremezler. Cin suresinde dile getirildiği gibi inanan ve inanmayanları vardır. Onlar da insanlar gibi iman etmek ve ilahi emirlere uymakla yükümlüdürler.4 Bu konuda Allah Teala şöyle buyurmuştur: “Ben cinleri ve insanları ancak bana kulluk etsinler diye yarattım.” (Zâriyât suresi, 56. ayet.)\nGörsel 1.1\nÂlem, görülen ve görülemeyen tüm varlıkları kapsamaktadır.\n* Cellecelalüh: O’nun şanı yücedir. 14İnsanlar arasında cinlerden korkulması gerektiğine dair yaygın bir inanış vardır. Bu durum, inananları dinin yasakladığı yollara götürmemelidir. Çünkü cinler, Allah’ın (cc) izni olmadıkça kimseye zarar veremezler. Her işte olduğu gibi bu konuda da Allah Resulü’nün (sav)**\nyolunu takip etmek en doğru davranış olacaktır. Hz. Peygamber’in bu varlıklardan korunmak amacıyla Ayet el-Kürsi olarak adlandırılan Bakara suresinin 255. ayeti ile Felak ve Nâs surelerini okuduğu bilinmektedir.5 Bunun yanında cinlerle bağ kurduklarını söyleyip gaybdan haber verme, hastaları tedavi etme gibi iddialarla ortaya çıkan insanların tuzağına düşmemeliyiz. Bu konuda yine Hz. Peygamber’den öğrendiğimiz dualar ve tedbirlerle Allah’a (cc) sığınmalıyız.6\nİnsana sık sık rahatsızlık verip onu saptırmaya çalışan ruhani varlığa şeytan denir.7 Yüce Allah, Hz. Âdem’i yaratınca meleklere ona secde etmelerini emretmiş, bütün melekler bu emre uymuştur. Şeytan ise “Ben ondan daha hayırlıyım, çünkü beni ateşten onu ise çamurdan yarattın.” (Araf suresi, 12. ayet.) diyerek Hz. Âdem’e secde etmemiştir. Bunun üzerine Allah Teala, “Öyle ise oradan çık, çünkü artık kovuldun.” (Hicr suresi, 34. ayet.) buyurarak onu rahmetinden uzaklaştırmıştır. Şeytan, Allah’tan (cc) insanların dirilecekleri güne kadar yaşama izni istemiş, bu isteği de kendisine verilmiştir.8\nAra Değerlendirme 1\nAşağıda verilen tablodaki kutucuklarda, görülebilen ve görülemeyen varlıkların isimleri verilmiştir. Kutucuklardaki numaraları kullanarak soruları cevaplayınız. Aynı kutucuğu birden fazla soru için kullanabilirsiniz.\n1 4 7 Lamba Melek Soğuk 2 5 8 Sevinç Gardırop Dergi 3 6 9 Tablo Cin Rüzgâr\n1. 2. 3.\nKutucuklardan hangilerinde görülebilen varlıkların isimleri vardır? Kutucuklardan hangilerinde görülemeyen varlıkların isimleri vardır?\nKutucuklardan hangilerinde gözle görülemediği hâlde diğer duyu organlarıyla hissedilebilen varlıkların isimleri vardır?"
+    "sourceText": "oru-Yorum\nGayb ve âlem kavramları arasında nasıl bir fark vardır? Yorumlayınız.\nGÖRÜLEN VE GÖRÜLEMEYEN VARLIKLAR Beş duyu organıyla algılanan her şey varlık kapsamına girmektedir. Ancak hiçbir duyu organının algılayamadığı varlıklar da bulunmaktadır. Bütün bunları Yüce Allah yaratmıştır. Allah’ın (cc)* dışında, akıl ve duyu organlarıyla bilinebilen veya varlığı düşünülebilen bütün varlıklar âlem olarak adlandırılır.1 Bir şeyin varlığına inanmak için onun mutlaka duyularla algılanması şart değildir. Beş duyu organının algılayamadığı melek, cin, şeytan gibi varlıkların olduğu insanlara ayet ve hadislerle bildirilmiştir. Akıl ve duyular yoluyla hakkında bilgi edinilemeyen varlık alanı gayb olarak tanımlanmaktadır.2 Bu nedenle duyuların algısı dışında kalan varlıklar gayb alanına girer. Duyularla idrak edilemeyen ve insanlar gibi ilahi emirlere uymakla yükümlü tutulan varlık türüne cin denir.3 Cinler, ateşten yaratılmışlardır. Gaybı bilmezler ve gelecekten insanlara haber veremezler. Cin suresinde dile getirildiği gibi inanan ve inanmayanları vardır. Onlar da insanlar gibi iman etmek ve ilahi emirlere uymakla yükümlüdürler.4 Bu konuda Allah Teala şöyle buyurmuştur: “Ben cinleri ve insanları ancak bana kulluk etsinler diye yarattım.” (Zâriyât suresi, 56. ayet.)\nGörsel 1.1\nÂlem, görülen ve görülemeyen tüm varlıkları kapsamaktadır.\n* Cellecelalüh: O’nun şanı yücedir. 14İnsanlar arasında cinlerden korkulması gerektiğine dair yaygın bir inanış vardır. Bu durum, inananları dinin yasakladığı yollara götürmemelidir. Çünkü cinler, Allah’ın (cc) izni olmadıkça kimseye zarar veremezler. Her işte olduğu gibi bu konuda da Allah Resulü’nün (sav)**\nyolunu takip etmek en doğru davranış olacaktır. Hz. Peygamber’in bu varlıklardan korunmak amacıyla Ayet el-Kürsi olarak adlandırılan Bakara suresinin 255. ayeti ile Felak ve Nâs surelerini okuduğu bilinmektedir.5 Bunun yanında cinlerle bağ kurduklarını söyleyip gaybdan haber verme, hastaları tedavi etme gibi iddialarla ortaya çıkan insanların tuzağına düşmemeliyiz. Bu konuda yine Hz. Peygamber’den öğrendiğimiz dualar ve tedbirlerle Allah’a (cc) sığınmalıyız.6\nİnsana sık sık rahatsızlık verip onu saptırmaya çalışan ruhani varlığa şeytan denir.7 Yüce Allah, Hz. Âdem’i yaratınca meleklere ona secde etmelerini emretmiş, bütün melekler bu emre uymuştur. Şeytan ise “Ben ondan daha hayırlıyım, çünkü beni ateşten onu ise çamurdan yarattın.” (Araf suresi, 12. ayet.) diyerek Hz. Âdem’e secde etmemiştir. Bunun üzerine Allah Teala, “Öyle ise oradan çık, çünkü artık kovuldun.” (Hicr suresi, 34. ayet.) buyurarak onu rahmetinden uzaklaştırmıştır. Şeytan, Allah’tan (cc) insanların dirilecekleri güne kadar yaşama izni istemiş, bu isteği de kendisine verilmiştir.8\nAra Değerlendirme 1\nAşağıda verilen tablodaki kutucuklarda, görülebilen ve görülemeyen varlıkların isimleri verilmiştir. Kutucuklardaki numaraları kullanarak soruları cevaplayınız. Aynı kutucuğu birden fazla soru için kullanabilirsiniz.\n1 4 7 Lamba Melek Soğuk 2 5 8 Sevinç Gardırop Dergi 3 6 9 Tablo Cin Rüzgâr\n1. 2. 3.\nKutucuklardan hangilerinde görülebilen varlıkların isimleri vardır? Kutucuklardan hangilerinde görülemeyen varlıkların isimleri vardır?\nKutucuklardan hangilerinde gözle görülemediği hâlde diğer duyu organlarıyla hissedilebilen varlıkların isimleri vardır?",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "topicTitle": "1.Görülen ve Görülemeyen Varlıklar"
   },
   {
     "id": "tsWJIsj4BGtFXofSRV16",
     "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
     "content": {
       "text": "Gaybdan haber verme iddiaları doğru değildir, bunlara inanılmamalıdır."
     },
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
+    "createdAt": "2025-07-29T04:49:10.743Z",
     "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "xMfrfSbioWuT3QBrPcrd",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753764550,
-      "nanoseconds": 743000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Melekler, Allah'ın emrindeki ruhani varlıklardır."
     },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:49:10.743Z",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Ukyvqbloj0GtGTMJy69q"
   },
   {
     "id": "xRb9JbNDUyKFrh5n3hl2",
     "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Ukyvqbloj0GtGTMJy69q",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Yüce Allah"
     },
-    "type": "concept",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763857,
-      "nanoseconds": 536000000
-    }
+    "createdAt": "2025-07-29T04:37:37.536Z",
+    "type": "concept"
   },
   {
     "id": "xbHQUhKctnjfwrC8V9Hy",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition",
-    "topicId": "Ukyvqbloj0GtGTMJy69q",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753763625,
-      "nanoseconds": 327000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T04:33:45.327Z",
     "content": {
       "definition": "Duyularla algılanamayan, ayet ve hadislerle bildirilen ruhani varlık.",
       "term": "Melek"
-    }
+    },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Ukyvqbloj0GtGTMJy69q"
   }
 ]

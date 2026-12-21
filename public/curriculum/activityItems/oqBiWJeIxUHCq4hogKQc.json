@@ -1,248 +1,184 @@
 [
   {
     "id": "2HqgmPZ78Z0wH5YRsnIA",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "content": {
+      "definition": "Allah'ın ahirette sadece inananlara rahmetini ifade eden ismidir.",
+      "term": "Rahîm"
     },
     "topicId": "oqBiWJeIxUHCq4hogKQc",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "content": {
-      "term": "Rahîm",
-      "definition": "Allah'ın ahirette sadece inananlara rahmetini ifade eden ismidir."
-    }
+    "createdAt": "2025-12-30T05:20:54.660Z"
   },
   {
     "id": "B7wuvvSaSq60DP642Spv",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "content": {
       "text": "Rahman"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "type": "concept"
-  },
-  {
-    "id": "G7eS5TSVr3RMsXkMl2JM",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "content": {
-      "definition": "Doğru ile yanlışı ayıran iç sesimizdir.",
-      "term": "Vicdan"
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "definition"
-  },
-  {
-    "id": "J04uimBFSvraNfG90x3b",
-    "type": "definition",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "content": {
-      "definition": "Başkasının duygularını anlama yeteneğidir.",
-      "term": "Empati"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    }
-  },
-  {
-    "id": "NXPGHaL6huPPovsH8lE5",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "content": {
-      "definition": "Acıma, şefkat ve bağışlama içeren duygudur.",
-      "term": "Merhamet"
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "type": "definition"
-  },
-  {
-    "id": "VtEB9Ug8YdgLotFr9Y0J",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "content": {
-      "text": "Rahîm"
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "type": "concept",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    }
-  },
-  {
-    "id": "XfcTDxOlALpJ8VAuKaub",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "content": {
-      "text": "Hz. Muhammed âlemlere rahmettir."
-    },
-    "type": "sentence",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
-  },
-  {
-    "id": "af2WxJzpaVaWmjSStIwo",
-    "content": {
-      "text": "Yumuşak huylu olma, affetmedir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "sentence",
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
-  },
-  {
-    "id": "bJdzyvZjsmjvMuoe1N1w",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "content": {
-      "text": "Merhamet"
-    },
+    "createdAt": "2025-12-30T05:20:54.660Z",
     "topicId": "oqBiWJeIxUHCq4hogKQc"
   },
   {
+    "id": "G7eS5TSVr3RMsXkMl2JM",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "content": {
+      "term": "Vicdan",
+      "definition": "Doğru ile yanlışı ayıran iç sesimizdir."
+    },
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3"
+  },
+  {
+    "id": "J04uimBFSvraNfG90x3b",
+    "content": {
+      "term": "Empati",
+      "definition": "Başkasının duygularını anlama yeteneğidir."
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "type": "definition",
+    "createdAt": "2025-12-30T05:20:54.660Z"
+  },
+  {
+    "id": "NXPGHaL6huPPovsH8lE5",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "content": {
+      "term": "Merhamet",
+      "definition": "Acıma, şefkat ve bağışlama içeren duygudur."
+    }
+  },
+  {
+    "id": "VtEB9Ug8YdgLotFr9Y0J",
+    "content": {
+      "text": "Rahîm"
+    },
+    "type": "concept",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "courseId": "r5TWTCIlp018sP37lPL3"
+  },
+  {
+    "id": "XfcTDxOlALpJ8VAuKaub",
+    "type": "sentence",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "content": {
+      "text": "Hz. Muhammed âlemlere rahmettir."
+    }
+  },
+  {
+    "id": "af2WxJzpaVaWmjSStIwo",
+    "type": "sentence",
+    "content": {
+      "text": "Yumuşak huylu olma, affetmedir."
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "topicId": "oqBiWJeIxUHCq4hogKQc"
+  },
+  {
+    "id": "bJdzyvZjsmjvMuoe1N1w",
+    "content": {
+      "text": "Merhamet"
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "concept",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "createdAt": "2025-12-30T05:20:54.660Z"
+  },
+  {
     "id": "cEDJ8unQDL023vue8PKd",
+    "type": "definition",
     "content": {
       "term": "Şefkat",
       "definition": "Canlılara karşı duyulan sevgi dolu inceliktir."
     },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    }
-  },
-  {
-    "id": "cTLR21O0jBVmwRBmciZo",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "content": {
-      "text": "Merhamet kibir ve nefreti engeller."
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "sentence",
     "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "createdAt": "2025-12-30T05:20:54.660Z",
     "unitId": "wUVGPKdq7yagCGD7wtRK"
   },
   {
-    "id": "flwYsqnThE16FUpwIlkW",
+    "id": "cTLR21O0jBVmwRBmciZo",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "createdAt": "2025-12-30T05:20:54.660Z",
     "content": {
-      "definition": "Allah'ın dünyadaki tüm varlıklara rahmetini ifade eden ismidir.",
-      "term": "Rahman"
+      "text": "Merhamet kibir ve nefreti engeller."
     },
+    "type": "sentence",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
+    "courseId": "r5TWTCIlp018sP37lPL3"
+  },
+  {
+    "id": "flwYsqnThE16FUpwIlkW",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "content": {
+      "term": "Rahman",
+      "definition": "Allah'ın dünyadaki tüm varlıklara rahmetini ifade eden ismidir."
     },
     "type": "definition",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "oqBiWJeIxUHCq4hogKQc"
   },
   {
     "id": "hHrdKJZ5tAzNyYAotvTd",
     "content": {
       "text": "Vicdan"
     },
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "type": "concept",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "oqBiWJeIxUHCq4hogKQc",
+    "type": "concept"
   },
   {
     "id": "qZvhmWda3KSuc27WLXVu",
     "type": "concept",
+    "createdAt": "2025-12-30T05:20:54.660Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "oqBiWJeIxUHCq4hogKQc",
     "content": {
       "text": "Şefkat"
-    }
+    },
+    "unitId": "wUVGPKdq7yagCGD7wtRK"
   },
   {
     "id": "ru5cR4qgq3nlqCpUPH7t",
-    "type": "sentence",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
+    "type": "sentence",
+    "content": {
+      "text": "Merhamet sevgi, şefkat, vicdandır."
     },
     "topicId": "oqBiWJeIxUHCq4hogKQc",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "content": {
-      "text": "Merhamet sevgi, şefkat, vicdandır."
-    }
+    "createdAt": "2025-12-30T05:20:54.660Z"
   },
   {
     "id": "z4FnudXfwUlB2kmB2xPg",
-    "topicId": "oqBiWJeIxUHCq4hogKQc",
     "content": {
       "text": "Empati"
     },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767072054,
-      "nanoseconds": 660000000
-    }
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-12-30T05:20:54.660Z",
+    "topicId": "oqBiWJeIxUHCq4hogKQc"
   }
 ]

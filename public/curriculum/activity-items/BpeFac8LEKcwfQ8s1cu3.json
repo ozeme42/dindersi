@@ -1,0 +1,344 @@
+[
+  {
+    "id": "2kqN2XUHD4kUreiIJodW",
+    "createdAt": "2026-10-02T16:35:54.875Z",
+    "content": {
+      "text": "İslam beş temel şart üzerine kurulmuştur."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "sentence"
+  },
+  {
+    "id": "5R82HLTRoZOU8pJcFRFM",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:35:54.872Z",
+    "content": {
+      "text": "Yardımlaşma"
+    }
+  },
+  {
+    "id": "9kcZAxed0vnSckXAJQ4O",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "content": {
+      "definition": "Belirli vakitlerde yerine getirilen, insanı Allah ile bağ kurmaya ve disiplinli yaşamaya yönelten farz ibadettir.",
+      "term": "Namaz"
+    },
+    "createdAt": "2026-10-02T16:35:54.873Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "B8KpQADmOxatE04c7zPS",
+    "createdAt": "2026-10-02T16:35:54.870Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept",
+    "content": {
+      "text": "Hac"
+    }
+  },
+  {
+    "id": "CeCpvgsrf5ZfQbUTveNn",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "createdAt": "2026-10-02T16:35:54.869Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Kelimeişehadet"
+    },
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "IUHRooSU3RP4dSBxQMjV",
+    "createdAt": "2026-10-02T16:35:54.874Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "definition": "İmkânı olanların belirli günlerde kutsal mekanları ziyaret ederek kardeşlik ve birlik duygusuyla bir araya gelmesidir.",
+      "term": "Hac"
+    }
+  },
+  {
+    "id": "JOWqzoxzijPRuZg5QIfH",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:35:54.871Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Ahlak"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "KMdi4rnj8cYorOl5bktw",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "Sorumluluk",
+      "definition": "Kişinin yaptığı veya yapmadığı her türlü eylemin neticesini üstlenme ve bilincinde olma durumudur."
+    },
+    "createdAt": "2026-10-02T16:35:54.875Z",
+    "type": "definition",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "LnAhm36qoafLwIZ87Jrl",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "type": "definition",
+    "content": {
+      "definition": "İlahi çağrıyı özgür iradesiyle kabul eden, Allah’ın var ve bir olduğunu dil ile söyleyip kalbiyle tasdik eden kimisedir.",
+      "term": "Mümin"
+    },
+    "createdAt": "2026-10-02T16:35:54.873Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "NOPf4VeE59v5tJ5u8sM2",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "Zekât"
+    },
+    "createdAt": "2026-10-02T16:35:54.870Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "NxVmU4o0PtK1sni7cnCt",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "type": "definition",
+    "createdAt": "2026-10-02T16:35:54.875Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "definition": "İmkanları başkalarıyla paylaşarak ihtiyaç sahiplerinin sıkıntılarını giderme ve toplumsal dayanışmayı güçlendirme eylemidir.",
+      "term": "Yardımlaşma"
+    }
+  },
+  {
+    "id": "P0134SbnohU9uDuKAiTn",
+    "createdAt": "2026-10-02T16:35:54.874Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "content": {
+      "definition": "Dinen zengin sayılan kişilerin mallarının belli bir kısmını her yıl ihtiyaç sahipleriyle paylaşmasıdır.",
+      "term": "Zekât"
+    }
+  },
+  {
+    "id": "Q2rEohi7SpvsDxetBdRI",
+    "content": {
+      "text": "Namaz"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "type": "concept",
+    "createdAt": "2026-10-02T16:35:54.870Z"
+  },
+  {
+    "id": "QtCdrX36k7HfdjczOWi3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "content": {
+      "definition": "İnsanların birbirine karşı dürüst, tutarlı ve zarar vermeyeceğinden emin olunan bir huzur ortamı yaratmasıdır.",
+      "term": "Güven"
+    },
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-10-02T16:35:54.875Z"
+  },
+  {
+    "id": "RJs24hi8AMNX7vAYVjKD",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Güven"
+    },
+    "createdAt": "2026-10-02T16:35:54.871Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept"
+  },
+  {
+    "id": "TKOyv4gpw97IHUwcpwNO",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-10-02T16:35:54.876Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "type": "sentence",
+    "content": {
+      "text": "Oruç tutmak insana sabretmeyi öğretir."
+    }
+  },
+  {
+    "id": "UjdHHTN8VpchyinxQBfV",
+    "type": "definition",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "Ramazan ayı boyunca belli vakitlerde yeme, içme ve nefsi kötü davranışlardan uzak tutarak iradeye hâkim olma becerisidir.",
+      "term": "Oruç"
+    },
+    "createdAt": "2026-10-02T16:35:54.873Z"
+  },
+  {
+    "id": "VxhIhcdZTYfk1kZhW7yQ",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Sorumluluk"
+    },
+    "createdAt": "2026-10-02T16:35:54.871Z",
+    "type": "concept",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "X9YW8xWaQ9vVTguXn36K",
+    "content": {
+      "text": "İbadet"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-10-02T16:35:54.871Z",
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3"
+  },
+  {
+    "id": "aEVUKbXe9zD8wKhiCtyL",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "createdAt": "2026-10-02T16:35:54.873Z",
+    "content": {
+      "term": "Kelimeişehadet",
+      "definition": "İnancın dil ile söylenmesi ve kalple onaylanması olup, İslam’a girmenin ilk şartı ve inancın ifadesidir."
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "bTXwP2Us4x5Iw8Cb7Ry0",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Mümin kimliğinin özü kelimeişehadet getirmektir."
+    },
+    "createdAt": "2026-10-02T16:35:54.876Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "ccZNAyVCZOgmUJGZZtaz",
+    "content": {
+      "text": "Namaz insanı kötülükten ve hayâsızlıktan alıkoyar."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "createdAt": "2026-10-02T16:35:54.876Z",
+    "type": "sentence"
+  },
+  {
+    "id": "gw7Vggewbse0zJotrYgH",
+    "createdAt": "2026-10-02T16:35:54.874Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "content": {
+      "definition": "Yaratıcıya duyulan sevgi ve saygının gösterilmesi, O'nun rızasını kazanmak için yapılan her türlü güzel ve hayırlı eylemdir.",
+      "term": "İbadet"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "iMnUtihrNFbsQF1JznDb",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Zekât toplumsal bir yardımlaşma köprüsüdür."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:35:54.876Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "type": "sentence"
+  },
+  {
+    "id": "jIVf9lUXRvycGYMCMq2E",
+    "createdAt": "2026-10-02T16:35:54.872Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "content": {
+      "definition": "Teslim olmak, güven ve emniyette bulunmak anlamlarına gelen, Yüce Allah tarafından Hz. Muhammed aracılığıyla gönderilen son ilahi dindir.",
+      "term": "İslam"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "nN5pu1A1LonEWRZq2rwJ",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "term": "Ahlak",
+      "definition": "Bir bireyin sergilediği tutum, davranış ve erdemlerin bütünü olup, inancın dışa yansıyan en güzel biçimidir."
+    },
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:35:54.874Z"
+  },
+  {
+    "id": "qYZnBZWDfJBWaJPAkppX",
+    "type": "concept",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "content": {
+      "text": "Oruç"
+    },
+    "createdAt": "2026-10-02T16:35:54.870Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "qczh97e7YyRxs4Gu2w4u",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "content": {
+      "text": "İman ile güzel ahlak birbirini tamamlar."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:35:54.877Z"
+  },
+  {
+    "id": "yb3DUEmziOjWYPMr4Jhr",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "Mümin"
+    },
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:35:54.869Z"
+  },
+  {
+    "id": "yjSuQX9WYxO5sFthsd8i",
+    "createdAt": "2026-10-02T16:35:54.869Z",
+    "topicId": "BpeFac8LEKcwfQ8s1cu3",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept",
+    "content": {
+      "text": "İslam"
+    }
+  }
+]

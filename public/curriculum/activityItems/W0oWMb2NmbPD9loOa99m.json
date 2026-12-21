@@ -1,331 +1,331 @@
 [
   {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_0",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "id": "13jQnB88hsYsFspfdL1L",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Tevazu"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_1",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Ali"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_2",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hicret"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_3",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Zeyd bin Harise"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_4",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Enes bin Malik"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_5",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Asrısaadet"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_6",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Vahiy"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_7",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Halife"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_8",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hâdimü’n-nebi"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "concept_W0oWMb2NmbPD9loOa99m_9",
-    "type": "concept",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hadis"
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_0",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Tevazu",
-      "definition": "Alçakgönüllü olma, büyüklük taslamama ve insanlara eşit yaklaşma durumu."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_1",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hz. Ali",
-      "definition": "Beş yaşından itibaren Peygamberimizin evinde yaşamaya başlayan çocuk sahabe."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_2",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hz. Zeyd bin Harise",
-      "definition": "Peygamberimizin hürriyetine kavuşturduğu ve evlat edindiği sahabi."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_3",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Asrısaadet",
-      "definition": "Hz. Muhammed'in yaşadığı, huzur ve mutluluk devri."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_4",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hicret",
-      "definition": "Müslümanların 622 yılında Mekke’den Medine’ye yaptıkları göç."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_5",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hz. Enes bin Malik",
-      "definition": "Peygamberimize on yıl hizmet eden, onun terbiyesinde yetişen çocuk."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_6",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hâdimü’n-nebi",
-      "definition": "Peygamberin küçük hizmetkârı anlamına gelen, Hz. Enes'e verilen unvan."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_7",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "Vahiy",
       "definition": "Yüce Yaratıcı'nın emir ve yasaklarını peygamberlere ilahi yolla bildirmesi."
     },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "def_W0oWMb2NmbPD9loOa99m_8",
+    "createdAt": "2026-10-05T19:11:48.722Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Halife",
-      "definition": "Devlet başkanlığı makamında bulunan ve yönetimi devralan lider."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
+    "topicId": "W0oWMb2NmbPD9loOa99m"
   },
   {
-    "id": "def_W0oWMb2NmbPD9loOa99m_9",
-    "type": "definition",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hadis",
-      "definition": "Son elçinin söz, fiil ve onaylarının bütünü."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_0",
-    "type": "sentence",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "2A4awEpOO4dZ3zkbpUd4",
     "content": {
       "text": "Hz. Ali, Hz. Zeyd bin Harise ve Hz. Enes bin Malik, Peygamberimizin yanında yetişen önemli çocuk sahabelerdendir."
     },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_1",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "type": "sentence",
     "topicId": "W0oWMb2NmbPD9loOa99m",
+    "createdAt": "2026-10-05T19:11:48.722Z"
+  },
+  {
+    "id": "363YQMe1RIiEliSvvztv",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:11:48.724Z",
+    "content": {
+      "text": "Hz. Enes bin Malik, Peygamberimize on yıl hizmet etmiştir ve \"Peygamberin küçük hizmetkarı\" olarak bilinir."
+    }
+  },
+  {
+    "id": "4RymcLrrZMNBI4dMmtqu",
+    "type": "concept",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:11:48.719Z",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "text": "Hâdimü’n-nebi"
+    }
+  },
+  {
+    "id": "9hGh4DYtXUqVaBXn90we",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "text": "Peygamberimiz, çocuklara sevgi, şefkat ve merhametle yaklaşmıştır."
+      "text": "Hadis"
     },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "createdAt": "2026-10-05T19:11:48.719Z"
   },
   {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_2",
-    "type": "sentence",
+    "id": "BxhsX3XIogxlieZjEEJC",
+    "createdAt": "2026-10-05T19:11:48.724Z",
     "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimizin yanında yetişen çocuklar, Müslümanlar için örnek teşkil etmektedir."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_3",
     "type": "sentence",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Asrısaadet dönemi, Hz. Muhammed'in yaşadığı ve İslam'ın yayılmaya başladığı dönemdir."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_4",
-    "type": "sentence",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Çocuk sahabiler, Peygamberimizi örnek alarak yaşamışlardır."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
+    }
   },
   {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_5",
+    "id": "Ea8K4Kjb7L1eDxMZRWue",
+    "content": {
+      "text": "Asrısaadet dönemi, Hz. Muhammed'in yaşadığı ve İslam'ın yayılmaya başladığı dönemdir."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:11:48.723Z",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
     "type": "sentence",
+    "topicId": "W0oWMb2NmbPD9loOa99m"
+  },
+  {
+    "id": "EiZXbCwhidQaAaKIF6Xd",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:11:48.725Z",
+    "content": {
+      "text": "Hz. Ali, Peygamberimize iman eden ilk çocuktur."
+    },
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj"
+  },
+  {
+    "id": "FA5DN1OCk2EykV3NuIG7",
+    "createdAt": "2026-10-05T19:11:48.723Z",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "content": {
+      "text": "Peygamberimizin yanında yetişen çocuklar, Müslümanlar için örnek teşkil etmektedir."
+    },
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "FYomfcoXnCYRF87r89tl",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Hz. Ali"
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "type": "concept",
+    "createdAt": "2026-10-05T19:11:48.717Z"
+  },
+  {
+    "id": "G8jjnmWB4YMYTETm9EcN",
     "topicId": "W0oWMb2NmbPD9loOa99m",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:11:48.721Z",
+    "content": {
+      "term": "Hz. Enes bin Malik",
+      "definition": "Peygamberimize on yıl hizmet eden, onun terbiyesinde yetişen çocuk."
+    },
+    "type": "definition",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "GEDUwvfpBNDGRm98r8bK",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "createdAt": "2026-10-05T19:11:48.719Z",
+    "content": {
+      "text": "Halife"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept"
+  },
+  {
+    "id": "HZbRaKgvPeAHLTnBRvIG",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "createdAt": "2026-10-05T19:11:48.718Z",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "text": "Asrısaadet"
+    }
+  },
+  {
+    "id": "Hcrv0BDjb3WAlF0RIpXM",
+    "type": "definition",
+    "content": {
+      "definition": "Peygamberin küçük hizmetkârı anlamına gelen, Hz. Enes'e verilen unvan.",
+      "term": "Hâdimü’n-nebi"
+    },
+    "createdAt": "2026-10-05T19:11:48.721Z",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "W0oWMb2NmbPD9loOa99m"
+  },
+  {
+    "id": "JYPbXaO2GJeolTSD8CuU",
+    "createdAt": "2026-10-05T19:11:48.720Z",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "definition": "Alçakgönüllü olma, büyüklük taslamama ve insanlara eşit yaklaşma durumu.",
+      "term": "Tevazu"
+    },
+    "type": "definition"
+  },
+  {
+    "id": "JaOqNZJM8Q0ajqQujvfZ",
+    "createdAt": "2026-10-05T19:11:48.718Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "type": "concept",
+    "content": {
+      "text": "Vahiy"
+    }
+  },
+  {
+    "id": "JhP9IRITyzUVvcYkNnvr",
+    "createdAt": "2026-10-05T19:11:48.717Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Tevazu"
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "type": "concept",
+    "topicId": "W0oWMb2NmbPD9loOa99m"
+  },
+  {
+    "id": "LIZ39gZnJMnsPjwTst7g",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "content": {
+      "text": "Hicret"
+    },
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:11:48.717Z"
+  },
+  {
+    "id": "LKMRH7g2GVttyTPXzXae",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:11:48.720Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "term": "Asrısaadet",
+      "definition": "Hz. Muhammed'in yaşadığı, huzur ve mutluluk devri."
+    }
+  },
+  {
+    "id": "LKORXMzUBL0779AJWJBt",
+    "content": {
+      "text": "Peygamberimiz, çocuklara sevgi, şefkat ve merhametle yaklaşmıştır."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:11:48.723Z",
+    "type": "sentence",
+    "topicId": "W0oWMb2NmbPD9loOa99m"
+  },
+  {
+    "id": "NxPcDsHbrLodlcQwm6vS",
+    "content": {
+      "text": "Hz. Peygamber, çocukların eğitimine ve ahlaklı yetişmesine önem vermiştir."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:11:48.724Z",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m"
+  },
+  {
+    "id": "Ocjwjj7Ql2VOH2GCOFZM",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "createdAt": "2026-10-05T19:11:48.718Z",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Hz. Enes bin Malik"
+    }
+  },
+  {
+    "id": "WOGE9IU8VhU63Hn9EtRH",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "type": "definition",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "createdAt": "2026-10-05T19:11:48.720Z",
+    "content": {
+      "definition": "Beş yaşından itibaren Peygamberimizin evinde yaşamaya başlayan çocuk sahabe.",
+      "term": "Hz. Ali"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "aGauGH9p8JlrmGxMTMQg",
+    "type": "definition",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "content": {
+      "definition": "Peygamberimizin hürriyetine kavuşturduğu ve evlat edindiği sahabi.",
+      "term": "Hz. Zeyd bin Harise"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:11:48.720Z"
+  },
+  {
+    "id": "lwkTuDaOXKjs7gd8bG4H",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:11:48.721Z",
+    "content": {
+      "term": "Hicret",
+      "definition": "Müslümanların 622 yılında Mekke’den Medine’ye yaptıkları göç."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "moEtucrfvCxDnrcMzCE1",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:11:48.722Z",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "content": {
+      "definition": "Devlet başkanlığı makamında bulunan ve yönetimi devralan lider.",
+      "term": "Halife"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "osfsDdIdhdmEx1rsj8In",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "createdAt": "2026-10-05T19:11:48.722Z",
+    "content": {
+      "definition": "Son elçinin söz, fiil ve onaylarının bütünü.",
+      "term": "Hadis"
+    }
+  },
+  {
+    "id": "oxBFUJFD0jVJH0SheIcB",
+    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Hz. Zeyd bin Harise, Peygamberimiz tarafından hürriyetine kavuşturulan ilk köledir."
     },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
+    "createdAt": "2026-10-05T19:11:48.724Z",
+    "unitId": "cUF2X2vchdqDFkcWMNkj"
   },
   {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_6",
-    "type": "sentence",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
+    "id": "rS2va5L5ascacgwspZh3",
+    "createdAt": "2026-10-05T19:11:48.718Z",
     "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "text": "Hz. Enes bin Malik, Peygamberimize on yıl hizmet etmiştir ve \"Peygamberin küçük hizmetkarı\" olarak bilinir."
+      "text": "Hz. Zeyd bin Harise"
     },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_7",
-    "type": "sentence",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Peygamber, çocukların eğitimine ve ahlaklı yetişmesine önem vermiştir."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
-  },
-  {
-    "id": "sentence_W0oWMb2NmbPD9loOa99m_8",
-    "type": "sentence",
-    "topicId": "W0oWMb2NmbPD9loOa99m",
-    "unitId": "cUF2X2vchdqDFkcWMNkj",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Ali, Peygamberimize iman eden ilk çocuktur."
-    },
-    "updatedAt": "2026-10-05T19:11:48.554Z"
+    "topicId": "W0oWMb2NmbPD9loOa99m"
   }
 ]

@@ -1,56 +1,56 @@
 [
   {
     "id": "2A9S7cuLHcLvxmt0QS5k",
-    "type": "sentence",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "text": "Samimi davranışlar insanlar arasındaki bağı kuvvetlendirir."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "sentence",
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "3Slys1FUUgVomJhqM1d1",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Güven"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "5ORaQV18SPgPizm3QwyV",
-    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
-      "term": "İtimat",
-      "definition": "Kişilere duyulan güven ve emniyet duygusu anlamına gelir."
+      "definition": "Kişilere duyulan güven ve emniyet duygusu anlamına gelir.",
+      "term": "İtimat"
     },
     "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "type": "definition",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:11:03.564Z"
   },
   {
     "id": "5T6ndTmcIzJBw2s4qVXM",
     "type": "definition",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "term": "Enes bin Malik",
       "definition": "Peygamber Efendimiz'in önemli konuların iyi anlaşılması için sözleri genellikle üçer defa tekrar ettiğini rivayet eden kıymetli sahabidir."
-    },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    }
   },
   {
     "id": "7uCy2vkp9bUvFwqp9fhg",
-    "type": "concept",
     "content": {
       "text": "Beden Dili"
     },
+    "type": "concept",
     "topicId": "H8i5xv9BREKYk4OZkUv9",
     "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
@@ -58,287 +58,287 @@
   },
   {
     "id": "8CYSS1q4mCfoabcQKn7n",
-    "type": "sentence",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "text": "Hz. Muhammed insanlara karşı son derece güvenilirdi."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "type": "sentence"
   },
   {
     "id": "9bVfRgiidb98CuKAH17B",
     "type": "definition",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "term": "Sahabi",
       "definition": "Peygamber Efendimizi görmüş, onun sohbetinde bulunmuş ve Müslüman olarak ölmüş kimselere verilen addır."
-    },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    }
   },
   {
     "id": "DQqfX4HLQoMjLWeoN5JJ",
-    "type": "definition",
-    "content": {
-      "term": "İletişim",
-      "definition": "İnsanların duygu, düşünce veya bilgilerini akla gelebilecek her türlü yolla karşılıklı olarak aktarma sürecidir."
-    },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "content": {
+      "definition": "İnsanların duygu, düşünce veya bilgilerini akla gelebilecek her türlü yolla karşılıklı olarak aktarma sürecidir.",
+      "term": "İletişim"
+    },
+    "type": "definition",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "EbjZaGbitxPA7h653q2i",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "type": "definition",
     "content": {
       "term": "Ebu Umeyr",
       "definition": "Son elçinin ev halkından olan, kuş beslemeyi seven ve kendisine kuşunun durumu hakkında hal hatır sorulan küçük yaştaki çocuk sahabidir."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:11:03.564Z"
   },
   {
     "id": "Ew5bJeoTdzfsLR0Ook38",
-    "type": "definition",
     "content": {
       "term": "Ashap",
       "definition": "İslam Peygamberi'ni dünya gözüyle görmüş, onun sohbetinde bulunmuş ve Müslüman olarak hayatını tamamlamış olan kimseler topluluğudur."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "type": "definition",
     "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "Fr7JQ5J0dTgsLa4S131E",
-    "type": "sentence",
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "content": {
       "text": "Etkili iletişim dostluğu ve yardımlaşmayı güçlendirir."
     },
     "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "sentence",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "HJE4wksIOxsRYdAnyizc",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "text": "Ebu Umeyr"
-    },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    }
   },
   {
     "id": "JIDjsSvjUrMoxSMq2vYO",
-    "type": "definition",
     "content": {
-      "term": "Beden Dili",
-      "definition": "Konuşma sırasında kullanılan jest, mimik ve yüz ifadelerini kapsayan sözsüz iletişim yoludur."
+      "definition": "Konuşma sırasında kullanılan jest, mimik ve yüz ifadelerini kapsayan sözsüz iletişim yoludur.",
+      "term": "Beden Dili"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "definition",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "KPtRE7sBQ5RfzwjGvS0o",
-    "type": "concept",
     "content": {
       "text": "Ashap"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "P8XgeXf69pVFsAhloBJL",
-    "type": "definition",
     "content": {
       "term": "Mekke",
       "definition": "İslam dininin en kutsal kabul edilen şehirlerinden biri olup, Kabe'nin bulunduğu ve son elçinin doğup tebliğe başladığı coğrafi yerleşim yeridir."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "type": "definition"
   },
   {
     "id": "U8Y1OtX0EZZyApR6u4CK",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "sentence",
     "content": {
       "text": "Peygamberimiz çocukların seviyesine uygun konuştu."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:11:03.564Z"
   },
   {
     "id": "YJaCmzagLB9sND8VBRCU",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "text": "Samimiyet"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "dNMulAS5VwwemoywdTcE",
-    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Peygamberimiz daima sade bir üslup kullandı."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "type": "sentence",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "gDP9kwOojzDVaD36sOtr",
-    "type": "concept",
     "content": {
       "text": "Emin"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "type": "concept",
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "gRW9kJvIWMuF3AnH15lm",
-    "type": "concept",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "content": {
       "text": "Sahabi"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:11:03.564Z"
   },
   {
     "id": "gYyTOhJh35TBaUQ4kJHC",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Müşrikler en değerli mallarını ona emanet ederdi."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "h0SB5zDdNbFLsOywRgP5",
-    "type": "concept",
     "content": {
       "text": "Mekke"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "createdAt": "2026-12-12T17:11:03.564Z"
   },
   {
     "id": "ipEcQiAc5ZX0wXvBPwbs",
     "type": "definition",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "content": {
       "term": "Emin",
       "definition": "Güvenilir, kendisine inandığı ve emniyet edildiği için her türlü emanetin rahatlıkla teslim edildiği kimsedir."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "jdCTxjqudQ87pn3IsPMM",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "type": "concept",
     "content": {
       "text": "Enes bin Malik"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "nUpGBn30lrVAcqiXfpBy",
-    "type": "concept",
-    "content": {
-      "text": "İtimat"
-    },
     "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "type": "concept",
     "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "content": {
+      "text": "İtimat"
+    }
   },
   {
     "id": "oNTjErqBqps6OjLWVPvP",
-    "type": "definition",
-    "content": {
-      "term": "Samimiyet",
-      "definition": "Gösterişten uzak, içten ve yapmacıksız davranışlarla sevgi gösterme durumudur."
-    },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "definition": "Gösterişten uzak, içten ve yapmacıksız davranışlarla sevgi gösterme durumudur.",
+      "term": "Samimiyet"
+    },
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "definition",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "createdAt": "2026-12-12T17:11:03.564Z"
   },
   {
     "id": "rw99fQ9tpQBcJhlJQxqD",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "İletişim"
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "type": "concept",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "uUGDhu32CEw4B1xqxF30",
     "type": "definition",
-    "content": {
-      "term": "Emanet",
-      "definition": "Korunmak veya sahibine verilmek üzere geçici olarak bir kimseye teslim edilen değerli eşya ya da sorumluluktur."
-    },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
     "unitId": "xYCKo07ykKGMU56CGpZm",
+    "content": {
+      "definition": "Korunmak veya sahibine verilmek üzere geçici olarak bir kimseye teslim edilen değerli eşya ya da sorumluluktur.",
+      "term": "Emanet"
+    },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "createdAt": "2026-12-12T17:11:03.564Z",
+    "topicId": "H8i5xv9BREKYk4OZkUv9"
   },
   {
     "id": "y8VEpPjkjghxXkTI4WPQ",
-    "type": "definition",
+    "topicId": "H8i5xv9BREKYk4OZkUv9",
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "content": {
       "term": "Güven",
       "definition": "İnsanlar arasında dostluğun, yardımlaşmanın ve sağlıklı ilişkilerin temelini oluşturan, korku ve kuşku duyulmaksızın inanma duygusudur."
     },
-    "topicId": "H8i5xv9BREKYk4OZkUv9",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "definition",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "zafo5CgFOr5PAjo11B8d",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Emanet"
     },
+    "createdAt": "2026-12-12T17:11:03.564Z",
     "topicId": "H8i5xv9BREKYk4OZkUv9",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:11:03.564Z"
+    "type": "concept"
   }
 ]

@@ -5,11 +5,40 @@ import path from 'path';
 import { getAdminDb } from "@/lib/firebase-admin";
 import { requireTeacher, sanitizePathSegment, serializeFirestoreData } from "@/lib/server-auth";
 import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
+import { ensureContainerCurriculumFresh, recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
+
+function buildDirtyInputForStaticType(dataType: string, id: string) {
+    const safeId = sanitizePathSegment(id);
+    switch (dataType) {
+        case 'questions':
+            return { questions: [safeId] };
+        case 'activities':
+        case 'activityItems':
+        case 'activity-items':
+            return { activities: [safeId] };
+        case 'flows':
+            return { flows: [safeId] };
+        case 'ozetler':
+            return { ozetler: [safeId] };
+        case 'yazilacaklar':
+            return { yazilacaklar: [safeId] };
+        default:
+            return {};
+    }
+}
 
 // Helper to ensure the directory exists
 async function ensureDirExists(filePath: string) {
     const dir = path.dirname(filePath);
     await fs.mkdir(dir, { recursive: true });
+}
+
+const ACTIVITY_FOLDERS = ['activities', 'activityItems', 'activity-items'];
+function getMirrorFolders(dataType: string): string[] {
+    if (dataType === 'activities' || dataType === 'activityItems' || dataType === 'activity-items') {
+        return ACTIVITY_FOLDERS;
+    }
+    return [dataType];
 }
 
 export async function getStaticData(dataType: string, id: string): Promise<{ success: boolean; data?: any; error?: string }> {
@@ -19,18 +48,31 @@ export async function getStaticData(dataType: string, id: string): Promise<{ suc
 
     try {
         await requireTeacher();
+        await ensureContainerCurriculumFresh();
         const safeType = sanitizePathSegment(dataType);
         const safeId = sanitizePathSegment(id);
-        const relativePath = path.join('public', 'curriculum', safeType, `${safeId}.json`);
-        const filePath = path.join(process.cwd(), relativePath);
+        const candidateTypes = safeType === 'activity-items' || safeType === 'activityItems' || safeType === 'activities'
+            ? [safeType, ...ACTIVITY_FOLDERS.filter(f => f !== safeType)]
+            : [safeType];
 
-        await ensureDirExists(filePath);
-        const fileContent = await fs.readFile(filePath, 'utf-8');
-        return { success: true, data: JSON.parse(fileContent) };
-    } catch (error: any) {
-        if (error.code === 'ENOENT') {
-            return { success: true, data: dataType.includes('soru') || dataType === 'questions' || dataType === 'activityItems' ? [] : {} };
+        let lastError: any = null;
+        for (const candidate of candidateTypes) {
+            const relativePath = path.join('public', 'curriculum', candidate, `${safeId}.json`);
+            const filePath = path.join(process.cwd(), relativePath);
+            try {
+                const fileContent = await fs.readFile(filePath, 'utf-8');
+                return { success: true, data: JSON.parse(fileContent) };
+            } catch (err: any) {
+                lastError = err;
+                if (err?.code !== 'ENOENT') break;
+            }
         }
+
+        if (lastError?.code === 'ENOENT') {
+            return { success: true, data: dataType.includes('soru') || dataType === 'questions' || dataType === 'activityItems' || safeType === 'activity-items' || safeType === 'activities' ? [] : {} };
+        }
+        return { success: false, error: lastError?.message || 'Dosya okunurken hata oluştu.' };
+    } catch (error: any) {
         return { success: false, error: error?.message || 'Dosya okunurken hata oluştu.' };
     }
 }
@@ -44,12 +86,30 @@ export async function saveStaticData(dataType: string, id: string, data: any): P
         await requireTeacher();
         const safeType = sanitizePathSegment(dataType);
         const safeId = sanitizePathSegment(id);
-        const relativePath = path.join('public', 'curriculum', safeType, `${safeId}.json`);
-        const filePath = path.join(process.cwd(), relativePath);
-
-        await ensureDirExists(filePath);
         const fileContent = JSON.stringify(data, null, 2);
-        await fs.writeFile(filePath, fileContent, 'utf-8');
+        const targetFolders = getMirrorFolders(safeType);
+        for (const folder of targetFolders) {
+            const filePath = path.join(process.cwd(), 'public', 'curriculum', folder, `${safeId}.json`);
+            await ensureDirExists(filePath);
+            await fs.writeFile(filePath, fileContent, 'utf-8');
+        }
+
+        // Sayaç dosyalarını güncelle (soru / etkinlik sayıları bayat kalmasın)
+        if (safeType === 'questions' || safeType === 'activities' || safeType === 'activityItems' || safeType === 'activity-items') {
+            const countFile = safeType === 'questions' ? 'question-counts.json' : 'activity-counts.json';
+            const countsPath = path.join(process.cwd(), 'public', 'curriculum', countFile);
+            try {
+                let counts: Record<string, number> = {};
+                try { counts = JSON.parse(await fs.readFile(countsPath, 'utf-8')); } catch {}
+                counts[safeId] = Array.isArray(data) ? data.length : 0;
+                await fs.writeFile(countsPath, JSON.stringify(counts, null, 2), 'utf-8');
+            } catch {}
+        }
+
+        const dirty = buildDirtyInputForStaticType(safeType, safeId);
+        if (Object.keys(dirty).length > 0) {
+            await recordCurriculumUpdate(dirty).catch(() => {});
+        }
         await invalidateAllCurriculumCaches();
         return { success: true };
     } catch (error: any) {
@@ -64,6 +124,7 @@ export async function getStaticHtmlContent(dataType: string, id: string): Promis
 
     try {
         await requireTeacher();
+        await ensureContainerCurriculumFresh();
         const safeType = sanitizePathSegment(dataType);
         const safeId = sanitizePathSegment(id);
         const relativePath = path.join('public', 'curriculum', safeType, `${safeId}.html`);
@@ -94,6 +155,10 @@ export async function saveStaticHtmlContent(dataType: string, id: string, conten
 
         await ensureDirExists(filePath);
         await fs.writeFile(filePath, content, 'utf-8');
+        const dirty = buildDirtyInputForStaticType(safeType, safeId);
+        if (Object.keys(dirty).length > 0) {
+            await recordCurriculumUpdate(dirty).catch(() => {});
+        }
         await invalidateAllCurriculumCaches();
         return { success: true };
     } catch (error: any) {
@@ -133,6 +198,10 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
 
         let totalQuestions = 0;
         let totalActivities = 0;
+        const syncedQuestionTopicIds: string[] = [];
+        const syncedActivityTopicIds: string[] = [];
+        const questionCounts: Record<string, number> = {};
+        const activityCounts: Record<string, number> = {};
 
         for (const [topicId, newQuestions] of Object.entries(questionsByTopic)) {
             const safeTopicId = sanitizePathSegment(topicId);
@@ -158,11 +227,13 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
             }
 
             await fs.writeFile(filePath, JSON.stringify(merged, null, 2), 'utf-8');
+            syncedQuestionTopicIds.push(safeTopicId);
+            questionCounts[safeTopicId] = merged.length;
         }
 
         for (const [topicId, newActivities] of Object.entries(activitiesByTopic)) {
             const safeTopicId = sanitizePathSegment(topicId);
-            const mergedFolders = ['activityItems', 'activities'];
+            const mergedFolders = ['activityItems', 'activities', 'activity-items'];
             let merged: any[] = [];
 
             const primaryPath = path.join(process.cwd(), 'public', 'curriculum', 'activityItems', `${safeTopicId}.json`);
@@ -192,8 +263,30 @@ export async function syncFirestoreToJson(): Promise<{ success: boolean; message
                 await ensureDirExists(targetPath);
                 await fs.writeFile(targetPath, jsonStr, 'utf-8');
             }
+            syncedActivityTopicIds.push(safeTopicId);
+            activityCounts[safeTopicId] = merged.length;
         }
 
+        // Sayaç dosyalarını da güncelle (diğer sayfalar bayat sayı göstermesin)
+        try {
+            const qCountsPath = path.join(process.cwd(), 'public', 'curriculum', 'question-counts.json');
+            let qCounts: Record<string, number> = {};
+            try { qCounts = JSON.parse(await fs.readFile(qCountsPath, 'utf-8')); } catch {}
+            Object.assign(qCounts, questionCounts);
+            await fs.writeFile(qCountsPath, JSON.stringify(qCounts, null, 2), 'utf-8');
+        } catch {}
+        try {
+            const aCountsPath = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
+            let aCounts: Record<string, number> = {};
+            try { aCounts = JSON.parse(await fs.readFile(aCountsPath, 'utf-8')); } catch {}
+            Object.assign(aCounts, activityCounts);
+            await fs.writeFile(aCountsPath, JSON.stringify(aCounts, null, 2), 'utf-8');
+        } catch {}
+
+        await recordCurriculumUpdate({
+            questions: syncedQuestionTopicIds,
+            activities: syncedActivityTopicIds,
+        });
         await invalidateAllCurriculumCaches();
 
         return {

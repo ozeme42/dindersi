@@ -19,6 +19,7 @@ import {
   GraduationCap,
 } from 'lucide-react';
 import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import { useCurriculumAutoRefresh } from '@/hooks/use-curriculum-auto-refresh';
 import type { Topic, Unit, Course, SchoolClass } from '@/lib/types';
 import { cn } from '@/lib/utils';
 import { getFlowData } from './actions';
@@ -191,6 +192,24 @@ export default function DersAkisiPage() {
   const [boardMode, setBoardModeState] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
 
+  const loadCurriculum = async (silent = false) => {
+    try {
+      if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') {
+        const res = await fetchCurriculumFresh('/curriculum/manifest.json');
+        if (!res.ok) throw new Error('Manifest not found');
+        setCurriculum((await res.json()).classGroups || []);
+      } else {
+        setCurriculum(await getFlowData());
+      }
+      setFailed(false);
+    } catch (error) {
+      console.error('Ders akışı verisi yüklenemedi:', error);
+      if (!silent) setFailed(true);
+    } finally {
+      if (!silent) setIsLoading(false);
+    }
+  };
+
   useEffect(() => {
     setTitle(read('ders_akisi_course_title'));
     setCourseId(read('ders_akisi_course_id'));
@@ -198,23 +217,11 @@ export default function DersAkisiPage() {
       setLast(JSON.parse(read('ders_akisi_last') || 'null'));
     } catch {}
 
-    (async () => {
-      try {
-        if (process.env.NEXT_PUBLIC_STATIC_BUILD === 'true') {
-          const res = await fetchCurriculumFresh('/curriculum/manifest.json');
-          if (!res.ok) throw new Error('Manifest not found');
-          setCurriculum((await res.json()).classGroups || []);
-        } else {
-          setCurriculum(await getFlowData());
-        }
-      } catch (error) {
-        console.error('Ders akışı verisi yüklenemedi:', error);
-        setFailed(true);
-      } finally {
-        setIsLoading(false);
-      }
-    })();
+    loadCurriculum();
   }, []);
+
+  // Başka sekmede ders akışı/içerik değişince listeyi sessizce yenile.
+  useCurriculumAutoRefresh(() => loadCurriculum(true));
 
   // Tam ekran tüm belgeye uygulanır; böylece sunuma geçince kapanmaz.
   useEffect(() => {

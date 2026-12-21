@@ -13,7 +13,7 @@ import Link from 'next/link';
 import { db } from '@/lib/firebase';
 import { collection, getDocs, query, where, orderBy } from 'firebase/firestore';
 import type { SchoolClass, UserProfile } from '@/lib/types';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import { Label } from '@/components/ui/label';
 import { UserAvatar } from '@/components/user-avatar';
 import { playSound } from '@/lib/audio-service';
@@ -261,6 +261,7 @@ export default function WheelOfFortunePage() {
         try {
             const res = await addStudentToClass(trimmed, targetClassName, user?.uid || null);
             if (res.success && res.newUser) {
+                invalidateClientCurriculumVersion();
                 setAllStudents(prev => deduplicateStudents([res.newUser!, ...prev]));
             } else {
                 // Fallback local sanal öğrenci

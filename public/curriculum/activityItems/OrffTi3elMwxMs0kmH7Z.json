@@ -1,400 +1,296 @@
 [
   {
     "id": "1s0P9x92f45HVu8NgK6J",
-    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Ağaç dikmek büyük sevaptır."
     },
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "type": "sentence",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    }
+    "topicId": "OrffTi3elMwxMs0kmH7Z"
   },
   {
     "id": "1s8kpBQI4h9ox9gyx8rH",
-    "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "sentence",
     "content": {
       "text": "Doğal dengeyi bozmamalıyız."
     },
-    "topicId": "OrffTi3elMwxMs0kmH7Z"
+    "createdAt": "2026-01-02T20:07:46.180Z"
   },
   {
     "id": "2KZI5CiD1Rw4YpxG9IG9",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "type": "concept",
     "unitId": "03lmGqXTa8ejb174SiHt",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z",
     "content": {
       "text": "Sadaka"
     },
-    "topicId": "OrffTi3elMwxMs0kmH7Z"
+    "type": "concept",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "5CuyhnMpWI22ydUyvm1W",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
+    "type": "definition",
+    "content": {
+      "term": "İsraf",
+      "definition": "Kaynakların gereksiz yere harcanması eylemi."
     },
     "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "type": "definition",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "content": {
-      "definition": "Kaynakların gereksiz yere harcanması eylemi.",
-      "term": "İsraf"
-    }
+    "createdAt": "2026-01-02T20:07:46.180Z"
   },
   {
     "id": "6NfEGN78aBp2DiughTnx",
-    "content": {
-      "definition": "Her canlıya iyilikte elde edilen sevap.",
-      "term": "Sadaka"
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "content": {
+      "term": "Sadaka",
+      "definition": "Her canlıya iyilikte elde edilen sevap."
+    },
     "type": "definition"
   },
   {
     "id": "AbrDKiJ8aG64jzzbuzOi",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "concept",
     "content": {
       "text": "Fidan"
-    },
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
     }
   },
   {
     "id": "EwMfLvAzgbYR9jXySlvB",
+    "createdAt": "2026-01-02T20:07:46.180Z",
     "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Ahlak"
     },
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    }
+    "type": "concept"
   },
   {
     "id": "Fj5qiprmE80UKdAW4qMZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Su ve toprak israf edilmemeli."
     },
+    "type": "sentence",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "sentence"
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "topicId": "OrffTi3elMwxMs0kmH7Z"
   },
   {
     "id": "GvHNP4qSLtmSkGgzFOdI",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "definition": "Topluma fayda sağlayan hayır kurumlarının adı.",
       "term": "Vakıf"
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z",
     "type": "definition",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    }
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "unitId": "03lmGqXTa8ejb174SiHt"
   },
   {
     "id": "K2Qx9iJ13hlLiEqOKVDo",
+    "createdAt": "2026-01-02T20:07:46.180Z",
     "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Vakıflar çevreye fayda sağladı."
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt",
     "type": "sentence"
   },
   {
     "id": "MTIdE6TUOB84f2bqiHT9",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "concept",
     "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "type": "concept",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Vicdan"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
     }
   },
   {
     "id": "OARezM9VG4h11YKoL6ST",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Temizlik"
     },
-    "topicId": "OrffTi3elMwxMs0kmH7Z"
+    "type": "concept",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z"
   },
   {
     "id": "QC9dMZ9Ymweq8tVhcd3B",
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "content": {
-      "term": "Ahlak",
-      "definition": "Davranışlarda ölçülü ve dengeli olmayı ifade eden ilke."
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "type": "definition"
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "type": "definition",
+    "content": {
+      "definition": "Davranışlarda ölçülü ve dengeli olmayı ifade eden ilke.",
+      "term": "Ahlak"
+    }
   },
   {
     "id": "SzYXU4Rm7ybgaZCc8A4Q",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "sentence",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
     "content": {
       "text": "Doğayı korumak bir sorumluluktur."
-    }
+    },
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "sentence",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z"
   },
   {
     "id": "TF8rJAwM7DSYsLzu3YGy",
     "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "sentence",
     "content": {
       "text": "Müslümanlar dünyayı güzelleştirmelidir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2026-01-02T20:07:46.180Z"
   },
   {
     "id": "WC7RzCUYIJgNBH1QVTF8",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
     "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "type": "definition",
     "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "definition": "Kıyamet koparken bile dikilmesi öğütlenen bitki.",
-      "term": "Fidan"
-    }
+      "term": "Fidan",
+      "definition": "Kıyamet koparken bile dikilmesi öğütlenen bitki."
+    },
+    "createdAt": "2026-01-02T20:07:46.180Z"
   },
   {
     "id": "YwHQuBd7hsaoty58Tx2L",
-    "content": {
-      "term": "Temizlik",
-      "definition": "İmanın yarısı olarak kabul edilen durum."
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
     "type": "definition",
+    "content": {
+      "definition": "İmanın yarısı olarak kabul edilen durum.",
+      "term": "Temizlik"
+    },
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    }
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "OrffTi3elMwxMs0kmH7Z"
   },
   {
     "id": "ZhCHyqvCgzm3zsS5eBTB",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "definition",
+    "createdAt": "2026-01-02T20:07:46.180Z",
     "content": {
       "definition": "Çevremizdeki canlılara davranışımızı düzenleyen iç ses.",
       "term": "Vicdan"
     },
-    "type": "definition"
-  },
-  {
-    "id": "eLNs9rNaChmcPiyKPrJw",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "content": {
-      "text": "Peygamberimiz çevre bilincini önemsedi."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "topicId": "OrffTi3elMwxMs0kmH7Z"
-  },
-  {
-    "id": "gQIwO9UHQwG9CRFokMF4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "concept",
     "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "content": {
-      "text": "Vakıf"
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
-    "id": "hRQnQ2iMr89eRGtxq0yk",
-    "content": {
-      "text": "Hayvanlara merhametli davranılmalıdır."
-    },
-    "type": "sentence",
+    "id": "eLNs9rNaChmcPiyKPrJw",
     "topicId": "OrffTi3elMwxMs0kmH7Z",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "sentence",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
+    "content": {
+      "text": "Peygamberimiz çevre bilincini önemsedi."
+    },
+    "createdAt": "2026-01-02T20:07:46.180Z"
+  },
+  {
+    "id": "gQIwO9UHQwG9CRFokMF4",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "content": {
+      "text": "Vakıf"
+    },
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "concept",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "OrffTi3elMwxMs0kmH7Z"
+  },
+  {
+    "id": "hRQnQ2iMr89eRGtxq0yk",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "sentence",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "content": {
+      "text": "Hayvanlara merhametli davranılmalıdır."
     }
   },
   {
     "id": "lORpIZ5iWhWyCnY9R0CE",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "type": "sentence",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Temizlik imanın yarısıdır."
     },
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "type": "sentence",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2026-01-02T20:07:46.180Z"
   },
   {
     "id": "oFL57jowwwtkoUE7K3kE",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
+    "createdAt": "2026-01-02T20:07:46.180Z",
     "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Emanet"
     },
-    "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt"
+    "type": "concept"
   },
   {
     "id": "rKK00ibA09kGoqsjckJ6",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "definition": "Yeryüzü ve üzerindeki her şeyin insana yüklediği sorumluluk.",
       "term": "Emanet"
     },
-    "type": "definition",
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "type": "definition"
   },
   {
     "id": "wlEbUjgmoN7S1G020pSC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "type": "sentence",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "createdAt": "2026-01-02T20:07:46.180Z",
     "content": {
       "text": "Gelecek nesillere miras bırakalım."
-    },
-    "type": "sentence",
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    }
   },
   {
     "id": "zgUJ6dSMZbGAkfIee9st",
     "type": "concept",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384466,
-      "nanoseconds": 180000000
-    },
-    "topicId": "OrffTi3elMwxMs0kmH7Z",
     "content": {
       "text": "İsraf"
     },
+    "createdAt": "2026-01-02T20:07:46.180Z",
+    "topicId": "OrffTi3elMwxMs0kmH7Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "courseId": "e6sa39FUi02TyzJpvQ89"
   }
 ]

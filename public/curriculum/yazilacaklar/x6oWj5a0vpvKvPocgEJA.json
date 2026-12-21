@@ -10,8 +10,8 @@
   ],
   "conceptDefinitions": [
     {
-      "concept": "Ömür",
-      "definition": "İnsanın doğumundan ölümüne kadar sahip olduğu yaşam süresidir."
+      "definition": "İnsanın doğumundan ölümüne kadar sahip olduğu yaşam süresidir.",
+      "concept": "Ömür"
     },
     {
       "definition": "Hayatın son bulması için takdir edilen zamanın gelmesidir.",
@@ -30,28 +30,28 @@
       "definition": "Diriltilen insanların hesap vermek üzere toplanacakları yerdir."
     },
     {
-      "concept": "Amel Defteri",
-      "definition": "İnsanların dünya hayatında yaptığı tüm eylemlerin yazıldığı kayıt."
+      "definition": "İnsanların dünya hayatında yaptığı tüm eylemlerin yazıldığı kayıt.",
+      "concept": "Amel Defteri"
     },
     {
-      "concept": "Mizan",
-      "definition": "İyilik ve kötülüklerin tartılacağı manevi adalet terazisidir."
+      "definition": "İyilik ve kötülüklerin tartılacağı manevi adalet terazisidir.",
+      "concept": "Mizan"
     },
     {
       "concept": "Cennet",
       "definition": "Müminlerin ebedî kalacakları ve mükâfatlandırılacakları yerdir."
     },
     {
-      "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir.",
-      "concept": "Cehennem"
+      "concept": "Cehennem",
+      "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir."
     },
     {
-      "definition": "Dünya ile ahiret hayatı arasındaki kabir alemidir.",
-      "concept": "Berzah"
+      "concept": "Berzah",
+      "definition": "Dünya ile ahiret hayatı arasındaki kabir alemidir."
     },
     {
-      "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir.",
-      "concept": "İsrafil"
+      "concept": "İsrafil",
+      "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir."
     },
     {
       "concept": "Ahiret",

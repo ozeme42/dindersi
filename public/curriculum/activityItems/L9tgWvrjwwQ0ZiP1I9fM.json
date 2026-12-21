@@ -1,506 +1,374 @@
 [
   {
     "id": "1EoyqQvpCTzdqNhC9nmL",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "content": {
-      "definition": "Kur'an'da anlatılan ve ibret alınması gereken geçmiş toplulukların hikâyeleri.",
-      "term": "Kıssa"
-    },
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
-  },
-  {
-    "id": "3hRyeadmr4GXa14TVkz7",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "content": {
-      "text": "Hidayet"
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "5ekbTIC83Xyj2QuwUzda",
+    "createdAt": "2026-01-01T12:18:10.109Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
-      "text": "Allah'ın son ilahi kitabıdır."
-    },
-    "type": "sentence",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
-  },
-  {
-    "id": "670nMOzDCOGtSAkAl15P",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "content": {
-      "text": "İlahi Kitap"
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept"
-  },
-  {
-    "id": "7JtpmE5nTqDeLWuuChoB",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "type": "sentence",
-    "content": {
-      "text": "Dürüstlük ve merhamet önemlidir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
+      "term": "Kıssa",
+      "definition": "Kur'an'da anlatılan ve ibret alınması gereken geçmiş toplulukların hikâyeleri."
     }
   },
   {
-    "id": "7k26E6sIZjYjTyZ9H6zS",
+    "id": "3hRyeadmr4GXa14TVkz7",
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "type": "concept",
+    "content": {
+      "text": "Hidayet"
+    },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+  },
+  {
+    "id": "5ekbTIC83Xyj2QuwUzda",
+    "type": "sentence",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "content": {
+      "text": "Allah'ın son ilahi kitabıdır."
+    }
+  },
+  {
+    "id": "670nMOzDCOGtSAkAl15P",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "İlahi Kitap"
+    },
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "type": "concept",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+  },
+  {
+    "id": "7JtpmE5nTqDeLWuuChoB",
+    "content": {
+      "text": "Dürüstlük ve merhamet önemlidir."
+    },
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
+  },
+  {
+    "id": "7k26E6sIZjYjTyZ9H6zS",
+    "type": "definition",
     "content": {
       "definition": "İnsanlığı kötülükten alıkoyup iyiliğe yönelten son ilahi kitap.",
       "term": "Kur’an-ı Kerim"
     },
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "type": "definition",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+    "createdAt": "2026-01-01T12:18:10.109Z"
   },
   {
     "id": "DR3DD4uj5QTrDZPp3U7M",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "type": "sentence",
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
       "text": "Kur’an insanı düşünmeye ve aklını kullanmaya yöneltir."
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "sentence"
+    }
   },
   {
     "id": "DuNkB9so0tZzGRMINl4d",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
     "type": "sentence",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kur'an insanı iyiye yönlendirir."
-    }
+    },
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
   },
   {
     "id": "E8P7cnIUKsdi9Uw3pC7D",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kıssa"
     },
+    "type": "concept",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-01-01T12:18:10.109Z"
   },
   {
     "id": "EnKMnR41q1moX5HUmjZw",
+    "content": {
+      "term": "Peygamber",
+      "definition": "Allah'tan insanlara doğru yolu göstermek için gönderilen elçidir."
+    },
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "definition",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "content": {
-      "definition": "Allah'tan insanlara doğru yolu göstermek için gönderilen elçidir.",
-      "term": "Peygamber"
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    }
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
   },
   {
     "id": "FECCjR2EDTfhjzWubOzZ",
-    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kur’an insanları iyiliğe ve güzele yönlendirir."
     },
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    }
+    "type": "sentence",
+    "createdAt": "2026-01-01T12:18:10.109Z"
   },
   {
     "id": "FbLWxcqMpJ6u6u7K2NOx",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "content": {
       "term": "Salih Amel",
       "definition": "İyi, doğru ve güzel olan, Allah katında mükâfatlandırılacak davranışlardır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
+    "createdAt": "2026-01-01T08:21:58.661Z",
     "type": "definition",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "FmCtcu3WwbUVVQpY74Uh",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "content": {
       "text": "Allah iyilik eden kullarını sever."
     },
-    "type": "sentence"
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
   },
   {
     "id": "HGLQRgtauuwh59ymHTGk",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "content": {
       "text": "Hayatın her alanını açıklar."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "sentence"
+    }
   },
   {
     "id": "IfsBVUwwII4wTWP8vvQK",
-    "type": "sentence",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "content": {
       "text": "Müslüman söz ve davranışlarında güvenilir olmalıdır."
     },
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
   },
   {
     "id": "JlbZ9glorQOG2QP20KAN",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentence",
     "content": {
       "text": "İnsanlara doğru yolu gösterir."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "sentence"
+    }
   },
   {
     "id": "KAn7f7O3yoRZTlAYnePB",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "content": {
       "text": "Evreni düşünmeye çağırır."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:21:58.661Z"
   },
   {
     "id": "QdBDoF4Hm03PDsDtU8RO",
-    "type": "definition",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "term": "Ahiret Hayatı",
-      "definition": "Ölümden sonraki sonsuz yaşamın adıdır."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
-  },
-  {
-    "id": "TTxVq1tjuX99YhHJrjD5",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
+      "definition": "Ölümden sonraki sonsuz yaşamın adıdır.",
+      "term": "Ahiret Hayatı"
     },
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "content": {
-      "text": "Ahiret Hayatı"
-    },
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "type": "definition",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
   },
   {
-    "id": "UgDVq40m0WaKI3Z8AQ1T",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "type": "sentence",
-    "content": {
-      "text": "Akıllı olmayı teşvik eder."
-    },
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "VPIeJY2zNhi2jcsGUJrd",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "definition",
-    "content": {
-      "definition": "Yüce Allah tarafından insanlara gönderilmiş kutsal mesajlar bütünüdür.",
-      "term": "İlahi Kitap"
-    },
+    "id": "TTxVq1tjuX99YhHJrjD5",
+    "type": "concept",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "content": {
+      "text": "Ahiret Hayatı"
     }
   },
   {
-    "id": "X3xEkBX4iwDi4BRDNX4V",
+    "id": "UgDVq40m0WaKI3Z8AQ1T",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "content": {
+      "text": "Akıllı olmayı teşvik eder."
+    },
     "type": "sentence",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+  },
+  {
+    "id": "VPIeJY2zNhi2jcsGUJrd",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "content": {
+      "term": "İlahi Kitap",
+      "definition": "Yüce Allah tarafından insanlara gönderilmiş kutsal mesajlar bütünüdür."
+    },
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+  },
+  {
+    "id": "X3xEkBX4iwDi4BRDNX4V",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kur’an insanları kötülüklerden ve yanlıştan sakındırır."
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
     }
   },
   {
     "id": "YzXOWganADTDfKvvVRvo",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "type": "sentence",
     "content": {
       "text": "Kötülüklerden uzak durmayı öğütler."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "type": "sentence",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "cIFiV2YB7iTe3BNRodiW",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
     "content": {
       "text": "Ahlaki değerleri öğretir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+    }
   },
   {
     "id": "eRuo2eEDCIwhchATpRcA",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "type": "concept",
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Sünnet"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "hGX54FNWGWwLEMiLaBEy",
-    "content": {
-      "text": "Peygamber"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "concept"
   },
   {
+    "id": "hGX54FNWGWwLEMiLaBEy",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "content": {
+      "text": "Peygamber"
+    },
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "createdAt": "2026-01-01T08:21:58.661Z"
+  },
+  {
     "id": "iq4Fz8Dr8NR1oHY2rh0A",
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "definition",
     "content": {
       "definition": "İnsanı diğer varlıklardan ayıran, düşünmeyi ve anlamayı sağlayan özellik.",
       "term": "Akıl"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
+    }
   },
   {
     "id": "obVDVdOn3broitPb3IeU",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "createdAt": "2026-01-01T12:18:10.109Z",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kur’an-ı Kerim"
-    }
+    },
+    "type": "concept"
   },
   {
     "id": "qLoc8uKJDbavRvabG2tN",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T08:21:58.661Z",
     "content": {
       "text": "Salih amele yönlendirir."
     },
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    }
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM"
   },
   {
     "id": "sl8Il8bHFr0m4BsQsgaN",
+    "type": "concept",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:21:58.661Z",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Salih Amel"
-    },
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "type": "concept",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255718,
-      "nanoseconds": 661000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "ymAKHn8P130ROGyggPEH",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "type": "concept",
-    "content": {
-      "text": "Akıl"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
     }
   },
   {
-    "id": "zHyKc3LJh7URWv7y2fa1",
-    "type": "definition",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
-    },
+    "id": "ymAKHn8P130ROGyggPEH",
+    "createdAt": "2026-01-01T12:18:10.109Z",
     "content": {
-      "definition": "İnsanlara doğru yolu gösterme ve rehberlik etme durumu.",
-      "term": "Hidayet"
+      "text": "Akıl"
     },
     "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept"
+  },
+  {
+    "id": "zHyKc3LJh7URWv7y2fa1",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "definition",
+    "content": {
+      "term": "Hidayet",
+      "definition": "İnsanlara doğru yolu gösterme ve rehberlik etme durumu."
+    },
+    "createdAt": "2026-01-01T12:18:10.109Z"
   },
   {
     "id": "zVUO9NsXAwUFZ2wWw3VQ",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "definition",
+    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:18:10.109Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
       "definition": "Hz. Peygamber'in sözleri, davranışları ve Müslümanlara bıraktığı miras.",
       "term": "Sünnet"
-    },
-    "type": "definition",
-    "topicId": "L9tgWvrjwwQ0ZiP1I9fM",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269890,
-      "nanoseconds": 109000000
     }
   }
 ]

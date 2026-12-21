@@ -1,14 +1,10 @@
 [
   {
     "id": "1V4qXwYmwA14EFQkMRr3",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "type": "concept",
+    "createdAt": "2026-01-02T14:08:26.515Z",
     "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "concept",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Şirk"
@@ -16,169 +12,125 @@
   },
   {
     "id": "3FipEV5bQPWh85EItquD",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
     "type": "definition",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
     "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "content": {
-      "term": "Putperest",
-      "definition": "Taş veya ağaç nesnelere tapan kişiler."
-    },
-    "topicId": "BPKtRX6eve1zlZ0svzbX"
-  },
-  {
-    "id": "4QK8smkvetfCDQ41XQww",
-    "content": {
-      "definition": "Çöllerde göçebe yaşayanlara verilen ad.",
-      "term": "Bedevi"
-    },
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "type": "definition"
-  },
-  {
-    "id": "7DFaqWTjJQyN9DQjXjKC",
-    "type": "sentence",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:08:26.515Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "text": "Kölelik sistemi çok yaygındı."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
+      "definition": "Taş veya ağaç nesnelere tapan kişiler.",
+      "term": "Putperest"
     }
   },
   {
-    "id": "8wZc1AWJyo9zQHlf1PXt",
+    "id": "4QK8smkvetfCDQ41XQww",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "definition",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "content": {
+      "term": "Bedevi",
+      "definition": "Çöllerde göçebe yaşayanlara verilen ad."
+    },
+    "createdAt": "2026-01-02T14:08:26.515Z"
+  },
+  {
+    "id": "7DFaqWTjJQyN9DQjXjKC",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "content": {
+      "text": "Kölelik sistemi çok yaygındı."
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "sentence"
+  },
+  {
+    "id": "8wZc1AWJyo9zQHlf1PXt",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "type": "sentence",
     "content": {
       "text": "Kâbe ilk ibadet yeriydi."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:08:26.515Z",
     "topicId": "BPKtRX6eve1zlZ0svzbX"
   },
   {
     "id": "Abazd2yvOJcz27pXg3Ou",
     "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "type": "definition",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "definition": "Adaletsizliğin, putperestliğin yaygın olduğu zaman.",
       "term": "Cahiliye Dönemi"
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    }
   },
   {
     "id": "BQS1MzyxnSQiBW16a0Jc",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "type": "sentence",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Hz. Muhammed Mekke'de doğdu."
-    }
-  },
-  {
-    "id": "Cdw7UrmWHWeL95cF4GHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
     },
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "type": "sentence",
     "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "type": "concept",
-    "content": {
-      "text": "Kâbe"
-    },
     "unitId": "Hkzo15hb37oOcwf2WDHq"
   },
   {
-    "id": "Dfcr3kvemsQnwSLFp84t",
+    "id": "Cdw7UrmWHWeL95cF4GHt",
+    "content": {
+      "text": "Kâbe"
+    },
     "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "type": "concept"
+  },
+  {
+    "id": "Dfcr3kvemsQnwSLFp84t",
+    "type": "sentence",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Mekke ticari ve kutsal şehirdi."
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "type": "sentence"
-  },
-  {
-    "id": "HWWxs8VPoLCnwy4NGfJG",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "content": {
-      "term": "Kabile",
-      "definition": "Kan bağıyla bağlı insan topluluğu."
-    },
-    "type": "definition"
-  },
-  {
-    "id": "Hgam57ePceNpYvsH52FA",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "type": "concept",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "content": {
-      "text": "Putperest"
     }
   },
   {
-    "id": "KYhL7L0yijDwTaP2T6Np",
-    "type": "concept",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
+    "id": "HWWxs8VPoLCnwy4NGfJG",
+    "type": "definition",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "content": {
+      "definition": "Kan bağıyla bağlı insan topluluğu.",
+      "term": "Kabile"
     },
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "BPKtRX6eve1zlZ0svzbX"
+  },
+  {
+    "id": "Hgam57ePceNpYvsH52FA",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "content": {
+      "text": "Putperest"
+    },
+    "type": "concept",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "BPKtRX6eve1zlZ0svzbX"
+  },
+  {
+    "id": "KYhL7L0yijDwTaP2T6Np",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "concept",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Bedevi"
     }
@@ -187,169 +139,125 @@
     "id": "QvZgWn7f4iBXET7FIUI1",
     "type": "definition",
     "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "definition": "İbadet için yapılan taş veya ağaç nesneler.",
       "term": "Put"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "createdAt": "2026-01-02T14:08:26.515Z"
   },
   {
     "id": "TvCMOZJrxovlKSs0ypAu",
     "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
+    "type": "concept",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Put"
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept"
+    }
   },
   {
     "id": "WTLN9nqbQ9vggpLrmefl",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Mekke ekonomisi ticarete dayanırdı."
     },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "type": "sentence",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "type": "sentence"
   },
   {
     "id": "ZV1nOwB4Zihsnb9rPvGY",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept",
+    "createdAt": "2026-01-02T14:08:26.515Z",
     "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "concept",
     "content": {
       "text": "Cahiliye Dönemi"
     },
-    "unitId": "Hkzo15hb37oOcwf2WDHq"
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "caPVCQuneDJgaoWHaAhH",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "sentence",
     "content": {
       "text": "Kabileler arası anlaşmazlıklar vardı."
     },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "createdAt": "2026-01-02T14:08:26.515Z"
   },
   {
     "id": "fMbPAz00Lglr1PGqeDye",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
     "content": {
       "text": "Kabile"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "type": "concept"
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:08:26.515Z",
+    "type": "concept",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "BPKtRX6eve1zlZ0svzbX"
   },
   {
     "id": "i81ZPRO6fkeffd88b3ty",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "type": "concept",
     "content": {
       "text": "Hanif"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
-    "type": "concept"
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:08:26.515Z"
   },
   {
     "id": "p95fH1Yv20eYXtO7CBNV",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:08:26.515Z",
     "content": {
-      "term": "Şirk",
-      "definition": "Allah'a başka ilahlar ortak koşmak."
+      "definition": "Allah'a başka ilahlar ortak koşmak.",
+      "term": "Şirk"
     },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
     "type": "definition",
-    "unitId": "Hkzo15hb37oOcwf2WDHq"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "BPKtRX6eve1zlZ0svzbX"
   },
   {
     "id": "q5efnps6jJ9g9uQIjmar",
-    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Yeryüzündeki ilk ibadet yeri.",
-      "term": "Kâbe"
-    },
-    "topicId": "BPKtRX6eve1zlZ0svzbX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
+      "term": "Kâbe",
+      "definition": "Yeryüzündeki ilk ibadet yeri."
     },
     "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "type": "definition",
+    "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "createdAt": "2026-01-02T14:08:26.515Z"
   },
   {
     "id": "qjt4PCwyeVcOIACOsWn7",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "definition",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "createdAt": "2026-01-02T14:08:26.515Z",
     "content": {
       "term": "Hanif",
       "definition": "Cahiliye döneminde Allah'ın tek olduğuna inananlar."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    }
+    "type": "definition"
   },
   {
     "id": "uyGUtjWcOpNaievNSz57",
-    "type": "sentence",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767362906,
-      "nanoseconds": 515000000
-    },
     "topicId": "BPKtRX6eve1zlZ0svzbX",
+    "type": "sentence",
     "content": {
       "text": "Hanifler tevhit inancına sahipti."
     },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:08:26.515Z"
   }
 ]

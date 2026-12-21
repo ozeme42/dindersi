@@ -1,12 +1,51 @@
 {
-  "notes": [
-    "1. Hz. Peygamber'in Mekke dönemi yaklaşık on üç yıl sürmüş ve bu dönemde en büyük destekçisi yakın arkadaşları olmuştur.",
-    "2. Hz. Ebu Bekir, ticaretle meşgul olmuş, varlığını İslam'ın yayılması ve zor durumdaki Müslümanlar için harcamaktan çekinmemiştir.",
-    "3. Cahiliye döneminin kötülüklerinden uzak duran Hz. Ebu Bekir; cömertliği, doğruluğu, merhameti ve mütevazılığıyla tanınmıştır.",
-    "4. Hz. Peygamber, peygamberliğini ve getirdiği haberleri şüphe etmeden onayladığı için ona 'Sıddık' künyesini vermiştir.",
-    "5. Hz. Ebu Bekir, hicret yolculuğunda Peygamberimize eşlik etmiş ve onun en güvenilir sırdaşı olmuştur.",
-    "6. Peygamberimizin vefatından sonra Müslümanların ilk halifesi seçilen Hz. Ebu Bekir, iki yıl devlet başkanlığı yapmıştır.",
-    "7. Mekkeli sahabiler, malını ve canını Allah yolunda feda ederek Peygamberimize olan bağlılıklarını en güzel şekilde göstermişlerdir."
+  "updatedAt": "2026-12-12T17:13:26.264Z",
+  "activitySentences": [
+    "Hz Ebu Bekir ilk halifedir.",
+    "Sıddık künyesi cömertlik belirtir.",
+    "Mekke dönemi zorluklarla geçmiştir.",
+    "Ebu Bekir hicret arkadaşıdır.",
+    "Sahabeler İslam için yarışmıştır.",
+    "Cömertlik malı paylaşmaktır.",
+    "Peygamberimiz arkadaşlığa önem vermiştir."
+  ],
+  "conceptDefinitions": [
+    {
+      "definition": "Peygamberimizin en yakın dostu, hicret arkadaşı ve İslam Devleti'nin ilk halifesidir.",
+      "concept": "Hz. Ebu Bekir"
+    },
+    {
+      "concept": "Sıddık",
+      "definition": "Özünde, sözünde ve her işinde tamamen dürüst olan, söylenenleri hiçbir kuşku duymadan doğrulayan ve inanan kimse."
+    },
+    {
+      "definition": "Birinin ardından gelerek onun yerini alan, yönetim ve liderlik makamında temsil yetkisine sahip olan devlet başkanı.",
+      "concept": "Halife"
+    },
+    {
+      "definition": "Malını hayır yolunda harcayan anlamına gelen, sahabinin üstün cömertliğini belirten ifadedir.",
+      "concept": "Zülhilal"
+    },
+    {
+      "definition": "Soylu ve güzel anlamlarına gelen, kişinin güzel ahlakını ve karakterini niteleyen künyelerdendir.",
+      "concept": "Atik"
+    },
+    {
+      "definition": "Bir yerden başka bir yere göç etme, Müslümanların baskı ve zulümden kurtulmak için Mekke'den Medine'ye göç etmesi olayı.",
+      "concept": "Hicret"
+    },
+    {
+      "definition": "Peygamberimizi görmüş, onun sohbetinde bulunmuş ve İslam'a inanmış yakın arkadaşlara verilen isimdir.",
+      "concept": "Sahabi"
+    },
+    {
+      "definition": "Yaratanın tek olduğuna, eşi ve benzeri bulunmadığına inanmak, O'nu hiçbir ortak koşmadan yüceltmek ve birlemek esasına dayanan temel inanç.",
+      "concept": "Tevhit"
+    },
+    {
+      "concept": "Künye",
+      "definition": "Arap toplumlarında kişilerin adlarının başına baba veya evlat adları getirilerek yapılan ve genellikle onların üstün vasıflarını belirten unvan türü."
+    }
   ],
   "concepts": [
     "Hz. Ebu Bekir",
@@ -19,52 +58,13 @@
     "Zülhilal",
     "Künye"
   ],
-  "conceptDefinitions": [
-    {
-      "concept": "Hz. Ebu Bekir",
-      "definition": "Peygamberimizin en yakın dostu, hicret arkadaşı ve İslam Devleti'nin ilk halifesidir."
-    },
-    {
-      "concept": "Sıddık",
-      "definition": "Özünde, sözünde ve her işinde tamamen dürüst olan, söylenenleri hiçbir kuşku duymadan doğrulayan ve inanan kimse."
-    },
-    {
-      "concept": "Halife",
-      "definition": "Birinin ardından gelerek onun yerini alan, yönetim ve liderlik makamında temsil yetkisine sahip olan devlet başkanı."
-    },
-    {
-      "concept": "Zülhilal",
-      "definition": "Malını hayır yolunda harcayan anlamına gelen, sahabinin üstün cömertliğini belirten ifadedir."
-    },
-    {
-      "concept": "Atik",
-      "definition": "Soylu ve güzel anlamlarına gelen, kişinin güzel ahlakını ve karakterini niteleyen künyelerdendir."
-    },
-    {
-      "concept": "Hicret",
-      "definition": "Bir yerden başka bir yere göç etme, Müslümanların baskı ve zulümden kurtulmak için Mekke'den Medine'ye göç etmesi olayı."
-    },
-    {
-      "concept": "Sahabi",
-      "definition": "Peygamberimizi görmüş, onun sohbetinde bulunmuş ve İslam'a inanmış yakın arkadaşlara verilen isimdir."
-    },
-    {
-      "concept": "Tevhit",
-      "definition": "Yaratanın tek olduğuna, eşi ve benzeri bulunmadığına inanmak, O'nu hiçbir ortak koşmadan yüceltmek ve birlemek esasına dayanan temel inanç."
-    },
-    {
-      "concept": "Künye",
-      "definition": "Arap toplumlarında kişilerin adlarının başına baba veya evlat adları getirilerek yapılan ve genellikle onların üstün vasıflarını belirten unvan türü."
-    }
-  ],
-  "activitySentences": [
-    "Hz Ebu Bekir ilk halifedir.",
-    "Sıddık künyesi cömertlik belirtir.",
-    "Mekke dönemi zorluklarla geçmiştir.",
-    "Ebu Bekir hicret arkadaşıdır.",
-    "Sahabeler İslam için yarışmıştır.",
-    "Cömertlik malı paylaşmaktır.",
-    "Peygamberimiz arkadaşlığa önem vermiştir."
-  ],
-  "updatedAt": "2026-12-12T17:13:26.264Z"
+  "notes": [
+    "1. Hz. Peygamber'in Mekke dönemi yaklaşık on üç yıl sürmüş ve bu dönemde en büyük destekçisi yakın arkadaşları olmuştur.",
+    "2. Hz. Ebu Bekir, ticaretle meşgul olmuş, varlığını İslam'ın yayılması ve zor durumdaki Müslümanlar için harcamaktan çekinmemiştir.",
+    "3. Cahiliye döneminin kötülüklerinden uzak duran Hz. Ebu Bekir; cömertliği, doğruluğu, merhameti ve mütevazılığıyla tanınmıştır.",
+    "4. Hz. Peygamber, peygamberliğini ve getirdiği haberleri şüphe etmeden onayladığı için ona 'Sıddık' künyesini vermiştir.",
+    "5. Hz. Ebu Bekir, hicret yolculuğunda Peygamberimize eşlik etmiş ve onun en güvenilir sırdaşı olmuştur.",
+    "6. Peygamberimizin vefatından sonra Müslümanların ilk halifesi seçilen Hz. Ebu Bekir, iki yıl devlet başkanlığı yapmıştır.",
+    "7. Mekkeli sahabiler, malını ve canını Allah yolunda feda ederek Peygamberimize olan bağlılıklarını en güzel şekilde göstermişlerdir."
+  ]
 }

@@ -42,6 +42,8 @@ import {
     type ConceptItem
 } from './actions';
 import { normalizeConcept } from '@/lib/concept-utils';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { useCurriculumAutoRefresh } from '@/hooks/use-curriculum-auto-refresh';
 import { AiActivityStudioDialog } from './ai-activity-studio-dialog';
 import { InteractiveSourceHighlighter } from './interactive-source-highlighter';
 
@@ -165,8 +167,8 @@ function CentralActivityStudioContent() {
     const [isDownloadingPdf, setIsDownloadingPdf] = useState<boolean>(false);
 
     // Load data from actions
-    const loadData = async (showToast = false) => {
-        setIsLoading(true);
+    const loadData = async (showToast = false, silent = false) => {
+        if (!silent) setIsLoading(true);
         try {
             const res = await loadAllYazilacaklarData();
             if (res.success && res.items) {
@@ -181,7 +183,7 @@ function CentralActivityStudioContent() {
             console.error("loadData error:", err);
             toast({ title: "Hata", description: err.message || "Veri yüklenirken hata oluştu.", variant: "destructive" });
         } finally {
-            setIsLoading(false);
+            if (!silent) setIsLoading(false);
             setIsRefreshing(false);
         }
     };
@@ -189,6 +191,14 @@ function CentralActivityStudioContent() {
     useEffect(() => {
         loadData();
     }, []);
+
+    // Başka sekmede içerik değişince listeyi sessizce yenile; kaydedilmemiş düzenleme varken duraklat.
+    useCurriculumAutoRefresh(
+        () => loadData(false, true),
+        {
+            enabled: !hasUnsavedChanges && !isSaving && !isGeneratingAi && !isSyncingFiles && !isAiDialogOpen && !isDownloadingPdf,
+        }
+    );
 
     // Extract Unique Grades
     const availableGrades = useMemo(() => {
@@ -688,6 +698,7 @@ function CentralActivityStudioContent() {
             });
 
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 toast({
                     title: res.savedToFirestore && res.syncedToFiles
                         ? "Başarıyla Kaydedildi & Senkronize Edildi!"
@@ -1013,6 +1024,7 @@ function CentralActivityStudioContent() {
                                         setIsRefreshing(true);
                                         loadData(true);
                                     }
+                                    invalidateClientCurriculumVersion();
                                     toast({
                                         title: syncRes.readOnlyFs ? "Canlı Ortam Doğrulandı" : "Dosyalar ve Canlı Eşitlendi!",
                                         description: syncRes.readOnlyFs

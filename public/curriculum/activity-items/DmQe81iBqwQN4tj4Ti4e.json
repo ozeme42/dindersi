@@ -1,0 +1,400 @@
+[
+  {
+    "id": "0I4SnZFYP19Ureuba2C5",
+    "content": {
+      "definition": "Namazların son oturuşunda okunan, Peygamberimiz ve ailesine Hz. İbrahim ve ailesine yapıldığı gibi rahmet edilmesini dileyen ilk salavat duası.",
+      "term": "Salli Duası"
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:52:49.493Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "type": "definition"
+  },
+  {
+    "id": "334xoMItERpCNetkYGrt",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Salli ve Barik duaları namazda okunur."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:52:49.495Z",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e"
+  },
+  {
+    "id": "5f1SLfDEMamqWiq4prsk",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "definition": "Yüce Allah'ın bütün yaratılmışlara merhamet etmesi, lütuf ve ihsanda bulunması, onları esirgemesi ve bağışlaması.",
+      "term": "Rahmet"
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.494Z"
+  },
+  {
+    "id": "CihOigkmFfVrp5K7GtRa",
+    "content": {
+      "text": "Hz. Muhammed"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.490Z",
+    "type": "concept",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "D5LvxXkxQFPoRGFv6XMo",
+    "type": "concept",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Rahmet"
+    },
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.490Z"
+  },
+  {
+    "id": "DiKqcVXTvp87IHh5u6bU",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Peygamberimiz sahabeye salavat getirmeyi öğretmiştir."
+    },
+    "createdAt": "2026-09-12T10:52:49.496Z"
+  },
+  {
+    "id": "E1UA8TzAzffLMu8STPgJ",
+    "content": {
+      "text": "Salatü Selam"
+    },
+    "type": "concept",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.492Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "GL160xFGI7iZ8BxbAmoN",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.496Z",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "type": "sentence",
+    "content": {
+      "text": "Dua etmek Allah ile bağımızı güçlendirir."
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "I6DMyBthUf5lBaJzUsN1",
+    "type": "definition",
+    "content": {
+      "term": "Dua",
+      "definition": "Sözlükte çağırmak, seslenmek, istemek; dinî terim olarak ise kulun bütün benliğiyle Yüce Allah'a yönelerek O'ndan yardım ve rahmet dilemesidir."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.493Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e"
+  },
+  {
+    "id": "KtGbiftUbJhX3L5cutSg",
+    "content": {
+      "text": "Sahabe"
+    },
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "concept",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.492Z"
+  },
+  {
+    "id": "Lx9bsyfoQ5qDCLJazqC6",
+    "content": {
+      "term": "Sahabe",
+      "definition": "Peygamber Efendimiz'i peygamberliği sırasında gören, ona inanan ve bu iman üzere vefat eden Müslüman dostları."
+    },
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.493Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e"
+  },
+  {
+    "id": "Mogsnjukp0JVzDBDGYge",
+    "content": {
+      "text": "Hamd"
+    },
+    "type": "concept",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:52:49.491Z"
+  },
+  {
+    "id": "OhXDGcXLMunI53N9w9wv",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.497Z",
+    "content": {
+      "text": "Salli duasında rahmet ve lütuf istenir."
+    },
+    "type": "sentence",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "QEusm9Eele5yTK1ezLLt",
+    "type": "definition",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.495Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "definition": "Haftalık toplu ibadetin yapıldığı, Müslümanlar için bayram kabul edilen ve Peygamber Efendimiz'in üzerinde çokça salavat getirilmesini tavsiye ettiği mübarek gün.",
+      "term": "Cuma Günü"
+    }
+  },
+  {
+    "id": "Sa1k4BmlWrcI7CYOx6KB",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "content": {
+      "definition": "Son peygambere sevgi, saygı ve bağlılık bildirmek, onun için Allah'tan esenlik, lütuf ve yüksek dereceler dilemek amacıyla okunan dualar.",
+      "term": "Salatü Selam"
+    },
+    "createdAt": "2026-09-12T10:52:49.495Z",
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "UjE3pu7ujJ0c41a8DFRj",
+    "type": "sentence",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.497Z",
+    "content": {
+      "text": "Allah övgüye en layık olandır."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "bVd8ShhJisxgEMbGZXK4",
+    "createdAt": "2026-09-12T10:52:49.493Z",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "content": {
+      "definition": "Namazların son oturuşunda okunan, Peygamberimiz ve ailesine Hz. İbrahim'in ailesine ihsan edildiği gibi bolluk, bereket ve hayır dileyen ikinci salavat duası.",
+      "term": "Barik Duası"
+    }
+  },
+  {
+    "id": "bpFUpjqmkMp40n1M2Pgc",
+    "createdAt": "2026-09-12T10:52:49.497Z",
+    "content": {
+      "text": "Barik duasında bolluk ve bereket istenir."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "sentence"
+  },
+  {
+    "id": "cKDx0wwmZZuLFf5W3p46",
+    "createdAt": "2026-09-12T10:52:49.494Z",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Sena",
+      "definition": "Bir kimseyi iyilikleriyle övme, yüceltme ve onun güzel niteliklerini dile getirme."
+    },
+    "type": "definition"
+  },
+  {
+    "id": "coYnC24VHHIfd5p2YIg5",
+    "content": {
+      "text": "Hz. İbrahim"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.490Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "type": "concept"
+  },
+  {
+    "id": "csuoQce20E3juLirnOt7",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Salavat Peygamberimize duyulan sevgiyi gösterir."
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "sentence",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.496Z"
+  },
+  {
+    "id": "d0UGurneRGlds0kHMNdH",
+    "createdAt": "2026-09-12T10:52:49.494Z",
+    "type": "definition",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "content": {
+      "term": "Bereket",
+      "definition": "İlahi hayrın ve nimetlerin artması, çoğalması, tükenmez bir bolluk ve verimlilik kazanması durumu."
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "d2fTPRa7MmvOzsgVWQz6",
+    "content": {
+      "term": "Hz. İbrahim",
+      "definition": "Salli ve Barik dualarında kendisinden ve ailesinden bahsedilen, tevhid inancının öncüsü olan ve 'Halilullah' (Allah'ın dostu) olarak anılan ulu'l-azm peygamber."
+    },
+    "createdAt": "2026-09-12T10:52:49.494Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "type": "definition"
+  },
+  {
+    "id": "eAAlU3L3MzXEc5tUAhwi",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.496Z",
+    "content": {
+      "text": "Mescide girerken salat ve selam getirilir."
+    },
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "ehcFNX7pc1dZKhga4j4M",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "type": "definition",
+    "content": {
+      "definition": "Salli ve Barik dualarında kendisine ve ailesine salat-ü selam getirdiğimiz, İslam dinini insanlığa tebliğ eden son peygamber.",
+      "term": "Hz. Muhammed"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.495Z"
+  },
+  {
+    "id": "ifFrLtESpM1KzuNYDdMO",
+    "createdAt": "2026-09-12T10:52:49.491Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "content": {
+      "text": "Sena"
+    },
+    "type": "concept",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "itc898EeuCFsQLFG9sF3",
+    "content": {
+      "text": "Dua"
+    },
+    "type": "concept",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:52:49.491Z",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "kgOcCNjvD0pkZObik1ri",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.489Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept",
+    "content": {
+      "text": "Barik Duası"
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "mERhPvHryttCbVXfMUhd",
+    "content": {
+      "text": "Müslümanlar cuma günleri çok salavat getirir."
+    },
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:52:49.496Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e"
+  },
+  {
+    "id": "mXtavw8sjhmJdOF0Fq2V",
+    "content": {
+      "definition": "Yüce Allah'ı övmek, O'na şükretmek, O'nun yüceliğini ve nimetlerini dile getirerek teşekkür etmek.",
+      "term": "Hamd"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.493Z"
+  },
+  {
+    "id": "nDHfus4S5JogfROtU3ku",
+    "type": "concept",
+    "content": {
+      "text": "Bereket"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.490Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "pJZJ67cyMvcWFY08apHa",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "createdAt": "2026-09-12T10:52:49.492Z",
+    "type": "concept",
+    "content": {
+      "text": "Cuma Günü"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "rw2W8l5eVP4KaL9MxNfb",
+    "createdAt": "2026-09-12T10:52:49.492Z",
+    "content": {
+      "definition": "Peygamber Efendimiz'e sevgi, saygı ve bağlılık bildirmek amacıyla okunan dua ve esenlik dilekleridir.",
+      "term": "Salavat"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition"
+  },
+  {
+    "id": "vRF9OceDSgCB570uCZTV",
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Salavat"
+    },
+    "createdAt": "2026-09-12T10:52:49.489Z",
+    "type": "concept"
+  },
+  {
+    "id": "y9JzxVEpwnZ5K6ufjjYz",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:52:49.489Z",
+    "type": "concept",
+    "content": {
+      "text": "Salli Duası"
+    },
+    "topicId": "DmQe81iBqwQN4tj4Ti4e",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  }
+]

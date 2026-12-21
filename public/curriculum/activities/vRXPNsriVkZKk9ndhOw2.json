@@ -1,183 +1,135 @@
 [
   {
     "id": "1eMPkMjDQkiXoHFjgzS2",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "type": "concept",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "content": {
       "text": "İletişim"
-    }
+    },
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "topicId": "vRXPNsriVkZKk9ndhOw2"
   },
   {
     "id": "DcoNdd31hqYAfafHaqOq",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "createdAt": "2025-12-30T05:37:45.959Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "sentence",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
     "content": {
       "text": "Selamlaşmak, barış ve huzuru yayar."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
     }
   },
   {
     "id": "KWJdO8Atrp8DkFhvjBV6",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "content": {
       "text": "Nezaket"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "type": "concept"
+    "type": "concept",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2"
   },
   {
     "id": "La8yTSBU08B0TRQ6ma2U",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "content": {
       "text": "Nezaket, insanı mutlu eden davranıştır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "createdAt": "2025-12-30T05:37:45.959Z",
     "type": "sentence",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2"
   },
   {
     "id": "Nox4fFNWoiPhFWA34v8Q",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "content": {
       "term": "Selam",
       "definition": "Müslümanların iyi niyet ve saygı dileklerini bildirdiği dua cümlesidir."
     },
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "type": "definition"
+    "unitId": "wUVGPKdq7yagCGD7wtRK"
   },
   {
     "id": "P9nIlkYHk6TnkUXQiZvb",
+    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "content": {
       "definition": "İnsanları yormayan, mutlu eden ince davranışlardır.",
       "term": "Nezaket"
     },
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "type": "definition"
+    "createdAt": "2025-12-30T05:37:45.959Z"
   },
   {
     "id": "QInLaKBWyYt1o4S1Pr2L",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
+    "type": "definition",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "content": {
-      "term": "İletişim",
-      "definition": "Duygu, düşünce veya bilgilerin başkalarına aktarılmasıdır."
-    },
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "definition"
+    "content": {
+      "definition": "Duygu, düşünce veya bilgilerin başkalarına aktarılmasıdır.",
+      "term": "İletişim"
+    },
+    "createdAt": "2025-12-30T05:37:45.959Z"
   },
   {
     "id": "QbqOMHTRxdU72AVxYEc1",
-    "type": "sentence",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "type": "sentence",
+    "createdAt": "2025-12-30T05:37:45.959Z",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Yemekte besmele çekmek önemlidir."
     }
   },
   {
     "id": "Zr4i7xjdjDVfUESrYLhL",
-    "content": {
-      "term": "İsraf",
-      "definition": "Yeme içmede veya tüketimde aşırıya kaçmaktır."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "type": "definition",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "content": {
+      "definition": "Yeme içmede veya tüketimde aşırıya kaçmaktır.",
+      "term": "İsraf"
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "unitId": "wUVGPKdq7yagCGD7wtRK"
   },
   {
     "id": "bHQv1jH9UKtL356b2frh",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Sosyal medya kurallarına uyulmalıdır."
     },
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "type": "sentence"
   },
   {
     "id": "gk25bn0MMhaPicROoPEy",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "type": "concept",
     "content": {
       "text": "Adap"
     },
-    "type": "concept",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "unitId": "wUVGPKdq7yagCGD7wtRK"
   },
   {
     "id": "iht4jqIfsnlfOXVBrp8g",
-    "type": "concept",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
     "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "type": "concept",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "İsraf"
@@ -185,63 +137,47 @@
   },
   {
     "id": "jLF9uZ3kV8aSCNP3aGK2",
+    "type": "concept",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Selam"
     },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "unitId": "wUVGPKdq7yagCGD7wtRK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "type": "concept"
+    "createdAt": "2025-12-30T05:37:45.959Z"
   },
   {
     "id": "kiWP3pMov4QcoqdywLvy",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "type": "sentence",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
     "content": {
       "text": "Doğru sözlü olmak güven verir."
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
     }
   },
   {
     "id": "qA2sd24wWDSJ601vw4jx",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
+    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "type": "definition",
     "unitId": "wUVGPKdq7yagCGD7wtRK",
     "content": {
-      "term": "Adap",
-      "definition": "Bir toplumda kural hâlini almış iyi ve güzel davranışlardır."
-    },
-    "type": "definition",
-    "topicId": "vRXPNsriVkZKk9ndhOw2"
+      "definition": "Bir toplumda kural hâlini almış iyi ve güzel davranışlardır.",
+      "term": "Adap"
+    }
   },
   {
     "id": "rFUNelTo3RryuankMVyX",
-    "type": "sentence",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "vRXPNsriVkZKk9ndhOw2",
     "content": {
       "text": "Adap, toplumsal yaşamın düzenidir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767073065,
-      "nanoseconds": 959000000
-    },
-    "unitId": "wUVGPKdq7yagCGD7wtRK"
+    "type": "sentence",
+    "unitId": "wUVGPKdq7yagCGD7wtRK",
+    "createdAt": "2025-12-30T05:37:45.959Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "vRXPNsriVkZKk9ndhOw2"
   }
 ]

@@ -26,8 +26,8 @@
       "definition": "Üstlenilen görevi yerine getirme yükümlülüğü"
     },
     {
-      "concept": "Aile",
-      "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk"
+      "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk",
+      "concept": "Aile"
     },
     {
       "concept": "Vefa",
@@ -37,6 +37,5 @@
       "concept": "Hz. Aişe",
       "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
     }
-  ],
-  "updatedAt": "2026-10-05T19:16:16.714Z"
+  ]
 }

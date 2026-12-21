@@ -1,13 +1,4 @@
 {
-  "notes": [
-    "1. Hz. Muhammed ve Müslümanlar Mekke'den Medine'ye hicret ederek yeni bir dönemi başlatmışlardır.",
-    "2. Medine'de toplumsal barışı sağlamak amacıyla ensar ile muhacir arasında kardeşlik (muahat) kurulmuştur.",
-    "3. Şehirdeki farklı inanç gruplarının hak ve özgürlüklerini güvence altına almak için Medine Sözleşmesi imzalanmıştır.",
-    "4. Mescid-i Nebevi sadece bir ibadethane değil; eğitim, yönetim, adalet ve sosyal faaliyetlerin merkezi olmuştur.",
-    "5. Mekkeli müşriklerle sırasıyla Bedir, Uhud ve Hendek savaşları yapılmıştır.",
-    "6. Hudeybiye Antlaşması ile Mekkeliler Müslümanların siyasi varlığını ve gücünü resmen tanımıştır.",
-    "7. Hz. Muhammed Veda Haccı sırasında okuduğu Veda Hutbesi ile evrensel insan hakları ve ahlak ilkelerini duyurmuştur."
-  ],
   "concepts": [
     "Hicret",
     "Muhacir",
@@ -29,53 +20,62 @@
       "definition": "İnançları uğruna Mekke'deki evlerini, mallarını ve akrabalarını bırakarak Medine'ye göç etmek zorunda kalan Müslümanlar."
     },
     {
-      "concept": "Ensar",
-      "definition": "Mekke'den göç eden din kardeşlerine evlerini açan, mal varlıklarını paylaşan ve onlara yardım eden Medineli Müslümanlar."
+      "definition": "Mekke'den göç eden din kardeşlerine evlerini açan, mal varlıklarını paylaşan ve onlara yardım eden Medineli Müslümanlar.",
+      "concept": "Ensar"
     },
     {
-      "concept": "Muahat",
-      "definition": "Hz. Muhammed'in Medine'de ensar ile muhacir arasında kurduğu kardeşlik bağıdır."
+      "definition": "Hz. Muhammed'in Medine'de ensar ile muhacir arasında kurduğu kardeşlik bağıdır.",
+      "concept": "Muahat"
     },
     {
       "concept": "Suffe",
       "definition": "Mescidin bitişiğinde yer alan, evsiz barksız sahabilerin barındığı ve İslam'ın temel esaslarının öğretildiği eğitim bölümü."
     },
     {
-      "concept": "Ehlibeyt",
-      "definition": "Peygamberimizin ev halkı, kutsal ailesi ve soyunu ifade eden dini kavram."
+      "definition": "Peygamberimizin ev halkı, kutsal ailesi ve soyunu ifade eden dini kavram.",
+      "concept": "Ehlibeyt"
     },
     {
-      "concept": "Bedir Savaşı",
-      "definition": "Müslümanlar ile Mekkeli müşrikler arasında gerçekleşen ilk askeri ve başarıyla sonuçlanan savaştır."
+      "definition": "Müslümanlar ile Mekkeli müşrikler arasında gerçekleşen ilk askeri ve başarıyla sonuçlanan savaştır.",
+      "concept": "Bedir Savaşı"
     },
     {
-      "concept": "Hendek Savaşı",
-      "definition": "Selman Farisi'nin tavsiyesiyle Medine'nin etrafına hendekler kazılarak yapılan savunma savaşıdır."
+      "definition": "Selman Farisi'nin tavsiyesiyle Medine'nin etrafına hendekler kazılarak yapılan savunma savaşıdır.",
+      "concept": "Hendek Savaşı"
     },
     {
-      "concept": "Hicret",
-      "definition": "Müslümanların inançları yüzünden gördükleri baskılar nedeniyle 622 yılında Mekke'den Medine'ye yaptıkları tarihi göç hareketi."
+      "definition": "Müslümanların inançları yüzünden gördükleri baskılar nedeniyle 622 yılında Mekke'den Medine'ye yaptıkları tarihi göç hareketi.",
+      "concept": "Hicret"
     },
     {
-      "concept": "Medine Sözleşmesi",
-      "definition": "Peygamberimizin şehirdeki Müslümanlar, Yahudiler ve diğer gruplar arasında toplumsal barışı ve şehir savunmasını sağlamak amacıyla imzaladığı ilk yazılı anayasa niteliğindeki metin."
+      "definition": "Peygamberimizin şehirdeki Müslümanlar, Yahudiler ve diğer gruplar arasında toplumsal barışı ve şehir savunmasını sağlamak amacıyla imzaladığı ilk yazılı anayasa niteliğindeki metin.",
+      "concept": "Medine Sözleşmesi"
     },
     {
       "concept": "Mescid-i Nebevi",
       "definition": "Peygamberimizin Medine'ye ulaştıktan sonra inşa ettirdiği; ibadet, eğitim, adalet, sağlık ve yönetim merkezi olarak kullanılan ilk toplumsal yapı."
     },
     {
-      "concept": "Uhud Savaşı",
-      "definition": "625 yılında Mekkeli müşriklerin Bedir'in intikamını almak istemesi üzerine yapılan, okçuların yerlerini terk etmesi sebebiyle Müslümanların kayıp verdiği ve Hz. Hamza'nın şehit düştüğü askeri mücadele."
+      "definition": "625 yılında Mekkeli müşriklerin Bedir'in intikamını almak istemesi üzerine yapılan, okçuların yerlerini terk etmesi sebebiyle Müslümanların kayıp verdiği ve Hz. Hamza'nın şehit düştüğü askeri mücadele.",
+      "concept": "Uhud Savaşı"
     },
     {
       "concept": "Hudeybiye Antlaşması",
       "definition": "628 yılında Müslümanlar ile Kureyşliler arasında imzalanan, görünüşte aleyhte gibi dursa da İslamiyet'in yayılmasını hızlandıran ve müşriklerin Müslümanları hukuken tanıdığını gösteren barış metni."
     },
     {
-      "concept": "Veda Hutbesi",
-      "definition": "Peygamberimizin vefatından önce son haccı esnasında Arafat'ta bütün insanlığa hitaben okuduğu, insan hakları, adalet ve eşitlik ilkelerini içeren evrensel konuşma."
+      "definition": "Peygamberimizin vefatından önce son haccı esnasında Arafat'ta bütün insanlığa hitaben okuduğu, insan hakları, adalet ve eşitlik ilkelerini içeren evrensel konuşma.",
+      "concept": "Veda Hutbesi"
     }
+  ],
+  "notes": [
+    "1. Hz. Muhammed ve Müslümanlar Mekke'den Medine'ye hicret ederek yeni bir dönemi başlatmışlardır.",
+    "2. Medine'de toplumsal barışı sağlamak amacıyla ensar ile muhacir arasında kardeşlik (muahat) kurulmuştur.",
+    "3. Şehirdeki farklı inanç gruplarının hak ve özgürlüklerini güvence altına almak için Medine Sözleşmesi imzalanmıştır.",
+    "4. Mescid-i Nebevi sadece bir ibadethane değil; eğitim, yönetim, adalet ve sosyal faaliyetlerin merkezi olmuştur.",
+    "5. Mekkeli müşriklerle sırasıyla Bedir, Uhud ve Hendek savaşları yapılmıştır.",
+    "6. Hudeybiye Antlaşması ile Mekkeliler Müslümanların siyasi varlığını ve gücünü resmen tanımıştır.",
+    "7. Hz. Muhammed Veda Haccı sırasında okuduğu Veda Hutbesi ile evrensel insan hakları ve ahlak ilkelerini duyurmuştur."
   ],
   "activitySentences": [
     "Medine'nin eski adı Yesrib idi.",

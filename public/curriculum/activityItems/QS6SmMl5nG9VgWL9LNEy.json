@@ -1,398 +1,294 @@
 [
   {
     "id": "1WKni82zyOAcXYjvofIh",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.922Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 922000000
-    },
     "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "İnsan vücudundaki ve evrendeki döngüler, dengenin korunmasını sağlar."
-    },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy"
+    }
   },
   {
     "id": "48YXf2bHaLwPK27K2MFB",
+    "createdAt": "2026-09-11T15:08:12.922Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Döngüler doğanın dengesini sağlar."
     },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 922000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "type": "sentence"
   },
   {
     "id": "4ArJoq0QwXVrDSHPY7Dt",
+    "createdAt": "2026-09-11T15:08:12.913Z",
     "content": {
       "text": "Gözlem"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 913000000
-    },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "5yVrreTVTuoWbMxkrfDT",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 920000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "content": {
       "text": "İnsan, akıl sahibi olmasıyla diğer canlılardan ayrılır ve evrendeki düzeni anlamaya çalışır."
     },
     "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "createdAt": "2026-09-11T15:08:12.920Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy"
   },
   {
     "id": "6C6EtiEkaIGBLvwOpNhq",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 915000000
+    "createdAt": "2026-09-11T15:08:12.915Z",
+    "content": {
+      "term": "Mevsimler",
+      "definition": "Dünya'nın güneş etrafındaki dönüşünün sonucudur."
     },
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "content": {
-      "definition": "Dünya'nın güneş etrafındaki dönüşünün sonucudur.",
-      "term": "Mevsimler"
-    }
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "7HDMX1Md4e8GNN4VeXlF",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 917000000
-    },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Evren mükemmel bir düzen içindedir."
     },
-    "type": "sentence"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.917Z",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "7ZMvG5JSefNRZAPvkSMN",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 914000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "concept",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "content": {
       "text": "Alem"
-    }
+    },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-11T15:08:12.914Z",
+    "type": "concept"
   },
   {
     "id": "8lpE9E9lXjovdXBBWiKF",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Evren"
     },
+    "createdAt": "2026-09-11T15:08:12.912Z",
     "type": "concept",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 912000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "BIJ75WSWemocTCI1uZCB",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 919000000
-    },
+    "createdAt": "2026-09-11T15:08:12.919Z",
     "content": {
       "text": "Doğada uyum ve denge vardır."
     },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "sentence",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "QS6SmMl5nG9VgWL9LNEy"
   },
   {
     "id": "HSjbWzpNRZavPXEUG6qD",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.918Z",
+    "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Mevsimler düzenli olarak değişir."
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 918000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "MRUN39n1733gkPgITNkL",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 913000000
-    },
     "type": "concept",
     "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "content": {
       "text": "Akıl"
-    }
+    },
+    "createdAt": "2026-09-11T15:08:12.913Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "PkMV4lfKGfExkxiyH0bL",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 913000000
-    },
+    "createdAt": "2026-09-11T15:08:12.913Z",
     "content": {
       "text": "Mevsimler"
     },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy"
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "type": "concept",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "QAgrnkEGnoDZ3yryBb7b",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 918000000
-    },
     "content": {
       "text": "İnsan, gözlem yaparak ve sorgulayarak evrendeki düzeni anlayabilir."
     },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy"
+    "createdAt": "2026-09-11T15:08:12.918Z",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "QLrg4larGsdQdCGcumIk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 915000000
-    },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Su Döngüsü",
-      "definition": "Yeryüzündeki canlıların su ihtiyacını karşılayan doğal süreç."
-    },
     "type": "definition",
+    "content": {
+      "definition": "Yeryüzündeki canlıların su ihtiyacını karşılayan doğal süreç.",
+      "term": "Su Döngüsü"
+    },
+    "createdAt": "2026-09-11T15:08:12.915Z",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "SMtEXs6KD1Cdt5qCRaBw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 919000000
-    },
-    "content": {
-      "text": "Gözlem ve araştırma önemlidir."
-    },
+    "type": "sentence",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.919Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence"
+    "content": {
+      "text": "Gözlem ve araştırma önemlidir."
+    }
   },
   {
     "id": "SghPmvDvgaaA1sTvSDq1",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 914000000
-    },
-    "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "content": {
       "term": "Evren",
       "definition": "İçerisinde dünyamız, yıldızlar ve gezegenler gibi tüm varlıkların bulunduğu sonsuz boşluk."
-    }
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-11T15:08:12.914Z",
+    "type": "definition"
   },
   {
     "id": "au77MSnusHggZAlJxUSW",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 915000000
-    },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "content": {
       "definition": "Çevremizdeki olayları dikkatlice izleyip inceleme.",
       "term": "Gözlem"
-    }
+    },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-11T15:08:12.915Z"
   },
   {
     "id": "f2zl1Ihni4dHyeAYu9Rr",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Su Döngüsü"
     },
+    "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 913000000
-    }
+    "createdAt": "2026-09-11T15:08:12.913Z"
   },
   {
     "id": "fY43Yc3ZV61DY9ljMR22",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 917000000
-    },
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Evrendeki her şey bir amaç için yaratılmıştır ve tesadüfi değildir."
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "createdAt": "2026-09-11T15:08:12.917Z"
   },
   {
     "id": "g1Z7rCGb6nJ7nypztGbY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 917000000
-    },
+    "createdAt": "2026-09-11T15:08:12.917Z",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "İnsan, evreni anlamaya çalışır."
     },
     "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "type": "sentence"
   },
   {
     "id": "hZUXJLcu6ujnSqKEeyW5",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
     "content": {
       "definition": "İnsanı diğer canlılardan ayıran, onu özel kılan yetenektir.",
       "term": "Akıl"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 914000000
-    }
+    "createdAt": "2026-09-11T15:08:12.914Z"
   },
   {
     "id": "inWBsxWsmbCE46OjhHze",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Her şey bir amaç için yaratılmıştır."
     },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 921000000
-    }
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.921Z",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "l7UKArwaSy7ukcHXCakN",
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "content": {
       "text": "Evren, mükemmel bir düzen içinde işleyen bir sistemdir."
     },
+    "createdAt": "2026-09-11T15:08:12.921Z",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 921000000
-    }
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy"
   },
   {
     "id": "o4FRpWZkBUWDDWXJATUk",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 916000000
-    },
     "content": {
       "text": "Gece ve gündüz birbirini takip eder."
     },
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.916Z"
   },
   {
     "id": "p7ZD57zbYyNgWgvNrNj5",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "definition",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.916Z",
     "content": {
       "term": "Alem",
       "definition": "Yeryüzü ve gökyüzündeki nesnelerin oluşturduğu bütün evrenin adıdır"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 916000000
-    }
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "v08axIIqB6ImpJeZUcbd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789139292,
-      "nanoseconds": 921000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "QS6SmMl5nG9VgWL9LNEy",
     "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Su döngüsü yaşam için önemlidir."
     },
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "QS6SmMl5nG9VgWL9LNEy",
+    "createdAt": "2026-09-11T15:08:12.921Z"
   }
 ]

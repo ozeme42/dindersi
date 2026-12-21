@@ -1,13 +1,13 @@
 {
-  "version": 1797700158148,
-  "updatedAt": "2026-12-19T17:09:18.148Z",
+  "version": 1797876020185,
+  "updatedAt": "2026-12-21T18:00:20.185Z",
   "stats": {
-    "questions": 6068,
-    "steps": 2637,
-    "ozetler": 150,
-    "notes": 801,
-    "activities": 8125,
-    "definitions": 2130
+    "questions": 7514,
+    "steps": 1715,
+    "ozetler": 131,
+    "notes": 944,
+    "activities": 3854,
+    "definitions": 2720
   },
   "files": {
     "manifest": "/curriculum/manifest.json",
@@ -17,5 +17,6 @@
     "notes": "/curriculum/mobile/curriculumNotes.json",
     "definitions": "/curriculum/mobile/curriculumDefinitions.json",
     "activityItems": "/curriculum/mobile/curriculumActivityItems.json"
-  }
+  },
+  "syncVersion": 1797876020185
 }

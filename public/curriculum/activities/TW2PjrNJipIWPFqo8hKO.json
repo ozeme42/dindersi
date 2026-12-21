@@ -1,198 +1,146 @@
 [
   {
     "id": "0CJFyjO1qZYj978xXTgF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
     "content": {
-      "definition": "Peygamberimizden önce meydana gelen olayın yılı.",
-      "term": "Fil Yılı"
+      "term": "Fil Yılı",
+      "definition": "Peygamberimizden önce meydana gelen olayın yılı."
     },
     "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "type": "definition",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "definition"
+    "createdAt": "2026-01-02T14:19:33.986Z"
   },
   {
     "id": "2lYWSOPtRo7QOzAivrQG",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Fil suresi adını Yemen Valisi Ebrehe’den almıştır."
     },
     "type": "sentence",
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363785,
-      "nanoseconds": 443000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "createdAt": "2026-01-02T14:23:05.443Z"
   },
   {
     "id": "AdOXSHI7w8c2ACxV11SW",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "createdAt": "2026-01-02T14:19:33.986Z",
+    "type": "concept",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Fil Suresi"
-    }
+    },
+    "unitId": "Hkzo15hb37oOcwf2WDHq"
   },
   {
     "id": "E89xJYtA4exnfHR9wkKN",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "TW2PjrNJipIWPFqo8hKO",
     "content": {
       "text": "Kâbe’yi yıkmaya gelen Ebrehe’nin fil ordusunun Ebabil kuşları tarafından helak edilmesini (Fil Vakası) anlatır."
     },
     "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "sentence",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363785,
-      "nanoseconds": 443000000
-    }
+    "createdAt": "2026-01-02T14:23:05.443Z",
+    "type": "sentence"
   },
   {
     "id": "O2R3zpJnBIRkXCQaGEvz",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept",
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
     "content": {
       "text": "Ebâbîl"
-    }
+    },
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "concept",
+    "createdAt": "2026-01-02T14:19:33.986Z"
   },
   {
     "id": "WWPR8EQvwQbjfuJ89VDT",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "concept",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
     "content": {
       "text": "Ebrehe"
     },
-    "type": "concept",
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "createdAt": "2026-01-02T14:19:33.986Z"
   },
   {
     "id": "Y7ARMPMoYfn0SFhLl3yL",
+    "createdAt": "2026-01-02T14:23:05.443Z",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
     "type": "sentence",
     "content": {
       "text": "Fil suresinde “Fil Vakası” anlatılmaktadır."
     },
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363785,
-      "nanoseconds": 443000000
-    }
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "cH1ap6gGVgCjcW5JglZX",
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Kutsal evi yıkmaya kalkan orduyu anlatan kısa sure.",
-      "term": "Fil Suresi"
+      "term": "Fil Suresi",
+      "definition": "Kutsal evi yıkmaya kalkan orduyu anlatan kısa sure."
     },
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:19:33.986Z",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "TW2PjrNJipIWPFqo8hKO"
   },
   {
     "id": "hMmHNq1qjBimmlld8eaz",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
     "content": {
       "term": "Kâbe",
       "definition": "Mekke'de bulunan ilk kutsal ibadet yeridir."
     },
+    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "createdAt": "2026-01-02T14:19:33.986Z",
+    "unitId": "Hkzo15hb37oOcwf2WDHq"
   },
   {
     "id": "lZbr7UGZwA89IqHFeLIl",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
     "content": {
       "definition": "Peygamberimizin dedesi, develerini istemişti.",
       "term": "Abdülmuttalib"
-    }
+    },
+    "createdAt": "2026-01-02T14:19:33.986Z",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "definition",
+    "topicId": "TW2PjrNJipIWPFqo8hKO"
   },
   {
     "id": "mxn7exVG8An9A123Usqn",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "type": "concept",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "type": "concept",
     "content": {
       "text": "Fil Vakası"
-    }
+    },
+    "createdAt": "2026-01-02T14:19:33.986Z"
   },
   {
     "id": "ncyqKmetO5OZedFK8ICF",
-    "type": "concept",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Abdülmuttalib"
-    }
+    },
+    "type": "concept",
+    "createdAt": "2026-01-02T14:19:33.986Z"
   },
   {
     "id": "tvhLhUA2McX1snUhI7gC",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
+    "createdAt": "2026-01-02T14:19:33.986Z",
     "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "type": "concept",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Kâbe"
@@ -200,65 +148,49 @@
   },
   {
     "id": "uANI1twYWjuIwSlWhI8I",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "sentence",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:23:05.443Z",
     "content": {
       "text": "Fil ashabının yaşadıklarından ders almak gerekir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363785,
-      "nanoseconds": 443000000
-    },
-    "topicId": "TW2PjrNJipIWPFqo8hKO"
+    }
   },
   {
     "id": "umxAbCmALyrrdMQ4u7Nv",
-    "type": "definition",
+    "createdAt": "2026-01-02T14:19:33.986Z",
+    "content": {
+      "definition": "Kabe'ye saldıran fillerle donatılmış Yemen valisi.",
+      "term": "Ebrehe"
+    },
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "content": {
-      "term": "Ebrehe",
-      "definition": "Kabe'ye saldıran fillerle donatılmış Yemen valisi."
-    },
+    "type": "definition",
     "topicId": "TW2PjrNJipIWPFqo8hKO"
   },
   {
     "id": "vIqpLJtNmXBL2xYVD8nz",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:19:33.986Z",
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
     "type": "definition",
     "content": {
-      "definition": "Ebrehe ordusunun helak olduğu büyük olay.",
-      "term": "Fil Vakası"
+      "term": "Fil Vakası",
+      "definition": "Ebrehe ordusunun helak olduğu büyük olay."
     },
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    }
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "y4wLVw9CU0ecvOwYsxu1",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363573,
-      "nanoseconds": 986000000
-    },
-    "type": "definition",
-    "topicId": "TW2PjrNJipIWPFqo8hKO",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
-      "definition": "Ordunun üzerine taş atan sürü kuşları.",
-      "term": "Ebâbîl"
-    }
+      "term": "Ebâbîl",
+      "definition": "Ordunun üzerine taş atan sürü kuşları."
+    },
+    "topicId": "TW2PjrNJipIWPFqo8hKO",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:19:33.986Z",
+    "type": "definition",
+    "unitId": "Hkzo15hb37oOcwf2WDHq"
   }
 ]

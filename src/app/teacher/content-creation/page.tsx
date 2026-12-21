@@ -91,6 +91,7 @@ import { collection, getDocs, query, orderBy } from 'firebase/firestore';
 import type { SchoolClass, Course, Unit, Topic, LessonStep } from '@/lib/types';
 import { cn } from '@/lib/utils';
 import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { useCurriculumAutoRefresh } from '@/hooks/use-curriculum-auto-refresh';
 import { Badge } from '@/components/ui/badge';
 import { AiLessonStepGenerationDialog } from '@/components/ai-lesson-step-generation-dialog';
 import { LessonPlanDialog } from '@/components/lesson-plan-dialog';
@@ -363,6 +364,12 @@ export default function ContentCreationPage() {
     useEffect(() => {
         fetchCurriculum();
     }, []);
+
+    // Başka sekmede müfredat/ünite/konu değişince ağacı sessizce yenile.
+    useCurriculumAutoRefresh(
+        () => fetchCurriculum(true),
+        { enabled: !isSaving }
+    );
 
     // Sınıf ve Ders Varsayılan Seçimi (Sayfa açıldığında 5. Sınıf doğrudan seçili gelir)
     // Stüdyodan dönüldüğünde son kaldığı sınıf/ders/filtre durumu geri yüklenir.

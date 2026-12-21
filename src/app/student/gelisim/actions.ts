@@ -14,6 +14,7 @@ import {
 import fs from 'fs/promises';
 import path from 'path';
 import type { Course, Question, QuestionBankProgress, TestResult, Unit } from '@/lib/types';
+import { ensureContainerCurriculumFresh, readCurriculumJsonCached, readCurriculumManifestCached } from '@/lib/live-curriculum-sync';
 
 export type DifficultyBreakdown = {
     passed: number;
@@ -88,55 +89,37 @@ export type StudentLearningMatrixResult = {
     courses: StudentCourseProgressReport[];
 };
 
-let MANIFEST_CACHE: { timestamp: number; data: any } | null = null;
-const MANIFEST_TTL_MS = 1000 * 60 * 30;
-const TOPIC_COUNTS_CACHE = new Map<string, { easy: number; medium: number; hard: number }>();
-
 async function getLoadedManifest(): Promise<any | null> {
-    if (MANIFEST_CACHE && Date.now() - MANIFEST_CACHE.timestamp < MANIFEST_TTL_MS) {
-        return MANIFEST_CACHE.data;
-    }
-    try {
-        const manifestPath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
-        const raw = await fs.readFile(manifestPath, 'utf-8');
-        const parsed = JSON.parse(raw);
-        MANIFEST_CACHE = { timestamp: Date.now(), data: parsed };
-        return parsed;
-    } catch {
-        return null;
-    }
+    return readCurriculumManifestCached();
 }
 
 async function getFastTopicQuestionCounts(
     topicId: string
 ): Promise<{ easy: number; medium: number; hard: number }> {
     if (!topicId) return { easy: 0, medium: 0, hard: 0 };
-    const cached = TOPIC_COUNTS_CACHE.get(topicId);
-    if (cached) return cached;
 
     const counts = { easy: 0, medium: 0, hard: 0 };
     try {
-        const filePath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicId}.json`);
-        const raw = await fs.readFile(filePath, 'utf-8');
-        const questions = JSON.parse(raw) as Question[];
-        const seen = new Set<string>();
-        for (const q of questions) {
-            const textKey = (q.text || '').trim().toLowerCase();
-            const idKey = q.id ? q.id.trim().toLowerCase() : '';
-            const uniq = idKey ? `${idKey}_${textKey}` : textKey;
-            if (!uniq || seen.has(uniq)) continue;
-            seen.add(uniq);
+        const questions = await readCurriculumJsonCached<Question[]>(`questions/${topicId}.json`);
+        if (Array.isArray(questions)) {
+            const seen = new Set<string>();
+            for (const q of questions) {
+                const textKey = (q.text || '').trim().toLowerCase();
+                const idKey = q.id ? q.id.trim().toLowerCase() : '';
+                const uniq = idKey ? `${idKey}_${textKey}` : textKey;
+                if (!uniq || seen.has(uniq)) continue;
+                seen.add(uniq);
 
-            const diff = (q.difficulty || '').toLowerCase();
-            if (diff === 'easy' || diff === 'kolay') counts.easy++;
-            else if (diff === 'medium' || diff === 'orta') counts.medium++;
-            else if (diff === 'hard' || diff === 'zor') counts.hard++;
+                const diff = (q.difficulty || '').toLowerCase();
+                if (diff === 'easy' || diff === 'kolay') counts.easy++;
+                else if (diff === 'medium' || diff === 'orta') counts.medium++;
+                else if (diff === 'hard' || diff === 'zor') counts.hard++;
+            }
         }
     } catch {
         // Dosya yoksa test sayısını 0 olarak bırak (ekstra toplu Firestore okuması yapılmaz)
     }
 
-    TOPIC_COUNTS_CACHE.set(topicId, counts);
     return counts;
 }
 
@@ -244,6 +227,8 @@ export async function getStudentLearningMatrix(
     if (!userId) {
         return { success: false, error: 'Kullanıcı bulunamadı.', gradeName: '', courses: [] };
     }
+
+    await ensureContainerCurriculumFresh();
 
     try {
         const gradeMatch = userClass?.match(/\d+/)?.[0] || '';

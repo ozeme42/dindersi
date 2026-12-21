@@ -1,0 +1,297 @@
+[
+  {
+    "id": "2Bw4uBcMivtJPzXNqbQg",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "createdAt": "2026-09-14T12:54:08.009Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "content": {
+      "definition": "Peygamber Efendimizin göğe yükselişinin gerçekleştiği Recep ayının 27. gecesinin anısına ibadetlerle ihya edilen mübarek gece.",
+      "term": "Miraç Kandili"
+    }
+  },
+  {
+    "id": "3zFDO5HtScJKcwX0Oqdz",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "definition": "Kudüs'te bulunan ve Müslümanların ilk kıblesi kabul edilen kutsal mekân.",
+      "term": "Mescid-i Aksa"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "definition",
+    "createdAt": "2026-09-14T12:54:08.009Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl"
+  },
+  {
+    "id": "431AJHloVQs9WGUezeyG",
+    "content": {
+      "term": "Hüzün Yılı",
+      "definition": "Hz. Peygamber'in koruyucusu amcası ile çok sevdiği eşini kaybettiği ve Müslümanların büyük sıkıntılar yaşadığı dönem."
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:54:08.009Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "type": "definition"
+  },
+  {
+    "id": "7vxgDsiSjdLIKDdbKbKf",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "content": {
+      "text": "İsra"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:54:08.005Z"
+  },
+  {
+    "id": "9wtZqr1foTaqvpuuPqO2",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Amenerresulü"
+    },
+    "createdAt": "2026-09-14T12:54:08.007Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "concept"
+  },
+  {
+    "id": "JeLXtTPfldCToo7lOFKw",
+    "createdAt": "2026-09-14T12:54:08.012Z",
+    "content": {
+      "text": "Bakara suresinin son iki ayeti Miraç'ta verilmiştir."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "sentence"
+  },
+  {
+    "id": "JjJ7whB4BJfxegKFkiTc",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:54:08.011Z",
+    "type": "sentence",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Beş vakit namaz Miraç gecesinde hediye edilmiştir."
+    }
+  },
+  {
+    "id": "JraiFUGHFqybmyy0WlG7",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "createdAt": "2026-09-14T12:54:08.006Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Hüzün Yılı"
+    }
+  },
+  {
+    "id": "PJmwigxizXLFjKaY12vx",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:54:08.008Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "content": {
+      "term": "Mescid-i Haram",
+      "definition": "Mekke'de bulunan ve Kâbe'yi de çevreleyen, Müslümanların ibadet merkezindeki kutsal mabet."
+    }
+  },
+  {
+    "id": "PLq1J7rXXVbjhU2KVoCU",
+    "createdAt": "2026-09-14T12:54:08.010Z",
+    "content": {
+      "text": "İsra Mekke'den Kudüs'e gece yürüyüşü yapmaktır."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "sentence"
+  },
+  {
+    "id": "SLaHUvlK9XZK3E8k0UK4",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "type": "definition",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:54:08.010Z",
+    "content": {
+      "definition": "Kudüs'te yer alan, 'Kutsal Ev' anlamına gelen ve Mescid-i Aksa için de kullanılan tarihi ibadethane.",
+      "term": "Beytülmakdis"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "UjR8vNyuMirbfwh8cs3n",
+    "type": "concept",
+    "content": {
+      "text": "Mescid-i Aksa"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:54:08.006Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "XNBPzypVgP9NkHvkHmjZ",
+    "content": {
+      "definition": "Bakara suresinin son iki ayetine verilen özel isimdir.",
+      "term": "Amenerresulü"
+    },
+    "createdAt": "2026-09-14T12:54:08.010Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "type": "definition",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "ZqSdoDQjhTshIgyAbkdh",
+    "content": {
+      "term": "İsra",
+      "definition": "Hz. Muhammed'in Mekke'deki kutsal mabetten Kudüs'e gece vakti Allah'ın izniyle götürülmesi olayı."
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "definition",
+    "createdAt": "2026-09-14T12:54:08.008Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl"
+  },
+  {
+    "id": "bGofo7MJUmCtjgHraXMY",
+    "createdAt": "2026-09-14T12:54:08.012Z",
+    "content": {
+      "text": "Mekkeliler Mescid-i Aksa hakkında sorular sormuşlardır."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "sentence",
+    "topicId": "i8wBH5M3uBDDym2U22Rl"
+  },
+  {
+    "id": "fYVopkgyISETRkxIq2BF",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "content": {
+      "text": "Müslümanlar Miraç gecesini ibadetle idrak ederler."
+    },
+    "type": "sentence",
+    "createdAt": "2026-09-14T12:54:08.011Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "hIatqMp2AIp7TnpjwDyc",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "content": {
+      "text": "Mescid-i Haram"
+    },
+    "createdAt": "2026-09-14T12:54:08.006Z",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "howOilcXW6QDkxjRlp5l",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "concept",
+    "createdAt": "2026-09-14T12:54:08.005Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Miraç"
+    }
+  },
+  {
+    "id": "j9HQfQBDWRR2nfw9FN70",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Beytülmakdis"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:54:08.007Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl"
+  },
+  {
+    "id": "joxtlXU7dmpHqocdM8QQ",
+    "createdAt": "2026-09-14T12:54:08.011Z",
+    "type": "sentence",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "content": {
+      "text": "Mescid-i Aksa Kudüs şehrinde yer alan mabettir."
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "jqXcTONQCqvcbz1a0nh3",
+    "createdAt": "2026-09-14T12:54:08.007Z",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Mucize"
+    },
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "kIqHQPU5gIaZACijEjBj",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "createdAt": "2026-09-14T12:54:08.007Z",
+    "type": "concept",
+    "content": {
+      "text": "Miraç Kandili"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "nLAESP8zogtoXcD6S3Cb",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "createdAt": "2026-09-14T12:54:08.011Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Allah peygamberine zor zamanlarda manevi destek vermiştir."
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "sentence"
+  },
+  {
+    "id": "rHzFxdwZYRZjnqxkL6kz",
+    "type": "sentence",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:54:08.010Z",
+    "content": {
+      "text": "Miraç göklere yükselme ve arşa ulaşmadır."
+    }
+  },
+  {
+    "id": "sqynyLtVR7mG8L0fwmlR",
+    "content": {
+      "term": "Mucize",
+      "definition": "Peygamberlerin davetlerini doğrulayan, Allah'ın izniyle gerçekleşen ve insan aklını aşan olağanüstü durum."
+    },
+    "type": "definition",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:54:08.009Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "i8wBH5M3uBDDym2U22Rl"
+  },
+  {
+    "id": "xGHWHw2f8yd03hVkWKot",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "term": "Miraç",
+      "definition": "Hz. Muhammed'in Kudüs'ten göklere yükseltilerek kendisine ilahi ayetlerin ve olağanüstü nimetlerin gösterilmesi olayı."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "i8wBH5M3uBDDym2U22Rl",
+    "createdAt": "2026-09-14T12:54:08.008Z",
+    "type": "definition"
+  }
+]

@@ -1,26 +1,24 @@
 [
   {
+    "thoughtStarter": "Sizce hayatımızı güzelleştirmek ve doğru kararlar almak için en güvenilir rehberler kimler veya nelerdir? Arkadaşlarınızla paylaşın.",
     "isPublished": true,
-    "question": "Hayatımızda rehbersiz kalsaydık, doğru yolu nasıl bulurduk?",
     "tag": "Merak & Düşünce Sorusu",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "type": "hookQuestion",
-    "thoughtStarter": "Sizce hayatımızı güzelleştirmek ve doğru kararlar almak için en güvenilir rehberler kimler veya nelerdir? Arkadaşlarınızla paylaşın."
+    "question": "Hayatımızda rehbersiz kalsaydık, doğru yolu nasıl bulurduk?"
   },
   {
-    "isPublished": true,
-    "type": "objectiveList",
     "items": [
       "Kur'an-ı Kerim ve sünnetin İslam dininin temel kaynakları olduğunu açıklayabileceksiniz.",
       "Kur'an'ın ana konularını ve korunmuş bir kitap olduğunu kavrayabileceksiniz.",
       "Sünnetin Kur'an'ı anlamadaki rolünü ve ibadetlerin uygulanmasındaki önemini fark edebileceksiniz.",
       "Peygamberimizin güzel ahlakını örnek alarak günlük hayatınıza yansıtabileceksiniz."
     ],
+    "isPublished": true,
+    "type": "objectiveList",
     "title": "🎯 Öğrenme Hedefleri"
   },
   {
-    "type": "conceptExplanation",
-    "title": "Anahtar Kavramlar",
     "items": [
       {
         "concept": "Kur'an-ı Kerim",
@@ -31,20 +29,20 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Nida"
+        "concept": "Nida",
+        "definition": ""
       },
       {
         "concept": "Vahiy",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Ahlak"
+        "concept": "Ahlak",
+        "definition": ""
       },
       {
-        "definition": "",
-        "concept": "İbadet"
+        "concept": "İbadet",
+        "definition": ""
       },
       {
         "concept": "Besmele",
@@ -63,63 +61,63 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Hadis"
+        "concept": "Hadis",
+        "definition": ""
       }
-    ]
+    ],
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar"
   },
   {
-    "activityLabel": "Kelime Avı",
-    "activityType": "/oyunlar/kelime-avi/oyun",
     "unitId": "uu39ahmPymk6HDQWksah",
-    "title": "🎮 Kelime Avı Etkinliği",
+    "activityType": "/oyunlar/kelime-avi/oyun",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "isPublished": true,
+    "topicId": "GvHbZAFWbl5F18goT47k",
+    "activityLabel": "Kelime Avı",
     "type": "activityLink",
-    "topicId": "GvHbZAFWbl5F18goT47k"
+    "title": "🎮 Kelime Avı Etkinliği",
+    "isPublished": true
   },
   {
+    "url": "https://youtu.be/S3HRCl3uQZs",
     "type": "video",
-    "title": "Video Anlatım",
-    "url": "https://youtu.be/S3HRCl3uQZs"
+    "title": "Video Anlatım"
   },
   {
-    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1A5r4Obd2C36KwmrYJgJiamapUpScCnwv/view?usp=drive_link",
     "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1A5r4Obd2C36KwmrYJgJiamapUpScCnwv/view?usp=drive_link"
+    "type": "pdfSlide"
   },
   {
-    "title": "📊 İslam Dinini Anlama ve Yaşama Kaynakları Tablosu",
     "categories": [
       {
-        "name": "Kur'an-ı Kerim",
+        "badge": "İlahi Kelam",
         "color": "emerald",
         "items": [
           "Allah'ın insanlara gönderdiği son ilahi kitaptır.",
           "İman, ibadet, ahlak ve toplumsal kuralları bildirir.",
           "Hiçbir değişikliğe uğramadan günümüze kadar gelmiştir."
         ],
-        "badge": "İlahi Kelam"
+        "name": "Kur'an-ı Kerim"
       },
       {
-        "color": "amber",
-        "name": "Sünnet",
         "items": [
           "Peygamber Efendimizin söz, fiil ve onaylarıdır.",
           "Kur'an'daki genel hükümleri açıklar ve nasıl uygulanacağını gösterir.",
           "Müslümanlar için en güzel örnek ve kılavuzdur."
         ],
+        "name": "Sünnet",
+        "color": "amber",
         "badge": "Nebevi Rehberlik"
       }
     ],
-    "isPublished": true,
     "description": "İslam dinini doğru öğrenmek ve yaşamak için başvurulan iki temel kaynak vardır.",
-    "tableTitle": "Temel Kaynaklar, Anlamları ve Görevleri",
-    "type": "categoryTable"
+    "title": "📊 İslam Dinini Anlama ve Yaşama Kaynakları Tablosu",
+    "isPublished": true,
+    "type": "categoryTable",
+    "tableTitle": "Temel Kaynaklar, Anlamları ve Görevleri"
   },
   {
-    "isPublished": true,
-    "type": "topicOutline",
     "items": [
       {
         "number": 1,
@@ -130,45 +128,47 @@
         "title": "Yüce Kitabımız Kur'an-ı Kerim"
       },
       {
-        "title": "Peygamberimizin Sünneti",
-        "number": 3
+        "number": 3,
+        "title": "Peygamberimizin Sünneti"
       },
       {
-        "title": "Güzel Ahlak Örneğimiz Hz. Muhammed",
-        "number": 4
+        "number": 4,
+        "title": "Güzel Ahlak Örneğimiz Hz. Muhammed"
       }
     ],
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "title": "1. Kur’an ve Sünnetin Hayatımdaki Yeri - Konu Başlıkları"
+    "type": "topicOutline",
+    "isPublished": true,
+    "title": "1. Kur’an ve Sünnetin Hayatımdaki Yeri - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
   },
   {
     "content": "<ul><li>İnsan hayatını doğru sürdürebilmek için ilahi bir yol göstericiye ihtiyaç duyar.</li><li>Müslümanlar için en güzel rehberler Kur'an-ı Kerim ve Peygamberimizin sünnetidir.</li><li>Kur'an ve sünnet birbirini tamamlayan iki temel kaynaktır.</li></ul>",
+    "type": "content",
     "title": "Kur'an ve Sünnetin Hayatımızdaki Yeri",
-    "isPublished": true,
-    "type": "content"
+    "isPublished": true
   },
   {
     "content": "<ul><li>Kur'an, Hz. Muhammed'e vahiy yoluyla gelen Allah kelamıdır.</li><li>Allah Kur'an'ı koruyacağını vadetmiş ve kitap hiç değişmeden günümüze ulaşmıştır.</li><li>Kur'an'da iman, ibadet, ahlak ve kıssalar yer alır.</li></ul>",
     "title": "Yüce Kitabımız Kur'an-ı Kerim",
-    "type": "content",
-    "isPublished": true
-  },
-  {
     "isPublished": true,
-    "type": "content",
-    "content": "<ul><li>Sünnet, Peygamberimizin sözleri, davranışları ve onayladığı güzel işlerdir.</li><li>Kur'an'daki genel hükümler sünnet sayesinde ayrıntılı olarak anlaşılır.</li><li>Örneğin namazın ve zekâtın nasıl uygulanacağı sünnetle açıklanmıştır.</li></ul>",
-    "title": "Peygamberimizin Sünneti"
+    "type": "content"
   },
   {
+    "title": "Peygamberimizin Sünneti",
+    "content": "<ul><li>Sünnet, Peygamberimizin sözleri, davranışları ve onayladığı güzel işlerdir.</li><li>Kur'an'daki genel hükümler sünnet sayesinde ayrıntılı olarak anlaşılır.</li><li>Örneğin namazın ve zekâtın nasıl uygulanacağı sünnetle açıklanmıştır.</li></ul>",
+    "isPublished": true,
+    "type": "content"
+  },
+  {
+    "content": "<ul><li>Peygamberimiz üstün ahlakı ile tüm insanlığa en güzel örnektir.</li><li>Adaletli olmak, dürüstlük, temizlik ve merhamet sünnetin temel unsurlarıdır.</li><li>Bizler de sünneti örnek alarak iyi birer Müslüman ve insan olmaya çalışırız.</li></ul>",
     "title": "Güzel Ahlak Örneğimiz Hz. Muhammed",
     "isPublished": true,
-    "type": "content",
-    "content": "<ul><li>Peygamberimiz üstün ahlakı ile tüm insanlığa en güzel örnektir.</li><li>Adaletli olmak, dürüstlük, temizlik ve merhamet sünnetin temel unsurlarıdır.</li><li>Bizler de sünneti örnek alarak iyi birer Müslüman ve insan olmaya çalışırız.</li></ul>"
+    "type": "content"
   },
   {
-    "type": "visual",
     "title": "Görsel İnceleme",
-    "imageUrl": "https://lh3.googleusercontent.com/d/10CPUWDmF93yqVb5VhMHSIFBS7Yow8xm4"
+    "imageUrl": "https://lh3.googleusercontent.com/d/10CPUWDmF93yqVb5VhMHSIFBS7Yow8xm4",
+    "type": "visual"
   },
   {
     "type": "flashcard",
@@ -183,24 +183,24 @@
         "definition": "Allah’ın rızasını kazanmak amacıyla yerine getirilen dinî görev ve davranışlardır."
       },
       {
-        "term": "Orta Namaz",
-        "definition": "Kur'an'da aksatılmadan kılınması emredilen ve Peygamberimiz tarafından ikindi vakti olduğu açıklanan namazdır."
+        "definition": "Kur'an'da aksatılmadan kılınması emredilen ve Peygamberimiz tarafından ikindi vakti olduğu açıklanan namazdır.",
+        "term": "Orta Namaz"
       },
       {
-        "term": "Besmele",
-        "definition": "Her hayırlı işe başlarken kullanılan, merhamet sahibi Yaratıcının adıyla anma ifadesidir."
+        "definition": "Her hayırlı işe başlarken kullanılan, merhamet sahibi Yaratıcının adıyla anma ifadesidir.",
+        "term": "Besmele"
       },
       {
-        "term": "Kur'an-ı Kerim",
-        "definition": "Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, değişmeden günümüze kadar ulaşan ve okunmasıyla ibadet edilen son ilahi kelamdır."
+        "definition": "Hz. Peygamber’e vahiy yoluyla gelen, mushaflarda yazılı olan, değişmeden günümüze kadar ulaşan ve okunmasıyla ibadet edilen son ilahi kelamdır.",
+        "term": "Kur'an-ı Kerim"
       },
       {
         "term": "Ahlak",
         "definition": "İnsanın iyi veya kötü olarak vasıflandırılmasına yol açan manevi nitelikleri ve davranış biçimidir."
       },
       {
-        "term": "Hadis",
-        "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan mübarek sözlü rivayetlerdir."
+        "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan mübarek sözlü rivayetlerdir.",
+        "term": "Hadis"
       },
       {
         "term": "Sünnet",
@@ -215,8 +215,8 @@
         "definition": "İnsanlar tarafından benzeri ortaya konulamayan ve peygamberlerin doğruluklarını kanıtlayan olağanüstü olaydır."
       },
       {
-        "term": "İman",
-        "definition": "Allah’ın varlığına, birliğine ve O'nun tarafından bildirilen esaslara kalpten inanıp bunu tasdik etmektir."
+        "definition": "Allah’ın varlığına, birliğine ve O'nun tarafından bildirilen esaslara kalpten inanıp bunu tasdik etmektir.",
+        "term": "İman"
       },
       {
         "term": "Vahiy",
@@ -225,8 +225,6 @@
     ]
   },
   {
-    "type": "anagramFlashcard",
-    "title": "Anagram Kartları",
     "cards": [
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kur'an-ı Kerim\"",
@@ -244,14 +242,14 @@
         "scrambledWord": "EÜNSNT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nida\"",
+        "scrambledWord": "NAİD",
         "correctAnswer": "NİDA",
-        "scrambledWord": "NAİD"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nida\""
       },
       {
+        "scrambledWord": "VYİAH",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vahiy\"",
-        "correctAnswer": "VAHİY",
-        "scrambledWord": "VYİAH"
+        "correctAnswer": "VAHİY"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahlak\"",
@@ -259,13 +257,13 @@
         "scrambledWord": "AHLKA"
       },
       {
+        "scrambledWord": "TBDEAİ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
-        "correctAnswer": "İBADET",
-        "scrambledWord": "TBDEAİ"
+        "correctAnswer": "İBADET"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Besmele\"",
         "correctAnswer": "BESMELE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Besmele\"",
         "scrambledWord": "LBEMSEE"
       },
       {
@@ -274,24 +272,25 @@
         "scrambledWord": "MAİN"
       },
       {
+        "scrambledWord": "CİEZUM",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mucize\"",
-        "correctAnswer": "MUCİZE",
-        "scrambledWord": "CİEZUM"
+        "correctAnswer": "MUCİZE"
       },
       {
+        "scrambledWord": "DALEAT",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adalet\"",
-        "correctAnswer": "ADALET",
-        "scrambledWord": "DALEAT"
+        "correctAnswer": "ADALET"
       },
       {
+        "scrambledWord": "HASDİ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadis\"",
-        "correctAnswer": "HADİS",
-        "scrambledWord": "HASDİ"
+        "correctAnswer": "HADİS"
       }
-    ]
+    ],
+    "title": "Anagram Kartları",
+    "type": "anagramFlashcard"
   },
   {
-    "type": "trueFalseList",
     "isPublished": true,
     "questions": [
       {
@@ -299,22 +298,22 @@
         "statement": "Kur'an-ı Kerim günümüze kadar hiçbir değişikliğe uğramadan korunarak gelmiştir."
       },
       {
-        "isTrue": false,
-        "statement": "Sünnet, dinî kuralları zorlaştırmak için ortaya konulmuştur."
+        "statement": "Sünnet, dinî kuralları zorlaştırmak için ortaya konulmuştur.",
+        "isTrue": false
       },
       {
         "isTrue": true,
         "statement": "Kur'an'da geçen 'orta namaz' ifadesinin ikindi namazı olduğunu Peygamberimiz açıklamıştır."
       },
       {
-        "isTrue": false,
-        "statement": "Kur'an-ı Kerim sadece okunmak için indirilmiş olup ayetleri üzerinde düşünmek gerekmez."
+        "statement": "Kur'an-ı Kerim sadece okunmak için indirilmiş olup ayetleri üzerinde düşünmek gerekmez.",
+        "isTrue": false
       }
     ],
-    "title": "✓/✗ Doğru - Yanlış Alıştırması"
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "type": "trueFalseList"
   },
   {
-    "title": "❓ Kontrol Sorusu 1",
     "options": [
       "Hz. Muhammed'e vahiy yoluyla indirilmiştir.",
       "Zamanla değişime uğramıştır.",
@@ -322,25 +321,27 @@
       "Son ilahi kitaptır."
     ],
     "correctAnswer": "Zamanla değişime uğramıştır.",
-    "type": "mcq",
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
     "question": "Aşağıdakilerden hangisi Kur'an-ı Kerim'in özelliklerinden biri değildir?",
-    "isPublished": true
+    "type": "mcq"
   },
   {
+    "question": "Kur'an'da farz kılanan namaz ibadetinin kaç rekât kılınacağı ve nasıl eda edileceği hangi kaynakla açıklanmıştır?",
+    "isPublished": true,
+    "type": "mcq",
     "options": [
       "Sünnet",
       "Sözlükler",
       "Eski ilahi kitaplar",
       "Tarih kitapları"
     ],
-    "isPublished": true,
-    "question": "Kur'an'da farz kılanan namaz ibadetinin kaç rekât kılınacağı ve nasıl eda edileceği hangi kaynakla açıklanmıştır?",
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 2",
-    "correctAnswer": "Sünnet"
+    "correctAnswer": "Sünnet",
+    "title": "❓ Kontrol Sorusu 2"
   },
   {
     "isPublished": true,
+    "question": "Aşağıdaki davranışlardan hangisi Peygamberimizin sünnetine uygun bir ahlaki davranıştır?",
     "correctAnswer": "Dürüst ve adil olmak",
     "options": [
       "İsraf etmek",
@@ -348,54 +349,53 @@
       "Dürüst ve adil olmak",
       "Büyüklere saygısızlık etmek"
     ],
-    "question": "Aşağıdaki davranışlardan hangisi Peygamberimizin sünnetine uygun bir ahlaki davranıştır?",
-    "title": "❓ Kontrol Sorusu 3",
-    "type": "mcq"
+    "type": "mcq",
+    "title": "❓ Kontrol Sorusu 3"
   },
   {
-    "correctAnswer": "Sünnet",
     "title": "✍️ Boşluk Doldurma 1",
-    "isPublished": true,
+    "sentenceWithBlank": "İslam dininin anlaşılması ve yaşanmasında başvurulan iki temel kaynak Kur'an ve ___ tir.",
+    "type": "fitb",
     "options": [
       "Sünnet",
       "Kıssa",
       "Tarih",
       "Gelenek"
     ],
-    "type": "fitb",
-    "sentenceWithBlank": "İslam dininin anlaşılması ve yaşanmasında başvurulan iki temel kaynak Kur'an ve ___ tir."
+    "correctAnswer": "Sünnet",
+    "isPublished": true
   },
   {
-    "title": "✍️ Boşluk Doldurma 2",
+    "type": "fitb",
     "correctAnswer": "Sünnet",
-    "sentenceWithBlank": "Sözlükte yol, âdet ve gidişat anlamına gelen terim ___ kavramıdır.",
     "options": [
       "Sünnet",
       "Ayet",
       "Sure",
       "Mucize"
     ],
-    "isPublished": true,
-    "type": "fitb"
+    "sentenceWithBlank": "Sözlükte yol, âdet ve gidişat anlamına gelen terim ___ kavramıdır.",
+    "title": "✍️ Boşluk Doldurma 2",
+    "isPublished": true
   },
   {
-    "isPublished": true,
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "activityLabel": "Kavram Avı",
-    "title": "🎮 Kavram Avı Etkinliği",
     "topicId": "GvHbZAFWbl5F18goT47k",
+    "type": "activityLink",
+    "title": "🎮 Kavram Avı Etkinliği",
     "activityType": "/oyunlar/kavram-avi/oyun",
-    "type": "activityLink"
+    "isPublished": true,
+    "activityLabel": "Kavram Avı",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
     "activityLabel": "Kavram Eşleştirme",
-    "isPublished": true,
     "title": "🎮 Kavram Eşleştirme Etkinliği",
     "topicId": "GvHbZAFWbl5F18goT47k",
-    "type": "activityLink",
     "activityType": "/oyunlar/eslestirme/oyun",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "type": "activityLink",
+    "isPublished": true,
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah"
   }
 ]

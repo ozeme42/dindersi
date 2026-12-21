@@ -1,227 +1,171 @@
 [
   {
     "id": "2DL2X8NzPftK3crtglN7",
-    "type": "concept",
-    "topicId": "ywfC564wdaGrMXDQYOiX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Sabır"
     },
+    "type": "concept",
+    "topicId": "ywfC564wdaGrMXDQYOiX",
     "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "createdAt": "2025-09-29T12:57:52.322Z"
   },
   {
     "id": "4hsngAw0eST5lNyiNVrO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
     "unitId": "HaG39Z2i3AIE1XQznLZw",
     "type": "concept",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "ywfC564wdaGrMXDQYOiX",
     "content": {
       "text": "Oruç"
-    }
+    },
+    "createdAt": "2025-09-29T12:57:52.322Z"
   },
   {
     "id": "5VgaimwIRNAAjy13oe40",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "sentence",
+    "createdAt": "2025-10-28T16:35:29.828Z",
     "content": {
       "text": "Birlikte iftar etmek, paylaşma ve dayanışma duygularını güçlendirir."
     },
-    "topicId": "ywfC564wdaGrMXDQYOiX",
+    "type": "sentence",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761669329,
-      "nanoseconds": 828000000
-    }
+    "topicId": "ywfC564wdaGrMXDQYOiX"
   },
   {
     "id": "M7oN2BiHxfRF29m45DJW",
+    "topicId": "ywfC564wdaGrMXDQYOiX",
+    "type": "concept",
+    "createdAt": "2025-09-29T12:57:52.322Z",
     "content": {
       "text": "Mukabele"
     },
-    "topicId": "ywfC564wdaGrMXDQYOiX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "type": "concept"
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "UnvKWyjRR2dYsHSEBb5k",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
     "topicId": "ywfC564wdaGrMXDQYOiX",
+    "type": "concept",
     "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "createdAt": "2025-09-29T12:57:52.322Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Yardımlaşma"
     }
   },
   {
     "id": "bLOXxEmIYAIYds7cDsDk",
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-10-28T16:35:29.828Z",
     "type": "sentence",
     "content": {
       "text": "İftar davetleri, fitre ve sadakalar; yardımseverlik, cömertlik ve dayanışma gibi ahlaki değerlerin kazanılmasında önemli bir rol oynar."
     },
-    "topicId": "ywfC564wdaGrMXDQYOiX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761669329,
-      "nanoseconds": 828000000
-    }
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "ywfC564wdaGrMXDQYOiX"
   },
   {
     "id": "cu5qfqakWlqZ5SeGM2zk",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "ywfC564wdaGrMXDQYOiX",
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-09-29T12:57:52.322Z",
+    "type": "concept",
     "content": {
       "text": "Teravih"
     },
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    }
-  },
-  {
-    "id": "eSGkV2tbuagynwPxrhtT",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "content": {
-      "text": "",
-      "items": [],
-      "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değer.",
-      "title": "",
-      "categories": [],
-      "term": "Yardımlaşma"
-    },
-    "type": "definition",
-    "topicId": "ywfC564wdaGrMXDQYOiX",
     "unitId": "HaG39Z2i3AIE1XQznLZw"
   },
   {
-    "id": "juSZvTN3XbQLDXdwUP2I",
+    "id": "eSGkV2tbuagynwPxrhtT",
+    "createdAt": "2025-09-29T12:57:52.322Z",
+    "type": "definition",
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
     "topicId": "ywfC564wdaGrMXDQYOiX",
     "content": {
-      "text": "İftar"
-    },
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
+      "title": "",
+      "term": "Yardımlaşma",
+      "categories": [],
+      "items": [],
+      "text": "",
+      "definition": "İnsanların birbirine destek olduğu, imkanlarını paylaştığı bir değer."
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
-    "id": "l2opfpypfdvuXAdGnmIF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
-    "type": "definition",
+    "id": "juSZvTN3XbQLDXdwUP2I",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "text": "",
-      "categories": [],
-      "definition": "Zorluklar karşısında dayanma gücü.",
+      "text": "İftar"
+    },
+    "createdAt": "2025-09-29T12:57:52.322Z",
+    "type": "concept",
+    "topicId": "ywfC564wdaGrMXDQYOiX",
+    "unitId": "HaG39Z2i3AIE1XQznLZw"
+  },
+  {
+    "id": "l2opfpypfdvuXAdGnmIF",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-09-29T12:57:52.322Z",
+    "content": {
       "term": "Sabır",
+      "categories": [],
       "title": "",
-      "items": []
+      "items": [],
+      "text": "",
+      "definition": "Zorluklar karşısında dayanma gücü."
     },
     "topicId": "ywfC564wdaGrMXDQYOiX",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "definition",
     "unitId": "HaG39Z2i3AIE1XQznLZw"
   },
   {
     "id": "mCd021tUvntaDrKwB7NM",
     "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761669329,
-      "nanoseconds": 828000000
-    },
-    "type": "sentence",
+    "createdAt": "2025-10-28T16:35:29.828Z",
     "topicId": "ywfC564wdaGrMXDQYOiX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Kim Allah’a inanarak ve karşılığını Allah’tan bekleyerek ramazan orucunu tutarsa geçmiş günahları bağışlanır."
-    }
-  },
-  {
-    "id": "yn7iMDGN7Zwix6DgJ3mf",
-    "content": {
-      "text": "Hz. Peygamber “Oruç sabrın yarısıdır.” buyurarak oruç ibadetiyle sabır arasındaki ilişkiye dikkat çekmiştir."
     },
-    "topicId": "ywfC564wdaGrMXDQYOiX",
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761669329,
-      "nanoseconds": 828000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "sentence"
   },
   {
-    "id": "yz8lPZjXNxjVjACOXVG1",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "definition",
+    "id": "yn7iMDGN7Zwix6DgJ3mf",
     "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
     "content": {
-      "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusu.",
-      "text": "",
-      "title": "",
-      "items": [],
-      "term": "Şükür",
-      "categories": []
+      "text": "Hz. Peygamber “Oruç sabrın yarısıdır.” buyurarak oruç ibadetiyle sabır arasındaki ilişkiye dikkat çekmiştir."
     },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "sentence",
+    "createdAt": "2025-10-28T16:35:29.828Z",
     "topicId": "ywfC564wdaGrMXDQYOiX"
   },
   {
-    "id": "zzj4GCmihz6fUwfwJMCg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1759150672,
-      "nanoseconds": 322000000
-    },
-    "type": "concept",
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "id": "yz8lPZjXNxjVjACOXVG1",
     "topicId": "ywfC564wdaGrMXDQYOiX",
     "content": {
+      "items": [],
+      "definition": "Bana verilen tüm nimetler için duyduğum minnet duygusu.",
+      "text": "",
+      "title": "",
+      "categories": [],
+      "term": "Şükür"
+    },
+    "createdAt": "2025-09-29T12:57:52.322Z",
+    "type": "definition",
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "courseId": "r5TWTCIlp018sP37lPL3"
+  },
+  {
+    "id": "zzj4GCmihz6fUwfwJMCg",
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "topicId": "ywfC564wdaGrMXDQYOiX",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "content": {
       "text": "Şükür"
-    }
+    },
+    "type": "concept",
+    "createdAt": "2025-09-29T12:57:52.322Z"
   }
 ]

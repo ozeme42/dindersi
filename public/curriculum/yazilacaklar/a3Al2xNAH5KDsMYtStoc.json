@@ -8,6 +8,16 @@
     "6. Ebu Talib ve Hz. Hatice'nin vefatı (Hüzün Yılı) ve Taif'teki olumsuzluklar sonrası Allah, Peygamberimizi İsra ve Miraç mucizeleriyle teselli etmiştir.",
     "7. Medineliler ile yapılan Birinci ve İkinci Akabe Biatleri, İslamiyet'in Medine'de yayılmasını sağlamış ve Hicret'e zemin hazırlamıştır."
   ],
+  "activitySentences": [
+    "İlk vahiy Hira Mağarası'nda Peygamberimize gelmiştir.",
+    "Alak suresi oku emri ile başlamaktadır.",
+    "İlk Müslümanlar ibadet için Darülerkâm'da toplandı.",
+    "Müslümanlar ilk hicreti Habeşistan bölgesine yaptı.",
+    "Hz. Hatice ilk iman eden sahabidir.",
+    "Peygamberimiz Mekkelileri Safa Tepesi'nde davet etti.",
+    "Hz. Hamza ve Hz. Ömer Müslüman oldu.",
+    "Taif halkı Peygamberimizin davetini kabul etmedi."
+  ],
   "concepts": [
     "Cahiliye",
     "Hira Mağarası",
@@ -34,20 +44,20 @@
       "definition": "İslam öncesi Arap Yarımadası'nda putperestlik, adaletsizlik, haksızlık ve ahlaki yozlaşmanın hakim olduğu dönem."
     },
     {
-      "concept": "Fetretülvahiy",
-      "definition": "İlk vahyin ardından vahyin bir süreliğine kesintiye uğradığı ve durakladığı zaman dilimi."
+      "definition": "İlk vahyin ardından vahyin bir süreliğine kesintiye uğradığı ve durakladığı zaman dilimi.",
+      "concept": "Fetretülvahiy"
     },
     {
-      "concept": "Darülerkâm",
-      "definition": "Gizli davet döneminde Müslümanların ibadet etmek, ayetleri öğrenmek ve toplanmak için kullandıkları ev."
+      "definition": "Gizli davet döneminde Müslümanların ibadet etmek, ayetleri öğrenmek ve toplanmak için kullandıkları ev.",
+      "concept": "Darülerkâm"
     },
     {
-      "concept": "Hüzün Yılı",
-      "definition": "Peygamberimizin en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in vefat ettiği sene."
+      "definition": "Peygamberimizin en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in vefat ettiği sene.",
+      "concept": "Hüzün Yılı"
     },
     {
-      "concept": "İsra",
-      "definition": "Peygamberimizin bir gece vakti Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayı."
+      "definition": "Peygamberimizin bir gece vakti Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayı.",
+      "concept": "İsra"
     },
     {
       "concept": "Miraç",
@@ -58,8 +68,8 @@
       "definition": "Medinelilerin Peygamberimiz ile gizlice görüşüp Ona itaat edeceklerine ve Müslümanları koruyacaklarına dair verdikleri sözler."
     },
     {
-      "concept": "Necaşi",
-      "definition": "Mekke'den göç eden Müslümanları adaletle karşılayıp müşriklere teslim etmeyen Habeş kralı."
+      "definition": "Mekke'den göç eden Müslümanları adaletle karşılayıp müşriklere teslim etmeyen Habeş kralı.",
+      "concept": "Necaşi"
     },
     {
       "concept": "Hira Mağarası",
@@ -78,8 +88,8 @@
       "definition": "Fetretülvahiy döneminden sonra nazil olan ve peygambere kalkıp insanları uyarmasını ve Rabb'ini yüceltmesini emreden sure."
     },
     {
-      "concept": "Tevhit",
-      "definition": "Yüce Allah'ın bir ve tek olduğuna inanmak, O'ndan başka ilah bulunmadığını kabul etmek inanç esasının temelidir."
+      "definition": "Yüce Allah'ın bir ve tek olduğuna inanmak, O'ndan başka ilah bulunmadığını kabul etmek inanç esasının temelidir.",
+      "concept": "Tevhit"
     },
     {
       "concept": "Habeşistan",
@@ -90,27 +100,17 @@
       "definition": "Müşriklerin hakaretlerine sinirlenerek açıkça Müslüman olduğunu ilan eden ve İslam toplumuna büyük güç katan peygamberin amcası."
     },
     {
-      "concept": "Hz. Ömer",
-      "definition": "Kur'an ayetlerini dinledikten sonra kalbi yumuşayarak İslamiyet'i kabul eden ve Müslümanların gücünü artıran önemli sahabe."
+      "definition": "Kur'an ayetlerini dinledikten sonra kalbi yumuşayarak İslamiyet'i kabul eden ve Müslümanların gücünü artıran önemli sahabe.",
+      "concept": "Hz. Ömer"
     },
     {
-      "concept": "Taif",
-      "definition": "Mekkeli müşriklerin baskıları arttığında peygamberin davetini sürdürmek üzere yanına Zeyd bin Harise'yi alarak gittiği şehir."
+      "definition": "Mekkeli müşriklerin baskıları arttığında peygamberin davetini sürdürmek üzere yanına Zeyd bin Harise'yi alarak gittiği şehir.",
+      "concept": "Taif"
     },
     {
       "concept": "İsra ve Miraç",
       "definition": "Mescid-i Haram'dan Mescid-i Aksa'ya yapılan gece yürüyüşü ile oradan da ilahi katına yükseltilme olayının bütünü."
     }
-  ],
-  "activitySentences": [
-    "İlk vahiy Hira Mağarası'nda Peygamberimize gelmiştir.",
-    "Alak suresi oku emri ile başlamaktadır.",
-    "İlk Müslümanlar ibadet için Darülerkâm'da toplandı.",
-    "Müslümanlar ilk hicreti Habeşistan bölgesine yaptı.",
-    "Hz. Hatice ilk iman eden sahabidir.",
-    "Peygamberimiz Mekkelileri Safa Tepesi'nde davet etti.",
-    "Hz. Hamza ve Hz. Ömer Müslüman oldu.",
-    "Taif halkı Peygamberimizin davetini kabul etmedi."
   ],
   "updatedAt": "2026-12-12T16:56:52.012Z"
 }

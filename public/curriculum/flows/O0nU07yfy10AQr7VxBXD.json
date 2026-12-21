@@ -1,10 +1,10 @@
 [
   {
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "question": "Kaybolduğunuzda veya zor bir kararla karşılaştığınızda kime güvenip yardım istersiniz?",
-    "type": "hookQuestion",
     "thoughtStarter": "Sizce hayatımızın her anında bizi gören, koruyan ve doğru yolu gösteren bir gücün olduğunu bilmek insana nasıl hissettirir? Arkadaşlarınızla paylaşın.",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
+    "type": "hookQuestion",
     "isPublished": true
   },
   {
@@ -19,83 +19,86 @@
   },
   {
     "title": "Anahtar Kavramlar",
+    "type": "conceptExplanation",
     "items": [
       {
-        "concept": "Dua",
-        "definition": ""
-      },
-      {
-        "concept": "Hidayet",
-        "definition": ""
+        "definition": "",
+        "concept": "Dua"
       },
       {
         "definition": "",
-        "concept": "Tevekkül"
+        "concept": "Hidayet"
       },
       {
-        "definition": "",
-        "concept": "Esma-i Hüsna"
+        "concept": "Tevekkül",
+        "definition": ""
+      },
+      {
+        "concept": "Esma-i Hüsna",
+        "definition": ""
       },
       {
         "definition": "",
         "concept": "Esmayıhüsna"
       },
       {
-        "definition": "",
-        "concept": "Hâdi"
-      },
-      {
-        "definition": "",
-        "concept": "Vekîl"
-      },
-      {
-        "concept": "Selam",
+        "concept": "Hâdi",
         "definition": ""
+      },
+      {
+        "concept": "Vekîl",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Selam"
       }
-    ],
-    "type": "conceptExplanation"
+    ]
   },
   {
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "O0nU07yfy10AQr7VxBXD",
-    "isPublished": true,
-    "unitId": "uu39ahmPymk6HDQWksah",
+    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
-    "type": "activityLink",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "isPublished": true,
     "activityType": "/oyunlar/kelime-avi/oyun",
-    "title": "🎮 Kelime Avı Etkinliği"
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "activityLink"
   },
   {
-    "type": "video",
     "title": "Video Anlatım",
-    "url": "https://youtu.be/5Pc3ZTaK4ng"
+    "url": "https://youtu.be/5Pc3ZTaK4ng",
+    "type": "video"
   },
   {
-    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1E75_8xLLl9ThaIemCJV7EmpPucpFulGU/view?usp=drive_link",
     "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1E75_8xLLl9ThaIemCJV7EmpPucpFulGU/view?usp=drive_link"
+    "type": "pdfSlide"
   },
   {
     "tableTitle": "Hâdi, Selam ve Vekîl İsimleri ve Anlamları",
+    "isPublished": true,
+    "type": "categoryTable",
+    "description": "Yüce Allah'ın güzel isimleri (Esma-i Hüsna) O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.",
     "categories": [
       {
-        "name": "el-Hâdî",
+        "badge": "Doğru Yolu Gösteren",
         "color": "emerald",
+        "name": "el-Hâdî",
         "items": [
           "İnsanlara doğru yolu gösteren ve rehberlik eden demektir.",
           "Zihinleri ve gönülleri aydınlatarak hayır ve mutluluk verir.",
           "Fatiha suresinde geçen 'Bizi dosdoğru yola ilet' duası bu isimle ilgilidir."
-        ],
-        "badge": "Doğru Yolu Gösteren"
+        ]
       },
       {
-        "name": "es-Selâm",
-        "color": "amber",
         "items": [
           "Her türlü eksiklikten uzak ve yaratmasında kusursuz olandır.",
           "Kullarına güvenlik, barış, esenlik ve sağlık verendir.",
           "Müslümanların birbirine selam vermesi bu ismin bir yansımasıdır."
         ],
+        "name": "es-Selâm",
+        "color": "amber",
         "badge": "Huzur ve Güven Veren"
       },
       {
@@ -105,17 +108,13 @@
           "Tevekkül kavramı ile yakından ilişkilidir."
         ],
         "name": "el-Vekîl",
-        "badge": "Güvenilip Dayanılan",
-        "color": "indigo"
+        "color": "indigo",
+        "badge": "Güvenilip Dayanılan"
       }
     ],
-    "title": "📊 Allah'ın Güzel İsimleri (Esma-i Hüsna) Sınıflandırma Tablosu",
-    "description": "Yüce Allah'ın güzel isimleri (Esma-i Hüsna) O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.",
-    "isPublished": true,
-    "type": "categoryTable"
+    "title": "📊 Allah'ın Güzel İsimleri (Esma-i Hüsna) Sınıflandırma Tablosu"
   },
   {
-    "title": "4. Allah’ın Güzel İsimleri: Hâdi, Selam, Vekîl - Konu Başlıkları",
     "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
@@ -127,86 +126,85 @@
         "title": "Hâdi, Selam ve Vekîl İsimlerinin Anlamları"
       },
       {
-        "number": 3,
-        "title": "Esma-i Hüsna'nın Hayatımıza Yansıması"
+        "title": "Esma-i Hüsna'nın Hayatımıza Yansıması",
+        "number": 3
       }
     ],
     "isPublished": true,
+    "title": "4. Allah’ın Güzel İsimleri: Hâdi, Selam, Vekîl - Konu Başlıkları",
     "type": "topicOutline"
   },
   {
+    "content": "<ul><li>Yüce Allah'ın en güzel isimleri esma-i hüsna olarak adlandırılır.</li><li>Allah'ın isimlerini öğrenmek O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.</li><li>Peygamberimiz, Allah'ın doksan dokuz ismini öğrenip gereğiyle amel edenlerin cennete gireceğini müjdelemiştir.</li></ul>",
     "type": "content",
     "title": "Allah'ı Tanımak ve Esma-i Hüsna",
-    "content": "<ul><li>Yüce Allah'ın en güzel isimleri esma-i hüsna olarak adlandırılır.</li><li>Allah'ın isimlerini öğrenmek O'nu tanımamızı ve O'na doğru şekilde dua etmemizi sağlar.</li><li>Peygamberimiz, Allah'ın doksan dokuz ismini öğrenip gereğiyle amel edenlerin cennete gireceğini müjdelemiştir.</li></ul>",
     "isPublished": true
   },
   {
-    "title": "Hâdi, Selam ve Vekîl İsimlerinin Anlamları",
     "isPublished": true,
-    "content": "<ul><li>Hâdi ismi, insanlara doğru yolu gösteren ve rehberlik eden anlamına gelir.</li><li>Selam ismi, eksiklikten uzak olan, kullarına huzur, güvenlik ve esenlik veren demektir.</li><li>Vekîl ismi, işleri düzenleyen, koruyup gözeten ve kendisine güvenilen anlamını taşır.</li></ul>",
-    "type": "content"
+    "title": "Hâdi, Selam ve Vekîl İsimlerinin Anlamları",
+    "type": "content",
+    "content": "<ul><li>Hâdi ismi, insanlara doğru yolu gösteren ve rehberlik eden anlamına gelir.</li><li>Selam ismi, eksiklikten uzak olan, kullarına huzur, güvenlik ve esenlik veren demektir.</li><li>Vekîl ismi, işleri düzenleyen, koruyup gözeten ve kendisine güvenilen anlamını taşır.</li></ul>"
   },
   {
-    "type": "content",
     "isPublished": true,
     "content": "<ul><li>Hâdi ismini bilen bir insan, doğru yolu bulmak için sürekli Allah'tan yardım ister.</li><li>Selam ismini bilen bir Müslüman, çevresine güven verir ve insanlarla güzel ilişkiler kurar.</li><li>Vekîl ismini bilen bir kişi, üzerine düşen görevi yaptıktan sonra işin sonucunu Allah'a bırakarak tevekkül eder.</li></ul>",
+    "type": "content",
     "title": "Esma-i Hüsna'nın Hayatımıza Yansıması"
   },
   {
-    "type": "visual",
     "title": "Görsel İnceleme",
-    "imageUrl": "https://lh3.googleusercontent.com/d/1A4lnVws06bFPpdcAcwtUQsGA7YNLs55H"
+    "imageUrl": "https://lh3.googleusercontent.com/d/1A4lnVws06bFPpdcAcwtUQsGA7YNLs55H",
+    "type": "visual"
   },
   {
-    "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "Dua",
-        "definition": "Kulun bütün benliğiyle Yüce Yaratıcıya yönelerek isteklerini, sıkıntılarını arz etmesi, O'ndan yardım ve bağışlanma dilemesidir."
+        "definition": "Kulun bütün benliğiyle Yüce Yaratıcıya yönelerek isteklerini, sıkıntılarını arz etmesi, O'ndan yardım ve bağışlanma dilemesidir.",
+        "term": "Dua"
       },
       {
         "term": "Esma-i Hüsna",
         "definition": "Yüce Allah'ın Kur'an-ı Kerim'de ve hadislerde geçen en güzel isimlerinin genel adıdır."
       },
       {
-        "term": "Esmayıhüsna",
-        "definition": "Yüce Allah'ın en güzel isimlerinin genel adıdır."
+        "definition": "Yüce Allah'ın en güzel isimlerinin genel adıdır.",
+        "term": "Esmayıhüsna"
       },
       {
         "term": "Tevekkül",
         "definition": "Bir kişinin üzerine düşen sorumlulukları ve çabayı eksiksiz yerine getirdikten sonra, sonucu Yüce Yaratıcıya bırakıp O'na gönülden güvenmesidir."
       },
       {
-        "term": "Hidayet",
-        "definition": "Doğru yolu bulma, hak olan yola iletilme ve batıl inançlardan uzaklaşarak hakikate ulaşma durumudur."
+        "definition": "Doğru yolu bulma, hak olan yola iletilme ve batıl inançlardan uzaklaşarak hakikate ulaşma durumudur.",
+        "term": "Hidayet"
       },
       {
         "term": "Selam",
         "definition": "Her türlü eksiklikten uzak olan, yaratmasında kusursuz bulunan ve kullarına güvenlik, barış, esenlik ve sağlık bahşeden demektir."
       },
       {
-        "term": "Hâdi",
-        "definition": "İnsanlara doğru yolu gösteren, rehberlik eden, zihinleri ve gönülleri aydınlatarak hayır ve mutluluk veren anlamına gelir."
+        "definition": "İnsanlara doğru yolu gösteren, rehberlik eden, zihinleri ve gönülleri aydınlatarak hayır ve mutluluk veren anlamına gelir.",
+        "term": "Hâdi"
       },
       {
         "term": "Vekîl",
         "definition": "Bütün varlıkların işlerini düzenleyen, onları sevk ve idare eden, yardımını esirgemeden koruyup gözeten ve kullarının rızıklarına kefil olan anlamını taşır."
       }
-    ]
+    ],
+    "type": "flashcard"
   },
   {
-    "type": "anagramFlashcard",
-    "title": "Anagram Kartları",
     "cards": [
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\"",
-        "correctAnswer": "DUA",
-        "scrambledWord": "UAD"
+        "scrambledWord": "UAD",
+        "correctAnswer": "DUA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hidayet\"",
         "correctAnswer": "HİDAYET",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hidayet\"",
         "scrambledWord": "HDİTAYE"
       },
       {
@@ -215,54 +213,56 @@
         "scrambledWord": "EKÜETVKL"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esma-i Hüsna\"",
         "correctAnswer": "ESMAİ HÜSNA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esma-i Hüsna\"",
         "scrambledWord": "EMİAS NSHÜA"
       },
       {
+        "scrambledWord": "SÜAENIMSYHA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Esmayıhüsna\"",
-        "correctAnswer": "ESMAYIHÜSNA",
-        "scrambledWord": "SÜAENIMSYHA"
+        "correctAnswer": "ESMAYIHÜSNA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hâdi\"",
         "correctAnswer": "HÂDİ",
-        "scrambledWord": "HDÂİ"
+        "scrambledWord": "HDÂİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hâdi\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vekîl\"",
         "correctAnswer": "VEKÎL",
-        "scrambledWord": "ÎELVK"
+        "scrambledWord": "ÎELVK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vekîl\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\"",
+        "scrambledWord": "SLAME",
         "correctAnswer": "SELAM",
-        "scrambledWord": "SLAME"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\""
       }
-    ]
+    ],
+    "title": "Anagram Kartları",
+    "type": "anagramFlashcard"
   },
   {
-    "type": "trueFalseList",
-    "isPublished": true,
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
     "questions": [
       {
         "isTrue": true,
         "statement": "Yüce Allah'ın en güzel isimleri 'Esma-i Hüsna' olarak adlandırılır."
       },
       {
-        "isTrue": false,
-        "statement": "Hâdi ismi, Allah'ın kullarını rızıklandıran anlamını ifade eder."
+        "statement": "Hâdi ismi, Allah'ın kullarını rızıklandıran anlamını ifade eder.",
+        "isTrue": false
       },
       {
         "isTrue": true,
         "statement": "Vekîl ismi, bütün varlıkların işlerini düzenleyen ve koruyup gözeten anlamına gelir."
       },
       {
-        "isTrue": true,
-        "statement": "Müslümanlar birbirlerine selam verdiğinde aslında birbirleri için sağlık ve huzur dilemiş olurlar."
+        "statement": "Müslümanlar birbirlerine selam verdiğinde aslında birbirleri için sağlık ve huzur dilemiş olurlar.",
+        "isTrue": true
       }
-    ]
+    ],
+    "type": "trueFalseList",
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "isPublished": true
   },
   {
     "question": "Allah'ın (cc) insanlara doğru yolu gösteren ve rehberlik eden güzel ismi hangisidir?",
@@ -272,17 +272,17 @@
       "Vekîl",
       "Rahîm"
     ],
-    "type": "mcq",
     "isPublished": true,
-    "correctAnswer": "Hâdi",
-    "title": "❓ Kontrol Sorusu 1"
+    "title": "❓ Kontrol Sorusu 1",
+    "type": "mcq",
+    "correctAnswer": "Hâdi"
   },
   {
-    "type": "mcq",
+    "question": "İnsanın üzerine düşen görevleri yapıp çalıştıktan sonra işin sonucunu Allah'a bırakmasına ne ad verilir?",
     "correctAnswer": "Tevekkül",
+    "type": "mcq",
     "isPublished": true,
     "title": "❓ Kontrol Sorusu 2",
-    "question": "İnsanın üzerine düşen görevleri yapıp çalıştıktan sonra işin sonucunu Allah'a bırakmasına ne ad verilir?",
     "options": [
       "Tevekkül",
       "Hidayet",
@@ -291,62 +291,62 @@
     ]
   },
   {
-    "correctAnswer": "Rızıklara kefil olması",
     "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
+    "correctAnswer": "Rızıklara kefil olması",
+    "question": "Aşağıdakilerden hangisi Allah'ın 'Selam' isminin anlamlarından biri değildir?",
     "options": [
       "Kullarına güvenlik ve barış vermesi",
       "Her türlü eksiklikten uzak olması",
       "Rızıklara kefil olması",
       "Kusursuz yaratması"
     ],
-    "type": "mcq",
-    "question": "Aşağıdakilerden hangisi Allah'ın 'Selam' isminin anlamlarından biri değildir?",
-    "title": "❓ Kontrol Sorusu 3"
+    "type": "mcq"
   },
   {
-    "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Allah'ın isimlerini öğrenmek ve bu isimlerin anlamını hayatımıza yansıtmak ___ açısından çok önemlidir.",
-    "type": "fitb",
-    "isPublished": true,
+    "correctAnswer": "dinimizi yaşamak",
     "options": [
       "dinimizi yaşamak",
       "para kazanmak",
       "tatil yapmak",
       "fizik kuralları"
     ],
-    "correctAnswer": "dinimizi yaşamak"
+    "sentenceWithBlank": "Allah'ın isimlerini öğrenmek ve bu isimlerin anlamını hayatımıza yansıtmak ___ açısından çok önemlidir.",
+    "isPublished": true,
+    "title": "✍️ Boşluk Doldurma 1",
+    "type": "fitb"
   },
   {
+    "correctAnswer": "tevekkül",
+    "sentenceWithBlank": "İnsanın elinden gelen gayreti gösterip çabaladıktan sonra işi Allah'a güvenerek bırakmasına ___ denir.",
+    "title": "✍️ Boşluk Doldurma 2",
     "options": [
       "tevekkül",
       "hidayet",
       "selam",
       "hâdi"
     ],
-    "correctAnswer": "tevekkül",
-    "sentenceWithBlank": "İnsanın elinden gelen gayreti gösterip çabaladıktan sonra işi Allah'a güvenerek bırakmasına ___ denir.",
     "isPublished": true,
-    "title": "✍️ Boşluk Doldurma 2",
     "type": "fitb"
   },
   {
     "title": "🎮 Kavram Avı Etkinliği",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "type": "activityLink",
-    "isPublished": true,
-    "topicId": "O0nU07yfy10AQr7VxBXD",
     "activityLabel": "Kavram Avı",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "type": "activityLink",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "isPublished": true,
     "unitId": "uu39ahmPymk6HDQWksah"
   },
   {
-    "activityLabel": "Kavram Eşleştirme",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "O0nU07yfy10AQr7VxBXD",
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "unitId": "uu39ahmPymk6HDQWksah",
     "activityType": "/oyunlar/eslestirme/oyun",
     "isPublished": true,
-    "type": "activityLink"
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "activityLink",
+    "topicId": "O0nU07yfy10AQr7VxBXD",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "activityLabel": "Kavram Eşleştirme",
+    "title": "🎮 Kavram Eşleştirme Etkinliği"
   }
 ]

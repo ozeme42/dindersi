@@ -1,11 +1,11 @@
 [
   {
-    "question": "Birisi size her gün harika hediyeler verse ve sizi çok sevdiğini gösterse, ona teşekkür etmek için ne yaparsınız?",
-    "isPublished": true,
-    "type": "hookQuestion",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "type": "hookQuestion",
+    "question": "Birisi size her gün harika hediyeler verse ve sizi çok sevdiğini gösterse, ona teşekkür etmek için ne yaparsınız?",
     "tag": "Merak & Düşünce Sorusu",
-    "thoughtStarter": "Bizleri en güzel şekilde yaratan ve sayısız nimet veren Allah'a (c.c.) teşekkür etmenin en güzel yolu sizce ne olabilir? Fikirlerinizi arkadaşlarınızla paylaşın."
+    "thoughtStarter": "Bizleri en güzel şekilde yaratan ve sayısız nimet veren Allah'a (c.c.) teşekkür etmenin en güzel yolu sizce ne olabilir? Fikirlerinizi arkadaşlarınızla paylaşın.",
+    "isPublished": true
   },
   {
     "items": [
@@ -13,45 +13,44 @@
       "Namazları farz, vacip ve nafile olarak doğru şekilde sınıflandırabileceksiniz.",
       "Namaz ibadetinin Yüce Allah'a bir teşekkür ifadesi olduğunu kavrayabileceksiniz."
     ],
-    "title": "🎯 Öğrenme Hedefleri",
     "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri",
     "type": "objectiveList"
   },
   {
+    "type": "video",
     "title": "Video Anlatım",
-    "url": "https://youtu.be/Qo75cXeMsLw?si=d1cTFjAbjzgKxpOP",
-    "type": "video"
+    "url": "https://youtu.be/Qo75cXeMsLw?si=d1cTFjAbjzgKxpOP"
   },
   {
-    "title": "Anahtar Kavramlar",
     "items": [
       {
         "concept": "İbadet",
         "definition": ""
       },
       {
+        "concept": "Cuma Namazı",
+        "definition": ""
+      },
+      {
         "definition": "",
-        "concept": "Cuma Namazı"
+        "concept": "Namaz"
       },
       {
-        "concept": "Namaz",
-        "definition": ""
-      },
-      {
-        "concept": "Cenaze Namazı",
-        "definition": ""
+        "definition": "",
+        "concept": "Cenaze Namazı"
       },
       {
         "concept": "Vacip",
         "definition": ""
       },
       {
-        "concept": "Bayram Namazı",
-        "definition": ""
+        "definition": "",
+        "concept": "Bayram Namazı"
       },
       {
-        "concept": "Nafile",
-        "definition": ""
+        "definition": "",
+        "concept": "Nafile"
       },
       {
         "concept": "Teravih Namazı",
@@ -62,139 +61,376 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Farz"
+        "concept": "Farz",
+        "definition": ""
       }
     ],
-    "type": "conceptExplanation"
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar"
   },
   {
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
+    "title": "🎮 Kelime Avı Etkinliği",
     "topicId": "5LOROWuGZ4Shxt6HvN87",
-    "type": "activityLink",
-    "isPublished": true,
+    "activityType": "/oyunlar/kelime-avi/oyun",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "isPublished": true,
+    "type": "activityLink",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/10I21Av1RQn-by1uFOmr6m2F7Bou_3S1e/view?usp=drive_link"
+  },
+  {
     "title": "📊 Hükümlerine Göre Namazlar Sınıflandırma Tablosu",
+    "description": "Namazlar dinimizdeki hüküm ve bağlayıcılık durumlarına göre 3 temel gruba ayrılır.",
+    "tableTitle": "Namaz Çeşitleri, Hükümleri ve Örnekleri",
+    "type": "categoryTable",
     "isPublished": true,
     "categories": [
       {
-        "name": "Farz Namazlar",
-        "badge": "Kesin Dini Emir",
         "items": [
           "Beş Vakit Namaz (Sabah, Öğle, İkindi, Akşam, Yatsı farzları)",
           "Cuma Namazı (Haftada bir gün cemaatle kılınır)",
           "Cenaze Namazı (Vefat eden Müslüman için kılınır)"
         ],
+        "name": "Farz Namazlar",
+        "badge": "Kesin Dini Emir",
         "color": "emerald"
       },
       {
-        "badge": "Kılınması Emredilen",
-        "name": "Vacip Namazlar",
         "items": [
           "Vitir Namazı (Yatsı namazından sonra kılınır)",
           "Ramazan Bayramı Namazı (Yılda bir defa kılınır)",
           "Kurban Bayramı Namazı (Yılda bir defa kılınır)"
         ],
+        "name": "Vacip Namazlar",
+        "badge": "Kılınması Emredilen",
         "color": "amber"
       },
       {
         "name": "Nafile / Sünnet Namazlar",
-        "badge": "Peygamberimizin Uygulaması",
         "items": [
           "Beş Vakit Namazın Sünnetleri (Farzların öncesi veya sonrası)",
           "Teravih Namazı (Ramazan gecelerinde kılınır)",
           "Teheccüt Namazı (Gece kılınan ibadet)"
         ],
-        "color": "indigo"
+        "color": "indigo",
+        "badge": "Peygamberimizin Uygulaması"
       }
-    ],
-    "type": "categoryTable",
-    "description": "Namazlar dinimizdeki hüküm ve bağlayıcılık durumlarına göre 3 temel gruba ayrılır.",
-    "tableTitle": "Namaz Çeşitleri, Hükümleri ve Örnekleri"
+    ]
   },
   {
-    "title": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti - Konu Başlıkları",
+    "type": "categorySort",
+    "title": "Namaz Çeşitlerini Gruplandıralım",
+    "description": "Aşağıdaki namaz türlerini dini hükümlerine göre ait oldukları uygun kategorilere sürükleyiniz veya dokunarak yerleştiriniz:",
     "items": [
       {
-        "title": "Namaz İbadetinin Anlamı ve Önemi",
-        "number": 1
+        "text": "Beş Vakit Namaz",
+        "id": "item-1",
+        "categoryId": "cat-1",
+        "hint": "Her gün belirlenen vakitlerde kılınması her Müslümana kesin farzdır."
+      },
+      {
+        "text": "Cuma Namazı",
+        "id": "item-2",
+        "categoryId": "cat-1",
+        "hint": "Haftada bir gün öğle vaktinde cemaatle kılınması farz olan namazdır."
+      },
+      {
+        "hint": "Vefat eden Müslümanlar için kılınması farz-ı kifaye olan ibadettir.",
+        "categoryId": "cat-1",
+        "id": "item-3",
+        "text": "Cenaze Namazı"
+      },
+      {
+        "hint": "Yatsı namazından sonra kılınan 3 rekatlık ibadettir.",
+        "categoryId": "cat-2",
+        "id": "item-4",
+        "text": "Vitir Namazı"
+      },
+      {
+        "hint": "Ramazan bayramının ilk günü sabahı cemaatle kılınır.",
+        "id": "item-5",
+        "text": "Ramazan Bayramı Namazı",
+        "categoryId": "cat-2"
+      },
+      {
+        "categoryId": "cat-2",
+        "hint": "Yılda bir defa Kurban bayramı sabahı cemaatle kılınır.",
+        "text": "Kurban Bayramı Namazı",
+        "id": "item-6"
+      },
+      {
+        "categoryId": "cat-3",
+        "text": "Beş Vakit Namazın Sünnetleri",
+        "id": "item-7",
+        "hint": "Günlük farz namazların öncesinde veya sonrasında kılınan nafile ibadetlerdir."
+      },
+      {
+        "hint": "Ramazan ayı gecelerinde yatsıdan sonra kılınan sünnet namazdır.",
+        "categoryId": "cat-3",
+        "id": "item-8",
+        "text": "Teravih Namazı"
+      },
+      {
+        "text": "Teheccüt Namazı",
+        "categoryId": "cat-3",
+        "hint": "Gece uykudan uyanılarak kılınan çok faziletli nafile ibadettir.",
+        "id": "item-9"
+      }
+    ],
+    "categories": [
+      {
+        "name": "Farz Namazlar",
+        "color": "emerald",
+        "badge": "Kesin Emir",
+        "id": "cat-1",
+        "description": "Dinen kılınması kesin olarak emredilen ve terk edilmesi günah olan namazlardır."
+      },
+      {
+        "id": "cat-2",
+        "name": "Vacip Namazlar",
+        "badge": "Gerekli İbadet",
+        "color": "amber",
+        "description": "Farz kadar kesin olmamakla birlikte kılınması gerekli olan namazlardır."
+      },
+      {
+        "id": "cat-3",
+        "color": "indigo",
+        "badge": "Peygamber Sünneti",
+        "name": "Nafile ve Sünnet Namazlar",
+        "description": "Peygamberimizin farzların yanında kıldığı ve tavsiye ettiği ibadetlerdir."
+      }
+    ]
+  },
+  {
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "title": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti - Konu Başlıkları",
+    "type": "topicOutline",
+    "items": [
+      {
+        "number": 1,
+        "title": "Namaz İbadetinin Anlamı ve Önemi"
       },
       {
         "number": 2,
         "title": "Hükümlerine Göre Namaz Çeşitleri"
       },
       {
-        "title": "Namazın İnsana Kazandırdıkları",
-        "number": 3
+        "number": 3,
+        "title": "Namazın İnsana Kazandırdıkları"
       }
     ],
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "isPublished": true,
-    "type": "topicOutline"
+    "isPublished": true
   },
   {
     "content": "<ul><li>Namaz, tekbirle başlayıp selamla biten ve belirli hareketlerden oluşan bedenî bir ibadettir.</li><li>İslam'ın beş temel esasından biri olup kelimeişehadetten sonra gelen en önemli ibadettir.</li><li>Ergenlik çağına gelmiş ve akıllı her Müslümana günde beş vakit namaz kılmak farzdır.</li><li>İnsan namaz kılarak kendisine verilen sayısız nimet için Yüce Allah'a teşekkür etmiş olur.</li></ul>",
-    "isPublished": true,
+    "title": "Namaz İbadetinin Anlamı ve Önemi",
     "type": "content",
-    "title": "Namaz İbadetinin Anlamı ve Önemi"
+    "isPublished": true
   },
   {
-    "type": "miniGame",
     "title": "🎮 İnteraktif Oyun",
     "gameTemplate": "penalti",
     "timeLimit": 30,
+    "type": "miniGame",
     "questions": [
       {
-        "id": "gen-q-1794850451955-1",
-        "question": "Metne göre namaz ibadeti nasıl başlayıp nasıl biter?",
+        "id": "gen-q-1795334165853-1",
+        "question": "Ergenlik çağına gelmiş ve akıllı her Müslümana günde kaç vakit namaz kılmak farzdır?",
+        "correctAnswerIndex": 2,
+        "options": [
+          "Üç vakit",
+          "Dört vakit",
+          "Beş vakit",
+          "Altı vakit"
+        ]
+      },
+      {
         "options": [
           "Tekbirle başlayıp selamla biter",
-          "Besmeleyle başlayıp dua ile biter",
-          "Abdestle başlayıp secdeyle biter",
-          "Dualarla başlayıp tekbirle biter"
+          "Besmele ile başlayıp dua ile biter",
+          "Ezanla başlayıp tekbirle biter",
+          "Fatiha ile başlayıp secde ile biter"
         ],
-        "correctAnswerIndex": 0
+        "correctAnswerIndex": 0,
+        "question": "İslam'ın beş temel esasından biri olan namaz ibadeti nasıl başlar ve nasıl biter?",
+        "id": "gen-q-1795334165855-2"
       },
       {
-        "id": "gen-q-1794850451956-2",
-        "question": "Metne göre günde beş vakit namaz kılmak kimlere farzdır?",
+        "id": "gen-q-1795334165855-3",
+        "correctAnswerIndex": 1,
+        "question": "İnsan namaz kılarak aşağıdakilerden hangisini gerçekleştirmiş olur?",
         "options": [
-          "Ergenlik çağına gelmiş ve akıllı her Müslümana",
-          "Sadece çocukluk çağındaki kişilere",
-          "Ergenlik çağına henüz gelmemiş olanlara",
-          "Yalnızca yaşlı Müslümanlara"
-        ],
-        "correctAnswerIndex": 0
-      },
-      {
-        "id": "gen-q-1794850451956-3",
-        "question": "Metne göre insan namaz kılarak aşağıdakilerden hangisini yapmış olur?",
-        "options": [
+          "Toplumdaki diğer insanlara örnek olduğunu kanıtlamış olur",
           "Kendisine verilen sayısız nimet için Yüce Allah'a teşekkür etmiş olur",
-          "İslam'ın beş şartının tamamını tek seferde yerine getirmiş olur",
-          "Günde on vakit ibadet etme borcunu ödemiş olur",
-          "Bedenî ibadetlerin hepsini tamamen bitirmiş olur"
+          "Bütün dinî sorumluluklarını tek seferde yerine getirmiş olur",
+          "Sadece geçmiş kaza borçlarını ödemiş olur"
+        ]
+      },
+      {
+        "question": "\"Namaz ibadeti, İslam'ın beş temel esasından biri olup ___ sonra gelen en önemli ibadettir.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795334165855-4",
+        "correctAnswerIndex": 2,
+        "options": [
+          "zekâttan",
+          "oruçtan",
+          "kelimeişehadetten",
+          "hacdan"
+        ]
+      },
+      {
+        "correctAnswerIndex": 0,
+        "question": "\"Namaz; tekbirle başlayıp selamla biten ve belirli hareketlerden oluşan ___ bir ibadettir.\" cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "bedenî",
+          "malî",
+          "zihnî",
+          "hem bedenî hem malî"
         ],
-        "correctAnswerIndex": 0
+        "id": "gen-q-1795334165855-5"
       }
     ]
   },
   {
-    "type": "content",
-    "content": "<ul><li>Farz Namazlar: Yüce Allah'ın kılınmasını kesin olarak emrettiği beş vakit namaz, cuma ve cenaze namazıdır.</li><li>Vacip Namazlar: Farz kadar kesin olmamakla birlikte emredilen vitir ve bayram namazlarıdır.</li><li>Nafile (Sünnet) Namazlar: Peygamberimizin farz ve vacip dışında kıldığı teravih ve teheccüt gibi namazlardır.</li></ul>",
     "isPublished": true,
-    "title": "Hükümlerine Göre Namaz Çeşitleri"
+    "type": "content",
+    "title": "Hükümlerine Göre Namaz Çeşitleri",
+    "content": "<ul><li>Farz Namazlar: Yüce Allah'ın kılınmasını kesin olarak emrettiği beş vakit namaz, cuma ve cenaze namazıdır.</li><li>Vacip Namazlar: Farz kadar kesin olmamakla birlikte emredilen vitir ve bayram namazlarıdır.</li><li>Nafile (Sünnet) Namazlar: Peygamberimizin farz ve vacip dışında kıldığı teravih ve teheccüt gibi namazlardır.</li></ul>"
   },
   {
-    "content": "<ul><li>Namaz kılan Müslüman Yüce Allah'ı anar ve O'na olan sevgi ile saygısını gösterir.</li><li>Namaz, insanı Allah'a yakınlaştırır ve kalbine manevi bir huzur verir.</li><li>Cemaatle kılınan cuma ve bayram namazları Müslümanlar arasındaki birlik ve kardeşliği güçlendirir.</li></ul>",
+    "gameTemplate": "kutuyu-ac",
+    "title": "🎮 İnteraktif Oyun",
+    "type": "miniGame",
+    "timeLimit": 30,
+    "questions": [
+      {
+        "correctAnswerIndex": 0,
+        "question": "Yüce Allah'ın kılınmasını kesin olarak emrettiği beş vakit namaz, cuma ve cenaze namazı aşağıdakilerden hangisidir?",
+        "options": [
+          "Farz Namazlar",
+          "Vacip Namazlar",
+          "Nafile (Sünnet) Namazlar",
+          "Teheccüt Namazları"
+        ],
+        "id": "gen-q-1794861062611-1"
+      },
+      {
+        "question": "Farz kadar kesin olmamakla birlikte emredilen vitir ve bayram namazları hangi tür namazlardır?",
+        "id": "gen-q-1794861062611-2",
+        "correctAnswerIndex": 1,
+        "options": [
+          "Nafile Namazlar",
+          "Vacip Namazlar",
+          "Farz Namazlar",
+          "Cenaze Namazları"
+        ]
+      },
+      {
+        "correctAnswerIndex": 3,
+        "options": [
+          "Farz Namazlar",
+          "Vacip Namazlar",
+          "Cuma Namazları",
+          "Nafile (Sünnet) Namazlar"
+        ],
+        "id": "gen-q-1794861062611-3",
+        "question": "Peygamberimizin farz ve vacip dışında kıldığı teravih ve teheccüt gibi namazlar nasıl adlandırılır?"
+      }
+    ]
+  },
+  {
     "isPublished": true,
     "title": "Namazın İnsana Kazandırdıkları",
-    "type": "content"
+    "type": "content",
+    "content": "<ul><li>Namaz kılan Müslüman Yüce Allah'ı anar ve O'na olan sevgi ile saygısını gösterir.</li><li>Namaz, insanı Allah'a yakınlaştırır ve kalbine manevi bir huzur verir.</li><li>Cemaatle kılınan cuma ve bayram namazları Müslümanlar arasındaki birlik ve kardeşliği güçlendirir.</li></ul>"
+  },
+  {
+    "questions": [
+      {
+        "question": "Cemaatle kılınan cuma ve bayram namazları Müslümanlar arasında neyi güçlendirir?",
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1794861125761-1",
+        "options": [
+          "Birlik ve kardeşliği",
+          "Rekabet ve hırsı",
+          "Ayrılık ve mesafeyi",
+          "Yalnızlık ve kederi"
+        ]
+      },
+      {
+        "correctAnswerIndex": 1,
+        "id": "gen-q-1794861125761-2",
+        "options": [
+          "Maddi zenginlik",
+          "Manevi bir huzur",
+          "Fiziksel yorgunluk",
+          "Dünyevi bir endişe"
+        ],
+        "question": "Namaz kılmak insanı Allah'a yakınlaştırır ve kalbine ne verir?"
+      },
+      {
+        "id": "gen-q-1794861125761-3",
+        "options": [
+          "Kibir ve gururunu",
+          "Öfke ve sabırsızlığını",
+          "Sevgi ile saygısını",
+          "Şüphe ve tereddüdünü"
+        ],
+        "correctAnswerIndex": 2,
+        "question": "Namaz kılan bir Müslüman, Yüce Allah'a olan hangi duygularını gösterir?"
+      }
+    ],
+    "type": "miniGame",
+    "gameTemplate": "yarisma",
+    "timeLimit": 30,
+    "title": "🎮 İnteraktif Oyun"
+  },
+  {
+    "timerSeconds": 60,
+    "title": "💭 Düşün, Tartış, Keşfet!",
+    "questions": [
+      {
+        "id": "open-q-1795334320337-1",
+        "question": "İslam'ın beş şartından biri olan namaz ibadeti ne anlama gelir ve temel amacı nedir?",
+        "keywords": [
+          "Bedenî ibadet",
+          "Teşekkür",
+          "Allah'ı anmak"
+        ],
+        "modelAnswer": "Namaz, tekbirle başlayıp selamla biten bedenî bir ibadettir; temel amacı Allah'ı anmak ve O'na verdiği nimetler için teşekkür etmektir.",
+        "difficulty": "kolay",
+        "hint": "Namazın tanımını ve Allah'a olan saygı ile şükür bağını düşününüz."
+      },
+      {
+        "modelAnswer": "Cuma namazı, Müslümanların bir araya gelerek tanışıp kaynaşmalarını, birlik ve beraberlik duygularını pekiştirmelerini sağlar.",
+        "hint": "İnsanların bir araya gelmesi ve iletişim kurması açısından değerlendiriniz.",
+        "id": "open-q-1795334320338-2",
+        "question": "Müslümanların haftada bir gün camide cemaatle kıldığı Cuma namazının toplumsal hayata katkıları nelerdir?",
+        "keywords": [
+          "Cemaat",
+          "Birlik ve beraberlik",
+          "Kaynaşma"
+        ],
+        "difficulty": "orta"
+      },
+      {
+        "question": "Bir insanın ibadetlerini düzenli yerine getirmesi, onun yaratılış gayesi ve sorumluluk bilinciyle nasıl ilişkilendirilebilir?",
+        "keywords": [
+          "Yaratılış gayesi",
+          "Sorumluluk bilinci",
+          "Şükür"
+        ],
+        "modelAnswer": "Düzenli ibadet eden insan yaratılış amacını kavrar, Allah'a olan şükür borcunu öder ve hayatında sorumluluk bilinci kazanır.",
+        "difficulty": "zor",
+        "id": "open-q-1795334320338-3",
+        "hint": "İnsanın varoluş amacı ile Yaratıcı'ya olan vefa borcunu göz önüne alınız."
+      }
+    ],
+    "type": "openEndedQuestions"
   },
   {
     "cards": [
@@ -203,32 +439,32 @@
         "term": "İbadet"
       },
       {
-        "term": "Teravih Namazı",
-        "definition": "Ramazanda yatsı ile vitir arası kılınır."
+        "definition": "Ramazanda yatsı ile vitir arası kılınır.",
+        "term": "Teravih Namazı"
       },
       {
-        "definition": "Haftada bir cemaatle kılınan farz ibadettir.",
-        "term": "Cuma Namazı"
+        "term": "Cuma Namazı",
+        "definition": "Haftada bir cemaatle kılınan farz ibadettir."
       },
       {
         "definition": "Yatsı sonrası kılınan vacip ibadettir.",
         "term": "Vitir Namazı"
       },
       {
-        "term": "Cenaze Namazı",
-        "definition": "Vefat eden Müslüman için kılınan farz ibadettir."
+        "definition": "Vefat eden Müslüman için kılınan farz ibadettir.",
+        "term": "Cenaze Namazı"
       },
       {
-        "term": "Bayram Namazı",
-        "definition": "Ramazan ve Kurban bayramlarında kılınan vacip ibadettir."
+        "definition": "Ramazan ve Kurban bayramlarında kılınan vacip ibadettir.",
+        "term": "Bayram Namazı"
       },
       {
         "term": "Farz",
         "definition": "Yüce Allah'ın kesin olarak emrettiği eylemdir."
       },
       {
-        "term": "Nafile",
-        "definition": "Peygamberimizin farz veya vacip dışı kıldığı ibadetlerdir."
+        "definition": "Peygamberimizin farz veya vacip dışı kıldığı ibadetlerdir.",
+        "term": "Nafile"
       },
       {
         "term": "Vacip",
@@ -244,7 +480,6 @@
   },
   {
     "type": "anagramFlashcard",
-    "title": "Anagram Kartları",
     "cards": [
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İbadet\"",
@@ -253,18 +488,18 @@
       },
       {
         "scrambledWord": "CMUA IAZANM",
-        "correctAnswer": "CUMA NAMAZI",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cuma Namazı\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cuma Namazı\"",
+        "correctAnswer": "CUMA NAMAZI"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
         "correctAnswer": "NAMAZ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
         "scrambledWord": "NAZAM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cenaze Namazı\"",
+        "scrambledWord": "ZEACNE NZAIAM",
         "correctAnswer": "CENAZE NAMAZI",
-        "scrambledWord": "ZEACNE NZAIAM"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cenaze Namazı\""
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vacip\"",
@@ -272,126 +507,122 @@
         "correctAnswer": "VACİP"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bayram Namazı\"",
         "correctAnswer": "BAYRAM NAMAZI",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bayram Namazı\"",
         "scrambledWord": "RMBAYA NAIAMZ"
       },
       {
+        "correctAnswer": "NAFİLE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Nafile\"",
-        "scrambledWord": "NAEFLİ",
-        "correctAnswer": "NAFİLE"
+        "scrambledWord": "NAEFLİ"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Teravih Namazı\"",
-        "scrambledWord": "İTHAEVR IAZNMA",
-        "correctAnswer": "TERAVİH NAMAZI"
+        "correctAnswer": "TERAVİH NAMAZI",
+        "scrambledWord": "İTHAEVR IAZNMA"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vitir Namazı\"",
         "correctAnswer": "VİTİR NAMAZI",
-        "scrambledWord": "İRVTİ MZAIAN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Vitir Namazı\""
+        "scrambledWord": "İRVTİ MZAIAN"
       },
       {
-        "correctAnswer": "FARZ",
         "scrambledWord": "ZAFR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Farz\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Farz\"",
+        "correctAnswer": "FARZ"
       }
-    ]
+    ],
+    "title": "Anagram Kartları"
   },
   {
-    "type": "trueFalseList",
     "questions": [
       {
-        "isTrue": true,
-        "statement": "Namaz ibadeti kelimeişehadetten sonra İslam’ın en önemli esasıdır."
+        "statement": "Namaz ibadeti kelimeişehadetten sonra İslam’ın en önemli esasıdır.",
+        "isTrue": true
       },
       {
-        "statement": "Teravih namazı vacip namazlar arasında yer alır.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Teravih namazı vacip namazlar arasında yer alır."
       },
       {
         "isTrue": true,
         "statement": "Ergenlik çağına gelmiş ve akıl sağlığı yerinde olan her Müslüman’a günde beş vakit namaz kılmak farzdır."
       },
       {
-        "isTrue": false,
-        "statement": "Kadınlar cuma namazından farz olarak sorumludur."
+        "statement": "Kadınlar cuma namazından farz olarak sorumludur.",
+        "isTrue": false
       }
     ],
     "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "isPublished": true
+    "isPublished": true,
+    "type": "trueFalseList"
   },
   {
     "isPublished": true,
     "question": "Sözlükte 'yalvarmak, dua, rahmet, yardım' anlamına gelen ve dinî bir terim olarak tekbirle başlayıp selamla biten ibadet hangisidir?",
+    "correctAnswer": "Namaz",
+    "title": "❓ Kontrol Sorusu 1",
     "options": [
       "Oruç",
       "Namaz",
       "Zekât",
       "Hac"
     ],
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 1",
-    "correctAnswer": "Namaz"
+    "type": "mcq"
   },
   {
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 2",
-    "correctAnswer": "Vitir namazı",
     "isPublished": true,
-    "question": "Aşağıdakilerden hangisi vacip namazlara örnek olarak gösterilebilir?",
+    "correctAnswer": "Vitir namazı",
     "options": [
       "Sabah namazı",
       "Cuma namazı",
       "Vitir namazı",
       "Teheccüt namazı"
-    ]
+    ],
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Aşağıdakilerden hangisi vacip namazlara örnek olarak gösterilebilir?",
+    "type": "mcq"
   },
   {
-    "type": "mcq",
     "correctAnswer": "Nafile namaz",
+    "title": "❓ Kontrol Sorusu 3",
     "options": [
       "Nafile namaz",
       "Farz namaz",
       "Cenaze namazı",
       "Cuma namazı"
     ],
-    "question": "Hz. Peygamber’in farz veya vacip olanlar dışında kıldığı ve sünnet namaz olarak da bilinen namaz türü hangisidir?",
+    "type": "mcq",
     "isPublished": true,
-    "title": "❓ Kontrol Sorusu 3"
+    "question": "Hz. Peygamber’in farz veya vacip olanlar dışında kıldığı ve sünnet namaz olarak da bilinen namaz türü hangisidir?"
   },
   {
-    "sentenceWithBlank": "Allah’ın yapılmasını kesin olarak emrettiği ibadetlere ___ denir.",
-    "type": "fitb",
+    "correctAnswer": "Farz",
+    "title": "✍️ Boşluk Doldurma 1",
     "options": [
       "Farz",
       "Vacip",
       "Nafile",
       "Sünnet"
     ],
-    "title": "✍️ Boşluk Doldurma 1",
     "isPublished": true,
-    "correctAnswer": "Farz"
+    "sentenceWithBlank": "Allah’ın yapılmasını kesin olarak emrettiği ibadetlere ___ denir.",
+    "type": "fitb"
   },
   {
-    "correctAnswer": "Direği",
-    "isPublished": true,
-    "sentenceWithBlank": "Hz. Muhammed (sav) bir hadisinde namazı dinin ___ olarak nitelendirmiştir.",
-    "type": "fitb",
     "title": "✍️ Boşluk Doldurma 2",
+    "correctAnswer": "Direği",
+    "type": "fitb",
+    "isPublished": true,
     "options": [
       "Direği",
       "Kapısı",
       "Temeli",
       "Anahtarı"
-    ]
+    ],
+    "sentenceWithBlank": "Hz. Muhammed (sav) bir hadisinde namazı dinin ___ olarak nitelendirmiştir."
   },
   {
-    "suggestedMinutes": 4,
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "type": "notebookNote",
-    "noteTitle": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti - Önemli Ders Notları & Anahtar Kavramlar",
-    "isPublished": true,
     "notes": [
       "Namaz, Allah'a yönelik bir ibadettir.",
       "Namaz ibadeti, Allah'ın huzurunda olmayı temsil eder.",
@@ -399,30 +630,31 @@
       "Allah'ın huzurunda olmak, namazın özünü oluşturur.",
       "Namaz, kişiyi Allah'a yaklaştıran önemli bir dini eylemdir."
     ],
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "conceptDefinitions": [
       {
-        "concept": "İbadet",
-        "definition": "Allah'ın hoşnutluğunu kazandıran her türlü davranıştır."
+        "definition": "Allah'ın hoşnutluğunu kazandıran her türlü davranıştır.",
+        "concept": "İbadet"
       },
       {
-        "definition": "Ramazanda yatsı ile vitir arası kılınır.",
-        "concept": "Teravih Namazı"
+        "concept": "Teravih Namazı",
+        "definition": "Ramazanda yatsı ile vitir arası kılınır."
       },
       {
-        "concept": "Cuma Namazı",
-        "definition": "Haftada bir cemaatle kılınan farz ibadettir."
+        "definition": "Haftada bir cemaatle kılınan farz ibadettir.",
+        "concept": "Cuma Namazı"
       },
       {
-        "definition": "Yatsı sonrası kılınan vacip ibadettir.",
-        "concept": "Vitir Namazı"
+        "concept": "Vitir Namazı",
+        "definition": "Yatsı sonrası kılınan vacip ibadettir."
       },
       {
-        "concept": "Cenaze Namazı",
-        "definition": "Vefat eden Müslüman için kılınan farz ibadettir."
+        "definition": "Vefat eden Müslüman için kılınan farz ibadettir.",
+        "concept": "Cenaze Namazı"
       },
       {
-        "concept": "Bayram Namazı",
-        "definition": "Ramazan ve Kurban bayramlarında kılınan vacip ibadettir."
+        "definition": "Ramazan ve Kurban bayramlarında kılınan vacip ibadettir.",
+        "concept": "Bayram Namazı"
       },
       {
         "definition": "Yüce Allah'ın kesin olarak emrettiği eylemdir.",
@@ -433,33 +665,37 @@
         "definition": "Peygamberimizin farz veya vacip dışı kıldığı ibadetlerdir."
       },
       {
-        "concept": "Vacip",
-        "definition": "Kesin emir olmasa da yapılması istenen ibadettir."
+        "definition": "Kesin emir olmasa da yapılması istenen ibadettir.",
+        "concept": "Vacip"
       },
       {
         "definition": "Tekbirle başlayıp selamla biten bedenî bir ibadettir.",
         "concept": "Namaz"
       }
-    ]
+    ],
+    "noteTitle": "1. Allah’ın Huzurunda Olmak: Namaz İbadeti - Önemli Ders Notları & Anahtar Kavramlar",
+    "type": "notebookNote",
+    "suggestedMinutes": 4,
+    "isPublished": true
   },
   {
+    "type": "activityLink",
     "activityLabel": "Kavram Avı",
-    "title": "🎮 Kavram Avı Etkinliği",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "isPublished": true,
     "topicId": "5LOROWuGZ4Shxt6HvN87",
-    "type": "activityLink",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "title": "🎮 Kavram Avı Etkinliği"
   },
   {
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "activityType": "/oyunlar/eslestirme/oyun",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "activityLabel": "Kavram Eşleştirme",
-    "type": "activityLink",
+    "topicId": "5LOROWuGZ4Shxt6HvN87",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "5LOROWuGZ4Shxt6HvN87"
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "activityLink",
+    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği"
   }
 ]

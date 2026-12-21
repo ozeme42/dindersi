@@ -14,12 +14,12 @@
       "definition": "Bolluk, feyiz ve artış demektir."
     },
     {
-      "concept": "Kelimeişehadet",
-      "definition": "İslam'ın temel esaslarından biridir."
+      "definition": "İslam'ın temel esaslarından biridir.",
+      "concept": "Kelimeişehadet"
     },
     {
-      "concept": "Salih Kullar",
-      "definition": "Tahiyyat duasında selam gönderilen Allah’ın iyi kulları."
+      "definition": "Tahiyyat duasında selam gönderilen Allah’ın iyi kulları.",
+      "concept": "Salih Kullar"
     },
     {
       "concept": "Selam",
@@ -34,8 +34,8 @@
       "definition": "Peygamberimizin sözleri ve uygulamalarıdır."
     },
     {
-      "concept": "Kelime-i Şehadet (Sözü)",
-      "definition": "\"Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühü ve resûlüh\" cümlesidir."
+      "definition": "\"Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühü ve resûlüh\" cümlesidir.",
+      "concept": "Kelime-i Şehadet (Sözü)"
     },
     {
       "concept": "Namaz",
@@ -46,13 +46,12 @@
       "definition": "Namazlarda otururken okunan bir ibadettir."
     },
     {
-      "concept": "Ashab",
-      "definition": "Peygamberimizin arkadaşlarıdır."
+      "definition": "Peygamberimizin arkadaşlarıdır.",
+      "concept": "Ashab"
     },
     {
-      "concept": "Dua",
-      "definition": "Allah'tan yardım dileme, yalvarma eylemidir."
+      "definition": "Allah'tan yardım dileme, yalvarma eylemidir.",
+      "concept": "Dua"
     }
-  ],
-  "updatedAt": "2026-10-05T18:53:59.025Z"
+  ]
 }

@@ -1,204 +1,152 @@
 [
   {
     "id": "1W2vSlpi4gxmKpOpbN5d",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
     "content": {
       "text": "Ömür"
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "createdAt": "2025-07-29T07:10:23.815Z",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "type": "concept"
   },
   {
     "id": "3Zq2PuIssQfJ2MbucVLP",
-    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "type": "definition",
     "content": {
-      "term": "Ebedi",
-      "definition": "Sonsuza dek sürecek olan."
+      "definition": "Sonsuza dek sürecek olan.",
+      "term": "Ebedi"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T07:10:23.815Z"
   },
   {
     "id": "6FurD0ZG0irkfh6fa4O2",
+    "createdAt": "2025-07-29T06:17:44.672Z",
+    "type": "concept",
     "unitId": "UxthoHWEf7GS47946uOO",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "content": {
       "text": "Ahiret"
-    },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC"
+    }
   },
   {
     "id": "7FSBqAmXv9ACyOb1Fh78",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "type": "sentence",
     "content": {
       "text": "İnsan, ebedi hayata yolculuk eder."
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "createdAt": "2025-07-29T06:17:44.672Z",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "sentence"
   },
   {
     "id": "7xtAqBZZLjvTbxYZzB5x",
+    "createdAt": "2025-07-29T07:10:23.815Z",
     "content": {
       "definition": "Her canlıya verilen yaşam süresi.",
       "term": "Ömür"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
     "type": "definition",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "9VKzTnTYC9aJJ0iKBOn7",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
+    "type": "sentence",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Allah'ın rızası en önemlidir."
     },
-    "type": "sentence",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T06:17:44.672Z"
   },
   {
     "id": "CW9mxqgEZdDfKIskhfkw",
+    "createdAt": "2025-07-29T06:17:44.672Z",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Cehennem"
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC"
   },
   {
     "id": "FG8BIPqmcUEZTNyLJ0Z7",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758455897,
-      "nanoseconds": 485000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "sentence",
+    "createdAt": "2025-09-21T11:58:17.485Z",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "type": "sentence",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
-      "categories": [],
-      "term": "",
-      "items": [],
       "text": "Bu dünya hayatı bir sürelik yararlanmadan ibarettir. Ahirete gelince ebedîlik yurdu işte orasıdır.",
+      "definition": "",
+      "items": [],
+      "term": "",
       "title": "",
-      "definition": ""
-    }
-  },
-  {
-    "id": "J4aaDB5KLBPgfMWRXbdN",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
+      "categories": []
     },
-    "content": {
-      "text": "Ahirette hesap vardır."
-    },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "type": "sentence",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
-    "id": "PMxEWTg5WhA9CzHeNYKx",
+    "id": "J4aaDB5KLBPgfMWRXbdN",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "type": "sentence",
+    "content": {
+      "text": "Ahirette hesap vardır."
+    },
+    "createdAt": "2025-07-29T06:17:44.672Z"
+  },
+  {
+    "id": "PMxEWTg5WhA9CzHeNYKx",
+    "type": "concept",
     "content": {
       "text": "Son Gün (el-yevmü'l-âhir)"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
+    "createdAt": "2025-07-29T06:17:44.672Z",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept"
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "VdV4i8drLzmsdTS2j51R",
+    "type": "sentence",
     "content": {
       "text": "İman esasları önemlidir."
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "type": "sentence"
+    "createdAt": "2025-07-29T06:17:44.672Z"
   },
   {
     "id": "VjLKkIpYQEFeVUOpTZp3",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "type": "sentence",
+    "createdAt": "2025-07-29T06:17:44.672Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Dünya, ahirete hazırlıktır."
     }
   },
   {
     "id": "XcPyg9PhS0zgfANqYCaU",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Dünya hayatı geçicidir, ahiret ise sonsuzdur."
     },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
+    "createdAt": "2025-07-29T07:10:23.815Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "type": "sentence"
   },
   {
@@ -207,161 +155,117 @@
       "text": "Dünya, ahirete hazırlık yapılan yerdir."
     },
     "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "type": "sentence",
+    "createdAt": "2025-07-29T07:10:23.815Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    }
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "type": "sentence"
   },
   {
     "id": "bUqOem8XWIzTHmdygge0",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "concept",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "content": {
       "text": "Âlem"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-07-29T06:17:44.672Z"
   },
   {
     "id": "cGzNmwbOyysNRaaStiUE",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "content": {
-      "term": "İman",
-      "definition": "Allah'a ve onun emirlerine inanmaktır."
-    },
     "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "createdAt": "2025-07-29T07:10:23.815Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Allah'a ve onun emirlerine inanmaktır.",
+      "term": "İman"
+    }
   },
   {
     "id": "dQCbePN35AweZ2jsEuio",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Cennet"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC"
+    "type": "concept",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-07-29T06:17:44.672Z"
   },
   {
     "id": "hqIoNkCQrnGUP8oPJq9G",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Sonsuz yaşamda mutlu olmak için"
     },
     "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "createdAt": "2025-07-29T06:17:44.672Z",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC"
   },
   {
     "id": "iLT5afw45e8vooNVX9pl",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "createdAt": "2025-07-29T06:17:44.672Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Dünya"
-    },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    }
   },
   {
     "id": "kevOl5r8S56n2iiWZxCc",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-07-29T06:17:44.672Z",
+    "type": "concept",
     "content": {
       "text": "Hayat"
     }
   },
   {
     "id": "lAifPs8iQx6QQhg0GTCA",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "sentence",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "content": {
       "text": "Allah'ın rızasını kazanmalıyız."
-    }
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-07-29T06:17:44.672Z",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "type": "sentence"
   },
   {
     "id": "qVzObNW1VeadU0R79aOa",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "content": {
       "text": "Dünya hayatı kısa sürer."
     },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "sentence",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "createdAt": "2025-07-29T06:17:44.672Z"
   },
   {
     "id": "rNXaHwwyrub0vXBsPMVi",
-    "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "İnanç Esasları"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "type": "concept",
+    "createdAt": "2025-07-29T06:17:44.672Z",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC"
   },
   {
     "id": "t4XYdWy4qbRh4M6NVFwv",
     "type": "concept",
     "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
+    "createdAt": "2025-07-29T07:10:23.815Z",
     "content": {
       "text": "İman"
     },
@@ -369,109 +273,81 @@
   },
   {
     "id": "tStQE6w1Nc5jdIZqM1f8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "content": {
       "text": "Dünya, geçici bir imtihan yeridir."
     },
-    "unitId": "UxthoHWEf7GS47946uOO"
-  },
-  {
-    "id": "tqORaanuEixpY3ikkYzF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
-    "content": {
-      "term": "Dünya",
-      "definition": "Ahirete hazırlık yaptığımız, geçici olan yerdir."
-    },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "type": "definition",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh"
-  },
-  {
-    "id": "uodIn6HMIhGqOFWA1hUq",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "content": {
-      "text": "Ahiret, sonsuz ve kalıcıdır."
-    },
     "type": "sentence",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T06:17:44.672Z",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC"
   },
   {
-    "id": "wkBdrIJ8TfR3e5KPGqFf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
+    "id": "tqORaanuEixpY3ikkYzF",
+    "createdAt": "2025-07-29T07:10:23.815Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Ahirete hazırlık yaptığımız, geçici olan yerdir.",
+      "term": "Dünya"
     },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "type": "definition"
+  },
+  {
+    "id": "uodIn6HMIhGqOFWA1hUq",
+    "content": {
+      "text": "Ahiret, sonsuz ve kalıcıdır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "sentence",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "createdAt": "2025-07-29T06:17:44.672Z"
+  },
+  {
+    "id": "wkBdrIJ8TfR3e5KPGqFf",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-07-29T06:17:44.672Z",
     "content": {
       "text": "Ebedi "
     },
+    "type": "concept"
+  },
+  {
+    "id": "xOpcsxdnEsOGxctYG2vZ",
+    "createdAt": "2025-07-29T06:17:44.672Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Ahiret"
+    },
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
     "unitId": "UxthoHWEf7GS47946uOO",
     "type": "concept"
   },
   {
-    "id": "xOpcsxdnEsOGxctYG2vZ",
-    "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753769864,
-      "nanoseconds": 672000000
-    },
-    "content": {
-      "text": "Ahiret"
-    },
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "courseId": "134DwgMfh8VYogm3gDyh"
-  },
-  {
     "id": "xizmNtKk0GPlxAR50c9L",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
+    "type": "definition",
+    "createdAt": "2025-07-29T07:10:23.815Z",
     "content": {
-      "definition": "Dünya hayatından sonra başlayıp sonsuza kadar sürecek olan hayattır.",
-      "term": "Ahiret"
+      "term": "Ahiret",
+      "definition": "Dünya hayatından sonra başlayıp sonsuza kadar sürecek olan hayattır."
     },
     "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
-    "type": "definition",
     "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "yrDEMdlNKqKIWKr7wYb8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1753773023,
-      "nanoseconds": 815000000
-    },
-    "type": "sentence",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "createdAt": "2025-07-29T07:10:23.815Z",
     "content": {
       "text": "Ahirette mutlu olmak için dünyada Allah'ın rızasına uygun davranmalıyız."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Q0Ge0ZTKzF62Iz45j0bC",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "sentence"
   }
 ]

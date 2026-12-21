@@ -1,14 +1,13 @@
 [
   {
-    "tag": "Gençlik, Güven ve Sorumluluk",
-    "thoughtStarter": "Peygamberimizin genç sahabilerine tereddütsüz en kritik görevleri emanet etmesi sizce gençlere duyduğu hangi güvenden kaynaklanmaktadır? Fikirlerinizi paylaşınız.",
-    "question": "Henüz 18 yaşında bir gençken koca bir ordunun komutanı veya bir şehrin yöneticisi olarak görevlendirilseydiniz bu büyük sorumluluğu yerine getirmek için hangi erdemlere ihtiyaç duyardınız?",
     "isPublished": true,
+    "type": "hookQuestion",
+    "question": "Henüz 18 yaşında bir gençken koca bir ordunun komutanı veya bir şehrin yöneticisi olarak görevlendirilseydiniz bu büyük sorumluluğu yerine getirmek için hangi erdemlere ihtiyaç duyardınız?",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "type": "hookQuestion"
+    "tag": "Gençlik, Güven ve Sorumluluk",
+    "thoughtStarter": "Peygamberimizin genç sahabilerine tereddütsüz en kritik görevleri emanet etmesi sizce gençlere duyduğu hangi güvenden kaynaklanmaktadır? Fikirlerinizi paylaşınız."
   },
   {
-    "type": "objectiveList",
     "isPublished": true,
     "title": "🎯 Öğrenme Hedefleri",
     "items": [
@@ -16,117 +15,119 @@
       "Genç sahabilerin İslam'ın doğuşunda ve yayılmasında üstlendikleri tarihî rolleri kavrayabileceksiniz.",
       "Cafer b. Ebu Talib, Musab b. Umeyr ve Üsame b. Zeyd gibi şahsiyetlerin sorumluluk bilincini analiz edebileceksiniz.",
       "Genç sahabilerin fedakarlık ve erdemli davranışlarını kendi hayatınızda model alabileceksiniz."
-    ]
+    ],
+    "type": "objectiveList"
   },
   {
     "items": [
       {
-        "concept": "Hicret",
-        "definition": ""
+        "definition": "",
+        "concept": "Hicret"
       },
       {
         "concept": "Sahabi",
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "Rehber"
-      },
-      {
-        "concept": "Hadis",
-        "definition": ""
-      },
-      {
-        "concept": "Komutan",
-        "definition": ""
-      },
-      {
-        "concept": "Müşrik",
-        "definition": ""
-      },
-      {
-        "concept": "Tebliğ",
+        "concept": "Rehber",
         "definition": ""
       },
       {
         "definition": "",
-        "concept": "Necaşi"
+        "concept": "Hadis"
       },
       {
         "definition": "",
-        "concept": "Musab"
+        "concept": "Komutan"
       },
       {
         "definition": "",
-        "concept": "Cahiliye"
+        "concept": "Müşrik"
+      },
+      {
+        "definition": "",
+        "concept": "Tebliğ"
+      },
+      {
+        "concept": "Necaşi",
+        "definition": ""
+      },
+      {
+        "concept": "Musab",
+        "definition": ""
+      },
+      {
+        "concept": "Cahiliye",
+        "definition": ""
       }
     ],
-    "title": "Anahtar Kavramlar",
-    "type": "conceptExplanation"
+    "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar"
   },
   {
     "activityType": "/oyunlar/kelime-avi/oyun",
-    "type": "activityLink",
+    "activityLabel": "Kelime Avı",
     "topicId": "PCxPOaMuvmnHDJoVXttx",
-    "isPublished": true,
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "title": "🎮 Kelime Avı Etkinliği",
-    "activityLabel": "Kelime Avı"
-  },
-  {
-    "title": "PDF / Sunu Slaytı",
-    "type": "pdfSlide",
-    "pdfUrl": "https://drive.google.com/file/d/1YUR8JlLif03Y2bkE0REu53FHgN19daZg/view?usp=drive_link"
-  },
-  {
-    "scrambledSentence": "Peygamberimizin Gençler, rehberliğinde yetişti.",
-    "type": "sentenceScramble",
-    "correctSentence": "Gençler, Peygamberimizin rehberliğinde yetişti.",
-    "title": "Cümle Düzeltme"
-  },
-  {
-    "title": "3. Peygamberimizin Yanında Yetişen Gençler - Konu Başlıkları",
-    "type": "topicOutline",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "isPublished": true,
+    "type": "activityLink",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+  },
+  {
+    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1YUR8JlLif03Y2bkE0REu53FHgN19daZg/view?usp=drive_link",
+    "title": "PDF / Sunu Slaytı"
+  },
+  {
+    "correctSentence": "Gençler, Peygamberimizin rehberliğinde yetişti.",
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme",
+    "scrambledSentence": "Peygamberimizin Gençler, rehberliğinde yetişti."
+  },
+  {
+    "isPublished": true,
+    "title": "3. Peygamberimizin Yanında Yetişen Gençler - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "items": [
       {
-        "title": "Cahiliye Toplumu ve Gençlerin İslam'a Yönelişi",
-        "number": 1
+        "number": 1,
+        "title": "Cahiliye Toplumu ve Gençlerin İslam'a Yönelişi"
       },
       {
         "title": "Hz. Peygamber'in Gençlerle İletişimi ve Onlara Verdiği Değer",
         "number": 2
       },
       {
-        "title": "Habeşistan Hicreti ve Cafer bin Ebu Talib'in Cesur Temsili",
-        "number": 3
+        "number": 3,
+        "title": "Habeşistan Hicreti ve Cafer bin Ebu Talib'in Cesur Temsili"
       },
       {
-        "title": "İslam'ın İlk Öğretmeni: Musab bin Umeyr",
-        "number": 4
+        "number": 4,
+        "title": "İslam'ın İlk Öğretmeni: Musab bin Umeyr"
       },
       {
-        "title": "Sünneti Koruyan ve Geleceğe Taşıyan Genç: Abdullah bin Ömer",
-        "number": 5
+        "number": 5,
+        "title": "Sünneti Koruyan ve Geleceğe Taşıyan Genç: Abdullah bin Ömer"
       },
       {
         "title": "Genç Sahabilerin Üstlendiği Kritik İdari ve Askeri Görevler",
         "number": 6
       }
     ],
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
+    "type": "topicOutline"
   },
   {
     "type": "content",
-    "content": "<ul><li>Cahiliye Dönemi'nde <mark>adaletsizlik</mark>, kabilecilik ve güçlünün zayıfı ezdiği haksız bir düzen hakimdi.</li><li>Bu düzensizlikten ve sevgisizlikten en çok dönemin çocukları ile <mark>gençleri</mark> etkilenmekteydi.</li><li>Cahiliye toplumu gençlerin sorgulamasını yasaklarken Hz. Peygamber onları <mark>düşünmeye ve sorgulamaya</mark> teşvik etti.</li><li>İslam'ın getirdiği hak, adalet ve eşitlik ilkelerine ilk ve en güçlü desteği toplumun <mark>genç sahabileri</mark> verdi.</li></ul>",
     "title": "Cahiliye Toplumu ve Gençlerin İslam'a Yönelişi",
-    "isPublished": true
+    "isPublished": true,
+    "content": "<ul><li>Cahiliye Dönemi'nde <mark>adaletsizlik</mark>, kabilecilik ve güçlünün zayıfı ezdiği haksız bir düzen hakimdi.</li><li>Bu düzensizlikten ve sevgisizlikten en çok dönemin çocukları ile <mark>gençleri</mark> etkilenmekteydi.</li><li>Cahiliye toplumu gençlerin sorgulamasını yasaklarken Hz. Peygamber onları <mark>düşünmeye ve sorgulamaya</mark> teşvik etti.</li><li>İslam'ın getirdiği hak, adalet ve eşitlik ilkelerine ilk ve en güçlü desteği toplumun <mark>genç sahabileri</mark> verdi.</li></ul>"
   },
   {
+    "gameTemplate": "penalti",
     "questions": [
       {
-        "id": "gen-q-1796506679419-1",
+        "correctAnswerIndex": 2,
         "question": "Cahiliye Dönemi'nde hâkim olan düzensizlik ve sevgisizlikten en çok toplumun hangi kesimleri etkilenmekteydi?",
         "options": [
           "Din adamları ve kâhinler",
@@ -134,9 +135,10 @@
           "Çocuklar ve gençler",
           "Yaşlılar ve zenginler"
         ],
-        "correctAnswerIndex": 2
+        "id": "gen-q-1796506679419-1"
       },
       {
+        "correctAnswerIndex": 1,
         "options": [
           "Güçlünün yanında yer almaya",
           "Düşünmeye ve sorgulamaya",
@@ -144,13 +146,12 @@
           "Kabilecilik yapmaya"
         ],
         "id": "gen-q-1796506679425-2",
-        "question": "Cahiliye toplumu gençlerin sorgulamasını yasaklarken Hz. Peygamber onları aşağıdakilerden hangisine teşvik etmiştir?",
-        "correctAnswerIndex": 1
+        "question": "Cahiliye toplumu gençlerin sorgulamasını yasaklarken Hz. Peygamber onları aşağıdakilerden hangisine teşvik etmiştir?"
       },
       {
-        "id": "gen-q-1796506679425-3",
         "question": "İslam'ın getirdiği hak, adalet ve eşitlik ilkelerine ilk ve en güçlü desteği toplumun ___ sahabileri vermiştir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "correctAnswerIndex": 2,
+        "id": "gen-q-1796506679425-3",
         "options": [
           "yaşlı",
           "yönetici",
@@ -159,31 +160,27 @@
         ]
       }
     ],
-    "type": "miniGame",
     "title": "🎮 Değerlendirme & Test Oyunu",
-    "gameTemplate": "penalti",
-    "timeLimit": 30
+    "timeLimit": 30,
+    "type": "miniGame"
   },
   {
     "type": "content",
     "isPublished": true,
-    "title": "Hz. Peygamber'in Gençlerle İletişimi ve Onlara Verdiği Değer",
-    "content": "<ul><li>Peygamber Efendimiz anlattığı dinî mesajları önce <mark>kendi hayatında uygulayarak</mark> gençlere en güzel örnek olmuştur.</li><li>Gençlerle samimi arkadaşlıklar kurmuş, davetlerine katılmış ve onlara <mark>ikramda bulunmuştur</mark>.</li><li>Gençleri sorunun değil <mark>çözümün bir parçası</mark> olmaya yönlendirmiş ve onlarla düzenli istişare etmiştir.</li><li>Gençleri yaşlarına göre değil, sahip oldukları <mark>kabiliyet ve yeteneklerine</mark> göre değerlendirip yönlendirmiştir.</li></ul>"
+    "content": "<ul><li>Peygamber Efendimiz anlattığı dinî mesajları önce <mark>kendi hayatında uygulayarak</mark> gençlere en güzel örnek olmuştur.</li><li>Gençlerle samimi arkadaşlıklar kurmuş, davetlerine katılmış ve onlara <mark>ikramda bulunmuştur</mark>.</li><li>Gençleri sorunun değil <mark>çözümün bir parçası</mark> olmaya yönlendirmiş ve onlarla düzenli istişare etmiştir.</li><li>Gençleri yaşlarına göre değil, sahip oldukları <mark>kabiliyet ve yeteneklerine</mark> göre değerlendirip yönlendirmiştir.</li></ul>",
+    "title": "Hz. Peygamber'in Gençlerle İletişimi ve Onlara Verdiği Değer"
   },
   {
+    "paragraphWithBlanks": "Peygamber Efendimiz anlattığı dinî mesajları önce kendi hayatında uygulayarak gençlere en güzel [1] olmuştur. Onları sorunun değil çözümün bir parçası kılmak için fikirlerine değer vermiş ve kendileriyle düzenli olarak [2] etmiştir. Ayrıca gençleri sadece yaşlarına göre değil, sahip oldukları [3] ve yeteneklerine göre değerlendirip sorumluluk vermiştir.",
     "distractors": [
       "tebliğ",
       "nasihat"
     ],
-    "paragraphWithBlanks": "Peygamber Efendimiz anlattığı dinî mesajları önce kendi hayatında uygulayarak gençlere en güzel [1] olmuştur. Onları sorunun değil çözümün bir parçası kılmak için fikirlerine değer vermiş ve kendileriyle düzenli olarak [2] etmiştir. Ayrıca gençleri sadece yaşlarına göre değil, sahip oldukları [3] ve yeteneklerine göre değerlendirip sorumluluk vermiştir.",
-    "title": "🧩 Paragraf Boşluk Doldurma",
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "type": "clozeParagraph",
     "blanks": [
       {
-        "id": "1",
+        "targetWord": "örnek",
         "hint": "Peygamberimizin söz ve davranışlarıyla sergilediği model olma durumunu ifade eder.",
-        "targetWord": "örnek"
+        "id": "1"
       },
       {
         "targetWord": "istişare",
@@ -192,24 +189,27 @@
       },
       {
         "targetWord": "kabiliyet",
-        "hint": "Bir kimsenin bir işi yapabilme veya başarma gücü, yetenek ve ehliyet durumudur.",
-        "id": "3"
+        "id": "3",
+        "hint": "Bir kimsenin bir işi yapabilme veya başarma gücü, yetenek ve ehliyet durumudur."
       }
-    ]
+    ],
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma"
   },
   {
-    "isPublished": true,
     "type": "content",
+    "isPublished": true,
     "title": "Habeşistan Hicreti ve Cafer bin Ebu Talib'in Cesur Temsili",
     "content": "<ul><li>Mekkeli müşriklerin artan zulmü karşısında Müslümanlar inançlarını korumak için <mark>Habeşistan'a hicret</mark> etmiştir.</li><li>Hz. Peygamber bu zorlu kafilenin liderliğine genç yaştaki <mark>Cafer bin Ebu Talib'i</mark> getirmiştir.</li><li>Cafer (ra), Habeşistan Kralı <mark>Necaşi'nin</mark> huzurunda İslam'ın güzelliklerini cesaret ve üstün bir hitabetle anlatmıştır.</li><li>Bu etkileyici savunma sayesinde Necaşi müşriklerin talebini reddetmiş ve Müslümanlara <mark>kucak açmıştır</mark>.</li></ul>"
   },
   {
-    "title": "Doğru/Yanlış Alıştırması",
+    "type": "trueFalseList",
     "questions": [
       {
+        "statement": "Hz. Peygamber, Habeşistan'a hicret eden Müslüman kafilesinin temsilciliği ve sorumluluğunu genç yaştaki Cafer b. Ebu Talib'e vermiştir.",
         "explanation": "Hz. Peygamber gençlere güvenmiş ve Habeşistan'a giden kafilenin liderliğine Cafer b. Ebu Talib'i getirmiştir.",
-        "isTrue": true,
-        "statement": "Hz. Peygamber, Habeşistan'a hicret eden Müslüman kafilesinin temsilciliği ve sorumluluğunu genç yaştaki Cafer b. Ebu Talib'e vermiştir."
+        "isTrue": true
       },
       {
         "isTrue": false,
@@ -217,48 +217,48 @@
         "statement": "Habeşistan Kralı Necaşi, Mekkeli müşriklerin isteklerini kabul ederek Müslümanların Mekke'ye iade edilmesine karar vermiştir."
       },
       {
-        "isTrue": true,
+        "explanation": "Müslümanlar, müşriklerin baskı ve eziyetleri dayanılmaz boyutlara ulaştığı için inançlarını özgürce yaşayabilmek adına hicret etmişlerdir.",
         "statement": "Müslümanların Habeşistan'a hicret etmelerinin en temel sebebi, Mekkeli müşriklerin uyguladığı zulüm ve baskılar karşısında inançlarını korumaktır.",
-        "explanation": "Müslümanlar, müşriklerin baskı ve eziyetleri dayanılmaz boyutlara ulaştığı için inançlarını özgürce yaşayabilmek adına hicret etmişlerdir."
+        "isTrue": true
       },
       {
+        "statement": "Habeşistan Kralı Necaşi'nin huzurunda Müslümanları temsil edip İslam'ı savunan genç sahabe Mus'ab b. Umeyr'dir.",
         "isTrue": false,
-        "explanation": "Habeşistan'da Müslümanları savunan genç sahabe Cafer b. Ebu Talib'dir; Mus'ab b. Umeyr ise Medine'ye muallim olarak gönderilmiştir.",
-        "statement": "Habeşistan Kralı Necaşi'nin huzurunda Müslümanları temsil edip İslam'ı savunan genç sahabe Mus'ab b. Umeyr'dir."
+        "explanation": "Habeşistan'da Müslümanları savunan genç sahabe Cafer b. Ebu Talib'dir; Mus'ab b. Umeyr ise Medine'ye muallim olarak gönderilmiştir."
       },
       {
+        "statement": "Cafer b. Ebu Talib, Necaşi'nin huzurunda İslam'ın güzelliklerini büyük bir cesaret ve güçlü bir hitabet ile açıklamıştır.",
         "isTrue": true,
-        "explanation": "Cafer b. Ebu Talib sahip olduğu cesaret ve ikna edici konuşma kabiliyeti sayesinde Necaşi'nin adalet duygusuna hitap etmeyi başarmıştır.",
-        "statement": "Cafer b. Ebu Talib, Necaşi'nin huzurunda İslam'ın güzelliklerini büyük bir cesaret ve güçlü bir hitabet ile açıklamıştır."
+        "explanation": "Cafer b. Ebu Talib sahip olduğu cesaret ve ikna edici konuşma kabiliyeti sayesinde Necaşi'nin adalet duygusuna hitap etmeyi başarmıştır."
       }
     ],
-    "type": "trueFalseList"
+    "title": "Doğru/Yanlış Alıştırması"
   },
   {
     "content": "<ul><li>Musab bin Umeyr, ailesinin sunduğu büyük zenginlikleri geride bırakarak <mark>İslam'ı ve Peygamberimizi</mark> seçmiştir.</li><li>Ailesinin baskılarına, hapsedilmesine ve tehditlerine rağmen inancından ve <mark>kararlılığından</mark> asla taviz vermemiştir.</li><li>Peygamber Efendimiz onun bu özverisini görerek Musab'ı Medine'ye <mark>İslam'ın ilk öğretmeni</mark> olarak görevlendirmiştir.</li><li>Musab bin Umeyr'in nazik ve sabırlı tebliği sayesinde Medine halkı İslam'ı tanımış ve şehir <mark>hicrete hazır</mark> hale gelmiştir.</li></ul>",
     "isPublished": true,
-    "title": "İslam'ın İlk Öğretmeni: Musab bin Umeyr",
-    "type": "content"
+    "type": "content",
+    "title": "İslam'ın İlk Öğretmeni: Musab bin Umeyr"
   },
   {
     "type": "miniGame",
     "gameTemplate": "kutuyu-ac",
-    "title": "🎮 Değerlendirme & Test Oyunu",
     "timeLimit": 30,
+    "title": "🎮 Değerlendirme & Test Oyunu",
     "questions": [
       {
-        "correctAnswerIndex": 1,
-        "question": "Peygamber Efendimiz tarafından Medine'ye İslam'ın ilk öğretmeni olarak görevlendirilen sahabi kimdir?",
         "options": [
           "Zeyd bin Sabit",
           "Musab bin Umeyr",
           "Usame bin Zeyd",
           "Cafer bin Ebi Talib"
         ],
-        "id": "gen-q-1796506869218-1"
+        "id": "gen-q-1796506869218-1",
+        "correctAnswerIndex": 1,
+        "question": "Peygamber Efendimiz tarafından Medine'ye İslam'ın ilk öğretmeni olarak görevlendirilen sahabi kimdir?"
       },
       {
-        "question": "Musab bin Umeyr'in Medine'deki sabırlı ve nazik tebliği sonucunda şehir hangi önemli olaya hazır hale gelmiştir?",
+        "correctAnswerIndex": 1,
         "options": [
           "Mekke'nin Fethi",
           "Hicret",
@@ -266,40 +266,41 @@
           "Bedir Savaşı"
         ],
         "id": "gen-q-1796506869218-2",
-        "correctAnswerIndex": 1
+        "question": "Musab bin Umeyr'in Medine'deki sabırlı ve nazik tebliği sonucunda şehir hangi önemli olaya hazır hale gelmiştir?"
       },
       {
-        "id": "gen-q-1796506869218-3",
-        "correctAnswerIndex": 0,
         "question": "Musab bin Umeyr, ailesinin zenginliğini geride bırakarak İslam'ı seçmiş ve Peygamberimiz tarafından Medine'ye İslam'ın ilk ___ olarak görevlendirilmiştir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1796506869218-3",
         "options": [
           "Öğretmeni",
           "Kadısı",
           "Komutanı",
           "Valisi"
-        ]
+        ],
+        "correctAnswerIndex": 0
       }
     ]
   },
   {
     "content": "<ul><li>Abdullah bin Ömer küçük yaşlardan itibaren <mark>Hz. Peygamber'in yanından</mark> hiç ayrılmamıştır.</li><li>Peygamber Efendimiz'in hâl, hareket ve ibadetlerini büyük bir <mark>özen ve titizlikle</mark> gözlemlemiştir.</li><li>Öğrendiği sünnetleri önce kendi hayatında samimiyetle yaşamış, ardından <mark>insanlara aktarmıştır</mark>.</li><li>Gösterdiği bu büyük ilim gayreti sayesinde İslam tarihinde <mark>en çok hadis nakleden</mark> genç sahabilerden biri olmuştur.</li></ul>",
+    "isPublished": true,
     "title": "Sünneti Koruyan ve Geleceğe Taşıyan Genç: Abdullah bin Ömer",
-    "type": "content",
-    "isPublished": true
+    "type": "content"
   },
   {
-    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "timeLimit": 30,
     "questions": [
       {
+        "correctAnswerIndex": 0,
         "options": [
           "Musab bin Umeyr",
           "Cafer bin Ebu Talib",
           "Abdullah bin Ömer",
           "Hz. Zeyneb"
         ],
-        "question": "\"Bütün varlığını geride bırakıp Medine'ye İslam'ın ilk öğretmeni olarak gitti ve şehri hicrete hazırladı.\" açıklaması hangi kavrama aittir?",
-        "correctAnswerIndex": 0,
-        "id": "q-1"
+        "id": "q-1",
+        "question": "\"Bütün varlığını geride bırakıp Medine'ye İslam'ın ilk öğretmeni olarak gitti ve şehri hicrete hazırladı.\" açıklaması hangi kavrama aittir?"
       },
       {
         "correctAnswerIndex": 1,
@@ -313,26 +314,26 @@
         "id": "q-2"
       },
       {
-        "correctAnswerIndex": 3,
         "options": [
           "Cafer bin Ebu Talib",
           "Musab bin Umeyr",
           "Abdullah bin Ömer",
           "Hz. Zeyneb"
         ],
-        "id": "q-3",
-        "question": "\"Karşılaştığı aile ve çevre baskısına rağmen inancından vazgeçmeyip nezaket ve sabrıyla örnek oldu.\" açıklaması hangi kavrama aittir?"
+        "question": "\"Karşılaştığı aile ve çevre baskısına rağmen inancından vazgeçmeyip nezaket ve sabrıyla örnek oldu.\" açıklaması hangi kavrama aittir?",
+        "correctAnswerIndex": 3,
+        "id": "q-3"
       },
       {
+        "correctAnswerIndex": 0,
         "options": [
           "Cafer bin Ebu Talib",
           "Hz. Zeyneb",
           "Musab bin Umeyr",
           "Abdullah bin Ömer"
         ],
-        "question": "\"Habeşistan hicret kafilesinin genç lideri olarak Kral Necaşi'nin huzurunda İslam'ı büyük bir cesaretle savundu.\" açıklaması hangi kavrama aittir?",
         "id": "q-4",
-        "correctAnswerIndex": 0
+        "question": "\"Habeşistan hicret kafilesinin genç lideri olarak Kral Necaşi'nin huzurunda İslam'ı büyük bir cesaretle savundu.\" açıklaması hangi kavrama aittir?"
       },
       {
         "options": [
@@ -346,17 +347,18 @@
         "id": "q-5"
       },
       {
+        "question": "\"İlk gençlik çağında evini İslam davetinin gizli ve güvenli ilk eğitim merkezine dönüştürdü.\" açıklaması hangi kavrama aittir?",
         "id": "q-6",
+        "correctAnswerIndex": 2,
         "options": [
           "Abdullah bin Ömer",
           "Hz. Zeyneb",
           "Erkam bin Ebülerkam",
           "Musab bin Umeyr"
-        ],
-        "correctAnswerIndex": 2,
-        "question": "\"İlk gençlik çağında evini İslam davetinin gizli ve güvenli ilk eğitim merkezine dönüştürdü.\" açıklaması hangi kavrama aittir?"
+        ]
       },
       {
+        "id": "q-7",
         "correctAnswerIndex": 0,
         "question": "\"Orduda kendisinden yaşça büyük sahabiler olmasına rağmen liyakati sayesinde 18 yaşında başkomutan yapıldı.\" açıklaması hangi kavrama aittir?",
         "options": [
@@ -364,69 +366,67 @@
           "Musab bin Umeyr",
           "Abdullah bin Ömer",
           "Hz. Zeyneb"
-        ],
-        "id": "q-7"
+        ]
       },
       {
-        "correctAnswerIndex": 3,
         "id": "q-8",
-        "question": "\"Uhud Savaşı'nda eşi ve oğlu ile birlikte canı pahasına Hz. Peygamber'e siper olup kahramanca mücadele etti.\" açıklaması hangi kavrama aittir?",
         "options": [
           "Abdullah bin Ömer",
           "Hz. Zeyneb",
           "Musab bin Umeyr",
           "Nesîbe (ra)"
-        ]
+        ],
+        "question": "\"Uhud Savaşı'nda eşi ve oğlu ile birlikte canı pahasına Hz. Peygamber'e siper olup kahramanca mücadele etti.\" açıklaması hangi kavrama aittir?",
+        "correctAnswerIndex": 3
       }
     ],
-    "timeLimit": 30,
-    "title": "🎮 Değerlendirme & Test Oyunu",
+    "type": "miniGame",
     "gameTemplate": "carkifelek"
   },
   {
-    "content": "<ul><li>Sevgili Peygamberimiz yönetici ve komutan seçiminde yaştan ziyade <mark>ehliyet ve liyakate</mark> önem vermiştir.</li><li>İçinde tecrübeli büyük sahabeler olmasına rağmen <mark>Üsame bin Zeyd'i</mark> henüz 18 yaşındayken ordu komutanı tayin etmiştir.</li><li>Genç sahabilerden <mark>Attab bin Esid'i</mark> idari kabiliyeti sebebiyle fetih sonrası Mekke'ye kadı (hâkim) olarak atamıştır.</li><li>Genç okçu <mark>Rafi bin Hadic</mark> ve Uhud'da Hz. Peygamber'e siper olan hanım sahabi <mark>Nesîbe (ra)</mark> büyük fedakarlıklar göstermiştir.</li></ul>",
-    "type": "content",
+    "title": "Genç Sahabilerin Üstlendiği Kritik İdari ve Askeri Görevler",
     "isPublished": true,
-    "title": "Genç Sahabilerin Üstlendiği Kritik İdari ve Askeri Görevler"
+    "content": "<ul><li>Sevgili Peygamberimiz yönetici ve komutan seçiminde yaştan ziyade <mark>ehliyet ve liyakate</mark> önem vermiştir.</li><li>İçinde tecrübeli büyük sahabeler olmasına rağmen <mark>Üsame bin Zeyd'i</mark> henüz 18 yaşındayken ordu komutanı tayin etmiştir.</li><li>Genç sahabilerden <mark>Attab bin Esid'i</mark> idari kabiliyeti sebebiyle fetih sonrası Mekke'ye kadı (hâkim) olarak atamıştır.</li><li>Genç okçu <mark>Rafi bin Hadic</mark> ve Uhud'da Hz. Peygamber'e siper olan hanım sahabi <mark>Nesîbe (ra)</mark> büyük fedakarlıklar göstermiştir.</li></ul>",
+    "type": "content"
   },
   {
     "questions": [
       {
-        "question": "Uhud Savaşı sırasında eşi ve oğlu ile birlikte Hz. Peygamber'e siper olan ve onu korumak uğruna yaralanan kahraman hanım sahabi kimdir?",
         "options": [
           "Hz. Zeyneb",
           "Nesîbe",
           "Hz. Fatıma",
           "Hz. Rukiye"
         ],
+        "id": "gen-q-1796506994371-1",
         "correctAnswerIndex": 1,
-        "id": "gen-q-1796506994371-1"
+        "question": "Uhud Savaşı sırasında eşi ve oğlu ile birlikte Hz. Peygamber'e siper olan ve onu korumak uğruna yaralanan kahraman hanım sahabi kimdir?"
       },
       {
-        "correctAnswerIndex": 3,
         "options": [
           "Üsame bin Zeyd",
           "Abdullah bin Ömer",
           "Cafer bin Ebu Talib",
           "Musab bin Umeyr"
         ],
-        "question": "Hz. Peygamber tarafından Medine'ye İslam'ı anlatması için davetçi olarak gönderilen ve İslam'ın ilk öğretmeni kabul edilen genç sahabi kimdir?",
-        "id": "gen-q-1796506994376-2"
+        "correctAnswerIndex": 3,
+        "id": "gen-q-1796506994376-2",
+        "question": "Hz. Peygamber tarafından Medine'ye İslam'ı anlatması için davetçi olarak gönderilen ve İslam'ın ilk öğretmeni kabul edilen genç sahabi kimdir?"
       },
       {
+        "correctAnswerIndex": 3,
+        "question": "Peygamber Efendimiz, Habeşistan'a hicret eden Müslüman kafilenin liderliğine hangi genç sahabiyi getirmiştir?",
         "options": [
           "Zeyd bin Harise",
           "Attab bin Esid",
           "Rafi bin Hadic",
           "Cafer bin Ebu Talib"
         ],
-        "id": "gen-q-1796506994377-3",
-        "question": "Peygamber Efendimiz, Habeşistan'a hicret eden Müslüman kafilenin liderliğine hangi genç sahabiyi getirmiştir?",
-        "correctAnswerIndex": 3
+        "id": "gen-q-1796506994377-3"
       },
       {
-        "correctAnswerIndex": 2,
         "id": "gen-q-1796506994377-4",
+        "correctAnswerIndex": 2,
         "question": "Hz. Peygamber, orduda kendisinden yaşça büyük sahabiler olmasına rağmen liderlik kabiliyetine önem vererek ___ henüz on sekiz yaşındayken ordu komutanı yapmıştır. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "options": [
           "Erkam bin Ebülerkam'ı",
@@ -447,34 +447,32 @@
         "correctAnswerIndex": 1
       }
     ],
-    "gameTemplate": "penalti",
     "timeLimit": 30,
+    "title": "🎮 Değerlendirme & Test Oyunu",
     "type": "miniGame",
-    "title": "🎮 Değerlendirme & Test Oyunu"
+    "gameTemplate": "penalti"
   },
   {
-    "title": "Bilgi Kartları",
-    "type": "flashcard",
     "cards": [
       {
         "term": "Musab b. Umeyr",
         "definition": "İslam'ın ilk öğretmeni kabul edilen genç sahabidir."
       },
       {
-        "definition": "İnsanlara doğru yolu gösteren kişidir.",
-        "term": "Rehber"
+        "term": "Rehber",
+        "definition": "İnsanlara doğru yolu gösteren kişidir."
       },
       {
         "term": "Tebliğ",
         "definition": "Allah'tan gelen mesajları insanlara ulaştırma görevidir."
       },
       {
-        "definition": "İnançlarını özgürce yaşamak için bir yerden başka bir yere göç etmektir.",
-        "term": "Hicret"
+        "term": "Hicret",
+        "definition": "İnançlarını özgürce yaşamak için bir yerden başka bir yere göç etmektir."
       },
       {
-        "term": "Sahabi",
-        "definition": "Peygamberimizi görüp ona inanmış kişilere verilen isimdir."
+        "definition": "Peygamberimizi görüp ona inanmış kişilere verilen isimdir.",
+        "term": "Sahabi"
       },
       {
         "term": "Hadis",
@@ -484,35 +482,37 @@
         "definition": "Allah'a ortak koşan, çok tanrılı inanca sahip olan kişidir.",
         "term": "Müşrik"
       }
-    ]
+    ],
+    "type": "flashcard",
+    "title": "Bilgi Kartları"
   },
   {
-    "title": "Anagram Kartları",
+    "type": "anagramFlashcard",
     "cards": [
       {
+        "scrambledWord": "EİCTHR",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
-        "correctAnswer": "HİCRET",
-        "scrambledWord": "EİCTHR"
+        "correctAnswer": "HİCRET"
       },
       {
+        "correctAnswer": "SAHABİ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
-        "scrambledWord": "İAASHB",
-        "correctAnswer": "SAHABİ"
+        "scrambledWord": "İAASHB"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rehber\"",
         "scrambledWord": "EEBHRR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rehber\"",
         "correctAnswer": "REHBER"
       },
       {
-        "correctAnswer": "HADİS",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadis\"",
+        "correctAnswer": "HADİS",
         "scrambledWord": "İSDAH"
       },
       {
+        "correctAnswer": "KOMUTAN",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Komutan\"",
-        "scrambledWord": "KOUMTAN",
-        "correctAnswer": "KOMUTAN"
+        "scrambledWord": "KOUMTAN"
       },
       {
         "scrambledWord": "MİKRŞÜ",
@@ -520,19 +520,19 @@
         "correctAnswer": "MÜŞRİK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\"",
         "correctAnswer": "TEBLİĞ",
-        "scrambledWord": "İĞEBTL"
+        "scrambledWord": "İĞEBTL",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tebliğ\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necaşi\"",
         "scrambledWord": "CAEİNŞ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Necaşi\"",
         "correctAnswer": "NECAŞİ"
       },
       {
-        "scrambledWord": "USBMA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Musab\"",
         "correctAnswer": "MUSAB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Musab\""
+        "scrambledWord": "USBMA"
       },
       {
         "correctAnswer": "CAHİLİYE",
@@ -540,52 +540,48 @@
         "scrambledWord": "EHCYAİLİ"
       }
     ],
-    "type": "anagramFlashcard"
+    "title": "Anagram Kartları"
   },
   {
-    "title": "📊 Peygamberimizin Yanında Yetişen Gençler ve Üstlendikleri Görevler",
-    "tableTitle": "Genç Sahabiler, Üstlendikleri Sorumluluklar ve Hizmet Alanları",
-    "isPublished": true,
-    "description": "Hz. Peygamber gençlerin yeteneklerine güvenmiş; onları tebliğ, diplomasi, ilim, yönetim ve ordu komutanlığı gibi çok önemli vazifelerle görevlendirmiştir.",
     "type": "categoryTable",
+    "title": "📊 Peygamberimizin Yanında Yetişen Gençler ve Üstlendikleri Görevler",
+    "isPublished": true,
+    "tableTitle": "Genç Sahabiler, Üstlendikleri Sorumluluklar ve Hizmet Alanları",
     "categories": [
       {
-        "badge": "Eğitim ve Hadis",
-        "name": "Tebliğ ve İlim Öncüleri",
-        "color": "emerald",
         "items": [
           "Musab bin Umeyr: Bütün varlığını geride bırakıp Medine'ye İslam'ın ilk öğretmeni olarak gitti ve şehri hicrete hazırladı.",
           "Abdullah bin Ömer: Peygamberimizin her hareketini titizlikle gözlemleyerek en çok hadis nakleden genç sahabilerden biri oldu.",
           "Hz. Zeyneb: Karşılaştığı aile ve çevre baskısına rağmen inancından vazgeçmeyip nezaket ve sabrıyla örnek oldu."
-        ]
+        ],
+        "name": "Tebliğ ve İlim Öncüleri",
+        "badge": "Eğitim ve Hadis",
+        "color": "emerald"
       },
       {
-        "name": "Diplomasi ve Temsil Liderleri",
-        "color": "indigo",
         "items": [
           "Cafer bin Ebu Talib: Habeşistan hicret kafilesinin genç lideri olarak Kral Necaşi'nin huzurunda İslam'ı büyük bir cesaretle savundu.",
           "Attab bin Esid: Yönetim kabiliyeti ve adaleti sayesinde Mekke'nin fethinden sonra genç yaşta Mekke'ye kadı ve yönetici tayin edildi.",
           "Erkam bin Ebülerkam: İlk gençlik çağında evini İslam davetinin gizli ve güvenli ilk eğitim merkezine dönüştürdü."
         ],
-        "badge": "Hitabet ve Yönetim"
+        "name": "Diplomasi ve Temsil Liderleri",
+        "badge": "Hitabet ve Yönetim",
+        "color": "indigo"
       },
       {
-        "color": "amber",
+        "name": "Cesaret ve Komutanlık Temsilcileri",
         "items": [
           "Üsame bin Zeyd: Orduda kendisinden yaşça büyük sahabiler olmasına rağmen liyakati sayesinde 18 yaşında başkomutan yapıldı.",
           "Nesîbe (ra): Uhud Savaşı'nda eşi ve oğlu ile birlikte canı pahasına Hz. Peygamber'e siper olup kahramanca mücadele etti.",
           "Hz. Ali ve Rafi bin Hadic: Genç yaşta sancaktarlık ve okçuluk gibi yüksek maharet gerektiren kritik savunma görevlerini üstlendiler."
         ],
         "badge": "Liderlik ve Mücadele",
-        "name": "Cesaret ve Komutanlık Temsilcileri"
+        "color": "amber"
       }
-    ]
+    ],
+    "description": "Hz. Peygamber gençlerin yeteneklerine güvenmiş; onları tebliğ, diplomasi, ilim, yönetim ve ordu komutanlığı gibi çok önemli vazifelerle görevlendirmiştir."
   },
   {
-    "isPublished": true,
-    "noteTitle": "3. Peygamberimizin Yanında Yetişen Gençler - Önemli Ders Notları & Anahtar Kavramlar",
-    "type": "notebookNote",
-    "suggestedMinutes": 8,
     "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "notes": [
       "İnsanlar, doğru yolu bulmak için Hz. Peygamber gibi bir rehbere ihtiyaç duymuşlardır.",
@@ -599,6 +595,10 @@
       "Genç sahabeler, Hz. Peygamber'in söz ve davranışlarını titizlikle gözlemleyip kendi hayatlarına aktararak İslam'ın yayılmasına katkıda bulunmuşlardır.",
       "Nesîbe (ra) gibi hanım sahabeler de İslam mücadelesinde cesaretle yer almış, Uhud Savaşı'nda Hz. Peygamber'i korumak için yaralar almışlardır."
     ],
+    "noteTitle": "3. Peygamberimizin Yanında Yetişen Gençler - Önemli Ders Notları & Anahtar Kavramlar",
+    "type": "notebookNote",
+    "isPublished": true,
+    "suggestedMinutes": 8,
     "conceptDefinitions": [
       {
         "concept": "Musab b. Umeyr",
@@ -609,132 +609,132 @@
         "concept": "Rehber"
       },
       {
-        "definition": "Allah'tan gelen mesajları insanlara ulaştırma görevidir.",
-        "concept": "Tebliğ"
+        "concept": "Tebliğ",
+        "definition": "Allah'tan gelen mesajları insanlara ulaştırma görevidir."
       },
       {
-        "definition": "İnançlarını özgürce yaşamak için bir yerden başka bir yere göç etmektir.",
-        "concept": "Hicret"
+        "concept": "Hicret",
+        "definition": "İnançlarını özgürce yaşamak için bir yerden başka bir yere göç etmektir."
       },
       {
-        "definition": "Peygamberimizi görüp ona inanmış kişilere verilen isimdir.",
-        "concept": "Sahabi"
+        "concept": "Sahabi",
+        "definition": "Peygamberimizi görüp ona inanmış kişilere verilen isimdir."
       },
       {
-        "concept": "Hadis",
-        "definition": "Peygamberimizin söz, fiil ve onaylarıdır."
+        "definition": "Peygamberimizin söz, fiil ve onaylarıdır.",
+        "concept": "Hadis"
       },
       {
-        "definition": "Allah'a ortak koşan, çok tanrılı inanca sahip olan kişidir.",
-        "concept": "Müşrik"
+        "concept": "Müşrik",
+        "definition": "Allah'a ortak koşan, çok tanrılı inanca sahip olan kişidir."
       }
     ]
   },
   {
-    "topicId": "PCxPOaMuvmnHDJoVXttx",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "activityLink",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "activityLabel": "Kavram Eşleştirme",
+    "type": "activityLink",
     "activityType": "/oyunlar/eslestirme/oyun",
-    "isPublished": true,
+    "topicId": "PCxPOaMuvmnHDJoVXttx",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityLabel": "Kavram Eşleştirme"
+    "isPublished": true
   },
   {
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "type": "activityLink",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "activityLabel": "Kavram Avı",
     "isPublished": true,
-    "topicId": "PCxPOaMuvmnHDJoVXttx"
+    "activityLabel": "Kavram Avı",
+    "topicId": "PCxPOaMuvmnHDJoVXttx",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "activityLink",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa"
   },
   {
     "title": "🧩 Cümle Kurma 1",
     "isPublished": true,
+    "type": "sentenceScramble",
     "correctSentence": "Hz. Muhammed gençlere her zaman güvenmiştir",
-    "scrambledSentence": "güvenmiştir her Hz. Muhammed zaman gençlere",
-    "type": "sentenceScramble"
+    "scrambledSentence": "güvenmiştir her Hz. Muhammed zaman gençlere"
   },
   {
-    "scrambledSentence": "ilk Musab Umeyr öğretmenidir İslam'ın bin",
     "title": "🧩 Cümle Kurma 2",
+    "correctSentence": "Musab bin Umeyr İslam'ın ilk öğretmenidir",
     "type": "sentenceScramble",
     "isPublished": true,
-    "correctSentence": "Musab bin Umeyr İslam'ın ilk öğretmenidir"
+    "scrambledSentence": "ilk Musab Umeyr öğretmenidir İslam'ın bin"
   },
   {
-    "scrambledSentence": "vermemiştir taviz asla inancından Hz. Zeyneb",
     "correctSentence": "Hz. Zeyneb inancından asla taviz vermemiştir",
     "title": "🧩 Cümle Kurma 3",
     "isPublished": true,
-    "type": "sentenceScramble"
+    "type": "sentenceScramble",
+    "scrambledSentence": "vermemiştir taviz asla inancından Hz. Zeyneb"
   },
   {
+    "type": "mcq",
+    "title": "🔘 Kontrol Sorusu 1",
     "options": [
       "Hz. Musab bin Umeyr",
       "Hz. Ali",
       "Hz. Abdullah bin Ömer",
       "Hz. Usame bin Zeyd"
     ],
-    "type": "mcq",
-    "title": "🔘 Kontrol Sorusu 1",
-    "correctAnswer": "Hz. Musab bin Umeyr",
     "isPublished": true,
+    "correctAnswer": "Hz. Musab bin Umeyr",
     "question": "Hz. Muhammed (sav.) tarafından Medine'deki insanlara İslam'ı öğretmek üzere görevlendirilen ve 'İslam'ın ilk öğretmeni' olarak bilinen genç sahabi aşağıdakilerden hangisidir?"
   },
   {
-    "correctAnswer": "Cafer bin Ebu Talib",
-    "title": "🔘 Kontrol Sorusu 2",
     "type": "mcq",
-    "isPublished": true,
-    "question": "Müslümanların Mekkeli müşriklerin baskıları nedeniyle Habeşistan'a gerçekleştirdikleri hicret kafilesine liderlik eden ve Kral Necaşi'nin huzurunda İslam'ı cesaretle savunan genç sahabi aşağıdakilerden hangisidir?",
     "options": [
       "Hz. Zeyd bin Harise",
       "Rafi bin Hadic",
       "Cafer bin Ebu Talib",
       "Attab bin Esid"
-    ]
+    ],
+    "question": "Müslümanların Mekkeli müşriklerin baskıları nedeniyle Habeşistan'a gerçekleştirdikleri hicret kafilesine liderlik eden ve Kral Necaşi'nin huzurunda İslam'ı cesaretle savunan genç sahabi aşağıdakilerden hangisidir?",
+    "correctAnswer": "Cafer bin Ebu Talib",
+    "isPublished": true,
+    "title": "🔘 Kontrol Sorusu 2"
   },
   {
+    "question": "Hz. Muhammed (sav.) gençlerin yeteneklerine önem vermiş ve henüz on sekiz yaşındayken ordu komutanlığı görevini aşağıdaki sahabilerden hangisine vermiştir?",
+    "type": "mcq",
     "isPublished": true,
+    "correctAnswer": "Hz. Usame bin Zeyd",
+    "title": "🔘 Kontrol Sorusu 3",
     "options": [
       "Hz. Hamza",
       "Hz. Ebu Bekir",
       "Hz. Ömer",
       "Hz. Usame bin Zeyd"
-    ],
-    "title": "🔘 Kontrol Sorusu 3",
-    "question": "Hz. Muhammed (sav.) gençlerin yeteneklerine önem vermiş ve henüz on sekiz yaşındayken ordu komutanlığı görevini aşağıdaki sahabilerden hangisine vermiştir?",
-    "type": "mcq",
-    "correctAnswer": "Hz. Usame bin Zeyd"
+    ]
   },
   {
+    "isPublished": true,
     "title": "✏️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İslam'ın doğuşundan önce Arap Yarımadası'nda adaletsizliğin, haksızlığın ve kötülüklerin yaygın olduğu döneme ___ Dönemi adı verilir.",
+    "correctAnswer": "Cahiliye",
+    "type": "fitb",
     "options": [
       "Asr-ı Saadet",
       "Cahiliye",
       "Lale",
       "Fetret"
-    ],
-    "isPublished": true,
-    "sentenceWithBlank": "İslam'ın doğuşundan önce Arap Yarımadası'nda adaletsizliğin, haksızlığın ve kötülüklerin yaygın olduğu döneme ___ Dönemi adı verilir.",
-    "correctAnswer": "Cahiliye",
-    "type": "fitb"
+    ]
   },
   {
-    "sentenceWithBlank": "Hz. Muhammed'in (sav.) yanında büyüyen, onun söz ve davranışlarını titizlikle takip ederek en çok hadis nakleden genç sahabilerden biri ___ bin Ömer'dir.",
     "options": [
       "Musab",
       "Abdullah",
       "Cafer",
       "Usame"
     ],
-    "isPublished": true,
-    "correctAnswer": "Abdullah",
     "type": "fitb",
-    "title": "✏️ Boşluk Doldurma 2"
+    "correctAnswer": "Abdullah",
+    "isPublished": true,
+    "title": "✏️ Boşluk Doldurma 2",
+    "sentenceWithBlank": "Hz. Muhammed'in (sav.) yanında büyüyen, onun söz ve davranışlarını titizlikle takip ederek en çok hadis nakleden genç sahabilerden biri ___ bin Ömer'dir."
   },
   {
     "options": [
@@ -743,10 +743,10 @@
       "Attab",
       "Rafi"
     ],
-    "type": "fitb",
     "correctAnswer": "Attab",
+    "sentenceWithBlank": "Hz. Muhammed (sav.) yönetim konusundaki yeteneğini takdir ettiği genç sahabi ___ bin Esid'i Mekke'ye kadı (yönetici) olarak görevlendirmiştir.",
     "isPublished": true,
-    "title": "✏️ Boşluk Doldurma 3",
-    "sentenceWithBlank": "Hz. Muhammed (sav.) yönetim konusundaki yeteneğini takdir ettiği genç sahabi ___ bin Esid'i Mekke'ye kadı (yönetici) olarak görevlendirmiştir."
+    "type": "fitb",
+    "title": "✏️ Boşluk Doldurma 3"
   }
 ]

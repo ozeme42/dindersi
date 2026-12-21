@@ -1,12 +1,54 @@
 {
-  "notes": [
-    "1. Oruç, tan yerinin ağarmasından güneşin batışına kadar ibadet niyetiyle yeme, içme ve nefsi isteklerden uzak durmaktır.",
-    "2. Peygamber Efendimiz ramazan ayının yanı sıra pazartesi, perşembe ve şaban aylarında da nafile oruçlar tutmuştur.",
-    "3. Oruç ibadeti insana sabırlı olmayı, öfkesini yenmeyi ve ahlakını güzelleştirmeyi öğretir.",
-    "4. Sahura kalkmak sünnettir ve Peygamberimiz sahurda bereket olduğunu belirterek az bir şeyle de olsa sahur yapılmasını öğütlemiştir.",
-    "5. Hz. Muhammed iftar sofrasında israftan kaçınmış, sade bir şekilde hurma veya su ile orucunu açmıştır.",
-    "6. Oruçlu bir Müslüman yalan, dedikodu ve kötü sözlerden uzak durarak orucun manevi değerini korumalıdır.",
-    "7. Peygamberimiz ibadetlerde aşırı gitmemeyi, ölçülü ve dengeli olmayı tavsiye etmiştir."
+  "conceptDefinitions": [
+    {
+      "definition": "Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel isteklerden uzak durmaktır.",
+      "concept": "Oruç"
+    },
+    {
+      "definition": "Ramazan ayında oruç tutmak için gecenin son kısmında kalkılıp yenilen yemeğin adıdır ve bereketli olduğu bildirilmiştir.",
+      "concept": "Sahur"
+    },
+    {
+      "definition": "Güneşin batmasıyla birlikte gün boyunca tutulan orucun açıldığı ve dualarla sonlandırıldığı vakittir.",
+      "concept": "İftar"
+    },
+    {
+      "definition": "İnsanı kötülüklerden, günahlardan ve kötü sözlerden koruyan manevi zırhı temsil eden bir oruç benzetmesidir.",
+      "concept": "Kalkan"
+    },
+    {
+      "concept": "Nafile",
+      "definition": "Farz ve vacip ibadetler dışında, Allah'ın rızasını daha çok kazanmak için yapılan gönüllü ibadet ve oruçlardır."
+    },
+    {
+      "definition": "Açlık, susuzluk ve öfkelendirici durumlar karşısında iradeye hakim olup metanetli davranma erdemidir.",
+      "concept": "Sabır"
+    },
+    {
+      "concept": "İhlas",
+      "definition": "Bütün ibadetleri ve davranışları sadece ve sadece Allah'ın rızasını gözeterek samimiyetle yerine getirmektir."
+    },
+    {
+      "definition": "Hicri takvimin birinci ayı olan muharrem ayının onuncu gününe denk gelen, bu mübarek günde tutulan orucun ve geleneksel tatlının adıdır.",
+      "concept": "Aşure"
+    },
+    {
+      "definition": "Yüce Yaratıcı'nın insanları dünya hayatında sabır, şükür, ibadet ve ahlaki tutumlar yoluyla sınaması, imtihan etmesidir.",
+      "concept": "İmtihan"
+    },
+    {
+      "concept": "Takva",
+      "definition": "İnsanın Allah'ın emirlerine uyup yasaklarından kaçınarak O'na karşı derin bir sorumluluk bilinciyle ve duyarlılıkla yaşama hâlidir."
+    }
+  ],
+  "updatedAt": "2026-12-12T17:18:50.524Z",
+  "activitySentences": [
+    "Oruç insanı kötülüklerden koruyan bir kalkandır.",
+    "Sahurda bereket ve bolluk vardır.",
+    "Peygamberimiz pazartesi günleri oruç tutmuştur.",
+    "Oruçlu kimse yalandan uzak durmalıdır.",
+    "İftar sofrası israftan uzak olmalıdır.",
+    "Oruç sabretmeyi ve iradeye hakim olmayı öğretir."
   ],
   "concepts": [
     "Oruç",
@@ -20,55 +62,13 @@
     "İmtihan",
     "Takva"
   ],
-  "conceptDefinitions": [
-    {
-      "concept": "Oruç",
-      "definition": "Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel isteklerden uzak durmaktır."
-    },
-    {
-      "concept": "Sahur",
-      "definition": "Ramazan ayında oruç tutmak için gecenin son kısmında kalkılıp yenilen yemeğin adıdır ve bereketli olduğu bildirilmiştir."
-    },
-    {
-      "concept": "İftar",
-      "definition": "Güneşin batmasıyla birlikte gün boyunca tutulan orucun açıldığı ve dualarla sonlandırıldığı vakittir."
-    },
-    {
-      "concept": "Kalkan",
-      "definition": "İnsanı kötülüklerden, günahlardan ve kötü sözlerden koruyan manevi zırhı temsil eden bir oruç benzetmesidir."
-    },
-    {
-      "concept": "Nafile",
-      "definition": "Farz ve vacip ibadetler dışında, Allah'ın rızasını daha çok kazanmak için yapılan gönüllü ibadet ve oruçlardır."
-    },
-    {
-      "concept": "Sabır",
-      "definition": "Açlık, susuzluk ve öfkelendirici durumlar karşısında iradeye hakim olup metanetli davranma erdemidir."
-    },
-    {
-      "concept": "İhlas",
-      "definition": "Bütün ibadetleri ve davranışları sadece ve sadece Allah'ın rızasını gözeterek samimiyetle yerine getirmektir."
-    },
-    {
-      "concept": "Aşure",
-      "definition": "Hicri takvimin birinci ayı olan muharrem ayının onuncu gününe denk gelen, bu mübarek günde tutulan orucun ve geleneksel tatlının adıdır."
-    },
-    {
-      "concept": "İmtihan",
-      "definition": "Yüce Yaratıcı'nın insanları dünya hayatında sabır, şükür, ibadet ve ahlaki tutumlar yoluyla sınaması, imtihan etmesidir."
-    },
-    {
-      "concept": "Takva",
-      "definition": "İnsanın Allah'ın emirlerine uyup yasaklarından kaçınarak O'na karşı derin bir sorumluluk bilinciyle ve duyarlılıkla yaşama hâlidir."
-    }
-  ],
-  "activitySentences": [
-    "Oruç insanı kötülüklerden koruyan bir kalkandır.",
-    "Sahurda bereket ve bolluk vardır.",
-    "Peygamberimiz pazartesi günleri oruç tutmuştur.",
-    "Oruçlu kimse yalandan uzak durmalıdır.",
-    "İftar sofrası israftan uzak olmalıdır.",
-    "Oruç sabretmeyi ve iradeye hakim olmayı öğretir."
-  ],
-  "updatedAt": "2026-12-12T17:18:50.524Z"
+  "notes": [
+    "1. Oruç, tan yerinin ağarmasından güneşin batışına kadar ibadet niyetiyle yeme, içme ve nefsi isteklerden uzak durmaktır.",
+    "2. Peygamber Efendimiz ramazan ayının yanı sıra pazartesi, perşembe ve şaban aylarında da nafile oruçlar tutmuştur.",
+    "3. Oruç ibadeti insana sabırlı olmayı, öfkesini yenmeyi ve ahlakını güzelleştirmeyi öğretir.",
+    "4. Sahura kalkmak sünnettir ve Peygamberimiz sahurda bereket olduğunu belirterek az bir şeyle de olsa sahur yapılmasını öğütlemiştir.",
+    "5. Hz. Muhammed iftar sofrasında israftan kaçınmış, sade bir şekilde hurma veya su ile orucunu açmıştır.",
+    "6. Oruçlu bir Müslüman yalan, dedikodu ve kötü sözlerden uzak durarak orucun manevi değerini korumalıdır.",
+    "7. Peygamberimiz ibadetlerde aşırı gitmemeyi, ölçülü ve dengeli olmayı tavsiye etmiştir."
+  ]
 }

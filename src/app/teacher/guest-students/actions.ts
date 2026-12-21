@@ -165,7 +165,7 @@ export async function addGuestStudent(
             createdAt: new Date().toISOString() 
         };
 
-        saveLocalGuestStudent(createdUser).catch(err => console.warn("Failed saving to local guest-students.json:", err));
+        await saveLocalGuestStudent(createdUser).catch(err => console.warn("Failed saving to local guest-students.json:", err));
 
         return { 
             success: true, 
@@ -266,7 +266,7 @@ export async function bulkAddStudents(
             await commitBatchInChunks(db, toCreate, (batch, item) => {
                 batch.set(item.ref, item.data);
             });
-            syncSmartboardDataToFilesAction().catch(() => {});
+            await syncSmartboardDataToFilesAction().catch(() => {});
             return { success: true, successCount: toCreate.length };
         }
         return { success: false, error: "Girdiğiniz isimler bu sınıfta zaten kayıtlı." };
@@ -305,7 +305,7 @@ export async function deleteBulkGuestStudents(userIds: string[]): Promise<{ succ
 
         for (const uid of allowedIds) {
             try { await auth.deleteUser(uid); } catch {}
-            removeLocalGuestStudent(uid).catch(() => {});
+            await removeLocalGuestStudent(uid).catch(() => {});
         }
         return { success: true };
     } catch(e: any) { return { success: false, error: e.message }; }
@@ -323,6 +323,7 @@ export async function updateStudentClass(studentId: string, newClassName: string
             return { success: false, error: 'Bu öğrenciyi güncelleme yetkiniz yok.' };
         }
         await ref.update({ class: newClassName });
+        await syncSmartboardDataToFilesAction().catch(() => {});
         return { success: true };
     } catch (e: any) { return { success: false, error: e.message }; }
 }
@@ -350,6 +351,7 @@ export async function bulkUpdateGuestStudents(studentIds: string[], updates: any
         await commitBatchInChunks(db, allowedIds, (batch, id) => {
             batch.update(db.collection("users").doc(id), updateData);
         });
+        await syncSmartboardDataToFilesAction().catch(() => {});
         return { success: true };
     } catch (e: any) { return { success: false, error: e.message }; }
 }
@@ -383,6 +385,9 @@ export async function saveUser(data: any): Promise<{ success: boolean; error?: s
                  schoolName: caller.role === 'superadmin' ? schoolName : (caller.schoolName || schoolName),
              });
              await ref.update(updatePayload);
+             if (role === 'guest') {
+                 await syncSmartboardDataToFilesAction().catch(() => {});
+             }
         }
         return { success: true };
     } catch(e:any) { return { success: false, error: e.message }; }

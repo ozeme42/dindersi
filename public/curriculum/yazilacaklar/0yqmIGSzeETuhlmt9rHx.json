@@ -1,4 +1,54 @@
 {
+  "conceptDefinitions": [
+    {
+      "concept": "Muhacir",
+      "definition": "İslam dinini serbestçe yaşayabilmek amacıyla inançları uğruna Mekke'den Medine'ye göç eden ilk dönem Müslümanlarına verilen addır."
+    },
+    {
+      "concept": "Sahabi (Ashap)",
+      "definition": "Hz. Peygamber’i mümin olarak gören, onun sohbetinde bulunan ve İslam inancı üzere vefat eden kutlu nesildir."
+    },
+    {
+      "definition": "Dostluk, bağlılık, vefalı olma, doğruyu söyleme, verdiği sözde durma ve her şartta güvenilir bir duruş sergilemektir.",
+      "concept": "Sadakat"
+    },
+    {
+      "definition": "Hakkında kesin vahiy bulunmayan bir konuda doğruya ulaşmak amacıyla konunun uzmanı veya bilgisine güvenilen kişilerle fikir alışverişinde bulunmaktır.",
+      "concept": "İstişare"
+    },
+    {
+      "concept": "Bedevi",
+      "definition": "Çöl veya kırsal bölgelerde göçebe bir hayat süren, yerleşik şehir kültüründen uzak yaşayan kimselere verilen isimdir."
+    },
+    {
+      "definition": "Hudeybiye Barış Görüşmeleri öncesinde Kureyş elçisi olarak Müslümanların karargâhına gelen ve ashabın Peygamberimize olan eşsiz saygısını müşriklere anlatan elçidir.",
+      "concept": "Urve bin Mes'ud"
+    },
+    {
+      "definition": "Müşriklerin esir aldığı ve idam edilmeden önce Peygamberimize olan sevgisi sorulduğunda, onun ayağına bir dikenin batmasına dahi gönlünün razı olmayacağını haykıran fedakâr sahabidir.",
+      "concept": "Zeyd bin Desinne (ra)"
+    },
+    {
+      "concept": "Süheyb-i Rumi (ra)",
+      "definition": "Mekke'den Medine'ye hicret ederken müşriklerin engellemesi üzerine bütün servetini ve mal varlığını arkasında bırakarak Peygamberimizin yolunu seçen sadakat timsali sahabidir."
+    },
+    {
+      "definition": "İslam'ın ilk müezzini olan, Peygamber Efendimiz'e derin muhabbet besleyen ve onun vefatından sonra duyduğu derin hüzün sebebiyle ezan okuyamayıp Şam'a yerleşen sahabidir.",
+      "concept": "Bilal-i Habeşi (ra)"
+    },
+    {
+      "concept": "Selman-ı Farisi (ra)",
+      "definition": "Hendek Savaşı öncesinde yapılan istişarede Medine'nin etrafına hendek kazılması fikrini Peygamberimize sunan ve kabul edilmesini sağlayan sahabidir."
+    },
+    {
+      "concept": "Minber",
+      "definition": "Camilerde hatibin cuma ve bayram hutbelerini okumak için cemaatin kendisini rahatça görebileceği ve duyabileceği şekilde çıktığı basamaklı yüksek yapıdır."
+    },
+    {
+      "definition": "Sahabilerin Peygamberimiz konuşurken duydukları derin saygı ve dikkat sebebiyle, 'başları üzerinde bir kuş varmış ve kımıldarlarsa uçup gidecekmiş' gibi sessizce dinlemelerini ifade eden tasvirdir.",
+      "concept": "Huşu ile Dinleme Hali"
+    }
+  ],
   "notes": [
     "[BAŞLIK] MUHACİRLERİN HZ. PEYGAMBER'E BAĞLILIK ÖRNEKLERİ",
     "1. Hudeybiye elçisi Urve, ashabın Peygamberimize olan saygısını dünyadaki hiçbir kralda görmediğini söylemiştir.",
@@ -17,55 +67,5 @@
     "12. Hırkasını sertçe çekip iz bırakan kaba bir bedeviye dahi sabretmiş, tebessüm ederek yardım edilmesini sağlamıştır.",
     "13. Hz. Aişe'ye göre Hz. Peygamber kötü söz söylemez, çarşıda bağırmaz ve kötülüğe asla kötülükle karşılık vermezdi.",
     "14. Gerçek arkadaşlık ve dostluk; karşılıklı güven, sadakat, zorlukları paylaşma ve istişare temelleri üzerine kurulur."
-  ],
-  "conceptDefinitions": [
-    {
-      "concept": "Muhacir",
-      "definition": "İslam dinini serbestçe yaşayabilmek amacıyla inançları uğruna Mekke'den Medine'ye göç eden ilk dönem Müslümanlarına verilen addır."
-    },
-    {
-      "concept": "Sahabi (Ashap)",
-      "definition": "Hz. Peygamber’i mümin olarak gören, onun sohbetinde bulunan ve İslam inancı üzere vefat eden kutlu nesildir."
-    },
-    {
-      "concept": "Sadakat",
-      "definition": "Dostluk, bağlılık, vefalı olma, doğruyu söyleme, verdiği sözde durma ve her şartta güvenilir bir duruş sergilemektir."
-    },
-    {
-      "concept": "İstişare",
-      "definition": "Hakkında kesin vahiy bulunmayan bir konuda doğruya ulaşmak amacıyla konunun uzmanı veya bilgisine güvenilen kişilerle fikir alışverişinde bulunmaktır."
-    },
-    {
-      "concept": "Bedevi",
-      "definition": "Çöl veya kırsal bölgelerde göçebe bir hayat süren, yerleşik şehir kültüründen uzak yaşayan kimselere verilen isimdir."
-    },
-    {
-      "concept": "Urve bin Mes'ud",
-      "definition": "Hudeybiye Barış Görüşmeleri öncesinde Kureyş elçisi olarak Müslümanların karargâhına gelen ve ashabın Peygamberimize olan eşsiz saygısını müşriklere anlatan elçidir."
-    },
-    {
-      "concept": "Zeyd bin Desinne (ra)",
-      "definition": "Müşriklerin esir aldığı ve idam edilmeden önce Peygamberimize olan sevgisi sorulduğunda, onun ayağına bir dikenin batmasına dahi gönlünün razı olmayacağını haykıran fedakâr sahabidir."
-    },
-    {
-      "concept": "Süheyb-i Rumi (ra)",
-      "definition": "Mekke'den Medine'ye hicret ederken müşriklerin engellemesi üzerine bütün servetini ve mal varlığını arkasında bırakarak Peygamberimizin yolunu seçen sadakat timsali sahabidir."
-    },
-    {
-      "concept": "Bilal-i Habeşi (ra)",
-      "definition": "İslam'ın ilk müezzini olan, Peygamber Efendimiz'e derin muhabbet besleyen ve onun vefatından sonra duyduğu derin hüzün sebebiyle ezan okuyamayıp Şam'a yerleşen sahabidir."
-    },
-    {
-      "concept": "Selman-ı Farisi (ra)",
-      "definition": "Hendek Savaşı öncesinde yapılan istişarede Medine'nin etrafına hendek kazılması fikrini Peygamberimize sunan ve kabul edilmesini sağlayan sahabidir."
-    },
-    {
-      "concept": "Minber",
-      "definition": "Camilerde hatibin cuma ve bayram hutbelerini okumak için cemaatin kendisini rahatça görebileceği ve duyabileceği şekilde çıktığı basamaklı yüksek yapıdır."
-    },
-    {
-      "concept": "Huşu ile Dinleme Hali",
-      "definition": "Sahabilerin Peygamberimiz konuşurken duydukları derin saygı ve dikkat sebebiyle, 'başları üzerinde bir kuş varmış ve kımıldarlarsa uçup gidecekmiş' gibi sessizce dinlemelerini ifade eden tasvirdir."
-    }
   ]
 }

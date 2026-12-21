@@ -1,4 +1,5 @@
 {
+  "updatedAt": "2026-12-12T17:23:14.212Z",
   "notes": [
     "1. İslam dini bilgiye ve öğrenmeye büyük önem vermiş, Kur'an-ı Kerim'in ilk emri 'Oku!' olmuştur.",
     "2. Hz. Muhammed (sav) ilim öğrenmeyi her Müslüman'a farz kılmış ve kendisini bir muallim olarak tanımlamıştır.",
@@ -6,6 +7,57 @@
     "4. Hz. Peygamber eğitimde tebliğ, soru-cevap, temsil, fiilî sünnet, tebşir ve inzar metotlarını kullanmıştır.",
     "5. İslam'ın ilk dönemlerinde Darülerkâm ve Suffe önemli birer eğitim ve öğretim merkezi olmuştur.",
     "6. Bilgi insan için tek başına yeterli olmayıp, hayata tatbik edildiği (amel edildiği) takdirde değer kazanır."
+  ],
+  "activitySentences": [
+    "Kur'an'ın ilk emri oku olmuştur.",
+    "Hz. Muhammed bir muallim olarak gönderilmiştir.",
+    "İlim öğrenmek her Müslümana farzdır.",
+    "Suffe Medine döneminde bir eğitim kurumudur.",
+    "Peygamberimiz eğitimde eşitliği gözetmiştir.",
+    "Tebşir insanları cennetle müjdelemektir.",
+    "İnzar insanları kötülükten sakındırmaktır."
+  ],
+  "conceptDefinitions": [
+    {
+      "concept": "İlim",
+      "definition": "Bir şeyi gerçek yönüyle kavrama, bilgi edinme ve bilme anlamına gelen kavramdır."
+    },
+    {
+      "definition": "Hz. Peygamber'in insanlığa doğru bilgiyi ve güzel davranışı öğretmek amacıyla üstlendiği öğretmenlik vasfıdır.",
+      "concept": "Muallim"
+    },
+    {
+      "definition": "İslamiyet'in ilk yıllarında Mekke'de Müslümanların gizlice toplanıp dinî eğitim aldıkları evdir.",
+      "concept": "Darülerkâm"
+    },
+    {
+      "definition": "Mescid-i Nebevî'nin bitişiğinde yoksul sahabilerin barındığı ve eğitim gördüğü yatılı kurumdur.",
+      "concept": "Suffe"
+    },
+    {
+      "concept": "Tebliğ",
+      "definition": "Hz. Peygamber'in insanlara dinî hükümleri ve öğrenecekleri konuları açıklayarak aktarma metodudur."
+    },
+    {
+      "definition": "Anlatımlarda insanların gördükleri, tattıkları veya bildikleri şeylerden örnekler verme yöntemidir.",
+      "concept": "Temsil"
+    },
+    {
+      "concept": "Fiilî Sünnet",
+      "definition": "Bir davranışın veya ibadetin önce Hz. Peygamber tarafından bizzat uygulanarak gösterilmesidir."
+    },
+    {
+      "concept": "Tebşir",
+      "definition": "Doğru davranışların faydalarına vurgu yaparak inananları cennetle müjdeleme metodudur."
+    },
+    {
+      "definition": "İnsanları yanlış davranışlardan sakındırmak için cehennem azabı ile uyarma metodudur.",
+      "concept": "İnzar"
+    },
+    {
+      "definition": "Öğrenme ortamında etkili iletişimi kolaylaştıran anlayışlı ve sabırlı yaklaşım tarzıdır.",
+      "concept": "Hoşgörü"
+    }
   ],
   "concepts": [
     "İlim",
@@ -18,57 +70,5 @@
     "Tebşir",
     "İnzar",
     "Hoşgörü"
-  ],
-  "conceptDefinitions": [
-    {
-      "concept": "İlim",
-      "definition": "Bir şeyi gerçek yönüyle kavrama, bilgi edinme ve bilme anlamına gelen kavramdır."
-    },
-    {
-      "concept": "Muallim",
-      "definition": "Hz. Peygamber'in insanlığa doğru bilgiyi ve güzel davranışı öğretmek amacıyla üstlendiği öğretmenlik vasfıdır."
-    },
-    {
-      "concept": "Darülerkâm",
-      "definition": "İslamiyet'in ilk yıllarında Mekke'de Müslümanların gizlice toplanıp dinî eğitim aldıkları evdir."
-    },
-    {
-      "concept": "Suffe",
-      "definition": "Mescid-i Nebevî'nin bitişiğinde yoksul sahabilerin barındığı ve eğitim gördüğü yatılı kurumdur."
-    },
-    {
-      "concept": "Tebliğ",
-      "definition": "Hz. Peygamber'in insanlara dinî hükümleri ve öğrenecekleri konuları açıklayarak aktarma metodudur."
-    },
-    {
-      "concept": "Temsil",
-      "definition": "Anlatımlarda insanların gördükleri, tattıkları veya bildikleri şeylerden örnekler verme yöntemidir."
-    },
-    {
-      "concept": "Fiilî Sünnet",
-      "definition": "Bir davranışın veya ibadetin önce Hz. Peygamber tarafından bizzat uygulanarak gösterilmesidir."
-    },
-    {
-      "concept": "Tebşir",
-      "definition": "Doğru davranışların faydalarına vurgu yaparak inananları cennetle müjdeleme metodudur."
-    },
-    {
-      "concept": "İnzar",
-      "definition": "İnsanları yanlış davranışlardan sakındırmak için cehennem azabı ile uyarma metodudur."
-    },
-    {
-      "concept": "Hoşgörü",
-      "definition": "Öğrenme ortamında etkili iletişimi kolaylaştıran anlayışlı ve sabırlı yaklaşım tarzıdır."
-    }
-  ],
-  "activitySentences": [
-    "Kur'an'ın ilk emri oku olmuştur.",
-    "Hz. Muhammed bir muallim olarak gönderilmiştir.",
-    "İlim öğrenmek her Müslümana farzdır.",
-    "Suffe Medine döneminde bir eğitim kurumudur.",
-    "Peygamberimiz eğitimde eşitliği gözetmiştir.",
-    "Tebşir insanları cennetle müjdelemektir.",
-    "İnzar insanları kötülükten sakındırmaktır."
-  ],
-  "updatedAt": "2026-12-12T17:23:14.212Z"
+  ]
 }

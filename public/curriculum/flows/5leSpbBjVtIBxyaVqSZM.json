@@ -1,78 +1,559 @@
 [
   {
+    "tag": "Merak & Düşünce Sorusu",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "question": "Eğer Peygamberimiz bugün aramızda olsaydı, çocuklara nasıl davranırdı ve siz onunla ilk karşılaştığınızda ne hissederdiniz?",
+    "thoughtStarter": "Sevgili Peygamberimizin çocuklara gösterdiği sevgi ve merhamet hakkında neler biliyorsunuz? Arkadaşlarınızla paylaşın.",
+    "type": "hookQuestion",
+    "isPublished": true
+  },
+  {
     "type": "objectiveList",
-    "title": "Öğrenme Hedefleri",
     "items": [
-      "Çocukların Dünyasında Peygamberimiz konusunun temel kavramlarını ve anlamını açıklayabileceksiniz.",
-      "Çocukların Dünyasında Peygamberimiz ile ilgili dini, ahlaki ve toplumsal ilkeleri tanımlayabileceksiniz.",
-      "Peygamberimizin Çevresindeki Çocuklar çerçevesinde öğrenilen bilgileri günlük yaşamla ilişkilendirebileceksiniz.",
-      "Konuyla ilgili temel kavram ve terimleri kavrayabileceksiniz.",
-      "Şehit, Velayet, Cafer bin Ebi Talib kavramlarının önemini değerlendirebileceksiniz."
-    ]
+      "Peygamberimizin çocuklara gösterdiği sevgi ve şefkati örnekleriyle açıklayabileceksiniz.",
+      "Yetim ve korunmaya muhtaç çocuklara karşı dini sorumluluklarımızı kavrayabileceksiniz.",
+      "Peygamberimizin güzel ahlakını günlük hayatınızda uygulayabileceksiniz."
+    ],
+    "title": "🎯 Öğrenme Hedefleri",
+    "isPublished": true
   },
   {
-    "type": "content",
-    "title": "Anahtar Kavramlar (Veri Bankası)",
-    "content": "<ul><li>Şehit</li><li>Velayet</li><li>Cafer bin Ebi Talib</li><li>Asrısaadet</li><li>Zeyd bin Harise</li><li>Peygamber</li><li>Ali bin Ebi Talib</li><li>Merhamet</li><li>Yetim</li><li>Hasan bin Ali</li><li>Hicret</li><li>Sevgi</li></ul>"
-  },
-  {
-    "type": "content",
-    "title": "Çocukların Dünyasında Peygamberimiz - Önemli Bilgiler (1)",
-    "content": "<ul><li>Peygamberimiz çocuklara sevgi ve şefkat gösterir, onlarla özel olarak ilgilenirdi.</li><li>Hz. Muhammed (sav) güler yüzlü, yumuşak huylu ve nazik bir insandı, kimseyi hayal kırıklığına uğratmazdı.</li><li>Asrısaadet dönemindeki çocuklar Peygamberimizi çok sever, ona yakın olmak için çaba gösterirlerdi.</li></ul>"
-  },
-  {
-    "type": "content",
-    "title": "Çocukların Dünyasında Peygamberimiz - Önemli Bilgiler (2)",
-    "content": "<ul><li>Peygamberimiz yetim ve korunmaya muhtaç çocuklara büyük önem verir, onlara babalık eder ve ihtiyaçlarını karşılardı.</li><li>Yetimin başını okşamak ve karnını doyurmak, Peygamberimizin kalbi katılaşanlara tavsiye ettiği bir ameldi.</li><li>Peygamberimiz yetimi koruyan kişinin cennette kendisine yakın olacağını bildirmiştir.</li></ul>"
-  },
-  {
-    "type": "content",
-    "title": "Çocukların Dünyasında Peygamberimiz - Önemli Bilgiler (3)",
-    "content": "<ul><li>Çocuk sahabiler ve yetimler, Peygamberimizin tavsiyeleri doğrultusunda yaşar, doğru, dürüst, cömert ve saygılı olmaya çalışırlardı.</li><li>Teyzenin anne yarısı olduğu ilkesi, Peygamberimizin yetim Ümame'nin velayetini Hz. Cafer'e vermesiyle gösterilmiştir.</li></ul>"
-  },
-  {
-    "type": "conceptExplanation",
-    "title": "Kavram Açıklamaları",
+    "title": "Anahtar Kavramlar",
     "items": [
+      {
+        "definition": "",
+        "concept": "Cafer bin Ebi Talib"
+      },
+      {
+        "definition": "",
+        "concept": "Yetim"
+      },
       {
         "concept": "Velayet",
-        "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu"
+        "definition": ""
       },
       {
-        "concept": "Asrısaadet",
-        "definition": "Peygamberimizin yaşadığı ve İslam'ın en güzel şekilde yaşandığı dönem"
-      },
-      {
-        "concept": "Zeyd bin Harise",
-        "definition": "Peygamberimizin evlatlığı, Hz. Hamza ile kardeş ilan edilen sahabi."
-      },
-      {
-        "concept": "Peygamber",
-        "definition": "Allah'ın elçisi"
-      },
-      {
-        "concept": "Merhamet",
-        "definition": "Peygamberimizin hem çocuklara hem de yetimlere karşı duyduğu ve gösterdiği şefkat"
+        "definition": "",
+        "concept": "Üsame bin Zeyd"
       },
       {
         "concept": "Hasan bin Ali",
+        "definition": ""
+      },
+      {
+        "concept": "Zeyd bin Harise",
+        "definition": ""
+      },
+      {
+        "concept": "Asrısaadet",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Mescid"
+      },
+      {
+        "concept": "Tavaf",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Salavat"
+      },
+      {
+        "definition": "",
+        "concept": "Hicret"
+      },
+      {
+        "concept": "Şehit",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Sahabi"
+      },
+      {
+        "concept": "Sahabe",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Peygamber"
+      },
+      {
+        "concept": "Ali bin Ebi Talib",
+        "definition": ""
+      }
+    ],
+    "type": "conceptExplanation"
+  },
+  {
+    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "activityLabel": "Kelime Avı",
+    "type": "activityLink",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/1_Z7TzA1p-WXPsUGF-J43aPmzqfWpxnzv/view?usp=drive_link"
+  },
+  {
+    "items": [
+      {
+        "number": 1,
+        "title": "Peygamberimizin Çocuk Sevgisi"
+      },
+      {
+        "number": 2,
+        "title": "Yetim ve Korunmaya Muhtaç Çocuklar"
+      },
+      {
+        "number": 3,
+        "title": "Peygamberimizi Örnek Alan Çocuklar"
+      }
+    ],
+    "type": "topicOutline",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "title": "2. Çocukların Dünyasında Peygamberimiz - Konu Başlıkları",
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Peygamberimiz her fırsatta çocuklarla ilgilenir ve onlara sevgisini gösterirdi.</li><li>Çocukları dizine oturtur, onları bağrına basıp merhamet duyardı.</li><li>Asrısaadet döneminde yaşayan çocuklar Peygamberimizi çok severdi.</li></ul>",
+    "isPublished": true,
+    "title": "Peygamberimizin Çocuk Sevgisi"
+  },
+  {
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "paragraphWithBlanks": "Peygamberimiz her fırsatta çocuklarla ilgilenir ve onlara büyük bir [1] gösterirdi. Onları dizine oturtup bağrına basarak her zaman [2] duyardı. Hz. Peygamber'in yaşadığı [3] döneminde yetişen çocuklar da onu çok severdi.",
+    "blanks": [
+      {
+        "id": "1",
+        "targetWord": "sevgi",
+        "hint": "Peygamberimizin çocuklara karşı kalbinde beslediği ve davranışlarıyla hissettirdiği temel duygu."
+      },
+      {
+        "targetWord": "merhamet",
+        "id": "2",
+        "hint": "Şefkat gösterme, acıma ve koruma duygusunu ifade eden kavram."
+      },
+      {
+        "targetWord": "Asrısaadet",
+        "id": "3",
+        "hint": "Peygamberimizin yaşadığı döneme verilen ve 'saadet çağı' anlamına gelen isim."
+      }
+    ],
+    "distractors": [
+      "adalet",
+      "hoşgörü"
+    ],
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "type": "clozeParagraph"
+  },
+  {
+    "title": "Yetim ve Korunmaya Muhtaç Çocuklar",
+    "isPublished": true,
+    "content": "<ul><li>Peygamberimiz için her çocuk özeldi ve yetimlerle daha çok ilgilenirdi.</li><li>Babası şehit olan Beşir'i kucaklayıp onu teselli etmişti.</li><li>Hz. Cafer'in yetim kalan çocuklarının velisi olduğunu söyleyip onları yalnız bırakmadı.</li></ul>",
+    "type": "content"
+  },
+  {
+    "questions": [
+      {
+        "explanation": "Peygamberimiz çocukların genelini sevmekle birlikte, yetim kalmış çocukların hüznünü paylaşmaya ve onları teselli etmeye ekstra özen göstermiştir.",
+        "isTrue": true,
+        "statement": "Hz. Muhammed (s.a.v.) yetim ve öksüz çocuklara özel bir ilgi göstermiş, babası şehit olan Beşir adındaki çocuğu kucaklayarak teselli etmiştir."
+      },
+      {
+        "statement": "Hz. Muhammed (s.a.v.) çocuk sevgisini ve şefkatini yalnızca kendi ailesi ve yakın akrabalarının çocuklarıyla sınırlı tutmuştur.",
+        "isTrue": false,
+        "explanation": "Peygamberimiz için ayrım gözetmeksizin her çocuk çok özeldi; toplumsal bağları ne olursa olsun yetimler başta olmak üzere tüm çocuklara şefkatle yaklaşmıştır."
+      },
+      {
+        "isTrue": true,
+        "explanation": "Peygamberimiz, Hz. Cafer'in yetimlerinin velisi olduğunu bizzat ifade ederek onların bakım ve korumasını üstlenmiştir.",
+        "statement": "Hz. Cafer şehit düştükten sonra Peygamberimiz onun yetim kalan çocuklarının velayetini üstlenmiş ve onları yalnız bırakmamıştır."
+      },
+      {
+        "statement": "Hz. Muhammed (s.a.v.) yetim kalan çocuklara merhamet gösterilmesini tavsiye etmiş fakat bu çocukların hukuki ve manevi sorumluluğunu (velayetini) almaktan kaçınmıştır.",
+        "isTrue": false,
+        "explanation": "Peygamberimiz sadece sözlü tavsiyede bulunmakla kalmamış, Hz. Cafer'in yetimlerinin velayetini bizzat üstlenerek örnek bir tutum sergilemiştir."
+      },
+      {
+        "isTrue": true,
+        "statement": "Peygamberimizin yetim çocuklarla yakından ilgilenmesi ve sorunlarına çözüm üretmesi toplumsal dayanışma açısından Müslümanlara rehberlik etmektedir.",
+        "explanation": "Yetimlerin korunması, teselli edilmesi ve velayetlerinin üstlenilmesi toplumsal şefkat ve yardımlaşma bilincini pekiştiren temel bir Peygamber ahlakıdır."
+      }
+    ],
+    "type": "trueFalseList",
+    "title": "Doğru/Yanlış Alıştırması"
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "content": "<ul><li>Çocuk sahabiler Peygamberimizin tavsiyelerine uymaya çalışırlardı.</li><li>Doğruluktan ayrılmaz, büyüklerine saygı ve küçüklere sevgi gösterirlerdi.</li><li>Çevreye zarar vermez, aile büyüklerine ev işlerinde yardımcı olurlardı.</li></ul>",
+    "title": "Peygamberimizi Örnek Alan Çocuklar"
+  },
+  {
+    "gameTemplate": "penalti",
+    "type": "miniGame",
+    "questions": [
+      {
+        "correctAnswerIndex": 0,
+        "question": "Hz. Muhammed'in (sav) peygamberlik görevini yaptığı ve varlığı ile şereflendirdiği döneme ne ad verilir?",
+        "id": "gen-q-1795341971727-1",
+        "options": [
+          "Asrısaadet",
+          "Cahiliye Devri",
+          "Fetret Devri",
+          "Lale Devri"
+        ]
+      },
+      {
+        "id": "gen-q-1795341971727-2",
+        "correctAnswerIndex": 0,
+        "options": [
+          "Hz. Aişe",
+          "Hz. Hatice",
+          "Hz. Hafsa",
+          "Hz. Zeynep"
+        ],
+        "question": "Uhud Savaşı'nda babası şehit düşen Beşir adlı yetim çocuğu teselli eden Peygamberimiz, kendisinin onun babası, hangi eşinin de onun annesi olmasını teklif etmiştir?"
+      },
+      {
+        "id": "gen-q-1795341971727-3",
+        "question": "Kalbinin katılığından şikâyet eden bir adama Peygamberimiz katı kalplilikten kurtulması için ne tavsiye etmiştir?",
+        "options": [
+          "Yetimin başını okşamasını ve karnını doyurmasını",
+          "Uzun yolculuklara çıkmasını",
+          "Sadece ticaretle uğraşmasını",
+          "Sürekli tek başına kalmasını"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "id": "gen-q-1795341971727-4",
+        "question": "Hz. Hamza'nın kızı Hz. Ümame'nin velayeti Hz. Cafer'e verilirken Peygamberimiz kimin için 'anne yarısı gibidir' ifadesini kullanmıştır?",
+        "options": [
+          "Teyze",
+          "Hala",
+          "Yenge",
+          "Abla"
+        ],
+        "correctAnswerIndex": 0
+      },
+      {
+        "options": [
+          "Gül",
+          "Lale",
+          "Karanfil",
+          "Sümbül"
+        ],
+        "question": "Kültürümüzde ve ebru sanatında ___ motifi, Peygamberimiz Hz. Muhammed'e (sav) duyulan sevginin bir sembolüdür. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795341971727-5"
+      },
+      {
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795341971727-6",
+        "question": "Ev işleri için kendisinden yardımcı isteyen kızı Hz. Fatıma'ya Peygamberimiz, '___ yetimleri sizden daha önceliklidir.' diyerek yetimlere verdiği önemi göstermiştir. Cümlesindeki boşluğa hangi kelime getirilmelidir?",
+        "options": [
+          "Bedir'in",
+          "Uhud'un",
+          "Mute'nin",
+          "Hendek'in"
+        ]
+      },
+      {
+        "question": "Peygamberimiz, Müslümanların evleri arasındaki en hayırlı evin, içinde kendisine iyi davranılan bir ___ bulunduğu ev olduğunu bildirmiştir. Cümlesinde boş bırakılan yere hangisi getirilmelidir?",
+        "options": [
+          "yetimin",
+          "zenginin",
+          "tüccarın",
+          "yaşlının"
+        ],
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795341971727-7"
+      }
+    ],
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "timeLimit": 30
+  },
+  {
+    "cards": [
+      {
+        "term": "Sahabe",
+        "definition": "Peygamberimizin arkadaşları"
+      },
+      {
+        "definition": "Peygamberimizin damadı ve amcasının oğlu, Hz. Hasan ve Hüseyin’in babası.",
+        "term": "Ali bin Ebi Talib"
+      },
+      {
+        "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu",
+        "term": "Velayet"
+      },
+      {
+        "definition": "Müslümanların ibadet ettiği yer",
+        "term": "Mescid"
+      },
+      {
+        "term": "Peygamber",
+        "definition": "Allah'ın elçisi"
+      },
+      {
+        "term": "Tavaf",
+        "definition": "Kâbe'nin etrafında yedi kez dönmek suretiyle gerçekleştirilen ibadet."
+      },
+      {
+        "term": "Hasan bin Ali",
         "definition": "Peygamberimizin torunu, Hz. Ali ve Hz. Fatıma’nın oğlu."
       },
       {
-        "concept": "Mescid",
-        "definition": "Müslümanların ibadet ettiği yer"
+        "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk.",
+        "term": "Yetim"
       },
       {
-        "concept": "Hicret",
-        "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi"
+        "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri.",
+        "term": "Asrısaadet"
+      },
+      {
+        "definition": "Peygamberimizin torunu Hz. Hasan ile birlikte dizine oturtup sevdiği çocuk sahabe.",
+        "term": "Üsame bin Zeyd"
+      },
+      {
+        "term": "Salavat",
+        "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler."
+      },
+      {
+        "definition": "Allah yolunda savaşırken ölen kimse",
+        "term": "Şehit"
+      },
+      {
+        "term": "Sahabi",
+        "definition": "İslam dinini Peygamberimiz hayattayken benimseyen, onun sohbetinde bulunan ve iman üzere vefat eden Müslüman."
+      },
+      {
+        "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi",
+        "term": "Hicret"
+      },
+      {
+        "definition": "Peygamberimizin amcasının oğlu, Ümame’nin velayetini alan sahabi.",
+        "term": "Cafer bin Ebi Talib"
+      },
+      {
+        "term": "Zeyd bin Harise",
+        "definition": "Peygamberimizin evlatlığı, Hz. Hamza ile kardeş ilan edilen sahabi."
+      }
+    ],
+    "title": "Bilgi Kartları",
+    "type": "flashcard"
+  },
+  {
+    "cards": [
+      {
+        "scrambledWord": "CERAF İBN BEİ LABTİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Cafer bin Ebi Talib\"",
+        "correctAnswer": "CAFER BİN EBİ TALİB"
+      },
+      {
+        "correctAnswer": "YETİM",
+        "scrambledWord": "YETMİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Yetim\""
+      },
+      {
+        "correctAnswer": "VELAYET",
+        "scrambledWord": "EEAVTLY",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Velayet\""
+      },
+      {
+        "scrambledWord": "SMAEÜ NBİ ZEDY",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Üsame bin Zeyd\"",
+        "correctAnswer": "ÜSAME BİN ZEYD"
+      },
+      {
+        "scrambledWord": "NAHAS NİB LİA",
+        "correctAnswer": "HASAN BİN ALİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hasan bin Ali\""
+      },
+      {
+        "scrambledWord": "YDEZ İBN HİARES",
+        "correctAnswer": "ZEYD BİN HARİSE",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zeyd bin Harise\""
+      },
+      {
+        "scrambledWord": "DAISEAATSR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Asrısaadet\"",
+        "correctAnswer": "ASRISAADET"
+      },
+      {
+        "scrambledWord": "CEMİDS",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mescid\"",
+        "correctAnswer": "MESCİD"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tavaf\"",
+        "correctAnswer": "TAVAF",
+        "scrambledWord": "ATVFA"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salavat\"",
+        "correctAnswer": "SALAVAT",
+        "scrambledWord": "AAVLATS"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicret\"",
+        "scrambledWord": "RCTİEH",
+        "correctAnswer": "HİCRET"
+      },
+      {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Şehit\"",
+        "scrambledWord": "ŞİTEH",
+        "correctAnswer": "ŞEHİT"
+      },
+      {
+        "correctAnswer": "SAHABİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabi\"",
+        "scrambledWord": "HAİBAS"
+      },
+      {
+        "scrambledWord": "ESABAH",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sahabe\"",
+        "correctAnswer": "SAHABE"
+      },
+      {
+        "correctAnswer": "PEYGAMBER",
+        "scrambledWord": "EMGPAEYBR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\""
+      },
+      {
+        "scrambledWord": "LAİ NİB İBE BATİL",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ali bin Ebi Talib\"",
+        "correctAnswer": "ALİ BİN EBİ TALİB"
+      }
+    ],
+    "type": "anagramFlashcard",
+    "title": "Anagram Kartları"
+  },
+  {
+    "tableTitle": "Peygamberimizin Çocuklara Yaklaşım Biçimleri",
+    "description": "Sevgili Peygamberimiz çocuklarla olan ilişkisinde sevgi, şefkat ve adaleti temel alırdı.",
+    "title": "📊 Peygamberimizin Çocuklarla İletişim Tablosu",
+    "type": "categoryTable",
+    "categories": [
+      {
+        "name": "Sevgi ve Değer Verme",
+        "items": [
+          "Çocukları dizine oturtup bağrına basardı.",
+          "Onların hâl ve hatırını sorar, değer verirdi.",
+          "İsimlerini bilir ve onlarla yumuşak bir dille konuşurdu."
+        ],
+        "badge": "Özel İlgi",
+        "color": "emerald"
+      },
+      {
+        "name": "Yetimlere Şefkat",
+        "items": [
+          "Uhud'da babası şehit olan Beşir'i teselli edip babası olmaktan bahsetti.",
+          "Hz. Cafer'in yetim kalan çocuklarına sahip çıktı ve yemek götürülmesini emretti.",
+          "Yetimlerin başını okşayan kişiye cennet müjdesi verdi."
+        ],
+        "color": "amber",
+        "badge": "Koruyucu Merhamet"
+      },
+      {
+        "items": [
+          "Daima güler yüzlü, yumuşak huylu ve nazikti.",
+          "Asla katı kalpli, bağırıp çağıran biri değildi.",
+          "Çocukların doğru, dürüst ve cömert yetişmesini sağladı."
+        ],
+        "badge": "Asrısaadet Örneği",
+        "name": "Güzel Ahlak ve Örnek Olma",
+        "color": "indigo"
+      }
+    ],
+    "isPublished": true
+  },
+  {
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "activityLink",
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "isPublished": true,
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "activityLabel": "Kavram Eşleştirme"
+  },
+  {
+    "type": "trueFalseList",
+    "questions": [
+      {
+        "isTrue": true,
+        "statement": "Peygamberimiz çocuklarla her fırsatta ilgilenir ve onlara sevgisini gösterirdi."
+      },
+      {
+        "isTrue": false,
+        "statement": "Peygamberimiz yetim çocuklarla ilgilenmez, onları yalnız bırakırdı."
+      },
+      {
+        "isTrue": true,
+        "statement": "Asrısaadet döneminde Kur'an-ı Kerim indirilmiştir."
+      },
+      {
+        "isTrue": true,
+        "statement": "Hz. Ümame, Hz. Hamza'nın kızıdır."
+      }
+    ],
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "isPublished": true
+  },
+  {
+    "isPublished": true,
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "unitId": "cUF2X2vchdqDFkcWMNkj",
+    "topicId": "5leSpbBjVtIBxyaVqSZM",
+    "activityLabel": "Kavram Avı",
+    "type": "activityLink",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "conceptDefinitions": [
+      {
+        "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu",
+        "concept": "Velayet"
+      },
+      {
+        "definition": "Hz. Muhammed'in peygamberlik görevini yürüttüğü, Kur'an'ın indirildiği ve İslam'ın en güzel şekilde yaşandığı mutluluk devri.",
+        "concept": "Asrısaadet"
+      },
+      {
+        "definition": "Peygamberimizin evlatlığı, Hz. Hamza ile kardeş ilan edilen sahabi.",
+        "concept": "Zeyd bin Harise"
+      },
+      {
+        "definition": "Allah'ın elçisi",
+        "concept": "Peygamber"
+      },
+      {
+        "definition": "Peygamberimizin torunu, Hz. Ali ve Hz. Fatıma’nın oğlu.",
+        "concept": "Hasan bin Ali"
+      },
+      {
+        "definition": "Müslümanların ibadet ettiği yer",
+        "concept": "Mescid"
+      },
+      {
+        "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi",
+        "concept": "Hicret"
       },
       {
         "concept": "Yetim",
-        "definition": "Annesi veya babası olmayan çocuk"
-      },
-      {
-        "concept": "Sevgi",
-        "definition": "Peygamberimizin çocuklara karşı gösterdiği en önemli duygu"
+        "definition": "Babalık şefkatinden ve desteğinden erken yaşta mahrum kalmış çocuk."
       },
       {
         "concept": "Şehit",
@@ -83,359 +564,109 @@
         "definition": "Peygamberimizin arkadaşları"
       },
       {
-        "concept": "Ali bin Ebi Talib",
-        "definition": "Peygamberimizin damadı ve amcasının oğlu, Hz. Hasan ve Hüseyin’in babası."
+        "definition": "Peygamberimizin damadı ve amcasının oğlu, Hz. Hasan ve Hüseyin’in babası.",
+        "concept": "Ali bin Ebi Talib"
       },
       {
-        "concept": "Salavat",
-        "definition": "Peygamberimizin adı anıldığında söylenen dua ifadesi (Sallallahü aleyhi ve sellem)."
+        "definition": "Hz. Muhammed'e duyulan sevgi ve saygıyı ifade etmek, ona rahmet ve selam dilemek amacıyla söylenen dualı sözler.",
+        "concept": "Salavat"
       },
       {
-        "concept": "Cafer bin Ebi Talib",
-        "definition": "Peygamberimizin amcasının oğlu, Ümame’nin velayetini alan sahabi."
+        "definition": "Peygamberimizin amcasının oğlu, Ümame’nin velayetini alan sahabi.",
+        "concept": "Cafer bin Ebi Talib"
       },
       {
         "concept": "Üsame bin Zeyd",
         "definition": "Peygamberimizin torunu Hz. Hasan ile birlikte dizine oturtup sevdiği çocuk sahabe."
+      },
+      {
+        "concept": "Sahabi",
+        "definition": "İslam dinini Peygamberimiz hayattayken benimseyen, onun sohbetinde bulunan ve iman üzere vefat eden Müslüman."
+      },
+      {
+        "definition": "Kâbe'nin etrafında yedi kez dönmek suretiyle gerçekleştirilen ibadet.",
+        "concept": "Tavaf"
       }
-    ]
+    ],
+    "notes": [
+      "Peygamberimiz çocuklara sevgi ve şefkat gösterir, onlarla özel olarak ilgilenirdi.",
+      "Hz. Muhammed (sav) güler yüzlü, yumuşak huylu ve nazik bir insandı, kimseyi hayal kırıklığına uğratmazdı.",
+      "Asrısaadet dönemindeki çocuklar Peygamberimizi çok sever, ona yakın olmak için çaba gösterirlerdi.",
+      "Peygamberimiz yetim ve korunmaya muhtaç çocuklara büyük önem verir, onlara babalık eder ve ihtiyaçlarını karşılardı.",
+      "Yetimin başını okşamak ve karnını doyurmak, Peygamberimizin kalbi katılaşanlara tavsiye ettiği bir ameldi.",
+      "Peygamberimiz yetimi koruyan kişinin cennette kendisine yakın olacağını bildirmiştir.",
+      "Çocuk sahabiler ve yetimler, Peygamberimizin tavsiyeleri doğrultusunda yaşar, doğru, dürüst, cömert ve saygılı olmaya çalışırlardı.",
+      "Teyzenin anne yarısı olduğu ilkesi, Peygamberimizin yetim Ümame'nin velayetini Hz. Cafer'e vermesiyle gösterilmiştir."
+    ],
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "suggestedMinutes": 7,
+    "noteTitle": "2. Çocukların Dünyasında Peygamberimiz - Önemli Ders Notları & Anahtar Kavramlar",
+    "isPublished": true,
+    "type": "notebookNote"
   },
   {
-    "type": "flashcard",
-    "title": "Bilgi Kartları (Veri Bankası)",
-    "cards": [
-      {
-        "term": "Velayet",
-        "definition": "Bir çocuğun bakımını ve eğitimini üstlenme sorumluluğu"
-      },
-      {
-        "term": "Asrısaadet",
-        "definition": "Peygamberimizin yaşadığı ve İslam'ın en güzel şekilde yaşandığı dönem"
-      },
-      {
-        "term": "Zeyd bin Harise",
-        "definition": "Peygamberimizin evlatlığı, Hz. Hamza ile kardeş ilan edilen sahabi."
-      },
-      {
-        "term": "Peygamber",
-        "definition": "Allah'ın elçisi"
-      },
-      {
-        "term": "Merhamet",
-        "definition": "Peygamberimizin hem çocuklara hem de yetimlere karşı duyduğu ve gösterdiği şefkat"
-      },
-      {
-        "term": "Hasan bin Ali",
-        "definition": "Peygamberimizin torunu, Hz. Ali ve Hz. Fatıma’nın oğlu."
-      },
-      {
-        "term": "Mescid",
-        "definition": "Müslümanların ibadet ettiği yer"
-      },
-      {
-        "term": "Hicret",
-        "definition": "Peygamberimizin Mekke'den Medine'ye göç etmesi"
-      },
-      {
-        "term": "Yetim",
-        "definition": "Annesi veya babası olmayan çocuk"
-      },
-      {
-        "term": "Sevgi",
-        "definition": "Peygamberimizin çocuklara karşı gösterdiği en önemli duygu"
-      },
-      {
-        "term": "Şehit",
-        "definition": "Allah yolunda savaşırken ölen kimse"
-      },
-      {
-        "term": "Sahabe",
-        "definition": "Peygamberimizin arkadaşları"
-      }
-    ]
+    "options": [
+      "Onlarla ilgilenir ve sevgisini gösterirdi.",
+      "Onlardan uzak dururdu.",
+      "Sadece yetişkinlerle konuşurdu.",
+      "Çocukların oyunlarına karışmazdı."
+    ],
+    "isPublished": true,
+    "type": "mcq",
+    "question": "Peygamberimiz çocuklara nasıl davranırdı?",
+    "title": "❓ Kontrol Sorusu 1",
+    "correctAnswer": "Onlarla ilgilenir ve sevgisini gösterirdi."
   },
   {
-    "type": "anagramFlashcard",
-    "title": "Anagram Kartları (Veri Bankası)",
-    "cards": [
-      {
-        "correctAnswer": "Şehit",
-        "scrambledWord": "HŞETİ",
-        "definition": "İpucu: Bu kelime \"Şehit\""
-      },
-      {
-        "correctAnswer": "Velayet",
-        "scrambledWord": "YATVEEL",
-        "definition": "İpucu: Bu kelime \"Velayet\""
-      },
-      {
-        "correctAnswer": "Asrısaadet",
-        "scrambledWord": "AIASATRDES",
-        "definition": "İpucu: Bu kelime \"Asrısaadet\""
-      },
-      {
-        "correctAnswer": "Zeyd bin Harise",
-        "scrambledWord": "AEZ RH DESYİNBİ",
-        "definition": "İpucu: Bu kelime \"Zeyd bin Harise\""
-      },
-      {
-        "correctAnswer": "Peygamber",
-        "scrambledWord": "AEPGMEBRY",
-        "definition": "İpucu: Bu kelime \"Peygamber\""
-      },
-      {
-        "correctAnswer": "Merhamet",
-        "scrambledWord": "MHMAERET",
-        "definition": "İpucu: Bu kelime \"Merhamet\""
-      },
-      {
-        "correctAnswer": "Yetim",
-        "scrambledWord": "İMYTE",
-        "definition": "İpucu: Bu kelime \"Yetim\""
-      },
-      {
-        "correctAnswer": "Hasan bin Ali",
-        "scrambledWord": "NLSAHİ B İNAA",
-        "definition": "İpucu: Bu kelime \"Hasan bin Ali\""
-      },
-      {
-        "correctAnswer": "Hicret",
-        "scrambledWord": "THİERC",
-        "definition": "İpucu: Bu kelime \"Hicret\""
-      },
-      {
-        "correctAnswer": "Sevgi",
-        "scrambledWord": "SİEVG",
-        "definition": "İpucu: Bu kelime \"Sevgi\""
-      },
-      {
-        "correctAnswer": "Mescid",
-        "scrambledWord": "SCMDİE",
-        "definition": "İpucu: Bu kelime \"Mescid\""
-      },
-      {
-        "correctAnswer": "Salavat",
-        "scrambledWord": "ALSVTAA",
-        "definition": "İpucu: Bu kelime \"Salavat\""
-      }
-    ]
+    "title": "❓ Kontrol Sorusu 2",
+    "question": "Peygamberimizin Hz. Beşir'e yaklaşımı nasıldı?",
+    "correctAnswer": "Babası şehit olduğu için onu teselli edip babası olmayı teklif etmişti.",
+    "isPublished": true,
+    "options": [
+      "Babası olduğu için onu evlat edinmişti.",
+      "Babası şehit olduğu için onu teselli edip babası olmayı teklif etmişti.",
+      "Onu tanımadığını söylemişti.",
+      "Onu başka bir şehre göndermişti."
+    ],
+    "type": "mcq"
   },
   {
-    "type": "trueFalseList",
-    "title": "Doğru/Yanlış Alıştırması",
-    "questions": [
-      {
-        "statement": "Dedesinin Kâbe’deki kendisine ait köşesine ondan başkası oturamazdı, ancak Peygamber Efendimiz’e izin verirdi.",
-        "isTrue": true
-      },
-      {
-        "statement": "Rahip Bahira'nın Peygamberimiz hakkında yaptığı tespitler, onun sadece sıradan bir çocuk olmadığını, gelecekte önemli bir rol oynayacağını işaret etmiştir.",
-        "isTrue": true
-      },
-      {
-        "statement": "Haris bin Abdüluzza, Peygamberimizin getirdiği bereketten memnun değildi.",
-        "isTrue": false
-      },
-      {
-        "statement": "Peygamberimiz sekiz yaşındayken dedesi Abdülmuttalib vefat etti.",
-        "isTrue": true
-      },
-      {
-        "statement": "Peygamber Efendimiz sütanneye verildiği Sadoğulları yurdunda, sıcak bir aile ortamında büyüdü.",
-        "isTrue": true
-      },
-      {
-        "statement": "Peygamberimiz çocukluğunda çevresi tarafından takdir edilmeyen bir kişiliğe sahipti.",
-        "isTrue": false
-      },
-      {
-        "statement": "Peygamber Efendimiz’in annesi, Medine’ye dönüş yolunda Mekke’de vefat etti.",
-        "isTrue": false
-      },
-      {
-        "statement": "Peygamberimiz on iki yaşındayken amcası Ebu Talib ile ilk ticaret yolculuğunu Yemen’e yapmıştır.",
-        "isTrue": false
-      }
-    ]
+    "question": "Asrısaadet ne anlama gelmektedir?",
+    "isPublished": true,
+    "correctAnswer": "Mutluluk asrı, Peygamberimizin devri",
+    "options": [
+      "Savaşların yapıldığı dönem",
+      "Mutluluk asrı, Peygamberimizin devri",
+      "Yalnızlık yılları",
+      "Eski bir ticaret dönemi"
+    ],
+    "title": "❓ Kontrol Sorusu 3",
+    "type": "mcq"
   },
   {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Hz. Ümame'nin velayeti için Hz. Cafer, Hz. Ali ve Hz. Zeyd istekli olmuştur.",
-    "scrambledSentence": "Zeyd Ali istekli Ümame'nin ve velayeti Hz. Hz. Hz. Hz. olmuştur. Cafer, için"
+    "sentenceWithBlank": "Peygamberimizin peygamberlik yaptığı döneme ___ denir.",
+    "title": "✍️ Boşluk Doldurma 1",
+    "correctAnswer": "Asrısaadet",
+    "options": [
+      "Asrısaadet",
+      "Cahiliye",
+      "Medine dönemi",
+      "Hicret"
+    ],
+    "isPublished": true,
+    "type": "fitb"
   },
   {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Asrısaadet dönemi, İslam'ın en güzel yaşandığı dönemdi.",
-    "scrambledSentence": "dönemdi. en dönemi, İslam'ın yaşandığı güzel Asrısaadet"
-  },
-  {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Yetim çocuklara özellikle önem verir, onların bakımını üstlenirdi.",
-    "scrambledSentence": "Yetim önem onların üstlenirdi. bakımını verir, özellikle çocuklara"
-  },
-  {
-    "type": "sentenceScramble",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "correctSentence": "Peygamberimizi sevdiğimizi ifade etmek için salavat getiririz.",
-    "scrambledSentence": "salavat sevdiğimizi etmek Peygamberimizi getiririz. için ifade"
-  },
-  {
+    "isPublished": true,
     "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Peygamberimizin annesi Amine’nin, oğlunun sütannesi Halime Hatun ile bir süre daha kalmasını uygun görmesinin nedenlerinden biri Mekke’deki salgın ___ idi.",
+    "title": "✍️ Boşluk Doldurma 2",
     "options": [
-      "savaşlar",
-      "hastalıklar",
-      "kuraklıklar",
-      "kıtlıklar"
+      "baban",
+      "kardeşin",
+      "öğretmenin",
+      "arkadaşın"
     ],
-    "correctAnswer": "hastalıklar"
-  },
-  {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Peygamberimiz insanları ekonomik ve sosyal konumlarına göre ayırmaz, herkese ___ davranırdı.",
-    "options": [
-      "farklı",
-      "eşit",
-      "ayrımcı",
-      "üstün"
-    ],
-    "correctAnswer": "eşit"
-  },
-  {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Peygamberimiz dört yaşına kadar Sadoğulları yurdunda, ___ yanında yaşadı.",
-    "options": [
-      "annesinin",
-      "babasının",
-      "sütannesinin",
-      "dedesinin"
-    ],
-    "correctAnswer": "sütannesinin"
-  },
-  {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Peygamberimizin yengesi Fatıma’dan 'Annemden sonraki ___.' diye bahsetmesi, amcasının ve yengesinin onu sıcak bir aile ortamında yetiştirmeye çalıştıklarını göstermektedir.",
-    "options": [
-      "babam",
-      "annem",
-      "kardeşim",
-      "teyzem"
-    ],
-    "correctAnswer": "annem"
-  },
-  {
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Peygamberimiz sekiz yaşındayken dedesi Abdülmuttalib vefat etti. Dedesi, ölmeden önce Peygamberimizi amcası ___’e emanet etti.",
-    "options": [
-      "Abdullah",
-      "Hamza",
-      "Ebu Talib",
-      "Abbas"
-    ],
-    "correctAnswer": "Ebu Talib"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Peygamberimizin 'Allah’ın gönderdiği her peygamber koyun gütmüştür.' sözü, çobanlık yapmasının hangi yönünü vurgular?",
-    "options": [
-      "Sadece maddi bir ihtiyaç olduğunu",
-      "Peygamberlik geleneğinin bir parçası olduğunu",
-      "Sadece çocukluk eğlencesi olduğunu",
-      "Zorunlu bir görev olduğunu"
-    ],
-    "correctAnswer": "Peygamberlik geleneğinin bir parçası olduğunu"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Dedesinin Kâbe’deki kendisine ait köşesine ve minderine sadece Peygamber Efendimiz’in oturmasına izin vermesi, dedesinin Peygamberimize karşı hangi tutumunu gösterir?",
-    "options": [
-      "Korku",
-      "Saygı ve şefkat",
-      "Kaygısızlık",
-      "Kısıtlama"
-    ],
-    "correctAnswer": "Saygı ve şefkat"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Peygamberimiz kaç yaşındayken dedesi Abdülmuttalib vefat etti?",
-    "options": [
-      "Altı",
-      "Yedi",
-      "Sekiz",
-      "Dokuz"
-    ],
-    "correctAnswer": "Sekiz"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Şam’a yapılan ticaret yolculuğu esnasında kervanın üstünde durup gölgelendiren küçük bir bulutu gören ve Ebu Talib’i yemeğe davet eden kimdir?",
-    "options": [
-      "Bir tüccar",
-      "Bir çoban",
-      "Bahira adında bir rahip",
-      "Bir kervansaray sahibi"
-    ],
-    "correctAnswer": "Bahira adında bir rahip"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Peygamberimiz, annesinin vefatından sonra kiminle yaşamaya başladı?",
-    "options": [
-      "Amcası Ebu Talib",
-      "Sütannesi Halime",
-      "Dedesi Abdülmuttalib",
-      "Yengesi Fatıma"
-    ],
-    "correctAnswer": "Dedesi Abdülmuttalib"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Peygamberimiz kaç yaşındayken annesi ve onun yardımcısı Ümmü Eymen ile birlikte Medine’ye gitti?",
-    "options": [
-      "Dört",
-      "Beş",
-      "Altı",
-      "Yedi"
-    ],
-    "correctAnswer": "Altı"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Peygamberimiz on iki yaşındayken amcası Ebu Talib ile hangi şehre ticaret yolculuğu yapmıştır?",
-    "options": [
-      "Medine",
-      "Kudüs",
-      "Şam",
-      "Taif"
-    ],
-    "correctAnswer": "Şam"
-  },
-  {
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Peygamberimiz, ailesine ekonomik anlamda da katkıda bulunmak için hangi işi yapmıştır?",
-    "options": [
-      "Çiftçilik",
-      "Marangozluk",
-      "Çobanlık",
-      "Demircilik"
-    ],
-    "correctAnswer": "Çobanlık"
+    "correctAnswer": "baban",
+    "sentenceWithBlank": "Peygamberimiz Beşir adlı çocuğa 'Ben senin ___ olayım.' demiştir."
   }
 ]

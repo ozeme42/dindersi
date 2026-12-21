@@ -1,351 +1,351 @@
 [
   {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_0",
-    "type": "concept",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "id": "3e4mhUapINjFGmjnlclL",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "createdAt": "2026-10-05T19:15:13.446Z",
     "content": {
-      "text": "Mütevazı"
+      "definition": "Dinen örtülmesi gereken yerleri kapatmaktır.",
+      "term": "Tesettür"
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_1",
-    "type": "concept",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "id": "6R31AlYGzLeU3QB8AHuj",
+    "content": {
+      "text": "Giyimde marka ısrarcılığı ve aşırı harcama yapmak israftır."
+    },
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "createdAt": "2026-10-05T19:15:13.447Z"
+  },
+  {
+    "id": "GetMMSzT3iv6FU9urrAr",
+    "createdAt": "2026-10-05T19:15:13.444Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "type": "concept",
+    "content": {
+      "text": "İtidal"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "I6fM6Oq8QHqSBsdWjMNU",
+    "type": "concept",
+    "createdAt": "2026-10-05T19:15:13.445Z",
+    "content": {
+      "text": "Sadaka"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
+  },
+  {
+    "id": "IUzoN8flGUFSbYIPd0m8",
+    "createdAt": "2026-10-05T19:15:13.447Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "type": "sentence",
+    "content": {
+      "text": "Giyim kuşamda israftan ve kibirden kaçınılması gerektiğini öğütlemiştir."
+    }
+  },
+  {
+    "id": "MTVxU8Z9t6ZITN22qq9t",
     "content": {
       "text": "İsraf"
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "createdAt": "2026-10-05T19:15:13.443Z",
+    "type": "concept",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_2",
+    "id": "OGlxl07RPegFBWOE0YGV",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:15:13.447Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Hz. Muhammed (sav), giyim kuşamında temizlik, sadelik ve ölçülülük ilkelerini benimsemiştir."
+    }
+  },
+  {
+    "id": "R8gWKYuodkIDwDSztyUc",
+    "type": "definition",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "content": {
+      "term": "Taharet",
+      "definition": "İslami kaynaklarda temizlik anlamında kullanılan kavramdır."
+    },
+    "createdAt": "2026-10-05T19:15:13.446Z"
+  },
+  {
+    "id": "SHnz2RzGtY2ultOBFogD",
+    "content": {
+      "definition": "Kendini başkalarından üstün görmektir.",
+      "term": "Kibir"
+    },
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:15:13.446Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "type": "definition"
+  },
+  {
+    "id": "SlBv59kQXRgBZOwJTeNH",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "content": {
+      "text": "Kibir"
+    },
+    "createdAt": "2026-10-05T19:15:13.444Z",
+    "type": "concept"
+  },
+  {
+    "id": "U8m1GoDAD6MNrNMLf46i",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:15:13.445Z",
+    "content": {
+      "term": "İsraf",
+      "definition": "İhtiyaçtan fazla tüketim"
+    },
+    "type": "definition",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "Wyg7E6gOaQ4FftKfa5no",
+    "content": {
+      "text": "Hz. Muhammed (sav), giyim kuşamında temizlik, sadelik ve ölçülülük ilkelerine dikkat etmiştir."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:15:13.447Z"
+  },
+  {
+    "id": "X7yIvbmxg6p5Lg9Umo3m",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
     "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:15:13.444Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "text": "Tesettür"
+    }
+  },
+  {
+    "id": "XBzI8zbgysJF7rrA09j9",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:15:13.448Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Peygamberimizin sade giyimi, mütevazı kişiliğinin bir yansımasıdır."
+    }
+  },
+  {
+    "id": "XLgulddnHoo1OYl4Q8r1",
+    "createdAt": "2026-10-05T19:15:13.450Z",
+    "content": {
+      "text": "Tasarruf, kaynakları verimli kullanmak ve israftan kaçınmak demektir."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "sentence"
+  },
+  {
+    "id": "a42UVXxh8FHe88i5D1wx",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "content": {
+      "text": "İtidal, yeme içme ve giyim kuşamda dengeli ve ölçülü olmaktır."
+    },
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:15:13.450Z",
+    "type": "sentence"
+  },
+  {
+    "id": "eUMUxSdUgY6Cxmz8cQi0",
+    "createdAt": "2026-10-05T19:15:13.444Z",
     "topicId": "E9N2CrvEzfymGt1ZUdQN",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Tasarruf"
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "type": "concept"
   },
   {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_3",
+    "id": "gV0DjuJZRJSXJChAcTLH",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "createdAt": "2026-10-05T19:15:13.449Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz, Allah'ın nimetinin kulunun üzerinde görülmesini sever."
+    }
+  },
+  {
+    "id": "hcEgDGqsIZEE1dpHBqWG",
     "type": "concept",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "text": "İtidal"
+      "text": "Mütevazı"
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:15:13.443Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN"
   },
   {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_4",
-    "type": "concept",
+    "id": "hg6YUFQaKhMdqrAPWnz5",
+    "createdAt": "2026-10-05T19:15:13.448Z",
     "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "text": "Kibir"
+      "text": "Tasarruf etmek, kaynakları verimli kullanmak ve israftan kaçınmak önemlidir."
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
   },
   {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_5",
-    "type": "concept",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "jyMXhTa9pwnanOhZAkmk",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:15:13.449Z",
     "content": {
-      "text": "Tesettür"
+      "text": "Peygamberimizin giyim kuşamı sade ve mütevazıydı."
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_6",
-    "type": "concept",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Taharet"
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "topicId": "E9N2CrvEzfymGt1ZUdQN"
   },
   {
-    "id": "concept_E9N2CrvEzfymGt1ZUdQN_7",
-    "type": "concept",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Sadaka"
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_0",
-    "type": "definition",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Mütevazı",
-      "definition": "Gösterişsiz, alçakgönüllü"
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_1",
-    "type": "definition",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "İsraf",
-      "definition": "İhtiyaçtan fazla tüketim"
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_2",
-    "type": "definition",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "lDuPXdcGHOOrWB2sjEsg",
     "content": {
       "term": "İtidal",
       "definition": "Yeme içme ve giyim kuşamda dengeli ve ölçülü olmaktır."
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_3",
-    "type": "definition",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "E9N2CrvEzfymGt1ZUdQN",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:15:13.445Z"
+  },
+  {
+    "id": "lG9AG36fclLapyL0XB9D",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "content": {
+      "text": "Mütevazı giyinmek, kişinin sahip olduklarını başkalarına üstünlük aracı olarak kullanmaması anlamına gelir."
+    },
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "createdAt": "2026-10-05T19:15:13.448Z"
+  },
+  {
+    "id": "o3ZWGG6dhS49B4W8cqbS",
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "term": "Tesettür",
-      "definition": "Dinen örtülmesi gereken yerleri kapatmaktır."
+      "text": "İsraf ve kibirden kaçınılması, İslam dininin önemli öğütlerindendir."
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "createdAt": "2026-10-05T19:15:13.447Z"
   },
   {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_4",
-    "type": "definition",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "id": "qE8uFQeEtRC4vKym5ImM",
+    "content": {
+      "text": "Müslümanlar, giyim kuşamlarında başkalarının gözünü yormayacak renk, desen ve dokuları tercih etmelidir."
+    },
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:15:13.448Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN"
+  },
+  {
+    "id": "sVG1OTNb6VNlmygua8I8",
+    "type": "sentence",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:15:13.449Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "text": "Hz. Muhammed, tutumlu olmayı tavsiye etmiştir."
+    }
+  },
+  {
+    "id": "vvAKWbdi4ko0PqFuszNg",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "term": "Mütevazı",
+      "definition": "Gösterişsiz, alçakgönüllü"
+    },
+    "createdAt": "2026-10-05T19:15:13.445Z"
+  },
+  {
+    "id": "wRr7uW5tXWZC1wzZ0KGh",
+    "createdAt": "2026-10-05T19:15:13.444Z",
+    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "concept",
+    "content": {
+      "text": "Taharet"
+    }
+  },
+  {
+    "id": "xvAsO5Wm6wW65oM11fdl",
+    "type": "definition",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "Tasarruf",
       "definition": "Kaynakları bilinçli ve dikkatli kullanmaktır."
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_5",
-    "type": "definition",
     "topicId": "E9N2CrvEzfymGt1ZUdQN",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Taharet",
-      "definition": "İslami kaynaklarda temizlik anlamında kullanılan kavramdır."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "createdAt": "2026-10-05T19:15:13.446Z"
   },
   {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_6",
-    "type": "definition",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "id": "xyCaTz8Y2Z4sU3jo3bvm",
+    "createdAt": "2026-10-05T19:15:13.448Z",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Sadaka",
-      "definition": "İhtiyaç sahiplerine yapılan maddi ve manevi yardıma denir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "def_E9N2CrvEzfymGt1ZUdQN_7",
-    "type": "definition",
     "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Kibir",
-      "definition": "Kendini başkalarından üstün görmektir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_0",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "İsraf ve kibirden kaçınılması, İslam dininin önemli öğütlerindendir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_1",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Giyim kuşamda israftan ve kibirden kaçınılması gerektiğini öğütlemiştir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_2",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Muhammed (sav), giyim kuşamında temizlik, sadelik ve ölçülülük ilkelerini benimsemiştir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_3",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Giyimde marka ısrarcılığı ve aşırı harcama yapmak israftır."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_4",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Muhammed (sav), giyim kuşamında temizlik, sadelik ve ölçülülük ilkelerine dikkat etmiştir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_5",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Müslümanlar, giyim kuşamlarında başkalarının gözünü yormayacak renk, desen ve dokuları tercih etmelidir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_6",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Tasarruf etmek, kaynakları verimli kullanmak ve israftan kaçınmak önemlidir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_7",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Tesettür, kadın ve erkeklerin dinen örtülmesi gereken yerleri kapatmasıdır."
     },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_8",
-    "type": "sentence",
+    "id": "yDAJu8YbCvOryDGN00Jz",
     "topicId": "E9N2CrvEzfymGt1ZUdQN",
+    "createdAt": "2026-10-05T19:15:13.446Z",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
     "content": {
-      "text": "Peygamberimizin sade giyimi, mütevazı kişiliğinin bir yansımasıdır."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_9",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Mütevazı giyinmek, kişinin sahip olduklarını başkalarına üstünlük aracı olarak kullanmaması anlamına gelir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_10",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Muhammed, tutumlu olmayı tavsiye etmiştir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_11",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, Allah'ın nimetinin kulunun üzerinde görülmesini sever."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_12",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimizin giyim kuşamı sade ve mütevazıydı."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_13",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Tasarruf, kaynakları verimli kullanmak ve israftan kaçınmak demektir."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
-  },
-  {
-    "id": "sentence_E9N2CrvEzfymGt1ZUdQN_14",
-    "type": "sentence",
-    "topicId": "E9N2CrvEzfymGt1ZUdQN",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "İtidal, yeme içme ve giyim kuşamda dengeli ve ölçülü olmaktır."
-    },
-    "updatedAt": "2026-10-05T19:15:13.275Z"
+      "definition": "İhtiyaç sahiplerine yapılan maddi ve manevi yardıma denir.",
+      "term": "Sadaka"
+    }
   }
 ]

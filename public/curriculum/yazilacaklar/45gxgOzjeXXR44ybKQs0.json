@@ -1,25 +1,5 @@
 {
-  "notes": [
-    "1. Cem; toplanmak anlamına gelir ve dede rehberliğinde cemevinde icra edilir.",
-    "2. Cem erkânında On İki İmam'a nispetle yürütülen on iki hizmet bulunur.",
-    "3. Birlik sağlamak için görgü cemi, yola girmek için ikrar cemi, barış için Abdal Musa cemi yapılır.",
-    "4. Gülbankler; 'Bismişah' ile başlayıp 'Hû, Allah Allah' nidalarıyla biten kalıplaşmış dua metinleridir.",
-    "5. Lokma geleneği, paylaşılan yemeklerin duayla bereketlendirilip helalleşilerek yenmesini ifade eder.",
-    "6. Musahiplik; Hz. Peygamber'in ensar-muhacir kardeşleştirmesine dayanan ömür boyu süren yol kardeşliğidir.",
-    "7. Ocak kültürü, Alevi Bektaşi dedelerinin soyunu ve toplumsal rehberlik yapısını temsil eder."
-  ],
-  "concepts": [
-    "Cem",
-    "Cemevi",
-    "Erkân",
-    "Dede",
-    "Görgü Cemi",
-    "İkrar Cemi",
-    "Abdal Musa Cemi",
-    "Gülbank",
-    "Ocak Kültürü",
-    "Musahiplik"
-  ],
+  "updatedAt": "2026-12-12T16:54:53.422Z",
   "conceptDefinitions": [
     {
       "concept": "Cem",
@@ -46,12 +26,12 @@
       "definition": "Kişinin topluluk ve rehber huzurunda yola girmeyi kabul edip söz verdiği başlangıç merasimi."
     },
     {
-      "concept": "Abdal Musa Cemi",
-      "definition": "Toplulukta küs ve dargın olan kişileri barıştırmak, birlik ve beraberliği pekiştirmek amacıyla düzenlenen buluşma."
+      "definition": "Toplulukta küs ve dargın olan kişileri barıştırmak, birlik ve beraberliği pekiştirmek amacıyla düzenlenen buluşma.",
+      "concept": "Abdal Musa Cemi"
     },
     {
-      "concept": "Gülbank",
-      "definition": "Hayırlı niyetlerle ve genellikle Bismişah ile başlayıp Allah Allah nidalarıyla biten kalıplaşmış dua metinleri."
+      "definition": "Hayırlı niyetlerle ve genellikle Bismişah ile başlayıp Allah Allah nidalarıyla biten kalıplaşmış dua metinleri.",
+      "concept": "Gülbank"
     },
     {
       "concept": "Musahiplik",
@@ -74,5 +54,25 @@
     "Dede ocak kültürünün manevi önderidir.",
     "Gülbank duaları Bismişah sözleriyle başlar."
   ],
-  "updatedAt": "2026-12-12T16:54:53.422Z"
+  "concepts": [
+    "Cem",
+    "Cemevi",
+    "Erkân",
+    "Dede",
+    "Görgü Cemi",
+    "İkrar Cemi",
+    "Abdal Musa Cemi",
+    "Gülbank",
+    "Ocak Kültürü",
+    "Musahiplik"
+  ],
+  "notes": [
+    "1. Cem; toplanmak anlamına gelir ve dede rehberliğinde cemevinde icra edilir.",
+    "2. Cem erkânında On İki İmam'a nispetle yürütülen on iki hizmet bulunur.",
+    "3. Birlik sağlamak için görgü cemi, yola girmek için ikrar cemi, barış için Abdal Musa cemi yapılır.",
+    "4. Gülbankler; 'Bismişah' ile başlayıp 'Hû, Allah Allah' nidalarıyla biten kalıplaşmış dua metinleridir.",
+    "5. Lokma geleneği, paylaşılan yemeklerin duayla bereketlendirilip helalleşilerek yenmesini ifade eder.",
+    "6. Musahiplik; Hz. Peygamber'in ensar-muhacir kardeşleştirmesine dayanan ömür boyu süren yol kardeşliğidir.",
+    "7. Ocak kültürü, Alevi Bektaşi dedelerinin soyunu ve toplumsal rehberlik yapısını temsil eder."
+  ]
 }

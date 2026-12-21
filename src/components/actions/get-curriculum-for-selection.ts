@@ -21,7 +21,8 @@ export type ClassGroup = {
 
 // In-memory cache for manifest.json with mtime tracking (0ms latency, instant updates on file changes)
 let CACHED_MANIFEST: { mtime: number; data: any } | null = null;
-const LIVE_FLAGS_TTL_MS = 20_000;
+// Keep live content flags near-real-time so edits in another tab/session appear within seconds.
+const LIVE_FLAGS_TTL_MS = 3_000;
 let LIVE_FLAGS_CACHE: {
     fetchedAt: number;
     yazTopicIds: Set<string>;
@@ -88,13 +89,13 @@ export async function getCurriculumForSelection(
     forceRefresh: boolean = false
 ): Promise<{ classGroups: ClassGroup[], error?: string }> {
     noStore();
-    await ensureContainerCurriculumFresh();
+    const syncedFromRemote = await ensureContainerCurriculumFresh();
     try {
         // 1. STATİK ÖNCELİK (0 FIRESTORE READS - In-memory Cached)
-        const manifest = await getLoadedManifest(forceRefresh);
+        const manifest = await getLoadedManifest(forceRefresh || syncedFromRemote);
         if (manifest && manifest.classGroups && (isStatic || isStatic === undefined)) {
             let classGroups: ClassGroup[] = JSON.parse(JSON.stringify(manifest.classGroups));
-            const liveFlags = await getLiveContentFlags(forceRefresh);
+            const liveFlags = await getLiveContentFlags(forceRefresh || syncedFromRemote);
 
             // Canlı Firestore bayraklarını manifest üzerine bindir
             if (liveFlags.yazTopicIds.size > 0 || liveFlags.ozetTopicIds.size > 0 || liveFlags.flowTopicIds.size > 0) {

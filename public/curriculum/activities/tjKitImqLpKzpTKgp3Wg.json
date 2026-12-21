@@ -1,400 +1,296 @@
 [
   {
     "id": "3yk0ougD60Cz1wgiGXif",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 987000000
-    },
-    "content": {
-      "definition": "Peygamberlerin Allah'tan aldıkları ilahi mesajları insanlara eksiksiz bir şekilde bildirmesi ve açıklaması görevi.",
-      "term": "Tebliğ"
-    },
     "type": "definition",
-    "topicId": "tjKitImqLpKzpTKgp3Wg"
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "content": {
+      "term": "Tebliğ",
+      "definition": "Peygamberlerin Allah'tan aldıkları ilahi mesajları insanlara eksiksiz bir şekilde bildirmesi ve açıklaması görevi."
+    },
+    "createdAt": "2026-09-14T12:52:51.987Z"
   },
   {
     "id": "61H3s3MhR7LILY6xPLJw",
     "type": "sentence",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Hz. Muhammed Taif'e Zeyd ile gitti."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 989000000
-    }
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:52:51.989Z",
+    "topicId": "tjKitImqLpKzpTKgp3Wg"
   },
   {
     "id": "6w718eYo5yzjfpVZo2L0",
     "content": {
       "text": "Addas üzüm bağında Müslüman olan köledir."
     },
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "type": "sentence",
     "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 990000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "createdAt": "2026-09-14T12:52:51.990Z"
   },
   {
     "id": "8niy6224GLvO1GHTY2Yk",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:52:51.974Z",
     "content": {
       "text": "Zeyd bin Harise"
-    },
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 974000000
-    },
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "type": "concept"
+    }
   },
   {
     "id": "9WFzXF8qDw6QimgexdLW",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
     "content": {
       "term": "Tevekkül",
       "definition": "Bir amaç için gerekli tüm çabayı gösterdikten sonra sonucu Allah'a bırakıp O'na güvenme durumu."
     },
     "type": "definition",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 986000000
-    },
-    "unitId": "dtuuPHngOY7wTmbxRSzs"
+    "createdAt": "2026-09-14T12:52:51.986Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tjKitImqLpKzpTKgp3Wg"
   },
   {
     "id": "9YEsvMs7lLYhTn4BrVff",
+    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "definition": "Taif'teki üzüm bahçesinde Peygamber Efendimizin besmele çekmesinden etkilenip Ninovalı hemşehrisi olan peygamberin adını duyunca Müslüman olan Hristiyan köle.",
       "term": "Addas"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 977000000
-    },
+    "createdAt": "2026-09-14T12:52:51.977Z",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "type": "definition",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
   },
   {
     "id": "B6m9Ox5eZ0LjolUxN9Y1",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
     "content": {
       "text": "Mescid-i Addas"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 976000000
-    },
-    "topicId": "tjKitImqLpKzpTKgp3Wg"
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "createdAt": "2026-09-14T12:52:51.976Z",
+    "type": "concept"
   },
   {
     "id": "DpBxy9xrmOE9jbutclsm",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "definition": "Taif yolculuğunda Peygamber Efendimize eşlik eden ve atılan taşlara karşı kendini siper ederek onu korumaya çalışan sahabi.",
       "term": "Zeyd bin Harise"
     },
+    "type": "definition",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
     "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 977000000
-    },
-    "type": "definition"
+    "createdAt": "2026-09-14T12:52:51.977Z"
   },
   {
     "id": "Gfu9v2bfxekg5fC3Gey6",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "sentence",
     "content": {
       "text": "Peygamberimiz Taifliler için merhametle dua etti."
     },
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 990000000
-    },
-    "type": "sentence"
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:52:51.990Z"
   },
   {
     "id": "IonbRVURiyuyT6ZSNxUh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 976000000
-    },
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "createdAt": "2026-09-14T12:52:51.976Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Merhamet"
     }
   },
   {
     "id": "UthtjtYZSSTGpRibS0sb",
-    "type": "concept",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
     "content": {
       "text": "Sabır"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 975000000
-    },
-    "unitId": "dtuuPHngOY7wTmbxRSzs"
-  },
-  {
-    "id": "VwtfFHTL23GIzjzsu0Lp",
-    "content": {
-      "text": "Addas"
-    },
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "type": "concept",
     "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 976000000
-    },
+    "createdAt": "2026-09-14T12:52:51.975Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept"
-  },
-  {
-    "id": "XPzU6mCRx0MInScpVXua",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "content": {
-      "definition": "Ninova halkına gönderilen, Peygamber Efendimizin 'kardeşim' olarak nitelediği ve Kur'an-ı Kerim'de adı geçen peygamber.",
-      "term": "Hz. Yunus"
-    },
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 988000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
-  },
-  {
-    "id": "XTqKbdtwge109sMnhrCo",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 990000000
-    },
-    "content": {
-      "text": "Müslümanlar kötülüğe karşı iyilikle karşılık verir."
-    },
     "topicId": "tjKitImqLpKzpTKgp3Wg"
   },
   {
-    "id": "YkE1WSz6cjQiN1PiZmPm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "id": "VwtfFHTL23GIzjzsu0Lp",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 975000000
+    "content": {
+      "text": "Addas"
     },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:52:51.976Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "tjKitImqLpKzpTKgp3Wg"
+  },
+  {
+    "id": "XPzU6mCRx0MInScpVXua",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:52:51.988Z",
+    "type": "definition",
     "unitId": "dtuuPHngOY7wTmbxRSzs",
     "content": {
-      "text": "Tevekkül"
+      "term": "Hz. Yunus",
+      "definition": "Ninova halkına gönderilen, Peygamber Efendimizin 'kardeşim' olarak nitelediği ve Kur'an-ı Kerim'de adı geçen peygamber."
     }
   },
   {
-    "id": "ZUz4gBhVqMGQH4Uex9i6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 987000000
+    "id": "XTqKbdtwge109sMnhrCo",
+    "createdAt": "2026-09-14T12:52:51.990Z",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar kötülüğe karşı iyilikle karşılık verir."
+    }
+  },
+  {
+    "id": "YkE1WSz6cjQiN1PiZmPm",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Tevekkül"
     },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
+    "type": "concept",
+    "createdAt": "2026-09-14T12:52:51.975Z",
+    "topicId": "tjKitImqLpKzpTKgp3Wg"
+  },
+  {
+    "id": "ZUz4gBhVqMGQH4Uex9i6",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "createdAt": "2026-09-14T12:52:51.987Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
     "content": {
       "term": "Merhamet",
       "definition": "Canlılara acıma, şefkat gösterme ve iyilikle muamele etme."
     },
-    "unitId": "dtuuPHngOY7wTmbxRSzs"
+    "type": "definition"
   },
   {
     "id": "cndmsgk5YI3F5mzd77hc",
-    "type": "sentence",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "createdAt": "2026-09-14T12:52:51.991Z",
     "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 991000000
-    },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Peygamberimiz zorluklar karşısında sabır ve tevekkül gösterdi."
     },
-    "topicId": "tjKitImqLpKzpTKgp3Wg"
+    "type": "sentence"
   },
   {
     "id": "eIR8N96G85fnQeX9BAb9",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:52:51.977Z",
+    "type": "concept",
     "content": {
       "text": "Tebliğ"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 977000000
-    },
-    "type": "concept",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    }
   },
   {
     "id": "eJHDWvR2vxpipS8HSXWP",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
     "type": "definition",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
-      "definition": "Zorluklar, musibetler ve haksızlıklar karşısında direnç gösterip metanetini koruma erdemi.",
-      "term": "Sabır"
+      "term": "Sabır",
+      "definition": "Zorluklar, musibetler ve haksızlıklar karşısında direnç gösterip metanetini koruma erdemi."
     },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
     "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 980000000
-    }
+    "createdAt": "2026-09-14T12:52:51.980Z"
   },
   {
     "id": "hPbT1syeOG3Nlrn2T1eb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 992000000
-    },
-    "type": "sentence",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
     "content": {
       "text": "Hz. Muhammed insanları daima İslam'a davet etti."
-    }
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:52:51.992Z",
+    "topicId": "tjKitImqLpKzpTKgp3Wg"
   },
   {
     "id": "ktaaWxPLviSXGPx3rXsg",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 977000000
-    },
     "content": {
       "text": "Hz. Yunus"
     },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "type": "concept"
+    "type": "concept",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "createdAt": "2026-09-14T12:52:51.977Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
   },
   {
     "id": "oC8XfAYjADiDgbwmRSHQ",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Kötülük yapan insanlara asla zulüm edilmemelidir."
     },
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 992000000
-    },
-    "type": "sentence",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "createdAt": "2026-09-14T12:52:51.992Z",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "type": "sentence"
   },
   {
     "id": "oGkYaEWiUcUckV2VBLlb",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:52:51.987Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
     "content": {
       "term": "Taif",
       "definition": "Hz. Muhammed'in İslam'ı tebliğ etmek için gittiği Mekke yakınındaki şehir."
     },
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 987000000
-    },
-    "type": "definition"
+    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "pE7kFWif4ssc83M3R5fb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 990000000
-    },
-    "type": "sentence",
-    "topicId": "tjKitImqLpKzpTKgp3Wg",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Taif yolculuğu 620 yılında gerçekleşmiş olaydır."
     },
+    "createdAt": "2026-09-14T12:52:51.990Z",
+    "topicId": "tjKitImqLpKzpTKgp3Wg",
+    "type": "sentence",
     "unitId": "dtuuPHngOY7wTmbxRSzs"
   },
   {
     "id": "tsquEMvq1FvfyHhovP0y",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 974000000
-    },
-    "type": "concept",
-    "unitId": "dtuuPHngOY7wTmbxRSzs",
     "content": {
       "text": "Taif"
     },
+    "type": "concept",
+    "createdAt": "2026-09-14T12:52:51.974Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
     "topicId": "tjKitImqLpKzpTKgp3Wg"
   },
   {
     "id": "ukCiiwwiMKHmf84rI1WX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789390371,
-      "nanoseconds": 988000000
+    "content": {
+      "definition": "Peygamber Efendimizin Taif'te taşlandıktan sonra sığındığı bağda kendisine üzüm ikram eden Hristiyan kölenin Müslüman olduğu yere sonradan inşa edilen ibadethane.",
+      "term": "Mescid-i Addas"
     },
+    "createdAt": "2026-09-14T12:52:51.988Z",
     "type": "definition",
     "unitId": "dtuuPHngOY7wTmbxRSzs",
-    "content": {
-      "term": "Mescid-i Addas",
-      "definition": "Peygamber Efendimizin Taif'te taşlandıktan sonra sığındığı bağda kendisine üzüm ikram eden Hristiyan kölenin Müslüman olduğu yere sonradan inşa edilen ibadethane."
-    },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "topicId": "tjKitImqLpKzpTKgp3Wg"
   }

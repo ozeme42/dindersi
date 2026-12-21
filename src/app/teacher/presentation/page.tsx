@@ -13,7 +13,7 @@ import {
 import { doc, getDoc, getDocFromServer, collection, query, orderBy, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
 import { getCachedSteps, setCachedSteps, getCachedTeacherSteps, setCachedTeacherSteps } from '@/lib/lesson-cache';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 import type { Topic, Unit, LessonStep } from '@/lib/types';
 import { LessonContentViewer, getStepTypeBadge } from '@/components/lesson-content-viewer';
 import {
@@ -346,6 +346,7 @@ function PresentationPageContent() {
             const targetTopicId = topicId || unitId;
             const res = await saveTopicSourceText(courseId, unitId, targetTopicId, editableSourceText);
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 setSourceText(editableSourceText.trim());
                 setIsEditingSourceText(false);
                 toast({ title: "Kaydedildi", description: "Kaynak metin başarıyla güncellendi." });

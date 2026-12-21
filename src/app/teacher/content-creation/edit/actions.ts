@@ -130,7 +130,9 @@ async function syncPublishedSideEffects({
                                 if (t.id === topicId) {
                                     t.hasFlowContent = plainSteps.length > 0;
                                     if (sourceText) t.hasYazilacaklarContent = true;
-                                    if (htmlContent) t.hasOzetContent = true;
+                                    if (typeof htmlContent === 'string') {
+                                        t.hasOzetContent = htmlContent.trim().length > 0;
+                                    }
                                     modified = true;
                                 }
                             }
@@ -152,8 +154,8 @@ async function syncPublishedSideEffects({
         await recordCurriculumUpdate({
             flows: [safeTopicId],
             manifest: true,
-            ...(changedHtml && htmlContent ? { ozetler: [safeTopicId] } : {}),
-            ...(changedSource && sourceText ? { sourceTexts: true } : {}),
+            ...(changedHtml ? { ozetler: [safeTopicId] } : {}),
+            ...(changedSource ? { sourceTexts: true } : {}),
         });
         await invalidateAllCurriculumCaches();
     } catch (syncErr) {

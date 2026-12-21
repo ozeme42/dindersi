@@ -16,7 +16,7 @@ import { generateTopicSummary } from '@/ai/flows/generate-topic-summary-flow';
 import { deleteBulkActivityItems, saveActivityItem } from '@/app/teacher/activity-data/actions';
 import { updateTopicContent } from '@/app/teacher/content-creation/edit/actions';
 import { TeacherShell } from '@/components/teacher-shell';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
 
 async function getDefinitionsForTopic(topicId: string): Promise<ActivityItem[]> {
     if (!topicId) return [];
@@ -224,6 +224,7 @@ function OzetPageContent() {
 
         try {
             await Promise.all(savePromises);
+            invalidateClientCurriculumVersion();
             toast({ title: 'Kaydedildi', description: 'Oluşturulan içerik konuya başarıyla kaydedildi.' });
             router.push(`/teacher/smartboard/yazilacaklar/oyun?courseId=${courseId}&unitId=${unitId}&topicId=${topicId}`);
         } catch {

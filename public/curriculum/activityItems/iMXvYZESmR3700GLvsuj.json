@@ -1,75 +1,55 @@
 [
   {
     "id": "1KpBzalxmOmpL6rvxRJe",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 154000000
-    },
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.154Z",
     "content": {
       "text": "Mikail doğa olaylarını idare etmekle görevlidir."
     },
-    "topicId": "iMXvYZESmR3700GLvsuj"
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "1bWNO7slydKJZzJcpZRu",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition",
     "content": {
       "definition": "Göz önünde olmayan, duyularla algılanamayan, varlığı ancak vahiy yoluyla bilinebilen gizli âlem ve bilgiler.",
       "term": "Gayb"
     },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 144000000
-    }
-  },
-  {
-    "id": "21dVzfi26a7TbDobIb3M",
+    "type": "definition",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 149000000
-    },
-    "type": "sentence",
-    "content": {
-      "text": "Melekler nurdan yaratılmış gözle görülmeyen varlıklardır."
-    },
+    "createdAt": "2026-09-16T18:57:12.144Z",
     "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
-    "id": "4A7cfxetFP4oOpiBLgf9",
+    "id": "21dVzfi26a7TbDobIb3M",
+    "createdAt": "2026-09-16T18:57:12.149Z",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 151000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj",
     "content": {
-      "text": "Cebrail peygamberlere vahiy getirmekle görevli melektir."
+      "text": "Melekler nurdan yaratılmış gözle görülmeyen varlıklardır."
     }
   },
   {
+    "id": "4A7cfxetFP4oOpiBLgf9",
+    "content": {
+      "text": "Cebrail peygamberlere vahiy getirmekle görevli melektir."
+    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.151Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "topicId": "iMXvYZESmR3700GLvsuj"
+  },
+  {
     "id": "5iWcFMoSXjeobZ6Sh60z",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.141Z",
     "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 141000000
-    },
     "content": {
       "text": "Münker ve Nekir"
     },
@@ -77,510 +57,378 @@
   },
   {
     "id": "67D31nBSlz1uyVOnLqK8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 155000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "sentence",
     "content": {
       "text": "Kabirdeki insanları Münker ve Nekir sorgular."
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.155Z"
   },
   {
     "id": "9oiEor96ONCBsb1Ltska",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Azrail"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 140000000
-    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.140Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
     "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
     "id": "ApObkjlleWTWsJ5rVW3L",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Cebrail"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 139000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj"
+    "type": "concept",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.139Z"
   },
   {
     "id": "CRsHH4xRMR9C2fXsy13U",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 146000000
-    },
-    "content": {
-      "term": "Mikâil",
-      "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık."
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "iMXvYZESmR3700GLvsuj"
-  },
-  {
-    "id": "CbiHH8FVVPvQqKbI20P1",
-    "type": "definition",
     "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.146Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
     "content": {
-      "term": "Cebrail",
-      "definition": "Yüce Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli vahiy elçisi."
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 145000000
+      "definition": "Tabiat olaylarını idare etmek ve canlıların rızıklarının dağıtılmasıyla görevli ulvi varlık.",
+      "term": "Mikâil"
     }
   },
   {
-    "id": "DBmN1q1RHFTcNTRV6I6K",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 148000000
+    "id": "CbiHH8FVVPvQqKbI20P1",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Yüce Allah'ın emir ve yasaklarını peygamberlere bildirmekle görevli vahiy elçisi.",
+      "term": "Cebrail"
     },
+    "createdAt": "2026-09-16T18:57:12.145Z",
+    "type": "definition"
+  },
+  {
+    "id": "DBmN1q1RHFTcNTRV6I6K",
+    "type": "definition",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.148Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "iMXvYZESmR3700GLvsuj",
     "content": {
       "definition": "Kibirlenerek doğru yoldan sapan, insanları kötülüğe ve vesveseye sevk etmeye çalışan düşman varlık.",
       "term": "Şeytan"
-    },
-    "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    }
   },
   {
     "id": "DgWI5t4jPR9cbilaxnNp",
+    "createdAt": "2026-09-16T18:57:12.139Z",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "type": "concept",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Cin"
     },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 139000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "Fsff9n98JhjNtxFsXfxg",
     "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.150Z",
     "content": {
       "text": "Gaybın bilgisini yalnızca Yüce Allah bilir."
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 150000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "HtwUQ4glvy0goLP8wbmw",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.152Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
     "content": {
       "text": "İnsanın tüm davranışları amel defterine yazılır."
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 152000000
-    },
-    "type": "sentence"
+    }
   },
   {
     "id": "IiSJYTWFnD6tmySyau7R",
     "content": {
       "text": "Hz. Âdem topraktan yaratılan ilk insandır."
     },
-    "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.155Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 155000000
-    },
-    "type": "sentence"
+    "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
     "id": "JUcin1tqoUCFOhAv5jrR",
+    "createdAt": "2026-09-16T18:57:12.143Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Halife"
     },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 143000000
-    }
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "JrzJyKB13XvYKrSOeHjK",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "İblis"
     },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 142000000
-    },
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.142Z",
     "type": "concept"
   },
   {
     "id": "NTW9iaVQzcdr6U75gTth",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "iMXvYZESmR3700GLvsuj",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 148000000
-    },
+    "createdAt": "2026-09-16T18:57:12.148Z",
     "content": {
       "term": "İblis",
       "definition": "Büyüklük taslayarak Yüce Yaratan'ın emrine karşı gelen, ateşten yaratılmış ve cennetten kovularak insanlara düşman olan varlık."
     },
-    "topicId": "iMXvYZESmR3700GLvsuj"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "definition"
   },
   {
     "id": "NduoSydu2hpMs10F0Qbf",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "content": {
-      "definition": "Kıyametin kopması ve kıyametten sonra diriliş anında meşhur boruyu üflemekle görevli ulvi varlık.",
-      "term": "İsrafil"
-    },
+    "createdAt": "2026-09-16T18:57:12.147Z",
     "topicId": "iMXvYZESmR3700GLvsuj",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 147000000
+    "content": {
+      "definition": "Kıyametin kopması ve kıyametten sonra diriliş anında meşhur boruyu üflemekle görevli ulvi varlık.",
+      "term": "İsrafil"
     }
   },
   {
     "id": "Nh0bQQAmfDYVKj0mpclk",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 142000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "iMXvYZESmR3700GLvsuj",
+    "type": "concept",
     "content": {
       "text": "Varlıklar Âlemi"
-    }
+    },
+    "createdAt": "2026-09-16T18:57:12.142Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "OvzoBlqUwIRmfv519PH9",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 154000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "iMXvYZESmR3700GLvsuj",
     "content": {
       "text": "İsrafil kıyamet günü sûra üflemekle görevlidir."
-    }
-  },
-  {
-    "id": "P8EFB4Udtf7luwtpC7pT",
-    "type": "concept",
-    "topicId": "iMXvYZESmR3700GLvsuj",
+    },
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "content": {
-      "text": "İsrafil"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 140000000
-    },
+    "createdAt": "2026-09-16T18:57:12.154Z",
+    "topicId": "iMXvYZESmR3700GLvsuj",
     "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
-    "id": "RqPmwhP880ihBKWBh9a4",
+    "id": "P8EFB4Udtf7luwtpC7pT",
     "topicId": "iMXvYZESmR3700GLvsuj",
+    "type": "concept",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.140Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "İsrafil"
+    }
+  },
+  {
+    "id": "RqPmwhP880ihBKWBh9a4",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Melek"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 139000000
+    "createdAt": "2026-09-16T18:57:12.139Z",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept"
+  },
+  {
+    "id": "ZIph5nTNVVWMhsa5mQTO",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "definition",
+    "createdAt": "2026-09-16T18:57:12.149Z",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Kıyametin kopması ve öldükten sonra yeniden diriliş esnasında üflenecek olan özel boru veya vasıta.",
+      "term": "Sûr"
+    }
+  },
+  {
+    "id": "aKguHzUUpXN0pkfq5kUB",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.138Z",
+    "content": {
+      "text": "Gayb"
     },
     "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
-    "id": "ZIph5nTNVVWMhsa5mQTO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "content": {
-      "term": "Sûr",
-      "definition": "Kıyametin kopması ve öldükten sonra yeniden diriliş esnasında üflenecek olan özel boru veya vasıta."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 149000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "type": "definition",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
-  },
-  {
-    "id": "aKguHzUUpXN0pkfq5kUB",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 138000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "content": {
-      "text": "Gayb"
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
-  },
-  {
     "id": "ajHOHJzfnginGATK9tk3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 144000000
-    },
-    "type": "definition",
-    "topicId": "iMXvYZESmR3700GLvsuj",
     "content": {
       "definition": "Yalın ateşten yaratılan, insanlar gibi ibadet etmekle yükümlü olan, inananı ve inanmayanı bulunan gözle görülmeyen varlık.",
       "term": "Cin"
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:57:12.144Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "type": "definition",
+    "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
     "id": "dcr3fmDyPMN00pVYHb6c",
-    "type": "definition",
     "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.147Z",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Kiramen Kâtibin",
       "definition": "İnsanın sağında ve solunda bulunarak onun sevap ve günahlarını amel defterine kaydetmekle görevli değerli kâtipler."
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 147000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "dnroBUxcdRkerJjDqDFH",
+    "createdAt": "2026-09-16T18:57:12.144Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "iMXvYZESmR3700GLvsuj",
     "content": {
       "term": "Melek",
       "definition": "Yüce Allah'ın emirlerine eksiksiz itaat eden, nurdan yaratılmış, yeme-içme ve cinsiyeti bulunmayan görünmez ruhani varlık."
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 144000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition"
   },
   {
     "id": "mvm7yxXe02kIeY8W4kzA",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 154000000
-    },
+    "type": "sentence",
     "content": {
       "text": "Şeytan kibri yüzünden Allah'ın emrine karşı gelmiştir."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "iMXvYZESmR3700GLvsuj",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "sentence"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:57:12.154Z",
+    "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
     "id": "o3gf0lvZNBWTQU7NzAeQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 148000000
-    },
-    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "iMXvYZESmR3700GLvsuj",
+    "type": "definition",
     "content": {
-      "definition": "Allah’ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün mevcudatın oluşturduğu kapsayıcı bütün.",
-      "term": "Varlıklar Âlemi"
+      "term": "Varlıklar Âlemi",
+      "definition": "Allah’ın yarattığı, duyu organları ve akılla bilinebilen veya var olduğu düşünülebilen bütün mevcudatın oluşturduğu kapsayıcı bütün."
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.148Z",
+    "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
     "id": "oFARavHF1Oz3fdC1t9qF",
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 141000000
-    },
     "content": {
       "text": "Şeytan"
     },
     "type": "concept",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "createdAt": "2026-09-16T18:57:12.141Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
     "id": "qXC6hZin7SWxeycVcWZ3",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:57:12.143Z",
+    "type": "concept",
     "content": {
       "text": "Sûr"
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "iMXvYZESmR3700GLvsuj",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 143000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept"
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "rM7QsivpgWFqTQMl2tXv",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 140000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "type": "concept",
     "content": {
       "text": "Mikâil"
     },
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "type": "concept",
+    "createdAt": "2026-09-16T18:57:12.140Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "rh4urpqdxrmcBkmjp9hD",
     "type": "definition",
     "topicId": "iMXvYZESmR3700GLvsuj",
-    "content": {
-      "term": "Halife",
-      "definition": "Yeryüzünde Allah'ın emir ve yasaklarını uygulayan, adaleti sağlayan ve orayı imar etmekle görevlendirilen temsilci varlık."
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:57:12.149Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 149000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "content": {
+      "definition": "Yeryüzünde Allah'ın emir ve yasaklarını uygulayan, adaleti sağlayan ve orayı imar etmekle görevlendirilen temsilci varlık.",
+      "term": "Halife"
+    }
   },
   {
     "id": "trdN1tKrCQhWyTrDHTr5",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "createdAt": "2026-09-16T18:57:12.147Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
-      "term": "Münker ve Nekir",
-      "definition": "Kabirde insanları sorgulamakla görevli melekler."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 147000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+      "definition": "Kabirde insanları sorgulamakla görevli melekler.",
+      "term": "Münker ve Nekir"
+    }
   },
   {
     "id": "ul7cAIwApTgLvkpKdhmB",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 145000000
-    },
-    "type": "definition",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:57:12.145Z",
     "content": {
-      "definition": "Eceli gelen canlıların ruhunu teslim almakla görevlendirilen görevli.",
-      "term": "Azrail"
+      "term": "Azrail",
+      "definition": "Eceli gelen canlıların ruhunu teslim almakla görevlendirilen görevli."
     },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "iMXvYZESmR3700GLvsuj"
   },
   {
     "id": "vKl2IMNqcQdWVUdFylpG",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "createdAt": "2026-09-16T18:57:12.141Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 141000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "iMXvYZESmR3700GLvsuj",
     "content": {
       "text": "Kiramen Kâtibin"
-    },
-    "type": "concept",
-    "topicId": "iMXvYZESmR3700GLvsuj"
+    }
   },
   {
     "id": "yVIYKZixfLPzEY8G5ZwR",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789585032,
-      "nanoseconds": 153000000
-    },
-    "topicId": "iMXvYZESmR3700GLvsuj",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Cinler de insanlar gibi ibadetle yükümlüdür."
     },
     "type": "sentence",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "createdAt": "2026-09-16T18:57:12.153Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "iMXvYZESmR3700GLvsuj",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   }
 ]

@@ -1,0 +1,251 @@
+[
+  {
+    "id": "1zoLhRXrz8yuz6hHlpu4",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "type": "concept",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "content": {
+      "text": "Vahiy"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "3uEVMdOAUJWeASN6rHzG",
+    "content": {
+      "text": "Put"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN"
+  },
+  {
+    "id": "9Ty7Ps5senrrvWY8h8HV",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "type": "sentence",
+    "content": {
+      "text": "Sizin dininiz size benim dinim banadır."
+    },
+    "unitId": "wx5TmyUaOQKFjxozKlTV"
+  },
+  {
+    "id": "FBrOvzbBEUel5BNLPmDO",
+    "content": {
+      "text": "İslam dininde batıl inançlarla uzlaşma sağlanamaz."
+    },
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN"
+  },
+  {
+    "id": "FXSvkGF6XzUQqSvrHfoQ",
+    "content": {
+      "text": "Tevhid"
+    },
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "type": "concept"
+  },
+  {
+    "id": "IsHvQDXcBwamNmgUYo5M",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "type": "concept",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "content": {
+      "text": "İbadet"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "K3twmbamaXTZuyGfah2d",
+    "content": {
+      "definition": "İlahi bir güce sahip olduğu varsayılarak tapınılan; genellikle taş, ahşap ya da madenden yapılmış biçimlendirilmiş somut nesne veya heykel.",
+      "term": "Put"
+    },
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "createdAt": "2026-12-12T16:38:58.194Z"
+  },
+  {
+    "id": "O6H1KIYNnQTr4anQs8AT",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Kulların, Yaratıcı'nın rızasını kazanmak amacıyla O'nun buyruklarına boyun eğerek gerçekleştirdikleri saygı, sevgi ve itaat eylemleri.",
+      "term": "İbadet"
+    },
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "createdAt": "2026-12-12T16:38:58.194Z"
+  },
+  {
+    "id": "T7FwrSLFTIQvC48sT7zl",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Tevhid",
+      "definition": "Allah’ın varlığına, tek ve benzersiz olduğuna, hiçbir ortağının bulunmadığına inanıp her türlü kulluğu yalnızca O’na sunma inancı."
+    },
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "type": "definition",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN"
+  },
+  {
+    "id": "ThY1RykG72dbwVJ2I8Ei",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "type": "sentence",
+    "content": {
+      "text": "Kâfirun suresi inancı korumanın önemini vurgular."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "UeQdn6qaotTg2uFWqeXt",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Kâfirun suresi toplam altı ayetten oluşmaktadır."
+    },
+    "type": "sentence",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "createdAt": "2026-12-12T16:38:58.194Z"
+  },
+  {
+    "id": "iNvSmwsrGAB71quXKiCk",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "type": "concept",
+    "content": {
+      "text": "Kâfir"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "ieHbzLW9YcPMHX3RyWOG",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "content": {
+      "definition": "Allah’ın varlığını reddetmemekle birlikte ibadette, yaratmada veya egemenlikte O’na başka varlıkları ortak koşan kişi.",
+      "term": "Müşrik"
+    },
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "createdAt": "2026-12-12T16:38:58.194Z"
+  },
+  {
+    "id": "k5VnJdi1YEDmM0vIYBlr",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "content": {
+      "definition": "Yüce Allah’ın varlığını ve birliğini açıkça inkâr eden, O'nu tek ve eşsiz ilah olarak kabul etmeyen kimse.",
+      "term": "Kâfir"
+    }
+  },
+  {
+    "id": "lPxmuGv0I6GSxSV4TEpy",
+    "content": {
+      "term": "Kâfirun Suresi",
+      "definition": "Kur'an-ı Kerim'in inanç konusunda tavizsiz duruşu öğreten, tevhid ile şirkin ayrı yollar olduğunu bildiren altı ayetlik bölümü."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "type": "definition",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN"
+  },
+  {
+    "id": "lwiMG1xYPC0cf7TiCiZC",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Müslümanlar tevhid inancından asla taviz vermezler."
+    },
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "type": "sentence"
+  },
+  {
+    "id": "mvrtcm76lrXhThPr2WA0",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "content": {
+      "text": "Müşrik"
+    },
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN"
+  },
+  {
+    "id": "o5Nww4sLjMSMCZSZy4fH",
+    "content": {
+      "text": "Kâfirun suresi namazlarda okunan kısa surelerdendir."
+    },
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN"
+  },
+  {
+    "id": "x1uDGslkBRW4ZZkjnXZ3",
+    "type": "definition",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Vahiy",
+      "definition": "Yüce Allah'ın emir ve yasaklarını Peygamberimize bildirmesidir."
+    }
+  },
+  {
+    "id": "xGTYoO5xVU1aPPG0QxRe",
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "type": "sentence",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "content": {
+      "text": "Müşrikler peygamberimize inançta uzlaşma teklif etmiştir."
+    },
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "y8oRS0ixYJ1BnXkK7gre",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Kâfir Allahın varlığını ve birliğini reddeder."
+    },
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "type": "sentence",
+    "unitId": "wx5TmyUaOQKFjxozKlTV"
+  },
+  {
+    "id": "zhc9wvkXvuWIis6d5xJy",
+    "createdAt": "2026-12-12T16:38:58.194Z",
+    "topicId": "Q2BIK7mN3PahJdoQFqBN",
+    "content": {
+      "text": "Kâfirun Suresi"
+    },
+    "unitId": "wx5TmyUaOQKFjxozKlTV",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  }
+]

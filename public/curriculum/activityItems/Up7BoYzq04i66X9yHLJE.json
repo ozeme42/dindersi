@@ -1,328 +1,328 @@
 [
   {
-    "id": "concept_Up7BoYzq04i66X9yHLJE_0",
-    "type": "concept",
+    "id": "1O9beE1Gtn8wxTnUF59E",
     "topicId": "Up7BoYzq04i66X9yHLJE",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:12:50.587Z",
+    "content": {
+      "text": "Temizlik, İslam'da imanin yarısı olarak kabul edilir ve hem maddi hem manevi yönleri vardır."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence"
+  },
+  {
+    "id": "1oXsX3oFuqizpFKh2Ogx",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "createdAt": "2026-10-05T19:12:50.582Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Taharet"
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    }
   },
   {
-    "id": "concept_Up7BoYzq04i66X9yHLJE_1",
-    "type": "concept",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "2MP7JWFqIQjAkfDCvuqn",
     "content": {
-      "text": "Maddi Temizlik"
+      "text": "Abdest, namazdan önce alınır ve hem maddi hem manevi temizlik sağlar."
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "concept_Up7BoYzq04i66X9yHLJE_2",
-    "type": "concept",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Manevi Temizlik"
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "concept_Up7BoYzq04i66X9yHLJE_3",
-    "type": "concept",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:12:50.590Z",
     "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Gusül"
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
   },
   {
-    "id": "concept_Up7BoYzq04i66X9yHLJE_4",
-    "type": "concept",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "id": "2zzLhIH2Dwnq5HDbfGPy",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Misvak"
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "concept_Up7BoYzq04i66X9yHLJE_5",
-    "type": "concept",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Tövbe"
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "concept_Up7BoYzq04i66X9yHLJE_6",
-    "type": "concept",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Abdest"
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "def_Up7BoYzq04i66X9yHLJE_0",
     "type": "definition",
     "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Taharet",
-      "definition": "Dinen pis kabul edilen şeyleri su veya temizleyici başka şeylerle temizleme."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "def_Up7BoYzq04i66X9yHLJE_1",
-    "type": "definition",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:12:50.584Z",
     "content": {
       "term": "Manevi Temizlik",
       "definition": "Kalbi kötü düşünce ve duygulardan arındırma, günahlardan tövbe etme."
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "def_Up7BoYzq04i66X9yHLJE_2",
-    "type": "definition",
+    "id": "31WKgnHNyEVzfEBh8IKQ",
     "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Misvak",
-      "definition": "Peygamberimizin de kullandığı, ağız ve diş temizliği için kullanılan araç."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "def_Up7BoYzq04i66X9yHLJE_3",
     "type": "definition",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "content": {
       "term": "Tövbe",
       "definition": "İşlenen günahlardan pişmanlık duyup Allah'a yönelme."
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "createdAt": "2026-10-05T19:12:50.585Z"
   },
   {
-    "id": "def_Up7BoYzq04i66X9yHLJE_4",
+    "id": "7Y3Hc63o0xAbxStSdcn3",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "createdAt": "2026-10-05T19:12:50.584Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "term": "Taharet",
+      "definition": "Dinen pis kabul edilen şeyleri su veya temizleyici başka şeylerle temizleme."
+    }
+  },
+  {
+    "id": "AonJ239em8GKmDxbsUSy",
+    "type": "concept",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:12:50.583Z",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "content": {
+      "text": "Misvak"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "BSLSD0VTfqiZ2amJQtWX",
+    "createdAt": "2026-10-05T19:12:50.586Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "content": {
+      "text": "Ağız ve diş temizliği, beden temizliği, elbise temizliği ve çevre temizliği önemlidir."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "MJCqI9txDno5Ri72ZBrK",
+    "createdAt": "2026-10-05T19:12:50.585Z",
+    "content": {
+      "definition": "Beden, elbise ve çevre temizliği gibi görünen kirlerden arınma.",
+      "term": "Maddi Temizlik"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "definition",
     "topicId": "Up7BoYzq04i66X9yHLJE",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
+  },
+  {
+    "id": "MdBBbTm1OK29IdviOZkw",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "concept",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "content": {
+      "text": "Manevi Temizlik"
+    },
+    "createdAt": "2026-10-05T19:12:50.583Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "NdHJumtLAP73YwHe2eoD",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "createdAt": "2026-10-05T19:12:50.589Z",
+    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "term": "Maddi Temizlik",
-      "definition": "Beden, elbise ve çevre temizliği gibi görünen kirlerden arınma."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+      "text": "Manevi temizlik ise kalbimizi kötü düşüncelerden ve günahlardan arındırmayı ifade eder."
+    }
   },
   {
-    "id": "def_Up7BoYzq04i66X9yHLJE_5",
-    "type": "definition",
+    "id": "QYwZRXWvrlJfXgqYN5z8",
+    "content": {
+      "text": "Ağız ve diş temizliği, beden temizliğinin önemli bir parçasıdır ve Peygamberimiz misvak kullanımını tavsiye etmiştir."
+    },
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:12:50.588Z",
+    "topicId": "Up7BoYzq04i66X9yHLJE"
+  },
+  {
+    "id": "UHPKuPlW7MiP1oRCjiNJ",
+    "content": {
+      "text": "Temizlik, hem fiziksel hem de ruhsal sağlığımız için önemlidir ve İslam'da imanın yarısı olarak kabul edilir."
+    },
+    "createdAt": "2026-10-05T19:12:50.586Z",
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "Up7BoYzq04i66X9yHLJE"
+  },
+  {
+    "id": "V9RfBgPcxm0u7VWVvYO7",
+    "createdAt": "2026-10-05T19:12:50.584Z",
     "topicId": "Up7BoYzq04i66X9yHLJE",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "concept",
+    "content": {
+      "text": "Abdest"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "WRneoxMSpqkYky8eWJEK",
+    "content": {
+      "text": "Maddi Temizlik"
+    },
+    "createdAt": "2026-10-05T19:12:50.582Z",
+    "type": "concept",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "YHlNvlzVLv0uqoVb7oQ9",
+    "createdAt": "2026-10-05T19:12:50.583Z",
+    "type": "concept",
+    "content": {
+      "text": "Gusül"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
+  },
+  {
+    "id": "bbQdNRIxP8LxoLT9kwpi",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "content": {
+      "text": "Çevre temizliği, tüm canlıların sağlığı için önemlidir ve bir ibadet olarak kabul edilir."
+    },
+    "createdAt": "2026-10-05T19:12:50.591Z",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
+  },
+  {
+    "id": "c1Dwda7viZ1CY3NS5SzW",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "createdAt": "2026-10-05T19:12:50.590Z",
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "text": "Tövbe etmek, manevi temizliğin önemli bir yoludur ve günahlardan arınmayı sağlar."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "cqR5JBva61fRURH1OWhq",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "text": "Manevi temizlik ise kalbi kötü düşüncelerden arındırmayı ve günahlardan tövbe etmeyi içerir."
+    },
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:12:50.588Z",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "htI6mF7HSB4Or21WE2Vo",
+    "createdAt": "2026-10-05T19:12:50.584Z",
+    "content": {
+      "term": "Misvak",
+      "definition": "Peygamberimizin de kullandığı, ağız ve diş temizliği için kullanılan araç."
+    },
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "topicId": "Up7BoYzq04i66X9yHLJE"
+  },
+  {
+    "id": "lMct80jh8Wi0z8E24Rqm",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "term": "Gusül",
-      "definition": "Bütün bedenin yıkanması, boy abdesti."
+      "text": "Maddi temizlik, bedenimizi, kıyafetlerimizi ve çevrimizi temiz tutmayı içerir."
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:12:50.589Z"
   },
   {
-    "id": "def_Up7BoYzq04i66X9yHLJE_6",
-    "type": "definition",
+    "id": "mtE90tK405fMFmM53HmT",
+    "content": {
+      "text": "Peygamberimiz, temizliğe büyük önem vermiş ve bunu hem sözleriyle hem de uygulamalarıyla göstermiştir."
+    },
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:12:50.586Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "type": "sentence"
+  },
+  {
+    "id": "qu6R82l9RzH750EdxySL",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "Up7BoYzq04i66X9yHLJE",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz temizliğe çok önem vermiş ve insanlara örnek olmuştur."
+    },
+    "createdAt": "2026-10-05T19:12:50.588Z"
+  },
+  {
+    "id": "tSZpiaafAd0MVkXFSP2F",
+    "createdAt": "2026-10-05T19:12:50.586Z",
     "content": {
       "term": "Abdest",
       "definition": "Namaz gibi ibadetlerden önce alınan, bedenin bazı bölgelerinin yıkanması."
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "type": "definition",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
   },
   {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_0",
+    "id": "u9X6AQcBbyKItHqDm3jJ",
+    "createdAt": "2026-10-05T19:12:50.590Z",
     "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "content": {
+      "text": "Gusül, tüm vücudu yıkamak anlamına gelir ve belirli durumlarda gereklidir."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "u9ldoAqRpyJnlMSGLrfa",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "createdAt": "2026-10-05T19:12:50.583Z",
+    "content": {
+      "text": "Tövbe"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "wMFaPxeowcIgSmYOSYL9",
+    "createdAt": "2026-10-05T19:12:50.586Z",
     "topicId": "Up7BoYzq04i66X9yHLJE",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Elbise temizliği, namaz gibi ibadetler için bir ön şarttır."
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "type": "sentence"
   },
   {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_1",
-    "type": "sentence",
+    "id": "yIPfcLU19J65PlyQR2k0",
     "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:12:50.587Z",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Ağız ve diş temizliği, beden temizliği, elbise temizliği ve çevre temizliği önemlidir."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_2",
     "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Temizlik, hem fiziksel hem de ruhsal sağlığımız için önemlidir ve İslam'da imanın yarısı olarak kabul edilir."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_3",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, temizliğe büyük önem vermiş ve bunu hem sözleriyle hem de uygulamalarıyla göstermiştir."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_4",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Maddi temizlik beden, elbise ve çevre temizliğini kapsar."
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
   },
   {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_5",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
+    "id": "yLC6W9Ec43cXzLq7rirl",
+    "createdAt": "2026-10-05T19:12:50.585Z",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Temizlik, İslam'da imanin yarısı olarak kabul edilir ve hem maddi hem manevi yönleri vardır."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_6",
-    "type": "sentence",
     "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
     "content": {
-      "text": "Ağız ve diş temizliği, beden temizliğinin önemli bir parçasıdır ve Peygamberimiz misvak kullanımını tavsiye etmiştir."
+      "definition": "Bütün bedenin yıkanması, boy abdesti.",
+      "term": "Gusül"
     },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_7",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz temizliğe çok önem vermiş ve insanlara örnek olmuştur."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_8",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Manevi temizlik ise kalbi kötü düşüncelerden arındırmayı ve günahlardan tövbe etmeyi içerir."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_9",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Maddi temizlik, bedenimizi, kıyafetlerimizi ve çevrimizi temiz tutmayı içerir."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_10",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Manevi temizlik ise kalbimizi kötü düşüncelerden ve günahlardan arındırmayı ifade eder."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_11",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Abdest, namazdan önce alınır ve hem maddi hem manevi temizlik sağlar."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_12",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Gusül, tüm vücudu yıkamak anlamına gelir ve belirli durumlarda gereklidir."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_13",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Tövbe etmek, manevi temizliğin önemli bir yoludur ve günahlardan arınmayı sağlar."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
-  },
-  {
-    "id": "sentence_Up7BoYzq04i66X9yHLJE_14",
-    "type": "sentence",
-    "topicId": "Up7BoYzq04i66X9yHLJE",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Çevre temizliği, tüm canlıların sağlığı için önemlidir ve bir ibadet olarak kabul edilir."
-    },
-    "updatedAt": "2026-10-05T19:12:50.426Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   }
 ]

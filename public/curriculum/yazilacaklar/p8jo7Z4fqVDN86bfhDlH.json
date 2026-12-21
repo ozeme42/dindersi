@@ -11,8 +11,8 @@
   ],
   "conceptDefinitions": [
     {
-      "concept": "Yetim",
-      "definition": "Babası ölmüş olan çocuk"
+      "definition": "Babası ölmüş olan çocuk",
+      "concept": "Yetim"
     },
     {
       "concept": "Merhamet",
@@ -27,25 +27,24 @@
       "definition": "Bir kimseye, bir şeye karşı dikkatli, özenli, ölçülü davranmaya sebep olan sevgi duygusu"
     },
     {
-      "concept": "Ümame",
-      "definition": "Peygamberimizin torunu, kendisine hediye edilen kolyeyi taktığı kız çocuğu."
+      "definition": "Peygamberimizin torunu, kendisine hediye edilen kolyeyi taktığı kız çocuğu.",
+      "concept": "Ümame"
     },
     {
       "concept": "Adalet",
       "definition": "Hak ve hukuka uygun davranma, hakkı gözetme, herkese kendi hakkı olanı verme"
     },
     {
-      "concept": "Muhabbet",
-      "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten duygu"
+      "definition": "Bir insanı bir şeye veya bir kimseye karşı yakın ilgi ve bağlılık göstermeye yönelten duygu",
+      "concept": "Muhabbet"
     },
     {
-      "concept": "Tevazu",
-      "definition": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması"
+      "definition": "İnsanın, kendisinin de yaratılmış olduğunu bilerek insanlara karşı büyüklük taslamaması, alçak gönüllü ve yumuşak huylu olması",
+      "concept": "Tevazu"
     },
     {
-      "concept": "Ebu Mahzure",
-      "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk."
+      "definition": "Peygamberimizin sesini beğenip kendisine ezanı öğrettiği ve Mekke müezzini yaptığı çocuk.",
+      "concept": "Ebu Mahzure"
     }
-  ],
-  "updatedAt": "2026-10-05T19:08:36.725Z"
+  ]
 }

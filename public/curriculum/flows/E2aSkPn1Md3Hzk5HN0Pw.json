@@ -1,10 +1,14 @@
 [
   {
-    "type": "video",
-    "url": "https://vimeo.com/1125259710",
-    "title": "İlahi Kitaplar"
+    "isPublished": true,
+    "thoughtStarter": "Yüce Allah da biz insanları dünyada rehbersiz bırakmamıştır. Bize doğru yolu göstermek için ilahi kitaplar göndermiştir. Peki bu kitaplar olmasaydı hayatımız nasıl olurdu?",
+    "tag": "Merak & Düşünce Sorusu",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "type": "hookQuestion",
+    "question": "Eğer bir okulda hiç kural olmasaydı ve hiçbir öğretmen rehberlik etmeseydi, o okulda düzen ve huzur kalır mıydı?"
   },
   {
+    "type": "objectiveList",
     "title": "Öğrenme Hedefleri",
     "items": [
       "İlahi kitapların neler olduğunu öğreneceksiniz.",
@@ -13,48 +17,68 @@
       "Kur'an-ı Kerim'in diğer ilahi kitaplardan farkını açıklayabileceksiniz.",
       "Suhuf kavramını ve hangi peygamberlere suhuf indirildiğini öğreneceksiniz.",
       "İlahi kitaplara inanmanın önemini anlayacaksınız."
-    ],
-    "type": "objectiveList"
+    ]
   },
   {
-    "title": "Anahtar Kavramlar (Veri Bankası)",
+    "title": "Video Anlatım",
+    "type": "video",
+    "url": "https://youtu.be/dZLOb-44XCU?si=AI_YlJ3U6C679dgG"
+  },
+  {
+    "content": "<ul><li>Kur’an-ı Kerim</li><li>Suhuf</li><li>Hz.Muhammed</li><li>Hatemülenbiya</li><li>Zebur</li><li>İlahi kitap</li><li>Tevrat</li><li>Cebrail</li><li>Hz.Davud</li><li>İncil</li><li>Hz.İsa</li><li>Hz.Harun</li><li>Hz.Musa</li></ul>",
     "type": "content",
-    "content": "<ul><li>Kur’an-ı Kerim</li><li>Suhuf</li><li>Hz.Muhammed</li><li>Hatemülenbiya</li><li>Zebur</li><li>İlahi kitap</li><li>Tevrat</li><li>Cebrail</li><li>Hz.Davud</li><li>İncil</li><li>Hz.İsa</li><li>Hz.Harun</li><li>Hz.Musa</li></ul>"
+    "title": "Anahtar Kavramlar (Veri Bankası)"
   },
   {
+    "activityLabel": "Kelime Avı",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "isPublished": true,
+    "type": "activityLink",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "topicId": "E2aSkPn1Md3Hzk5HN0Pw"
+  },
+  {
+    "type": "pdfSlide",
+    "pdfUrl": "https://drive.google.com/file/d/1Mqh1-piM1bzDBaTKmtoThYrrZpRNset_/view?usp=drive_link",
+    "title": "PDF / Sunu Slaytı"
+  },
+  {
+    "type": "content",
     "title": "İlahi Kitaplar Nedir?",
-    "type": "content",
     "content": "<ul><li>İlahi kitaplar, insanların dünya ve ahirette mutlu olabilmeleri için Allah tarafından peygamberler aracılığıyla gönderilen kutsal kitaplardır.</li><li>Bu kitaplar, insanlara doğru yolu göstermeyi ve Allah'ın emirlerini öğretmeyi amaçlar.</li></ul>"
   },
   {
-    "content": "<ul><li>İslam inancına göre dört büyük ilahi kitap vardır: Tevrat (Hz.Musa'ya), Zebur (Hz.Davud'a), İncil (Hz.İsa'ya) ve Kur'an-ı Kerim (Hz.Muhammed'e). gönderilmiştir.</li><li>Kur'an-ı Kerim, Allah'ın son ve en kapsamlı mesajı olarak kabul edilir ve değişmeden günümüze kadar gelmiştir.</li></ul>",
+    "type": "content",
     "title": "Dört Büyük İlahi Kitap",
-    "type": "content"
+    "content": "<ul><li>İslam inancına göre dört büyük ilahi kitap vardır: Tevrat (Hz.Musa'ya), Zebur (Hz.Davud'a), İncil (Hz.İsa'ya) ve Kur'an-ı Kerim (Hz.Muhammed'e). gönderilmiştir.</li><li>Kur'an-ı Kerim, Allah'ın son ve en kapsamlı mesajı olarak kabul edilir ve değişmeden günümüze kadar gelmiştir.</li></ul>"
   },
   {
-    "type": "content",
+    "content": "<ul><li>İlahi kitapların yanı sıra, bazı peygamberlere suhuf adı verilen sayfalar da gönderilmiştir.</li><li>Hz.Âdem, Hz.Şit, Hz.İdris ve Hz.İbrahim'e suhuf verildiği bilinmektedir.</li></ul>",
     "title": "Suhuflar",
-    "content": "<ul><li>İlahi kitapların yanı sıra, bazı peygamberlere suhuf adı verilen sayfalar da gönderilmiştir.</li><li>Hz.Âdem, Hz.Şit, Hz.İdris ve Hz.İbrahim'e suhuf verildiği bilinmektedir.</li></ul>"
-  },
-  {
-    "content": "<ul><li>İlahi kitaplara inanmak, İslam'ın temel inançlarından biridir ve imanın şartlarındandır.</li><li>Müslümanlar, Kur'an-ı Kerim'i okuyarak ve anlayarak hayatlarını Allah'ın emirlerine göre düzenlemeye çalışırlar.</li></ul>",
-    "title": "İlahi Kitaplara İnanmanın Önemi",
     "type": "content"
   },
   {
-    "title": "Kur'an-ı Kerim'in Özellikleri",
     "type": "content",
-    "content": "<ul><li>Kur'an-ı Kerim, Arapça olarak indirilmiş ve kıyamete kadar korunacağı vaat edilmiştir.</li><li>İnsanlara doğru yolu gösterir, kalplere şifa verir ve müminler için bir rehberdir.</li><li>Kültürümüzde Kur'an'a büyük saygı gösterilir ve çeşitli vesilelerle okunur.</li></ul>"
+    "content": "<ul><li>İlahi kitaplara inanmak, İslam'ın temel inançlarından biridir ve imanın şartlarındandır.</li><li>Müslümanlar, Kur'an-ı Kerim'i okuyarak ve anlayarak hayatlarını Allah'ın emirlerine göre düzenlemeye çalışırlar.</li></ul>",
+    "title": "İlahi Kitaplara İnanmanın Önemi"
   },
   {
+    "content": "<ul><li>Kur'an-ı Kerim, Arapça olarak indirilmiş ve kıyamete kadar korunacağı vaat edilmiştir.</li><li>İnsanlara doğru yolu gösterir, kalplere şifa verir ve müminler için bir rehberdir.</li><li>Kültürümüzde Kur'an'a büyük saygı gösterilir ve çeşitli vesilelerle okunur.</li></ul>",
+    "type": "content",
+    "title": "Kur'an-ı Kerim'in Özellikleri"
+  },
+  {
+    "title": "Bilgi Kartları (Veri Bankası)",
     "cards": [
       {
         "term": "Hz.Musa",
         "definition": "İsrailoğulları’ndandır, kendisine Tevrat gönderilmiştir. Allah (cc), Hz. Musa ve kardeşi Hz. Harun’a peygamberlik görevi vermiş ve mucizelerle onları desteklemiştir."
       },
       {
-        "term": "Hz.İsa",
-        "definition": "İsrailoğulları’ndandır, kendisine İncil gönderilmiştir. Annesi Hz. Meryem’dir. Mucize olarak babasız dünyaya gelişi Meryem suresinde anlatılmıştır."
+        "definition": "İsrailoğulları’ndandır, kendisine İncil gönderilmiştir. Annesi Hz. Meryem’dir. Mucize olarak babasız dünyaya gelişi Meryem suresinde anlatılmıştır.",
+        "term": "Hz.İsa"
       },
       {
         "term": "Kur’an-ı Kerim",
@@ -65,82 +89,80 @@
         "definition": "Peygamberlerin sonuncusu anlamına gelir."
       },
       {
-        "term": "Zebur",
-        "definition": "Hz.Davut (a.s)'a indirilen kitap"
+        "definition": "Hz.Davut (a.s)'a indirilen kitap",
+        "term": "Zebur"
       },
       {
-        "definition": "İnsanların dünya ve ahirette mutlu olabilmeleri için Allah’ın (cc) peygamberleri aracılığıyla gönderdiği kitaplardır.",
-        "term": "İlahi kitap"
+        "term": "İlahi kitap",
+        "definition": "İnsanların dünya ve ahirette mutlu olabilmeleri için Allah’ın (cc) peygamberleri aracılığıyla gönderdiği kitaplardır."
       },
       {
-        "term": "İncil",
-        "definition": "Hz.İsa (a.s)'a indirilen kitap"
+        "definition": "Hz.İsa (a.s)'a indirilen kitap",
+        "term": "İncil"
       },
       {
-        "definition": "Vahiy Meleği",
-        "term": "Cebrail"
+        "term": "Cebrail",
+        "definition": "Vahiy Meleği"
       },
       {
-        "term": "Suhuf",
-        "definition": "Yüce Allah'ın ilahi kitaplar dışında bazı peygamberlere gönderdiği sayfalardır."
+        "definition": "Yüce Allah'ın ilahi kitaplar dışında bazı peygamberlere gönderdiği sayfalardır.",
+        "term": "Suhuf"
       },
       {
         "term": "Hz.Davud",
         "definition": "Hz. Yakub’un soyundandır, kendisine Zebur gönderilmiştir. İsrailoğulları’na kırk yıl yöneticilik yapmıştır."
       },
       {
-        "term": "Hz.Muhammed",
-        "definition": "Kur’an-ı Kerim’de âlemlere rahmet olarak gönderildiği bildirilmiştir."
+        "definition": "Kur’an-ı Kerim’de âlemlere rahmet olarak gönderildiği bildirilmiştir.",
+        "term": "Hz.Muhammed"
       },
       {
         "definition": "Hz.Musa (a.s)'a indirilen kitap",
         "term": "Tevrat"
       },
       {
-        "term": "Hz.Harun",
-        "definition": "Hz. Musa'nın kardeşi ve ona yardımcı peygamber"
+        "definition": "Hz. Musa'nın kardeşi ve ona yardımcı peygamber",
+        "term": "Hz.Harun"
       }
     ],
-    "title": "Bilgi Kartları (Veri Bankası)",
     "type": "flashcard"
   },
   {
-    "type": "anagramFlashcard",
     "cards": [
       {
         "correctAnswer": "Kur’an-ı Kerim",
-        "scrambledWord": "-İKNK’URIMA ER",
-        "definition": "İpucu: Bu kelime \"Kur’an-ı Kerim\""
+        "definition": "İpucu: Bu kelime \"Kur’an-ı Kerim\"",
+        "scrambledWord": "-İKNK’URIMA ER"
       },
       {
-        "scrambledWord": "HUFSU",
         "correctAnswer": "Suhuf",
+        "scrambledWord": "HUFSU",
         "definition": "İpucu: Bu kelime \"Suhuf\""
       },
       {
         "scrambledWord": "HZ.MUHEAMDM",
-        "correctAnswer": "Hz.Muhammed",
-        "definition": "İpucu: Bu kelime \"Hz.Muhammed\""
+        "definition": "İpucu: Bu kelime \"Hz.Muhammed\"",
+        "correctAnswer": "Hz.Muhammed"
       },
       {
-        "definition": "İpucu: Bu kelime \"Hatemülenbiya\"",
         "correctAnswer": "Hatemülenbiya",
-        "scrambledWord": "EAENTİLÜYBHMA"
+        "scrambledWord": "EAENTİLÜYBHMA",
+        "definition": "İpucu: Bu kelime \"Hatemülenbiya\""
       },
       {
         "definition": "İpucu: Bu kelime \"Zebur\"",
-        "correctAnswer": "Zebur",
-        "scrambledWord": "RUEBZ"
+        "scrambledWord": "RUEBZ",
+        "correctAnswer": "Zebur"
       },
       {
         "scrambledWord": "İALAİ HTKİP",
-        "correctAnswer": "İlahi kitap",
-        "definition": "İpucu: Bu kelime \"İlahi kitap\""
+        "definition": "İpucu: Bu kelime \"İlahi kitap\"",
+        "correctAnswer": "İlahi kitap"
       },
       {
-        "definition": "İpucu: Bu kelime \"Tevrat\"",
         "scrambledWord": "TEARTV",
-        "correctAnswer": "Tevrat"
+        "correctAnswer": "Tevrat",
+        "definition": "İpucu: Bu kelime \"Tevrat\""
       },
       {
         "correctAnswer": "Cebrail",
@@ -148,42 +170,101 @@
         "definition": "İpucu: Bu kelime \"Cebrail\""
       },
       {
+        "scrambledWord": "ZVHD.DUA",
         "definition": "İpucu: Bu kelime \"Hz.Davud\"",
-        "correctAnswer": "Hz.Davud",
-        "scrambledWord": "ZVHD.DUA"
+        "correctAnswer": "Hz.Davud"
       },
       {
-        "definition": "İpucu: Bu kelime \"İncil\"",
         "correctAnswer": "İncil",
-        "scrambledWord": "İCLİN"
+        "scrambledWord": "İCLİN",
+        "definition": "İpucu: Bu kelime \"İncil\""
       },
       {
+        "scrambledWord": ".İASZH",
         "definition": "İpucu: Bu kelime \"Hz.İsa\"",
-        "correctAnswer": "Hz.İsa",
-        "scrambledWord": ".İASZH"
+        "correctAnswer": "Hz.İsa"
       },
       {
         "correctAnswer": "Hz.Harun",
-        "scrambledWord": "HU.RZNAH",
-        "definition": "İpucu: Bu kelime \"Hz.Harun\""
+        "definition": "İpucu: Bu kelime \"Hz.Harun\"",
+        "scrambledWord": "HU.RZNAH"
       },
       {
-        "scrambledWord": "ZH.MUSA",
         "correctAnswer": "Hz.Musa",
+        "scrambledWord": "ZH.MUSA",
         "definition": "İpucu: Bu kelime \"Hz.Musa\""
       }
     ],
-    "title": "Anagram Kartları (Veri Bankası)"
+    "title": "Anagram Kartları (Veri Bankası)",
+    "type": "anagramFlashcard"
+  },
+  {
+    "title": "Görsel İnceleme",
+    "type": "visual",
+    "imageUrl": "https://lh3.googleusercontent.com/d/1RDHYipoGuP9CGe8jmc-JysdDzJhNQwEP"
+  },
+  {
+    "isPublished": true,
+    "tableTitle": "4 Büyük İlahi Kitap ve Temel Özellikleri",
+    "title": "📊 İlahi Kitaplar ve Peygamberleri Sınıflandırma Tablosu",
+    "description": "Yüce Allah'ın insanlığa rehber olarak gönderdiği dört büyük ilahi kitap ve indikleri peygamberler.",
+    "categories": [
+      {
+        "badge": "İlk Büyük Kitap",
+        "color": "emerald",
+        "name": "Tevrat",
+        "items": [
+          "Hz. Musa'ya gönderilmiştir.",
+          "Dili İbranicedir.",
+          "İçinde doğru yolu gösteren bir nur ve hidayet vardır.",
+          "Zamanla insanlar tarafından değiştirilmiş (tahrif edilmiş) bir kitaptır."
+        ]
+      },
+      {
+        "color": "amber",
+        "badge": "Dualar İçeren Kitap",
+        "name": "Zebur",
+        "items": [
+          "Hz. Davud'a gönderilmiştir.",
+          "Dili İbranicedir.",
+          "İçeriğinde genellikle dualar, öğütler ve Yüce Allah'a övgüler yer alır.",
+          "Tevrat'tan sonra gönderilen ikinci ilahi kitaptır."
+        ]
+      },
+      {
+        "color": "indigo",
+        "badge": "Müjdeleyici Kitap",
+        "items": [
+          "Hz. İsa'ya gönderilmiştir.",
+          "Dili Aramicedir.",
+          "Kendisine uyanların kalplerine şefkat ve merhamet duygusu aşılamıştır.",
+          "Zamanla aslı bozularak günümüze ilk haliyle ulaşamamıştır."
+        ],
+        "name": "İncil"
+      },
+      {
+        "name": "Kur'an-ı Kerim",
+        "items": [
+          "Hz. Muhammed'e (sav) gönderilmiştir.",
+          "Dili Arapçadır.",
+          "Ayet ve sureler halinde parça parça indirilmiştir.",
+          "Hiç değişmeden günümüze kadar gelen ve kıyamete kadar korunacak tek ilahi kitaptır."
+        ],
+        "color": "rose",
+        "badge": "Son İlahi Kitap"
+      }
+    ],
+    "type": "categoryTable"
   },
   {
     "questions": [
       {
-        "statement": "İlahi kitaplar, insanların dünya ve ahirette mutlu olabilmeleri için Allah tarafından peygamberler aracılığıyla gönderilmiştir.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "İlahi kitaplar, insanların dünya ve ahirette mutlu olabilmeleri için Allah tarafından peygamberler aracılığıyla gönderilmiştir."
       },
       {
-        "isTrue": false,
-        "statement": "Kur'an-ı Kerim dışındaki tüm ilahi kitaplar değişmeden günümüze kadar ulaşmıştır."
+        "statement": "Kur'an-ı Kerim dışındaki tüm ilahi kitaplar değişmeden günümüze kadar ulaşmıştır.",
+        "isTrue": false
       },
       {
         "isTrue": true,
@@ -202,8 +283,8 @@
         "isTrue": true
       },
       {
-        "isTrue": true,
-        "statement": "İncil, Hz. İsa'ya gönderilen ve dili Aramice olan bir ilahi kitaptır."
+        "statement": "İncil, Hz. İsa'ya gönderilen ve dili Aramice olan bir ilahi kitaptır.",
+        "isTrue": true
       },
       {
         "statement": "Kur'an-ı Kerim, Hz. Muhammed'e (sav) indirilen son ilahi kitaptır ve değişmeden günümüze kadar gelmiştir.",
@@ -214,94 +295,83 @@
         "isTrue": true
       }
     ],
-    "title": "Doğru/Yanlış Alıştırması",
-    "type": "trueFalseList"
-  },
-  {
-    "scrambledSentence": "insanların olabilmeleri mutlu Allah’ın kitap (cc) ve için aracılığıyla gönderdiği İlahi ahirette dünya kitaplardır. peygamberleri",
-    "type": "sentenceScramble",
-    "correctSentence": "İlahi kitap insanların dünya ve ahirette mutlu olabilmeleri için Allah’ın (cc) peygamberleri aracılığıyla gönderdiği kitaplardır.",
-    "title": "Cümle Düzeltme (Veri Bankası)"
+    "type": "trueFalseList",
+    "title": "Doğru/Yanlış Alıştırması"
   },
   {
     "type": "sentenceScramble",
-    "correctSentence": "Allah (cc); Tevrat, Zebur, İncil ve Kur’an-ı Kerim olmak üzere dört büyük kitap göndermiştir.",
-    "title": "Cümle Düzeltme (Veri Bankası)",
-    "scrambledSentence": "göndermiştir. Zebur, olmak üzere kitap İncil (cc); büyük Kur’an-ı Allah Tevrat, dört Kerim ve"
-  },
-  {
     "correctSentence": "Kur’an-ı Kerim’de adı en çok geçen peygamber Hz. Musa’dır.",
-    "scrambledSentence": "en adı Musa’dır. geçen Kerim’de Kur’an-ı çok peygamber Hz.",
     "title": "Cümle Düzeltme (Veri Bankası)",
-    "type": "sentenceScramble"
+    "scrambledSentence": "en adı Musa’dır. geçen Kerim’de Kur’an-ı çok peygamber Hz."
   },
   {
     "correctAnswer": "peygamberleri",
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
     "options": [
       "melekleri",
       "peygamberleri",
       "kitapları",
       "elçileri"
     ],
+    "title": "Boşluk Doldurma",
+    "type": "fitb",
     "sentenceWithBlank": "İlahi kitaplar, insanların dünya ve ahirette mutlu olabilmeleri için Allah’ın (c.c.) ___ aracılığıyla gönderdiği kitaplardır."
   },
   {
-    "title": "Boşluk Doldurma",
-    "correctAnswer": "tahrif edildiğinden",
     "sentenceWithBlank": "Kur’an-ı Kerim’den önceki ilahi kitaplar ___ olduğundan ilk hâli ile günümüze kadar ulaşamamıştır.",
+    "type": "fitb",
     "options": [
       "kaybolduğundan",
       "yakıldığından",
       "tahrif edildiğinden",
       "çalındığından"
     ],
-    "type": "fitb"
+    "title": "Boşluk Doldurma",
+    "correctAnswer": "tahrif edildiğinden"
   },
   {
-    "options": [
-      "Zebur",
-      "İncil",
-      "Tevrat",
-      "Kur'an-ı Kerim"
-    ],
+    "title": "Boşluk Doldurma",
     "type": "fitb",
-    "title": "Boşluk Doldurma",
+    "correctAnswer": "Tevrat",
     "sentenceWithBlank": "Hz. Musa’ya gönderilen ilk ilahi kitap ___'dır.",
-    "correctAnswer": "Tevrat"
+    "options": [
+      "Zebur",
+      "İncil",
+      "Tevrat",
+      "Kur'an-ı Kerim"
+    ]
   },
   {
     "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Hz. Muhammed (s.a.v.)’e gönderilen son ilahi kitap ___’dır.",
+    "correctAnswer": "Kur'an-ı Kerim",
+    "type": "fitb",
     "options": [
       "Zebur",
       "İncil",
       "Tevrat",
       "Kur'an-ı Kerim"
     ],
-    "correctAnswer": "Kur'an-ı Kerim",
-    "type": "fitb"
+    "sentenceWithBlank": "Hz. Muhammed (s.a.v.)’e gönderilen son ilahi kitap ___’dır."
   },
   {
     "title": "Cümle Düzeltme (Veri Bankası)",
+    "correctSentence": "Hz. İsa, Kur’an-ı Kerim’de Mesih, Kelimetullah ve Ruhullah adlarıyla da tanıtılır.",
     "type": "sentenceScramble",
-    "scrambledSentence": "İsa, Kur’an-ı adlarıyla Mesih, ve Ruhullah Hz. da tanıtılır. Kerim’de Kelimetullah",
-    "correctSentence": "Hz. İsa, Kur’an-ı Kerim’de Mesih, Kelimetullah ve Ruhullah adlarıyla da tanıtılır."
+    "scrambledSentence": "İsa, Kur’an-ı adlarıyla Mesih, ve Ruhullah Hz. da tanıtılır. Kerim’de Kelimetullah"
   },
   {
+    "type": "mcq",
+    "question": "İlahi kitaplar insanların dünya ve ahirette mutlu olabilmeleri için kimin aracılığıyla gönderilmiştir?",
+    "correctAnswer": "Peygamberler",
     "options": [
       "Melekler",
       "Peygamberler",
       "Alimler",
       "Krallar"
     ],
-    "question": "İlahi kitaplar insanların dünya ve ahirette mutlu olabilmeleri için kimin aracılığıyla gönderilmiştir?",
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "correctAnswer": "Peygamberler"
+    "title": "Çoktan Seçmeli"
   },
   {
+    "type": "mcq",
     "question": "Değişmeden günümüze kadar gelen tek ilahi kitap hangisidir?",
     "options": [
       "İncil",
@@ -309,63 +379,62 @@
       "Kur'an-ı Kerim",
       "Zebur"
     ],
-    "correctAnswer": "Kur'an-ı Kerim",
-    "type": "mcq",
-    "title": "Çoktan Seçmeli"
+    "title": "Çoktan Seçmeli",
+    "correctAnswer": "Kur'an-ı Kerim"
   },
   {
-    "question": "Hz. Musa'ya gönderilen ilahi kitap hangisidir?",
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "correctAnswer": "Tevrat",
     "options": [
       "Zebur",
       "Tevrat",
       "İncil",
       "Kur'an-ı Kerim"
-    ]
+    ],
+    "question": "Hz. Musa'ya gönderilen ilahi kitap hangisidir?",
+    "correctAnswer": "Tevrat",
+    "type": "mcq",
+    "title": "Çoktan Seçmeli"
   },
   {
-    "type": "sentenceScramble",
     "title": "Cümle Düzeltme (Veri Bankası)",
+    "scrambledSentence": "Kur’an-ı değişmeden günümüze Kerim, kitaptır. gelen tek ilahi kadar",
     "correctSentence": "Kur’an-ı Kerim, değişmeden günümüze kadar gelen tek ilahi kitaptır.",
-    "scrambledSentence": "Kur’an-ı değişmeden günümüze Kerim, kitaptır. gelen tek ilahi kadar"
+    "type": "sentenceScramble"
   },
   {
+    "question": "Hz. Davud'a gönderilen ilahi kitap hangisidir?",
+    "title": "Çoktan Seçmeli",
+    "type": "mcq",
     "correctAnswer": "Zebur",
     "options": [
       "İncil",
       "Tevrat",
       "Kur'an-ı Kerim",
       "Zebur"
-    ],
-    "question": "Hz. Davud'a gönderilen ilahi kitap hangisidir?",
-    "title": "Çoktan Seçmeli",
-    "type": "mcq"
+    ]
   },
   {
     "correctAnswer": "İncil",
+    "type": "mcq",
     "options": [
       "Kur'an-ı Kerim",
       "Zebur",
       "Tevrat",
       "İncil"
     ],
-    "type": "mcq",
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. İsa'ya gönderilen ilahi kitap hangisidir?"
+    "question": "Hz. İsa'ya gönderilen ilahi kitap hangisidir?",
+    "title": "Çoktan Seçmeli"
   },
   {
     "type": "mcq",
+    "title": "Çoktan Seçmeli",
+    "question": "Hz. Muhammed'e (sav) gönderilen ilahi kitap hangisidir?",
+    "correctAnswer": "Kur'an-ı Kerim",
     "options": [
       "İncil",
       "Zebur",
       "Tevrat",
       "Kur'an-ı Kerim"
-    ],
-    "title": "Çoktan Seçmeli",
-    "question": "Hz. Muhammed'e (sav) gönderilen ilahi kitap hangisidir?",
-    "correctAnswer": "Kur'an-ı Kerim"
+    ]
   },
   {
     "options": [
@@ -375,50 +444,70 @@
       "Zekatın"
     ],
     "title": "Çoktan Seçmeli",
+    "question": "İlahi kitaplara inanmak neyin şartlarındandır?",
     "type": "mcq",
-    "correctAnswer": "İmanın",
-    "question": "İlahi kitaplara inanmak neyin şartlarındandır?"
+    "correctAnswer": "İmanın"
   },
   {
-    "question": "Kur'an-ı Kerim hangi dilde indirilmiştir?",
-    "title": "Çoktan Seçmeli",
-    "correctAnswer": "Arapça",
-    "type": "mcq",
     "options": [
       "İbranice",
       "Aramice",
       "Süryanice",
       "Arapça"
-    ]
+    ],
+    "question": "Kur'an-ı Kerim hangi dilde indirilmiştir?",
+    "type": "mcq",
+    "correctAnswer": "Arapça",
+    "title": "Çoktan Seçmeli"
   },
   {
     "title": "Çoktan Seçmeli",
-    "correctAnswer": "Peygamberlere gönderilen sayfalar",
     "options": [
       "İlahi kitapların tamamı",
       "Peygamberlere gönderilen sayfalar",
       "Meleklerin yazdığı yazılar",
       "İnsanların yazdığı kutsal kitaplar"
     ],
-    "question": "Suhuf nedir?",
-    "type": "mcq"
+    "type": "mcq",
+    "correctAnswer": "Peygamberlere gönderilen sayfalar",
+    "question": "Suhuf nedir?"
   },
   {
-    "question": "Kur’an-ı Kerim’de adı en çok geçen peygamber kimdir?",
+    "title": "Çoktan Seçmeli",
+    "type": "mcq",
+    "correctAnswer": "Hz. Musa",
     "options": [
       "Hz. Davud",
       "Hz. İsa",
       "Hz. Musa",
       "Hz. Muhammed"
     ],
-    "title": "Çoktan Seçmeli",
-    "correctAnswer": "Hz. Musa",
-    "type": "mcq"
+    "question": "Kur’an-ı Kerim’de adı en çok geçen peygamber kimdir?"
   },
   {
-    "type": "sentenceScramble",
     "correctSentence": "İslam kaynaklarında Hz. Davud, devlet yönetiminde gösterdiği adaletle beraber Zebur’u güzel okuyuşuyla da bilinir.",
-    "scrambledSentence": "adaletle Hz. gösterdiği devlet kaynaklarında da Zebur’u yönetiminde Davud, güzel beraber İslam bilinir. okuyuşuyla",
-    "title": "Cümle Düzeltme (Veri Bankası)"
+    "type": "sentenceScramble",
+    "title": "Cümle Düzeltme (Veri Bankası)",
+    "scrambledSentence": "adaletle Hz. gösterdiği devlet kaynaklarında da Zebur’u yönetiminde Davud, güzel beraber İslam bilinir. okuyuşuyla"
+  },
+  {
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "isPublished": true,
+    "title": "🎮 Kavram Avı Etkinliği",
+    "topicId": "E2aSkPn1Md3Hzk5HN0Pw",
+    "activityLabel": "Kavram Avı",
+    "type": "activityLink",
+    "unitId": "JiPLN1sC9hQG8PF6us3G"
+  },
+  {
+    "topicId": "E2aSkPn1Md3Hzk5HN0Pw",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "activityLabel": "Kavram Eşleştirme",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "isPublished": true,
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "type": "activityLink"
   }
 ]

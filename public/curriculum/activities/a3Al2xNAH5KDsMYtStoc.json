@@ -2,73 +2,74 @@
   {
     "id": "1CB21XN8Ar2TO8BKAiNg",
     "type": "sentence",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "text": "Peygamberimiz Mekkelileri Safa Tepesi'nde davet etti."
-    },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    }
   },
   {
     "id": "1ch4hC1h2mr7nVoA4bpP",
-    "type": "concept",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "content": {
       "text": "Cahiliye"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "type": "concept",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "5078i7NxZJJp4sYIrBFw",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Tevhit"
-    },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    }
   },
   {
     "id": "5O6VO52spFbLF51lKt8z",
     "type": "definition",
     "content": {
-      "term": "İsra",
-      "definition": "Peygamberimizin bir gece vakti Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayı."
+      "definition": "Peygamberimizin bir gece vakti Mescid-i Haram'dan Mescid-i Aksa'ya götürülmesi olayı.",
+      "term": "İsra"
     },
     "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "DvyIIX8YpH0JUdO4isSi",
-    "type": "concept",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "content": {
       "text": "Hz. Ömer"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "HTzDNMJ2C71GMbVYhWgt",
-    "type": "definition",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Cahiliye",
       "definition": "İslam öncesi Arap Yarımadası'nda putperestlik, adaletsizlik, haksızlık ve ahlaki yozlaşmanın hakim olduğu dönem."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "JMBkEGBKAcotcuT9uphU",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Hz. Ömer",
@@ -76,429 +77,428 @@
     },
     "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "Jas0eoEJsje22IWl0ZWe",
-    "type": "concept",
     "content": {
       "text": "Necaşi"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "concept",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "topicId": "a3Al2xNAH5KDsMYtStoc"
   },
   {
     "id": "Jx4fZ5Cf3OCMGXAX0acG",
-    "type": "concept",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hz. Hamza"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "type": "concept"
   },
   {
     "id": "NXI8fwGegmbOFtHSwj7i",
-    "type": "definition",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "content": {
       "term": "Akabe Biatleri",
       "definition": "Medinelilerin Peygamberimiz ile gizlice görüşüp Ona itaat edeceklerine ve Müslümanları koruyacaklarına dair verdikleri sözler."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "type": "definition"
   },
   {
     "id": "P5c7u1bewmLRZsYZmcI6",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Taif",
       "definition": "Mekkeli müşriklerin baskıları arttığında peygamberin davetini sürdürmek üzere yanına Zeyd bin Harise'yi alarak gittiği şehir."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "QN38dEfwxm3R34ZN61Q1",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "type": "definition",
     "content": {
       "term": "Necaşi",
       "definition": "Mekke'den göç eden Müslümanları adaletle karşılayıp müşriklere teslim etmeyen Habeş kralı."
     },
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "RIvVNz4SF1Yi41i94Xy7",
     "type": "concept",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "content": {
       "text": "Cebrail"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "TqHrx6UpTWcg8UcNoPh0",
     "type": "concept",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "content": {
       "text": "Taif"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "UxBJaBi6ZqKmTueGx6fB",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "type": "concept",
     "content": {
       "text": "Müddessir Suresi"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "VcJHh3EhNphYmwwPpqTe",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
     "content": {
       "text": "İsra"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "XD9i9cmv0aPmFkBtD9gK",
-    "type": "concept",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "content": {
       "text": "Darülerkâm"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "type": "concept",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "XIjQ2VdCTJr0aJqS6XJI",
-    "type": "sentence",
-    "content": {
-      "text": "Taif halkı Peygamberimizin davetini kabul etmedi."
-    },
     "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "type": "sentence",
+    "content": {
+      "text": "Taif halkı Peygamberimizin davetini kabul etmedi."
+    }
   },
   {
     "id": "Xu8zD1HM4P6sgHWkSME7",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "type": "definition",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "content": {
       "term": "Müddessir Suresi",
       "definition": "Fetretülvahiy döneminden sonra nazil olan ve peygambere kalkıp insanları uyarmasını ve Rabb'ini yüceltmesini emreden sure."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "b7xwso3u3Oo5O07cQqnw",
-    "type": "concept",
     "content": {
       "text": "Hüzün Yılı"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "type": "concept",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "topicId": "a3Al2xNAH5KDsMYtStoc"
   },
   {
     "id": "bPMlzfl4vGRrrCUiGxXO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
     "content": {
       "text": "Miraç"
     },
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "bQ1G6hcQ02yAvzDD4f80",
-    "type": "concept",
     "content": {
       "text": "Alak Suresi"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "type": "concept",
     "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "topicId": "a3Al2xNAH5KDsMYtStoc"
   },
   {
     "id": "cQddl5kj2nCgGV5e2tXW",
-    "type": "sentence",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "content": {
       "text": "İlk Müslümanlar ibadet için Darülerkâm'da toplandı."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "type": "sentence"
   },
   {
     "id": "cUaxOJwJO5NX8jct8lda",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "type": "definition",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "term": "Hüzün Yılı",
       "definition": "Peygamberimizin en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebu Talib'in vefat ettiği sene."
-    },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    }
   },
   {
     "id": "cW5gu9N9EUJiaINHuTjo",
-    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Müslümanlar ilk hicreti Habeşistan bölgesine yaptı."
     },
+    "type": "sentence",
     "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "dV7L6u4FgheBuCUXsky2",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Habeşistan",
       "definition": "Müslümanların Mekkeli müşriklerin baskı ve işkencelerinden kurtulmak amacıyla hicret ettiği, adil bir kral tarafından yönetilen coğrafya."
-    },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    }
   },
   {
     "id": "fOevtZRnmZ7iBiYr6Sut",
-    "type": "definition",
-    "content": {
-      "term": "Hz. Hamza",
-      "definition": "Müşriklerin hakaretlerine sinirlenerek açıkça Müslüman olduğunu ilan eden ve İslam toplumuna büyük güç katan peygamberin amcası."
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "content": {
+      "definition": "Müşriklerin hakaretlerine sinirlenerek açıkça Müslüman olduğunu ilan eden ve İslam toplumuna büyük güç katan peygamberin amcası.",
+      "term": "Hz. Hamza"
+    },
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "fb6qryssIhcslf6XlE5F",
     "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "content": {
       "text": "Alak suresi oku emri ile başlamaktadır."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "topicId": "a3Al2xNAH5KDsMYtStoc"
   },
   {
     "id": "gLIG1PDPJzugGdLeMS8z",
-    "type": "concept",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Habeşistan"
     },
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "type": "concept"
   },
   {
     "id": "iMcl2qIfmyU9HKzmkQoZ",
-    "type": "definition",
     "content": {
       "term": "İsra ve Miraç",
       "definition": "Mescid-i Haram'dan Mescid-i Aksa'ya yapılan gece yürüyüşü ile oradan da ilahi katına yükseltilme olayının bütünü."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "type": "definition",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "topicId": "a3Al2xNAH5KDsMYtStoc"
   },
   {
     "id": "iPU2Yhn05THmowk45CBx",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "type": "concept",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "İsra ve Miraç"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "irIn3YgF6AR6wVZv5EM8",
-    "type": "definition",
-    "content": {
-      "term": "Fetretülvahiy",
-      "definition": "İlk vahyin ardından vahyin bir süreliğine kesintiye uğradığı ve durakladığı zaman dilimi."
-    },
     "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "type": "definition",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "content": {
+      "definition": "İlk vahyin ardından vahyin bir süreliğine kesintiye uğradığı ve durakladığı zaman dilimi.",
+      "term": "Fetretülvahiy"
+    }
   },
   {
     "id": "jTBRRG8K2qLokFq0WXSs",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Fetretülvahiy"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "jqXfQPhO5u9q9gP6tlAi",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "term": "Miraç",
       "definition": "Peygamberimizin Mescid-i Aksa'dan göklere ve Allah katına yükseltilmesi mucizesi."
-    },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    }
   },
   {
     "id": "lOVQJ8iuejEm1RA9Jpez",
-    "type": "sentence",
     "content": {
       "text": "İlk vahiy Hira Mağarası'nda Peygamberimize gelmiştir."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "sentence",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "createdAt": "2026-12-12T16:56:52.012Z"
   },
   {
     "id": "nonF8VW4EJY3kv1O58u8",
-    "type": "definition",
-    "content": {
-      "term": "Alak Suresi",
-      "definition": "İlk beş ayeti Ramazan ayının Kadir Gecesi'nde nazil olan ve 'Oku!' emriyle başlayan Kur'an-ı Kerim'in ilk indirilen ayetlerini barındıran suresi."
-    },
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "content": {
+      "definition": "İlk beş ayeti Ramazan ayının Kadir Gecesi'nde nazil olan ve 'Oku!' emriyle başlayan Kur'an-ı Kerim'in ilk indirilen ayetlerini barındıran suresi.",
+      "term": "Alak Suresi"
+    }
   },
   {
     "id": "oRjLNymQC2VEuhpECHOy",
     "type": "definition",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "content": {
       "term": "Hira Mağarası",
       "definition": "Nur Dağı üzerinde bulunan, peygamberlik öncesinde Hz. Muhammed'in (sav) düşünmek ve ibadet etmek için sık sık gittiği, ilk vahyin geldiği yer."
-    },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    }
   },
   {
     "id": "qP9okxAxiCSb3vYqnP5o",
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "type": "sentence",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "text": "Hz. Hamza ve Hz. Ömer Müslüman oldu."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "rkft75E636WvLcnbBuGZ",
-    "type": "definition",
     "content": {
       "term": "Darülerkâm",
       "definition": "Gizli davet döneminde Müslümanların ibadet etmek, ayetleri öğrenmek ve toplanmak için kullandıkları ev."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "type": "definition"
   },
   {
     "id": "sG4dGmPaeKjV5sosgfy4",
-    "type": "concept",
     "content": {
       "text": "Akabe Biatleri"
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "type": "concept"
   },
   {
     "id": "skWNVubCH968n5dUxUb5",
-    "type": "definition",
     "content": {
       "term": "Tevhit",
       "definition": "Yüce Allah'ın bir ve tek olduğuna inanmak, O'ndan başka ilah bulunmadığını kabul etmek inanç esasının temelidir."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "topicId": "a3Al2xNAH5KDsMYtStoc"
   },
   {
     "id": "ss5IJnli8KIBFrCKBBXp",
     "type": "definition",
-    "content": {
-      "term": "Cebrail",
-      "definition": "Allah katından peygamberlere ilahi mesajları ve vahiyleri ulaştırmakla görevlendirilen baş melek."
-    },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "content": {
+      "definition": "Allah katından peygamberlere ilahi mesajları ve vahiyleri ulaştırmakla görevlendirilen baş melek.",
+      "term": "Cebrail"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "uNlverC10FYtUaVp2sB9",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "type": "sentence",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "createdAt": "2026-12-12T16:56:52.012Z",
     "content": {
       "text": "Hz. Hatice ilk iman eden sahabidir."
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "vGkPFG5NFocAxXxF11XW",
-    "type": "concept",
     "content": {
       "text": "Hira Mağarası"
     },
-    "topicId": "a3Al2xNAH5KDsMYtStoc",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:56:52.012Z"
+    "createdAt": "2026-12-12T16:56:52.012Z",
+    "topicId": "a3Al2xNAH5KDsMYtStoc",
+    "type": "concept"
   }
 ]

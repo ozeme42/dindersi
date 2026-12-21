@@ -1,1 +1,81 @@
-[{"id":"1SoRXJ3OdFVaVXlLNAdQ","type":"concept","content":{"text":"Tevekkül"},"courseId":"134DwgMfh8VYogm3gDyh","unitId":"cl2EvUjXPPI922VAJMbq","topicId":"I7Vz4s8Jx5JUdgawb9xV","createdAt":"2025-10-28T17:24:20.265Z"},{"id":"RQLZrGkiZKzvGQMKWKYd","type":"sentence","content":{"text":"Gitmeye gücü yetenin o evi ziyaret etmesi, Allah’ın insanlar üzerinde bir hakkıdır."},"courseId":"134DwgMfh8VYogm3gDyh","unitId":"cl2EvUjXPPI922VAJMbq","topicId":"I7Vz4s8Jx5JUdgawb9xV","createdAt":"2025-10-28T17:24:20.265Z"},{"id":"jD8kef0BDjlEoxIoIqN8","type":"definition","content":{"term":"Tevekkül","definition":"Sıkıntılar karşısında isyan etmek yerine Allah’a (cc) güvenme ve dayanma hali."},"courseId":"134DwgMfh8VYogm3gDyh","unitId":"cl2EvUjXPPI922VAJMbq","topicId":"I7Vz4s8Jx5JUdgawb9xV","createdAt":"2025-10-28T17:24:20.265Z"},{"id":"nF5rvPhgKhYxvFHSJzkd","type":"concept","content":{"text":"Hac"},"courseId":"134DwgMfh8VYogm3gDyh","unitId":"cl2EvUjXPPI922VAJMbq","topicId":"I7Vz4s8Jx5JUdgawb9xV","createdAt":"2025-10-28T17:24:20.265Z"},{"id":"ozA3bjzE5dW76MHsOMuk","type":"sentence","content":{"text":"Allah tarafından kabul edilmiş haccın karşılığı ancak cennettir."},"courseId":"134DwgMfh8VYogm3gDyh","unitId":"cl2EvUjXPPI922VAJMbq","topicId":"I7Vz4s8Jx5JUdgawb9xV","createdAt":"2025-10-28T17:24:20.265Z"},{"id":"t1BeaIInD0GrriwZRml1","type":"sentence","content":{"text":"Hacıların tüm gayret ve çabası, Yüce Allah’ın rızasını kazanmaktır."},"courseId":"134DwgMfh8VYogm3gDyh","unitId":"cl2EvUjXPPI922VAJMbq","topicId":"I7Vz4s8Jx5JUdgawb9xV","createdAt":"2025-10-28T17:24:20.265Z"},{"id":"yXHAGjbey07SXgsniuLa","type":"definition","content":{"term":"Hac","definition":"Bazı özellikleri taşıyan Müslümanların belirli bir vakitte, belirli kutsal mekânları usulüne uygun bir şekilde ziyaret etmesidir."},"courseId":"134DwgMfh8VYogm3gDyh","unitId":"cl2EvUjXPPI922VAJMbq","topicId":"I7Vz4s8Jx5JUdgawb9xV","createdAt":"2025-10-28T17:24:20.265Z"}]
+[
+  {
+    "id": "1SoRXJ3OdFVaVXlLNAdQ",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "content": {
+      "text": "Tevekkül"
+    },
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "unitId": "cl2EvUjXPPI922VAJMbq"
+  },
+  {
+    "id": "RQLZrGkiZKzvGQMKWKYd",
+    "type": "sentence",
+    "content": {
+      "text": "Gitmeye gücü yetenin o evi ziyaret etmesi, Allah’ın insanlar üzerinde bir hakkıdır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "unitId": "cl2EvUjXPPI922VAJMbq"
+  },
+  {
+    "id": "jD8kef0BDjlEoxIoIqN8",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "content": {
+      "definition": "Sıkıntılar karşısında isyan etmek yerine Allah’a (cc) güvenme ve dayanma hali.",
+      "term": "Tevekkül"
+    },
+    "type": "definition",
+    "unitId": "cl2EvUjXPPI922VAJMbq"
+  },
+  {
+    "id": "nF5rvPhgKhYxvFHSJzkd",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "content": {
+      "text": "Hac"
+    },
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "ozA3bjzE5dW76MHsOMuk",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Allah tarafından kabul edilmiş haccın karşılığı ancak cennettir."
+    },
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "createdAt": "2025-10-28T17:24:20.265Z"
+  },
+  {
+    "id": "t1BeaIInD0GrriwZRml1",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Hacıların tüm gayret ve çabası, Yüce Allah’ın rızasını kazanmaktır."
+    },
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "type": "sentence",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV"
+  },
+  {
+    "id": "yXHAGjbey07SXgsniuLa",
+    "content": {
+      "definition": "Bazı özellikleri taşıyan Müslümanların belirli bir vakitte, belirli kutsal mekânları usulüne uygun bir şekilde ziyaret etmesidir.",
+      "term": "Hac"
+    },
+    "createdAt": "2025-10-28T17:24:20.265Z",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "I7Vz4s8Jx5JUdgawb9xV",
+    "type": "definition"
+  }
+]

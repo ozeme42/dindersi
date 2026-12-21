@@ -8,7 +8,7 @@ import { syncCurriculumManifest } from '@/app/teacher/content-creation/actions';
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
 import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
-import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
+import { recordCurriculumUpdate, ensureContainerCurriculumFresh } from '@/lib/live-curriculum-sync';
 import { formatNotebookSheetHtml } from '@/lib/notebook-sheet-template';
 import {
     countStructuredSummaryWords,
@@ -93,6 +93,7 @@ function getTextWordCount(text: string): number {
 export async function loadAllOzetlerData(): Promise<{ success: boolean; items: OzetItem[]; error?: string }> {
     try {
         await requireTeacher();
+        await ensureContainerCurriculumFresh();
         await fs.mkdir(OZETLER_DIR, { recursive: true }).catch(() => {});
 
         // 1. Manifest

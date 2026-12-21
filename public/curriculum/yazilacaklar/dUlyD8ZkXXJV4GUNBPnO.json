@@ -12,8 +12,8 @@
   ],
   "conceptDefinitions": [
     {
-      "concept": "Fetanet",
-      "definition": "Akıl ve zekâ"
+      "definition": "Akıl ve zekâ",
+      "concept": "Fetanet"
     },
     {
       "concept": "Vahiy",
@@ -28,12 +28,12 @@
       "definition": "Peygamberlerin dürüst ve doğru sözlü olması"
     },
     {
-      "concept": "Tezkiye",
-      "definition": "İnsanların kötü huylardan uzaklaşmalarını sağlamaya çalışmaları. "
+      "definition": "İnsanların kötü huylardan uzaklaşmalarını sağlamaya çalışmaları. ",
+      "concept": "Tezkiye"
     },
     {
-      "concept": "Peygamber",
-      "definition": "Allah'ın elçisi"
+      "definition": "Allah'ın elçisi",
+      "concept": "Peygamber"
     },
     {
       "definition": "Allah’ın (cc) emirlerine uymayanları uyarmak.",
@@ -44,8 +44,8 @@
       "definition": "Allah’ın (cc) emir ve yasaklarını insanlara açıklamak."
     },
     {
-      "concept": "Temsil",
-      "definition": "İslam’ı anlama ve yaşama konusunda insanlara örneklik etmek."
+      "definition": "İslam’ı anlama ve yaşama konusunda insanlara örneklik etmek.",
+      "concept": "Temsil"
     },
     {
       "definition": "Tek yaratıcı inancı",
@@ -64,28 +64,28 @@
       "definition": "Güvenilirlik"
     },
     {
-      "definition": "Doğru sözlülük",
-      "concept": "Sıdk"
+      "concept": "Sıdk",
+      "definition": "Doğru sözlülük"
     },
     {
-      "definition": "Olağanüstü olay",
-      "concept": "Mucize"
+      "concept": "Mucize",
+      "definition": "Olağanüstü olay"
     },
     {
-      "concept": "Vahiy",
-      "definition": "Allah'tan gelen mesaj"
+      "definition": "Allah'tan gelen mesaj",
+      "concept": "Vahiy"
     },
     {
-      "concept": "Tebliğ",
-      "definition": "Vahyi iletme"
+      "definition": "Vahyi iletme",
+      "concept": "Tebliğ"
     },
     {
-      "definition": "Haberci",
-      "concept": "Nebi"
+      "concept": "Nebi",
+      "definition": "Haberci"
     },
     {
-      "concept": "Nübüvvet",
-      "definition": "Peygamberlik görevi"
+      "definition": "Peygamberlik görevi",
+      "concept": "Nübüvvet"
     },
     {
       "definition": "Allah’ın (cc) emirlerine uyanları müjdelemek.",

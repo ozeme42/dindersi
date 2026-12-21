@@ -1,1631 +1,195 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3. Ünite: Detaylı Konu Özetleri</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        'serif': ['"Merriweather"', 'serif'],
-                        'sans': ['"Open Sans"', 'sans-serif'],
-                    },
-                    colors: {
-                        merhamet: '#00897b', // Teal
-                        nezaket: '#8e24aa',  // Purple
-                        vatan: '#c62828',    // Red
-                        dua: '#1565c0'       // Blue
-                    }
-                }
-            }
-        }
-    </script>
-    <style id="smartboardLiveStyles">
-
-    :root {
-      --paper-bg: #ffffff;
-      --page-bg: #f8fafc;
-      --text-dark: #1e293b;
-      --text-muted: #64748b;
-      
-      --c-yellow-bg: #fefce8;
-      --c-yellow-border: #eab308;
-      --c-yellow-badge: #fde047;
-      
-      --c-pink-bg: #fdf2f8;
-      --c-pink-border: #ec4899;
-      --c-pink-badge: #f472b6;
-      
-      --c-cyan-bg: #f0f9ff;
-      --c-cyan-border: #0284c7;
-      --c-cyan-badge: #38bdf8;
-      
-      --c-green-bg: #f0fdf4;
-      --c-green-border: #16a34a;
-      --c-green-badge: #4ade80;
-      
-      --c-orange-bg: #fff7ed;
-      --c-orange-border: #ea580c;
-      --c-orange-badge: #fb923c;
-      
-      --c-purple-bg: #faf5ff;
-      --c-purple-border: #9333ea;
-      --c-purple-badge: #c084fc;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3️⃣ Ahlaki Davranışlar — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: var(--paper-bg, #ffffff);
-      color: var(--text-dark);
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      align-items: stretch;
-      min-height: 100vh;
-      line-height: 1.45;
-      width: 100%;
-      box-sizing: border-box;
-      overflow-x: hidden;
-    }
-
-    /* Print / Export Bar */
-    .toolbar {
-      width: 100%;
-      max-width: 100%;
-      display: flex;
-      justify-content: flex-end;
-      align-items: center;
-      gap: 12px;
-      padding: 8px 24px;
-      background: #f8fafc;
-      border-bottom: 1px solid #e2e8f0;
-      box-sizing: border-box;
-      margin-bottom: 0;
-    }
-
-    .toolbar-info {
-      font-size: 16px;
-      font-weight: bold;
-      color: #0369a1;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-family: 'Patrick Hand', cursive;
-    }
-
-    .btn {
-      background: #ffffff;
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
       color: #1e293b;
-      border: 2px solid #cbd5e1;
-      padding: 6px 14px;
-      border-radius: 10px;
-      font-family: 'Patrick Hand', cursive !important;
-      font-size: 15px;
-      cursor: pointer;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-      transition: all 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
     }
-    .btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #0284c7;
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
     }
-
-    /* Not Kağıdı (Notebook Sheet Canvas): Sağa sola tam yaslı (Full-Width Edge-to-Edge) */
-    .notebook-sheet, .fasikul-page {
-      width: 100% !important;
-      max-width: 100% !important;
-      background: var(--paper-bg);
-      border: none !important;
-      box-shadow: none !important;
-      border-radius: 0 !important;
-      padding: 24px 32px 48px 32px !important;
-      position: relative;
-      margin: 0 !important;
-      box-sizing: border-box !important;
-    }
-
-    /* ══ MARKA ALANI (DinDersi Atölyesi) ══ */
     .sheet-brand-bar {
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       border-bottom: 1.5px dashed #cbd5e1;
       padding-bottom: 10px;
       margin-bottom: 16px;
-      font-family: 'Patrick Hand', cursive, sans-serif;
-    }
-    .brand-pill {
-      background: #f0f9ff;
-      color: #0369a1;
-      font-weight: bold;
-      font-size: 16px;
-      padding: 4px 14px;
-      border-radius: 14px;
-      border: 2px solid #0284c7;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      box-shadow: 2px 2px 0 #0284c7;
-      letter-spacing: 0.3px;
-    }
-    .brand-pill strong {
-      color: #0284c7;
-      font-size: 17.5px;
-      font-weight: 800;
-    }
-    .brand-motto {
-      font-size: 14px;
-      color: #64748b;
-      font-style: italic;
-      font-weight: 600;
-    }
-
-    @media (max-width: 640px) {
-      .sheet-brand-bar {
-        flex-direction: column;
-        gap: 6px;
-        align-items: center;
-        text-align: center;
-      }
-    }
-
-    /* Başlık Bölümü (Header) - Kesinlikle Tam Ortalanmış & Dengeli 3 Kolonlu Grid */
-    .header, .fasikul-header {
-      display: grid !important;
-      grid-template-columns: minmax(140px, 200px) 1fr minmax(140px, 200px) !important;
-      align-items: center !important;
-      justify-content: center !important;
-      border-bottom: 2.5px dashed #94a3b8;
-      padding-bottom: 20px;
-      margin-bottom: 22px;
-      position: relative;
-      gap: 16px;
-      width: 100%;
-    }
-
-    /* Sol Sınıf/Ders Rozeti */
-    .badge-grade {
-      grid-column: 1 !important;
-      justify-self: start !important;
-      background: #fde047;
-      color: #1e293b;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 6px 14px;
-      border: 2.5px solid #1e293b;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      transform: rotate(-2.5deg);
-      display: inline-block;
-      box-shadow: 3px 3px 0 #1e293b;
-      text-align: center;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      line-height: 1.25;
-      word-break: normal;
-      white-space: normal;
-    }
-
-    /* Orta Başlık Alanı - SAYFANIN TAM MERKEZİNE MATEMATİKSEL OLARAK HİZALANIR */
-    .title-area {
-      grid-column: 2 !important;
-      justify-self: center !important;
-      text-align: center !important;
-      padding: 0 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      max-width: 580px;
-    }
-
-    /* Ana Başlık Kapsülü */
-    .title-banner, .unit-banner {
-      font-family: 'Caveat', cursive;
-      font-size: 32px;
-      font-weight: 700;
-      color: #0f172a;
-      border: 2.5px solid #0284c7;
-      background: #e0f2fe;
-      display: inline-block;
-      padding: 5px 24px;
-      border-radius: 14px;
-      box-shadow: 3px 3px 0 #0284c7;
-      line-height: 1.25;
-      text-align: center;
-      max-width: 100%;
-      word-break: keep-all;
-    }
-
-    /* Alt Başlık Kapsülü */
-    .subtitle-banner {
-      margin-top: 8px;
-      background: #f472b6;
-      color: #fff;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 3px 18px;
-      border-radius: 20px;
-      display: inline-block;
-      box-shadow: 2px 2px 0 #be185d;
-      transform: rotate(0.8deg);
-      text-align: center;
-      max-width: 100%;
-    }
-
-    /* Sağ Taraf: Altın Kural / Önemli İpucu Kutucuğu */
-    .quote-box {
-      grid-column: 3 !important;
-      justify-self: end !important;
-      text-align: right !important;
-      font-size: 14.5px;
-      color: #475569;
-      line-height: 1.35;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      background: #f8fafc;
-      padding: 8px 12px;
-      border: 1.5px dashed #94a3b8;
-      border-radius: 10px;
-    }
-    .quote-box strong {
-      color: #0369a1;
-      display: block;
-      font-size: 15px;
-    }
-
-    @media (max-width: 768px) {
-      .header, .fasikul-header {
-        grid-template-columns: 1fr !important;
-        justify-items: center !important;
-        text-align: center !important;
-        gap: 14px !important;
-      }
-      .badge-grade, .title-area, .quote-box {
-        grid-column: 1 !important;
-        justify-self: center !important;
-        text-align: center !important;
-        max-width: 100% !important;
-      }
-    }
-
-    /* ══ KUTUCUKLAR (Sarı, Mavi, Pembe, Yeşil) ══ */
-    .box, .card-box {
-      border: 2.5px solid;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      padding: 18px 22px;
-      margin-bottom: 20px;
-      position: relative;
-    }
-
-    .box-yellow, .card-yellow { 
-      background: var(--c-yellow-bg); 
-      border-color: var(--c-yellow-border); 
-      box-shadow: 3px 3px 0 var(--c-yellow-border); 
-    }
-    .box-pink, .card-pink { 
-      background: var(--c-pink-bg); 
-      border-color: var(--c-pink-border); 
-      box-shadow: 3px 3px 0 var(--c-pink-border); 
-    }
-    .box-cyan, .box-blue, .card-blue { 
-      background: var(--c-cyan-bg); 
-      border-color: var(--c-cyan-border); 
-      box-shadow: 3px 3px 0 var(--c-cyan-border); 
-    }
-    .box-green, .card-green { 
-      background: var(--c-green-bg); 
-      border-color: var(--c-green-border); 
-      box-shadow: 3px 3px 0 var(--c-green-border); 
-    }
-    .box-orange, .card-orange { 
-      background: var(--c-orange-bg); 
-      border-color: var(--c-orange-border); 
-      box-shadow: 3px 3px 0 var(--c-orange-border); 
-    }
-    .box-purple, .card-purple { 
-      background: var(--c-purple-bg); 
-      border-color: var(--c-purple-border); 
-      box-shadow: 3px 3px 0 var(--c-purple-border); 
-    }
-
-    .box-title, .card-title {
-      font-family: 'Caveat', cursive;
-      font-size: 26px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
       gap: 8px;
-      margin-bottom: 12px;
-      letter-spacing: 0.5px;
-    }
-
-    .box-yellow .box-title { color: #a16207; }
-    .box-pink .box-title { color: #be185d; }
-    .box-cyan .box-title { color: #0369a1; }
-    .box-green .box-title { color: #15803d; }
-    .box-orange .box-title { color: #c2410c; }
-    .box-purple .box-title { color: #7e22ce; }
-
-    /* Vurgu Etiketi */
-    .tag-exam, .tag-highlight {
-      background: #ef4444;
-      color: #fff;
-      font-size: 14px;
-      padding: 2px 10px;
-      border-radius: 12px;
-      font-family: 'Patrick Hand', cursive;
-      margin-left: 8px;
-      box-shadow: 1px 1px 0 #991b1b;
-      display: inline-block;
-    }
-
-    /* Sarı Fosforlu Vurgulama (<mark> ve .highlight) */
-    mark, .highlight, .hl-yellow {
-      background: #fef08a;
-      padding: 1px 6px;
-      border-radius: 4px;
-      font-weight: bold;
-      color: #854d0e;
-      display: inline;
-    }
-
-    /* ══ KAVRAMLAR KUTUSU: SİMETRİK 3x2 GRİD ══ */
-    .concepts-grid {
-      display: grid !important;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-      grid-auto-rows: minmax(min-content, max-content) !important;
-      grid-template-rows: auto !important;
-      gap: 14px !important;
-    }
-
-    @media (max-width: 820px) {
-      .concepts-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      }
-    }
-
-    @media (max-width: 540px) {
-      .concepts-grid {
-        grid-template-columns: 1fr !important;
-      }
-    }
-
-    .concept-card, .concept-item {
-      background: rgba(255, 255, 255, 0.7);
-      border: 1.5px solid #fde047;
-      border-radius: 12px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
-      box-shadow: 1px 2px 4px rgba(0,0,0,0.03);
-      height: auto !important;
-      min-height: fit-content !important;
-      box-sizing: border-box !important;
-    }
-
-    .concept-badge, .c-tag {
-      font-weight: bold;
-      padding: 2px 12px;
-      border-radius: 20px;
-      font-size: 15px;
-      white-space: nowrap;
-      border: 1.5px solid;
-      display: inline-block;
-      align-self: flex-start;
-      margin-bottom: 2px;
-    }
-
-    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
-    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
-    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
-    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
-    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
-    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
-
-    /* ══ İKİ SÜTUNLU DETAY ALANI (1 ile 2 yan yana, 3 ile 4 yan yana) ══ */
-    .columns-2, .grid-2 {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      grid-auto-flow: row !important;
-      columns: auto !important;
-      column-count: auto !important;
-      gap: 18px !important;
-      margin-bottom: 20px !important;
-    }
-
-    @media (max-width: 768px) {
-      .columns-2, .grid-2 { grid-template-columns: 1fr !important; }
-      .header, .fasikul-header { flex-direction: column; gap: 14px; text-align: center; }
-      .quote-box { text-align: center; }
-    }
-
-    .list-item {
-      font-size: 17.5px;
-      line-height: 1.4;
-      margin-bottom: 12px;
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
-      color: #334155;
-    }
-    .list-item strong { color: #0f172a; }
-    .list-item:last-child { margin-bottom: 0; }
-
-    .bullet-num {
-      width: 25px;
-      height: 25px;
-      min-width: 25px;
-      border-radius: 50%;
-      background: #0284c7;
-      color: #fff;
-      font-weight: bold;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      margin-top: 2px;
-      box-shadow: 1px 1px 0 rgba(0,0,0,0.2);
-    }
-    .bullet-num-pink { background: #ec4899; }
-    .bullet-num-green { background: #16a34a; }
-    .bullet-num-orange { background: #ea580c; }
-    .bullet-num-purple { background: #9333ea; }
-
-    /* ══ ALT KUTU (Yeşil Blok - En Çok Karıştırılanlar ve Kritik Noktalar) ══ */
-    .traps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
-    .trap-card {
-      background: rgba(255, 255, 255, 0.75);
-      border: 1.5px solid #86efac;
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
-    }
-    .trap-card strong {
-      color: #15803d;
-      display: block;
-      margin-bottom: 4px;
-      font-family: 'Caveat', cursive;
-      font-size: 20px;
-    }
-
-    /* Zaman Çizelgesi (Timeline) */
-    .timeline {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      position: relative;
-      padding-top: 18px;
-      margin-top: 8px;
-      overflow-x: auto;
-    }
-    .timeline::before {
-      content: "";
-      position: absolute;
-      top: 28px;
-      left: 10px;
-      right: 10px;
-      height: 3px;
-      background: repeating-linear-gradient(90deg, #ea580c, #ea580c 8px, transparent 8px, transparent 14px);
-      z-index: 1;
-    }
-    .timeline-node {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      position: relative;
-      z-index: 2;
-      width: 95px;
-      min-width: 80px;
-      padding: 0 4px;
-    }
-    .t-year {
-      background: #ea580c;
-      color: #fff;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 8px;
-      border-radius: 12px;
-      margin-bottom: 7px;
-      box-shadow: 1px 2px 0 rgba(0,0,0,0.15);
-      white-space: nowrap;
-    }
-    .t-dot {
-      width: 14px;
-      height: 14px;
-      background: #fff;
-      border: 3px solid #ea580c;
-      border-radius: 50%;
-      margin-bottom: 6px;
-      box-shadow: 0 0 0 2px #ffedd5;
-    }
-    .t-desc {
-      font-size: 13.5px;
-      line-height: 1.25;
-      color: #334155;
-    }
-
-    /* Footer */
-    .footer, .fasikul-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1.5px dashed #cbd5e1;
-      padding-top: 14px;
-      margin-top: 16px;
-      font-size: 16px;
-      color: #64748b;
-      gap: 12px;
-    }
-    .footer strong, .fasikul-footer strong { color: #0284c7; }
-
-    /* ══ AKILLI TAHTA ODAK VE BÖLÜM BÜYÜTME SİSTEMİ ══ */
-    .sb-focusable {
-      cursor: pointer !important;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
-      position: relative !important;
-    }
-    .sb-focusable:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1), 3px 3px 0 currentColor !important;
-    }
-
-    .sb-zoom-trigger-btn {
-      position: absolute !important;
-      top: 10px !important;
-      right: 12px !important;
-      z-index: 10 !important;
-      background: #ffffff !important;
-      color: #0284c7 !important;
-      border: 2px solid #0284c7 !important;
-      width: 34px !important;
-      height: 34px !important;
-      padding: 0 !important;
-      border-radius: 10px !important;
-      cursor: pointer !important;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1) !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      transition: all 0.2s ease !important;
-      pointer-events: auto !important;
-    }
-    .sb-zoom-trigger-btn:hover {
-      background: #0284c7 !important;
-      color: #ffffff !important;
-      transform: scale(1.1) !important;
-      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35) !important;
-    }
-    .sb-zoom-trigger-btn:active {
-      transform: scale(0.95) !important;
-    }
-
-    #smartboardFocusOverlay {
-      display: none;
-      position: fixed !important;
-      inset: 0 !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      width: 100vw !important;
-      height: 100vh !important;
-      max-width: 100vw !important;
-      max-height: 100vh !important;
-      z-index: 2147483647 !important;
-      background: rgba(15, 23, 42, 0.97) !important;
-      backdrop-filter: blur(16px) !important;
-      -webkit-backdrop-filter: blur(16px) !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      justify-content: flex-start !important;
-      padding: 10px 14px 14px 14px !important;
-      overflow: hidden !important;
-      box-sizing: border-box !important;
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      zoom: 1 !important;
-      transform: none !important;
-      margin: 0 !important;
-    }
-    #smartboardFocusOverlay.active {
-      display: flex !important;
-      pointer-events: auto !important;
-    }
-
-    .smartboard-toolbar {
-      width: 100% !important;
-      max-width: 100% !important;
-      background: #0f172a !important;
-      border: 2px solid #334155 !important;
-      border-radius: 16px !important;
-      padding: 8px 18px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 12px !important;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
-      color: #fff !important;
-      flex-wrap: wrap !important;
-      margin: 0 0 10px 0 !important;
-      flex-shrink: 0 !important;
-      box-sizing: border-box !important;
-    }
-
-    .sb-info {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .sb-brand-tag {
-      background: #0284c7;
-      color: #ffffff;
-      font-weight: bold;
-      font-size: 13.5px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1px solid #38bdf8;
-      letter-spacing: 0.3px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-    }
-    .sb-tag {
-      background: #fde047;
-      color: #1e293b;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1.5px solid #1e293b;
-    }
-    .sb-title {
-      font-size: 20px;
-      color: #38bdf8;
-      max-width: 420px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      font-family: 'Caveat', cursive;
-    }
-
-    .sb-controls {
-      display: flex;
-      align-items: center;
-      gap: 10px;
       flex-wrap: wrap;
     }
-    .sb-btn-group {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(255,255,255,0.06);
-      padding: 4px 8px;
-      border-radius: 12px;
-      border: 1px solid rgba(255,255,255,0.1);
-    }
-    .sb-label {
-      font-size: 14px;
-      color: #94a3b8;
-      margin-right: 4px;
-    }
-    .sb-zoom-badge {
-      font-size: 14px;
-      font-weight: bold;
-      color: #fde047;
-      min-width: 44px;
-      text-align: center;
-      font-family: monospace;
-    }
-    .sb-btn {
-      background: #1e293b;
-      color: #f8fafc;
-      border: 1.5px solid #475569;
-      padding: 5px 12px;
-      border-radius: 10px;
-      font-size: 15px;
-      font-weight: bold;
-      font-family: 'Patrick Hand', cursive !important;
-      cursor: pointer;
-      transition: all 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      line-height: 1.2;
-    }
-    .sb-btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #38bdf8;
-      transform: translateY(-1px);
-    }
-    .sb-btn-ghost {
-      background: transparent;
-      border-color: transparent;
-      color: #cbd5e1;
-    }
-    .sb-btn-ghost:hover {
-      background: rgba(255,255,255,0.1);
-    }
-    .sb-btn-fullscreen {
-      background: #4338ca;
-      border-color: #6366f1;
-      color: #fff;
-    }
-    .sb-btn-fullscreen:hover {
-      background: #4f46e5;
-    }
-    .sb-btn-close {
-      background: #991b1b;
-      border-color: #ef4444;
-      color: #fff;
-    }
-    .sb-btn-close:hover {
-      background: #b91c1c;
-    }
-
-    .smartboard-stage {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: stretch !important;
-      align-items: stretch !important;
-      padding: 0 !important;
-      margin: 0 !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      background: #ffffff !important;
-      border: 3.5px solid #1e293b !important;
-      border-radius: 24px !important;
-      box-shadow: 0 25px 60px rgba(0,0,0,0.4) !important;
-      padding: 24px 32px 48px 32px !important;
-      box-sizing: border-box !important;
-      color: #1e293b !important;
-      position: relative !important;
-      font-size: calc(21px * var(--sb-scale, 1.3));
-      line-height: 1.55;
-      transition: font-size 0.15s ease;
-      display: flex !important;
-      flex-direction: column !important;
-      overflow-y: auto !important;
-      overflow-x: hidden !important;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar {
-      width: 10px;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar-track {
-      background: rgba(0, 0, 0, 0.05);
-      border-radius: 8px;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar-thumb {
-      background: rgba(14, 165, 233, 0.5);
-      border-radius: 8px;
-    }
-    .smartboard-card-wrap::-webkit-scrollbar-thumb:hover {
-      background: rgba(14, 165, 233, 0.8);
-    }
-    .smartboard-card-wrap .box-title {
-      font-size: calc(30px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 20px !important;
-      border-bottom: 2px dashed rgba(0,0,0,0.15) !important;
-      padding-bottom: 12px !important;
-      flex-shrink: 0 !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      width: 100% !important;
-    }
-    .smartboard-card-wrap #sbCardContent {
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      display: flex !important;
-      flex-direction: column !important;
-      flex: 0 0 auto !important;
-    }
-    .smartboard-card-wrap .concepts-grid {
-      display: grid !important;
-      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-      grid-auto-rows: minmax(min-content, max-content) !important;
-      grid-template-rows: auto !important;
-      gap: calc(18px * var(--sb-scale, 1.3)) !important;
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      flex: 0 0 auto !important;
-      box-sizing: border-box !important;
-      align-content: start !important;
-      align-items: stretch !important;
-      margin-bottom: 30px !important;
-    }
-    @media (max-width: 900px) {
-      .smartboard-card-wrap .concepts-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      }
-    }
-    @media (max-width: 600px) {
-      .smartboard-card-wrap .concepts-grid {
-        grid-template-columns: 1fr !important;
-      }
-    }
-    .smartboard-card-wrap .concept-card,
-    .smartboard-card-wrap .concept-item {
-      padding: calc(14px * var(--sb-scale, 1.3)) calc(18px * var(--sb-scale, 1.3)) !important;
-      height: auto !important;
-      min-height: fit-content !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: flex-start !important;
-      align-items: flex-start !important;
-      gap: calc(8px * var(--sb-scale, 1.3)) !important;
-      border-radius: 16px !important;
-      border: 2px solid rgba(0,0,0,0.12) !important;
-      background: rgba(255,255,255,0.95) !important;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04) !important;
-      box-sizing: border-box !important;
-      overflow: visible !important;
-    }
-    .smartboard-card-wrap .concept-badge,
-    .smartboard-card-wrap .c-tag {
-      font-size: calc(20px * var(--sb-scale, 1.3)) !important;
-      padding: calc(4px * var(--sb-scale, 1.3)) calc(14px * var(--sb-scale, 1.3)) !important;
-      border-radius: 14px !important;
-      display: inline-block !important;
-      width: fit-content !important;
-      max-width: 100% !important;
-      font-weight: bold !important;
-      margin-bottom: calc(6px * var(--sb-scale, 1.3)) !important;
-      flex-shrink: 0 !important;
-      flex-grow: 0 !important;
-      align-self: flex-start !important;
-      white-space: normal !important;
-    }
-    .smartboard-card-wrap .concept-card p,
-    .smartboard-card-wrap .concept-card .concept-desc,
-    .smartboard-card-wrap .concept-card .concept-text,
-    .smartboard-card-wrap .concept-item p,
-    .smartboard-card-wrap .concept-item .concept-desc {
-      font-size: calc(18px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.5 !important;
-      color: #1e293b !important;
-      margin: 0 !important;
-      flex: 1 1 auto !important;
-      width: 100% !important;
-      word-break: normal !important;
-      overflow-wrap: break-word !important;
-    }
-    .smartboard-card-wrap mark {
-      background: #fef08a !important;
-      color: #854d0e !important;
-      padding: 2px 6px !important;
-      border-radius: 6px !important;
-      font-weight: 700 !important;
-    }
-    .smartboard-card-wrap .columns-2,
-    .smartboard-card-wrap .grid-2 {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      grid-auto-flow: row !important;
-      columns: auto !important;
-      column-count: auto !important;
-      grid-template-rows: auto !important;
-      grid-auto-rows: minmax(min-content, max-content) !important;
-      gap: calc(20px * var(--sb-scale, 1.3)) !important;
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      flex: 0 0 auto !important;
-      box-sizing: border-box !important;
-      margin-bottom: 24px !important;
-    }
-    @media (max-width: 768px) {
-      .smartboard-card-wrap .columns-2,
-      .smartboard-card-wrap .grid-2 {
-        grid-template-columns: 1fr !important;
-      }
-    }
-    .smartboard-card-wrap .columns-2 > section,
-    .smartboard-card-wrap .columns-2 > div:not(.list-item),
-    .smartboard-card-wrap .grid-2 > div:not(.list-item) {
-      display: flex !important;
-      flex-direction: column !important;
-      height: auto !important;
-      min-height: min-content !important;
-      padding: 18px 22px !important;
-      border-radius: 16px !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .list-item {
-      font-size: calc(21px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: calc(14px * var(--sb-scale, 1.3)) !important;
-      gap: calc(14px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      display: flex !important;
-      flex-direction: row !important;
-      align-items: flex-start !important;
-      height: auto !important;
-      padding: 6px 8px !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .bullet-num {
-      width: calc(36px * var(--sb-scale, 1.3)) !important;
-      height: calc(36px * var(--sb-scale, 1.3)) !important;
-      min-width: calc(36px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(19px * var(--sb-scale, 1.3)) !important;
-      flex-shrink: 0 !important;
-    }
-    .smartboard-card-wrap .traps-grid {
-      display: grid !important;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)) !important;
-      grid-template-rows: auto !important;
-      gap: 18px !important;
-      width: 100% !important;
-      height: auto !important;
-      min-height: min-content !important;
-      flex: 0 0 auto !important;
-      box-sizing: border-box !important;
-      margin-bottom: 24px !important;
-    }
-    .smartboard-card-wrap .trap-card {
-      padding: calc(20px * var(--sb-scale, 1.3)) calc(24px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(21px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      border-radius: 18px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      height: auto !important;
-      min-height: min-content !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .trap-card strong {
-      font-size: calc(25px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 8px !important;
-    }
-
-    /* ══ GÖRSEL DÜZENLEME MODU (WYSIWYG IN-PLACE EDITING) ══ */
-    body.visual-editing-active {
-      cursor: text !important;
-    }
-    body.visual-editing-active .sb-zoom-trigger-btn {
-      display: none !important;
-    }
-    body.visual-editing-active .sheet-brand-bar,
-    body.visual-editing-active .footer,
-    body.visual-editing-active .fasikul-footer,
-    body.visual-editing-active .toolbar {
-      user-select: none !important;
-      -webkit-user-select: none !important;
-      opacity: 0.65;
-    }
-    body.visual-editing-active [contenteditable="true"]:focus,
-    body.visual-editing-active .box:focus-within,
-    body.visual-editing-active .card-box:focus-within {
-      outline: 2.5px solid #6366f1 !important;
-      outline-offset: 3px !important;
-      box-shadow: 0 0 0 5px rgba(99, 102, 241, 0.18) !important;
-    }
-    body.visual-editing-active .box:hover,
-    body.visual-editing-active .card-box:hover,
-    body.visual-editing-active .concept-card:hover,
-    body.visual-editing-active .trap-card:hover {
-      outline: 2px dashed rgba(99, 102, 241, 0.5) !important;
-      outline-offset: 3px !important;
-    }
-
-    /* ══ YAZDIRMA AYARLARI (@media print) ══ */
-    @media print {
-      @page {
-        size: A4 portrait;
-        margin: 12mm 10mm 12mm 10mm;
-      }
-
-      * {
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
-
-      html, body {
-        background: #ffffff !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        color: #1e293b !important;
-      }
-
-      /* Yazdırmada gereksiz arayüz butonlarını ve akıllı tahta panellerini gizle */
-      .toolbar,
-      .smartboard-toolbar,
-      .sb-focusable::after,
-      .sb-zoom-trigger-btn,
-      #smartboardFocusOverlay,
-      nav,
-      .navbar,
-      aside,
-      .no-print,
-      .btn-print,
-      button.btn {
-        display: none !important;
-      }
-
-      /* Defter kağıdı tuvali / Fasikül sayfası */
-      .notebook-sheet, .fasikul-page { 
-        border: none !important; 
-        box-shadow: none !important; 
-        width: 100% !important; 
-        max-width: 100% !important; 
-        padding: 0 !important; 
-        margin: 0 0 16px 0 !important;
-        page-break-after: auto;
-        break-after: auto;
-      }
-
-      /* ══ BÖLÜMLERİN İKİ SAYFAYA BÖLÜNMESİNİ KESİN OLARAK ENGELLEYEN KURALLAR ══ */
-      /* Tüm kutucuklar, kartlar, tematik bloklar ve kavramlar bir bütün halinde tek sayfada kalır */
-      .box,
-      .card-box,
-      .box-yellow,
-      .box-pink,
-      .box-cyan,
-      .box-blue,
-      .box-green,
-      .box-orange,
-      .box-purple,
-      .card-yellow,
-      .card-pink,
-      .card-blue,
-      .card-green,
-      .card-orange,
-      .card-purple,
-      .concept-card,
-      .concept-item,
-      .trap-card,
-      .quote-box,
-      .timeline,
-      .timeline-node,
-      .sheet-brand-bar,
-      .header,
-      .fasikul-header,
-      .footer,
-      .fasikul-footer,
-      .section,
-      section,
-      article,
-      .section-card,
-      .content-section,
-      .ozet-section,
-      .card,
-      figure,
-      blockquote,
-      table,
-      tr,
-      .sb-focusable {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-        -webkit-column-break-inside: avoid !important;
-      }
-
-      /* Başlıkların sayfa dibinde tek başına (yetim) kalmasını önle */
-      h1, h2, h3, h4, h5, h6,
-      .box-title,
-      .card-title,
-      .title-banner,
-      .unit-banner {
-        break-after: avoid !important;
-        page-break-after: avoid !important;
-      }
-
-      /* Liste maddelerinin bölünmesini önle */
-      li, .list-item {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-      }
-
-      /* Grid ve Çoklu Kolon Yapılarında İçerik Akışı */
-      .columns-2,
-      .grid-2,
-      .concepts-grid,
-      .traps-grid,
-      .grid {
-        break-inside: auto;
-        page-break-inside: auto;
-      }
-
-      .columns-2 > *,
-      .grid-2 > *,
-      .concepts-grid > *,
-      .traps-grid > * {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-        -webkit-column-break-inside: avoid !important;
-      }
-    }
-
-</style>
-
-<style id="notebookSheetLiveStyles">
-
-    :root {
-      --paper-bg: #ffffff;
-      --page-bg: #f8fafc;
-      --text-dark: #1e293b;
-      --text-muted: #64748b;
-      
-      --c-yellow-bg: #fefce8;
-      --c-yellow-border: #eab308;
-      --c-yellow-badge: #fde047;
-      
-      --c-pink-bg: #fdf2f8;
-      --c-pink-border: #ec4899;
-      --c-pink-badge: #f472b6;
-      
-      --c-cyan-bg: #f0f9ff;
-      --c-cyan-border: #0284c7;
-      --c-cyan-badge: #38bdf8;
-      
-      --c-green-bg: #f0fdf4;
-      --c-green-border: #16a34a;
-      --c-green-badge: #4ade80;
-      
-      --c-orange-bg: #fff7ed;
-      --c-orange-border: #ea580c;
-      --c-orange-badge: #fb923c;
-      
-      --c-purple-bg: #faf5ff;
-      --c-purple-border: #9333ea;
-      --c-purple-badge: #c084fc;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--page-bg);
-      background-image: 
-        radial-gradient(#cbd5e1 1.2px, transparent 1.2px),
-        radial-gradient(#cbd5e1 1.2px, #f8fafc 1.2px);
-      background-size: 24px 24px;
-      color: var(--text-dark);
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      padding: 24px 16px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-height: 100vh;
-      line-height: 1.45;
-    }
-
-    /* Print / Export Bar */
-    .toolbar {
-      width: 100%;
-      max-width: 940px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .toolbar-info {
-      font-size: 16px;
-      font-weight: bold;
-      color: #0369a1;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-family: 'Patrick Hand', cursive;
-    }
-
-    .btn {
-      background: #ffffff;
-      color: #1e293b;
-      border: 2px solid #cbd5e1;
-      padding: 8px 18px;
-      border-radius: 12px;
-      font-family: 'Patrick Hand', cursive !important;
-      font-size: 17px;
-      cursor: pointer;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-      transition: all 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #0284c7;
-    }
-
-    /* Not Kağıdı (Notebook Sheet Canvas): 3px koyu füme kenarlık (#1e293b), 20px yuvarlatılmış köşe */
-    .notebook-sheet, .fasikul-page {
-      width: 100%;
-      max-width: 940px;
-      background: var(--paper-bg);
-      border: 3px solid #1e293b;
-      box-shadow: 
-        0 15px 35px rgba(0,0,0,0.08),
-        0 4px 12px rgba(0,0,0,0.05);
-      border-radius: 20px;
-      padding: 34px 30px;
-      position: relative;
-      margin-bottom: 24px;
-    }
-
-    /* ══ MARKA ALANI (DinDersi Atölyesi) ══ */
-    .sheet-brand-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1.5px dashed #cbd5e1;
-      padding-bottom: 10px;
-      margin-bottom: 16px;
-      font-family: 'Patrick Hand', cursive, sans-serif;
-    }
     .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       background: #f0f9ff;
-      color: #0369a1;
-      font-weight: bold;
-      font-size: 16px;
-      padding: 4px 14px;
-      border-radius: 14px;
       border: 2px solid #0284c7;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
+      border-radius: 999px;
+      padding: 4px 12px;
       box-shadow: 2px 2px 0 #0284c7;
-      letter-spacing: 0.3px;
-    }
-    .brand-pill strong {
       color: #0284c7;
-      font-size: 17.5px;
-      font-weight: 800;
-    }
-    .brand-motto {
-      font-size: 14px;
-      color: #64748b;
-      font-style: italic;
-      font-weight: 600;
-    }
-
-    @media (max-width: 640px) {
-      .sheet-brand-bar {
-        flex-direction: column;
-        gap: 6px;
-        align-items: center;
-        text-align: center;
-      }
-    }
-
-    /* Başlık Bölümü (Header) - Kesinlikle Tam Ortalanmış & Dengeli 3 Kolonlu Grid */
-    .header, .fasikul-header {
-      display: grid !important;
-      grid-template-columns: minmax(140px, 200px) 1fr minmax(140px, 200px) !important;
-      align-items: center !important;
-      justify-content: center !important;
-      border-bottom: 2.5px dashed #94a3b8;
-      padding-bottom: 20px;
-      margin-bottom: 22px;
-      position: relative;
-      gap: 16px;
-      width: 100%;
-    }
-
-    /* Sol Sınıf/Ders Rozeti */
-    .badge-grade {
-      grid-column: 1 !important;
-      justify-self: start !important;
-      background: #fde047;
-      color: #1e293b;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 6px 14px;
-      border: 2.5px solid #1e293b;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      transform: rotate(-2.5deg);
-      display: inline-block;
-      box-shadow: 3px 3px 0 #1e293b;
-      text-align: center;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      line-height: 1.25;
-      word-break: normal;
-      white-space: normal;
-    }
-
-    /* Orta Başlık Alanı - SAYFANIN TAM MERKEZİNE MATEMATİKSEL OLARAK HİZALANIR */
-    .title-area {
-      grid-column: 2 !important;
-      justify-self: center !important;
-      text-align: center !important;
-      padding: 0 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      max-width: 580px;
-    }
-
-    /* Ana Başlık Kapsülü */
-    .title-banner, .unit-banner {
-      font-family: 'Caveat', cursive;
-      font-size: 32px;
+      font-size: 16px;
       font-weight: 700;
-      color: #0f172a;
-      border: 2.5px solid #0284c7;
-      background: #e0f2fe;
-      display: inline-block;
-      padding: 5px 24px;
-      border-radius: 14px;
-      box-shadow: 3px 3px 0 #0284c7;
-      line-height: 1.25;
-      text-align: center;
-      max-width: 100%;
-      word-break: keep-all;
     }
-
-    /* Alt Başlık Kapsülü */
-    .subtitle-banner {
-      margin-top: 8px;
-      background: #f472b6;
-      color: #fff;
-      font-size: 17px;
-      font-weight: bold;
-      padding: 3px 18px;
-      border-radius: 20px;
-      display: inline-block;
-      box-shadow: 2px 2px 0 #be185d;
-      transform: rotate(0.8deg);
-      text-align: center;
-      max-width: 100%;
-    }
-
-    /* Sağ Taraf: Altın Kural / Önemli İpucu Kutucuğu */
-    .quote-box {
-      grid-column: 3 !important;
-      justify-self: end !important;
-      text-align: right !important;
-      font-size: 14.5px;
-      color: #475569;
-      line-height: 1.35;
-      width: 100%;
-      max-width: 200px;
-      box-sizing: border-box;
-      background: #f8fafc;
-      padding: 8px 12px;
-      border: 1.5px dashed #94a3b8;
-      border-radius: 10px;
-    }
-    .quote-box strong {
-      color: #0369a1;
-      display: block;
-      font-size: 15px;
-    }
-
-    @media (max-width: 768px) {
-      .header, .fasikul-header {
-        grid-template-columns: 1fr !important;
-        justify-items: center !important;
-        text-align: center !important;
-        gap: 14px !important;
-      }
-      .badge-grade, .title-area, .quote-box {
-        grid-column: 1 !important;
-        justify-self: center !important;
-        text-align: center !important;
-        max-width: 100% !important;
-      }
-    }
-
-    /* ══ KUTUCUKLAR (Sarı, Mavi, Pembe, Yeşil) ══ */
-    .box, .card-box {
-      border: 2.5px solid;
-      border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
-      padding: 18px 22px;
-      margin-bottom: 20px;
-      position: relative;
-    }
-
-    .box-yellow, .card-yellow { 
-      background: var(--c-yellow-bg); 
-      border-color: var(--c-yellow-border); 
-      box-shadow: 3px 3px 0 var(--c-yellow-border); 
-    }
-    .box-pink, .card-pink { 
-      background: var(--c-pink-bg); 
-      border-color: var(--c-pink-border); 
-      box-shadow: 3px 3px 0 var(--c-pink-border); 
-    }
-    .box-cyan, .box-blue, .card-blue { 
-      background: var(--c-cyan-bg); 
-      border-color: var(--c-cyan-border); 
-      box-shadow: 3px 3px 0 var(--c-cyan-border); 
-    }
-    .box-green, .card-green { 
-      background: var(--c-green-bg); 
-      border-color: var(--c-green-border); 
-      box-shadow: 3px 3px 0 var(--c-green-border); 
-    }
-    .box-orange, .card-orange { 
-      background: var(--c-orange-bg); 
-      border-color: var(--c-orange-border); 
-      box-shadow: 3px 3px 0 var(--c-orange-border); 
-    }
-    .box-purple, .card-purple { 
-      background: var(--c-purple-bg); 
-      border-color: var(--c-purple-border); 
-      box-shadow: 3px 3px 0 var(--c-purple-border); 
-    }
-
-    .box-title, .card-title {
-      font-family: 'Caveat', cursive;
-      font-size: 26px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-      letter-spacing: 0.5px;
-    }
-
-    .box-yellow .box-title { color: #a16207; }
-    .box-pink .box-title { color: #be185d; }
-    .box-cyan .box-title { color: #0369a1; }
-    .box-green .box-title { color: #15803d; }
-    .box-orange .box-title { color: #c2410c; }
-    .box-purple .box-title { color: #7e22ce; }
-
-    /* Vurgu Etiketi */
-    .tag-exam, .tag-highlight {
-      background: #ef4444;
-      color: #fff;
-      font-size: 14px;
-      padding: 2px 10px;
-      border-radius: 12px;
-      font-family: 'Patrick Hand', cursive;
-      margin-left: 8px;
-      box-shadow: 1px 1px 0 #991b1b;
-      display: inline-block;
-    }
-
-    /* Sarı Fosforlu Vurgulama (<mark> ve .highlight) */
-    mark, .highlight, .hl-yellow {
-      background: #fef08a;
-      padding: 1px 6px;
-      border-radius: 4px;
-      font-weight: bold;
-      color: #854d0e;
-      display: inline;
-    }
-
-    /* ══ KAVRAMLAR KUTUSU: SİMETRİK 3x2 GRİD ══ */
-    .concepts-grid {
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
       gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
     }
-
-    @media (max-width: 820px) {
-      .concepts-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
     }
-
-    @media (max-width: 540px) {
-      .concepts-grid {
-        grid-template-columns: 1fr;
-      }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
     }
-
-    .concept-card, .concept-item {
-      background: rgba(255, 255, 255, 0.7);
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
       border: 1.5px solid #fde047;
       border-radius: 12px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
-      box-shadow: 1px 2px 4px rgba(0,0,0,0.03);
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-
-    .concept-badge, .c-tag {
-      font-weight: bold;
-      padding: 2px 12px;
-      border-radius: 20px;
-      font-size: 15px;
-      white-space: nowrap;
-      border: 1.5px solid;
+    .concept-badge {
       display: inline-block;
-      align-self: flex-start;
-      margin-bottom: 2px;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
     }
-
     .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
     .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
     .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
     .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
     .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
     .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
-
-    /* ══ İKİ SÜTUNLU DETAY ALANI (Sol: Mavi | Sağ: Pembe) ══ */
-    .columns-2, .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-      margin-bottom: 20px;
-    }
-
-    @media (max-width: 768px) {
-      .columns-2, .grid-2 { grid-template-columns: 1fr; }
-      .header, .fasikul-header { flex-direction: column; gap: 14px; text-align: center; }
-      .quote-box { text-align: center; }
-    }
-
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
     .list-item {
-      font-size: 17.5px;
-      line-height: 1.4;
-      margin-bottom: 12px;
       display: flex;
       align-items: flex-start;
       gap: 9px;
-      color: #334155;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-    .list-item strong { color: #0f172a; }
-    .list-item:last-child { margin-bottom: 0; }
-
     .bullet-num {
-      width: 25px;
-      height: 25px;
-      min-width: 25px;
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
       border-radius: 50%;
       background: #0284c7;
       color: #fff;
@@ -1633,961 +197,226 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 14px;
+      font-size: 13.5px;
       margin-top: 2px;
-      box-shadow: 1px 1px 0 rgba(0,0,0,0.2);
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
     }
     .bullet-num-pink { background: #ec4899; }
-    .bullet-num-green { background: #16a34a; }
-    .bullet-num-orange { background: #ea580c; }
     .bullet-num-purple { background: #9333ea; }
-
-    /* ══ ALT KUTU (Yeşil Blok - Dikkat Edilecek Noktalar ve Kritik Noktalar) ══ */
-    .traps-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 12px;
-    }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .trap-card {
-      background: rgba(255, 255, 255, 0.75);
+      background: rgba(255, 255, 255, 0.85);
       border: 1.5px solid #86efac;
       border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 17px;
-      line-height: 1.35;
-      color: #1e293b;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
-    .trap-card strong {
-      color: #15803d;
-      display: block;
-      margin-bottom: 4px;
-      font-family: 'Caveat', cursive;
-      font-size: 20px;
-    }
-
-    /* Zaman Çizelgesi (Timeline) */
-    .timeline {
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      position: relative;
-      padding-top: 18px;
-      margin-top: 8px;
-      overflow-x: auto;
-    }
-    .timeline::before {
-      content: "";
-      position: absolute;
-      top: 28px;
-      left: 10px;
-      right: 10px;
-      height: 3px;
-      background: repeating-linear-gradient(90deg, #ea580c, #ea580c 8px, transparent 8px, transparent 14px);
-      z-index: 1;
-    }
-    .timeline-node {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      position: relative;
-      z-index: 2;
-      width: 95px;
-      min-width: 80px;
-      padding: 0 4px;
-    }
-    .t-year {
-      background: #ea580c;
-      color: #fff;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 8px;
-      border-radius: 12px;
-      margin-bottom: 7px;
-      box-shadow: 1px 2px 0 rgba(0,0,0,0.15);
-      white-space: nowrap;
-    }
-    .t-dot {
-      width: 14px;
-      height: 14px;
-      background: #fff;
-      border: 3px solid #ea580c;
-      border-radius: 50%;
-      margin-bottom: 6px;
-      box-shadow: 0 0 0 2px #ffedd5;
-    }
-    .t-desc {
       font-size: 13.5px;
-      line-height: 1.25;
-      color: #334155;
-    }
-
-    /* Footer */
-    .footer, .fasikul-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1.5px dashed #cbd5e1;
-      padding-top: 14px;
-      margin-top: 16px;
-      font-size: 16px;
       color: #64748b;
-      gap: 12px;
-    }
-    .footer strong, .fasikul-footer strong { color: #0284c7; }
-
-    /* ══ AKILLI TAHTA ODAK VE BÖLÜM BÜYÜTME SİSTEMİ ══ */
-    .sb-focusable {
-      cursor: pointer !important;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
-      position: relative !important;
-    }
-    .sb-focusable:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1), 3px 3px 0 currentColor !important;
-    }
-
-    .sb-zoom-trigger-btn {
-      position: absolute !important;
-      top: 10px !important;
-      right: 12px !important;
-      z-index: 10 !important;
-      background: #ffffff !important;
-      color: #0284c7 !important;
-      border: 2px solid #0284c7 !important;
-      width: 34px !important;
-      height: 34px !important;
-      padding: 0 !important;
-      border-radius: 10px !important;
-      cursor: pointer !important;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1) !important;
-      display: inline-flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      transition: all 0.2s ease !important;
-      pointer-events: auto !important;
-    }
-    .sb-zoom-trigger-btn:hover {
-      background: #0284c7 !important;
-      color: #ffffff !important;
-      transform: scale(1.1) !important;
-      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35) !important;
-    }
-    .sb-zoom-trigger-btn:active {
-      transform: scale(0.95) !important;
-    }
-
-    #smartboardFocusOverlay {
-      display: none;
-      position: fixed !important;
-      inset: 0 !important;
-      top: 0 !important;
-      left: 0 !important;
-      right: 0 !important;
-      bottom: 0 !important;
-      width: 100vw !important;
-      height: 100vh !important;
-      max-width: 100vw !important;
-      max-height: 100vh !important;
-      z-index: 2147483647 !important;
-      background: rgba(15, 23, 42, 0.97) !important;
-      backdrop-filter: blur(16px) !important;
-      -webkit-backdrop-filter: blur(16px) !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      justify-content: flex-start !important;
-      padding: 10px 14px 14px 14px !important;
-      overflow: hidden !important;
-      box-sizing: border-box !important;
-      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
-      zoom: 1 !important;
-      transform: none !important;
-      margin: 0 !important;
-    }
-    #smartboardFocusOverlay.active {
-      display: flex !important;
-      pointer-events: auto !important;
-    }
-
-    .smartboard-toolbar {
-      width: 100% !important;
-      max-width: 100% !important;
-      background: #0f172a !important;
-      border: 2px solid #334155 !important;
-      border-radius: 16px !important;
-      padding: 8px 18px !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      gap: 12px !important;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
-      color: #fff !important;
-      flex-wrap: wrap !important;
-      margin: 0 0 10px 0 !important;
-      flex-shrink: 0 !important;
-      box-sizing: border-box !important;
-    }
-
-    .sb-info {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .sb-brand-tag {
-      background: #0284c7;
-      color: #ffffff;
-      font-weight: bold;
-      font-size: 13.5px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1px solid #38bdf8;
-      letter-spacing: 0.3px;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-    }
-    .sb-tag {
-      background: #fde047;
-      color: #1e293b;
-      font-weight: bold;
-      font-size: 14px;
-      padding: 3px 10px;
-      border-radius: 10px;
-      border: 1.5px solid #1e293b;
-    }
-    .sb-title {
-      font-size: 20px;
-      color: #38bdf8;
-      max-width: 420px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      font-family: 'Caveat', cursive;
-    }
-
-    .sb-controls {
-      display: flex;
-      align-items: center;
-      gap: 10px;
       flex-wrap: wrap;
+      gap: 8px;
     }
-    .sb-btn-group {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(255,255,255,0.06);
-      padding: 4px 8px;
-      border-radius: 12px;
-      border: 1px solid rgba(255,255,255,0.1);
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
     }
-    .sb-label {
-      font-size: 14px;
-      color: #94a3b8;
-      margin-right: 4px;
-    }
-    .sb-zoom-badge {
-      font-size: 14px;
-      font-weight: bold;
-      color: #fde047;
-      min-width: 44px;
-      text-align: center;
-      font-family: monospace;
-    }
-    .sb-btn {
-      background: #1e293b;
-      color: #f8fafc;
-      border: 1.5px solid #475569;
-      padding: 5px 12px;
-      border-radius: 10px;
-      font-size: 15px;
-      font-weight: bold;
-      font-family: 'Patrick Hand', cursive !important;
-      cursor: pointer;
-      transition: all 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      line-height: 1.2;
-    }
-    .sb-btn:hover {
-      background: #0284c7;
-      color: #fff;
-      border-color: #38bdf8;
-      transform: translateY(-1px);
-    }
-    .sb-btn-ghost {
-      background: transparent;
-      border-color: transparent;
-      color: #cbd5e1;
-    }
-    .sb-btn-ghost:hover {
-      background: rgba(255,255,255,0.1);
-    }
-    .sb-btn-fullscreen {
-      background: #4338ca;
-      border-color: #6366f1;
-      color: #fff;
-    }
-    .sb-btn-fullscreen:hover {
-      background: #4f46e5;
-    }
-    .sb-btn-close {
-      background: #991b1b;
-      border-color: #ef4444;
-      color: #fff;
-    }
-    .sb-btn-close:hover {
-      background: #b91c1c;
-    }
-
-    .smartboard-stage {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: stretch !important;
-      align-items: stretch !important;
-      padding: 0 !important;
-      margin: 0 !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap {
-      width: 100% !important;
-      max-width: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      background: #ffffff !important;
-      border: 3.5px solid #1e293b !important;
-      border-radius: 24px !important;
-      box-shadow: 0 25px 60px rgba(0,0,0,0.4) !important;
-      padding: 24px 32px !important;
-      box-sizing: border-box !important;
-      color: #1e293b !important;
-      position: relative !important;
-      font-size: calc(21px * var(--sb-scale, 1.3));
-      line-height: 1.55;
-      transition: font-size 0.15s ease;
-      display: flex !important;
-      flex-direction: column !important;
-      overflow-y: auto !important;
-    }
-    .smartboard-card-wrap .box-title {
-      font-size: calc(32px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 16px !important;
-      border-bottom: 2px dashed rgba(0,0,0,0.12) !important;
-      padding-bottom: 10px !important;
-      flex-shrink: 0 !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      width: 100% !important;
-    }
-    .smartboard-card-wrap #sbCardContent {
-      width: 100% !important;
-      height: 100% !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      display: flex !important;
-      flex-direction: column !important;
-    }
-    .smartboard-card-wrap .concepts-grid {
-      display: grid !important;
-      grid-template-columns: repeat(3, 1fr) !important;
-      grid-template-rows: 1fr 1fr !important;
-      gap: 16px !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .concept-card,
-    .smartboard-card-wrap .concept-item {
-      padding: calc(16px * var(--sb-scale, 1.3)) calc(20px * var(--sb-scale, 1.3)) !important;
-      height: 100% !important;
-      min-height: 0 !important;
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: flex-start !important;
-      gap: 8px !important;
-      border-radius: 16px !important;
-      border: 2px solid rgba(0,0,0,0.12) !important;
-      background: rgba(255,255,255,0.85) !important;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04) !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .concept-badge,
-    .smartboard-card-wrap .c-tag {
-      font-size: calc(22px * var(--sb-scale, 1.3)) !important;
-      padding: calc(4px * var(--sb-scale, 1.3)) calc(16px * var(--sb-scale, 1.3)) !important;
-      border-radius: 14px !important;
-      display: inline-block !important;
-      width: fit-content !important;
-      font-weight: bold !important;
-      margin-bottom: 6px !important;
-      flex-shrink: 0 !important;
-    }
-    .smartboard-card-wrap .concept-card p,
-    .smartboard-card-wrap .concept-card span,
-    .smartboard-card-wrap .concept-item span,
-    .smartboard-card-wrap .concept-card .concept-text,
-    .smartboard-card-wrap .concept-desc {
-      font-size: calc(21px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.5 !important;
-      color: #1e293b !important;
-      margin: 0 !important;
-      flex: 1 !important;
-    }
-    .smartboard-card-wrap mark {
-      background: #fef08a !important;
-      color: #854d0e !important;
-      padding: 2px 6px !important;
-      border-radius: 6px !important;
-      font-weight: 700 !important;
-    }
-    .smartboard-card-wrap .columns-2,
-    .smartboard-card-wrap .grid-2 {
-      display: grid !important;
-      grid-template-columns: 1fr 1fr !important;
-      gap: 20px !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .columns-2 > section,
-    .smartboard-card-wrap .columns-2 > div,
-    .smartboard-card-wrap .grid-2 > div {
-      display: flex !important;
-      flex-direction: column !important;
-      height: 100% !important;
-      min-height: 0 !important;
-      padding: 16px 20px !important;
-      border-radius: 16px !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .list-item {
-      font-size: calc(22px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: calc(14px * var(--sb-scale, 1.3)) !important;
-      gap: calc(12px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      display: flex !important;
-      align-items: flex-start !important;
-    }
-    .smartboard-card-wrap .bullet-num {
-      width: calc(36px * var(--sb-scale, 1.3)) !important;
-      height: calc(36px * var(--sb-scale, 1.3)) !important;
-      min-width: calc(36px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(19px * var(--sb-scale, 1.3)) !important;
-    }
-    .smartboard-card-wrap .traps-grid {
-      display: grid !important;
-      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)) !important;
-      gap: 18px !important;
-      flex: 1 1 0 !important;
-      min-height: 0 !important;
-      height: 100% !important;
-      width: 100% !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .trap-card {
-      padding: calc(20px * var(--sb-scale, 1.3)) calc(24px * var(--sb-scale, 1.3)) !important;
-      font-size: calc(22px * var(--sb-scale, 1.3)) !important;
-      line-height: 1.55 !important;
-      border-radius: 18px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      height: 100% !important;
-      min-height: 0 !important;
-      box-sizing: border-box !important;
-    }
-    .smartboard-card-wrap .trap-card strong {
-      font-size: calc(26px * var(--sb-scale, 1.3)) !important;
-      margin-bottom: 8px !important;
-    }
-
-    /* Print settings: @media print içinde toolbar gizlenir */
     @media print {
-      body { background: #fff !important; padding: 0 !important; }
-      .toolbar { display: none !important; }
-      .sb-focusable::after { display: none !important; }
-      .sb-zoom-trigger-btn { display: none !important; }
-      #smartboardFocusOverlay { display: none !important; }
-      .notebook-sheet, .fasikul-page { 
-        border: none !important; 
-        box-shadow: none !important; 
-        width: 100% !important; 
-        max-width: 100% !important; 
-        padding: 10px !important; 
-        page-break-after: always;
-        break-after: page;
-      }
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
-
-</style>
+  </style>
 </head>
-<body class="bg-gray-100 font-sans text-gray-800 min-h-screen">
-
-    <!-- Navigation / Control Panel (Hidden in Print) -->
-    <nav class="no-print bg-white shadow-md sticky top-0 z-50">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-wrap justify-center md:justify-between items-center py-4">
-                <div class="font-bold text-xl text-gray-700 mb-2 md:mb-0">
-                    <i class="fas fa-book-reader mr-2"></i> 3. Ünite Çalışma Notları
-                </div>
-                
-                <!-- Tab Buttons -->
-                <div class="flex space-x-2 overflow-x-auto pb-2 md:pb-0">
-                    <button onclick="showTab('merhamet', this)" class="tab-btn px-4 py-2 rounded-t-lg bg-gray-200 hover:bg-gray-300 font-semibold border-merhamet transition-all text-sm whitespace-nowrap tab-active text-merhamet">
-                        1. Merhamet
-                    </button>
-                    <button onclick="showTab('nezaket', this)" class="tab-btn px-4 py-2 rounded-t-lg bg-gray-200 hover:bg-gray-300 font-semibold border-nezaket transition-all text-sm whitespace-nowrap text-gray-600">
-                        2. Adap ve Nezaket
-                    </button>
-                    <button onclick="showTab('vatan', this)" class="tab-btn px-4 py-2 rounded-t-lg bg-gray-200 hover:bg-gray-300 font-semibold border-vatan transition-all text-sm whitespace-nowrap text-gray-600">
-                        3. Vatan Sevgisi
-                    </button>
-                    <button onclick="showTab('dua', this)" class="tab-btn px-4 py-2 rounded-t-lg bg-gray-200 hover:bg-gray-300 font-semibold border-dua transition-all text-sm whitespace-nowrap text-gray-600">
-                        4. Kunut Duaları
-                    </button>
-                </div>
-
-                <button onclick="window.print()" class="hidden md:block bg-gray-800 text-white px-4 py-2 rounded hover:bg-gray-700 transition">
-                    <i class="fas fa-print"></i> Tümünü Yazdır
-                </button>
-            </div>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 6. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">3️⃣ Ahlaki Davranışlar</div>
+        <div class="subtitle-banner">✨ Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Altın Kural:</strong> “Ey iman edenler! Allah’a karşı gelmekten sakının ve doğru söz söyleyin ki Allah sizin işlerinizi düzeltsin ve günahlarınızı bağışlasın.” <em>(Ahzab suresi, 70-71. ayetler)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">13 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Ahlak</span>
+                <div>İnsanın iyi veya kötü vasıflandırılmasına yol açan <mark>manevi nitelik</mark>leri, huyları ve iradeli davranışlarının bütünüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Doğruluk</span>
+                <div>Söz, davranış ve niyet bakımından <mark>dürüstlük</mark> ve iyilikten yana olmak, güven, adalet ve samimiyet erdemlerini taşımaktır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">El-Emin</span>
+                <div>Hz. Muhammed’in peygamber olmadan önce de güvenilirliği ve dürüstlüğü sebebiyle halk arasında anıldığı lakaptır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Merhamet</span>
+                <div><mark>Şefkat</mark> gösterme, acıma, yumuşak huylu olma, affetme ve bağışlama şeklinde tanımlanan temel insani değerdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Rahman</span>
+                <div>Yüce Allah’ın dünyadaki bütün varlıklara ayrım gözetmeksizin merhamet etmesini ifade eden ilahi ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Rahîm</span>
+                <div>Yüce Allah’ın ahirette sadece inanan kullarına merhamet edeceğini ve onları bağışlayacağını ifade eden ismidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Adap ve Nezaket</span>
+                <div>Bir toplumda örf, âdet ve kural hâline gelmiş iyi, güzel davranışlar ile insanlara kibar ve saygılı davranma bilincidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Selam</span>
+                <div>Müslümanların birbirlerine sağlık, afiyet, esenlik, barış, güven ve huzur dilemek amacıyla söyledikleri dua cümlesidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Sofra Adab</span>
+                <div>Yeme içme sırasında <mark>besmele</mark> çekmek, sağ elle yemek, israftan kaçınmak ve temizliğe dikkat etmek gibi nezaket kurallarıdır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Vatan</span>
+                <div>Belli bir topluluğun ve milletin hâkim güç olarak yaşadığı, sınırları belli olan kutsal <mark>toprak parçası</mark>dır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Şehit</span>
+                <div>Allah yolunda veya din, vatan, namus, mal ve can güvenliği için savaşırken hayatını kaybeden mümin kimsedir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Gazi</span>
+                <div>Vatan savunması için savaşa katılan ve bu kutsal mücadeleden sağ olarak dönen <mark>kahraman</mark> kişidir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Kunut Duaları</span>
+                <div>Yatsı namazının ardından kılınan <mark>vitir namazı</mark>nın son rekâtında okunan, Allah’a sığınma ve dua etme dualarıdır.</div>
+              </div>
         </div>
-    </nav>
-
-    <!-- Main Content Container -->
-    <main class="container mx-auto px-4 py-8 print-container max-w-4xl">
-
-        <!-- ==========================================
-             KONU 1: MERHAMETLİ OLMAK
-             ========================================== -->
-        <article id="merhamet" class="content-visible bg-white rounded-xl shadow-xl overflow-hidden mb-8 border-t-8 border-merhamet print:block">
-            <div class="bg-merhamet/10 p-6 border-b border-merhamet/20 flex items-center justify-between">
-                <div>
-                    <span class="uppercase tracking-widest text-xs font-bold text-merhamet">1. Konu</span>
-                    <h1 class="text-3xl font-serif font-bold text-gray-800">Merhametli Olmak</h1>
-                </div>
-                <i class="fas fa-dove text-4xl text-merhamet opacity-50"></i>
-            </div>
-            
-            <div class="p-8 space-y-6">
-                <!-- Tanım -->
-                <section>
-                    <h2 class="text-xl font-bold text-merhamet mb-3 border-l-4 border-merhamet pl-3">Kavramlar ve Tanımlar</h2>
-                    <p class="leading-relaxed">
-                        <strong>Merhamet:</strong> Şefkat gösterme, acıma, yumuşak huylu olma, affetme ve bağışlama demektir. Yaratılanlara şefkatle yaklaşmak ancak onları sevmekle mümkündür.
-                    </p>
-                    <div class="mt-2 grid grid-cols-2 gap-4">
-                        <div class="bg-gray-50 p-3 rounded"><strong>Empati:</strong> Kendini başkasının yerine koyabilme becerisidir. Merhametin temelidir.</div>
-                        <div class="bg-gray-50 p-3 rounded"><strong>Vicdan:</strong> İnsanın içindeki iyiyi doğruyu bulma yetisidir.</div>
-                    </div>
-                </section>
-
-                <!-- Dini Boyut -->
-                <section class="bg-merhamet/5 p-5 rounded-lg">
-                    <h2 class="text-xl font-bold text-merhamet mb-3">İslam'da Yeri</h2>
-                    <ul class="list-disc list-inside space-y-2 text-gray-700">
-                        <li><strong>Rahman:</strong> Allah'ın dünyadaki <em>bütün varlıklara</em> merhamet etmesidir.</li>
-                        <li><strong>Rahîm:</strong> Allah'ın ahirette <em>sadece inananlara</em> merhamet etmesidir.</li>
-                        <li><strong>Hz. Peygamber:</strong> Kur'an'da "Biz seni ancak alemlere rahmet olarak gönderdik" (Enbiya, 107) ifadesiyle anılır. Ümmetine çok düşkündür.</li>
-                    </ul>
-                </section>
-
-                <!-- Etkileri -->
-                <section>
-                    <h2 class="text-xl font-bold text-merhamet mb-3 border-l-4 border-merhamet pl-3">Birey ve Topluma Etkileri</h2>
-                    <div class="grid md:grid-cols-2 gap-6">
-                        <div>
-                            <h3 class="font-bold mb-2">Bireye Faydası</h3>
-                            <ul class="space-y-1 text-sm list-disc list-inside text-gray-600">
-                                <li>Kalbi yumuşatır.</li>
-                                <li>Kin ve nefreti yok eder.</li>
-                                <li>"Karıncayı bile incitmez" hassasiyeti kazandırır.</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h3 class="font-bold mb-2">Topluma Faydası</h3>
-                            <ul class="space-y-1 text-sm list-disc list-inside text-gray-600">
-                                <li>Güven ortamı oluşur.</li>
-                                <li>Şiddet azalır.</li>
-                                <li>Dayanışma (ör: afet zamanları) artar.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Tarihsel Örnek -->
-                <div class="flex items-center gap-4 bg-yellow-50 p-4 rounded-lg border border-yellow-200 mt-4">
-                    <i class="fas fa-landmark text-yellow-600 text-2xl"></i>
-                    <div>
-                        <strong>Kuş Evleri:</strong> Osmanlı mimarisinde cami ve medrese duvarlarına yapılan kuş evleri, merhametin estetikle birleşmiş en güzel örneğidir.
-                    </div>
-                </div>
-            </div>
-        </article>
-
-        <!-- ==========================================
-             KONU 2: ADAP VE NEZAKET
-             ========================================== -->
-        <article id="nezaket" class="content-hidden bg-white rounded-xl shadow-xl overflow-hidden mb-8 border-t-8 border-nezaket print:block page-break">
-            <div class="bg-nezaket/10 p-6 border-b border-nezaket/20 flex items-center justify-between">
-                <div>
-                    <span class="uppercase tracking-widest text-xs font-bold text-nezaket">2. Konu</span>
-                    <h1 class="text-3xl font-serif font-bold text-gray-800">Adap ve Nezaket Kuralları</h1>
-                </div>
-                <i class="fas fa-user-friends text-4xl text-nezaket opacity-50"></i>
-            </div>
-
-            <div class="p-8 space-y-6">
-                 <!-- Tanım -->
-                 <div class="flex gap-4 mb-6">
-                    <div class="flex-1 bg-purple-50 p-4 rounded border-l-4 border-nezaket">
-                        <strong class="text-lg block mb-1">Adap (Edep)</strong>
-                        Toplumda örf, âdet, kural halini almış iyi davranışlardır.
-                    </div>
-                    <div class="flex-1 bg-purple-50 p-4 rounded border-l-4 border-nezaket">
-                        <strong class="text-lg block mb-1">Nezaket</strong>
-                        Başkalarına karşı ince, kibar ve saygılı davranmaktır.
-                    </div>
-                </div>
-
-                <!-- 3 Temel Alan -->
-                <section>
-                    <h2 class="text-xl font-bold text-nezaket mb-4 border-b pb-2">Nezaketin 3 Temel Alanı</h2>
-                    
-                    <!-- 1. Selamlaşma -->
-                    <div class="mb-4">
-                        <h3 class="font-bold text-gray-800"><i class="fas fa-handshake text-nezaket mr-2"></i>1. Selamlaşma Adabı</h3>
-                        <p class="text-sm text-gray-600 mb-2 ml-6">"Selamünaleyküm" (Selam üzerine olsun) diyerek barış ve esenlik dilemektir.</p>
-                        <ul class="ml-6 text-sm list-disc list-inside bg-gray-50 p-2 rounded">
-                            <li>Küçük büyüğe, yürüyen oturana, az olan çok olana selam verir.</li>
-                            <li>Evlere girerken izin istenir ve selam verilir.</li>
-                        </ul>
-                    </div>
-
-                    <!-- 2. İletişim -->
-                    <div class="mb-4">
-                        <h3 class="font-bold text-gray-800"><i class="fas fa-comments text-nezaket mr-2"></i>2. İletişim Adabı</h3>
-                        <ul class="ml-6 text-sm list-disc list-inside bg-gray-50 p-2 rounded">
-                            <li>Doğru sözlü olmak (Yalan söylememek).</li>
-                            <li>Bağırmadan, açık ve anlaşılır konuşmak.</li>
-                            <li>Söz kesmemek, dinlemeyi bilmek.</li>
-                            <li>Kaba ve kırıcı (alaycı) ifadelerden kaçınmak.</li>
-                        </ul>
-                    </div>
-
-                    <!-- 3. Sofra -->
-                    <div class="mb-4">
-                        <h3 class="font-bold text-gray-800"><i class="fas fa-utensils text-nezaket mr-2"></i>3. Sofra Adabı</h3>
-                        <ul class="ml-6 text-sm list-disc list-inside bg-gray-50 p-2 rounded">
-                            <li>Yemeğe Besmele ile başlamak, sonunda "Elhamdülillah" demek.</li>
-                            <li>Sağ el ile ve önünden yemek.</li>
-                            <li>İsraf etmemek (Tabağına yiyeceğin kadar almak).</li>
-                            <li>Yemekten önce ve sonra elleri yıkamak.</li>
-                        </ul>
-                    </div>
-                </section>
-
-                <!-- Sosyal Medya -->
-                <section class="bg-gray-800 text-white p-4 rounded-lg">
-                    <h3 class="font-bold mb-2"><i class="fas fa-mobile-alt mr-2"></i>Dijital Nezaket (Sosyal Medya)</h3>
-                    <div class="grid grid-cols-2 gap-4 text-sm">
-                        <div><i class="fas fa-check text-green-400 mr-2"></i> Türkçeyi doğru kullanmak.</div>
-                        <div><i class="fas fa-check text-green-400 mr-2"></i> Özel hayatın gizliliğine saygı.</div>
-                        <div><i class="fas fa-check text-green-400 mr-2"></i> Doğruluğu kesin olmayan bilgiyi yaymamak.</div>
-                        <div><i class="fas fa-check text-green-400 mr-2"></i> Klavye başında da nazik olmak.</div>
-                    </div>
-                </section>
-
-                <div class="text-sm italic text-gray-500 mt-4">
-                    "Müminin mümin üzerindeki hakkı: Hastayken ziyaret, cenazesine katılmak, davete icabet, selamlaşmak, hapşırana dua etmek, samimi olmak." (Hadis)
-                </div>
-            </div>
-        </article>
-
-        <!-- ==========================================
-             KONU 3: VATAN SEVGİSİ
-             ========================================== -->
-        <article id="vatan" class="content-hidden bg-white rounded-xl shadow-xl overflow-hidden mb-8 border-t-8 border-vatan print:block page-break">
-            <div class="bg-vatan/10 p-6 border-b border-vatan/20 flex items-center justify-between">
-                <div>
-                    <span class="uppercase tracking-widest text-xs font-bold text-vatan">3. Konu</span>
-                    <h1 class="text-3xl font-serif font-bold text-gray-800">Vatanımızı Sevmek</h1>
-                </div>
-                <i class="fas fa-flag text-4xl text-vatan opacity-50"></i>
-            </div>
-
-            <div class="p-8 space-y-6">
-                <!-- Tanımlar -->
-                <section class="grid md:grid-cols-2 gap-6">
-                    <div class="bg-white border shadow-sm p-4 rounded">
-                        <h3 class="text-vatan font-bold uppercase text-sm mb-2">Vatan Nedir?</h3>
-                        <p class="text-sm">Sadece bir toprak parçası değil; milletin din, dil, tarih ve kültürünü özgürce yaşadığı, geçmişi geleceğe bağlayan yerdir.</p>
-                    </div>
-                    <div class="bg-white border shadow-sm p-4 rounded">
-                        <h3 class="text-vatan font-bold uppercase text-sm mb-2">Millet Nedir?</h3>
-                        <p class="text-sm">Aynı toprakta yaşayan, aralarında duygu, ülkü, gelenek birliği olan insan topluluğudur.</p>
-                    </div>
-                </section>
-
-                <!-- Şehit ve Gazi -->
-                <section class="bg-vatan text-white p-5 rounded-lg shadow-inner">
-                    <div class="flex flex-col md:flex-row gap-6">
-                        <div class="flex-1">
-                            <strong class="text-lg border-b border-white/30 block mb-2">ŞEHİTLİK</strong>
-                            <p class="text-sm opacity-90">Allah yolunda; vatan, din, can ve namus için savaşırken ölenlere denir. İslam'da peygamberlikten sonraki en yüksek mertebedir. Onlara "ölü" denmez.</p>
-                        </div>
-                        <div class="flex-1">
-                            <strong class="text-lg border-b border-white/30 block mb-2">GAZİLİK</strong>
-                            <p class="text-sm opacity-90">Vatan savunması için savaşa katılıp sağ dönen kahramanlardır. "Şehit nurlanmış, gazi onurlanmış askerdir."</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Tarihi Olaylar -->
-                <section>
-                    <h2 class="text-xl font-bold text-vatan mb-3 border-l-4 border-vatan pl-3">Vatan Savunması Örnekleri</h2>
-                    <ul class="space-y-3">
-                        <li class="flex items-start">
-                            <i class="fas fa-history text-vatan mt-1 mr-3"></i>
-                            <div>
-                                <strong>Çanakkale ve Kurtuluş Savaşı:</strong> Milletin bağımsızlık uğruna topyekûn mücadelesidir.
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-peace text-vatan mt-1 mr-3"></i>
-                            <div>
-                                <strong>Kıbrıs Barış Harekâtı (1974):</strong> Kıbrıs Türklerini zulümden kurtarmak için yapılmıştır.
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-fist-raised text-vatan mt-1 mr-3"></i>
-                            <div>
-                                <strong>15 Temmuz Destanı:</strong> <strong>Ömer Halisdemir</strong> gibi kahramanların ve milletin iradesinin darbecilere karşı duruşudur.
-                            </div>
-                        </li>
-                    </ul>
-                </section>
-
-                <!-- Modern Vatanseverlik -->
-                <div class="bg-gray-100 p-4 rounded border-l-4 border-gray-600">
-                    <h3 class="font-bold text-gray-800">Günümüzde Vatanseverlik</h3>
-                    <p class="text-sm text-gray-600 mt-1">Sadece savaşmak değil; ülkeyi kalkındırmaktır. Savunma sanayisindeki yerli projeler (İHA, SİHA, KAAN, GÖKBEY) vatanı korumanın modern yoludur.</p>
-                </div>
-
-                <!-- Şiir -->
-                <div class="text-center italic text-gray-500 mt-2">
-                    "Sahipsiz olan vatanın batması haktır, sen sahip çıkarsan bu vatan batmayacaktır." <br>
-                    <span class="text-xs not-italic font-bold">- Mehmet Akif Ersoy</span>
-                </div>
-            </div>
-        </article>
-
-        <!-- ==========================================
-             KONU 4: KUNUT DUALARI
-             ========================================== -->
-        <article id="dua" class="content-hidden bg-white rounded-xl shadow-xl overflow-hidden mb-8 border-t-8 border-dua print:block page-break">
-            <div class="bg-dua/10 p-6 border-b border-dua/20 flex items-center justify-between">
-                <div>
-                    <span class="uppercase tracking-widest text-xs font-bold text-dua">4. Konu</span>
-                    <h1 class="text-3xl font-serif font-bold text-gray-800">Bir Dua Öğreniyorum: Kunut</h1>
-                </div>
-                <i class="fas fa-hands-praying text-4xl text-dua opacity-50"></i>
-            </div>
-
-            <div class="p-8 space-y-6">
-                <!-- Temel Bilgiler -->
-                <div class="grid grid-cols-2 gap-4 mb-4">
-                    <div class="bg-blue-50 p-4 rounded border border-blue-100">
-                        <strong class="text-dua block mb-1">Ne Zaman?</strong>
-                        Yatsı namazından sonra kılınan <strong>Vitir namazının 3. rekatında</strong> okunur.
-                    </div>
-                    <div class="bg-blue-50 p-4 rounded border border-blue-100">
-                        <strong class="text-dua block mb-1">Anlamı Nedir?</strong>
-                        Kunut; itaat, ibadet, kıyam (ayakta durma) ve Allah'a sığınma demektir.
-                    </div>
-                </div>
-
-                <!-- Kunut 1 -->
-                <section class="mb-6">
-                    <h2 class="text-lg font-bold text-dua mb-2 border-b border-dua/30 pb-1">Kunut 1 Duası Özeti</h2>
-                    <p class="text-sm text-gray-600 mb-2 italic">"Allahümme innâ nesteînüke..."</p>
-                    <ul class="list-disc list-inside text-sm space-y-1 text-gray-700 bg-gray-50 p-3 rounded">
-                        <li>Allah'tan yardım ve hidayet isteriz.</li>
-                        <li>Günahlarımızın bağışlanmasını dileriz.</li>
-                        <li>O'na inanır, güvenir ve tövbe ederiz.</li>
-                        <li>Bize verdiği nimetler için O'nu överiz (şükrederiz).</li>
-                        <li>Nankörlük etmeyiz.</li>
-                    </ul>
-                </section>
-
-                <!-- Kunut 2 -->
-                <section>
-                    <h2 class="text-lg font-bold text-dua mb-2 border-b border-dua/30 pb-1">Kunut 2 Duası Özeti</h2>
-                    <p class="text-sm text-gray-600 mb-2 italic">"Allahümme iyyâke na'büdü..."</p>
-                    <ul class="list-disc list-inside text-sm space-y-1 text-gray-700 bg-gray-50 p-3 rounded">
-                        <li>Yalnız Allah'a kulluk ederiz.</li>
-                        <li>Namazı ve secdeyi sadece O'nun için yaparız.</li>
-                        <li>O'nun rahmetini umarız.</li>
-                        <li>O'nun azabından korkarız (çünkü azabı kafirlere ulaşacaktır).</li>
-                    </ul>
-                </section>
-
-                <!-- Sonuç -->
-                <div class="mt-4 bg-yellow-50 p-3 rounded text-sm text-center">
-                    <strong>Özetle:</strong> Kunut duaları, kulun acizliğini kabul edip Allah'a tam teslimiyetle sığınmasıdır. Hem yardım istenir hem de kulluk bilinci tazelenir.
-                </div>
-            </div>
-        </article>
-
-    </main>
-
-    <footer class="no-print bg-gray-800 text-white py-6 text-center mt-12">
-        <p class="opacity-75">3. Ünite Özeti Sonu</p>
-        <p class="text-xs mt-2 opacity-50">Çıktı almak için sağ üstteki butonu veya tarayıcı menüsünü kullanabilirsiniz.</p>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Doğru Sözlü Olmak</div>
+        <p class="sec-sub">Dürüstlük ve güven ilişkilerinin toplum hayatındaki vazgeçilmez yeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Ahlakın ve Doğruluğun Anlamı:</strong> <mark>Ahlak</mark>, insanın iyi veya kötü vasıflandırılmasına yol açan manevi nitelikleri ve iradeli davranışlarının bütünüdür. <mark>Doğruluk</mark> ise söz, davranış ve niyet bakımından <mark>dürüstlük</mark>ten yana olmaktır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Toplumsal Güven ve Yalanın Zararları:</strong> Doğru sözlü olmak <mark>güven ortamı</mark>nın oluşması için şarttır. <mark>Yalan</mark> ise insanların birbirine düşmanlık beslemesine, <mark>sosyal barış</mark>ın bozulmasına ve insan ilişkilerinin zarar görmesine yol açar.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Peygamberlerin Örnekliği:</strong> Doğruluk peygamberlerin temel özelliklerindendir. Hz. Muhammed peygamber olmadan önce de dürüstlüğü sebebiyle <mark>el-emin</mark> lakabıyla anılmış ve şakayla bile asla yalan söylememiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Hz. Şuayb ve Medyen Halkı:</strong> <mark>Hz. Şuayb</mark>, <mark>ölçü ve tartı</mark>da hile yapan, ticarette adaletsizlik eden <mark>Medyen</mark> halkını dürüstlüğe ve adalete davet etmiş, inkâr eden kavim ise azaba uğramıştır.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 2. Merhametli Olmak</div>
+        <p class="sec-sub">Şefkat, vicdan ve tüm varlıklara sevgiyle yaklaşma bilinci.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Merhametin Tanımı ve İlişkili Kavramlar:</strong> <mark>Şefkat</mark> gösterme, acıma, yumuşak huylu olma ve affetme şeklinde tanımlanan merhamet; <mark>sevgi</mark>, <mark>şefkat</mark> ve <mark>vicdan</mark> kavramlarıyla doğrudan ilişkilidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>İlahi İsimler: Rahman ve Rahîm:</strong> Allah’ın <mark>Rahman</mark> ismi dünyadaki bütün varlıklara merhamet etmesini, <mark>Rahîm</mark> ismi ise ahirette sadece inananlara merhamet edip onları bağışlayacağını ifade eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>Âlemlere Rahmet Hz. Muhammed:</strong> Yüce Allah peygamber göndererek insanlara rahmetini göstermiştir. Hz. Muhammed ümmetinin derdiyle dertlenen, müminlere karşı çok <mark>şefkatli</mark> ve merhametli bir peygamberdir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>Bireysel ve Toplumsal Huzur:</strong> Merhametli insan karşısındakini bir can olarak kabul eder, <mark>empati</mark> yapar ve kaba davranışlardan kaçınır. Bu durum toplumda <mark>dayanışma</mark> ve paylaşmanın artmasını sağlar.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Adap ve Nezaket Kurallarına Uymak</div>
+        <p class="sec-sub">Toplumsal yaşamı düzenleyen ince davranışlar ve güzel ahlak kuralları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Adap ve Nezaketin Anlamı:</strong> <mark>Edep</mark>, bir toplumda örf, âdet ve kural hâlini almış güzel davranışlardır. <mark>Nezaket</mark> ise insanlara kibar ve <mark>saygı</mark>lı davranmak, etraftakilerin kalbini kırmamaya dikkat etmektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Selamlaşma Adabı:</strong> <mark>Selamlaşma</mark>, karşılıklı iyi niyet, sevgi ve dua dileklerini bildirmektir. İslam’da selamı yaymak sevgi ve huzurun pekişmesine vesile olur; yürüyen oturanına, az çok olanına selam verir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>İletişim ve Konuşma Adabı:</strong> Konuşurken dürüst olmak, açık anlaşılır ifadeler kullanmak, kırıcı sözlerden ve sesi yükseltmekten kaçınmak gerekir. <mark>Sosyal medya</mark>da da yüz yüze iletişim kurallarına dikkat edilmelidir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Sofra Adabı:</strong> Yemeğe <mark>besmele</mark>yle başlamak, sağ elle ve kendi önünden yemek, temizliğe dikkat etmek, israftan kaçınmak ve yemek sonunda Allah’a şükretmek <mark>sofra adabı</mark>nın temel kurallarıdır.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Vatanımızı Sevmek</div>
+        <p class="sec-sub">Millet olma bilinci, vatan savunması, şehitlik ve gazilik.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Vatan ve Millet Kavramı:</strong> Belli bir topluluğun hâkim olarak yaşadığı sınırları belli toprak parçasına <mark>vatan</mark> denir. Aynı toprak üzerinde din, dil, tarih ve ülkü birliği olan topluluk ise <mark>millet</mark> olarak adlandırılır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Şehitlik ve Gazilik:</strong> Vatanı korumak İslam’ın emirlerindendir. Kutsal değerler için mücadele ederken hayatını kaybedenlere <mark>şehit</mark>, sağ dönenlere ise <mark>gazi</mark> denir; <mark>şehit</mark>lik İslam’da en yüksek makamlardandır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Tarihi Mücadeleler:</strong> <mark>Çanakkale</mark> Savaşı, <mark>Kurtuluş Savaşı</mark>, Kıbrıs Barış Harekâtı ve <mark>15 Temmuz</mark> darbe girişiminin önlenmesi, bu milletin vatan sevgisini canları pahasına nasıl savunduğunun en büyük kanıtıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Barış Zamanında Sorumluluklar:</strong> Vatanımızı korumak ve geliştirmek için barış zamanında da çok çalışmalı; yerli firmaların millî imkânlarla geliştirdiği <mark>savunma sanayi</mark> projelerine destek olmalıyız.</div>
+              </div>
+        </div>
+      </section><section class="box box-green">
+        <div class="box-title">📌 5. Bir Dua Öğreniyorum: Kunut Duaları</div>
+        <p class="sec-sub">Vitir namazında okunan ve Yüce Allah’a sığınmayı içeren dualar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-green">1</div>
+                <div class="list-content"><strong>Kunut Kelimesinin Anlamı:</strong> Sözlükte itaat etmek, ibadet etmek ve ayakta durmak anlamına gelen <mark>kunut</mark>; terim olarak namazda Allah’a sığınmak ve <mark>dua</mark> etmek demektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">2</div>
+                <div class="list-content"><strong>Kunut Dualarının Okunduğu Yer:</strong> Kunut duaları, yatsı namazının ardından kılınan <mark>vitir namazı</mark>nın son rekâtında rükûdan sonra veya rükûdan önce okunur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">3</div>
+                <div class="list-content"><strong>1. Kunut Duasעun Anlamı:</strong> Allah’ım! Senden <mark>yardım</mark> isteriz, bağışlanma dileriz, hidayet isteriz. Sana inanır, <mark>tövbe</mark> eder ve güveniriz. Nimetlerini bilir, seni hayırla över ve şükrederiz.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-green">4</div>
+                <div class="list-content"><strong>2. Kunut Duasının Anlamı:</strong> Allah’ım! <mark>Yalnız sana kulluk</mark> eder, namazı senin için kılar ve secde ederiz. <mark>Rahmet</mark>inin devamını diler, azabından korkarız; şüphesiz senin azabın inkârcılara ulaşır.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Ahlaki Değerler ve Hayata Yansımaları</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ahlaki Değer</th><th>Temel Özelliği</th><th>Toplumsal Sonucu</th></tr></thead>
+              <tbody><tr><td>Doğruluk</td><td>Söz ve niyette dürüstlük</td><td>Güven ortamı ve dostlukların pekişmesi</td></tr><tr><td>Merhamet</td><td>Tüm canlılara şefkatle yaklaşma</td><td>Toplumsal dayanışma ve huzur</td></tr><tr><td>Adap ve Nezaket</td><td>Kibar ve ölçülü davranış biçimi</td><td>Karşılıklı saygı ve uyumlu yaşam</td></tr><tr><td>Vatanseverlik</td><td>Toprağı ve bağımsızlığı koruma</td><td>Millî birlik ve bağımsız geleceğin güvencesi</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Doğruluk ve Yalanın Etkisi:</strong> Doğru sözlü olmak insanlara güven verirken, şakayla dahi söylenen yalanlar bile zamanla güvenin zedelenmesine ve sosyal barışın bozulmasına yol açar.</div><div class="trap-card"><strong>Rahman ve Rahîm İsimlerinin Ayrımı:</strong> Rahman ismi dünyadaki bütün yaratılmışlara merhamet edilmesini ifade ederken, Rahîm ismi ahirette yalnızca inananlara merhamet edileceğini ifade eder.</div><div class="trap-card"><strong>Selamlaşma Kuralları:</strong> İslam’da selamlaşma adabına göre küçükler büyüklere, yürüyenler oturanlara, sayıca az olanlar çok olanlara ilk önce selam verir.</div><div class="trap-card"><strong>Şehitlik ve Gazilik Kavramları:</strong> Vatan savunması için mücadele ederken hayatını kaybedenler şehit, aynı mücadeleye katılıp sağ olarak dönen kahramanlar ise gazi olarak adlandırılır.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“İlim rütbesi rütbelerin en yücesidir.”</em></div>
     </footer>
-
-    <script>
-        function showTab(tabId, btnElement) {
-            // Hide all content
-            document.querySelectorAll('article').forEach(el => {
-                el.classList.add('content-hidden');
-                el.classList.remove('content-visible');
-            });
-            
-            // Show selected content
-            const content = document.getElementById(tabId);
-            content.classList.remove('content-hidden');
-            content.classList.add('content-visible');
-
-            // Reset all buttons
-            document.querySelectorAll('.tab-btn').forEach(btn => {
-                btn.classList.remove('tab-active', 'text-merhamet', 'text-nezaket', 'text-vatan', 'text-dua', 'bg-white');
-                btn.classList.add('text-gray-600', 'bg-gray-200');
-                // Remove custom border colors from active state styling logic if needed, 
-                // but keeping the class structure simple here.
-                btn.style.borderBottomColor = "transparent"; 
-            });
-
-            // Activate clicked button
-            btnElement.classList.remove('text-gray-600', 'bg-gray-200');
-            btnElement.classList.add('tab-active', 'bg-white');
-            
-            // Apply specific color to active text/border based on tab ID
-            if(tabId === 'merhamet') { btnElement.classList.add('text-merhamet'); btnElement.style.borderBottomColor = "#00897b"; }
-            if(tabId === 'nezaket') { btnElement.classList.add('text-nezaket'); btnElement.style.borderBottomColor = "#8e24aa"; }
-            if(tabId === 'vatan') { btnElement.classList.add('text-vatan'); btnElement.style.borderBottomColor = "#c62828"; }
-            if(tabId === 'dua') { btnElement.classList.add('text-dua'); btnElement.style.borderBottomColor = "#1565c0"; }
-        }
-
-        // Initialize first tab
-        document.addEventListener('DOMContentLoaded', () => {
-            const firstBtn = document.querySelector('.tab-btn');
-            showTab('merhamet', firstBtn);
-        });
-    </script>
-<script id="smartboardFocusScript">
-
-(function() {
-  if (typeof window === 'undefined') return;
-
-  function balanceHeader() {
-    try {
-      var header = document.querySelector('.header, .fasikul-header');
-      if (!header) return;
-      var badge = header.querySelector('.badge-grade');
-      if (badge && badge.textContent) {
-        badge.textContent = badge.textContent.replace(/Din\\s+Kültürü\\s+ve\\s+Ahlak\\s+Bilgisi/gi, 'Din Kültürü').trim();
-      }
-      var titleBanner = header.querySelector('.title-banner, .unit-banner');
-      if (titleBanner && titleBanner.innerHTML.includes('<br')) {
-        titleBanner.innerHTML = titleBanner.innerHTML.replace(/<br\\s*[\\/]?>/gi, ' ').trim();
-      }
-    } catch(e) {}
-  }
-
-  function ensureBrandWatermark() {
-    try {
-      var sheet = document.querySelector('.notebook-sheet, .fasikul-page');
-      if (sheet && !sheet.querySelector('.sheet-brand-bar')) {
-        var brandBar = document.createElement('div');
-        brandBar.className = 'sheet-brand-bar';
-        brandBar.innerHTML = '<div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div><div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>';
-        sheet.insertBefore(brandBar, sheet.firstChild);
-      }
-      var footer = document.querySelector('.footer, .fasikul-footer');
-      if (footer && !footer.innerHTML.includes('DinDersi Atölyesi')) {
-        var firstDiv = footer.querySelector('div');
-        if (firstDiv) {
-          firstDiv.innerHTML = '🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu';
-        }
-      }
-    } catch(e) {}
-  }
-
-  function initSmartboardFocus() {
-    balanceHeader();
-    ensureBrandWatermark();
-
-    // Query candidate boxes using all known standard classes
-    var rawBoxes = Array.from(document.querySelectorAll(
-      '.box, section.box, div.box, section[class*="box-"], div[class*="box-"], .card-box, .box-yellow, .box-cyan, .box-pink, .box-green, .box-orange, .box-purple'
-    ));
-
-    // Filter to top-level section boxes only (don't select nested inner items or overlay elements)
-    var boxes = rawBoxes.filter(function(el) {
-      if (el.id === 'sbCardWrap' || el.id === 'sbStage' || (el.closest && el.closest('#smartboardFocusOverlay'))) return false;
-      var parentBox = el.parentElement ? el.parentElement.closest('.box, section[class*="box-"], div[class*="box-"], .card-box') : null;
-      return !parentBox;
-    });
-
-    if (!boxes.length) return;
-
-    var overlay = document.getElementById('smartboardFocusOverlay');
-    if (!overlay) {
-      overlay = document.createElement('div');
-      overlay.id = 'smartboardFocusOverlay';
-      overlay.innerHTML = \`
-        <div class="smartboard-toolbar" onclick="event.stopPropagation()">
-          <div class="sb-info">
-            <span class="sb-brand-tag">🕌 DinDersi Atölyesi</span>
-            <span class="sb-tag">📌 <span id="sbSectionStep">1/4</span></span>
-            <strong id="sbSectionName" class="sb-title">Bölüm Detayı</strong>
-          </div>
-          <div class="sb-controls">
-            <div class="sb-btn-group">
-              <span class="sb-label">🔍 Yazı Boyutu:</span>
-              <button type="button" class="sb-btn" id="sbFontDec" title="Yazıyı Küçült (-)">A-</button>
-              <span class="sb-zoom-badge" id="sbZoomLabel">125%</span>
-              <button type="button" class="sb-btn" id="sbFontInc" title="Yazıyı Büyüt (+)">A+</button>
-              <button type="button" class="sb-btn sb-btn-ghost" id="sbFontReset" title="Sıfırla">100%</button>
-            </div>
-            <div class="sb-btn-group">
-              <button type="button" class="sb-btn" id="sbPrevBtn" title="Önceki Bölüm (Sol Ok)">◀ Önceki</button>
-              <button type="button" class="sb-btn" id="sbNextBtn" title="Sonraki Bölüm (Sağ Ok)">Sonraki ▶</button>
-            </div>
-            <div class="sb-btn-group">
-              <button type="button" class="sb-btn sb-btn-fullscreen" id="sbFullscreenBtn" title="Tam Ekran">⛶ Tam Ekran</button>
-              <button type="button" class="sb-btn sb-btn-close" id="sbCloseBtn" title="Kapat (ESC)">✕ Kapat</button>
-            </div>
-          </div>
-        </div>
-        <div class="smartboard-stage" id="sbStage">
-          <div class="smartboard-card-wrap" id="sbCardWrap">
-            <div id="sbCardContent"></div>
-          </div>
-        </div>
-      \
-</script>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"type":"unit","header":{"grade":"6. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"3️⃣ Ahlaki Davranışlar","title":"3️⃣ Ahlaki Davranışlar","subtitle":"Kapsamlı Konu Özeti, Temel Kavramlar ve Defter Notları","mottoOrQuote":{"label":"Altın Kural","text":"Ey iman edenler! Allah’a karşı gelmekten sakının ve doğru söz söyleyin ki Allah sizin işlerinizi düzeltsin ve günahlarınızı bağışlasın.","source":"Ahzab suresi, 70-71. ayetler"}},"concepts":[{"term":"Ahlak","definition":"İnsanın iyi veya kötü vasıflandırılmasına yol açan manevi nitelikleri, huyları ve iradeli davranışlarının bütünüdür.","highlightKeyword":"Manevi nitelik","color":"amber"},{"term":"Doğruluk","definition":"Söz, davranış ve niyet bakımından dürüstlük ve iyilikten yana olmak, güven, adalet ve samimiyet erdemlerini taşımaktır.","highlightKeyword":"Dürüstlük","color":"emerald"},{"term":"El-Emin","definition":"Hz. Muhammed’in peygamber olmadan önce de güvenilirliği ve dürüstlüğü sebebiyle halk arasında anıldığı lakaptır.","highlightKeyword":"Güvenilirlik","color":"sky"},{"term":"Merhamet","definition":"Şefkat gösterme, acıma, yumuşak huylu olma, affetme ve bağışlama şeklinde tanımlanan temel insani değerdir.","highlightKeyword":"Şefkat","color":"rose"},{"term":"Rahman","definition":"Yüce Allah’ın dünyadaki bütün varlıklara ayrım gözetmeksizin merhamet etmesini ifade eden ilahi ismidir.","highlightKeyword":"Dünya hayatı","color":"violet"},{"term":"Rahîm","definition":"Yüce Allah’ın ahirette sadece inanan kullarına merhamet edeceğini ve onları bağışlayacağını ifade eden ismidir.","highlightKeyword":"Ahiret hayatı","color":"orange"},{"term":"Adap ve Nezaket","definition":"Bir toplumda örf, âdet ve kural hâline gelmiş iyi, güzel davranışlar ile insanlara kibar ve saygılı davranma bilincidir.","highlightKeyword":"Kibar davranış","color":"amber"},{"term":"Selam","definition":"Müslümanların birbirlerine sağlık, afiyet, esenlik, barış, güven ve huzur dilemek amacıyla söyledikleri dua cümlesidir.","highlightKeyword":"İyi dilek","color":"emerald"},{"term":"Sofra Adab","definition":"Yeme içme sırasında besmele çekmek, sağ elle yemek, israftan kaçınmak ve temizliğe dikkat etmek gibi nezaket kurallarıdır.","highlightKeyword":"Besmele","color":"orange"},{"term":"Vatan","definition":"Belli bir topluluğun ve milletin hâkim güç olarak yaşadığı, sınırları belli olan kutsal toprak parçasıdır.","highlightKeyword":"Toprak parçası","color":"rose"},{"term":"Şehit","definition":"Allah yolunda veya din, vatan, namus, mal ve can güvenliği için savaşırken hayatını kaybeden mümin kimsedir.","highlightKeyword":"Kutsal mücadele","color":"amber"},{"term":"Gazi","definition":"Vatan savunması için savaşa katılan ve bu kutsal mücadeleden sağ olarak dönen kahraman kişidir.","highlightKeyword":"Kahraman","color":"emerald"},{"term":"Kunut Duaları","definition":"Yatsı namazının ardından kılınan vitir namazının son rekâtında okunan, Allah’a sığınma ve dua etme dualarıdır.","highlightKeyword":"Vitir namazı","color":"amber"}],"sections":[{"title":"1. Doğru Sözlü Olmak","subtitle":"Dürüstlük ve güven ilişkilerinin toplum hayatındaki vazgeçilmez yeri.","themeColor":"sky","items":[{"label":"Ahlakın ve Doğruluğun Anlamı","text":"Ahlak, insanın iyi veya kötü vasıflandırılmasına yol açan manevi nitelikleri ve iradeli davranışlarının bütünüdür. Doğruluk ise söz, davranış ve niyet bakımından dürüstlükten yana olmaktır.","highlightWords":["Ahlak","Doğruluk","Dürüstlük"]},{"label":"Toplumsal Güven ve Yalanın Zararları","text":"Doğru sözlü olmak güven ortamının oluşması için şarttır. Yalan ise insanların birbirine düşmanlık beslemesine, sosyal barışın bozulmasına ve insan ilişkilerinin zarar görmesine yol açar.","highlightWords":["Güven ortamı","Yalan","Sosyal barış"]},{"label":"Peygamberlerin Örnekliği","text":"Doğruluk peygamberlerin temel özelliklerindendir. Hz. Muhammed peygamber olmadan önce de dürüstlüğü sebebiyle el-emin lakabıyla anılmış ve şakayla bile asla yalan söylememiştir.","highlightWords":["El-emin","Peygamber örneği"]},{"label":"Hz. Şuayb ve Medyen Halkı","text":"Hz. Şuayb, ölçü ve tartıda hile yapan, ticarette adaletsizlik eden Medyen halkını dürüstlüğe ve adalete davet etmiş, inkâr eden kavim ise azaba uğramıştır.","highlightWords":["Hz. Şuayb","Medyen","Ölçü ve tartı"]}]},{"title":"2. Merhametli Olmak","subtitle":"Şefkat, vicdan ve tüm varlıklara sevgiyle yaklaşma bilinci.","themeColor":"emerald","items":[{"label":"Merhametin Tanımı ve İlişkili Kavramlar","text":"Şefkat gösterme, acıma, yumuşak huylu olma ve affetme şeklinde tanımlanan merhamet; sevgi, şefkat ve vicdan kavramlarıyla doğrudan ilişkilidir.","highlightWords":["Şefkat","Vicdan","Sevgi"]},{"label":"İlahi İsimler: Rahman ve Rahîm","text":"Allah’ın Rahman ismi dünyadaki bütün varlıklara merhamet etmesini, Rahîm ismi ise ahirette sadece inananlara merhamet edip onları bağışlayacağını ifade eder.","highlightWords":["Rahman","Rahîm","İlahi merhamet"]},{"label":"Âlemlere Rahmet Hz. Muhammed","text":"Yüce Allah peygamber göndererek insanlara rahmetini göstermiştir. Hz. Muhammed ümmetinin derdiyle dertlenen, müminlere karşı çok şefkatli ve merhametli bir peygamberdir.","highlightWords":["Âlemlere rahmet","Şefkatli"]},{"label":"Bireysel ve Toplumsal Huzur","text":"Merhametli insan karşısındakini bir can olarak kabul eder, empati yapar ve kaba davranışlardan kaçınır. Bu durum toplumda dayanışma ve paylaşmanın artmasını sağlar.","highlightWords":["Empati","Dayanışma","Huzur"]}]},{"title":"3. Adap ve Nezaket Kurallarına Uymak","subtitle":"Toplumsal yaşamı düzenleyen ince davranışlar ve güzel ahlak kuralları.","themeColor":"violet","items":[{"label":"Adap ve Nezaketin Anlamı","text":"Edep, bir toplumda örf, âdet ve kural hâlini almış güzel davranışlardır. Nezaket ise insanlara kibar ve saygılı davranmak, etraftakilerin kalbini kırmamaya dikkat etmektir.","highlightWords":["Edep","Nezaket","Saygı"]},{"label":"Selamlaşma Adabı","text":"Selamlaşma, karşılıklı iyi niyet, sevgi ve dua dileklerini bildirmektir. İslam’da selamı yaymak sevgi ve huzurun pekişmesine vesile olur; yürüyen oturanına, az çok olanına selam verir.","highlightWords":["Selamlaşma","İyi niyet","Sevgi bağları"]},{"label":"İletişim ve Konuşma Adabı","text":"Konuşurken dürüst olmak, açık anlaşılır ifadeler kullanmak, kırıcı sözlerden ve sesi yükseltmekten kaçınmak gerekir. Sosyal medyada da yüz yüze iletişim kurallarına dikkat edilmelidir.","highlightWords":["İletişim adabı","Doğru söz","Sosyal medya"]},{"label":"Sofra Adabı","text":"Yemeğe besmeleyle başlamak, sağ elle ve kendi önünden yemek, temizliğe dikkat etmek, israftan kaçınmak ve yemek sonunda Allah’a şükretmek sofra adabının temel kurallarıdır.","highlightWords":["Sofra adabı","Besmele","İsraftan kaçınma"]}]},{"title":"4. Vatanımızı Sevmek","subtitle":"Millet olma bilinci, vatan savunması, şehitlik ve gazilik.","themeColor":"amber","items":[{"label":"Vatan ve Millet Kavramı","text":"Belli bir topluluğun hâkim olarak yaşadığı sınırları belli toprak parçasına vatan denir. Aynı toprak üzerinde din, dil, tarih ve ülkü birliği olan topluluk ise millet olarak adlandırılır.","highlightWords":["Vatan","Millet","Ortak değerler"]},{"label":"Şehitlik ve Gazilik","text":"Vatanı korumak İslam’ın emirlerindendir. Kutsal değerler için mücadele ederken hayatını kaybedenlere şehit, sağ dönenlere ise gazi denir; şehitlik İslam’da en yüksek makamlardandır.","highlightWords":["Şehit","Gazi","Vatan savunması"]},{"label":"Tarihi Mücadeleler","text":"Çanakkale Savaşı, Kurtuluş Savaşı, Kıbrıs Barış Harekâtı ve 15 Temmuz darbe girişiminin önlenmesi, bu milletin vatan sevgisini canları pahasına nasıl savunduğunun en büyük kanıtıdır.","highlightWords":["Çanakkale","Kurtuluş Savaşı","15 Temmuz"]},{"label":"Barış Zamanında Sorumluluklar","text":"Vatanımızı korumak ve geliştirmek için barış zamanında da çok çalışmalı; yerli firmaların millî imkânlarla geliştirdiği savunma sanayi projelerine destek olmalıyız.","highlightWords":["Çok çalışmak","Millî projeler","Savunma sanayi"]}]},{"title":"5. Bir Dua Öğreniyorum: Kunut Duaları","subtitle":"Vitir namazında okunan ve Yüce Allah’a sığınmayı içeren dualar.","themeColor":"emerald","items":[{"label":"Kunut Kelimesinin Anlamı","text":"Sözlükte itaat etmek, ibadet etmek ve ayakta durmak anlamına gelen kunut; terim olarak namazda Allah’a sığınmak ve dua etmek demektir.","highlightWords":["Kunut","İtaat","Dua"]},{"label":"Kunut Dualarının Okunduğu Yer","text":"Kunut duaları, yatsı namazının ardından kılınan vitir namazının son rekâtında rükûdan sonra veya rükûdan önce okunur.","highlightWords":["Vitir namazı","Son rekat"]},{"label":"1. Kunut Duasעun Anlamı","text":"Allah’ım! Senden yardım isteriz, bağışlanma dileriz, hidayet isteriz. Sana inanır, tövbe eder ve güveniriz. Nimetlerini bilir, seni hayırla över ve şükrederiz.","highlightWords":["Yardım","Tövbe","Şükür"]},{"label":"2. Kunut Duasının Anlamı","text":"Allah’ım! Yalnız sana kulluk eder, namazı senin için kılar ve secde ederiz. Rahmetinin devamını diler, azabından korkarız; şüphesiz senin azabın inkârcılara ulaşır.","highlightWords":["Yalnız sana kulluk","Rahmet","Azap korkusu"]}]}],"comparisonTable":{"title":"Ahlaki Değerler ve Hayata Yansımaları","headers":["Ahlaki Değer","Temel Özelliği","Toplumsal Sonucu"],"rows":[["Doğruluk","Söz ve niyette dürüstlük","Güven ortamı ve dostlukların pekişmesi"],["Merhamet","Tüm canlılara şefkatle yaklaşma","Toplumsal dayanışma ve huzur"],["Adap ve Nezaket","Kibar ve ölçülü davranış biçimi","Karşılıklı saygı ve uyumlu yaşam"],["Vatanseverlik","Toprağı ve bağımsızlığı koruma","Millî birlik ve bağımsız geleceğin güvencesi"]]},"criticalPoints":[{"title":"Doğruluk ve Yalanın Etkisi","description":"Doğru sözlü olmak insanlara güven verirken, şakayla dahi söylenen yalanlar bile zamanla güvenin zedelenmesine ve sosyal barışın bozulmasına yol açar."},{"title":"Rahman ve Rahîm İsimlerinin Ayrımı","description":"Rahman ismi dünyadaki bütün yaratılmışlara merhamet edilmesini ifade ederken, Rahîm ismi ahirette yalnızca inananlara merhamet edileceğini ifade eder."},{"title":"Selamlaşma Kuralları","description":"İslam’da selamlaşma adabına göre küçükler büyüklere, yürüyenler oturanlara, sayıca az olanlar çok olanlara ilk önce selam verir."},{"title":"Şehitlik ve Gazilik Kavramları","description":"Vatan savunması için mücadele ederken hayatını kaybedenler şehit, aynı mücadeleye katılıp sağ olarak dönen kahramanlar ise gazi olarak adlandırılır."}],"notebookNotes":[{"groupTitle":"Doğru Sözlü Olmak ve Dürüstlük","points":["Doğruluk söz, davranış ve niyet bakımından dürüstlükten yana olmaktır.","Hz. Muhammed peygamber olmadan önce de dürüstlüğü sayesinde el-emin lakabıyla anılmıştır.","Yalan söylemek güven ortamını zedeler ve toplumsal barışı bozar."]},{"groupTitle":"Merhamet ve Nezaket Kuralları","points":["Merhamet; şefkat gösterme, acıma, affetme ve tüm canlılara sevgiyle yaklaşma bilincidir.","Adap ve nezaket kuralları toplumsal düzeni ve insanlar arası saygıyı korur.","Yemeklerde besmele çekmek, sağ elle yemek ve israftan kaçınmak sofra adabındandır."]},{"groupTitle":"Vatan Sevgisi ve Kunut Duaları","points":["Vatan, milletin üzerinde bağımsız olarak yaşadığı ve uğrunda canını verdiği kutsal toprak parçasıdır.","Din, vatan ve namus gibi kutsal değerler uğruna canını verenlere şehit denir.","Kunut duaları vitir namazının son rekâtında okunarak Allah’a sığınılır ve yardım dilenir."]}],"footerQuote":"İlim rütbesi rütbelerin en yücesidir."}</script>
 </body>
 </html>

@@ -1,12 +1,12 @@
 {
   "conceptDefinitions": [
     {
-      "concept": "İsra",
-      "definition": "Hz. Muhammed'in Mekke'deki kutsal mabetten Kudüs'e gece vakti Allah'ın izniyle götürülmesi olayı."
+      "definition": "Hz. Muhammed'in Mekke'deki kutsal mabetten Kudüs'e gece vakti Allah'ın izniyle götürülmesi olayı.",
+      "concept": "İsra"
     },
     {
-      "definition": "Hz. Muhammed'in Kudüs'ten göklere yükseltilerek kendisine ilahi ayetlerin ve olağanüstü nimetlerin gösterilmesi olayı.",
-      "concept": "Miraç"
+      "concept": "Miraç",
+      "definition": "Hz. Muhammed'in Kudüs'ten göklere yükseltilerek kendisine ilahi ayetlerin ve olağanüstü nimetlerin gösterilmesi olayı."
     },
     {
       "concept": "Mescid-i Haram",
@@ -17,24 +17,24 @@
       "concept": "Mescid-i Aksa"
     },
     {
-      "definition": "Hz. Peygamber'in koruyucusu amcası ile çok sevdiği eşini kaybettiği ve Müslümanların büyük sıkıntılar yaşadığı dönem.",
-      "concept": "Hüzün Yılı"
+      "concept": "Hüzün Yılı",
+      "definition": "Hz. Peygamber'in koruyucusu amcası ile çok sevdiği eşini kaybettiği ve Müslümanların büyük sıkıntılar yaşadığı dönem."
     },
     {
-      "concept": "Mucize",
-      "definition": "Peygamberlerin davetlerini doğrulayan, Allah'ın izniyle gerçekleşen ve insan aklını aşan olağanüstü durum."
+      "definition": "Peygamberlerin davetlerini doğrulayan, Allah'ın izniyle gerçekleşen ve insan aklını aşan olağanüstü durum.",
+      "concept": "Mucize"
     },
     {
       "definition": "Peygamber Efendimizin göğe yükselişinin gerçekleştiği Recep ayının 27. gecesinin anısına ibadetlerle ihya edilen mübarek gece.",
       "concept": "Miraç Kandili"
     },
     {
-      "definition": "Bakara suresinin son iki ayetine verilen özel isimdir.",
-      "concept": "Amenerresulü"
+      "concept": "Amenerresulü",
+      "definition": "Bakara suresinin son iki ayetine verilen özel isimdir."
     },
     {
-      "concept": "Beytülmakdis",
-      "definition": "Kudüs'te yer alan, 'Kutsal Ev' anlamına gelen ve Mescid-i Aksa için de kullanılan tarihi ibadethane."
+      "definition": "Kudüs'te yer alan, 'Kutsal Ev' anlamına gelen ve Mescid-i Aksa için de kullanılan tarihi ibadethane.",
+      "concept": "Beytülmakdis"
     }
   ],
   "notes": [

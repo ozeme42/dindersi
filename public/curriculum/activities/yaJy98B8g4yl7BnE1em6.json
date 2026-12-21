@@ -1,295 +1,219 @@
 [
   {
     "id": "0oxlO9WNrdvQqfjP3V4O",
-    "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-09-21T12:25:16.135Z",
     "content": {
       "text": "Hz.Zekeriyya(a.s)"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "concept",
     "topicId": "yaJy98B8g4yl7BnE1em6"
   },
   {
     "id": "2C0dXjlzQY0jZyr0pYey",
+    "createdAt": "2025-09-21T12:25:16.135Z",
     "content": {
       "text": "Hz.İsa babasız dünyaya gelmiştir. Allah’ın (cc) Resulü’dür."
     },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "yaJy98B8g4yl7BnE1em6"
   },
   {
     "id": "63N81h72lzJNLSROj475",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
+    "unitId": "UxthoHWEf7GS47946uOO",
     "topicId": "yaJy98B8g4yl7BnE1em6",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
-      "term": "Hz.İsa (as)",
-      "definition": "İsrailoğulları’na gönderilmiş peygamber."
+      "definition": "İsrailoğulları’na gönderilmiş peygamber.",
+      "term": "Hz.İsa (as)"
     },
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "7ZEIayFkcNfpHbfswEJK",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Meryem oğlu Mesih sadece bir peygamberdir. Ondan önce de nice peygamberler geldi geçti. Onun annesi de dosdoğru bir kadındır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "sentence"
   },
   {
     "id": "AEZhQHysDhec8er2HAfh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
     "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Hz.Meryem"
-    }
+    },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "yaJy98B8g4yl7BnE1em6"
   },
   {
     "id": "ATH8aMSuAoNEr50OeVS7",
-    "unitId": "UxthoHWEf7GS47946uOO",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-09-21T12:25:16.135Z",
     "type": "concept",
     "content": {
       "text": "Kudüs"
     },
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    }
+    "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
     "id": "B8NYpnOs969qoYCkgBeh",
     "content": {
-      "definition": "Hz.İsa'ya iman eden kişiler",
-      "term": "Havari"
+      "term": "Havari",
+      "definition": "Hz.İsa'ya iman eden kişiler"
     },
-    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "createdAt": "2025-09-21T12:25:16.135Z",
     "unitId": "UxthoHWEf7GS47946uOO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
     "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "yaJy98B8g4yl7BnE1em6"
   },
   {
     "id": "Dh3s7lYBV5MALowG2gGQ",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "definition",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
     "content": {
       "definition": "Hz.İsa'nın (a.s) annesi",
       "term": "Hz.Meryem"
-    }
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "type": "definition",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-09-21T12:25:16.135Z"
   },
   {
     "id": "GbUBh6bhFuiznlg6wg3w",
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
     "type": "sentence",
-    "unitId": "UxthoHWEf7GS47946uOO",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "text": "Hz.İsa Allah'ın (c.c) izniyle hastaları iyileştirme ve ölüleri diriltme gibi mucizeler göstermiştir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "topicId": "yaJy98B8g4yl7BnE1em6"
-  },
-  {
-    "id": "IbxEuGUE17unCAwS8t8l",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition",
-    "content": {
-      "term": "Kudüs",
-      "definition": "Hz.İsa'nın (a.s) doğduğu yer"
-    },
-    "topicId": "yaJy98B8g4yl7BnE1em6"
-  },
-  {
-    "id": "ZfDzgenS3mHbLDBzOcb7",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "type": "concept",
-    "content": {
-      "text": "İncil"
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO"
-  },
-  {
-    "id": "bcltuCoaZswRs4Te4xyc",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "type": "concept",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "content": {
-      "text": "HZ. İSA (as)"
     }
   },
   {
-    "id": "jNDCOZZg5TQASOEECDgn",
+    "id": "IbxEuGUE17unCAwS8t8l",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "type": "definition",
+    "content": {
+      "definition": "Hz.İsa'nın (a.s) doğduğu yer",
+      "term": "Kudüs"
+    },
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "unitId": "UxthoHWEf7GS47946uOO"
+  },
+  {
+    "id": "ZfDzgenS3mHbLDBzOcb7",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
     "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "concept",
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "İncil"
+    }
+  },
+  {
+    "id": "bcltuCoaZswRs4Te4xyc",
+    "content": {
+      "text": "HZ. İSA (as)"
+    },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "topicId": "yaJy98B8g4yl7BnE1em6"
+  },
+  {
+    "id": "jNDCOZZg5TQASOEECDgn",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "createdAt": "2025-09-21T12:25:16.135Z",
     "content": {
       "term": "İncil",
       "definition": "Hz. İsa'ya (a.s) verilen kutsal kitap"
-    },
-    "type": "definition",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "jNUDqCbPcpyHhJhJI8KM",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "type": "concept",
     "content": {
       "text": "İsrailoğulları"
-    }
-  },
-  {
-    "id": "lTAYsViwlKAywV7tWJ8r",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    },
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "type": "concept",
     "topicId": "yaJy98B8g4yl7BnE1em6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "content": {
-      "term": "Zekeriyya (as)",
-      "definition": "Hz.Meryem'i büyüten peygamber"
-    },
-    "type": "definition",
     "unitId": "UxthoHWEf7GS47946uOO"
   },
   {
-    "id": "q0WwjhCpz1d8jDpJljwz",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "type": "concept",
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
+    "id": "lTAYsViwlKAywV7tWJ8r",
+    "content": {
+      "definition": "Hz.Meryem'i büyüten peygamber",
+      "term": "Zekeriyya (as)"
     },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "createdAt": "2025-09-21T12:25:16.135Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "content": {
-      "text": "Havari"
-    }
-  },
-  {
-    "id": "utxgpby0lw9dehMcKruO",
-    "type": "concept",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "content": {
-      "text": "Mescid-i Aksâ"
-    },
-    "topicId": "yaJy98B8g4yl7BnE1em6",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
-  },
-  {
-    "id": "vYOs8Un3uKUwNnXaEcOm",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO",
-    "content": {
-      "definition": "Hz.İsa'nın gönderildiği kavim(toplum)",
-      "term": "İsrailoğulları"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
-    },
     "topicId": "yaJy98B8g4yl7BnE1em6",
     "type": "definition"
   },
   {
-    "id": "yzwA5zUJnYoZJ7yZPfEn",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758457516,
-      "nanoseconds": 135000000
+    "id": "q0WwjhCpz1d8jDpJljwz",
+    "content": {
+      "text": "Havari"
     },
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
     "topicId": "yaJy98B8g4yl7BnE1em6",
+    "createdAt": "2025-09-21T12:25:16.135Z"
+  },
+  {
+    "id": "utxgpby0lw9dehMcKruO",
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "content": {
+      "text": "Mescid-i Aksâ"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "type": "concept"
+  },
+  {
+    "id": "vYOs8Un3uKUwNnXaEcOm",
+    "createdAt": "2025-09-21T12:25:16.135Z",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "type": "definition",
+    "unitId": "UxthoHWEf7GS47946uOO",
+    "content": {
+      "term": "İsrailoğulları",
+      "definition": "Hz.İsa'nın gönderildiği kavim(toplum)"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "yzwA5zUJnYoZJ7yZPfEn",
+    "topicId": "yaJy98B8g4yl7BnE1em6",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "UxthoHWEf7GS47946uOO",
     "content": {
       "term": "Mescid-i Aksâ",
       "definition": "Hz.Meryem'in büyüdüğü yer"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "UxthoHWEf7GS47946uOO"
+    "createdAt": "2025-09-21T12:25:16.135Z"
   }
 ]

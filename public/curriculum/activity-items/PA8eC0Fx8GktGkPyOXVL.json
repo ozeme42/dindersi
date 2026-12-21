@@ -1,0 +1,274 @@
+[
+  {
+    "id": "1YVghTELBrrANhcxFZY8",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "Rakib"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "3JNPeXp28ByhYnLHh8sL",
+    "type": "concept",
+    "content": {
+      "text": "Hamid"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "6OajLNnw31gl1YixeAAP",
+    "type": "sentence",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Müslüman her hâlinde Allah'a hamd eder."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "7lP0CgiM3Fg1Lm3ilGFr",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "definition": "Sözlükte gözetleyip kontrol eden anlamına gelir. Esmayıhüsnadan biri olan Rakib ismi, Yüce Allah’ın her işi ve yarattığı her varlığı daima koruyup gözetmesi demektir.",
+      "term": "Rakib"
+    }
+  },
+  {
+    "id": "8cG9LalBY3AjR3HXsVg9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Salih ameller kulun Rabbine bir teşekkürüdür."
+    },
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "type": "sentence",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-12-10T16:19:20.435Z"
+  },
+  {
+    "id": "8w9dcSZM9znxDELZsIGi",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "Hamid",
+      "definition": "Övgüye layık olan, övülen ve öven anlamlarına gelir. Allah’ın tüm varlıkların kendisini iyilik ve güzelliklerle övdüğü, övülmeye layık olan tek varlık olduğunu ifade eder."
+    },
+    "type": "definition",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-12-10T16:19:20.435Z"
+  },
+  {
+    "id": "A52ZmYB0q3a9k49jxErO",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "İhlas"
+    },
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept"
+  },
+  {
+    "id": "AGWndWx5qTYvUcBYd4PM",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "content": {
+      "text": "Elhamdülillah"
+    },
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept"
+  },
+  {
+    "id": "AjqzFOQaQQt01fKnVI0a",
+    "content": {
+      "definition": "Çokça teşekkür eden demektir. İsim olarak ise kullarının salih amellerine yönelik Rabbimizin mükâfatının bolluğunu ifade eder.",
+      "term": "Şekur"
+    },
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL"
+  },
+  {
+    "id": "M0JXeBwkZ7SF2V5qsQWg",
+    "content": {
+      "term": "Şükür",
+      "definition": "Kulun Allah tarafından verilen nimetlere karşı duyduğu minneti dile getirmesi ve O'na teşekkür etmesidir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "MpqFG7iMiiWupCrnBBTa",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Salih Amel"
+    },
+    "topicId": "PA8eC0Fx8GktGkPyOXVL"
+  },
+  {
+    "id": "NrjGfVvoA444O1dZZQkL",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "content": {
+      "text": "Er-Rakib Allah'ın yarattıklarını her an gözetmesidir."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL"
+  },
+  {
+    "id": "PqzJG07K9xEiGjnd9Rt2",
+    "type": "sentence",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Allah yapılan hiçbir iyiliği karşılıksız bırakmaz."
+    }
+  },
+  {
+    "id": "RYt8EpplZ7BwoJrUhyoL",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Bütün güzel övgüler sadece Allah'a aittir."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "type": "sentence"
+  },
+  {
+    "id": "S7yVNb7XqIdUEe2Bfn6E",
+    "content": {
+      "term": "Elhamdülillah",
+      "definition": "Her türlü övgü Allah’a mahsustur anlamına gelen, müminlerin nimetler karşısında söyledikleri şükür ifadesidir."
+    },
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "W5K2FRrI9BWgdZDZCgBR",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "type": "concept",
+    "content": {
+      "text": "Hamt"
+    },
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "cq8t8Vqn6APaR4QGKFMr",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "type": "concept",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Şekur"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "fvW7PQwVb7tdDBb1vyy6",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "type": "concept",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Şükür"
+    }
+  },
+  {
+    "id": "jLVZjYXoazKys8OIcY2H",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "type": "definition",
+    "content": {
+      "definition": "İbadetleri ve iyi davranışları sadece ve sadece Allah rızası için yapma bilincidir.",
+      "term": "İhlas"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL"
+  },
+  {
+    "id": "khsxvDowTuPKYi07AqJ6",
+    "type": "sentence",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "content": {
+      "text": "Allah her şeyi daima korur ve gözetir."
+    },
+    "createdAt": "2026-12-10T16:19:20.435Z"
+  },
+  {
+    "id": "m5uJbreFX7Ev0VNnvLnm",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "Allah’ın rızasını kazanmak amacıyla yapılan her türlü güzel, yararlı ve iyilik içeren davranışlardır.",
+      "term": "Salih Amel"
+    }
+  },
+  {
+    "id": "qfFWw8LFqvwtl0DAmemh",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition",
+    "content": {
+      "definition": "Sözlükte övme demektir. Bütün güzel sözlerin ve övgülerin yalnız Allah’a ait olduğunu ifade eden temel kavramdır.",
+      "term": "Hamt"
+    },
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "sfHrSeJKLOBs84zXqrQR",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Eş-Şekur az amele çok mükâfat veren demektir."
+    },
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL"
+  },
+  {
+    "id": "xNDzhKJNjfRd4IJeHUxZ",
+    "type": "sentence",
+    "topicId": "PA8eC0Fx8GktGkPyOXVL",
+    "createdAt": "2026-12-10T16:19:20.435Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "El-Hamid övgüye layık olan tek varlıktır."
+    }
+  }
+]

@@ -1,0 +1,431 @@
+[
+  {
+    "question": "Bir rehber veya harita olmadan hiç bilmediğiniz devasa bir şehirde yolunuzu kaybetmeden ilerlemeniz mümkün müdür?",
+    "type": "hookQuestion",
+    "tag": "Merak & Düşünce Sorusu",
+    "isPublished": true,
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "thoughtStarter": "Hayat yolculuğunda da insanoğlunun doğruyu, güzeli ve yaratılış amacını bulabilmesi için rehberlere neden ihtiyacı vardır? Kur'an ve sünnet bize bu yolculukta nasıl ışık tutar?"
+  },
+  {
+    "type": "objectiveList",
+    "items": [
+      "Kur'an ve sünnetin dinin temel iki kaynağı olduğunu ve birbirini tamamladığını açıklayabileceksiniz.",
+      "İnsanın doğuştan gelen inanma ihtiyacını (fıtrat) ve İslam'ın inanç esaslarını kavrayabileceksiniz.",
+      "Mümin, kâfir ve münafık kavramlarını inanç tutumları açısından ayırt edebileceksiniz.",
+      "İslam'ın beş temel şartının mümin kimliğine ve ahlakına etkilerini örneklendirebileceksiniz.",
+      "Allah'ın Hâdi, Selam ve Vekîl isimlerinin anlamlarını belirterek günlük hayatla ilişkilendirebileceksiniz."
+    ],
+    "isPublished": true,
+    "title": "🎯 Öğrenme Hedefleri"
+  },
+  {
+    "type": "categoryTable",
+    "title": "📊 Dinimizin Temel Esasları ve İnanç Grupları Tablosu",
+    "tableTitle": "İnanç Esasları, İbadet Şartları ve İnanç Bakımından İnsanlar",
+    "isPublished": true,
+    "categories": [
+      {
+        "items": [
+          "Mümin: Kalbiyle inanıp diliyle inancını açıklayan kimsedir.",
+          "Kâfir: Dini esasları ve Yüce Allah'ın varlığını açıkça reddeden kimsedir.",
+          "Münafık: Kalben inanmadığı hâlde Müslümanmış gibi görünen ikiyüzlü kimsedir."
+        ],
+        "name": "İnanç Bakımından İnsanlar",
+        "badge": "İnanç Tutumu",
+        "color": "emerald"
+      },
+      {
+        "items": [
+          "Allah'a, Meleklere ve Kitaplara İman",
+          "Peygamberlere ve Ahiret Gününe İman",
+          "Kader ve Kazaya (Her şeyin Allah'ın takdiriyle olduğuna) İman"
+        ],
+        "name": "İslam'ın İnanç Esasları (Âmentü)",
+        "color": "amber",
+        "badge": "İmanın 6 Şartı"
+      },
+      {
+        "items": [
+          "Kelime-i Şehadet Getirmek",
+          "Namaz Kılmak ve Oruç Tutmak",
+          "Zekât Vermek ve Hacca Gitmek"
+        ],
+        "color": "indigo",
+        "badge": "İbadet Amelleri",
+        "name": "İslam'ın Beş Temel Şartı"
+      }
+    ],
+    "description": "İslam dininin temel inanç ilkeleri, pratik ibadetleri ve insanların inanç karşısındaki tutumları 3 ana grupta sınıflandırılmıştır."
+  },
+  {
+    "isPublished": true,
+    "title": "İnanç ve İslam'ın Temellerini Sınıflandıralım",
+    "description": "Aşağıdaki kavramları ait oldukları kategorilere sürükleyerek yerleştiriniz:",
+    "type": "categorySort",
+    "categories": [
+      {
+        "name": "İnanç Bakımından İnsanlar",
+        "id": "cat-1",
+        "color": "emerald",
+        "badge": "Kişilik Tipleri",
+        "description": "İnanç durumlarına göre sınıflandırılan insan tipleridir."
+      },
+      {
+        "description": "Müslüman olmanın temelini oluşturan iman esaslarıdır.",
+        "id": "cat-2",
+        "badge": "Âmentü",
+        "color": "indigo",
+        "name": "İslam'ın İnanç Esasları"
+      },
+      {
+        "description": "İslam dininin yerine getirilmesi gereken temel uygulamalarıdır.",
+        "name": "İslam'ın Beş Şartı",
+        "id": "cat-3",
+        "badge": "Temel İbadetler",
+        "color": "rose"
+      }
+    ],
+    "items": [
+      {
+        "text": "Münafık",
+        "id": "item-1",
+        "hint": "İnanmadığı halde inanmış gibi görünen ikiyüzlü kimsedir.",
+        "categoryId": "cat-1"
+      },
+      {
+        "hint": "Dini esasları ve Allah'ın varlığını açıkça reddeden kimsedir.",
+        "text": "Kâfir",
+        "id": "item-2",
+        "categoryId": "cat-1"
+      },
+      {
+        "categoryId": "cat-1",
+        "hint": "Kalbiyle inanıp diliyle bunu açıklayan kimsedir.",
+        "text": "Mümin",
+        "id": "item-3"
+      },
+      {
+        "text": "Peygamberlere İman",
+        "categoryId": "cat-2",
+        "hint": "Allah'ın elçilerine inanmayı kapsayan esaslardandır.",
+        "id": "item-4"
+      },
+      {
+        "id": "item-5",
+        "hint": "Her şeyin Allah'ın takdiriyle olduğuna inanmaktır.",
+        "categoryId": "cat-2",
+        "text": "Kader ve Kazaya İman"
+      },
+      {
+        "id": "item-6",
+        "text": "Meleklere İman",
+        "categoryId": "cat-2",
+        "hint": "Gözle görülmeyen nurani varlıklara inanmaktır."
+      },
+      {
+        "text": "Zekât Vermek",
+        "categoryId": "cat-3",
+        "hint": "Malın belli bir kısmını ihtiyaç sahiplerine vermektir.",
+        "id": "item-7"
+      },
+      {
+        "text": "Kelime-i Şehadet",
+        "id": "item-8",
+        "hint": "İslam'ın giriş kapısı olan temel cümledir.",
+        "categoryId": "cat-3"
+      },
+      {
+        "id": "item-9",
+        "hint": "Maddi durumu uygun olanların Kabe'yi ziyaret etmesidir.",
+        "text": "Hacca Gitmek",
+        "categoryId": "cat-3"
+      }
+    ]
+  },
+  {
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "items": [
+      {
+        "number": 1,
+        "title": "Kur’an ve Sünnetin Hayatımdaki Yeri"
+      },
+      {
+        "number": 2,
+        "title": "Niçin İnanıyorum?"
+      },
+      {
+        "number": 3,
+        "title": "Mümin Kimliğim"
+      },
+      {
+        "number": 4,
+        "title": "Allah’ın Güzel İsimleri: Hâdi, Selam, Vekîl"
+      }
+    ],
+    "type": "topicOutline",
+    "isPublished": true,
+    "title": "1.ÜNİTE - DİNİMİZ İSLAM - Konu Başlıkları"
+  },
+  {
+    "type": "content",
+    "title": "1. Kur’an ve Sünnetin Hayatımdaki Yeri",
+    "isPublished": true,
+    "content": "<ul><li>Kur’an-ı Kerim, Allah tarafından peygamberimize gönderilen son <mark>ilahi kitap</mark> ve değişmeden günümüze ulaşan mucizedir.</li><li>Sünnet, Hz. Peygamber'in Kur'an mesajlarını nasıl anladığını ve hayatında nasıl uyguladığını gösteren <mark>örnek gidişat</mark> ve sözlerdir.</li><li>Kur'an-ı Kerim genel hükümleri bildirir; sünnet ise namazın kılınışı veya zekâtın miktarı gibi hükümleri <mark>açıklayarak</mark> uygulamayı öğretir.</li><li>Peygamberimiz güzel ahlakı, doğruluğu, adaletli oluşu ve temizliği ile Müslümanlar için en güzel <mark>rehberdir</mark>.</li></ul>"
+  },
+  {
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "type": "clozeParagraph",
+    "blanks": [
+      {
+        "targetWord": "ilahi kitap",
+        "id": "1",
+        "hint": "Yüce Allah'ın insanlara yol göstermesi için gönderdiği kutsal metinlerin genel adı."
+      },
+      {
+        "hint": "Hz. Peygamber'in sözleri, fiilleri ve onayları.",
+        "targetWord": "sünnet",
+        "id": "2"
+      },
+      {
+        "hint": "Doğru yolu gösteren, kılavuzluk eden kimse veya örnek.",
+        "id": "3",
+        "targetWord": "rehber"
+      }
+    ],
+    "paragraphWithBlanks": "Kur'an-ı Kerim, Allah tarafından gönderilen son [1] ve değişmeden günümüze ulaşan mucizedir. Hz. Peygamber'in söz ve uygulamalarını içeren [2] ise Kur'an'ın mesajlarını anlamamızı ve uygulamamızı sağlar. Peygamberimiz güzel ahlakı ve örnek [3] ile Müslümanlar için en büyük rehberdir.",
+    "isPublished": true,
+    "distractors": [
+      "hadis",
+      "vahiy"
+    ]
+  },
+  {
+    "isPublished": true,
+    "title": "2. Niçin İnanıyorum?",
+    "type": "content",
+    "content": "<ul><li>Her insan doğuştan inanma ve Yaratıcıya sığınma meyli olan <mark>fıtrat</mark> üzere dünyaya gelir.</li><li>Doğadaki mükemmel düzen ve cansız toprağın baharda dirilmesi Allah'ın sonsuz <mark>kudretinin</mark> açık delillerindendir.</li><li>İman; dinin esaslarını kalben <mark>tasdik etmek</mark> ve dil ile söylemektir. İman şartları altı temel esastan oluşur.</li><li>İnanç bakımından insanlar; kalben inanan <mark>mümin</mark>, reddeden <mark>kâfir</mark> ve inanmadığı halde inanmış gibi davranan ikiyüzlü <mark>münafık</mark> olarak üçe ayrılır.</li></ul>"
+  },
+  {
+    "isPublished": true,
+    "type": "trueFalseList",
+    "questions": [
+      {
+        "explanation": "Her insan fıtrat denilen inanma ve Yaratıcıya sığınma eğilimiyle dünyaya gelmektedir.",
+        "statement": "İnsanlar doğuştan inanma ve Yaratıcıya sığınma meyli olan fıtrat üzere dünyaya gelirler.",
+        "isTrue": true
+      },
+      {
+        "isTrue": false,
+        "explanation": "İman, dinin esaslarını hem kalben tasdik etmek hem de dil ile ikrar etmek (söylemek) demektir.",
+        "statement": "İman, sadece dili ile söylemekten ibaret olup kalbin tasdik etmesi şart değildir."
+      },
+      {
+        "statement": "İslam'da inanç esasları toplam altı temel esastan oluşur.",
+        "isTrue": true,
+        "explanation": "İmanın şartları (esasları) altı temel unsura dayanmaktadır."
+      },
+      {
+        "explanation": "İnanmadığı halde inanmış gibi davranan kimseler kâfir değil, münafık olarak adlandırılır; kâfirler dini esasları tamamen reddedenlerdir.",
+        "isTrue": false,
+        "statement": "İnanmadığı halde inanmış gibi davranan kimselere kâfir denir."
+      },
+      {
+        "explanation": "Kâinattaki düzen ve tabiatın canlanması Yüce Allah'ın sonsuz kudretini gösteren açık delillerdir.",
+        "isTrue": true,
+        "statement": "Doğadaki mükemmel düzen ve cansız toprağın baharda dirilmesi Allah'ın sonsuz kudretinin delillerindendir."
+      }
+    ],
+    "title": "Doğru/Yanlış Alıştırması"
+  },
+  {
+    "title": "3. Mümin Kimliğim",
+    "isPublished": true,
+    "type": "content",
+    "content": "<ul><li>Mümin kimliği, <mark>Kelime-i Şehadet</mark> getirerek Allah'ın birliğini ve Hz. Muhammed'in elçiliğini kabul etmekle başlar.</li><li>İslam'ın beş şartı olan ibadetler müminin günlük hayatına disiplin, sabır, merhamet ve <mark>toplumsal dayanışma</mark> katar.</li><li>Gerçek bir mümin sadece ibadet etmekle kalmaz; diliyle ve eliyle çevresine <mark>güven</mark> veren güzel ahlaklı bir birey olur.</li></ul>"
+  },
+  {
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "gameTemplate": "kutuyu-ac",
+    "type": "miniGame",
+    "questions": [
+      {
+        "options": [
+          "Kelime-i Şehadet",
+          "Kelime-i Tevhid",
+          "İhlas Suresi",
+          "Fatiha Suresi"
+        ],
+        "id": "gen-q-1795374530203-1",
+        "question": "Mümin kimliği ne getirerek Allah'ın birliğini ve Hz. Muhammed'in elçiliğini kabul etmekle başlar?",
+        "correctAnswerIndex": 0
+      },
+      {
+        "correctAnswerIndex": 0,
+        "options": [
+          "Toplumsal dayanışma",
+          "Maddi zenginlik",
+          "Siyasi güç",
+          "Fiziksel dayanıklılık"
+        ],
+        "question": "İslam'ın beş şartı olan ibadetler müminin günlük hayatına disiplin, sabır, merhamet ve hangi unsuru katar?",
+        "id": "gen-q-1795374530204-2"
+      },
+      {
+        "question": "Gerçek bir mümin sadece ibadet etmekle kalmaz; diliyle ve eliyle çevresine güven veren ___ bir birey olur. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795374530204-3",
+        "options": [
+          "güzel ahlaklı",
+          "yalnız yaşayan",
+          "maddi kazanç peşinde",
+          "sürekli ibadet eden"
+        ]
+      }
+    ],
+    "timeLimit": 30,
+    "isPublished": true
+  },
+  {
+    "type": "content",
+    "isPublished": true,
+    "title": "4. Allah’ın Güzel İsimleri: Hâdi, Selam, Vekîl",
+    "content": "<ul><li>Allah'ın en güzel isimlerine esmayıhüsna denir ve O'nu bu isimlerle tanıyıp dua ederiz.</li><li>el-Hâdi: İnsanlara doğru yolu gösteren, gönüllere hidayet veren demektir.</li><li>es-Selam: Kullarına emniyet, huzur ve sağlık veren demektir. Selamlaşmak da insanlara esenlik dilemektir.</li><li>el-Vekîl: Bütün varlıkları koruyup gözeten ve rızıklandıran demektir. Müslüman elinden geleni yaptıktan sonra Allah'a tevekkül eder.</li></ul>"
+  },
+  {
+    "isPublished": true,
+    "gameTemplate": "penalti",
+    "questions": [
+      {
+        "id": "gen-q-1795374668495-1",
+        "options": [
+          "Kur'an-ı Kerim",
+          "Tevrat",
+          "Zebur",
+          "İncil"
+        ],
+        "question": "Sözlükte okumak, toplamak ve bir araya getirmek anlamlarına gelen ilahi kitap aşağıdakilerden hangisidir?",
+        "correctAnswerIndex": 0
+      },
+      {
+        "options": [
+          "Sabah namazı",
+          "Orta namaz",
+          "Cuma namazı",
+          "Kuşluk namazı"
+        ],
+        "question": "Kur'an-ı Kerim'de geçen ve Peygamber Efendimiz (sav) tarafından ikindi namazı olduğu açıklanan kavram aşağıdakilerden hangisidir?",
+        "id": "gen-q-1795374668495-2",
+        "correctAnswerIndex": 1
+      },
+      {
+        "correctAnswerIndex": 2,
+        "id": "gen-q-1795374668495-3",
+        "options": [
+          "Kâfir",
+          "Mümin",
+          "Münafık",
+          "Sahabe"
+        ],
+        "question": "Yüce Allah'ın varlığına ve birliğine kalben inanmadığı hâlde Müslümanların arasında inandığını söyleyerek ikiyüzlü bir tavır sergileyen kişilere ne ad verilir?"
+      },
+      {
+        "correctAnswerIndex": 3,
+        "question": "Dinen imkânı olan Müslümanların zilhicce ayının belirli günlerinde Kâbe'yi ve etrafındaki kutsal yerleri ibadet niyetiyle ziyaret etmesiyle yerine getirilen farz ibadet hangisidir?",
+        "options": [
+          "Oruç",
+          "Zekât",
+          "Namaz",
+          "Hac"
+        ],
+        "id": "gen-q-1795374668495-4"
+      },
+      {
+        "options": [
+          "Kullarına güvenlik, barış, esenlik ve sağlık veren",
+          "İnsanlara doğru yolu gösteren ve rehberlik eden",
+          "Bütün varlıkların işlerini düzenleyen ve rızıklarına kefil olan",
+          "Her şeyi gören ve duyan"
+        ],
+        "question": "Allah'ın güzel isimlerinden biri olan 'Selam' kavramının anlamı aşağıdakilerden hangisidir?",
+        "id": "gen-q-1795374668495-5",
+        "correctAnswerIndex": 0
+      },
+      {
+        "correctAnswerIndex": 1,
+        "question": "İnsanın üzerine düşen sorumlulukları yerine getirdikten sonra sonucu Allah'a bırakması ve O'na güvenmesi anlamına gelen kavram aşağıdakilerden hangisidir?",
+        "options": [
+          "Tasdik",
+          "Tevekkül",
+          "Fıtrat",
+          "Hidayet"
+        ],
+        "id": "gen-q-1795374668495-6"
+      },
+      {
+        "id": "gen-q-1795374668495-7",
+        "options": [
+          "Sünnet",
+          "Vahiy",
+          "Farz",
+          "Mushaf"
+        ],
+        "question": "Hz. Peygamber’in sözleri, davranışları ve sahabenin yaptığı uygulamaları onaylamasına ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "correctAnswerIndex": 0
+      },
+      {
+        "correctAnswerIndex": 2,
+        "options": [
+          "Tasdik",
+          "Tevekkül",
+          "Fıtrat",
+          "Ahlak"
+        ],
+        "question": "Her insanın doğuştan gelen inanma ihtiyacına ve iyiliğe olan yönelimine ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795374668495-8"
+      },
+      {
+        "correctAnswerIndex": 0,
+        "question": "Allah’ın (cc) varlığını ve birliğini kalbiyle onaylayıp diliyle söyleyen kişiye ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "options": [
+          "Mümin",
+          "Münafık",
+          "Kâfir",
+          "Âlim"
+        ],
+        "id": "gen-q-1795374668495-9"
+      },
+      {
+        "options": [
+          "Vekîl",
+          "Selam",
+          "Rahman",
+          "Hâdi"
+        ],
+        "question": "Allah'ın güzel isimlerinden ___ ismi, insanlara doğru yolu gösteren ve rehberlik eden anlamına gelir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "correctAnswerIndex": 3,
+        "id": "gen-q-1795374668495-10"
+      }
+    ],
+    "timeLimit": 30,
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu"
+  },
+  {
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "isPublished": true,
+    "type": "activityLink",
+    "activityLabel": "Kavram Eşleştirme",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "type": "activityLink",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "activityLabel": "Kavram Avı",
+    "isPublished": true
+  }
+]

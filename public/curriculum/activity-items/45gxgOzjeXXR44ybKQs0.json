@@ -1,0 +1,342 @@
+[
+  {
+    "id": "2VHe96cQMZzChQCFCLgZ",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "definition": "Yılda bir kez düzenlenen, yola girmiş kişilerin geçmiş bir yılın manevi muhasebesini yaptığı toplantı.",
+      "term": "Görgü Cemi"
+    }
+  },
+  {
+    "id": "3WlfWNnCs7rDFQFsHJVE",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "content": {
+      "text": "Görgü Cemi"
+    },
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "unitId": "NN6upwwAcroXSE3180oi"
+  },
+  {
+    "id": "3ck30SuKWJNqMsJNmrE8",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "content": {
+      "text": "İkrar Cemi"
+    },
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:54:53.422Z"
+  },
+  {
+    "id": "AUK4JmVTM4jqZ0yu2q1j",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "content": {
+      "text": "Cem ibadeti cemevinde dede rehberliğinde yapılır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "type": "sentence",
+    "createdAt": "2026-12-12T16:54:53.422Z"
+  },
+  {
+    "id": "AfolrLuianJ8oAOqMd7H",
+    "content": {
+      "term": "Ocak Kültürü",
+      "definition": "Manevi önderlerin aile ve soy zincirini niteleyen, dedeye ve Hakk'a bağlılığı ifade eden kurumsal yapı."
+    },
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0"
+  },
+  {
+    "id": "CQcQPstWn41316W3wzuH",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "text": "Gülbank duaları Bismişah sözleriyle başlar."
+    },
+    "type": "sentence",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "D4S2ytv39qTouIs5XkZ7",
+    "content": {
+      "text": "Musahiplik"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "concept",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "topicId": "45gxgOzjeXXR44ybKQs0"
+  },
+  {
+    "id": "DFCaiTiCObbGCToD5Q25",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "definition": "Ensar ile muhacir kardeşliğine dayanan, yardımlaşma ve dayanışmayı ömür boyu sürdürme esasına bağlı yol kardeşliği.",
+      "term": "Musahiplik"
+    }
+  },
+  {
+    "id": "FcnPYcVlu4UGSaufVYz8",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "content": {
+      "definition": "İbadet ve merasimlerin usulüne, adabına ve kurallarına verilen genel ad.",
+      "term": "Erkân"
+    },
+    "type": "definition"
+  },
+  {
+    "id": "IekqYJ72h2SHaykAmZNq",
+    "content": {
+      "text": "Erkân"
+    },
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "topicId": "45gxgOzjeXXR44ybKQs0"
+  },
+  {
+    "id": "MoAxpC7pGgzb72iYP88p",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Gülbank",
+      "definition": "Hayırlı niyetlerle ve genellikle Bismişah ile başlayıp Allah Allah nidalarıyla biten kalıplaşmış dua metinleri."
+    },
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "type": "definition",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:54:53.422Z"
+  },
+  {
+    "id": "NmDo8We0xdvt8ifMfNiI",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "sentence",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "text": "Görgü ceminde bir yılın muhasebesi yapılır."
+    }
+  },
+  {
+    "id": "PJuKw3RiXPJ9iLYqkR1R",
+    "type": "concept",
+    "content": {
+      "text": "Abdal Musa Cemi"
+    },
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "topicId": "45gxgOzjeXXR44ybKQs0"
+  },
+  {
+    "id": "QSXiAS6r9Ddl2BBf12VE",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "text": "Gülbank kalıplaşmış bir dua metnidir."
+    },
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "QybCCgw2qj0jdRHhQSSX",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "sentence",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "text": "İkrar cemi yola girişte yapılır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "SdfbD27V6hK8ELJ7uGgo",
+    "content": {
+      "definition": "Toplulukta küs ve dargın olan kişileri barıştırmak, birlik ve beraberliği pekiştirmek amacıyla düzenlenen buluşma.",
+      "term": "Abdal Musa Cemi"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "definition",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "topicId": "45gxgOzjeXXR44ybKQs0"
+  },
+  {
+    "id": "StZmZhOPIncWMCB4igGP",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "type": "sentence",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "content": {
+      "text": "Dede ocak kültürünün manevi önderidir."
+    }
+  },
+  {
+    "id": "UOcZiSNVa9IEiKH8xOrV",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Gülbank"
+    },
+    "type": "concept",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "unitId": "NN6upwwAcroXSE3180oi"
+  },
+  {
+    "id": "Wapi2gXT9STLl707pnVe",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "text": "Cemevi"
+    },
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "azJEfytj01hmJR8HayWq",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "type": "sentence",
+    "content": {
+      "text": "Lokma paylaşımı yemek duası ile tamamlanır."
+    },
+    "unitId": "NN6upwwAcroXSE3180oi"
+  },
+  {
+    "id": "dzShStT9yF376dc3ygU9",
+    "content": {
+      "text": "Musahiplik kardeşlik ve dayanışmaya dayanır."
+    },
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "topicId": "45gxgOzjeXXR44ybKQs0"
+  },
+  {
+    "id": "fevLqyzoaorJabNv5Rqt",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "content": {
+      "text": "Dede"
+    }
+  },
+  {
+    "id": "fzhhAI12keWQvF02o5qi",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "type": "definition",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Sözlükte toplanmak ve bir araya gelmek anlamına gelen, manevi önder rehberliğinde topluca icra edilen temel ibadet.",
+      "term": "Cem"
+    }
+  },
+  {
+    "id": "j8f5Wi4tbDZhH9YqPMhw",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "content": {
+      "text": "Dargınlar Abdal Musa ceminde barıştırılır."
+    },
+    "type": "sentence",
+    "createdAt": "2026-12-12T16:54:53.422Z"
+  },
+  {
+    "id": "l2b9J4Zf73g2L04clUun",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "content": {
+      "text": "Cem"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "lSYL5rjhcJwTbgOiWow4",
+    "content": {
+      "text": "Ocak Kültürü"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "type": "concept",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "unitId": "NN6upwwAcroXSE3180oi"
+  },
+  {
+    "id": "qZDFbpWf2iYwIF3Dd2SV",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "İkrar Cemi",
+      "definition": "Kişinin topluluk ve rehber huzurunda yola girmeyi kabul edip söz verdiği başlangıç merasimi."
+    },
+    "type": "definition",
+    "createdAt": "2026-12-12T16:54:53.422Z"
+  },
+  {
+    "id": "vLYNq3dOnm1Yfeziig2x",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "sentence",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Cem erkânında on iki hizmet bulunur."
+    }
+  },
+  {
+    "id": "xhUXNqdtmM5BrKVP9fWv",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "type": "definition",
+    "content": {
+      "definition": "Topluluğa rehberlik eden, törenleri yöneten ve insanların sorunlarını çözmede hakemlik yapan manevi lider.",
+      "term": "Dede"
+    },
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "ygJlRdUjqaQgtb66mOk8",
+    "createdAt": "2026-12-12T16:54:53.422Z",
+    "topicId": "45gxgOzjeXXR44ybKQs0",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "content": {
+      "term": "Cemevi",
+      "definition": "Toplu ibadetlerin yapıldığı, yol ve adap kurallarının öğrenilip sosyal etkinliklerin düzenlendiği mekân."
+    }
+  }
+]

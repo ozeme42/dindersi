@@ -1,467 +1,347 @@
 [
   {
     "id": "0oOt5UXSoPf88ocQtVIj",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
     "content": {
-      "term": "Medeni ayet",
-      "definition": "Hz. Peygamber Medine'de iken inen ayetlere denir."
+      "definition": "Hz. Peygamber Medine'de iken inen ayetlere denir.",
+      "term": "Medeni ayet"
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "topicId": "nCSko3vdCppLSNyxo3oV"
   },
   {
     "id": "2hea7DgmLxaOtjnKBIMF",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "type": "sentence",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
     "content": {
       "text": "Kur'an 23 yılda tamamlanmıştır."
-    }
+    },
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "type": "sentence"
   },
   {
     "id": "D35QROi08mrMlyoWrqwl",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "type": "definition",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Doğru ile yanlışı ayırt eden ismi.",
       "term": "Furkan"
-    },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "type": "definition"
+    }
   },
   {
     "id": "EQcNQINon6I9torvnyZ8",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "sentence",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Cüz 20 sayfadan oluşan bölümdür."
     },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    }
+    "type": "sentence",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "GKaJeXdQ20nnLbxyfnZb",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
       "text": "Furkan"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    }
+    "type": "concept"
   },
   {
     "id": "J6XeyMZeQTBhIzyp2T8B",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
     "content": {
       "text": "Mekki ayet"
     },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "topicId": "nCSko3vdCppLSNyxo3oV",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "Lry0TdxDiIwbBt3uuPGB",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
       "text": "Sureler ayetlerden oluşan bölümlerdir."
     },
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "sentence",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    }
+    "topicId": "nCSko3vdCppLSNyxo3oV"
   },
   {
     "id": "OGZRkQmiqSLbbu52E1Vl",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "type": "concept",
     "content": {
       "text": "Hafız"
-    }
+    },
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "topicId": "nCSko3vdCppLSNyxo3oV"
   },
   {
     "id": "POpteA5ziRQ35Xk0DkTs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "type": "sentence",
     "content": {
       "text": "Mekki ayetler Mekke'de inmiştir."
     },
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "type": "sentence"
   },
   {
     "id": "PTzEqFj3L8gk59eLKMEz",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
     "content": {
       "definition": "Kur'an surelerini oluşturan harf, kelime veya cümlelerden oluşurum. Küçük yuvarlak işaretlerle ayrılır.",
       "term": "Ayet"
     },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "type": "definition"
-  },
-  {
-    "id": "Q6BSwjDVQgduHKofsxi1",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "content": {
-      "text": "Medeni ayet"
-    },
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
-    "id": "RsLxMDzC2JWGXHCfeCtS",
-    "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
+    "id": "Q6BSwjDVQgduHKofsxi1",
     "topicId": "nCSko3vdCppLSNyxo3oV",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "concept",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
-      "term": "Kur'an",
-      "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelirim. Vahiy yoluyla gönderildim ve okunmam ibadettir."
-    }
+      "text": "Medeni ayet"
+    },
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "RsLxMDzC2JWGXHCfeCtS",
+    "content": {
+      "definition": "Toplamak, okumak ve bir araya getirmek anlamlarına gelirim. Vahiy yoluyla gönderildim ve okunmam ibadettir.",
+      "term": "Kur'an"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "type": "definition",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "W1kLuhUEi0NYm3bnhqLj",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
       "text": "Kur'an"
     },
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    }
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "type": "concept"
   },
   {
     "id": "W76GTgu3fViKboECNnor",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "sentence",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
       "text": "Hatim Kur'an'ı baştan sona okumaktır."
     },
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "nCSko3vdCppLSNyxo3oV"
   },
   {
     "id": "XhYYlnIeJzH8MjIo73de",
+    "type": "concept",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
       "text": "Hatim"
     },
-    "type": "concept",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    }
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z"
   },
   {
     "id": "ZyIRxCKKKLoDk4yzlJKY",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "definition",
     "content": {
-      "term": "Mekki ayet",
-      "definition": "Hz. Peygamber Mekke'de iken inen ayetlere denir."
-    },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "aYxdKrymck8XMPkccQOc",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "type": "sentence",
-    "content": {
-      "categories": [],
-      "term": "",
-      "text": "Bakara en uzun, Kevser en kısa suredir.",
-      "items": [],
-      "definition": "",
-      "title": ""
-    },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "abBArt4ZLCSCsfVYvsmA",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "content": {
-      "text": "Sure"
+      "definition": "Hz. Peygamber Mekke'de iken inen ayetlere denir.",
+      "term": "Mekki ayet"
     },
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "concept",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "dhAiPxpVF7BYKDmAaFeN",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "type": "sentence",
-    "content": {
-      "text": "Ayetler Kur'an'ın en küçük birimidir."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    }
-  },
-  {
-    "id": "ektuhUHD5nG5tPDG0E6c",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "content": {
-      "text": "Kelam"
-    },
-    "type": "concept",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "topicId": "nCSko3vdCppLSNyxo3oV"
   },
   {
-    "id": "g9HtMX9jmEUgNmnm9nAt",
+    "id": "aYxdKrymck8XMPkccQOc",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "text": "Kur'an'ın birçok güzel ismi vardır."
+      "items": [],
+      "definition": "",
+      "text": "Bakara en uzun, Kevser en kısa suredir.",
+      "title": "",
+      "categories": [],
+      "term": ""
     },
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "topicId": "nCSko3vdCppLSNyxo3oV",
-    "type": "sentence",
+    "type": "sentence"
+  },
+  {
+    "id": "abBArt4ZLCSCsfVYvsmA",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "content": {
+      "text": "Sure"
+    },
+    "type": "concept",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
+    "topicId": "nCSko3vdCppLSNyxo3oV"
+  },
+  {
+    "id": "dhAiPxpVF7BYKDmAaFeN",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Ayetler Kur'an'ın en küçük birimidir."
+    },
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "type": "sentence",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+  },
+  {
+    "id": "ektuhUHD5nG5tPDG0E6c",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "content": {
+      "text": "Kelam"
+    }
+  },
+  {
+    "id": "g9HtMX9jmEUgNmnm9nAt",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "content": {
+      "text": "Kur'an'ın birçok güzel ismi vardır."
     }
   },
   {
     "id": "iPStpfEV3uInHxiQciLr",
     "topicId": "nCSko3vdCppLSNyxo3oV",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "definition",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
-      "term": "Cüz",
-      "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri. Başlangıcında \"cüz gülleri\" bulunur."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+      "definition": "Kur'an'ın yirmi sayfadan oluşan bölümleri. Başlangıcında \"cüz gülleri\" bulunur.",
+      "term": "Cüz"
+    }
   },
   {
     "id": "lU2fMVHK8PnyrFRoML3s",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "concept",
     "content": {
       "text": "Ayet"
     },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "type": "concept",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "qDvwwW2lCg1WBzjCKaZu",
-    "content": {
-      "text": "Kur'an Allah'ın son ilahi kitabıdır."
-    },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "content": {
+      "text": "Kur'an Allah'ın son ilahi kitabıdır."
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "sWhQh8SWk9i0ygHQDRyl",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
-      "term": "Kelam",
-      "definition": "Yüce Allah'ın sözü olan ismi."
+      "definition": "Yüce Allah'ın sözü olan ismi.",
+      "term": "Kelam"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "definition",
     "topicId": "nCSko3vdCppLSNyxo3oV"
   },
   {
     "id": "vDqoZrymo7iH5zI7FdlF",
-    "topicId": "nCSko3vdCppLSNyxo3oV",
     "content": {
       "text": "Hafız Kur'an'ı ezberlemiş kimsedir."
     },
+    "topicId": "nCSko3vdCppLSNyxo3oV",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "type": "sentence"
   },
   {
     "id": "wBtaHoJvTmFH2zgsbpnL",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
+    "type": "definition",
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
       "definition": "Ayetlerden oluşan Kur'an bölümlerinden biri. Besmele ile ayrılır. Fatiha ilk, Nas ise sonuncusudur.",
       "term": "Sure"
     },
-    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "nCSko3vdCppLSNyxo3oV",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "xUtcsZgCEVGaFFlhm06i",
-    "type": "definition",
-    "content": {
-      "term": "Hafız",
-      "definition": "Kur'an'ı baştan sona ezberlemiş kişiye denir."
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "topicId": "nCSko3vdCppLSNyxo3oV",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:18:36.065Z",
+    "type": "definition",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
+    "content": {
+      "definition": "Kur'an'ı baştan sona ezberlemiş kişiye denir.",
+      "term": "Hafız"
     }
   },
   {
     "id": "ybKOncMYMxcWUGuyyR2V",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
+    "createdAt": "2026-01-01T08:18:36.065Z",
     "content": {
-      "term": "Hatim",
-      "definition": "Kur'an'ı baştan sona okumak."
+      "definition": "Kur'an'ı baştan sona okumak.",
+      "term": "Hatim"
     },
-    "topicId": "nCSko3vdCppLSNyxo3oV",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "nCSko3vdCppLSNyxo3oV"
   },
   {
     "id": "yc8C845f2mdtv1JYDtue",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255516,
-      "nanoseconds": 65000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
       "text": "Cüz"
     },
-    "topicId": "nCSko3vdCppLSNyxo3oV"
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "topicId": "nCSko3vdCppLSNyxo3oV",
+    "createdAt": "2026-01-01T08:18:36.065Z"
   }
 ]

@@ -1,297 +1,297 @@
 [
   {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_0",
-    "type": "concept",
+    "id": "05sPLKlmfDuyc6SVtglK",
     "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "type": "definition",
+    "createdAt": "2026-10-02T16:34:57.983Z",
     "unitId": "uu39ahmPymk6HDQWksah",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
-      "text": "İman"
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
+      "term": "İman",
+      "definition": "Kalp ile doğrulayıp dil ile söyleyerek İslam'ın inanç esaslarını şüphe duymadan kabullenmek ve bağlanmaktır."
+    }
   },
   {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_1",
-    "type": "concept",
+    "id": "2mV7ZmPWQwfcCz66cf71",
+    "createdAt": "2026-10-02T16:34:57.982Z",
     "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "uu39ahmPymk6HDQWksah",
     "content": {
-      "text": "Tasdik"
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
+      "text": "Mümin"
+    }
   },
   {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_2",
+    "id": "6gYsDutpevIOyxiMnz6G",
     "type": "concept",
     "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "createdAt": "2026-10-02T16:34:57.981Z",
     "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Fıtrat"
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_3",
-    "type": "concept",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "Salih Amel"
     },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
+    "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_4",
-    "type": "concept",
+    "id": "89DeyKnCZ0HjmsoiTR8T",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "term": "Münafık",
+      "definition": "İçtenlikle inanmadığı hâlde, çevresine inanmış gibi görünerek ikiyüzlü bir tutum sergileyen kimsedir."
+    },
+    "type": "definition",
+    "createdAt": "2026-10-02T16:34:57.985Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO"
+  },
+  {
+    "id": "98P6CtVXqMTYjiPnK2rC",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "content": {
+      "term": "Salih Amel",
+      "definition": "İyi niyetle yapılan, Allah'ın rızasını kazandıran, topluma ve bireye fayda sağlayan her türlü güzel davranıştır."
+    },
+    "type": "definition",
+    "createdAt": "2026-10-02T16:34:57.984Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO"
+  },
+  {
+    "id": "BqxJKvHsShR0NAHqe8NC",
+    "content": {
+      "text": "Münafık"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-10-02T16:34:57.983Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "type": "concept"
+  },
+  {
+    "id": "Dy0gWKJFhtl4svrFqGDk",
+    "createdAt": "2026-10-02T16:34:57.982Z",
     "topicId": "8ksGKCIxQlFDYBi1eFEO",
     "unitId": "uu39ahmPymk6HDQWksah",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "Amentü"
     },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
+    "type": "concept"
   },
   {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_5",
-    "type": "concept",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Mümin"
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_6",
-    "type": "concept",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Kâfir"
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_7",
-    "type": "concept",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Münafık"
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "concept_8ksGKCIxQlFDYBi1eFEO_8",
-    "type": "concept",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Takva"
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_0",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "İman",
-      "definition": "Kalp ile doğrulayıp dil ile söyleyerek İslam'ın inanç esaslarını şüphe duymadan kabullenmek ve bağlanmaktır."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_1",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Tasdik",
-      "definition": "Bir düşüncenin veya gerçeğin doğruluğunu kabul etmek, inanmak ve gönülden bağlanmaktır."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_2",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Fıtrat",
-      "definition": "İnsanın doğuştan sahip olduğu, Allah'ın varlığını ve birliğini kabul etme ve iyiliğe yönelme eğilimidir."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_3",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Salih Amel",
-      "definition": "İyi niyetle yapılan, Allah'ın rızasını kazandıran, topluma ve bireye fayda sağlayan her türlü güzel davranıştır."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_4",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Mümin",
-      "definition": "Dini esasları ve inanç ilkelerini kalben onaylayıp diliyle ifade eden kimsedir."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_5",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Kâfir",
-      "definition": "İslam'ın temel inanç esaslarını ve ilahi gerçekleri bilerek reddeden kimsedir."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_6",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Münafık",
-      "definition": "İçtenlikle inanmadığı hâlde, çevresine inanmış gibi görünerek ikiyüzlü bir tutum sergileyen kimsedir."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_7",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Amentü",
-      "definition": "İslam'ın altı temel inanç esasını maddeler hâlinde özetleyen ve ifade eden duadır."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "def_8ksGKCIxQlFDYBi1eFEO_8",
-    "type": "definition",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Takva",
-      "definition": "Yüce Yaratıcı'nın emirlerine uyup yasaklarından kaçınarak duyarlı ve bilinçli bir yaşam sürmektir."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_0",
-    "type": "sentence",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "İnsan doğuştan temiz bir fıtratla doğar."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_1",
-    "type": "sentence",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Her doğan çocuk fıtrat üzere doğar."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_2",
-    "type": "sentence",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "İman kalb ile tasdik etmektir."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_3",
-    "type": "sentence",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Kalpler ancak Allah'ı anmakla huzur bulur."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_4",
-    "type": "sentence",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "İman ve salih amel birbirinden ayrılmaz."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_5",
-    "type": "sentence",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Müminler ancak Allah anıldığında ürperirler."
-    },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
-  },
-  {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_6",
-    "type": "sentence",
+    "id": "E07MMCSrHJm5sNEj6YN7",
     "topicId": "8ksGKCIxQlFDYBi1eFEO",
     "unitId": "uu39ahmPymk6HDQWksah",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "Münafık konuştuğu zaman yalan söyler."
     },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
+    "createdAt": "2026-10-02T16:34:57.988Z",
+    "type": "sentence"
   },
   {
-    "id": "sentence_8ksGKCIxQlFDYBi1eFEO_7",
+    "id": "L3DQc44qq1RRNyuaYzHf",
+    "content": {
+      "term": "Fıtrat",
+      "definition": "İnsanın doğuştan sahip olduğu, Allah'ın varlığını ve birliğini kabul etme ve iyiliğe yönelme eğilimidir."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "createdAt": "2026-10-02T16:34:57.983Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO"
+  },
+  {
+    "id": "LNCKktNs3PELE9aGl3xL",
+    "createdAt": "2026-10-02T16:34:57.985Z",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "İslam'ın altı temel inanç esasını maddeler hâlinde özetleyen ve ifade eden duadır.",
+      "term": "Amentü"
+    },
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "OgJbCJgzdbOL2QhmDoV6",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "Takva",
+      "definition": "Yüce Yaratıcı'nın emirlerine uyup yasaklarından kaçınarak duyarlı ve bilinçli bir yaşam sürmektir."
+    },
+    "type": "definition",
+    "createdAt": "2026-10-02T16:34:57.986Z"
+  },
+  {
+    "id": "P26ZIxywTU6MpMbBXqJo",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "createdAt": "2026-10-02T16:34:57.987Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
     "type": "sentence",
+    "content": {
+      "text": "İman kalb ile tasdik etmektir."
+    }
+  },
+  {
+    "id": "PGoMlijXQ43VWNsKZqPc",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "Fıtrat"
+    },
+    "createdAt": "2026-10-02T16:34:57.981Z"
+  },
+  {
+    "id": "QWpKKzPmwDU0NoOoDVBd",
+    "createdAt": "2026-10-02T16:34:57.987Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "content": {
+      "text": "Her doğan çocuk fıtrat üzere doğar."
+    },
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "QeqIQFn3RYreXhIyLsad",
+    "content": {
+      "term": "Kâfir",
+      "definition": "İslam'ın temel inanç esaslarını ve ilahi gerçekleri bilerek reddeden kimsedir."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:34:57.984Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO"
+  },
+  {
+    "id": "Z0USY6dSbL9oSh9AnUpP",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Kalpler ancak Allah'ı anmakla huzur bulur."
+    },
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "createdAt": "2026-10-02T16:34:57.987Z",
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "ZX3p36VGxjrH5nbeZbNa",
+    "createdAt": "2026-10-02T16:34:57.988Z",
     "topicId": "8ksGKCIxQlFDYBi1eFEO",
     "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "Allah insanların kalplerine ve amellerine bakar."
     },
-    "updatedAt": "2026-10-02T16:34:57.845Z"
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "fDRqFHAcBnbEDvDLSv6q",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "Tasdik",
+      "definition": "Bir düşüncenin veya gerçeğin doğruluğunu kabul etmek, inanmak ve gönülden bağlanmaktır."
+    },
+    "type": "definition",
+    "createdAt": "2026-10-02T16:34:57.983Z"
+  },
+  {
+    "id": "fufqj28shRHS6fTnkdFK",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "content": {
+      "text": "Müminler ancak Allah anıldığında ürperirler."
+    },
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:34:57.988Z"
+  },
+  {
+    "id": "g7rpSgSLOXMPsE3on7qx",
+    "content": {
+      "text": "İman"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "createdAt": "2026-10-02T16:34:57.980Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "concept"
+  },
+  {
+    "id": "hruUYk3qfVj2glOSt8Vq",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "createdAt": "2026-10-02T16:34:57.987Z",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "İman ve salih amel birbirinden ayrılmaz."
+    },
+    "unitId": "uu39ahmPymk6HDQWksah"
+  },
+  {
+    "id": "usvbZxaT0euR1AFGq3rp",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-10-02T16:34:57.984Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "definition",
+    "content": {
+      "definition": "Dini esasları ve inanç ilkelerini kalben onaylayıp diliyle ifade eden kimsedir.",
+      "term": "Mümin"
+    }
+  },
+  {
+    "id": "w3cG47nMPTtkhlj8XKI1",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "type": "concept",
+    "createdAt": "2026-10-02T16:34:57.981Z",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Tasdik"
+    }
+  },
+  {
+    "id": "xENksDn0OwDstXxaeoPq",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "type": "sentence",
+    "content": {
+      "text": "İnsan doğuştan temiz bir fıtratla doğar."
+    },
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "createdAt": "2026-10-02T16:34:57.986Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "xFCllxisCbIkXSZi4YPJ",
+    "createdAt": "2026-10-02T16:34:57.982Z",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "type": "concept",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Kâfir"
+    }
+  },
+  {
+    "id": "yRLQ6qHP58eYjbwWQv3j",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "createdAt": "2026-10-02T16:34:57.983Z",
+    "type": "concept",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
+    "content": {
+      "text": "Takva"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
   }
 ]

@@ -6,7 +6,7 @@ import { getAdminDb } from '@/lib/firebase-admin';
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
 import { invalidateAllCurriculumCaches } from '@/lib/cache-invalidation';
-import { recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
+import { ensureContainerCurriculumFresh, recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 import { normalizeConcept } from '@/lib/concept-utils';
 import { db as clientDb } from '@/lib/firebase';
 import { collection, doc, getDoc, getDocs, query, setDoc, where } from 'firebase/firestore';
@@ -52,6 +52,7 @@ export interface YazilacaklarTopicItem {
 const YAZILACAKLAR_DIR = path.join(process.cwd(), 'public', 'curriculum', 'yazilacaklar');
 const ACTIVITIES_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activities');
 const ACTIVITY_ITEMS_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
+const ACTIVITY_ITEMS_LEGACY_DIR = path.join(process.cwd(), 'public', 'curriculum', 'activity-items');
 const ACTIVITY_COUNTS_PATH = path.join(process.cwd(), 'public', 'curriculum', 'activity-counts.json');
 const OZETLER_DIR = path.join(process.cwd(), 'public', 'curriculum', 'ozetler');
 const MANIFEST_PATH = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
@@ -174,6 +175,7 @@ async function writeTopicStudioFilesToDisk(params: {
         await fs.mkdir(YAZILACAKLAR_DIR, { recursive: true });
         await fs.mkdir(ACTIVITIES_DIR, { recursive: true });
         await fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true });
+        await fs.mkdir(ACTIVITY_ITEMS_LEGACY_DIR, { recursive: true });
 
         // 1. yazilacaklar/${topicId}.json
         await fs.writeFile(
@@ -235,6 +237,7 @@ async function writeTopicStudioFilesToDisk(params: {
         const actJson = JSON.stringify(allSyncedItems, null, 2);
         await fs.writeFile(actFilePath, actJson, 'utf-8');
         await fs.writeFile(path.join(ACTIVITY_ITEMS_DIR, `${topicId}.json`), actJson, 'utf-8');
+        await fs.writeFile(path.join(ACTIVITY_ITEMS_LEGACY_DIR, `${topicId}.json`), actJson, 'utf-8');
 
         // 3. activity-counts.json
         try {
@@ -441,10 +444,12 @@ const formatCourseTitle = (title: string): string => {
  */
 export async function loadAllYazilacaklarData(): Promise<{ success: boolean; items: YazilacaklarTopicItem[]; error?: string }> {
     try {
+        await ensureContainerCurriculumFresh();
         await Promise.all([
             fs.mkdir(YAZILACAKLAR_DIR, { recursive: true }).catch(() => {}),
             fs.mkdir(ACTIVITIES_DIR, { recursive: true }).catch(() => {}),
             fs.mkdir(ACTIVITY_ITEMS_DIR, { recursive: true }).catch(() => {}),
+            fs.mkdir(ACTIVITY_ITEMS_LEGACY_DIR, { recursive: true }).catch(() => {}),
         ]);
 
         // 1. Manifest
@@ -874,6 +879,7 @@ export async function syncCentralStudioBidirectionalAction(): Promise<{
         let pulledFromLive = 0;
         let pushedToLive = 0;
         let readOnlyFs = false;
+        const changedTopicIds = new Set<string>();
 
         for (const cg of manifest.classGroups || []) {
             for (const c of cg.courses || []) {
@@ -948,8 +954,10 @@ export async function syncCentralStudioBidirectionalAction(): Promise<{
                                 updatedAt: updatedIso,
                                 sourceText: liveTopic?.sourceText,
                             });
-                            if (wrote) pulledFromLive++;
-                            else readOnlyFs = true;
+                            if (wrote) {
+                                pulledFromLive++;
+                                changedTopicIds.add(topicId);
+                            } else readOnlyFs = true;
                         } else if (localHasData && (!liveHasData || localUpdatedAtMs > liveUpdatedAtMs + 1000)) {
                             const updatedIso = localUpdatedAtMs ? new Date(localUpdatedAtMs).toISOString() : new Date().toISOString();
                             const pushed = await writeTopicStudioToFirestore({
@@ -963,14 +971,19 @@ export async function syncCentralStudioBidirectionalAction(): Promise<{
                                 updatedAt: updatedIso,
                                 sourceText: sourceTextsMap.topics?.[topicId],
                             });
-                            if (pushed) pushedToLive++;
+                            if (pushed) {
+                                pushedToLive++;
+                                changedTopicIds.add(topicId);
+                            }
                         }
                     }
                 }
             }
         }
 
+        const changedIds = Array.from(changedTopicIds);
         await recordCurriculumUpdate({
+            ...(changedIds.length > 0 ? { yazilacaklar: changedIds, activities: changedIds } : {}),
             manifest: true,
             sourceTexts: true,
         });

@@ -1,156 +1,116 @@
 [
   {
     "id": "8fMAuLRvOftj4z7oSinG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "createdAt": "2025-10-28T17:48:53.034Z",
     "content": {
       "term": "Hanif",
       "definition": "Hakka yönelmiş (kişi)."
-    },
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "type": "definition"
+    }
   },
   {
     "id": "AGlxHpBT2T6eCx7Rcs9G",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
-    "type": "sentence",
-    "topicId": "ATyIH6b4IH4jIoJPFBag",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "createdAt": "2025-10-28T17:48:53.034Z",
     "content": {
       "text": "Tüm ibadetler Allah’a (cc) mahsustur."
-    }
+    },
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "type": "sentence"
   },
   {
     "id": "Awd4q9RF4DRAywVyag20",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "topicId": "ATyIH6b4IH4jIoJPFBag",
     "content": {
       "text": "Hanif"
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    }
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "createdAt": "2025-10-28T17:48:53.034Z"
   },
   {
     "id": "FtWQ12bG90oAcZYkHCw8",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "ATyIH6b4IH4jIoJPFBag",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
     "content": {
       "text": "Tevhit"
     },
-    "unitId": "cl2EvUjXPPI922VAJMbq"
+    "createdAt": "2025-10-28T17:48:53.034Z"
   },
   {
     "id": "MTaOnUCCqSe1I2gnX8rC",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
+    "createdAt": "2025-10-28T17:48:53.034Z",
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
     "content": {
       "text": "Enam"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
-    "topicId": "ATyIH6b4IH4jIoJPFBag"
+    }
   },
   {
     "id": "dKbA8NuOA4JnVd8tfaTg",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
+    "createdAt": "2025-10-28T17:48:53.034Z",
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Enam",
       "definition": "koyun, deve, sığır gibi hayvanlara karşılık gelir."
     },
-    "topicId": "ATyIH6b4IH4jIoJPFBag",
-    "type": "definition"
-  },
-  {
-    "id": "n4ese9cHJc3KK6KJ4fAC",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "ATyIH6b4IH4jIoJPFBag",
     "type": "definition",
-    "content": {
-      "definition": "Allah’ın (cc) bir ve tek olması demektir.",
-      "term": "Tevhit"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    }
-  },
-  {
-    "id": "pH9XS27BRcFGtYMdmXwM",
-    "topicId": "ATyIH6b4IH4jIoJPFBag",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
-    "content": {
-      "term": "Nüsük",
-      "definition": "Genel olarak tüm ibadetlere, özelde ise kurban ibadetine işaret eden ifade."
-    },
-    "unitId": "cl2EvUjXPPI922VAJMbq",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition"
-  },
-  {
-    "id": "tDgy8aBLfXRXH8Us0Hk6",
-    "topicId": "ATyIH6b4IH4jIoJPFBag",
-    "content": {
-      "text": "De ki: “Benim namazım, (her türlü) ibadetim, hayatım ve ölümüm, hepsi âlemlerin Rabbi olan Allah (cc) içindir.″"
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
-    "type": "sentence",
     "unitId": "cl2EvUjXPPI922VAJMbq"
   },
   {
+    "id": "n4ese9cHJc3KK6KJ4fAC",
+    "type": "definition",
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "content": {
+      "term": "Tevhit",
+      "definition": "Allah’ın (cc) bir ve tek olması demektir."
+    },
+    "createdAt": "2025-10-28T17:48:53.034Z"
+  },
+  {
+    "id": "pH9XS27BRcFGtYMdmXwM",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2025-10-28T17:48:53.034Z",
+    "content": {
+      "definition": "Genel olarak tüm ibadetlere, özelde ise kurban ibadetine işaret eden ifade.",
+      "term": "Nüsük"
+    },
+    "type": "definition",
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "unitId": "cl2EvUjXPPI922VAJMbq"
+  },
+  {
+    "id": "tDgy8aBLfXRXH8Us0Hk6",
+    "content": {
+      "text": "De ki: “Benim namazım, (her türlü) ibadetim, hayatım ve ölümüm, hepsi âlemlerin Rabbi olan Allah (cc) içindir.″"
+    },
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "unitId": "cl2EvUjXPPI922VAJMbq",
+    "createdAt": "2025-10-28T17:48:53.034Z"
+  },
+  {
     "id": "ySkDRG4Y9VYsQZZl2N1K",
+    "type": "concept",
     "content": {
       "text": "Nüsük"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761673733,
-      "nanoseconds": 34000000
-    },
-    "topicId": "ATyIH6b4IH4jIoJPFBag",
-    "unitId": "cl2EvUjXPPI922VAJMbq",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept"
+    "topicId": "ATyIH6b4IH4jIoJPFBag",
+    "createdAt": "2025-10-28T17:48:53.034Z",
+    "unitId": "cl2EvUjXPPI922VAJMbq"
   }
 ]

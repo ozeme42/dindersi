@@ -1,415 +1,307 @@
 [
   {
     "id": "2hOUHy0EXk29ef43S45k",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Torunlarına karşı sevgi dolu ve şefkatli bir dedeydi."
     },
+    "type": "sentence",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    }
+    "createdAt": "2025-07-09T04:10:18.505Z"
   },
   {
     "id": "8X62gcHEHosMQyv6wbxG",
+    "type": "sentence",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "createdAt": "2025-07-09T04:10:18.505Z",
     "content": {
       "text": "Namazda secdedeyken bile onlara sabır gösterirdi."
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    }
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
     "id": "9erp8E8hKghvDqqMJSWz",
-    "content": {
-      "term": "Hz. Hüseyin",
-      "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan küçük torunu."
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
+    "content": {
+      "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan küçük torunu.",
+      "term": "Hz. Hüseyin"
     },
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "type": "definition"
   },
   {
     "id": "B3asQk1CTqmQSYAMH6gi",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "type": "sentence",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "text": "Peygamberimiz torunlarına karşı çok şefkatli ve merhametliydi."
-    }
+    },
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "G8W3mluxhkPnVwjyxUOp",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "definition": "Güzel kokulu çiçek; Peygamberimizin torunları Hz. Hasan ve Hz. Hüseyin için kullandığı sevgi ifadesi (\"Dünyadaki iki reyhanım\").",
       "term": "Reyhan"
     },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "type": "definition",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "HVVO7EHpZYwj7qzuaUci",
-    "type": "sentence",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-01-01T14:17:10.513Z",
     "content": {
       "text": "Torunlarını sırtında taşır, onlarla oyunlar oynardı."
-    }
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
     "id": "IXHOV8IydPmt2TZR0Goa",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "type": "sentence",
     "content": {
       "text": "\"Merhamet etmeyene merhamet edilmez\" sözüyle çocuklara sevgi göstermeyenleri uyarmıştır."
     },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    }
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
     "id": "Nnfi7PPUwiHesf4NamWX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    },
     "type": "sentence",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Aile büyüklerine saygı ve küçüklere merhamet gösterilmesi gerektiğini öğütlemiştir."
     },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL"
+    "createdAt": "2025-07-09T04:10:18.505Z"
   },
   {
     "id": "OyKQDHHwgwmZPwR2ddzH",
-    "type": "concept",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "content": {
       "text": "Hz. Hasan"
     },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    }
-  },
-  {
-    "id": "Qh6ngWUk7Mdxxv3xkf1Y",
+    "createdAt": "2026-01-01T14:17:10.513Z",
     "type": "concept",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "content": {
-      "text": "Ümame"
-    },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
-  },
-  {
-    "id": "R6Gv8lJcHc5Tm80FocIY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "content": {
-      "text": "Torunlarına güzel isimler vermiş ve onların eğitimiyle ilgilenmiştir."
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "sentence"
-  },
-  {
-    "id": "Thqd7nUj45x5lPLfPoXq",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "content": {
-      "term": "Hz. Hasan",
-      "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan büyük torunu."
-    },
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
     "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
-    "id": "UJsVBmEpdylCZ0OQADkA",
+    "id": "Qh6ngWUk7Mdxxv3xkf1Y",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "content": {
+      "text": "Ümame"
+    },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
+  },
+  {
+    "id": "R6Gv8lJcHc5Tm80FocIY",
+    "type": "sentence",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "createdAt": "2025-07-09T04:10:18.505Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "content": {
+      "text": "Torunlarına güzel isimler vermiş ve onların eğitimiyle ilgilenmiştir."
+    }
+  },
+  {
+    "id": "Thqd7nUj45x5lPLfPoXq",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "definition",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-01-01T14:17:10.513Z",
     "content": {
-      "definition": "Peygamberimizin kızı Zeyneb'in kızı olan, dedesinin namazda omuzuna aldığı torunu.",
-      "term": "Ümame"
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
+      "definition": "Peygamberimizin Hz. Fatıma ve Hz. Ali’den olan büyük torunu.",
+      "term": "Hz. Hasan"
     }
+  },
+  {
+    "id": "UJsVBmEpdylCZ0OQADkA",
+    "content": {
+      "term": "Ümame",
+      "definition": "Peygamberimizin kızı Zeyneb'in kızı olan, dedesinin namazda omuzuna aldığı torunu."
+    },
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "type": "definition",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "UoFvYi0HCpAb888RnXhf",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "content": {
-      "term": "Seyit",
-      "definition": "Hz. Hüseyin'in soyundan gelenlere verilen, \"efendi, önder\" anlamına gelen unvan."
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "definition"
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "content": {
+      "definition": "Hz. Hüseyin'in soyundan gelenlere verilen, \"efendi, önder\" anlamına gelen unvan.",
+      "term": "Seyit"
+    },
+    "type": "definition",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
     "id": "VIQAv365bAXaNbqcs61u",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "concept",
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "text": "Şerif"
-    }
+    },
+    "createdAt": "2026-01-01T14:17:10.513Z"
   },
   {
     "id": "VfYdyK9EsdeIvprtMt1w",
+    "createdAt": "2025-07-09T04:10:18.505Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "sentence",
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "content": {
       "text": "Peygamberimizin aile hayatı, sevgi, saygı ve şefkat üzerine kuruluydu."
     },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    },
-    "type": "sentence"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
     "id": "Xslk8hect22uFhcYseCx",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2025-07-09T04:10:18.505Z",
     "content": {
       "text": "Peygamberimiz, aile hayatında dede rolünü de üstlenmiştir."
     },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    }
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "sentence",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "Xzib3fxiBEkpIaGZNNA0",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "type": "sentence",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "text": "Peygamberimiz, torunlarına güzel isimler verilmesini ve onlar için akika kurbanı kesilmesini tavsiye etmiştir."
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "type": "sentence",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    }
   },
   {
     "id": "ZMrTkrVxQYUFUFDSmzsj",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-01-01T14:17:10.513Z",
     "content": {
       "text": "Seyit"
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL"
+    }
   },
   {
     "id": "b8ZJ93olB9xMkoXzK4pG",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "concept",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-01-01T14:17:10.513Z",
     "content": {
       "text": "Akika Kurbanı"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "brr5ua6g77e6wVk0ebjl",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "content": {
-      "text": "Onlarla oyun oynar, sırtında taşır ve şakalaşırdı."
-    },
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2025-07-09T04:10:18.505Z",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
+    "content": {
+      "text": "Onlarla oyun oynar, sırtında taşır ve şakalaşırdı."
     }
   },
   {
     "id": "c5AP4cwXYAx2rV7U3R8v",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "text": "Hz. Hasan ve Hz. Hüseyin'i çok severdi."
     },
-    "type": "sentence",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    }
+    "createdAt": "2025-07-09T04:10:18.505Z"
   },
   {
     "id": "cwuwSOkYUP1whyR4mMtu",
-    "type": "concept",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Hz. Hüseyin"
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
-  },
-  {
-    "id": "cyQTsRsPalfEvmP2X3mZ",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "content": {
-      "definition": "Yeni doğan çocuklar için şükür amacıyla kesilen kurban.",
-      "term": "Akika Kurbanı"
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
     }
   },
   {
+    "id": "cyQTsRsPalfEvmP2X3mZ",
+    "content": {
+      "term": "Akika Kurbanı",
+      "definition": "Yeni doğan çocuklar için şükür amacıyla kesilen kurban."
+    },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "definition",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
+  },
+  {
     "id": "dfOjZwoTvXqPhWenHzwe",
-    "type": "sentence",
     "content": {
       "text": "Peygamberimizin torunlarına olan sevgisi, tüm Müslümanlar için örnektir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "createdAt": "2025-07-09T04:10:18.505Z",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "e7SRa5JWODB9K02wnOOT",
-    "content": {
-      "definition": "Hz. Hasan'ın soyundan gelenlere verilen, \"şerefli, asaletli\" anlamına gelen unvan.",
-      "term": "Şerif"
-    },
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "definition",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "content": {
+      "term": "Şerif",
+      "definition": "Hz. Hasan'ın soyundan gelenlere verilen, \"şerefli, asaletli\" anlamına gelen unvan."
+    }
   },
   {
     "id": "mGWVywudV2bH3w0pY0LJ",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
     "content": {
       "text": "Reyhan"
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "concept"
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
     "id": "n3ZjONuq3YtYTh2WVM6Y",
@@ -418,73 +310,53 @@
     "content": {
       "text": "Soyu, torunları Hz. Hasan ve Hz. Hüseyin üzerinden devam etmektedir."
     },
+    "createdAt": "2025-07-09T04:10:18.505Z",
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752034218,
-      "nanoseconds": 505000000
-    },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
     "id": "psJjz5dqIExnkXTeEUPd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
     "content": {
       "definition": "Hz. Fatıma ve Hz. Ali'nin küçük yaşta vefat eden üçüncü oğlu.",
       "term": "Muhassin"
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "definition"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "sqdKcA5wJQ4vGYFUA0QJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "createdAt": "2026-01-01T14:17:10.513Z",
     "content": {
       "text": "Hz. Hasan ve Hz. Hüseyin için \"Cennet gençlerinin efendisi\" demiştir."
     },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "type": "sentence",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL"
   },
   {
     "id": "vIOMBfjiVlDIWJ4YF0MN",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "type": "sentence",
     "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "text": "Peygamberimizin soyu kızı Hz. Fatıma ve torunları Hz. Hasan ile Hz. Hüseyin'den devam etmiştir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
     }
   },
   {
     "id": "wN9Z8B5okHS8oYWpJTVA",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Muhassin"
     },
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767277030,
-      "nanoseconds": 513000000
-    },
-    "topicId": "2y9CiJBiSgoDWpVW9zjL"
+    "createdAt": "2026-01-01T14:17:10.513Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "2y9CiJBiSgoDWpVW9zjL",
+    "type": "concept"
   }
 ]

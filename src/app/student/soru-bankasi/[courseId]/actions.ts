@@ -19,17 +19,17 @@ import { revalidatePath } from 'next/cache';
 import fs from 'fs/promises';
 import path from 'path';
 import type { QuestionBankProgress, TestResult, Question, Course, Unit, Topic } from '@/lib/types';
+import { ensureContainerCurriculumFresh, readCurriculumManifestCached } from '@/lib/live-curriculum-sync';
 
 // 1. DERS MÜFREDATINI ÇEK
 export async function getCourseForSoruBankasi(courseId: string): Promise<{ course: Course | null, error?: string }> {
+    await ensureContainerCurriculumFresh();
     try {
         let courseData: any = null;
         try {
-            const filePath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
-            const fileContent = await fs.readFile(filePath, 'utf-8');
-            const manifest = JSON.parse(fileContent);
+            const manifest = await readCurriculumManifestCached();
             
-            for (const group of manifest.classGroups || []) {
+            for (const group of manifest?.classGroups || []) {
                 const found = group.courses?.find((c: any) => c.id === courseId);
                 if (found) { courseData = found; break; }
             }
@@ -172,6 +172,7 @@ export async function submitSoruBankasiScore(userId: string, score: number, cont
 
 // 5. SORU SAYILARI
 export async function getQuestionCounts(topicId: string) {
+    await ensureContainerCurriculumFresh();
     let easy = 0, medium = 0, hard = 0;
     try {
         const filePath = path.join(process.cwd(), 'public', 'curriculum', 'questions', `${topicId}.json`);

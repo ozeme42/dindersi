@@ -1,0 +1,410 @@
+[
+  {
+    "id": "4BZzxE53wqYyS29dYXbV",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:36:57.586Z",
+    "content": {
+      "definition": "Müminlerin ebedî kalacakları ve mükâfatlandırılacakları yerdir.",
+      "term": "Cennet"
+    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "9CMavSc4wJLt5BRVFTWb",
+    "createdAt": "2026-09-16T18:36:57.585Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Berzah"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "ERj6GbdcC8WfvVMEeHVL",
+    "content": {
+      "text": "Ahiret"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept"
+  },
+  {
+    "id": "FaYcXk15jiOBg0z2ezaw",
+    "type": "definition",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "content": {
+      "definition": "Sûra üflemekle görevli olan büyük meleklerden biridir.",
+      "term": "İsrafil"
+    }
+  },
+  {
+    "id": "HLc0qEshurScCaUJlHDu",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "content": {
+      "text": "Kıyametin ne zaman kopacağını sadece Allah bilir."
+    },
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "IpNNOQoASGAvtXkOOCR4",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "content": {
+      "text": "İsrafil sura iki defa üfleyecektir."
+    },
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.587Z"
+  },
+  {
+    "id": "JuQIUBFbQarRNv3LGj6M",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "type": "concept",
+    "content": {
+      "text": "Kıyamet"
+    }
+  },
+  {
+    "id": "JvvqCbZJ7K50TM21SIlP",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "type": "definition",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "content": {
+      "term": "Ahiret",
+      "definition": "Dünya hayatının sona ermesiyle başlayan ebedî yaşamdır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "KzyoC5mYItQsh4AzikZL",
+    "createdAt": "2026-09-16T18:36:57.585Z",
+    "type": "definition",
+    "content": {
+      "definition": "Diriltilen insanların hesap vermek üzere toplanacakları yerdir.",
+      "term": "Mahşer"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "MBVuB9qW0J92YuEGLHEm",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "sentence",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.588Z",
+    "content": {
+      "text": "Müminler ahirette cennet ile mükâfatlandırılır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "QJYG81t0TpvS37k38jg0",
+    "createdAt": "2026-09-16T18:36:57.585Z",
+    "type": "definition",
+    "content": {
+      "definition": "Kâinattaki her şeyin son bulması ve insanların diriltileceği zamandır.",
+      "term": "Kıyamet"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "Uhg5EZfKStctHxgKSvlc",
+    "type": "concept",
+    "content": {
+      "text": "Amel Defteri"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.584Z"
+  },
+  {
+    "id": "WiFj7Ga12fjkx6mW8Un9",
+    "content": {
+      "text": "İsrafil"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "createdAt": "2026-09-16T18:36:57.585Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "x6oWj5a0vpvKvPocgEJA"
+  },
+  {
+    "id": "Ze1oovozmKvecRmexgsU",
+    "type": "definition",
+    "content": {
+      "definition": "Hayatın son bulması için takdir edilen zamanın gelmesidir.",
+      "term": "Ecel"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.585Z",
+    "topicId": "x6oWj5a0vpvKvPocgEJA"
+  },
+  {
+    "id": "aIAR05aJXrVbIQVi5E7I",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "content": {
+      "definition": "Dünya ile ahiret hayatı arasındaki kabir alemidir.",
+      "term": "Berzah"
+    },
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "e0xCPMIxQTeeZ4TSilJP",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "content": {
+      "text": "Haşir"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "e3iaLcmO4ShQBiJqZJXN",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "content": {
+      "definition": "İnançsızların ve günahkârların ahirette ceza çekecekleri yerdir.",
+      "term": "Cehennem"
+    },
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "type": "definition",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "ejrdfneYWiWerckiy2oC",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Dünya hayatı geçici ahiret hayatı ise ebedîdir."
+    },
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "type": "sentence"
+  },
+  {
+    "id": "gFXDOVp8wvXMWWN1oCfS",
+    "content": {
+      "text": "Mahşer"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "h5RDPPdoU8YkfLNCaILP",
+    "content": {
+      "text": "Her insan dünya hayatında sınava tabi tutulur."
+    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA"
+  },
+  {
+    "id": "imUUPbPGQFnkqhRbCPNK",
+    "content": {
+      "text": "Mizan manevi bir adalet terazisidir."
+    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.588Z"
+  },
+  {
+    "id": "jEb3GY9McZhK00MRCrLG",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Ahirete iman İslam'ın esasları arasında yer alır."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "oIBOSTunJnxruSfyXfN3",
+    "content": {
+      "text": "Cehennem"
+    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "topicId": "x6oWj5a0vpvKvPocgEJA"
+  },
+  {
+    "id": "obKJdKJf4OVtCSYHwXqu",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Baas",
+      "definition": "Sûra ikinci defa üflenmesiyle insanların yeniden diriltilmesidir."
+    },
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.585Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "pYIGf6GdwPMlVHEgC9zJ",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "type": "concept",
+    "content": {
+      "text": "Ömür"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "q1LJL23ObuK4SkgwiFFC",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "content": {
+      "text": "Mizan"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept"
+  },
+  {
+    "id": "raDrQVxsZ7qqmBZyKzdR",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "content": {
+      "text": "Amel defteri insana dünyadaki yaptıklarını gösterir."
+    },
+    "type": "sentence",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "createdAt": "2026-09-16T18:36:57.587Z"
+  },
+  {
+    "id": "rzLnAdWxAFeScBPSl2wa",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "content": {
+      "text": "Ölüm insan için bir yok oluş değildir."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "sY6gPaDeewLwmidrNJy5",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "content": {
+      "text": "Baas"
+    }
+  },
+  {
+    "id": "tHYB9VSzPgF99tDQlbBT",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "content": {
+      "term": "Ömür",
+      "definition": "İnsanın doğumundan ölümüne kadar sahip olduğu yaşam süresidir."
+    },
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "type": "definition",
+    "createdAt": "2026-09-16T18:36:57.585Z"
+  },
+  {
+    "id": "vgCpTcHXzCMoYFhYwSOY",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "content": {
+      "text": "Cennet"
+    }
+  },
+  {
+    "id": "wpPJfMCsuom38PRKkMpd",
+    "content": {
+      "text": "Ecel"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:36:57.584Z",
+    "type": "concept"
+  },
+  {
+    "id": "xbTs4ObAlocyrEfsr95D",
+    "type": "definition",
+    "createdAt": "2026-09-16T18:36:57.586Z",
+    "content": {
+      "term": "Mizan",
+      "definition": "İyilik ve kötülüklerin tartılacağı manevi adalet terazisidir."
+    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "y2XTAh2VwM7RXamlzN4o",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "type": "sentence",
+    "createdAt": "2026-09-16T18:36:57.587Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "content": {
+      "text": "Mahşer insanların hesap için toplanacağı yerdir."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "yDpSSmj0HckXerx53Zdu",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Amel Defteri",
+      "definition": "İnsanların dünya hayatında yaptığı tüm eylemlerin yazıldığı kayıt."
+    },
+    "createdAt": "2026-09-16T18:36:57.585Z",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "type": "definition",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
+  },
+  {
+    "id": "zRYEklUU8GlpMDHqv1Bn",
+    "topicId": "x6oWj5a0vpvKvPocgEJA",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Salih Amel"
+    },
+    "type": "concept",
+    "createdAt": "2026-09-16T18:36:57.585Z"
+  }
+]

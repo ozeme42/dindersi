@@ -1,17 +1,8 @@
 {
-  "notes": [
-    "1. Hicret, Müslümanların 622 yılında Mekke'deki baskılardan kurtulmak ve İslam'ı yaymak için Medine'ye yaptıkları göçtür.",
-    "2. Hz. Peygamber, hicret gecesi kendisine bırakılan emanetleri sahiplerine teslim etmesi için Hz. Ali'yi görevlendirmiştir.",
-    "3. Hicret sırasında Hz. Peygamber ve Hz. Ebu Bekir, müşriklerden korunmak için Sevr Mağarası'nda üç gün kalmışlardır.",
-    "4. Medine yakınlarındaki Kuba köyünde inşa edilen Kuba Mescidi, İslam tarihinin ilk mescididir.",
-    "5. Hz. Muhammed (sav), Medine yolundaki Ranuna Vadisi'nde ilk cuma namazını kıldırmıştır.",
-    "6. Mekke'den göç eden Müslümanlara muhacir, onlara yardım eden Medinelilere ise ensar denir.",
-    "7. Ensar ile muhacir arasındaki kardeşlik, İslam toplumundaki yardımlaşma ve fedakârlığın en güzel örneğidir."
-  ],
   "conceptDefinitions": [
     {
-      "definition": "İslam'ı özgürce yaşamak ve baskılardan kurtulmak amacıyla 622 yılında Mekke'den Medine'ye yapılan kutsal yolculuk.",
-      "concept": "Hicret"
+      "concept": "Hicret",
+      "definition": "İslam'ı özgürce yaşamak ve baskılardan kurtulmak amacıyla 622 yılında Mekke'den Medine'ye yapılan kutsal yolculuk."
     },
     {
       "concept": "Muhacir",
@@ -30,24 +21,33 @@
       "definition": "Peygamber Efendimiz ile Hz. Ebu Bekir'in müşriklerin takibinden korunmak için üç gün boyunca kaldıkları dağ sığınağı."
     },
     {
-      "definition": "Hicret yolculuğunda Peygamber Efendimize sadakatle arkadaşlık eden sahabi.",
-      "concept": "Hz. Ebu Bekir"
+      "concept": "Hz. Ebu Bekir",
+      "definition": "Hicret yolculuğunda Peygamber Efendimize sadakatle arkadaşlık eden sahabi."
     },
     {
       "definition": "Suikast gecesi Peygamberimizin yatağına yatan ve emanetleri sahiplerine teslim eden sahabi.",
       "concept": "Hz. Ali"
     },
     {
-      "concept": "Musab bin Umeyr",
-      "definition": "Medine'ye İslam'ı öğretmek üzere gönderilen ilk öğretmen sahabi."
+      "definition": "Medine'ye İslam'ı öğretmek üzere gönderilen ilk öğretmen sahabi.",
+      "concept": "Musab bin Umeyr"
     },
     {
-      "definition": "Peygamber Efendimiz'in Mekke'den Medine'ye yolculuğu esnasında ilk cuma namazını kıldırdığı coğrafi mekân.",
-      "concept": "Ranuna Vadisi"
+      "concept": "Ranuna Vadisi",
+      "definition": "Peygamber Efendimiz'in Mekke'den Medine'ye yolculuğu esnasında ilk cuma namazını kıldırdığı coğrafi mekân."
     },
     {
       "concept": "Emanet",
       "definition": "Bir kimsede koruması için geçici olarak bırakılan, koruyanın sorumluluğuna verilen ve zamanı geldiğinde sahibine eksiksiz teslim edilmesi gereken eşya veya değer."
     }
+  ],
+  "notes": [
+    "1. Hicret, Müslümanların 622 yılında Mekke'deki baskılardan kurtulmak ve İslam'ı yaymak için Medine'ye yaptıkları göçtür.",
+    "2. Hz. Peygamber, hicret gecesi kendisine bırakılan emanetleri sahiplerine teslim etmesi için Hz. Ali'yi görevlendirmiştir.",
+    "3. Hicret sırasında Hz. Peygamber ve Hz. Ebu Bekir, müşriklerden korunmak için Sevr Mağarası'nda üç gün kalmışlardır.",
+    "4. Medine yakınlarındaki Kuba köyünde inşa edilen Kuba Mescidi, İslam tarihinin ilk mescididir.",
+    "5. Hz. Muhammed (sav), Medine yolundaki Ranuna Vadisi'nde ilk cuma namazını kıldırmıştır.",
+    "6. Mekke'den göç eden Müslümanlara muhacir, onlara yardım eden Medinelilere ise ensar denir.",
+    "7. Ensar ile muhacir arasındaki kardeşlik, İslam toplumundaki yardımlaşma ve fedakârlığın en güzel örneğidir."
   ]
 }

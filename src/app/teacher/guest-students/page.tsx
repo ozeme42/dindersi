@@ -42,6 +42,8 @@ import { syncSmartboardDataToFilesAction } from "@/app/teacher/smartboard/sync-a
 import type { UserProfile, SchoolClass, School } from "@/lib/types";
 import { deduplicateStudents } from "@/lib/utils";
 import { TeacherShell } from "@/components/teacher-shell";
+import { invalidateClientCurriculumVersion } from "@/lib/curriculum-fetch";
+import { useCurriculumAutoRefresh } from "@/hooks/use-curriculum-auto-refresh";
 
 // --- STUDENT TABLE COMPONENT ---
 function StudentTable({ 
@@ -231,6 +233,7 @@ export default function GuestStudentManagementPage() {
         try {
             const res = await syncSmartboardDataToFilesAction();
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 toast({
                     title: "Veriler Dosyalara Aktarıldı! ⚡",
                     description: `${res.studentCount || 0} sanal öğrenci yerel dosyalara kaydedildi.`
@@ -254,9 +257,9 @@ export default function GuestStudentManagementPage() {
     };
 
     // --- DATA FETCHING ---
-    const fetchAllData = useCallback(async () => {
+    const fetchAllData = useCallback(async (silent = false) => {
         if (!user) return;
-        setIsLoading(true);
+        if (!silent) setIsLoading(true);
         try {
             const sanitizedTeacher = {
                 uid: user.uid,
@@ -284,6 +287,12 @@ export default function GuestStudentManagementPage() {
             fetchAllData();
         }
     }, [fetchAllData, user?.uid]);
+
+    // Başka sekmede öğrenci/sınıf değişince listeyi sessizce yenile; diyalog/kayıt sırasında duraklat.
+    useCurriculumAutoRefresh(
+        () => fetchAllData(true),
+        { enabled: !!user?.uid && !dialogState.isOpen && !isSaving && !isDeleting }
+    );
 
     // --- FILTERING ---
     const filteredStudents = useMemo(() => {
@@ -357,6 +366,7 @@ export default function GuestStudentManagementPage() {
     const handleDeleteUser = async (userId: string) => {
         const result = await deleteBulkGuestStudents([userId]);
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: "Sanal öğrenci silindi." });
             await fetchAllData();
         } else {
@@ -368,6 +378,7 @@ export default function GuestStudentManagementPage() {
         setIsDeleting(true);
         const result = await deleteBulkGuestStudents(Array.from(selectedStudentIds));
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: `Seçilen sanal öğrenciler silindi.` });
             setSelectedStudentIds(new Set());
             await fetchAllData(); 
@@ -398,6 +409,7 @@ export default function GuestStudentManagementPage() {
         const result = await addGuestStudent(newStudentName, fullClassName, user.uid, targetSchoolId, targetSchoolName);
 
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: `${newStudentName} eklendi.` });
             setNewStudentName("");
             await fetchAllData();
@@ -437,6 +449,7 @@ export default function GuestStudentManagementPage() {
         const result = await bulkAddStudents(names, fullClassName, user.uid, targetSchoolId, targetSchoolName);
 
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: `${result.successCount} öğrenci başarıyla eklendi.` });
             setBulkStudentNames("");
             await fetchAllData();
@@ -473,6 +486,7 @@ export default function GuestStudentManagementPage() {
         const result = await saveUser(dataToSave as any);
       
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: `Kullanıcı ${data.uid ? 'güncellendi' : 'oluşturuldu'}.` });
             await fetchAllData();
             setDialogState({ isOpen: false, user: null });
@@ -509,6 +523,7 @@ export default function GuestStudentManagementPage() {
         const result = await bulkUpdateGuestStudents(Array.from(selectedStudentIds), updates);
 
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: "Toplu güncelleme yapıldı." });
             await fetchAllData();
             setIsBulkEditOpen(false);
@@ -525,6 +540,7 @@ export default function GuestStudentManagementPage() {
     const handleInlineClassChange = async (studentId: string, newClassName: string) => {
         const res = await updateStudentClass(studentId, newClassName);
         if (res.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Güncellendi", description: `Öğrenci şubesi "${newClassName}" olarak kaydedildi.` });
             await fetchAllData();
         } else {

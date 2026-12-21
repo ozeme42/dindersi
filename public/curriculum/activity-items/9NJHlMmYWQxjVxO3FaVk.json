@@ -1,0 +1,320 @@
+[
+  {
+    "id": "3ji0PVATZQ7jTNSoUuix",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:00:00.013Z",
+    "content": {
+      "text": "Tevhid"
+    },
+    "type": "concept",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "4R9Bu9PJe7UCYVJlTviL",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "term": "İman",
+      "definition": "Yaratıcının varlığını, birliğini ve gönderdiği vahiyleri kalp ile tasdik edip dil ile ikrar ederek gönülden inanma."
+    },
+    "createdAt": "2026-09-12T11:00:00.017Z"
+  },
+  {
+    "id": "4TSsgGwvqJJ20W2GO9nW",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "createdAt": "2026-09-12T11:00:00.015Z",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "term": "Ehad",
+      "definition": "Başlangıcı ve sonu olmayan, benzeri ve dengi bulunmayan, bir ve tek olan yaratıcıyı ifade eden isim."
+    }
+  },
+  {
+    "id": "6FtS5hD6xsakP4ruWiPr",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "createdAt": "2026-09-12T11:00:00.018Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "term": "Hamd",
+      "definition": "Her türlü övgü, şükür ve tazimin yalnızca bütün nimetleri veren yüce yaratıcıya sunulması durumu."
+    }
+  },
+  {
+    "id": "9Mq78X645AqOTkJ1vxXY",
+    "content": {
+      "text": "Hamd"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "createdAt": "2026-09-12T11:00:00.014Z"
+  },
+  {
+    "id": "DuGdB2iuxvzkJDz3Ir8b",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "content": {
+      "text": "Esmayıhüsna kalplere huzur ve mutluluk verir."
+    },
+    "createdAt": "2026-09-12T11:00:00.019Z"
+  },
+  {
+    "id": "FCsApqiIrysXKIEeC9KD",
+    "content": {
+      "text": "Peygamberimiz dualarına Allah'ın isimleriyle başlardı."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "createdAt": "2026-09-12T11:00:00.020Z"
+  },
+  {
+    "id": "GDTyJDDkUNnKjIZS7Ci8",
+    "type": "sentence",
+    "content": {
+      "text": "En güzel isimler Allah'a aittir."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:00:00.018Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "LQ7fQ7Rj2gbh6d2Zd0Pn",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "type": "concept",
+    "createdAt": "2026-09-12T11:00:00.013Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Kâinat"
+    }
+  },
+  {
+    "id": "MM9C0BJfdLEWZHqQKGNR",
+    "type": "concept",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:00:00.013Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Mümin"
+    }
+  },
+  {
+    "id": "OX6khSEm4zjkdO0qXrLP",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Evrendeki her varlık yaratıcının isimlerine işaret eder."
+    },
+    "type": "sentence",
+    "createdAt": "2026-09-12T11:00:00.020Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "WrFpLT8GFpWB3JIZg541",
+    "content": {
+      "text": "Allah'ın hiçbir şekilde ortağı ve benzeri yoktur."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:00:00.020Z",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "XOmzj8Ahym7Hr3B5KiNO",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Vahid"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:00:00.012Z",
+    "type": "concept",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "Y5TlBmjdK2j1T6CKWmaK",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "İman"
+    },
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:00:00.014Z"
+  },
+  {
+    "id": "ZgJSxEsg7O6cpEKpgz7N",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Allah'ın ismi başka dillere çevrilemez."
+    },
+    "type": "sentence",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "createdAt": "2026-09-12T11:00:00.019Z"
+  },
+  {
+    "id": "a4bmV6ZkJNBIYIue9Yal",
+    "createdAt": "2026-09-12T11:00:00.014Z",
+    "content": {
+      "term": "Allah",
+      "definition": "Kâinatın ve içindeki tüm varlıkların yaratıcısı olan, tüm güzel isimleri ve sıfatları kendisinde barındıran en özel isim."
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "hZAuoI06PD8bkcWO6yt4",
+    "content": {
+      "text": "Ehad"
+    },
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:00:00.012Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "heOZANyrpTnprfxqq64O",
+    "type": "concept",
+    "content": {
+      "text": "Allah"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:00:00.012Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "ivE5t2qgHkJTSFK9PGAi",
+    "type": "definition",
+    "content": {
+      "definition": "Yaratıcının zatında, isimlerinde ve sıfatlarında eşi, benzeri ve ortağı bulunmaması, tek olması durumu.",
+      "term": "Vahid"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T11:00:00.015Z",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "jMlcwpY89boUiZw3q6KF",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "createdAt": "2026-09-12T11:00:00.015Z",
+    "content": {
+      "definition": "Kullarına verdiği sözde duran, kalplere güven veren, inananları her türlü korkudan kurtarıp emniyete kavuşturan.",
+      "term": "Mümin"
+    },
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "kKHrLOWarxl2kvbTNqLl",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:00:00.016Z",
+    "type": "definition",
+    "content": {
+      "term": "Dua",
+      "definition": "Kulun bütün samimiyetiyle Yaratıcıya yönelmesi, O'ndan yardım istemesi ve O'na sığınması."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "lIzfdjpqD053ZuhZK949",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "createdAt": "2026-09-12T11:00:00.016Z",
+    "content": {
+      "term": "Kâinat",
+      "definition": "Yaratıcının var ettiği, düzen ve uyum içinde işleyen bütün evren ve yaratılmışlar alemi."
+    },
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "mX5Ad8zuWn8r94VutLMe",
+    "content": {
+      "text": "Dua"
+    },
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:00:00.013Z",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk"
+  },
+  {
+    "id": "o340XrsmnGTbJwvBfUt3",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "createdAt": "2026-09-12T11:00:00.019Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Allah her şeyi tek başına yaratmıştır."
+    }
+  },
+  {
+    "id": "q51usLRoqbrDMGqx1vtG",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "createdAt": "2026-09-12T11:00:00.020Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Mümin ismi kullara güven ve emniyet verir."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "sentence"
+  },
+  {
+    "id": "q8p10aqKebU93ooIduon",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "type": "concept",
+    "createdAt": "2026-09-12T11:00:00.011Z",
+    "content": {
+      "text": "Esmayıhüsna"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "qYlkZsWk4K5eoIJSQGQU",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "definition": "Yaratıcıyı en güzel şekilde tanımlayan ve bizzat Kendisi tarafından bildirilen en güzel isimlerin tamamı.",
+      "term": "Esmayıhüsna"
+    },
+    "createdAt": "2026-09-12T11:00:00.014Z"
+  },
+  {
+    "id": "wvF2hCUgONjULUg7917k",
+    "content": {
+      "term": "Tevhid",
+      "definition": "Yaratıcının bir ve tek olduğuna inanma, O'na hiçbir şeyi ortak koşmama ve ibadeti yalnızca O'na yapma esası."
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "9NJHlMmYWQxjVxO3FaVk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T11:00:00.017Z"
+  }
+]

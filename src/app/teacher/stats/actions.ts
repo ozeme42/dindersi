@@ -7,27 +7,15 @@ import type { UserProfile, Course, QuestionBankStats, TestResult } from "@/lib/t
 import { unstable_noStore as noStore } from 'next/cache';
 import fs from 'fs/promises';
 import path from 'path';
-
-let CACHED_MANIFEST: { timestamp: number; data: any } | null = null;
-const MANIFEST_TTL = 1000 * 60 * 30;
+import { ensureContainerCurriculumFresh, readCurriculumManifestCached } from '@/lib/live-curriculum-sync';
 
 async function getLoadedManifest(): Promise<any | null> {
-    if (CACHED_MANIFEST && (Date.now() - CACHED_MANIFEST.timestamp < MANIFEST_TTL)) {
-        return CACHED_MANIFEST.data;
-    }
-    const filePath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
-    try {
-        const fileContent = await fs.readFile(filePath, 'utf-8');
-        const data = JSON.parse(fileContent);
-        CACHED_MANIFEST = { timestamp: Date.now(), data };
-        return data;
-    } catch (e) {
-        return null;
-    }
+    return readCurriculumManifestCached();
 }
 
 export async function getGeneralStats() {
     noStore();
+    await ensureContainerCurriculumFresh();
     const caller = await requireTeacher();
     const adminDb = getAdminDb();
 

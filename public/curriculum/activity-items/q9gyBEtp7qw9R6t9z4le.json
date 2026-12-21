@@ -1,0 +1,343 @@
+[
+  {
+    "id": "1yjOMQvHzmTnBkGFaCwy",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "createdAt": "2026-09-12T10:58:46.108Z",
+    "type": "definition",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "Kalbiyle inanmadığı hâlde diliyle inandığını söyleyen, iki yüzlü davranarak Müslümanları aldatmaya çalışan kimse.",
+      "term": "Münafık"
+    }
+  },
+  {
+    "id": "3AVSUEYy449cozzVSiPb",
+    "content": {
+      "text": "Müşrik"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:58:46.102Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "concept"
+  },
+  {
+    "id": "4sbM94GRqV2ZVdaTg6lU",
+    "createdAt": "2026-09-12T10:58:46.108Z",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition",
+    "content": {
+      "definition": "Yaratıcının varlığını, birliğini, gönderdiği peygamberleri ve ilahi hükümleri reddedip inanmayan kimse.",
+      "term": "Kâfir"
+    }
+  },
+  {
+    "id": "6K4svFDSWDTrdf6vjO3O",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:58:46.107Z",
+    "type": "definition",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "content": {
+      "term": "Mümin",
+      "definition": "Allah katından peygamberler aracılığıyla gelen her şeyi tereddütsüz doğrulayan, gönülden bağlanan ve güven veren inançlı kişi."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "7sRUVijaMnPICQNOy15v",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:58:46.105Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "content": {
+      "text": "Tevrat"
+    }
+  },
+  {
+    "id": "A2ZQ1anxA7Ns7e3aI6CB",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "İncil"
+    },
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:58:46.106Z"
+  },
+  {
+    "id": "AunzhUJ9eEM93Omg0RHe",
+    "createdAt": "2026-09-12T10:58:46.101Z",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Mümin"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "DZ9tEmneaKxUWNWg7tst",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "createdAt": "2026-09-12T10:58:46.109Z",
+    "content": {
+      "definition": "Bir gerçeği kabul etmeme, reddetme, inanmama veya gizleme durumu.",
+      "term": "İnkâr"
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "GMGA268P90W5eAkze4KN",
+    "createdAt": "2026-09-12T10:58:46.111Z",
+    "content": {
+      "text": "Münafık konuşunca her zaman yalan söyler."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "HfpyrKSaLotjYwa9tHux",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Kâfir"
+    },
+    "createdAt": "2026-09-12T10:58:46.101Z",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "IAhaT1Jg22ls0rgw0jes",
+    "createdAt": "2026-09-12T10:58:46.108Z",
+    "content": {
+      "definition": "Kendilerine ilahi bir kutsal kitap gönderilmiş olan Yahudiler ve Hristiyanlar için kullanılan Kur'an-ı Kerim ifadesi.",
+      "term": "Ehlikitap"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "definition"
+  },
+  {
+    "id": "Jj4gReoJrL1SNdEo7qyy",
+    "createdAt": "2026-09-12T10:58:46.104Z",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "İnkâr"
+    }
+  },
+  {
+    "id": "K0KwGB8OMEXYE9cNdmK1",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "createdAt": "2026-09-12T10:58:46.112Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Müslüman bir kimseye kâfir denilmesi yasaktır."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "MX9gL1Ith2MpgQ8YA7HW",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:58:46.111Z",
+    "content": {
+      "text": "Müşrik ibadetlerini Allah'tan başkası için yapar."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "RIlHiIT7kxbuyNvpSFCh",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "definition",
+    "createdAt": "2026-09-12T10:58:46.110Z",
+    "content": {
+      "term": "Zebur",
+      "definition": "Yüce Allah tarafından Hz. Davud'a indirilen, zamanla tahrifata uğramış ilahi kitap."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "RQonDKrAS8M1241YlVy5",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "createdAt": "2026-09-12T10:58:46.104Z",
+    "content": {
+      "text": "İman"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "T5Di0DR9AyzGYTdVpJyh",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Ehlikitap"
+    },
+    "createdAt": "2026-09-12T10:58:46.102Z",
+    "type": "concept"
+  },
+  {
+    "id": "YXBKNh2oTlwBWemZAU99",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "definition": "Allah’ın birliği ve eşsizliği inancına aykırı olarak O’na ortak ve yardımcı koşma durumudur.",
+      "term": "Şirk"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "type": "definition",
+    "createdAt": "2026-09-12T10:58:46.109Z"
+  },
+  {
+    "id": "a74YUQQ33ppMFDrNhyIZ",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "term": "İman",
+      "definition": "Yüce Allah'ın varlığına, birliğine ve peygamberlerin getirdiği esaslara gönülden inanıp güvenmektir."
+    },
+    "createdAt": "2026-09-12T10:58:46.109Z"
+  },
+  {
+    "id": "iW91Mzd70nhm94RItB6g",
+    "createdAt": "2026-09-12T10:58:46.111Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Kâfir Allah'ın gönderdiği hükümleri inkâr eder."
+    },
+    "type": "sentence",
+    "topicId": "q9gyBEtp7qw9R6t9z4le"
+  },
+  {
+    "id": "lxMGxjtAF7KPiwVrzpu7",
+    "createdAt": "2026-09-12T10:58:46.106Z",
+    "content": {
+      "text": "Zebur"
+    },
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "q9gyBEtp7qw9R6t9z4le"
+  },
+  {
+    "id": "q1VI5KyD9MsXOHrg0Q6l",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:58:46.110Z",
+    "content": {
+      "text": "Mümin her zaman yararlı işler yapar."
+    }
+  },
+  {
+    "id": "rCATuQdf6fUYpZKPwFr5",
+    "content": {
+      "text": "Ehlikitap ilahi bir kitaba inanan kimselerdir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:58:46.111Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "q9gyBEtp7qw9R6t9z4le"
+  },
+  {
+    "id": "sVaQzq7oF6vw3WeZ2EaQ",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "createdAt": "2026-09-12T10:58:46.102Z",
+    "content": {
+      "text": "Münafık"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "suckB45nnUDbVzs1nPo0",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "term": "Tevrat",
+      "definition": "Yüce Allah tarafından Hz. Musa'ya indirilen, ancak zamanla asli özelliklerini kaybederek tahrif edilen kutsal kitap."
+    },
+    "type": "definition",
+    "createdAt": "2026-09-12T10:58:46.109Z",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "tWJ4JdD8bNBPHwhjiaSu",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:58:46.112Z",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Münafıklar verdikleri sözleri asla tutmazlar."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "tuLlycpTx2BVbCUJjajR",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "term": "İncil",
+      "definition": "Yüce Allah tarafından Hz. İsa'ya indirilen, günümüzde aslı bozulmuş olan kutsal kitap."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "createdAt": "2026-09-12T10:58:46.110Z"
+  },
+  {
+    "id": "vEUOmCv6XZNkAom2Hiwi",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:58:46.112Z",
+    "content": {
+      "text": "Mümin rüzgarda eğilen yeşil ekine benzer."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "wiZyx4PvJYiJ1XjDHE4R",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "createdAt": "2026-09-12T10:58:46.105Z",
+    "type": "concept",
+    "content": {
+      "text": "Şirk"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "xywgDL7qXEHxCrGKn3SF",
+    "createdAt": "2026-09-12T10:58:46.108Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition",
+    "topicId": "q9gyBEtp7qw9R6t9z4le",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "definition": "Yaratıcıya ortak, yardımcı ve eş koşan, O'nun dışında birtakım güçleri kutsallaştırıp onlara ibadet eden kimse.",
+      "term": "Müşrik"
+    }
+  }
+]

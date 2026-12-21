@@ -1,0 +1,320 @@
+[
+  {
+    "id": "24v7KrUP2cryywvZSJiT",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Tevhid"
+    },
+    "createdAt": "2026-09-12T10:54:08.321Z"
+  },
+  {
+    "id": "4HBYmXDJRAGD197SSqul",
+    "content": {
+      "text": "İman gönülden inanıp tasdik etmektir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T10:54:08.325Z",
+    "type": "sentence",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "5YasGElWMmuz3f0KC5l2",
+    "createdAt": "2026-09-12T10:54:08.323Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "content": {
+      "term": "Tevhid",
+      "definition": "Allah'ın bir tek olduğuna, O'nun eşi, benzeri ve ortağı bulunmadığına inanmaktır."
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "6AGXJiZyiJEeWxq2NIN7",
+    "createdAt": "2026-09-12T10:54:08.320Z",
+    "content": {
+      "text": "İslam"
+    },
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "8DGUwLX2Tre4qNJihzSy",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:54:08.322Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition",
+    "content": {
+      "definition": "Yüce Allah'ın peygamberi aracılığıyla bildirdiği esasları gönülden benimseme, doğrulama ve kesin bir şekilde inanma durumudur.",
+      "term": "İman"
+    }
+  },
+  {
+    "id": "FAa1czx14MNC8RQZqGUZ",
+    "createdAt": "2026-09-12T10:54:08.322Z",
+    "content": {
+      "definition": "Allah'ın birliğini kabul ederek O'nun emir ve yasaklarına teslim olma, peygamberin getirdiği dini kuralları dil ile ikrar edip hayat tarzı haline getirme durumudur.",
+      "term": "İslam"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "type": "definition",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "HNHqpU3YUOJRi4JxzRdZ",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "term": "Kader",
+      "definition": "Allah'ın ezelden ebede kadar olacak her şeyi önceden bilmesi, takdir etmesi ve her şeyin bir ölçü, düzen ve plan dahilinde gerçekleşmesidir."
+    },
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:54:08.324Z"
+  },
+  {
+    "id": "JXVgCwHhpOoruD1WoboV",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:54:08.327Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Cebrail peygamberimize dinimizi öğretmeye geldi."
+    },
+    "type": "sentence",
+    "topicId": "AdavuptKQCnf4tiZdgvk"
+  },
+  {
+    "id": "Lgqa4DCqqQH4LpnZAJYp",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "term": "Fıtrat",
+      "definition": "İnsanın yaratılıştan sahip olduğu, doğuştan gelen temiz ahlak, huy, karakter ve Yüce Yaratıcı'yı tanıyabilme yeteneğidir."
+    },
+    "createdAt": "2026-09-12T10:54:08.323Z",
+    "type": "definition"
+  },
+  {
+    "id": "QI5jgqFHnv68MySBFTxN",
+    "content": {
+      "text": "Cebrail"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T10:54:08.321Z"
+  },
+  {
+    "id": "QYa8ObwDyK4Nf1SUiXSm",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:54:08.321Z",
+    "content": {
+      "text": "Fıtrat"
+    }
+  },
+  {
+    "id": "ScLqQpQXiIA5NTMNr30f",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T10:54:08.324Z",
+    "content": {
+      "term": "İtaat",
+      "definition": "Verilen emir ve yasaklara boyun eğme, uyma, söz dinleme ve boyun bükerek teslim olma durumudur."
+    },
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "VFuqjoV7cbxDBN0dZeZR",
+    "type": "concept",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T10:54:08.321Z",
+    "content": {
+      "text": "Müslüman"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "VlwiHt2yLaU8ENNmlZnz",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Allah insanları fıtrat üzere yaratmıştır."
+    },
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:54:08.328Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
+  },
+  {
+    "id": "Ya2mRG2JOqEqdV5cj686",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T10:54:08.323Z",
+    "content": {
+      "definition": "Yüce Allah'ın dinini kabul eden, O'na teslim olan ve inancını ibadet ve güzel davranışlarıyla hayatına yansıtan kimsedir.",
+      "term": "Müslüman"
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition"
+  },
+  {
+    "id": "ckTlf95GEYlqxdTGUjzI",
+    "content": {
+      "text": "Kader"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T10:54:08.321Z"
+  },
+  {
+    "id": "eOH7Lzr0zsl2ghoI2iLY",
+    "content": {
+      "term": "Cebrail",
+      "definition": "Peygamberimize gelerek dinin temel esaslarını sorularla öğreten vahiy meleğidir."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:54:08.324Z",
+    "topicId": "AdavuptKQCnf4tiZdgvk"
+  },
+  {
+    "id": "fSfp4PM35HgATriyqdPA",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:54:08.326Z",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "İnancını yaşayan kişiye Müslüman denir."
+    }
+  },
+  {
+    "id": "hHmOmJzEioPyyYOGZ9SN",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Her çocuk inanma yeteneğiyle doğar."
+    },
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:54:08.326Z"
+  },
+  {
+    "id": "i6iU1sn92Vh9vgN3yKt2",
+    "content": {
+      "text": "İman ve İslam bir bütündür."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:54:08.327Z",
+    "topicId": "AdavuptKQCnf4tiZdgvk"
+  },
+  {
+    "id": "iGJ6nHl9nVnW5xevnlu4",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition",
+    "content": {
+      "definition": "Yüce Yaratıcı'ya, O'nun peygamberine ve gönderdiği tüm inanç esaslarına kalpten inanıp güvenen kişidir.",
+      "term": "Mümin"
+    },
+    "createdAt": "2026-09-12T10:54:08.323Z"
+  },
+  {
+    "id": "lycDK37KhKpHAmr2uf56",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "content": {
+      "text": "İslam imanın hayata yansıyan şeklidir."
+    },
+    "createdAt": "2026-09-12T10:54:08.325Z",
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "njXafLkTZrjU3D2TxWWW",
+    "createdAt": "2026-09-12T10:54:08.328Z",
+    "content": {
+      "text": "Namaz kılmak İslam'ın şartlarından biridir."
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "topicId": "AdavuptKQCnf4tiZdgvk"
+  },
+  {
+    "id": "pytZGebvwS2QDv7fjL3r",
+    "createdAt": "2026-09-12T10:54:08.320Z",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Mümin"
+    }
+  },
+  {
+    "id": "qrAuVTgQwEcIP4haPgfN",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:54:08.322Z",
+    "content": {
+      "text": "İtaat"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "tzJlWw2pUt5zhKBS7jnH",
+    "type": "concept",
+    "content": {
+      "text": "Tasdik"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "createdAt": "2026-09-12T10:54:08.322Z"
+  },
+  {
+    "id": "u28AUjsMB9LxB45orlBy",
+    "createdAt": "2026-09-12T10:54:08.320Z",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "İman"
+    }
+  },
+  {
+    "id": "viKZh4LANlqbUfodJW8b",
+    "topicId": "AdavuptKQCnf4tiZdgvk",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition",
+    "content": {
+      "definition": "Bir şeyin doğruluğunu kalpten onaylamak, kabul etmek ve doğrulamaktır.",
+      "term": "Tasdik"
+    },
+    "createdAt": "2026-09-12T10:54:08.324Z"
+  }
+]

@@ -1,308 +1,228 @@
 [
   {
     "id": "1W92RjrIoz4jnOtv7zeS",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "type": "concept",
     "content": {
       "text": "Rahmet"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "type": "concept",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    }
   },
   {
     "id": "8EBsxAn4wFzCRIEFVat1",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    },
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "sentence",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
     "content": {
       "text": "Peygamberimizin aile hayatı, Müslümanlar için örnek teşkil eder."
-    }
+    },
+    "type": "sentence",
+    "createdAt": "2025-07-09T04:06:09.186Z",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
     "id": "9C9LyxY8gaTkRZsTgkCk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
+    "type": "definition",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "content": {
+      "term": "Sünnet",
+      "definition": "Hz. Peygamber’in sözleri, davranışları ve yaşam biçimi (Ehlibeyt bu mirasın aktarılmasında önemli rol oynar)."
     },
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "type": "definition",
-    "content": {
-      "definition": "Hz. Peygamber’in sözleri, davranışları ve yaşam biçimi (Ehlibeyt bu mirasın aktarılmasında önemli rol oynar).",
-      "term": "Sünnet"
-    }
+    "createdAt": "2026-01-01T14:02:13.529Z"
   },
   {
     "id": "BPIds7XTCe4WhcKxTWRe",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "text": "Ehlibeyt"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    }
+    "type": "concept"
   },
   {
     "id": "BeAhHscb9VJHItARzA1q",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
     "content": {
       "text": "Öğrenciler, Peygamberimizin aile hayatını örnek alarak kendi aile ilişkilerini geliştirebilirler."
-    }
+    },
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2025-07-09T04:06:09.186Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
     "id": "GbH3SpIlnmveyJ8nr4Wc",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "type": "concept",
     "content": {
       "text": "Salli ve Barik Duaları"
     },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "topicId": "wWinK81GaTqLZJXQkUAz"
   },
   {
     "id": "L253TBP3m7r6BrorqQ7g",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "text": "Bedir Savaşı'nda Hz. Zeyneb'in fidye olarak gönderdiği gerdanlık, Hz. Hatice'nin ona düğününde hediye ettiği gerdanlıktı."
     },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2025-07-09T04:06:09.186Z",
+    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "wWinK81GaTqLZJXQkUAz"
   },
   {
     "id": "MXMe2H52MevFduf2F43r",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "topicId": "wWinK81GaTqLZJXQkUAz",
-    "type": "sentence",
+    "createdAt": "2025-07-09T04:06:09.186Z",
     "content": {
       "text": "Peygamberimizin aile hayatı, Kur'an-ı Kerim'deki ilkelerle uyumludur."
-    }
-  },
-  {
-    "id": "RHbJVQfE4R2k4HpJFQxW",
-    "content": {
-      "text": "Sünnet"
     },
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
+    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "T81FoPDp0SIIABYYu6hI",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
+    "id": "RHbJVQfE4R2k4HpJFQxW",
+    "createdAt": "2026-01-01T14:02:13.529Z",
     "topicId": "wWinK81GaTqLZJXQkUAz",
+    "type": "concept",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Sünnet"
+    }
+  },
+  {
+    "id": "T81FoPDp0SIIABYYu6hI",
     "content": {
       "definition": "Namazlarda okunan, Peygamberimize ve ailesine (Ehlibeyt'e) dua edilen metinler.",
       "term": "Salli ve Barik Duaları"
     },
-    "type": "definition",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "type": "definition"
   },
   {
     "id": "USsnbZDnHATsPzJphJjC",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "term": "Hürmet",
       "definition": "Saygı göstermek, değer vermek (Müslümanların Ehlibeyt'e karşı tutumu)."
     },
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
-    "type": "definition",
-    "courseId": "OgnmTvY8rxVpEIP45iq4"
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "type": "definition"
   },
   {
     "id": "Uen1o5s8kCfaYE0S0409",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "term": "Ehlibeyt",
       "definition": "Sözlükte \"ev halkı\" anlamına gelen, İslam'da Hz. Peygamber’in ailesi ve soyu için kullanılan ifade."
     },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
-    "type": "definition"
+    "type": "definition",
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "topicId": "wWinK81GaTqLZJXQkUAz"
   },
   {
     "id": "XZ76hMbxk06gTv6LGtGN",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    },
     "content": {
       "text": "Etkinlikler, öğrencilerin konuyu daha iyi anlamalarını ve uygulamalarını sağlar."
     },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "type": "sentence",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
-  },
-  {
-    "id": "eT5I4mM2YXuviuCsUBwR",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
-    "type": "concept",
-    "content": {
-      "text": "Hürmet"
-    },
-    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2025-07-09T04:06:09.186Z",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "sentence",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
     "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
+    "id": "eT5I4mM2YXuviuCsUBwR",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Hürmet"
+    },
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "wWinK81GaTqLZJXQkUAz"
+  },
+  {
     "id": "fCn7brKpcYlQ2sErMETk",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2025-07-09T04:06:09.186Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Hz. Muhammed (sav), hem peygamberlik görevlerini hem de aile sorumluluklarını yerine getirmiştir."
     },
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "type": "sentence",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    }
+    "type": "sentence"
   },
   {
     "id": "jSpO6W5YvGKn38g1keuB",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    },
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2025-07-09T04:06:09.186Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Müslümanlar, Peygamberimizi ve Ehlibeyt'ini sevgi ve saygıyla anarlar."
-    }
+    },
+    "type": "sentence",
+    "topicId": "wWinK81GaTqLZJXQkUAz"
   },
   {
     "id": "mHst7DI06FXycuUloDiN",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "Aile",
       "definition": "Bireyin yaşamını şekillendiren, toplumsal hayatın temeli olan ve sevgi ortamının oluştuğu yapı."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    },
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "type": "definition"
-  },
-  {
-    "id": "vw7JIll2JNmnrIHjeCvi",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1752033969,
-      "nanoseconds": 186000000
-    },
+    "createdAt": "2026-01-01T14:02:13.529Z",
+    "type": "definition",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "type": "sentence",
-    "content": {
-      "text": "Ehlibeyt, Peygamberimizin ailesi ve soyundan gelenleri ifade eder."
-    },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "topicId": "wWinK81GaTqLZJXQkUAz"
   },
   {
+    "id": "vw7JIll2JNmnrIHjeCvi",
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "type": "sentence",
+    "createdAt": "2025-07-09T04:06:09.186Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Ehlibeyt, Peygamberimizin ailesi ve soyundan gelenleri ifade eder."
+    }
+  },
+  {
     "id": "vyYFn853dQCC7xbI5U3T",
-    "type": "definition",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "content": {
       "term": "Rahmet",
       "definition": "Hz. Peygamber’in tüm âlemlere gönderiliş sebebi olan şefkat ve merhamet kaynağı."
     },
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "definition",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    }
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2026-01-01T14:02:13.529Z"
   },
   {
     "id": "xpSoZq6jcQLnqRt3eQrb",
+    "type": "concept",
     "content": {
       "text": "Aile"
     },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "topicId": "wWinK81GaTqLZJXQkUAz",
-    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767276133,
-      "nanoseconds": 529000000
-    }
+    "topicId": "wWinK81GaTqLZJXQkUAz",
+    "createdAt": "2026-01-01T14:02:13.529Z"
   }
 ]

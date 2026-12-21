@@ -1,197 +1,145 @@
 [
   {
     "id": "1X54UUJYbgrS3icGa3ew",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
+    "createdAt": "2026-09-16T18:37:15.724Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs",
     "content": {
       "text": "İmtihan"
-    },
-    "topicId": "aHbGAm8EglAfh076WIZs"
+    }
   },
   {
     "id": "3OrehRVTpAouUBEgEyqK",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hesap Verme"
     },
-    "type": "concept",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.724Z",
+    "type": "concept"
   },
   {
     "id": "4NkoGPbszhWpiJ1IkMCm",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Sorumluluk"
     },
     "type": "concept",
+    "createdAt": "2026-09-16T18:37:15.724Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "topicId": "aHbGAm8EglAfh076WIZs"
   },
   {
     "id": "5G86u6CYMEccaUqFLuPv",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
     "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "definition": "İnsanların sağında ve solunda bulunarak yapılan iyi ve kötü tüm davranışları yazmakla görevli olan şerefli varlıklar.",
       "term": "Kirâmen Kâtibîn"
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "definition"
+    "createdAt": "2026-09-16T18:37:15.724Z"
   },
   {
     "id": "5yy7pllhLnf1NyA6uByK",
     "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Dürüstlük"
-    }
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.724Z",
+    "topicId": "aHbGAm8EglAfh076WIZs"
   },
   {
     "id": "6Snvb1L83ITTxxblb4Tb",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
+    "createdAt": "2026-09-16T18:37:15.724Z",
     "content": {
       "text": "Kirâmen Kâtibîn"
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "type": "concept",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs"
   },
   {
     "id": "A8naHpJrhGIccGGICIpt",
-    "type": "concept",
     "content": {
       "text": "Kul Hakkı"
     },
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh"
-  },
-  {
-    "id": "AQe3vC9xNrwEzIZxCnWX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "aHbGAm8EglAfh076WIZs",
-    "content": {
-      "text": "Melekler insanların iyi davranışlarını kaydeder."
-    },
-    "type": "sentence"
-  },
-  {
-    "id": "B2yglEcHjj2g0yfkOle9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
-    "content": {
-      "text": "Melek"
-    },
+    "createdAt": "2026-09-16T18:37:15.724Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept"
   },
   {
-    "id": "BFReVQWnYHLvgRhI6ieE",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
+    "id": "AQe3vC9xNrwEzIZxCnWX",
+    "content": {
+      "text": "Melekler insanların iyi davranışlarını kaydeder."
     },
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.725Z"
+  },
+  {
+    "id": "B2yglEcHjj2g0yfkOle9",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Melek"
+    },
+    "createdAt": "2026-09-16T18:37:15.724Z"
+  },
+  {
+    "id": "BFReVQWnYHLvgRhI6ieE",
+    "createdAt": "2026-09-16T18:37:15.725Z",
     "content": {
       "text": "İman eden birey kul hakkına dikkat eder."
-    }
+    },
+    "type": "sentence",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs"
   },
   {
     "id": "E3ScjQPiiNpCLzGQb5dW",
-    "topicId": "aHbGAm8EglAfh076WIZs",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Mağfiret"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
     "type": "concept",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.724Z",
+    "topicId": "aHbGAm8EglAfh076WIZs"
   },
   {
     "id": "G9sxGvXugmMxzd9qhVCp",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "definition": "Her hak sahibine hakkını vermek, haksızlıktan kaçınmak ve her koşulda tarafsızlığı korumak.",
       "term": "Adalet"
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "definition"
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "Gkrpdk7KUjhlCKWUZw7y",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition",
     "topicId": "aHbGAm8EglAfh076WIZs",
+    "type": "definition",
+    "createdAt": "2026-09-16T18:37:15.725Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "definition": "Karşılaşılan zorluklar, musibetler ve sıkıntılar karşısında metaneti koruyup direnç gösterme erdemi.",
       "term": "Sabır"
@@ -199,339 +147,251 @@
   },
   {
     "id": "HqLqvZ147dcTKhdZfHV9",
-    "content": {
-      "term": "Kul Hakkı",
-      "definition": "İnsanların birbiri üzerindeki maddi veya manevi nitelikteki hakları ve emeği."
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
     "topicId": "aHbGAm8EglAfh076WIZs",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "definition"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "type": "definition",
+    "content": {
+      "definition": "İnsanların birbiri üzerindeki maddi veya manevi nitelikteki hakları ve emeği.",
+      "term": "Kul Hakkı"
+    }
   },
   {
     "id": "HxnHV4cR8sjxL6gsrSQc",
+    "type": "sentence",
+    "createdAt": "2026-09-16T18:37:15.725Z",
     "content": {
       "text": "Sorumluluk sahibi insan adaletle hareket eder."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "sentence"
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "LqumUHdycQnQAVzRtNZ3",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "sentence",
     "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
+    "createdAt": "2026-09-16T18:37:15.725Z",
     "content": {
       "text": "İyilik yapan insan huzur ve mutluluk duyar."
-    }
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "PX5jFpVU8EnRyi1Tuzc2",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Dürüst davranmak insanın manevi gücünü artırır."
-    }
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "type": "sentence",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "RPRVaH0Hi0L1CX84RNmM",
     "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.724Z",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Ahiret"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "RXUTMnESoaqD08QXwRPC",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "type": "definition",
     "content": {
       "term": "Sorumluluk",
       "definition": "Kişinin kendi davranışlarının ve karar süreçlerinin sonuçlarını üstlenmesi bilinci."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "definition",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    }
   },
   {
     "id": "W3FfvItKYsZmRBHmeIvC",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.724Z",
     "content": {
       "text": "Huzur"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
-    "topicId": "aHbGAm8EglAfh076WIZs"
-  },
-  {
-    "id": "XvX0echVDRDOkMkTY1n3",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "content": {
-      "text": "Tövbe"
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    }
-  },
-  {
-    "id": "Y1H7sVKdPsckwLkfzXC7",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "content": {
-      "text": "Meleklere inanmak insanı kötülüklerden korur."
-    },
-    "type": "sentence"
-  },
-  {
-    "id": "YZWdGfhgahHcmBCewG3e",
-    "content": {
-      "text": "Merhamet"
-    },
-    "type": "concept",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
     "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
-    "id": "absV2VPXRmEOnj00FHbV",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
+    "id": "XvX0echVDRDOkMkTY1n3",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "content": {
+      "text": "Tövbe"
     },
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.724Z"
+  },
+  {
+    "id": "Y1H7sVKdPsckwLkfzXC7",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "content": {
+      "text": "Meleklere inanmak insanı kötülüklerden korur."
+    },
+    "createdAt": "2026-09-16T18:37:15.725Z"
+  },
+  {
+    "id": "YZWdGfhgahHcmBCewG3e",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.724Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Merhamet"
+    }
+  },
+  {
+    "id": "absV2VPXRmEOnj00FHbV",
     "type": "definition",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:37:15.725Z",
     "topicId": "aHbGAm8EglAfh076WIZs",
     "content": {
-      "definition": "İnsanın dünya yaşantısındaki özgür tercihlerine, davranışlarına ve inancına göre sınanması durumu.",
-      "term": "İmtihan"
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+      "term": "İmtihan",
+      "definition": "İnsanın dünya yaşantısındaki özgür tercihlerine, davranışlarına ve inancına göre sınanması durumu."
+    }
   },
   {
     "id": "aj3hcKFq77iDT9CCeVMX",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:37:15.724Z",
+    "topicId": "aHbGAm8EglAfh076WIZs",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Adalet"
-    },
-    "topicId": "aHbGAm8EglAfh076WIZs"
+    }
   },
   {
     "id": "bWANGCVwGR9bWEU7E2Fz",
+    "type": "definition",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs",
     "content": {
       "definition": "Özü sözü bir olmak, yalandan kaçınmak ve ilişkilerde daima doğruluğu esas almak.",
       "term": "Dürüstlük"
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "createdAt": "2026-09-16T18:37:15.725Z"
   },
   {
     "id": "c1geAgiXs7Y3vNqltzdu",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
+    "type": "sentence",
     "content": {
       "text": "Güzel ahlak sahibi insan çevresine güven verir."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "sentence",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "g41JsyS3JBdczx61SW58",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "aHbGAm8EglAfh076WIZs",
     "content": {
       "text": "Ahiret inancı insan hayatına anlam katar."
     },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.725Z",
     "type": "sentence",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "i2KEIyEazQRwKW5AYchK",
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:37:15.724Z",
     "content": {
       "text": "Sabır"
-    }
+    },
+    "type": "concept"
   },
   {
     "id": "j4KEksEn4rIci2PLVVSL",
-    "topicId": "aHbGAm8EglAfh076WIZs",
     "content": {
       "text": "Hafaza"
     },
+    "createdAt": "2026-09-16T18:37:15.724Z",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
-    }
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "kQ0fmUIX66vgq9jiye6c",
+    "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.724Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "definition",
     "content": {
       "term": "Hafaza",
       "definition": "Yüce Yaratıcı'nın emriyle insanları çeşitli tehlikelerden ve olumsuzluklardan koruyan göksel görevliler."
-    },
-    "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "aHbGAm8EglAfh076WIZs",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 724000000
     }
   },
   {
     "id": "m1hOUn5L3zbQeNe4LClU",
-    "topicId": "aHbGAm8EglAfh076WIZs",
+    "type": "sentence",
     "content": {
       "text": "Dünya hayatı bir imtihan alanıdır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "topicId": "aHbGAm8EglAfh076WIZs"
   },
   {
     "id": "nebEvXnBb5qsHuWgmqex",
     "topicId": "aHbGAm8EglAfh076WIZs",
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "term": "Tövbe",
       "definition": "Yapılan bir hatadan pişmanlık duyup bağışlanmayı dilemek ve aynı yanlışa dönmemeye karar vermek."
     },
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "type": "definition",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "type": "definition"
   },
   {
     "id": "qT3TMxpGVRvUH2QEXeG1",
+    "createdAt": "2026-09-16T18:37:15.725Z",
+    "topicId": "aHbGAm8EglAfh076WIZs",
     "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "aHbGAm8EglAfh076WIZs",
     "content": {
-      "term": "Ahiret",
-      "definition": "Dünya hayatındaki son nefesten sonra başlayıp sonsuza kadar sürecek olan ikinci yaşam ve değerlendirme evresi."
+      "definition": "Dünya hayatındaki son nefesten sonra başlayıp sonsuza kadar sürecek olan ikinci yaşam ve değerlendirme evresi.",
+      "term": "Ahiret"
     }
   },
   {
     "id": "wfsdSGcdWBkljAJ86LOx",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:37:15.725Z",
     "content": {
       "text": "Ahirete inanan insan zorluklara sabreder."
     },
-    "topicId": "aHbGAm8EglAfh076WIZs",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789583835,
-      "nanoseconds": 725000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "aHbGAm8EglAfh076WIZs"
   }
 ]

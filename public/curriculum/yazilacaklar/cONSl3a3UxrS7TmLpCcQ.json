@@ -1,24 +1,24 @@
 {
   "conceptDefinitions": [
     {
-      "definition": "Kur'an-ı Kerim okumadan veya namaz kılmadan önce belirli organları usulüne uygun olarak yıkamak ve meshetmek suretiyle yapılan ibadet temizliğidir.",
-      "concept": "Abdest"
+      "concept": "Abdest",
+      "definition": "Kur'an-ı Kerim okumadan veya namaz kılmadan önce belirli organları usulüne uygun olarak yıkamak ve meshetmek suretiyle yapılan ibadet temizliğidir."
     },
     {
       "definition": "Kur'an okumaya başlarken kovulmuş şeytanın şerrinden Allah'a sığınmak ve O'nun adını anmak için söylenen ifadedir.",
       "concept": "Euzübesmele"
     },
     {
-      "definition": "Kur'an harflerinin ağız ve boğazdan doğru bir şekilde çıkarıldığı ses çıkış yeridir.",
-      "concept": "Mahreç"
+      "concept": "Mahreç",
+      "definition": "Kur'an harflerinin ağız ve boğazdan doğru bir şekilde çıkarıldığı ses çıkış yeridir."
     },
     {
-      "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, uzunluk ve kısalıklarına dikkat ederek kuralına uygun, güzel okuma ilmidir.",
-      "concept": "Tecvit"
+      "concept": "Tecvit",
+      "definition": "Kur'an-ı Kerim'i harflerin çıkış yerlerine, uzunluk ve kısalıklarına dikkat ederek kuralına uygun, güzel okuma ilmidir."
     },
     {
-      "concept": "Cebrail",
-      "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan dört büyük melekten biridir."
+      "definition": "Allah'ın vahiylerini peygamberlere ulaştırmakla görevli olan dört büyük melekten biridir.",
+      "concept": "Cebrail"
     },
     {
       "concept": "Mikail",
@@ -29,8 +29,8 @@
       "definition": "Kur'an-ı Kerim'de geçen, Allah ile kulları arasında yapılan kesin sözleşme ve kuvvetli ahittir."
     },
     {
-      "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan 'se', 'zel' ve 'zı' sesleridir.",
-      "concept": "Peltek Harfler"
+      "concept": "Peltek Harfler",
+      "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan 'se', 'zel' ve 'zı' sesleridir."
     }
   ],
   "notes": [

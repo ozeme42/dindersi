@@ -1,14 +1,13 @@
 [
   {
+    "isPublished": true,
     "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
     "question": "Ramazan ayında davul sesiyle uyanıp sahur yapmak, akşam top patlayınca tüm ailenin aynı sofrada buluşması size ne hissettiriyor?",
-    "isPublished": true,
-    "thoughtStarter": "Sizce oruç ibadeti sadece aç kalmak mıdır, yoksa insanı kötülüklerden koruyan manevi bir kalkan mıdır? Arkadaşlarınızla fikirlerinizi paylaşın.",
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!"
+    "thoughtStarter": "Sizce oruç ibadeti sadece aç kalmak mıdır, yoksa insanı kötülüklerden koruyan manevi bir kalkan mıdır? Arkadaşlarınızla fikirlerinizi paylaşın."
   },
   {
-    "title": "Öğrenme Hedefleri",
     "items": [
       "Ramazan ayı ve oruç ibadetiyle ilgili temel kavramları (sahur, imsak, iftar, teravih, mukabele, fitre) tanımlayabileceksiniz.",
       "Orucun İslam dinindeki önemini ve kimlere farz olduğunu açıklayabileceksiniz.",
@@ -17,142 +16,145 @@
       "Farz, vacip ve sünnet oruç çeşitlerini örneklerle açıklayabileceksiniz.",
       "Kaza ve fidye gibi oruç ibadetiyle ilgili özel durumları yorumlayabileceksiniz."
     ],
+    "title": "Öğrenme Hedefleri",
     "type": "objectiveList"
   },
   {
+    "title": "Anahtar Kavramlar (Veri Bankası)",
     "content": "<ul><li>Fitre</li><li>İmsakiye</li><li>Teravih</li><li>Kaza Orucu</li><li>Mukabele</li><li>İftar</li><li>Sahur</li><li>Fidye</li><li>Hatim</li><li>İmsak</li></ul>",
-    "type": "content",
-    "title": "Anahtar Kavramlar (Veri Bankası)"
-  },
-  {
-    "isPublished": true,
-    "topicId": "xFJRrKv6Pu6LK0Exwgjz",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "activityLabel": "Kelime Avı",
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "type": "activityLink",
-    "title": "🎮 Kelime Avı Etkinliği",
-    "unitId": "HaG39Z2i3AIE1XQznLZw"
-  },
-  {
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1wJRDqfwSYwIflxAvkJ46WOxfhgrkQfSi/view?usp=drive_link",
-    "type": "pdfSlide"
-  },
-  {
-    "content": "<ul><li>Ramazan ayı ve oruç ibadetiyle ilgili bilinmesi gereken başlıca kavramlar.</li><li>Sahur (imsaktan önce yemek yenen vakit). İmsak (oruca başlama vakti). İftar (orucu açma vakti).</li><li>Teravih (yatsı namazından sonra kılınan sünnet namaz). Mukabele (Kur'an-ı Kerim'i birinin okuyup diğerlerinin takip etmesi).</li><li>Fitre (maddi durumu uygun olanların verdiği vacip sadaka).</li><li>Bu kavramlar, ibadetin doğru ve anlamlı bir şekilde yerine getirilmesi için önem taşır.</li></ul>",
-    "title": "Ramazan Ayı ve Oruç İbadetinin Temel Kavramları",
     "type": "content"
   },
   {
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "type": "activityLink",
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "title": "🎮 Kelime Avı Etkinliği",
+    "activityLabel": "Kelime Avı",
+    "isPublished": true,
+    "topicId": "xFJRrKv6Pu6LK0Exwgjz"
+  },
+  {
+    "pdfUrl": "https://drive.google.com/file/d/1wJRDqfwSYwIflxAvkJ46WOxfhgrkQfSi/view?usp=drive_link",
+    "type": "pdfSlide",
+    "title": "PDF / Sunu Slaytı"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>Ramazan ayı ve oruç ibadetiyle ilgili bilinmesi gereken başlıca kavramlar.</li><li>Sahur (imsaktan önce yemek yenen vakit). İmsak (oruca başlama vakti). İftar (orucu açma vakti).</li><li>Teravih (yatsı namazından sonra kılınan sünnet namaz). Mukabele (Kur'an-ı Kerim'i birinin okuyup diğerlerinin takip etmesi).</li><li>Fitre (maddi durumu uygun olanların verdiği vacip sadaka).</li><li>Bu kavramlar, ibadetin doğru ve anlamlı bir şekilde yerine getirilmesi için önem taşır.</li></ul>",
+    "title": "Ramazan Ayı ve Oruç İbadetinin Temel Kavramları"
+  },
+  {
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "type": "clozeParagraph",
+    "title": "🧩 Paragraf Boşluk Doldurma",
     "blanks": [
       {
-        "hint": "İmsaktan önce yemek yenilen vakittir.",
+        "targetWord": "sahur",
         "id": "1",
-        "targetWord": "sahur"
+        "hint": "İmsaktan önce yemek yenilen vakittir."
       },
       {
+        "targetWord": "iftar",
         "id": "2",
-        "hint": "Güneşin batmasıyla orucun açıldığı vakittir.",
-        "targetWord": "iftar"
+        "hint": "Güneşin batmasıyla orucun açıldığı vakittir."
       },
       {
-        "hint": "Ramazan ayına mahsus yatsı namazından sonra kılınan sünnet namazdır.",
         "id": "3",
+        "hint": "Ramazan ayına mahsus yatsı namazından sonra kılınan sünnet namazdır.",
         "targetWord": "teravih"
       }
     ],
-    "paragraphWithBlanks": "Ramazan ayında oruç ibadeti için imsaktan önce yemek yenen vakit [1] olarak adlandırılırken, orucun açıldığı zaman dilimi ise [2] adını alır. Ayrıca bu mübarek ayda yatsı namazından sonra kılınan sünnet namaz [3] olarak bilinir.",
-    "title": "🧩 Paragraf Boşluk Doldurma",
-    "type": "clozeParagraph",
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
     "distractors": [
       "imsak",
       "fitre"
-    ]
+    ],
+    "paragraphWithBlanks": "Ramazan ayında oruç ibadeti için imsaktan önce yemek yenen vakit [1] olarak adlandırılırken, orucun açıldığı zaman dilimi ise [2] adını alır. Ayrıca bu mübarek ayda yatsı namazından sonra kılınan sünnet namaz [3] olarak bilinir."
   },
   {
+    "content": "Oruç ibadetini yerine getirirken öncelikle niyet etmek gerekir. Oruçlu bir kimsenin yalan, kötü söz ve davranışlardan kaçınması, sabırlı olması ve öfkesine hakim olması önemlidir. Bilinçli olarak yemek, içmek gibi durumlar orucu bozarken, unutarak yapılanlar orucu bozmaz. Hastalık veya yolculuk gibi geçerli mazeretlerle tutulamayan oruçlar kaza edilir, iyileşemeyecek durumdaki hastalar ise fidye verir.",
     "type": "content",
-    "title": "Oruçlunun Uyması Gereken Kurallar",
-    "content": "Oruç ibadetini yerine getirirken öncelikle niyet etmek gerekir. Oruçlu bir kimsenin yalan, kötü söz ve davranışlardan kaçınması, sabırlı olması ve öfkesine hakim olması önemlidir. Bilinçli olarak yemek, içmek gibi durumlar orucu bozarken, unutarak yapılanlar orucu bozmaz. Hastalık veya yolculuk gibi geçerli mazeretlerle tutulamayan oruçlar kaza edilir, iyileşemeyecek durumdaki hastalar ise fidye verir."
+    "title": "Oruçlunun Uyması Gereken Kurallar"
   },
   {
+    "type": "trueFalseList",
     "questions": [
       {
-        "isTrue": true,
+        "statement": "Oruç ibadetine başlamak için kalben niyet etmek şarttır ve oruçluyken yalan ile kötü sözlerden kaçınılmalıdır.",
         "explanation": "Oruç ibadeti niyetle başlar ve ahlaki kurallara riayet etmek orucun manevi olgunluğunu tamamlar.",
-        "statement": "Oruç ibadetine başlamak için kalben niyet etmek şarttır ve oruçluyken yalan ile kötü sözlerden kaçınılmalıdır."
-      },
-      {
-        "isTrue": false,
-        "statement": "Oruçlu olduğunu unutarak bir şeyler yemek veya içmek orucu bozar ve gününe gün kaza edilmesini gerektirir.",
-        "explanation": "Unutarak yemek ve içmek orucu bozmaz; kişi hatırladığı an orucuna kaldığı yerden devam eder."
-      },
-      {
-        "explanation": "Mazeretleri sebebiyle oruç tutamayan kimseler, bu durum ortadan kalktığında tutamadıkları günler kadar orucu kaza ederler.",
-        "statement": "Hastalık veya yolculuk gibi meşru mazeretler nedeniyle tutulamayan oruçlar, sağlık veya imkan durumuna göre daha sonra kaza edilir.",
         "isTrue": true
       },
       {
-        "statement": "İyileşme ümidi kalmayan ve kronik rahatsızlığı bulunan yaşlı hastalar, tutamadıkları her gün için fidye öderler.",
-        "isTrue": true,
-        "explanation": "Hiçbir şekilde oruç tutma imkanı olmayan yaşlılar ve iyileşme umudu kalmayan hastalar oruç yerine fidye verirler."
+        "explanation": "Unutarak yemek ve içmek orucu bozmaz; kişi hatırladığı an orucuna kaldığı yerden devam eder.",
+        "statement": "Oruçlu olduğunu unutarak bir şeyler yemek veya içmek orucu bozar ve gününe gün kaza edilmesini gerektirir.",
+        "isTrue": false
       },
       {
-        "explanation": "Bilinçli ve kasıtlı olarak yemek veya içmek orucu bozar; bu durumda hem kaza hem de şartları uyuyorsa keffaret gerekir.",
+        "statement": "Hastalık veya yolculuk gibi meşru mazeretler nedeniyle tutulamayan oruçlar, sağlık veya imkan durumuna göre daha sonra kaza edilir.",
+        "isTrue": true,
+        "explanation": "Mazeretleri sebebiyle oruç tutamayan kimseler, bu durum ortadan kalktığında tutamadıkları günler kadar orucu kaza ederler."
+      },
+      {
+        "isTrue": true,
+        "explanation": "Hiçbir şekilde oruç tutma imkanı olmayan yaşlılar ve iyileşme umudu kalmayan hastalar oruç yerine fidye verirler.",
+        "statement": "İyileşme ümidi kalmayan ve kronik rahatsızlığı bulunan yaşlı hastalar, tutamadıkları her gün için fidye öderler."
+      },
+      {
+        "statement": "Oruç tutarken bilerek ve isteyerek yemek yemek orucu bozmaz, sadece orucun sevabını azaltır.",
         "isTrue": false,
-        "statement": "Oruç tutarken bilerek ve isteyerek yemek yemek orucu bozmaz, sadece orucun sevabını azaltır."
+        "explanation": "Bilinçli ve kasıtlı olarak yemek veya içmek orucu bozar; bu durumda hem kaza hem de şartları uyuyorsa keffaret gerekir."
       }
     ],
-    "title": "Doğru/Yanlış Alıştırması",
-    "type": "trueFalseList"
+    "title": "Doğru/Yanlış Alıştırması"
   },
   {
-    "type": "content",
     "title": "Oruç Çeşitleri",
-    "content": "Oruçlar farz, vacip ve sünnet olmak üzere üç ana çeşide ayrılır. Farz oruç, Allah'ın kesin emri olan Ramazan orucu, kaza orucu ve kefaret orucunu kapsar. Vacip oruç, farz kadar kesin olmasa da dinen tutulması gereken adak orucudur. Sünnet oruç ise Hz Peygamber'in tavsiye ettiği Muharrem ve Şevval aylarında tutulan oruçlardır."
+    "content": "Oruçlar farz, vacip ve sünnet olmak üzere üç ana çeşide ayrılır. Farz oruç, Allah'ın kesin emri olan Ramazan orucu, kaza orucu ve kefaret orucunu kapsar. Vacip oruç, farz kadar kesin olmasa da dinen tutulması gereken adak orucudur. Sünnet oruç ise Hz Peygamber'in tavsiye ettiği Muharrem ve Şevval aylarında tutulan oruçlardır.",
+    "type": "content"
   },
   {
+    "title": "🎮 Değerlendirme & Test Oyunu",
     "gameTemplate": "penalti",
+    "timeLimit": 30,
     "type": "miniGame",
     "questions": [
       {
-        "correctAnswerIndex": 0,
         "question": "Müslümanların oruç tutmak için imsaktan önce yemek yedikleri vakte ne denir?",
+        "id": "gen-q-1795343531647-1",
+        "correctAnswerIndex": 0,
         "options": [
           "Sahur",
           "İmsak",
           "İftar",
           "Mukabele"
-        ],
-        "id": "gen-q-1795343531647-1"
+        ]
       },
       {
         "id": "gen-q-1795343531647-2",
-        "question": "Ramazan ayında yatsı namazından sonra genellikle yirmi rekât olarak kılınan sünnet namazın adı nedir?",
         "options": [
           "Teravih",
           "Kadir Gecesi",
           "Mukabele",
           "Hatim"
         ],
+        "question": "Ramazan ayında yatsı namazından sonra genellikle yirmi rekât olarak kılınan sünnet namazın adı nedir?",
         "correctAnswerIndex": 0
       },
       {
+        "question": "Maddi durumu uygun olan Müslümanların sağlıklı olmalarının bir şükrü olarak vermekle yükümlü oldukları vacip sadakaya ne denir?",
+        "correctAnswerIndex": 0,
         "id": "gen-q-1795343531647-3",
         "options": [
           "Fitre",
           "Fidye",
           "Kefaret",
           "Adak"
-        ],
-        "question": "Maddi durumu uygun olan Müslümanların sağlıklı olmalarının bir şükrü olarak vermekle yükümlü oldukları vacip sadakaya ne denir?",
-        "correctAnswerIndex": 0
+        ]
       },
       {
         "id": "gen-q-1795343531647-4",
-        "question": "Hastalık ve yolculuk sebebiyle oruç tutamayanların ramazan ayından sonra tutmadıkları günler sayısınca tuttukları oruca ne denir?",
         "correctAnswerIndex": 0,
+        "question": "Hastalık ve yolculuk sebebiyle oruç tutamayanların ramazan ayından sonra tutmadıkları günler sayısınca tuttukları oruca ne denir?",
         "options": [
           "Kaza orucu",
           "Adak orucu",
@@ -161,18 +163,18 @@
         ]
       },
       {
+        "id": "gen-q-1795343531647-5",
+        "correctAnswerIndex": 0,
         "question": "Oruca başlama vaktine ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "options": [
           "imsak",
           "sahur",
           "iftar",
           "teravih"
-        ],
-        "correctAnswerIndex": 0,
-        "id": "gen-q-1795343531647-5"
+        ]
       },
       {
-        "id": "gen-q-1795343531647-6",
+        "correctAnswerIndex": 0,
         "question": "Bir kişinin Kur’an-ı Kerim’i ezberden veya yüzünden okuması, diğer insanların da okunan ayetleri takip etmesine ___ denir. Boşluğa uygun kavram hangisidir?",
         "options": [
           "mukabele",
@@ -180,25 +182,22 @@
           "teravih",
           "fitre"
         ],
-        "correctAnswerIndex": 0
+        "id": "gen-q-1795343531647-6"
       },
       {
+        "correctAnswerIndex": 0,
         "options": [
           "iftar",
           "sahur",
           "imsak",
           "fidye"
         ],
-        "correctAnswerIndex": 0,
-        "id": "gen-q-1795343531647-7",
-        "question": "Oruç tutan bir kimsenin akşam ezanı vaktinin girmesiyle yiyip içmeye başlamasına ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+        "question": "Oruç tutan bir kimsenin akşam ezanı vaktinin girmesiyle yiyip içmeye başlamasına ___ denir. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795343531647-7"
       }
-    ],
-    "title": "🎮 Değerlendirme & Test Oyunu",
-    "timeLimit": 30
+    ]
   },
   {
-    "type": "flashcard",
     "title": "Bilgi Kartları (Veri Bankası)",
     "cards": [
       {
@@ -206,32 +205,32 @@
         "definition": "Oruca başlama vaktidir."
       },
       {
-        "definition": "Kur’an-ı Kerim’i ilk suresi olan Fatiha suresinden başlayıp en son suresi olan Nâs suresine kadar yüzüne veya ezberden okumak.",
-        "term": "hatim"
+        "term": "hatim",
+        "definition": "Kur’an-ı Kerim’i ilk suresi olan Fatiha suresinden başlayıp en son suresi olan Nâs suresine kadar yüzüne veya ezberden okumak."
       },
       {
         "term": "Mukabele",
         "definition": "Kur'an'ın okunup takip edildiği ibadettir."
       },
       {
-        "term": "Teravih",
-        "definition": "Ramazanda yatsıdan sonra kılınan özel namazdır."
+        "definition": "Ramazanda yatsıdan sonra kılınan özel namazdır.",
+        "term": "Teravih"
       },
       {
         "definition": "İyileşemeyecek durumda olan hastaların oruçsuz geçirilen her gün için vermeleri gereken ücret.",
         "term": "Fidye"
       },
       {
-        "definition": "Orucun bitip yemeğe başlandığı vakittir.",
-        "term": "İftar"
+        "term": "İftar",
+        "definition": "Orucun bitip yemeğe başlandığı vakittir."
       },
       {
         "term": "Kaza Orucu",
         "definition": "Tutulamayan oruçların sonradan tutulmasıdır."
       },
       {
-        "term": "Sahur",
-        "definition": "Oruca başlamadan önce yemek yenilen vakittir."
+        "definition": "Oruca başlamadan önce yemek yenilen vakittir.",
+        "term": "Sahur"
       },
       {
         "term": "İmsakiye",
@@ -241,81 +240,80 @@
         "term": "Fitre",
         "definition": "Sağlıklı olmanın şükrü olarak verilen sadakadır."
       }
-    ]
+    ],
+    "type": "flashcard"
   },
   {
-    "type": "anagramFlashcard",
     "title": "Anagram Kartları (Veri Bankası)",
+    "type": "anagramFlashcard",
     "cards": [
       {
+        "scrambledWord": "İRFTE",
         "correctAnswer": "Fitre",
-        "definition": "İpucu: Bu kelime \"Fitre\"",
-        "scrambledWord": "İRFTE"
+        "definition": "İpucu: Bu kelime \"Fitre\""
       },
       {
+        "correctAnswer": "İmsakiye",
         "definition": "İpucu: Bu kelime \"İmsakiye\"",
-        "scrambledWord": "İMKİAYSE",
-        "correctAnswer": "İmsakiye"
+        "scrambledWord": "İMKİAYSE"
       },
       {
-        "scrambledWord": "ARİVEHT",
         "correctAnswer": "Teravih",
-        "definition": "İpucu: Bu kelime \"Teravih\""
+        "definition": "İpucu: Bu kelime \"Teravih\"",
+        "scrambledWord": "ARİVEHT"
       },
       {
+        "scrambledWord": "UKAUZ AOCR",
         "definition": "İpucu: Bu kelime \"Kaza Orucu\"",
-        "correctAnswer": "Kaza Orucu",
-        "scrambledWord": "UKAUZ AOCR"
+        "correctAnswer": "Kaza Orucu"
       },
       {
-        "scrambledWord": "KEMAUBLE",
         "definition": "İpucu: Bu kelime \"Mukabele\"",
+        "scrambledWord": "KEMAUBLE",
         "correctAnswer": "Mukabele"
       },
       {
+        "correctAnswer": "İftar",
         "definition": "İpucu: Bu kelime \"İftar\"",
-        "scrambledWord": "AİRTF",
-        "correctAnswer": "İftar"
+        "scrambledWord": "AİRTF"
       },
       {
-        "correctAnswer": "Sahur",
+        "scrambledWord": "AUSHR",
         "definition": "İpucu: Bu kelime \"Sahur\"",
-        "scrambledWord": "AUSHR"
+        "correctAnswer": "Sahur"
       },
       {
-        "scrambledWord": "FDİEY",
         "correctAnswer": "Fidye",
-        "definition": "İpucu: Bu kelime \"Fidye\""
+        "definition": "İpucu: Bu kelime \"Fidye\"",
+        "scrambledWord": "FDİEY"
       },
       {
+        "scrambledWord": "HAMİT",
         "correctAnswer": "Hatim",
-        "definition": "İpucu: Bu kelime \"Hatim\"",
-        "scrambledWord": "HAMİT"
+        "definition": "İpucu: Bu kelime \"Hatim\""
       },
       {
-        "scrambledWord": "MAİSK",
         "correctAnswer": "İmsak",
+        "scrambledWord": "MAİSK",
         "definition": "İpucu: Bu kelime \"İmsak\""
       }
     ]
   },
   {
-    "isPublished": true,
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "xFJRrKv6Pu6LK0Exwgjz",
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "type": "activityLink",
     "activityLabel": "Kavram Eşleştirme",
     "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "activityType": "/oyunlar/eslestirme/oyun"
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "topicId": "xFJRrKv6Pu6LK0Exwgjz",
+    "isPublished": true,
+    "type": "activityLink"
   },
   {
-    "title": "Doğru/Yanlış Alıştırması",
-    "type": "trueFalseList",
     "questions": [
       {
-        "statement": "Sahura kalkmak farzdır.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Sahura kalkmak farzdır."
       },
       {
         "statement": "İmsak, oruca başlama vaktidir.",
@@ -326,49 +324,50 @@
         "statement": "İftar vaktinin girmesiyle o günün orucu tamamlanmış olur."
       },
       {
-        "statement": "Teravih namazı sadece camide kılınabilir.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Teravih namazı sadece camide kılınabilir."
       },
       {
-        "isTrue": true,
-        "statement": "Mukabele, Kur'an-ı Kerim'in baştan sona okunması ve takip edilmesidir."
+        "statement": "Mukabele, Kur'an-ı Kerim'in baştan sona okunması ve takip edilmesidir.",
+        "isTrue": true
       },
       {
         "isTrue": true,
         "statement": "Fitre, sağlıklı olmanın şükrü olarak verilen vacip bir sadakadır."
       },
       {
-        "statement": "Oruca başlamadan önce niyet etmek gerekli değildir.",
+        "isTrue": false,
+        "statement": "Oruca başlamadan önce niyet etmek gerekli değildir."
+      },
+      {
+        "statement": "Oruçlu olduğunu unutarak yemek veya içmek orucu bozar.",
         "isTrue": false
       },
       {
-        "isTrue": false,
-        "statement": "Oruçlu olduğunu unutarak yemek veya içmek orucu bozar."
+        "isTrue": true,
+        "statement": "Ramazan orucunu tutmak farzdır."
       },
       {
-        "statement": "Ramazan orucunu tutmak farzdır.",
-        "isTrue": true
-      },
-      {
-        "isTrue": false,
-        "statement": "Adak orucu farz oruçlar arasında yer alır."
+        "statement": "Adak orucu farz oruçlar arasında yer alır.",
+        "isTrue": false
       }
-    ]
+    ],
+    "type": "trueFalseList",
+    "title": "Doğru/Yanlış Alıştırması"
   },
   {
-    "unitId": "HaG39Z2i3AIE1XQznLZw",
-    "isPublished": true,
-    "title": "🎮 Kavram Avı Etkinliği",
-    "type": "activityLink",
-    "activityLabel": "Kavram Avı",
     "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "xFJRrKv6Pu6LK0Exwgjz"
+    "topicId": "xFJRrKv6Pu6LK0Exwgjz",
+    "activityLabel": "Kavram Avı",
+    "isPublished": true,
+    "type": "activityLink",
+    "unitId": "HaG39Z2i3AIE1XQznLZw",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "type": "notebookNote",
-    "suggestedMinutes": 6,
+    "noteTitle": "2.Oruç İbadeti - Önemli Ders Notları & Anahtar Kavramlar",
     "isPublished": true,
     "notes": [
       "Ramazan ayında tutulan oruç, Müslümanların imsaktan iftara kadar yeme, içme ve kötü davranışlardan uzak durduğu bir ibadettir.",
@@ -379,38 +378,40 @@
       "Hastalık veya yolculuk gibi geçerli mazereti olanlar Ramazan orucunu daha sonra kaza edebilir; iyileşemeyecek durumda olanlar ise fidye öder.",
       "Oruçlar farz (Ramazan, kaza, kefaret), vacip (adak) ve sünnet (Muharrem, Şevval) olmak üzere üç ana çeşide ayrılır."
     ],
+    "suggestedMinutes": 6,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "conceptDefinitions": [
       {
-        "concept": "İmsak",
-        "definition": "Oruca başlama vaktidir."
+        "definition": "Oruca başlama vaktidir.",
+        "concept": "İmsak"
       },
       {
-        "definition": "Kur’an-ı Kerim’i ilk suresi olan Fatiha suresinden başlayıp en son suresi olan Nâs suresine kadar yüzüne veya ezberden okumak.",
-        "concept": "Hatim"
+        "concept": "Hatim",
+        "definition": "Kur’an-ı Kerim’i ilk suresi olan Fatiha suresinden başlayıp en son suresi olan Nâs suresine kadar yüzüne veya ezberden okumak."
       },
       {
         "definition": "Kur'an'ın okunup takip edildiği ibadettir.",
         "concept": "Mukabele"
       },
       {
-        "concept": "Teravih",
-        "definition": "Ramazanda yatsıdan sonra kılınan özel namazdır."
+        "definition": "Ramazanda yatsıdan sonra kılınan özel namazdır.",
+        "concept": "Teravih"
       },
       {
         "concept": "Fidye",
         "definition": "İyileşemeyecek durumda olan hastaların oruçsuz geçirilen her gün için vermeleri gereken ücret."
       },
       {
-        "definition": "Orucun bitip yemeğe başlandığı vakittir.",
-        "concept": "İftar"
+        "concept": "İftar",
+        "definition": "Orucun bitip yemeğe başlandığı vakittir."
       },
       {
-        "definition": "Tutulamayan oruçların sonradan tutulmasıdır.",
-        "concept": "Kaza Orucu"
+        "concept": "Kaza Orucu",
+        "definition": "Tutulamayan oruçların sonradan tutulmasıdır."
       },
       {
-        "concept": "Sahur",
-        "definition": "Oruca başlamadan önce yemek yenilen vakittir."
+        "definition": "Oruca başlamadan önce yemek yenilen vakittir.",
+        "concept": "Sahur"
       },
       {
         "concept": "İmsakiye",
@@ -420,18 +421,16 @@
         "definition": "Sağlıklı olmanın şükrü olarak verilen sadakadır.",
         "concept": "Fitre"
       }
-    ],
-    "noteTitle": "2.Oruç İbadeti - Önemli Ders Notları & Anahtar Kavramlar"
+    ]
   },
   {
-    "type": "sentenceScramble",
     "title": "Cümle Düzeltme (Veri Bankası)",
     "scrambledSentence": "vaktinin o orucu İftar olur. girmesiyle günün tamamlanmış",
-    "correctSentence": "İftar vaktinin girmesiyle o günün orucu tamamlanmış olur."
+    "correctSentence": "İftar vaktinin girmesiyle o günün orucu tamamlanmış olur.",
+    "type": "sentenceScramble"
   },
   {
     "title": "Boşluk Doldurma",
-    "sentenceWithBlank": "Oruca başlama vaktine ___ denir. Ayrıca sabah namazının vakti de imsakla başlar.",
     "type": "fitb",
     "options": [
       "sahur",
@@ -439,55 +438,56 @@
       "imsak",
       "teravih"
     ],
-    "correctAnswer": "imsak"
+    "correctAnswer": "imsak",
+    "sentenceWithBlank": "Oruca başlama vaktine ___ denir. Ayrıca sabah namazının vakti de imsakla başlar."
   },
   {
-    "title": "Boşluk Doldurma",
-    "type": "fitb",
+    "correctAnswer": "sahur",
     "options": [
       "iftar",
       "imsak",
       "teravih",
       "sahur"
     ],
-    "correctAnswer": "sahur",
-    "sentenceWithBlank": "Müslümanların oruç tutmak için imsaktan önce yemek yedikleri vakte ___ denir."
+    "sentenceWithBlank": "Müslümanların oruç tutmak için imsaktan önce yemek yedikleri vakte ___ denir.",
+    "type": "fitb",
+    "title": "Boşluk Doldurma"
   },
   {
-    "correctAnswer": "iftar",
-    "title": "Boşluk Doldurma",
-    "type": "fitb",
     "options": [
       "sahur",
       "imsak",
       "iftar",
       "mukabele"
     ],
-    "sentenceWithBlank": "Oruç tutan bir kimsenin akşam ezanı vaktinin girmesiyle yiyip içmeye başlamasına ___ denir."
+    "correctAnswer": "iftar",
+    "title": "Boşluk Doldurma",
+    "sentenceWithBlank": "Oruç tutan bir kimsenin akşam ezanı vaktinin girmesiyle yiyip içmeye başlamasına ___ denir.",
+    "type": "fitb"
   },
   {
     "sentenceWithBlank": "Ramazan ayında yatsı namazından sonra genellikle yirmi rekât olarak kılınan sünnet namaza ___ denir.",
     "correctAnswer": "teravih",
-    "title": "Boşluk Doldurma",
     "type": "fitb",
     "options": [
       "vitir",
       "kuşluk",
       "teravih",
       "teheccüd"
-    ]
+    ],
+    "title": "Boşluk Doldurma"
   },
   {
+    "sentenceWithBlank": "Bir kişinin Kur’an-ı Kerim’i ezberden veya yüzünden okuması, diğer insanların da okunan ayetleri Kur’an-ı Kerim üzerinden takip etmesine ___ denir.",
+    "title": "Boşluk Doldurma",
+    "correctAnswer": "mukabele",
+    "type": "fitb",
     "options": [
       "hatim",
       "tilavet",
       "mukabele",
       "ezan"
-    ],
-    "sentenceWithBlank": "Bir kişinin Kur’an-ı Kerim’i ezberden veya yüzünden okuması, diğer insanların da okunan ayetleri Kur’an-ı Kerim üzerinden takip etmesine ___ denir.",
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
-    "correctAnswer": "mukabele"
+    ]
   },
   {
     "title": "Cümle Düzeltme (Veri Bankası)",
@@ -496,18 +496,19 @@
     "type": "sentenceScramble"
   },
   {
-    "sentenceWithBlank": "Maddi durumu uygun olan Müslümanların sağlıklı olmalarının bir şükrü olarak vermekle yükümlü oldukları vacip sadakaya ___ denir.",
-    "type": "fitb",
-    "title": "Boşluk Doldurma",
     "correctAnswer": "fitre",
+    "title": "Boşluk Doldurma",
     "options": [
       "zekat",
       "sadaka-i cariye",
       "fitre",
       "kurban"
-    ]
+    ],
+    "sentenceWithBlank": "Maddi durumu uygun olan Müslümanların sağlıklı olmalarının bir şükrü olarak vermekle yükümlü oldukları vacip sadakaya ___ denir.",
+    "type": "fitb"
   },
   {
+    "correctAnswer": "kaza orucu",
     "sentenceWithBlank": "Hastalık veya yolculuk gibi geçerli bir mazeretle tutulamayan oruçların ramazan ayından sonra tutulmasına '___' denir.",
     "options": [
       "kefaret orucu",
@@ -515,31 +516,30 @@
       "kaza orucu",
       "sünnet orucu"
     ],
-    "correctAnswer": "kaza orucu",
     "type": "fitb",
     "title": "Boşluk Doldurma"
   },
   {
-    "correctAnswer": "farz",
     "options": [
       "vacip",
       "sünnet",
       "mekruh",
       "farz"
     ],
+    "correctAnswer": "farz",
     "title": "Boşluk Doldurma",
-    "type": "fitb",
-    "sentenceWithBlank": "Yüce Allah’ın kesinlikle tutulmasını emrettiği oruçtur. Ramazan orucunu tutmak ___'dır."
+    "sentenceWithBlank": "Yüce Allah’ın kesinlikle tutulmasını emrettiği oruçtur. Ramazan orucunu tutmak ___'dır.",
+    "type": "fitb"
   },
   {
     "title": "Cümle Düzeltme (Veri Bankası)",
-    "type": "sentenceScramble",
     "scrambledSentence": "Kim içirmiştir ona ve orucunu oruçlu Allah tamamlasın. Çünkü iken unutarak yedirmiş yerse",
-    "correctSentence": "Kim oruçlu iken unutarak yerse orucunu tamamlasın. Çünkü ona Allah yedirmiş ve içirmiştir"
+    "correctSentence": "Kim oruçlu iken unutarak yerse orucunu tamamlasın. Çünkü ona Allah yedirmiş ve içirmiştir",
+    "type": "sentenceScramble"
   },
   {
     "title": "Çoktan Seçmeli",
-    "type": "mcq",
+    "question": "Müslümanların oruç tutmak için imsaktan önce yemek yedikleri vakte ne ad verilir?",
     "correctAnswer": "Sahur",
     "options": [
       "İmsak",
@@ -547,34 +547,35 @@
       "Sahur",
       "İftar"
     ],
-    "question": "Müslümanların oruç tutmak için imsaktan önce yemek yedikleri vakte ne ad verilir?"
+    "type": "mcq"
   },
   {
+    "correctAnswer": "İmsak - Sabah",
+    "title": "Çoktan Seçmeli",
+    "question": "Oruca başlama vaktine ne denir ve aynı zamanda hangi namazın vakti de bu zamanla başlar?",
+    "type": "mcq",
     "options": [
       "Teravih - Yatsı",
       "İmsak - Sabah",
       "İftar - Akşam",
       "Sahur - Öğle"
-    ],
-    "title": "Çoktan Seçmeli",
-    "type": "mcq",
-    "correctAnswer": "İmsak - Sabah",
-    "question": "Oruca başlama vaktine ne denir ve aynı zamanda hangi namazın vakti de bu zamanla başlar?"
+    ]
   },
   {
-    "title": "Çoktan Seçmeli",
     "correctAnswer": "Fitre",
-    "type": "mcq",
+    "question": "Maddi durumu uygun olan Müslümanların sağlıklı olmalarının bir şükrü olarak vermekle yükümlü oldukları vacip sadakaya ne denir?",
     "options": [
       "Kurban",
       "Fitre",
       "Sadaka-i cariye",
       "Zekât"
     ],
-    "question": "Maddi durumu uygun olan Müslümanların sağlıklı olmalarının bir şükrü olarak vermekle yükümlü oldukları vacip sadakaya ne denir?"
+    "type": "mcq",
+    "title": "Çoktan Seçmeli"
   },
   {
     "correctAnswer": "Unutarak yemek veya içmek",
+    "question": "Aşağıdakilerden hangisi orucu bozmayan durumlardan biridir?",
     "type": "mcq",
     "options": [
       "Kendi isteğiyle ağız dolusu kusmak",
@@ -582,50 +583,49 @@
       "Güneşin battığını zannederek iftar etmek",
       "Bilerek bir şey yemek"
     ],
-    "title": "Çoktan Seçmeli",
-    "question": "Aşağıdakilerden hangisi orucu bozmayan durumlardan biridir?"
+    "title": "Çoktan Seçmeli"
   },
   {
+    "question": "Aşağıdaki oruç çeşitlerinden hangisi Farz Oruç kapsamında değildir?",
     "title": "Çoktan Seçmeli",
     "type": "mcq",
-    "question": "Aşağıdaki oruç çeşitlerinden hangisi Farz Oruç kapsamında değildir?",
-    "correctAnswer": "Adak orucu",
     "options": [
       "Kefaret orucu",
       "Ramazan orucu",
       "Adak orucu",
       "Kaza orucu"
-    ]
+    ],
+    "correctAnswer": "Adak orucu"
   },
   {
-    "title": "Cümle Düzeltme (Veri Bankası)",
+    "type": "sentenceScramble",
     "correctSentence": "Kim bir oruçluya iftar ettirirse iftar ettirdiği kimsenin sevabı kadar sevap ona da yazılır, iftar edenin sevabından da bir şey eksilmez.",
-    "scrambledSentence": "iftar iftar sevabından ettirdiği sevabı eksilmez. ettirirse bir iftar şey yazılır, da oruçluya sevap bir da edenin Kim kimsenin ona kadar",
-    "type": "sentenceScramble"
+    "title": "Cümle Düzeltme (Veri Bankası)",
+    "scrambledSentence": "iftar iftar sevabından ettirdiği sevabı eksilmez. ettirirse bir iftar şey yazılır, da oruçluya sevap bir da edenin Kim kimsenin ona kadar"
   },
   {
+    "title": "Çoktan Seçmeli",
     "options": [
       "Nafile",
       "Teravih",
       "Kuşluk",
       "Teheccüd"
     ],
-    "question": "Ramazan ayında yatsı namazından sonra genellikle yirmi rekât olarak kılınan sünnet namaza ne ad verilir?",
-    "correctAnswer": "Teravih",
     "type": "mcq",
-    "title": "Çoktan Seçmeli"
+    "question": "Ramazan ayında yatsı namazından sonra genellikle yirmi rekât olarak kılınan sünnet namaza ne ad verilir?",
+    "correctAnswer": "Teravih"
   },
   {
-    "correctAnswer": "Mukabele",
-    "question": "Bir kişinin Kur’an-ı Kerim’i ezberden veya yüzünden okuması, diğer insanların da okunan ayetleri Kur’an-ı Kerim üzerinden takip etmesine ne denir?",
+    "type": "mcq",
     "title": "Çoktan Seçmeli",
+    "correctAnswer": "Mukabele",
     "options": [
       "Hatim",
       "Tefsir",
       "Mukabele",
       "Kıraat"
     ],
-    "type": "mcq"
+    "question": "Bir kişinin Kur’an-ı Kerim’i ezberden veya yüzünden okuması, diğer insanların da okunan ayetleri Kur’an-ı Kerim üzerinden takip etmesine ne denir?"
   },
   {
     "options": [
@@ -634,39 +634,39 @@
       "Fidye",
       "Fitre"
     ],
-    "question": "İyileşemeyecek durumda olan hastaların oruçsuz geçirilen her gün için fakire verdikleri sadakaya ne denir?",
     "type": "mcq",
+    "title": "Çoktan Seçmeli",
     "correctAnswer": "Fidye",
-    "title": "Çoktan Seçmeli"
+    "question": "İyileşemeyecek durumda olan hastaların oruçsuz geçirilen her gün için fakire verdikleri sadakaya ne denir?"
   },
   {
-    "correctAnswer": "Ahlaki davranışların orucun önemli bir parçası olduğu",
-    "question": "Hz. Peygamber’in oruçlunun dikkat etmesi gereken hususları vurguladığı sözünde, yalan söylemeyi ve yalan ile amel etmeyi bırakmayanın yemeği, içmeyi terk etmesine Allah'ın ihtiyacı olmadığını belirtmesi neye işaret eder?",
     "options": [
       "Orucun sadece aç kalmak olduğu",
       "Oruç tutmanın gereksiz olduğu",
       "Ahlaki davranışların orucun önemli bir parçası olduğu",
       "Orucun sadece fiziksel bir ibadet olduğu"
     ],
+    "question": "Hz. Peygamber’in oruçlunun dikkat etmesi gereken hususları vurguladığı sözünde, yalan söylemeyi ve yalan ile amel etmeyi bırakmayanın yemeği, içmeyi terk etmesine Allah'ın ihtiyacı olmadığını belirtmesi neye işaret eder?",
+    "title": "Çoktan Seçmeli",
     "type": "mcq",
-    "title": "Çoktan Seçmeli"
+    "correctAnswer": "Ahlaki davranışların orucun önemli bir parçası olduğu"
   },
   {
+    "question": "Oruca başlamadan önce nasıl niyet edilir?",
+    "type": "mcq",
+    "correctAnswer": "Niyet ettim Allah rızası için bugünkü ramazan orucunu tutmaya.",
+    "title": "Çoktan Seçmeli",
     "options": [
       "Bugün yemek yemeyeceğim.",
       "Sadece susuz kalacağım.",
       "Niyet ettim Allah rızası için bugünkü ramazan orucunu tutmaya.",
       "Allahım, beni affet."
-    ],
-    "type": "mcq",
-    "question": "Oruca başlamadan önce nasıl niyet edilir?",
-    "correctAnswer": "Niyet ettim Allah rızası için bugünkü ramazan orucunu tutmaya.",
-    "title": "Çoktan Seçmeli"
+    ]
   },
   {
+    "type": "sentenceScramble",
     "correctSentence": "Oruç (sahibini koruyan) bir kalkandır. Oruçlu saygısızlık yapmasın, kötü konuşmasın. Eğer biri kendisiyle kavga etmeye veya ona kötü söz söylemeye kalkışırsa iki defa ‘Ben oruçluyum.’ desin.",
-    "title": "Cümle Düzeltme (Veri Bankası)",
     "scrambledSentence": "konuşmasın. bir ona (sahibini söylemeye kavga desin. koruyan) oruçluyum.’ kalkandır. ‘Ben biri söz kendisiyle defa Eğer kötü Oruç kalkışırsa saygısızlık yapmasın, kötü veya iki Oruçlu etmeye",
-    "type": "sentenceScramble"
+    "title": "Cümle Düzeltme (Veri Bankası)"
   }
 ]

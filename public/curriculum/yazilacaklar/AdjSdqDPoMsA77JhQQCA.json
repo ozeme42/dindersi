@@ -1,46 +1,25 @@
 {
-  "notes": [
-    "1. Sabır; zorluklar karşısında dirençli olmayı, hedeflere odaklanmayı ve Allah'ın sevgisini kazanmayı sağlar.",
-    "2. Hz. Muhammed (sav) çocukluğundan itibaren karşılaştığı tüm zorlukları sabırla göğüslemiş, bizlere en güzel örneği olmuştur.",
-    "3. İslam'ın ilk dönemlerinde Cahiliye Dönemi'nin ahlaki yozlaşmasına karşı Hilfülfudul birliğine katılarak mücadele etmiştir.",
-    "4. Sabır sadece musibetlere karşı değil, ibadetlerin düzenli yapılması ve sosyal ilişkilerde de gösterilmelidir.",
-    "5. Es-Sabur ismi, Allah'ın kullarına lütfuyla yaklaşan, cezalandırmada acele etmeyen sıfatını belirtir.",
-    "6. Oruç ibadeti insanı sabır konusunda eğiten ve olgunlaştıran önemli ibadetlerden biridir.",
-    "7. Dünya hayatı olumlu ve olumsuz yönleriyle bir imtihandır; mümin zorluklar karşısında tevekkül edip isyandan kaçınmalıdır."
-  ],
-  "concepts": [
-    "Sabır",
-    "Muhammedülemin",
-    "Hilfülfudul",
-    "Es-Sabur",
-    "Tevekkül",
-    "Oruç",
-    "Musibet",
-    "Boykot",
-    "Metanet",
-    "Taif",
-    "Cahiliye Dönemi"
-  ],
+  "updatedAt": "2026-12-12T17:18:07.188Z",
   "conceptDefinitions": [
     {
       "concept": "Sabır",
       "definition": "Üzüntü, başa gelen sıkıntı ve belalar karşısında direnç göstermek, engellemek, hapsetmek ve güçlü olmak anlamlarına gelir."
     },
     {
-      "concept": "Muhammedülemin",
-      "definition": "Güvenilen, hıyanet etmeyen ve sözünde duran anlamlarında Hz. Muhammed'e verilen unvandır."
+      "definition": "Güvenilen, hıyanet etmeyen ve sözünde duran anlamlarında Hz. Muhammed'e verilen unvandır.",
+      "concept": "Muhammedülemin"
     },
     {
       "concept": "Hilfülfudul",
       "definition": "Arap toplumunda kötülükler karşısında tepkisiz kalmak değil, zayıf ve güçsüzlerin korunması, zulmün önlenmesi gibi amaçlarla kurulan barış birliğidir."
     },
     {
-      "concept": "Tevekkül",
-      "definition": "İnsanın, yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir."
+      "definition": "İnsanın, yapacağı işlerde elinden geleni tam olarak yerine getirip her türlü tedbiri aldıktan sonra sonucu Allah'tan beklemesidir.",
+      "concept": "Tevekkül"
     },
     {
-      "concept": "Es-Sabur",
-      "definition": "Günahkarları cezalandırma konusunda acele etmeyip lütfuyla muamele eden, Allah'ın güzel isimlerinden biridir."
+      "definition": "Günahkarları cezalandırma konusunda acele etmeyip lütfuyla muamele eden, Allah'ın güzel isimlerinden biridir.",
+      "concept": "Es-Sabur"
     },
     {
       "concept": "Musibet",
@@ -51,8 +30,8 @@
       "definition": "Allah'a ortak koşulan; bilgi, düzen ve barıştan uzak, güçlülerin haklı görüldüğü, adaletin olmadığı döneme verilen isimdir."
     },
     {
-      "concept": "Oruç",
-      "definition": "İslam'ın beş şartından biri olan, imsak vaktinden akşam ezanına kadar yeme, içme ve nefsi tutulması gereken bazı fiziki arzulardan uzak durarak yapılan ibadettir."
+      "definition": "İslam'ın beş şartından biri olan, imsak vaktinden akşam ezanına kadar yeme, içme ve nefsi tutulması gereken bazı fiziki arzulardan uzak durarak yapılan ibadettir.",
+      "concept": "Oruç"
     },
     {
       "concept": "Boykot",
@@ -67,6 +46,28 @@
       "definition": "Mekke yakınlarında bulunan ve İslam'ı yaymak için giden peygamberin taşlandığı yerleşim bölgesidir."
     }
   ],
+  "concepts": [
+    "Sabır",
+    "Muhammedülemin",
+    "Hilfülfudul",
+    "Es-Sabur",
+    "Tevekkül",
+    "Oruç",
+    "Musibet",
+    "Boykot",
+    "Metanet",
+    "Taif",
+    "Cahiliye Dönemi"
+  ],
+  "notes": [
+    "1. Sabır; zorluklar karşısında dirençli olmayı, hedeflere odaklanmayı ve Allah'ın sevgisini kazanmayı sağlar.",
+    "2. Hz. Muhammed (sav) çocukluğundan itibaren karşılaştığı tüm zorlukları sabırla göğüslemiş, bizlere en güzel örneği olmuştur.",
+    "3. İslam'ın ilk dönemlerinde Cahiliye Dönemi'nin ahlaki yozlaşmasına karşı Hilfülfudul birliğine katılarak mücadele etmiştir.",
+    "4. Sabır sadece musibetlere karşı değil, ibadetlerin düzenli yapılması ve sosyal ilişkilerde de gösterilmelidir.",
+    "5. Es-Sabur ismi, Allah'ın kullarına lütfuyla yaklaşan, cezalandırmada acele etmeyen sıfatını belirtir.",
+    "6. Oruç ibadeti insanı sabır konusunda eğiten ve olgunlaştıran önemli ibadetlerden biridir.",
+    "7. Dünya hayatı olumlu ve olumsuz yönleriyle bir imtihandır; mümin zorluklar karşısında tevekkül edip isyandan kaçınmalıdır."
+  ],
   "activitySentences": [
     "Sabır zorluklar karşısında direnç göstermektir.",
     "Oruç ibadeti sabrın yarısıdır.",
@@ -74,6 +75,5 @@
     "Peygamberimiz her konuda en güzel örnektir.",
     "Tevekkül edip sonucu Allah'tan bekleriz.",
     "Es-Sabur Allah'ın güzel isimlerindendir."
-  ],
-  "updatedAt": "2026-12-12T17:18:07.188Z"
+  ]
 }

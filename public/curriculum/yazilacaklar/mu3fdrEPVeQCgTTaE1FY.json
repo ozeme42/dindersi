@@ -14,25 +14,24 @@
       "definition": "İstekleri doğrudan Rabbine ulaştırmaktır."
     },
     {
-      "concept": "Abdest",
-      "definition": "İbadet öncesi yapılan maddi ve manevi temizliktir."
+      "definition": "İbadet öncesi yapılan maddi ve manevi temizliktir.",
+      "concept": "Abdest"
     },
     {
-      "concept": "Cami",
-      "definition": "Müslümanların toplu ibadet edip kaynaştığı mekandır."
+      "definition": "Müslümanların toplu ibadet edip kaynaştığı mekandır.",
+      "concept": "Cami"
     },
     {
-      "concept": "Namaz",
-      "definition": "Günde beş kez Yüce Allah'ın huzuruna çıkmaktır."
+      "definition": "Günde beş kez Yüce Allah'ın huzuruna çıkmaktır.",
+      "concept": "Namaz"
     },
     {
-      "concept": "Şükür",
-      "definition": "Nimetlere karşılık Rabbine minnet duymaktır."
+      "definition": "Nimetlere karşılık Rabbine minnet duymaktır.",
+      "concept": "Şükür"
     },
     {
-      "concept": "Secde",
-      "definition": "Kulun Rabbine en yakın olduğu andır."
+      "definition": "Kulun Rabbine en yakın olduğu andır.",
+      "concept": "Secde"
     }
-  ],
-  "updatedAt": "2026-10-05T18:54:09.065Z"
+  ]
 }

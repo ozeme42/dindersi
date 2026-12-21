@@ -1,14 +1,5 @@
 [
   {
-    "content": {
-      "text": "",
-      "definition": "",
-      "categories": [],
-      "items": [],
-      "term": "",
-      "title": ""
-    },
-    "type": "objectiveList",
     "items": [
       "Camilerin Müslümanlar için ibadet ve sosyal yaşamdaki önemini açıklayabileceksiniz.",
       "Cami ve mescit kavramları arasındaki farkları ayırt edebileceksiniz.",
@@ -17,7 +8,16 @@
       "Camilerin toplumu birleştirici ve kaynaştırıcı rolünü ifade edebileceksiniz.",
       "Bir caminin mihrap, minber, vaaz kürsüsü, şadırvan, kubbe, minare ve şerefe gibi iç ve dış bölümlerini tanıyıp isimlendirebileceksiniz."
     ],
-    "title": "Öğrenme Hedefleri"
+    "content": {
+      "categories": [],
+      "items": [],
+      "term": "",
+      "definition": "",
+      "text": "",
+      "title": ""
+    },
+    "title": "Öğrenme Hedefleri",
+    "type": "objectiveList"
   },
   {
     "title": "Anahtar Kavramlar",
@@ -25,30 +25,30 @@
     "content": "<ul><li>Şerefe</li><li>Mescid-i Nebevi</li><li>Vaaz Kürsüsü</li><li>Mescit</li><li>Mihrap</li><li>Kubâ Mescidi</li><li>Kubbe</li><li>Minare</li><li>Şadırvan</li><li>Minber</li><li>Külliye</li><li>Cami</li>"
   },
   {
-    "title": "Video",
     "url": "https://youtu.be/EKQ5Y7-8ySM",
+    "type": "video",
     "content": {
-      "text": "",
-      "definition": "",
       "items": [],
+      "term": "",
+      "definition": "",
       "title": "",
       "categories": [],
-      "term": ""
+      "text": ""
     },
-    "type": "video"
+    "title": "Video"
   },
   {
-    "title": "İnteraktif Sunum",
+    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHJYRWJ8sI/1rnWE0ePWgGEX9urXHiSuA/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>",
     "content": {
-      "categories": [],
-      "term": "",
       "items": [],
-      "text": "",
+      "term": "",
+      "categories": [],
       "title": "",
+      "text": "",
       "definition": ""
     },
-    "type": "htmlSlide",
-    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHJYRWJ8sI/1rnWE0ePWgGEX9urXHiSuA/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>"
+    "title": "İnteraktif Sunum",
+    "type": "htmlSlide"
   },
   {
     "type": "content",
@@ -62,32 +62,31 @@
   },
   {
     "content": "<ul><ul><li>Bazı camiler, etraflarında aşevi, şifahane, kütüphane ve medrese gibi yapılarla birlikte külliye şeklinde inşa edilmiştir.</li><li>Bu külliyeler, eğitimden sağlığa, barınmadan sosyal yardımlara kadar birçok alanda topluma hizmet sunmuştur.</li><li>Özellikle medreseler sayesinde camiler, tarih boyunca birer eğitim merkezi olarak işlev görmüştür.</li><li>Bu yapılar, insanların maddi ve manevi tüm ihtiyaçlarını karşılayan, hayatın bütünlüğünü yansıtan eserlerdir.</li></ul></ul>",
-    "title": "Cami Merkezli Külliyeler ve Hizmet Alanları",
-    "type": "content"
+    "type": "content",
+    "title": "Cami Merkezli Külliyeler ve Hizmet Alanları"
   },
   {
-    "content": "<ul><ul><li>Camilerin içinde ve dışında ortak mimari yapılar ve bölümler bulunur.</li><li>İç bölümler arasında kıbleyi gösteren \"mihrap\", cuma ve bayram hutbelerinin okunduğu merdivenli \"minber\" ve vaaz verilen \"vaaz kürsüsü\" yer alır.</li><li>Dış bölümlerde abdest alınan \"şadırvan\", caminin üzerini örten yarım küre biçimindeki \"kubbe\" ve ezan okunan ince, yüksek \"minare\" bulunur.</li><li>Minarenin etrafını saran, müezzinin ezan okuduğu bölüme \"şerefe\" denir.</li></ul></ul>",
     "title": "Caminin Temel Mimari Bölümleri",
+    "content": "<ul><ul><li>Camilerin içinde ve dışında ortak mimari yapılar ve bölümler bulunur.</li><li>İç bölümler arasında kıbleyi gösteren \"mihrap\", cuma ve bayram hutbelerinin okunduğu merdivenli \"minber\" ve vaaz verilen \"vaaz kürsüsü\" yer alır.</li><li>Dış bölümlerde abdest alınan \"şadırvan\", caminin üzerini örten yarım küre biçimindeki \"kubbe\" ve ezan okunan ince, yüksek \"minare\" bulunur.</li><li>Minarenin etrafını saran, müezzinin ezan okuduğu bölüme \"şerefe\" denir.</li></ul></ul>",
     "type": "content"
   },
   {
-    "type": "flashcard",
     "cards": [
       {
-        "term": "Cami",
-        "definition": "Müslümanların ibadet etmek, toplanmak ve sosyalleşmek amacıyla bir araya geldikleri mekân."
+        "definition": "Müslümanların ibadet etmek, toplanmak ve sosyalleşmek amacıyla bir araya geldikleri mekân.",
+        "term": "Cami"
       },
       {
-        "definition": "Cami avlularında bulunan, abdest almak için yapılmış su tesisi.",
-        "term": "Şadırvan"
+        "term": "Şadırvan",
+        "definition": "Cami avlularında bulunan, abdest almak için yapılmış su tesisi."
       },
       {
-        "term": "Minber",
-        "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yüksek yer."
+        "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yüksek yer.",
+        "term": "Minber"
       },
       {
-        "term": "Külliye",
-        "definition": "Merkezinde cami bulunan, çevresinde medrese, aşevi gibi yapıların olduğu topluluk."
+        "definition": "Merkezinde cami bulunan, çevresinde medrese, aşevi gibi yapıların olduğu topluluk.",
+        "term": "Külliye"
       },
       {
         "definition": "Secde edilen yer anlamına gelen, namaz kılmak için ayrılmış ibadet alanı.",
@@ -98,8 +97,8 @@
         "term": "Mescid-i Nebevi"
       },
       {
-        "term": "Mihrap",
-        "definition": "Caminin içinde kıble yönünü gösteren ve imamın namaz kıldırdığı yer."
+        "definition": "Caminin içinde kıble yönünü gösteren ve imamın namaz kıldırdığı yer.",
+        "term": "Mihrap"
       },
       {
         "definition": "Müezzinin ezan okuduğu, caminin bitişiğinde bulunan yüksek ve ince yapı.",
@@ -114,32 +113,33 @@
         "definition": "Minarenin etrafını saran, müezzinin ezan okumak için çıktığı balkon."
       },
       {
-        "definition": "Hz. Peygamber’in hicret yolculuğu esnasında inşa ettirdiği İslam’ın ilk mescidi.",
-        "term": "Kubâ Mescidi"
+        "term": "Kubâ Mescidi",
+        "definition": "Hz. Peygamber’in hicret yolculuğu esnasında inşa ettirdiği İslam’ın ilk mescidi."
       },
       {
-        "definition": "İmamın cemaate dinî konularda ders ve öğüt vermek için oturduğu yer.",
-        "term": "Vaaz Kürsüsü"
+        "term": "Vaaz Kürsüsü",
+        "definition": "İmamın cemaate dinî konularda ders ve öğüt vermek için oturduğu yer."
       }
     ],
-    "title": "Veri Bankası Bilgi Kartları"
+    "title": "Veri Bankası Bilgi Kartları",
+    "type": "flashcard"
   },
   {
-    "type": "anagramFlashcard",
+    "title": "Veri Bankası Anagram Kartları",
     "cards": [
       {
-        "scrambledWord": "EERŞEF",
         "correctAnswer": "Şerefe",
-        "definition": "İpucu: Bu kelime \"Şerefe\""
+        "definition": "İpucu: Bu kelime \"Şerefe\"",
+        "scrambledWord": "EERŞEF"
       },
       {
         "scrambledWord": "-BİE CVMSİENDEİ",
-        "correctAnswer": "Mescid-i Nebevi",
-        "definition": "İpucu: Bu kelime \"Mescid-i Nebevi\""
+        "definition": "İpucu: Bu kelime \"Mescid-i Nebevi\"",
+        "correctAnswer": "Mescid-i Nebevi"
       },
       {
-        "definition": "İpucu: Bu kelime \"Vaaz Kürsüsü\"",
         "scrambledWord": "SVÜAAZ SÜÜRK",
+        "definition": "İpucu: Bu kelime \"Vaaz Kürsüsü\"",
         "correctAnswer": "Vaaz Kürsüsü"
       },
       {
@@ -148,63 +148,61 @@
         "scrambledWord": "İTEMCS"
       },
       {
-        "correctAnswer": "Mihrap",
         "scrambledWord": "HİPMRA",
+        "correctAnswer": "Mihrap",
         "definition": "İpucu: Bu kelime \"Mihrap\""
       },
       {
         "definition": "İpucu: Bu kelime \"Kubâ Mescidi\"",
-        "correctAnswer": "Kubâ Mescidi",
-        "scrambledWord": "Bİ ÂKDCUİMSE"
+        "scrambledWord": "Bİ ÂKDCUİMSE",
+        "correctAnswer": "Kubâ Mescidi"
       },
       {
-        "correctAnswer": "Kubbe",
         "definition": "İpucu: Bu kelime \"Kubbe\"",
-        "scrambledWord": "UBEBK"
+        "scrambledWord": "UBEBK",
+        "correctAnswer": "Kubbe"
       },
       {
+        "scrambledWord": "AİEMRN",
         "definition": "İpucu: Bu kelime \"Minare\"",
-        "correctAnswer": "Minare",
-        "scrambledWord": "AİEMRN"
+        "correctAnswer": "Minare"
       },
       {
-        "correctAnswer": "Şadırvan",
         "scrambledWord": "NADRVAŞI",
-        "definition": "İpucu: Bu kelime \"Şadırvan\""
+        "definition": "İpucu: Bu kelime \"Şadırvan\"",
+        "correctAnswer": "Şadırvan"
       },
       {
         "correctAnswer": "Minber",
-        "scrambledWord": "BMİENR",
-        "definition": "İpucu: Bu kelime \"Minber\""
+        "definition": "İpucu: Bu kelime \"Minber\"",
+        "scrambledWord": "BMİENR"
       },
       {
-        "definition": "İpucu: Bu kelime \"Külliye\"",
+        "correctAnswer": "Külliye",
         "scrambledWord": "LELYKİÜ",
-        "correctAnswer": "Külliye"
+        "definition": "İpucu: Bu kelime \"Külliye\""
       },
       {
+        "definition": "İpucu: Bu kelime \"Cami\"",
         "scrambledWord": "İCMA",
-        "correctAnswer": "Cami",
-        "definition": "İpucu: Bu kelime \"Cami\""
+        "correctAnswer": "Cami"
       }
     ],
-    "title": "Veri Bankası Anagram Kartları"
+    "type": "anagramFlashcard"
   },
   {
-    "correctSentence": "Şadırvan abdest almak için kullanılan bölümdür.",
     "title": "Cümle Düzeltme",
     "scrambledSentence": "abdest için bölümdür. almak kullanılan Şadırvan",
+    "correctSentence": "Şadırvan abdest almak için kullanılan bölümdür.",
     "type": "sentenceScramble"
   },
   {
     "title": "Cümle Düzeltme",
-    "correctSentence": "Mescid-i Nebevi Medine’de inşa edilmiştir.",
     "scrambledSentence": "inşa Mescid-i Nebevi edilmiştir. Medine’de",
-    "type": "sentenceScramble"
+    "type": "sentenceScramble",
+    "correctSentence": "Mescid-i Nebevi Medine’de inşa edilmiştir."
   },
   {
-    "type": "anagramGame",
-    "title": "Kelime Dehası",
     "cards": [
       {
         "scrambledWord": "MCAİ",
@@ -212,44 +210,44 @@
         "definition": "Müslümanların ibadet etmek, toplanmak ve sosyalleşmek amacıyla bir araya geldikleri mekân."
       },
       {
-        "correctAnswer": "ŞADIRVAN",
         "scrambledWord": "ŞIANADRV",
-        "definition": "Cami avlularında bulunan, abdest almak için yapılmış su tesisi."
+        "definition": "Cami avlularında bulunan, abdest almak için yapılmış su tesisi.",
+        "correctAnswer": "ŞADIRVAN"
       },
       {
         "correctAnswer": "MİNBER",
-        "scrambledWord": "BNMİER",
-        "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yüksek yer."
+        "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yüksek yer.",
+        "scrambledWord": "BNMİER"
       },
       {
+        "correctAnswer": "KÜLLİYE",
         "definition": "Merkezinde cami bulunan, çevresinde medrese, aşevi gibi yapıların olduğu topluluk.",
-        "scrambledWord": "KLLYÜİE",
-        "correctAnswer": "KÜLLİYE"
+        "scrambledWord": "KLLYÜİE"
       },
       {
         "definition": "Secde edilen yer anlamına gelen, namaz kılmak için ayrılmış ibadet alanı.",
-        "correctAnswer": "MESCİT",
-        "scrambledWord": "CSTEMİ"
+        "scrambledWord": "CSTEMİ",
+        "correctAnswer": "MESCİT"
       },
       {
         "correctAnswer": "MESCİDİ NEBEVİ",
-        "scrambledWord": "CSEVDEİİNEBİM",
-        "definition": "Hz. Peygamber’in Medine’ye hicretinden sonra inşa ettiği, evi ve ibadet yeri."
+        "definition": "Hz. Peygamber’in Medine’ye hicretinden sonra inşa ettiği, evi ve ibadet yeri.",
+        "scrambledWord": "CSEVDEİİNEBİM"
       },
       {
-        "definition": "Caminin içinde kıble yönünü gösteren ve imamın namaz kıldırdığı yer.",
+        "correctAnswer": "MİHRAP",
         "scrambledWord": "ARMİHP",
-        "correctAnswer": "MİHRAP"
+        "definition": "Caminin içinde kıble yönünü gösteren ve imamın namaz kıldırdığı yer."
       },
       {
-        "scrambledWord": "RİMNAE",
+        "definition": "Müezzinin ezan okuduğu, caminin bitişiğinde bulunan yüksek ve ince yapı.",
         "correctAnswer": "MİNARE",
-        "definition": "Müezzinin ezan okuduğu, caminin bitişiğinde bulunan yüksek ve ince yapı."
+        "scrambledWord": "RİMNAE"
       },
       {
         "definition": "Caminin üzerini örten, yarım küre biçimindeki mimari yapı.",
-        "correctAnswer": "KUBBE",
-        "scrambledWord": "EKBBU"
+        "scrambledWord": "EKBBU",
+        "correctAnswer": "KUBBE"
       },
       {
         "definition": "Minarenin etrafını saran, müezzinin ezan okumak için çıktığı balkon.",
@@ -257,66 +255,68 @@
         "correctAnswer": "ŞEREFE"
       },
       {
-        "definition": "Hz. Peygamber’in hicret yolculuğu esnasında inşa ettirdiği İslam’ın ilk mescidi.",
         "correctAnswer": "KUBÂ MESCİDİ",
+        "definition": "Hz. Peygamber’in hicret yolculuğu esnasında inşa ettirdiği İslam’ın ilk mescidi.",
         "scrambledWord": "KUCESİÂBİMD"
       },
       {
-        "definition": "İmamın cemaate dinî konularda ders ve öğüt vermek için oturduğu yer.",
         "correctAnswer": "VAAZ KÜRSÜSÜ",
+        "definition": "İmamın cemaate dinî konularda ders ve öğüt vermek için oturduğu yer.",
         "scrambledWord": "ZKRÜSÜSAÜAV"
       }
     ],
     "content": {
-      "categories": [],
-      "term": "",
-      "text": "",
       "items": [],
+      "categories": [],
+      "text": "",
       "title": "",
+      "term": "",
       "definition": ""
-    }
-  },
-  {
-    "statement": "Cami, Müslümanlar için sadece ibadet edilen bir yerdir.",
-    "isTrue": false,
-    "title": "Doğru/Yanlış",
-    "type": "tf"
-  },
-  {
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "statement": "Cami ile mescit kavramları arasında büyüklük ve kullanım amacı açısından bir ayrım bulunur.",
-    "type": "tf"
+    },
+    "title": "Kelime Dehası",
+    "type": "anagramGame"
   },
   {
     "title": "Doğru/Yanlış",
     "type": "tf",
+    "isTrue": false,
+    "statement": "Cami, Müslümanlar için sadece ibadet edilen bir yerdir."
+  },
+  {
     "isTrue": true,
-    "statement": "Mescid-i Nebevi, Hz. Peygamber tarafından Medine'de hem konut hem de ibadet alanı olarak inşa edilmiştir."
+    "title": "Doğru/Yanlış",
+    "type": "tf",
+    "statement": "Cami ile mescit kavramları arasında büyüklük ve kullanım amacı açısından bir ayrım bulunur."
   },
   {
     "title": "Doğru/Yanlış",
+    "isTrue": true,
+    "statement": "Mescid-i Nebevi, Hz. Peygamber tarafından Medine'de hem konut hem de ibadet alanı olarak inşa edilmiştir.",
+    "type": "tf"
+  },
+  {
+    "type": "tf",
     "statement": "İstanbul'un fethinden sonra Fatih Sultan Mehmet, Ayasofya'yı camiye dönüştürmeyerek Bizans mimarisini korumuştur.",
     "isTrue": false,
-    "type": "tf"
-  },
-  {
-    "title": "Doğru/Yanlış",
-    "statement": "Mihrap, camide Kâbe yönünü (kıble) gösteren ve imamın namaz kıldırırken durduğu yerdir.",
-    "isTrue": true,
-    "type": "tf"
-  },
-  {
-    "type": "tf",
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "statement": "Şadırvan, cami avlularında bulunan, üzeri kapalı veya açık abdest alma yeridir."
-  },
-  {
-    "type": "tf",
-    "statement": "Camide vaaz ve dini konularda ders vermek için imamın oturduğu yüksekçe yere minare denir.",
-    "isTrue": false,
     "title": "Doğru/Yanlış"
+  },
+  {
+    "title": "Doğru/Yanlış",
+    "isTrue": true,
+    "type": "tf",
+    "statement": "Mihrap, camide Kâbe yönünü (kıble) gösteren ve imamın namaz kıldırırken durduğu yerdir."
+  },
+  {
+    "isTrue": true,
+    "title": "Doğru/Yanlış",
+    "statement": "Şadırvan, cami avlularında bulunan, üzeri kapalı veya açık abdest alma yeridir.",
+    "type": "tf"
+  },
+  {
+    "isTrue": false,
+    "title": "Doğru/Yanlış",
+    "type": "tf",
+    "statement": "Camide vaaz ve dini konularda ders vermek için imamın oturduğu yüksekçe yere minare denir."
   },
   {
     "correctAnswer": "Buluşma ve toplanma yeri",
@@ -331,55 +331,55 @@
     "title": "Kontrol Sorusu"
   },
   {
-    "title": "Kontrol Sorusu",
-    "question": "Hz. Peygamber'in Medine'ye hicreti sırasında inşa edilmesinde bizzat çalıştığı ve İslam'ın ilk mescitlerinden biri olan yapı aşağıdakilerden hangisidir?",
     "options": [
       "Mescid-i Nebevi",
       "Kubâ Mescidi",
       "Ayasofya Camii",
       "Mescid-i Aksâ"
     ],
+    "question": "Hz. Peygamber'in Medine'ye hicreti sırasında inşa edilmesinde bizzat çalıştığı ve İslam'ın ilk mescitlerinden biri olan yapı aşağıdakilerden hangisidir?",
+    "title": "Kontrol Sorusu",
     "correctAnswer": "Kubâ Mescidi",
     "type": "mcq"
   },
   {
+    "correctAnswer": "Mihrap",
     "options": [
       "Vaaz Kürsüsü",
       "Şadırvan",
       "Mihrap",
       "Minber"
     ],
-    "correctAnswer": "Mihrap",
-    "title": "Kontrol Sorusu",
+    "question": "Camilerde imamın namaz kıldırırken durduğu ve kıble yönünü gösteren kısma ne ad verilir?",
     "type": "mcq",
-    "question": "Camilerde imamın namaz kıldırırken durduğu ve kıble yönünü gösteren kısma ne ad verilir?"
+    "title": "Kontrol Sorusu"
   },
   {
-    "type": "mcq",
-    "correctAnswer": "Minare",
     "options": [
       "Kubbe",
       "Şerefe",
       "Şadırvan",
       "Minare"
     ],
+    "correctAnswer": "Minare",
+    "title": "Kontrol Sorusu",
     "question": "Camilerde müezzinin ezan okuduğu, şerefesi olan yüksek ve ince yapılar bütününe ne ad verilir?",
-    "title": "Kontrol Sorusu"
+    "type": "mcq"
   },
   {
+    "title": "Kontrol Sorusu",
     "type": "mcq",
     "question": "Cami avlularında bulunan, üzeri kapalı veya açık abdest alma yerlerine ne denir?",
+    "correctAnswer": "Şadırvan",
     "options": [
       "Külliye",
       "Şadırvan",
       "Medrese",
       "İmarethane"
-    ],
-    "correctAnswer": "Şadırvan",
-    "title": "Kontrol Sorusu"
+    ]
   },
   {
-    "correctAnswer": "Sadece cuma namazı kılınan yerler olması",
+    "type": "mcq",
     "title": "Kontrol Sorusu",
     "options": [
       "Müslümanları birleştiren ve kaynaştıran yerler olması",
@@ -387,7 +387,7 @@
       "Allah'a (cc) ibadet edilen mekânlar olması",
       "Bulunduğu yerde Müslümanların yaşadığını simgelemesi"
     ],
-    "question": "Aşağıdakilerden hangisi cami ve mescitlerin tarih boyunca taşıdığı anlamlardan biri değildir?",
-    "type": "mcq"
+    "correctAnswer": "Sadece cuma namazı kılınan yerler olması",
+    "question": "Aşağıdakilerden hangisi cami ve mescitlerin tarih boyunca taşıdığı anlamlardan biri değildir?"
   }
 ]

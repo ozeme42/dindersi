@@ -1,49 +1,37 @@
 [
   {
     "id": "1I0IZ0Y24mCePm4CNYTr",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "definition",
     "content": {
       "term": "Şehadet",
       "definition": "Allah'ın birliğine kalben inanıp dile getirmektir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "7NysIGMqjCFARRJ9K4iZ"
   },
   {
     "id": "2uv37saQutILuOeqjOvv",
-    "type": "concept",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
+    "type": "concept",
+    "createdAt": "2025-11-26T10:23:11.138Z",
     "content": {
       "text": "Tebliğ"
     },
-    "topicId": "7NysIGMqjCFARRJ9K4iZ"
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa"
   },
   {
     "id": "3W3Wt1UZtbT6eUjnJhtE",
+    "createdAt": "2025-11-26T10:23:11.138Z",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "concept",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Salatüselam"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "type": "concept",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ"
   },
   {
     "id": "EOuZdrnBaIfEoem0UFcW",
@@ -51,304 +39,224 @@
       "term": "Miras",
       "definition": "Peygamberimizin manevi öğretilerine verilen isim."
     },
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ"
   },
   {
     "id": "GcqZiFCLMccEBwrSRNoV",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
     "content": {
       "text": "Gençler, peygamberimize itaat etti."
     },
     "type": "sentence",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "GwJzCSBXqMJ1v4B3Q4Ft",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "content": {
       "text": "Asrısaadet"
     },
-    "topicId": "7NysIGMqjCFARRJ9K4iZ"
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "type": "concept"
   },
   {
     "id": "HM9Gd6j9qEWTn0c75KH0",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "createdAt": "2025-11-26T10:23:11.138Z",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "sentence",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "content": {
       "text": "Hz. Ali, peygamberimizi çok severdi."
-    },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
     }
   },
   {
     "id": "JExtpeAAOWNbghnZXvOJ",
+    "createdAt": "2025-11-26T10:23:11.138Z",
     "content": {
-      "definition": "Peygamberimizin görev yaptığı kutlu döneme ne ad verilir?",
-      "term": "Asrısaadet"
+      "term": "Asrısaadet",
+      "definition": "Peygamberimizin görev yaptığı kutlu döneme ne ad verilir?"
     },
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    }
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "type": "definition"
   },
   {
     "id": "bygON6WpHHx5I1nckTqG",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "type": "sentence",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Şehadet, en büyük tanıklıktır."
-    },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    }
   },
   {
     "id": "goBk2jqS9Twgiy9cWPsE",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "type": "sentence",
+    "createdAt": "2025-11-26T10:23:11.138Z",
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "type": "sentence",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Sahabiler, peygamberimize bağlılık gösterdi."
     }
   },
   {
     "id": "gsuDD9zDEfAvFIZGKwMs",
-    "type": "sentence",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "content": {
       "text": "Asrısaadet, kutlu dönem anlamına gelir."
     },
+    "type": "sentence",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa"
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ"
   },
   {
     "id": "jbCvwIPrCNHm8GVeNniL",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "concept",
     "content": {
       "text": "Şehadet"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "topicId": "7NysIGMqjCFARRJ9K4iZ"
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "createdAt": "2025-11-26T10:23:11.138Z"
   },
   {
     "id": "kXlQT17Sb5ueLZpou4cJ",
-    "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
     "content": {
       "text": "Sahabi"
-    }
+    },
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "type": "concept",
+    "createdAt": "2025-11-26T10:23:11.138Z"
   },
   {
     "id": "myEs6ShQbywru1wMNpXn",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "content": {
       "text": "Peygamberimiz gençlere görevler verdi."
     },
-    "type": "sentence"
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "type": "sentence",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ"
   },
   {
     "id": "nkNsFNXxqpipGQn21sh9",
     "content": {
       "text": "Miras"
     },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-11-26T10:23:11.138Z",
     "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    }
-  },
-  {
-    "id": "ooIf19QUIZ9yiEIgeCfV",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "content": {
-      "definition": "Allah yolunda her türlü gayreti göstermektir.",
-      "term": "Cihat"
-    },
     "topicId": "7NysIGMqjCFARRJ9K4iZ"
   },
   {
-    "id": "pPMjMKM4ghsh5OOQS4Z2",
-    "type": "sentence",
+    "id": "ooIf19QUIZ9yiEIgeCfV",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "type": "definition",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "content": {
+      "term": "Cihat",
+      "definition": "Allah yolunda her türlü gayreti göstermektir."
+    },
+    "courseId": "e6sa39FUi02TyzJpvQ89"
+  },
+  {
+    "id": "pPMjMKM4ghsh5OOQS4Z2",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "content": {
       "text": "Cihat, nefisle mücadele etmektir."
     },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    }
+    "type": "sentence"
   },
   {
     "id": "qIRNBO3s3GiYViOVcM0J",
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "content": {
-      "text": "Tebliğ, insanları hakka davettir."
-    },
     "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "content": {
+      "text": "Tebliğ, insanları hakka davettir."
     },
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "x45iEe9vm10YJe84iIrK",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "type": "sentence",
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Ebu Hüreyre, ilmi miras saydı."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    }
+    "type": "sentence",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "createdAt": "2025-11-26T10:23:11.138Z"
   },
   {
     "id": "yZ7szwZzzcwNcpg2TT6q",
-    "type": "definition",
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "definition",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "content": {
       "term": "Tebliğ",
       "definition": "Vahiyleri insanlara eksiksiz ulaştırmaktır."
-    },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    }
   },
   {
     "id": "yZUFPoHyOHWJzSkilzul",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
-    "content": {
-      "definition": "Peygamber Efendimize gönderilen dualardır.",
-      "term": "Salatüselam"
-    },
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "content": {
+      "term": "Salatüselam",
+      "definition": "Peygamber Efendimize gönderilen dualardır."
     }
   },
   {
     "id": "zSbj0e84KGDlx1iuUK08",
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "topicId": "7NysIGMqjCFARRJ9K4iZ",
     "type": "concept",
+    "createdAt": "2025-11-26T10:23:11.138Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "content": {
       "text": "Cihat"
-    },
-    "topicId": "7NysIGMqjCFARRJ9K4iZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    }
   },
   {
     "id": "zyVd5MWm7q1LvSH6TfGV",
     "topicId": "7NysIGMqjCFARRJ9K4iZ",
+    "unitId": "t9HH1JF2D3UIsCnmUkWa",
+    "createdAt": "2025-11-26T10:23:11.138Z",
     "content": {
       "definition": "Peygamberimizi görüp iman eden müminlerdir.",
       "term": "Sahabi"
     },
-    "unitId": "t9HH1JF2D3UIsCnmUkWa",
     "type": "definition",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1764152591,
-      "nanoseconds": 138000000
-    }
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   }
 ]

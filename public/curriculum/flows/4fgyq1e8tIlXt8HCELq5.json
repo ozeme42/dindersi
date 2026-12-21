@@ -1,27 +1,28 @@
 [
   {
-    "question": "Gün içerisinde sevdiğimiz bir büyüğümüzle karşılaştığımızda ona neden selam veririz ve esenlik dileriz?",
     "isPublished": true,
     "thoughtStarter": "Sizce namaz kılarken oturduğumuzda Peygamber Efendimiz ve Yüce Allah ile nasıl bir iletişim kuruyor olabiliriz? Arkadaşlarınızla paylaşın.",
-    "type": "hookQuestion",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
     "tag": "Merak & Düşünce Sorusu",
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!"
+    "question": "Gün içerisinde sevdiğimiz bir büyüğümüzle karşılaştığımızda ona neden selam veririz ve esenlik dileriz?",
+    "type": "hookQuestion"
   },
   {
+    "type": "objectiveList",
     "isPublished": true,
     "items": [
       "Tahiyyat duasının ne anlama geldiğini ve nerede okunduğunu açıklayabileceksiniz.",
       "Tahiyyat duasının içeriğindeki ana temaları ve selamlaşma bilincini kavrayabileceksiniz.",
       "Tahiyyat duasını ezberleyip doğru ve kurallarına uygun şekilde okuyabileceksiniz."
     ],
-    "title": "🎯 Öğrenme Hedefleri",
-    "type": "objectiveList"
+    "title": "🎯 Öğrenme Hedefleri"
   },
   {
+    "title": "Anahtar Kavramlar",
     "items": [
       {
-        "concept": "Hadis",
-        "definition": ""
+        "definition": "",
+        "concept": "Hadis"
       },
       {
         "definition": "",
@@ -44,8 +45,8 @@
         "concept": "Selam"
       },
       {
-        "definition": "",
-        "concept": "Ashab"
+        "concept": "Ashab",
+        "definition": ""
       },
       {
         "concept": "Bereket",
@@ -64,91 +65,94 @@
         "definition": ""
       }
     ],
-    "title": "Anahtar Kavramlar",
     "type": "conceptExplanation"
   },
   {
-    "isPublished": true,
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "activityLink",
-    "activityType": "/oyunlar/kelime-avi/oyun",
     "title": "🎮 Kelime Avı Etkinliği",
     "activityLabel": "Kelime Avı",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "activityLink",
     "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
+    "isPublished": true,
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
+    "title": "PDF / Sunu Slaytı",
     "type": "pdfSlide",
-    "pdfUrl": "https://drive.google.com/file/d/1tHOF6CKwFBtI6JTAugi4lDYHP3q7kKyF/view?usp=drive_link",
-    "title": "PDF / Sunu Slaytı"
+    "pdfUrl": "https://drive.google.com/file/d/1tHOF6CKwFBtI6JTAugi4lDYHP3q7kKyF/view?usp=drive_link"
   },
   {
-    "title": "📊 Tahiyyat Duası Konu Analiz Tablosu",
     "description": "Tahiyyat duası; selam, kelimeişehadet ve peygamberimize hitap gibi temel bölümlerden oluşur.",
-    "type": "categoryTable",
     "tableTitle": "Tahiyyat Duasının Unsurları ve Anlamları",
+    "isPublished": true,
     "categories": [
       {
+        "color": "emerald",
+        "badge": "Peygamberimiz ve Allah",
         "items": [
           "Yüce Allah ile Hz. Muhammed (sav) arasındaki konuşmayı içerir.",
           "Ey Peygamber! Allah'ın rahmeti ve selamı senin üzerine olsun denilir.",
           "Allah'a en güzel övgüler ve selamlar sunulur."
         ],
-        "badge": "Peygamberimiz ve Allah",
-        "color": "emerald",
         "name": "Duada Geçen Hitaplar"
       },
       {
-        "badge": "Bütün Varlıklar",
         "items": [
           "Selam bize ve Allah'ın salih kullarına olsun denir.",
           "Yerde ve gökte bulunan bütün varlıklar selamlanmış olur.",
           "Müslümanlar namazda kardeşlik ve barış mesajı verir."
         ],
         "name": "Genel Selamlama",
-        "color": "amber"
+        "color": "amber",
+        "badge": "Bütün Varlıklar"
       },
       {
         "color": "indigo",
+        "badge": "Kelimeişehadet",
+        "name": "İnanç İfadesi",
         "items": [
           "İslam'ın temel esası olan kelimeişehadet ile biter.",
           "Allah'tan başka ilah olmadığını kabul edilir.",
           "Hz. Muhammed'in Allah'ın kulu ve elçisi olduğu tasdik edilir."
-        ],
-        "name": "İnanç İfadesi",
-        "badge": "Kelimeişehadet"
+        ]
       }
     ],
-    "isPublished": true
+    "title": "📊 Tahiyyat Duası Konu Analiz Tablosu",
+    "type": "categoryTable"
   },
   {
     "isPublished": true,
+    "title": "4. Bir Dua Öğreniyorum: Tahiyyat Duası - Konu Başlıkları",
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
     "type": "topicOutline",
     "items": [
       {
-        "title": "Tahiyyat Duası Nedir ve Ne Anlama Gelir?",
-        "number": 1
+        "number": 1,
+        "title": "Tahiyyat Duası Nedir ve Ne Anlama Gelir?"
       },
       {
-        "number": 2,
-        "title": "Tahiyyat Duasının İçeriği ve Önemi"
+        "title": "Tahiyyat Duasının İçeriği ve Önemi",
+        "number": 2
       },
       {
-        "title": "Tahiyyat Duasının Okunuşu ve Kelimeişehadet",
-        "number": 3
+        "number": 3,
+        "title": "Tahiyyat Duasının Okunuşu ve Kelimeişehadet"
       }
-    ],
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "title": "4. Bir Dua Öğreniyorum: Tahiyyat Duası - Konu Başlıkları"
+    ]
   },
   {
-    "isPublished": true,
+    "type": "content",
     "content": "<ul><li>Tahiyyat kelimesi selam, ikram, ihsan, hürmet ve ibadet anlamlarına gelir.</li><li>Namazlarda oturduğumuz zaman (kaide) okunan özel bir duadır.</li><li>Hz. Peygamber bu duayı Kur'an'dan bir sure öğretir gibi ashabına öğretmiştir.</li></ul>",
-    "title": "Tahiyyat Duası Nedir ve Ne Anlama Gelir?",
-    "type": "content"
+    "isPublished": true,
+    "title": "Tahiyyat Duası Nedir ve Ne Anlama Gelir?"
   },
   {
-    "paragraphWithBlanks": "Tahiyyat kelimesi [1], ikram, ihsan, hürmet ve ibadet anlamlarına gelir. Bu dua, namazlarda oturduğumuz zaman yani [2] esnasında okunan özel bir duadır. Hz. Peygamber bu duayı Kur'an'dan bir sure öğretir gibi [3] öğretmiştir.",
+    "type": "clozeParagraph",
+    "distractors": [
+      "Sübhaneke",
+      "Kunut"
+    ],
     "blanks": [
       {
         "id": "1",
@@ -156,55 +160,55 @@
         "hint": "Esenlik, barış ve hürmet dileme anlamına gelen temel kavram."
       },
       {
+        "id": "2",
         "hint": "Namazda oturuş anını ifade eden terim.",
-        "targetWord": "kaide",
-        "id": "2"
+        "targetWord": "kaide"
       },
       {
         "targetWord": "ashabına",
-        "hint": "Peygamber Efendimiz'in sohbetinde bulunmuş Müslüman arkadaşları.",
-        "id": "3"
+        "id": "3",
+        "hint": "Peygamber Efendimiz'in sohbetinde bulunmuş Müslüman arkadaşları."
       }
     ],
-    "distractors": [
-      "Sübhaneke",
-      "Kunut"
-    ],
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
-    "type": "clozeParagraph",
-    "title": "🧩 Paragraf Boşluk Doldurma"
+    "title": "🧩 Paragraf Boşluk Doldurma",
+    "paragraphWithBlanks": "Tahiyyat kelimesi [1], ikram, ihsan, hürmet ve ibadet anlamlarına gelir. Bu dua, namazlarda oturduğumuz zaman yani [2] esnasında okunan özel bir duadır. Hz. Peygamber bu duayı Kur'an'dan bir sure öğretir gibi [3] öğretmiştir.",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:"
   },
   {
-    "type": "content",
-    "title": "Tahiyyat Duasının İçeriği ve Önemi",
     "content": "<ul><li>Duada Hz. Peygamber ile Yüce Allah arasındaki miraç gecesindeki konuşma yer alır.</li><li>Müslümanlar bu sayede her gün beş vakit namazda selamlaşmanın önemini hatırlar.</li><li>Duanın sonunda yerde ve gökte bulunan bütün varlıklar selamlanmış olur.</li></ul>",
-    "isPublished": true
+    "title": "Tahiyyat Duasının İçeriği ve Önemi",
+    "isPublished": true,
+    "type": "content"
   },
   {
+    "type": "miniGame",
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "timeLimit": 30,
     "questions": [
       {
-        "correctAnswerIndex": 0,
-        "question": "Tahiyyat duasında Hz. Peygamber ile Yüce Allah arasındaki hangi gecede gerçekleşen konuşma yer alır?",
         "options": [
           "Miraç gecesi",
           "Kadir gecesi",
           "Berat gecesi",
           "Mevlid gecesi"
         ],
-        "id": "gen-q-1795340040766-1"
+        "id": "gen-q-1795340040766-1",
+        "question": "Tahiyyat duasında Hz. Peygamber ile Yüce Allah arasındaki hangi gecede gerçekleşen konuşma yer alır?",
+        "correctAnswerIndex": 0
       },
       {
-        "correctAnswerIndex": 0,
         "id": "gen-q-1795340040767-2",
+        "question": "Tahiyyat duasının sonunda kimler selamlanmış olur?",
         "options": [
           "Yerde ve gökte bulunan bütün varlıklar",
           "Sadece insan türünden olan canlılar",
           "Yalnızca melekler ve peygamberler",
           "Sadece namaz kılan Müslümanlar"
         ],
-        "question": "Tahiyyat duasının sonunda kimler selamlanmış olur?"
+        "correctAnswerIndex": 0
       },
       {
+        "id": "gen-q-1795340040767-3",
         "question": "Müslümanlar Tahiyyat duası sayesinde her gün beş vakit namazda neyin önemini hatırlarlar?",
         "correctAnswerIndex": 0,
         "options": [
@@ -212,45 +216,41 @@
           "Oruç tutmanın",
           "Sadaka vermenin",
           "Hacca gitmenin"
-        ],
-        "id": "gen-q-1795340040767-3"
+        ]
       },
       {
-        "correctAnswerIndex": 0,
+        "question": "Tahiyyat duasında Hz. Peygamber ile ___ arasındaki miraç gecesinde gerçekleşen konuşma yer alır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+        "id": "gen-q-1795340040767-4",
         "options": [
           "Yüce Allah",
           "Hz. Cebrail",
           "Hz. Ebubekir",
           "Hz. Ali"
         ],
-        "id": "gen-q-1795340040767-4",
-        "question": "Tahiyyat duasında Hz. Peygamber ile ___ arasındaki miraç gecesinde gerçekleşen konuşma yer alır. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?"
+        "correctAnswerIndex": 0
       },
       {
+        "id": "gen-q-1795340040767-5",
+        "question": "Müslümanlar Tahiyyat duası sayesinde her gün ___ vakit namazda selamlaşmanın önemini hatırlar. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
         "correctAnswerIndex": 0,
         "options": [
           "Beş",
           "Üç",
           "İki",
           "Dört"
-        ],
-        "question": "Müslümanlar Tahiyyat duası sayesinde her gün ___ vakit namazda selamlaşmanın önemini hatırlar. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
-        "id": "gen-q-1795340040767-5"
+        ]
       }
     ],
-    "gameTemplate": "penalti",
-    "timeLimit": 30,
-    "title": "🎮 Değerlendirme & Test Oyunu",
-    "type": "miniGame"
+    "gameTemplate": "penalti"
   },
   {
-    "title": "Tahiyyat Duasının Okunuşu ve Kelimeişehadet",
     "content": "<ul><li>Dua, Ettehiyyâtü lillâhi vessalavâtü vettayyibât sözleriyle başlar.</li><li>İslam'ın temel inanç esasını özetleyen kelimeişehadet ile sona erer.</li><li>Anlamını bilerek okumak namazdaki bilincimizi ve huzurumuzu artırır.</li></ul>",
-    "type": "content",
-    "isPublished": true
+    "isPublished": true,
+    "title": "Tahiyyat Duasının Okunuşu ve Kelimeişehadet",
+    "type": "content"
   },
   {
-    "description": "Boşluklara uygun kavramları yerleştiriniz:",
+    "type": "clozeParagraph",
     "blanks": [
       {
         "id": "1",
@@ -258,18 +258,18 @@
         "targetWord": "Ettehiyyâtü"
       },
       {
+        "id": "2",
         "targetWord": "kelimeişehadet",
-        "hint": "Allah'ın birliğini ve Hz. Muhammed'in O'nun kulu ve elçisi olduğunu ikrar eden ifadedir.",
-        "id": "2"
+        "hint": "Allah'ın birliğini ve Hz. Muhammed'in O'nun kulu ve elçisi olduğunu ikrar eden ifadedir."
       },
       {
-        "id": "3",
         "hint": "Bu duanın oturuşlarında okunduğu temel ibadeti işaret eder.",
+        "id": "3",
         "targetWord": "namazdaki"
       }
     ],
     "paragraphWithBlanks": "Tahiyyat duası, [1] sözleriyle başlar ve İslam'ın temel inanç esasını özetleyen [2] ile sona erer. Bu duanın anlamını kavrayarak okumak, [3] bilincimizi ve huzurumuzu artırır.",
-    "type": "clozeParagraph",
+    "description": "Boşluklara uygun kavramları yerleştiriniz:",
     "title": "🧩 Paragraf Boşluk Doldurma",
     "distractors": [
       "kelimeitevhid",
@@ -277,36 +277,34 @@
     ]
   },
   {
-    "title": "Bilgi Kartları",
-    "type": "flashcard",
     "cards": [
       {
         "term": "Dua",
         "definition": "Allah'tan yardım dileme, yalvarma eylemidir."
       },
       {
-        "term": "Kelime-i Şehadet (Sözü)",
-        "definition": "\"Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühü ve resûlüh\" cümlesidir."
+        "definition": "\"Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühü ve resûlüh\" cümlesidir.",
+        "term": "Kelime-i Şehadet (Sözü)"
       },
       {
-        "term": "Bereket",
-        "definition": "Bolluk, feyiz ve artış demektir."
+        "definition": "Bolluk, feyiz ve artış demektir.",
+        "term": "Bereket"
       },
       {
         "definition": "Peygamberimizin sözleri ve uygulamalarıdır.",
         "term": "Hadis"
       },
       {
-        "term": "Tahiyyat",
-        "definition": "Namazlarda otururken okunan bir ibadettir."
+        "definition": "Namazlarda otururken okunan bir ibadettir.",
+        "term": "Tahiyyat"
       },
       {
         "definition": "İslam'ın temel esaslarından biridir.",
         "term": "Kelimeişehadet"
       },
       {
-        "definition": "Esenlik, ikram ve hürmet anlamlarına gelir.",
-        "term": "Selam"
+        "term": "Selam",
+        "definition": "Esenlik, ikram ve hürmet anlamlarına gelir."
       },
       {
         "definition": "Allah'ın merhameti ve acımasıdır.",
@@ -317,17 +315,18 @@
         "term": "Ashab"
       },
       {
-        "definition": "Tahiyyat duasında selam gönderilen Allah’ın iyi kulları.",
-        "term": "Salih Kullar"
+        "term": "Salih Kullar",
+        "definition": "Tahiyyat duasında selam gönderilen Allah’ın iyi kulları."
       },
       {
         "term": "Namaz",
         "definition": "Müslümanların günde beş vakit yaptığı ibadettir."
       }
-    ]
+    ],
+    "title": "Bilgi Kartları",
+    "type": "flashcard"
   },
   {
-    "type": "anagramFlashcard",
     "cards": [
       {
         "correctAnswer": "HADİS",
@@ -340,66 +339,62 @@
         "scrambledWord": "İKELEİM ŞTEDEAH ÜSÖZ"
       },
       {
-        "correctAnswer": "KELİMEİŞEHADET",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kelimeişehadet\"",
+        "correctAnswer": "KELİMEİŞEHADET",
         "scrambledWord": "MEHLADEEŞİTKİE"
       },
       {
+        "scrambledWord": "RMTHEA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Rahmet\"",
-        "correctAnswer": "RAHMET",
-        "scrambledWord": "RMTHEA"
+        "correctAnswer": "RAHMET"
       },
       {
-        "correctAnswer": "DUA",
         "scrambledWord": "AUD",
+        "correctAnswer": "DUA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dua\""
       },
       {
         "scrambledWord": "SMAEL",
-        "correctAnswer": "SELAM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Selam\"",
+        "correctAnswer": "SELAM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ashab\"",
+        "correctAnswer": "ASHAB",
         "scrambledWord": "ABSHA",
-        "correctAnswer": "ASHAB"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ashab\""
       },
       {
+        "correctAnswer": "BEREKET",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bereket\"",
-        "scrambledWord": "EEEBRKT",
-        "correctAnswer": "BEREKET"
+        "scrambledWord": "EEEBRKT"
       },
       {
-        "scrambledWord": "ANAZM",
+        "correctAnswer": "NAMAZ",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Namaz\"",
-        "correctAnswer": "NAMAZ"
+        "scrambledWord": "ANAZM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tahiyyat\"",
         "scrambledWord": "YATİHYTA",
-        "correctAnswer": "TAHİYYAT"
+        "correctAnswer": "TAHİYYAT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tahiyyat\""
       },
       {
         "correctAnswer": "SALİH KULLAR",
-        "scrambledWord": "SİLHA LAULRK",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Kullar\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Kullar\"",
+        "scrambledWord": "SİLHA LAULRK"
       }
     ],
-    "title": "Anagram Kartları"
+    "title": "Anagram Kartları",
+    "type": "anagramFlashcard"
   },
   {
-    "type": "video",
     "title": "Video Anlatım",
+    "type": "video",
     "url": "https://youtu.be/J6MNT0LMwas?si=LY85H2fSimkDHC8O"
   },
   {
-    "title": "🎮 Değerlendirme & Test Oyunu",
-    "timeLimit": 30,
-    "type": "miniGame",
-    "gameTemplate": "penalti",
     "questions": [
       {
-        "id": "gen-q-1795341101805-1",
         "correctAnswerIndex": 1,
         "question": "Tahiyyat duası namazın hangi aşamasında okunan bir duadır?",
         "options": [
@@ -407,29 +402,30 @@
           "Namazlarda oturulduğu zaman",
           "Kıyamda ayakta dururken",
           "Secdeye kapanıldığında"
-        ]
+        ],
+        "id": "gen-q-1795341101805-1"
       },
       {
         "question": "Tahiyyat duasının içeriğinde kimler arasındaki konuşma yer almaktadır?",
-        "id": "gen-q-1795341101806-2",
         "options": [
           "Hz. Peygamber ile Yüce Allah",
           "Hz. Peygamber ile Hz. Cebrail",
           "Müslümanlar ile melekler",
           "Hz. Peygamber ile ashabı"
         ],
-        "correctAnswerIndex": 0
+        "correctAnswerIndex": 0,
+        "id": "gen-q-1795341101806-2"
       },
       {
-        "question": "Hz. Peygamber, Tahiyyat duasının okunuşunu ashabına aşağıdakilerden hangisini öğretir gibi öğretmiştir?",
         "options": [
           "Bir ezan cümlesi",
           "Bir abdest şartı",
           "Kur’an’dan bir sure",
           "Bir hac ibadeti"
         ],
-        "correctAnswerIndex": 2,
-        "id": "gen-q-1795341101806-3"
+        "id": "gen-q-1795341101806-3",
+        "question": "Hz. Peygamber, Tahiyyat duasının okunuşunu ashabına aşağıdakilerden hangisini öğretir gibi öğretmiştir?",
+        "correctAnswerIndex": 2
       },
       {
         "correctAnswerIndex": 3,
@@ -449,15 +445,20 @@
           "Sübhaneke duası",
           "İhlas suresi"
         ],
+        "correctAnswerIndex": 1,
         "question": "Tahiyyat duası, İslam’ın temel esaslarının başında gelen ___ ile biter. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
-        "id": "gen-q-1795341101806-5",
-        "correctAnswerIndex": 1
+        "id": "gen-q-1795341101806-5"
       }
-    ]
+    ],
+    "title": "🎮 Değerlendirme & Test Oyunu",
+    "timeLimit": 30,
+    "type": "miniGame",
+    "gameTemplate": "penalti"
   },
   {
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "type": "trueFalseList",
     "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
     "questions": [
       {
         "isTrue": true,
@@ -468,51 +469,37 @@
         "statement": "Tahiyyat duası sadece bayram namazlarında okunur."
       },
       {
-        "statement": "Tahiyyat duasında Hz. Peygamber ile Yüce Allah arasındaki konuşma yer alır.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Tahiyyat duasında Hz. Peygamber ile Yüce Allah arasındaki konuşma yer alır."
       },
       {
-        "isTrue": false,
-        "statement": "Tahiyyat duasını okuyarak sadece kendimizi selamlamış oluruz."
+        "statement": "Tahiyyat duasını okuyarak sadece kendimizi selamlamış oluruz.",
+        "isTrue": false
       }
-    ],
-    "type": "trueFalseList"
+    ]
   },
   {
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "activityLink",
+    "isPublished": true,
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "type": "activityLink",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "activityLabel": "Kavram Eşleştirme",
-    "isPublished": true,
-    "title": "🎮 Kavram Eşleştirme Etkinliği"
+    "activityType": "/oyunlar/eslestirme/oyun"
   },
   {
-    "isPublished": true,
-    "type": "activityLink",
-    "activityLabel": "Kavram Avı",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "activityType": "/oyunlar/kavram-avi/oyun",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "title": "🎮 Kavram Avı Etkinliği",
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "activityLabel": "Kavram Avı",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "activityLink",
+    "isPublished": true
   },
   {
-    "suggestedMinutes": 6,
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "type": "notebookNote",
-    "isPublished": true,
-    "noteTitle": "4. Bir Dua Öğreniyorum: Tahiyyat Duası - Önemli Ders Notları & Anahtar Kavramlar",
-    "notes": [
-      "1. Tahiyyat duası, namazlarda oturduğumuz (ka'de) zamanlarda okunan önemli dualardan biridir.",
-      "2. Tahiyyat kelimesi; selam, ikram, ihsan, hürmet ve ibadet anlamlarına gelmektedir.",
-      "3. Bu duada, Hz. Peygamber (sav) ile Yüce Allah arasındaki Miraç gecesinde gerçekleşen konuşma yer alır.",
-      "4. Peygamber Efendimiz Tahiyyat duasını namazlarda okumuş ve ashabına Kur'an'dan bir sure öğretir gibi öğretmiştir.",
-      "5. Duada geçen 'Selam bize ve Allah'ın salih kullarına olsun' kısmı ile yerde ve gökte bulunan bütün varlıklar selamlanmış olur.",
-      "6. Müslümanlar bu duayı okuyarak her gün beş vakit namazda selamlaşmanın önemini hatırlarlar.",
-      "7. Tahiyyat duası İslam'ın temel esaslarından olan kelime-i şehadet ile sona erer."
-    ],
     "conceptDefinitions": [
       {
         "concept": "Bereket",
@@ -527,12 +514,12 @@
         "definition": "Tahiyyat duasında selam gönderilen Allah’ın iyi kulları."
       },
       {
-        "concept": "Selam",
-        "definition": "Esenlik, ikram ve hürmet anlamlarına gelir."
+        "definition": "Esenlik, ikram ve hürmet anlamlarına gelir.",
+        "concept": "Selam"
       },
       {
-        "concept": "Rahmet",
-        "definition": "Allah'ın merhameti ve acımasıdır."
+        "definition": "Allah'ın merhameti ve acımasıdır.",
+        "concept": "Rahmet"
       },
       {
         "definition": "Peygamberimizin sözleri ve uygulamalarıdır.",
@@ -547,20 +534,34 @@
         "concept": "Namaz"
       },
       {
-        "concept": "Tahiyyat",
-        "definition": "Namazlarda otururken okunan bir ibadettir."
+        "definition": "Namazlarda otururken okunan bir ibadettir.",
+        "concept": "Tahiyyat"
       },
       {
-        "concept": "Ashab",
-        "definition": "Peygamberimizin arkadaşlarıdır."
+        "definition": "Peygamberimizin arkadaşlarıdır.",
+        "concept": "Ashab"
       },
       {
-        "concept": "Dua",
-        "definition": "Allah'tan yardım dileme, yalvarma eylemidir."
+        "definition": "Allah'tan yardım dileme, yalvarma eylemidir.",
+        "concept": "Dua"
       }
-    ]
+    ],
+    "isPublished": true,
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
+    "notes": [
+      "1. Tahiyyat duası, namazlarda oturduğumuz (ka'de) zamanlarda okunan önemli dualardan biridir.",
+      "2. Tahiyyat kelimesi; selam, ikram, ihsan, hürmet ve ibadet anlamlarına gelmektedir.",
+      "3. Bu duada, Hz. Peygamber (sav) ile Yüce Allah arasındaki Miraç gecesinde gerçekleşen konuşma yer alır.",
+      "4. Peygamber Efendimiz Tahiyyat duasını namazlarda okumuş ve ashabına Kur'an'dan bir sure öğretir gibi öğretmiştir.",
+      "5. Duada geçen 'Selam bize ve Allah'ın salih kullarına olsun' kısmı ile yerde ve gökte bulunan bütün varlıklar selamlanmış olur.",
+      "6. Müslümanlar bu duayı okuyarak her gün beş vakit namazda selamlaşmanın önemini hatırlarlar.",
+      "7. Tahiyyat duası İslam'ın temel esaslarından olan kelime-i şehadet ile sona erer."
+    ],
+    "suggestedMinutes": 6,
+    "noteTitle": "4. Bir Dua Öğreniyorum: Tahiyyat Duası - Önemli Ders Notları & Anahtar Kavramlar"
   },
   {
+    "type": "mcq",
     "title": "❓ Kontrol Sorusu 1",
     "options": [
       "Ayet okunurken",
@@ -569,12 +570,11 @@
       "Secdeye varırken"
     ],
     "question": "Tahiyyat duası namazın hangi bölümünde okunur?",
-    "type": "mcq",
     "isPublished": true,
     "correctAnswer": "Oturduğumuz (kaide) zaman"
   },
   {
-    "correctAnswer": "Kelime-i şehadet",
+    "type": "mcq",
     "isPublished": true,
     "options": [
       "Kelime-i şehadet",
@@ -582,13 +582,12 @@
       "İhlas suresi",
       "Fatiha suresi"
     ],
-    "question": "Tahiyyat duası hangi önemli ifade ile sona erer?",
     "title": "❓ Kontrol Sorusu 2",
-    "type": "mcq"
+    "correctAnswer": "Kelime-i şehadet",
+    "question": "Tahiyyat duası hangi önemli ifade ile sona erer?"
   },
   {
-    "question": "Tahiyyat duası sözlükte hangi anlama gelmez?",
-    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 3",
     "options": [
       "Selam",
       "Hürmet",
@@ -596,33 +595,34 @@
       "İbadet"
     ],
     "type": "mcq",
-    "title": "❓ Kontrol Sorusu 3",
+    "question": "Tahiyyat duası sözlükte hangi anlama gelmez?",
+    "isPublished": true,
     "correctAnswer": "Oruç"
   },
   {
     "sentenceWithBlank": "Tahiyyat duası İslam’ın temel esaslarının başında gelen ___ ile biter.",
     "type": "fitb",
-    "correctAnswer": "Kelime-i şehadet",
     "title": "✍️ Boşluk Doldurma 1",
-    "isPublished": true,
     "options": [
       "Kelime-i şehadet",
       "Kelime-i tevhid",
       "Ezan",
       "Kamet"
-    ]
+    ],
+    "isPublished": true,
+    "correctAnswer": "Kelime-i şehadet"
   },
   {
-    "title": "✍️ Boşluk Doldurma 2",
     "isPublished": true,
-    "type": "fitb",
+    "title": "✍️ Boşluk Doldurma 2",
     "options": [
       "varlıkları",
       "melekleri",
       "dağları",
       "nehirleri"
     ],
-    "correctAnswer": "varlıkları",
-    "sentenceWithBlank": "Tahiyyat duasının son kısmında yerde ve gökte bulunan bütün ___ selamlamış oluruz."
+    "type": "fitb",
+    "sentenceWithBlank": "Tahiyyat duasının son kısmında yerde ve gökte bulunan bütün ___ selamlamış oluruz.",
+    "correctAnswer": "varlıkları"
   }
 ]

@@ -9,11 +9,11 @@ import type { Topic, YazilacaklarContent, SchoolClass, Course, Unit, UserProfile
 import { unstable_noStore as noStore } from 'next/cache';
 import fs from 'fs/promises';
 import path from 'path';
-
-let MANIFEST_CACHE: any = null;
+import { ensureContainerCurriculumFresh, readCurriculumManifestCached } from '@/lib/live-curriculum-sync';
 
 export async function getYazilacaklarContent(courseId: string, unitId: string, topicId: string): Promise<{ data?: YazilacaklarContent; title?: string; error?: string }> {
     noStore();
+    await ensureContainerCurriculumFresh();
     try {
         // 1. CANLI FIRESTORE + STATİK ZAMAN DAMGALI BİRLEŞTİRİCİ
         let title = '';
@@ -38,11 +38,7 @@ export async function getYazilacaklarContent(courseId: string, unitId: string, t
 
         // Başlığı bulmak için manifest önbelleğini kullan
         try {
-            if (!MANIFEST_CACHE) {
-                const manifestPath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
-                const content = await fs.readFile(manifestPath, 'utf-8');
-                MANIFEST_CACHE = JSON.parse(content);
-            }
+            const MANIFEST_CACHE = await readCurriculumManifestCached();
             if (MANIFEST_CACHE && MANIFEST_CACHE.classGroups) {
                 for (const group of MANIFEST_CACHE.classGroups) {
                     for (const c of group.courses || []) {
@@ -97,6 +93,7 @@ export type EnrichedCourseWithYazilacaklar = Omit<Course, 'units'> & {
 
 export async function getCurriculumForYazilacaklar(userId: string): Promise<{ courses: EnrichedCourseWithYazilacaklar[], error?: string }> {
     noStore();
+    await ensureContainerCurriculumFresh();
     try {
         const userDoc = await getDoc(doc(db, "users", userId));
         if (!userDoc.exists()) {
@@ -110,11 +107,7 @@ export async function getCurriculumForYazilacaklar(userId: string): Promise<{ co
 
         // 1. STATİK MANIFEST ÖNCELİĞİ (0 FIRESTORE READS):
         try {
-            if (!MANIFEST_CACHE) {
-                const manifestPath = path.join(process.cwd(), 'public', 'curriculum', 'manifest.json');
-                const content = await fs.readFile(manifestPath, 'utf-8');
-                MANIFEST_CACHE = JSON.parse(content);
-            }
+            const MANIFEST_CACHE = await readCurriculumManifestCached();
 
             if (MANIFEST_CACHE && MANIFEST_CACHE.classGroups) {
                 const group = MANIFEST_CACHE.classGroups.find((g: any) => 

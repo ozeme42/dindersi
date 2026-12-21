@@ -1,273 +1,273 @@
 [
   {
-    "id": "concept_B9ZrNo6WzlfdvpyRvYun_0",
-    "type": "concept",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "id": "1klG0oDdZmwX1P56AOTK",
+    "content": {
+      "text": "Peygamberimiz ikram edilen yemeği asla eleştirmemiş, sofra sahibine saygılı davranmıştır."
+    },
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Sofra Adabı"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "createdAt": "2026-10-05T19:14:23.475Z",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "type": "sentence"
   },
   {
-    "id": "concept_B9ZrNo6WzlfdvpyRvYun_1",
-    "type": "concept",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "id": "2l6vO7VfYnv3HaPHsdPM",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Helal"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "concept_B9ZrNo6WzlfdvpyRvYun_2",
-    "type": "concept",
     "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "İsraf"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "concept_B9ZrNo6WzlfdvpyRvYun_3",
-    "type": "concept",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Tevazu"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "concept_B9ZrNo6WzlfdvpyRvYun_4",
-    "type": "concept",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Rızık"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "concept_B9ZrNo6WzlfdvpyRvYun_5",
-    "type": "concept",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Besmele"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "concept_B9ZrNo6WzlfdvpyRvYun_6",
-    "type": "concept",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Bereket"
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:14:23.470Z",
+    "type": "concept"
   },
   {
-    "id": "def_B9ZrNo6WzlfdvpyRvYun_0",
+    "id": "3wO3sAB83WYj3dJZW1YE",
+    "createdAt": "2026-10-05T19:14:23.470Z",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "text": "Besmele"
+    }
+  },
+  {
+    "id": "7QP0CjufSWeFh500yIZx",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "content": {
+      "text": "Sağ elle yemek yemek, tabağın kendi önümüzdeki kısmından yemek ve suyu üç yudumda içmek sofra adabındandır."
+    },
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "createdAt": "2026-10-05T19:14:23.476Z"
+  },
+  {
+    "id": "7pKcbMtpdqxnqwcTWw5d",
+    "content": {
+      "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?",
+      "term": "Tevazu"
+    },
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "type": "definition",
     "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "createdAt": "2026-10-05T19:14:23.473Z"
+  },
+  {
+    "id": "8cZBtFDChdpn0zDqyrHi",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:14:23.473Z",
+    "content": {
+      "term": "Besmele",
+      "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "BEMUTpnlWnTNOrQVrVFg",
+    "createdAt": "2026-10-05T19:14:23.472Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "type": "definition",
+    "content": {
+      "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?",
+      "term": "Helal"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "BwNpPtVVB0TwTtZB5zHQ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
+    "content": {
+      "text": "Tevazu"
+    },
+    "createdAt": "2026-10-05T19:14:23.469Z",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
+  },
+  {
+    "id": "HYfHlJWEoFhwrqcZlYdn",
+    "createdAt": "2026-10-05T19:14:23.475Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Helal yiyecek, meşru yollarla kazanılmış ve dinen yasaklanmamış olan yiyecektir."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "I8I9CDTLakaaRM5LirKJ",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "İsraf",
       "definition": "Sahip olunan nimetlerin gereksiz yere harcanmasına ne denir?"
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:14:23.471Z",
+    "type": "definition"
   },
   {
-    "id": "def_B9ZrNo6WzlfdvpyRvYun_1",
-    "type": "definition",
+    "id": "JXHz0mtbPKe56HLt6UFk",
+    "createdAt": "2026-10-05T19:14:23.469Z",
+    "content": {
+      "text": "Helal"
+    },
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
+  },
+  {
+    "id": "KSuNXBPZ46qBcuRTTdAD",
     "topicId": "B9ZrNo6WzlfdvpyRvYun",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:14:23.471Z",
     "content": {
       "term": "Rızık",
       "definition": "Allah'ın verdiği yiyecek, içecek ve diğer tüm nimetler için kullanılan kelime nedir?"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    }
   },
   {
-    "id": "def_B9ZrNo6WzlfdvpyRvYun_2",
-    "type": "definition",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "id": "LAwOA51CXvnXhfcUOIgd",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Helal",
-      "definition": "Dinen yenilmesine izin verilen yiyecek ve içeceklere ne denir?"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "def_B9ZrNo6WzlfdvpyRvYun_3",
-    "type": "definition",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Bereket",
-      "definition": "Allah'ın verdiği nimetlerin çoğalması ve verimli olması anlamına gelen kelime nedir?"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "def_B9ZrNo6WzlfdvpyRvYun_4",
-    "type": "definition",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Sofra Adabı",
-      "definition": "Yemek yerken uyulması gereken kurallar nelerdir?"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "def_B9ZrNo6WzlfdvpyRvYun_5",
-    "type": "definition",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Tevazu",
-      "definition": "Alçakgönüllülük ve gösterişsizlik olarak tanımlanan davranış şekli nedir?"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "def_B9ZrNo6WzlfdvpyRvYun_6",
-    "type": "definition",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Besmele",
-      "definition": "Yemeğe başlamadan önce \"Bismillahirrahmanirrahim\" demenin adı nedir?"
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_0",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Su kabına üflememek, kabın ağzını kapalı tutmak ve ikram edilen yiyeceği kontrol etmek temizliğe verilen önemi gösterir."
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_1",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamber Efendimiz ayakta yemek yemeyi uygun görmemiştir."
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_2",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "İslam'da helal ve temiz olan yiyeceklerin tüketilmesi önemlidir."
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:14:23.474Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun"
   },
   {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_3",
+    "id": "OHaAYd5BZGYjyl8Q7C0o",
     "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Yemeklerden önce ve sonra ellerin yıkanması, besmele çekmek ve şükretmek önemlidir."
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_4",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Peygamberimiz yeme içme konusunda önemli ilkeler belirlemiştir ve Müslümanlar bu konuda O'nu örnek alırlar."
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:14:23.475Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun"
   },
   {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_5",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "PTKxKT9UAzRi9WeVedXv",
     "content": {
-      "text": "Peygamberimiz ikram edilen yemeği asla eleştirmemiş, sofra sahibine saygılı davranmıştır."
+      "text": "Yemeklerden önce ve sonra ellerin yıkanması, besmele çekmek ve şükretmek önemlidir."
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
-  },
-  {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_6",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:14:23.474Z",
+    "type": "sentence",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun"
+  },
+  {
+    "id": "PpKpySLG2qcjNxJoa5Fe",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:14:23.472Z",
     "content": {
-      "text": "Helal yiyecek, meşru yollarla kazanılmış ve dinen yasaklanmamış olan yiyecektir."
+      "definition": "Yemek yerken uyulması gereken kurallar nelerdir?",
+      "term": "Sofra Adabı"
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "type": "definition",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
   },
   {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_7",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "id": "WpBQLvmsWkWyKzgJb2uP",
+    "type": "concept",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "createdAt": "2026-10-05T19:14:23.469Z",
     "content": {
-      "text": "Peygamberimiz, yemeğin israf edilmemesini ve tabağın temiz bırakılmasını tavsiye etmiştir."
+      "text": "İsraf"
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_8",
-    "type": "sentence",
-    "topicId": "B9ZrNo6WzlfdvpyRvYun",
-    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "id": "iqyxymK1EdKt0tame7I1",
+    "content": {
+      "definition": "Allah'ın verdiği nimetlerin çoğalması ve verimli olması anlamına gelen kelime nedir?",
+      "term": "Bereket"
+    },
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:14:23.472Z",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun"
+  },
+  {
+    "id": "jDRV0MVXE87NIlYatsQp",
+    "content": {
+      "text": "Rızık"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "concept",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "createdAt": "2026-10-05T19:14:23.469Z"
+  },
+  {
+    "id": "k8DyzR4JruiaHpP1E9dH",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:14:23.468Z",
+    "content": {
+      "text": "Sofra Adabı"
+    },
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun"
+  },
+  {
+    "id": "n1xK9zAEbvsYg3n2IvPb",
+    "content": {
+      "text": "Peygamber Efendimiz ayakta yemek yemeyi uygun görmemiştir."
+    },
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "createdAt": "2026-10-05T19:14:23.474Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun"
+  },
+  {
+    "id": "nn4slguF6u9xa22cGCuP",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "createdAt": "2026-10-05T19:14:23.473Z",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "content": {
+      "text": "Su kabına üflememek, kabın ağzını kapalı tutmak ve ikram edilen yiyeceği kontrol etmek temizliğe verilen önemi gösterir."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence"
+  },
+  {
+    "id": "r13oWsYieEibktrKVoxj",
     "content": {
       "text": "Aşırı yemekten kaçınmak ve midenin bir kısmını boş bırakmak sağlıklı beslenmenin bir parçasıdır."
     },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "createdAt": "2026-10-05T19:14:23.476Z",
+    "type": "sentence",
+    "unitId": "KXaDVYOgeUiDEerxQ7jR"
   },
   {
-    "id": "sentence_B9ZrNo6WzlfdvpyRvYun_9",
-    "type": "sentence",
+    "id": "rx2rKen7PsNBFgMsaCyg",
     "topicId": "B9ZrNo6WzlfdvpyRvYun",
+    "createdAt": "2026-10-05T19:14:23.476Z",
     "unitId": "KXaDVYOgeUiDEerxQ7jR",
+    "type": "sentence",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "text": "Sağ elle yemek yemek, tabağın kendi önümüzdeki kısmından yemek ve suyu üç yudumda içmek sofra adabındandır."
-    },
-    "updatedAt": "2026-10-05T19:14:23.281Z"
+      "text": "Peygamberimiz, yemeğin israf edilmemesini ve tabağın temiz bırakılmasını tavsiye etmiştir."
+    }
   }
 ]

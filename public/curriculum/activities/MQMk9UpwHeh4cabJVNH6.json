@@ -1,28 +1,235 @@
 [
   {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_0",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "id": "4zTjmr35hIm6aYodCwvS",
+    "createdAt": "2026-11-26T20:02:17.603Z",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "definition",
     "content": {
-      "text": "İbadet"
+      "definition": "Belirli niteliklere sahip hayvanların, bayram günlerinde ibadet niyetiyle usulüne uygun olarak kesilmesi.",
+      "term": "Kurban"
     },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
   },
   {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_1",
-    "type": "concept",
+    "id": "65eCbMw8Q1Xrn6wnSYVL",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "sentence",
     "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "createdAt": "2026-11-26T20:02:17.638Z",
+    "content": {
+      "text": "Kurban ibadeti teslimiyetin bir göstergesidir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "6sdXVYAZ1tkTYZXjQFGH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "sentence",
+    "createdAt": "2026-11-26T20:02:17.607Z",
+    "content": {
+      "text": "İnsanın yaratılış amacı Allah'a kulluk etmektir."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "BD8Ll5dEn5gXuhyKWtmy",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "Tevhit"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "concept",
+    "createdAt": "2026-11-26T20:02:17.596Z"
+  },
+  {
+    "id": "CF4fOZhouXRJXUD363Ek",
+    "createdAt": "2026-11-26T20:02:17.592Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "concept",
+    "content": {
+      "text": "Zekât"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "CzhzqeugREz0zmEb6cOC",
+    "content": {
+      "term": "Fitre",
+      "definition": "Maddi durumu yerinde olanların, Ramazan ayında fakirlere vermekle yükümlü olduğu ve bu aya ulaşmanın duyduğu şükrün bir ifadesi olan sadaka türü."
+    },
     "unitId": "T0dzieJJzUQjvvgpCf1N",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "createdAt": "2026-11-26T20:02:17.604Z"
+  },
+  {
+    "id": "Dd2n0pKTeSFmNVqhy9M7",
+    "type": "sentence",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "İbadet yalnız Yüce Allah için yapılır."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-26T20:02:17.606Z"
+  },
+  {
+    "id": "FWdX8CMuL1iDu25ofiuX",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "createdAt": "2026-11-26T20:02:17.605Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "content": {
+      "term": "Rızık",
+      "definition": "Yaratıcının evrendeki tüm varlıklara bahşettiği; yenilen, içilen, giyilen ve maddi manevi yararlanılan her türlü nimet."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "FX82cppwFl7yFaXXm4R0",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "definition": "Tan yerinin ağarmasından güneşin batışına kadar geçen sürede, yeme ve içme gibi bazı fiziki ihtiyaçlardan uzak durarak gerçekleştirilen irade eğitimi.",
+      "term": "Oruç"
+    },
+    "type": "definition",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "createdAt": "2026-11-26T20:02:17.601Z"
+  },
+  {
+    "id": "GHRdy2DwTeyzFwGNssR7",
+    "content": {
+      "text": "Oruç"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "createdAt": "2026-11-26T20:02:17.591Z"
+  },
+  {
+    "id": "GM2RUotvtLa5ORuYqsIJ",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "createdAt": "2026-11-26T20:02:17.598Z",
+    "content": {
+      "term": "İbadet",
+      "definition": "Yüce Allah’ın insanlara emrettiği ve insanların O’na karşı yapmakla yükümlü oldukları; O’nu yüceltmek, sevgi ve saygıyla boyun eğmek amacıyla yapılan her türlü güzel davranış."
+    },
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "Hqj7ceE1QugqAqRg5hJD",
     "content": {
       "text": "Salih Amel"
     },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept",
+    "createdAt": "2026-11-26T20:02:17.590Z",
+    "topicId": "MQMk9UpwHeh4cabJVNH6"
   },
   {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_2",
+    "id": "JZTOTBOxe1fvGLVZFCcj",
+    "type": "sentence",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Oruç ibadeti insana sabrı öğretir."
+    },
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-26T20:02:17.608Z"
+  },
+  {
+    "id": "KpjuCm47fyo4JwD0kM9h",
+    "content": {
+      "term": "Tevhit",
+      "definition": "Yaratıcının bir ve tek olduğuna, O’ndan başka ilah bulunmadığına inanmak ve bu inancı esas almak."
+    },
+    "createdAt": "2026-11-26T20:02:17.605Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "topicId": "MQMk9UpwHeh4cabJVNH6"
+  },
+  {
+    "id": "MLZ1VDCLXUNw5gKkFlrx",
+    "createdAt": "2026-11-26T20:02:17.637Z",
+    "type": "sentence",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Zekât zengin ile fakir arasında köprüdür."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "OOHdH88E2dRp2TzqNdhb",
+    "createdAt": "2026-11-26T20:02:17.602Z",
+    "content": {
+      "definition": "Dinen zengin sayılan kişilerin, mallarının belli bir miktarını yılda bir defa ihtiyaç sahipleriyle paylaşması.",
+      "term": "Zekât"
+    },
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition"
+  },
+  {
+    "id": "OZd8FMK5dmTloqhkDCnl",
+    "createdAt": "2026-11-26T20:02:17.599Z",
+    "content": {
+      "term": "Salih Amel",
+      "definition": "İslam’da rıza gözetilerek yapılan, sevap kazanmaya vesile olan her türlü iyi, doğru, faydalı iş ve yararlı fiil."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "definition"
+  },
+  {
+    "id": "PtKy5T8I3gYM3xtLii2j",
+    "type": "concept",
+    "createdAt": "2026-11-26T20:02:17.589Z",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "İbadet"
+    }
+  },
+  {
+    "id": "QNXdfDNtgoiXidNufzsv",
+    "createdAt": "2026-11-26T20:02:17.600Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "term": "Namaz",
+      "definition": "Akıl sağlığı yerinde ve ergenlik çağına gelmiş kişilerin günün belirli vakitlerinde yerine getirdiği, tüm ibadetlerin özü kabul edilen temel ibadet."
+    }
+  },
+  {
+    "id": "TOBn6nN0BnxutGHp7MWn",
+    "content": {
+      "text": "Rızık"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-26T20:02:17.597Z",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "Vcr2dL2gUySEY56g5zDM",
     "type": "concept",
     "topicId": "MQMk9UpwHeh4cabJVNH6",
     "unitId": "T0dzieJJzUQjvvgpCf1N",
@@ -30,303 +237,96 @@
     "content": {
       "text": "Namaz"
     },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
+    "createdAt": "2026-11-26T20:02:17.591Z"
   },
   {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_3",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Oruç"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_4",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Zekât"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_5",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Hac"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_6",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Kurban"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_7",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Fitre"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_8",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Tevhit"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_9",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Hamt"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "concept_MQMk9UpwHeh4cabJVNH6_10",
-    "type": "concept",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Rızık"
-    },
-    "updatedAt": "2026-11-26T20:02:17.282Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_0",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "İbadet",
-      "definition": "Yüce Allah’ın insanlara emrettiği ve insanların O’na karşı yapmakla yükümlü oldukları; O’nu yüceltmek, sevgi ve saygıyla boyun eğmek amacıyla yapılan her türlü güzel davranış."
-    },
-    "updatedAt": "2026-11-26T20:02:17.283Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_1",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Salih Amel",
-      "definition": "İslam’da rıza gözetilerek yapılan, sevap kazanmaya vesile olan her türlü iyi, doğru, faydalı iş ve yararlı fiil."
-    },
-    "updatedAt": "2026-11-26T20:02:17.283Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_2",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Namaz",
-      "definition": "Akıl sağlığı yerinde ve ergenlik çağına gelmiş kişilerin günün belirli vakitlerinde yerine getirdiği, tüm ibadetlerin özü kabul edilen temel ibadet."
-    },
-    "updatedAt": "2026-11-26T20:02:17.283Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_3",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Oruç",
-      "definition": "Tan yerinin ağarmasından güneşin batışına kadar geçen sürede, yeme ve içme gibi bazı fiziki ihtiyaçlardan uzak durarak gerçekleştirilen irade eğitimi."
-    },
-    "updatedAt": "2026-11-26T20:02:17.283Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_4",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Zekât",
-      "definition": "Dinen zengin sayılan kişilerin, mallarının belli bir miktarını yılda bir defa ihtiyaç sahipleriyle paylaşması."
-    },
-    "updatedAt": "2026-11-26T20:02:17.283Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_5",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "id": "W5dJrpNaQbW5V5mytHAL",
+    "createdAt": "2026-11-26T20:02:17.602Z",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "term": "Hac",
       "definition": "Yılın belli bir vaktinde kutsal mekânların usulüne uygun şekilde ziyaret edilmesiyle gerçekleştirilen mali ve bedeni ibadet."
     },
-    "updatedAt": "2026-11-26T20:02:17.283Z"
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "type": "definition"
   },
   {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_6",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "id": "XcFZaKJZhVVq5yYQ3kZ9",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
-      "term": "Kurban",
-      "definition": "Belirli niteliklere sahip hayvanların, bayram günlerinde ibadet niyetiyle usulüne uygun olarak kesilmesi."
+      "text": "Hamt"
     },
-    "updatedAt": "2026-11-26T20:02:17.284Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_7",
-    "type": "definition",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
     "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Hamt",
-      "definition": "Sayısız lütuf ve güzellikler veren Yüce Yaratıcıyı övmek, yüceltmek ve O’na şükretmek."
-    },
-    "updatedAt": "2026-11-26T20:02:17.284Z"
-  },
-  {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_8",
-    "type": "definition",
+    "type": "concept",
     "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "Fitre",
-      "definition": "Maddi durumu yerinde olanların, Ramazan ayında fakirlere vermekle yükümlü olduğu ve bu aya ulaşmanın duyduğu şükrün bir ifadesi olan sadaka türü."
-    },
-    "updatedAt": "2026-11-26T20:02:17.284Z"
+    "createdAt": "2026-11-26T20:02:17.597Z"
   },
   {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_9",
-    "type": "definition",
+    "id": "YTaof0nVJC1ft7Iy8goW",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Hac"
+    },
+    "type": "concept",
+    "createdAt": "2026-11-26T20:02:17.593Z",
+    "topicId": "MQMk9UpwHeh4cabJVNH6"
+  },
+  {
+    "id": "ZpjgHba0NfFj2QhYbbAL",
     "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-26T20:02:17.594Z",
     "content": {
-      "term": "Tevhit",
-      "definition": "Yaratıcının bir ve tek olduğuna, O’ndan başka ilah bulunmadığına inanmak ve bu inancı esas almak."
-    },
-    "updatedAt": "2026-11-26T20:02:17.284Z"
+      "text": "Kurban"
+    }
   },
   {
-    "id": "def_MQMk9UpwHeh4cabJVNH6_10",
-    "type": "definition",
+    "id": "bOHuvwbVuzeUEdRuoibc",
+    "createdAt": "2026-11-26T20:02:17.595Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept",
+    "content": {
+      "text": "Fitre"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "MQMk9UpwHeh4cabJVNH6"
+  },
+  {
+    "id": "hPAxeEjWJVZ5pmJ73Vj9",
     "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-26T20:02:17.604Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
     "content": {
-      "term": "Rızık",
-      "definition": "Yaratıcının evrendeki tüm varlıklara bahşettiği; yenilen, içilen, giyilen ve maddi manevi yararlanılan her türlü nimet."
-    },
-    "updatedAt": "2026-11-26T20:02:17.284Z"
+      "definition": "Sayısız lütuf ve güzellikler veren Yüce Yaratıcıyı övmek, yüceltmek ve O’na şükretmek.",
+      "term": "Hamt"
+    }
   },
   {
-    "id": "sentence_MQMk9UpwHeh4cabJVNH6_0",
+    "id": "idAPy9z8ewyrGj4RiIkq",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "MQMk9UpwHeh4cabJVNH6",
+    "createdAt": "2026-11-26T20:02:17.608Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
     "type": "sentence",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "İbadet yalnız Yüce Allah için yapılır."
-    },
-    "updatedAt": "2026-11-26T20:02:17.285Z"
-  },
-  {
-    "id": "sentence_MQMk9UpwHeh4cabJVNH6_1",
-    "type": "sentence",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "İnsanın yaratılış amacı Allah'a kulluk etmektir."
-    },
-    "updatedAt": "2026-11-26T20:02:17.285Z"
-  },
-  {
-    "id": "sentence_MQMk9UpwHeh4cabJVNH6_2",
-    "type": "sentence",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "Namaz tüm ibadetlerin özü kabul edilir."
-    },
-    "updatedAt": "2026-11-26T20:02:17.285Z"
+    }
   },
   {
-    "id": "sentence_MQMk9UpwHeh4cabJVNH6_3",
-    "type": "sentence",
+    "id": "k98AlngtQgMd7cEUTNyB",
     "topicId": "MQMk9UpwHeh4cabJVNH6",
     "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Oruç ibadeti insana sabrı öğretir."
-    },
-    "updatedAt": "2026-11-26T20:02:17.285Z"
-  },
-  {
-    "id": "sentence_MQMk9UpwHeh4cabJVNH6_4",
+    "createdAt": "2026-11-26T20:02:17.638Z",
     "type": "sentence",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Zekât zengin ile fakir arasında köprüdür."
-    },
-    "updatedAt": "2026-11-26T20:02:17.285Z"
-  },
-  {
-    "id": "sentence_MQMk9UpwHeh4cabJVNH6_5",
-    "type": "sentence",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "Salih amel iyi ve faydalı iştir."
     },
-    "updatedAt": "2026-11-26T20:02:17.285Z"
-  },
-  {
-    "id": "sentence_MQMk9UpwHeh4cabJVNH6_6",
-    "type": "sentence",
-    "topicId": "MQMk9UpwHeh4cabJVNH6",
-    "unitId": "T0dzieJJzUQjvvgpCf1N",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "text": "Kurban ibadeti teslimiyetin bir göstergesidir."
-    },
-    "updatedAt": "2026-11-26T20:02:17.285Z"
+    "courseId": "jBx7iE5eK5eFQRvCU008"
   }
 ]

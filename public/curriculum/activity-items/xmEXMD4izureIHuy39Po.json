@@ -1,0 +1,389 @@
+[
+  {
+    "id": "0507gY5vTsybHrh0l7EX",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "term": "İsrailoğulları",
+      "definition": "Hz. Yakup'un soyundan gelen, tarihsel süreçte Mısır esaretinden kurtarılıp Kenan diyarına yerleştirilen ve dinî kimliği bir soy bağı ile sürdüren topluluk."
+    },
+    "type": "definition",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:04:49.422Z"
+  },
+  {
+    "id": "2LsaXVHbYlbYuOtld1Uu",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "content": {
+      "definition": "Mensuplarının toplanarak ibadet ettikleri, dualar okuyup dinî eğitim aldıkları kutsal mekân.",
+      "term": "Sinagog"
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "2fWCwa099xBDFPnnHqys",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "content": {
+      "text": "Kipa erkeklerin taktığı küçük başlıktır."
+    }
+  },
+  {
+    "id": "3sRpaJrxHVgpfmJfR23l",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "content": {
+      "definition": "Sabah ritüellerinde erkeklerin omuzlarına örttükleri mavi şeritli beyaz renkli dua şalı.",
+      "term": "Tallit"
+    }
+  },
+  {
+    "id": "7TjSclgGGeQCr501zXNe",
+    "content": {
+      "text": "İsrailoğulları"
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "ANp6HHQGcya2trMTzJcY",
+    "type": "concept",
+    "content": {
+      "text": "Talmud"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
+  },
+  {
+    "id": "AlHG4EkViuIHYrYkYLEb",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "content": {
+      "definition": "Sina Dağı'nda Hz. Musa'ya vahyedildiğine inanılan, dinin temel esaslarını ve kanunlarını içeren kutsal metinlerin en önemli bölümü.",
+      "term": "Tevrat"
+    }
+  },
+  {
+    "id": "B8FWt0PE0IMbGJ6dHhE1",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "definition",
+    "content": {
+      "term": "Batı Duvarı",
+      "definition": "Tarihî mabedden günümüze ulaşan tek kalıntı olan ve duaların edildiği kutsal mekân."
+    },
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "ELOSZdiu2VJQc4HAZVFk",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Haham"
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "concept",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
+  },
+  {
+    "id": "FQpiwSed5pojnBrSZaj5",
+    "type": "sentence",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "text": "Yahudilik Hz. Musa ile başlamıştır."
+    }
+  },
+  {
+    "id": "J79QRh9Euz25C79TXGqZ",
+    "content": {
+      "term": "Tanah",
+      "definition": "Üç ana bölüm ve yirmi dört kitaptan oluşan yazılı kutsal metinler külliyatı."
+    },
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "createdAt": "2026-12-12T17:04:49.422Z"
+  },
+  {
+    "id": "KPueV3IAKgH1sbe5IDLx",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "text": "Yahudilik"
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "concept"
+  },
+  {
+    "id": "M6nbSxu3twClXZmzZ7gd",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "text": "Sinagog"
+    }
+  },
+  {
+    "id": "MQ9YPSl44FK01wI6AloI",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "sentence",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Tevrat Yahudiliğin en önemli kitabıdır."
+    }
+  },
+  {
+    "id": "PPJBtjl1O1oCPN9tx0pW",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Tanah"
+    }
+  },
+  {
+    "id": "Qm3boUXIpJ9LjD8Y9J6L",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "definition",
+    "content": {
+      "definition": "İbadetleri sevk ve idare eden, dinî hükümleri açıklayan ve cemaate rehberlik eden din görevlisi.",
+      "term": "Haham"
+    },
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "R9SfhIF1pyZLlGnUHQEq",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "type": "sentence",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "text": "Hahamlar Yahudi din görevlileri olurlar."
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z"
+  },
+  {
+    "id": "VkOyZEscOlL9hLJzIEQ1",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Yahudilik",
+      "definition": "Allah'ın Hz. Musa aracılığıyla gönderdiği, dinî kimliğin yanı sıra soy mensubiyetini de esas alan, günümüzde İsrail ve ABD başta olmak üzere çeşitli ülkelerde mensubu bulunan ilahî kaynaklı din."
+    },
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:04:49.422Z"
+  },
+  {
+    "id": "Vq4LLHtDXer1g5wbFEEh",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "content": {
+      "text": "Şabat"
+    }
+  },
+  {
+    "id": "YDmxYXdKqlfMoNdbK73c",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "content": {
+      "text": "Batı Duvarı"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "Z5WdDw8SlXATnlqihLEP",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "content": {
+      "text": "Tevrat"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
+  },
+  {
+    "id": "ZCgyFwOhFSvXUBa4qo5O",
+    "type": "definition",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "content": {
+      "definition": "İnancın başlıca sembollerinden biri olan yedi kollu şamdan.",
+      "term": "Menora"
+    }
+  },
+  {
+    "id": "a0iVmRRgrZ1Eu00zIkW1",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "type": "sentence",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "text": "Şabat haftalık kutsal dinlenme günüdür."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "c7ntundBPnHEIqBwBV6M",
+    "content": {
+      "text": "On Emir kutsal ahlaki kurallardır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "type": "sentence"
+  },
+  {
+    "id": "c8W06NuiWVp9ldqXnD7k",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "concept",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "content": {
+      "text": "Menora"
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "dOgxZLsSNLne5RbUwHr6",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Şabat",
+      "definition": "Cuma ikindiden sonra başlayıp cumartesi akşamına kadar devam eden, çalışmanın yasak olduğu haftalık kutsal dinlenme ve ibadet zamanı."
+    },
+    "type": "definition",
+    "createdAt": "2026-12-12T17:04:49.422Z"
+  },
+  {
+    "id": "eVa0QHzpfrcI6LaElpb6",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "content": {
+      "text": "Tallit"
+    },
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
+  },
+  {
+    "id": "jTiRlXEW2QQ9nLgjk191",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "text": "Sinagog Yahudilerin ibadet ettiği yerdir."
+    },
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "k0g9wBep2zWwwTTl5AWt",
+    "content": {
+      "definition": "Kutsal kitapta yer alan; tek Tanrı'ya iman, anne babaya hürmet, hırsızlık ve cinayet yasağı gibi temel dinî ve ahlaki ilkeleri içeren buyruklar.",
+      "term": "On Emir"
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "tNV73WQQAGKnGwDBuasI",
+    "content": {
+      "definition": "Yazılı kutsal metinlerin din bilginleri tarafından yapılan yorum ve açıklamalarından oluşan sözlü gelenek külliyatı.",
+      "term": "Talmud"
+    },
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "xHTc2awdXn6aFcOFPSn7",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
+    "content": {
+      "term": "Kipa",
+      "definition": "Erkeklerin ibadet esnasında veya günlük yaşamda başlarına taktıkları takke benzeri küçük başlık."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "xTF1A3AGNJy6bO63bZbW",
+    "topicId": "xmEXMD4izureIHuy39Po",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "text": "Kipa"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept"
+  },
+  {
+    "id": "ylhRO4XlUJiG08TlxpMu",
+    "content": {
+      "text": "On Emir"
+    },
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  },
+  {
+    "id": "zxIpVD094XBpE6Fj0Y04",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "sentence",
+    "content": {
+      "text": "Menora yedi kollu bir şamdandır."
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:04:49.422Z",
+    "topicId": "xmEXMD4izureIHuy39Po"
+  }
+]

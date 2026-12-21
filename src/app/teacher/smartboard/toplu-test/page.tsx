@@ -39,6 +39,8 @@ import {
     type ClassTestSummary 
 } from './actions';
 import { getCurriculumForSelection, type ClassGroup } from '@/components/actions/get-curriculum-for-selection';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { useCurriculumAutoRefresh } from '@/hooks/use-curriculum-auto-refresh';
 
 export default function SmartboardTopluTestPage() {
     const { toast } = useToast();
@@ -107,20 +109,28 @@ export default function SmartboardTopluTestPage() {
     const [manualDifficulty, setManualDifficulty] = useState<'Kolay' | 'Orta' | 'Zor'>('Orta');
 
     // Load tests on mount
-    const loadTests = useCallback(async () => {
-        setIsLoadingTests(true);
+    const loadTests = useCallback(async (silent = false) => {
+        if (!silent) setIsLoadingTests(true);
         const res = await getClassTests();
         if (res.success) {
             setTests(res.tests);
-        } else {
+        } else if (!silent) {
             toast({ title: 'Hata', description: res.error || 'Testler yüklenemedi.', variant: 'destructive' });
         }
-        setIsLoadingTests(false);
+        if (!silent) setIsLoadingTests(false);
     }, [toast]);
 
     useEffect(() => {
         loadTests();
     }, [loadTests]);
+
+    // Başka sekmede toplu test değişince listeyi sessizce yenile; editör/sunum ve diyaloglarda duraklat.
+    useCurriculumAutoRefresh(
+        () => loadTests(true),
+        {
+            enabled: viewMode === 'list' && !showAiModal && !showBankModal && !showManualModal && !isGeneratingAi,
+        }
+    );
 
     // Load curriculum for modal pickers
     const loadCurriculum = useCallback(async () => {
@@ -352,6 +362,7 @@ export default function SmartboardTopluTestPage() {
         if (!confirm('Bu testi silmek istediğinize emin misiniz?')) return;
         const res = await deleteClassTest(testId);
         if (res.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: 'Silindi', description: 'Test başarıyla silindi.' });
             loadTests();
         } else {
@@ -373,6 +384,7 @@ export default function SmartboardTopluTestPage() {
 
         const res = await saveClassTest(activeTest);
         if (res.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: 'Başarılı! 🎉', description: 'Test başarıyla kaydedildi.' });
             loadTests();
             setViewMode('list');

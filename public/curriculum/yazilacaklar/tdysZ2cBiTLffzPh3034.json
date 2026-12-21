@@ -1,12 +1,21 @@
 {
+  "notes": [
+    "1. Hz. Muhammed (sav) 610 yılı Ramazan ayında Hira Mağarası'nda ilk vahyi alarak peygamber olmuştur.",
+    "2. Vahyin bir süre kesintiye uğradığı döneme 'fetretülvahiy' adı verilir.",
+    "3. Müddessir suresinin inmesiyle başlayan gizli davet dönemi yaklaşık üç yıl sürmüştür.",
+    "4. İlk Müslümanlar Hz. Hatice, Hz. Ali, Zeyd bin Harise ve Hz. Ebu Bekir'dir.",
+    "5. Ayetlerin emriyle başlayan açık davet döneminde Peygamberimiz ilk olarak yakın akrabalarını ve Mekke halkını Safa Tepesi'nde toplamıştır.",
+    "6. Müşriklerin Müslümanlara uyguladığı ağır boykot dönemi üç yıl sürmüş ve 619'da sona ermiştir.",
+    "7. Eşi Hz. Hatice ve amcası Ebu Talib'in vefat ettiği peygamberliğin 10. yılına 'Hüzün Yılı' denmiştir."
+  ],
   "conceptDefinitions": [
     {
-      "concept": "Tebliğ",
-      "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi"
+      "definition": "Peygamberlerin Allah'tan aldıkları ilahi buyrukları insanlara eksiksiz bildirmesi",
+      "concept": "Tebliğ"
     },
     {
-      "concept": "Fetretülvahiy",
-      "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem."
+      "definition": "İlk vahyin gelişinden sonra bir müddet vahyin kesintiye uğradığı ve ilahi mesajın inmediği ara dönem.",
+      "concept": "Fetretülvahiy"
     },
     {
       "definition": "Müslümanların zarar görmesini engellemek amacıyla ilk üç yıl boyunca inanç esaslarının yalnızca güvenilir kişilere anlatıldığı süreç.",
@@ -17,8 +26,8 @@
       "concept": "Açık Davet"
     },
     {
-      "definition": "Mekkeli müşriklerin Müslümanları dinlerinden vazgeçirmek amacıyla üç yıl boyunca onlarla ticareti, evliliği, konuşmayı ve her türlü yardımlaşmayı yasakladığı toplumsal tecrit.",
-      "concept": "Boykot"
+      "concept": "Boykot",
+      "definition": "Mekkeli müşriklerin Müslümanları dinlerinden vazgeçirmek amacıyla üç yıl boyunca onlarla ticareti, evliliği, konuşmayı ve her türlü yardımlaşmayı yasakladığı toplumsal tecrit."
     },
     {
       "definition": "Hz. Hatice ile amcası Ebu Talib'in peş peşe vefat ettiği zaman dilimi.",
@@ -37,29 +46,20 @@
       "concept": "Zeyd bin Harise"
     },
     {
-      "concept": "Hz. Ebu Bekir",
-      "definition": "Peygamberimizin en yakın dostu ve aile dışından ilk Müslüman erkek."
+      "definition": "Peygamberimizin en yakın dostu ve aile dışından ilk Müslüman erkek.",
+      "concept": "Hz. Ebu Bekir"
     },
     {
       "concept": "Hira Mağarası",
       "definition": "İlk vahyin geldiği yer"
     },
     {
-      "definition": "Vahiy meleğidir.",
-      "concept": "Cebrail"
+      "concept": "Cebrail",
+      "definition": "Vahiy meleğidir."
     },
     {
-      "definition": "İlk vahiy",
-      "concept": "Alak Suresi"
+      "concept": "Alak Suresi",
+      "definition": "İlk vahiy"
     }
-  ],
-  "notes": [
-    "1. Hz. Muhammed (sav) 610 yılı Ramazan ayında Hira Mağarası'nda ilk vahyi alarak peygamber olmuştur.",
-    "2. Vahyin bir süre kesintiye uğradığı döneme 'fetretülvahiy' adı verilir.",
-    "3. Müddessir suresinin inmesiyle başlayan gizli davet dönemi yaklaşık üç yıl sürmüştür.",
-    "4. İlk Müslümanlar Hz. Hatice, Hz. Ali, Zeyd bin Harise ve Hz. Ebu Bekir'dir.",
-    "5. Ayetlerin emriyle başlayan açık davet döneminde Peygamberimiz ilk olarak yakın akrabalarını ve Mekke halkını Safa Tepesi'nde toplamıştır.",
-    "6. Müşriklerin Müslümanlara uyguladığı ağır boykot dönemi üç yıl sürmüş ve 619'da sona ermiştir.",
-    "7. Eşi Hz. Hatice ve amcası Ebu Talib'in vefat ettiği peygamberliğin 10. yılına 'Hüzün Yılı' denmiştir."
   ]
 }

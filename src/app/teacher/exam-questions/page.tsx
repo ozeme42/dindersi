@@ -61,7 +61,8 @@ import { useToast } from "@/hooks/use-toast";
 import { AIGenerationDialog } from "@/components/ai-generation-dialog";
 import { BulkImportDialog } from "@/components/bulk-import-dialog";
 import { cn } from "@/lib/utils";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
+import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from "@/lib/curriculum-fetch";
+import { useCurriculumAutoRefresh } from "@/hooks/use-curriculum-auto-refresh";
 import { SelectionGrid } from "@/components/selection-grid";
 import { saveQuestion, updateQuestionDifficulty, deleteBulkQuestions, saveBulkQuestions, saveGeneratedQuestions } from "./actions";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -185,8 +186,8 @@ export default function ExamQuestionBankPage() {
   const [isDeleting, setIsDeleting] = useState(false);
   const [sortBy, setSortBy] = useState<'text' | 'createdAt'>('text');
 
-  const fetchInitialTree = useCallback(async () => {
-    setIsLoading(true);
+  const fetchInitialTree = useCallback(async (silent = false) => {
+    if (!silent) setIsLoading(true);
     try {
       const [manifestRes, countsRes, classesSnapshot] = await Promise.all([
         fetchCurriculumFresh('/curriculum/manifest.json'),
@@ -278,9 +279,9 @@ export default function ExamQuestionBankPage() {
       });
     } catch (error) {
       console.error("Error fetching curriculum tree:", error);
-      toast({ title: "Hata", description: "Müfredat yüklenirken bir hata oluştu.", variant: "destructive" });
+      if (!silent) toast({ title: "Hata", description: "Müfredat yüklenirken bir hata oluştu.", variant: "destructive" });
     } finally {
-      setIsLoading(false);
+      if (!silent) setIsLoading(false);
     }
   }, [toast]);
 
@@ -288,9 +289,9 @@ export default function ExamQuestionBankPage() {
     fetchInitialTree();
   }, [fetchInitialTree]);
 
-  const fetchQuestionsForSelection = useCallback(async () => {
+  const fetchQuestionsForSelection = useCallback(async (silent = false) => {
     if (!selection.topicId && !selection.unitId && !selection.courseId) return;
-    setIsQuestionsLoading(true);
+    if (!silent) setIsQuestionsLoading(true);
     try {
       let qRef;
       if (selection.topicId && selection.topicId !== 'all') {
@@ -324,9 +325,9 @@ export default function ExamQuestionBankPage() {
       }
     } catch (error) {
       console.error("Error fetching exam questions for topic:", error);
-      toast({ title: "Hata", description: "Sorular yüklenirken bir hata oluştu.", variant: "destructive" });
+      if (!silent) toast({ title: "Hata", description: "Sorular yüklenirken bir hata oluştu.", variant: "destructive" });
     } finally {
-      setIsQuestionsLoading(false);
+      if (!silent) setIsQuestionsLoading(false);
     }
   }, [selection.topicId, selection.unitId, selection.courseId, selection.classId, selectionNames.className, toast]);
 
@@ -335,6 +336,19 @@ export default function ExamQuestionBankPage() {
       fetchQuestionsForSelection();
     }
   }, [currentStep, fetchQuestionsForSelection]);
+
+  // Başka sekmede deneme sorusu/müfredat değişince listeyi sessizce yenile.
+  useCurriculumAutoRefresh(
+    async () => {
+      await fetchInitialTree(true);
+      if (currentStep === 5) {
+        await fetchQuestionsForSelection(true);
+      }
+    },
+    {
+      enabled: !isEditorOpen && !isBulkOpen && !isAIGenOpen && !isSaving && !isDeleting,
+    }
+  );
 
   useEffect(() => {
     if (!selection.topicId || selection.topicId === 'all' || !selection.courseId || !selection.unitId) {
@@ -544,6 +558,7 @@ export default function ExamQuestionBankPage() {
     const result = await saveQuestion(questionToSave);
 
     if (result.success && result.question) {
+        invalidateClientCurriculumVersion();
         toast({ title: "Başarılı", description: "Soru kaydedildi." });
         const savedQ = result.question as Question;
         setQuestions(prev => {
@@ -594,6 +609,7 @@ export default function ExamQuestionBankPage() {
         toast({ title: "Hata", description: result.error, variant: "destructive" });
         fetchQuestionsForSelection();
     } else {
+        invalidateClientCurriculumVersion();
         toast({ title: "Başarılı", description: "Zorluk seviyesi güncellendi." });
     }
   };
@@ -628,6 +644,7 @@ export default function ExamQuestionBankPage() {
     const idsToDelete = Array.from(selectedQuestions);
     const result = await deleteBulkQuestions(idsToDelete);
     if (result.success) {
+        invalidateClientCurriculumVersion();
         toast({ title: "Başarılı", description: `${result.count} soru silindi.` });
         setQuestions(prev => prev.filter(q => !selectedQuestions.has(q.id)));
         if (selection.topicId && selection.topicId !== 'all') {
@@ -646,6 +663,7 @@ export default function ExamQuestionBankPage() {
   const handleDeleteSingleQuestion = async (questionId: string) => {
     const result = await deleteBulkQuestions([questionId]);
     if (result.success) {
+        invalidateClientCurriculumVersion();
         toast({ title: "Başarılı", description: "Soru silindi." });
         setQuestions(prev => prev.filter(q => q.id !== questionId));
         if (selection.topicId && selection.topicId !== 'all') {
@@ -995,14 +1013,14 @@ export default function ExamQuestionBankPage() {
       <AIGenerationDialog 
         isOpen={isAIGenOpen} 
         onOpenChange={setIsAIGenOpen} 
-        onQuestionsGenerated={fetchQuestionsForSelection} 
+        onQuestionsGenerated={() => { invalidateClientCurriculumVersion(); fetchQuestionsForSelection(); }}
         context={aiGenerationContext}
         onSave={saveGeneratedQuestions}
       />
       <BulkImportDialog 
         isOpen={isBulkOpen} 
         onOpenChange={setIsBulkOpen} 
-        onQuestionsImported={fetchQuestionsForSelection} 
+        onQuestionsImported={() => { invalidateClientCurriculumVersion(); fetchQuestionsForSelection(); }}
         context={currentStep === 5 ? { selection, selectionNames } : null}
         onSave={saveBulkQuestions}
       />

@@ -1,6 +1,5 @@
 [
   {
-    "title": "Öğrenme Hedefleri",
     "type": "objectiveList",
     "items": [
       "Kevser suresinin ne olduğunu ve neden indirildiğini açıklayabileceksiniz.",
@@ -8,48 +7,49 @@
       "Kevser suresinde geçen 'Kevser' ve 'Ebter' kavramlarının anlamlarını kavrayabileceksiniz.",
       "Kevser suresinin Hz. Peygamber'e (sav) verdiği teselli ve umudu yorumlayabileceksiniz.",
       "Kevser suresinin verdiği mesajları kendi hayatınızla ilişkilendirerek çıkarımlar yapabileceksiniz."
-    ]
+    ],
+    "title": "Öğrenme Hedefleri"
   },
   {
-    "title": "Anahtar Kavramlar",
+    "type": "content",
     "content": "<ul><li>Kevser (Kelime)</li><li>Müşrik</li><li>Kevser Suresi</li><li>Ebter</li><li>Nahr Suresi</li><li>Kevser (Nehir)</li><li>Nesil</li>",
-    "type": "content"
+    "title": "Anahtar Kavramlar"
   },
   {
+    "title": "Video",
     "url": "https://vimeo.com/1165720547?share=copy&fl=sv&fe=ci",
     "content": {
       "text": "",
-      "categories": [],
-      "definition": "",
-      "items": [],
       "title": "",
-      "term": ""
-    },
-    "type": "video",
-    "title": "Video"
-  },
-  {
-    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHBmKebFy8/RkcvzZnOqcdbmezSKYCOzw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>\n",
-    "type": "htmlSlide",
-    "content": {
-      "categories": [],
+      "definition": "",
       "term": "",
       "items": [],
-      "text": "",
-      "title": "",
-      "definition": ""
+      "categories": []
     },
-    "title": "İnteraktif Sunum"
+    "type": "video"
   },
   {
-    "type": "content",
+    "type": "htmlSlide",
+    "content": {
+      "term": "",
+      "categories": [],
+      "title": "",
+      "definition": "",
+      "text": "",
+      "items": []
+    },
+    "title": "İnteraktif Sunum",
+    "htmlContent": "<div style=\"position: relative; width: 100%; height: 0; padding-top: 56.2500%;\n padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;\n border-radius: 8px; will-change: transform;\">\n  <iframe loading=\"lazy\" style=\"position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;\"\n    src=\"https://www.canva.com/design/DAHBmKebFy8/RkcvzZnOqcdbmezSKYCOzw/view?embed\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\">\n  </iframe>\n</div>\n"
+  },
+  {
     "content": "<ul>Kevser Suresi, Kur'an-ı Kerim'in en kısa suresidir ve üç ayetten oluşur. Adını ilk ayetinde geçen \"kevser\" kelimesinden alır. Kevser; bolluk, bereket, maddi ve manevi çokluk, neslin çoğalması, iyilik ve hayır gibi anlamlara gelir. Hz. Muhammed'in (sav) cennette müminlerle buluşacağı nehir veya havuz da kevser olarak adlandırılır. İkinci ayetinde kurbandan bahsedildiği için \"Nahr Suresi\" adıyla da anılır.</ul>",
+    "type": "content",
     "title": "Kevser Suresi'nin Tanımı ve Anlamı"
   },
   {
+    "title": "Kevser Suresi'nin İniş Sebebi",
     "type": "content",
-    "content": "<ul>Cahiliye Dönemi'nde soyun sadece erkek çocuklarla devam edeceğine inanılırdı. Hz. Muhammed'in (sav) oğlu Kasım'ın küçük yaşta vefat etmesi üzerine müşrikler, onun soyunun kesileceğini iddia ederek \"ebter\" (nesli kesik) ifadesini kullanmışlardı. Bu durum Peygamberimizi çok üzmüştü. Yüce Allah, müşriklere cevap olarak Kevser Suresi'ni indirerek Hz. Peygamber'i teselli etmiş ve ona umut vermiştir.</ul>",
-    "title": "Kevser Suresi'nin İniş Sebebi"
+    "content": "<ul>Cahiliye Dönemi'nde soyun sadece erkek çocuklarla devam edeceğine inanılırdı. Hz. Muhammed'in (sav) oğlu Kasım'ın küçük yaşta vefat etmesi üzerine müşrikler, onun soyunun kesileceğini iddia ederek \"ebter\" (nesli kesik) ifadesini kullanmışlardı. Bu durum Peygamberimizi çok üzmüştü. Yüce Allah, müşriklere cevap olarak Kevser Suresi'ni indirerek Hz. Peygamber'i teselli etmiş ve ona umut vermiştir.</ul>"
   },
   {
     "content": "<ul>Kevser Suresi, Yüce Allah'ın Hz. Muhammed'e (sav) pek çok nimet verdiğini müjdeler. Bu nimetlerden biri de onun soyunun kızı Hz. Fatıma'nın çocukları Hz. Hasan ve Hz. Hüseyin aracılığıyla devam etmesidir. Böylece soyun yalnızca erkek çocuklarla devam ettiği inancı reddedilmiştir. Sure; Allah'a şükretmenin, namaz kılmanın ve kurban kesmenin önemini vurgular. Kevser Suresi, namazlarda Fatiha'dan sonra okunan surelerdendir ve Allah'ı anmak, nimetlerine şükretmek amacıyla okunur.</ul>",
@@ -65,12 +65,12 @@
         "definition": "Soyu kesik, nesli devam etmeyen anlamına gelen hakaret ifadesi."
       },
       {
-        "definition": "Cennette Hz. Peygamber’in müminlerle başında buluşacağı havuz.",
-        "term": "Kevser (Nehir)"
+        "term": "Kevser (Nehir)",
+        "definition": "Cennette Hz. Peygamber’in müminlerle başında buluşacağı havuz."
       },
       {
-        "definition": "Bolluk, bereket, neslin çoğalması, maddi ve manevi çokluk.",
-        "term": "Kevser (Kelime)"
+        "term": "Kevser (Kelime)",
+        "definition": "Bolluk, bereket, neslin çoğalması, maddi ve manevi çokluk."
       },
       {
         "definition": "Hz. Peygamber’in kızı Hz. Fatıma ile devam eden soyu.",
@@ -81,8 +81,8 @@
         "term": "Müşrik"
       },
       {
-        "term": "Nahr Suresi",
-        "definition": "İkinci ayetinde kurbandan söz edildiği için sureye verilen diğer isim."
+        "definition": "İkinci ayetinde kurbandan söz edildiği için sureye verilen diğer isim.",
+        "term": "Nahr Suresi"
       },
       {
         "term": "Kevser Suresi",
@@ -91,55 +91,55 @@
     ]
   },
   {
-    "type": "anagramFlashcard",
+    "title": "Veri Bankası Anagram Kartları",
     "cards": [
       {
+        "correctAnswer": "Kevser (Kelime)",
         "definition": "İpucu: Bu kelime \"Kevser (Kelime)\"",
-        "scrambledWord": "( EKELEİKRSM)VE",
-        "correctAnswer": "Kevser (Kelime)"
+        "scrambledWord": "( EKELEİKRSM)VE"
       },
       {
-        "definition": "İpucu: Bu kelime \"Müşrik\"",
         "scrambledWord": "MŞKRİÜ",
+        "definition": "İpucu: Bu kelime \"Müşrik\"",
         "correctAnswer": "Müşrik"
       },
       {
+        "correctAnswer": "Kevser Suresi",
         "definition": "İpucu: Bu kelime \"Kevser Suresi\"",
-        "scrambledWord": "RSUSK EEEİVRS",
-        "correctAnswer": "Kevser Suresi"
+        "scrambledWord": "RSUSK EEEİVRS"
       },
       {
-        "definition": "İpucu: Bu kelime \"Ebter\"",
         "scrambledWord": "EBTRE",
+        "definition": "İpucu: Bu kelime \"Ebter\"",
         "correctAnswer": "Ebter"
       },
       {
+        "definition": "İpucu: Bu kelime \"Nahr Suresi\"",
         "scrambledWord": "NAESHİURRS ",
-        "correctAnswer": "Nahr Suresi",
-        "definition": "İpucu: Bu kelime \"Nahr Suresi\""
+        "correctAnswer": "Nahr Suresi"
       },
       {
-        "definition": "İpucu: Bu kelime \"Kevser (Nehir)\"",
+        "correctAnswer": "Kevser (Nehir)",
         "scrambledWord": "K (İNREVSEHER)",
-        "correctAnswer": "Kevser (Nehir)"
+        "definition": "İpucu: Bu kelime \"Kevser (Nehir)\""
       },
       {
-        "scrambledWord": "LİSNE",
         "correctAnswer": "Nesil",
-        "definition": "İpucu: Bu kelime \"Nesil\""
+        "definition": "İpucu: Bu kelime \"Nesil\"",
+        "scrambledWord": "LİSNE"
       }
     ],
-    "title": "Veri Bankası Anagram Kartları"
+    "type": "anagramFlashcard"
   },
   {
     "title": "Kelime Dehası",
     "content": {
-      "title": "",
+      "definition": "",
       "items": [],
       "term": "",
       "categories": [],
-      "definition": "",
-      "text": ""
+      "text": "",
+      "title": ""
     },
     "cards": [
       {
@@ -148,8 +148,8 @@
         "correctAnswer": "EBTER"
       },
       {
-        "definition": "Cennette Hz. Peygamber’in müminlerle başında buluşacağı havuz.",
         "correctAnswer": "KEVSER NEHİR",
+        "definition": "Cennette Hz. Peygamber’in müminlerle başında buluşacağı havuz.",
         "scrambledWord": "İEKENRVSREH"
       },
       {
@@ -158,96 +158,96 @@
         "definition": "Bolluk, bereket, neslin çoğalması, maddi ve manevi çokluk."
       },
       {
-        "definition": "Hz. Peygamber’in kızı Hz. Fatıma ile devam eden soyu.",
+        "scrambledWord": "NİESL",
         "correctAnswer": "NESİL",
-        "scrambledWord": "NİESL"
+        "definition": "Hz. Peygamber’in kızı Hz. Fatıma ile devam eden soyu."
       },
       {
-        "definition": "Allah’a ortak koşan, birden fazla tanrı olduğuna inanan kimse.",
         "scrambledWord": "KRÜMİŞ",
+        "definition": "Allah’a ortak koşan, birden fazla tanrı olduğuna inanan kimse.",
         "correctAnswer": "MÜŞRİK"
       },
       {
-        "definition": "İkinci ayetinde kurbandan söz edildiği için sureye verilen diğer isim.",
         "correctAnswer": "NAHR SURESİ",
+        "definition": "İkinci ayetinde kurbandan söz edildiği için sureye verilen diğer isim.",
         "scrambledWord": "RRAEUNSİSH"
       },
       {
-        "definition": "Kur’an-ı Kerim’in üç ayetten oluşan en kısa suresi.",
+        "scrambledWord": "SRUEKİERSEVS",
         "correctAnswer": "KEVSER SURESİ",
-        "scrambledWord": "SRUEKİERSEVS"
+        "definition": "Kur’an-ı Kerim’in üç ayetten oluşan en kısa suresi."
       }
     ],
     "type": "anagramGame"
   },
   {
-    "scrambledSentence": "oluşur. ayetten suresi Kevser üç",
-    "title": "Cümle Düzeltme",
     "correctSentence": "Kevser suresi üç ayetten oluşur.",
+    "title": "Cümle Düzeltme",
+    "scrambledSentence": "oluşur. ayetten suresi Kevser üç",
     "type": "sentenceScramble"
   },
   {
     "type": "tf",
     "statement": "Kevser Suresi, Kur'an-ı Kerim'in en uzun suresidir.",
-    "title": "Doğru/Yanlış",
-    "isTrue": false
-  },
-  {
-    "type": "tf",
-    "isTrue": true,
-    "statement": "Kevser kelimesi, cennette bir nehir veya havuz anlamına da gelir.",
+    "isTrue": false,
     "title": "Doğru/Yanlış"
   },
   {
+    "type": "tf",
+    "statement": "Kevser kelimesi, cennette bir nehir veya havuz anlamına da gelir.",
+    "title": "Doğru/Yanlış",
+    "isTrue": true
+  },
+  {
     "statement": "Kevser Suresi, dört ayetten oluşmaktadır.",
-    "type": "tf",
-    "title": "Doğru/Yanlış",
-    "isTrue": false
-  },
-  {
-    "isTrue": true,
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "statement": "Kevser Suresi, Hz. Peygamber'e (sav) teselli vermek amacıyla indirilmiştir."
-  },
-  {
-    "title": "Doğru/Yanlış",
-    "type": "tf",
-    "isTrue": true,
-    "statement": "Hz. Peygamber'in soyu, kızı Hz. Fatıma'nın çocukları aracılığıyla devam etmiştir."
-  },
-  {
     "isTrue": false,
     "type": "tf",
+    "title": "Doğru/Yanlış"
+  },
+  {
+    "isTrue": true,
+    "statement": "Kevser Suresi, Hz. Peygamber'e (sav) teselli vermek amacıyla indirilmiştir.",
+    "type": "tf",
+    "title": "Doğru/Yanlış"
+  },
+  {
+    "statement": "Hz. Peygamber'in soyu, kızı Hz. Fatıma'nın çocukları aracılığıyla devam etmiştir.",
+    "type": "tf",
+    "isTrue": true,
+    "title": "Doğru/Yanlış"
+  },
+  {
+    "type": "tf",
     "title": "Doğru/Yanlış",
+    "isTrue": false,
     "statement": "Kevser Suresi'nin diğer adı Nasr Suresi'dir."
   },
   {
-    "type": "mcq",
+    "correctAnswer": "3",
     "options": [
       "10",
       "3",
       "5",
       "7"
     ],
-    "correctAnswer": "3",
+    "type": "mcq",
     "question": "Kevser Suresi kaç ayetten oluşmaktadır?",
     "title": "Kontrol Sorusu"
   },
   {
-    "title": "Kontrol Sorusu",
+    "question": "Kur'an-ı Kerim'in en kısa suresi hangisidir?",
+    "correctAnswer": "Kevser",
     "options": [
       "Nas",
       "İhlas",
       "Kevser",
       "Fatiha"
     ],
-    "correctAnswer": "Kevser",
-    "question": "Kur'an-ı Kerim'in en kısa suresi hangisidir?",
-    "type": "mcq"
+    "type": "mcq",
+    "title": "Kontrol Sorusu"
   },
   {
-    "type": "mcq",
+    "correctAnswer": "Fakirlik",
     "question": "\"Kevser\" kelimesi aşağıdaki anlamlardan hangisine gelmez?",
     "title": "Kontrol Sorusu",
     "options": [
@@ -256,46 +256,46 @@
       "Bereket",
       "Maddi çokluk"
     ],
-    "correctAnswer": "Fakirlik"
+    "type": "mcq"
   },
   {
-    "correctAnswer": "Nahr Suresi",
     "type": "mcq",
+    "title": "Kontrol Sorusu",
+    "correctAnswer": "Nahr Suresi",
+    "question": "Kevser Suresi, ikinci ayetinde kurbandan bahsedildiği için hangi adla da anılır?",
     "options": [
       "Felak Suresi",
       "Nahr Suresi",
       "İhlas Suresi",
       "Nas Suresi"
-    ],
-    "question": "Kevser Suresi, ikinci ayetinde kurbandan bahsedildiği için hangi adla da anılır?",
-    "title": "Kontrol Sorusu"
+    ]
   },
   {
-    "type": "mcq",
-    "question": "Müşriklerin Hz. Peygamber için kullandığı \"ebter\" ifadesi ne anlama gelmektedir?",
-    "correctAnswer": "Nesli kesik",
-    "title": "Kontrol Sorusu",
     "options": [
       "Güçlü",
       "Nesli kesik",
       "Çok bilge",
       "Çok şanslı"
-    ]
+    ],
+    "type": "mcq",
+    "correctAnswer": "Nesli kesik",
+    "title": "Kontrol Sorusu",
+    "question": "Müşriklerin Hz. Peygamber için kullandığı \"ebter\" ifadesi ne anlama gelmektedir?"
   },
   {
     "question": "Hz. Peygamber'in soyu kimlerin çocukları ile devam etmiştir?",
-    "correctAnswer": "Hz. Fatıma'nın çocukları",
     "type": "mcq",
+    "correctAnswer": "Hz. Fatıma'nın çocukları",
+    "title": "Kontrol Sorusu",
     "options": [
       "Hz. Ömer'in çocukları",
       "Hz. Fatıma'nın çocukları",
       "Hz. Ebubekir'in çocukları",
       "Hz. Ali ve Hz. Ayşe'nin çocukları"
-    ],
-    "title": "Kontrol Sorusu"
+    ]
   },
   {
-    "title": "Kontrol Sorusu",
+    "correctAnswer": "Allah'ı anmak ve nimetlerine şükretmek için",
     "options": [
       "Eğlence için",
       "Sadece uyumadan önce",
@@ -303,7 +303,7 @@
       "Allah'ı anmak ve nimetlerine şükretmek için"
     ],
     "question": "Kevser Suresi genellikle hangi amaçla okunur?",
-    "correctAnswer": "Allah'ı anmak ve nimetlerine şükretmek için",
+    "title": "Kontrol Sorusu",
     "type": "mcq"
   }
 ]

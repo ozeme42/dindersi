@@ -1,399 +1,399 @@
 [
   {
-    "id": "concept_6tZqy926Ef08vFzF22NE_0",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Sadoğulları"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_1",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Abdullah"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_2",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Mevlit Kandili"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_3",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "4Wm4fBRV2cx9QxFLQPDH",
     "content": {
       "text": "Halime Hatun"
     },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "createdAt": "2026-09-21T20:32:55.097Z",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "6tZqy926Ef08vFzF22NE"
   },
   {
-    "id": "concept_6tZqy926Ef08vFzF22NE_4",
+    "id": "CO4bXuPDjBYQgDwxTesM",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "createdAt": "2026-09-21T20:32:55.103Z",
+    "type": "definition",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "term": "Fil Vakası",
+      "definition": "İslam peygamberinin doğduğu yıl Kâbe'yi yıkmak amacıyla Mekke'ye gelen ordunun mucizevi bir şekilde hezimete uğradığı tarihi olay."
+    }
+  },
+  {
+    "id": "D2q3QX2kD1BOi9TI143l",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "type": "definition",
+    "content": {
+      "definition": "Peygamberimizin sütannesinin adı",
+      "term": "Halime"
+    },
+    "createdAt": "2026-09-21T20:32:55.101Z"
+  },
+  {
+    "id": "GhVHmnadgsctAw2ZqOTF",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "type": "concept",
+    "content": {
+      "text": "Sadoğulları"
+    },
+    "createdAt": "2026-09-21T20:32:55.097Z"
+  },
+  {
+    "id": "KRQyRmF0RwdzynYKClcC",
+    "content": {
+      "definition": "Peygamberimizin dedesinin adı",
+      "term": "Abdülmuttalib"
+    },
+    "createdAt": "2026-09-21T20:32:55.102Z",
+    "type": "definition",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "LhVHaEsJnZUFt5gMK5m1",
+    "type": "sentence",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "createdAt": "2026-09-21T20:32:55.105Z",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "content": {
+      "text": "Sütannelik, göçebe kadınlar için önemli bir geçim kaynağıydı."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "OJaM9s2n08LavtUBXnnY",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "type": "concept",
+    "createdAt": "2026-09-21T20:32:55.099Z",
+    "content": {
+      "text": "Fil Vakası"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "Ou2A3oOUenvgpAWcu8yO",
+    "type": "definition",
+    "content": {
+      "term": "571",
+      "definition": "Peygamberimizin doğduğu yıl"
+    },
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "createdAt": "2026-09-21T20:32:55.101Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "6tZqy926Ef08vFzF22NE"
+  },
+  {
+    "id": "RH86XMpvZ630IfjOGSRG",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "sentence",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "createdAt": "2026-09-21T20:32:55.104Z",
+    "content": {
+      "text": "Çocukluğunun ilk yıllarını sütannesiyle geçirdi."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "VZ5wppBLEWy68HEErZAH",
+    "type": "concept",
+    "createdAt": "2026-09-21T20:32:55.099Z",
+    "content": {
+      "text": "Mekke"
+    },
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "6tZqy926Ef08vFzF22NE"
+  },
+  {
+    "id": "VgSQAkTBAhB6mZ3tCJOV",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Babası Abdullah, annesi Amine'dir."
+    },
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "type": "sentence",
+    "createdAt": "2026-09-21T20:32:55.104Z",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7"
+  },
+  {
+    "id": "ab7vx60fNZR33hJNDE4l",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "createdAt": "2026-09-21T20:32:55.097Z",
+    "content": {
+      "text": "Abdullah"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7"
+  },
+  {
+    "id": "at4VHpPT526Pw0UHTvGD",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "createdAt": "2026-09-21T20:32:55.106Z",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Dedesi Abdülmuttalib, ona Muhammed ismini verdi."
+    }
+  },
+  {
+    "id": "blDiEFptplY2bw5OqA0R",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "definition": "Peygamberimizin sütannesinin ait olduğu kabile",
+      "term": "Sadoğulları"
+    },
+    "type": "definition",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "createdAt": "2026-09-21T20:32:55.100Z"
+  },
+  {
+    "id": "cMuTEhTpnRmru3HcTPzP",
+    "createdAt": "2026-09-21T20:32:55.104Z",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "definition",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "content": {
+      "definition": "Mekke'de bulunan, Müslümanların ibadet ederken yöneldikleri ve yeryüzünde inşa edilen ilk kutsal ibadethane.",
+      "term": "Kâbe"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "ekGNkjNrTXjettZi7u5o",
+    "content": {
+      "definition": "Peygamberimizi kısa bir süre emziren, Hz. Hamza’nın da sütannesi olan hanım.",
+      "term": "Süveybe"
+    },
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-09-21T20:32:55.102Z",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "definition"
+  },
+  {
+    "id": "ernMKiRVrlAnI5NhQxc7",
+    "type": "sentence",
+    "content": {
+      "text": "Halime Hatun, Peygamberimizi iki yıl emzirdi ve Mekke'deki salgın hastalıklar nedeniyle annesi Amine, onu bir süre daha Halime Hatun'la bıraktı."
+    },
     "topicId": "6tZqy926Ef08vFzF22NE",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Abdülmuttalib"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "createdAt": "2026-09-21T20:32:55.106Z"
   },
   {
-    "id": "concept_6tZqy926Ef08vFzF22NE_5",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "571"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_6",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Amine"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_7",
+    "id": "fHL5YXW45lTjscIfOsHH",
+    "createdAt": "2026-09-21T20:32:55.099Z",
     "type": "concept",
     "topicId": "6tZqy926Ef08vFzF22NE",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Süveybe"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    }
   },
   {
-    "id": "concept_6tZqy926Ef08vFzF22NE_8",
-    "type": "concept",
+    "id": "hq7EKGyMNuIezUDeyIzF",
     "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Halime"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_9",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Fil Vakası"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_10",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Mekke"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "concept_6tZqy926Ef08vFzF22NE_11",
-    "type": "concept",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Kâbe"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_0",
     "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Sadoğulları",
-      "definition": "Peygamberimizin sütannesinin ait olduğu kabile"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_1",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Abdullah",
-      "definition": "Peygamberimizin babasının adı"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_2",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Mevlit Kandili",
-      "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_3",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "571",
-      "definition": "Peygamberimizin doğduğu yıl"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_4",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Halime",
-      "definition": "Peygamberimizin sütannesinin adı"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_5",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-09-21T20:32:55.101Z",
     "content": {
       "term": "Amine",
       "definition": "Peygamberimizin annesinin adı"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    }
   },
   {
-    "id": "def_6tZqy926Ef08vFzF22NE_6",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
+    "id": "iDIAa0ZwIM0JblF4EPEA",
+    "content": {
+      "text": "Abdülmuttalib"
+    },
+    "createdAt": "2026-09-21T20:32:55.098Z",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Mekke",
-      "definition": "Peygamberimizin doğduğu şehir"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "type": "concept",
+    "topicId": "6tZqy926Ef08vFzF22NE"
   },
   {
-    "id": "def_6tZqy926Ef08vFzF22NE_7",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Abdülmuttalib",
-      "definition": "Peygamberimizin dedesinin adı"
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_8",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Süveybe",
-      "definition": "Peygamberimizi kısa bir süre emziren, Hz. Hamza’nın da sütannesi olan hanım."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_9",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Halime Hatun",
-      "definition": "Sadoğulları kabilesinden olan, İslam peygamberini bebeklik ve çocukluk döneminin ilk yıllarında emzirip büyüten göçebe kadın."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_10",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Fil Vakası",
-      "definition": "İslam peygamberinin doğduğu yıl Kâbe'yi yıkmak amacıyla Mekke'ye gelen ordunun mucizevi bir şekilde hezimete uğradığı tarihi olay."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "def_6tZqy926Ef08vFzF22NE_11",
-    "type": "definition",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Kâbe",
-      "definition": "Mekke'de bulunan, Müslümanların ibadet ederken yöneldikleri ve yeryüzünde inşa edilen ilk kutsal ibadethane."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_0",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Babası Abdullah, annesi Amine'dir."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_1",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Çocukluğunun ilk yıllarını sütannesiyle geçirdi."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_2",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimizin babası Abdullah, Suriye'den dönerken hastalanıp vefat etmiştir."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_3",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "id": "iZmSfxziKY0ceJmoTlNE",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Hz. Hamza ile süt kardeşidir."
     },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_4",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "type": "sentence",
     "topicId": "6tZqy926Ef08vFzF22NE",
+    "createdAt": "2026-09-21T20:32:55.105Z"
+  },
+  {
+    "id": "kuJ4yMFxLCiI8DhHV3NS",
+    "createdAt": "2026-09-21T20:32:55.100Z",
+    "topicId": "6tZqy926Ef08vFzF22NE",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Kâbe"
+    }
+  },
+  {
+    "id": "lQqY2wa0skbxYJuAEVZY",
+    "content": {
+      "text": "Peygamberimizin doğduğu dönemde Mekke'nin ileri gelenleri, çocuklarını sağlıklı gelişimleri ve dil becerilerini geliştirmeleri için göçebe kabilelerdeki sütannelere verirlerdi."
+    },
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "sentence",
+    "createdAt": "2026-09-21T20:32:55.106Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "6tZqy926Ef08vFzF22NE"
+  },
+  {
+    "id": "mFMnrYWSRLYREdKlu4a0",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "createdAt": "2026-09-21T20:32:55.099Z",
+    "type": "concept",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Halime"
+    }
+  },
+  {
+    "id": "mlu6mElsoEn2tCBs8Rad",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Amine"
+    },
+    "createdAt": "2026-09-21T20:32:55.099Z",
+    "type": "concept",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7"
+  },
+  {
+    "id": "nRWnzMBvMASmQXI0BdMb",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-09-21T20:32:55.098Z",
+    "content": {
+      "text": "571"
+    },
+    "type": "concept",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7"
+  },
+  {
+    "id": "qpeiZSKW7J8KUEuIMjBg",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "content": {
+      "text": "Hz. Muhammed (sav), 571 yılında Mekke'de, Fil Vakası'nın yaşandığı yıl doğdu."
+    },
+    "createdAt": "2026-09-21T20:32:55.105Z"
+  },
+  {
+    "id": "rBBiCjfXIFV9tJAxLwvH",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "content": {
+      "text": "Peygamberimizin babası Abdullah, Suriye'den dönerken hastalanıp vefat etmiştir."
+    },
+    "type": "sentence",
+    "createdAt": "2026-09-21T20:32:55.105Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "6tZqy926Ef08vFzF22NE"
+  },
+  {
+    "id": "rQAHuKtMj719kIRBYx7A",
+    "createdAt": "2026-09-21T20:32:55.106Z",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "content": {
+      "text": "Sütannesi Halime Hatun'dur."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence"
+  },
+  {
+    "id": "sI9DSzLLU1c5dEMaqnxy",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "content": {
+      "definition": "İslam peygamberinin dünyaya geldiği Rebiyülevvel ayının on ikinci gecesinde kutlanan mübarek gece.",
+      "term": "Mevlit Kandili"
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "createdAt": "2026-09-21T20:32:55.100Z"
+  },
+  {
+    "id": "t8EJN2mJCYoNHEX4SfmR",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Doğum günü, Mevlit Kandili olarak kutlanır."
     },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "sentence",
+    "createdAt": "2026-09-21T20:32:55.105Z",
+    "topicId": "6tZqy926Ef08vFzF22NE"
   },
   {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_5",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
+    "id": "uykcAJtbsPOFDJJAf8hk",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "text": "Hz. Muhammed (sav), 571 yılında Mekke'de, Fil Vakası'nın yaşandığı yıl doğdu."
+      "definition": "Sadoğulları kabilesinden olan, İslam peygamberini bebeklik ve çocukluk döneminin ilk yıllarında emzirip büyüten göçebe kadın.",
+      "term": "Halime Hatun"
     },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "createdAt": "2026-09-21T20:32:55.103Z",
+    "topicId": "6tZqy926Ef08vFzF22NE"
   },
   {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_6",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
+    "id": "vE2cPZCtIkuJ2Y66pJ36",
+    "createdAt": "2026-09-21T20:32:55.101Z",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "topicId": "6tZqy926Ef08vFzF22NE",
     "content": {
-      "text": "Sütannelik, göçebe kadınlar için önemli bir geçim kaynağıydı."
+      "term": "Mekke",
+      "definition": "Peygamberimizin doğduğu şehir"
     },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_7",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "id": "wQOfLn3VTkEG6tmRjegf",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "concept",
     "content": {
-      "text": "Sütannesi Halime Hatun'dur."
+      "text": "Mevlit Kandili"
     },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "topicId": "6tZqy926Ef08vFzF22NE",
+    "createdAt": "2026-09-21T20:32:55.097Z"
   },
   {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_8",
-    "type": "sentence",
+    "id": "xCsXTLrEA38yhTyCcx7p",
     "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Halime Hatun, Peygamberimizi iki yıl emzirdi ve Mekke'deki salgın hastalıklar nedeniyle annesi Amine, onu bir süre daha Halime Hatun'la bıraktı."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_9",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "text": "Peygamberimizin doğduğu dönemde Mekke'nin ileri gelenleri, çocuklarını sağlıklı gelişimleri ve dil becerilerini geliştirmeleri için göçebe kabilelerdeki sütannelere verirlerdi."
+      "definition": "Peygamberimizin babasının adı",
+      "term": "Abdullah"
     },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
-  },
-  {
-    "id": "sentence_6tZqy926Ef08vFzF22NE_10",
-    "type": "sentence",
-    "topicId": "6tZqy926Ef08vFzF22NE",
-    "unitId": "yz1rOJf7uA0eS6BRYJN7",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Dedesi Abdülmuttalib, ona Muhammed ismini verdi."
-    },
-    "updatedAt": "2026-09-21T20:32:54.909Z"
+    "createdAt": "2026-09-21T20:32:55.100Z",
+    "type": "definition"
   }
 ]

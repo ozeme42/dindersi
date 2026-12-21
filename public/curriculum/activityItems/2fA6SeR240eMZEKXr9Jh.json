@@ -2,431 +2,319 @@
   {
     "id": "0wDoC1QhKN5m8JMwQKAX",
     "type": "definition",
-    "content": {
-      "definition": "Yüce Allah'ın emir ve yasaklarını melek aracılığıyla peygamberlerine bildirmesidir.",
-      "term": "Vahiy"
-    },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 159000000
-    },
     "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "content": {
+      "term": "Vahiy",
+      "definition": "Yüce Allah'ın emir ve yasaklarını melek aracılığıyla peygamberlerine bildirmesidir."
+    },
+    "createdAt": "2026-09-19T11:14:01.159Z",
     "courseId": "8dWTFfJd7fb2jTCVkXNb"
   },
   {
     "id": "15OyFNCjymR619x34gyD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 154000000
-    },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Kur'an-ı Kerim"
     },
     "type": "concept",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.154Z",
+    "topicId": "2fA6SeR240eMZEKXr9Jh"
   },
   {
     "id": "39aIMRsvWQIEjvbXuqLI",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "concept",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.156Z",
     "content": {
       "text": "Şefaat"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 156000000
     }
   },
   {
     "id": "8KOlIAgQoShc0bvvWALE",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Kur'an okunurken onu saygıyla dinlememiz gerekir."
     },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 162000000
-    }
+    "createdAt": "2026-09-19T11:14:01.162Z",
+    "topicId": "2fA6SeR240eMZEKXr9Jh"
   },
   {
     "id": "BtQrw8Zm1KXUT6RJRXiW",
+    "type": "definition",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "definition": "Rahman ve Rahim olan Allah'ın adıyla",
       "term": "Besmele"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 158000000
-    },
-    "type": "definition",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "createdAt": "2026-09-19T11:14:01.158Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
   },
   {
     "id": "D9eTiISRWtRULs3bM02s",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "concept",
+    "createdAt": "2026-09-19T11:14:01.155Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Abdest"
     },
-    "type": "concept",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 155000000
-    }
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
   },
   {
     "id": "DVwHF91HCwbniUlVyToK",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 161000000
-    },
     "type": "sentence",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Kur'an-ı Kerim İslam dininin temel kaynağıdır."
     },
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.161Z"
   },
   {
     "id": "E2cCkqBpsaFeTP8yyKER",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-19T11:14:01.160Z",
+    "type": "definition",
     "content": {
-      "term": "İstiğfar",
-      "definition": "İşlenen günah ve hatalardan dolayı Yüce Allah'tan bağışlanma dilemek ve af istemektir."
+      "definition": "İşlenen günah ve hatalardan dolayı Yüce Allah'tan bağışlanma dilemek ve af istemektir.",
+      "term": "İstiğfar"
     },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 160000000
-    },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "definition"
+    "topicId": "2fA6SeR240eMZEKXr9Jh"
   },
   {
     "id": "HpTyGb4nYEMCjpd2EJwG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 155000000
-    },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "type": "concept",
     "content": {
       "text": "Eûzübesmele"
     },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "concept"
+    "createdAt": "2026-09-19T11:14:01.155Z",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
   },
   {
     "id": "MUtsBked9FMO8ZjQsZEs",
+    "type": "sentence",
     "content": {
       "text": "Abdest almak bedensel ve manevi temizlik sağlar."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 162000000
-    },
-    "type": "sentence",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.162Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
   },
   {
     "id": "NRyFnT6daK6UjQ0NfXZn",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 155000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-19T11:14:01.155Z",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "type": "concept",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Besmele"
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "concept"
+    }
   },
   {
     "id": "NYq3xUf4dZ3WKJFbkV6f",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 157000000
-    },
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "type": "concept",
+    "createdAt": "2026-09-19T11:14:01.157Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Dua"
-    },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    }
   },
   {
     "id": "NfOjEQ5YKK2Dj61sLyXI",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "definition",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "content": {
-      "definition": "Harflerin doğru okunmasını sağlayan üstün, esre ve ötre gibi sesli okuma işaretleridir.",
-      "term": "Hareke"
-    },
     "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 160000000
+    "createdAt": "2026-09-19T11:14:01.160Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "definition",
+    "content": {
+      "term": "Hareke",
+      "definition": "Harflerin doğru okunmasını sağlayan üstün, esre ve ötre gibi sesli okuma işaretleridir."
     }
   },
   {
     "id": "SBBowu8hrpKj7tSHrkNp",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "content": {
       "text": "İstiaze her türlü kötülükten Allah'a sığınmaktır."
     },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "createdAt": "2026-09-19T11:14:01.162Z",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 162000000
-    },
     "courseId": "8dWTFfJd7fb2jTCVkXNb"
   },
   {
     "id": "STRljtVLfbSprhtfjyPg",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Kur'an okumak Müslümanlar için bir ibadettir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 161000000
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.161Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "sentence"
   },
   {
     "id": "TAZSutRWbEBWK8fDOFOy",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 158000000
-    },
+    "createdAt": "2026-09-19T11:14:01.158Z",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "definition",
     "content": {
-      "term": "Eûzübesmele",
-      "definition": "Kur'an-ı Kerim okumaya başlarken kovulmuş şeytandan Allah'a sığınma"
-    },
-    "type": "definition"
+      "definition": "Kur'an-ı Kerim okumaya başlarken kovulmuş şeytandan Allah'a sığınma",
+      "term": "Eûzübesmele"
+    }
   },
   {
     "id": "Wm06JmA8zztJ6xo2PcYb",
-    "type": "concept",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "createdAt": "2026-09-19T11:14:01.156Z",
+    "type": "concept",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Vahiy"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 156000000
     },
     "unitId": "SxbbRsztz3FrWwzGVAoh"
   },
   {
     "id": "aKKPPrJ4zddFXYQJ3o1R",
-    "type": "definition",
+    "content": {
+      "term": "Dua",
+      "definition": "İnsanın bütün benliğiyle Yüce Allah'a yönelerek isteklerini, arzularını ve şükranlarını O'na iletmesidir."
+    },
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "content": {
-      "definition": "İnsanın bütün benliğiyle Yüce Allah'a yönelerek isteklerini, arzularını ve şükranlarını O'na iletmesidir.",
-      "term": "Dua"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 160000000
-    },
+    "createdAt": "2026-09-19T11:14:01.160Z",
+    "type": "definition",
     "topicId": "2fA6SeR240eMZEKXr9Jh"
   },
   {
     "id": "bihHZmq7P1wJ6IDgZAZr",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 161000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "sentence",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "content": {
       "text": "Kur'an okumaya eûzübesmele çekilerek başlanması gerekir."
-    }
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.161Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "2fA6SeR240eMZEKXr9Jh"
   },
   {
     "id": "fJJsYRQXIL7qr8NAGdxa",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "type": "concept",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.156Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "Hareke"
-    },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 156000000
     }
   },
   {
     "id": "go55Cro8ddSwSMjALeup",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 157000000
-    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "createdAt": "2026-09-19T11:14:01.157Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "term": "İstiaze",
       "definition": "Her türlü kötülükten ve zarardan Yüce Allah'a sığınıp yalnızca O'ndan yardım istemektir."
     },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+    "type": "definition"
   },
   {
     "id": "hBUXDz9ihjiBxD35COp0",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 162000000
-    },
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "content": {
       "text": "Kur'an-ı Kerim yüz on dört sureden oluşur."
     },
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "type": "sentence"
+    "createdAt": "2026-09-19T11:14:01.162Z"
   },
   {
     "id": "mjXfchD2MAR2Lk6Ue7qC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 157000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "definition",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
     "content": {
       "term": "Kur'an-ı Kerim",
       "definition": "Yüce Allah tarafından gönderilen ve günümüze kadar hiç değişmeden gelen ilahi kitaptır."
     },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicId": "2fA6SeR240eMZEKXr9Jh"
+    "createdAt": "2026-09-19T11:14:01.157Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
   },
   {
     "id": "ptQSfvpYWt3DvP36WiNl",
-    "content": {
-      "term": "Şefaat",
-      "definition": "Kıyamet gününde inananların bağışlanması için Allah katında bulunulacak yardım"
-    },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-19T11:14:01.159Z",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 159000000
+    "content": {
+      "definition": "Kıyamet gününde inananların bağışlanması için Allah katında bulunulacak yardım",
+      "term": "Şefaat"
     },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "type": "definition"
   },
   {
     "id": "rLNWLLFSuFgp4ZRtmpi8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 161000000
-    },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
     "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "sentence",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "content": {
       "text": "En hayırlınız Kur'an'ı öğrenen ve öğretendir."
     },
-    "type": "sentence",
-    "unitId": "SxbbRsztz3FrWwzGVAoh"
+    "createdAt": "2026-09-19T11:14:01.161Z"
   },
   {
     "id": "s6JlXApslpzAjXhgLvoh",
     "type": "definition",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-19T11:14:01.158Z",
     "content": {
-      "definition": "Hem bedensel hem de manevi temizlik sağlayan ibadet hazırlığıdır.",
-      "term": "Abdest"
+      "term": "Abdest",
+      "definition": "Hem bedensel hem de manevi temizlik sağlayan ibadet hazırlığıdır."
     },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
     "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 158000000
-    }
+    "topicId": "2fA6SeR240eMZEKXr9Jh"
   },
   {
     "id": "uODmVp1DHT9KyubRdyuE",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "createdAt": "2026-09-19T11:14:01.155Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "concept",
     "content": {
       "text": "İstiaze"
     },
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "type": "concept",
-    "topicId": "2fA6SeR240eMZEKXr9Jh",
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 155000000
-    }
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
   },
   {
     "id": "wSv1LxKcaxWBUTSxe8li",
-    "courseId": "8dWTFfJd7fb2jTCVkXNb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789816441,
-      "nanoseconds": 156000000
-    },
-    "type": "concept",
     "content": {
       "text": "İstiğfar"
     },
-    "unitId": "SxbbRsztz3FrWwzGVAoh",
-    "topicId": "2fA6SeR240eMZEKXr9Jh"
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:01.156Z",
+    "topicId": "2fA6SeR240eMZEKXr9Jh",
+    "type": "concept",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
   }
 ]

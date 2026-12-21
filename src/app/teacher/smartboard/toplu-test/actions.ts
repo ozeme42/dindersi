@@ -6,7 +6,8 @@ import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
 import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
 import { getQuestionsFromBank } from '@/lib/quiz-actions';
 import { getAdminDb } from '@/lib/firebase-admin';
-import { requireTeacher, sanitizePathSegment } from '@/lib/server-auth';
+import { requireTeacher, sanitizePathSegment, serializeFirestoreData } from '@/lib/server-auth';
+import { ensureContainerCurriculumFresh, recordCurriculumUpdate } from '@/lib/live-curriculum-sync';
 import type { GetQuizInput } from '@/lib/types';
 
 export interface ClassTestQuestion {
@@ -140,17 +141,42 @@ async function ensureTestsDirectory() {
   }
 }
 
+function toTestSummary(test: ClassTest): ClassTestSummary {
+  const questions = Array.isArray(test.questions) ? test.questions : [];
+  return {
+    id: test.id,
+    title: test.title || 'İsimsiz Test',
+    description: test.description,
+    className: test.className,
+    courseName: test.courseName,
+    defaultDurationSeconds: test.defaultDurationSeconds || 0,
+    questionCount: questions.length,
+    mcqCount: questions.filter(q => q.type === 'mcq').length,
+    openEndedCount: questions.filter(q => q.type === 'open_ended').length,
+    createdAt: test.createdAt || new Date().toISOString()
+  };
+}
+
 /**
  * Kayıtlı tüm testlerin özet listesini döner.
  */
 export async function getClassTests(): Promise<{ success: boolean; tests: ClassTestSummary[]; error?: string }> {
   try {
     await requireTeacher();
+    await ensureContainerCurriculumFresh();
     await ensureTestsDirectory();
     const indexPath = path.join(TESTS_DIR, 'index.json');
-    const content = await fs.readFile(indexPath, 'utf-8');
-    const tests: ClassTestSummary[] = JSON.parse(content);
-    return { success: true, tests: tests.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()) };
+    try {
+      const content = await fs.readFile(indexPath, 'utf-8');
+      const tests: ClassTestSummary[] = JSON.parse(content);
+      return { success: true, tests: tests.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()) };
+    } catch {
+      // Yerel dosya yoksa/okunamıyorsa Firestore yedeğinden dön
+      const snap = await getAdminDb().collection('class_tests').get();
+      const tests = snap.docs.map(d => toTestSummary({ ...(serializeFirestoreData(d.data()) as any), id: d.id } as ClassTest));
+      tests.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+      return { success: true, tests };
+    }
   } catch (error: any) {
     console.error('Error in getClassTests:', error);
     return { success: false, tests: [], error: error.message };
@@ -163,6 +189,7 @@ export async function getClassTests(): Promise<{ success: boolean; tests: ClassT
 export async function getClassTestById(id: string): Promise<{ success: boolean; test?: ClassTest; error?: string }> {
   try {
     await requireTeacher();
+    await ensureContainerCurriculumFresh();
     const safeId = sanitizePathSegment(id);
     await ensureTestsDirectory();
     const filePath = path.join(TESTS_DIR, `${safeId}.json`);
@@ -173,7 +200,7 @@ export async function getClassTestById(id: string): Promise<{ success: boolean; 
     } catch {
       const dbSnap = await getAdminDb().collection('class_tests').doc(safeId).get();
       if (dbSnap.exists) {
-        return { success: true, test: dbSnap.data() as ClassTest };
+        return { success: true, test: { ...(serializeFirestoreData(dbSnap.data()) as any), id: dbSnap.id } as ClassTest };
       }
       throw new Error('Test bulunamadı');
     }
@@ -194,50 +221,56 @@ export async function saveClassTest(test: ClassTest): Promise<{ success: boolean
     }
 
     const safeId = sanitizePathSegment(test.id);
-    await ensureTestsDirectory();
-    const filePath = path.join(TESTS_DIR, `${safeId}.json`);
     const testPayload: ClassTest = {
       ...test,
       id: safeId,
       createdAt: test.createdAt || new Date().toISOString(),
       updatedAt: new Date().toISOString(),
     };
-    await fs.writeFile(filePath, JSON.stringify(testPayload, null, 2), 'utf-8');
 
-    // Cloud Firestore mirror (App Hosting / stateless runtime persistence)
-    await getAdminDb().collection('class_tests').doc(safeId).set(testPayload, { merge: true }).catch((e) => {
-      console.warn('Firestore mirror warning (saveClassTest):', e);
-    });
-
-    // index.json güncelle
-    const indexPath = path.join(TESTS_DIR, 'index.json');
-    let index: ClassTestSummary[] = [];
+    // 1. Firestore (kalıcı ana kaynak) — yerel dosya yazılamasa bile kayıt kaybolmaz
+    let savedToFirestore = false;
     try {
-      const content = await fs.readFile(indexPath, 'utf-8');
-      index = JSON.parse(content);
-    } catch {}
-
-    const summary: ClassTestSummary = {
-      id: safeId,
-      title: testPayload.title,
-      description: testPayload.description,
-      className: testPayload.className,
-      courseName: testPayload.courseName,
-      defaultDurationSeconds: testPayload.defaultDurationSeconds,
-      questionCount: testPayload.questions.length,
-      mcqCount: testPayload.questions.filter(q => q.type === 'mcq').length,
-      openEndedCount: testPayload.questions.filter(q => q.type === 'open_ended').length,
-      createdAt: testPayload.createdAt
-    };
-
-    const existingIndex = index.findIndex(t => t.id === safeId);
-    if (existingIndex !== -1) {
-      index[existingIndex] = summary;
-    } else {
-      index.unshift(summary);
+      await getAdminDb().collection('class_tests').doc(safeId).set(testPayload, { merge: true });
+      savedToFirestore = true;
+    } catch (e) {
+      console.warn('Firestore save warning (saveClassTest):', e);
     }
 
-    await fs.writeFile(indexPath, JSON.stringify(index, null, 2), 'utf-8');
+    // 2. Yerel önbellek dosyaları (best-effort)
+    let savedToFiles = false;
+    try {
+      await ensureTestsDirectory();
+      const filePath = path.join(TESTS_DIR, `${safeId}.json`);
+      await fs.writeFile(filePath, JSON.stringify(testPayload, null, 2), 'utf-8');
+
+      // index.json güncelle
+      const indexPath = path.join(TESTS_DIR, 'index.json');
+      let index: ClassTestSummary[] = [];
+      try {
+        const content = await fs.readFile(indexPath, 'utf-8');
+        index = JSON.parse(content);
+      } catch {}
+
+      const summary = toTestSummary(testPayload);
+      const existingIndex = index.findIndex(t => t.id === safeId);
+      if (existingIndex !== -1) {
+        index[existingIndex] = summary;
+      } else {
+        index.unshift(summary);
+      }
+
+      await fs.writeFile(indexPath, JSON.stringify(index, null, 2), 'utf-8');
+      savedToFiles = true;
+    } catch (fsErr) {
+      console.warn('Local test cache warning (saveClassTest):', fsErr);
+    }
+
+    if (!savedToFirestore && !savedToFiles) {
+      return { success: false, error: 'Test ne veritabanına ne de yerel önbelleğe kaydedilebildi.' };
+    }
+
+    await recordCurriculumUpdate({ classTests: true }).catch(() => {});
     return { success: true };
   } catch (error: any) {
     console.error('Error saving class test:', error);
@@ -252,22 +285,29 @@ export async function deleteClassTest(id: string): Promise<{ success: boolean; e
   try {
     await requireTeacher();
     const safeId = sanitizePathSegment(id);
-    await ensureTestsDirectory();
-    const filePath = path.join(TESTS_DIR, `${safeId}.json`);
-    await fs.unlink(filePath).catch(() => {});
+
     await getAdminDb().collection('class_tests').doc(safeId).delete().catch((e) => {
-      console.warn('Firestore mirror warning (deleteClassTest):', e);
+      console.warn('Firestore delete warning (deleteClassTest):', e);
     });
 
-    const indexPath = path.join(TESTS_DIR, 'index.json');
-    let index: ClassTestSummary[] = [];
     try {
-      const content = await fs.readFile(indexPath, 'utf-8');
-      index = JSON.parse(content);
+      await ensureTestsDirectory();
+      const filePath = path.join(TESTS_DIR, `${safeId}.json`);
+      await fs.unlink(filePath).catch(() => {});
+
+      const indexPath = path.join(TESTS_DIR, 'index.json');
+      let index: ClassTestSummary[] = [];
+      try {
+        const content = await fs.readFile(indexPath, 'utf-8');
+        index = JSON.parse(content);
+      } catch {}
       index = index.filter(t => t.id !== safeId);
       await fs.writeFile(indexPath, JSON.stringify(index, null, 2), 'utf-8');
-    } catch {}
+    } catch (fsErr) {
+      console.warn('Local test cache warning (deleteClassTest):', fsErr);
+    }
 
+    await recordCurriculumUpdate({ classTests: true }).catch(() => {});
     return { success: true };
   } catch (error: any) {
     console.error('Error deleting class test:', error);

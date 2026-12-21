@@ -1,24 +1,24 @@
 {
   "conceptDefinitions": [
     {
-      "concept": "Hareke",
-      "definition": "Kur'an harflerinin sesli olarak okunmasını sağlayan işaretlerin genel adıdır."
+      "definition": "Kur'an harflerinin sesli olarak okunmasını sağlayan işaretlerin genel adıdır.",
+      "concept": "Hareke"
     },
     {
-      "definition": "Harfin üzerine konulan yatık çizgidir; ince harfleri 'e', kalın harfleri 'a' sesiyle okutur.",
-      "concept": "Üstün"
+      "concept": "Üstün",
+      "definition": "Harfin üzerine konulan yatık çizgidir; ince harfleri 'e', kalın harfleri 'a' sesiyle okutur."
     },
     {
-      "concept": "Esre",
-      "definition": "Harfin altına konulan yatık çizgidir; ince harfleri 'i', kalın harfleri ise 'ı-i' arası bir sesle okutur."
+      "definition": "Harfin altına konulan yatık çizgidir; ince harfleri 'i', kalın harfleri ise 'ı-i' arası bir sesle okutur.",
+      "concept": "Esre"
     },
     {
       "concept": "Ötre",
       "definition": "Harfin üzerine konulan ve küçük bir vav harfine benzeyen, ince harfleri 'u-ü', kalın harfleri 'u' sesiyle okutan işarettir."
     },
     {
-      "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan özel sesli harflerdir.",
-      "concept": "Peltek Harf"
+      "concept": "Peltek Harf",
+      "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan özel sesli harflerdir."
     }
   ],
   "notes": [

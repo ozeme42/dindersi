@@ -1,458 +1,458 @@
 [
   {
     "id": "15mIGSq5a8tIqSXHIgkG",
-    "type": "definition",
     "content": {
-      "term": "Nakşibendilik",
-      "definition": "Gönlü ilahi sevgiden başka her şeyden temizlemeyi ve kalpten yapılan gizli anma yöntemini esas alan köklü tasavvufi ekol."
+      "definition": "Gönlü ilahi sevgiden başka her şeyden temizlemeyi ve kalpten yapılan gizli anma yöntemini esas alan köklü tasavvufi ekol.",
+      "term": "Nakşibendilik"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "type": "definition"
   },
   {
     "id": "1AVFMiiF99AlnwDyUzz1",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "type": "definition",
     "content": {
       "term": "Yesevilik",
       "definition": "Divan-ı Hikmet adlı eserin rehberliğinde şekillenen, Türk dünyasında ve Anadolu'nun İslamlaşmasında öncü rol oynayan ilk Türk tasavvuf ekolü."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "topicId": "XHHdPhqEtTPYJl4LLYT7"
   },
   {
     "id": "37ckecVLAqfuH8RsdaPH",
-    "type": "concept",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Tekke"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
     "createdAt": "2026-12-12T16:51:43.420Z"
   },
   {
     "id": "8AkMJ9T7woQruOSIoVSh",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "sentence",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Mevlevilik ekolünde sema gösterileri öne çıkar."
-    },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    }
   },
   {
     "id": "8YHvfBonYh73w9l8JtHV",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Yesevilik"
     },
     "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "concept",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "BAfS5yVHvDQJxlbbvcUM",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "type": "concept",
     "content": {
       "text": "Şebiarus"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "EBJEK7kU55OQ8XOZKwtm",
-    "type": "concept",
     "content": {
       "text": "Divan-ı Hikmet"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "type": "concept",
     "createdAt": "2026-12-12T16:51:43.420Z"
   },
   {
     "id": "Fm34lJgWlVRbQGMtpucO",
-    "type": "definition",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "content": {
       "term": "Mesnevi",
       "definition": "Mevlana Celaleddin Rumi'nin ahlaki ve tasavvufi öğütler içeren en ünlü eseri."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "definition"
   },
   {
     "id": "Hb5LRnjeRvC1Mi0rLBuJ",
-    "type": "definition",
     "content": {
       "term": "Semah",
       "definition": "Alevilik ve Bektaşilik geleneğinde bağlama eşliğinde yapılan tasavvufi uygulama."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "type": "definition"
   },
   {
     "id": "HnxoavsEKP6OhaooP4Yh",
     "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "content": {
       "text": "Mevlana ölümü Allah'a kavuşma zamanı kabul etmiştir."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:51:43.420Z"
   },
   {
     "id": "IVg6oXN6e3gaHPRGztdy",
-    "type": "definition",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
-      "term": "Zikir",
-      "definition": "Yüce Allah'ı unutmamak, O'nun yüce isimlerini dille ve kalple sürekli tekrar ederek manevi huzura kavuşmak amacıyla yapılan anma eylemi."
+      "definition": "Yüce Allah'ı unutmamak, O'nun yüce isimlerini dille ve kalple sürekli tekrar ederek manevi huzura kavuşmak amacıyla yapılan anma eylemi.",
+      "term": "Zikir"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "definition",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "IeApSsJLkcBsBo0cBEmU",
-    "type": "concept",
-    "content": {
-      "text": "Sema"
-    },
     "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "type": "concept",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "content": {
+      "text": "Sema"
+    }
   },
   {
     "id": "JLiVBdj62isyAehT3bzw",
     "type": "definition",
     "content": {
-      "term": "Divan-ı Hikmet",
-      "definition": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eser."
+      "definition": "Ahmed Yesevi'nin dinî ve ahlaki şiirlerini bir araya getirdiği Türkçe eser.",
+      "term": "Divan-ı Hikmet"
     },
     "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "KLWhVcuqhixpWZ7snvF8",
-    "type": "concept",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "content": {
       "text": "Tasavvuf"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "Tebsj4a2Xqq1nuEQQJtf",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "type": "definition",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
       "term": "Tekke",
       "definition": "Manevi terbiye ve adap kurallarının öğretildiği, yoksullara aşevi ve barınma hizmeti sunarak toplumsal dayanışmayı güçlendiren tasavvuf mekânı."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "U8WAIiHoBJ9KDIkR2noJ",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "type": "definition",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "term": "Tasavvuf",
       "definition": "İnsanın kalbini kötü duygu ve düşüncelerden arındırarak Allah'a sevgi, ihlas ve samimiyetle bağlanmasını amaçlayan dinî ve ahlaki yorum biçimi."
-    },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    }
   },
   {
     "id": "X1fvkMRbvzdfFj4HH2sx",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "type": "sentence",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
       "text": "Şebiarus kelimesi düğün gecesi anlamına gelmektedir."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "XXUxKJixIHyXVlxhBb1H",
-    "type": "concept",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
       "text": "Semah"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "type": "concept",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "topicId": "XHHdPhqEtTPYJl4LLYT7"
   },
   {
     "id": "a8BxKCSL2ba2pkXNQJ7m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Mutasavvıf",
       "definition": "İslam'ın ahlaki değerlerini ön plana çıkaran, insanları kötülüklerden uzaklaştırıp güzel ahlaka yönlendirmeye çalışan maneviyat önderi."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "topicId": "XHHdPhqEtTPYJl4LLYT7"
   },
   {
     "id": "bTFnLeCGUqkFvAsKMXsF",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "type": "sentence",
     "content": {
       "text": "Semah Alevilik Bektaşilik kültüründeki tasavvufi bir uygulamadır."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "c13tmM6cXgL8S64XZF1j",
-    "type": "concept",
     "content": {
       "text": "Mevlevilik"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "createdAt": "2026-12-12T16:51:43.420Z"
   },
   {
     "id": "cDJ72rcMgKBy7EMc9ObQ",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "term": "Dergâh",
       "definition": "Tasavvufi düşüncelerin öğretildiği, ahlak kurallarının işlendiği ve ihtiyaç sahiplerine yardım edilen mekân."
-    },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    }
   },
   {
     "id": "d6OthTXIsoFrvV6CYJf5",
     "type": "definition",
     "content": {
-      "term": "Mevlevilik",
-      "definition": "Konya merkezli gelişen, Mesnevi'deki ahlaki öğütleri ve ney eşliğindeki dönüş ritüelini merkeze alan, hoşgörü ve sevgi temelli tasavvufi yol."
+      "definition": "Konya merkezli gelişen, Mesnevi'deki ahlaki öğütleri ve ney eşliğindeki dönüş ritüelini merkeze alan, hoşgörü ve sevgi temelli tasavvufi yol.",
+      "term": "Mevlevilik"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "unitId": "NN6upwwAcroXSE3180oi"
   },
   {
     "id": "duS9Yomb5a63uMdu2CZA",
-    "type": "definition",
-    "content": {
-      "term": "Makalat",
-      "definition": "Hacı Bektaş Veli'nin temel düşüncelerini ve tasavvufi ilkelerini anlatan eseri."
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "definition",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "content": {
+      "definition": "Hacı Bektaş Veli'nin temel düşüncelerini ve tasavvufi ilkelerini anlatan eseri.",
+      "term": "Makalat"
+    }
   },
   {
     "id": "dxabfufXyFhQf2KFTuMh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "type": "concept",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
       "text": "Nakşibendilik"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "hRLrkyE2RP2ZPcHldMjg",
-    "type": "definition",
     "content": {
-      "term": "Sema",
-      "definition": "Mevlevilik kültüründe musiki eşliğinde icra edilen dönme ritüeli."
+      "definition": "Mevlevilik kültüründe musiki eşliğinde icra edilen dönme ritüeli.",
+      "term": "Sema"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "definition",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "i5qxHHvmdC6RIvFCXXfr",
     "type": "concept",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Makalat"
-    },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    }
   },
   {
     "id": "j5VR11fUPy3h22fJyDJr",
     "type": "definition",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "term": "Kadirilik",
       "definition": "Fütûhu'l-Gayb adlı eserin sahibinin düşüncelerine dayanan, ahlak eğitimini ve toplu sesli anma uygulamalarını önemseyen yaygın tasavvufi hareket."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "mRajZriHUlT75uDeLizA",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Dergâh"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "concept",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7"
   },
   {
     "id": "oYNl51HuWpIn2qPIcYdx",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Kadirilik"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:51:43.420Z"
   },
   {
     "id": "ptpYx7ZhsMEX8X0WxgQ8",
-    "type": "sentence",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
       "text": "Tasavvuf güzel ahlaklı bireyler yetiştirmeyi amaçlar."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "sentence"
   },
   {
     "id": "qOtV7MGjwYfQRjiKb5uA",
-    "type": "definition",
-    "content": {
-      "term": "Alevilik-Bektaşilik",
-      "definition": "Makalat adlı eserdeki ilkeleri benimseyen, sevgi, barış ve kardeşliği temel alan, cem ve dönüş hareketleriyle icra edilen kültürel ve tasavvufi gelenek."
-    },
     "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "type": "definition",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "content": {
+      "definition": "Makalat adlı eserdeki ilkeleri benimseyen, sevgi, barış ve kardeşliği temel alan, cem ve dönüş hareketleriyle icra edilen kültürel ve tasavvufi gelenek.",
+      "term": "Alevilik-Bektaşilik"
+    }
   },
   {
     "id": "sUmUW3whPuYivoI0uPmu",
-    "type": "concept",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
       "text": "Zikir"
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "type": "concept"
   },
   {
     "id": "tIQNepXMbeLg9iPRFAbc",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "type": "sentence",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Dergâhlar toplumda sosyal dayanışmayı ve yardımlaşmayı güçlendirmiştir."
-    },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    }
   },
   {
     "id": "tea9rom9vR6YPqtQLR3R",
-    "type": "concept",
     "content": {
       "text": "Alevilik-Bektaşilik"
     },
     "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "concept"
   },
   {
     "id": "vxW3vmWDjV9d3UCaEVT4",
-    "type": "sentence",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "unitId": "NN6upwwAcroXSE3180oi",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "content": {
       "text": "Ahmed Yesevi Divan-ı Hikmet isimli eseri yazmıştır."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "type": "sentence"
   },
   {
     "id": "wNxt8SQ58tAtMiE0UFtt",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:51:43.420Z",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Mesnevi"
-    },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    }
   },
   {
     "id": "x9gJWl1HXNNqRTZkKj3L",
     "type": "definition",
-    "content": {
-      "term": "Şebiarus",
-      "definition": "Mevlana Celaleddin Rumi'nin ölümünü dünyevi ayrılık değil Allah'a kavuşma anı olarak kabul ettiği ve 'düğün gecesi' anlamına gelen vuslat gecesi."
-    },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
+    "content": {
+      "definition": "Mevlana Celaleddin Rumi'nin ölümünü dünyevi ayrılık değil Allah'a kavuşma anı olarak kabul ettiği ve 'düğün gecesi' anlamına gelen vuslat gecesi.",
+      "term": "Şebiarus"
+    },
     "createdAt": "2026-12-12T16:51:43.420Z"
   },
   {
     "id": "yOPmMgyDW2uup78pOtDg",
+    "createdAt": "2026-12-12T16:51:43.420Z",
     "type": "concept",
-    "content": {
-      "text": "Mutasavvıf"
-    },
     "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "unitId": "NN6upwwAcroXSE3180oi",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:51:43.420Z"
+    "content": {
+      "text": "Mutasavvıf"
+    }
   },
   {
     "id": "zDDv9RMuNwu1DFqCDVMx",
-    "type": "sentence",
+    "unitId": "NN6upwwAcroXSE3180oi",
     "content": {
       "text": "Hacı Bektaş Veli Makalat isimli eserin yazarıdır."
     },
-    "topicId": "XHHdPhqEtTPYJl4LLYT7",
-    "unitId": "NN6upwwAcroXSE3180oi",
+    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "XHHdPhqEtTPYJl4LLYT7",
     "createdAt": "2026-12-12T16:51:43.420Z"
   }
 ]

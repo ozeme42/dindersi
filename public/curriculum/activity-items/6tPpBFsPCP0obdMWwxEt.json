@@ -1,1 +1,715 @@
-[{"id":"33rm4ZRIMGo9fGETrlFF","type":"concept","content":{"text":"Hz. Zekeriyya"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"5bKOxbTY1Lc0mPyoH1Yf","type":"definition","content":{"term":"Hz. Muhammed (sav)","definition":"Son peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"7sve3lCRyIlurnjQl7Zw","type":"concept","content":{"text":"Put"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"7y9jlsvtjsJKRiM5O3cX","type":"concept","content":{"text":"Firavun"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"9U0mQn5f9VQyUETW5GZq","type":"definition","content":{"term":"Hz. İbrahim","definition":"Ateşte yanmayan, Kâbe’yi yapan peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"AexvfCZ6f7Io6yyptbYe","type":"concept","content":{"text":"Davet"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"BEcimEap3CmvPuM7ssHL","type":"definition","content":{"term":"İncil","definition":"Hz. İsa’ya indirilen kitap."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"DQ3j4GrM1LIT3TojWcsE","type":"definition","content":{"term":"Hz. Nuh","definition":"Tufan mucizesi yaşayan peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"DXHL3bSmvBwyDtjp3q6E","type":"concept","content":{"text":"Ümmet"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"Dvp3ScrYFfRGrv8p7yhn","type":"concept","content":{"text":"Kızıldeniz"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"EFJcEHYadAIOyjzXvP4i","type":"definition","content":{"term":"Hz. Musa","definition":"Asasıyla denizi yaran peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"ET2YrDll2zEhBW7jLluG","type":"concept","content":{"text":"Kâbe"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"EbdgeAxbF7dgccfU5a9j","type":"concept","content":{"text":"Mucize"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"FI96ymIibcdOwZkwcZCd","type":"definition","content":{"term":"Hz. İsmail","definition":"Hz. İbrahim’in oğlu."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"FU6Je1qpCVyyO5798xpm","type":"concept","content":{"text":"Tevrat"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"G3UMvE3bynHtcjHwqyZl","type":"definition","content":{"term":"Firavun","definition":"Hz. Musa dönemindeki zalim kral."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"GsPj0nadL5yLZRBLWfyP","type":"concept","content":{"text":"Hanif"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"HNuPWfAcEE6dT1EpcxX7","type":"definition","content":{"term":"Sabır","definition":"Zorluklara karşı direnç göstermek."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"HyXmhvUZGkr80FzlHkMY","type":"definition","content":{"term":"Nil Nehri","definition":"Hz. Musa’nın sandıkla bırakıldığı nehir."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"ImIAmj0NM0ylGxB2nSpC","type":"definition","content":{"term":"Tevrat","definition":"Hz. Musa’ya indirilen kitap."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"IyMCMHmzmtd8HnhtcFHz","type":"concept","content":{"text":"Medyen"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"Iyp6efMGJN26dMZl373E","type":"definition","content":{"term":"Hz. Meryem","definition":"Hz. İsa’nın annesi."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"KXflvleqn7U3R03RxyBG","type":"definition","content":{"term":"Ülülazm","definition":"Zorluklara sabreden beş büyük peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"RdMS2ZRuiSPXiFy5Y3LJ","type":"definition","content":{"term":"Tevhit","definition":"Allah’ın birliğine inanmak."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"SqGVLoAfWovd2JpdfVGG","type":"definition","content":{"term":"Kavim","definition":"Ortak kültüre sahip insan topluluğu."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"TIfO0PmMpW6oF9yKSd1o","type":"concept","content":{"text":"Kıssadan Hisse"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"TM27Z9WKXAldqXpeZWiy","type":"concept","content":{"text":"Hz. Muhammed (sav)"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"TuVpNM5FkyQFhnHAvkNV","type":"concept","content":{"text":"Hz. Nuh"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"WHCYkAcScfIdHOTVg7KA","type":"definition","content":{"term":"Beytimukaddes","definition":"Mescid-i Aksa."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"WhwMSr0TquEYUHMBc2wj","type":"definition","content":{"term":"Kıssadan Hisse","definition":"Olaylardan ders çıkarmak."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"XrY1W8Av3Cb7hBrx2Ltf","type":"definition","content":{"term":"Cudi Dağı","definition":"Nuh’un gemisinin oturduğu dağ."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"YrFnfrDXJHHR4UTx3xTQ","type":"concept","content":{"text":"Tur Dağı"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"a8t8SjqfzB4NZxVojjOO","type":"concept","content":{"text":"Hz. Musa"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"brLlMBTfoTkyJMFxNr2B","type":"definition","content":{"term":"Hz. Yahya","definition":"Hz. Meryem’in akrabası olan peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"cOxG9sQpYTn89uotE7Ao","type":"definition","content":{"term":"Mucize","definition":"Peygamberliği kanıtlayan olağanüstü olay."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"dqH87PHxPp3YZZPBJe83","type":"definition","content":{"term":"Tur Dağı","definition":"Hz. Musa’nın vahiy aldığı dağ."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"egE5eUHpqTCmMiv3NRIy","type":"definition","content":{"term":"Kızıldeniz","definition":"Hz. Musa’nın ikiye ayırdığı deniz."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"fkL3w0vrrul5Xp3ZWsz3","type":"concept","content":{"text":"Hz. Meryem"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"g1cLa1wHu0bngwNMNHJq","type":"definition","content":{"term":"Hz. Harun","definition":"Hz. Musa’nın kardeşi ve yardımcısı."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"gCp1tf2ORkcu3oHgbqvi","type":"definition","content":{"term":"Put","definition":"Allah’tan başka tapınılan nesne."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"hOUV3ZivJ17K6B6WI6Kx","type":"concept","content":{"text":"Hz. İbrahim"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"lxdguG0O1Trkm88D4COI","type":"definition","content":{"term":"Davet","definition":"Doğru yola ve İslam'a çağrı."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"mqvo9y4jJYKEnZV3OkZn","type":"definition","content":{"term":"Hz. İsa","definition":"Babasız doğan peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"n0XC8CIO63S792V1XgHA","type":"definition","content":{"term":"Ümmet","definition":"Bir peygambere inanan topluluk."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"nnCxOSaIAwcHnhAW0FoG","type":"concept","content":{"text":"Hz. Harun"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"q4osJKLAlK5VkxaDy45u","type":"definition","content":{"term":"Kâbe","definition":"Hz. İbrahim’in inşa ettiği kutsal yapı."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"qUUVs63K58VUYDlreAXV","type":"concept","content":{"text":"Kavim"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"rnzhpLBAhsPfoXUOesLX","type":"concept","content":{"text":"Nil Nehri"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"sIqAmk3bQisVuEmM7BQW","type":"definition","content":{"term":"Hz. Zekeriyya","definition":"Hz. Meryem’i koruyan peygamber."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"sgnb4SVXQWGFXbVLKdhT","type":"concept","content":{"text":"Cudi Dağı"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"tJ92qQE6py1ac797Vgyh","type":"concept","content":{"text":"Tevhit"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"tyu57X6ZtirKlbSJBUm9","type":"concept","content":{"text":"Hz. İsmail"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"uKHcMHQg7Yih8yRqiJl7","type":"concept","content":{"text":"Şirk"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"ueMFBG5YrprzMCW47dOe","type":"concept","content":{"text":"Hz. İsa"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"uhEQOrqPfgC3mX39erdC","type":"concept","content":{"text":"Ülülazm"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"vKrGgRGZeVz9RzNYXpTi","type":"concept","content":{"text":"Hz. Yahya"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"vO29gUbs7QcyouVwV2GV","type":"concept","content":{"text":"Beytimukaddes"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"vPxyNbCE3853NqHjNObm","type":"definition","content":{"term":"Şirk","definition":"Allah’a ortak koşmak."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"yH3BPqaZcvO8oxkJ0txr","type":"concept","content":{"text":"Sabır"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"yxylVWMcPoVgOZo0ral6","type":"concept","content":{"text":"İncil"},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"zYryUveteneSA9XdtT99","type":"definition","content":{"term":"Medyen","definition":"Hz. Musa’nın çobanlık yaptığı şehir."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"},{"id":"zyvsID6OkUfFJdZIoBpA","type":"definition","content":{"term":"Hanif","definition":"Allah’ın birliğine inanan, şirkten uzak kimse."},"courseId":"9UqFYq2nwNkjBcq1mJ3o","unitId":"jKPXTstW3xKf0wa4VOiO","topicId":"6tPpBFsPCP0obdMWwxEt","createdAt":"2026-01-01T09:33:12.748Z"}]
+[
+  {
+    "id": "18wBzdXWpxejufsb1NNR",
+    "createdAt": "2026-10-05T18:58:31.147Z",
+    "content": {
+      "text": "Put"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "30Ub9dTqUYpjbH43fMOq",
+    "type": "definition",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.159Z",
+    "content": {
+      "term": "Kavim",
+      "definition": "Aralarında dil, kültür, gelenek birliği bulunan ve aynı soydan gelen insan topluluğunu ifade eder."
+    }
+  },
+  {
+    "id": "4LxL44be7Fx3VoHdQ1Zj",
+    "content": {
+      "text": "Tevhit"
+    },
+    "createdAt": "2026-10-05T18:58:31.152Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "51e795OduoX5r3atJlqe",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "definition",
+    "content": {
+      "definition": "Allah’a ortak koşmak.",
+      "term": "Şirk"
+    },
+    "createdAt": "2026-10-05T18:58:31.165Z"
+  },
+  {
+    "id": "6KM4vaXAZl31JaUDyBVt",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "createdAt": "2026-10-05T18:58:31.147Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "text": "Hz. Muhammed (sav)"
+    }
+  },
+  {
+    "id": "9SeGHGzdMsh6ZkQQ9mwI",
+    "createdAt": "2026-10-05T18:58:31.154Z",
+    "type": "concept",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "content": {
+      "text": "Hz. Yahya"
+    },
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "9efp3Q963RL9d6owpS3J",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.150Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "concept",
+    "content": {
+      "text": "Hz. İsmail"
+    }
+  },
+  {
+    "id": "B05GR0axbBUPdfJGyK4n",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.161Z",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "term": "Mucize",
+      "definition": "Peygamberlerin, haklılıklarını ve ilahi destek gördüklerini kanıtlamak amacıyla Allah'ın izniyle gerçekleştirdikleri olağanüstü olaylardır."
+    }
+  },
+  {
+    "id": "BuSXu0rYVfh5pqCUo8gd",
+    "createdAt": "2026-10-05T18:58:31.148Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "İncil"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "BxpBhBSD2C8BeWzEWkyO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.151Z",
+    "content": {
+      "text": "Medyen"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "CL4QOwxUyzklZEfoiVsN",
+    "createdAt": "2026-10-05T18:58:31.164Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "content": {
+      "definition": "Hz. İbrahim’in inşa ettiği kutsal yapı.",
+      "term": "Kâbe"
+    }
+  },
+  {
+    "id": "CVDg8sK2fSivzGJaBgHO",
+    "content": {
+      "term": "Firavun",
+      "definition": "Hz. Musa dönemindeki zalim kral."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition",
+    "createdAt": "2026-10-05T18:58:31.156Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "CfilyuG8qLo98ajMGC4G",
+    "createdAt": "2026-10-05T18:58:31.156Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "content": {
+      "term": "Sabır",
+      "definition": "Zorluklara karşı direnç göstermek."
+    },
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "CvAs3Le7FuDzgfClGDzD",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "term": "Medyen",
+      "definition": "Hz. Musa’nın çobanlık yaptığı şehir."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.165Z",
+    "type": "definition"
+  },
+  {
+    "id": "E1U3IEQrlNYPP6CSIrEk",
+    "type": "definition",
+    "createdAt": "2026-10-05T18:58:31.160Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "term": "Hz. Yahya",
+      "definition": "Hz. Meryem’in akrabası olan peygamber."
+    }
+  },
+  {
+    "id": "EIYtyWxrrle7bA6E7fFg",
+    "createdAt": "2026-10-05T18:58:31.154Z",
+    "type": "concept",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Şirk"
+    }
+  },
+  {
+    "id": "ENb0Mit9FWZewLftWtNe",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.149Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "content": {
+      "text": "Kâbe"
+    }
+  },
+  {
+    "id": "FiIfDfyVHIBkaSIa7PNh",
+    "type": "concept",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.146Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Hz. Zekeriyya"
+    }
+  },
+  {
+    "id": "GA2CTgvJC01OcPoLNvnE",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "term": "Kızıldeniz",
+      "definition": "Hz. Musa’nın ikiye ayırdığı deniz."
+    },
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.162Z"
+  },
+  {
+    "id": "J7VMRYBSJFOdI1sdyV57",
+    "content": {
+      "definition": "Babasız doğan peygamber.",
+      "term": "Hz. İsa"
+    },
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.163Z"
+  },
+  {
+    "id": "OovyacUXS52ZUgldqll0",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "definition": "Hz. Musa’nın sandıkla bırakıldığı nehir.",
+      "term": "Nil Nehri"
+    },
+    "createdAt": "2026-10-05T18:58:31.157Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "PWXDiNY4Ik8bO69F5ZGt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "definition": "İnkar edenlere karşı sergiledikleri büyük sabırları, kararlılıkları ve verdikleri çetin mücadeleler sebebiyle Kur'an-ı Kerim'de özellikle övülen beş büyük peygambere verilen unvandır.",
+      "term": "Ülülazm"
+    },
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "definition",
+    "createdAt": "2026-10-05T18:58:31.159Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "TnU1hqbAAHYLVIU2NuMq",
+    "type": "concept",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.152Z",
+    "content": {
+      "text": "Hz. Meryem"
+    }
+  },
+  {
+    "id": "VEEUZk552sXr3TU995pg",
+    "type": "definition",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.156Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "term": "Hz. Musa",
+      "definition": "Asasıyla denizi yaran peygamber."
+    }
+  },
+  {
+    "id": "XGGjvmj4rDuOn62v7SLb",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Kıssa"
+    },
+    "type": "concept",
+    "createdAt": "2026-10-05T18:58:31.155Z"
+  },
+  {
+    "id": "Xiu7LyB5xmSmNcxSiqfU",
+    "type": "concept",
+    "createdAt": "2026-10-05T18:58:31.148Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "content": {
+      "text": "Hz. İbrahim"
+    },
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "YVBTrG1GqGg5vaYOYggz",
+    "type": "definition",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "definition": "Son peygamber.",
+      "term": "Hz. Muhammed (sav)"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.155Z"
+  },
+  {
+    "id": "ZOyOebY94xALeP5FoJnq",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "concept",
+    "createdAt": "2026-10-05T18:58:31.153Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "text": "Beytimukaddes"
+    }
+  },
+  {
+    "id": "ZS0s2nsvcw3bzTzyCsJ1",
+    "createdAt": "2026-10-05T18:58:31.149Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "text": "Kızıldeniz"
+    }
+  },
+  {
+    "id": "a9XrbAhOqkfE6DJDsrLf",
+    "type": "concept",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.154Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "text": "Hz. Harun"
+    }
+  },
+  {
+    "id": "bmJUPePYEkpgnnqwNV3f",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition",
+    "content": {
+      "definition": "Hz. İbrahim’in oğlu.",
+      "term": "Hz. İsmail"
+    },
+    "createdAt": "2026-10-05T18:58:31.156Z"
+  },
+  {
+    "id": "cPfrvkoeddFBVuirW2Mg",
+    "content": {
+      "term": "İncil",
+      "definition": "Hz. İsa’ya indirilen kitap."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.155Z",
+    "type": "definition",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "cftGtWvIswzFvLwewT6e",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.158Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "definition": "Hz. İsa’nın annesi.",
+      "term": "Hz. Meryem"
+    }
+  },
+  {
+    "id": "crUyfaXr6SaclykZ8RV1",
+    "content": {
+      "text": "Tur Dağı"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.153Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "concept",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "cvglqYDjdP2ML6jofZbY",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.157Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "content": {
+      "definition": "Hz. Musa’ya indirilen kitap.",
+      "term": "Tevrat"
+    }
+  },
+  {
+    "id": "dRcQlajeh3YXRmMy1jLP",
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Hanif"
+    },
+    "createdAt": "2026-10-05T18:58:31.151Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "ekLmtyvcH9gBRKKI9RF2",
+    "content": {
+      "text": "Nil Nehri"
+    },
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "concept",
+    "createdAt": "2026-10-05T18:58:31.151Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "f90LxG4h9Nk0IyRiOI5u",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.160Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "content": {
+      "term": "Cudi Dağı",
+      "definition": "Nuh’un gemisinin oturduğu dağ."
+    },
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "fLbQzy6ovGC2ZpSxGX5Q",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "term": "Hz. Nuh",
+      "definition": "Tufan mucizesi yaşayan peygamber."
+    },
+    "createdAt": "2026-10-05T18:58:31.155Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "definition"
+  },
+  {
+    "id": "fml3Qnic4nA8df8nUCOO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.159Z",
+    "content": {
+      "definition": "Allah’ın birliğine inanmak.",
+      "term": "Tevhit"
+    },
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "gsLm35wlGp3Go5vVG8KK",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "definition": "İnsanları hak olan yola çağırmak, seslenmek ve ilahi emirleri uygulamaya yönlendirmek amacıyla yapılan çağrıdır.",
+      "term": "Davet"
+    },
+    "type": "definition",
+    "createdAt": "2026-10-05T18:58:31.163Z"
+  },
+  {
+    "id": "hUz5s4u0cpFeRqWLD3om",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.161Z",
+    "type": "definition",
+    "content": {
+      "term": "Tur Dağı",
+      "definition": "Hz. Musa’nın vahiy aldığı dağ."
+    },
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "jQoR3ejcOqMPq86BTyWA",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "definition": "Müslümanların ilk kıblesi olma özelliği taşıyan ve Mescid-i Aksa'nın da içinde bulunduğu kutsal mekândır.",
+      "term": "Beytimukaddes"
+    },
+    "type": "definition",
+    "createdAt": "2026-10-05T18:58:31.160Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "k3CanwVaBKckHDpoC5cT",
+    "createdAt": "2026-10-05T18:58:31.155Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition",
+    "content": {
+      "term": "Hz. İbrahim",
+      "definition": "Ateşte yanmayan, Kâbe’yi yapan peygamber."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "kKl1Lqyb3RgcrIVW3TfV",
+    "content": {
+      "text": "Hz. Nuh"
+    },
+    "type": "concept",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.148Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "kyioAmgyImtyuSAd5z9F",
+    "content": {
+      "definition": "Hz. Musa’nın kardeşi ve yardımcısı.",
+      "term": "Hz. Harun"
+    },
+    "createdAt": "2026-10-05T18:58:31.162Z",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "lEQDaRIM1MzX89M4jDhf",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "createdAt": "2026-10-05T18:58:31.147Z",
+    "content": {
+      "text": "Firavun"
+    }
+  },
+  {
+    "id": "lG9fwP1PGLEiqppWhMZ9",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Ülülazm"
+    },
+    "createdAt": "2026-10-05T18:58:31.152Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "concept"
+  },
+  {
+    "id": "nOOFmLhe2LIHhTXK92t6",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "concept",
+    "createdAt": "2026-10-05T18:58:31.153Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "text": "Cudi Dağı"
+    }
+  },
+  {
+    "id": "oz6Oa1uP57Ly1A8yilZj",
+    "createdAt": "2026-10-05T18:58:31.165Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "definition": "Bâtıl inançlardan uzak durarak doğrudan doğruya hakka bağlanan ve Allah'ın birliğine inanan kimsedir.",
+      "term": "Hanif"
+    },
+    "type": "definition"
+  },
+  {
+    "id": "pTPV6rfuyWwjl18Clvyc",
+    "content": {
+      "text": "Sabır"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.151Z",
+    "type": "concept",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "pjCx2GmzWRRwXy3jCsw6",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "definition": "Geçmişte yaşamış toplulukların başından geçen ibret verici olayları ve peygamberlerin mücadelelerini konu edinen tarihî ve öğüt verici hikâye türüdür.",
+      "term": "Kıssa"
+    },
+    "createdAt": "2026-10-05T18:58:31.166Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition"
+  },
+  {
+    "id": "qiiSe7m6aVYYoiiFhNwW",
+    "content": {
+      "text": "Ümmet"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.149Z",
+    "type": "concept",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "rfRTTxWxACRA3BqPALXY",
+    "content": {
+      "text": "Kavim"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.152Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "concept",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "s7AAOzxtYZKnWypmGeLZ",
+    "content": {
+      "text": "Mucize"
+    },
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "createdAt": "2026-10-05T18:58:31.150Z",
+    "type": "concept"
+  },
+  {
+    "id": "tacXNIvtFodeUrXht2kk",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.150Z",
+    "type": "concept",
+    "content": {
+      "text": "Tevrat"
+    },
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "tiPuzFkXnU7iN8ArAU2x",
+    "type": "concept",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Hz. Musa"
+    },
+    "createdAt": "2026-10-05T18:58:31.149Z"
+  },
+  {
+    "id": "uJtWS8suftG6v1IHIJjq",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition",
+    "content": {
+      "term": "Put",
+      "definition": "Allah’tan başka tapınılan nesne."
+    },
+    "createdAt": "2026-10-05T18:58:31.162Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt"
+  },
+  {
+    "id": "yYsP1liWGonskWBtVKl5",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "content": {
+      "term": "Hz. Zekeriyya",
+      "definition": "Hz. Meryem’i koruyan peygamber."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.164Z",
+    "type": "definition"
+  },
+  {
+    "id": "yvVLwi5lBjsZBcOS13t9",
+    "content": {
+      "text": "Hz. İsa"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:58:31.154Z",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "concept"
+  },
+  {
+    "id": "z7pfp6aVXawLDZh05c5r",
+    "createdAt": "2026-10-05T18:58:31.148Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Davet"
+    },
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "type": "concept",
+    "unitId": "jKPXTstW3xKf0wa4VOiO"
+  },
+  {
+    "id": "zbrriiP1Lcreo5YYpMP0",
+    "topicId": "6tPpBFsPCP0obdMWwxEt",
+    "createdAt": "2026-10-05T18:58:31.164Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "definition": "Bir peygamberin tebliğ ettiği dine inanarak arkasından giden topluluktur.",
+      "term": "Ümmet"
+    },
+    "unitId": "jKPXTstW3xKf0wa4VOiO",
+    "type": "definition"
+  }
+]

@@ -1,273 +1,273 @@
 [
   {
-    "id": "concept_ZbuhKsMwd4wNNdqKjmix_0",
-    "type": "concept",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "1sexhXnSBWEg64CrdQWW",
     "content": {
-      "text": "Vefa"
+      "text": "Peygamber Efendimiz, aile hayatında Müslümanlara örnek olmuştur."
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "sentence",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "createdAt": "2026-10-05T19:16:17.061Z"
   },
   {
-    "id": "concept_ZbuhKsMwd4wNNdqKjmix_1",
-    "type": "concept",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "2Q4a4R6jempnpKo5xPII",
+    "createdAt": "2026-10-05T19:16:17.062Z",
+    "type": "sentence",
     "content": {
-      "text": "Nezaket"
+      "text": "Peygamberimiz, eşlerine karşı nazik davranır ve onların isteklerini geri çevirmezdi."
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
-    "id": "concept_ZbuhKsMwd4wNNdqKjmix_2",
-    "type": "concept",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "id": "2sZnpSw9itv0uyG9k1w4",
     "content": {
       "text": "Hz. Hatice"
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:16:17.056Z",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix"
   },
   {
-    "id": "concept_ZbuhKsMwd4wNNdqKjmix_3",
-    "type": "concept",
+    "id": "40xpSFp4CfnNVJPrImDf",
+    "createdAt": "2026-10-05T19:16:17.061Z",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz, vefa duygusuna önem verirdi ve Hz. Hatice'nin vefatından sonra bile onun arkadaşlarına iyi davranırdı."
+    },
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
+  },
+  {
+    "id": "5SEz5kYvCS4uxdqRy6Ew",
+    "createdAt": "2026-10-05T19:16:17.059Z",
+    "content": {
+      "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk",
+      "term": "Aile"
+    },
+    "type": "definition",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Aişe"
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "topicId": "ZbuhKsMwd4wNNdqKjmix"
   },
   {
-    "id": "concept_ZbuhKsMwd4wNNdqKjmix_4",
-    "type": "concept",
+    "id": "7KQ7irOCPwESsFGxOVhV",
+    "content": {
+      "text": "Hz. Peygamber, aile bireylerine zaman ayırır ve onlarla ilgilenirdi."
+    },
+    "createdAt": "2026-10-05T19:16:17.060Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "type": "sentence",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "ClkUfqDANtefHKRKYV3x",
+    "content": {
+      "text": "Hz. Aişe, Peygamberimiz ile yarış yaptığı bir anısını anlatır."
+    },
+    "type": "sentence",
     "topicId": "ZbuhKsMwd4wNNdqKjmix",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-10-05T19:16:17.061Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
+  },
+  {
+    "id": "DfhGQ8vHz6xvqGPFsZcq",
+    "content": {
+      "text": "Sorumluluk"
+    },
+    "type": "concept",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-10-05T19:16:17.057Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix"
+  },
+  {
+    "id": "GXjTJRq1i772rIYKKjGZ",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "createdAt": "2026-10-05T19:16:17.058Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "content": {
+      "term": "Nikah",
+      "definition": "Evlilik bağı kurma"
+    }
+  },
+  {
+    "id": "IMD3YZwFb7FwbgLpJMfj",
+    "content": {
+      "text": "Vefa"
+    },
+    "createdAt": "2026-10-05T19:16:17.056Z",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "concept",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix"
+  },
+  {
+    "id": "Ib0mpqEMigbdfe2fvrvg",
+    "type": "definition",
+    "content": {
+      "definition": "Peygamberimizin ilk eşi",
+      "term": "Hz. Hatice"
+    },
+    "createdAt": "2026-10-05T19:16:17.058Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
+  },
+  {
+    "id": "Q462DvYtuKfl0cuVQ4Jf",
+    "type": "sentence",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "content": {
+      "text": "Peygamberimiz, Hz. Hatice'nin vefatından sonra bile onun sevdikleriyle ilişkisini sürdürmüştür."
+    },
+    "createdAt": "2026-10-05T19:16:17.060Z"
+  },
+  {
+    "id": "QAYhHbWS8yc8UxoFzKjR",
+    "createdAt": "2026-10-05T19:16:17.059Z",
+    "content": {
+      "definition": "Sevgi ve dostluk bağını sürdürme",
+      "term": "Vefa"
+    },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "definition",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix"
+  },
+  {
+    "id": "SzcI4EYv074d0FuXgj32",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "content": {
+      "text": "Peygamberimiz, Hz. Hatice'ye olan sevgisini ve vefasını her zaman dile getirmiştir."
+    },
+    "createdAt": "2026-10-05T19:16:17.060Z",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "type": "sentence"
+  },
+  {
+    "id": "ZKYdXMT5gbNlc5iEVjqi",
+    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Aile"
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-10-05T19:16:17.057Z",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix"
   },
   {
-    "id": "concept_ZbuhKsMwd4wNNdqKjmix_5",
+    "id": "aje4b1HzeXpEGsR3PkCe",
     "type": "concept",
     "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "content": {
+      "text": "Nezaket"
+    },
+    "createdAt": "2026-10-05T19:16:17.056Z"
+  },
+  {
+    "id": "fp3bRmuoeUKwOZKezeqk",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "type": "concept",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "text": "Nikah"
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "createdAt": "2026-10-05T19:16:17.057Z"
   },
   {
-    "id": "concept_ZbuhKsMwd4wNNdqKjmix_6",
+    "id": "h2etI6Eqtv0Vq8cRzmPE",
+    "type": "sentence",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "createdAt": "2026-10-05T19:16:17.062Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "content": {
+      "text": "Peygamberimiz, Hz. Aişe ile evlendikten sonra ona sevgi ve saygı göstermiştir."
+    }
+  },
+  {
+    "id": "jbDRAL4HxtX6SEkhXSKl",
+    "content": {
+      "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi",
+      "term": "Hz. Aişe"
+    },
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "createdAt": "2026-10-05T19:16:17.059Z",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "type": "definition"
+  },
+  {
+    "id": "lfUa8ggrq8izUpO19YUd",
+    "content": {
+      "text": "Peygamberimiz, ev işlerinde ailesine yardım ederdi."
+    },
+    "type": "sentence",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "createdAt": "2026-10-05T19:16:17.061Z"
+  },
+  {
+    "id": "mVRpYqhD2nfaVHtRYFeZ",
     "type": "concept",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "content": {
+      "text": "Hz. Aişe"
+    },
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Sorumluluk"
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "createdAt": "2026-10-05T19:16:17.057Z",
+    "topicId": "ZbuhKsMwd4wNNdqKjmix"
   },
   {
-    "id": "def_ZbuhKsMwd4wNNdqKjmix_0",
-    "type": "definition",
+    "id": "nTHq0RGMEZLJ1UfAwbqW",
     "topicId": "ZbuhKsMwd4wNNdqKjmix",
+    "type": "sentence",
+    "createdAt": "2026-10-05T19:16:17.061Z",
     "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
-      "term": "Hz. Hatice",
-      "definition": "Peygamberimizin ilk eşi"
+      "text": "Hz. Hatice, Peygamberimize ilk iman eden kişidir ve ona destek olmuştur."
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   },
   {
-    "id": "def_ZbuhKsMwd4wNNdqKjmix_1",
-    "type": "definition",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
+    "id": "phTM7lip0jfvhnJPeGiZ",
     "courseId": "OgnmTvY8rxVpEIP45iq4",
     "content": {
       "term": "Nezaket",
       "definition": "Başkalarına karşı saygılı ve kibar davranma"
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "def_ZbuhKsMwd4wNNdqKjmix_2",
+    "createdAt": "2026-10-05T19:16:17.058Z",
     "type": "definition",
     "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Nikah",
-      "definition": "Evlilik bağı kurma"
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ"
   },
   {
-    "id": "def_ZbuhKsMwd4wNNdqKjmix_3",
+    "id": "rsoqdQiCVY0jwDICvM9r",
+    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
     "type": "definition",
     "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "createdAt": "2026-10-05T19:16:17.058Z",
     "content": {
-      "term": "Sorumluluk",
-      "definition": "Üstlenilen görevi yerine getirme yükümlülüğü"
+      "definition": "Üstlenilen görevi yerine getirme yükümlülüğü",
+      "term": "Sorumluluk"
     },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "def_ZbuhKsMwd4wNNdqKjmix_4",
-    "type": "definition",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Aile",
-      "definition": "Bireylerin sevgi, saygı ve güven temelinde bir araya geldiği topluluk"
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "def_ZbuhKsMwd4wNNdqKjmix_5",
-    "type": "definition",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Vefa",
-      "definition": "Sevgi ve dostluk bağını sürdürme"
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "def_ZbuhKsMwd4wNNdqKjmix_6",
-    "type": "definition",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "term": "Hz. Aişe",
-      "definition": "Peygamberimizin Hz. Hatice'den sonraki eşi"
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_0",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Peygamber, aile bireylerine zaman ayırır ve onlarla ilgilenirdi."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_1",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, Hz. Hatice'ye olan sevgisini ve vefasını her zaman dile getirmiştir."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_2",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, Hz. Hatice'nin vefatından sonra bile onun sevdikleriyle ilişkisini sürdürmüştür."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_3",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, ev işlerinde ailesine yardım ederdi."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_4",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Hatice, Peygamberimize ilk iman eden kişidir ve ona destek olmuştur."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_5",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, vefa duygusuna önem verirdi ve Hz. Hatice'nin vefatından sonra bile onun arkadaşlarına iyi davranırdı."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_6",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Hz. Aişe, Peygamberimiz ile yarış yaptığı bir anısını anlatır."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_7",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamber Efendimiz, aile hayatında Müslümanlara örnek olmuştur."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_8",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, eşlerine karşı nazik davranır ve onların isteklerini geri çevirmezdi."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
-  },
-  {
-    "id": "sentence_ZbuhKsMwd4wNNdqKjmix_9",
-    "type": "sentence",
-    "topicId": "ZbuhKsMwd4wNNdqKjmix",
-    "unitId": "g5vZnJOuq1Bg3hSVaYGZ",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "content": {
-      "text": "Peygamberimiz, Hz. Aişe ile evlendikten sonra ona sevgi ve saygı göstermiştir."
-    },
-    "updatedAt": "2026-10-05T19:16:16.889Z"
+    "courseId": "OgnmTvY8rxVpEIP45iq4"
   }
 ]

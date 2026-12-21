@@ -1,38 +1,38 @@
 [
   {
     "question": "Sizce adalet, dürüstlük ve güven duygusunun kaybolduğu bir toplumda insanlar huzurla yaşayabilir mi?",
-    "tag": "Merak & Düşünce Sorusu",
-    "type": "hookQuestion",
     "isPublished": true,
+    "thoughtStarter": "Peygamberimiz Hz. Muhammed (sav) doğmadan önce Arap Yarımadası'nda nasıl bir yaşam vardı? Arkadaşlarınızla fikirlerinizi paylaşın.",
+    "tag": "Merak & Düşünce Sorusu",
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "thoughtStarter": "Peygamberimiz Hz. Muhammed (sav) doğmadan önce Arap Yarımadası'nda nasıl bir yaşam vardı? Arkadaşlarınızla fikirlerinizi paylaşın."
+    "type": "hookQuestion"
   },
   {
     "type": "objectiveList",
-    "title": "🎯 Öğrenme Hedefleri",
     "isPublished": true,
     "items": [
       "Peygamberimiz Hz. Muhammed'in (sav) doğduğu çevrenin coğrafi, sosyal ve dini özelliklerini açıklayabileceksiniz.",
       "Fil Vakası'nın sebeplerini, gelişimini ve tarihi önemini kavrayabileceksiniz.",
       "Cahiliye Dönemi'ndeki toplumsal aksaklıkları ve inanç biçimlerini doğru şekilde ayırt edebileceksiniz."
-    ]
+    ],
+    "title": "🎯 Öğrenme Hedefleri"
   },
   {
+    "title": "Video Anlatım",
     "url": "https://youtu.be/MiK50TFDWV8",
-    "type": "video",
-    "title": "Video Anlatım"
+    "type": "video"
   },
   {
-    "title": "Anahtar Kavramlar",
     "type": "conceptExplanation",
+    "title": "Anahtar Kavramlar",
     "items": [
       {
         "definition": "",
         "concept": "Fil Vakası"
       },
       {
-        "concept": "Peygamber",
-        "definition": ""
+        "definition": "",
+        "concept": "Peygamber"
       },
       {
         "definition": "",
@@ -43,16 +43,16 @@
         "concept": "Hicaz Bölgesi"
       },
       {
-        "definition": "",
-        "concept": "Mekke"
-      },
-      {
-        "definition": "",
-        "concept": "Hadari"
-      },
-      {
-        "concept": "Haniflik",
+        "concept": "Mekke",
         "definition": ""
+      },
+      {
+        "concept": "Hadari",
+        "definition": ""
+      },
+      {
+        "definition": "",
+        "concept": "Haniflik"
       },
       {
         "concept": "Kâbe",
@@ -63,60 +63,71 @@
         "concept": "Bedevi"
       },
       {
-        "concept": "Ümmülkura",
-        "definition": ""
+        "definition": "",
+        "concept": "Ümmülkura"
       },
       {
         "concept": "Zemzem Kuyusu",
         "definition": ""
       },
       {
-        "concept": "Cahiliye Dönemi",
-        "definition": ""
+        "definition": "",
+        "concept": "Cahiliye Dönemi"
       }
     ]
   },
   {
-    "topicId": "H3jmr9SzfiEk77swWSlj",
-    "activityLabel": "Kelime Avı",
-    "type": "activityLink",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
-    "isPublished": true,
+    "title": "🎮 Kelime Avı Etkinliği",
     "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "type": "activityLink",
+    "activityLabel": "Kelime Avı",
     "activityType": "/oyunlar/kelime-avi/oyun",
-    "title": "🎮 Kelime Avı Etkinliği"
-  },
-  {
-    "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/10vpq3tSx0211DkdbPdjdFxpUOccVCHqi/view?usp=drive_link"
-  },
-  {
-    "content": "<ul><li>İlk peygamber Hz. Âdem, son peygamber ise Hz. Muhammed'dir (sav).</li><li>Peygamber Efendimiz Arap Yarımadası'nın Hicaz bölgesinde yer alan Mekke şehrinde doğmuştur.</li><li>Mekke, Kur'an-ı Kerim'de şehirlerin anası anlamına gelen Ümmülkura olarak anılır.</li><li>Müslümanların kıblesi olan Kâbe, Mekke şehrinde bulunmaktadır.</li><li>Kâbe, Hz. İbrahim ve oğlu Hz. İsmail tarafından yeniden inşa edilmiştir.</li></ul>",
-    "isPublished": true,
-    "title": "Peygamberimizin Doğduğu Şehir: Mekke ve Kâbe",
-    "type": "content"
-  },
-  {
-    "type": "content",
-    "title": "Fil Vakası ve Kâbe'nin Korunması",
-    "content": "<ul><li>Yemen Valisi Ebrehe, Kâbe'ye olan ilgiyi azaltmak için San'a şehrinde büyük bir kilise yaptırdı.</li><li>İstediği ilgiyi göremeyince Kâbe'yi yıkmak amacıyla fillerle desteklenmiş büyük bir ordu kurdu.</li><li>Peygamberimizin dedesi Abdülmuttalib, Kâbe'yi gerçek sahibi olan Allah'ın koruyacağını ifade etti.</li><li>Ebrehe'nin ordusu, Allah'ın gönderdiği ebabil kuşlarının attığı taşlarla bozguna uğradı.</li><li>İslam tarihinde bu önemli olaya Fil Vakası, yaşandığı yıla ise Fil Yılı adı verilmiştir.</li></ul>",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "topicId": "H3jmr9SzfiEk77swWSlj",
     "isPublished": true
   },
   {
-    "title": "Cahiliye Dönemi ve Sosyal Yaşam",
-    "type": "content",
-    "isPublished": true,
-    "content": "<ul><li>İslam öncesinde haksızlık, kibir ve putperestlik yaygın olduğu için bu döneme Cahiliye Dönemi denir.</li><li>Toplumda güçlüler zayıfları ezer, kadınlara ve kölelere eşit davranılmazdı.</li><li>İnsanlar çöllerde göçebe yaşayan bedeviler ve şehirlerde yerleşik yaşayan hadariler olarak ayrılırdı.</li><li>Savaşmanın yasak olduğu haram aylarda kurulan panayırlar, Mekke'nin sosyal ve ticari hayatını canlandırırdı.</li></ul>"
+    "title": "PDF / Sunu Slaytı",
+    "pdfUrl": "https://drive.google.com/file/d/10vpq3tSx0211DkdbPdjdFxpUOccVCHqi/view?usp=drive_link",
+    "type": "pdfSlide"
   },
   {
-    "title": "İslam Öncesi Dinî Yapı ve Zemzem Kuyusu",
+    "type": "visual",
+    "imageUrl": "https://lh3.googleusercontent.com/d/1FUVnPP_VCKCxkHdpAAH32YlV87mXkl03",
+    "title": "Görsel İnceleme"
+  },
+  {
+    "type": "content",
+    "content": "<ul><li>İlk peygamber Hz. Âdem, son peygamber ise Hz. Muhammed'dir (sav).</li><li>Peygamber Efendimiz Arap Yarımadası'nın Hicaz bölgesinde yer alan Mekke şehrinde doğmuştur.</li><li>Mekke, Kur'an-ı Kerim'de şehirlerin anası anlamına gelen Ümmülkura olarak anılır.</li><li>Müslümanların kıblesi olan Kâbe, Mekke şehrinde bulunmaktadır.</li><li>Kâbe, Hz. İbrahim ve oğlu Hz. İsmail tarafından yeniden inşa edilmiştir.</li></ul>",
     "isPublished": true,
-    "content": "<ul><li>Arap Yarımadası'nda en yaygın inanç putperestlikti ve Mekkeliler yaptıkları putlara taparlardı.</li><li>Toplumda Hristiyanlık ve Yahudilik dışında Hz. İbrahim'in tevhit inancını koruyan Hanifler de vardı.</li><li>Zemzem suyu, Hz. Hacer'in oğlu Hz. İsmail için su aradığı sırada Allah tarafından ihsan edilmiştir.</li><li>Zamanla yeri unutulan Zemzem kuyusu, Peygamberimizin dedesi Abdülmuttalib tarafından yeniden kazılarak çıkarılmıştır.</li></ul>",
+    "title": "Peygamberimizin Doğduğu Şehir: Mekke ve Kâbe"
+  },
+  {
+    "title": "Fil Vakası ve Kâbe'nin Korunması",
+    "isPublished": true,
+    "type": "content",
+    "content": "<ul><li>Yemen Valisi Ebrehe, Kâbe'ye olan ilgiyi azaltmak için San'a şehrinde büyük bir kilise yaptırdı.</li><li>İstediği ilgiyi göremeyince Kâbe'yi yıkmak amacıyla fillerle desteklenmiş büyük bir ordu kurdu.</li><li>Peygamberimizin dedesi Abdülmuttalib, Kâbe'yi gerçek sahibi olan Allah'ın koruyacağını ifade etti.</li><li>Ebrehe'nin ordusu, Allah'ın gönderdiği ebabil kuşlarının attığı taşlarla bozguna uğradı.</li><li>İslam tarihinde bu önemli olaya Fil Vakası, yaşandığı yıla ise Fil Yılı adı verilmiştir.</li></ul>"
+  },
+  {
+    "htmlContent": "<!DOCTYPE html>\n<html lang=\"tr\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Bir Sure Öğreniyorum: Fil Suresi</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <script src=\"https://unpkg.com/lucide@latest\"></script>\n    <style>\n        @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;700;900&display=swap');\n\n        :root {\n            --font-scale: 1;\n        }\n\n        * {\n            box-sizing: border-box;\n            user-select: none;\n        }\n\n        html, body {\n            width: 100vw;\n            height: 100vh;\n            margin: 0;\n            padding: 0;\n            overflow: hidden;\n            font-family: 'Nunito', sans-serif;\n            background: #0f172a;\n        }\n\n        /* 1. Mod (Sureyi Öğren) */\n        .arabic-text {\n            font-family: 'Amiri', serif;\n            line-height: 1.1;\n            font-size: calc(2.4rem * var(--font-scale));\n        }\n\n        .verse-turkish-title {\n            font-size: calc(1.2rem * var(--font-scale));\n        }\n\n        .verse-turkish-meaning {\n            font-size: calc(1.1rem * var(--font-scale));\n        }\n\n        /* 2. Mod (Eşleştirme) */\n        .match-card-text {\n            font-size: calc(1.1rem * var(--font-scale)) !important;\n        }\n\n        /* 3. Mod (Kelime Dizmece) */\n        .puzzle-title-text {\n            font-size: calc(1.5rem * var(--font-scale)) !important;\n        }\n\n        .puzzle-word-text {\n            font-size: calc(1.15rem * var(--font-scale)) !important;\n        }\n\n        /* 4. Mod (Kavramlar) */\n        .concept-title-text {\n            font-size: calc(1.5rem * var(--font-scale)) !important;\n        }\n\n        .concept-body-text {\n            font-size: calc(1.05rem * var(--font-scale)) !important;\n            line-height: 1.5;\n        }\n\n        .nav-btn {\n            transition: all 0.2s ease;\n        }\n        .nav-btn.active {\n            background-color: #0284c7;\n            color: white;\n            border-color: #0284c7;\n        }\n\n        /* Okunan Ayet Kart Vurgusu */\n        .verse-card {\n            transition: all 0.2s ease;\n        }\n        .verse-card.reading-active {\n            border-left-color: #0284c7 !important;\n            background: linear-gradient(90deg, #f0f9ff 0%, #ffffff 100%) !important;\n            box-shadow: inset 0 0 0 3px #38bdf8, 0 10px 25px -5px rgba(0,0,0,0.2) !important;\n        }\n        .verse-card.reading-active .arabic-text {\n            color: #0369a1;\n        }\n\n        /* Besmele Okunurken */\n        .bismillah-bar.reading-active {\n            background-color: #0284c7 !important;\n            color: white !important;\n            box-shadow: 0 0 0 3px #38bdf8;\n        }\n        .bismillah-bar.reading-active button {\n            background-color: rgba(255, 255, 255, 0.25) !important;\n            color: white !important;\n        }\n\n        .audio-btn.playing {\n            background-color: #0284c7 !important;\n            color: white !important;\n            animation: pulse-ring 1.5s infinite;\n        }\n\n        @keyframes pulse-ring {\n            0% { box-shadow: 0 0 0 0 rgba(2, 132, 199, 0.6); }\n            70% { box-shadow: 0 0 0 8px rgba(2, 132, 199, 0); }\n            100% { box-shadow: 0 0 0 0 rgba(2, 132, 199, 0); }\n        }\n    </style>\n</head>\n<body class=\"flex flex-col w-screen h-screen bg-slate-900 text-slate-800\">\n\n    <!-- ÜST ÇUBUK: TAM GENİŞLİK -->\n    <header class=\"h-16 flex-none bg-sky-950 border-b border-sky-800/60 px-4 md:px-6 flex items-center justify-between text-white\">\n        <!-- Sol: Başlık ve Modlar -->\n        <div class=\"flex items-center gap-4\">\n            <div class=\"flex items-center gap-2\">\n                <i data-lucide=\"shield\" class=\"w-7 h-7 text-sky-400\"></i>\n                <h1 class=\"text-xl md:text-2xl font-black tracking-tight text-white\">Fil Suresi</h1>\n            </div>\n\n            <nav class=\"hidden sm:flex items-center gap-1.5 ml-4\">\n                <button onclick=\"App.setMode('learn')\" id=\"btn-learn\" class=\"nav-btn active px-3.5 py-1.5 rounded-lg border border-sky-700 bg-sky-900/50 text-sky-100 font-bold text-sm flex items-center gap-1.5\">\n                    <i data-lucide=\"book-open-check\" class=\"w-4 h-4\"></i> Sureyi Öğren\n                </button>\n                <button onclick=\"App.setMode('match')\" id=\"btn-match\" class=\"nav-btn px-3.5 py-1.5 rounded-lg border border-transparent text-sky-300 hover:text-white font-bold text-sm flex items-center gap-1.5\">\n                    <i data-lucide=\"git-pull-request\" class=\"w-4 h-4\"></i> Eşleştirme\n                </button>\n                <button onclick=\"App.setMode('puzzle')\" id=\"btn-puzzle\" class=\"nav-btn px-3.5 py-1.5 rounded-lg border border-transparent text-sky-300 hover:text-white font-bold text-sm flex items-center gap-1.5\">\n                    <i data-lucide=\"puzzle\" class=\"w-4 h-4\"></i> Kelime Diz\n                </button>\n                <button onclick=\"App.setMode('concepts')\" id=\"btn-concepts\" class=\"nav-btn px-3.5 py-1.5 rounded-lg border border-transparent text-sky-300 hover:text-white font-bold text-sm flex items-center gap-1.5\">\n                    <i data-lucide=\"lightbulb\" class=\"w-4 h-4\"></i> Kavramlar\n                </button>\n            </nav>\n        </div>\n\n        <!-- Sağ: Büyütme/Küçültme & Ekran Kontrolleri -->\n        <div class=\"flex items-center gap-2\">\n            <div class=\"flex items-center bg-sky-900/80 rounded-lg p-1 border border-sky-700\">\n                <button onclick=\"FontManager.change(-0.1)\" class=\"px-2.5 py-1 text-sm font-bold hover:bg-sky-800 rounded transition\" title=\"Yazıyı Küçült\">A-</button>\n                <button onclick=\"FontManager.reset()\" class=\"px-2 py-1 text-xs font-semibold text-sky-300 hover:text-white\" title=\"Sıfırla\">\n                    <span id=\"font-pct\">100%</span>\n                </button>\n                <button onclick=\"FontManager.change(0.1)\" class=\"px-2.5 py-1 text-sm font-bold hover:bg-sky-800 rounded transition\" title=\"Yazıyı Büyüt\">A+</button>\n            </div>\n            <button onclick=\"toggleFullScreen()\" class=\"p-2 bg-sky-900/80 hover:bg-sky-800 text-sky-200 hover:text-white rounded-lg border border-sky-700 transition\" title=\"Tam Ekran\">\n                <i data-lucide=\"maximize\" class=\"w-5 h-5\"></i>\n            </button>\n        </div>\n    </header>\n\n    <!-- MOBİL İÇİN ALT MENÜ -->\n    <div class=\"sm:hidden flex-none bg-sky-950 border-b border-sky-800 flex justify-around p-1.5\">\n        <button onclick=\"App.setMode('learn')\" class=\"text-xs text-sky-200 font-bold px-2 py-1\">Sure</button>\n        <button onclick=\"App.setMode('match')\" class=\"text-xs text-sky-200 font-bold px-2 py-1\">Eşleştirme</button>\n        <button onclick=\"App.setMode('puzzle')\" class=\"text-xs text-sky-200 font-bold px-2 py-1\">Kelime Diz</button>\n        <button onclick=\"App.setMode('concepts')\" class=\"text-xs text-sky-200 font-bold px-2 py-1\">Kavramlar</button>\n    </div>\n\n    <!-- İÇERİK ALANI (TÜM SAYFAYA YASLI) -->\n    <main class=\"flex-grow w-full h-[calc(100vh-4rem)] p-2 md:p-3 bg-slate-100 flex flex-col overflow-hidden\">\n        \n        <!-- 1. MOD: SUREYİ ÖĞREN (5 AYET EŞİT PAYLAŞIR) -->\n        <div id=\"view-learn\" class=\"w-full h-full flex flex-col gap-1.5\">\n            <!-- Besmele + Otomatik Dinleme Çubuğu -->\n            <div class=\"h-11 flex-none bg-white rounded-xl shadow-xs border border-slate-200 px-4 flex items-center justify-between\">\n                <div id=\"verse-card-0\" class=\"bismillah-bar inline-flex items-center gap-2 px-3 py-1 bg-sky-50 text-sky-950 rounded-lg font-bold text-sm transition\">\n                    <span class=\"arabic-text !text-lg\">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ</span>\n                    <span class=\"verse-turkish-meaning text-xs text-slate-500 font-normal hidden md:inline\">— Rahman ve Rahîm olan Allah'ın adıyla</span>\n                    <button id=\"btn-verse-0\" onclick=\"AudioManager.playVerse(0, this)\" class=\"audio-btn p-1 rounded-md bg-sky-200/60 text-sky-900 hover:bg-sky-300 transition\" title=\"Besmele\">\n                        <i data-lucide=\"volume-2\" class=\"w-4 h-4\"></i>\n                    </button>\n                </div>\n\n                <button id=\"btn-play-all\" onclick=\"AudioManager.togglePlayAll()\" class=\"flex items-center gap-2 px-4 py-1.5 bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm rounded-lg shadow-sm transition active:scale-95\">\n                    <i data-lucide=\"volume-2\" id=\"icon-play-all\" class=\"w-4 h-4\"></i>\n                    <span id=\"text-play-all\">Tüm Sureyi Sırayla Dinle</span>\n                </button>\n            </div>\n\n            <!-- 5 EŞİT YÜKSEKLİKTE AYET BLOĞU -->\n            <div class=\"flex-grow flex flex-col gap-1.5 w-full\">\n                <!-- 1. Ayet -->\n                <div id=\"verse-card-1\" class=\"verse-card flex-1 bg-white border-l-8 border-sky-500 rounded-xl shadow-xs px-4 md:px-6 py-1 flex items-center justify-between\">\n                    <div class=\"w-1/2 pr-3\">\n                        <p class=\"verse-turkish-title font-bold text-sky-900 leading-tight\">1. Elem tera keyfe fe'ale rabbüke bi-ashâbi'l-fîl</p>\n                        <p class=\"verse-turkish-meaning text-slate-600 font-medium leading-tight\">Görmedin mi, Rabbin fil sahiplerine ne yaptı?</p>\n                    </div>\n                    <div class=\"w-1/2 flex items-center justify-end gap-3 pl-3 border-l border-slate-100\">\n                        <button id=\"btn-verse-1\" onclick=\"AudioManager.playVerse(1, this)\" class=\"audio-btn flex items-center gap-1.5 px-3 py-1 bg-sky-50 border border-sky-200 text-sky-700 rounded-lg font-bold text-xs md:text-sm hover:bg-sky-600 hover:text-white transition\">\n                            <i data-lucide=\"volume-2\" class=\"w-4 h-4\"></i> <span class=\"hidden md:inline\">Dinle</span>\n                        </button>\n                        <p class=\"arabic-text text-slate-800 text-right\">اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحَابِ الْف۪يلِۜ</p>\n                    </div>\n                </div>\n\n                <!-- 2. Ayet -->\n                <div id=\"verse-card-2\" class=\"verse-card flex-1 bg-white border-l-8 border-sky-500 rounded-xl shadow-xs px-4 md:px-6 py-1 flex items-center justify-between\">\n                    <div class=\"w-1/2 pr-3\">\n                        <p class=\"verse-turkish-title font-bold text-sky-900 leading-tight\">2. Elem yec'al keydehüm fî tadlîl</p>\n                        <p class=\"verse-turkish-meaning text-slate-600 font-medium leading-tight\">Onların kötü planlarını boşa çıkarmadı mı?</p>\n                    </div>\n                    <div class=\"w-1/2 flex items-center justify-end gap-3 pl-3 border-l border-slate-100\">\n                        <button id=\"btn-verse-2\" onclick=\"AudioManager.playVerse(2, this)\" class=\"audio-btn flex items-center gap-1.5 px-3 py-1 bg-sky-50 border border-sky-200 text-sky-700 rounded-lg font-bold text-xs md:text-sm hover:bg-sky-600 hover:text-white transition\">\n                            <i data-lucide=\"volume-2\" class=\"w-4 h-4\"></i> <span class=\"hidden md:inline\">Dinle</span>\n                        </button>\n                        <p class=\"arabic-text text-slate-800 text-right\">اَلَمْ يَجْعَلْ كَيْدَهُمْ ف۪ي تَضْل۪يلٍۙ</p>\n                    </div>\n                </div>\n\n                <!-- 3. Ayet -->\n                <div id=\"verse-card-3\" class=\"verse-card flex-1 bg-white border-l-8 border-sky-500 rounded-xl shadow-xs px-4 md:px-6 py-1 flex items-center justify-between\">\n                    <div class=\"w-1/2 pr-3\">\n                        <p class=\"verse-turkish-title font-bold text-sky-900 leading-tight\">3. Ve ersele 'aleyhim tayran ebâbîl</p>\n                        <p class=\"verse-turkish-meaning text-slate-600 font-medium leading-tight\">Onların üzerine sürü sürü kuşlar gönderdi.</p>\n                    </div>\n                    <div class=\"w-1/2 flex items-center justify-end gap-3 pl-3 border-l border-slate-100\">\n                        <button id=\"btn-verse-3\" onclick=\"AudioManager.playVerse(3, this)\" class=\"audio-btn flex items-center gap-1.5 px-3 py-1 bg-sky-50 border border-sky-200 text-sky-700 rounded-lg font-bold text-xs md:text-sm hover:bg-sky-600 hover:text-white transition\">\n                            <i data-lucide=\"volume-2\" class=\"w-4 h-4\"></i> <span class=\"hidden md:inline\">Dinle</span>\n                        </button>\n                        <p class=\"arabic-text text-slate-800 text-right\">وَاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَاب۪يلَۙ</p>\n                    </div>\n                </div>\n\n                <!-- 4. Ayet -->\n                <div id=\"verse-card-4\" class=\"verse-card flex-1 bg-white border-l-8 border-sky-500 rounded-xl shadow-xs px-4 md:px-6 py-1 flex items-center justify-between\">\n                    <div class=\"w-1/2 pr-3\">\n                        <p class=\"verse-turkish-title font-bold text-sky-900 leading-tight\">4. Termîhim bi-hıcâratin min siccîl</p>\n                        <p class=\"verse-turkish-meaning text-slate-600 font-medium leading-tight\">O kuşlar, onların üzerine pişkin tuğladan taşlar atıyordu.</p>\n                    </div>\n                    <div class=\"w-1/2 flex items-center justify-end gap-3 pl-3 border-l border-slate-100\">\n                        <button id=\"btn-verse-4\" onclick=\"AudioManager.playVerse(4, this)\" class=\"audio-btn flex items-center gap-1.5 px-3 py-1 bg-sky-50 border border-sky-200 text-sky-700 rounded-lg font-bold text-xs md:text-sm hover:bg-sky-600 hover:text-white transition\">\n                            <i data-lucide=\"volume-2\" class=\"w-4 h-4\"></i> <span class=\"hidden md:inline\">Dinle</span>\n                        </button>\n                        <p class=\"arabic-text text-slate-800 text-right\">تَرْم۪يهِمْ بِحِجَارَةٍ مِنْ سِجّ۪يلٍۙ</p>\n                    </div>\n                </div>\n\n                <!-- 5. Ayet -->\n                <div id=\"verse-card-5\" class=\"verse-card flex-1 bg-white border-l-8 border-sky-500 rounded-xl shadow-xs px-4 md:px-6 py-1 flex items-center justify-between\">\n                    <div class=\"w-1/2 pr-3\">\n                        <p class=\"verse-turkish-title font-bold text-sky-900 leading-tight\">5. Fece'alehüm ke-'asfin me'kûl</p>\n                        <p class=\"verse-turkish-meaning text-slate-600 font-medium leading-tight\">Böylece onları yenilmiş ekin yaprağı gibi paramparça yapıverdi.</p>\n                    </div>\n                    <div class=\"w-1/2 flex items-center justify-end gap-3 pl-3 border-l border-slate-100\">\n                        <button id=\"btn-verse-5\" onclick=\"AudioManager.playVerse(5, this)\" class=\"audio-btn flex items-center gap-1.5 px-3 py-1 bg-sky-50 border border-sky-200 text-sky-700 rounded-lg font-bold text-xs md:text-sm hover:bg-sky-600 hover:text-white transition\">\n                            <i data-lucide=\"volume-2\" class=\"w-4 h-4\"></i> <span class=\"hidden md:inline\">Dinle</span>\n                        </button>\n                        <p class=\"arabic-text text-slate-800 text-right\">فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ</p>\n                    </div>\n                </div>\n            </div>\n        </div>\n\n        <!-- 2. MOD: ANLAM EŞLEŞTİRME (5 AYETLİK TABLO) -->\n        <div id=\"view-match\" class=\"hidden w-full h-full flex flex-col\">\n            <div class=\"h-10 flex-none flex items-center justify-between px-2\">\n                <span class=\"font-bold text-slate-700 text-base\">Sol taraftaki ayeti sağdaki doğru Türkçe anlamıyla eşleştir:</span>\n                <span id=\"match-feedback\" class=\"text-base font-bold text-sky-600\"></span>\n            </div>\n            <div class=\"flex-grow grid grid-cols-2 gap-2 w-full\" id=\"matching-grid\">\n                <div class=\"flex flex-col gap-1.5 h-full\" id=\"match-left\"></div>\n                <div class=\"flex flex-col gap-1.5 h-full\" id=\"match-right\"></div>\n            </div>\n        </div>\n\n        <!-- 3. MOD: KELİME DİZMECE -->\n        <div id=\"view-puzzle\" class=\"hidden w-full h-full flex flex-col items-center justify-between bg-white rounded-xl p-4 border border-slate-200\">\n            <div class=\"w-full flex items-center justify-between border-b pb-3 border-slate-100\">\n                <div class=\"flex items-center gap-2\">\n                    <div id=\"puz-dot-0\" class=\"w-3.5 h-3.5 rounded-full bg-slate-300\"></div>\n                    <div id=\"puz-dot-1\" class=\"w-3.5 h-3.5 rounded-full bg-slate-300\"></div>\n                    <div id=\"puz-dot-2\" class=\"w-3.5 h-3.5 rounded-full bg-slate-300\"></div>\n                    <div id=\"puz-dot-3\" class=\"w-3.5 h-3.5 rounded-full bg-slate-300\"></div>\n                    <div id=\"puz-dot-4\" class=\"w-3.5 h-3.5 rounded-full bg-slate-300\"></div>\n                    <div id=\"puz-dot-5\" class=\"w-3.5 h-3.5 rounded-full bg-slate-300\"></div>\n                </div>\n                <div id=\"puzzle-question\" class=\"puzzle-title-text font-black text-sky-900 flex items-center gap-3\">\n                    Elem tera keyfe fe'ale rabbüke bi-ashâbi'l-fîl\n                </div>\n                <span id=\"puzzle-feedback\" class=\"text-base font-bold text-slate-600 min-w-32 text-right\"></span>\n            </div>\n\n            <!-- Cevap Havuzu -->\n            <div id=\"puzzle-answer-zone\" class=\"w-full flex-1 max-h-48 bg-slate-50 border-2 border-dashed border-sky-300 rounded-xl p-3 flex flex-wrap gap-2.5 items-center justify-center my-3\">\n                <span id=\"puzzle-placeholder\" class=\"text-slate-400 italic font-medium\">Kelimelere tıklayarak doğru sırayla buraya yerleştirin...</span>\n            </div>\n\n            <!-- Kaynak Kelimeler -->\n            <div id=\"puzzle-source-zone\" class=\"w-full flex-none flex flex-wrap gap-2.5 justify-center py-2\"></div>\n\n            <div class=\"w-full flex justify-center pt-2 border-t border-slate-100\">\n                <button onclick=\"PuzzleGame.check()\" class=\"px-10 py-2.5 bg-sky-600 hover:bg-sky-700 text-white font-bold text-lg rounded-xl shadow transition transform active:scale-95\">\n                    Kontrol Et\n                </button>\n            </div>\n        </div>\n\n        <!-- 4. MOD: KAVRAMLAR -->\n        <div id=\"view-concepts\" class=\"hidden w-full h-full grid grid-cols-1 md:grid-cols-3 gap-3\">\n            <div class=\"bg-white rounded-xl p-6 border-t-8 border-sky-500 shadow-xs flex flex-col justify-center text-center\">\n                <div class=\"w-16 h-16 bg-sky-100 rounded-full flex items-center justify-center mx-auto mb-4 text-sky-600\">\n                    <i data-lucide=\"shield-alert\" class=\"w-8 h-8\"></i>\n                </div>\n                <h3 class=\"concept-title-text font-black text-slate-800 mb-2\">Fil Vakası & Ebrehe</h3>\n                <p class=\"concept-body-text text-slate-600\">\n                    Yemen Valisi Ebrehe, Kâbe'yi yıkmak amacıyla fillerle donatılmış büyük bir ordu hazırlamıştır. Ancak Allah'ın yardımıyla bu ordu hedefine ulaşamadan helak edilmiştir.\n                </p>\n            </div>\n\n            <div class=\"bg-white rounded-xl p-6 border-t-8 border-amber-500 shadow-xs flex flex-col justify-center text-center\">\n                <div class=\"w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4 text-amber-600\">\n                    <i data-lucide=\"feather\" class=\"w-8 h-8\"></i>\n                </div>\n                <h3 class=\"concept-title-text font-black text-slate-800 mb-2\">Ebâbîl Kuşları</h3>\n                <p class=\"concept-body-text text-slate-600\">\n                    Sürü sürü, bölük bölük gelen kuş toplulukları demektir. Gagalarında ve pençelerinde taşıdıkları pişmiş taşlarla koca fil ordusunu hezimete uğratmışlardır.\n                </p>\n            </div>\n\n            <div class=\"bg-white rounded-xl p-6 border-t-8 border-emerald-500 shadow-xs flex flex-col justify-center text-center\">\n                <div class=\"w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4 text-emerald-600\">\n                    <i data-lucide=\"landmark\" class=\"w-8 h-8\"></i>\n                </div>\n                <h3 class=\"concept-title-text font-black text-slate-800 mb-2\">Kâbe'nin Korunması</h3>\n                <p class=\"concept-body-text text-slate-600\">\n                    Bu sure, kibirle ve haksız güçle mukaddes değerlere saldıranların tuzaklarının boşa çıkacağını ve Yüce Allah'ın kendi evi olan Kâbe'yi daima koruyacağını öğretir.\n                </p>\n            </div>\n        </div>\n\n    </main>\n\n    <script>\n        lucide.createIcons();\n\n        /* --- FONT YÖNETİCİSİ (Tüm Sayfalar İçin) --- */\n        const FontManager = {\n            currentScale: 1.0,\n            change(delta) {\n                this.currentScale = Math.min(1.4, Math.max(0.65, this.currentScale + delta));\n                this.apply();\n            },\n            reset() {\n                this.currentScale = 1.0;\n                this.apply();\n            },\n            apply() {\n                document.documentElement.style.setProperty('--font-scale', this.currentScale);\n                document.getElementById('font-pct').innerText = `${Math.round(this.currentScale * 100)}%`;\n            }\n        };\n\n        function toggleFullScreen() {\n            if (!document.fullscreenElement) {\n                document.documentElement.requestFullscreen().catch(() => {});\n            } else {\n                if (document.exitFullscreen) document.exitFullscreen();\n            }\n        }\n\n        /* --- AUDIO MANAGER (Doğrulanmış Fil Suresi 1-5: 6189-6193) --- */\n        const AudioManager = {\n            audio: new Audio(),\n            activeBtn: null,\n            activeCard: null,\n            isPlayingAll: false,\n            currentTrackIndex: 0,\n\n            audioSources: {\n                0: \"https://cdn.islamic.network/quran/audio/128/ar.alafasy/1.mp3\",\n                1: \"https://cdn.islamic.network/quran/audio/128/ar.alafasy/6189.mp3\",\n                2: \"https://cdn.islamic.network/quran/audio/128/ar.alafasy/6190.mp3\",\n                3: \"https://cdn.islamic.network/quran/audio/128/ar.alafasy/6191.mp3\",\n                4: \"https://cdn.islamic.network/quran/audio/128/ar.alafasy/6192.mp3\",\n                5: \"https://cdn.islamic.network/quran/audio/128/ar.alafasy/6193.mp3\"\n            },\n\n            playlist: [0, 1, 2, 3, 4, 5],\n\n            clearCardHighlight() {\n                if (this.activeCard) {\n                    this.activeCard.classList.remove('reading-active');\n                    this.activeCard = null;\n                }\n            },\n\n            highlightVerse(verseId) {\n                this.clearCardHighlight();\n                const card = document.getElementById(`verse-card-${verseId}`);\n                if (card) {\n                    card.classList.add('reading-active');\n                    this.activeCard = card;\n                }\n            },\n\n            stopCurrent() {\n                this.audio.pause();\n                this.audio.currentTime = 0;\n                if (this.activeBtn) {\n                    this.activeBtn.classList.remove('playing');\n                    this.activeBtn = null;\n                }\n                this.clearCardHighlight();\n                this.resetPlayAllButton();\n            },\n\n            playVerse(verseNum, btnElement) {\n                const wasSame = (this.activeBtn === btnElement && !this.audio.paused && !this.isPlayingAll);\n                \n                this.isPlayingAll = false;\n                this.stopCurrent();\n\n                if (wasSame) return;\n\n                const btn = btnElement || document.getElementById(`btn-verse-${verseNum}`);\n                this.activeBtn = btn;\n                if (this.activeBtn) this.activeBtn.classList.add('playing');\n                this.highlightVerse(verseNum);\n\n                this.audio.src = this.audioSources[verseNum];\n                \n                const playPromise = this.audio.play();\n                if (playPromise !== undefined) {\n                    playPromise.catch(() => {\n                        if (this.activeBtn) this.activeBtn.classList.remove('playing');\n                        this.clearCardHighlight();\n                    });\n                }\n\n                this.audio.onended = () => {\n                    if (this.activeBtn) this.activeBtn.classList.remove('playing');\n                    this.activeBtn = null;\n                    this.clearCardHighlight();\n                };\n            },\n\n            togglePlayAll() {\n                if (this.isPlayingAll) {\n                    this.isPlayingAll = false;\n                    this.stopCurrent();\n                    return;\n                }\n\n                this.stopCurrent();\n                this.isPlayingAll = true;\n                this.currentTrackIndex = 0;\n\n                const btn = document.getElementById('btn-play-all');\n                const label = document.getElementById('text-play-all');\n                btn.classList.add('bg-amber-600', 'hover:bg-amber-700');\n                btn.classList.remove('bg-sky-600', 'hover:bg-sky-700');\n                label.innerText = \"Durdur\";\n\n                this.playNextInQueue();\n            },\n\n            playNextInQueue() {\n                if (!this.isPlayingAll) return;\n\n                if (this.currentTrackIndex < this.playlist.length) {\n                    const verseId = this.playlist[this.currentTrackIndex];\n                    \n                    this.highlightVerse(verseId);\n                    if (this.activeBtn) this.activeBtn.classList.remove('playing');\n                    this.activeBtn = document.getElementById(`btn-verse-${verseId}`);\n                    if (this.activeBtn) this.activeBtn.classList.add('playing');\n\n                    this.audio.src = this.audioSources[verseId];\n                    \n                    const playPromise = this.audio.play();\n                    if (playPromise !== undefined) {\n                        playPromise.catch(() => {\n                            this.isPlayingAll = false;\n                            this.stopCurrent();\n                        });\n                    }\n\n                    this.audio.onended = () => {\n                        this.currentTrackIndex++;\n                        this.playNextInQueue();\n                    };\n                } else {\n                    this.isPlayingAll = false;\n                    this.stopCurrent();\n                }\n            },\n\n            resetPlayAllButton() {\n                const btn = document.getElementById('btn-play-all');\n                const label = document.getElementById('text-play-all');\n                if (btn && label) {\n                    btn.classList.remove('bg-amber-600', 'hover:bg-amber-700');\n                    btn.classList.add('bg-sky-600', 'hover:bg-sky-700');\n                    label.innerText = \"Tüm Sureyi Sırayla Dinle\";\n                }\n            }\n        };\n\n        /* --- SAYFA VE MOD YÖNETİMİ --- */\n        const App = {\n            setMode(mode) {\n                AudioManager.stopCurrent();\n\n                document.querySelectorAll('.nav-btn').forEach(btn => {\n                    btn.classList.remove('active', 'bg-sky-900/50', 'text-white', 'border-sky-700');\n                    btn.classList.add('text-sky-300', 'border-transparent');\n                    \n                    if(btn.id === `btn-${mode}`) {\n                        btn.classList.add('active', 'bg-sky-900/50', 'text-white', 'border-sky-700');\n                        btn.classList.remove('text-sky-300', 'border-transparent');\n                    }\n                });\n\n                ['learn', 'match', 'puzzle', 'concepts'].forEach(v => {\n                    document.getElementById(`view-${v}`).classList.add('hidden');\n                });\n                document.getElementById(`view-${mode}`).classList.remove('hidden');\n                \n                if(mode === 'match') MatchGame.init();\n                if(mode === 'puzzle') PuzzleGame.init();\n            }\n        };\n\n        /* --- ANLAM EŞLEŞTİRME --- */\n        const MatchGame = {\n            pairs: [\n                { id: 1, left: \"Elem tera keyfe fe'ale rabbüke bi-ashâbi'l-fîl\", right: \"Görmedin mi, Rabbin fil sahiplerine ne yaptı?\" },\n                { id: 2, left: \"Elem yec'al keydehüm fî tadlîl\", right: \"Onların kötü planlarını boşa çıkarmadı mı?\" },\n                { id: 3, left: \"Ve ersele 'aleyhim tayran ebâbîl\", right: \"Onların üzerine sürü sürü kuşlar gönderdi.\" },\n                { id: 4, left: \"Termîhim bi-hıcâratin min siccîl\", right: \"O kuşlar, onların üzerine pişkin tuğladan taşlar atıyordu.\" },\n                { id: 5, left: \"Fece'alehüm ke-'asfin me'kûl\", right: \"Böylece onları yenilmiş ekin yaprağı gibi yaptı.\" }\n            ],\n            selectedLeft: null,\n            matchedCount: 0,\n\n            init() {\n                this.matchedCount = 0;\n                this.selectedLeft = null;\n                document.getElementById('match-feedback').innerText = \"\";\n                \n                const leftContainer = document.getElementById('match-left');\n                const rightContainer = document.getElementById('match-right');\n                leftContainer.innerHTML = '';\n                rightContainer.innerHTML = '';\n\n                const leftItems = [...this.pairs].sort(() => Math.random() - 0.5);\n                const rightItems = [...this.pairs].sort(() => Math.random() - 0.5);\n\n                leftItems.forEach(item => {\n                    const el = document.createElement('div');\n                    el.className = 'flex-1 p-3 bg-white border-2 border-sky-100 rounded-xl cursor-pointer hover:bg-sky-50 transition match-card-text font-bold text-sky-950 shadow-xs flex items-center justify-between';\n                    el.innerHTML = `<span>${item.left}</span><i data-lucide=\"volume-2\" class=\"w-5 h-5 text-sky-500 opacity-60\"></i>`;\n                    el.dataset.id = item.id;\n                    el.onclick = () => {\n                        AudioManager.playVerse(item.id, null);\n                        this.handleLeftClick(el);\n                    };\n                    leftContainer.appendChild(el);\n                });\n\n                rightItems.forEach(item => {\n                    const el = document.createElement('div');\n                    el.className = 'flex-1 p-3 bg-white border-2 border-blue-100 rounded-xl cursor-pointer hover:bg-blue-50 transition match-card-text font-medium text-slate-700 shadow-xs flex items-center';\n                    el.innerText = item.right;\n                    el.dataset.id = item.id;\n                    el.onclick = () => this.handleRightClick(el);\n                    rightContainer.appendChild(el);\n                });\n\n                lucide.createIcons();\n            },\n\n            handleLeftClick(el) {\n                if (el.classList.contains('opacity-40')) return;\n                \n                if (this.selectedLeft) {\n                    this.selectedLeft.classList.remove('bg-sky-600', 'text-white', 'border-sky-600');\n                    this.selectedLeft.classList.add('bg-white', 'text-sky-950', 'border-sky-100');\n                }\n\n                this.selectedLeft = el;\n                el.classList.remove('bg-white', 'text-sky-950', 'border-sky-100');\n                el.classList.add('bg-sky-600', 'text-white', 'border-sky-600');\n            },\n\n            handleRightClick(el) {\n                if (el.classList.contains('opacity-40')) return;\n                if (!this.selectedLeft) return;\n\n                const leftId = this.selectedLeft.dataset.id;\n                const rightId = el.dataset.id;\n\n                if (leftId === rightId) {\n                    this.selectedLeft.classList.add('opacity-40', 'cursor-default', '!bg-sky-100', '!text-sky-900', '!border-sky-300');\n                    el.classList.add('opacity-40', 'bg-sky-100', 'border-sky-300', 'cursor-default');\n                    this.selectedLeft = null;\n                    this.matchedCount++;\n                    document.getElementById('match-feedback').innerText = \"Tebrikler, doğru eşleşme!\";\n                    document.getElementById('match-feedback').className = \"text-base font-bold text-sky-600\";\n                    \n                    if(this.matchedCount === 5) {\n                        document.getElementById('match-feedback').innerText = \"Harika! Bütün ayetleri doğru eşleştirdin.\";\n                    }\n                } else {\n                    el.classList.add('bg-red-100', 'border-red-300');\n                    document.getElementById('match-feedback').innerText = \"Tekrar dene!\";\n                    document.getElementById('match-feedback').className = \"text-base font-bold text-red-500\";\n                    setTimeout(() => {\n                        el.classList.remove('bg-red-100', 'border-red-300');\n                    }, 600);\n                }\n            }\n        };\n\n        /* --- KELİME DİZMECE (5 AYET + BESMELE) --- */\n        const PuzzleGame = {\n            levels: [\n                {\n                    verseId: 0,\n                    q: \"Bismillâhirrahmânirrahîm\",\n                    words: [\"Rahman\", \"ve\", \"Rahîm\", \"olan\", \"Allah'ın\", \"adıyla\"],\n                    correct: [\"Rahman\", \"ve\", \"Rahîm\", \"olan\", \"Allah'ın\", \"adıyla\"]\n                },\n                {\n                    verseId: 1,\n                    q: \"Elem tera keyfe fe'ale rabbüke bi-ashâbi'l-fîl\",\n                    words: [\"Görmedin mi,\", \"Rabbin\", \"fil\", \"sahiplerine\", \"ne\", \"yaptı?\"],\n                    correct: [\"Görmedin mi,\", \"Rabbin\", \"fil\", \"sahiplerine\", \"ne\", \"yaptı?\"]\n                },\n                {\n                    verseId: 2,\n                    q: \"Elem yec'al keydehüm fî tadlîl\",\n                    words: [\"Onların\", \"tuzaklarını\", \"boşa\", \"çıkarmadı\", \"mı?\"],\n                    correct: [\"Onların\", \"tuzaklarını\", \"boşa\", \"çıkarmadı\", \"mı?\"]\n                },\n                {\n                    verseId: 3,\n                    q: \"Ve ersele 'aleyhim tayran ebâbîl\",\n                    words: [\"Onların\", \"üzerine\", \"sürü sürü\", \"kuşlar\", \"gönderdi.\"],\n                    correct: [\"Onların\", \"üzerine\", \"sürü sürü\", \"kuşlar\", \"gönderdi.\"]\n                },\n                {\n                    verseId: 4,\n                    q: \"Termîhim bi-hıcâratin min siccîl\",\n                    words: [\"Onlara\", \"pişmiş\", \"çamurdan\", \"taşlar\", \"atıyorlardı.\"],\n                    correct: [\"Onlara\", \"pişmiş\", \"çamurdan\", \"taşlar\", \"atıyorlardı.\"]\n                },\n                {\n                    verseId: 5,\n                    q: \"Fece'alehüm ke-'asfin me'kûl\",\n                    words: [\"Böylece\", \"onları\", \"yenilmiş\", \"ekin\", \"gibi\", \"yaptı.\"],\n                    correct: [\"Böylece\", \"onları\", \"yenilmiş\", \"ekin\", \"gibi\", \"yaptı.\"]\n                }\n            ],\n            currentLevel: 0,\n            currentAnswer: [],\n\n            init() {\n                this.currentLevel = 0;\n                this.loadLevel();\n            },\n\n            loadLevel() {\n                const levelData = this.levels[this.currentLevel];\n                document.getElementById('puzzle-question').innerHTML = `\n                    <span>${levelData.q}</span>\n                    <button onclick=\"AudioManager.playVerse(${levelData.verseId}, this)\" class=\"inline-flex align-middle p-1.5 bg-sky-100 text-sky-800 rounded-lg hover:bg-sky-200 transition\" title=\"Dinle\">\n                        <i data-lucide=\"volume-2\" class=\"w-4 h-4\"></i>\n                    </button>\n                `;\n                lucide.createIcons();\n\n                document.getElementById('puzzle-feedback').innerText = \"\";\n                document.getElementById('puzzle-placeholder').style.display = 'block';\n                this.currentAnswer = [];\n                \n                for(let i=0; i<6; i++) {\n                    const dot = document.getElementById(`puz-dot-${i}`);\n                    if(i < this.currentLevel) dot.className = \"w-3.5 h-3.5 rounded-full bg-sky-500\";\n                    else if(i === this.currentLevel) dot.className = \"w-3.5 h-3.5 rounded-full bg-sky-400 ring-2 ring-sky-300\";\n                    else dot.className = \"w-3.5 h-3.5 rounded-full bg-slate-300\";\n                }\n\n                const dropZone = document.getElementById('puzzle-answer-zone');\n                Array.from(dropZone.children).forEach(c => {\n                    if(c.id !== 'puzzle-placeholder') c.remove();\n                });\n                \n                const sourceZone = document.getElementById('puzzle-source-zone');\n                sourceZone.innerHTML = '';\n\n                const shuffled = [...levelData.words].sort(() => Math.random() - 0.5);\n\n                shuffled.forEach(word => {\n                    const btn = document.createElement('button');\n                    btn.className = 'word-card px-5 py-2.5 bg-slate-100 border border-slate-300 rounded-xl puzzle-word-text font-bold text-slate-700 hover:bg-sky-50 hover:border-sky-300 transition active:scale-95';\n                    btn.innerText = word;\n                    btn.onclick = () => this.addToAnswer(btn, word);\n                    sourceZone.appendChild(btn);\n                });\n            },\n\n            addToAnswer(btn, word) {\n                const dropZone = document.getElementById('puzzle-answer-zone');\n                document.getElementById('puzzle-placeholder').style.display = 'none';\n                \n                const newBtn = btn.cloneNode(true);\n                newBtn.onclick = () => this.removeFromAnswer(newBtn, btn);\n                newBtn.className = 'word-card px-5 py-2.5 bg-sky-100 border-2 border-sky-400 rounded-xl puzzle-word-text font-bold text-sky-900 shadow-xs transition';\n                \n                dropZone.appendChild(newBtn);\n                btn.classList.add('hidden');\n                \n                this.currentAnswer.push(word);\n            },\n\n            removeFromAnswer(answerBtn, sourceBtn) {\n                answerBtn.remove();\n                sourceBtn.classList.remove('hidden');\n                \n                const word = answerBtn.innerText;\n                const idx = this.currentAnswer.indexOf(word);\n                if(idx > -1) this.currentAnswer.splice(idx, 1);\n\n                if(this.currentAnswer.length === 0) {\n                    document.getElementById('puzzle-placeholder').style.display = 'block';\n                }\n            },\n\n            check() {\n                const correct = JSON.stringify(this.levels[this.currentLevel].correct);\n                const answer = JSON.stringify(this.currentAnswer);\n\n                if (correct === answer) {\n                    AudioManager.playVerse(this.levels[this.currentLevel].verseId, null);\n\n                    document.getElementById('puzzle-feedback').innerText = \"Doğru!\";\n                    document.getElementById('puzzle-feedback').className = \"text-base font-bold text-sky-600 min-w-32 text-right\";\n                    \n                    setTimeout(() => {\n                        this.currentLevel++;\n                        if (this.currentLevel < this.levels.length) {\n                            this.loadLevel();\n                        } else {\n                            document.getElementById('puzzle-question').innerText = \"Tebrikler! Fil Suresini Tamamladın.\";\n                            document.getElementById('puzzle-source-zone').innerHTML = '';\n                            document.getElementById('puzzle-answer-zone').innerHTML = '<div class=\"puzzle-title-text text-sky-700 font-black\">Harika bir başarı! Fil Suresinin tüm anlamını eksiksiz öğrendin.</div>';\n                        }\n                    }, 1300);\n                } else {\n                    document.getElementById('puzzle-feedback').innerText = \"Sıralama hatalı, tekrar dene.\";\n                    document.getElementById('puzzle-feedback').className = \"text-base font-bold text-red-500 min-w-32 text-right\";\n                }\n            }\n        };\n\n        // Başlangıç Modu\n        App.setMode('learn');\n    </script>\n</body>\n</html>",
+    "title": "İnteraktif Sunum",
+    "type": "htmlSlide"
+  },
+  {
+    "title": "Cahiliye Dönemi ve Sosyal Yaşam",
+    "content": "<ul><li>İslam öncesinde haksızlık, kibir ve putperestlik yaygın olduğu için bu döneme Cahiliye Dönemi denir.</li><li>Toplumda güçlüler zayıfları ezer, kadınlara ve kölelere eşit davranılmazdı.</li><li>İnsanlar çöllerde göçebe yaşayan bedeviler ve şehirlerde yerleşik yaşayan hadariler olarak ayrılırdı.</li><li>Savaşmanın yasak olduğu haram aylarda kurulan panayırlar, Mekke'nin sosyal ve ticari hayatını canlandırırdı.</li></ul>",
+    "isPublished": true,
     "type": "content"
   },
   {
+    "content": "<ul><li>Arap Yarımadası'nda en yaygın inanç putperestlikti ve Mekkeliler yaptıkları putlara taparlardı.</li><li>Toplumda Hristiyanlık ve Yahudilik dışında Hz. İbrahim'in tevhit inancını koruyan Hanifler de vardı.</li><li>Zemzem suyu, Hz. Hacer'in oğlu Hz. İsmail için su aradığı sırada Allah tarafından ihsan edilmiştir.</li><li>Zamanla yeri unutulan Zemzem kuyusu, Peygamberimizin dedesi Abdülmuttalib tarafından yeniden kazılarak çıkarılmıştır.</li></ul>",
+    "type": "content",
+    "title": "İslam Öncesi Dinî Yapı ve Zemzem Kuyusu",
+    "isPublished": true
+  },
+  {
     "type": "flashcard",
+    "title": "Bilgi Kartları",
     "cards": [
       {
         "term": "Ebrehe",
@@ -131,8 +142,8 @@
         "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu."
       },
       {
-        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem",
-        "term": "Cahiliye Dönemi"
+        "term": "Cahiliye Dönemi",
+        "definition": "Hz. Muhammed'in peygamberliğinden önceki dönem"
       },
       {
         "term": "Kâbe",
@@ -170,66 +181,65 @@
         "definition": "Hz. İbrahim'in dinine inen ve putperestliği reddeden kişilerin inancı",
         "term": "Haniflik"
       }
-    ],
-    "title": "Bilgi Kartları"
+    ]
   },
   {
     "title": "Anagram Kartları",
     "cards": [
       {
+        "correctAnswer": "FİL VAKASI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fil Vakası\"",
-        "scrambledWord": "LFİ AVKIAS",
-        "correctAnswer": "FİL VAKASI"
+        "scrambledWord": "LFİ AVKIAS"
       },
       {
-        "correctAnswer": "PEYGAMBER",
         "scrambledWord": "RMPEYEGAB",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Peygamber\"",
+        "correctAnswer": "PEYGAMBER"
       },
       {
-        "scrambledWord": "BEHREE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ebrehe\"",
-        "correctAnswer": "EBREHE"
+        "correctAnswer": "EBREHE",
+        "scrambledWord": "BEHREE"
       },
       {
-        "correctAnswer": "HİCAZ BÖLGESİ",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicaz Bölgesi\"",
         "scrambledWord": "CİHAZ İSBGÖEL",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hicaz Bölgesi\""
+        "correctAnswer": "HİCAZ BÖLGESİ"
       },
       {
-        "scrambledWord": "EKMEK",
         "correctAnswer": "MEKKE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekke\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mekke\"",
+        "scrambledWord": "EKMEK"
       },
       {
+        "correctAnswer": "HADARİ",
         "scrambledWord": "AHİADR",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadari\"",
-        "correctAnswer": "HADARİ"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hadari\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haniflik\"",
         "correctAnswer": "HANİFLİK",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Haniflik\"",
         "scrambledWord": "AHNFKİİL"
       },
       {
+        "scrambledWord": "ÂKEB",
         "correctAnswer": "KÂBE",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\"",
-        "scrambledWord": "ÂKEB"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâbe\""
       },
       {
-        "scrambledWord": "İDEBVE",
         "correctAnswer": "BEDEVİ",
+        "scrambledWord": "İDEBVE",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Bedevi\""
       },
       {
         "scrambledWord": "ÜULRAKMÜM",
-        "correctAnswer": "ÜMMÜLKURA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ümmülkura\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ümmülkura\"",
+        "correctAnswer": "ÜMMÜLKURA"
       },
       {
-        "correctAnswer": "ZEMZEM KUYUSU",
         "scrambledWord": "MEZMEZ SYUUKU",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zemzem Kuyusu\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Zemzem Kuyusu\"",
+        "correctAnswer": "ZEMZEM KUYUSU"
       },
       {
         "scrambledWord": "EAİİLYCH MDİNÖE",
@@ -240,32 +250,34 @@
     "type": "anagramFlashcard"
   },
   {
+    "isPublished": true,
+    "type": "categoryTable",
     "tableTitle": "İslam Öncesi Arap Yarımadası'nda Dini ve Sosyal Yaşam",
     "categories": [
       {
-        "color": "amber",
         "items": [
           "Putperestlik: Kendi yaptıkları putlara tapma ve onları Allah ile aralarında aracı görme (En yaygın inanç)",
           "Haniflik: Hz. İbrahim'in öğrettiği tek Allah (tevhit) inancını koruyanların yolu",
           "Diğer Dinler: Bölgede sınırlı sayıda mensubu bulunan Hristiyanlık ve Yahudilik"
         ],
         "name": "Yaygın İnanç Biçimleri",
+        "color": "amber",
         "badge": "Dini Yapı"
       },
       {
-        "color": "emerald",
+        "name": "Toplumsal Yaşam Biçimleri",
         "items": [
           "Bedeviler: Çöllerde çadırlarda yaşayan, geçimini hayvancılıkla sağlayan göçebe topluluklar",
           "Hadariler: Şehir merkezlerinde yaşayan, geçimini ticaret ve tarımla sağlayan yerleşik topluluklar",
           "Kabile Düzeni: Soy üstünlüğüne dayalı, kabileler arası kan davalarının yaşandığı toplumsal yapı"
         ],
-        "name": "Toplumsal Yaşam Biçimleri",
+        "color": "emerald",
         "badge": "Sosyal Yapı"
       },
       {
-        "badge": "Tarihi ve Kültürel",
-        "color": "indigo",
         "name": "Önemli Kavramlar ve Mekânlar",
+        "color": "indigo",
+        "badge": "Tarihi ve Kültürel",
         "items": [
           "Kâbe ve Zemzem: Mekke'yi hem dini hem ticari açıdan cazibe merkezi yapan kutsal değerler",
           "Haram Aylar: Savaşmanın yasak olduğu ve büyük panayırların kurulduğu dört özel ay",
@@ -274,12 +286,9 @@
       }
     ],
     "title": "📊 Cahiliye Dönemi İnanç ve Yaşam Yapısı",
-    "isPublished": true,
-    "description": "Hz. Muhammed'in (sav) doğduğu dönemde bölgedeki inanç sistemleri, toplumsal gruplar ve öne çıkan kavramlar.",
-    "type": "categoryTable"
+    "description": "Hz. Muhammed'in (sav) doğduğu dönemde bölgedeki inanç sistemleri, toplumsal gruplar ve öne çıkan kavramlar."
   },
   {
-    "isPublished": true,
     "questions": [
       {
         "statement": "Mekke, Kur'an-ı Kerim'de 'Ümmülkura' yani şehirlerin anası olarak adlandırılmıştır.",
@@ -299,27 +308,28 @@
       }
     ],
     "title": "✓/✗ Doğru - Yanlış Alıştırması",
-    "type": "trueFalseList"
+    "type": "trueFalseList",
+    "isPublished": true
   },
   {
+    "question": "Ebrehe'nin büyük bir orduyla Mekke üzerine yürüyüp Kâbe'yi yıkmak istemesinin temel sebebi aşağıdakilerden hangisidir?",
+    "correctAnswer": "Mekkelilerin San'a'daki kiliseye ilgi göstermeyip Kâbe'ye önem vermeye devam etmesi",
+    "title": "❓ Kontrol Sorusu 1",
+    "type": "mcq",
+    "isPublished": true,
     "options": [
       "Mekkelilerin San'a'daki kiliseye ilgi göstermeyip Kâbe'ye önem vermeye devam etmesi",
       "Mekke'de büyük bir kuraklık ve kıtlık yaşanması",
       "Hz. İbrahim'in izlerini bölgeden tamamen silmek istemesi",
       "Arap Yarımadası'nda tarımsal faaliyetleri başlatmak istemesi"
-    ],
-    "title": "❓ Kontrol Sorusu 1",
-    "correctAnswer": "Mekkelilerin San'a'daki kiliseye ilgi göstermeyip Kâbe'ye önem vermeye devam etmesi",
-    "type": "mcq",
-    "isPublished": true,
-    "question": "Ebrehe'nin büyük bir orduyla Mekke üzerine yürüyüp Kâbe'yi yıkmak istemesinin temel sebebi aşağıdakilerden hangisidir?"
+    ]
   },
   {
+    "title": "❓ Kontrol Sorusu 2",
+    "correctAnswer": "Bedevi",
     "type": "mcq",
     "isPublished": true,
     "question": "İslam öncesi Arap toplumunda çöllerde göçebe olarak yaşayıp geçimini hayvancılıkla sağlayan kişilere ne ad verilirdi?",
-    "correctAnswer": "Bedevi",
-    "title": "❓ Kontrol Sorusu 2",
     "options": [
       "Hadari",
       "Bedevi",
@@ -328,6 +338,8 @@
     ]
   },
   {
+    "title": "❓ Kontrol Sorusu 3",
+    "isPublished": true,
     "question": "Cahiliye Dönemi'nde putlara tapmayı reddeden ve Hz. İbrahim'in tevhit inancını sürdüren kişilere ne ad verilirdi?",
     "type": "mcq",
     "options": [
@@ -336,42 +348,32 @@
       "Hanif",
       "Müşrik"
     ],
-    "title": "❓ Kontrol Sorusu 3",
-    "isPublished": true,
     "correctAnswer": "Hanif"
   },
   {
-    "title": "Cümle Düzeltme",
+    "scrambledSentence": "(sav), doğmuştur. son ve peygamberidir Hz. Allah'ın Muhammed Mekke'de",
     "type": "sentenceScramble",
-    "correctSentence": "Hz. Muhammed (sav), Allah'ın son peygamberidir ve Mekke'de doğmuştur.",
-    "scrambledSentence": "(sav), doğmuştur. son ve peygamberidir Hz. Allah'ın Muhammed Mekke'de"
+    "title": "Cümle Düzeltme",
+    "correctSentence": "Hz. Muhammed (sav), Allah'ın son peygamberidir ve Mekke'de doğmuştur."
   },
   {
-    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
-    "noteTitle": "1. Peygamberimizin Doğduğu Çevre - Önemli Ders Notları & Anahtar Kavramlar",
-    "notes": [
-      "Hz. Muhammed (sav) son peygamberdir ve Mekke'de doğmuştur. Mekke, Kur'an'da \"şehirlerin anası\" (Ümmülkura) olarak geçer.",
-      "Müslümanların kıblesi Kâbe, Mekke'dedir. Kâbe'yi Hz. İbrahim ve oğlu Hz. İsmail yeniden inşa etmiştir.",
-      "Peygamberimizin doğduğu dönemde Arap Yarımadası'nda \"Cahiliye Dönemi\" yaşanmaktaydı.",
-      "Cahiliye Dönemi'nde Arap toplumu kabileler halinde yaşar, güçlüler zayıfları ezerdi. Putperestlik en yaygın inançtı.",
-      "Fil Vakası, Yemen Valisi Ebrehe'nin Kâbe'yi yıkmak için fillerle desteklediği büyük bir orduyla Mekke'ye saldırması olayıdır.",
-      "Peygamberimizin dedesi Abdülmuttalib, Kâbe'nin sahibinin Allah olduğunu ve O'nun evini koruyacağını söylemiştir.",
-      "Ebrehe'nin ordusu, Kâbe'ye yaklaşamadan ebabil kuşlarının attığı taşlar sayesinde yenildi. Bu olay Kur'an'daki Fil Suresi'nde anlatılır."
-    ],
-    "isPublished": false,
+    "suggestedMinutes": 6,
     "type": "notebookNote",
+    "isPublished": false,
+    "noteTitle": "1. Peygamberimizin Doğduğu Çevre - Önemli Ders Notları & Anahtar Kavramlar",
+    "title": "✏️ Defterimize Yazalım (Kavramlar & Notlar)",
     "conceptDefinitions": [
       {
-        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi",
-        "concept": "Ebrehe"
+        "concept": "Ebrehe",
+        "definition": "Kâbe'yi yıkmak isteyen Yemen Valisi"
       },
       {
-        "concept": "Fil Vakası",
-        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay"
+        "definition": "Ebrehe'nin Kâbe'yi yıkmak için fillerle saldırdığı olay",
+        "concept": "Fil Vakası"
       },
       {
-        "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu.",
-        "concept": "Bedevi"
+        "concept": "Bedevi",
+        "definition": "Çöllerde göçebe olarak yaşayan, hayvancılıkla geçinen Arap topluluğu."
       },
       {
         "concept": "Cahiliye Dönemi",
@@ -390,8 +392,8 @@
         "definition": "Hz. Hacer ve oğlu Hz. İsmail'e Allah tarafından verilen su kaynağı"
       },
       {
-        "definition": "İnsanların cansız varlıklara tapması",
-        "concept": "Putperestlik"
+        "concept": "Putperestlik",
+        "definition": "İnsanların cansız varlıklara tapması"
       },
       {
         "concept": "Mekke",
@@ -402,34 +404,46 @@
         "definition": "Savaşmanın yasak olduğu aylar"
       },
       {
-        "concept": "Hadari",
-        "definition": "Şehirlerde yerleşik yaşayan, ticaret ve tarımla uğraşan Arap topluluğu."
+        "definition": "Şehirlerde yerleşik yaşayan, ticaret ve tarımla uğraşan Arap topluluğu.",
+        "concept": "Hadari"
       },
       {
         "concept": "Ümmülkura",
         "definition": "Şehirlerin anası anlamına gelen, Kur'an-ı Kerim'de Mekke için kullanılan ifade."
       },
       {
-        "concept": "Haniflik",
-        "definition": "Hz. İbrahim'in dinine inen ve putperestliği reddeden kişilerin inancı"
+        "definition": "Hz. İbrahim'in dinine inen ve putperestliği reddeden kişilerin inancı",
+        "concept": "Haniflik"
       }
     ],
-    "suggestedMinutes": 6
+    "notes": [
+      "Hz. Muhammed (sav) son peygamberdir ve Mekke'de doğmuştur. Mekke, Kur'an'da \"şehirlerin anası\" (Ümmülkura) olarak geçer.",
+      "Müslümanların kıblesi Kâbe, Mekke'dedir. Kâbe'yi Hz. İbrahim ve oğlu Hz. İsmail yeniden inşa etmiştir.",
+      "Peygamberimizin doğduğu dönemde Arap Yarımadası'nda \"Cahiliye Dönemi\" yaşanmaktaydı.",
+      "Cahiliye Dönemi'nde Arap toplumu kabileler halinde yaşar, güçlüler zayıfları ezerdi. Putperestlik en yaygın inançtı.",
+      "Fil Vakası, Yemen Valisi Ebrehe'nin Kâbe'yi yıkmak için fillerle desteklediği büyük bir orduyla Mekke'ye saldırması olayıdır.",
+      "Peygamberimizin dedesi Abdülmuttalib, Kâbe'nin sahibinin Allah olduğunu ve O'nun evini koruyacağını söylemiştir.",
+      "Ebrehe'nin ordusu, Kâbe'ye yaklaşamadan ebabil kuşlarının attığı taşlar sayesinde yenildi. Bu olay Kur'an'daki Fil Suresi'nde anlatılır."
+    ]
   },
   {
-    "title": "🎮 İnteraktif Kavram Eşleştirme Oyunu",
-    "isPublished": false,
-    "type": "htmlSlide",
-    "htmlContent": "<!DOCTYPE html><html lang='tr'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width, initial-scale=1.0'><script src='https://cdn.tailwindcss.com'></script><style>.card-selected { border-color: #38bdf8; background-color: #0369a1; transform: scale(1.02); } .card-matched { border-color: #22c55e; background-color: #14532d; opacity: 0.6; pointer-events: none; } .card-wrong { border-color: #ef4444; background-color: #7f1d1d; }</style></head><body class='bg-slate-900 text-white min-h-screen p-4 flex flex-col items-center justify-center font-sans'><div class='w-full max-w-4xl bg-slate-800 rounded-2xl p-6 shadow-2xl border border-slate-700'><div class='flex flex-wrap justify-between items-center mb-6 pb-4 border-b border-slate-700'><div><h1 class='text-2xl font-bold text-amber-400'>🎯 Anahtar Kavram Eşleştirme Oyunu</h1><p class='text-sm text-slate-300'>Kavramı seçin, ardından doğru açıklamasıyla eşleştirin!</p></div><div class='flex gap-4 items-center'><div class='bg-slate-900 px-4 py-2 rounded-lg border border-slate-700 text-center'><span class='text-xs text-slate-400 block'>Puan</span><span id='score' class='text-xl font-bold text-emerald-400'>0</span></div><button onclick='resetGame()' class='px-4 py-2 bg-indigo-600 hover:bg-indigo-500 rounded-lg text-sm font-semibold transition'>Yeniden Başlat</button></div></div><div id='game-board' class='grid grid-cols-1 md:grid-cols-2 gap-4 mb-6'><div><h3 class='text-sm font-semibold text-slate-400 uppercase tracking-wider mb-2'>Kavramlar</h3><div id='terms-container' class='space-y-2'></div></div><div><h3 class='text-sm font-semibold text-slate-400 uppercase tracking-wider mb-2'>Açıklamalar</h3><div id='defs-container' class='space-y-2'></div></div></div><div id='win-message' class='hidden bg-emerald-950/80 border border-emerald-500 rounded-xl p-6 text-center'><h2 class='text-2xl font-bold text-emerald-400 mb-2'>🎉 Tebrikler! Tüm Kavramları Doğru Eşleştirdiniz!</h2><p class='text-slate-200 text-sm'>Peygamberimizin doğduğu çevrenin anahtar kavramlarını başarıyla öğrendiniz.</p></div></div><script>const pairs = [{ id: 1, term: 'Cahiliye', def: 'İslamiyet öncesi putlara tapma, soyla övünme, hukuksuzluk ve zayıfları ezme gibi olumsuzlukları barındıran ortam.' }, { id: 2, term: 'Bedeviler', def: 'Yaşamlarını çöllerde sürdüren, geçimlerini hayvancılık ve ticaretle sağlayan göçebeler.' }, { id: 3, term: 'Hadariler', def: 'Şehir merkezlerinde yaşayan, geçimlerini tarım, ticaret ve el sanatlarıyla sağlayan yerleşik topluluk.' }, { id: 4, term: 'Haniflik', def: 'Hz. İbrahim\\'in getirdiği, Allah\\'ın varlığına ve birliğine (tevhit) dayanan inanç.' }, { id: 5, term: 'Haram Aylar', def: 'Savaşmanın yasak olduğu muharrem, recep, zilkade ve zilhicce ayları.' }, { id: 6, term: 'Ümmülkura', def: 'Kur\\'an-ı Kerim\\'de Peygamberimizin doğduğu şehir olan Mekke için kullanılan \\'Şehirlerin Anası\\' nitelendirmesi.' }]; let selectedTerm = null; let selectedDef = null; let score = 0; let matchedCount = 0; function shuffle(array) { return array.sort(() => Math.random() - 0.5); } function initGame() { const termsContainer = document.getElementById('terms-container'); const defsContainer = document.getElementById('defs-container'); termsContainer.innerHTML = ''; defsContainer.innerHTML = ''; selectedTerm = null; selectedDef = null; score = 0; matchedCount = 0; document.getElementById('score').innerText = score; document.getElementById('win-message').classList.add('hidden'); const shuffledTerms = shuffle([...pairs]); const shuffledDefs = shuffle([...pairs]); shuffledTerms.forEach(item => { const btn = document.createElement('button'); btn.className = 'w-full text-left p-3 rounded-xl border border-slate-600 bg-slate-700/60 hover:bg-slate-700 transition font-medium text-amber-200'; btn.innerText = item.term; btn.dataset.id = item.id; btn.onclick = () => selectTerm(btn, item.id); termsContainer.appendChild(btn); }); shuffledDefs.forEach(item => { const btn = document.createElement('button'); btn.className = 'w-full text-left p-3 rounded-xl border border-slate-600 bg-slate-700/60 hover:bg-slate-700 transition text-sm text-slate-200'; btn.innerText = item.def; btn.dataset.id = item.id; btn.onclick = () => selectDef(btn, item.id); defsContainer.appendChild(btn); }); } function selectTerm(el, id) { if (el.classList.contains('card-matched')) return; document.querySelectorAll('#terms-container button').forEach(b => b.classList.remove('card-selected')); el.classList.add('card-selected'); selectedTerm = { el, id }; checkMatch(); } function selectDef(el, id) { if (el.classList.contains('card-matched')) return; document.querySelectorAll('#defs-container button').forEach(b => b.classList.remove('card-selected')); el.classList.add('card-selected'); selectedDef = { el, id }; checkMatch(); } function checkMatch() { if (selectedTerm && selectedDef) { if (selectedTerm.id === selectedDef.id) { selectedTerm.el.classList.remove('card-selected'); selectedDef.el.classList.remove('card-selected'); selectedTerm.el.classList.add('card-matched'); selectedDef.el.classList.add('card-matched'); score += 10; matchedCount++; document.getElementById('score').innerText = score; selectedTerm = null; selectedDef = null; if (matchedCount === pairs.length) { document.getElementById('win-message').classList.remove('hidden'); } } else { const termEl = selectedTerm.el; const defEl = selectedDef.el; termEl.classList.add('card-wrong'); defEl.classList.add('card-wrong'); setTimeout(() => { termEl.classList.remove('card-wrong', 'card-selected'); defEl.classList.remove('card-wrong', 'card-selected'); }, 800); selectedTerm = null; selectedDef = null; } } } function resetGame() { initGame(); } initGame();</script></body></html>"
-  },
-  {
-    "activityLabel": "Kavram Eşleştirme",
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
-    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "type": "activityLink",
     "topicId": "H3jmr9SzfiEk77swWSlj",
+    "unitId": "yz1rOJf7uA0eS6BRYJN7",
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "activityLabel": "Kavram Avı",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
+    "isPublished": true
+  },
+  {
+    "topicId": "H3jmr9SzfiEk77swWSlj",
+    "activityType": "/oyunlar/eslestirme/oyun",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "activityLabel": "Kavram Eşleştirme",
     "isPublished": false,
     "type": "activityLink",
-    "activityType": "/oyunlar/eslestirme/oyun",
+    "courseId": "OgnmTvY8rxVpEIP45iq4",
     "unitId": "yz1rOJf7uA0eS6BRYJN7"
   }
 ]

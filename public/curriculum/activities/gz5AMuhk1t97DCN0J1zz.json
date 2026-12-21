@@ -1,247 +1,183 @@
 [
   {
     "id": "448nnDwWrJQS9j4QozHv",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "content": {
-      "term": "Kâbe",
-      "definition": "Yeryüzünün ilk mabedi olan ve Müslümanların kıblesi kabul edilen yapı."
-    }
-  },
-  {
-    "id": "ABtxAh2KX7LgzqtI2tTI",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "definition",
-    "content": {
-      "definition": "Kudüs’te bulunan, Müslümanların ilk kıblesi olan ve \"uzak mescit\" anlamına gelen yer.",
-      "term": "Mescid-i Aksa"
-    },
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "ALro2VKu4CCpffQxXTDL",
-    "content": {
-      "definition": "Medine’de Hz. Peygamber tarafından inşa edilen ve kabrinin bulunduğu mescit.",
-      "term": "Mescid-i Nebi"
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "content": {
+      "definition": "Yeryüzünün ilk mabedi olan ve Müslümanların kıblesi kabul edilen yapı.",
+      "term": "Kâbe"
     },
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "type": "definition"
   },
   {
-    "id": "AdJJnOL3lTq6tPpYbDMD",
+    "id": "ABtxAh2KX7LgzqtI2tTI",
     "content": {
-      "text": "Mabet"
+      "term": "Mescid-i Aksa",
+      "definition": "Kudüs’te bulunan, Müslümanların ilk kıblesi olan ve \"uzak mescit\" anlamına gelen yer."
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "type": "concept",
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "type": "definition",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
     "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
-    "id": "Fj25V8rgLPrfHhf12GgZ",
+    "id": "ALro2VKu4CCpffQxXTDL",
+    "type": "definition",
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "content": {
+      "term": "Mescid-i Nebi",
+      "definition": "Medine’de Hz. Peygamber tarafından inşa edilen ve kabrinin bulunduğu mescit."
+    },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
+  },
+  {
+    "id": "AdJJnOL3lTq6tPpYbDMD",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "content": {
+      "text": "Mabet"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "Fj25V8rgLPrfHhf12GgZ",
     "content": {
       "term": "İsra ve Miraç",
       "definition": "Hz. Peygamber’in gece yolculuğu ve Mescid-i Aksa’dan göğe yükselmesi mucizesi."
     },
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "gz5AMuhk1t97DCN0J1zz"
   },
   {
     "id": "H3X2XwpvMOHIaEfRJIWP",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Beytülmakdis"
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "KCR0b5gmO59oC4PWTN6e",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Beytullah"
     },
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept"
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "Ktk7liaped1C7OI0x34e",
+    "type": "definition",
     "content": {
       "definition": "Kur’an-ı Kerim’de \"Allah’ın evi\" anlamında Kâbe için kullanılan isim.",
       "term": "Beytullah"
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "type": "definition"
+    "createdAt": "2026-01-01T12:45:37.512Z"
   },
   {
     "id": "PxEAn4UT2Hq05zFK4vDY",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
     "content": {
       "text": "Mescid-i Haram"
-    },
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    }
-  },
-  {
-    "id": "QKaHpF4itaM1c3afIR5i",
-    "type": "concept",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Selatin Camileri"
-    },
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    }
-  },
-  {
-    "id": "TvIUYaaV6LPgs2G5eb2o",
-    "content": {
-      "text": "Mescid-i Aksa"
-    },
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
     },
     "type": "concept"
   },
   {
-    "id": "WbJg1i31TAgnONEy6GA7",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
+    "id": "QKaHpF4itaM1c3afIR5i",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "content": {
+      "text": "Selatin Camileri"
     },
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "createdAt": "2026-01-01T12:45:37.512Z"
+  },
+  {
+    "id": "TvIUYaaV6LPgs2G5eb2o",
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Mescid-i Aksa"
+    },
+    "createdAt": "2026-01-01T12:45:37.512Z"
+  },
+  {
+    "id": "WbJg1i31TAgnONEy6GA7",
     "content": {
       "definition": "Osmanlı’da padişahların ve hanedan üyelerinin yaptırdığı görkemli camiler.",
       "term": "Selatin Camileri"
     },
     "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "gz5AMuhk1t97DCN0J1zz"
   },
   {
     "id": "XUfs4hEDJaluv6vD9ne9",
     "content": {
       "text": "Kâbe yeryüzünde inşa edilen ilk mabettir."
     },
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
     "type": "sentence",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "topicId": "gz5AMuhk1t97DCN0J1zz"
   },
   {
     "id": "aFpBaU0SM4FFRhVp21aS",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "term": "Ulu Cami",
       "definition": "Şehirlerin en büyük ibadethanesi olarak yapılan merkez camiler."
     },
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
     "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-01-01T12:45:37.512Z"
   },
   {
     "id": "d8WDMezIO1dGTivtlZth",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "type": "definition",
-    "content": {
-      "term": "Beytülmakdis",
-      "definition": "Mescid-i Aksa’nın diğer adı olan \"kutsal ev\"."
-    },
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
+    "type": "definition",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "definition": "Mescid-i Aksa’nın diğer adı olan \"kutsal ev\".",
+      "term": "Beytülmakdis"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-01-01T12:45:37.512Z"
   },
   {
     "id": "fIEOVSNBdQ5cPpuw3NiR",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
     "type": "sentence",
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Camilerde hat ve tezhip sanatları görülür."
@@ -249,139 +185,103 @@
   },
   {
     "id": "it4ZKo07OKkqdJjgU876",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "content": {
       "text": "Ulu camiler şehirlerin en büyük ibadethaneleridir."
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence"
   },
   {
     "id": "jbWbmE2jCSg3lrXYurlB",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "İsra ve Miraç"
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "type": "concept"
   },
   {
     "id": "lqbLJFBOyAcwRfHGElt9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Selatin camilerini Osmanlı padişahları yaptırmıştır."
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "createdAt": "2026-01-01T12:45:37.512Z"
   },
   {
     "id": "nQFsMLk32sU1xWuFjR3R",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
+    "type": "definition",
+    "content": {
+      "definition": "Mekke’de bulunan ve Kâbe’yi de içine alan geniş kutsal alan.",
+      "term": "Mescid-i Haram"
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Mescid-i Haram",
-      "definition": "Mekke’de bulunan ve Kâbe’yi de içine alan geniş kutsal alan."
-    },
-    "type": "definition",
-    "topicId": "gz5AMuhk1t97DCN0J1zz"
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "createdAt": "2026-01-01T12:45:37.512Z"
   },
   {
     "id": "sCpUGgWsJNwV1OK7Sxt8",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
     "content": {
       "text": "Mescid-i Nebi"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
     "type": "concept"
   },
   {
     "id": "tGmMMP5qXlfD7H2LtPU4",
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
     "type": "concept",
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "content": {
       "text": "Kâbe"
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    }
-  },
-  {
-    "id": "u3ovBy3n83veXbTZIDux",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Ulu Cami"
-    },
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    },
     "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
-    "id": "woaoatZUM9I7fN9FHNHo",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "id": "u3ovBy3n83veXbTZIDux",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "definition",
+    "createdAt": "2026-01-01T12:45:37.512Z",
     "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "type": "concept",
     "content": {
-      "term": "Mabet",
-      "definition": "Hem ibadet edilen hem de sosyal hayatın şekillendiği kutsal mekân."
+      "text": "Ulu Cami"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    }
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "woaoatZUM9I7fN9FHNHo",
+    "content": {
+      "definition": "Hem ibadet edilen hem de sosyal hayatın şekillendiği kutsal mekân.",
+      "term": "Mabet"
+    },
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "gz5AMuhk1t97DCN0J1zz"
   },
   {
     "id": "xI9mco6bhKkR1AL1AXTi",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "gz5AMuhk1t97DCN0J1zz",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:45:37.512Z",
+    "type": "sentence",
     "content": {
       "text": "Mescid-i Aksa Müslümanların ilk kıblesidir."
     },
-    "topicId": "gz5AMuhk1t97DCN0J1zz",
-    "type": "sentence",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271537,
-      "nanoseconds": 512000000
-    }
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   }
 ]

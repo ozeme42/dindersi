@@ -1,543 +1,403 @@
 [
   {
     "id": "1AA8PE4Gy8s4Y9Xbot8f",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "content": {
       "text": "Gizli Davet"
     },
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z"
   },
   {
     "id": "1Z8sd8QGhWvxXSrvGNnv",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "concept",
-    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "concept",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "Tefekkür"
     }
   },
   {
     "id": "4DOhwybH8KNOBPCv2QwY",
-    "type": "concept",
     "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Sahabi"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "type": "concept",
+    "createdAt": "2025-09-22T12:03:36.218Z"
   },
   {
     "id": "5EXhpY2CiNt9sl0gF7ON",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "content": {
-      "definition": "İlk kıblemiz",
-      "term": "Mescid-i Aksa"
+      "term": "Mescid-i Aksa",
+      "definition": "İlk kıblemiz"
     },
-    "unitId": "C0M499utiLGh647x2cnp"
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "definition"
   },
   {
     "id": "5oE8ID4OzHK8mGrLDJaB",
     "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "type": "sentence",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "İlk günden takva üzerine kurulan mescit (Kuba Mescidi) içinde namaz kılman elbette daha doğrudur."
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO"
+    }
   },
   {
     "id": "7PrTkdakxCRyVvGj5LnZ",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "content": {
       "definition": "Medineli Müslümanlara denir.",
       "term": "Ensar"
     },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "definition",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
-  },
-  {
-    "id": "9IGbnIIDyGczKHMLzS4n",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "content": {
-      "term": "Ambargo",
-      "definition": "Boykot dönemi 616-619 arası"
-    },
-    "type": "definition",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp"
   },
   {
-    "id": "BXouFh9n7NozHnCfaY3X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "id": "9IGbnIIDyGczKHMLzS4n",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
+      "definition": "Boykot dönemi 616-619 arası",
+      "term": "Ambargo"
+    },
+    "type": "definition",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z"
+  },
+  {
+    "id": "BXouFh9n7NozHnCfaY3X",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "content": {
       "text": "Dârülerkam"
-    }
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "BYrQHdaDu2xw62xArLoC",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "content": {
-      "text": "Mescid-i Aksa Müslümanların ilk kıblesidir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "type": "sentence",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp"
-  },
-  {
-    "id": "Bm4xihnhbDG5OI1mgs1F",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "content": {
-      "text": "Allah Resulü’nün (sav) 610 yılında Mekke’de başlayan peygamberlik görevi 632’de Medine’de tamamlanmıştır."
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "sentence"
-  },
-  {
-    "id": "DpvkW6I2edQDdtYbMpaF",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "definition",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
-      "definition": "Allah’ın (cc) dilediği emir, hüküm ve bilgileri peygamberine bildirmesidir.",
-      "term": "Vahiy"
+      "text": "Mescid-i Aksa Müslümanların ilk kıblesidir."
     }
   },
   {
-    "id": "EnnJM372dUXYGh2seluZ",
+    "id": "Bm4xihnhbDG5OI1mgs1F",
     "content": {
-      "term": "İsra",
-      "definition": "Allah Resulü’nün (sav) bir gece Kâbe'den Kudüs'teki Mescid-i Aksa'ya Allah'ın (cc) izniyle götürülmesi"
+      "text": "Allah Resulü’nün (sav) 610 yılında Mekke’de başlayan peygamberlik görevi 632’de Medine’de tamamlanmıştır."
     },
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
+    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
+  },
+  {
+    "id": "DpvkW6I2edQDdtYbMpaF",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "content": {
+      "term": "Vahiy",
+      "definition": "Allah’ın (cc) dilediği emir, hüküm ve bilgileri peygamberine bildirmesidir."
     },
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "definition",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "createdAt": "2025-09-22T12:03:36.218Z"
+  },
+  {
+    "id": "EnnJM372dUXYGh2seluZ",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "content": {
+      "definition": "Allah Resulü’nün (sav) bir gece Kâbe'den Kudüs'teki Mescid-i Aksa'ya Allah'ın (cc) izniyle götürülmesi",
+      "term": "İsra"
+    },
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "FA1wZnkpVT1irUTUNhJw",
-    "type": "concept",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "Vahiy"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp"
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "concept"
   },
   {
     "id": "FVpmxeTP6KZywBxLwTE0",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "type": "definition",
+    "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
-      "definition": "Tek yaratıcı inancı",
-      "term": "Tevhit"
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
+      "term": "Tevhit",
+      "definition": "Tek yaratıcı inancı"
     }
   },
   {
     "id": "FsXlSlG86HrVH132Km0C",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "term": "Gizli Davet",
       "definition": "610-613 yılları arası dönem"
-    }
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition"
   },
   {
     "id": "GmdyESSnQRwBP95x4vI5",
-    "type": "definition",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition",
     "content": {
-      "term": "İlk inanlar",
-      "definition": "Hz.Hatice, Zeyd bin Harise, Ali, Ebubekir"
+      "definition": "Hz.Hatice, Zeyd bin Harise, Ali, Ebubekir",
+      "term": "İlk inanlar"
     },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO"
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "HAZbzJf9lKnI1J1l5Kha",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Muhacir"
     },
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
     "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "HzFyfKRZb8U2GtUvB3u7",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
     "type": "sentence",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "Endişelenme, Allah bizimledir. Üçüncüleri Allah olan iki kişiye ne yapabilirler."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "K3j5KWwAWT7rcu4ZSAkt",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition",
     "content": {
       "definition": "İslam'ı tebliğ için gittiği şehir",
       "term": "Taif"
     },
-    "type": "definition"
+    "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z"
   },
   {
     "id": "Knv3dAOMaNVzZIRoKjiD",
-    "type": "definition",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "content": {
       "definition": "Medinelilerin müslüman olup peygamberimize söz vermeleri",
       "term": "Akabe Biatları"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "createdAt": "2025-09-22T12:03:36.218Z"
   },
   {
     "id": "LOWzHUIjZTOBLkU3QJaV",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "İlk inanlar"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "concept"
+    "type": "concept",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "MDrQMGhfgWkEGvSKvT6f",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp",
     "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Erkam b. Ebi’l-Erkam"
     }
   },
   {
     "id": "MMbW34AdODv8JVQG2Qe9",
+    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "Zeyd b. Hârise"
     },
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "Muebvh4UlIBAUQqj1ntO",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "İnziva"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "type": "concept"
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "NZyxdxHLafxm502yrHM0",
-    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
-      "definition": "Köşeye çekilme, bir müddet insanlardan uzaklaşma anlamlarına gelmektedir.",
-      "term": "İnziva"
+      "term": "İnziva",
+      "definition": "Köşeye çekilme, bir müddet insanlardan uzaklaşma anlamlarına gelmektedir."
     },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "Q3XLiQSbf1awyPARLUzR",
     "content": {
-      "definition": "Peygamberimize iman eden ve onu görmüş kişiler",
-      "term": "Sahabi"
+      "term": "Sahabi",
+      "definition": "Peygamberimize iman eden ve onu görmüş kişiler"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "definition",
     "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition"
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "TW642kDTWJTYHItyjEzw",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "content": {
       "definition": "Eşi hatice ve amcası Ebu Talibin vefat ettiği yıl",
       "term": "Hüzün Yılı"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "TYRIflzS9Oyt7gerBDfQ",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "concept",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "İlk Hicret"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "U8bDXNvkrDwBWblVMtPb",
-    "type": "concept",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Kuba Mescidi"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "type": "concept",
     "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "UBS9jDbfpMb4bEWvQpOt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "concept",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Hüzün Yılı"
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "unitId": "C0M499utiLGh647x2cnp"
+    }
   },
   {
     "id": "VUE8uwhPVXAsyqlDhH5w",
+    "type": "definition",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "content": {
-      "definition": "İlk mescid-cami",
-      "term": "Kuba Mescidi"
-    },
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
+      "term": "Kuba Mescidi",
+      "definition": "İlk mescid-cami"
     }
   },
   {
     "id": "WEH3nFENSAKjvuqk5uqM",
-    "type": "concept",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Mescid-i Aksa"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp"
+    }
   },
   {
     "id": "XRMGf05WxF6l3AHGyRXy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "content": {
-      "term": "İlk Hicret",
-      "definition": "Habeşistan"
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition"
-  },
-  {
-    "id": "YCZX1uOfa5nX0K4bCltb",
+    "type": "definition",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
-      "text": "Miraç"
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
+      "definition": "Habeşistan",
+      "term": "İlk Hicret"
     },
     "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
-    "id": "ZwIWFhczPRwf1qf36OWG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
+    "id": "YCZX1uOfa5nX0K4bCltb",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Miraç"
     },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
+  },
+  {
+    "id": "ZwIWFhczPRwf1qf36OWG",
+    "type": "concept",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "Ranuna Vadisi"
     },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "concept"
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "aCA3dV0gOI5kSyJYClUq",
@@ -545,149 +405,109 @@
       "definition": "Üvey oğlu",
       "term": "Zeyd b. Hârise"
     },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "definition"
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "bMKhvOIsD6BTGjjNIxgg",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "Akabe Biatları"
     },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "cy4w6zQS7ZjsoxeEPcNZ",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "concept",
     "content": {
       "text": "Ambargo"
     },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO"
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept",
+    "createdAt": "2025-09-22T12:03:36.218Z"
   },
   {
     "id": "daUyTdrVd0F5zM8ZeIQj",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept",
     "content": {
       "text": "Hanif"
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "type": "concept",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
-  },
-  {
-    "id": "f6v6bz4DJ0Oihcl3RIMa",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "definition",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "content": {
-      "term": "Hz.Ömer",
-      "definition": "2.Halife"
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp"
-  },
-  {
-    "id": "fxGuE56sJCheBSGkWL8R",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "content": {
-      "text": "Mus’ab b. Umeyr"
     }
   },
   {
+    "id": "f6v6bz4DJ0Oihcl3RIMa",
+    "content": {
+      "definition": "2.Halife",
+      "term": "Hz.Ömer"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z"
+  },
+  {
+    "id": "fxGuE56sJCheBSGkWL8R",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Mus’ab b. Umeyr"
+    },
+    "type": "concept",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp"
+  },
+  {
     "id": "hCSuV3RxfJPUVCga6A4b",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "concept",
     "content": {
       "text": "Ensar"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "concept"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "hd5Ste1niAvXnkCGEB7S",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
     "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "type": "definition",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "content": {
       "term": "Muhacir",
       "definition": "Mekke’den Medine’ye göç eden Müslümanlara denir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "hdT8iWaZP7KmQHU4jeaH",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "definition": "İslamın ilkokulu",
       "term": "Dârülerkam"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "definition",
     "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "ise6tKd7qANYp4E0K7nR",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "definition",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "definition": "İlk Cuma namazının kılındığı yer",
@@ -696,219 +516,163 @@
   },
   {
     "id": "jphbAdC5kybn49tSFBhJ",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Taif"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "type": "concept",
-    "unitId": "C0M499utiLGh647x2cnp"
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept"
   },
   {
     "id": "jwvwY4z1dD7w0Mt3vFLO",
-    "type": "definition",
     "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "type": "definition",
     "content": {
       "definition": "İlk öğretmen",
       "term": "Mus’ab b. Umeyr"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "khIRY6KXxPWBMEBrD9kf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "definition": "Allah Resulü’nün (sav) göklere yükseltilmesi",
       "term": "Miraç"
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
-    "unitId": "C0M499utiLGh647x2cnp"
+    }
   },
   {
     "id": "mXd0dD5SxFhAd8CrFf47",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "term": "Hanif",
       "definition": "Hz. İbrahim'in getirdiği dine mensup, Allah'ın (c.c.) birliğine inanan ve şirkten uzak olan kimselerdir."
     },
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "definition",
     "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "mxiSrYfGbwx7Kd6bf0xU",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "content": {
-      "definition": "Peygamberimizin amcası",
-      "term": "Hz.Hamza"
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "content": {
+      "term": "Hz.Hamza",
+      "definition": "Peygamberimizin amcası"
+    },
+    "type": "definition",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "qDNzpwiZYdf422CToeox",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "Hz.Ömer"
     }
   },
   {
     "id": "rrcgnwFuixHfEJMaLSbv",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "type": "concept",
     "content": {
       "text": "Hz.Hamza"
     },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "rzuzjIERavOp8frtIqI3",
-    "content": {
-      "term": "Erkam b. Ebi’l-Erkam",
-      "definition": "Evini İslam'a açan sahabi"
-    },
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
+    "content": {
+      "definition": "Evini İslam'a açan sahabi",
+      "term": "Erkam b. Ebi’l-Erkam"
     },
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp",
     "type": "definition"
   },
   {
     "id": "vbSq1gSh8bVCkMY6n873",
-    "type": "sentence",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "content": {
       "text": "Ey İnananlar! Sabır ve namazla Allah’tan yardım dileyin. Allah, muhakkak ki sabredenlerle beraberdir."
     },
+    "type": "sentence",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "vmxn0WCbSKnXm24RmLO6",
+    "type": "definition",
     "content": {
       "term": "İlk vahiy",
       "definition": "Alak Suresi 1-5 ayetler"
     },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "unitId": "C0M499utiLGh647x2cnp"
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z"
   },
   {
     "id": "vsjZYmNK1oBJZV4oeAkn",
-    "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
     "content": {
       "text": "Tevhit"
     },
+    "type": "concept",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "yJqlY4GvgRdtlDPWOElv",
-    "type": "concept",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "İlk vahiy"
     },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    }
+    "type": "concept"
   },
   {
     "id": "zF3lP6oRzG1b2xyavXZ3",
+    "content": {
+      "term": "Tefekkür",
+      "definition": "Derin düşünme, fikir yürütme, kavramaya çalışma ve kafa yormadır."
+    },
+    "unitId": "C0M499utiLGh647x2cnp",
     "type": "definition",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
-    },
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
-    "content": {
-      "definition": "Derin düşünme, fikir yürütme, kavramaya çalışma ve kafa yormadır.",
-      "term": "Tefekkür"
-    }
+    "createdAt": "2025-09-22T12:03:36.218Z",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO"
   },
   {
     "id": "zn7sLnPOYnNNujP39SJq",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "6FQTyaJFs3bjPjAa2OwO",
     "unitId": "C0M499utiLGh647x2cnp",
     "type": "concept",
-    "topicId": "6FQTyaJFs3bjPjAa2OwO",
+    "createdAt": "2025-09-22T12:03:36.218Z",
     "content": {
       "text": "İsra"
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758542616,
-      "nanoseconds": 218000000
     }
   }
 ]

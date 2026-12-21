@@ -1,72 +1,72 @@
 [
   {
     "id": "1AaJ1Uc3BdD1S64ABh9f",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:25:44.200Z",
     "content": {
       "text": "Hadis"
     },
     "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "type": "concept",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X"
   },
   {
     "id": "5UQWEM8mP6JZ8mhZKYNx",
-    "type": "definition",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "content": {
       "term": "Mushaf",
       "definition": "Surelerin ve ayetlerin iki kapak arasında belirli bir tertibe göre toplanmasından meydana gelen kutsal kitap."
     },
     "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "type": "definition",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:25:44.200Z"
   },
   {
     "id": "Gn7v3Gki9h4b0UNlTmWx",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "type": "definition",
     "content": {
-      "term": "Zeyd bin Sabit",
-      "definition": "Peygamber'in tercümanlığını ve vahiy katipliğini yapan, mushafın kitap hâline getirilmesi ile çoğaltılması komisyonlarına başkanlık eden bilgin."
+      "definition": "Peygamber'in tercümanlığını ve vahiy katipliğini yapan, mushafın kitap hâline getirilmesi ile çoğaltılması komisyonlarına başkanlık eden bilgin.",
+      "term": "Zeyd bin Sabit"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "H9dOuHpxhMmn7DA6g4id",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "content": {
       "text": "Sahabi"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "type": "concept"
   },
   {
     "id": "HQr7rlTWC6NONGTtPmR2",
-    "type": "definition",
     "content": {
       "term": "İlim",
       "definition": "Gerçeği bilmek, evreni, olayları ve dinî esasları akıl ve delil yoluyla kavrayarak elde edilen sistemli bilgi birikimi."
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "type": "definition"
   },
   {
     "id": "KUZMCFtGdXDNv0pRbMfU",
     "type": "sentence",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "content": {
       "text": "Peygamberimiz sahabileri sürekli ilme teşvik etmiştir."
     },
     "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "LyhYQpGou6tEzfWjeeuS",
@@ -74,192 +74,192 @@
     "content": {
       "text": "Zeyd bin Sabit"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X"
   },
   {
     "id": "M7s0omHunCmZE5U7o1CB",
-    "type": "definition",
-    "content": {
-      "term": "Hadis",
-      "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan dinî ve ahlaki rehber niteliğindeki açıklamalar bütünü."
-    },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "definition": "Son elçinin sözleri, fiilleri ve onaylarından oluşan dinî ve ahlaki rehber niteliğindeki açıklamalar bütünü.",
+      "term": "Hadis"
+    },
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "type": "definition",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "createdAt": "2026-12-12T17:25:44.200Z"
   },
   {
     "id": "SCF1hGTTilHSU34zqoex",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "type": "sentence",
     "content": {
       "text": "Miras hukukunu en iyi bilen Zeyd idi."
-    },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    }
   },
   {
     "id": "SqRIVdBPpAE7WjbB6WLv",
     "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "createdAt": "2026-12-12T17:25:44.200Z",
     "content": {
       "text": "Hz Aişe ilim meclisleri kurmuştur."
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X"
   },
   {
     "id": "T1mGsUwgJZvRaiV5eYT6",
-    "type": "sentence",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Abdullah bin Mesud Kurani Kerimi ezberlemiştir."
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "type": "sentence",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X"
   },
   {
     "id": "Vn5JzYCAvohrK66T8FHJ",
-    "type": "definition",
     "content": {
-      "term": "Hz. Aişe",
-      "definition": "Güçlü hafızası, zekâsı ve dinî ilimlerdeki yetkinliğiyle öne çıkan, pek çok öğrenci yetiştiren ve hadis rivayet eden müminlerin annesi."
+      "definition": "Güçlü hafızası, zekâsı ve dinî ilimlerdeki yetkinliğiyle öne çıkan, pek çok öğrenci yetiştiren ve hadis rivayet eden müminlerin annesi.",
+      "term": "Hz. Aişe"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "type": "definition",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1"
   },
   {
     "id": "WQG1iyGodBlOnNAFRj4T",
-    "type": "definition",
     "content": {
       "term": "Abdullah bin Mesud",
       "definition": "Kur'an-ı Kerim'i en iyi anlayanlardan biri olan, Kufe şehrinde yoğun ilmî faaliyetlerde bulunup çok sayıda öğrenci yetiştiren önde gelen hafız."
     },
     "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "type": "definition",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "createdAt": "2026-12-12T17:25:44.200Z"
   },
   {
     "id": "YtyducmP8ierJ4qYGSfA",
-    "type": "definition",
-    "content": {
-      "term": "Tefsir",
-      "definition": "Kur’an-ı Kerim ayetlerinin doğru anlaşılması, açıklanması ve yorumlanması ilmidir."
-    },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "content": {
+      "definition": "Kur’an-ı Kerim ayetlerinin doğru anlaşılması, açıklanması ve yorumlanması ilmidir.",
+      "term": "Tefsir"
+    },
+    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "ZhK4dkAJTqdilRBp0YBO",
     "type": "sentence",
-    "content": {
-      "text": "Zeyd bin Sabit vahiy kâtipliği yapmıştır."
-    },
     "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "content": {
+      "text": "Zeyd bin Sabit vahiy kâtipliği yapmıştır."
+    }
   },
   {
     "id": "gB6TPtUHgNkTzgckn5ZK",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "definition",
     "content": {
-      "term": "Sahabi",
-      "definition": "İslam Peygamberi'ni hayattayken görmüş, onun sohbetinde bulunmuş ve iman ederek bu dini benimsemiş kimse."
-    },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+      "definition": "İslam Peygamberi'ni hayattayken görmüş, onun sohbetinde bulunmuş ve iman ederek bu dini benimsemiş kimse.",
+      "term": "Sahabi"
+    }
   },
   {
     "id": "klpfdUpLLKHhmxabZkzu",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "content": {
       "text": "Vahiy Katibi"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "ljriHd29XuZGfOWw129J",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "definition",
+    "createdAt": "2026-12-12T17:25:44.200Z",
     "content": {
       "term": "Vahiy Katibi",
       "definition": "İlahi mesajları ve ayetleri geleneksel yazım araçlarıyla parşömen, deri veya kemik üzerine kaydeden görevli kişi."
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X"
   },
   {
     "id": "pP5Oh2uag74uPS4gUd80",
-    "type": "concept",
     "content": {
       "text": "Abdullah bin Mesud"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1"
   },
   {
     "id": "qMfuk875GuoVMULbPmMO",
-    "type": "concept",
     "content": {
       "text": "Mushaf"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "unitId": "IAXIZ5z3FFvkJkDA8A6X",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "createdAt": "2026-12-12T17:25:44.200Z"
   },
   {
     "id": "r0sK8YaaI3ADczdRYE85",
-    "type": "concept",
     "content": {
       "text": "Tefsir"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:25:44.200Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1"
   },
   {
     "id": "tFzuOqvUssIoHYfzNkJo",
     "type": "concept",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "İlim"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:25:44.200Z"
   },
   {
     "id": "vHDVpou1fY2two2Msyvi",
-    "type": "concept",
+    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "createdAt": "2026-12-12T17:25:44.200Z",
+    "topicId": "3ArxMA5OgBfZqBS7zgq1",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Hz. Aişe"
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
-    "unitId": "IAXIZ5z3FFvkJkDA8A6X",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "type": "concept"
   },
   {
     "id": "y0ExFhlNpaekUi3Geh66",
@@ -267,9 +267,9 @@
     "content": {
       "text": "İslam dini bilgiye ve öğrenmeye değer verir."
     },
-    "topicId": "3ArxMA5OgBfZqBS7zgq1",
     "unitId": "IAXIZ5z3FFvkJkDA8A6X",
+    "createdAt": "2026-12-12T17:25:44.200Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:25:44.200Z"
+    "topicId": "3ArxMA5OgBfZqBS7zgq1"
   }
 ]

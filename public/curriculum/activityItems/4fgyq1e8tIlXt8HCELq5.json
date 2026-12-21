@@ -1,398 +1,398 @@
 [
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_0",
-    "type": "concept",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "id": "3DaxxOB9s5EFV77ezMRB",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "text": "Bereket"
+      "definition": "Allah'tan yardım dileme, yalvarma eylemidir.",
+      "term": "Dua"
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "type": "definition",
+    "createdAt": "2026-10-05T18:53:59.423Z",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_1",
-    "type": "concept",
+    "id": "3Nt3m41Av7HSB6cTHvt5",
     "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "createdAt": "2026-10-05T18:53:59.422Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "content": {
+      "definition": "\"Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühü ve resûlüh\" cümlesidir.",
+      "term": "Kelime-i Şehadet (Sözü)"
+    },
+    "type": "definition"
+  },
+  {
+    "id": "4y59sqSxa2qL5p2RK4Ip",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "type": "definition",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-10-05T18:53:59.419Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "text": "Kelimeişehadet"
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+      "definition": "Bolluk, feyiz ve artış demektir.",
+      "term": "Bereket"
+    }
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_2",
-    "type": "concept",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "id": "5PiAmIR6Kb3Iqc7hQGFE",
+    "createdAt": "2026-10-05T18:53:59.425Z",
+    "type": "sentence",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
     "content": {
-      "text": "Salih Kullar"
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+      "text": "Tahiyyat Allah'ı, kulları selamlamaktır."
+    }
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_3",
-    "type": "concept",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "id": "5QyA0byDTo1SHXia3xdN",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Selam"
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_4",
     "type": "concept",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Rahmet"
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_5",
-    "type": "concept",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Hadis"
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "createdAt": "2026-10-05T18:53:59.416Z"
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_6",
+    "id": "5jqVnMmVnanYEhsnfcrY",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "type": "concept",
     "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-10-05T18:53:59.417Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kelime-i Şehadet (Sözü)"
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    }
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_7",
+    "id": "6pDYj3FZLMFylrCU2kDm",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Peygamber ashabına Tahiyyat'ı öğretti."
+    },
+    "type": "sentence",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "createdAt": "2026-10-05T18:53:59.428Z"
+  },
+  {
+    "id": "8CgVJ8fVedHLT6Eca5NA",
     "type": "concept",
     "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:53:59.415Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "content": {
-      "text": "Namaz"
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+      "text": "Kelimeişehadet"
+    }
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_8",
-    "type": "concept",
+    "id": "9n7Jtahy7SOKVUS5q6Fi",
+    "createdAt": "2026-10-05T18:53:59.426Z",
     "topicId": "4fgyq1e8tIlXt8HCELq5",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "text": "Tahiyyat"
+      "text": "Tahiyyat selam ve ikram demektir."
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_9",
-    "type": "concept",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "id": "As2MlYS0lSMEa8CcMu1T",
     "content": {
-      "text": "Ashab"
+      "text": "Tahiyyat duası çocukların ilk öğrendiğidir."
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:53:59.424Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "sentence",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
   },
   {
-    "id": "concept_4fgyq1e8tIlXt8HCELq5_10",
-    "type": "concept",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Dua"
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_0",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Bereket",
-      "definition": "Bolluk, feyiz ve artış demektir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_1",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Kelimeişehadet",
-      "definition": "İslam'ın temel esaslarından biridir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_2",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Salih Kullar",
-      "definition": "Tahiyyat duasında selam gönderilen Allah’ın iyi kulları."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_3",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Selam",
-      "definition": "Esenlik, ikram ve hürmet anlamlarına gelir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_4",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Rahmet",
-      "definition": "Allah'ın merhameti ve acımasıdır."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_5",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "id": "BlgbofUxDETmnN6fItrR",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "term": "Hadis",
       "definition": "Peygamberimizin sözleri ve uygulamalarıdır."
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_6",
+    "createdAt": "2026-10-05T18:53:59.421Z",
     "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Kelime-i Şehadet (Sözü)",
-      "definition": "\"Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühü ve resûlüh\" cümlesidir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
   },
   {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_7",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Namaz",
-      "definition": "Müslümanların günde beş vakit yaptığı ibadettir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_8",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Tahiyyat",
-      "definition": "Namazlarda otururken okunan bir ibadettir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_9",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Ashab",
-      "definition": "Peygamberimizin arkadaşlarıdır."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "def_4fgyq1e8tIlXt8HCELq5_10",
-    "type": "definition",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "term": "Dua",
-      "definition": "Allah'tan yardım dileme, yalvarma eylemidir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_0",
+    "id": "CWV7dJStrfVS1TgqCe9a",
     "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Tahiyyat duası çocukların ilk öğrendiğidir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_1",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Müslümanlar Tahiyyat ile selamlaşmayı hatırlar."
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-10-05T18:53:59.424Z",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
   },
   {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_2",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "id": "CbfR5VGiEvnkVNzwCXQG",
+    "createdAt": "2026-10-05T18:53:59.427Z",
     "content": {
-      "text": "Allah'tan başka ilah yoktur."
+      "text": "Selam ve rahmet Allah içindir."
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_3",
     "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Tahiyyat Allah'ı, kulları selamlamaktır."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_4",
-    "type": "sentence",
+    "id": "E5TZczuDvs8kJe3X53Vp",
     "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Tahiyyat duası namazda otururken okunur, bu dua kelimeişehadet ile biter."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_5",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Tahiyyat selam ve ikram demektir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_6",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-10-05T18:53:59.427Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Namazda tüm iyi kullar selamlanır."
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "type": "sentence",
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_7",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Muhammed Allah'ın kulu ve elçisidir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_8",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Selam ve rahmet Allah içindir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_9",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Bütün güzellikler ve iyilikler Allah içindir."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_10",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Peygamber ashabına Tahiyyat'ı öğretti."
-    },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_11",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "id": "EdSRyuLU5LffSWnxQoYg",
     "content": {
       "text": "Allah ve Peygamber konuşması içerir."
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
-  },
-  {
-    "id": "sentence_4fgyq1e8tIlXt8HCELq5_12",
-    "type": "sentence",
-    "topicId": "4fgyq1e8tIlXt8HCELq5",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:53:59.428Z",
+    "type": "sentence",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "EeAJE7jX8WFX7BgGVtyh",
+    "createdAt": "2026-10-05T18:53:59.416Z",
+    "content": {
+      "text": "Rahmet"
+    },
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "HntYv3Ab49ZJazznSeKp",
+    "content": {
+      "text": "Dua"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:53:59.419Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "concept",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "J3pjuuU1j5PaTSh0oNrC",
+    "content": {
+      "text": "Selam"
+    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:53:59.415Z",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "Od6l0sYyu1y7GVDyMx62",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
+    "content": {
+      "text": "Allah'tan başka ilah yoktur."
+    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-10-05T18:53:59.425Z"
+  },
+  {
+    "id": "PQRWTtMmEP8LyRErb6cu",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "content": {
+      "term": "Tahiyyat",
+      "definition": "Namazlarda otururken okunan bir ibadettir."
+    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-10-05T18:53:59.422Z"
+  },
+  {
+    "id": "QHnGgK46sARMKyRH7GrK",
+    "content": {
+      "term": "Kelimeişehadet",
+      "definition": "İslam'ın temel esaslarından biridir."
+    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "definition",
+    "createdAt": "2026-10-05T18:53:59.420Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "SimkCEBai5Aj054jlfu5",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "content": {
+      "text": "Ashab"
+    },
+    "createdAt": "2026-10-05T18:53:59.418Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "XoX6s50Z1iBoRRjeKGnr",
+    "type": "definition",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "content": {
+      "term": "Selam",
+      "definition": "Esenlik, ikram ve hürmet anlamlarına gelir."
+    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-10-05T18:53:59.420Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "aDfZZzIdV5L74jo940LP",
+    "content": {
+      "definition": "Allah'ın merhameti ve acımasıdır.",
+      "term": "Rahmet"
+    },
+    "createdAt": "2026-10-05T18:53:59.421Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "abWgDHgwE39yuAoxiHRV",
+    "type": "definition",
+    "content": {
+      "term": "Ashab",
+      "definition": "Peygamberimizin arkadaşlarıdır."
+    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "createdAt": "2026-10-05T18:53:59.423Z"
+  },
+  {
+    "id": "bKuB8xxJUnQuJ1DYyUXK",
+    "createdAt": "2026-10-05T18:53:59.420Z",
+    "content": {
+      "definition": "Tahiyyat duasında selam gönderilen Allah’ın iyi kulları.",
+      "term": "Salih Kullar"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "definition",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "dA2fFKeR6eWzJLWnBz9c",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "type": "sentence",
+    "createdAt": "2026-10-05T18:53:59.427Z",
+    "content": {
+      "text": "Muhammed Allah'ın kulu ve elçisidir."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "efK8rOA7w4GNekmqtF5u",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "type": "sentence",
+    "createdAt": "2026-10-05T18:53:59.426Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "content": {
+      "text": "Tahiyyat duası namazda otururken okunur, bu dua kelimeişehadet ile biter."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "fCmg5D4f3Og5RtIHwzwT",
+    "type": "concept",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "content": {
+      "text": "Bereket"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "createdAt": "2026-10-05T18:53:59.414Z"
+  },
+  {
+    "id": "kgbfoLK0yiuWMRS7MSqG",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "content": {
+      "definition": "Müslümanların günde beş vakit yaptığı ibadettir.",
+      "term": "Namaz"
+    },
+    "createdAt": "2026-10-05T18:53:59.422Z",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "ly1fGO2XOk86NvXV0L6Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "content": {
+      "text": "Namaz"
+    },
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "createdAt": "2026-10-05T18:53:59.417Z"
+  },
+  {
+    "id": "n3xVNfCf6mSFQCOJdeDh",
+    "type": "concept",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "content": {
+      "text": "Tahiyyat"
+    },
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "createdAt": "2026-10-05T18:53:59.418Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "ptzB21xXl2Apst67qsyu",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "4fgyq1e8tIlXt8HCELq5",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:53:59.429Z",
     "content": {
       "text": "Tahiyyat namazlarda otururken okunur."
+    }
+  },
+  {
+    "id": "rrCDFy4f78IOy2RHcj4O",
+    "createdAt": "2026-10-05T18:53:59.415Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "content": {
+      "text": "Salih Kullar"
     },
-    "updatedAt": "2026-10-05T18:53:59.265Z"
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
+  },
+  {
+    "id": "zkitGEllT9CEcni9Y0BO",
+    "content": {
+      "text": "Bütün güzellikler ve iyilikler Allah içindir."
+    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-10-05T18:53:59.428Z",
+    "topicId": "4fgyq1e8tIlXt8HCELq5"
   }
 ]

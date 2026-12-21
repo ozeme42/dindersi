@@ -1,263 +1,263 @@
 [
   {
     "id": "1bezGP4uqDTH1U2FLjf3",
-    "type": "sentence",
     "content": {
       "text": "Akrabaya verilen sadaka iki kat sevaptır."
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "type": "sentence"
   },
   {
     "id": "3U5StrtnXGqaPl0o0Su6",
-    "type": "definition",
     "content": {
-      "term": "Ahiret",
-      "definition": "Dünya hayatından sonra başlayacak olan sonsuzluk yurdu ve ebedi yaşam âlemidir."
+      "definition": "Dünya hayatından sonra başlayacak olan sonsuzluk yurdu ve ebedi yaşam âlemidir.",
+      "term": "Ahiret"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "type": "definition"
   },
   {
     "id": "5RXXnJw7cqXtjd3gmh4h",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "content": {
       "term": "El-Kerim",
       "definition": "Yüce Allah'ın cömert olan, lütuf ve ihsanda bulunan, affedip bağışlayan güzel isimlerinden biridir."
-    },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    }
   },
   {
     "id": "BeK5BVMr5ocUZnsiFgev",
-    "type": "concept",
     "content": {
       "text": "Ahiret"
     },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
     "createdAt": "2026-12-12T17:21:29.855Z"
   },
   {
     "id": "EWh0bAhtKw6r1KYC09bD",
-    "type": "concept",
-    "content": {
-      "text": "Sılayırahim"
-    },
     "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "type": "concept",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "content": {
+      "text": "Sılayırahim"
+    }
   },
   {
     "id": "FXbj5CfATQsRRQDrHTDt",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Emanet"
     },
+    "type": "concept",
     "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:21:29.855Z"
   },
   {
     "id": "GiDSACqz2hzfij5lV1ZH",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "type": "definition",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "term": "Sadaka",
       "definition": "Sadece maddi imkânlarla sınırlı olmayıp selam vermek, ağaç dikmek, güzel söz söylemek ve iyilik yapmak gibi her türlü güzel davranışın ve maddi yardımın genel adıdır."
-    },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    }
   },
   {
     "id": "LNYIKVvzjJVdY8L7EinN",
-    "type": "sentence",
     "content": {
       "text": "İnfak eden müminin malı bereketlenir."
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "type": "sentence",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW"
   },
   {
     "id": "LTOPvXYsAOnm7fuoEgST",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "content": {
       "text": "İnfak"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "type": "concept"
   },
   {
     "id": "OiTEPbj1vDMHrhTewH1A",
     "type": "sentence",
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Yardım ederken yakınlara öncelik verilmelidir."
-    },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    }
   },
   {
     "id": "Pv4lNtVPyR8tFxfhH1Pw",
     "type": "definition",
     "content": {
-      "term": "Bereket",
-      "definition": "Malın veya rızkın artması, çoğalması, bolluk ve huzur vesilesi olmasıdır."
+      "definition": "Malın veya rızkın artması, çoğalması, bolluk ve huzur vesilesi olmasıdır.",
+      "term": "Bereket"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE"
   },
   {
     "id": "QfYEZrCAAaP5EUcFwnye",
-    "type": "concept",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Bereket"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "type": "concept"
   },
   {
     "id": "R4YZFrOmxRzbRZbGn5Dz",
-    "type": "sentence",
     "content": {
       "text": "Her iyilik ve güzel iş sadakadır."
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "type": "sentence",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW"
   },
   {
     "id": "YyhbMuoU6cZRJ6B4etC5",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "type": "definition",
     "content": {
-      "term": "Cömertlik",
-      "definition": "Sahip olduğu imkânları ve malları Allah yolunda başkalarıyla paylaşmaktan çekinmeme, lütuf ve ihsanda bulunma ahlaki erdemidir."
+      "definition": "Sahip olduğu imkânları ve malları Allah yolunda başkalarıyla paylaşmaktan çekinmeme, lütuf ve ihsanda bulunma ahlaki erdemidir.",
+      "term": "Cömertlik"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW"
   },
   {
     "id": "hiCruzxIaNJ94QIl1EGt",
-    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
-      "term": "İnfak",
-      "definition": "Allah’ın hoşnutluğunu kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımda bulunmasıdır."
+      "definition": "Allah’ın hoşnutluğunu kazanmak amacıyla kişinin kendi servetinden harcama yapması ve muhtaçlara maddi yardımda bulunmasıdır.",
+      "term": "İnfak"
     },
     "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "createdAt": "2026-12-12T17:21:29.855Z"
   },
   {
     "id": "jEIgcPihk62a2Cs1jdWl",
-    "type": "concept",
     "content": {
       "text": "Sadaka"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "createdAt": "2026-12-12T17:21:29.855Z"
   },
   {
     "id": "lro9s1ptRsGk2CMJF6GE",
-    "type": "concept",
     "content": {
       "text": "El-Kerim"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "type": "concept",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE"
   },
   {
     "id": "mUpFtVcp75869iPBjFBQ",
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "type": "sentence",
     "content": {
       "text": "Sadaka sadece maddi imkânla yapılmaz."
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "vQHFsdQjhWlZDJginCNm",
-    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "term": "Emanet",
       "definition": "İnsanlara verilen geçici dünya hayatı imkânlarının ve rızıkların hakiki sahibinin Allah olduğunu bilerek korunması gereken değerlerdir."
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "type": "definition"
   },
   {
     "id": "vnwRkpaGplIYa9dsmknp",
-    "type": "concept",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "content": {
       "text": "Cömertlik"
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "w7oAnHZ3xKbqQsqC2Ebm",
-    "type": "sentence",
     "content": {
       "text": "Güzel söz söylemek de bir sadakadır."
     },
-    "topicId": "Q0mEmQOPIM3J6QzwAbPW",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:21:29.855Z",
+    "type": "sentence",
+    "topicId": "Q0mEmQOPIM3J6QzwAbPW"
   },
   {
     "id": "x2UxbX3fmVMDiHJC6z4Z",
-    "type": "sentence",
-    "content": {
-      "text": "İnfak Allah rızası için yapılan yardımdır."
-    },
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "topicId": "Q0mEmQOPIM3J6QzwAbPW",
+    "type": "sentence",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "content": {
+      "text": "İnfak Allah rızası için yapılan yardımdır."
+    }
   },
   {
     "id": "zcfiIahjiqYLIVZFl44Y",
-    "type": "definition",
-    "content": {
-      "term": "Sılayırahim",
-      "definition": "Akrabalık bağlarını gözetmek, akrabaları ziyaret etmek ve onlarla ilişkileri sürdürmektir."
-    },
+    "createdAt": "2026-12-12T17:21:29.855Z",
     "topicId": "Q0mEmQOPIM3J6QzwAbPW",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "content": {
+      "definition": "Akrabalık bağlarını gözetmek, akrabaları ziyaret etmek ve onlarla ilişkileri sürdürmektir.",
+      "term": "Sılayırahim"
+    },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:21:29.855Z"
+    "type": "definition"
   }
 ]

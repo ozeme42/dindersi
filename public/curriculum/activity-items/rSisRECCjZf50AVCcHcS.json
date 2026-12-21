@@ -1,0 +1,568 @@
+[
+  {
+    "id": "2fftOAv6lEhFT4g5VqXz",
+    "type": "sentence",
+    "content": {
+      "text": "Hurufumukattaa sure başındaki bağımsız harflerdir."
+    },
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "2k915DfRwya07D44vl0c",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi arız geçici sükûnla oluşur."
+    },
+    "type": "sentence",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc"
+  },
+  {
+    "id": "3VvAoEFh0AEYIKNiNPME",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "sentence",
+    "content": {
+      "text": "Sebebi med hemze ve sükûndur."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "3XzxLUZtOzDeEAkbGXB6",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "concept",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi Tabii"
+    }
+  },
+  {
+    "id": "60boXnHLWGvMSb3MFt7a",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "term": "Meddi Arız",
+      "definition": "Uzatma harfinden sonra geçici duraklama hali geldiğinde oluşan tecvit kuralıdır."
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "type": "definition",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "8tfdQWRt2YuRj4FJl7Vr",
+    "content": {
+      "text": "Tahkik en yavaş okuyuş şeklidir."
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc"
+  },
+  {
+    "id": "AMeNIxZDOGpmoBAiwFGO",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "sentence",
+    "content": {
+      "text": "Meddi lin yumuşak uzatma demektir."
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "CNlGGNj5OSyMwXbstERP",
+    "type": "concept",
+    "content": {
+      "text": "Hadr"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "CjUq8KMrvaidRkEIr4yC",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "type": "sentence",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "text": "Harfi lin vav ve yadır."
+    }
+  },
+  {
+    "id": "CmkSovvDdQ7vfnsC21GJ",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "definition",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "term": "Meddi Lin",
+      "definition": "Yumuşak harften sonra sükûn gelmesiyle oluşan tecvit kuralıdır."
+    }
+  },
+  {
+    "id": "DY5b9CcHo75auIYsaET3",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "term": "Sükûnu Lazım",
+      "definition": "Durulsa da geçilse de varlığını koruyan cezim veya şedde halidir."
+    },
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "FbOUmoCc0AQ5XmE2naEG",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "content": {
+      "text": "Meddi tabii bir elif uzatılır."
+    },
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "Fiqq97okHFDsglqLGWut",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "content": {
+      "definition": "Kur'an tilavetinde en hızlı okuyuş tarzıdır.",
+      "term": "Hadr"
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "GPztaFUMSVpmKaBd7upd",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "text": "Meddi lazım okumak vaciptir."
+    },
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "sentence"
+  },
+  {
+    "id": "GTWBg727OWX0u2kH55KZ",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "type": "concept",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Caiz"
+    }
+  },
+  {
+    "id": "HefmhJgZh9mgacIZ0Fpu",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Vakıf"
+    },
+    "type": "concept",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "JOVDL6wGIZbIaPDkuQwj",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "content": {
+      "text": "Şeddeli harflerde sükûnu lazım bulunur."
+    },
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "type": "sentence"
+  },
+  {
+    "id": "LUsdWTE5j8jVjhSrJn4r",
+    "content": {
+      "definition": "Sure başlarında yer alan ve isimleriyle tek tek okunan harflerdir.",
+      "term": "Hurufumukattaa"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "definition",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "LwUuS1g4uUHLmGWORi7V",
+    "content": {
+      "definition": "Var olan gizli uzatma harfini temsil eden dik işarettir.",
+      "term": "Âsar"
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "MsnTg2JqARnZtWP6G6NH",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi Lazım"
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "type": "concept"
+  },
+  {
+    "id": "MwFWRYqXvMolDYScLGB3",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "type": "concept",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Vacip"
+    }
+  },
+  {
+    "id": "NFdGhFMVu0Udx9683B0R",
+    "content": {
+      "text": "Tedvir orta hızda okuyuş şeklidir."
+    },
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "PQE4bFW2x0xNPzTYN3oy",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "content": {
+      "text": "Hurufumukattaa"
+    },
+    "type": "concept",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc"
+  },
+  {
+    "id": "Q3e6RAbSjGBvopBDQn2J",
+    "type": "sentence",
+    "content": {
+      "text": "Hadr en hızlı okuyuş şeklidir."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "STbyPdnF53MFqpWzMHuY",
+    "content": {
+      "text": "Meddi arız okumak caizdir."
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "sentence",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc"
+  },
+  {
+    "id": "UyPFrmLinv1TgRu4b79O",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "definition": "Kelime sonunda sesin kesilmesi ve nefesin tutulması işlemidir.",
+      "term": "Vakıf"
+    },
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "V4UY0oLmI9lS3dsIp9g0",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Meddi lin okumak caizdir."
+    },
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "type": "sentence",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "YmvA06tcUIjgBYRr4QnT",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "sentence",
+    "content": {
+      "text": "Sükûnu lazım kalıcı sükûndur."
+    }
+  },
+  {
+    "id": "Yu8ARu14Pz4C48Ob0iLA",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "concept",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Tahkik"
+    },
+    "unitId": "yDwjSO7M7Ot3msZAAqLc"
+  },
+  {
+    "id": "aTflIyco03zg4OVHQgKl",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "content": {
+      "text": "Kur'an'da üç okuyuş şekli vardır."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "bu5Wcgtf5rZdmRbNiwiw",
+    "content": {
+      "term": "Caiz",
+      "definition": "Uzatma miktarında okuyuş usulüne göre serbestlik tanıyan tecvit hükmüdür."
+    },
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "cx1hRZNs91eC4MBovQMa",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "content": {
+      "text": "Sükûnu Arız"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept"
+  },
+  {
+    "id": "ePGO1OUywL0p32k0D3yO",
+    "content": {
+      "definition": "Tecvit uygulamasında yapılması zorunlu ve gerekli olan hükümdür.",
+      "term": "Vacip"
+    },
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "gRlIJw8I3hYlTOiv7j3T",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "content": {
+      "definition": "Durulduğunda ortaya çıkan ancak okumaya devam edildiğinde düşen geçici durak halidir.",
+      "term": "Sükûnu Arız"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "hXciQGhy4OAvwaMRdxVV",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sükûnu Lazım"
+    },
+    "type": "concept",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc"
+  },
+  {
+    "id": "hjux1un7uFWwv8Mmd5l2",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "content": {
+      "definition": "Öncesi üstün harekeli olan cezimli vav ve ya sesleridir.",
+      "term": "Harfi Lin"
+    },
+    "type": "definition",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "lNXwoSiwvP0KbVcS7VmV",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Âsar"
+    },
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "type": "concept",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "mUMfLELtyF00NRnlJUYX",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "sentence",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "content": {
+      "text": "Vakıf kelime sonunda durmak demektir."
+    }
+  },
+  {
+    "id": "p2qABDF2H7WkBlKMxr51",
+    "content": {
+      "definition": "Kur'an tilavetinde orta hızdaki okuyuş tarzıdır.",
+      "term": "Tedvir"
+    },
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "type": "definition"
+  },
+  {
+    "id": "pgZZ9qdjLqqPMS2UCtsY",
+    "content": {
+      "text": "Meddi Arız"
+    },
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "qT1Wd4Jm4igEzh4FDLkx",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "text": "Meddi Lin"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept"
+  },
+  {
+    "id": "sHkoxswRC6y7fWt5UF2c",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "content": {
+      "term": "Sebebi Med",
+      "definition": "Harfi bir elif miktarından fazla uzatmaya yönelten hemze veya sükûn etkeni."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc"
+  },
+  {
+    "id": "srN0lzd1pq3Hnmob7IIx",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sükûnu arız geçici sükûndur."
+    },
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "sentence",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "sv7yvmBgwP4QbZlPduLz",
+    "content": {
+      "definition": "Kur'an tilavetinde en yavaş ve tane tane okuyuş tarzıdır.",
+      "term": "Tahkik"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "definition",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  },
+  {
+    "id": "uNIYBftVeUGg6Qdf6EIN",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "definition",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "definition": "Uzatma harfinden sonra kalıcı duraklama hali geldiğinde oluşan tecvit kuralıdır.",
+      "term": "Meddi Lazım"
+    }
+  },
+  {
+    "id": "w9GcS4hD8XabFFM5Pz2f",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "content": {
+      "text": "Tedvir"
+    }
+  },
+  {
+    "id": "x2Yc6RsOvAoxFz9H5Dua",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "term": "Meddi Tabii",
+      "definition": "Herhangi bir ekstra sebep olmaksızın bir elif miktarı yapılan temel uzatmadır."
+    },
+    "type": "definition",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "yKH2HiA8Qq2QE6D472rd",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Sebebi Med"
+    },
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "type": "concept",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "createdAt": "2026-09-07T16:32:10.976Z"
+  },
+  {
+    "id": "yQ6fLNE5tQt2Dox2PYrP",
+    "type": "concept",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "topicId": "rSisRECCjZf50AVCcHcS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Harfi Lin"
+    }
+  },
+  {
+    "id": "zhQsPyt5NG07lvgycE61",
+    "content": {
+      "text": "Meddi lazım kalıcı sükûnla oluşur."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "yDwjSO7M7Ot3msZAAqLc",
+    "type": "sentence",
+    "createdAt": "2026-09-07T16:32:10.976Z",
+    "topicId": "rSisRECCjZf50AVCcHcS"
+  }
+]

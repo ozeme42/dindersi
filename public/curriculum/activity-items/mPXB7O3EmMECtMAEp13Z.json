@@ -1,0 +1,205 @@
+[
+  {
+    "id": "113BtWiUNZ3Ot5LsSWee",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "createdAt": "2026-09-12T10:44:39.716Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "definition",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "content": {
+      "term": "Esre",
+      "definition": "Harfin altına konulan yatık çizgidir; ince harfleri 'i', kalın harfleri ise 'ı-i' arası bir sesle okutur."
+    }
+  },
+  {
+    "id": "2LsPFiWNRimhNrbwpQmz",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T10:44:39.718Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "content": {
+      "text": "İnce harfler üstün ile e okunur."
+    }
+  },
+  {
+    "id": "7DCDN32NzK37oqjty7zs",
+    "content": {
+      "term": "Hareke",
+      "definition": "Kur'an harflerinin sesli olarak okunmasını sağlayan işaretlerin genel adıdır."
+    },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "definition",
+    "createdAt": "2026-09-12T10:44:39.716Z",
+    "topicId": "mPXB7O3EmMECtMAEp13Z"
+  },
+  {
+    "id": "8i2uLif9o69d2GUhtQZ9",
+    "content": {
+      "text": "Üstün harekesi harfin üzerine yazılır."
+    },
+    "createdAt": "2026-09-12T10:44:39.717Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "sentence"
+  },
+  {
+    "id": "AIDVbgonaV9efg6QdDmL",
+    "createdAt": "2026-09-12T10:44:39.717Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "content": {
+      "text": "Harekeler harflerin doğru okunmasını sağlar."
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z"
+  },
+  {
+    "id": "K1goLF8bV0XYaYUPZS3S",
+    "type": "concept",
+    "createdAt": "2026-09-12T10:44:39.715Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "content": {
+      "text": "Ötre"
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z"
+  },
+  {
+    "id": "KqHFdfiwARXEFjQMK8fZ",
+    "type": "sentence",
+    "content": {
+      "text": "Kalın harfler üstün ile a okunur."
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:44:39.718Z"
+  },
+  {
+    "id": "O4RjUaxQ0T5PTHm0UeqJ",
+    "createdAt": "2026-09-12T10:44:39.715Z",
+    "content": {
+      "text": "Peltek Harf"
+    },
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "concept",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
+  },
+  {
+    "id": "T3beQ5Zmh4WLxnV0qHxO",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "definition",
+    "content": {
+      "term": "Üstün",
+      "definition": "Harfin üzerine konulan yatık çizgidir; ince harfleri 'e', kalın harfleri 'a' sesiyle okutur."
+    },
+    "createdAt": "2026-09-12T10:44:39.716Z"
+  },
+  {
+    "id": "ULxHa1t9OQ72g5DM8o6w",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "content": {
+      "text": "Üstün"
+    },
+    "type": "concept",
+    "createdAt": "2026-09-12T10:44:39.715Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "mPXB7O3EmMECtMAEp13Z"
+  },
+  {
+    "id": "UMTgdqL5KM3bXeQQVOUU",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "content": {
+      "text": "Ötre harekesi küçük bir vava benzer."
+    },
+    "createdAt": "2026-09-12T10:44:39.717Z"
+  },
+  {
+    "id": "UsXFdEMMVC2ogw1dGlG9",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "sentence",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "content": {
+      "text": "Esre harekesi harfin altına konur."
+    },
+    "createdAt": "2026-09-12T10:44:39.717Z"
+  },
+  {
+    "id": "XhIhzT9FRpyGrvduXjfR",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-12T10:44:39.717Z",
+    "content": {
+      "definition": "Dil ucunun ön dişlerin arasına hafifçe sıkıştırılmasıyla çıkarılan özel sesli harflerdir.",
+      "term": "Peltek Harf"
+    },
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "definition",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
+  },
+  {
+    "id": "dajPQTCE8uqMRl4kcrZY",
+    "content": {
+      "text": "Hareke"
+    },
+    "createdAt": "2026-09-12T10:44:39.714Z",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "concept",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
+  },
+  {
+    "id": "mHnvVL9KMNhLNQtBPRjG",
+    "type": "concept",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:44:39.715Z",
+    "content": {
+      "text": "Esre"
+    }
+  },
+  {
+    "id": "s6doAzgcqgjuEnwpqDdh",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "content": {
+      "text": "Esre ince harfleri i sesiyle okutur."
+    },
+    "createdAt": "2026-09-12T10:44:39.718Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+  },
+  {
+    "id": "ueZ8QecX7bYNhNT2cObD",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-12T10:44:39.716Z",
+    "type": "definition",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "definition": "Harfin üzerine konulan ve küçük bir vav harfine benzeyen, ince harfleri 'u-ü', kalın harfleri 'u' sesiyle okutan işarettir.",
+      "term": "Ötre"
+    }
+  },
+  {
+    "id": "zuLK10CGUXUnCwLTrD3m",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "mPXB7O3EmMECtMAEp13Z",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:44:39.719Z",
+    "content": {
+      "text": "Ötre kalın harfleri u sesiyle okutur."
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+  }
+]

@@ -1,30 +1,34 @@
 [
   {
-    "isPublished": true,
     "question": "Yaptığınız her gizli iyiliğin kaydedildiğini ve bir gün bunların karşılığını göreceğinizi bilseniz, günlük hayatınızdaki davranışlarınız nasıl değişirdi?",
+    "isPublished": true,
     "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "type": "hookQuestion",
+    "thoughtStarter": "Sizce meleklerin ve ahiret hayatının varlığına inanmak bir insanın hayatını ve tercihlerini nasıl etkiler? Arkadaşlarınızla paylaşın.",
     "tag": "Merak & Düşünce Sorusu",
-    "thoughtStarter": "Sizce meleklerin ve ahiret hayatının varlığına inanmak bir insanın hayatını ve tercihlerini nasıl etkiler? Arkadaşlarınızla paylaşın."
+    "type": "hookQuestion"
   },
   {
-    "title": "🎯 Öğrenme Hedefleri",
-    "type": "objectiveList",
-    "isPublished": true,
     "items": [
       "Melek ve ahiret inancının insana kazandırdıklarını kendi cümlelerinizle açıklayabileceksiniz.",
       "Meleklerin varlığı ile insanın ahlaki davranışları arasındaki ilişkiyi fark edebileceksiniz.",
       "Ahiret inancının dünyaya bakış açısına ve sorumluluk bilincine katkılarını kavrayabileceksiniz.",
       "Günlük hayattan örnek olaylar ile melek ve ahiret inancı arasında bağ kurabileceksiniz."
-    ]
+    ],
+    "type": "objectiveList",
+    "title": "🎯 Öğrenme Hedefleri",
+    "isPublished": true
   },
   {
-    "title": "Anahtar Kavramlar",
+    "type": "video",
+    "url": "https://youtu.be/K2VcgQL_LMo?si=tU_LoKPWP_4DVczv",
+    "title": "Video Anlatım"
+  },
+  {
     "type": "conceptExplanation",
     "items": [
       {
-        "definition": "",
-        "concept": "İmtihan"
+        "concept": "İmtihan",
+        "definition": ""
       },
       {
         "definition": "",
@@ -43,8 +47,8 @@
         "concept": "Kirâmen Kâtibîn"
       },
       {
-        "concept": "Kul Hakkı",
-        "definition": ""
+        "definition": "",
+        "concept": "Kul Hakkı"
       },
       {
         "concept": "Melek",
@@ -59,8 +63,8 @@
         "definition": ""
       },
       {
-        "concept": "Huzur",
-        "definition": ""
+        "definition": "",
+        "concept": "Huzur"
       },
       {
         "definition": "",
@@ -75,57 +79,61 @@
         "concept": "Adalet"
       },
       {
-        "concept": "Sabır",
-        "definition": ""
+        "definition": "",
+        "concept": "Sabır"
       },
       {
-        "concept": "Hafaza",
-        "definition": ""
+        "definition": "",
+        "concept": "Hafaza"
       }
-    ]
+    ],
+    "title": "Anahtar Kavramlar"
   },
   {
+    "pdfUrl": "https://drive.google.com/file/d/1RmfB-msnQr_pfxTdg-sLZAYdRgAWq28G/view?usp=drive_link",
     "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1RmfB-msnQr_pfxTdg-sLZAYdRgAWq28G/view?usp=drive_link"
+    "title": "PDF / Sunu Slaytı"
   },
   {
-    "activityType": "/oyunlar/kelime-avi/oyun",
-    "activityLabel": "Kelime Avı",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "aHbGAm8EglAfh076WIZs",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "activityLabel": "Kelime Avı",
     "type": "activityLink",
     "title": "🎮 Kelime Avı Etkinliği",
     "isPublished": true,
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "activityType": "/oyunlar/kelime-avi/oyun"
   },
   {
     "isPublished": true,
+    "tableTitle": "İnanç Esaslarının Hayatımıza Etkileri",
+    "type": "categoryTable",
+    "title": "📊 Melek ve Ahiret İnancının Kazandırımları Sınıflandırma Tablosu",
     "categories": [
       {
-        "name": "Meleklerin İnancının Kazandırdıkları",
+        "color": "emerald",
         "badge": "Manevi Güç",
+        "name": "Meleklerin İnancının Kazandırdıkları",
         "items": [
           "Kötülüklerden kaçınmayı ve iyiliğe yönelmeyi sağlar.",
           "Davranışların kaydedildiğini bilerek yalan ve haksızlıktan uzak durdurur.",
           "İnsana yalnız olmadığını hatırlatıp manevi olarak güçlü kılar."
-        ],
-        "color": "emerald"
+        ]
       },
       {
+        "badge": "Sorumluluk Bilinci",
+        "color": "amber",
         "name": "Ahiret İnancının Kazandırdıkları",
         "items": [
           "Dünya hayatının bir imtihan olduğunu öğreterek sabır kazandırır.",
           "Adalet, iyilik ve yardımlaşma gibi güzel ahlaklı davranışları ilke edindirir.",
           "Ölüm korkusunu ve yok olma endişesini ortadan kaldırarak huzur verir."
-        ],
-        "color": "amber",
-        "badge": "Sorumluluk Bilinci"
+        ]
       },
       {
+        "color": "indigo",
         "badge": "Güzel Ahlak",
         "name": "Günlük Hayattaki Örnek Davranışlar",
-        "color": "indigo",
         "items": [
           "Bulunan kayıp bir eşyayı veya parayı sahibine eksiksiz teslim etmek.",
           "Komşuyu rahatsız etmemek ve misafire en güzel şekilde ikramda bulunmak.",
@@ -133,17 +141,16 @@
         ]
       }
     ],
-    "type": "categoryTable",
-    "tableTitle": "İnanç Esaslarının Hayatımıza Etkileri",
-    "title": "📊 Melek ve Ahiret İnancının Kazandırımları Sınıflandırma Tablosu",
     "description": "Melek ve ahiret inancı, insanın ahlakını ve günlük davranışlarını doğrudan etkileyen temel esaslardır."
   },
   {
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "isPublished": true,
+    "title": "3. Melek ve Ahiret İnancının İnsana Kazandırdıkları - Konu Başlıkları",
+    "type": "topicOutline",
     "items": [
       {
-        "title": "Melek İnancının İnsan Davranışlarına Etkisi",
-        "number": 1
+        "number": 1,
+        "title": "Melek İnancının İnsan Davranışlarına Etkisi"
       },
       {
         "number": 2,
@@ -154,125 +161,125 @@
         "number": 3
       }
     ],
-    "isPublished": true,
-    "type": "topicOutline",
-    "title": "3. Melek ve Ahiret İnancının İnsana Kazandırdıkları - Konu Başlıkları"
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)"
   },
   {
-    "isPublished": true,
-    "title": "Melek İnancının İnsan Davranışlarına Etkisi",
     "content": "<ul><li>Meleklerin varlığına inanmak, insanın kötülükten kaçınmasını ve iyiliğe yönelmesini sağlar.</li><li>Yaptığı her işin melekler tarafından kaydedildiğini bilen insan yalandan ve haksızlıktan uzak durur.</li><li>Doğruluk, yardımseverlik, sevgi ve merhamet gibi güzel ahlak özelliklerine sahip olur.</li><li>Meleklerin insanları koruduğunu ve desteklediğini bilmek insana manevi güç ve huzur verir.</li></ul>",
+    "title": "Melek İnancının İnsan Davranışlarına Etkisi",
+    "isPublished": true,
     "type": "content"
   },
   {
     "title": "Ahiret İnancının Hayata Anlam Katması",
-    "type": "content",
     "content": "<ul><li>Ahirete inanan insan, dünyanın geçici bir imtihan yeri olduğunu bilir.</li><li>Kâinattaki her şeyin bir yaratılış amacı bulunduğunu kavrar ve sorumluluk bilinciyle hareket eder.</li><li>Ailesine, çevresine ve tüm canlılara karşı duyarlı olur; adaleti ve iyiliği yaymaya çalışır.</li><li>Ölümün son olmadığını bilmek insanı yok olma endişesinden kurtarır ve sevdikleriyle yeniden buluşma umudu verir.</li></ul>",
+    "type": "content",
     "isPublished": true
   },
   {
-    "content": "<ul><li>Melek ve ahiret inancı; dürüstlük, adalet ve güven gibi erdemlerin yaşatılmasını sağlar.</li><li>Müslüman kişi komşusunu rahatsız etmez, misafirine ikram eder ve ya hayır söyler ya susar.</li><li>Karşılaşılan zorluklar karşısında sabırla mücadele etme gücü kazandırır.</li></ul>",
-    "type": "content",
     "isPublished": true,
-    "title": "Günlük Hayatta Melek ve Ahiret Bilinci"
+    "type": "content",
+    "title": "Günlük Hayatta Melek ve Ahiret Bilinci",
+    "content": "<ul><li>Melek ve ahiret inancı; dürüstlük, adalet ve güven gibi erdemlerin yaşatılmasını sağlar.</li><li>Müslüman kişi komşusunu rahatsız etmez, misafirine ikram eder ve ya hayır söyler ya susar.</li><li>Karşılaşılan zorluklar karşısında sabırla mücadele etme gücü kazandırır.</li></ul>"
   },
   {
-    "title": "Bilgi Kartları",
-    "type": "flashcard",
     "cards": [
       {
-        "definition": "İnsanların sağında ve solunda bulunarak yapılan iyi ve kötü tüm davranışları yazmakla görevli olan şerefli varlıklar.",
-        "term": "Kirâmen Kâtibîn"
+        "term": "Kirâmen Kâtibîn",
+        "definition": "İnsanların sağında ve solunda bulunarak yapılan iyi ve kötü tüm davranışları yazmakla görevli olan şerefli varlıklar."
       },
       {
-        "term": "Adalet",
-        "definition": "Her hak sahibine hakkını vermek, haksızlıktan kaçınmak ve her koşulda tarafsızlığı korumak."
+        "definition": "Her hak sahibine hakkını vermek, haksızlıktan kaçınmak ve her koşulda tarafsızlığı korumak.",
+        "term": "Adalet"
       },
       {
-        "definition": "Karşılaşılan zorluklar, musibetler ve sıkıntılar karşısında metaneti koruyup direnç gösterme erdemi.",
-        "term": "Sabır"
+        "term": "Sabır",
+        "definition": "Karşılaşılan zorluklar, musibetler ve sıkıntılar karşısında metaneti koruyup direnç gösterme erdemi."
       },
       {
-        "definition": "İnsanların birbiri üzerindeki maddi veya manevi nitelikteki hakları ve emeği.",
-        "term": "Kul Hakkı"
+        "term": "Kul Hakkı",
+        "definition": "İnsanların birbiri üzerindeki maddi veya manevi nitelikteki hakları ve emeği."
       },
       {
-        "term": "Sorumluluk",
-        "definition": "Kişinin kendi davranışlarının ve karar süreçlerinin sonuçlarını üstlenmesi bilinci."
+        "definition": "Kişinin kendi davranışlarının ve karar süreçlerinin sonuçlarını üstlenmesi bilinci.",
+        "term": "Sorumluluk"
       },
       {
         "definition": "İnsanın dünya yaşantısındaki özgür tercihlerine, davranışlarına ve inancına göre sınanması durumu.",
         "term": "İmtihan"
       },
       {
-        "term": "Dürüstlük",
-        "definition": "Özü sözü bir olmak, yalandan kaçınmak ve ilişkilerde daima doğruluğu esas almak."
+        "definition": "Özü sözü bir olmak, yalandan kaçınmak ve ilişkilerde daima doğruluğu esas almak.",
+        "term": "Dürüstlük"
       },
       {
         "term": "Hafaza",
         "definition": "Yüce Yaratıcı'nın emriyle insanları çeşitli tehlikelerden ve olumsuzluklardan koruyan göksel görevliler."
       },
       {
-        "term": "Tövbe",
-        "definition": "Yapılan bir hatadan pişmanlık duyup bağışlanmayı dilemek ve aynı yanlışa dönmemeye karar vermek."
+        "definition": "Yapılan bir hatadan pişmanlık duyup bağışlanmayı dilemek ve aynı yanlışa dönmemeye karar vermek.",
+        "term": "Tövbe"
       },
       {
-        "definition": "Dünya hayatındaki son nefesten sonra başlayıp sonsuza kadar sürecek olan ikinci yaşam ve değerlendirme evresi.",
-        "term": "Ahiret"
+        "term": "Ahiret",
+        "definition": "Dünya hayatındaki son nefesten sonra başlayıp sonsuza kadar sürecek olan ikinci yaşam ve değerlendirme evresi."
       }
-    ]
+    ],
+    "title": "Bilgi Kartları",
+    "type": "flashcard"
   },
   {
+    "title": "Anagram Kartları",
+    "type": "anagramFlashcard",
     "cards": [
       {
         "scrambledWord": "HİANİMT",
-        "correctAnswer": "İMTİHAN",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İmtihan\""
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İmtihan\"",
+        "correctAnswer": "İMTİHAN"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hesap Verme\"",
         "correctAnswer": "HESAP VERME",
-        "scrambledWord": "AEPHS REVEM",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hesap Verme\""
+        "scrambledWord": "AEPHS REVEM"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
         "scrambledWord": "OUURMLLKSU",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sorumluluk\"",
         "correctAnswer": "SORUMLULUK"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dürüstlük\"",
         "scrambledWord": "SÜLKDTÜÜR",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Dürüstlük\"",
         "correctAnswer": "DÜRÜSTLÜK"
       },
       {
-        "scrambledWord": "MKRENİÂ İÎBÂTNK",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kirâmen Kâtibîn\"",
+        "scrambledWord": "MKRENİÂ İÎBÂTNK",
         "correctAnswer": "KİRÂMEN KÂTİBÎN"
       },
       {
+        "correctAnswer": "KUL HAKKI",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kul Hakkı\"",
-        "scrambledWord": "UKL AKIHK",
-        "correctAnswer": "KUL HAKKI"
+        "scrambledWord": "UKL AKIHK"
       },
       {
+        "correctAnswer": "MELEK",
         "scrambledWord": "LEKME",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melek\"",
-        "correctAnswer": "MELEK"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Melek\""
       },
       {
-        "scrambledWord": "İREĞMAFT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mağfiret\"",
         "correctAnswer": "MAĞFİRET",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mağfiret\""
+        "scrambledWord": "İREĞMAFT"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\"",
         "correctAnswer": "AHİRET",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Ahiret\"",
         "scrambledWord": "HİRTEA"
       },
       {
-        "scrambledWord": "UHRZU",
+        "correctAnswer": "HUZUR",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Huzur\"",
-        "correctAnswer": "HUZUR"
+        "scrambledWord": "UHRZU"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tövbe\"",
@@ -281,27 +288,25 @@
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Merhamet\"",
-        "correctAnswer": "MERHAMET",
-        "scrambledWord": "HEAETMRM"
+        "scrambledWord": "HEAETMRM",
+        "correctAnswer": "MERHAMET"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Adalet\"",
-        "correctAnswer": "ADALET",
-        "scrambledWord": "ALTEDA"
+        "scrambledWord": "ALTEDA",
+        "correctAnswer": "ADALET"
       },
       {
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\"",
         "correctAnswer": "SABIR",
-        "scrambledWord": "ISRBA",
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Sabır\""
+        "scrambledWord": "ISRBA"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hafaza\"",
         "correctAnswer": "HAFAZA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Hafaza\"",
         "scrambledWord": "FHAAZA"
       }
-    ],
-    "title": "Anagram Kartları",
-    "type": "anagramFlashcard"
+    ]
   },
   {
     "type": "visual",
@@ -309,44 +314,45 @@
     "imageUrl": "https://lh3.googleusercontent.com/d/1VKdNPABxBG3OVUbNkbfQ3VkENqmFzIS8"
   },
   {
-    "type": "trueFalseList",
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "isPublished": true,
     "questions": [
       {
-        "statement": "Davranışlarının melekler tarafından kaydedildiğini bilen insan yalandan ve haksızlıktan uzak durur.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Davranışlarının melekler tarafından kaydedildiğini bilen insan yalandan ve haksızlıktan uzak durur."
       },
       {
-        "statement": "Ahiret inancı, insanın hayatını ve yaşadığı olayları anlamlandırmasına katkı sağlamaz.",
-        "isTrue": false
+        "isTrue": false,
+        "statement": "Ahiret inancı, insanın hayatını ve yaşadığı olayları anlamlandırmasına katkı sağlamaz."
       },
       {
         "statement": "Meleklere ve ahirete iman etmek, insanın ahlaklı ve adaletli bir yaşam sürmesini destekler.",
         "isTrue": true
       },
       {
-        "statement": "Ahirete inanan insan dünyanın bir imtihan yeri olduğunu bilir ve musibetlere karşı sabreder.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "Ahirete inanan insan dünyanın bir imtihan yeri olduğunu bilir ve musibetlere karşı sabreder."
       }
     ],
-    "isPublished": true
+    "title": "✓/✗ Doğru - Yanlış Alıştırması",
+    "type": "trueFalseList"
   },
   {
-    "type": "mcq",
-    "title": "❓ Kontrol Sorusu 1",
-    "question": "Meleklere ve ahirete inanan bir insanın davranışları için aşağıdakilerden hangisi söylenemez?",
+    "correctAnswer": "Sadece kendi çıkarlarını düşünerek yaşar.",
     "options": [
       "Yalandan ve haksızlıktan kaçınır.",
       "Davranışlarının kaydedildiğini bilir.",
       "Sadece kendi çıkarlarını düşünerek yaşar.",
       "İyiliğe yönelir ve merhametli olur."
     ],
-    "correctAnswer": "Sadece kendi çıkarlarını düşünerek yaşar.",
-    "isPublished": true
+    "title": "❓ Kontrol Sorusu 1",
+    "type": "mcq",
+    "isPublished": true,
+    "question": "Meleklere ve ahirete inanan bir insanın davranışları için aşağıdakilerden hangisi söylenemez?"
   },
   {
+    "correctAnswer": "İnsana sorumluluk ve hesap verme bilinci kazandırır.",
     "type": "mcq",
-    "title": "❓ Kontrol Sorusu 2",
+    "isPublished": true,
     "question": "Ahiret inancının insanın günlük hayatına sağladığı en önemli katkılardan biri hangisidir?",
     "options": [
       "İnsana sorumluluk ve hesap verme bilinci kazandırır.",
@@ -354,66 +360,65 @@
       "İnsanı çalışmaktan ve çaba göstermekten alıkoyar.",
       "Yalnızca gelecekteki olayları tahmin etmesini sağlar."
     ],
-    "correctAnswer": "İnsana sorumluluk ve hesap verme bilinci kazandırır.",
-    "isPublished": true
+    "title": "❓ Kontrol Sorusu 2"
   },
   {
-    "type": "mcq",
+    "correctAnswer": "Allah'ın sevgisini hisseder ve manevi olarak güçlü olur.",
     "title": "❓ Kontrol Sorusu 3",
     "question": "Meleklerin varlığına iman eden bir insan hangi duygu ve düşünceye sahip olur?",
+    "type": "mcq",
+    "isPublished": true,
     "options": [
       "Yalnız olduğu ve kimsenin onu korumadığı hissine kapılır.",
       "Kötülük yapma konusunda daha cesur davranır.",
       "Allah'ın sevgisini hisseder ve manevi olarak güçlü olur.",
       "Sadece maddi kazançlar peşinde koşar."
-    ],
-    "correctAnswer": "Allah'ın sevgisini hisseder ve manevi olarak güçlü olur.",
-    "isPublished": true
+    ]
   },
   {
-    "type": "fitb",
+    "isPublished": true,
+    "correctAnswer": "imtihan",
     "title": "✍️ Boşluk Doldurma 1",
-    "sentenceWithBlank": "Ahirete inanan insan, dünyanın bir ___ yeri olduğunu bilerek hareket eder.",
+    "type": "fitb",
     "options": [
       "imtihan",
       "oyun",
       "eğlence",
       "kaçış"
     ],
-    "correctAnswer": "imtihan",
-    "isPublished": true
+    "sentenceWithBlank": "Ahirete inanan insan, dünyanın bir ___ yeri olduğunu bilerek hareket eder."
   },
   {
-    "type": "fitb",
+    "correctAnswer": "güç",
     "title": "✍️ Boşluk Doldurma 2",
+    "isPublished": true,
+    "type": "fitb",
     "sentenceWithBlank": "Meleklere iman etmek, insana manevi olarak ___ kazandırır.",
     "options": [
       "güç",
       "korku",
       "kaygı",
       "yalnızlık"
-    ],
-    "correctAnswer": "güç",
-    "isPublished": true
+    ]
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "activityType": "/oyunlar/kavram-avi/oyun",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "activityLabel": "Kavram Avı",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "aHbGAm8EglAfh076WIZs",
-    "isPublished": true
+    "isPublished": true,
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "type": "activityLink",
+    "title": "🎮 Kavram Avı Etkinliği"
   },
   {
-    "type": "activityLink",
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "activityType": "/oyunlar/eslestirme/oyun",
-    "activityLabel": "Kavram Eşleştirme",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "aHbGAm8EglAfh076WIZs",
-    "isPublished": true
+    "isPublished": true,
+    "type": "activityLink",
+    "activityLabel": "Kavram Eşleştirme",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   }
 ]

@@ -1,286 +1,286 @@
 [
   {
     "id": "24gnJgpHduCwYehhLEpe",
-    "type": "sentence",
     "content": {
       "text": "Hz Ebu Bekir ilk halifedir."
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "sentence",
+    "topicId": "sqz9iF9UylFOK0JTHOBz"
   },
   {
     "id": "2PBDLyfX3W9gyb5Oup5l",
     "type": "sentence",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "text": "Sahabeler İslam için yarışmıştır."
-    },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    }
   },
   {
     "id": "66o2h2CWrc7qDr02knBE",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "sentence",
     "content": {
       "text": "Sıddık künyesi cömertlik belirtir."
-    },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    }
   },
   {
     "id": "8Pjk3yOnBIgpacfWYWM9",
-    "type": "definition",
-    "content": {
-      "term": "Halife",
-      "definition": "Birinin ardından gelerek onun yerini alan, yönetim ve liderlik makamında temsil yetkisine sahip olan devlet başkanı."
-    },
     "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "type": "definition",
     "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "content": {
+      "definition": "Birinin ardından gelerek onun yerini alan, yönetim ve liderlik makamında temsil yetkisine sahip olan devlet başkanı.",
+      "term": "Halife"
+    }
   },
   {
     "id": "ETZdmSDMm0bLe62FhTxq",
     "type": "concept",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "content": {
       "text": "Hicret"
-    },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    }
   },
   {
     "id": "IB50DQWfzpcQQdYOHHBP",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "type": "sentence",
     "content": {
       "text": "Peygamberimiz arkadaşlığa önem vermiştir."
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "sqz9iF9UylFOK0JTHOBz"
   },
   {
     "id": "IsCJfZCRfDEKHDD4ddWD",
-    "type": "definition",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "content": {
-      "term": "Künye",
-      "definition": "Arap toplumlarında kişilerin adlarının başına baba veya evlat adları getirilerek yapılan ve genellikle onların üstün vasıflarını belirten unvan türü."
+      "definition": "Arap toplumlarında kişilerin adlarının başına baba veya evlat adları getirilerek yapılan ve genellikle onların üstün vasıflarını belirten unvan türü.",
+      "term": "Künye"
     },
+    "type": "definition",
     "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "RulkO1lDbxpCPH9vzYCZ",
-    "type": "concept",
     "content": {
       "text": "Sahabi"
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "createdAt": "2026-12-12T17:13:26.264Z"
   },
   {
     "id": "SN3zoRB1YwbHoR1ICaZt",
-    "type": "concept",
     "content": {
       "text": "Atik"
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "SppIfCgp961EitBAFMWP",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "type": "definition",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "term": "Hz. Ebu Bekir",
       "definition": "Peygamberimizin en yakın dostu, hicret arkadaşı ve İslam Devleti'nin ilk halifesidir."
-    },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    }
   },
   {
     "id": "TsZVGxbhMHH1hHcTfjdI",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Zülhilal"
     },
     "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "type": "concept",
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "UmLRaJNIvwlGv5AH4l8q",
-    "type": "definition",
     "content": {
       "term": "Zülhilal",
       "definition": "Malını hayır yolunda harcayan anlamına gelen, sahabinin üstün cömertliğini belirten ifadedir."
     },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "topicId": "sqz9iF9UylFOK0JTHOBz",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "type": "definition"
   },
   {
     "id": "YYmZVl8IyHLWjDZhXBPb",
-    "type": "concept",
     "content": {
       "text": "Sıddık"
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "type": "concept",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "createdAt": "2026-12-12T17:13:26.264Z"
   },
   {
     "id": "e43MamjVfelx17tt3JNc",
-    "type": "concept",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "content": {
       "text": "Halife"
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "topicId": "sqz9iF9UylFOK0JTHOBz"
   },
   {
     "id": "fu5cHLwqBYBCylPHVbGK",
-    "type": "sentence",
     "content": {
       "text": "Cömertlik malı paylaşmaktır."
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "type": "sentence",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "topicId": "sqz9iF9UylFOK0JTHOBz"
   },
   {
     "id": "gVpC06rjoeVJuCyAyjSQ",
-    "type": "sentence",
     "content": {
       "text": "Ebu Bekir hicret arkadaşıdır."
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "type": "sentence",
+    "topicId": "sqz9iF9UylFOK0JTHOBz"
   },
   {
     "id": "gXPY0o3YLcO4nz8vYu60",
-    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "term": "Atik",
       "definition": "Soylu ve güzel anlamlarına gelen, kişinin güzel ahlakını ve karakterini niteleyen künyelerdendir."
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "type": "definition",
+    "topicId": "sqz9iF9UylFOK0JTHOBz"
   },
   {
     "id": "icvdXsTfPH7XahGU7OSJ",
     "type": "concept",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "content": {
       "text": "Tevhit"
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "mdGzZlsjdl0lypJ4p0dv",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "type": "sentence",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "content": {
       "text": "Mekke dönemi zorluklarla geçmiştir."
-    },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    }
   },
   {
     "id": "rWhskGdbWqY3juXeHG3y",
-    "type": "concept",
     "content": {
       "text": "Hz. Ebu Bekir"
     },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "topicId": "sqz9iF9UylFOK0JTHOBz",
     "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "type": "concept"
   },
   {
     "id": "rja5BgN3bQ0gvShCTbyn",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "unitId": "xYCKo07ykKGMU56CGpZm",
     "type": "concept",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "content": {
       "text": "Künye"
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "tjMqDmdJDFtmoy6YW0qy",
-    "type": "definition",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "term": "Sıddık",
       "definition": "Özünde, sözünde ve her işinde tamamen dürüst olan, söylenenleri hiçbir kuşku duymadan doğrulayan ve inanan kimse."
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "type": "definition",
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "unitId": "xYCKo07ykKGMU56CGpZm"
   },
   {
     "id": "uIsyDcUVWaIrXGvBgTpF",
-    "type": "definition",
-    "content": {
-      "term": "Tevhit",
-      "definition": "Yaratanın tek olduğuna, eşi ve benzeri bulunmadığına inanmak, O'nu hiçbir ortak koşmadan yüceltmek ve birlemek esasına dayanan temel inanç."
-    },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "unitId": "xYCKo07ykKGMU56CGpZm",
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "content": {
+      "definition": "Yaratanın tek olduğuna, eşi ve benzeri bulunmadığına inanmak, O'nu hiçbir ortak koşmadan yüceltmek ve birlemek esasına dayanan temel inanç.",
+      "term": "Tevhit"
+    },
+    "type": "definition"
   },
   {
     "id": "vO11T57g2fmjDi9N8uck",
-    "type": "definition",
     "content": {
       "term": "Sahabi",
       "definition": "Peygamberimizi görmüş, onun sohbetinde bulunmuş ve İslam'a inanmış yakın arkadaşlara verilen isimdir."
     },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
-    "unitId": "xYCKo07ykKGMU56CGpZm",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
+    "type": "definition",
+    "topicId": "sqz9iF9UylFOK0JTHOBz"
   },
   {
     "id": "w9mAnCV6UdoHLuN6iGBz",
-    "type": "definition",
-    "content": {
-      "term": "Hicret",
-      "definition": "Bir yerden başka bir yere göç etme, Müslümanların baskı ve zulümden kurtulmak için Mekke'den Medine'ye göç etmesi olayı."
-    },
-    "topicId": "sqz9iF9UylFOK0JTHOBz",
     "unitId": "xYCKo07ykKGMU56CGpZm",
+    "createdAt": "2026-12-12T17:13:26.264Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:13:26.264Z"
+    "topicId": "sqz9iF9UylFOK0JTHOBz",
+    "content": {
+      "definition": "Bir yerden başka bir yere göç etme, Müslümanların baskı ve zulümden kurtulmak için Mekke'den Medine'ye göç etmesi olayı.",
+      "term": "Hicret"
+    },
+    "type": "definition"
   }
 ]

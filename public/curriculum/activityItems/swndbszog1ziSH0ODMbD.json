@@ -1,615 +1,455 @@
 [
   {
     "id": "0StcLa9jBgjGiU7B4Xl7",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.093Z",
     "content": {
       "text": "Celle Celâluhû (cc)"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 93000000
-    },
-    "type": "concept"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "type": "concept",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "0mp1DVPuaoQkUaqVRJbO",
-    "topicId": "swndbszog1ziSH0ODMbD",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Allah, her varlığa bulunduğu ortamda yaşamını sürdürebilecek özellikler vermiştir."
     },
+    "createdAt": "2026-09-19T11:00:26.102Z",
+    "type": "sentence",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 102000000
-    },
-    "type": "sentence"
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "1mh0pW8EWGRolN7n6k2F",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "content": {
-      "definition": "Bir şeyi örneksiz ve yoktan var etmek; sadece Allah’a ait özellik.",
-      "term": "Yaratma"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "swndbszog1ziSH0ODMbD",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 96000000
-    }
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "term": "Yaratma",
+      "definition": "Bir şeyi örneksiz ve yoktan var etmek; sadece Allah’a ait özellik."
+    },
+    "createdAt": "2026-09-19T11:00:26.096Z",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "3vgY8LRVqiZdnduKqH0G",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.100Z",
     "content": {
       "text": "Evrendeki mükemmel düzen, Allah'ın varlığına ve birliğine işaret eder."
     },
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 100000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "sentence",
+    "topicId": "swndbszog1ziSH0ODMbD",
     "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "5heuQyBy65wPOipitFC5",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Allah'a istek ve dileklerimizi iletmek için yaptığımız yalvarış.",
       "term": "Dua"
     },
+    "type": "definition",
     "topicId": "swndbszog1ziSH0ODMbD",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 97000000
-    },
-    "type": "definition"
+    "createdAt": "2026-09-19T11:00:26.097Z",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "9zvlspRYZki80EZ6Civl",
+    "createdAt": "2026-09-19T11:00:26.102Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "İnsan vücudu, yaratılışın mükemmelliğini gösteren en güzel örneklerden biridir."
     },
     "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 102000000
-    }
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "ASkEPqfPL8rTOFNaj4bD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 101000000
-    },
-    "type": "sentence",
     "topicId": "swndbszog1ziSH0ODMbD",
     "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.101Z",
     "content": {
       "text": "Şirk, Allah'a ortak koşmaktır ve İslam'da en büyük günahtır."
-    }
+    },
+    "type": "sentence"
   },
   {
     "id": "BbiU7JQeEXExN7KfaVZt",
     "content": {
       "text": "Allah"
     },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 93000000
-    },
     "type": "concept",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.093Z",
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "DJiAJlzpjaiUqJsDK2c2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 89000000
-    },
-    "topicId": "swndbszog1ziSH0ODMbD",
     "content": {
       "text": "Kur'an-ı Kerim"
     },
+    "type": "concept",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "concept"
+    "createdAt": "2026-09-19T11:00:26.089Z",
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "DYUNi974svTrSRzbZilF",
+    "createdAt": "2026-09-19T11:00:26.092Z",
     "type": "concept",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "(cc)"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 92000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "F2KrhLDr6kJwCjqBnqdL",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 96000000
-    },
+    "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "swndbszog1ziSH0ODMbD",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Allah'a inanmakla birlikte başka varlıkları da tanrı kabul etmek",
       "term": "Şirk"
     },
-    "type": "definition",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-09-19T11:00:26.096Z"
   },
   {
     "id": "JnAH2mJIAysEcym5p5yX",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 90000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Peygamber"
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "swndbszog1ziSH0ODMbD",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "concept"
+    "type": "concept",
+    "createdAt": "2026-09-19T11:00:26.090Z"
   },
   {
     "id": "MQhZlhB58zT7pAjkx0zS",
+    "type": "definition",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "createdAt": "2026-09-19T11:00:26.094Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "term": "Tevhit",
       "definition": "Allah'ın bir ve tek olduğuna, eşi ve benzerinin olmadığına inanmak"
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 94000000
-    },
-    "type": "definition"
-  },
-  {
-    "id": "NAfausdCkHeiFBvWvy6y",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence",
-    "content": {
-      "text": "O, yaratıp şekillendiren, ahenk veren ve düzene koyandır."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 100000000
-    },
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "P3KasDMUfT4Z0GYieIAU",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "content": {
-      "text": "Kur'an-ı Kerim, Allah'ın kelamıdır ve evrendeki düzene dikkat çeker."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 99000000
     }
   },
   {
-    "id": "PA9aSicC2qepTHoFeO1Y",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "content": {
-      "term": "(cc)",
-      "definition": "\"Yüceler Yücesi\""
-    },
+    "id": "NAfausdCkHeiFBvWvy6y",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 98000000
+    "content": {
+      "text": "O, yaratıp şekillendiren, ahenk veren ve düzene koyandır."
     },
+    "type": "sentence",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-19T11:00:26.100Z"
+  },
+  {
+    "id": "P3KasDMUfT4Z0GYieIAU",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "sentence",
+    "content": {
+      "text": "Kur'an-ı Kerim, Allah'ın kelamıdır ve evrendeki düzene dikkat çeker."
+    },
+    "createdAt": "2026-09-19T11:00:26.099Z"
+  },
+  {
+    "id": "PA9aSicC2qepTHoFeO1Y",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "definition": "\"Yüceler Yücesi\"",
+      "term": "(cc)"
+    },
+    "createdAt": "2026-09-19T11:00:26.098Z",
+    "type": "definition",
+    "topicId": "swndbszog1ziSH0ODMbD",
     "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "PAON6TAXaJCQos988NzT",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Evrendeki her şeyin yaratıcısı ve sahibi",
       "term": "Allah"
     },
+    "createdAt": "2026-09-19T11:00:26.098Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "type": "definition",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 98000000
-    }
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "PI8kyuitCimrWmgYyt71",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "swndbszog1ziSH0ODMbD",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Yüceler yücesi anlamına gelen saygı ifadesi.",
       "term": "Celle Celâluhû (cc)"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 98000000
-    },
-    "type": "definition",
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "createdAt": "2026-09-19T11:00:26.098Z",
+    "type": "definition"
   },
   {
     "id": "S0X1x2sU99iZItAaGLKB",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 90000000
-    },
-    "type": "concept",
-    "topicId": "swndbszog1ziSH0ODMbD",
     "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "concept",
     "content": {
       "text": "Yaratma"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.090Z"
   },
   {
     "id": "ZaVj0CR1wdFBE2Yke5cl",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 97000000
-    },
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.097Z",
     "content": {
-      "term": "Akıl",
-      "definition": "İnsanı diğer varlıklardan ayıran, düşünmesini ve sorumluluk almasını sağlayan yetenek."
+      "definition": "İnsanı diğer varlıklardan ayıran, düşünmesini ve sorumluluk almasını sağlayan yetenek.",
+      "term": "Akıl"
     },
     "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "swndbszog1ziSH0ODMbD",
     "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "a8NRbyqulbUJGY201IuE",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "swndbszog1ziSH0ODMbD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 91000000
-    },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-19T11:00:26.091Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Şirk"
     }
   },
   {
     "id": "c9cwjI26omDI5jJ5el9n",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.101Z",
     "type": "sentence",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Gerçekten biz, her şeyi bir ölçü ve dengede yarattık."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 101000000
-    },
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "cJuhiinxegQ9odey3lZk",
+    "createdAt": "2026-09-19T11:00:26.102Z",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 102000000
+    "content": {
+      "text": "Gece ve gündüz, mevsimler, canlıların özellikleri gibi her şey Allah'ın yaratma sanatının örnekleridir."
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "swndbszog1ziSH0ODMbD",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "content": {
-      "text": "Gece ve gündüz, mevsimler, canlıların özellikleri gibi her şey Allah'ın yaratma sanatının örnekleridir."
-    }
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "eTrMTfk6yD4FHaIRY9G3",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 95000000
-    },
-    "topicId": "swndbszog1ziSH0ODMbD",
     "content": {
-      "definition": "Allah'ın sözlerini içeren kutsal kitap",
-      "term": "Kur'an-ı Kerim"
+      "term": "Kur'an-ı Kerim",
+      "definition": "Allah'ın sözlerini içeren kutsal kitap"
     },
-    "type": "definition"
+    "createdAt": "2026-09-19T11:00:26.095Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "kTZHlVgeMwIcO7cguVZw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 88000000
-    },
-    "type": "concept",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Kâinat"
     },
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-19T11:00:26.088Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "l5zQYHVKHgpOtd2sfxox",
+    "createdAt": "2026-09-19T11:00:26.091Z",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
     "content": {
       "text": "Dua"
-    },
-    "type": "concept",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 91000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
-  },
-  {
-    "id": "lfkNAu1gpJJL0yEosNcl",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 88000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "content": {
-      "text": "Tevhit"
     }
   },
   {
-    "id": "mvTF8tLLQNZMJ68LcFE2",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 94000000
-    },
+    "id": "lfkNAu1gpJJL0yEosNcl",
     "topicId": "swndbszog1ziSH0ODMbD",
+    "createdAt": "2026-09-19T11:00:26.088Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "content": {
+      "text": "Tevhit"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "mvTF8tLLQNZMJ68LcFE2",
+    "type": "definition",
     "content": {
       "definition": "Allah'ın yarattığı tüm varlıkların ve olayların tamamı",
       "term": "Kâinat"
     },
-    "type": "definition",
-    "unitId": "jjotqKbHyi504QHH40ko"
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.094Z",
+    "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "nTD1LsRJeOBgHuAXacEW",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "concept",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Ahenk"
     },
+    "unitId": "jjotqKbHyi504QHH40ko",
     "topicId": "swndbszog1ziSH0ODMbD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 90000000
-    }
+    "createdAt": "2026-09-19T11:00:26.090Z"
   },
   {
     "id": "nx3PceyMq6Kc14ujgGhQ",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 101000000
-    },
     "content": {
       "text": "Evrendeki birlik ve düzen, yalnızca bir ve tek olan Allah'ın eseridir."
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.101Z",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "type": "sentence",
     "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "ol7C6oVtsPcDe4RLCILY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 101000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "type": "sentence",
+    "topicId": "swndbszog1ziSH0ODMbD",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.101Z",
+    "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "İnsan, akıl sahibi bir varlık olarak yaratılmıştır ve yeryüzünde sorumlulukları vardır."
-    },
-    "topicId": "swndbszog1ziSH0ODMbD"
+    }
   },
   {
     "id": "olt2rJ26QeMa5c4J9DIr",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 95000000
-    },
-    "type": "definition",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
-      "term": "İbadet",
-      "definition": "Hiçbir şeyi ortak koşmadan sadece Allah için yapılan kulluk görevi."
+      "definition": "Hiçbir şeyi ortak koşmadan sadece Allah için yapılan kulluk görevi.",
+      "term": "İbadet"
     },
+    "unitId": "jjotqKbHyi504QHH40ko",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "createdAt": "2026-09-19T11:00:26.095Z",
     "topicId": "swndbszog1ziSH0ODMbD"
   },
   {
     "id": "qpZUISlSg9VoOCBLyTpc",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "type": "sentence",
+    "createdAt": "2026-09-19T11:00:26.102Z",
     "content": {
       "text": "Her şeyin yaratıcısı Allah'tır ve O'nun eşi ve benzeri yoktur."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "swndbszog1ziSH0ODMbD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 102000000
-    },
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "r3VwHiBPbicgTdRLwBNn",
     "topicId": "swndbszog1ziSH0ODMbD",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "definition",
-    "content": {
-      "term": "Ahenk",
-      "definition": "Gezegenlerden canlılara kadar her şeyin uyum içinde olması."
-    },
     "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 95000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-09-19T11:00:26.095Z",
+    "content": {
+      "definition": "Gezegenlerden canlılara kadar her şeyin uyum içinde olması.",
+      "term": "Ahenk"
+    }
   },
   {
     "id": "u84JWank8MVx4hJvM9dK",
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 99000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.099Z",
     "content": {
       "text": "Tevhit, Allah'ın birliğine inanmak ve O'na hiçbir şeyi ortak koşmamaktır."
     },
     "topicId": "swndbszog1ziSH0ODMbD",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "type": "sentence"
   },
   {
     "id": "uLURC8BlRbpCdvxn9uRn",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.099Z",
+    "type": "sentence",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "O, gökleri ve yeri örneksiz yaratandır. Bir işe hükmetti mi ona sadece ‘Ol!’ der, o da hemen oluverir."
-    },
+    }
+  },
+  {
+    "id": "vfzm89GIEV0Xb2uZx9d6",
     "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-19T11:00:26.099Z",
     "topicId": "swndbszog1ziSH0ODMbD",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 99000000
+    "content": {
+      "text": "Rahman olan Allah’ın yaratışında hiçbir uygunsuzluk göremezsin. Gözünü çevir de bir bak, bir bozukluk görebiliyor musun?"
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
-    "id": "vfzm89GIEV0Xb2uZx9d6",
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "content": {
-      "text": "Rahman olan Allah’ın yaratışında hiçbir uygunsuzluk göremezsin. Gözünü çevir de bir bak, bir bozukluk görebiliyor musun?"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 99000000
-    },
-    "unitId": "jjotqKbHyi504QHH40ko",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence"
-  },
-  {
     "id": "vyXDO2zapqyAApaWkuau",
-    "type": "concept",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "swndbszog1ziSH0ODMbD",
     "unitId": "jjotqKbHyi504QHH40ko",
+    "createdAt": "2026-09-19T11:00:26.089Z",
     "content": {
       "text": "İbadet"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 89000000
-    }
+    "type": "concept"
   },
   {
     "id": "y2hyJOeiRofaHpa4cALG",
-    "unitId": "jjotqKbHyi504QHH40ko",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-09-19T11:00:26.096Z",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 96000000
-    },
     "content": {
       "term": "Peygamber",
       "definition": "Allah tarafından insanlara dini tebliğ etmek için gönderilen elçi."
     },
-    "topicId": "swndbszog1ziSH0ODMbD"
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "unitId": "jjotqKbHyi504QHH40ko"
   },
   {
     "id": "yHURFofywB8oMt4BtOqw",
-    "unitId": "jjotqKbHyi504QHH40ko",
+    "topicId": "swndbszog1ziSH0ODMbD",
+    "createdAt": "2026-09-19T11:00:26.092Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "concept",
+    "unitId": "jjotqKbHyi504QHH40ko",
     "content": {
       "text": "Akıl"
-    },
-    "topicId": "swndbszog1ziSH0ODMbD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789815626,
-      "nanoseconds": 92000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   }
 ]

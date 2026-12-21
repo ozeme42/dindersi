@@ -1,337 +1,249 @@
 [
   {
     "id": "0kZTqfDilJx5fXrJr92Y",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213826,
-      "nanoseconds": 128000000
-    },
+    "createdAt": "2025-12-31T20:43:46.128Z",
     "type": "definition",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "content": {
-      "definition": "Bedenin, elbisenin ve namaz kılınacak yerin temiz olması. Setriavret : Vücudun örtülmesi gereken yerlerini örtmek.",
-      "term": "Necasetten Taharet"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
-  },
-  {
-    "id": "3Y4srOkciquMCNInZsWu",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269331,
-      "nanoseconds": 772000000
-    },
-    "content": {
-      "text": "Cuma namazı Müslümanların haftalık bayramıdır."
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "type": "sentence",
+    "content": {
+      "term": "Necasetten Taharet",
+      "definition": "Bedenin, elbisenin ve namaz kılınacak yerin temiz olması. Setriavret : Vücudun örtülmesi gereken yerlerini örtmek."
+    },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
-    "id": "524gI6TveDnwSJfDoDIz",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "id": "3Y4srOkciquMCNInZsWu",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "type": "sentence",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269331,
-      "nanoseconds": 772000000
+    "content": {
+      "text": "Cuma namazı Müslümanların haftalık bayramıdır."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:08:51.772Z"
+  },
+  {
+    "id": "524gI6TveDnwSJfDoDIz",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Namazın farzlarından biri eksikse namaz bozulur."
     },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+    "createdAt": "2026-01-01T12:08:51.772Z"
   },
   {
     "id": "528L8sKoW8Cy2ocRFE9l",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "concept",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "content": {
       "text": "Niyet"
     },
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
+    "createdAt": "2025-12-31T20:39:47.917Z"
   },
   {
     "id": "68jTEdsW0EaxLQyuGect",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "type": "definition",
-    "content": {
-      "definition": "Elleri dizlere koyarak eğilmek, sırtı düz tutmak.",
-      "term": "Rükû"
-    },
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "content": {
+      "term": "Rükû",
+      "definition": "Elleri dizlere koyarak eğilmek, sırtı düz tutmak."
     }
   },
   {
     "id": "6aFH4VYgSB8sCpI5v0ae",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "İstikbalikıble"
     },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "type": "concept"
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
     "id": "6otgIg1UkVckAWw6qjDJ",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:08:51.772Z",
     "content": {
       "text": "Cemaatle kılınan namaz daha faziletlidir."
     },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269331,
-      "nanoseconds": 772000000
-    }
+    "type": "sentence",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
   },
   {
     "id": "AhukBWtJEHCyxsBmUhLZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269331,
-      "nanoseconds": 772000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "content": {
       "text": "Abdest namazın en temel hazırlık şartıdır."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2026-01-01T12:08:51.772Z",
     "type": "sentence",
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
   },
   {
     "id": "C0HmhAzKPu8g4VdcSX15",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
     "content": {
       "text": "Rükû ve secde namaz rükünleridir."
     },
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
-  },
-  {
-    "id": "DDkN5jcTYb6W5Xv921vT",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
-    "content": {
-      "text": "Cemaatle namaz daha faziletlidir."
-    },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:30:00.909Z",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "type": "sentence"
   },
   {
-    "id": "HNLByEj1dDZIQvXt9tn4",
+    "id": "DDkN5jcTYb6W5Xv921vT",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "type": "definition",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "definition": "Başı önce sağa, sonra sola çevirerek namazı bitirmek.",
-      "term": "Selam"
-    }
+      "text": "Cemaatle namaz daha faziletlidir."
+    },
+    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:30:00.909Z"
+  },
+  {
+    "id": "HNLByEj1dDZIQvXt9tn4",
+    "content": {
+      "term": "Selam",
+      "definition": "Başı önce sağa, sonra sola çevirerek namazı bitirmek."
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
   },
   {
     "id": "IJYbxqe7au982p0F4A2S",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "content": {
       "text": "Rükû"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "type": "concept"
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "J9zr8cOm0w2Qc3SYneVd",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "definition",
     "content": {
       "term": "Secde",
       "definition": "Alnı, burnu, elleri, dizleri ve ayakları yere koyarak kapanmak."
     },
-    "type": "definition",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+    "createdAt": "2025-12-31T20:39:47.917Z"
   },
   {
     "id": "JcYBOaUISoSIf7DamNvn",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "concept",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
     "content": {
       "text": "Secde"
-    }
+    },
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "concept",
+    "createdAt": "2025-12-31T20:39:47.917Z"
   },
   {
     "id": "K70IdMDzJx4boermadd9",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "type": "concept",
     "content": {
       "text": "Ka'de-i Ahîre"
     },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    }
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
     "id": "KxmbB1FoFfSPkGaD0PBe",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Gusül, bedenin tamamen temizlenmesidir."
-    }
+    },
+    "type": "sentence",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:30:00.909Z"
   },
   {
     "id": "NI2YJiQ0Wq0qBjDFaZOC",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
     "content": {
       "text": "Gusül"
     },
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "type": "concept"
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
     "id": "PEBfRW4gmwN2evkoDd5m",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "type": "definition",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "content": {
-      "definition": "Su bulunmadığı durumlarda yapılan temizlik.",
-      "term": "Teyemmüm"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
+      "term": "Teyemmüm",
+      "definition": "Su bulunmadığı durumlarda yapılan temizlik."
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "Sq5P6L4eI2kBC7H7Lkxz",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
     "content": {
       "text": "Cuma Namazı"
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
+    }
   },
   {
     "id": "TdZKm7hHycZOJA5gT1hJ",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "type": "definition",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Namazda Kur'an'dan sure veya ayet okumak.",
       "term": "Kıraat"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
     }
   },
   {
     "id": "UX14elHqidON0UlNbzSI",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213826,
-      "nanoseconds": 606000000
-    },
+    "type": "definition",
     "content": {
-      "definition": "Yılda iki kez (Ramazan ve Kurban) kılınan, cemaatle yapılan vacip namaz.",
-      "term": "Bayram Namazı"
+      "term": "Bayram Namazı",
+      "definition": "Yılda iki kez (Ramazan ve Kurban) kılınan, cemaatle yapılan vacip namaz."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition"
+    "createdAt": "2025-12-31T20:43:46.606Z"
   },
   {
     "id": "UkskciXrlYLrfGZmvybj",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "definition",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "definition",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "content": {
       "term": "Gusül",
       "definition": "Tüm vücudun yıkandığı boy abdesti."
@@ -339,110 +251,82 @@
   },
   {
     "id": "Urybv0DjBtnhft9v2Ftn",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "type": "concept",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
     "content": {
       "text": "Kıraat"
     },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+    "createdAt": "2025-12-31T20:39:47.917Z"
   },
   {
     "id": "V4cuXkcb8QaIrD8CNBrh",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Teravih Namazı"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "type": "concept",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "concept"
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "XElO9SGJvWW4DvxeBpaC",
+    "type": "definition",
     "content": {
-      "term": "Hadesten Taharet",
-      "definition": "Abdest, gusül veya teyemmüm alarak manevi kirlerden temizlenmek."
+      "definition": "Abdest, gusül veya teyemmüm alarak manevi kirlerden temizlenmek.",
+      "term": "Hadesten Taharet"
     },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    }
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:39:47.917Z"
   },
   {
     "id": "XFg0HuJvf0n7MVVK5ohV",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "term": "İstikbalikıble",
-      "definition": "Namaz kılarken Kıbleye (Kâbe'ye) yönelmek."
-    }
+      "definition": "Namaz kılarken Kıbleye (Kâbe'ye) yönelmek.",
+      "term": "İstikbalikıble"
+    },
+    "type": "definition"
   },
   {
     "id": "YW5z1PRaokHm5vtEXlWc",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Vakit"
     },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    }
+    "createdAt": "2025-12-31T20:39:47.917Z"
   },
   {
     "id": "Z9IYqTxGA44lQsdluUOp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "content": {
       "term": "Niyet",
       "definition": "Hangi namazın kılınacağına kalben karar verip niyet etmek."
     },
+    "type": "definition",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "definition"
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
   },
   {
     "id": "ZSG4K9DUZVQhqRBispbu",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "content": {
       "text": "Hadesten Taharet"
     },
+    "type": "concept",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
@@ -450,322 +334,238 @@
     "content": {
       "text": "Her Müslüman namaz kılmalıdır."
     },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "type": "sentence",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2025-12-31T20:30:00.909Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "sentence"
   },
   {
     "id": "cmvy0rMVxWX6G9DyI2TD",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "type": "concept",
     "content": {
       "text": "Selam"
     },
-    "type": "concept",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
     "id": "d7HiOQBRtnwicoPQs2xe",
-    "type": "sentence",
     "content": {
       "text": "Teyemmüm, su olmayınca yapılır."
     },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "type": "sentence",
+    "createdAt": "2025-12-31T20:30:00.909Z",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
   },
   {
     "id": "e6EnqM6i5uCmBOHeJgtD",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "content": {
       "term": "Cuma Namazı",
       "definition": "Erkeklere farz olan, cemaatle kılınan ve hutbe okunan haftalık namaz. "
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "type": "definition",
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "hd7Jh3XPGw9NE1smJ9Ud",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Niyet, her ibadetin başıdır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "sentence",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence"
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2025-12-31T20:30:00.909Z"
   },
   {
     "id": "k5p1BRJ8Aab2l3hGxOTi",
+    "type": "sentence",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:30:00.909Z",
     "content": {
       "text": "Kıbleye dönmek namaz şartıdır."
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "knAsD6GaD1TzbcqxgTx4",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
     "type": "definition",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "definition": "Namazın sonunda (son oturuşta) duaları okuyacak kadar oturmak.",
-      "term": "Ka'de-i Ahîre"
+      "term": "Ka'de-i Ahîre",
+      "definition": "Namazın sonunda (son oturuşta) duaları okuyacak kadar oturmak."
     }
   },
   {
     "id": "kqfEB01Xq9xQ7fIhZ79G",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "type": "definition",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "content": {
       "definition": "Namazı belirlenen zaman dilimi içinde (vaktinde) kılmak.",
       "term": "Vakit"
-    },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
-  },
-  {
-    "id": "kzpCyE7qbWovg0FQZVgs",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "content": {
-      "text": "Cuma namazı erkeklere farzdır."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF"
-  },
-  {
-    "id": "lemak3AawJdp9bBh929j",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "content": {
-      "term": "Teravih Namazı",
-      "definition": "Ramazan ayında yatsıdan sonra kılınan sünnet namaz."
     }
   },
   {
-    "id": "p3OuyLGOPUAxaD1CkovQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
+    "id": "kzpCyE7qbWovg0FQZVgs",
+    "content": {
+      "text": "Cuma namazı erkeklere farzdır."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "sentence",
+    "createdAt": "2025-12-31T20:30:00.909Z",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+  },
+  {
+    "id": "lemak3AawJdp9bBh929j",
+    "content": {
+      "term": "Teravih Namazı",
+      "definition": "Ramazan ayında yatsıdan sonra kılınan sünnet namaz."
+    },
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+  },
+  {
+    "id": "p3OuyLGOPUAxaD1CkovQ",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "type": "definition",
     "content": {
       "definition": "\"Allahüekber\" diyerek namaza başlamak.",
       "term": "İftitah Tekbiri"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition"
+    "unitId": "vjkkjfl8lYIiW2miv1RF"
   },
   {
     "id": "pSSkWL90LOu6zbUA3m2N",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2026-01-01T12:08:51.772Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Namaz günde beş vakit kılınan ibadettir."
     },
-    "type": "sentence",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767269331,
-      "nanoseconds": 772000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "type": "sentence"
   },
   {
     "id": "pVLNjQC97PWDDWur6exY",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
     "type": "definition",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "content": {
       "definition": "Ölen Müslüman için kılınan, rükûsu ve secdesi olmayan, ayakta yapılan dua niteliğindeki namaz.",
       "term": "Cenaze Namazı"
     },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "q2EGd5Hxq8r9V9EKmds3",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Mesh"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "type": "concept",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2025-12-31T20:39:47.917Z"
   },
   {
     "id": "r7SR47l1qFQYWyXmfcUH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "type": "concept",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Cenaze Namazı"
-    },
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
+    }
   },
   {
     "id": "rhs8OKHW43IPJnsn6mDI",
-    "type": "definition",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "createdAt": "2025-12-31T20:39:47.917Z",
     "content": {
       "definition": "Abdest alırken başın dörtte birini ıslak elle silmek.",
       "term": "Mesh"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "s5x8PdAT3gIE2DuuF3IW",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "type": "concept",
     "content": {
       "text": "Teyemmüm"
     },
-    "type": "concept",
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF"
   },
   {
     "id": "sRc238phRntsvq7O7Ast",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Namazın farzları on iki tanedir."
     },
-    "type": "sentence",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    }
+    "createdAt": "2025-12-31T20:30:00.909Z",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
+    "type": "sentence"
   },
   {
     "id": "v2sGauBvZ9YaYyZM6Hwy",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "definition",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "content": {
       "definition": "Namazda ayakta durmak.",
       "term": "Kıyam"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    }
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "topicId": "3RMHlR5ZxiP7uXQGRzFF"
   },
   {
     "id": "v6Jwxq2tBsWgmMTrWr8X",
-    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "content": {
       "text": "Kıyam"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    },
+    "unitId": "vjkkjfl8lYIiW2miv1RF",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
-    "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept"
   },
   {
     "id": "wQujmoT5aVX4UXwb9df2",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213000,
-      "nanoseconds": 909000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Abdest, namaz için ön şarttır."
     },
+    "createdAt": "2025-12-31T20:30:00.909Z",
     "type": "sentence"
   },
   {
@@ -776,11 +576,7 @@
     },
     "topicId": "3RMHlR5ZxiP7uXQGRzFF",
     "unitId": "vjkkjfl8lYIiW2miv1RF",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767213587,
-      "nanoseconds": 917000000
-    }
+    "createdAt": "2025-12-31T20:39:47.917Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   }
 ]

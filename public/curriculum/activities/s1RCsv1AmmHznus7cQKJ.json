@@ -1,125 +1,93 @@
 [
   {
     "id": "0gY3gP1U1BjseIldJQfM",
-    "content": {
-      "definition": "Aralarında soyca ilgi ve kan bağı olan kişilerdir.",
-      "term": "Akraba"
-    },
-    "type": "definition",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "definition",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "content": {
+      "term": "Akraba",
+      "definition": "Aralarında soyca ilgi ve kan bağı olan kişilerdir."
+    }
   },
   {
     "id": "44POoUULhA6xGvEGsBOC",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
     "type": "definition",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
     "content": {
       "definition": "İnsanların gönlünü huzurla dolduran yüz ifadesidir.",
       "term": "Tebessüm"
-    }
+    },
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "topicId": "s1RCsv1AmmHznus7cQKJ"
   },
   {
     "id": "5kAvAcaocIG2ExspA5D4",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "sentence",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "createdAt": "2026-01-02T20:05:20.851Z",
     "content": {
       "text": "Komşularla iyi geçinmek imanın şartıdır."
     },
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "type": "sentence",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "unitId": "03lmGqXTa8ejb174SiHt"
   },
   {
     "id": "7GaQTerFdYWjDRM13EsT",
-    "type": "concept",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
     "content": {
       "text": "Komşuluk"
     },
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "concept",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "createdAt": "2026-01-02T20:05:20.851Z"
   },
   {
     "id": "7U5OaEPz54HmijCvI6fz",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt",
     "type": "concept",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Akraba"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "topicId": "s1RCsv1AmmHznus7cQKJ"
+    }
   },
   {
     "id": "7uTY6j8Qu15OC41CphBG",
+    "type": "concept",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "createdAt": "2026-01-02T20:05:20.851Z",
     "content": {
       "text": "Tebessüm"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "concept",
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "DJTgIrmP9eCAadBM1b0f",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "type": "definition",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "term": "Komşuluk",
       "definition": "Aynı çevrede yaşayan insanlar arasındaki ilişkidir."
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition"
+    }
   },
   {
     "id": "Hr6kx6vXygDhjSZehB9l",
-    "type": "definition",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "content": {
-      "definition": "Dostlukta ve sevgide içtenlik, süreklilik ve kararlılıktır.",
-      "term": "Vefa"
-    },
+    "type": "definition",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "content": {
+      "term": "Vefa",
+      "definition": "Dostlukta ve sevgide içtenlik, süreklilik ve kararlılıktır."
     },
     "unitId": "03lmGqXTa8ejb174SiHt"
   },
@@ -128,242 +96,178 @@
     "content": {
       "text": "Peygamberimiz örnek bir ahlakla yaşadı."
     },
-    "type": "sentence",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "type": "sentence",
+    "unitId": "03lmGqXTa8ejb174SiHt"
   },
   {
     "id": "NmnKH7meBTUdcansAxSf",
+    "type": "concept",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Vefa"
-    },
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
     },
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "Qv4pLANwhSKpMrgzT9iK",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "type": "sentence",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Akraba ilişkilerine çok önem verirdi."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "sentence",
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "ULSwVLBJsPuz3YdU9EAK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Toplumda güven ortamı oluşmasını isterdi."
     },
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
     "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "03lmGqXTa8ejb174SiHt"
   },
   {
     "id": "UzKgIdmpB4zuk88emj8F",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2026-01-02T20:05:20.851Z",
     "content": {
       "text": "Küçüklere merhamet, büyüklere saygı emretti."
     },
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
     "type": "sentence"
   },
   {
     "id": "aAh7EUVSktKI0wZR0bE3",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "sentence",
     "content": {
       "text": "Vefa, yapılan iyiliği unutmama halidir."
     },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "unitId": "03lmGqXTa8ejb174SiHt"
   },
   {
     "id": "bSqR64Zmaag7kGirUgEE",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "type": "definition",
+    "createdAt": "2026-01-02T20:05:20.851Z",
     "content": {
       "definition": "Akrabalarla iyi ilişki kurma, onları ziyaret etme ve gönüllerini alma eylemidir.",
       "term": "Sılayırahim"
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
-  },
-  {
-    "id": "d1SSSYI4MAjF9Lpwb5ty",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "type": "concept",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "content": {
-      "text": "Sılayırahim"
-    },
+    "type": "definition",
     "topicId": "s1RCsv1AmmHznus7cQKJ"
   },
   {
+    "id": "d1SSSYI4MAjF9Lpwb5ty",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "concept",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "content": {
+      "text": "Sılayırahim"
+    }
+  },
+  {
     "id": "egP1ffStTxv6wLQr4ooh",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "type": "sentence",
     "content": {
       "text": "Sılayırahim cennete girmeyi sağlardı."
     },
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "03lmGqXTa8ejb174SiHt"
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "f5YZLqqKnHil9vaz9eaj",
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
     "content": {
-      "definition": "Yoksullara ve ihtiyaç sahiplerine yapılan maddi destektir.",
-      "term": "Sadaka"
+      "term": "Sadaka",
+      "definition": "Yoksullara ve ihtiyaç sahiplerine yapılan maddi destektir."
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "definition"
   },
   {
     "id": "fBwweI5XXv2A51Zdf2p3",
-    "unitId": "03lmGqXTa8ejb174SiHt",
     "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "createdAt": "2026-01-02T20:05:20.851Z",
     "content": {
       "text": "Peygamberimiz insanlarla sevgiyle iletişim kurdu."
     },
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "hnCfjh1AVj8Uw7gnbSKV",
-    "type": "definition",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "definition": "İnsanlar arasında bağı güçlendiren bir iletişim şeklidir.",
-      "term": "Selam"
+      "term": "Selam",
+      "definition": "İnsanlar arasında bağı güçlendiren bir iletişim şeklidir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "type": "definition",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "s1RCsv1AmmHznus7cQKJ"
   },
   {
     "id": "i2IohljRvdTqyI77AV7d",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Herkesle ilgilenir, davetleri geri çevirmezdi."
     },
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "unitId": "03lmGqXTa8ejb174SiHt"
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "type": "sentence"
   },
   {
     "id": "k1c15QrRXAfT70VknDna",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
+    "type": "concept",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "topicId": "s1RCsv1AmmHznus7cQKJ",
     "content": {
       "text": "Selam"
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "type": "concept"
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "lMMRsaEFlMVXYF2oUHH4",
     "type": "concept",
-    "unitId": "03lmGqXTa8ejb174SiHt",
     "topicId": "s1RCsv1AmmHznus7cQKJ",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "03lmGqXTa8ejb174SiHt",
     "content": {
       "text": "Sadaka"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    }
+    "createdAt": "2026-01-02T20:05:20.851Z"
   },
   {
     "id": "vrB9OZdB1alGuBOXo4zR",
-    "type": "sentence",
-    "unitId": "03lmGqXTa8ejb174SiHt",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767384320,
-      "nanoseconds": 851000000
-    },
-    "topicId": "s1RCsv1AmmHznus7cQKJ",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Selamlaşmayı ve tebessümü tavsiye etti."
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "type": "sentence",
+    "createdAt": "2026-01-02T20:05:20.851Z",
+    "unitId": "03lmGqXTa8ejb174SiHt",
+    "topicId": "s1RCsv1AmmHznus7cQKJ"
   }
 ]

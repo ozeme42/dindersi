@@ -1,36 +1,37 @@
 [
   {
-    "question": "Göz alabildiğine uzanan doğadaki bu kusursuz düzen ve renk renk çiçekler sizce tamamen tesadüf olabilir mi?",
     "type": "hookQuestion",
-    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
-    "tag": "Merak & Düşünce Sorusu",
     "isPublished": true,
-    "thoughtStarter": "Çevrenizdeki canlıları ve evrendeki dengeyi gözlemlediğinizde aklınıza ilk hangi sorular geliyor? Arkadaşlarınızla paylaşın."
+    "tag": "Merak & Düşünce Sorusu",
+    "title": "🤔 Derse Başlarken: Bir Düşünelim!",
+    "thoughtStarter": "Çevrenizdeki canlıları ve evrendeki dengeyi gözlemlediğinizde aklınıza ilk hangi sorular geliyor? Arkadaşlarınızla paylaşın.",
+    "question": "Göz alabildiğine uzanan doğadaki bu kusursuz düzen ve renk renk çiçekler sizce tamamen tesadüf olabilir mi?"
   },
   {
+    "isPublished": true,
+    "type": "objectiveList",
     "items": [
       "İman kavramının tanımını ve İslam'ın inanç esaslarını açıklayabileceksiniz.",
       "İman ile salih amel arasındaki güçlü bağı örneklerle kavrayabileceksiniz.",
       "İnsanların inanç durumlarına göre ayrıldığı grupları öğrenebileceksiniz.",
       "Doğadaki düzeni gözlemleyerek niçin inandığımızı sorgulayabileceksiniz."
     ],
-    "type": "objectiveList",
-    "title": "🎯 Öğrenme Hedefleri",
-    "isPublished": true
+    "title": "🎯 Öğrenme Hedefleri"
   },
   {
+    "type": "conceptExplanation",
     "items": [
       {
-        "concept": "Mümin",
-        "definition": ""
+        "definition": "",
+        "concept": "Mümin"
       },
       {
         "definition": "",
         "concept": "Salih Amel"
       },
       {
-        "definition": "",
-        "concept": "Münafık"
+        "concept": "Münafık",
+        "definition": ""
       },
       {
         "concept": "Amentü",
@@ -41,46 +42,46 @@
         "definition": ""
       },
       {
-        "definition": "",
-        "concept": "İman"
+        "concept": "İman",
+        "definition": ""
       },
       {
-        "concept": "Tasdik",
-        "definition": ""
+        "definition": "",
+        "concept": "Tasdik"
       },
       {
         "concept": "Kâfir",
         "definition": ""
       },
       {
-        "concept": "Takva",
-        "definition": ""
+        "definition": "",
+        "concept": "Takva"
       }
     ],
-    "title": "Anahtar Kavramlar",
-    "type": "conceptExplanation"
+    "title": "Anahtar Kavramlar"
   },
   {
     "type": "activityLink",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "activityLabel": "Kelime Avı",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
     "title": "🎮 Kelime Avı Etkinliği",
+    "unitId": "uu39ahmPymk6HDQWksah",
+    "topicId": "8ksGKCIxQlFDYBi1eFEO",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "isPublished": true,
-    "activityType": "/oyunlar/kelime-avi/oyun"
+    "activityType": "/oyunlar/kelime-avi/oyun",
+    "activityLabel": "Kelime Avı"
   },
   {
+    "url": "https://youtu.be/71gJCvmNhtQ",
     "type": "video",
-    "title": "Video Anlatım",
-    "url": "https://youtu.be/71gJCvmNhtQ"
+    "title": "Video Anlatım"
   },
   {
     "type": "pdfSlide",
-    "title": "PDF / Sunu Slaytı",
-    "pdfUrl": "https://drive.google.com/file/d/1FWv679wBzuhSKIfifbragG4WBByPToYI/view?usp=drive_link"
+    "pdfUrl": "https://drive.google.com/file/d/1FWv679wBzuhSKIfifbragG4WBByPToYI/view?usp=drive_link",
+    "title": "PDF / Sunu Slaytı"
   },
   {
+    "isPublished": true,
     "categories": [
       {
         "items": [
@@ -93,9 +94,9 @@
         "name": "Mümin"
       },
       {
+        "name": "Kâfir",
         "badge": "Gerçeği Reddeden",
         "color": "amber",
-        "name": "Kâfir",
         "items": [
           "İslam'ın inanç esaslarını açıkça reddeder.",
           "Yüce Allah'ın varlığını ve birliğini inkâr eder.",
@@ -109,47 +110,46 @@
           "Özünde samimiyetsizdir ve sözünde durmaz."
         ],
         "name": "Münafık",
-        "badge": "İkiyüzlü Tavır",
-        "color": "indigo"
+        "color": "indigo",
+        "badge": "İkiyüzlü Tavır"
       }
     ],
-    "tableTitle": "İnsanların İnanç Durumları ve Özellikleri",
     "type": "categoryTable",
+    "title": "📊 İman Durumlarına Göre İnsanlar Sınıflandırma Tablosu",
     "description": "İnsanlar inanç ve tutumlarına göre dinî açıdan üç temel gruba ayrılır.",
-    "isPublished": true,
-    "title": "📊 İman Durumlarına Göre İnsanlar Sınıflandırma Tablosu"
+    "tableTitle": "İnsanların İnanç Durumları ve Özellikleri"
   },
   {
-    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
-    "isPublished": true,
-    "type": "topicOutline",
-    "title": "2. Niçin İnanıyorum? - Konu Başlıkları",
     "items": [
       {
-        "title": "İmanın Anlamı ve Önemi",
-        "number": 1
+        "number": 1,
+        "title": "İmanın Anlamı ve Önemi"
       },
       {
-        "number": 2,
-        "title": "İslam'ın İnanç Esasları"
+        "title": "İslam'ın İnanç Esasları",
+        "number": 2
       },
       {
-        "title": "İman ve Salih Amel İlişkisi",
-        "number": 3
+        "number": 3,
+        "title": "İman ve Salih Amel İlişkisi"
       }
-    ]
+    ],
+    "description": "Bu derste öğreneceğimiz ana başlıklar (Aşağıdaki başlıklara tıklayarak doğrudan ilgili konuya gidebilirsiniz)",
+    "type": "topicOutline",
+    "title": "2. Niçin İnanıyorum? - Konu Başlıkları",
+    "isPublished": true
   },
   {
-    "content": "<ul><li>İman; kelime olarak güvenmek, şüphe duymadan kabullenmek ve tasdik etmek demektir.</li><li>İslam dininde iman; Allah'ın varlığını, birliğini, peygamberlerini ve ahiret gününü kalp ile tasdik edip dil ile söylemektir.</li><li>İnsan doğası gereği yüce bir yaratıcıya inanma ve sığınma ihtiyacı hisseder.</li></ul>",
     "type": "content",
     "isPublished": true,
+    "content": "<ul><li>İman; kelime olarak güvenmek, şüphe duymadan kabullenmek ve tasdik etmek demektir.</li><li>İslam dininde iman; Allah'ın varlığını, birliğini, peygamberlerini ve ahiret gününü kalp ile tasdik edip dil ile söylemektir.</li><li>İnsan doğası gereği yüce bir yaratıcıya inanma ve sığınma ihtiyacı hisseder.</li></ul>",
     "title": "İmanın Anlamı ve Önemi"
   },
   {
     "title": "İslam'ın İnanç Esasları",
-    "isPublished": true,
+    "type": "content",
     "content": "<ul><li>İslam'ın temel inanç esasları Amentü duası çerçevesinde şekillenir.</li><li>İnanç esasları Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere iman olarak 6 tanedir.</li><li>Bu esaslar birbirini tamamlayan ayrılmaz bir bütündür.</li></ul>",
-    "type": "content"
+    "isPublished": true
   },
   {
     "content": "<ul><li>İman sadece dilde kalan bir söz değil, davranışlarla hayata yansıyan bir inançtır.</li><li>Güzel davranışlara salih amel denir ve iman ile salih amel bir ağacın kökü ile dalları gibidir.</li><li>İmanın olgunlaşması ve meyve vermesi için salih amellerle desteklenmesi gerekir.</li></ul>",
@@ -158,37 +158,37 @@
     "type": "content"
   },
   {
+    "imageUrl": "https://lh3.googleusercontent.com/d/14H_QpPfGPDy0BzBFHVQf8KkX1W2HVRXd",
     "type": "visual",
-    "title": "Görsel İnceleme",
-    "imageUrl": "https://lh3.googleusercontent.com/d/14H_QpPfGPDy0BzBFHVQf8KkX1W2HVRXd"
+    "title": "Görsel İnceleme"
   },
   {
     "type": "flashcard",
     "title": "Bilgi Kartları",
     "cards": [
       {
-        "term": "İman",
-        "definition": "Kalp ile doğrulayıp dil ile söyleyerek İslam'ın inanç esaslarını şüphe duymadan kabullenmek ve bağlanmaktır."
+        "definition": "Kalp ile doğrulayıp dil ile söyleyerek İslam'ın inanç esaslarını şüphe duymadan kabullenmek ve bağlanmaktır.",
+        "term": "İman"
       },
       {
-        "term": "Münafık",
-        "definition": "İçtenlikle inanmadığı hâlde, çevresine inanmış gibi görünerek ikiyüzlü bir tutum sergileyen kimsedir."
+        "definition": "İçtenlikle inanmadığı hâlde, çevresine inanmış gibi görünerek ikiyüzlü bir tutum sergileyen kimsedir.",
+        "term": "Münafık"
       },
       {
-        "term": "Salih Amel",
-        "definition": "İyi niyetle yapılan, Allah'ın rızasını kazandıran, topluma ve bireye fayda sağlayan her türlü güzel davranıştır."
+        "definition": "İyi niyetle yapılan, Allah'ın rızasını kazandıran, topluma ve bireye fayda sağlayan her türlü güzel davranıştır.",
+        "term": "Salih Amel"
       },
       {
-        "term": "Fıtrat",
-        "definition": "İnsanın doğuştan sahip olduğu, Allah'ın varlığını ve birliğini kabul etme ve iyiliğe yönelme eğilimidir."
+        "definition": "İnsanın doğuştan sahip olduğu, Allah'ın varlığını ve birliğini kabul etme ve iyiliğe yönelme eğilimidir.",
+        "term": "Fıtrat"
       },
       {
-        "term": "Amentü",
-        "definition": "İslam'ın altı temel inanç esasını maddeler hâlinde özetleyen ve ifade eden duadır."
+        "definition": "İslam'ın altı temel inanç esasını maddeler hâlinde özetleyen ve ifade eden duadır.",
+        "term": "Amentü"
       },
       {
-        "term": "Takva",
-        "definition": "Yüce Yaratıcı'nın emirlerine uyup yasaklarından kaçınarak duyarlı ve bilinçli bir yaşam sürmektir."
+        "definition": "Yüce Yaratıcı'nın emirlerine uyup yasaklarından kaçınarak duyarlı ve bilinçli bir yaşam sürmektir.",
+        "term": "Takva"
       },
       {
         "term": "Kâfir",
@@ -199,49 +199,49 @@
         "definition": "Bir düşüncenin veya gerçeğin doğruluğunu kabul etmek, inanmak ve gönülden bağlanmaktır."
       },
       {
-        "term": "Mümin",
-        "definition": "Dini esasları ve inanç ilkelerini kalben onaylayıp diliyle ifade eden kimsedir."
+        "definition": "Dini esasları ve inanç ilkelerini kalben onaylayıp diliyle ifade eden kimsedir.",
+        "term": "Mümin"
       }
     ]
   },
   {
-    "type": "anagramFlashcard",
     "title": "Anagram Kartları",
+    "type": "anagramFlashcard",
     "cards": [
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mümin\"",
         "correctAnswer": "MÜMİN",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Mümin\"",
         "scrambledWord": "ÜMNMİ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Amel\"",
+        "scrambledWord": "SLİHA MALE",
         "correctAnswer": "SALİH AMEL",
-        "scrambledWord": "SLİHA MALE"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Salih Amel\""
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Münafık\"",
+        "scrambledWord": "NFKÜMAI",
         "correctAnswer": "MÜNAFIK",
-        "scrambledWord": "NFKÜMAI"
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Münafık\""
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Amentü\"",
-        "correctAnswer": "AMENTÜ",
-        "scrambledWord": "NEMAÜT"
+        "scrambledWord": "NEMAÜT",
+        "correctAnswer": "AMENTÜ"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıtrat\"",
         "correctAnswer": "FITRAT",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Fıtrat\"",
         "scrambledWord": "TFTRAI"
       },
       {
+        "scrambledWord": "MNİA",
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"İman\"",
-        "correctAnswer": "İMAN",
-        "scrambledWord": "MNİA"
+        "correctAnswer": "İMAN"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Tasdik\"",
-        "correctAnswer": "TASDİK",
-        "scrambledWord": "KSTİAD"
+        "scrambledWord": "KSTİAD",
+        "correctAnswer": "TASDİK"
       },
       {
         "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Kâfir\"",
@@ -249,15 +249,14 @@
         "scrambledWord": "FÂKİR"
       },
       {
-        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
         "correctAnswer": "TAKVA",
+        "definition": "Bu kavramın harflerini doğru sıralayarak kelimeyi bulun: \"Takva\"",
         "scrambledWord": "ATVAK"
       }
     ]
   },
   {
     "type": "trueFalseList",
-    "title": "✓/✗ Doğru - Yanlış Alıştırması",
     "questions": [
       {
         "isTrue": true,
@@ -268,46 +267,44 @@
         "isTrue": false
       },
       {
-        "statement": "İman ile salih amel bir ağacın kökü ve dalları gibi birbirini tamamlar.",
-        "isTrue": true
+        "isTrue": true,
+        "statement": "İman ile salih amel bir ağacın kökü ve dalları gibi birbirini tamamlar."
       },
       {
         "isTrue": false,
         "statement": "İnsan doğuştan inanma duygusundan tamamen yoksun olarak dünyaya gelir."
       }
     ],
-    "isPublished": true
+    "isPublished": true,
+    "title": "✓/✗ Doğru - Yanlış Alıştırması"
   },
   {
+    "isPublished": true,
+    "title": "❓ Kontrol Sorusu 1",
+    "question": "İnsanın doğuştan gelen inanma ihtiyacına ve iyiliğe olan yatkınlığına ne ad verilir?",
+    "type": "mcq",
+    "correctAnswer": "Fıtrat",
     "options": [
       "Fıtrat",
       "Tasdik",
       "Münafık",
       "Salih amel"
-    ],
-    "title": "❓ Kontrol Sorusu 1",
-    "isPublished": true,
-    "correctAnswer": "Fıtrat",
-    "question": "İnsanın doğuştan gelen inanma ihtiyacına ve iyiliğe olan yatkınlığına ne ad verilir?",
-    "type": "mcq"
+    ]
   },
   {
-    "title": "❓ Kontrol Sorusu 2",
-    "isPublished": true,
-    "question": "Kalbiyle inanmadığı hâlde Müslümanların arasında inandığını söyleyen ikiyüzlü kişilere ne ad verilir?",
-    "type": "mcq",
-    "correctAnswer": "Münafık",
     "options": [
       "Mümin",
       "Kâfir",
       "Münafık",
       "Müşrik"
-    ]
+    ],
+    "question": "Kalbiyle inanmadığı hâlde Müslümanların arasında inandığını söyleyen ikiyüzlü kişilere ne ad verilir?",
+    "correctAnswer": "Münafık",
+    "type": "mcq",
+    "title": "❓ Kontrol Sorusu 2",
+    "isPublished": true
   },
   {
-    "correctAnswer": "Zekât vermek",
-    "type": "mcq",
-    "isPublished": true,
     "options": [
       "Meleklere iman",
       "Kitaplara iman",
@@ -315,52 +312,55 @@
       "Zekât vermek"
     ],
     "title": "❓ Kontrol Sorusu 3",
-    "question": "Aşağıdakilerden hangisi İslam'ın temel inanç esaslarından biri değildir?"
+    "type": "mcq",
+    "isPublished": true,
+    "question": "Aşağıdakilerden hangisi İslam'ın temel inanç esaslarından biri değildir?",
+    "correctAnswer": "Zekât vermek"
   },
   {
     "correctAnswer": "tasdik",
-    "type": "fitb",
-    "sentenceWithBlank": "İmanın kalben doğrulanması ve samimiyetle kabul edilmesine ___ denir.",
-    "title": "✍️ Boşluk Doldurma 1",
     "options": [
       "tasdik",
       "ikrar",
       "fıtrat",
       "amel"
     ],
-    "isPublished": true
+    "isPublished": true,
+    "type": "fitb",
+    "title": "✍️ Boşluk Doldurma 1",
+    "sentenceWithBlank": "İmanın kalben doğrulanması ve samimiyetle kabul edilmesine ___ denir."
   },
   {
-    "sentenceWithBlank": "İslam'ın altı temel inanç esası ___ duası çerçevesinde şekillenir.",
-    "title": "✍️ Boşluk Doldurma 2",
-    "correctAnswer": "Amentü",
-    "isPublished": true,
     "options": [
       "Amentü",
       "Sübhaneke",
       "Tahiyyat",
       "Fatiha"
     ],
-    "type": "fitb"
+    "isPublished": true,
+    "type": "fitb",
+    "correctAnswer": "Amentü",
+    "sentenceWithBlank": "İslam'ın altı temel inanç esası ___ duası çerçevesinde şekillenir.",
+    "title": "✍️ Boşluk Doldurma 2"
   },
   {
+    "unitId": "uu39ahmPymk6HDQWksah",
     "activityLabel": "Kavram Avı",
-    "title": "🎮 Kavram Avı Etkinliği",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "activityLink",
     "isPublished": true,
     "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "unitId": "uu39ahmPymk6HDQWksah",
-    "activityType": "/oyunlar/kavram-avi/oyun"
+    "activityType": "/oyunlar/kavram-avi/oyun",
+    "title": "🎮 Kavram Avı Etkinliği",
+    "type": "activityLink",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
-    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "type": "activityLink",
-    "topicId": "8ksGKCIxQlFDYBi1eFEO",
-    "activityType": "/oyunlar/eslestirme/oyun",
-    "isPublished": true,
+    "title": "🎮 Kavram Eşleştirme Etkinliği",
     "activityLabel": "Kavram Eşleştirme",
+    "activityType": "/oyunlar/eslestirme/oyun",
     "unitId": "uu39ahmPymk6HDQWksah",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "isPublished": true,
+    "topicId": "8ksGKCIxQlFDYBi1eFEO"
   }
 ]

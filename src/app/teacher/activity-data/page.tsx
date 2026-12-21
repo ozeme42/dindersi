@@ -72,7 +72,8 @@ import {
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { db } from "@/lib/firebase";
-import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
+import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from "@/lib/curriculum-fetch";
+import { useCurriculumAutoRefresh } from "@/hooks/use-curriculum-auto-refresh";
 import { collection, getDocs, query, orderBy, deleteDoc, doc, getDoc, where } from "firebase/firestore";
 import type { ActivityItem, Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { useToast } from "@/hooks/use-toast";
@@ -310,8 +311,8 @@ export default function ActivityDataManagementPage() {
     const [editableSourceText, setEditableSourceText] = useState('');
     const [isSavingSourceText, setIsSavingSourceText] = useState(false);
 
-    const fetchInitialTree = useCallback(async () => {
-        setIsLoading(true);
+    const fetchInitialTree = useCallback(async (silent = false) => {
+        if (!silent) setIsLoading(true);
         try {
             const [manifestRes, countsRes, classesSnapshot] = await Promise.all([
                 fetchCurriculumFresh('/curriculum/manifest.json'),
@@ -403,15 +404,30 @@ export default function ActivityDataManagementPage() {
             });
         } catch (error) {
             console.error("Error fetching curriculum tree:", error);
-            toast({ title: "Hata", description: "Müfredat yüklenirken bir hata oluştu.", variant: "destructive" });
+            if (!silent) toast({ title: "Hata", description: "Müfredat yüklenirken bir hata oluştu.", variant: "destructive" });
         } finally {
-            setIsLoading(false);
+            if (!silent) setIsLoading(false);
         }
     }, [toast]);
 
     useEffect(() => {
         fetchInitialTree();
     }, [fetchInitialTree]);
+
+    // Başka sekmede etkinlik/konu değişince ağacı ve açık stüdyoyu sessizce yenile.
+    // Düzenleme, toplu işlem veya kaynak metni düzenlemesi açıkken duraklat.
+    useCurriculumAutoRefresh(
+        async () => {
+            await fetchInitialTree(true);
+            if (isStudioOpen && selectedTopicId) {
+                await fetchItemsForTopic(selectedTopicId, true);
+            }
+        },
+        {
+            enabled: !editingItem && !isBulkOpen && !isAIGenOpen && !isSaving && !isDeleting
+                && !isSourceTextEditorOpen && !isSourceTextReaderOpen && !isSavingSourceText,
+        }
+    );
 
     // Available Grades
     const availableGrades = useMemo(() => {
@@ -470,9 +486,9 @@ export default function ActivityDataManagementPage() {
     }, [activeUnitObj, selectedTopicId]);
 
     // Fetch Activity Items for Topic
-    const fetchItemsForTopic = useCallback(async (topicId: string) => {
+    const fetchItemsForTopic = useCallback(async (topicId: string, silent = false) => {
         if (!topicId) return;
-        setIsItemsLoading(true);
+        if (!silent) setIsItemsLoading(true);
         try {
             const qRef = query(collection(db, "activityItems"), where("topicId", "==", topicId));
             let fetchedItems: ActivityItem[] = [];
@@ -512,9 +528,9 @@ export default function ActivityDataManagementPage() {
             setTopicCounts(prev => ({ ...prev, [topicId]: fetchedItems.length }));
         } catch (error) {
             console.error("Error fetching activity items:", error);
-            toast({ title: "Hata", description: "Veriler yüklenirken bir hata oluştu.", variant: "destructive" });
+            if (!silent) toast({ title: "Hata", description: "Veriler yüklenirken bir hata oluştu.", variant: "destructive" });
         } finally {
-            setIsItemsLoading(false);
+            if (!silent) setIsItemsLoading(false);
         }
     }, [toast]);
 
@@ -583,6 +599,7 @@ export default function ActivityDataManagementPage() {
         setIsSavingSourceText(true);
         const result = await saveTopicSourceText(selectedCourseId, selectedUnitId, selectedTopicId, editableSourceText);
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: "Konu kaynak metni kaydedildi." });
             setTopicSourceText(editableSourceText);
             setIsSourceTextEditorOpen(false);
@@ -629,6 +646,7 @@ export default function ActivityDataManagementPage() {
         const result = await saveActivityItem(itemToSave);
 
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: 'Başarılı', description: 'Veri öğesi kaydedildi.' });
             setEditingItem(null);
             if (selectedTopicId) fetchItemsForTopic(selectedTopicId);
@@ -650,6 +668,7 @@ export default function ActivityDataManagementPage() {
         try {
             const result = await deleteBulkActivityItems([itemId], selectedTopicId);
             if (!result.success) throw new Error(result.error);
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: "Veri öğesi başarıyla silindi." });
             setActivityItems(prev => prev.filter(i => i.id !== itemId));
             setSelectedItemIds(prev => {
@@ -675,6 +694,7 @@ export default function ActivityDataManagementPage() {
         const idsToDelete = Array.from(selectedItemIds);
         const result = await deleteBulkActivityItems(idsToDelete, selectedTopicId);
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: `${result.count} veri seti silindi.` });
             setSelectedItemIds(new Set());
             setActivityItems(prev => prev.filter(i => !idsToDelete.includes(i.id)));

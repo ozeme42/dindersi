@@ -1,0 +1,320 @@
+[
+  {
+    "id": "2ze7ZKRIEnd8nesBeRQK",
+    "type": "sentence",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Müslümanlar Akabe'de Peygamberimize biat ettiler."
+    },
+    "createdAt": "2026-09-14T12:55:32.520Z"
+  },
+  {
+    "id": "79V6CGkNT6SDDYEUtuHf",
+    "createdAt": "2026-09-14T12:55:32.514Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "content": {
+      "definition": "Söz verme, birinin hâkimiyetini kabul etme ve emirlerine bağlılığını bildirme anlamına gelen terimdir.",
+      "term": "Biat"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "definition"
+  },
+  {
+    "id": "Bsb4GHrKywNL08VAp12f",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:55:32.513Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "content": {
+      "text": "Medine"
+    }
+  },
+  {
+    "id": "Cz39wHntqimrJFyONY3V",
+    "type": "sentence",
+    "content": {
+      "text": "Peygamberimiz panayırlarda insanlara İslam'ı anlattı."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:55:32.521Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf"
+  },
+  {
+    "id": "FJetRN4IQmR1KBXjJHQp",
+    "createdAt": "2026-09-14T12:55:32.511Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Yesrib"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "FgpkEVgSZ24mb4ClYY8F",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:55:32.510Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Hicret"
+    },
+    "type": "concept"
+  },
+  {
+    "id": "HlByotWStFgEcbSyWrnA",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Musab bin Umeyr"
+    },
+    "createdAt": "2026-09-14T12:55:32.512Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "concept"
+  },
+  {
+    "id": "K81UZGqfzS3z75LGwzJT",
+    "content": {
+      "definition": "İslam göçünden sonra 'Peygamber Şehri' anlamına gelen Medinetü'r-Resul ismiyle anılmaya başlanan, İslam devletinin temellerinin atıldığı kutsal şehirdir.",
+      "term": "Medine"
+    },
+    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:55:32.519Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "LWLhQfyGsXs56buMyFso",
+    "content": {
+      "term": "Yesrib",
+      "definition": "İslam öncesinde Mekke'nin kuzeyinde yer alan ve daha sonra Peygamber Şehri olarak anılacak olan yerleşimin eski adıdır."
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "createdAt": "2026-09-14T12:55:32.514Z",
+    "type": "definition",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "Lhqqq98kegEkjBjaylj7",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "createdAt": "2026-09-14T12:55:32.520Z",
+    "type": "sentence",
+    "content": {
+      "text": "Müslümanlar Mekke'den Medine'ye hicret etmişlerdir."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "MZCCL7SpEgXInSqzJDks",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "createdAt": "2026-09-14T12:55:32.519Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "definition": "Kâbe'yi de içine alan, Müslümanların kıblesi olan ve yeryüzündeki en faziletli ibadet mekânı sayılan kutsal alandır.",
+      "term": "Mescid-i Haram"
+    }
+  },
+  {
+    "id": "Mr04uc0tzSXTMFktXHpL",
+    "type": "definition",
+    "createdAt": "2026-09-14T12:55:32.519Z",
+    "content": {
+      "definition": "Hz. Muhammed'in Mekke dışından gelen insanlara İslam'ı anlattığı büyük pazarlardır.",
+      "term": "Panayır"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf"
+  },
+  {
+    "id": "PzsBbONOJTIC2pJ0GkOL",
+    "createdAt": "2026-09-14T12:55:32.517Z",
+    "content": {
+      "term": "Tebliğ",
+      "definition": "Dini hükümleri ve mesajları insanlara duyurma ve açıklama görevidir."
+    },
+    "type": "definition",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "S89P8xoYyinntXyGQbZ1",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "type": "sentence",
+    "content": {
+      "text": "İkinci Akabe Biati toplumsal sözleşme niteliğindedir."
+    },
+    "createdAt": "2026-09-14T12:55:32.521Z"
+  },
+  {
+    "id": "Synlty5jZoOOFwe2Oezv",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "content": {
+      "text": "Panayır"
+    },
+    "createdAt": "2026-09-14T12:55:32.513Z"
+  },
+  {
+    "id": "TAxheWVyPil2EboueJ7e",
+    "type": "sentence",
+    "content": {
+      "text": "Musab bin Umeyr Medine'de İslam'ı anlatmıştır."
+    },
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:55:32.520Z"
+  },
+  {
+    "id": "TXtb9WzeRfcdfz4UpNG7",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "type": "sentence",
+    "createdAt": "2026-09-14T12:55:32.521Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Müşriklerin baskıları nedeniyle hicret zorunlu oldu."
+    }
+  },
+  {
+    "id": "Wr8V62wzShN4LiwEsXbB",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "content": {
+      "text": "Biat"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:55:32.511Z"
+  },
+  {
+    "id": "YScIN84SccdCiXdfFgku",
+    "createdAt": "2026-09-14T12:55:32.516Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "term": "Musab bin Umeyr",
+      "definition": "Birinci Akabe Biati'nden sonra İslam'ı öğretmek ve Medine halkını davet etmek amacıyla görevlendirilen ilk İslam öğretmenidir."
+    },
+    "type": "definition"
+  },
+  {
+    "id": "kdMNS7R9bghTwHX2dh4r",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "definition": "Allah'ın varlığına inanmakla birlikte O'na ortak koşan ve İslam'ın yayılmasını engellemek için Müslümanlara baskı uygulayan Mekkeli putperestlerdir.",
+      "term": "Müşrik"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "createdAt": "2026-09-14T12:55:32.518Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "type": "definition"
+  },
+  {
+    "id": "kx2FeCbOIpZUSAbzNkdQ",
+    "type": "sentence",
+    "createdAt": "2026-09-14T12:55:32.521Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Ameller niyetlere göre değer kazanır."
+    }
+  },
+  {
+    "id": "ldi9MxHRphOthBcFBzY3",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "content": {
+      "text": "Müşrik"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "createdAt": "2026-09-14T12:55:32.512Z"
+  },
+  {
+    "id": "lgULomvoIyJzaV84Qsmd",
+    "content": {
+      "term": "Hicret",
+      "definition": "Peygamberimiz'in ve Müslümanların dinî baskılar nedeniyle Mekke'den Medine'ye göç etmelerine verilen isimdir."
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-09-14T12:55:32.514Z",
+    "type": "definition",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf"
+  },
+  {
+    "id": "mfJBDFmNr8VbT3rF3q0W",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "createdAt": "2026-09-14T12:55:32.512Z",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Tebliğ"
+    },
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "ofNHo9ktFUd7hAEsjBVp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
+    "content": {
+      "text": "Mescid-i Haram"
+    },
+    "createdAt": "2026-09-14T12:55:32.514Z",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "unitId": "dtuuPHngOY7wTmbxRSzs"
+  },
+  {
+    "id": "tyT7PP2rsNOXWi3JmVyq",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "definition": "Mekke'de, Mescid-i Haram'a yaklaşık üç kilometre uzaklıkta bulunan ve Hz. Peygamber'in Medinelilerle tarihi görüşmeleri gerçekleştirdiği vadidir.",
+      "term": "Akabe"
+    },
+    "createdAt": "2026-09-14T12:55:32.515Z",
+    "type": "definition"
+  },
+  {
+    "id": "x8HsxW01urBbIe69amUQ",
+    "createdAt": "2026-09-14T12:55:32.520Z",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Yesrib şehri hicretten sonra Medine olmuştur."
+    }
+  },
+  {
+    "id": "yTefVovCQAOZKyZxxpoV",
+    "type": "concept",
+    "unitId": "dtuuPHngOY7wTmbxRSzs",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "mtcbvLXOh7qwDBKpV4qf",
+    "content": {
+      "text": "Akabe"
+    },
+    "createdAt": "2026-09-14T12:55:32.511Z"
+  }
+]

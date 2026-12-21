@@ -11,12 +11,12 @@
   ],
   "conceptDefinitions": [
     {
-      "definition": "Allah'ın en güzel isimleri.",
-      "concept": "Esmâyıhüsnâ"
+      "concept": "Esmâyıhüsnâ",
+      "definition": "Allah'ın en güzel isimleri."
     },
     {
-      "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir.",
-      "concept": "(sav)"
+      "concept": "(sav)",
+      "definition": "Sallallahu aleyhi ve sellem: Allah (cc) ona salat ve selam eylesin demektir."
     },
     {
       "concept": "Semî'",
@@ -27,20 +27,20 @@
       "concept": "Rahman"
     },
     {
-      "definition": "Her şeye gücü yeten Allah'ın ismi nedir?",
-      "concept": "Kadîr"
+      "concept": "Kadîr",
+      "definition": "Her şeye gücü yeten Allah'ın ismi nedir?"
     },
     {
       "concept": "Rahîm",
       "definition": "Yarattığı bütün varlıklara karşılık beklemeden nimetler veren, koruyan, esirgeyen, bağışlayan ve merhamet eden, ahirette inanan kullarına şefkat eden ve onları ödüllendiren Allah'ın ismi nedir?"
     },
     {
-      "concept": "Besmele",
-      "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade."
+      "definition": "Bir işe başlarken Allah'ın adıyla başlamak için söylenen ifade.",
+      "concept": "Besmele"
     },
     {
-      "concept": "Basîr",
-      "definition": "Her şeyi gören Allah'ın ismi nedir?"
+      "definition": "Her şeyi gören Allah'ın ismi nedir?",
+      "concept": "Basîr"
     },
     {
       "concept": "Âlim",

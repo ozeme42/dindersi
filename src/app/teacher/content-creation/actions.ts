@@ -121,7 +121,7 @@ export async function syncCurriculumManifest(options?: { skipRecord?: boolean })
 
         // Bellek içi tüm önbellekleri sıfırla ve sayfaları anında yeniden doğrula
         if (!options?.skipRecord) {
-            await recordCurriculumUpdate({ manifest: true });
+            await recordCurriculumUpdate({ manifest: true, classes: true });
         }
         await invalidateAllCurriculumCaches();
     } catch (err) {

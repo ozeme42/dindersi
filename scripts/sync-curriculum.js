@@ -15,57 +15,118 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 
-async function syncAll() {
-  console.log('🔄 Firestore veritabanından etkinlik verileri çekiliyor...');
-  
-  const activitiesDir = path.join(process.cwd(), 'public', 'curriculum', 'activities');
-  const activityItemsDir = path.join(process.cwd(), 'public', 'curriculum', 'activityItems');
-  const questionsDir = path.join(process.cwd(), 'public', 'curriculum', 'questions');
+function serialize(value) {
+  if (value === null || value === undefined) return value;
+  if (Array.isArray(value)) return value.map(serialize);
+  if (typeof value?.toDate === 'function') return value.toDate().toISOString();
+  if (value instanceof Date) return value.toISOString();
+  if (typeof value === 'object' && Object.prototype.toString.call(value) === '[object Object]') {
+    const out = {};
+    for (const [k, v] of Object.entries(value)) out[k] = serialize(v);
+    return out;
+  }
+  return value;
+}
 
-  if (!fs.existsSync(activitiesDir)) fs.mkdirSync(activitiesDir, { recursive: true });
-  if (!fs.existsSync(activityItemsDir)) fs.mkdirSync(activityItemsDir, { recursive: true });
-  if (!fs.existsSync(questionsDir)) fs.mkdirSync(questionsDir, { recursive: true });
+function writeJson(filePath, data) {
+  fs.mkdirSync(path.dirname(filePath), { recursive: true });
+  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), 'utf8');
+}
+
+function cleanStaleFiles(dir, keepIds) {
+  if (!fs.existsSync(dir)) return 0;
+  let removed = 0;
+  for (const file of fs.readdirSync(dir)) {
+    if (!file.endsWith('.json') || file === 'index.json') continue;
+    const id = file.replace(/\.json$/, '');
+    if (!keepIds.has(id)) {
+      try {
+        fs.unlinkSync(path.join(dir, file));
+        removed++;
+      } catch {}
+    }
+  }
+  return removed;
+}
+
+async function syncAll() {
+  console.log('🔄 Firestore veritabanından etkinlik ve soru verileri çekiliyor...');
+
+  const curriculumDir = path.join(process.cwd(), 'public', 'curriculum');
+  const activitiesDir = path.join(curriculumDir, 'activities');
+  const activityItemsDir = path.join(curriculumDir, 'activityItems');
+  const activityItemsLegacyDir = path.join(curriculumDir, 'activity-items');
+  const questionsDir = path.join(curriculumDir, 'questions');
+
+  for (const dir of [activitiesDir, activityItemsDir, activityItemsLegacyDir, questionsDir]) {
+    fs.mkdirSync(dir, { recursive: true });
+  }
 
   const actSnap = await getDocs(collection(db, 'activityItems'));
   console.log(`📦 Toplam ${actSnap.size} adet etkinlik verisi bulundu.`);
 
   const actByTopic = {};
-  actSnap.forEach(doc => {
-    const data = doc.data();
+  actSnap.forEach(docSnap => {
+    const data = { id: docSnap.id, ...serialize(docSnap.data()) };
     const topicId = data.topicId;
     if (!topicId) return;
     if (!actByTopic[topicId]) actByTopic[topicId] = [];
-    actByTopic[topicId].push({ id: doc.id, ...data });
+    actByTopic[topicId].push(data);
   });
 
-  let actCount = 0;
+  const activityCounts = {};
+  const keepActIds = new Set();
   for (const [topicId, items] of Object.entries(actByTopic)) {
+    keepActIds.add(topicId);
     const jsonStr = JSON.stringify(items, null, 2);
     fs.writeFileSync(path.join(activitiesDir, `${topicId}.json`), jsonStr, 'utf8');
     fs.writeFileSync(path.join(activityItemsDir, `${topicId}.json`), jsonStr, 'utf8');
-    actCount++;
+    fs.writeFileSync(path.join(activityItemsLegacyDir, `${topicId}.json`), jsonStr, 'utf8');
+    activityCounts[topicId] = items.length;
   }
-  console.log(`✅ ${actCount} farklı konu için etkinlik dosyaları güncellendi.`);
+  writeJson(path.join(curriculumDir, 'activity-counts.json'), activityCounts);
+  const removedAct = cleanStaleFiles(activitiesDir, keepActIds)
+    + cleanStaleFiles(activityItemsDir, keepActIds)
+    + cleanStaleFiles(activityItemsLegacyDir, keepActIds);
+  console.log(`✅ ${Object.keys(actByTopic).length} farklı konu için etkinlik dosyaları güncellendi (silinen: ${removedAct}).`);
 
   const qSnap = await getDocs(collection(db, 'questions'));
-  console.log(`📦 Toplam ${qSnap.size} adet soru verisi bulundu.`);
+  console.log(`❓ Toplam ${qSnap.size} adet soru verisi bulundu.`);
 
   const qByTopic = {};
-  qSnap.forEach(doc => {
-    const data = doc.data();
+  qSnap.forEach(docSnap => {
+    const data = { id: docSnap.id, ...serialize(docSnap.data()) };
     const topicId = data.topicId;
     if (!topicId) return;
     if (!qByTopic[topicId]) qByTopic[topicId] = [];
-    qByTopic[topicId].push({ id: doc.id, ...data });
+    qByTopic[topicId].push(data);
   });
 
-  let qCount = 0;
+  const questionCounts = {};
+  const keepQIds = new Set();
   for (const [topicId, questions] of Object.entries(qByTopic)) {
-    const jsonStr = JSON.stringify(questions, null, 2);
-    fs.writeFileSync(path.join(questionsDir, `${topicId}.json`), jsonStr, 'utf8');
-    qCount++;
+    keepQIds.add(topicId);
+    writeJson(path.join(questionsDir, `${topicId}.json`), questions);
+    questionCounts[topicId] = questions.length;
   }
-  console.log(`✅ ${qCount} farklı konu için soru dosyaları güncellendi.`);
+  writeJson(path.join(curriculumDir, 'question-counts.json'), questionCounts);
+  const removedQ = cleanStaleFiles(questionsDir, keepQIds);
+  console.log(`✅ ${Object.keys(qByTopic).length} farklı konu için soru dosyaları güncellendi (silinen: ${removedQ}).`);
+
+  // version.json güncelle (tarayıcılar yeni dosyaları hemen çeksin)
+  const versionPath = path.join(curriculumDir, 'version.json');
+  let existingVersion = {};
+  try {
+    existingVersion = JSON.parse(fs.readFileSync(versionPath, 'utf8'));
+  } catch {}
+  const now = Math.max(Date.now(), (typeof existingVersion.version === 'number' ? existingVersion.version + 1 : 0));
+  writeJson(versionPath, {
+    ...existingVersion,
+    version: now,
+    syncVersion: now,
+    updatedAt: new Date(now).toISOString(),
+  });
+  console.log('✅ version.json güncellendi.');
 
   console.log('\n🎉 Senkronizasyon başarıyla tamamlandı!');
   process.exit(0);

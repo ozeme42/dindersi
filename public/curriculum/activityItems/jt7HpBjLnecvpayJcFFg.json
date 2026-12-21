@@ -1,173 +1,173 @@
 [
   {
     "id": "1FSRQ98xARi8B2bEWpl5",
-    "type": "concept",
     "content": {
       "text": "Yesrib"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "1gdghGkkxKT1lAPyKegE",
-    "type": "sentence",
     "content": {
       "text": "Hicret ile İslam dininin tebliği hızlanmıştır."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "2rhLkL4EtQxKjCc4ktgc",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
     "type": "concept",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "text": "Akabe Biatları"
-    },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    }
   },
   {
     "id": "4I5briMR7Z6jo9gJDapg",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "text": "Hz. Ali"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:58:12.283Z"
   },
   {
     "id": "523KXd5Wp4RHZ3kwYwx3",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "type": "definition",
     "content": {
-      "term": "Müşrik",
-      "definition": "Allah'ın varlığını kabul etmekle birlikte O'na başkalarını ortak koşan ve Müslümanlara Mekke'de ağır baskılar uygulayan putperest kimse."
+      "definition": "Allah'ın varlığını kabul etmekle birlikte O'na başkalarını ortak koşan ve Müslümanlara Mekke'de ağır baskılar uygulayan putperest kimse.",
+      "term": "Müşrik"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "9PA097pyB7zNHntq9k3q",
-    "type": "definition",
-    "content": {
-      "term": "Hz. Ali",
-      "definition": "Göç gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmekle görevlendirilen sahabe."
-    },
     "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "definition",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "content": {
+      "definition": "Göç gecesi Peygamberimizin yatağına yatarak emanetleri sahiplerine teslim etmekle görevlendirilen sahabe.",
+      "term": "Hz. Ali"
+    }
   },
   {
     "id": "CWeH7BpgFBb9BR8nuK7a",
-    "type": "sentence",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "text": "İlk mescit Kuba beldesinde inşa edilmiştir."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "CuJKAltpcR25hgfuqEE7",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
     "content": {
       "term": "Darünnedve",
       "definition": "Mekke'de Kureyş kabilesinin ileri gelenlerinin toplanarak idari, siyasi ve hukuki kararlar aldıkları meclis binası."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "DYAaJUQ4yfcHrtZ9j7AV",
-    "type": "definition",
-    "content": {
-      "term": "Kuba Mescidi",
-      "definition": "Hz. Peygamber'in Medine'ye ulaşmadan önce mola verdiği beldede inşa ettirdiği İslam tarihinin ilk ibadethanesi."
-    },
     "topicId": "jt7HpBjLnecvpayJcFFg",
+    "content": {
+      "definition": "Hz. Peygamber'in Medine'ye ulaşmadan önce mola verdiği beldede inşa ettirdiği İslam tarihinin ilk ibadethanesi.",
+      "term": "Kuba Mescidi"
+    },
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "type": "definition",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "Dlyr055zbU5ZgWaduLY2",
-    "type": "sentence",
     "content": {
       "text": "Hz. Ali emanetleri sahiplerine teslim etti."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "sentence",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "GPjO3xQGZxLIFD2BgY7K",
-    "type": "definition",
     "content": {
-      "term": "Akabe Biatları",
-      "definition": "Medineli Müslüman grupların göçten önceki süreçte Hz. Peygamber ile buluşarak ona bağlılık sözü verdikleri ve kendisini şehirlerine davet ettikleri görüşmeler."
+      "definition": "Medineli Müslüman grupların göçten önceki süreçte Hz. Peygamber ile buluşarak ona bağlılık sözü verdikleri ve kendisini şehirlerine davet ettikleri görüşmeler.",
+      "term": "Akabe Biatları"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "type": "definition"
   },
   {
     "id": "GdrTDAJvK9kyaFEbtBjs",
-    "type": "sentence",
     "content": {
       "text": "Peygamberimiz Sevr Mağarası'nda birkaç gün kaldı."
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "type": "sentence"
   },
   {
     "id": "LBC1NcCEjUdgg0Gdn4SL",
-    "type": "concept",
     "content": {
       "text": "Muhacir"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "concept",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "MhhCJ7CrR0xkWHJtSLUG",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "type": "concept",
     "content": {
       "text": "Darünnedve"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "NYjiZxi5cpbt5j6RZOg8",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "content": {
       "text": "Ranuna Vadisi"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "PMkwNBBIGC8gtwo10E0b",
@@ -176,33 +176,33 @@
       "term": "Hicri Takvim",
       "definition": "Müslümanların Mekke'den Medine'ye göç ettiği yılı başlangıç kabul eden zaman ölçüm sistemi."
     },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T16:58:12.283Z"
   },
   {
     "id": "QgeRst1Wo3F71atf3X8F",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "type": "concept",
-    "content": {
-      "text": "Hicri Takvim"
-    },
     "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "content": {
+      "text": "Hicri Takvim"
+    }
   },
   {
     "id": "RAFaalrP7gPu0K5ciEzD",
-    "type": "definition",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Hicret",
       "definition": "Hz. Peygamber ve sahabelerin 622 yılında dini inançlarını özgürce yaşamak amacıyla Mekke'den Medine'ye gerçekleştirdikleri tarihi göç hareketi."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "definition"
   },
   {
     "id": "Sas1SdfnPhEC9XYGjx3K",
@@ -210,157 +210,157 @@
     "content": {
       "text": "İlk cuma namazı Ranuna Vadisi'nde kılındı."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "SdCPu5kM1Fl0eIhH1keH",
-    "type": "definition",
-    "content": {
-      "term": "Muhacir",
-      "definition": "Inançları sebebiyle Mekke'de gördükleri baskı ve zulüm üzerine evlerini ve yurtlarını terk ederek Medine'ye göç eden Müslüman din kardeşlerimize verilen isim."
-    },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
+    "content": {
+      "definition": "Inançları sebebiyle Mekke'de gördükleri baskı ve zulüm üzerine evlerini ve yurtlarını terk ederek Medine'ye göç eden Müslüman din kardeşlerimize verilen isim.",
+      "term": "Muhacir"
+    },
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
     "createdAt": "2026-12-12T16:58:12.283Z"
   },
   {
     "id": "SzrqC6ys46qG4x4n1K3W",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hz. Ebu Bekir"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "concept",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "WPFkWD44a4I9Z0H06C4r",
-    "type": "sentence",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "content": {
       "text": "Hicret Mekke'den Medine'ye 622 yılında yapılmıştır."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "sentence",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "emflz7l24FzW8GizDJcD",
-    "type": "sentence",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Medineli Müslümanlar Peygamberimizi coşkuyla karşıladı."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "sentence"
   },
   {
     "id": "f0wx7MdvULvjRVdcggEc",
-    "type": "sentence",
     "content": {
       "text": "Hicret Hz. Ömer döneminde takvim başlangıcı oldu."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "sentence",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "iGgnrbijSU9vaof3OH0l",
-    "type": "concept",
     "content": {
       "text": "Hicret"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "type": "concept",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "kL7OpxbNrEwQJkzFJjfD",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Sevr Mağarası"
-    },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    }
   },
   {
     "id": "kegHanfRDoGibv4NMYKi",
-    "type": "concept",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "content": {
       "text": "Müşrik"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "concept",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "qQcoL1ffpeKfYJX22TRe",
-    "type": "concept",
     "content": {
       "text": "Kuba Mescidi"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "type": "concept"
   },
   {
     "id": "uWSlFwc5dHmFgCMc8Emf",
-    "type": "definition",
     "content": {
-      "term": "Yesrib",
-      "definition": "Medine şehrinin İslamiyet öncesindeki adı olup Hz. Peygamber'in gelişinden sonra 'Peygamber Şehri' olarak anılmaya başlanan tarihi yerleşke."
+      "definition": "Medine şehrinin İslamiyet öncesindeki adı olup Hz. Peygamber'in gelişinden sonra 'Peygamber Şehri' olarak anılmaya başlanan tarihi yerleşke.",
+      "term": "Yesrib"
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "createdAt": "2026-12-12T16:58:12.283Z",
+    "type": "definition",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "topicId": "jt7HpBjLnecvpayJcFFg"
   },
   {
     "id": "vhBhcEagN9k3ofghCjUS",
-    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "content": {
-      "term": "Sevr Mağarası",
-      "definition": "Mekke'nin güneybatısında yer alan, iz kaybettirmek ve emniyeti sağlamak amacıyla kutlu yolculuk sırasında birkaç gün saklanılan stratejik mekan."
+      "definition": "Mekke'nin güneybatısında yer alan, iz kaybettirmek ve emniyeti sağlamak amacıyla kutlu yolculuk sırasında birkaç gün saklanılan stratejik mekan.",
+      "term": "Sevr Mağarası"
     },
     "topicId": "jt7HpBjLnecvpayJcFFg",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "definition",
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "wlU4s6C2GkigKWxBr6Lq",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "type": "definition",
-    "content": {
-      "term": "Hz. Ebu Bekir",
-      "definition": "Göç yolculuğunda Hz. Peygamber’e yoldaşlık eden ve gizlendikleri mağarada endişelendiğinde tebşir edilen sadık dost."
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "content": {
+      "definition": "Göç yolculuğunda Hz. Peygamber’e yoldaşlık eden ve gizlendikleri mağarada endişelendiğinde tebşir edilen sadık dost.",
+      "term": "Hz. Ebu Bekir"
+    }
   },
   {
     "id": "y8g5QWI0zaOrlfHQH71C",
-    "type": "definition",
+    "topicId": "jt7HpBjLnecvpayJcFFg",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T16:58:12.283Z",
     "content": {
       "term": "Ranuna Vadisi",
       "definition": "Hz. Peygamber'in Medine yolculuğu esnasında ilk cuma hutbesini okuduğu ve ilk cuma namazını kıldırdığı konum."
     },
-    "topicId": "jt7HpBjLnecvpayJcFFg",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T16:58:12.283Z"
+    "type": "definition"
   }
 ]

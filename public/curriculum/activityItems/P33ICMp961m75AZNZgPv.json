@@ -1,244 +1,244 @@
 [
   {
     "id": "0eMMkFsJt1gKtEJ8SeHp",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "type": "definition",
     "content": {
       "term": "Sanatana Dharma",
       "definition": "Ezeli yasa anlamına gelen ve mensuplarının kendi inançları için kullanmayı tercih ettiği ifade."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "408kvZHWbxXx6QWqdP6l",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Sanatana Dharma"
-    },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    }
   },
   {
     "id": "59RvyVyW1TIFbYpqC78Z",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "concept",
     "content": {
       "text": "Divali"
-    },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    }
   },
   {
     "id": "7kQ2rDlBb3G0OKW2YT84",
-    "type": "sentence",
     "content": {
       "text": "Yoga zihni ve bedeni kontrol etme tekniğidir."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
+    "type": "sentence",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "topicId": "P33ICMp961m75AZNZgPv"
   },
   {
     "id": "8TEafopYRB4juO5ClEy2",
-    "type": "definition",
     "content": {
       "term": "Karma",
       "definition": "Kişinin veya canlının düşünce, söz veya eylem olarak bu dünyada yaptıklarının gelecekteki yaşamını belirlemesi kuralı."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
+    "type": "definition",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "ApTkftC53Fs1dJlruv64",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "type": "concept",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "content": {
       "text": "Vişnu"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "D0aejnbnO62RpPJ3GrGd",
-    "type": "concept",
     "content": {
       "text": "Brahma"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "topicId": "P33ICMp961m75AZNZgPv"
   },
   {
     "id": "FhhiqAip3lTrSLGwyDIa",
-    "type": "definition",
-    "content": {
-      "term": "Reenkarnasyon",
-      "definition": "Ruhun ölümden sonra başka bir bedenle dünyaya tekrar tekrar gelme süreci."
-    },
     "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "definition": "Ruhun ölümden sonra başka bir bedenle dünyaya tekrar tekrar gelme süreci.",
+      "term": "Reenkarnasyon"
+    },
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "H3KCJfAPsFdAV0NZqNaM",
-    "type": "sentence",
     "content": {
       "text": "Hinduizm tarihte tek bir dönemde ortaya çıkmamıştır."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "type": "sentence",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "He7nXuE9qZ4G5nbziBnw",
-    "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Karma"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "type": "concept"
   },
   {
     "id": "Hf5qOHPDfwUlsO9Z65FV",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Kast Sistemi",
       "definition": "Toplumun doğumla belirlenen, sınıflar arası geçişe izin vermeyen katı tabakalara ayrıldığı sosyal yapı."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "JfxJhvMW0ONN1vvvQy5R",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "type": "definition",
     "content": {
       "term": "Şiva",
       "definition": "Çok tanrılı inanç sisteminde yok edici niteliğe sahip olan tanrı."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "P33ICMp961m75AZNZgPv"
   },
   {
     "id": "JhoMDyC5sNAWkqbz34zf",
-    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "content": {
       "term": "Vişnu",
       "definition": "Çok tanrılı inanç sisteminde koruyucu niteliğe sahip olan tanrı."
     },
+    "type": "definition",
     "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "M5QDUiyftfPW1DLvWCWY",
-    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "term": "Vedalar",
       "definition": "Rahiplere ilham edilen ve en eski kutsal metinler olarak kabul edilen yazıtlar."
     },
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "type": "definition",
     "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "NdmV20m7FmDudDtlNMvL",
-    "type": "sentence",
     "content": {
       "text": "Brahma yaratıcı tanrı olarak kabul edilir."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "sentence",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "topicId": "P33ICMp961m75AZNZgPv"
   },
   {
     "id": "P3VoRu5GvOmcwpf8ZeQc",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "text": "Yoga"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "Q23961GgXB4bziPepKcY",
-    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "term": "Hinduizm",
       "definition": "Tarihin belli bir döneminde tek bir kurucu tarafından ortaya konulmayan, çok uzun bir tarihî süreç içerisinde farklı inanç ve kültürlerin birleşmesiyle oluşan ve ezeli yasa olarak kabul edilen Asya kökenli bir din."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "type": "definition",
+    "topicId": "P33ICMp961m75AZNZgPv"
   },
   {
     "id": "UJ17EfazPyBLQCqqp48u",
-    "type": "definition",
-    "content": {
-      "term": "Brahma",
-      "definition": "Çok tanrılı inanç sisteminde yaratıcı niteliğe sahip olan tanrı."
-    },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "content": {
+      "definition": "Çok tanrılı inanç sisteminde yaratıcı niteliğe sahip olan tanrı.",
+      "term": "Brahma"
+    },
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "type": "definition"
   },
   {
     "id": "W8kYTYgi2HUlHbbonA7y",
-    "type": "definition",
     "content": {
       "term": "Ganj Nehri",
       "definition": "Suları içerisinde yıkanmanın insanı günahlardan arındırdığına inanılan kutsal su kaynağı."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "type": "definition",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "YP493dGiqckr5GhVrgUR",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "sentence",
     "content": {
       "text": "Karma inancı kişinin eylemlerinin sonucunu belirler."
     },
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "ZIcfbszY4dfoesTANPh0",
     "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "content": {
       "text": "Vedalar"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "bKEhNJIHj4umY0jCZchr",
@@ -246,190 +246,190 @@
     "content": {
       "text": "Kast sisteminde sınıflar arası geçiş yoktur."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "dyiNrjeLmLxyRb7DfauN",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "content": {
       "text": "Holi"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "type": "concept"
   },
   {
     "id": "e2X8q85QlTUke2lsA0rs",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hinduizm"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "eS0MiPNpR5Sr6d8S3nZB",
-    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Divali",
       "definition": "Ekim ve kasım aylarında kutlanan, ışık bayramı olarak bilinen önemli festival."
     },
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "type": "definition",
     "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "glO5OLY9LgRHQq8qYduY",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Samsara"
     },
     "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "hQNjVheH1ywdeai5vwGd",
     "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "text": "Mandir"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "hXcvH5hhBdd6neNotAqn",
-    "type": "definition",
-    "content": {
-      "term": "Yoga",
-      "definition": "Her türlü çile ve meditasyon usullerini içeren, bedeni ve zihni kontrol etme tekniği."
-    },
     "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "content": {
+      "definition": "Her türlü çile ve meditasyon usullerini içeren, bedeni ve zihni kontrol etme tekniği.",
+      "term": "Yoga"
+    },
+    "type": "definition"
   },
   {
     "id": "hZ1j8zMPafHgyukwIKmH",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Şiva"
     },
+    "type": "concept",
     "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "iYOvfPQshoccN93dUjyc",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "concept",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "content": {
       "text": "Reenkarnasyon"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "kdZXtIxS7a3LPIIF12aa",
-    "type": "sentence",
     "content": {
       "text": "Reenkarnasyon ruh göçü anlamına gelmektedir."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
+    "type": "sentence",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "topicId": "P33ICMp961m75AZNZgPv"
   },
   {
     "id": "prZaqUsgEsxztR6vBTav",
     "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "term": "Mandir",
       "definition": "Tapınaklara verilen isim."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "qacj6YxjeM4msDbCIfSz",
-    "type": "sentence",
     "content": {
       "text": "Hindular dinleri için Sanatana Dharma ifadesini kullanır."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "type": "sentence",
+    "topicId": "P33ICMp961m75AZNZgPv"
   },
   {
     "id": "qifoi83NbKsdXVgTxrw7",
-    "type": "concept",
     "content": {
       "text": "Kast Sistemi"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "P33ICMp961m75AZNZgPv",
     "createdAt": "2026-12-12T17:08:45.741Z"
   },
   {
     "id": "reW0U7lD2Vh2fQ6cAkJQ",
-    "type": "sentence",
     "content": {
       "text": "Vedalar en eski kutsal metinler arasındadır."
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "type": "sentence"
   },
   {
     "id": "vMCIc7GNLFvYwvWDLl3C",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "concept",
     "content": {
       "text": "Ganj Nehri"
     },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "xrxsC4fNdYA9BuCtHhGG",
+    "topicId": "P33ICMp961m75AZNZgPv",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
+    "createdAt": "2026-12-12T17:08:45.741Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "term": "Holi",
       "definition": "Şubat ayında kutlanan, bahar bayramı olarak bilinen geleneksel kutlama."
-    },
-    "topicId": "P33ICMp961m75AZNZgPv",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    }
   },
   {
     "id": "zwQFariHjaqltKMWnGvu",
+    "createdAt": "2026-12-12T17:08:45.741Z",
     "type": "definition",
-    "content": {
-      "term": "Samsara",
-      "definition": "İnsanoğlunun ve diğer tüm canlı varlıkların doğum, ölüm ve yeniden doğum şeklinde aralıksız devam eden döngüsü, ruh göçü süreci."
-    },
     "topicId": "P33ICMp961m75AZNZgPv",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:08:45.741Z"
+    "content": {
+      "definition": "İnsanoğlunun ve diğer tüm canlı varlıkların doğum, ölüm ve yeniden doğum şeklinde aralıksız devam eden döngüsü, ruh göçü süreci.",
+      "term": "Samsara"
+    }
   }
 ]

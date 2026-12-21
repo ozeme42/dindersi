@@ -13,15 +13,37 @@
     "Güven",
     "Emanet"
   ],
-  "activitySentences": [
-    "Peygamberimiz daima sade bir üslup kullandı.",
-    "Hz. Muhammed insanlara karşı son derece güvenilirdi.",
-    "Etkili iletişim dostluğu ve yardımlaşmayı güçlendirir.",
-    "Peygamberimiz çocukların seviyesine uygun konuştu.",
-    "Müşrikler en değerli mallarını ona emanet ederdi.",
-    "Samimi davranışlar insanlar arasındaki bağı kuvvetlendirir."
-  ],
   "updatedAt": "2026-12-12T17:11:03.564Z",
+  "conceptDefinitions": [
+    {
+      "concept": "İletişim",
+      "definition": "İnsanların duygu, düşünce veya bilgilerinin akla gelebilecek her türlü yolla başkalarına aktarılması sürecidir."
+    },
+    {
+      "definition": "Arkadaş anlamına gelen 'sahip' kelimesinin çoğuludur; Hz. Peygamber'i gören, ona inanan ve Müslüman olarak vefat eden kimselere verilen addır.",
+      "concept": "Ashab / Sahabe"
+    },
+    {
+      "concept": "İtimat (Güven)",
+      "definition": "Birine tam bir emniyetle inanma, güvenme ve tereddütsüz teslimiyet gösterme durumudur."
+    },
+    {
+      "concept": "Dost",
+      "definition": "Birini gösterişsiz, çıkar gözetmeksizin ve samimi duygularla seven, her bakımdan kendisine güvenilen kimsedir."
+    },
+    {
+      "definition": "Konuşmayı destekleyen el, kol, yüz hareketleri ve jestlerle duyguların dışa yansıtılması yöntemidir.",
+      "concept": "Beden Dili (Jest ve Mimik)"
+    },
+    {
+      "definition": "Hapşıran bir Müslüman 'Elhamdülillah' dediğinde ona karşılık olarak söylenen ve 'Allah sana rahmetiyle muamele etsin' anlamına gelen dua cümlesidir.",
+      "concept": "Yerhamükellah"
+    },
+    {
+      "concept": "Muhataba Göre İletişim",
+      "definition": "İletişim kurulan kişinin yaşını, bilgi düzeyini, ruh halini ve bireysel ihtiyaçlarını dikkate alarak mesaj verme ilkesidir."
+    }
+  ],
   "notes": [
     "[BAŞLIK] HZ. PEYGAMBER'İN İLETİŞİM YÖNTEMLERİ VE ÖZELLİKLERİ",
     "1. Konuşmaları son derece sade, net ve tane tanedir.",
@@ -37,34 +59,12 @@
     "9. Müslümanların birbirleri üzerindeki 5 hakkı: Selam almak, hastayı ziyaret etmek, cenazeye katılmak, davete gitmek ve hapşırana rahmet dilemektir.",
     "10. El-Emin sıfatıyla bilinen Peygamberimiz, Hicret ederken dahi müşriklerin emanetlerini Hz. Ali vasıtasıyla sahiplerine teslim etmiştir."
   ],
-  "conceptDefinitions": [
-    {
-      "concept": "İletişim",
-      "definition": "İnsanların duygu, düşünce veya bilgilerinin akla gelebilecek her türlü yolla başkalarına aktarılması sürecidir."
-    },
-    {
-      "concept": "Ashab / Sahabe",
-      "definition": "Arkadaş anlamına gelen 'sahip' kelimesinin çoğuludur; Hz. Peygamber'i gören, ona inanan ve Müslüman olarak vefat eden kimselere verilen addır."
-    },
-    {
-      "concept": "İtimat (Güven)",
-      "definition": "Birine tam bir emniyetle inanma, güvenme ve tereddütsüz teslimiyet gösterme durumudur."
-    },
-    {
-      "concept": "Dost",
-      "definition": "Birini gösterişsiz, çıkar gözetmeksizin ve samimi duygularla seven, her bakımdan kendisine güvenilen kimsedir."
-    },
-    {
-      "concept": "Beden Dili (Jest ve Mimik)",
-      "definition": "Konuşmayı destekleyen el, kol, yüz hareketleri ve jestlerle duyguların dışa yansıtılması yöntemidir."
-    },
-    {
-      "concept": "Yerhamükellah",
-      "definition": "Hapşıran bir Müslüman 'Elhamdülillah' dediğinde ona karşılık olarak söylenen ve 'Allah sana rahmetiyle muamele etsin' anlamına gelen dua cümlesidir."
-    },
-    {
-      "concept": "Muhataba Göre İletişim",
-      "definition": "İletişim kurulan kişinin yaşını, bilgi düzeyini, ruh halini ve bireysel ihtiyaçlarını dikkate alarak mesaj verme ilkesidir."
-    }
+  "activitySentences": [
+    "Peygamberimiz daima sade bir üslup kullandı.",
+    "Hz. Muhammed insanlara karşı son derece güvenilirdi.",
+    "Etkili iletişim dostluğu ve yardımlaşmayı güçlendirir.",
+    "Peygamberimiz çocukların seviyesine uygun konuştu.",
+    "Müşrikler en değerli mallarını ona emanet ederdi.",
+    "Samimi davranışlar insanlar arasındaki bağı kuvvetlendirir."
   ]
 }

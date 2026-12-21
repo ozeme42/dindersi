@@ -1,401 +1,297 @@
 [
   {
     "id": "1CpmBlvN4Cv9WegzkocR",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 686000000
-    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
-      "definition": "Allah'a ve O'nun dinine gönülden inanıp güvenen kimsedir.",
-      "term": "Mümin"
+      "term": "Mümin",
+      "definition": "Allah'a ve O'nun dinine gönülden inanıp güvenen kimsedir."
     },
+    "createdAt": "2026-09-12T10:57:49.686Z",
     "topicId": "PqJ0E2YyurhTaWabauI9",
-    "type": "definition",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "type": "definition"
   },
   {
     "id": "1NZZMRVhy0AeNNm1N28G",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 686000000
-    },
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
-      "definition": "İnsanın seçenekler arasından birini seçme, karar verme ve tercih etme gücüdür.",
-      "term": "İrade"
-    }
+      "term": "İrade",
+      "definition": "İnsanın seçenekler arasından birini seçme, karar verme ve tercih etme gücüdür."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "createdAt": "2026-09-12T10:57:49.686Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition"
   },
   {
     "id": "1OeTUEoHlABVvbPPOtjf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 683000000
-    },
     "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "type": "concept",
+    "createdAt": "2026-09-12T10:57:49.683Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "content": {
       "text": "Sorumluluk"
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    }
   },
   {
     "id": "4kisJnMcvKnJbJ3L8Qax",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "content": {
-      "text": "Bütün Müslümanlar birbirinin din kardeşidir."
-    },
     "type": "sentence",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 688000000
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "createdAt": "2026-09-12T10:57:49.688Z",
+    "content": {
+      "text": "Bütün Müslümanlar birbirinin din kardeşidir."
     },
     "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
     "id": "81c8CtoBFcAt21Q7eWT8",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 687000000
-    },
-    "content": {
-      "definition": "Yapılan her güzel iş ve ibadette yalnızca Allah'ın sevgisini ve hoşnutluğunu kazanmayı hedeflemektir.",
-      "term": "Rıza"
-    },
+    "topicId": "PqJ0E2YyurhTaWabauI9",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "PqJ0E2YyurhTaWabauI9"
+    "createdAt": "2026-09-12T10:57:49.687Z",
+    "type": "definition",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "term": "Rıza",
+      "definition": "Yapılan her güzel iş ve ibadette yalnızca Allah'ın sevgisini ve hoşnutluğunu kazanmayı hedeflemektir."
+    }
   },
   {
     "id": "9FiDNDRguU6YfUvkIsVP",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 690000000
-    },
     "content": {
       "text": "İnanan insan kimseye haksızlık yapmaz."
     },
     "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "sentence",
+    "createdAt": "2026-09-12T10:57:49.690Z",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "sentence"
+    "topicId": "PqJ0E2YyurhTaWabauI9"
   },
   {
     "id": "9GjlpGMIQyjSLm9Gcc4d",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 685000000
-    },
-    "type": "concept",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "Mümin"
-    }
+    },
+    "type": "concept",
+    "createdAt": "2026-09-12T10:57:49.685Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9"
   },
   {
     "id": "CUwshPFVfk2QLz05Z3Z2",
+    "createdAt": "2026-09-12T10:57:49.683Z",
     "topicId": "PqJ0E2YyurhTaWabauI9",
+    "type": "concept",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "content": {
       "text": "Akıl"
     },
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 683000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
     "id": "GJdWE2oTzC7qsUzUDexb",
-    "type": "concept",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 682000000
-    },
     "content": {
       "text": "İman"
-    }
+    },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:57:49.682Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "topicId": "PqJ0E2YyurhTaWabauI9"
   },
   {
     "id": "JXE9KiULEIcQFdjBBuQg",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 686000000
+    "createdAt": "2026-09-12T10:57:49.686Z",
+    "content": {
+      "definition": "İnsanı diğer canlılardan ayıran, doğru ile yanlışı ayırt etmesini sağlayan düşünme yeteneğidir.",
+      "term": "Akıl"
     },
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "content": {
-      "term": "Akıl",
-      "definition": "İnsanı diğer canlılardan ayıran, doğru ile yanlışı ayırt etmesini sağlayan düşünme yeteneğidir."
-    },
-    "type": "definition"
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9"
   },
   {
     "id": "KPFxczFdyhx1iZBbBflD",
-    "type": "sentence",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 689000000
-    },
     "content": {
       "text": "Dua kul ile Allah arasında iletişimdir."
     },
+    "createdAt": "2026-09-12T10:57:49.689Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "type": "sentence"
   },
   {
     "id": "MJv5JTvxISnksvy0sPTS",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
-      "definition": "Kişinin kendi davranışlarının ve tercihlerinin sonuçlarını üstlenmesidir.",
-      "term": "Sorumluluk"
+      "term": "Sorumluluk",
+      "definition": "Kişinin kendi davranışlarının ve tercihlerinin sonuçlarını üstlenmesidir."
     },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 687000000
-    }
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:57:49.687Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9"
   },
   {
     "id": "OHAjW05l8zlkJqLkjTHr",
-    "content": {
-      "term": "İtaat",
-      "definition": "Bir otoritenin, özellikle de Yaratıcı'nın emirlerine boyun eğme, O'nun yasaklarından kaçınma ve rızasına uygun davranma kararlılığı."
-    },
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 687000000
-    },
     "topicId": "PqJ0E2YyurhTaWabauI9",
     "type": "definition",
+    "createdAt": "2026-09-12T10:57:49.687Z",
+    "content": {
+      "definition": "Bir otoritenin, özellikle de Yaratıcı'nın emirlerine boyun eğme, O'nun yasaklarından kaçınma ve rızasına uygun davranma kararlılığı.",
+      "term": "İtaat"
+    },
     "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
     "id": "PtdNrRvFFZQrZPn6J87s",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "createdAt": "2026-09-12T10:57:49.684Z",
     "content": {
       "text": "İtaat"
     },
     "unitId": "VC0yE9BJBCwFETUtXPfH",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 684000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9"
   },
   {
     "id": "TVMu5VcqeKWk1V1GpMXb",
     "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
     "type": "concept",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 684000000
-    },
+    "createdAt": "2026-09-12T10:57:49.684Z",
     "content": {
       "text": "Dua"
-    },
-    "topicId": "PqJ0E2YyurhTaWabauI9"
+    }
   },
   {
     "id": "UB02LjO5krwGIbQg2jp2",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
     "topicId": "PqJ0E2YyurhTaWabauI9",
-    "type": "concept",
     "content": {
       "text": "Edep"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 684000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "createdAt": "2026-09-12T10:57:49.684Z",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
     "id": "Vq5s8Tv0TXtomht1RmBO",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 689000000
-    },
     "content": {
       "text": "İnsan akıl ve irade sahibi bir varlıktır."
     },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:57:49.689Z",
     "topicId": "PqJ0E2YyurhTaWabauI9",
     "type": "sentence"
   },
   {
     "id": "Wm9AVH0i2GAf8tK4PGvb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 686000000
-    },
-    "content": {
-      "definition": "Sınırlı ve aciz olan insanın, sonsuz güç sahibi olan yaratıcısına sığınması ve O'nunla iletişim kurmasıdır.",
-      "term": "Dua"
-    },
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "definition"
-  },
-  {
-    "id": "ZTN5njbGjaXbReAESj7A",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "type": "definition",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "content": {
-      "term": "İman",
-      "definition": "Yaratıcının varlığını, birliğini ve gönderdiği vahiyleri gönülden kabul edip onaylamaktır."
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 685000000
-    }
-  },
-  {
-    "id": "ZXbeXYXzZB6dqO8wZKsX",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 688000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "content": {
-      "text": "Mümin ahlakı en güzel olan kişidir."
-    }
-  },
-  {
-    "id": "abLWvBEhdLoct3rMna1H",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "content": {
-      "term": "Edep",
-      "definition": "Toplum içinde ve Yaratıcı'ya karşı takınılması gereken terbiyeli, saygılı, ölçülü ve nazik davranış kurallarının bütünü."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 687000000
-    },
     "unitId": "VC0yE9BJBCwFETUtXPfH",
     "type": "definition",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "content": {
+      "term": "Dua",
+      "definition": "Sınırlı ve aciz olan insanın, sonsuz güç sahibi olan yaratıcısına sığınması ve O'nunla iletişim kurmasıdır."
+    },
+    "createdAt": "2026-09-12T10:57:49.686Z",
     "courseId": "jBx7iE5eK5eFQRvCU008"
   },
   {
-    "id": "awfe9FbJuPgyRq7bXNec",
+    "id": "ZTN5njbGjaXbReAESj7A",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "courseId": "jBx7iE5eK5eFQRvCU008",
-    "type": "sentence",
     "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 688000000
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:57:49.685Z",
+    "content": {
+      "definition": "Yaratıcının varlığını, birliğini ve gönderdiği vahiyleri gönülden kabul edip onaylamaktır.",
+      "term": "İman"
     },
+    "type": "definition"
+  },
+  {
+    "id": "ZXbeXYXzZB6dqO8wZKsX",
+    "createdAt": "2026-09-12T10:57:49.688Z",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "content": {
+      "text": "Mümin ahlakı en güzel olan kişidir."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "abLWvBEhdLoct3rMna1H",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "content": {
+      "definition": "Toplum içinde ve Yaratıcı'ya karşı takınılması gereken terbiyeli, saygılı, ölçülü ve nazik davranış kurallarının bütünü.",
+      "term": "Edep"
+    },
+    "createdAt": "2026-09-12T10:57:49.687Z"
+  },
+  {
+    "id": "awfe9FbJuPgyRq7bXNec",
+    "type": "sentence",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-09-12T10:57:49.688Z",
     "content": {
       "text": "Dua etmek insanı yalnızlıktan kurtarır."
     }
   },
   {
     "id": "l4b27NYejQpYkjI8csXo",
-    "type": "sentence",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
     "content": {
       "text": "İman eden kişi insanlara örnek olur."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 689000000
-    },
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "type": "sentence",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "createdAt": "2026-09-12T10:57:49.689Z"
   },
   {
     "id": "lWY2xoF5Q4uawLdonPIx",
-    "type": "concept",
     "content": {
       "text": "Rıza"
     },
+    "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "concept",
+    "createdAt": "2026-09-12T10:57:49.684Z",
     "courseId": "jBx7iE5eK5eFQRvCU008",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 684000000
-    },
-    "unitId": "VC0yE9BJBCwFETUtXPfH"
+    "topicId": "PqJ0E2YyurhTaWabauI9"
   },
   {
     "id": "tX3gCn8HNHm6PP8zl3Yw",
-    "unitId": "VC0yE9BJBCwFETUtXPfH",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
     "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "İrade"
     },
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 683000000
-    }
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "createdAt": "2026-09-12T10:57:49.683Z",
+    "unitId": "VC0yE9BJBCwFETUtXPfH"
   },
   {
     "id": "y1yrukqZYU2ehax0Cgtn",
     "unitId": "VC0yE9BJBCwFETUtXPfH",
+    "type": "sentence",
+    "topicId": "PqJ0E2YyurhTaWabauI9",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
     "content": {
       "text": "İnanan insan Allah'a her zaman güvenir."
     },
-    "type": "sentence",
-    "topicId": "PqJ0E2YyurhTaWabauI9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789210669,
-      "nanoseconds": 688000000
-    },
-    "courseId": "jBx7iE5eK5eFQRvCU008"
+    "createdAt": "2026-09-12T10:57:49.688Z"
   }
 ]

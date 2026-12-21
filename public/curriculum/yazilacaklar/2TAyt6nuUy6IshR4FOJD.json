@@ -1,12 +1,12 @@
 {
   "conceptDefinitions": [
     {
-      "definition": "Vahiylerin yazılı hali",
-      "concept": "Kutsal Kitap"
+      "concept": "Kutsal Kitap",
+      "definition": "Vahiylerin yazılı hali"
     },
     {
-      "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj",
-      "concept": "Vahiy"
+      "concept": "Vahiy",
+      "definition": "Allah'ın peygamberlerine iletmiş olduğu mesaj"
     },
     {
       "definition": "Bir mesajı iletme",
@@ -17,28 +17,28 @@
       "concept": "İnanç"
     },
     {
-      "definition": "Kuran- Kerim'in Türkçe anlamı",
-      "concept": "Meal"
+      "concept": "Meal",
+      "definition": "Kuran- Kerim'in Türkçe anlamı"
     },
     {
-      "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar",
-      "concept": "Kıssa"
+      "concept": "Kıssa",
+      "definition": "Kur’an-ı Kerim’deki geçmiş peygamberler ve milletlerle ilgili ibretli ve tarihî olaylar"
     },
     {
       "definition": "Doğru ve yanlış davranışlar bütünü",
       "concept": "Ahlak"
     },
     {
-      "definition": "Allah'tan gelen mesaj",
-      "concept": "İlahi Mesaj"
+      "concept": "İlahi Mesaj",
+      "definition": "Allah'tan gelen mesaj"
     },
     {
-      "concept": "Nübüvvet",
-      "definition": "Peygamberlik"
+      "definition": "Peygamberlik",
+      "concept": "Nübüvvet"
     },
     {
-      "concept": "Ayet",
-      "definition": "Allah'ın sözleri"
+      "definition": "Allah'ın sözleri",
+      "concept": "Ayet"
     },
     {
       "definition": "Allah'ın elçisi",

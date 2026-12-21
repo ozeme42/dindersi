@@ -1,309 +1,309 @@
 [
   {
     "id": "0RvhVHR2PpEOpXlUNqmu",
-    "type": "definition",
-    "content": {
-      "term": "Nasr Suresi",
-      "definition": "Kur'an-ı Kerim'de yer alan ve adını ilk ayetindeki yardım anlamına gelen kelimeden alan, Mekke'nin fethini müjdeleyen suredir."
-    },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
     "unitId": "h34zWZN25yUpfm2Yn00m",
+    "content": {
+      "definition": "Kur'an-ı Kerim'de yer alan ve adını ilk ayetindeki yardım anlamına gelen kelimeden alan, Mekke'nin fethini müjdeleyen suredir.",
+      "term": "Nasr Suresi"
+    },
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "topicId": "i4IhcjedUoFtZztOJN2w"
   },
   {
     "id": "0r2ySmxXfHyp4W36sCTS",
     "type": "sentence",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "createdAt": "2026-12-12T17:02:26.648Z",
     "content": {
       "text": "Hz. Muhammed insanlara en güzel örnektir."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "1F90hQ5lagglC5BMAhwd",
     "type": "definition",
     "content": {
-      "term": "İstiğfar",
-      "definition": "Yüce Allah'tan bağışlanma ve af dileğinde bulunmaktır."
+      "definition": "Yüce Allah'tan bağışlanma ve af dileğinde bulunmaktır.",
+      "term": "İstiğfar"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w"
   },
   {
     "id": "1K7fYlyKWLj3RQ456BLd",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "type": "definition",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
     "content": {
       "term": "Hamt",
       "definition": "Allah'ı iyilik, güzellik, üstünlük ve erdemle nitelemek ve O'na övgüde bulunmaktır."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "3rS7yCVbeXFA2J8yzHYY",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Fatiha"
     },
+    "type": "concept",
     "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "8bWgH7GtJKZ60i9FgbK3",
-    "type": "concept",
     "content": {
       "text": "Mağfiret"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "concept",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "E9oqH2cYiGGBvbGYVXBA",
-    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Müslümanlar fethin ardından şükretmiştir."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "type": "sentence",
     "createdAt": "2026-12-12T17:02:26.648Z"
   },
   {
     "id": "IJeLGL62cbkHMtFhcCdZ",
-    "type": "sentence",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "createdAt": "2026-12-12T17:02:26.648Z",
     "content": {
       "text": "Sure adını ilk ayetten almıştır."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "JRaI43wnB7u1SJuet3N9",
-    "type": "concept",
     "content": {
       "text": "Hamt"
     },
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "i4IhcjedUoFtZztOJN2w",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:02:26.648Z"
   },
   {
     "id": "LcWHi1YFYR9CkM7aFmk5",
-    "type": "concept",
     "content": {
       "text": "Nasr Suresi"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
     "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:02:26.648Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "topicId": "i4IhcjedUoFtZztOJN2w"
   },
   {
     "id": "LyFq1aakhE25iMQWkeRd",
-    "type": "definition",
-    "content": {
-      "term": "Mağfiret",
-      "definition": "İşlenen günahların, hataların ve kusurların ilahi rahmetle örtülmesi, affedilmesi ve kişinin cezadan koruması durumudur."
-    },
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "i4IhcjedUoFtZztOJN2w",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "type": "definition",
+    "content": {
+      "definition": "İşlenen günahların, hataların ve kusurların ilahi rahmetle örtülmesi, affedilmesi ve kişinin cezadan koruması durumudur.",
+      "term": "Mağfiret"
+    }
   },
   {
     "id": "PGmbAdCRc6lMm516rkNo",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Tevvâb"
     },
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "type": "concept",
     "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "QoeOtO3ODeNk85szTpRZ",
-    "type": "concept",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
     "content": {
       "text": "Hudeybiye Antlaşması"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "type": "concept",
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "R0ChepFUFJ8ymbHDcLyq",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T17:02:26.648Z",
     "content": {
       "text": "Nasr"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "type": "concept"
   },
   {
     "id": "RVAXmcDF9xBC0loUZXmN",
-    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Tespih",
       "definition": "Allah'ı her türlü eksiklikten uzak tutmak, O'nun yüceliğini dile getirmek ve O'nu övmektir."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
     "createdAt": "2026-12-12T17:02:26.648Z"
   },
   {
     "id": "UXEDjZZ4HNW46aE4Qca7",
+    "createdAt": "2026-12-12T17:02:26.648Z",
     "type": "definition",
     "content": {
-      "term": "Tevvâb",
-      "definition": "Tövbeleri çok kabul eden ve kullarının tövbelerini bağışlayan anlamına gelen ilahi bir sıfattır."
+      "definition": "Tövbeleri çok kabul eden ve kullarının tövbelerini bağışlayan anlamına gelen ilahi bir sıfattır.",
+      "term": "Tevvâb"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w"
   },
   {
     "id": "UqHLCmkxYIIpuipUw6u3",
-    "type": "definition",
-    "content": {
-      "term": "Fatiha",
-      "definition": "Kur'an-ı Kerim'in ilk sırasında yer alan, namazların her rekatında okunan ve içerisinde hamt, ibadet, hidayet gibi temel dini konuları barındıran yedi ayetten oluşan suredir."
-    },
     "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "definition",
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "content": {
+      "definition": "Kur'an-ı Kerim'in ilk sırasında yer alan, namazların her rekatında okunan ve içerisinde hamt, ibadet, hidayet gibi temel dini konuları barındıran yedi ayetten oluşan suredir.",
+      "term": "Fatiha"
+    }
   },
   {
     "id": "YYweJkCJQmCvZWwAofn2",
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "sentence",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
     "content": {
       "text": "Tespih Allah'ı eksikliklerden uzak tutmaktır."
-    },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    }
   },
   {
     "id": "Yisp30kyY9qKOxBn5eZU",
-    "type": "definition",
-    "content": {
-      "term": "Nasr",
-      "definition": "Sözlük anlamı 'yardım etmek' olan ve bir surenin ilk ayetinde geçen kelimedir."
-    },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "definition": "Sözlük anlamı 'yardım etmek' olan ve bir surenin ilk ayetinde geçen kelimedir.",
+      "term": "Nasr"
+    },
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "type": "definition",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
     "createdAt": "2026-12-12T17:02:26.648Z"
   },
   {
     "id": "YuS1b7LuAqzY07JT0wdm",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "İstiğfar"
     },
+    "createdAt": "2026-12-12T17:02:26.648Z",
     "topicId": "i4IhcjedUoFtZztOJN2w",
     "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "type": "concept"
   },
   {
     "id": "gCUUJqBQz9Hv7Opo6Agu",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "createdAt": "2026-12-12T17:02:26.648Z",
     "content": {
       "text": "Tespih"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "type": "concept"
   },
   {
     "id": "iMCxRl8twdxPh0fNcvkP",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
     "type": "sentence",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hamt Allah'ı övmek ve yüceltmektir."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:02:26.648Z"
   },
   {
     "id": "nSPLSZ5ndvH2njhNxGkX",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
     "content": {
       "text": "Mekke'nin Fethi"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m"
   },
   {
     "id": "oB5LTK2ZcmyUHDZ1kjEo",
-    "type": "definition",
     "content": {
       "term": "Mekke'nin Fethi",
       "definition": "İslam tarihinde Müslümanların ilahi yardımla zafere ulaştığı ve insanların akın akın İslam'a girdiği büyük olaydır."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "type": "definition",
+    "topicId": "i4IhcjedUoFtZztOJN2w"
   },
   {
     "id": "pCfOSGuUbOcJRxCe8KoL",
-    "type": "sentence",
     "content": {
       "text": "Nasr suresi Mekke'nin fethini müjdelemektedir."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
+    "type": "sentence",
     "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "topicId": "i4IhcjedUoFtZztOJN2w"
   },
   {
     "id": "qHzDlKLAHOntVbyVJvZM",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
     "type": "sentence",
     "content": {
       "text": "İstiğfar Allah'tan bağışlanma dilemektir."
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:02:26.648Z"
+    "createdAt": "2026-12-12T17:02:26.648Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "rZ6dMv85pJGtK1LpiI75",
-    "type": "definition",
     "content": {
-      "term": "Hudeybiye Antlaşması",
-      "definition": "Müslümanlar ile Mekkeli müşrikler arasında hicretin altıncı yılında yapılan, Müslümanların siyasi bir güç olarak tanınmasını sağlayan ve Mekke'nin fethine zemin hazırlayan barış anlaşmasıdır."
+      "definition": "Müslümanlar ile Mekkeli müşrikler arasında hicretin altıncı yılında yapılan, Müslümanların siyasi bir güç olarak tanınmasını sağlayan ve Mekke'nin fethine zemin hazırlayan barış anlaşmasıdır.",
+      "term": "Hudeybiye Antlaşması"
     },
-    "topicId": "i4IhcjedUoFtZztOJN2w",
-    "unitId": "h34zWZN25yUpfm2Yn00m",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "unitId": "h34zWZN25yUpfm2Yn00m",
+    "topicId": "i4IhcjedUoFtZztOJN2w",
     "createdAt": "2026-12-12T17:02:26.648Z"
   }
 ]

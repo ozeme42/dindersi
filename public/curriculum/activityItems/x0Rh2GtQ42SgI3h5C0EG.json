@@ -1,121 +1,89 @@
 [
   {
     "id": "0aSOfV0np0KgY1myWVQN",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
     "type": "sentence",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "content": {
       "text": "Hz. Hatice ile evlenip aile kurdu."
     },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "unitId": "Hkzo15hb37oOcwf2WDHq"
   },
   {
     "id": "1MZvCB7DnxPx3gC4xy2M",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "type": "sentence",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Hz. Muhammed gençlikte örnek insandı."
-    },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
     }
   },
   {
     "id": "1sMMgbkeKpbRB244LgGD",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "text": "Hz. Hatice"
     },
     "type": "concept",
-    "unitId": "Hkzo15hb37oOcwf2WDHq"
-  },
-  {
-    "id": "48IiTmLXVH1RSI9hqtpW",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "type": "concept",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "content": {
-      "text": "Hilfülfudul"
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
-  },
-  {
-    "id": "4sJl3TODs40gUlxvDMkm",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "definition",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "content": {
-      "definition": "Hz. Muhammed'in ilk eşi ve en büyük destekçisi.",
-      "term": "Hz. Hatice"
-    },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    }
-  },
-  {
-    "id": "EV0Q6fIaBI3V4WLBtiMm",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "sentence",
-    "content": {
-      "text": "Ona 'el-emin' lakabı verildi."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
     "topicId": "x0Rh2GtQ42SgI3h5C0EG"
   },
   {
-    "id": "Eg4gBN4AeCmDh9gLSSDx",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "type": "sentence",
+    "id": "48IiTmLXVH1RSI9hqtpW",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "content": {
+      "text": "Hilfülfudul"
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "concept"
+  },
+  {
+    "id": "4sJl3TODs40gUlxvDMkm",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "content": {
+      "term": "Hz. Hatice",
+      "definition": "Hz. Muhammed'in ilk eşi ve en büyük destekçisi."
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "definition",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
+  },
+  {
+    "id": "EV0Q6fIaBI3V4WLBtiMm",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "content": {
+      "text": "Ona 'el-emin' lakabı verildi."
+    },
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "type": "sentence"
+  },
+  {
+    "id": "Eg4gBN4AeCmDh9gLSSDx",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "content": {
       "text": "Adaleti ve zekası takdir edildi."
     },
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "type": "sentence",
+    "unitId": "Hkzo15hb37oOcwf2WDHq"
   },
   {
     "id": "F8HC1IfRTJt4N1rMkU4o",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
     "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "content": {
       "definition": "Haksızlığa uğrayanlara yardım amacıyla kurulan sözleşme.",
       "term": "Hilfülfudul"
@@ -123,278 +91,206 @@
   },
   {
     "id": "GjCg37kC9OCe4jSjxvSv",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "sentence",
     "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "content": {
       "text": "Toplumun kötülüklerinden uzak yaşamıştır."
     },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "sentence"
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "HOkHK9hi5U3akZteD8Yf",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "type": "definition",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "definition",
     "content": {
       "term": "el-emin",
       "definition": "Mekke halkının Hz. Muhammed'e verdiği güvenilir unvan."
     },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
+    "createdAt": "2026-01-02T14:17:59.512Z"
   },
   {
     "id": "KpjBDxzsM45pANdfBafo",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "content": {
       "text": "Hz. Hatice ona büyük destek oldu."
     },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "type": "sentence",
+    "unitId": "Hkzo15hb37oOcwf2WDHq"
   },
   {
     "id": "Mx70lySxt2DocrKaSaKH",
-    "type": "definition",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "content": {
       "definition": "Kâbe'deki tavafın başlangıç noktasını belirleyen taş.",
       "term": "Hacerülesved"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    }
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "definition",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
   },
   {
     "id": "OB99GxvJ1Lh97mYaMH5S",
-    "content": {
-      "text": "Dürüstlüğü, güvenilirliği herkesçe bilindi."
-    },
-    "type": "sentence",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
+    "type": "sentence",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "content": {
+      "text": "Dürüstlüğü, güvenilirliği herkesçe bilindi."
     }
   },
   {
     "id": "OJ6fiiohpL9QZ8pWwYlb",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
     "type": "sentence",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "content": {
       "text": "Haksızlıklara karşı Hilfülfudul'e katıldı."
-    }
+    },
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
   },
   {
     "id": "QCptkpIWE0Blin2wIuEt",
-    "type": "definition",
-    "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "term": "Ebülkasım",
       "definition": "Hz. Muhammed'in ilk oğlunun adından gelen künyesi."
     },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq"
+    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "SGj9RlaOO1NNHpfi9hje",
-    "type": "concept",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "content": {
       "text": "el-emin"
     },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq"
+    "type": "concept",
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "ZZkYructbTJ6pzOdsn8s",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "term": "Tahire",
       "definition": "Hz. Hatice'ye iffetinden dolayı verilen lakap."
     },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "type": "definition"
+    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "h9ZLnXZOxaZXIjTudzpg",
-    "content": {
-      "text": "Aile yaşamında örnek ilkeler sundu."
-    },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "content": {
+      "text": "Aile yaşamında örnek ilkeler sundu."
     },
     "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "iA2i0OOjGJEZwDF4PW6P",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "definition": "Arap toplumunda 'ebû' kelimesiyle yapılan tanıtıcı ibare.",
       "term": "Künye"
     },
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "type": "definition",
     "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "type": "definition"
-  },
-  {
-    "id": "kYCQqATI6QjquW0D2ekN",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "type": "concept",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "content": {
-      "text": "Künye"
-    },
     "unitId": "Hkzo15hb37oOcwf2WDHq"
   },
   {
+    "id": "kYCQqATI6QjquW0D2ekN",
+    "content": {
+      "text": "Künye"
+    },
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "type": "concept",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
+  },
+  {
     "id": "mgteU8lSUYcUMSRnXbjR",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Hacerülesved"
     },
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "type": "concept"
+    "type": "concept",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
   },
   {
     "id": "pgDoK9Q1rlYUpM9bLgoE",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "text": "Kâbe tamirinde hakem seçildi."
     },
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "topicId": "x0Rh2GtQ42SgI3h5C0EG",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "type": "sentence"
   },
   {
     "id": "rT8uWgVCaaifdHUHZnGS",
-    "content": {
-      "text": "Tahire"
-    },
-    "type": "concept",
     "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "type": "concept",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
+    "content": {
+      "text": "Tahire"
     }
   },
   {
     "id": "rq6hD2LVZOagiXGx1vn7",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "unitId": "Hkzo15hb37oOcwf2WDHq",
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
     "content": {
       "text": "Ebülkasım"
     },
-    "type": "concept"
-  },
-  {
-    "id": "yBW9ayzmXiu94KZlvGJD",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
+    "createdAt": "2026-01-02T14:17:59.512Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
     "type": "concept",
-    "content": {
-      "text": "Cahiliye"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
-    },
     "topicId": "x0Rh2GtQ42SgI3h5C0EG"
   },
   {
-    "id": "yyKVbhkEwzah5UywoZT9",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767363479,
-      "nanoseconds": 512000000
+    "id": "yBW9ayzmXiu94KZlvGJD",
+    "content": {
+      "text": "Cahiliye"
     },
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "type": "concept",
+    "unitId": "Hkzo15hb37oOcwf2WDHq"
+  },
+  {
+    "id": "yyKVbhkEwzah5UywoZT9",
+    "topicId": "x0Rh2GtQ42SgI3h5C0EG",
+    "createdAt": "2026-01-02T14:17:59.512Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "definition",
     "unitId": "Hkzo15hb37oOcwf2WDHq",
     "content": {
       "definition": "Mekke'de can ve mal güvenliğinin olmadığı dönem.",
       "term": "Cahiliye"
-    },
-    "topicId": "x0Rh2GtQ42SgI3h5C0EG"
+    }
   }
 ]

@@ -1,34 +1,26 @@
 [
   {
     "id": "0y2FHJQBBbKNSdgC9kjH",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "definition": "Müşriklerle yapılan ilk savaş",
       "term": "Bedir Savaşı"
     },
+    "type": "definition",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "121eKnzTinyHYcORYDpy",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Cafer bin Ebu Talib"
     },
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "12YAd5kOZIstBghsAxDo",
@@ -37,288 +29,212 @@
     "content": {
       "text": "Hz. Muhammed (s.a.v.) Medine'ye hicret etmiş, Mescid-i Nebevi'yi inşa ettirmiş ve Medine Vesikası ile toplumsal düzeni sağlamıştır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
+    "type": "sentence",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "type": "sentence"
+    "createdAt": "2025-09-18T16:50:24.039Z"
   },
   {
     "id": "2bQ7hwoUgjIfsYCzldaV",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
     "content": {
       "text": "Hz. Muhammed insanları uyardı."
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
+    "createdAt": "2025-09-18T18:21:35.709Z"
   },
   {
     "id": "3POWiquYwywZNiY9O26h",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "content": {
-      "term": "Boykot Yılları",
-      "definition": "Mekke müşrikleri, Müslümanlar ve Haşimoğulları ile sosyal ilişkileri kesme ve ticareti yasaklama kararı almıştır.3 yıl sürdü."
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
     "type": "definition",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "content": {
+      "definition": "Mekke müşrikleri, Müslümanlar ve Haşimoğulları ile sosyal ilişkileri kesme ve ticareti yasaklama kararı almıştır.3 yıl sürdü.",
+      "term": "Boykot Yılları"
+    },
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "4KHBmWEeRX7M1jpYanT7",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
       "text": "Hendek Savaşı"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "concept",
+    "createdAt": "2025-09-21T16:31:56.425Z"
   },
   {
     "id": "58PmggmDuLiUE4zBQqnX",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
       "text": "Hz. Muhammed Veda Haccı'nı yaptı."
-    }
+    },
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-18T18:21:35.709Z"
   },
   {
     "id": "6LiDDs6mDe3aH3rYVC3h",
-    "type": "sentence",
+    "createdAt": "2025-09-18T16:50:24.039Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Mekkeli müşriklerle yapılan savaşlardan sonra Mekke fethedilmiş ve Hz. Muhammed (s.a.v.) Veda Haccı'nı yaparak Veda Hutbesi'ni okumuştur."
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "type": "sentence"
   },
   {
     "id": "6crE59aZaWjTR7v7UFwk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "definition": "Peygamberimizin hicret sırasında gizlendiği yer.",
       "term": "Sevr Mağarası"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "definition",
+    "createdAt": "2025-09-21T16:31:56.425Z"
   },
   {
     "id": "A22FWEbdkhlYU8YsQMqx",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "concept",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Suffe"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
+    }
   },
   {
     "id": "AJO8YXFNXBoxWJpj5aHD",
-    "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "text": "Medine"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "concept",
+    "createdAt": "2025-09-18T18:21:35.709Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "AdVOauD7EZi0L7Sb000z",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
-      "definition": "Peygamberimizin ilk ve son haccına verilen isim",
-      "term": "Veda Haccı"
+      "term": "Veda Haccı",
+      "definition": "Peygamberimizin ilk ve son haccına verilen isim"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "type": "definition"
-  },
-  {
-    "id": "BBdpgf10kcUDWfdZnMm1",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "type": "definition",
-    "content": {
-      "definition": "İslam’ın öğretildiği, ibadetlerin topluca yapıldığı ve devlet işlerinin görüşüldüğü, Medine'de bulunan cami.",
-      "term": "Mescid-i Nebevi"
-    },
     "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
-    "id": "BhGx8fq7ClLHdH5HAiRf",
-    "type": "concept",
+    "id": "BBdpgf10kcUDWfdZnMm1",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "definition",
+    "content": {
+      "term": "Mescid-i Nebevi",
+      "definition": "İslam’ın öğretildiği, ibadetlerin topluca yapıldığı ve devlet işlerinin görüşüldüğü, Medine'de bulunan cami."
+    },
+    "createdAt": "2025-09-21T16:31:56.425Z"
+  },
+  {
+    "id": "BhGx8fq7ClLHdH5HAiRf",
     "content": {
       "text": "Tevhit"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    }
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-18T18:21:35.709Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "concept",
+    "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "C5JDgoP1Vt2WChboELYU",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "type": "definition",
     "content": {
       "definition": "Ramazan ayında bulunan ve bin aydan daha hayırlı olan gece",
       "term": "Kadir Gecesi"
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-18T16:50:24.039Z"
   },
   {
     "id": "C65eU8wCE6uvbr6FBdt0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214030,
-      "nanoseconds": 823000000
-    },
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-18T16:47:10.823Z",
     "content": {
       "text": "Medine Vesikası"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept"
+    "type": "concept",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "EY4BbyIYEJUBKYik4NnX",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "definition",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-18T16:48:50.640Z",
     "content": {
       "term": "Hira",
       "definition": "İlk vahyin geldiği mağara"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214130,
-      "nanoseconds": 640000000
-    }
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "EsrcCRs4mQp2lXHCkYn8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "İlk inananlar"
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "type": "concept"
   },
   {
     "id": "FJesg928KNxytupr8vw9",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "definition",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "content": {
       "definition": "Hz.Hatice, Zeyd bin Harise, Hz.Ali, Hz.Ebubekir, Osman bin Affan, Zü­beyr bin Avvam ve Sad bin Ebu Vakkas",
       "term": "İlk inananlar"
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "type": "definition"
+    }
   },
   {
     "id": "FkDtVzus8VtjCxEoiTRy",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
+    "type": "definition",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "content": {
-      "definition": "Medinelilerin müslüman olup söz verdiği yer.",
-      "term": "Akabe Biati"
-    },
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "definition"
+    "content": {
+      "term": "Akabe Biati",
+      "definition": "Medinelilerin müslüman olup söz verdiği yer."
+    },
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "I6faKtUuGPaUMQSTLvNS",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "definition": "Peygamberimizin amcasının oğlu",
       "term": "Cafer bin Ebu Talib"
@@ -326,86 +242,65 @@
   },
   {
     "id": "InpJKJ7zdA5dxdy8GF1D",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "term": "",
-      "definition": "",
-      "items": [],
-      "categories": [],
       "title": "",
-      "text": "Erkam bin Ebilerkam"
+      "categories": [],
+      "text": "Erkam bin Ebilerkam",
+      "items": [],
+      "definition": ""
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    }
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "IwI99oIIguLygkd6MOrd",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
       "text": "Bedir Savaşı"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "type": "concept"
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "concept",
+    "createdAt": "2025-09-21T16:31:56.425Z"
   },
   {
     "id": "Ja22yxlGKh0zcJLLN3Aw",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
       "text": "Kâbe"
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2025-09-18T18:21:35.709Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "LYi8b29R8bYhs1diSZa3",
+    "type": "concept",
     "content": {
-      "categories": [],
       "text": "Akabe Biatı",
-      "title": "",
       "items": [],
       "definition": "",
-      "term": ""
+      "title": "",
+      "term": "",
+      "categories": []
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    }
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "M6EOsgSgRJ3TWGydLofG",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1761196892,
-      "nanoseconds": 759000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "type": "sorting",
+    "createdAt": "2025-10-23T05:21:32.759Z",
     "content": {
       "categories": [],
+      "title": "Peygamberimizin Hayatı Sıralama",
       "text": "",
       "items": [
         "Hz. Peygamber’in Hira Mağarası’nda aldığı ilk vahiy “Oku!” emriyle başlamaktadır.",
@@ -416,181 +311,138 @@
         "Siyasi ve askerî olarak güçlenen Müslümanlar, kıblemiz Kâbe’nin bulunduğu şehri savaşmadan fethetmişlerdir.",
         "Hz. Peygamber, ilk ve son defa eda ettiği hac ibadeti esnasında Müslümanlara konuşma yapmıştır. Aynı yıl\nMedine’de vefat etmiştir."
       ],
-      "title": "Peygamberimizin Hayatı Sıralama",
-      "term": "",
-      "definition": ""
+      "definition": "",
+      "term": ""
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "MLz6T1YnH3Df59F39QXy",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
     "content": {
       "text": "Tefekkür"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "concept",
+    "createdAt": "2025-09-18T16:50:24.039Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "MTREHFTSMMu6nwAMAh3K",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "definition": "Medine’de yaşayan müşrik Araplar ve Yahudilerle yapılan antlaşma",
       "term": "Medine Vesikası"
     },
+    "type": "definition",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition"
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z"
   },
   {
     "id": "Mvnj45IomT5n3fDyKpUZ",
     "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "content": {
+      "text": "İlk vahiy"
     },
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "content": {
-      "text": "İlk vahiy"
-    }
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "O96AMdGEZjX8VToEq31G",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "concept",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "content": {
       "text": "Davet mektupları"
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    }
   },
   {
     "id": "OCFETodSFgUiYnVO1PV5",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-18T18:21:35.709Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Mekke fethedildi."
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "sentence"
   },
   {
     "id": "OIiAhhZdbhWc0kMDt6hq",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "term": "Kâbe",
       "definition": "Mekke'de bulunan Müslümanların kutsal yapısı"
     },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "definition",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-18T18:21:35.709Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "PAGseW296KAznTy3L8RF",
-    "type": "definition",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "term": "Medine",
       "definition": "Hz. Muhammed'in hicret ettiği şehir"
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2025-09-18T18:21:35.709Z"
   },
   {
     "id": "PJZyKKnZJt42Tf1PKhhN",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "definition",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-18T16:57:25.347Z",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
-      "term": "Hanif",
-      "title": "",
-      "items": [],
       "categories": [],
+      "term": "Hanif",
+      "items": [],
+      "text": "",
       "definition": "Tevhit inancına sahip kimseler",
-      "text": ""
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214645,
-      "nanoseconds": 347000000
+      "title": ""
     }
   },
   {
     "id": "QGNvfTuP5pX4XBm9n5UL",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-18T18:21:35.709Z",
+    "type": "sentence",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
     "content": {
       "text": "İlk vahiy Hira'da geldi."
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "sentence"
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "QOSGec1bSkptbfccnSPh",
+    "createdAt": "2025-09-18T16:47:10.823Z",
+    "type": "concept",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "text": "Habeşistan"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214030,
-      "nanoseconds": 823000000
-    }
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "QblJn0AxQd64jKePOMfg",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Tevhit"
     },
+    "createdAt": "2025-09-18T16:50:24.039Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "concept"
@@ -598,45 +450,33 @@
   {
     "id": "Qz3OFypbd1vcCZDbmJFF",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "text": "Mescid-i Nebevi"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
+    "createdAt": "2025-09-18T16:50:24.039Z"
   },
   {
     "id": "SclCaU80jvpJF1gzt11X",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "content": {
-      "definition": "Peygamberimizin İslam'a davet için devletlere gönderdiği mektuplar.",
-      "term": "Davet mektupları"
-    },
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
+    "type": "definition",
+    "content": {
+      "term": "Davet mektupları",
+      "definition": "Peygamberimizin İslam'a davet için devletlere gönderdiği mektuplar."
+    },
+    "createdAt": "2025-09-21T16:31:56.425Z"
   },
   {
     "id": "TcmPghxCsG7yCYuCYodW",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "sentence",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "sentence",
+    "createdAt": "2025-09-18T16:50:24.039Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Hz. Muhammed (s.a.v.), Mekke'deki toplumsal sorunlar ve putperestlik karşısında Hira Mağarası'nda tefekkür ederdi."
     }
@@ -644,107 +484,79 @@
   {
     "id": "TgkY6YDmofB24No8lSml",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "sentence",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "text": "Müslümanlar, Habeşistan’a deniz yoluyla hicret etmişlerdir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
+    "type": "sentence",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "TszwTg3rlZt2EPCeo9LH",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214130,
-      "nanoseconds": 640000000
-    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "definition": "Düşünme, derin düşünme",
       "term": "Tefekkür"
-    }
-  },
-  {
-    "id": "VjZABsYEWBolVkOQ7FyT",
-    "content": {
-      "term": "Habeşistan",
-      "definition": "İlk Hicret"
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-18T16:48:50.640Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "definition"
   },
   {
-    "id": "X5dNV44VEbLqOwMtZqyH",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "id": "VjZABsYEWBolVkOQ7FyT",
     "type": "definition",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "content": {
+      "definition": "İlk Hicret",
+      "term": "Habeşistan"
+    }
+  },
+  {
+    "id": "X5dNV44VEbLqOwMtZqyH",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "definition": "Peygamberimizin İslam'ı tebliğ için gittiği şehir.",
       "term": "Taif"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    }
+    "type": "definition"
   },
   {
     "id": "XbwXvojDpPmuZDwcAijj",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-18T16:50:24.039Z",
     "content": {
       "text": "Veda Haccı"
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "concept"
   },
   {
     "id": "XkA0AMAWbtIGkrwB2QmV",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
+    "type": "concept",
     "content": {
       "text": "Hira Mağarası"
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-18T18:21:35.709Z"
   },
   {
     "id": "YGOkHE6bAHRoT8iHjfgW",
-    "type": "definition",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "definition",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "term": "Hudeybiye Antlaşması",
       "definition": "Müşriklerle yapılan barış anlaşması."
@@ -752,250 +564,186 @@
   },
   {
     "id": "YKvsUhaBM920UUQj7wzb",
+    "createdAt": "2025-09-18T16:50:24.039Z",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "sentence",
     "content": {
       "text": "Hz. Muhammed (s.a.v.), İslam'ı yaymaya başlamış ve Mekkeli müşriklerin baskıları sonucu Müslümanlar Habeşistan'a hicret etmiştir."
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
+    "type": "sentence",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "YgowTz4PGhXq8dYJSmXb",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "concept",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-18T16:47:10.823Z",
     "content": {
       "text": "Darülerkam"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214030,
-      "nanoseconds": 823000000
-    }
-  },
-  {
-    "id": "YxmypWvVYXoyP5zEg5Dk",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "content": {
-      "text": "Veda Hutbesi"
-    },
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "concept"
   },
   {
+    "id": "YxmypWvVYXoyP5zEg5Dk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "content": {
+      "text": "Veda Hutbesi"
+    },
+    "type": "concept"
+  },
+  {
     "id": "ZPrhBqjnmlpWEjNyxMvJ",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
       "text": "Boykot Yılları"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "concept"
   },
   {
     "id": "aJm2ybuRJYTwI8EeDy86",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "type": "definition",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "definition",
     "content": {
       "term": "Hicret",
       "definition": "Göç etmek"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
-  },
-  {
-    "id": "aZjtzk8v45xIvThgYNVg",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "content": {
-      "text": "Taif"
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept"
-  },
-  {
-    "id": "b7TRtAVtf2qdtarwHyEC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214130,
-      "nanoseconds": 640000000
-    },
-    "type": "definition",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "content": {
-      "term": "Cebrail",
-      "definition": "Vahiy getiren melek"
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8"
-  },
-  {
-    "id": "dYdqwS9NExFsQ0ddFiPn",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214030,
-      "nanoseconds": 823000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "content": {
-      "text": "Kâbe Hakemliği"
-    }
-  },
-  {
-    "id": "daEswU3jWHJnne5STiha",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "content": {
-      "text": "Müslümanlar Medine'ye hicret etti."
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "sentence",
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
+    "id": "aZjtzk8v45xIvThgYNVg",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "concept",
+    "content": {
+      "text": "Taif"
+    },
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
+  },
+  {
+    "id": "b7TRtAVtf2qdtarwHyEC",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "content": {
+      "definition": "Vahiy getiren melek",
+      "term": "Cebrail"
+    },
+    "type": "definition",
+    "createdAt": "2025-09-18T16:48:50.640Z"
+  },
+  {
+    "id": "dYdqwS9NExFsQ0ddFiPn",
+    "content": {
+      "text": "Kâbe Hakemliği"
+    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "concept",
+    "createdAt": "2025-09-18T16:47:10.823Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8"
+  },
+  {
+    "id": "daEswU3jWHJnne5STiha",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-18T18:21:35.709Z",
+    "content": {
+      "text": "Müslümanlar Medine'ye hicret etti."
+    },
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "sentence",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+  },
+  {
     "id": "dw9bNQRpBMKMUXOdbFZn",
+    "type": "concept",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Cebrail"
     },
-    "type": "concept",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-18T16:50:24.039Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    }
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "e8iVV4ZTh4ZwPO5HI1t4",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Hz. Muhammed Mekke'de doğdu."
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "sentence",
+    "createdAt": "2025-09-18T18:21:35.709Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
-    "type": "sentence"
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "ebzjUdXGSA3bNi0iLgVQ",
     "type": "concept",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Uhud Savaşı"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2025-09-21T16:31:56.425Z"
   },
   {
     "id": "fCgydtAg1i8KHO8oH67I",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "type": "concept",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "text": "Sevr Mağarası"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "g2PdhID72iTgQcVjdvgD",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "concept",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "content": {
       "text": "Alak suresi"
     },
-    "type": "concept",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "gZdfu0GMOisUkzWvvgEH",
-    "type": "sentence",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "sentence",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "content": {
       "text": "Size iki emanet bırakıyorum. Onlara sımsıkı sarıldıkça yolunuzu hiç şaşırmazsınız. Bu emanetler, Allah’ın kitabı Kur’an ve O’nun Peygamberinin sünnetidir."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
     }
   },
   {
     "id": "hPK973mtsLFIJZImC6np",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "content": {
-      "term": "",
-      "title": "",
-      "items": [],
-      "definition": "",
-      "categories": [],
-      "text": "Hanif"
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "concept",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214616,
-      "nanoseconds": 573000000
-    }
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "content": {
+      "items": [],
+      "term": "",
+      "definition": "",
+      "text": "Hanif",
+      "categories": [],
+      "title": ""
+    },
+    "createdAt": "2025-09-18T16:56:56.573Z"
   },
   {
     "id": "hZ0xBJzpGfciasGi8r1H",
@@ -1003,275 +751,203 @@
       "term": "İlk vahiy",
       "definition": "Alak Suresi 1-5 ayetler"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "heF7uFjaM7hN1NcOtGyj",
+    "createdAt": "2025-09-18T16:47:10.823Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "text": "Hüzün Yılı"
     },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214030,
-      "nanoseconds": 823000000
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "concept"
+    "type": "concept",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "jKTt3vadyeaMSBZ0nejL",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214130,
-      "nanoseconds": 640000000
-    },
-    "content": {
-      "term": "Hüzün Yılı",
-      "definition": "Hz. Hatice ve Ebu Talib'in vefat ettiği yıl"
-    },
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "definition"
+    "type": "definition",
+    "createdAt": "2025-09-18T16:48:50.640Z",
+    "content": {
+      "definition": "Hz. Hatice ve Ebu Talib'in vefat ettiği yıl",
+      "term": "Hüzün Yılı"
+    },
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "k662EHEXtpKDSH33UZpd",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "content": {
-      "term": "Suffe",
-      "definition": "Mescid-i Nebevi'de bulunan eğitim verilen bölüm."
-    },
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "content": {
+      "definition": "Mescid-i Nebevi'de bulunan eğitim verilen bölüm.",
+      "term": "Suffe"
+    }
   },
   {
     "id": "lYR9n2eV3WVaIWC2p349",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    },
+    "type": "concept",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Kadir Gecesi"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept"
+    "createdAt": "2025-09-18T16:50:24.039Z"
   },
   {
     "id": "qPeD2K5HyQEIlrcaxwAc",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "sentence",
+    "createdAt": "2025-09-18T18:21:35.709Z",
     "content": {
       "text": "Müşrikler Müslümanlara zulmetti."
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    }
   },
   {
     "id": "qub3FSCmdgWEuy2OygId",
-    "type": "concept",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214030,
-      "nanoseconds": 823000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "Hicret"
-    }
-  },
-  {
-    "id": "r18OFHKs26CoZ6SrJjYj",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "content": {
-      "term": "Erkam bin Ebülerkam",
-      "definition": "İslama evini açan sahabi"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "type": "definition",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
-  },
-  {
-    "id": "rSFpBbggiVDcqjNgWjIx",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-18T16:47:10.823Z",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "content": {
-      "definition": "Allah'ın bir ve tek olduğuna inanmak",
-      "term": "Tevhit"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
-    "type": "definition"
-  },
-  {
-    "id": "sP4ZyjbmmJafqgl78lHc",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "type": "definition",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "content": {
-      "term": "Muhacir",
-      "definition": "Mekkeli müslümanlar"
-    }
-  },
-  {
-    "id": "tg9Lp9tdvrUBJm95OQFM",
-    "content": {
-      "text": "Muhacir"
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "concept"
   },
   {
+    "id": "r18OFHKs26CoZ6SrJjYj",
+    "content": {
+      "definition": "İslama evini açan sahabi",
+      "term": "Erkam bin Ebülerkam"
+    },
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "topicId": "E0COJoAYyPcafu6f6Fv8"
+  },
+  {
+    "id": "rSFpBbggiVDcqjNgWjIx",
+    "content": {
+      "term": "Tevhit",
+      "definition": "Allah'ın bir ve tek olduğuna inanmak"
+    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "definition",
+    "createdAt": "2025-09-18T18:21:35.709Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+  },
+  {
+    "id": "sP4ZyjbmmJafqgl78lHc",
+    "content": {
+      "term": "Muhacir",
+      "definition": "Mekkeli müslümanlar"
+    },
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "definition"
+  },
+  {
+    "id": "tg9Lp9tdvrUBJm95OQFM",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "concept",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "content": {
+      "text": "Muhacir"
+    },
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+  },
+  {
     "id": "tr2cj4JSY5FLaH3UIo97",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "type": "definition",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
     "content": {
       "definition": "Hac sırasında yaptığı konuşma",
       "term": "Veda Hutbesi"
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89"
+    "createdAt": "2025-09-21T16:31:56.425Z"
   },
   {
     "id": "uH1JDgpRhHAqQ1wdjGK7",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "type": "definition",
-    "content": {
-      "definition": "Medineli Müslümanlar",
-      "term": "Ensar"
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214130,
-      "nanoseconds": 640000000
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "createdAt": "2025-09-18T16:48:50.640Z",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "content": {
+      "term": "Ensar",
+      "definition": "Medineli Müslümanlar"
     }
   },
   {
     "id": "ucATlaIjj6rOCXNdUhTe",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "type": "definition",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "content": {
       "definition": "İslamın ilkokulu",
       "term": "Darülerkâm"
     },
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89"
   },
   {
     "id": "vzlllHAOyO5kCkZvCqhw",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
     "content": {
       "text": "Hudeybiye Antlaşması"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "concept",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk"
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "type": "concept"
   },
   {
     "id": "wPCp3w1hCwh9JKY7ZKe4",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "sentence",
     "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "text": "İlk vahiy, Ramazan ayında Kadir Gecesi'nde Hira Mağarası'nda Cebrail (a.s.) aracılığıyla gelmiştir."
     },
+    "createdAt": "2025-09-18T16:50:24.039Z",
+    "type": "sentence",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    }
+    "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "z7YTE85H7uzS55MUw1hM",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "sentence",
     "content": {
       "text": "Medine'de İslam yayıldı."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758219695,
-      "nanoseconds": 709000000
-    },
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "type": "sentence"
+    "createdAt": "2025-09-18T18:21:35.709Z"
   },
   {
     "id": "zLftnhhpbvNQNkH5jJHa",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    },
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "type": "definition",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "type": "definition",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "definition": "Üçüncü büyük savaş",
       "term": "Hendek Savaşı"
@@ -1279,49 +955,37 @@
   },
   {
     "id": "zfVKGeQN9C28g4wfENFp",
-    "unitId": "0M2x5SEKuVmzS3qhwvPk",
-    "type": "definition",
     "content": {
       "definition": "İkinci büyük savaş",
       "term": "Uhud Savaşı"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
     "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
-    }
+    "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "createdAt": "2025-09-21T16:31:56.425Z",
+    "type": "definition",
+    "topicId": "E0COJoAYyPcafu6f6Fv8"
   },
   {
     "id": "zpy4UtOZ14Ys91V3LqDV",
     "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
+    "type": "concept",
+    "createdAt": "2025-09-21T16:31:56.425Z",
     "content": {
       "text": "Ensar"
-    },
-    "type": "concept",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758472316,
-      "nanoseconds": 425000000
     },
     "unitId": "0M2x5SEKuVmzS3qhwvPk"
   },
   {
     "id": "zu8X4a1oN0yuSm4mRt5y",
-    "type": "definition",
     "unitId": "0M2x5SEKuVmzS3qhwvPk",
+    "topicId": "E0COJoAYyPcafu6f6Fv8",
+    "createdAt": "2025-09-18T16:50:24.039Z",
+    "courseId": "e6sa39FUi02TyzJpvQ89",
     "content": {
       "term": "Mescid-i Nebevi",
       "definition": "Hz. Muhammed (s.a.v.) tarafından Medine'de inşa ettirilen mescit"
     },
-    "topicId": "E0COJoAYyPcafu6f6Fv8",
-    "courseId": "e6sa39FUi02TyzJpvQ89",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758214224,
-      "nanoseconds": 39000000
-    }
+    "type": "definition"
   }
 ]

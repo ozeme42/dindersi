@@ -75,6 +75,8 @@ import {
     compareTitles
 } from './components/constants';
 import { EditOzetDialog } from './components/edit-ozet-dialog';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { useCurriculumAutoRefresh } from '@/hooks/use-curriculum-auto-refresh';
 
 export default function OzetlerManagementPage() {
     const { toast } = useToast();
@@ -311,8 +313,8 @@ export default function OzetlerManagementPage() {
     }, []);
 
     // Load Data
-    const loadData = async (showToast = false) => {
-        setIsLoading(true);
+    const loadData = async (showToast = false, silent = false) => {
+        if (!silent) setIsLoading(true);
         try {
             const res = await loadAllOzetlerData();
             if (res.success && res.items) {
@@ -327,7 +329,7 @@ export default function OzetlerManagementPage() {
             console.error("loadData error:", err);
             toast({ title: "Hata", description: err.message || "Veri yüklenirken hata oluştu.", variant: "destructive" });
         } finally {
-            setIsLoading(false);
+            if (!silent) setIsLoading(false);
             setIsRefreshing(false);
         }
     };
@@ -335,6 +337,15 @@ export default function OzetlerManagementPage() {
     useEffect(() => {
         loadData();
     }, []);
+
+    // Başka bir sekmede/pencereleyicide içerik değişince listeyi sessizce yenile.
+    // Stüdyo açıkken veya düzenleme/kayıt sırasında veri kaybını önlemek için duraklatılır.
+    useCurriculumAutoRefresh(
+        () => loadData(false, true),
+        {
+            enabled: !editingItem && !activeSelectedItem && !isSaving && !isSavingSource && !isGeneratingAi,
+        }
+    );
 
     // Available Grades
     const availableGrades = useMemo(() => {
@@ -953,6 +964,7 @@ export default function OzetlerManagementPage() {
                         result.fullText
                     );
                     if (saveRes.success) {
+                        invalidateClientCurriculumVersion();
                         const updatedItem = {
                             ...activeSelectedItem,
                             sourceText: result.fullText.trim(),
@@ -1023,6 +1035,7 @@ export default function OzetlerManagementPage() {
                     result.fullText
                 );
                 if (saveRes.success) {
+                    invalidateClientCurriculumVersion();
                     savedCount++;
                     updatedItemsMap.set(row.item.id, {
                         text: result.fullText.trim(),
@@ -1149,6 +1162,8 @@ export default function OzetlerManagementPage() {
                         res.htmlContent
                     );
 
+                    if (saveRes.success) invalidateClientCurriculumVersion();
+
                     const updated: OzetItem = {
                         ...targetItem,
                         htmlContent: res.htmlContent,
@@ -1205,6 +1220,8 @@ export default function OzetlerManagementPage() {
                 activeSelectedItem.topicId,
                 prevHtml
             );
+
+            if (saveRes.success) invalidateClientCurriculumVersion();
 
             const reverted: OzetItem = {
                 ...activeSelectedItem,
@@ -1353,6 +1370,7 @@ export default function OzetlerManagementPage() {
             );
 
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 const trimmed = htmlToSave.trim();
                 const updated = {
                     ...editingItem,
@@ -1393,6 +1411,7 @@ export default function OzetlerManagementPage() {
                 cleanHtml
             );
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 const updated = {
                     ...activeSelectedItem,
                     htmlContent: cleanHtml,

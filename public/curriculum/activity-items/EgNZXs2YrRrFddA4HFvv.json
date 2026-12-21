@@ -1,0 +1,147 @@
+[
+  {
+    "id": "9RY4DlYc68VM8eToPJDG",
+    "content": {
+      "text": "Peltek Harfler"
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:44.336Z",
+    "type": "concept",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "EgNZXs2YrRrFddA4HFvv"
+  },
+  {
+    "id": "Klw9c1IKoCom8frLdPVE",
+    "content": {
+      "text": "Rı harfi bazen ince bazen kalın okunur."
+    },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "sentence",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "createdAt": "2026-09-19T11:14:44.339Z"
+  },
+  {
+    "id": "Wlv5vpmsuJnrrWphWSbG",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "createdAt": "2026-09-19T11:14:44.337Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Peltek harfler okunurken dil ucu kullanılır."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "delHlqIGsguWAVr2pgf0",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "term": "Peltek Harfler",
+      "definition": "Dil ucunun üst ön dişlerin ucuna getirilerek seslendirildiği, yumuşak okunan ses grubudur."
+    },
+    "type": "definition",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-19T11:14:44.337Z"
+  },
+  {
+    "id": "gUbPSNsnxw5vapNG4smx",
+    "createdAt": "2026-09-19T11:14:44.339Z",
+    "content": {
+      "text": "Kur'an harfleri sağdan sola doğru okunur."
+    },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "EgNZXs2YrRrFddA4HFvv"
+  },
+  {
+    "id": "jQukMAppXa9TuPqfHYmk",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "type": "sentence",
+    "createdAt": "2026-09-19T11:14:44.338Z",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "content": {
+      "text": "Yanlış telaffuz kelimenin anlamını tamamen değiştirebilir."
+    }
+  },
+  {
+    "id": "kz6rBAIp4wfLKQCX0H4E",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "createdAt": "2026-09-19T11:14:44.338Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "content": {
+      "text": "Kalın harfler tok bir sesle okunur."
+    }
+  },
+  {
+    "id": "o2dt9dtrK2ZS30cnARWM",
+    "content": {
+      "term": "Mahreç",
+      "definition": "Harflerin ses yolundan çıktığı, seslendirildiği yere verilen isimdir."
+    },
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "definition",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "createdAt": "2026-09-19T11:14:44.336Z",
+    "topicId": "EgNZXs2YrRrFddA4HFvv"
+  },
+  {
+    "id": "wBaC9AO1FVOSr4nNV5Nc",
+    "type": "sentence",
+    "createdAt": "2026-09-19T11:14:44.337Z",
+    "content": {
+      "text": "Lâmelif alfabede müstakil bir harf değildir."
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
+  },
+  {
+    "id": "wMNT6kk1MY3LycVZfWXQ",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "type": "sentence",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "createdAt": "2026-09-19T11:14:44.338Z",
+    "content": {
+      "text": "Kur'an alfabesi yirmi sekiz harften oluşur."
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+  },
+  {
+    "id": "xlycy9Lf1od3VJV4Ob26",
+    "createdAt": "2026-09-19T11:14:44.337Z",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "content": {
+      "text": "Boğaz harfleri boğazdan gelen titreşimle seslendirilir."
+    },
+    "type": "sentence",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb"
+  },
+  {
+    "id": "yeljPfiZuZMBAa1M4kDM",
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "sentence",
+    "content": {
+      "text": "Harflerin çıkış yerine mahreç adı verilir."
+    },
+    "createdAt": "2026-09-19T11:14:44.339Z",
+    "topicId": "EgNZXs2YrRrFddA4HFvv",
+    "unitId": "SxbbRsztz3FrWwzGVAoh"
+  },
+  {
+    "id": "zXn2Q8Vfd4B08YbQNMOJ",
+    "unitId": "SxbbRsztz3FrWwzGVAoh",
+    "createdAt": "2026-09-19T11:14:44.336Z",
+    "content": {
+      "text": "Mahreç"
+    },
+    "courseId": "8dWTFfJd7fb2jTCVkXNb",
+    "type": "concept",
+    "topicId": "EgNZXs2YrRrFddA4HFvv"
+  }
+]

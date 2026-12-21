@@ -1,16 +1,4 @@
 {
-  "concepts": [
-    "Mükellef",
-    "Farz",
-    "Vacip",
-    "Sünnet",
-    "Müstehap",
-    "Sünnet-i Müekkede",
-    "Sünnet-i Gayrimüekkede",
-    "Fıtır Sadakası",
-    "Teravih Namazı",
-    "Nafile İbadet"
-  ],
   "activitySentences": [
     "Akli dengesi yerinde olan ergen mükellef sayılır.",
     "Farz ibadetlerin yapılması kesin olarak emredilmiştir.",
@@ -20,20 +8,6 @@
     "Teravih namazı kılmak sünnet olan bir ibadettir.",
     "Yapılması hoş karşılanan güzel davranışlara müstehap denir.",
     "Fıtır sadakası vermek vacip hükmünde bir ibadettir."
-  ],
-  "updatedAt": "2026-11-29T17:22:58.421Z",
-  "notes": [
-    "[BAŞLIK] MÜKELLEF VE SORUMLULUK",
-    "1. Akıl sağlığı yerinde ve ergenlik çağına ulaşmış her Müslüman mükelleftir.",
-    "2. Mükellef olan kimse dinin tüm emir ve yasaklarından sorumludur.",
-    "[BAŞLIK] İBADET HÜKÜMLERİ ÖZET LİSTESİ",
-    "3. Farz: Kesin emirdir (Örn: Beş vakit namaz, Zekât, Hac).",
-    "4. Vacip: Yapılması gerekli olan emirdir (Örn: Kurban, Vitir namazı, Fitre).",
-    "5. Sünnet: Hz. Peygamber'in yaptığı ve tavsiye ettiği davranışlardır (Örn: Teravih, Selamlaşma).",
-    "6. Müstehap: Yapılması güzel ve hoş karşılanan işlerdir (Örn: Nafile oruç ve namazlar).",
-    "[BAŞLIK] İBADET HÜKÜMLERİNİ BİLMENİN ÖNEMİ",
-    "7. Hükümleri bilmek ibadetleri bilinçli ve düzenli yapmamızı sağlar.",
-    "8. Hangi ibadete öncelik vermemiz gerektiğini öğrenmemize yardımcı olur."
   ],
   "conceptDefinitions": [
     {
@@ -49,8 +23,8 @@
       "definition": "Yüce Allah'ın yapılmasını kesin ve bağlayıcı olarak emrettiği dinî ibadet ve kurallardır."
     },
     {
-      "concept": "Vacip",
-      "definition": "Farz kadar açık ve kesin olmamakla birlikte yapılmasını emrettiği ibadet ve davranışlardır."
+      "definition": "Farz kadar açık ve kesin olmamakla birlikte yapılmasını emrettiği ibadet ve davranışlardır.",
+      "concept": "Vacip"
     },
     {
       "concept": "Sünnet",
@@ -65,16 +39,42 @@
       "definition": "Peygamberimizin bazen yapıp bazen terk ettiği sünnetlerdir."
     },
     {
-      "concept": "Müstehap",
-      "definition": "Yapılması hoş ve güzel karşılanan, zorunlu tutulmayan ve Peygamberimizin de ara sıra yaptığı ibadet veya davranışlardır."
+      "definition": "Yapılması hoş ve güzel karşılanan, zorunlu tutulmayan ve Peygamberimizin de ara sıra yaptığı ibadet veya davranışlardır.",
+      "concept": "Müstehap"
     },
     {
-      "concept": "Nafile İbadet",
-      "definition": "Farz ve vacip ibadetlerin dışında, sevap kazanmak amacıyla gönüllü olarak yapılan ek ibadetlerdir."
+      "definition": "Farz ve vacip ibadetlerin dışında, sevap kazanmak amacıyla gönüllü olarak yapılan ek ibadetlerdir.",
+      "concept": "Nafile İbadet"
     },
     {
       "concept": "Fıtır Sadakası (Fitre)",
       "definition": "Ramazan ayında ihtiyaç sahiplerine verilen, vacip hükmündeki mali bir ibadettir."
     }
+  ],
+  "updatedAt": "2026-11-29T17:22:58.421Z",
+  "notes": [
+    "[BAŞLIK] MÜKELLEF VE SORUMLULUK",
+    "1. Akıl sağlığı yerinde ve ergenlik çağına ulaşmış her Müslüman mükelleftir.",
+    "2. Mükellef olan kimse dinin tüm emir ve yasaklarından sorumludur.",
+    "[BAŞLIK] İBADET HÜKÜMLERİ ÖZET LİSTESİ",
+    "3. Farz: Kesin emirdir (Örn: Beş vakit namaz, Zekât, Hac).",
+    "4. Vacip: Yapılması gerekli olan emirdir (Örn: Kurban, Vitir namazı, Fitre).",
+    "5. Sünnet: Hz. Peygamber'in yaptığı ve tavsiye ettiği davranışlardır (Örn: Teravih, Selamlaşma).",
+    "6. Müstehap: Yapılması güzel ve hoş karşılanan işlerdir (Örn: Nafile oruç ve namazlar).",
+    "[BAŞLIK] İBADET HÜKÜMLERİNİ BİLMENİN ÖNEMİ",
+    "7. Hükümleri bilmek ibadetleri bilinçli ve düzenli yapmamızı sağlar.",
+    "8. Hangi ibadete öncelik vermemiz gerektiğini öğrenmemize yardımcı olur."
+  ],
+  "concepts": [
+    "Mükellef",
+    "Farz",
+    "Vacip",
+    "Sünnet",
+    "Müstehap",
+    "Sünnet-i Müekkede",
+    "Sünnet-i Gayrimüekkede",
+    "Fıtır Sadakası",
+    "Teravih Namazı",
+    "Nafile İbadet"
   ]
 }

@@ -1,893 +1,665 @@
 [
   {
     "id": "0jxfd9oMjir0fxRv5A1g",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "content": {
       "text": "Kasım"
     },
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "3SS93GC2psOQJIBBh9Kd",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "content": {
       "term": "Muhammedülemin",
       "definition": "Lakabı"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "5U0aAEVyfqIuBokOEaNC",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "text": "Fil Vakası"
     },
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "5VYhCbdCidEbrhXVJ6cN",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "type": "concept",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "text": "Tahire"
     },
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
     "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "5aqLZEatUa1A5HqylcyQ",
-    "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "Fâtıma"
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    }
   },
   {
     "id": "7qqX9rpQRDVBzC7su7C7",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "concept",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "text": "Ümmü Eymen"
-    }
+    },
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "BST6RiriECci9iww0YON",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "term": "Abdülmuttalib",
       "definition": "Dedesi"
     },
-    "type": "definition",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "type": "definition"
   },
   {
     "id": "BYpwrnBX8Acf8wqjwIC1",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "definition",
     "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "definition": "Hacerülesved’i yerine koyduğu olay",
       "term": "Kâbe Hakemliği"
-    }
+    },
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "Bo1QRw24VXX8A8zUkjxn",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "topicId": "T326A9OOHtWd4mU6bN2r",
-    "content": {
-      "term": "İbrahim",
-      "definition": "Mariye annemizden olan çocuğu"
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "type": "definition",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "content": {
+      "definition": "Mariye annemizden olan çocuğu",
+      "term": "İbrahim"
+    },
     "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "D9aAFZl6Tz6idXkWIbOv",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "concept",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "Kureyş"
     },
     "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "FYU6ygjcmadJlgCxckL1",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "content": {
       "text": "Amine"
     },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "concept",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "HNW2AE6Kn7oO8Qd6R37b",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "definition",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "term": "el-Emin",
       "definition": "Lakabı"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "HTjiry7LUoEseoOrg1rp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "definition",
     "content": {
-      "definition": "Kabilesi",
-      "term": "Kureyş"
+      "term": "Kureyş",
+      "definition": "Kabilesi"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "definition",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "Hi1bUdt77uSZEetuJNu0",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "content": {
       "text": "Muhammedülemin"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "type": "concept"
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "Ir3WLgMdngZRe2zkUb4H",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "content": {
       "text": "Hilfülfudul"
-    }
+    },
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "JVZdWF3ryuZnW1WZv9dP",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
     "type": "concept",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
     "content": {
       "text": "Rukiye"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "KWq9LoUQke2GpBsQkY4a",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "type": "concept",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Hacerülesved"
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    }
   },
   {
     "id": "L9gpHS5ye24SymSIlphy",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "unitId": "C0M499utiLGh647x2cnp",
-    "type": "concept",
     "content": {
       "text": "el-Emin"
-    }
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "type": "concept"
   },
   {
     "id": "LQttN0VZIg7Z0vu9lkAL",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "type": "definition",
     "content": {
-      "definition": "Çocuğu",
-      "term": "Abdullah"
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
-  },
-  {
-    "id": "NQiMQoX5HSvhOy38wmU6",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "content": {
-      "term": "Ümmü Eymen",
-      "definition": "Dadısı"
+      "term": "Abdullah",
+      "definition": "Çocuğu"
     },
     "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "type": "definition"
   },
   {
-    "id": "NzeLmWQ9RDAXliWeerhK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "id": "NQiMQoX5HSvhOy38wmU6",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "unitId": "C0M499utiLGh647x2cnp",
-    "content": {
-      "term": "Tahire",
-      "definition": "Hatice annemizin lakabı"
-    },
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "type": "definition",
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    "content": {
+      "definition": "Dadısı",
+      "term": "Ümmü Eymen"
+    },
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
+  },
+  {
+    "id": "NzeLmWQ9RDAXliWeerhK",
+    "type": "definition",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "content": {
+      "definition": "Hatice annemizin lakabı",
+      "term": "Tahire"
+    },
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "PPRlGnrzIXQIvNNU2OJs",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "concept",
+    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "term": "",
       "categories": [],
-      "title": "",
-      "definition": "",
       "items": [],
-      "text": "Süt kardeşleri"
+      "text": "Süt kardeşleri",
+      "definition": "",
+      "title": ""
     },
-    "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
+  },
+  {
+    "id": "PiiJ32hSSaMlwxcXmHPu",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "text": "Halime"
     },
     "type": "concept"
   },
   {
-    "id": "PiiJ32hSSaMlwxcXmHPu",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "content": {
-      "text": "Halime"
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r"
-  },
-  {
     "id": "PnNDnllSkMrMe0KXKTK6",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "definition",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "content": {
-      "term": "Fâtıma",
-      "definition": "Kendisinden sonra vefat eden tek çocuğu"
-    },
-    "type": "definition"
+      "definition": "Kendisinden sonra vefat eden tek çocuğu",
+      "term": "Fâtıma"
+    }
   },
   {
     "id": "QJDcQzW3OunBFl236aCf",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "sentence",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "Evlenene kadar yani 25 yaşına kadar amcası Ebu Talib ile yaşadı."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "sentence",
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "SGqBhYe3l9lyNt2j6efz",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "text": "Yanında yetiştiği Ebu Talib’e sürülerine çobanlık ederek ve ticari işlerinde yardımcı olarak destek olmaya çalıştı."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "sentence"
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "sentence",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "SQ0VnSFltCjgl6R3onF3",
+    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "Hatice"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "type": "concept",
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "TiDLrRsVZfKK0eI6tijK",
     "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept",
     "content": {
       "text": "Mekke"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
-  },
-  {
-    "id": "UOfuuKJvGJQmfS1QxbES",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "content": {
-      "term": "Mariye",
-      "definition": "Medine'de evlendiği annemiz"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition"
-  },
-  {
-    "id": "V39HprkpT8Bn7KUwL8I4",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "content": {
-      "text": "Cahiliye"
-    },
     "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
-    "id": "VEwP2zACzGK0ZaeJq2as",
-    "type": "concept",
+    "id": "UOfuuKJvGJQmfS1QxbES",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "definition",
+    "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
-      "text": "Mariye"
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
+      "definition": "Medine'de evlendiği annemiz",
+      "term": "Mariye"
     }
   },
   {
-    "id": "VKRRKHBUbWE6H3SUCZML",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
+    "id": "V39HprkpT8Bn7KUwL8I4",
+    "type": "concept",
+    "content": {
+      "text": "Cahiliye"
     },
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "unitId": "C0M499utiLGh647x2cnp",
-    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z"
+  },
+  {
+    "id": "VEwP2zACzGK0ZaeJq2as",
+    "content": {
+      "text": "Mariye"
+    },
+    "type": "concept",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
+  },
+  {
+    "id": "VKRRKHBUbWE6H3SUCZML",
     "content": {
       "text": "Hz.Muhammed (sav) 571 yılı Rebîülevvel ayının 12’sinde Pazartesi günü Mekke’de dünyaya gelmiştir."
     },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "sentence",
     "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "WMJ1D5GV3Y94l9yDUC0V",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "content": {
       "text": "Abdülmuttalib"
     },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "concept"
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "Wc89tV9oOaThLRlsy2En",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "type": "definition",
     "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "T326A9OOHtWd4mU6bN2r",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
+      "text": "",
       "items": [],
       "definition": "Abdullah, Şeyma ve Üneyse",
       "title": "",
       "term": "Süt kardeşleri",
-      "text": "",
       "categories": []
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition"
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "XWsiCqDBRZp3tSOiN5xZ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "concept",
     "content": {
       "text": "Abdullah"
     },
-    "type": "concept",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp"
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "acxi0nV9yZVFernMSRy7",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "type": "concept",
     "content": {
       "text": "İbrahim"
     },
     "unitId": "C0M499utiLGh647x2cnp",
+    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "ah3L5oVJMj2n67XULv4D",
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
       "text": "Ümmü Gülsüm"
     },
-    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "T326A9OOHtWd4mU6bN2r",
-    "type": "concept",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "asAfs8MMjJrAr3VGMXSy",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "term": "Ümmü Gülsüm",
       "definition": "Çocuğu"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
     "type": "definition"
   },
   {
     "id": "aviBFe0F6x349KR9zxsI",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "T326A9OOHtWd4mU6bN2r",
     "content": {
-      "term": "Halime",
-      "definition": "Süt annesi"
+      "definition": "Süt annesi",
+      "term": "Halime"
     },
     "type": "definition",
-    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "dGoBvQEzPP7T2VLXKcw5",
-    "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "content": {
-      "definition": "Kabe'de bulunan siyah taş",
-      "term": "Hacerülesved"
-    }
+      "term": "Hacerülesved",
+      "definition": "Kabe'de bulunan siyah taş"
+    },
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "dWVnAgjRzWYWlOVzmFt2",
-    "type": "definition",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "content": {
       "definition": "İlk çocuğu",
       "term": "Kasım"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "fE3CGtVCuDlusLR1tBzA",
-    "content": {
-      "term": "Mekke",
-      "definition": "Peygamberimizin doğduğu yer"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition",
+    "content": {
+      "definition": "Peygamberimizin doğduğu yer",
+      "term": "Mekke"
+    },
     "topicId": "T326A9OOHtWd4mU6bN2r",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition"
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "ggXwcFm8FsBLHBz6LZot",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "unitId": "C0M499utiLGh647x2cnp",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
     "content": {
       "term": "Zeyneb",
       "definition": "Çocuğu"
-    }
+    },
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "definition",
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "hkBVlaoaBEOBkneOeXgk",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "type": "definition",
     "content": {
-      "definition": "İlk eşi",
-      "term": "Hatice"
+      "term": "Hatice",
+      "definition": "İlk eşi"
     },
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC"
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "iHQNG0EtpTlVIanIG14G",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "definition": "Annesi",
       "term": "Amine"
     },
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "topicId": "T326A9OOHtWd4mU6bN2r",
     "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "type": "definition"
   },
   {
     "id": "iuLDpMV5dCL39K9AylYS",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "text": "Zeyneb"
     },
+    "type": "concept",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "lNUULpTm28fHLrTIEo3M",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
     "type": "definition",
-    "content": {
-      "definition": "Çocuğu",
-      "term": "Rukiye"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp"
+    "unitId": "C0M499utiLGh647x2cnp",
+    "content": {
+      "term": "Rukiye",
+      "definition": "Çocuğu"
+    },
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "ln82z4VnmpRGt1oreeDB",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "content": {
-      "definition": "Peygamberimizin künyesi",
-      "term": "Ebülkasım"
-    },
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
+    "content": {
+      "term": "Ebülkasım",
+      "definition": "Peygamberimizin künyesi"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "oVlaoAUEDs42UKmKfItu",
-    "unitId": "C0M499utiLGh647x2cnp",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "unitId": "C0M499utiLGh647x2cnp",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "content": {
       "text": "Ebülkasım"
     },
-    "type": "concept",
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "type": "concept"
   },
   {
     "id": "oomIH62gN8A4Epbpb0rB",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "type": "sentence",
     "content": {
       "text": "Peygamberimiz 4 yaşına kadar sütannesi Halime, 6 yaşına kadar annesi Amine, 8 yaşına kadar dedesi Abdülmüttalib'in yanında kaldı."
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
-    "type": "sentence"
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "qhqS01u3osF0njrRAXoa",
     "unitId": "C0M499utiLGh647x2cnp",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Kâbe Hakemliği"
     },
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "sHuq223STPtCQFwLGdvI",
-    "unitId": "C0M499utiLGh647x2cnp",
     "type": "definition",
+    "unitId": "C0M499utiLGh647x2cnp",
     "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
-      "definition": "Babası",
-      "term": "Abdullah"
+      "term": "Abdullah",
+      "definition": "Babası"
     },
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "uBHMdN6wdwmD7wM1EW3N",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "type": "definition",
-    "unitId": "C0M499utiLGh647x2cnp",
     "content": {
-      "term": "Hilfülfudul",
-      "definition": "Erdemliler Birliği"
+      "definition": "Erdemliler Birliği",
+      "term": "Hilfülfudul"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition",
+    "createdAt": "2025-09-21T17:00:19.786Z"
   },
   {
     "id": "v7Bz2qmTHfDUXOY2mZmO",
-    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "type": "concept",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "content": {
       "text": "Ebu Talib"
     },
-    "type": "concept",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
+    "topicId": "T326A9OOHtWd4mU6bN2r",
     "unitId": "C0M499utiLGh647x2cnp"
   },
   {
     "id": "wKFSjL5WjsSrGnvWfgs1",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
     "content": {
       "definition": "Peygamberimizin doğduğu yıl meydana gelen olay",
       "term": "Fil Vakası"
     },
+    "unitId": "C0M499utiLGh647x2cnp",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "definition",
     "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "ziV4kkWJxbgMGGaZFyRQ",
-    "unitId": "C0M499utiLGh647x2cnp",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "type": "definition",
     "content": {
       "definition": "Arapların İslam’dan önceki inanç, tutum ve davranışlarını İslam’ın kabulünden sonraki dönemden ayırt etmek için kullanılan bir kavramdır.",
       "term": "Cahiliye"
     },
-    "topicId": "T326A9OOHtWd4mU6bN2r",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    }
+    "createdAt": "2025-09-21T17:00:19.786Z",
+    "unitId": "C0M499utiLGh647x2cnp",
+    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "T326A9OOHtWd4mU6bN2r"
   },
   {
     "id": "zq3yIey5nOWQHPaIi17v",
+    "topicId": "T326A9OOHtWd4mU6bN2r",
+    "createdAt": "2025-09-21T17:00:19.786Z",
     "type": "definition",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "unitId": "C0M499utiLGh647x2cnp",
     "content": {
-      "definition": "Amcası",
-      "term": "Ebu Talib"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758474019,
-      "nanoseconds": 786000000
-    },
-    "topicId": "T326A9OOHtWd4mU6bN2r"
+      "term": "Ebu Talib",
+      "definition": "Amcası"
+    }
   }
 ]

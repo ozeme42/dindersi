@@ -1,265 +1,197 @@
 [
   {
     "id": "3qgg7xg5QORBvMJFIX2i",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "definition": "Müslümanların ibadet etmek, toplanmak ve sosyalleşmek amacıyla bir araya geldikleri mekân.",
-      "term": "Cami"
-    }
+      "term": "Cami",
+      "definition": "Müslümanların ibadet etmek, toplanmak ve sosyalleşmek amacıyla bir araya geldikleri mekân."
+    },
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "type": "definition",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
   },
   {
     "id": "7YWjYAOGI4hhrdyGKwT6",
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "sentence",
     "content": {
       "text": "Mihrap camide kıble yönünü gösterir."
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "7kfYhNFKPvXogpnCH4Tb",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "type": "concept",
     "content": {
       "text": "Şerefe"
     },
-    "type": "concept",
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    }
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "7qn8aMcQZxGD1EJYKjA9",
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "content": {
-      "term": "Şadırvan",
-      "definition": "Cami avlularında bulunan, abdest almak için yapılmış su tesisi."
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
     "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "content": {
+      "definition": "Cami avlularında bulunan, abdest almak için yapılmış su tesisi.",
+      "term": "Şadırvan"
+    }
   },
   {
     "id": "9TRlzPJrAsJhwvM67gxs",
-    "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "definition": "Cuma ve bayram namazlarında hutbe okumak için çıkılan merdivenli yüksek yer.",
       "term": "Minber"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
+    "type": "definition",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:43:54.270Z"
   },
   {
     "id": "9qhwLrLXbFaRJU1x0HUS",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
     "type": "concept",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Mescid-i Nebevi"
-    },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
+    }
   },
   {
     "id": "Ao2oYVbVfpdHhkkTvGQ1",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
     "content": {
       "term": "Külliye",
       "definition": "Merkezinde cami bulunan, çevresinde medrese, aşevi gibi yapıların olduğu topluluk."
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "BeGQRTO0yOx5Rsb9nwMa",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "type": "definition",
     "content": {
-      "term": "Mescit",
-      "definition": "Secde edilen yer anlamına gelen, namaz kılmak için ayrılmış ibadet alanı."
+      "definition": "Secde edilen yer anlamına gelen, namaz kılmak için ayrılmış ibadet alanı.",
+      "term": "Mescit"
     },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "CJ5f8Y9qftKbM6khSghC",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
     "content": {
       "text": "Vaaz Kürsüsü"
     },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "EC5QXkNNHfhIxZFm30XU",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "content": {
       "text": "Şadırvan abdest almak için kullanılan bölümdür."
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "type": "sentence",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence"
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
   },
   {
     "id": "HW8120VD72b97Iq9vWLo",
-    "type": "concept",
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "type": "concept",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Mescit"
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "JtnCkt1y405ioXyH4qFZ",
     "type": "concept",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
     "content": {
       "text": "Mihrap"
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z"
   },
   {
     "id": "KoYRddBMGZnIEpvCwByI",
     "content": {
-      "definition": "Hz. Peygamber’in Medine’ye hicretinden sonra inşa ettiği, evi ve ibadet yeri.",
-      "term": "Mescid-i Nebevi"
+      "term": "Mescid-i Nebevi",
+      "definition": "Hz. Peygamber’in Medine’ye hicretinden sonra inşa ettiği, evi ve ibadet yeri."
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "type": "definition"
   },
   {
     "id": "MwiGsrQF1TDdX4Kg9LeF",
-    "type": "concept",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "type": "concept",
     "content": {
       "text": "Kubâ Mescidi"
     },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:43:54.270Z"
   },
   {
     "id": "NU7axXJ4XfgRjfWGfqXi",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "type": "concept",
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kubbe"
-    },
-    "type": "concept",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
+    }
   },
   {
     "id": "QTz5edDSe97Al3bX22hg",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "content": {
       "text": "Minare"
     },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "type": "concept"
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "QV0XOaj1UvSJ8VxuQTZs",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Caminin içinde kıble yönünü gösteren ve imamın namaz kıldırdığı yer.",
       "term": "Mihrap"
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "U8edPNZTQgx3W2mTqy90",
@@ -267,183 +199,135 @@
       "text": "Şadırvan"
     },
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "type": "concept",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "type": "concept"
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z"
   },
   {
     "id": "YEJ0Eff8XgxnwIDNSdPD",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
     "content": {
       "text": "Minareler ezan okumak için yapılmıştır."
     },
-    "type": "sentence",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "type": "sentence",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
   },
   {
     "id": "aArHrcdulM4d8sYRO7ql",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "content": {
-      "term": "Minare",
-      "definition": "Müezzinin ezan okuduğu, caminin bitişiğinde bulunan yüksek ve ince yapı."
+      "definition": "Müezzinin ezan okuduğu, caminin bitişiğinde bulunan yüksek ve ince yapı.",
+      "term": "Minare"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "bIyVEnE09LxNNw1e79IE",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "content": {
-      "definition": "Caminin üzerini örten, yarım küre biçimindeki mimari yapı.",
-      "term": "Kubbe"
+      "term": "Kubbe",
+      "definition": "Caminin üzerini örten, yarım küre biçimindeki mimari yapı."
     },
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
     "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "eq0gmup6kvv6nwcs2JzC",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:43:54.270Z",
     "content": {
       "text": "Camiler Müslümanları birleştiren kutsal mekânlardır."
     },
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
+  },
+  {
+    "id": "jsDC06rm1HcHClqlTRUh",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "content": {
+      "definition": "Minarenin etrafını saran, müezzinin ezan okumak için çıktığı balkon.",
+      "term": "Şerefe"
+    }
+  },
+  {
+    "id": "nL1O3OfXZ3MC3xnmzLSy",
+    "type": "sentence",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "text": "Mescid-i Nebevi Medine’de inşa edilmiştir."
+    },
+    "createdAt": "2026-01-01T12:43:54.270Z"
+  },
+  {
+    "id": "u5PY5M0ABhWDi5lIkPhr",
+    "content": {
+      "definition": "Hz. Peygamber’in hicret yolculuğu esnasında inşa ettirdiği İslam’ın ilk mescidi.",
+      "term": "Kubâ Mescidi"
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "type": "definition",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
+  },
+  {
+    "id": "uGmrMWcJb0E7ZMl3kYqk",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "content": {
+      "term": "Vaaz Kürsüsü",
+      "definition": "İmamın cemaate dinî konularda ders ve öğüt vermek için oturduğu yer."
+    },
+    "type": "definition"
+  },
+  {
+    "id": "va50Gpg9kvLb68VShVeE",
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "content": {
+      "text": "Minber"
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
-    "id": "jsDC06rm1HcHClqlTRUh",
-    "type": "definition",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "content": {
-      "definition": "Minarenin etrafını saran, müezzinin ezan okumak için çıktığı balkon.",
-      "term": "Şerefe"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn"
-  },
-  {
-    "id": "nL1O3OfXZ3MC3xnmzLSy",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "content": {
-      "text": "Mescid-i Nebevi Medine’de inşa edilmiştir."
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
-  },
-  {
-    "id": "u5PY5M0ABhWDi5lIkPhr",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "content": {
-      "term": "Kubâ Mescidi",
-      "definition": "Hz. Peygamber’in hicret yolculuğu esnasında inşa ettirdiği İslam’ın ilk mescidi."
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "definition"
-  },
-  {
-    "id": "uGmrMWcJb0E7ZMl3kYqk",
-    "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "content": {
-      "term": "Vaaz Kürsüsü",
-      "definition": "İmamın cemaate dinî konularda ders ve öğüt vermek için oturduğu yer."
-    }
-  },
-  {
-    "id": "va50Gpg9kvLb68VShVeE",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "content": {
-      "text": "Minber"
-    }
-  },
-  {
     "id": "wgCeGaet7JUIGyoYdr2E",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Külliye"
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "type": "concept",
     "topicId": "Cf0qsMqn6XmlV9TqDFRn",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    }
+    "createdAt": "2026-01-01T12:43:54.270Z"
   },
   {
     "id": "xHpFvLvVniGP4NVNaqyf",
-    "type": "concept",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
     "content": {
       "text": "Cami"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271434,
-      "nanoseconds": 270000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "topicId": "Cf0qsMqn6XmlV9TqDFRn",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:43:54.270Z",
+    "type": "concept"
   }
 ]

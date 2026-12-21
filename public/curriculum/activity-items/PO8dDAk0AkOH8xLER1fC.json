@@ -1,0 +1,319 @@
+[
+  {
+    "id": "4BylqVOn4UKz0kQEu3vN",
+    "createdAt": "2026-11-29T09:53:52.106Z",
+    "content": {
+      "term": "Sünnete Uygunluk",
+      "definition": "Kulluk görevlerinde ve dini uygulamalarda Hz. Muhammed'in (sav) gösterdiği, öğrettiği ve bizzat uyguladığı biçimi esas alma ilkesidir."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition"
+  },
+  {
+    "id": "6Jdba9iEf5PE144jFf0x",
+    "createdAt": "2026-11-29T09:53:52.093Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "content": {
+      "text": "Salih Amel"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept"
+  },
+  {
+    "id": "AUyQfyJPG3ZYOVrt00YJ",
+    "createdAt": "2026-11-29T09:53:52.108Z",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "type": "sentence",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "İbadetlerin kabulü samimi bir niyete bağlıdır."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "B5vdnC629RsLIUxWyGjm",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Peygamberler ihlas konusunda bizlere en güzel örnektir."
+    },
+    "type": "sentence",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "createdAt": "2026-11-29T09:53:52.115Z"
+  },
+  {
+    "id": "Iz0T81Jr1foNBnlKoyaf",
+    "createdAt": "2026-11-29T09:53:52.094Z",
+    "content": {
+      "text": "Riya"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "JudrpFGqtPHmrVuezHqB",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "createdAt": "2026-11-29T09:53:52.110Z",
+    "content": {
+      "text": "İbadetler Peygamberimizin öğrettiği şekilde yerine getirilir."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "KjUsvOp23hVyl7w8HDBa",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Niyet"
+    },
+    "type": "concept",
+    "createdAt": "2026-11-29T09:53:52.089Z",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "MlQTSgziOsxjViGIzDCV",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "createdAt": "2026-11-29T09:53:52.111Z",
+    "content": {
+      "text": "İbadetlerde devamlı olmak Allah katında sevimlidir."
+    },
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "Oyj92MMTxO0ejj4aCCqJ",
+    "content": {
+      "definition": "Kulluk vazifelerini sırf insanların övgüsünü kazanmak ve dünyevi çıkar sağlamak amacıyla yapmak, gösterişte bulunmak.",
+      "term": "Riya"
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "definition",
+    "createdAt": "2026-11-29T09:53:52.100Z",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "unitId": "T0dzieJJzUQjvvgpCf1N"
+  },
+  {
+    "id": "VAMfl7bzPbfbKDe03XEU",
+    "content": {
+      "term": "Niyet",
+      "definition": "Yapılacak bir eylemin amacını belirleme, kalben ne için ve kimin rızası için yapılacağına karar verme durumudur."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-29T09:53:52.097Z",
+    "type": "definition",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PO8dDAk0AkOH8xLER1fC"
+  },
+  {
+    "id": "VMO2PhChcU0FBQDlpJCu",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "concept",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "content": {
+      "text": "Sünnete Uygunluk"
+    },
+    "createdAt": "2026-11-29T09:53:52.095Z"
+  },
+  {
+    "id": "VaeB9eTKMy62PxbQ8SM1",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Sünnete uygunluk ibadetin temel kabul şartıdır."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "type": "sentence",
+    "createdAt": "2026-11-29T09:53:52.114Z",
+    "topicId": "PO8dDAk0AkOH8xLER1fC"
+  },
+  {
+    "id": "WCUJlMUhpK9PaXAjJ2jq",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Kelime-i Tevhit"
+    },
+    "createdAt": "2026-11-29T09:53:52.091Z",
+    "type": "concept"
+  },
+  {
+    "id": "YuwOzOuIz7QISfRl3qNA",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "concept",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "createdAt": "2026-11-29T09:53:52.092Z",
+    "content": {
+      "text": "İbadet"
+    }
+  },
+  {
+    "id": "aNJlYTcGiW41YaEwhpcc",
+    "content": {
+      "text": "İbadetin temel ilkeleri birbirinin vazgeçilmez tamamlayıcısıdır."
+    },
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-29T09:53:52.116Z",
+    "type": "sentence",
+    "topicId": "PO8dDAk0AkOH8xLER1fC"
+  },
+  {
+    "id": "afUBjke7jwZ0yIgSz2PM",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T09:53:52.090Z",
+    "type": "concept",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "İhlas"
+    }
+  },
+  {
+    "id": "b8b83aM7WfbklVU3FOTr",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "content": {
+      "term": "İtaat",
+      "definition": "Buyruklara, emirlere ve koyulan kurallara saygıyla uyma, boyun eğme ve içtenlikle bağlılık gösterme tutumudur."
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "createdAt": "2026-11-29T09:53:52.102Z",
+    "type": "definition"
+  },
+  {
+    "id": "cD7qCNmnYU87coWmERN9",
+    "type": "definition",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T09:53:52.101Z",
+    "content": {
+      "definition": "Yüce Allah'ın hoşnutluğunu kazanmak amacıyla yapılan her türlü faydalı, doğru, ahlaki ve güzel davranış.",
+      "term": "Salih Amel"
+    }
+  },
+  {
+    "id": "duP9E1XDEruBkFS7EbCe",
+    "createdAt": "2026-11-29T09:53:52.111Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "content": {
+      "text": "İyi işlerin ibadet sayılması imana bağlıdır."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "oDE6JZha7WpfMbhZzjWX",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "type": "sentence",
+    "createdAt": "2026-11-29T09:53:52.112Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Niyet hem kalple hem dille yapılır."
+    }
+  },
+  {
+    "id": "oHXbKobZQXdkO45hAcqc",
+    "type": "concept",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T09:53:52.094Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "İtaat"
+    }
+  },
+  {
+    "id": "oWg3HwUjGfcfd62ztX47",
+    "createdAt": "2026-11-29T09:53:52.096Z",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition",
+    "content": {
+      "definition": "Yüce Allah'ın varlığına, birliğine, meleklerine, kitaplarına, peygamberlerine, ahiret gününe, kaza ve kadere kalpten kesin bir şekilde inanıp tasdik etmektir.",
+      "term": "İman"
+    }
+  },
+  {
+    "id": "r4fHcyaggvzBN2yWalU3",
+    "createdAt": "2026-11-29T09:53:52.099Z",
+    "content": {
+      "definition": "Yüce Allah’ın birliğini ve Hz. Muhammed’in O’nun kulu ve elçisi olduğunu ilan eden temel inanç esası.",
+      "term": "Kelime-i Tevhit"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "type": "definition",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  },
+  {
+    "id": "soXPjvY8gkW9sdULAWnE",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T09:53:52.098Z",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "type": "definition",
+    "content": {
+      "term": "İhlas",
+      "definition": "Kötü duygulardan, gösterişten ve çıkar düşüncesinden arınarak eylemlerde sadece Allah'ın hoşnutluğunu gözetme samimiyetidir."
+    }
+  },
+  {
+    "id": "wO4yeGYa6T3om5J1mPsX",
+    "content": {
+      "text": "İman"
+    },
+    "type": "concept",
+    "createdAt": "2026-11-29T09:53:52.089Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PO8dDAk0AkOH8xLER1fC"
+  },
+  {
+    "id": "x69YKAKqBgY8czkdtinq",
+    "createdAt": "2026-11-29T09:53:52.101Z",
+    "content": {
+      "definition": "Yüce Allah'ın rızasını kazanmak amacıyla O'nun emirlerini yerine getirme, yasaklarından kaçınma ve O'na yönelme çabalarının tümüdür.",
+      "term": "İbadet"
+    },
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "type": "definition"
+  },
+  {
+    "id": "y6rQLMKifqjeGReIt4TV",
+    "type": "sentence",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "courseId": "jBx7iE5eK5eFQRvCU008",
+    "createdAt": "2026-11-29T09:53:52.110Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "content": {
+      "text": "Gösteriş için yapılan amellerin kıymeti yoktur."
+    }
+  },
+  {
+    "id": "yWhyV5B6QSudNqO24XNZ",
+    "createdAt": "2026-11-29T09:53:52.109Z",
+    "unitId": "T0dzieJJzUQjvvgpCf1N",
+    "topicId": "PO8dDAk0AkOH8xLER1fC",
+    "content": {
+      "text": "İhlas yalnız Allah rızasını gözetmek demektir."
+    },
+    "type": "sentence",
+    "courseId": "jBx7iE5eK5eFQRvCU008"
+  }
+]

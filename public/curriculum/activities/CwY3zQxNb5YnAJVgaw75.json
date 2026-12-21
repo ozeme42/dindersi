@@ -1,522 +1,386 @@
 [
   {
     "id": "1kVmIbvOeWNb0jmRsiQb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "sentence",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hz. Muhammed yatmadan önce dua ederdi."
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "createdAt": "2026-09-16T18:40:59.055Z"
   },
   {
     "id": "2G40zHJD6PBRuPLdXRRM",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:40:59.053Z",
+    "type": "concept",
     "content": {
       "text": "Gayb"
     },
-    "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 53000000
-    }
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "2orS7Sih4vhdbOxtt6lt",
-    "type": "definition",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Nâs Suresi",
       "definition": "Adını 'insanlar' anlamına gelen kelimeden alan, Kur'an-ı Kerim'in son suresi ve koruyucu bir dua."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "topicId": "CwY3zQxNb5YnAJVgaw75"
+    "type": "definition",
+    "createdAt": "2026-09-16T18:40:59.054Z",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "2x2I5S0XrYePzShJtHtZ",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Nâs suresi insanları tüm kötülüklerden korur."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
     "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "sentence",
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "createdAt": "2026-09-16T18:40:59.055Z"
   },
   {
     "id": "3rC3tGjkRCusuG367bCM",
-    "type": "concept",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:40:59.053Z",
     "content": {
       "text": "Şer"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 53000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "type": "concept",
     "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "5im9UTbsLswZ2inyTNWP",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Felak ve Nâs sureleri Muavvizeteyn olarak bilinir."
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "createdAt": "2026-09-16T18:40:59.055Z"
   },
   {
     "id": "66XVhdKP0xmctjx7RKSI",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "content": {
-      "definition": "İnsanı doğrudan, iyiden ve güzelden saptırmak için zihne verilen sinsi ve kötü telkin.",
-      "term": "Vesvese"
-    },
-    "type": "definition",
-    "topicId": "CwY3zQxNb5YnAJVgaw75"
-  },
-  {
-    "id": "7HcbFpJxp1WXQOTTg0jO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "createdAt": "2026-09-16T18:40:59.054Z",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
-      "text": "Melek"
+      "term": "Vesvese",
+      "definition": "İnsanı doğrudan, iyiden ve güzelden saptırmak için zihne verilen sinsi ve kötü telkin."
     }
   },
   {
+    "id": "7HcbFpJxp1WXQOTTg0jO",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "concept",
+    "content": {
+      "text": "Melek"
+    },
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.054Z"
+  },
+  {
     "id": "7XwFyjgnxQ4Rb7Z0fBug",
+    "type": "sentence",
     "content": {
       "text": "Vesvese insana şüphe ve kötülük verir."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "createdAt": "2026-09-16T18:40:59.055Z"
   },
   {
     "id": "A9ITy3djOodycPpswLqw",
+    "type": "concept",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "createdAt": "2026-09-16T18:40:59.054Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Ahiret"
     },
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "Ap2m0qnOmoUQWfBQv0PU",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.055Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Yüce Allah insanların tek Rabbidir."
     }
   },
   {
     "id": "CMhvOpJqK1V7HpPBsORY",
+    "createdAt": "2026-09-16T18:40:59.052Z",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Melik"
-    },
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 52000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "J0ST7G4OJ1AsvQJmG7Qx",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "definition": "Bütün kâinatın, mülkün ve yaratılmışların gerçek sahibi, yöneticisi ve tek hâkimi.",
       "term": "Melik"
     },
     "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "type": "definition"
+    "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:40:59.054Z"
   },
   {
     "id": "KZsBMBg4M2uQa8EW1OPi",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "content": {
+      "term": "Muavvizeteyn",
+      "definition": "Kötülüklerin şerrinden korunmak ve Allah'a sığınmak amacıyla birlikte okunan iki sureye verilen ortak isim."
+    },
+    "createdAt": "2026-09-16T18:40:59.054Z",
     "type": "definition",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "content": {
-      "definition": "Kötülüklerin şerrinden korunmak ve Allah'a sığınmak amacıyla birlikte okunan iki sureye verilen ortak isim.",
-      "term": "Muavvizeteyn"
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    }
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "NBIe6JGj4vbw6keGGLH5",
+    "content": {
+      "definition": "Kulların bütün isteklerini, sığınmalarını ve durumlarını samimiyetle Yüce Yaratıcı'ya iletmesi.",
+      "term": "Dua"
+    },
+    "createdAt": "2026-09-16T18:40:59.054Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "content": {
-      "term": "Dua",
-      "definition": "Kulların bütün isteklerini, sığınmalarını ve durumlarını samimiyetle Yüce Yaratıcı'ya iletmesi."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
     "type": "definition"
   },
   {
     "id": "O9ZSRBr8QdiFHWet3GHo",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "createdAt": "2026-09-16T18:40:59.052Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept",
     "content": {
       "text": "Hannâs"
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 52000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
-  },
-  {
-    "id": "ODC2W7uPJF5w4CCDuKku",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "type": "concept",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "content": {
-      "text": "İlah"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 53000000
     }
   },
   {
-    "id": "TUpPE6tdnsj85fOItUnT",
+    "id": "ODC2W7uPJF5w4CCDuKku",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.053Z",
+    "content": {
+      "text": "İlah"
+    },
+    "type": "concept",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "courseId": "134DwgMfh8VYogm3gDyh"
+  },
+  {
+    "id": "TUpPE6tdnsj85fOItUnT",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Kötülük"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "type": "concept",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "createdAt": "2026-09-16T18:40:59.054Z"
   },
   {
     "id": "WBsRDE6yvydUeXCe7Uzm",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "createdAt": "2026-09-16T18:40:59.055Z",
+    "type": "sentence",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Allah insanı her türlü kötülükten korur."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "Ylifb0nDsm62grfGvyz9",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "type": "definition",
     "content": {
       "term": "İlah",
       "definition": "Kendisine ibadet edilen, önünde tazimle eğilinilen ve kulluk edilmeye layık tek Yüce Varlık."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.054Z",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "type": "definition"
   },
   {
     "id": "ee6XNiWjfhO9GsHk1X5v",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:40:59.052Z",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
     "type": "concept",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "Nâs Suresi"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 52000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd"
+    }
   },
   {
     "id": "geFkYtWt3weu2RfTE3ba",
-    "type": "definition",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "content": {
-      "term": "Hannâs",
-      "definition": "Fırsat bulduğunda insanların kalplerine gizlice şüphe ve kötülük düşüren sinsi varlık."
-    },
+    "createdAt": "2026-09-16T18:40:59.054Z",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "definition",
+    "content": {
+      "definition": "Fırsat bulduğunda insanların kalplerine gizlice şüphe ve kötülük düşüren sinsi varlık.",
+      "term": "Hannâs"
+    }
   },
   {
     "id": "hJWh7tjNX9lcJZVYJRFI",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "type": "definition",
     "content": {
       "term": "Sığınma",
       "definition": "Görünür veya görünmez her türlü tehlike ve kötülükten korunmak için Allah'ın rahmetine ve himayesine yönelme."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-09-16T18:40:59.054Z",
+    "type": "definition",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "kkWSdR03S6dgdWz275nc",
+    "type": "concept",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
     "content": {
       "text": "Muavvizeteyn"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 52000000
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept"
+    "createdAt": "2026-09-16T18:40:59.052Z"
   },
   {
     "id": "ku9DVZBeaDqqua9OEjcc",
-    "type": "definition",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.055Z",
     "content": {
       "term": "Şer",
       "definition": "İnsana, topluma veya çevreye zarar veren, dinen ve ahlaken olumsuz kabul edilen her türlü durum."
     },
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    }
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "type": "definition",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "of50qQPCbarY2xnzDWp6",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "createdAt": "2026-09-16T18:40:59.056Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Müslümanlar namazlardan sonra dualar okurlar."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 56000000
-    },
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
     "type": "sentence"
   },
   {
     "id": "orGGkZYauavPhJD9lHNi",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "sentence",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Dua etmek insana iç huzuru kazandırır."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
-    "topicId": "CwY3zQxNb5YnAJVgaw75"
+    "createdAt": "2026-09-16T18:40:59.055Z",
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "tmU6UZq9OcX5464Rdlvp",
+    "type": "definition",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "createdAt": "2026-09-16T18:40:59.054Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "term": "Rab",
       "definition": "Yaratıklarını besleyip büyüten, erdiren, terbiye eden ve kurallar koyan Yüce Yaratıcı."
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 54000000
-    },
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "definition",
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "uMJSP06HKAXCLLBWxuE2",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.053Z",
+    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Sığınma"
-    },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 53000000
-    },
-    "courseId": "134DwgMfh8VYogm3gDyh"
+    }
   },
   {
     "id": "uehTDpQoqGcgYJL9TyJ3",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Dua"
     },
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 53000000
-    },
-    "type": "concept"
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.053Z"
   },
   {
     "id": "uogzT1BWyVM2XsXuM0DO",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 55000000
-    },
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "createdAt": "2026-09-16T18:40:59.055Z",
     "type": "sentence",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
     "content": {
       "text": "İnsanlar sadece Yüce Allah'a sığınmalıdır."
     },
-    "topicId": "CwY3zQxNb5YnAJVgaw75"
+    "unitId": "14Ox2maDLwQIYSUE3qmd"
   },
   {
     "id": "v21xEsuUmih3Epat6QpR",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Vesvese"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 52000000
-    },
+    "createdAt": "2026-09-16T18:40:59.052Z",
+    "type": "concept",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept"
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "CwY3zQxNb5YnAJVgaw75"
   },
   {
     "id": "vmTJGCFxqbZxSnAsrJPZ",
-    "unitId": "14Ox2maDLwQIYSUE3qmd",
-    "type": "concept",
-    "topicId": "CwY3zQxNb5YnAJVgaw75",
     "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Rab"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 53000000
-    }
+    "createdAt": "2026-09-16T18:40:59.053Z",
+    "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "type": "concept"
   },
   {
     "id": "y1svo6sFR8oJSFjKjPUo",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "unitId": "14Ox2maDLwQIYSUE3qmd",
+    "createdAt": "2026-09-16T18:40:59.056Z",
     "topicId": "CwY3zQxNb5YnAJVgaw75",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "type": "sentence",
     "content": {
       "text": "Sinsi kötülüklere karşı dualarla önlem almalıyız."
-    },
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1789584059,
-      "nanoseconds": 56000000
     }
   }
 ]

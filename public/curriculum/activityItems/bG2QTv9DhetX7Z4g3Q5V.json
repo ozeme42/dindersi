@@ -1,103 +1,103 @@
 [
   {
     "id": "27QMROcPyQlRS5hH8O7X",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "content": {
       "text": "İhlas"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "5jDUKYhd3wZkSSrp7VH5",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "content": {
       "text": "Nafile"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "type": "concept"
   },
   {
     "id": "7BS93a7pYkVBEQdhAtdv",
-    "type": "sentence",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Peygamberimiz pazartesi günleri oruç tutmuştur."
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "type": "sentence",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V"
   },
   {
     "id": "7OkQSRCcsXIKf8oZO4qS",
     "type": "sentence",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "İftar sofrası israftan uzak olmalıdır."
     },
     "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:18:50.524Z"
   },
   {
     "id": "AO4uKFxBgu7yPqWcn5Ot",
-    "type": "definition",
-    "content": {
-      "term": "Sabır",
-      "definition": "Açlık, susuzluk ve öfkelendirici durumlar karşısında iradeye hakim olup metanetli davranma erdemidir."
-    },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "content": {
+      "definition": "Açlık, susuzluk ve öfkelendirici durumlar karşısında iradeye hakim olup metanetli davranma erdemidir.",
+      "term": "Sabır"
+    },
+    "type": "definition",
+    "courseId": "XboyC5jGWhYxh8RHYtrC"
   },
   {
     "id": "Cn9t6iRg9OjpcnPPFaIO",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "content": {
       "text": "Takva"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "type": "concept"
   },
   {
     "id": "Dm8Qj8aHMg0D8zTOgSat",
-    "type": "sentence",
     "content": {
       "text": "Oruç insanı kötülüklerden koruyan bir kalkandır."
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "type": "sentence",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V"
   },
   {
     "id": "EKajHLQcuzWSgmJugqjv",
-    "type": "definition",
     "content": {
       "term": "İhlas",
       "definition": "Bütün ibadetleri ve davranışları sadece ve sadece Allah'ın rızasını gözeterek samimiyetle yerine getirmektir."
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "createdAt": "2026-12-12T17:18:50.524Z"
   },
   {
     "id": "Fdf3yNv99NyvWzVtMvOJ",
     "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Aşure"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "createdAt": "2026-12-12T17:18:50.524Z"
   },
   {
@@ -107,181 +107,181 @@
       "term": "İmtihan",
       "definition": "Yüce Yaratıcı'nın insanları dünya hayatında sabır, şükür, ibadet ve ahlaki tutumlar yoluyla sınaması, imtihan etmesidir."
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:18:50.524Z"
   },
   {
     "id": "QC5aA2eaHMWvvHViO0Tx",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "type": "definition",
-    "content": {
-      "term": "İftar",
-      "definition": "Güneşin batmasıyla birlikte gün boyunca tutulan orucun açıldığı ve dualarla sonlandırıldığı vakittir."
-    },
     "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "content": {
+      "definition": "Güneşin batmasıyla birlikte gün boyunca tutulan orucun açıldığı ve dualarla sonlandırıldığı vakittir.",
+      "term": "İftar"
+    }
   },
   {
     "id": "RlAXeXQUykIZfojT1q3Q",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "type": "sentence",
     "content": {
       "text": "Oruç sabretmeyi ve iradeye hakim olmayı öğretir."
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V"
   },
   {
     "id": "TKuht32WR8440pJ0VVE3",
-    "type": "concept",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "content": {
       "text": "Oruç"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "type": "concept"
   },
   {
     "id": "TmBefV7F3xH5BVrC0ylB",
-    "type": "definition",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "content": {
       "term": "Aşure",
       "definition": "Hicri takvimin birinci ayı olan muharrem ayının onuncu gününe denk gelen, bu mübarek günde tutulan orucun ve geleneksel tatlının adıdır."
     },
     "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "type": "definition"
   },
   {
     "id": "UPgOdEUBX6C22JGRsmcH",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Sabır"
     },
+    "type": "concept",
     "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "unitId": "s3d6mQOYqtwpDjUbEuZE"
   },
   {
     "id": "XU8iCU5v3Y5wpmmjfCkK",
-    "type": "sentence",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "content": {
       "text": "Oruçlu kimse yalandan uzak durmalıdır."
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "type": "sentence",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V"
   },
   {
     "id": "ZjhuRrrXK2pgaZ3JDsni",
     "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Kalkan"
     },
     "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:18:50.524Z"
   },
   {
     "id": "a8dAczhdc2cu5Wed6PFN",
-    "type": "concept",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "content": {
       "text": "Sahur"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "type": "concept",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V"
   },
   {
     "id": "eSlDprhpv6Npk2eHnlWu",
-    "type": "definition",
     "content": {
-      "term": "Sahur",
-      "definition": "Ramazan ayında oruç tutmak için gecenin son kısmında kalkılıp yenilen yemeğin adıdır ve bereketli olduğu bildirilmiştir."
+      "definition": "Ramazan ayında oruç tutmak için gecenin son kısmında kalkılıp yenilen yemeğin adıdır ve bereketli olduğu bildirilmiştir.",
+      "term": "Sahur"
     },
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "type": "definition",
     "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
     "createdAt": "2026-12-12T17:18:50.524Z"
   },
   {
     "id": "fMqKKCZPlW1bQIQCiEHh",
-    "type": "definition",
-    "content": {
-      "term": "Oruç",
-      "definition": "Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel isteklerden uzak durmaktır."
-    },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "type": "definition",
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "content": {
+      "definition": "Tan yerinin ağarmasından güneşin batmasına kadar ibadet niyetiyle yeme, içme ve bazı bedensel isteklerden uzak durmaktır.",
+      "term": "Oruç"
+    }
   },
   {
     "id": "hEp9gpS3sK236uq0WhVV",
-    "type": "definition",
-    "content": {
-      "term": "Nafile",
-      "definition": "Farz ve vacip ibadetler dışında, Allah'ın rızasını daha çok kazanmak için yapılan gönüllü ibadet ve oruçlardır."
-    },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "content": {
+      "definition": "Farz ve vacip ibadetler dışında, Allah'ın rızasını daha çok kazanmak için yapılan gönüllü ibadet ve oruçlardır.",
+      "term": "Nafile"
+    },
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "type": "definition",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
     "createdAt": "2026-12-12T17:18:50.524Z"
   },
   {
     "id": "nH6ueoc9cWG3PBTrcEWw",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "type": "concept",
     "content": {
       "text": "İmtihan"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE"
   },
   {
     "id": "rxI3Dz9erVjzyMQGMa5j",
-    "type": "concept",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "content": {
       "text": "İftar"
     },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V"
   },
   {
     "id": "vhpZvPcXpWITLCEC6djd",
+    "courseId": "XboyC5jGWhYxh8RHYtrC",
+    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "createdAt": "2026-12-12T17:18:50.524Z",
+    "unitId": "s3d6mQOYqtwpDjUbEuZE",
     "type": "sentence",
     "content": {
       "text": "Sahurda bereket ve bolluk vardır."
-    },
-    "topicId": "bG2QTv9DhetX7Z4g3Q5V",
-    "unitId": "s3d6mQOYqtwpDjUbEuZE",
-    "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    }
   },
   {
     "id": "y1T7uKWhK7uftUXEyw3T",
-    "type": "definition",
-    "content": {
-      "term": "Takva",
-      "definition": "İnsanın Allah'ın emirlerine uyup yasaklarından kaçınarak O'na karşı derin bir sorumluluk bilinciyle ve duyarlılıkla yaşama hâlidir."
-    },
     "topicId": "bG2QTv9DhetX7Z4g3Q5V",
+    "type": "definition",
     "unitId": "s3d6mQOYqtwpDjUbEuZE",
+    "createdAt": "2026-12-12T17:18:50.524Z",
     "courseId": "XboyC5jGWhYxh8RHYtrC",
-    "createdAt": "2026-12-12T17:18:50.524Z"
+    "content": {
+      "definition": "İnsanın Allah'ın emirlerine uyup yasaklarından kaçınarak O'na karşı derin bir sorumluluk bilinciyle ve duyarlılıkla yaşama hâlidir.",
+      "term": "Takva"
+    }
   },
   {
     "id": "yAGDtLdGIVD9N1OT9q6q",

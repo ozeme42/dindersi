@@ -87,6 +87,7 @@ import { AIGenerationDialog } from "@/components/ai-generation-dialog";
 import { BulkImportDialog } from "@/components/bulk-import-dialog";
 import { cn } from "@/lib/utils";
 import { fetchCurriculumFresh, invalidateClientCurriculumVersion } from "@/lib/curriculum-fetch";
+import { useCurriculumAutoRefresh } from "@/hooks/use-curriculum-auto-refresh";
 import {
     saveQuestion,
     updateQuestionDifficulty,
@@ -345,8 +346,8 @@ export default function ExamQuestionBankPage() {
     const [editableSourceText, setEditableSourceText] = useState<string>('');
     const [isSavingSourceText, setIsSavingSourceText] = useState<boolean>(false);
 
-    const fetchInitialTree = useCallback(async () => {
-        setIsLoading(true);
+    const fetchInitialTree = useCallback(async (silent = false) => {
+        if (!silent) setIsLoading(true);
         try {
             const [manifestRes, countsRes, classesSnapshot] = await Promise.all([
                 fetchCurriculumFresh('/curriculum/manifest.json'),
@@ -438,15 +439,30 @@ export default function ExamQuestionBankPage() {
             });
         } catch (error) {
             console.error("Error fetching curriculum tree:", error);
-            toast({ title: "Hata", description: "Müfredat yüklenirken bir hata oluştu.", variant: "destructive" });
+            if (!silent) toast({ title: "Hata", description: "Müfredat yüklenirken bir hata oluştu.", variant: "destructive" });
         } finally {
-            setIsLoading(false);
+            if (!silent) setIsLoading(false);
         }
     }, [toast]);
 
     useEffect(() => {
         fetchInitialTree();
     }, [fetchInitialTree]);
+
+    // Başka sekmede soru/konu değişince ağacı ve açık stüdyoyu sessizce yenile.
+    // Editör, toplu işlem veya kaynak metni düzenlemesi açıkken duraklat.
+    useCurriculumAutoRefresh(
+        async () => {
+            await fetchInitialTree(true);
+            if (isStudioOpen && selectedTopicId && selectedUnitId && selectedCourseId) {
+                await fetchQuestionsForTopic(selectedTopicId, selectedUnitId, selectedCourseId, true);
+            }
+        },
+        {
+            enabled: !isEditorOpen && !isBulkOpen && !isAIGenOpen && !isSaving && !isDeleting && !isSyncingFiles
+                && !isSourceTextEditorOpen && !isSourceTextReaderOpen && !isSavingSourceText && !isUpdatingBulkDifficulty,
+        }
+    );
 
     // Available Grades
     const availableGrades = useMemo(() => {
@@ -505,9 +521,9 @@ export default function ExamQuestionBankPage() {
     }, [activeUnitObj, selectedTopicId]);
 
     // Fetch Questions for Studio Topic
-    const fetchQuestionsForTopic = useCallback(async (topicId: string, unitId: string, courseId: string) => {
+    const fetchQuestionsForTopic = useCallback(async (topicId: string, unitId: string, courseId: string, silent = false) => {
         if (!topicId) return;
-        setIsQuestionsLoading(true);
+        if (!silent) setIsQuestionsLoading(true);
         try {
             const qRef = query(collection(db, "questions"), where("topicId", "==", topicId));
             let fetchedQuestions: Question[] = [];
@@ -547,9 +563,9 @@ export default function ExamQuestionBankPage() {
             setTopicCounts(prev => ({ ...prev, [topicId]: fetchedQuestions.length }));
         } catch (error) {
             console.error("Error fetching questions for topic:", error);
-            toast({ title: "Hata", description: "Sorular yüklenirken bir hata oluştu.", variant: "destructive" });
+            if (!silent) toast({ title: "Hata", description: "Sorular yüklenirken bir hata oluştu.", variant: "destructive" });
         } finally {
-            setIsQuestionsLoading(false);
+            if (!silent) setIsQuestionsLoading(false);
         }
     }, [toast]);
 
@@ -619,6 +635,7 @@ export default function ExamQuestionBankPage() {
         try {
             const res = await saveTopicSourceText(selectedCourseId, selectedUnitId, selectedTopicId, editableSourceText);
             if (res.success) {
+                invalidateClientCurriculumVersion();
                 const trimmedText = editableSourceText.trim();
                 setTopicSourceText(trimmedText);
                 setAllData(prev => ({
@@ -896,6 +913,7 @@ export default function ExamQuestionBankPage() {
     const handleDeleteSingleQuestion = async (questionId: string) => {
         const result = await deleteBulkQuestions([questionId], selectedTopicId);
         if (result.success) {
+            invalidateClientCurriculumVersion();
             toast({
                 title: "Başarılı",
                 description: result.synced ? "Soru silindi ve dosyalar anında güncellendi." : "Soru silindi.",
@@ -1781,6 +1799,7 @@ export default function ExamQuestionBankPage() {
                 isOpen={isAIGenOpen} 
                 onOpenChange={setIsAIGenOpen} 
                 onQuestionsGenerated={() => {
+                    invalidateClientCurriculumVersion();
                     if (selectedTopicId && selectedUnitId && selectedCourseId) {
                         fetchQuestionsForTopic(selectedTopicId, selectedUnitId, selectedCourseId);
                     }
@@ -1793,6 +1812,7 @@ export default function ExamQuestionBankPage() {
                 isOpen={isBulkOpen} 
                 onOpenChange={setIsBulkOpen} 
                 onQuestionsImported={() => {
+                    invalidateClientCurriculumVersion();
                     if (selectedTopicId && selectedUnitId && selectedCourseId) {
                         fetchQuestionsForTopic(selectedTopicId, selectedUnitId, selectedCourseId);
                     }

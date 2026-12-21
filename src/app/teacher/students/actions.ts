@@ -440,7 +440,7 @@ export async function addStudentToClass(displayName: string, className: string, 
             createdAt: new Date().toISOString(),
         };
         
-        saveLocalGuestStudent(serializableNewUser).catch(err => console.warn("Failed saving to local guest students file:", err));
+        await saveLocalGuestStudent(serializableNewUser).catch(err => console.warn("Failed saving to local guest students file:", err));
         
         return { success: true, newUser: serializableNewUser };
 

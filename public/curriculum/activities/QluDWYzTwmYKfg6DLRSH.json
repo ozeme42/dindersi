@@ -2,81 +2,81 @@
   {
     "id": "0q27He0eZQ91RIccn2XK",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Kitab-ı Mukaddes"
     },
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "4srfLgSyUsXZ6WaqqHsP",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "content": {
       "text": "Vaftiz"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "60yiaDdNQ3MFuEyKTNj9",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
     "content": {
       "term": "Hristiyanlık",
       "definition": "Allah’ın bir peygamber aracılığıyla insanlığa göndermiş olduğu, inananların Mesih yanlısı olarak kabul edildiği ilahi din."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "createdAt": "2026-12-12T17:06:49.314Z"
   },
   {
     "id": "6Bs4DFSH0PjYDJs97UIL",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "definition",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "content": {
       "term": "Havari",
       "definition": "Bir peygamberin üç yıllık görevi süresince inananlar arasından kendisine yardımcı olması için seçtiği on iki kişiye verilen isim."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:06:49.314Z"
   },
   {
     "id": "7FWtGAFj5xMZuWeFSRk9",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "type": "concept",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "content": {
       "text": "Manastır"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "7UqRMKOyr9DWOEFR6dX2",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "type": "sentence",
     "content": {
       "text": "Vaftiz töreni insanı doğuştan gelen günahtan arındırır."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "7fHGtiRLScZeBJ8lHDpJ",
-    "type": "concept",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "content": {
       "text": "Ruhbanlık"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "type": "concept"
   },
   {
     "id": "D1hxChw5HauKE58pz5mW",
@@ -85,192 +85,192 @@
       "term": "Paskalya",
       "definition": "Hristiyanlar tarafından kutlanan ve yılın belirli günlerinde idrak edilen önemli bayramlardan biridir."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   },
   {
     "id": "HtApTHUIiQqMyZiYLZzG",
-    "type": "definition",
     "content": {
       "term": "İncil",
       "definition": "Bir peygambere verilen, onun hayatı, öğretileri ve havarilerin yazdığı metinleri içeren ilahi kitabın ikinci bölümü."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "type": "definition",
     "createdAt": "2026-12-12T17:06:49.314Z"
   },
   {
     "id": "IqaAdsbdHgtmuN6DOcVb",
     "type": "sentence",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "content": {
       "text": "Hristiyanlığın kutsal kitabına Kitab-ı Mukaddes denir."
     },
     "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "JHZKoMI4lHSGTxbNh6qE",
-    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "term": "Teslis",
       "definition": "Baba, Oğul ve Kutsal Ruh adı altında üç kişilikte tek bir Tanrı'nın varlığına inanılan üçleme anlayışıdır."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "type": "definition",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   },
   {
     "id": "Le5nD7XDzZ9NgmxrwYmg",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "sentence",
     "content": {
       "text": "Hz. İsa kendisine on iki havari seçmiştir."
-    },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    }
   },
   {
     "id": "OTCryeWiZQE7ywgWuOUM",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "type": "concept",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "text": "Noel"
-    },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    }
   },
   {
     "id": "Q0rNChHGIm93vFqhGuwE",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "type": "concept",
     "content": {
       "text": "Kilise"
     },
     "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:06:49.314Z"
   },
   {
     "id": "Q0v0NbNom3V9hTomwYCr",
-    "type": "concept",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "courseId": "134DwgMfh8VYogm3gDyh",
     "content": {
       "text": "Hristiyanlık"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "type": "concept"
   },
   {
     "id": "Rf7itbtNdCKs0AnkhmAt",
-    "type": "concept",
-    "content": {
-      "text": "Misyonerlik"
-    },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "type": "concept",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "content": {
+      "text": "Misyonerlik"
+    }
   },
   {
     "id": "SGOiZXjKEe056gWvTKHe",
-    "type": "sentence",
     "content": {
       "text": "Hristiyanların ibadethanelerine genel olarak kilise adı verilir."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "type": "sentence",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "T4c7yg6HUENiNbRCIV0F",
     "type": "sentence",
-    "content": {
-      "text": "Hristiyanlar haftalık ayinlerini pazar günü yaparlar."
-    },
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "content": {
+      "text": "Hristiyanlar haftalık ayinlerini pazar günü yaparlar."
+    }
   },
   {
     "id": "WvuXVONeAf686UY8s6od",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "sentence",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "content": {
       "text": "Hristiyanlıkta üçleme anlayışına teslis adı verilir."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "XNZqitosNopw9YXulf1V",
-    "type": "definition",
-    "content": {
-      "term": "Ruhbanlık",
-      "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır."
-    },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "type": "definition",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "content": {
+      "definition": "Dünya işlerinden el etek çekilerek manastır veya kiliselerde sadece ahiret işleriyle meşgul olunan yaşayış ve anlayış tarzıdır.",
+      "term": "Ruhbanlık"
+    },
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "b8EjZ85z4hVDByJMcfC4",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "definition",
     "content": {
-      "term": "Noel",
-      "definition": "Bir peygamberin doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayram."
-    },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+      "definition": "Bir peygamberin doğum günü vesilesiyle yılın farklı günlerinde kutlanan önemli dinî bayram.",
+      "term": "Noel"
+    }
   },
   {
     "id": "bIBcim1zUSUTyuDQDtwh",
-    "type": "definition",
-    "content": {
-      "term": "Misyonerlik",
-      "definition": "Bir dini yaymak ve insanları o dine kazandırmak amacıyla yürütülen her türlü faaliyettir."
-    },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "content": {
+      "definition": "Bir dini yaymak ve insanları o dine kazandırmak amacıyla yürütülen her türlü faaliyettir.",
+      "term": "Misyonerlik"
+    },
+    "type": "definition",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "fAlEmMgD3sTu4w1MbpON",
-    "type": "definition",
     "content": {
-      "term": "Manastır",
-      "definition": "Rahiplerin dünya işlerinden uzaklaşarak içerisinde yaşadıkları ve mensuplarına dinî eğitim verdikleri yapı."
+      "definition": "Rahiplerin dünya işlerinden uzaklaşarak içerisinde yaşadıkları ve mensuplarına dinî eğitim verdikleri yapı.",
+      "term": "Manastır"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   },
   {
     "id": "fZE6Gq0eBXJcsWuK8lnX",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "type": "definition",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "content": {
       "term": "Kitab-ı Mukaddes",
       "definition": "Eski Ahit ve Yeni Ahit olmak üzere iki ana bölümden oluşan kutsal metinler bütünüdür."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
     "createdAt": "2026-12-12T17:06:49.314Z"
   },
   {
@@ -279,101 +279,101 @@
     "content": {
       "text": "İncil"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   },
   {
     "id": "nVmwHfNrs2Q9Y3qFfdnY",
-    "type": "definition",
     "content": {
       "term": "Kilise",
       "definition": "Hristiyanların günlük, haftalık ayinlerini ve ibadetlerini gerçekleştirdikleri, ilahilerin söylenip vaazların verildiği mabet."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "definition",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   },
   {
     "id": "nXr4hBQzAlbnnKyZCe9U",
-    "type": "concept",
     "content": {
       "text": "Havari"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "type": "concept",
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   },
   {
     "id": "oh4NkazPOKv0t24k6IGP",
-    "type": "definition",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "content": {
       "term": "Vaftiz",
       "definition": "Yeni doğan bebeğin veya sonradan din değiştiren kişinin suya daldırılması ya da üzerine su serpilmesi suretiyle günahlardan arındırıldığına inanılan ritüel."
     },
     "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "type": "definition",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "tnocyqWSn78aBMs0dDyN",
-    "type": "sentence",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "content": {
       "text": "Sümela Manastırı ülkemizde yer alan bir yapıdır."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "type": "sentence",
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "vMtR2g9zKtJuDqaLLzdF",
-    "type": "definition",
-    "content": {
-      "term": "Haç",
-      "definition": "Bir peygamberin çarmıha gerilmesini sembolize eden, farklı şekil ve türleri bulunan dinî işaret."
-    },
     "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "type": "definition",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "content": {
+      "definition": "Bir peygamberin çarmıha gerilmesini sembolize eden, farklı şekil ve türleri bulunan dinî işaret.",
+      "term": "Haç"
+    }
   },
   {
     "id": "voRFLRq5E0hsTZsJpnwN",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
+    "courseId": "134DwgMfh8VYogm3gDyh",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "type": "concept",
     "content": {
       "text": "Paskalya"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t"
   },
   {
     "id": "wSCrZglo1S99BM8XkXjs",
-    "type": "concept",
     "content": {
       "text": "Teslis"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "type": "concept",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   },
   {
     "id": "xEUXscFisC08IxwbsxUv",
+    "createdAt": "2026-12-12T17:06:49.314Z",
+    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "type": "concept",
+    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
     "content": {
       "text": "Haç"
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
-    "unitId": "sS8Fumha9zYJsUAZ3Q0t",
-    "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "courseId": "134DwgMfh8VYogm3gDyh"
   },
   {
     "id": "yyh6xgtgqp6QjNgUtaDs",
@@ -381,9 +381,9 @@
     "content": {
       "text": "Hz. İsa insanlara sevgi ve barışı anlatmıştır."
     },
-    "topicId": "QluDWYzTwmYKfg6DLRSH",
     "unitId": "sS8Fumha9zYJsUAZ3Q0t",
+    "createdAt": "2026-12-12T17:06:49.314Z",
     "courseId": "134DwgMfh8VYogm3gDyh",
-    "createdAt": "2026-12-12T17:06:49.314Z"
+    "topicId": "QluDWYzTwmYKfg6DLRSH"
   }
 ]

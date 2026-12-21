@@ -1,0 +1,182 @@
+[
+  {
+    "id": "0AU07lZay0aN6vpoQgym",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Hareke"
+    },
+    "type": "concept",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "createdAt": "2026-09-12T10:49:00.458Z"
+  },
+  {
+    "id": "18rXXX6gOSvBzyJiiISc",
+    "type": "sentence",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "createdAt": "2026-09-12T10:49:00.461Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "content": {
+      "text": "Se ve zel ince peltek harflerdir."
+    }
+  },
+  {
+    "id": "8bcybVWGyWJV06FXotZb",
+    "createdAt": "2026-09-12T10:49:00.460Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "content": {
+      "text": "Peltek harfler toplam üç tanedir."
+    },
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "B8lKF1XjK5B53vHbM98b",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:49:00.459Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "content": {
+      "definition": "Kur'an harflerinin seslendirildiği, ağız ve boğaz içinde oluştukları ve çıkış yaptıkları özel yer veya bölge.",
+      "term": "Mahreç"
+    },
+    "type": "definition",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "D7P6jx636og8h4LSaadA",
+    "createdAt": "2026-09-12T10:49:00.460Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "sentence",
+    "content": {
+      "text": "Peltek harfler dil ucundan çıkarılır."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "G0WUjyyRPuNpWwXrE3mw",
+    "content": {
+      "text": "Za harfi kalın ve kuvvetli okunur."
+    },
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "createdAt": "2026-09-12T10:49:00.461Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS"
+  },
+  {
+    "id": "MU3MPoCOGxTuAVQhbcuy",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:49:00.459Z",
+    "type": "definition",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "content": {
+      "definition": "Kur'an harflerinin sesli okunmasını sağlayan üstün, esre ve ötre gibi işaretlerdir.",
+      "term": "Hareke"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "W9zrk5zo36xEZfwZem9n",
+    "content": {
+      "definition": "Kur'an-ı Kerim'i harflerin mahreçlerine ve kurallarına uygun olarak güzel, doğru ve hatasız bir şekilde okuma ilmi ve uygulaması.",
+      "term": "Tecvid"
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "definition",
+    "createdAt": "2026-09-12T10:49:00.460Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "Zgi9A0n2ndrb83KioA0G",
+    "content": {
+      "text": "Türkçede peltek seslendiren harf bulunmaz."
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:49:00.462Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+  },
+  {
+    "id": "jR32K67goq9jPHIzjH4i",
+    "content": {
+      "text": "Peltek Harfler"
+    },
+    "type": "concept",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "createdAt": "2026-09-12T10:49:00.458Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+  },
+  {
+    "id": "jmNCrXZfkNRCgnMEVHpY",
+    "createdAt": "2026-09-12T10:49:00.460Z",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "type": "sentence",
+    "content": {
+      "text": "Harflerin çıkış yerine mahreç adı verilir."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH"
+  },
+  {
+    "id": "lwLEdhWSodSOei6miQh6",
+    "content": {
+      "text": "Kur'an harfleri kalınlıklarına göre ikiye ayrılır."
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:49:00.462Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "type": "sentence"
+  },
+  {
+    "id": "mnUe3uF89S0ZWrnO8MDh",
+    "type": "sentence",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "content": {
+      "text": "Yanlış harf okumak kelimenin anlamını değiştirir."
+    },
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:49:00.461Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+  },
+  {
+    "id": "rhkYaBxOyP1Yf5sWNw52",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU",
+    "createdAt": "2026-09-12T10:49:00.458Z",
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "type": "concept",
+    "content": {
+      "text": "Mahreç"
+    }
+  },
+  {
+    "id": "ukrzprr40PDYFmajWFAY",
+    "content": {
+      "text": "Tecvid"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "type": "concept",
+    "createdAt": "2026-09-12T10:49:00.459Z",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+  },
+  {
+    "id": "yxq5Z6e31TEjHTINQl8b",
+    "content": {
+      "definition": "Dil ucunun üst ön dişlerin uçlarına değdirilmesiyle çıkarılan, Türkçede tam karşılığı bulunmayan üç özel harfe verilen genel ad.",
+      "term": "Peltek Harfler"
+    },
+    "courseId": "jNuWVWjo3Mq4RegZIVVH",
+    "unitId": "waqliNVrLS4mJP6QVbBS",
+    "createdAt": "2026-09-12T10:49:00.459Z",
+    "type": "definition",
+    "topicId": "Lo5XBOdDV8gW1cIZh9GU"
+  }
+]

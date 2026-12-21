@@ -1,157 +1,117 @@
 [
   {
     "id": "1bSNxE70lHJy698zEUIr",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "topicId": "neFq24AqTtndRKqm5P8B",
     "type": "definition",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
-      "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer.",
-      "term": "Aşevi (İmarethane)"
+      "term": "Aşevi (İmarethane)",
+      "definition": "Yoksullara ve ihtiyaç sahiplerine yemek dağıtılan yer."
     }
   },
   {
     "id": "2XXqe3M1EeXb92fytUvO",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
+    "topicId": "neFq24AqTtndRKqm5P8B",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Sebil"
     },
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "type": "concept",
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "5LpgUKGV2QEYRTbIy75c",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Külliye"
     },
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "concept"
+    "type": "concept",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "neFq24AqTtndRKqm5P8B"
   },
   {
     "id": "74aZQCd7C9lEQdD8wZEz",
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "type": "sentence",
+    "topicId": "neFq24AqTtndRKqm5P8B",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Kültür dinin somut bir yansımasıdır."
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "7Exnoy3oXS8cLsArBEm4",
     "topicId": "neFq24AqTtndRKqm5P8B",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Aşevi (İmarethane)"
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "type": "concept"
   },
   {
     "id": "9pGsdRzlaP9YnNd5LbgL",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "neFq24AqTtndRKqm5P8B",
     "content": {
       "text": "Camiler şehirlerin merkezinde yer alır."
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "topicId": "neFq24AqTtndRKqm5P8B",
+    "type": "sentence"
   },
   {
     "id": "B9c0l8rJBN6D3J37PF5p",
-    "type": "definition",
-    "content": {
-      "definition": "Camilerde abdest almak için yapılan su tesisi.",
-      "term": "Şadırvan"
-    },
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "topicId": "neFq24AqTtndRKqm5P8B",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
+    "content": {
+      "term": "Şadırvan",
+      "definition": "Camilerde abdest almak için yapılan su tesisi."
     },
+    "type": "definition",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "EmMNlQ21hVgTNKYT2s25",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "topicId": "neFq24AqTtndRKqm5P8B",
     "content": {
-      "definition": "İbadet etmek amacıyla inşa edilen yapı, ibadethane.",
-      "term": "Mabet"
+      "term": "Mabet",
+      "definition": "İbadet etmek amacıyla inşa edilen yapı, ibadethane."
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    }
+    "createdAt": "2026-01-01T12:42:08.815Z"
   },
   {
     "id": "G36CsFKbXu11WJag4fjb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "topicId": "neFq24AqTtndRKqm5P8B",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
-      "definition": "İslam şehir mimarisinin merkezinde yer alan ibadet yeri.",
-      "term": "Cami"
+      "term": "Cami",
+      "definition": "İslam şehir mimarisinin merkezinde yer alan ibadet yeri."
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "neFq24AqTtndRKqm5P8B"
   },
   {
     "id": "GuGR2gA6rT3DcjOOfm0O",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Medreseler ilim öğrenilen eğitim yuvalarıdır."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "neFq24AqTtndRKqm5P8B",
     "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "createdAt": "2026-01-01T12:42:08.815Z"
   },
   {
     "id": "IVWiUyhK6qd6TBFiiuOe",
@@ -160,28 +120,20 @@
       "definition": "İnsanların su ihtiyacını karşılamak için yapılan hayır yapısı.",
       "term": "Sebil"
     },
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "definition"
+    "type": "definition",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "JzDISOqvrImyI46eKkbu",
-    "type": "concept",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Hüsnühat"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "topicId": "neFq24AqTtndRKqm5P8B"
   },
   {
@@ -191,227 +143,167 @@
       "term": "Minyatür",
       "definition": "Derinliği olmayan, ince işlenmiş küçük resim sanatı."
     },
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "neFq24AqTtndRKqm5P8B"
   },
   {
     "id": "OPi1pqdxfUt7y2DX25TF",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "content": {
       "definition": "Toplumun ihtiyaçlarını, kültürünü ve inancını yansıtan yapı sanatı.",
       "term": "Mimari"
     },
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "topicId": "neFq24AqTtndRKqm5P8B"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "neFq24AqTtndRKqm5P8B",
+    "type": "definition"
   },
   {
     "id": "RrdBwWpvN7RVfiLGkQoL",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "content": {
       "definition": "Dinî ve pozitif ilimlerin öğretildiği eğitim kurumu.",
       "term": "Medrese"
     },
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "neFq24AqTtndRKqm5P8B"
   },
   {
     "id": "SLexuTiBCQG1VuT14fVw",
-    "type": "definition",
-    "content": {
-      "definition": "Nesilden nesile aktarılan maddi ve manevi değerlerin tamamı.",
-      "term": "Kültür"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "topicId": "neFq24AqTtndRKqm5P8B",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "neFq24AqTtndRKqm5P8B",
+    "content": {
+      "term": "Kültür",
+      "definition": "Nesilden nesile aktarılan maddi ve manevi değerlerin tamamı."
+    },
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "type": "definition",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "UZnOU68ouXGnDP6yupil",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Tezhip"
     },
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "type": "concept"
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "topicId": "neFq24AqTtndRKqm5P8B"
   },
   {
     "id": "VOTX50rxPyIour3bn7AE",
     "type": "concept",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "neFq24AqTtndRKqm5P8B",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Kervansaray"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    }
   },
   {
     "id": "Xd46MTnv0ZFNYlEYKjy5",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Çini"
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "topicId": "neFq24AqTtndRKqm5P8B",
     "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "YXZWifsxsjEmvwhlr4V6",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "topicId": "neFq24AqTtndRKqm5P8B",
     "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Mabet"
-    },
-    "topicId": "neFq24AqTtndRKqm5P8B"
+    }
   },
   {
     "id": "ZByyQc6mfIjCBw8hkzqt",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "concept",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "topicId": "neFq24AqTtndRKqm5P8B",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "content": {
       "text": "Mimari"
     },
-    "topicId": "neFq24AqTtndRKqm5P8B"
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "aURvIOWymwq1ub0sIDET",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "topicId": "neFq24AqTtndRKqm5P8B",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Kültür"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    }
   },
   {
     "id": "bsmS36GEtGFedtpi9vi9",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "neFq24AqTtndRKqm5P8B",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "content": {
       "definition": "Kitap ve tabloları altın ve boyayla süsleme sanatı.",
       "term": "Tezhip"
-    },
-    "topicId": "neFq24AqTtndRKqm5P8B"
+    }
   },
   {
     "id": "gZmL2TyQLoVm5vr6EAe6",
     "topicId": "neFq24AqTtndRKqm5P8B",
-    "content": {
-      "definition": "Toprağın pişirilip desenlerle süslenmesiyle oluşan seramik sanatı.",
-      "term": "Çini"
-    },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "term": "Çini",
+      "definition": "Toprağın pişirilip desenlerle süslenmesiyle oluşan seramik sanatı."
+    },
+    "createdAt": "2026-01-01T12:42:08.815Z"
   },
   {
     "id": "j0AwcYGKAEnTJHukS1Fe",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "neFq24AqTtndRKqm5P8B",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "content": {
       "text": "Din ve inanç mimariyi şekillendirir."
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "neFq24AqTtndRKqm5P8B"
+    "type": "sentence"
   },
   {
     "id": "jcXlc2Tge5H9ocf8LTE0",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "topicId": "neFq24AqTtndRKqm5P8B",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "definition": "Yolcuların konaklaması ve ihtiyaçlarını gidermesi için yapılan yapı.",
       "term": "Kervansaray"
     },
-    "type": "definition",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "type": "definition"
   },
   {
     "id": "lDO5nirIIB3xHystIRmI",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "type": "concept",
     "topicId": "neFq24AqTtndRKqm5P8B",
+    "type": "concept",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Medrese"
     }
@@ -419,78 +311,58 @@
   {
     "id": "rweDVAv9aTWAMllA8vQp",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "content": {
       "text": "Cami"
     },
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    "type": "concept",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
+    "topicId": "neFq24AqTtndRKqm5P8B"
   },
   {
     "id": "tRLhsoYzxg3RK7zyd9P0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "topicId": "neFq24AqTtndRKqm5P8B",
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "content": {
       "text": "Şadırvan"
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
-    "unitId": "GBVRETHGn5BmIihw6Hfb"
+    }
   },
   {
     "id": "tuA8EOWlubq7mRxigAqr",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
-    "content": {
-      "definition": "Arap harfleriyle icra edilen güzel yazı yazma sanatı.",
-      "term": "Hüsnühat"
-    },
-    "type": "definition",
     "unitId": "GBVRETHGn5BmIihw6Hfb",
     "topicId": "neFq24AqTtndRKqm5P8B",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "content": {
+      "term": "Hüsnühat",
+      "definition": "Arap harfleriyle icra edilen güzel yazı yazma sanatı."
+    },
+    "type": "definition",
+    "createdAt": "2026-01-01T12:42:08.815Z"
   },
   {
     "id": "wPX2XysO725pMGC0YfBp",
     "content": {
       "text": "Minyatür"
     },
-    "topicId": "neFq24AqTtndRKqm5P8B",
     "type": "concept",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    }
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "topicId": "neFq24AqTtndRKqm5P8B",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "xvv2919PflXIiWWTPcZG",
-    "type": "sentence",
-    "unitId": "GBVRETHGn5BmIihw6Hfb",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
     "content": {
       "text": "Sanat eserleri inancın estetik halidir."
     },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    }
+    "type": "sentence",
+    "unitId": "GBVRETHGn5BmIihw6Hfb"
   },
   {
     "id": "yp4g5aHT0tiFS03Xy5w5",
@@ -498,14 +370,10 @@
       "term": "Külliye",
       "definition": "Merkezinde cami olan, çevresinde sosyal yapıların bulunduğu topluluk."
     },
-    "topicId": "neFq24AqTtndRKqm5P8B",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767271328,
-      "nanoseconds": 815000000
-    },
     "unitId": "GBVRETHGn5BmIihw6Hfb",
     "type": "definition",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:42:08.815Z",
+    "topicId": "neFq24AqTtndRKqm5P8B"
   }
 ]

@@ -1,21 +1,4 @@
 {
-  "notes": [
-    "[BAŞLIK] 1. İBADETİN TEMEL İLKELERİ NELERDİR?",
-    "1. İbadetlerin Allah katında geçerli ve kabul olması için dört temel ilke şarttır: İman, niyet, ihlas ve sünnete uygunluk.",
-    "2. Bu ilkeler birbirini tamamlar; bir tanesi bile eksik olursa ibadet hedefine ulaşamaz.",
-    "3. İbadetlerimizde disiplin ve süreklilik sağlamak Rabbimizle bağımızı pekiştirir.",
-    "[BAŞLIK] 2. İMAN VE NİYETİN ÖNEMİ",
-    "4. İman; ibadetin ön şartıdır; Allah'a ve inanç esaslarına inanmayan kişinin davranışları ibadet değeri kazanmaz.",
-    "5. Niyet; bir amelin kimin için yapıldığını belirler. İbadetler yalnızca Allah rızası için yapılır.",
-    "6. Niyet kalple yapılır, dil ile söylenmesi kalpteki kararı destekler.",
-    "7. Peygamberimiz amellerin niyetlere göre değer bulacağını bildirmiştir.",
-    "[BAŞLIK] 3. İHLAS VE SÜNNETE UYGUNLUK",
-    "8. İhlas; gösterişten ve çıkardan uzak durarak samimiyetle sadece Allah'ın rızasını dilemektir.",
-    "9. Kur'an-ı Kerim dini yalnızca Allah'a has kılarak kulluk etmemizi emreder.",
-    "10. Peygamberler dünyevi menfaatleri reddederek ihlasın en yüce örnekleri olmuşlardır.",
-    "11. Sünnete uygunluk; ibadetleri Peygamberimiz Hz. Muhammed'in (sav) öğrettiği ve uyguladığı şekilde yapmaktır.",
-    "12. İbadetlerin vakitleri, şekilleri ve şartları insanlar tarafından keyfi olarak değiştirilemez."
-  ],
   "conceptDefinitions": [
     {
       "concept": "İbadet",
@@ -34,8 +17,8 @@
       "definition": "Sözlükte samimi bağlılık, temizlik ve saflık anlamına gelen; ibadet ve davranışlarda yalnızca Allah'ın rızasını ve hoşnutluğunu gözetmektir."
     },
     {
-      "concept": "Sünnete Uygunluk",
-      "definition": "İbadet ve amellerin Sevgili Peygamberimiz Hz. Muhammed'in (sav) gösterdiği, bizzat uyguladığı ve açıkladığı şekil ve şartlara uygun olarak yerine getirilmesidir."
+      "definition": "İbadet ve amellerin Sevgili Peygamberimiz Hz. Muhammed'in (sav) gösterdiği, bizzat uyguladığı ve açıkladığı şekil ve şartlara uygun olarak yerine getirilmesidir.",
+      "concept": "Sünnete Uygunluk"
     },
     {
       "concept": "Riya (Gösteriş)",
@@ -46,12 +29,29 @@
       "definition": "İman temeline dayalı olarak Allah'ın rızasını kazanmak amacıyla yapılan her türlü hayırlı, dürüst ve faydalı davranıştır."
     },
     {
-      "concept": "Kelime-i Tevhid",
-      "definition": "Allah'ın bir ve tek olduğunu, Hz. Muhammed'in (sav) O'nun kulu ve elçisi olduğunu ilan eden temel inanç beyanıdır."
+      "definition": "Allah'ın bir ve tek olduğunu, Hz. Muhammed'in (sav) O'nun kulu ve elçisi olduğunu ilan eden temel inanç beyanıdır.",
+      "concept": "Kelime-i Tevhid"
     },
     {
-      "concept": "Devamlılık (İstikrar)",
-      "definition": "İbadetlerin ve güzel işlerin belirli dönemlerle sınırlı kalmayıp az da olsa bir ömür boyu düzenli bir disiplinle sürdürülmesidir."
+      "definition": "İbadetlerin ve güzel işlerin belirli dönemlerle sınırlı kalmayıp az da olsa bir ömür boyu düzenli bir disiplinle sürdürülmesidir.",
+      "concept": "Devamlılık (İstikrar)"
     }
+  ],
+  "notes": [
+    "[BAŞLIK] 1. İBADETİN TEMEL İLKELERİ NELERDİR?",
+    "1. İbadetlerin Allah katında geçerli ve kabul olması için dört temel ilke şarttır: İman, niyet, ihlas ve sünnete uygunluk.",
+    "2. Bu ilkeler birbirini tamamlar; bir tanesi bile eksik olursa ibadet hedefine ulaşamaz.",
+    "3. İbadetlerimizde disiplin ve süreklilik sağlamak Rabbimizle bağımızı pekiştirir.",
+    "[BAŞLIK] 2. İMAN VE NİYETİN ÖNEMİ",
+    "4. İman; ibadetin ön şartıdır; Allah'a ve inanç esaslarına inanmayan kişinin davranışları ibadet değeri kazanmaz.",
+    "5. Niyet; bir amelin kimin için yapıldığını belirler. İbadetler yalnızca Allah rızası için yapılır.",
+    "6. Niyet kalple yapılır, dil ile söylenmesi kalpteki kararı destekler.",
+    "7. Peygamberimiz amellerin niyetlere göre değer bulacağını bildirmiştir.",
+    "[BAŞLIK] 3. İHLAS VE SÜNNETE UYGUNLUK",
+    "8. İhlas; gösterişten ve çıkardan uzak durarak samimiyetle sadece Allah'ın rızasını dilemektir.",
+    "9. Kur'an-ı Kerim dini yalnızca Allah'a has kılarak kulluk etmemizi emreder.",
+    "10. Peygamberler dünyevi menfaatleri reddederek ihlasın en yüce örnekleri olmuşlardır.",
+    "11. Sünnete uygunluk; ibadetleri Peygamberimiz Hz. Muhammed'in (sav) öğrettiği ve uyguladığı şekilde yapmaktır.",
+    "12. İbadetlerin vakitleri, şekilleri ve şartları insanlar tarafından keyfi olarak değiştirilemez."
   ]
 }

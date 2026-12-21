@@ -1,32 +1,19 @@
 [
   {
     "id": "9ENWJZtT1B89V5vFGdY5",
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
     "content": {
       "text": "Muavvizeteyn"
     },
-    "topicId": "sKQLddYwFN48D7kA4yPd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
-    }
+    "createdAt": "2025-09-21T11:30:27.715Z",
+    "type": "concept",
+    "topicId": "sKQLddYwFN48D7kA4yPd"
   },
   {
     "id": "astOFiWJKP8LJHNZiKXG",
-    "type": "sorting",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758534520,
-      "nanoseconds": 585000000
-    },
-    "topicId": "sKQLddYwFN48D7kA4yPd",
     "unitId": "JiPLN1sC9hQG8PF6us3G",
     "content": {
-      "categories": [],
       "term": "",
       "items": [
         "Rahman ve rahîm olan Allah’ın adıyla",
@@ -36,165 +23,130 @@
         "Düğümlere üfleyenlerin şerrinden,",
         "Ve hased ettiği zaman hasedçinin şerrinden. (Allah’a sığınırım)."
       ],
-      "definition": "",
+      "categories": [],
       "text": "",
-      "title": "Felak Suresi Anlamı"
-    }
+      "title": "Felak Suresi Anlamı",
+      "definition": ""
+    },
+    "createdAt": "2025-09-22T09:48:40.585Z",
+    "topicId": "sKQLddYwFN48D7kA4yPd",
+    "type": "sorting",
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "bF0vZEjhd0HtldYsLhW0",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "content": {
+      "definition": "Kıskançlık",
+      "term": "Haset"
     },
     "topicId": "sKQLddYwFN48D7kA4yPd",
-    "content": {
-      "term": "Haset",
-      "definition": "Kıskançlık"
-    },
+    "type": "definition",
     "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "definition"
+    "createdAt": "2025-09-21T11:30:27.715Z"
   },
   {
     "id": "cw2PU40TDyg75wI6JjFc",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
-      "definition": "Felak ve Nâs surelerinin ikisine birden “kendileriyle Allah’a (cc) sığınılan” iki sure",
-      "term": "Muavvizeteyn"
+      "term": "Muavvizeteyn",
+      "definition": "Felak ve Nâs surelerinin ikisine birden “kendileriyle Allah’a (cc) sığınılan” iki sure"
     },
-    "topicId": "sKQLddYwFN48D7kA4yPd",
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
-    },
-    "type": "definition"
-  },
-  {
-    "id": "gW0xFeknhDe8yU9DELUv",
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "type": "concept",
     "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
-    },
-    "content": {
-      "text": "Haset"
-    },
+    "type": "definition",
+    "createdAt": "2025-09-21T11:30:27.715Z",
     "topicId": "sKQLddYwFN48D7kA4yPd"
   },
   {
-    "id": "gozvCk9b46UL5YXCTX8H",
+    "id": "gW0xFeknhDe8yU9DELUv",
     "topicId": "sKQLddYwFN48D7kA4yPd",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
-    },
+    "type": "concept",
+    "createdAt": "2025-09-21T11:30:27.715Z",
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "content": {
+      "text": "Haset"
+    }
+  },
+  {
+    "id": "gozvCk9b46UL5YXCTX8H",
+    "createdAt": "2025-09-21T11:30:27.715Z",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "topicId": "sKQLddYwFN48D7kA4yPd",
     "content": {
       "text": "Hz. Muhammed (sav), Felak ve Nâs surelerinin kötülüklere karşı sabah ve akşam üçer defa okunmasını tavsiye etmiş, kendisi de bunu uygulayarak Müslümanlara örnek olmuştur."
     },
     "type": "sentence",
-    "unitId": "JiPLN1sC9hQG8PF6us3G"
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "gt93upkVFZZclRqoavsm",
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "type": "definition",
-    "topicId": "sKQLddYwFN48D7kA4yPd",
-    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "definition": "Yaratılmış şeylerden gelebilecek her türlü kötülük.",
       "term": "Şer"
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767359815,
-      "nanoseconds": 15000000
-    }
-  },
-  {
-    "id": "nnuPjW8sBh9nwPNIGmta",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
-    },
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "type": "definition",
     "topicId": "sKQLddYwFN48D7kA4yPd",
-    "content": {
-      "text": "Felak"
-    },
-    "type": "concept",
+    "createdAt": "2026-01-02T13:16:55.015Z",
     "unitId": "JiPLN1sC9hQG8PF6us3G"
   },
   {
-    "id": "rdEQBQtYouilLrZAo3hT",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
+    "id": "nnuPjW8sBh9nwPNIGmta",
+    "content": {
+      "text": "Felak"
     },
     "courseId": "r5TWTCIlp018sP37lPL3",
+    "createdAt": "2025-09-21T11:30:27.715Z",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "type": "concept",
+    "topicId": "sKQLddYwFN48D7kA4yPd"
+  },
+  {
+    "id": "rdEQBQtYouilLrZAo3hT",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
     "type": "sentence",
     "topicId": "sKQLddYwFN48D7kA4yPd",
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "createdAt": "2025-09-21T11:30:27.715Z",
     "content": {
       "text": "Felak ve Nâs surelerinin ikisine birden “kendileriyle Allah’a (cc) sığınılan” anlamında “Muavvizeteyn” denir."
-    }
+    },
+    "courseId": "r5TWTCIlp018sP37lPL3"
   },
   {
     "id": "sOEARZDbB8YROIIe5MbT",
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "type": "definition",
+    "courseId": "r5TWTCIlp018sP37lPL3",
     "content": {
       "definition": "Sabah aydınlığı, şafak",
       "term": "Felak",
-      "text": "",
       "items": [],
+      "text": "",
       "categories": [],
       "title": ""
     },
+    "createdAt": "2025-09-21T11:30:27.715Z",
+    "type": "definition",
     "topicId": "sKQLddYwFN48D7kA4yPd",
-    "courseId": "r5TWTCIlp018sP37lPL3",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
-    }
+    "unitId": "JiPLN1sC9hQG8PF6us3G"
   },
   {
     "id": "uoNgHpwmPyvGWqWJsgPm",
     "content": {
       "text": "Şer"
     },
-    "topicId": "sKQLddYwFN48D7kA4yPd",
+    "createdAt": "2026-01-02T13:16:55.015Z",
     "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767359815,
-      "nanoseconds": 15000000
-    },
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "sKQLddYwFN48D7kA4yPd",
+    "type": "concept"
   },
   {
     "id": "vZbIENtDszJWRq9G1vsK",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758534058,
-      "nanoseconds": 981000000
-    },
     "courseId": "r5TWTCIlp018sP37lPL3",
-    "topicId": "sKQLddYwFN48D7kA4yPd",
     "content": {
       "title": "Felak Suresi",
+      "categories": [],
+      "text": "",
       "items": [
         "Bismillâhirraḥmânirraḥîm",
         "Ḳul eûzü birabbil felaḳ",
@@ -203,27 +155,23 @@
         "Ve min şerrin neffâsâti fil uḳad",
         "Ve min şerri ḥâsidin iẕâ ḥased"
       ],
-      "term": "",
-      "categories": [],
       "definition": "",
-      "text": ""
+      "term": ""
     },
+    "topicId": "sKQLddYwFN48D7kA4yPd",
     "type": "sorting",
-    "unitId": "JiPLN1sC9hQG8PF6us3G"
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "createdAt": "2025-09-22T09:40:58.981Z"
   },
   {
     "id": "x9u5XO7wMIrDujqzvIWd",
-    "unitId": "JiPLN1sC9hQG8PF6us3G",
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1758454227,
-      "nanoseconds": 715000000
-    },
     "content": {
       "text": "Felak suresi, adını birinci ayette geçen “sabah aydınlığı, şafak” anlamlarına gelen “felak” kelimesinden alır."
     },
-    "topicId": "sKQLddYwFN48D7kA4yPd",
-    "courseId": "r5TWTCIlp018sP37lPL3"
+    "type": "sentence",
+    "unitId": "JiPLN1sC9hQG8PF6us3G",
+    "createdAt": "2025-09-21T11:30:27.715Z",
+    "courseId": "r5TWTCIlp018sP37lPL3",
+    "topicId": "sKQLddYwFN48D7kA4yPd"
   }
 ]

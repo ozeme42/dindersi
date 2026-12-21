@@ -1,169 +1,125 @@
 [
   {
     "id": "6V5RroYgaQ5Ne0T1a5Rq",
-    "type": "concept",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "createdAt": "2026-01-01T12:24:07.847Z",
     "content": {
       "text": "Kevser (Kelime)"
-    }
+    },
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "type": "concept",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "GBVxf3WI6Dx5PsSR9v8R",
-    "type": "definition",
-    "content": {
-      "term": "Ebter",
-      "definition": "Soyu kesik, nesli devam etmeyen anlamına gelen hakaret ifadesi."
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "createdAt": "2026-01-01T12:24:07.847Z",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
+    "content": {
+      "definition": "Soyu kesik, nesli devam etmeyen anlamına gelen hakaret ifadesi.",
+      "term": "Ebter"
     }
   },
   {
     "id": "JcjNy9c58r0pcKjjCiP8",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "type": "definition",
     "content": {
-      "definition": "Cennette Hz. Peygamber’in müminlerle başında buluşacağı havuz.",
-      "term": "Kevser (Nehir)"
+      "term": "Kevser (Nehir)",
+      "definition": "Cennette Hz. Peygamber’in müminlerle başında buluşacağı havuz."
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "definition"
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp"
   },
   {
     "id": "LGMYpI8J31PyoTNuiTMj",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:24:07.847Z",
     "type": "concept",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
     "content": {
       "text": "Müşrik"
     },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "Qba9VoJhFsOKvOulhEQP",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "type": "concept",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "type": "concept",
     "content": {
       "text": "Kevser Suresi"
     },
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp"
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
     "id": "SLqbUB7JSdirRi1G3YpT",
-    "type": "concept",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "type": "concept",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
       "text": "Ebter"
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp"
+    }
   },
   {
     "id": "TdRuY2JZ19p2EdfUZaRl",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "type": "definition",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "definition",
+    "createdAt": "2026-01-01T12:24:07.847Z",
     "content": {
       "definition": "Bolluk, bereket, neslin çoğalması, maddi ve manevi çokluk.",
       "term": "Kevser (Kelime)"
     },
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "YBOVEeZwM1cpwPh18pKU",
-    "type": "sentence",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
       "text": "Peygamber'e teselli ve umut oldu."
     },
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255984,
-      "nanoseconds": 21000000
-    }
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence",
+    "createdAt": "2026-01-01T08:26:24.021Z",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp"
   },
   {
     "id": "aWZfxs7V5QJIl4rCFBSz",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kevser Suresi Kur'an'ın en suresidir."
     },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255984,
-      "nanoseconds": 21000000
-    },
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "type": "sentence",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+    "createdAt": "2026-01-01T08:26:24.021Z"
   },
   {
     "id": "eLZwMSmS4IZSNnPuzGha",
     "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "concept",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
       "text": "Nahr Suresi"
     },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    }
+    "createdAt": "2026-01-01T12:24:07.847Z"
   },
   {
     "id": "efUdRXEdqLa7HqGa1iuD",
-    "type": "definition",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
     "content": {
-      "term": "Nesil",
-      "definition": "Hz. Peygamber’in kızı Hz. Fatıma ile devam eden soyu."
+      "definition": "Hz. Peygamber’in kızı Hz. Fatıma ile devam eden soyu.",
+      "term": "Nesil"
     },
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "type": "definition",
     "topicId": "pJmdJ5QVZnQnPTR6EBbp",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
@@ -171,144 +127,108 @@
   {
     "id": "iJSHftcyhWa7YNB8EIgZ",
     "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "type": "concept",
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "content": {
       "text": "Kevser (Nehir)"
     },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o"
+    "type": "concept",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "nGtkKyGvc8zhouRoASgZ",
-    "type": "concept",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "createdAt": "2026-01-01T12:24:07.847Z",
     "content": {
       "text": "Nesil"
     },
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
+    "type": "concept",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ"
   },
   {
     "id": "njTR0z8mJGjEWPVh1GTN",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "content": {
-      "definition": "Allah’a ortak koşan, birden fazla tanrı olduğuna inanan kimse.",
-      "term": "Müşrik"
+      "term": "Müşrik",
+      "definition": "Allah’a ortak koşan, birden fazla tanrı olduğuna inanan kimse."
     },
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "type": "definition"
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp"
   },
   {
     "id": "pT2cE9GJRkoXdY2V5SNm",
+    "type": "sentence",
+    "createdAt": "2026-01-01T08:26:24.021Z",
     "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
     "content": {
       "text": "Namazda Fatiha sonrası okunur."
     },
-    "type": "sentence",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255984,
-      "nanoseconds": 21000000
-    }
-  },
-  {
-    "id": "uFISjEjPS8JQ9K4oAHsr",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "content": {
-      "term": "Nahr Suresi",
-      "definition": "İkinci ayetinde kurbandan söz edildiği için sureye verilen diğer isim."
-    },
-    "type": "definition"
-  },
-  {
-    "id": "uRHXHzietae7aT4BIiB5",
-    "type": "sentence",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255984,
-      "nanoseconds": 21000000
-    },
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "content": {
-      "text": "Bolluk, bereket, nehir demektir."
-    }
-  },
-  {
-    "id": "wAUJ0Inx0RsrRIoNX9Ka",
-    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "content": {
-      "definition": "",
-      "text": "Kevser suresi üç ayetten oluşur.",
-      "categories": [],
-      "term": "",
-      "title": "",
-      "items": []
-    },
-    "type": "sentence",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255984,
-      "nanoseconds": 21000000
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
-  },
-  {
-    "id": "xORUGJQTVWGJkKNLxoce",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767270247,
-      "nanoseconds": 847000000
-    },
-    "type": "definition",
-    "content": {
-      "term": "Kevser Suresi",
-      "definition": "Kur’an-ı Kerim’in üç ayetten oluşan en kısa suresi."
-    },
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
     "courseId": "9UqFYq2nwNkjBcq1mJ3o"
   },
   {
-    "id": "y7ajPIrQHtcuJ62aYEiB",
-    "type": "sentence",
-    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
-    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
-    "createdAt": {
-      "type": "firestore/timestamp/1.0",
-      "seconds": 1767255984,
-      "nanoseconds": 21000000
+    "id": "uFISjEjPS8JQ9K4oAHsr",
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "type": "definition",
+    "content": {
+      "definition": "İkinci ayetinde kurbandan söz edildiği için sureye verilen diğer isim.",
+      "term": "Nahr Suresi"
     },
     "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ"
+  },
+  {
+    "id": "uRHXHzietae7aT4BIiB5",
+    "createdAt": "2026-01-01T08:26:24.021Z",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "content": {
+      "text": "Bolluk, bereket, nehir demektir."
+    },
+    "type": "sentence"
+  },
+  {
+    "id": "wAUJ0Inx0RsrRIoNX9Ka",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "createdAt": "2026-01-01T08:26:24.021Z",
+    "content": {
+      "items": [],
+      "definition": "",
+      "text": "Kevser suresi üç ayetten oluşur.",
+      "title": "",
+      "categories": [],
+      "term": ""
+    },
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "type": "sentence"
+  },
+  {
+    "id": "xORUGJQTVWGJkKNLxoce",
+    "createdAt": "2026-01-01T12:24:07.847Z",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "type": "definition",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "content": {
+      "term": "Kevser Suresi",
+      "definition": "Kur’an-ı Kerim’in üç ayetten oluşan en kısa suresi."
+    }
+  },
+  {
+    "id": "y7ajPIrQHtcuJ62aYEiB",
     "content": {
       "text": "Allah'ın nimetlerine şükretmek içindir."
-    }
+    },
+    "unitId": "GzKsyNP1xTvEqZ7JwosQ",
+    "courseId": "9UqFYq2nwNkjBcq1mJ3o",
+    "createdAt": "2026-01-01T08:26:24.021Z",
+    "topicId": "pJmdJ5QVZnQnPTR6EBbp",
+    "type": "sentence"
   }
 ]

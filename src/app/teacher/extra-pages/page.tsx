@@ -39,6 +39,8 @@ import { cn } from '@/lib/utils';
 import { format } from 'date-fns';
 import { tr } from 'date-fns/locale';
 import { TeacherShell } from '@/components/teacher-shell';
+import { invalidateClientCurriculumVersion } from '@/lib/curriculum-fetch';
+import { useCurriculumAutoRefresh } from '@/hooks/use-curriculum-auto-refresh';
 
 export default function ExtraPagesManagement() {
     const [pages, setPages] = useState<any[]>([]);
@@ -82,18 +84,24 @@ export default function ExtraPagesManagement() {
         return Array.from(cats).sort();
     }, [pages]);
 
-    const fetchPages = async () => {
-        setIsLoading(true);
+    const fetchPages = async (silent = false) => {
+        if (!silent) setIsLoading(true);
         const res = await getExtraPages();
         if (res.success) {
             setPages(res.data || []);
         } else {
             toast({ title: "Hata", description: res.error, variant: "destructive" });
         }
-        setIsLoading(false);
+        if (!silent) setIsLoading(false);
     };
 
     useEffect(() => { fetchPages(); }, []);
+
+    // Başka sekmede ekstra sayfa değişince listeyi sessizce yenile; diyalog/kayıt sırasında duraklat.
+    useCurriculumAutoRefresh(
+        () => fetchPages(true),
+        { enabled: !isDialogOpen && !isCategoryDialogOpen && !isMoveDialogOpen && !isSaving }
+    );
 
     const { currentFolders, currentFiles } = useMemo(() => {
         const folderMap = new Map<string, number>();
@@ -184,6 +192,7 @@ export default function ExtraPagesManagement() {
         });
 
         if (res.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Başarılı", description: "Kaydedildi." });
             setIsDialogOpen(false);
             fetchPages();
@@ -196,6 +205,7 @@ export default function ExtraPagesManagement() {
     const handleDelete = async (id: string) => {
         const res = await deleteExtraPage(id);
         if (res.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Silindi", description: "Başarıyla silindi." });
             fetchPages();
         }
@@ -206,6 +216,7 @@ export default function ExtraPagesManagement() {
         setIsSaving(true);
         const res = await moveExtraPage(movingPage.id, newCat);
         if (res.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Taşındı", description: "Klasör güncellendi." });
             setIsMoveDialogOpen(false);
             fetchPages();
@@ -218,6 +229,7 @@ export default function ExtraPagesManagement() {
     const handleCategoryDelete = async (categoryName: string) => {
         const res = await deleteExtraPageCategory(categoryName);
         if (res.success) {
+            invalidateClientCurriculumVersion();
             toast({ title: "Klasör Silindi", description: `${res.count} döküman "Genel" klasörüne taşındı.` });
             fetchPages();
         }
