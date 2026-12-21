@@ -18,6 +18,8 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
+import { SmartboardQuickLaunch } from "@/components/smartboard-quick-launch";
+import { saveLastSmartboardLaunch } from "@/lib/smartboard-launch-history";
 
 const steps = [
   { id: 1, name: "Sınıf", icon: <Users className="h-5 w-5" /> },
@@ -486,7 +488,21 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
 
               <div className="pt-4 flex justify-center">
                   <Button asChild size="lg" className="w-full md:w-2/3 h-20 text-2xl font-black bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-[0_0_40px_rgba(16,185,129,0.3)] rounded-2xl transition-all hover:scale-105 active:scale-95 group">
-                    <Link href={getGameUrl()}>
+                    <Link
+                        href={getGameUrl()}
+                        onClick={() =>
+                            saveLastSmartboardLaunch('fetih-oyunu', {
+                                href: getGameUrl(),
+                                selection: {
+                                    className: selection.className,
+                                    courseName: selection.courseName,
+                                    unitName: selection.unitName,
+                                    topicName: selection.topicName,
+                                },
+                                label: teams.map(t => t.name).filter(Boolean).join(' · ') || undefined,
+                            })
+                        }
+                    >
                         <Map className="mr-4 h-8 w-8 group-hover:rotate-12 transition-transform" /> FETİH BAŞLASIN
                     </Link>
                   </Button>
@@ -556,6 +572,8 @@ export function FetihOyunuSetupClientPage({ gameConfig }: { gameConfig: any }) {
                 })}
             </div>
         </div>
+
+        <SmartboardQuickLaunch gameKey="fetih-oyunu" variant="dark" />
 
         {/* Ana İçerik Kartı */}
         <div className="mt-8 flex-grow flex flex-col">

@@ -15,6 +15,8 @@ import { SelectionGrid } from "@/components/selection-grid";
 import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { Loader2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { SmartboardQuickLaunch } from "@/components/smartboard-quick-launch";
+import { saveLastSmartboardLaunch } from "@/lib/smartboard-launch-history";
 
 const steps = [
   { id: 1, name: "Sınıf", icon: <Users className="h-5 w-5" /> },
@@ -247,7 +249,20 @@ export function HizliButonSetupClientPage({ gameConfig }: { gameConfig: any }) {
                         </CardContent>
                         <CardFooter>
                             <Button asChild className="w-full h-16 text-xl font-bold bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-500 hover:to-orange-500 shadow-[0_0_20px_rgba(220,38,38,0.4)]">
-                                <Link href={getGameUrl()}>
+                                <Link
+                                    href={getGameUrl()}
+                                    onClick={() =>
+                                        saveLastSmartboardLaunch('hizli-buton', {
+                                            href: getGameUrl(),
+                                            selection: {
+                                                className: selection.className,
+                                                courseName: selection.courseName,
+                                                unitName: selection.unitName,
+                                                topicName: selection.topicName,
+                                            },
+                                        })
+                                    }
+                                >
                                     <Zap className="mr-3 h-6 w-6"/> Yarışı Başlat
                                 </Link>
                             </Button>
@@ -313,6 +328,8 @@ export function HizliButonSetupClientPage({ gameConfig }: { gameConfig: any }) {
               })}
           </div>
         </div>
+
+        <SmartboardQuickLaunch gameKey="hizli-buton" variant="dark" className="mb-6" />
 
         <Card className="bg-slate-900/60 backdrop-blur-xl border border-white/10 shadow-2xl flex-grow flex flex-col overflow-hidden">
           <CardHeader className="border-b border-white/5 pb-4">

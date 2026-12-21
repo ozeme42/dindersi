@@ -22,6 +22,8 @@ import { ChevronDown } from "lucide-react";
 import { QUESTION_TYPES, DIFFICULTY_LEVELS } from "@/lib/game-config";
 import { useSearchParams } from "next/navigation";
 import { TeacherShell } from "@/components/teacher-shell";
+import { SmartboardQuickLaunch } from "@/components/smartboard-quick-launch";
+import { saveLastSmartboardLaunch } from "@/lib/smartboard-launch-history";
 
 
 const steps = [
@@ -305,7 +307,21 @@ export function SmartboardBireyselClientPage({ gameConfig, gameName, gamePath, g
                     </CardContent>
                     <CardFooter>
                         <Button asChild className="w-full h-12 bg-emerald-600 hover:bg-emerald-500 text-white text-lg font-bold">
-                            <Link href={getGameUrl()}>
+                            <Link
+                                href={getGameUrl()}
+                                onClick={() =>
+                                    saveLastSmartboardLaunch('bireysel', {
+                                        href: getGameUrl(),
+                                        selection: {
+                                            className: selection.className,
+                                            courseName: selection.courseName,
+                                            unitName: selection.unitName,
+                                            topicName: selection.topicName,
+                                        },
+                                        label: finalGameName,
+                                    })
+                                }
+                            >
                                 <PartyPopper className="mr-2 h-5 w-5"/> Yarışmayı Başlat
                             </Link>
                         </Button>
@@ -327,6 +343,7 @@ export function SmartboardBireyselClientPage({ gameConfig, gameName, gamePath, g
         maxWidthClass="max-w-5xl"
     >
       <div className="flex flex-col space-y-6">
+        <SmartboardQuickLaunch gameKey="bireysel" variant="light" />
         {/* Stepper */}
         <div className="flex justify-center items-center py-2 px-4">
           <div className="relative flex items-center justify-between w-full max-w-4xl">

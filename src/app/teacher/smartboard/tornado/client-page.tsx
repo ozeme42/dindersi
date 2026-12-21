@@ -15,6 +15,8 @@ import { useAuth } from "@/context/auth-context";
 import { SelectionGrid } from "@/components/selection-grid";
 import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 import { Loader2 } from "lucide-react";
+import { SmartboardQuickLaunch } from "@/components/smartboard-quick-launch";
+import { saveLastSmartboardLaunch } from "@/lib/smartboard-launch-history";
 
 const steps = [
   { id: 1, name: "Sınıf", icon: <Users className="h-5 w-5" /> },
@@ -259,7 +261,22 @@ export function TornadoSetupClientPage() {
                           
                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                               {/* Tek Kişilik Mod */}
-                              <Link href={getGameUrl(1)} className="group block h-full">
+                              <Link
+                                  href={getGameUrl(1)}
+                                  onClick={() =>
+                                      saveLastSmartboardLaunch('tornado', {
+                                          href: getGameUrl(1),
+                                          selection: {
+                                              className: selection.className,
+                                              courseName: selection.courseName,
+                                              unitName: selection.unitName,
+                                              topicName: selection.topicName,
+                                          },
+                                          label: 'Tek Kişi',
+                                      })
+                                  }
+                                  className="group block h-full"
+                              >
                                   <div className="bg-gradient-to-br from-cyan-600 to-blue-700 p-8 rounded-3xl h-full flex flex-col items-center justify-center text-center shadow-lg transform transition-all duration-300 group-hover:scale-105 group-hover:shadow-cyan-500/30 border border-white/10">
                                       <Users className="h-16 w-16 text-white mb-4 opacity-80 group-hover:opacity-100 transition-opacity"/>
                                       <h4 className="text-3xl font-black text-white uppercase tracking-wide">Tek Kişi</h4>
@@ -269,19 +286,64 @@ export function TornadoSetupClientPage() {
       
                               {/* Takım Modları */}
                               <div className="grid grid-cols-1 gap-3 h-full">
-                                  <Link href={getGameUrl(2)} className="block group">
+                                  <Link
+                                      href={getGameUrl(2)}
+                                      onClick={() =>
+                                          saveLastSmartboardLaunch('tornado', {
+                                              href: getGameUrl(2),
+                                              selection: {
+                                                  className: selection.className,
+                                                  courseName: selection.courseName,
+                                                  unitName: selection.unitName,
+                                                  topicName: selection.topicName,
+                                              },
+                                              label: '2 Takım',
+                                          })
+                                      }
+                                      className="block group"
+                                  >
                                       <div className="bg-slate-800 hover:bg-rose-600 p-4 rounded-2xl flex items-center justify-between px-6 transition-all border border-white/5 group-hover:border-rose-400/50">
                                           <span className="text-xl font-bold text-white">2 Takım</span>
                                           <Users className="h-6 w-6 text-slate-400 group-hover:text-white"/>
                                       </div>
                                   </Link>
-                                   <Link href={getGameUrl(3)} className="block group">
+                                   <Link
+                                      href={getGameUrl(3)}
+                                      onClick={() =>
+                                          saveLastSmartboardLaunch('tornado', {
+                                              href: getGameUrl(3),
+                                              selection: {
+                                                  className: selection.className,
+                                                  courseName: selection.courseName,
+                                                  unitName: selection.unitName,
+                                                  topicName: selection.topicName,
+                                              },
+                                              label: '3 Takım',
+                                          })
+                                      }
+                                      className="block group"
+                                  >
                                       <div className="bg-slate-800 hover:bg-emerald-600 p-4 rounded-2xl flex items-center justify-between px-6 transition-all border border-white/5 group-hover:border-emerald-400/50">
                                           <span className="text-xl font-bold text-white">3 Takım</span>
                                           <Users className="h-6 w-6 text-slate-400 group-hover:text-white"/>
                                       </div>
                                   </Link>
-                                   <Link href={getGameUrl(4)} className="block group">
+                                   <Link
+                                      href={getGameUrl(4)}
+                                      onClick={() =>
+                                          saveLastSmartboardLaunch('tornado', {
+                                              href: getGameUrl(4),
+                                              selection: {
+                                                  className: selection.className,
+                                                  courseName: selection.courseName,
+                                                  unitName: selection.unitName,
+                                                  topicName: selection.topicName,
+                                              },
+                                              label: '4 Takım',
+                                          })
+                                      }
+                                      className="block group"
+                                  >
                                       <div className="bg-slate-800 hover:bg-amber-600 p-4 rounded-2xl flex items-center justify-between px-6 transition-all border border-white/5 group-hover:border-amber-400/50">
                                           <span className="text-xl font-bold text-white">4 Takım</span>
                                           <Users className="h-6 w-6 text-slate-400 group-hover:text-white"/>
@@ -367,6 +429,8 @@ export function TornadoSetupClientPage() {
                         })}
                     </div>
                 </div>
+
+                <SmartboardQuickLaunch gameKey="tornado" variant="dark" />
 
                 {/* Ana İçerik Kartı */}
                 <div className="mt-12">

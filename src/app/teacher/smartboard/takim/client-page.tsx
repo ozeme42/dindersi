@@ -12,6 +12,8 @@ import type { Course, Unit, Topic, SchoolClass } from "@/lib/types";
 import { SelectionGrid } from "@/components/selection-grid";
 import { TeacherShell } from "@/components/teacher-shell";
 import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
+import { SmartboardQuickLaunch } from "@/components/smartboard-quick-launch";
+import { saveLastSmartboardLaunch } from "@/lib/smartboard-launch-history";
 
 // Adımlar (Ayarlar ve Takım Oluşturma kaldırıldı)
 const steps = [
@@ -267,7 +269,20 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
                     </CardContent>
                     <CardFooter>
                         <Button asChild className="w-full h-12 bg-purple-600 hover:bg-purple-500 text-white text-lg font-bold">
-                            <Link href={getGameUrl()}>
+                            <Link
+                                href={getGameUrl()}
+                                onClick={() =>
+                                    saveLastSmartboardLaunch('takim', {
+                                        href: getGameUrl(),
+                                        selection: {
+                                            className: selection.className,
+                                            courseName: selection.courseName,
+                                            unitName: selection.unitName,
+                                            topicName: selection.topicName,
+                                        },
+                                    })
+                                }
+                            >
                                 <PartyPopper className="mr-2 h-5 w-5"/> Yarışmayı Başlat
                             </Link>
                         </Button>
@@ -290,6 +305,7 @@ type EnrichedCourse = Course & { units?: (Unit & { topics?: Topic[] })[] };
         maxWidthClass="max-w-5xl"
     >
       <div className="flex flex-col space-y-6">
+        <SmartboardQuickLaunch gameKey="takim" variant="light" />
         {/* Adım Göstergesi (Stepper) */}
         <div className="flex justify-center items-center py-2 px-4">
           <div className="relative flex items-center justify-between w-full max-w-4xl">
