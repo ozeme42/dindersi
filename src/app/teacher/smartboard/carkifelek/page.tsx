@@ -303,6 +303,57 @@ export default function WheelOfFortunePage() {
         try { playSound('pop'); } catch (e) {}
     };
 
+    // Akıllı tahta kısayolları: Boşluk/Enter çevir, F tam ekran, Esc kapat
+    useEffect(() => {
+        const onKeyDown = (e: KeyboardEvent) => {
+            if (e.ctrlKey || e.metaKey || e.altKey) return;
+            const target = e.target as HTMLElement | null;
+            const isTyping =
+                !!target &&
+                (target.tagName === 'INPUT' ||
+                    target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' ||
+                    target.isContentEditable);
+
+            if (e.key === 'Escape') {
+                if (winner) {
+                    e.preventDefault();
+                    setWinner(null);
+                } else if (isWheelFullscreen) {
+                    e.preventDefault();
+                    setIsWheelFullscreen(false);
+                }
+                return;
+            }
+
+            if (isTyping) return;
+
+            if (e.key.toLowerCase() === 'f') {
+                if (document.querySelector('[role="dialog"][aria-modal="true"]')) return;
+                e.preventDefault();
+                setIsWheelFullscreen(prev => !prev);
+                return;
+            }
+
+            const isInteractive =
+                !!target &&
+                (target.tagName === 'BUTTON' ||
+                    target.tagName === 'A' ||
+                    target.tagName === 'INPUT' ||
+                    target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' ||
+                    target.isContentEditable);
+
+            if ((e.key === ' ' || e.key === 'Enter') && !isInteractive && !winner && !isRolling && students.length >= 2) {
+                if (document.querySelector('[role="dialog"][aria-modal="true"]')) return;
+                e.preventDefault();
+                spinWheel();
+            }
+        };
+        window.addEventListener('keydown', onKeyDown);
+        return () => window.removeEventListener('keydown', onKeyDown);
+    }, [winner, isWheelFullscreen, isRolling, students]);
+
     const getCoordinatesForPercent = (percent: number) => {
         const x = Math.cos(2 * Math.PI * percent);
         const y = Math.sin(2 * Math.PI * percent);
@@ -338,10 +389,12 @@ export default function WheelOfFortunePage() {
 
                 <div className="flex items-center gap-2">
                     <Button 
+                        type="button"
                         size="sm" 
                         variant="secondary"
                         onClick={() => setIsWheelFullscreen(true)} 
-                        className="h-10 bg-slate-800 hover:bg-slate-700 text-white border border-white/10 rounded-xl font-bold text-xs"
+                        title="Tam Ekran (F)"
+                        className="h-10 bg-slate-800 hover:bg-slate-700 text-white border border-white/10 rounded-xl font-bold text-xs cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                     >
                         <Maximize2 className="mr-1.5 h-4 w-4"/> Tam Ekran
                     </Button>
@@ -428,13 +481,18 @@ export default function WheelOfFortunePage() {
                         </div>
 
                          <Button 
+                            type="button"
                             size="lg" 
                             onClick={spinWheel} 
                             disabled={isRolling || students.length < 2}
-                            className="w-full h-16 sm:h-20 text-2xl font-black bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:from-indigo-500 hover:to-pink-500 shadow-xl shadow-purple-900/30 rounded-2xl transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-50"
+                            title="Çarkı Çevir (Boşluk)"
+                            className="w-full h-16 sm:h-20 text-2xl font-black bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:from-indigo-500 hover:to-pink-500 shadow-xl shadow-purple-900/30 rounded-2xl transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-50 cursor-pointer disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                         >
                             {isRolling ? "ÇARK DÖNÜYOR..." : "ÇARKI ÇEVİR"}
                         </Button>
+                        <p className="text-center text-[11px] font-semibold text-slate-500">
+                            Boşluk: Çevir · F: Tam Ekran · Esc: Kapat
+                        </p>
                      </div>
                  )}
                  
@@ -449,13 +507,21 @@ export default function WheelOfFortunePage() {
                      {isWheelFullscreen && (
                          <div className="absolute top-6 right-6 z-50 flex gap-3">
                             <Button 
+                                type="button"
                                 onClick={spinWheel} 
                                 disabled={isRolling || students.length < 2} 
-                                className="h-14 px-8 text-xl font-black bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white rounded-2xl shadow-lg"
+                                title="Çarkı Çevir (Boşluk)"
+                                className="h-14 px-8 text-xl font-black bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white rounded-2xl shadow-lg cursor-pointer active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                             >
                                 {isRolling ? "Dönüyor..." : "Çarkı Çevir"}
                             </Button>
-                            <Button onClick={() => setIsWheelFullscreen(false)} className="bg-slate-800/90 hover:bg-slate-700 text-white rounded-2xl h-14 w-14 border border-white/15 shadow-md">
+                            <Button
+                                type="button"
+                                onClick={() => setIsWheelFullscreen(false)}
+                                title="Tam Ekrandan Çık (Esc)"
+                                aria-label="Tam ekrandan çık"
+                                className="bg-slate-800/90 hover:bg-slate-700 text-white rounded-2xl h-14 w-14 border border-white/15 shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                            >
                                 <Minimize2 className="h-6 w-6"/>
                             </Button>
                          </div>
@@ -529,17 +595,26 @@ export default function WheelOfFortunePage() {
                          </div>
                          
                          {/* Merkez Buton */}
-                         <div 
-                            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full border-[8px] border-slate-900 shadow-[0_0_40px_rgba(255,255,255,0.4)] flex items-center justify-center z-20 cursor-pointer hover:scale-105 active:scale-95 transition-transform group"
+                         <button
+                            type="button"
                             onClick={spinWheel}
+                            disabled={isRolling || students.length < 2}
+                            aria-label="Çarkı çevir"
+                            title="Çarkı Çevir (Boşluk)"
+                            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full border-[8px] border-slate-900 shadow-[0_0_40px_rgba(255,255,255,0.4)] flex items-center justify-center z-20 cursor-pointer hover:scale-105 active:scale-95 transition-transform group disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80"
                          >
                              <div className="absolute inset-0 bg-gradient-to-br from-white to-slate-200 rounded-full" />
-                             <span className="relative text-slate-900 font-black text-lg sm:text-xl tracking-tight group-hover:text-purple-600 transition-colors">ÇEVİR</span>
-                         </div>
+                             <span className="relative text-slate-900 font-black text-lg sm:text-xl tracking-tight group-hover:text-purple-600 transition-colors">{isRolling ? '...' : 'ÇEVİR'}</span>
+                         </button>
 
                          {/* Kazanan Modalı */}
                          {winner && !isRolling && (
-                             <div className="absolute inset-0 z-50 flex items-center justify-center">
+                             <div
+                                role="dialog"
+                                aria-modal="true"
+                                aria-label="Çark kazananı"
+                                className="absolute inset-0 z-50 flex items-center justify-center"
+                             >
                                  <div className="absolute inset-0 bg-black/80 backdrop-blur-md animate-in fade-in duration-300" />
                                  <div className="relative z-50 text-center animate-in zoom-in-75 duration-300 p-8 sm:p-10 bg-slate-900 border-4 border-yellow-500 rounded-[2.5rem] shadow-[0_0_100px_rgba(234,179,8,0.7)] max-w-md w-full mx-4">
                                      <PartyPopper className="w-16 h-16 text-yellow-400 mx-auto mb-4 animate-bounce" />
@@ -558,19 +633,22 @@ export default function WheelOfFortunePage() {
 
                                      <div className="grid grid-cols-2 gap-3">
                                          <Button 
+                                            type="button"
                                             onClick={removeCurrentStudent} 
                                             variant="destructive" 
-                                            className="h-14 text-base font-black rounded-xl border border-rose-700 bg-rose-600 hover:bg-rose-500 shadow-md"
+                                            className="h-14 text-base font-black rounded-xl border border-rose-700 bg-rose-600 hover:bg-rose-500 shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
                                          >
                                              <UserMinus className="mr-2 h-5 w-5"/> Listeden Çıkar
                                          </Button>
                                          <Button 
+                                            type="button"
                                             onClick={() => setWinner(null)} 
-                                            className="h-14 text-base font-black bg-emerald-600 hover:bg-emerald-500 border border-emerald-400 text-white rounded-xl shadow-md"
+                                            className="h-14 text-base font-black bg-emerald-600 hover:bg-emerald-500 border border-emerald-400 text-white rounded-xl shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
                                          >
                                              Devam Et
                                          </Button>
                                      </div>
+                                     <p className="mt-4 text-[11px] font-semibold text-slate-500">Esc ile kapat</p>
                                  </div>
                              </div>
                          )}
