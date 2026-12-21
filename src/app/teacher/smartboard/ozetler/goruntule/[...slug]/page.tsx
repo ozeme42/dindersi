@@ -51,6 +51,42 @@ function OzetDisplayPage() {
         window.addEventListener('message', handleWindowMessage);
         return () => window.removeEventListener('message', handleWindowMessage);
     }, []);
+
+    const structuredOzet = parseStructuredSummary(content?.htmlContent || '');
+    const isStructuredOzet = !!structuredOzet;
+
+    // Akıllı tahta kısayolları: + / - / 0 ile yakınlaştırma (etkileşimli özet dışında)
+    useEffect(() => {
+        if (isStructuredOzet || smartboardModal.isOpen) return;
+        const onKeyDown = (e: KeyboardEvent) => {
+            if (e.ctrlKey || e.metaKey || e.altKey) return;
+            const target = e.target as HTMLElement | null;
+            if (
+                target &&
+                (target.tagName === 'INPUT' ||
+                    target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' ||
+                    target.isContentEditable)
+            ) {
+                return;
+            }
+            if (document.querySelector('[role="dialog"]:not([data-state="closed"]), [role="alertdialog"]:not([data-state="closed"])')) {
+                return;
+            }
+            if (e.key === '+' || e.key === '=') {
+                e.preventDefault();
+                setZoomLevel((z) => Math.min(2.5, +(z + 0.1).toFixed(2)));
+            } else if (e.key === '-' || e.key === '_') {
+                e.preventDefault();
+                setZoomLevel((z) => Math.max(0.5, +(z - 0.1).toFixed(2)));
+            } else if (e.key === '0') {
+                e.preventDefault();
+                setZoomLevel(1);
+            }
+        };
+        window.addEventListener('keydown', onKeyDown);
+        return () => window.removeEventListener('keydown', onKeyDown);
+    }, [isStructuredOzet, smartboardModal.isOpen]);
     
     const backUrl = `/teacher/smartboard/ozetler?courseId=${courseId}`;
 
@@ -185,11 +221,13 @@ function OzetDisplayPage() {
                 </div>
 
                 <div className="flex items-center gap-2">
-                     <div className="flex items-center bg-slate-800/80 rounded-lg p-1 border border-white/10 mr-2">
-                        <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.max(0.5, z - 0.1))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md"><Minus className="h-4 w-4"/></Button>
-                        <span className="text-[10px] font-bold text-slate-400 w-10 text-center">ZOOM</span>
-                        <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.min(2.5, z + 0.1))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md"><Plus className="h-4 w-4"/></Button>
-                    </div>
+                     {!structuredOzet && (
+                         <div className="flex items-center bg-slate-800/80 rounded-lg p-1 border border-white/10 mr-2">
+                            <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.max(0.5, +(z - 0.1).toFixed(2)))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md cursor-pointer active:scale-90" title="Uzaklaştır (-)" aria-label="Uzaklaştır"><Minus className="h-4 w-4"/></Button>
+                            <Button variant="ghost" size="sm" onClick={() => setZoomLevel(1)} className="h-8 px-1.5 text-[10px] font-black text-slate-300 hover:bg-white/10 rounded-md cursor-pointer tabular-nums" title="Yakınlaştırmayı sıfırla (%100)" aria-label={`Yakınlaştırma yüzde ${Math.round(zoomLevel * 100)}, sıfırlamak için tıkla`}>%{Math.round(zoomLevel * 100)}</Button>
+                            <Button variant="ghost" size="icon" onClick={() => setZoomLevel(z => Math.min(2.5, +(z + 0.1).toFixed(2)))} className="h-8 w-8 text-white hover:bg-white/10 rounded-md cursor-pointer active:scale-90" title="Yakınlaştır (+)" aria-label="Yakınlaştır"><Plus className="h-4 w-4"/></Button>
+                        </div>
+                     )}
                     
                     {!isFullscreen && (
                         <Button variant="outline" asChild size="sm" className="hidden md:flex border-white/10 text-slate-300 hover:text-white hover:bg-white/5 h-9">
@@ -220,37 +258,31 @@ function OzetDisplayPage() {
                     "w-full h-full overflow-hidden transition-all duration-300",
                     isFullscreen ? "rounded-none" : "rounded-2xl border-4 border-slate-800 shadow-2xl bg-white ring-1 ring-white/10"
                 )}>
-                    {(() => {
-                        const structuredOzet = parseStructuredSummary(content.htmlContent);
-                        if (structuredOzet) {
-                            return (
-                                <div className="w-full h-full overflow-y-auto bg-slate-50 p-4">
-                                    <StructuredSummaryViewer
-                                        summary={structuredOzet}
-                                        showToolbar={true}
-                                        enablePrintPortal={true}
-                                        onOpenSmartboardSection={(sections, index) =>
-                                            setSmartboardModal({
-                                                isOpen: true,
-                                                sections,
-                                                currentIndex: index,
-                                            })
-                                        }
-                                    />
-                                </div>
-                            );
-                        }
-                        return (
-                            <iframe
-                                srcDoc={prepareNotebookSheetForIframe(content.htmlContent, zoomLevel)}
-                                className="w-full h-full border-0 block bg-white"
-                                title={content.title}
-                                sandbox="allow-scripts allow-same-origin allow-modals"
-                                allow="fullscreen"
-                                allowFullScreen
+                    {structuredOzet ? (
+                        <div className="w-full h-full overflow-y-auto bg-slate-50 p-4">
+                            <StructuredSummaryViewer
+                                summary={structuredOzet}
+                                showToolbar={true}
+                                enablePrintPortal={true}
+                                onOpenSmartboardSection={(sections, index) =>
+                                    setSmartboardModal({
+                                        isOpen: true,
+                                        sections,
+                                        currentIndex: index,
+                                    })
+                                }
                             />
-                        );
-                    })()}
+                        </div>
+                    ) : (
+                        <iframe
+                            srcDoc={prepareNotebookSheetForIframe(content.htmlContent, zoomLevel)}
+                            className="w-full h-full border-0 block bg-white"
+                            title={content.title}
+                            sandbox="allow-scripts allow-same-origin allow-modals"
+                            allow="fullscreen"
+                            allowFullScreen
+                        />
+                    )}
                 </div>
             </div>
 
