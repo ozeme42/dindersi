@@ -74,6 +74,7 @@ const SHORTCUT_GROUPS: ShortcutGroup[] = [
             { keys: ['O'], label: 'Yazı tipini değiştir' },
             { keys: ['P'], label: 'Arka plan desenini değiştir' },
             { keys: ['H'], label: 'Üst menüyü sabitle / gizle' },
+            { keys: ['F'], label: 'Tam ekranı aç / kapat' },
             { keys: ['-', '+'], label: 'Yazı boyutunu küçült / büyüt' },
             { keys: ['?'], label: 'Bu kısayol panelini aç / kapat' },
         ],

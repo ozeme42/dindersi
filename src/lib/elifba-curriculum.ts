@@ -910,6 +910,7 @@ export function getStageItemMeta(stageId: string, itemIndex: number): {
         const meta = stageMetaTable[itemIndex];
         return {
             name: meta.name,
+            reading,
             arabic: meta.arabic,
             desc: meta.desc,
             img: asset?.img,
@@ -922,6 +923,7 @@ export function getStageItemMeta(stageId: string, itemIndex: number): {
         const meta = CUZ1_LETTER_META[itemIndex];
         return {
             name: meta.name,
+            reading,
             arabic: meta.arabic,
             desc: meta.desc,
             img: asset?.img,

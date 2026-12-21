@@ -143,7 +143,7 @@ export function ClassQuranReportDialog({
                 if (st === '-' || st === 'o') {
                     const meta = getStageItemMeta(stageObj.id, i);
                     repeatLetters.push({
-                        name: meta?.name || `#${i}`,
+                        name: meta?.reading || meta?.name || `#${i}`,
                         arabic: meta?.arabic,
                         desc: meta?.desc,
                         status: st

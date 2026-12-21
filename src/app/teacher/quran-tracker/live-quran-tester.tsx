@@ -772,6 +772,21 @@ export function LiveQuranTester({
 
     // Aşama / Harf Bilgisi (Zengin Karakter & Mahreç Meta Verisi)
     const letterMeta = getStageItemMeta(currentStage.id, currentItemIndex);
+    const letterReading = letterMeta?.reading || letterMeta?.name || '';
+    const letterLabel = letterMeta
+        ? letterMeta.reading && letterMeta.reading !== letterMeta.name
+            ? `${letterMeta.name} • ${letterMeta.reading}${letterMeta.arabic ? ` (${letterMeta.arabic})` : ''}`
+            : letterMeta.arabic
+            ? `${letterMeta.name} (${letterMeta.arabic})`
+            : letterMeta.name
+        : '';
+    const letterHint = letterMeta
+        ? letterMeta.reading && letterMeta.reading !== letterMeta.name
+            ? `${letterMeta.name}: ${letterMeta.reading}`
+            : letterMeta.desc
+            ? `${letterMeta.name} — ${letterMeta.desc}`
+            : letterMeta.name
+        : '';
 
     const latestHandlersRef = useRef<QuranRemoteActionHandlers>({});
     latestHandlersRef.current = {
@@ -796,8 +811,11 @@ export function LiveQuranTester({
             ? visibleItemIndices.map(n => getStageItemMeta(currentStage.id, n)?.arabic || `#${n}`).join('  •  ')
             : (letterMeta?.arabic || `#${currentItemIndex}`);
         const latin = cardsPerView > 1
-            ? visibleItemIndices.map(n => getStageItemMeta(currentStage.id, n)?.name || `#${n}`).join(' | ')
-            : (letterMeta?.name || `${currentStage.shortTitle} #${currentItemIndex}`);
+            ? visibleItemIndices.map(n => {
+                const m = getStageItemMeta(currentStage.id, n);
+                return m?.reading || m?.name || `#${n}`;
+            }).join(' | ')
+            : (letterReading || `${currentStage.shortTitle} #${currentItemIndex}`);
 
         onRemoteStateChange(
             {
@@ -857,6 +875,10 @@ export function LiveQuranTester({
         visibleItemIndices,
         letterMeta?.arabic,
         letterMeta?.name,
+        letterMeta?.reading,
+        letterReading,
+        letterLabel,
+        letterHint,
     ]);
 
     if (!student) return null;
@@ -1351,9 +1373,7 @@ export function LiveQuranTester({
                                             <span className="truncate rounded-xl border border-slate-200/90 bg-white/95 px-2.5 py-1.5 text-xs font-black text-slate-800 shadow-md backdrop-blur-sm sm:px-3 sm:py-2 sm:text-sm">
                                                 {hideHints
                                                     ? `${currentStage.shortTitle} #${currentItemIndex}`
-                                                    : (letterMeta
-                                                        ? (letterMeta.arabic ? `${letterMeta.name} (${letterMeta.arabic})` : letterMeta.name)
-                                                        : `${currentStage.shortTitle} #${currentItemIndex}`)}
+                                                    : (letterLabel || `${currentStage.shortTitle} #${currentItemIndex}`)}
                                             </span>
                                         </div>
 
@@ -1424,7 +1444,7 @@ export function LiveQuranTester({
                                             }}
                                             title={`${hideHints
                                                 ? 'Okunuş ipucu gizli — göstermek için dokunun [H]'
-                                                : (letterMeta?.desc ? `${letterMeta.name} — ${letterMeta.desc}` : (letterMeta?.name || `${currentStage.title} · #${currentItemIndex}`)) + ' — gizlemek için dokunun [H]'}`}
+                                                : (letterHint || `${currentStage.title} · #${currentItemIndex}`) + ' — gizlemek için dokunun [H]'}`}
                                             className={cn(
                                                 "absolute bottom-2.5 left-2.5 z-20 flex h-10 max-w-[calc(100%-7rem)] touch-manipulation cursor-pointer items-center gap-2 rounded-2xl border-2 border-b-[3px] px-3 text-xs font-black shadow-md backdrop-blur-sm transition-all active:translate-y-[1px] active:scale-[0.98] sm:bottom-4 sm:left-4 sm:h-11 sm:px-4 sm:text-sm",
                                                 hideHints
@@ -1438,9 +1458,7 @@ export function LiveQuranTester({
                                             <span className="truncate">
                                                 {hideHints
                                                     ? 'Okunuş Gizlendi — Öğrenci Okuyor'
-                                                    : (letterMeta?.desc
-                                                        ? `${letterMeta.name} — ${letterMeta.desc}`
-                                                        : (letterMeta?.name || `${currentStage.title} · #${currentItemIndex}`))}
+                                                    : (letterHint || `${currentStage.title} · #${currentItemIndex}`)}
                                             </span>
                                             <span className="hidden shrink-0 rounded-lg border border-slate-200 bg-white/80 px-1.5 py-0.5 font-mono text-[10px] text-slate-500 sm:inline">
                                                 [H]
@@ -1544,7 +1562,7 @@ export function LiveQuranTester({
                                                             cardsPerView === 4 &&
                                                                 "rounded-lg bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-600 px-2 py-[3px] text-[10px] text-white shadow-md ring-1 ring-white/30"
                                                         )}>
-                                                            #{itemNum}{!hideHints && meta?.name && cardsPerView !== 4 ? ` • ${meta.name}` : ''}
+                                                            #{itemNum}{!hideHints && (meta?.reading || meta?.name) && cardsPerView !== 4 ? ` • ${meta?.reading || meta?.name}` : ''}
                                                         </span>
                                                         {asset?.audio && (
                                                             <button

@@ -172,21 +172,21 @@ export function StudentShareReportDialog({
             if (st === '-') {
                 wrongList.push({
                     index: i,
-                    name: meta?.name || `#${i}`,
+                    name: meta?.reading || meta?.name || `#${i}`,
                     arabic: meta?.arabic,
                     desc: meta?.desc
                 });
             } else if (st === 'o') {
                 helpList.push({
                     index: i,
-                    name: meta?.name || `#${i}`,
+                    name: meta?.reading || meta?.name || `#${i}`,
                     arabic: meta?.arabic,
                     desc: meta?.desc
                 });
             } else if (st === '+') {
                 correctList.push({
                     index: i,
-                    name: meta?.name || `#${i}`,
+                    name: meta?.reading || meta?.name || `#${i}`,
                     arabic: meta?.arabic
                 });
             }

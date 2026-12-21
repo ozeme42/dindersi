@@ -131,6 +131,7 @@ type QuizQuestion = {
         index: number;
         img: string;
         name: string;
+        reading?: string;
         isCorrect: boolean;
     }[];
     tfData?: {
@@ -261,6 +262,7 @@ export function ElifbaStepPracticeDialog({
                 img: unitItem?.img || asset?.img || '',
                 audio: unitItem?.audio || asset?.audio || '',
                 name,
+                reading: meta?.reading,
                 arabic: meta?.arabic,
                 desc: meta?.desc,
             };
@@ -383,6 +385,7 @@ export function ElifbaStepPracticeDialog({
                     index: optIdx,
                     img: resolved.img,
                     name: resolved.name,
+                    reading: resolved.reading,
                     isCorrect: optIdx === targetIdx,
                 };
             });
@@ -698,8 +701,13 @@ export function ElifbaStepPracticeDialog({
                                 {/* Okunuş & Mahreç İpucu */}
                                 <div className="text-center space-y-1.5 mt-1">
                                     <h3 className="text-xl sm:text-2xl font-headline font-black text-slate-900">
-                                        {currentItem.name}
+                                        {currentItem.reading || currentItem.name}
                                     </h3>
+                                    {currentItem.reading && currentItem.reading !== currentItem.name && (
+                                        <p className="text-xs sm:text-sm font-extrabold text-slate-600">
+                                            {currentItem.name}
+                                        </p>
+                                    )}
                                     {currentItem.desc && (
                                         <p className="text-xs sm:text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-1 font-semibold max-w-md mx-auto">
                                             💡 {currentItem.desc}
@@ -973,7 +981,7 @@ export function ElifbaStepPracticeDialog({
                                                                 <Image src={opt.img} alt={`Seçenek ${opt.index}`} fill className="object-contain" />
                                                             </div>
                                                         ) : (
-                                                            <span className="text-xl sm:text-2xl font-bold font-arabic">{opt.name}</span>
+                                                            <span className="text-xl sm:text-2xl font-bold font-arabic">{opt.reading || opt.name}</span>
                                                         )}
                                                     </button>
                                                 );
@@ -1114,7 +1122,7 @@ export function ElifbaStepPracticeDialog({
                                                             <Image src={item.img} alt={`Kart #${mIdx}`} fill className="object-contain" />
                                                         </span>
                                                     ) : (
-                                                        <span>{item.name}</span>
+                                                        <span>{item.reading || item.name}</span>
                                                     )}
                                                 </button>
                                             );

@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState, useEffect, useRef, useMemo } from 'react';
-import { 
-    Trophy, User, ArrowLeft, Trash2, Zap, UserMinus, RotateCcw,
+import {
+    ArrowLeft, Zap, UserMinus, RotateCcw, Check,
     Maximize2, Minimize2, PartyPopper, Settings, Users, Plus, UserPlus,
     Volume2, VolumeX, Sparkles, Loader2
 } from 'lucide-react';
@@ -14,18 +14,16 @@ import { db } from '@/lib/firebase';
 import { collection, getDocs, query, where, orderBy } from 'firebase/firestore';
 import type { SchoolClass, UserProfile } from '@/lib/types';
 import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Label } from '@/components/ui/label';
 import { UserAvatar } from '@/components/user-avatar';
 import { playSound } from '@/lib/audio-service';
+import { playWheelTick, playWheelSpinStart, startWheelWhir, playWheelWin } from '@/lib/wheel-audio';
+import { StudentSpinWheel } from '@/components/student-spin-wheel';
 import confetti from 'canvas-confetti';
 import { addStudentToClass } from '@/app/teacher/students/actions';
 import { useAuth } from '@/context/auth-context';
 
-const WHEEL_COLORS = [
-    '#4f46e5', '#db2777', '#2563eb', '#8b5cf6', '#10b981', '#f59e0b', '#ef4444',
-    '#14b8a6', '#64748b', '#ec4899', '#0ea5e9', '#f97316'
-];
+const MUTE_STORAGE_KEY = 'dindersi_wheel_muted_v1';
 
 const DEMO_SANAL_OGRENCILER: UserProfile[] = [
     { uid: 'sanal-1', displayName: 'Ahmet Yılmaz', class: '5-A', role: 'guest' } as any,
@@ -48,7 +46,7 @@ export default function WheelOfFortunePage() {
     // Data States
     const [allClasses, setAllClasses] = useState<SchoolClass[]>([]);
     const [allStudents, setAllStudents] = useState<UserProfile[]>([]);
-    const [classFilter, setClassFilter] = useState('all');
+    const [classFilter, setClassFilter] = useState('');
     const [branchFilter, setBranchFilter] = useState('all');
     const [isLoadingData, setIsLoadingData] = useState(true);
 
@@ -60,14 +58,47 @@ export default function WheelOfFortunePage() {
     const [isRolling, setIsRolling] = useState(false);
     const [winner, setWinner] = useState<UserProfile | null>(null);
     const [removedStudentIds, setRemovedStudentIds] = useState<Set<string>>(new Set());
-    const [rotation, setRotation] = useState(0); 
+    const [rotation, setRotation] = useState(0);
     const [isWheelFullscreen, setIsWheelFullscreen] = useState(false);
-    
+    const [isMuted, setIsMuted] = useState(false);
+
     // Animation Refs
-    const requestRef = useRef<number>();
-    const startTimeRef = useRef<number>();
+    const requestRef = useRef<number | null>(null);
+    const startTimeRef = useRef<number>(0);
     const totalRotationRef = useRef<number>(0);
-    const [tickerShake, setTickerShake] = useState(false);
+    const tickerRef = useRef<HTMLDivElement>(null);
+    const tickerKickAtRef = useRef<number>(0);
+    const lastTickSoundAtRef = useRef<number>(0);
+    const stopWhirRef = useRef<(() => void) | null>(null);
+    const mutedRef = useRef(false);
+    const confettiTimersRef = useRef<number[]>([]);
+
+    // Sessiz tercihini hatırla
+    useEffect(() => {
+        try {
+            const saved = window.localStorage.getItem(MUTE_STORAGE_KEY);
+            if (saved === '1') {
+                setIsMuted(true);
+                mutedRef.current = true;
+            }
+        } catch {
+            /* localStorage erişilemezse sessiz varsayılan */
+        }
+    }, []);
+
+    // Bileşen kaldırılırken animasyon ve sesleri temizle
+    useEffect(() => {
+        return () => {
+            if (requestRef.current != null) {
+                cancelAnimationFrame(requestRef.current);
+                requestRef.current = null;
+            }
+            stopWhirRef.current?.();
+            stopWhirRef.current = null;
+            confettiTimersRef.current.forEach((id) => window.clearTimeout(id));
+            confettiTimersRef.current = [];
+        };
+    }, []);
 
     // Veri Çekme: SADECE SANAL ÖĞRENCİLER (role === 'guest')
     useEffect(() => {
@@ -126,48 +157,92 @@ export default function WheelOfFortunePage() {
 
     const selectedClassData = useMemo(() => allClasses.find(c => c.id === classFilter), [classFilter, allClasses]);
 
+    // Sınıf seçilene kadar çarka kimse yüklenmez.
     const filteredStudents = useMemo(() => {
+        if (!selectedClassData) return [];
+
         let students = allStudents;
-        if (classFilter !== 'all' && selectedClassData) {
-            const rawClassName = (selectedClassData.name || '').trim();
-            const gradeNum = rawClassName.match(/\d+/)?.[0] || rawClassName;
+        const rawClassName = (selectedClassData.name || '').trim();
+        const gradeNum = rawClassName.match(/\d+/)?.[0] || rawClassName;
 
-            if (branchFilter === 'all') {
-                students = students.filter(s => {
-                    const sc = (s.class || '').trim();
-                    const sGrade = sc.match(/\d+/)?.[0] || '';
-                    return (gradeNum && sGrade === gradeNum) || sc.toLowerCase().includes(rawClassName.toLowerCase());
-                });
-            } else {
-                const normBranch = branchFilter.trim().toLowerCase();
-                students = students.filter(s => {
-                    const sc = (s.class || '').trim();
-                    const sGrade = sc.match(/\d+/)?.[0] || '';
-                    const parts = sc.split(/[-/]/).map(p => p.trim());
-                    const sBranch = parts[1]?.toLowerCase() || '';
+        if (branchFilter === 'all') {
+            students = students.filter(s => {
+                const sc = (s.class || '').trim();
+                const sGrade = sc.match(/\d+/)?.[0] || '';
+                return (gradeNum && sGrade === gradeNum) || sc.toLowerCase().includes(rawClassName.toLowerCase());
+            });
+        } else {
+            const normBranch = branchFilter.trim().toLowerCase();
+            students = students.filter(s => {
+                const sc = (s.class || '').trim();
+                const sGrade = sc.match(/\d+/)?.[0] || '';
+                const parts = sc.split(/[-/]/).map(p => p.trim());
+                const sBranch = parts[1]?.toLowerCase() || '';
 
-                    const isGradeMatch = gradeNum ? sGrade === gradeNum : true;
-                    const isBranchMatch = sBranch === normBranch || 
-                                          sc.toLowerCase() === `${gradeNum} - ${normBranch}` || 
-                                          sc.toLowerCase() === `${gradeNum}-${normBranch}` ||
-                                          sc.toLowerCase().startsWith(`${gradeNum} - ${normBranch}`);
-                    return isGradeMatch && isBranchMatch;
-                });
-            }
+                const isGradeMatch = gradeNum ? sGrade === gradeNum : true;
+                const isBranchMatch = sBranch === normBranch ||
+                                      sc.toLowerCase() === `${gradeNum} - ${normBranch}` ||
+                                      sc.toLowerCase() === `${gradeNum}-${normBranch}` ||
+                                      sc.toLowerCase().startsWith(`${gradeNum} - ${normBranch}`);
+                return isGradeMatch && isBranchMatch;
+            });
         }
         const activeList = students.filter(s => !removedStudentIds.has(s.uid));
         return deduplicateByWheelName(activeList);
-    }, [allStudents, classFilter, branchFilter, selectedClassData, removedStudentIds]);
+    }, [allStudents, branchFilter, selectedClassData, removedStudentIds]);
+
+    const classStudentCounts = useMemo(() => {
+        const counts: Record<string, number> = {};
+        allClasses.forEach((c) => {
+            const raw = (c.name || '').trim();
+            const gradeNum = raw.match(/\d+/)?.[0] || raw;
+            const list = allStudents.filter((s) => {
+                const sc = (s.class || '').trim();
+                const sGrade = sc.match(/\d+/)?.[0] || '';
+                return (gradeNum && sGrade === gradeNum) || sc.toLowerCase().includes(raw.toLowerCase());
+            }).filter((s) => !removedStudentIds.has(s.uid));
+            counts[c.id] = deduplicateByWheelName(list).length;
+        });
+        return counts;
+    }, [allClasses, allStudents, removedStudentIds]);
 
     const students = filteredStudents;
-    const totalSlices = students.length;
-    const sliceAngle = 360 / (totalSlices || 1);
+    const removedStudents = useMemo(
+        () => allStudents.filter((s) => removedStudentIds.has(s.uid)),
+        [allStudents, removedStudentIds]
+    );
+    const restoreStudent = (uid: string) => {
+        setRemovedStudentIds((prev) => {
+            const next = new Set(prev);
+            next.delete(uid);
+            return next;
+        });
+    };
+
+    const handleSelectClass = (id: string) => {
+        if (isRolling) return;
+        setClassFilter(id);
+        setBranchFilter('all');
+        setWinner(null);
+        if (!mutedRef.current) {
+            try { playWheelTick(0.35); } catch (e) {}
+        }
+    };
+
+    const handleSelectBranch = (branch: string) => {
+        if (isRolling) return;
+        setBranchFilter(branch);
+        setWinner(null);
+        if (!mutedRef.current) {
+            try { playWheelTick(0.35); } catch (e) {}
+        }
+    };
 
     // Hızlı Sanal Öğrenci Ekleme (Firestore'a guest olarak kaydeder)
     const handleAddCustomStudent = async (e?: React.FormEvent) => {
         if (e) e.preventDefault();
         const trimmed = customStudentName.trim();
-        if (!trimmed || isAddingCustom) return;
+        if (!trimmed || isAddingCustom || !selectedClassData) return;
 
         // Mükerrer kontrolü
         const isAlreadyInPool = allStudents.some(
@@ -179,9 +254,9 @@ export default function WheelOfFortunePage() {
         }
 
         setIsAddingCustom(true);
-        const targetClassName = selectedClassData 
-            ? (branchFilter !== 'all' ? `${selectedClassData.name} - ${branchFilter}` : selectedClassData.name)
-            : '5-A';
+        const targetClassName = branchFilter !== 'all'
+            ? `${selectedClassData.name} - ${branchFilter}`
+            : selectedClassData.name;
 
         try {
             const res = await addStudentToClass(trimmed, targetClassName, user?.uid || null);
@@ -214,11 +289,35 @@ export default function WheelOfFortunePage() {
 
     // Örnek Sanal Öğrencileri Yükle
     const handleLoadDemoStudents = () => {
+        const grade5Class = allClasses.find(c => ((c.name || '').trim().match(/\d+/)?.[0] || '') === '5') || allClasses[0];
         setAllStudents([...DEMO_SANAL_OGRENCILER]);
         setRemovedStudentIds(new Set());
-        setClassFilter('all');
+        setClassFilter(grade5Class ? grade5Class.id : '');
         setBranchFilter('all');
+        setWinner(null);
         try { playSound('pop'); } catch (e) {}
+    };
+
+    // Sesi aç / kapat
+    const toggleMute = () => {
+        const next = !isMuted;
+        setIsMuted(next);
+        mutedRef.current = next;
+        try {
+            window.localStorage.setItem(MUTE_STORAGE_KEY, next ? '1' : '0');
+        } catch {
+            /* yoksay */
+        }
+        if (next) {
+            stopWhirRef.current?.();
+            stopWhirRef.current = null;
+        } else {
+            if (isRolling) {
+                try { stopWhirRef.current = startWheelWhir(); } catch (e) {}
+            } else {
+                try { playWheelTick(0.55); } catch (e) {}
+            }
+        }
     };
 
     // --- FİZİK TABANLI DÖNÜŞ MANTIĞI ---
@@ -227,65 +326,119 @@ export default function WheelOfFortunePage() {
             return;
         }
         if (isRolling) return;
-        
+
+        const snapshot = students;
+        const count = snapshot.length;
+        const anglePerSlice = 360 / count;
+
         setIsRolling(true);
         setWinner(null);
-        
-        const duration = 6500 + Math.random() * 2500;
-        const initialSpeed = 45 + Math.random() * 15;
-        
-        startTimeRef.current = performance.now();
-        const easeOut = (t: number) => 1 - Math.pow(1 - t, 3); 
+
+        if (requestRef.current != null) {
+            cancelAnimationFrame(requestRef.current);
+            requestRef.current = null;
+        }
+        stopWhirRef.current?.();
+        stopWhirRef.current = null;
+
+        const startRotation = totalRotationRef.current;
+        const turns = 6 + Math.random() * 4;
+        const totalDelta = turns * 360 + Math.random() * 360;
+        const duration = 7000 + Math.random() * 2000;
+        const startTime = performance.now();
+        startTimeRef.current = startTime;
+        const easeOutQuart = (t: number) => 1 - Math.pow(1 - t, 4);
+
+        if (!mutedRef.current) {
+            try { playWheelSpinStart(); } catch (e) {}
+            try { stopWhirRef.current = startWheelWhir(); } catch (e) {}
+        }
+
+        let lastBoundaryIndex = Math.floor((270 - startRotation) / anglePerSlice);
+        tickerKickAtRef.current = 0;
+        lastTickSoundAtRef.current = 0;
 
         const animate = (time: number) => {
-            const elapsedTime = time - (startTimeRef.current || 0);
-            const progress = Math.min(elapsedTime / duration, 1); 
-            const ease = easeOut(progress);
-            const remaining = 1 - ease;
-            const currentSpeed = initialSpeed * remaining;
-            
-            totalRotationRef.current += currentSpeed;
-            setRotation(totalRotationRef.current);
-            
-            const currentAngle = totalRotationRef.current % 360;
-            const sliceIndex = Math.floor(currentAngle / sliceAngle);
-            const prevAngle = (totalRotationRef.current - currentSpeed) % 360;
-            const prevSliceIndex = Math.floor(prevAngle / sliceAngle);
-            
-            if (sliceIndex !== prevSliceIndex) {
-                setTickerShake(true);
-                try { playSound('click'); } catch (e) {}
-                setTimeout(() => setTickerShake(false), 40); 
+            const elapsed = time - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const eased = easeOutQuart(progress);
+            const currentRotation = startRotation + totalDelta * eased;
+            totalRotationRef.current = currentRotation;
+            setRotation(currentRotation);
+
+            // Anlık açısal hız (derece/sn) — tık şiddeti için
+            const remaining = Math.pow(1 - progress, 3);
+            const maxSpeed = (totalDelta * 4) / (duration / 1000);
+            const angularSpeed = maxSpeed * remaining;
+            const intensity = Math.max(0.22, Math.min(1, angularSpeed / (maxSpeed || 1)));
+
+            // İbre üstte (270°) — dilim sınırı geçişini yakala
+            const boundaryIndex = Math.floor((270 - currentRotation) / anglePerSlice);
+            if (boundaryIndex !== lastBoundaryIndex) {
+                lastBoundaryIndex = boundaryIndex;
+                tickerKickAtRef.current = time;
+                if (!mutedRef.current && time - lastTickSoundAtRef.current > 26) {
+                    lastTickSoundAtRef.current = time;
+                    try { playWheelTick(intensity); } catch (e) {}
+                }
+            }
+
+            // İbre yayı geri gelir
+            if (tickerRef.current) {
+                const sinceKick = time - tickerKickAtRef.current;
+                const kick = tickerKickAtRef.current > 0 ? Math.max(0, 1 - sinceKick / 95) : 0;
+                tickerRef.current.style.transform = `rotate(${(-15 * kick).toFixed(2)}deg)`;
             }
 
             if (progress < 1) {
                 requestRef.current = requestAnimationFrame(animate);
             } else {
+                requestRef.current = null;
+                if (tickerRef.current) tickerRef.current.style.transform = 'rotate(0deg)';
+                stopWhirRef.current?.();
+                stopWhirRef.current = null;
                 setIsRolling(false);
-                determineWinner(totalRotationRef.current);
+                determineWinner(currentRotation, snapshot, anglePerSlice);
             }
         };
-        
+
         requestRef.current = requestAnimationFrame(animate);
     };
 
-    const determineWinner = (finalRotation: number) => {
-        const normalizedRotation = finalRotation % 360;
-        let winningIndex = Math.floor((360 - normalizedRotation) / sliceAngle);
-        
-        if (winningIndex < 0) winningIndex = totalSlices + winningIndex;
-        winningIndex = winningIndex % totalSlices;
-        
-        const winnerStudent = students[winningIndex];
-        
+    const determineWinner = (finalRotation: number, list: UserProfile[], anglePerSlice: number) => {
+        const count = list.length;
+        if (count === 0) return;
+
+        const normalizedRotation = ((finalRotation % 360) + 360) % 360;
+        const pointerAngle = ((270 - normalizedRotation) % 360 + 360) % 360;
+        let winningIndex = Math.floor(pointerAngle / anglePerSlice);
+        winningIndex = ((winningIndex % count) + count) % count;
+
+        const winnerStudent = list[winningIndex];
+
         setWinner(winnerStudent);
-        try { playSound('win'); } catch (e) {}
+        if (!mutedRef.current) {
+            try { playWheelWin(); } catch (e) {}
+        }
         try {
+            const colors = ['#fbbf24', '#f472b6', '#a78bfa', '#34d399', '#60a5fa', '#ffffff'];
             confetti({
-                particleCount: 100,
-                spread: 90,
-                origin: { y: 0.6 }
+                particleCount: 130,
+                spread: 100,
+                origin: { y: 0.55 },
+                colors,
+                scalar: 1.05,
             });
+            confettiTimersRef.current.push(window.setTimeout(() => {
+                try {
+                    confetti({ particleCount: 70, angle: 60, spread: 70, origin: { x: 0, y: 0.65 }, colors });
+                } catch (e) {}
+            }, 180));
+            confettiTimersRef.current.push(window.setTimeout(() => {
+                try {
+                    confetti({ particleCount: 70, angle: 120, spread: 70, origin: { x: 1, y: 0.65 }, colors });
+                } catch (e) {}
+            }, 320));
         } catch (e) {}
     };
 
@@ -296,7 +449,7 @@ export default function WheelOfFortunePage() {
             try { playSound('pop'); } catch (e) {}
         }
     };
-    
+
     const resetStudentList = () => {
         setRemovedStudentIds(new Set());
         setWinner(null);
@@ -354,47 +507,69 @@ export default function WheelOfFortunePage() {
         return () => window.removeEventListener('keydown', onKeyDown);
     }, [winner, isWheelFullscreen, isRolling, students]);
 
-    const getCoordinatesForPercent = (percent: number) => {
-        const x = Math.cos(2 * Math.PI * percent);
-        const y = Math.sin(2 * Math.PI * percent);
-        return [x, y];
-    };
-
     return (
-        <div className="flex flex-col h-screen bg-slate-950 text-white overflow-hidden relative selection:bg-cyan-500/30 font-sans select-none">
+        <div className="flex flex-col h-screen bg-slate-950 text-white overflow-hidden relative selection:bg-fuchsia-500/30 font-sans select-none">
             {/* Arka Plan Efektleri */}
             <div className="fixed inset-0 pointer-events-none z-0">
-                <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-indigo-900/15 rounded-full blur-[180px]" />
-                <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-fuchsia-900/15 rounded-full blur-[180px]" />
+                <div className="absolute top-[-20%] left-[-10%] w-[1000px] h-[1000px] bg-indigo-900/20 rounded-full blur-[180px]" />
+                <div className="absolute bottom-[-20%] right-[-10%] w-[800px] h-[800px] bg-fuchsia-900/20 rounded-full blur-[180px]" />
+                <div className="absolute left-1/2 top-1/2 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-amber-500/[0.05] blur-[120px]" />
             </div>
 
             {/* Üst Menü Navigasyonu */}
             <header className={cn(
-                "flex-shrink-0 p-4 sm:p-5 flex items-center justify-between z-20 bg-slate-900/60 backdrop-blur-md border-b border-white/10",
+                "flex-shrink-0 px-3 py-3 sm:px-6 sm:py-4 flex items-center justify-between gap-3 z-20 bg-gradient-to-r from-indigo-950/90 via-slate-900/85 to-fuchsia-950/80 backdrop-blur-xl border-b border-white/10 shadow-[0_10px_40px_rgba(0,0,0,0.45)]",
                 isWheelFullscreen && "hidden"
             )}>
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-3 sm:gap-4 min-w-0">
                     <Link
                         href="/teacher/smartboard"
-                        className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 hover:text-white border border-white/15 text-xs font-bold transition-all shadow-md group active:scale-95"
+                        className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 hover:text-white border border-white/15 text-xs font-bold transition-all shadow-md group active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 shrink-0"
                     >
-                        <ArrowLeft className="w-4 h-4 text-purple-400 group-hover:-translate-x-1 transition-transform" />
-                        <span>Akıllı Tahta Menüsü</span>
+                        <ArrowLeft className="w-4 h-4 text-fuchsia-300 group-hover:-translate-x-1 transition-transform" />
+                        <span className="hidden sm:inline">Akıllı Tahta Menüsü</span>
+                        <span className="sm:hidden">Menü</span>
                     </Link>
-                    <h1 className="text-xl sm:text-2xl font-black tracking-tight text-white uppercase flex items-center gap-2.5">
-                        <Zap className="text-yellow-400 h-6 w-6 fill-yellow-400" />
-                        Şanslı Çark (Sanal Öğrenciler)
-                    </h1>
+                    <div className="min-w-0">
+                        <div className="flex items-center gap-2 min-w-0">
+                            <Zap className="h-5 w-5 sm:h-6 sm:w-6 shrink-0 text-yellow-400 fill-yellow-400 drop-shadow-[0_0_10px_rgba(250,204,21,0.7)]" />
+                            <h1 className="text-base sm:text-2xl font-black tracking-tight uppercase truncate bg-gradient-to-r from-amber-200 via-white to-fuchsia-200 bg-clip-text text-transparent">
+                                Şanslı Çark
+                            </h1>
+                            <span className="hidden md:inline-flex items-center rounded-full border border-amber-400/30 bg-amber-400/10 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-widest text-amber-300">
+                                Sanal Öğrenciler
+                            </span>
+                        </div>
+                        <p className="hidden sm:block text-[11px] font-medium text-slate-400 truncate">
+                            Gerçekçi dönüş, net tık sesi ve adil kura
+                        </p>
+                    </div>
                 </div>
 
-                <div className="flex items-center gap-2">
-                    <Button 
+                <div className="flex items-center gap-2 shrink-0">
+                    <Button
                         type="button"
-                        size="sm" 
+                        size="sm"
                         variant="secondary"
-                        onClick={() => setIsWheelFullscreen(true)} 
+                        onClick={toggleMute}
+                        aria-pressed={isMuted}
+                        aria-label={isMuted ? 'Sesi aç' : 'Sesi kapat'}
+                        title={isMuted ? 'Sesi Aç' : 'Sesi Kapat'}
+                        className="h-10 w-10 p-0 bg-slate-800/80 hover:bg-slate-700 text-white border border-white/10 rounded-xl cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
+                    >
+                        {isMuted ? (
+                            <VolumeX className="h-4 w-4 text-rose-400" />
+                        ) : (
+                            <Volume2 className="h-4 w-4 text-emerald-400" />
+                        )}
+                    </Button>
+                    <Button
+                        type="button"
+                        size="sm"
+                        variant="secondary"
+                        onClick={() => setIsWheelFullscreen(true)}
                         title="Tam Ekran (F)"
-                        className="h-10 bg-slate-800 hover:bg-slate-700 text-white border border-white/10 rounded-xl font-bold text-xs cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                        className="h-10 bg-slate-800/80 hover:bg-slate-700 text-white border border-white/10 rounded-xl font-bold text-xs cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                     >
                         <Maximize2 className="mr-1.5 h-4 w-4"/> Tam Ekran
                     </Button>
@@ -404,257 +579,372 @@ export default function WheelOfFortunePage() {
             <main className="flex-1 flex flex-col lg:flex-row overflow-y-auto lg:overflow-hidden z-10 p-3 sm:p-6 gap-4 sm:gap-6">
                  {/* Sol Panel: Ayarlar ve Liste */}
                  {!isWheelFullscreen && (
-                     <div className="w-full lg:w-80 xl:w-96 flex flex-col gap-4 lg:h-full lg:overflow-y-auto pr-1 custom-scrollbar shrink-0">
+                     <div className="w-full lg:w-[21.5rem] xl:w-[23rem] flex flex-col gap-4 lg:h-full shrink-0">
+                        <div className="lg:flex-1 lg:min-h-0 lg:overflow-y-auto custom-scrollbar pr-1">
                         {/* Ayarlar Kartı */}
                         <div className="bg-slate-900/70 backdrop-blur-xl p-5 rounded-3xl border border-white/10 space-y-4 shadow-xl">
                             <div className="flex items-center gap-2 text-slate-400 font-bold uppercase tracking-wider text-xs">
-                                <Settings className="w-4 h-4 text-purple-400" /> Sanal Sınıf ve Şube
+                                <Settings className="w-4 h-4 text-fuchsia-400" /> Sanal Sınıf ve Şube
                             </div>
-                            
-                            <div className="space-y-1.5">
-                                <Label className="text-slate-300 text-xs font-semibold">Sınıf</Label>
-                                <Select value={classFilter} onValueChange={(val) => { setClassFilter(val); setBranchFilter('all'); }} disabled={isRolling}>
-                                    <SelectTrigger className="bg-slate-950/60 border-white/10 h-11 text-sm text-white rounded-xl focus:ring-purple-500/50">
-                                        <SelectValue placeholder="Sınıf Seçiniz"/>
-                                    </SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
-                                        <SelectItem value="all">Tüm Sanal Öğrenciler ({allStudents.length})</SelectItem>
-                                        {allClasses.map(c => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}
-                                    </SelectContent>
-                                </Select>
+
+                            <div className="space-y-2">
+                                <div className="flex items-center justify-between">
+                                    <Label className="text-slate-200 text-sm font-bold">Sınıf</Label>
+                                    {!selectedClassData && (
+                                        <span className="rounded-full border border-amber-400/30 bg-amber-400/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-amber-300">
+                                            Seçim gerekli
+                                        </span>
+                                    )}
+                                </div>
+                                {allClasses.length === 0 ? (
+                                    <div className="flex min-h-[68px] items-center justify-center gap-2 rounded-2xl border border-dashed border-white/10 bg-slate-950/40 px-4 text-sm font-semibold text-slate-500">
+                                        <Loader2 className="h-4 w-4 animate-spin" /> Sınıflar yükleniyor...
+                                    </div>
+                                ) : (
+                                    <div className="grid grid-cols-2 gap-2" role="group" aria-label="Sınıf seçimi">
+                                        {allClasses.map((c) => {
+                                            const active = classFilter === c.id;
+                                            const rawName = (c.name || '').trim();
+                                            const label = /^\d+$/.test(rawName) ? `${rawName}. Sınıf` : (rawName || 'Sınıf');
+                                            const count = classStudentCounts[c.id] ?? 0;
+                                            return (
+                                                <button
+                                                    key={c.id}
+                                                    type="button"
+                                                    onClick={() => handleSelectClass(c.id)}
+                                                    disabled={isRolling}
+                                                    aria-pressed={active}
+                                                    className={cn(
+                                                        'relative flex min-h-[68px] touch-manipulation flex-col items-center justify-center gap-1 rounded-2xl border px-3 py-2.5 text-center transition-all active:scale-[0.97] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-40',
+                                                        active
+                                                            ? 'border-amber-300/70 bg-gradient-to-br from-fuchsia-600/85 to-indigo-600/85 text-white shadow-[0_0_24px_rgba(217,70,239,0.35)] ring-2 ring-amber-300/40'
+                                                            : 'border-white/10 bg-slate-950/60 text-slate-200 hover:border-fuchsia-400/40 hover:bg-slate-800/80'
+                                                    )}
+                                                >
+                                                    {active && <Check className="absolute right-2 top-2 h-4 w-4 text-amber-200" />}
+                                                    <span className="text-lg sm:text-xl font-black leading-none">{label}</span>
+                                                    <span className={cn('text-[11px] font-semibold', active ? 'text-amber-100/90' : 'text-slate-500')}>
+                                                        {count} öğrenci
+                                                    </span>
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
+                                )}
                             </div>
-                            
-                            <div className="space-y-1.5">
-                                <Label className="text-slate-300 text-xs font-semibold">Şube</Label>
-                                <Select value={branchFilter} onValueChange={(val) => setBranchFilter(val)} disabled={!selectedClassData || isRolling}>
-                                    <SelectTrigger className="bg-slate-950/60 border-white/10 h-11 text-sm text-white rounded-xl focus:ring-purple-500/50">
-                                        <SelectValue placeholder="Tüm Şubeler"/>
-                                    </SelectTrigger>
-                                    <SelectContent className="bg-slate-900 border-white/10 text-white">
-                                        <SelectItem value="all">Tüm Şubeler</SelectItem>
-                                        {selectedClassData?.branches?.map(b => <SelectItem key={b} value={b}>{b}</SelectItem>)}
-                                    </SelectContent>
-                                </Select>
+
+                            <div className="space-y-2">
+                                <div className="flex items-center justify-between">
+                                    <Label className="text-slate-200 text-sm font-bold">Şube</Label>
+                                    {selectedClassData && (
+                                        <span className="text-[11px] font-bold text-slate-400">
+                                            {branchFilter === 'all' ? 'Tümü' : `${branchFilter} Şubesi`}
+                                        </span>
+                                    )}
+                                </div>
+                                {!selectedClassData ? (
+                                    <div className="flex min-h-[56px] items-center justify-center rounded-2xl border border-dashed border-white/10 bg-slate-950/40 px-4 text-center text-xs font-semibold text-slate-500">
+                                        Şubeler için önce sınıf seçin
+                                    </div>
+                                ) : (
+                                    <div className="grid grid-cols-4 gap-2" role="group" aria-label="Şube seçimi">
+                                        <button
+                                            type="button"
+                                            onClick={() => handleSelectBranch('all')}
+                                            disabled={isRolling}
+                                            aria-pressed={branchFilter === 'all'}
+                                            className={cn(
+                                                'col-span-4 h-12 touch-manipulation rounded-2xl border px-4 text-sm font-black transition-all active:scale-[0.97] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-40',
+                                                branchFilter === 'all'
+                                                    ? 'border-amber-300/70 bg-gradient-to-br from-fuchsia-600/85 to-indigo-600/85 text-white shadow-[0_0_20px_rgba(217,70,239,0.3)] ring-2 ring-amber-300/40'
+                                                    : 'border-white/10 bg-slate-950/60 text-slate-200 hover:border-fuchsia-400/40 hover:bg-slate-800/80'
+                                            )}
+                                        >
+                                            Tüm Şubeler
+                                        </button>
+                                        {selectedClassData.branches?.map((b) => {
+                                            const active = branchFilter === b;
+                                            return (
+                                                <button
+                                                    key={b}
+                                                    type="button"
+                                                    onClick={() => handleSelectBranch(b)}
+                                                    disabled={isRolling}
+                                                    aria-pressed={active}
+                                                    className={cn(
+                                                        'h-[52px] touch-manipulation rounded-2xl border text-lg font-black transition-all active:scale-[0.95] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-40',
+                                                        active
+                                                            ? 'border-amber-300/70 bg-gradient-to-br from-fuchsia-600/85 to-indigo-600/85 text-white shadow-[0_0_20px_rgba(217,70,239,0.3)] ring-2 ring-amber-300/40'
+                                                            : 'border-white/10 bg-slate-950/60 text-slate-200 hover:border-fuchsia-400/40 hover:bg-slate-800/80'
+                                                    )}
+                                                >
+                                                    {b}
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
+                                )}
                             </div>
 
                             {/* Hızlı Sanal Öğrenci Ekle */}
                             <form onSubmit={handleAddCustomStudent} className="pt-2 border-t border-white/10">
-                                <Label className="text-slate-300 text-xs font-semibold mb-1.5 block">Hızlı Sanal Öğrenci Ekle</Label>
+                                <Label className="text-slate-200 text-sm font-bold mb-2 block">Hızlı Sanal Öğrenci Ekle</Label>
                                 <div className="flex gap-2">
                                     <Input
                                         type="text"
-                                        placeholder="Öğrenci Adı..."
+                                        placeholder={selectedClassData ? 'Öğrenci Adı...' : 'Önce sınıf seçin...'}
                                         value={customStudentName}
                                         onChange={(e) => setCustomStudentName(e.target.value)}
-                                        className="h-10 bg-slate-950/60 border-white/10 text-sm text-white rounded-xl"
-                                        disabled={isRolling || isAddingCustom}
+                                        className="h-12 bg-slate-950/60 border-white/10 text-base text-white rounded-xl"
+                                        disabled={isRolling || isAddingCustom || !selectedClassData}
                                     />
-                                    <Button type="submit" size="sm" className="h-10 px-3 bg-purple-600 hover:bg-purple-500 text-white rounded-xl" disabled={!customStudentName.trim() || isRolling || isAddingCustom}>
-                                        {isAddingCustom ? <Loader2 className="w-4 h-4 animate-spin" /> : <Plus className="w-4 h-4" />}
+                                    <Button type="submit" size="sm" className="h-12 w-12 shrink-0 p-0 bg-fuchsia-600 hover:bg-fuchsia-500 text-white rounded-xl cursor-pointer active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400" disabled={!customStudentName.trim() || isRolling || isAddingCustom || !selectedClassData}>
+                                        {isAddingCustom ? <Loader2 className="w-5 h-5 animate-spin" /> : <Plus className="w-5 h-5" />}
                                     </Button>
                                 </div>
                             </form>
 
                             {/* Durum Özeti */}
-                            <div className="pt-3 border-t border-white/10 flex justify-between items-center text-xs text-slate-400">
-                                <div className="flex items-center gap-1.5 font-bold">
-                                    <Users className="w-4 h-4 text-purple-400" />
-                                    <span>{students.length} Sanal Öğrenci Çarkta</span>
+                            <div className="pt-3 border-t border-white/10 flex justify-between items-center gap-2 text-xs text-slate-400">
+                                <div className="flex items-center gap-1.5 font-bold text-sm">
+                                    <Users className="w-4 h-4 text-fuchsia-400 shrink-0" />
+                                    <span>
+                                        {selectedClassData ? `${students.length} Sanal Öğrenci Çarkta` : 'Sınıf seçilmedi'}
+                                    </span>
                                 </div>
                                 {removedStudentIds.size > 0 && (
-                                    <Button variant="ghost" size="sm" onClick={resetStudentList} disabled={isRolling} className="h-7 text-xs text-rose-400 hover:text-rose-300 hover:bg-rose-500/10 px-2 rounded-lg">
-                                        <RotateCcw className="mr-1 h-3 w-3"/> Sıfırla ({removedStudentIds.size})
+                                    <Button type="button" variant="ghost" size="sm" onClick={resetStudentList} disabled={isRolling} className="h-9 px-3 text-xs text-rose-400 hover:text-rose-300 hover:bg-rose-500/10 rounded-xl cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed">
+                                        <RotateCcw className="mr-1 h-3.5 w-3.5"/> Sıfırla ({removedStudentIds.size})
                                     </Button>
                                 )}
                             </div>
 
-                            {students.length < 2 && (
-                                <Button 
-                                    onClick={handleLoadDemoStudents} 
-                                    variant="outline" 
-                                    size="sm" 
-                                    className="w-full h-10 border-indigo-500/30 bg-indigo-500/10 text-indigo-300 hover:bg-indigo-500/20 text-xs font-bold rounded-xl"
+                            {removedStudents.length > 0 && (
+                                <div className="pt-3 border-t border-white/10 space-y-2">
+                                    <div className="flex items-center justify-between">
+                                        <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Çıkarılan Öğrenciler</span>
+                                        <span className="text-[10px] font-bold text-slate-500">{removedStudents.length}</span>
+                                    </div>
+                                    <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto custom-scrollbar pr-0.5">
+                                        {removedStudents.map((student) => (
+                                            <button
+                                                key={student.uid}
+                                                type="button"
+                                                onClick={() => restoreStudent(student.uid)}
+                                                disabled={isRolling}
+                                                title={`${student.displayName} öğrencisini çarka geri ekle`}
+                                                aria-label={`${student.displayName} öğrencisini çarka geri ekle`}
+                                                className="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-slate-950/60 px-2 py-1 text-[11px] font-semibold text-slate-300 transition-all hover:border-emerald-400/40 hover:bg-emerald-500/10 hover:text-emerald-300 active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                                            >
+                                                <span className="max-w-[110px] truncate">{student.displayName}</span>
+                                                <UserPlus className="h-3 w-3 shrink-0" />
+                                            </button>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
+
+                            {selectedClassData && students.length < 2 && (
+                                <Button
+                                    type="button"
+                                    onClick={handleLoadDemoStudents}
+                                    variant="outline"
+                                    size="sm"
+                                    className="w-full h-12 border-indigo-500/30 bg-indigo-500/10 text-indigo-300 hover:bg-indigo-500/20 text-sm font-bold rounded-xl cursor-pointer active:scale-95"
                                 >
-                                    <Sparkles className="mr-1.5 w-3.5 h-3.5" /> Örnek Sanal Öğrencileri Yükle
+                                    <Sparkles className="mr-1.5 w-4 h-4" /> Örnek Sanal Öğrencileri Yükle
                                 </Button>
                             )}
                         </div>
+                        </div>
 
-                         <Button 
+                         <Button
                             type="button"
-                            size="lg" 
-                            onClick={spinWheel} 
+                            size="lg"
+                            onClick={spinWheel}
                             disabled={isRolling || students.length < 2}
-                            title="Çarkı Çevir (Boşluk)"
-                            className="w-full h-16 sm:h-20 text-2xl font-black bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:from-indigo-500 hover:to-pink-500 shadow-xl shadow-purple-900/30 rounded-2xl transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-50 cursor-pointer disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                            title={!selectedClassData ? 'Önce sınıf seçin' : students.length < 2 ? 'En az 2 öğrenci gerekli' : 'Çarkı Çevir (Boşluk)'}
+                            className="w-full h-16 sm:h-20 text-xl sm:text-2xl font-black bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-pink-600 hover:from-indigo-500 hover:via-fuchsia-500 hover:to-pink-500 shadow-xl shadow-fuchsia-900/40 rounded-2xl transition-all hover:scale-[1.02] active:scale-95 disabled:opacity-50 disabled:hover:scale-100 cursor-pointer disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                         >
-                            {isRolling ? "ÇARK DÖNÜYOR..." : "ÇARKI ÇEVİR"}
+                            <span className="inline-flex items-center gap-2">
+                                {isRolling ? (
+                                    <>
+                                        <Loader2 className="h-5 w-5 sm:h-6 sm:w-6 animate-spin" />
+                                        ÇARK DÖNÜYOR...
+                                    </>
+                                ) : (
+                                    <>
+                                        <Zap className="h-5 w-5 sm:h-6 sm:w-6 fill-yellow-300 text-yellow-300" />
+                                        ÇARKI ÇEVİR
+                                    </>
+                                )}
+                            </span>
                         </Button>
                         <p className="text-center text-[11px] font-semibold text-slate-500">
                             Boşluk: Çevir · F: Tam Ekran · Esc: Kapat
                         </p>
                      </div>
                  )}
-                 
+
                  {/* Çark Alanı */}
                  <div className={cn(
-                     "relative flex items-center justify-center transition-all duration-500 flex-1 overflow-hidden", 
-                     isWheelFullscreen 
-                        ? "fixed inset-0 z-50 bg-slate-950 p-4" 
-                        : "bg-slate-900/40 border-2 border-white/10 rounded-3xl shadow-2xl p-4"
+                     "relative flex items-center justify-center transition-all duration-500 flex-1 overflow-hidden",
+                     isWheelFullscreen
+                        ? "fixed inset-0 z-50 bg-[radial-gradient(circle_at_50%_45%,#1e1b4b_0%,#020617_62%,#000000_100%)] p-4"
+                        : "bg-gradient-to-br from-slate-900/70 via-slate-900/40 to-indigo-950/50 border border-white/10 rounded-3xl shadow-[0_25px_80px_rgba(0,0,0,0.55)] p-5 sm:p-8"
                     )}>
-                     
+
+                     {/* Dekoratif arka plan halkaları */}
+                     <div className="pointer-events-none absolute inset-0 opacity-70">
+                         <div className="absolute left-1/2 top-1/2 h-[70%] w-[70%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(129,140,248,0.16)_0%,transparent_65%)] blur-2xl" />
+                         <div className="absolute left-1/2 top-1/2 h-[52%] w-[52%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/5" />
+                         <div className="absolute left-1/2 top-1/2 h-[86%] w-[86%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-white/[0.06]" />
+                     </div>
+
                      {isWheelFullscreen && (
-                         <div className="absolute top-6 right-6 z-50 flex gap-3">
-                            <Button 
-                                type="button"
-                                onClick={spinWheel} 
-                                disabled={isRolling || students.length < 2} 
-                                title="Çarkı Çevir (Boşluk)"
-                                className="h-14 px-8 text-xl font-black bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white rounded-2xl shadow-lg cursor-pointer active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-                            >
-                                {isRolling ? "Dönüyor..." : "Çarkı Çevir"}
-                            </Button>
-                            <Button
-                                type="button"
-                                onClick={() => setIsWheelFullscreen(false)}
-                                title="Tam Ekrandan Çık (Esc)"
-                                aria-label="Tam ekrandan çık"
-                                className="bg-slate-800/90 hover:bg-slate-700 text-white rounded-2xl h-14 w-14 border border-white/15 shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
-                            >
-                                <Minimize2 className="h-6 w-6"/>
-                            </Button>
+                         <>
+                             <div className="absolute left-4 top-4 sm:left-6 sm:top-6 z-50 flex items-center gap-2 rounded-2xl border border-white/10 bg-slate-900/70 px-3 py-2 backdrop-blur-md">
+                                 <span className={cn(
+                                     'flex h-2 w-2 rounded-full',
+                                     selectedClassData
+                                         ? 'bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.9)]'
+                                         : 'bg-amber-400 shadow-[0_0_10px_rgba(251,191,36,0.9)]'
+                                 )} />
+                                 <span className="text-xs font-bold text-slate-200">
+                                     {selectedClassData ? `${students.length} öğrenci çarkta` : 'Sınıf seçilmedi'}
+                                 </span>
+                             </div>
+                             <div className="absolute top-4 right-4 sm:top-6 sm:right-6 z-50 flex gap-2 sm:gap-3">
+                                <Button
+                                    type="button"
+                                    onClick={spinWheel}
+                                    disabled={isRolling || students.length < 2}
+                                    title="Çarkı Çevir (Boşluk)"
+                                    className="h-12 sm:h-14 px-5 sm:px-8 text-base sm:text-xl font-black bg-gradient-to-r from-indigo-600 via-fuchsia-600 to-pink-600 hover:from-indigo-500 hover:to-pink-500 text-white rounded-2xl shadow-lg shadow-fuchsia-900/40 cursor-pointer active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                                >
+                                    {isRolling ? "Dönüyor..." : "Çarkı Çevir"}
+                                </Button>
+                                <Button
+                                    type="button"
+                                    onClick={toggleMute}
+                                    aria-pressed={isMuted}
+                                    aria-label={isMuted ? 'Sesi aç' : 'Sesi kapat'}
+                                    title={isMuted ? 'Sesi Aç' : 'Sesi Kapat'}
+                                    className="bg-slate-800/90 hover:bg-slate-700 text-white rounded-2xl h-12 w-12 sm:h-14 sm:w-14 border border-white/15 shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
+                                >
+                                    {isMuted ? <VolumeX className="h-5 w-5 text-rose-400" /> : <Volume2 className="h-5 w-5 text-emerald-400" />}
+                                </Button>
+                                <Button
+                                    type="button"
+                                    onClick={() => setIsWheelFullscreen(false)}
+                                    title="Tam Ekrandan Çık (Esc)"
+                                    aria-label="Tam ekrandan çık"
+                                    className="bg-slate-800/90 hover:bg-slate-700 text-white rounded-2xl h-12 w-12 sm:h-14 sm:w-14 border border-white/15 shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                                >
+                                    <Minimize2 className="h-5 w-5 sm:h-6 sm:w-6"/>
+                                </Button>
+                             </div>
+                         </>
+                     )}
+
+                     <div
+                         className="relative aspect-square flex items-center justify-center transition-all duration-500"
+                         style={{ width: isWheelFullscreen ? 'min(92vw, 86vh)' : 'min(100%, 64vh)' }}
+                     >
+                         <StudentSpinWheel
+                             students={students}
+                             rotation={rotation}
+                             isRolling={isRolling}
+                             canSpin={!isRolling && students.length >= 2}
+                             onSpin={spinWheel}
+                             tickerRef={tickerRef}
+                         />
+                     </div>
+
+                     {/* Sınıf seçilmeden çark boş kalır */}
+                     {students.length === 0 && (
+                         <div className="pointer-events-none absolute inset-0 z-40 flex items-center justify-center p-5">
+                             <div className="w-full max-w-sm rounded-3xl border border-white/10 bg-slate-950/80 px-6 py-6 text-center shadow-[0_20px_60px_rgba(0,0,0,0.6)] backdrop-blur-md">
+                                 <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl border border-fuchsia-400/30 bg-fuchsia-500/15">
+                                     <Users className="h-7 w-7 text-fuchsia-300" />
+                                 </div>
+                                 <h2 className="text-lg sm:text-xl font-black text-white">
+                                     {selectedClassData ? 'Bu sınıfta öğrenci yok' : 'Çarkta henüz öğrenci yok'}
+                                 </h2>
+                                 <p className="mt-1.5 text-sm font-medium leading-relaxed text-slate-400">
+                                     {selectedClassData
+                                         ? 'Farklı bir şube veya sınıf seçerek öğrencileri çarka yükleyebilirsiniz.'
+                                         : 'Başlamak için soldan bir sınıf seçin; öğrenciler ancak sınıf seçildikten sonra çarka yüklenir.'}
+                                 </p>
+                             </div>
                          </div>
                      )}
 
-                     <div className={cn(
-                         "relative aspect-square flex items-center justify-center transition-all duration-500", 
-                         isWheelFullscreen ? "w-[88vh]" : "w-full max-w-[68vh]"
-                     )}>
-                         {/* İbre (Ticker) */}
-                         <div className={cn(
-                             "absolute right-[-20px] top-1/2 -translate-y-1/2 z-30 filter drop-shadow-[0_4px_10px_rgba(0,0,0,0.8)] transition-transform origin-right",
-                             tickerShake ? "rotate-[-18deg]" : "rotate-0"
-                         )}>
-                             <div className="relative">
-                                 <div className="w-0 h-0 border-t-[26px] border-t-transparent border-r-[60px] border-r-white border-b-[26px] border-b-transparent drop-shadow-md" />
-                                 <div className="absolute top-1/2 right-1.5 -translate-y-1/2 w-4 h-4 bg-slate-400 rounded-full shadow-inner" />
-                             </div>
+                     {/* Alt kısayol ipucu */}
+                     <div className="pointer-events-none absolute bottom-3 left-1/2 z-20 hidden -translate-x-1/2 sm:block">
+                         <div className="flex items-center gap-3 whitespace-nowrap rounded-full border border-white/10 bg-slate-950/60 px-4 py-1.5 text-[11px] font-semibold text-slate-400 backdrop-blur-md">
+                             <span><kbd className="rounded border border-white/15 bg-white/10 px-1.5 py-0.5 font-sans text-[10px] text-slate-200">Boşluk</kbd> Çevir</span>
+                             <span className="h-1 w-1 rounded-full bg-slate-600" />
+                             <span><kbd className="rounded border border-white/15 bg-white/10 px-1.5 py-0.5 font-sans text-[10px] text-slate-200">F</kbd> Tam Ekran</span>
+                             <span className="h-1 w-1 rounded-full bg-slate-600" />
+                             <span><kbd className="rounded border border-white/15 bg-white/10 px-1.5 py-0.5 font-sans text-[10px] text-slate-200">Esc</kbd> Kapat</span>
                          </div>
-
-                         {/* Dönen Çark */}
-                         <div 
-                            className="w-full h-full rounded-full border-[10px] sm:border-[14px] border-slate-900 shadow-[0_0_80px_rgba(0,0,0,0.9)] relative overflow-hidden bg-slate-900"
-                            style={{ 
-                                transform: `rotate(${rotation}deg)`,
-                                transition: 'none'
-                            }}
-                         >
-                            <div className="absolute inset-0 rounded-full shadow-[inset_0_0_40px_rgba(0,0,0,0.6)] z-10 pointer-events-none border-[3px] border-white/10" />
-
-                            <svg viewBox="-1 -1 2 2" className="w-full h-full">
-                                {students.map((student, index) => {
-                                    const startPercent = index / totalSlices;
-                                    const endPercent = (index + 1) / totalSlices;
-                                    
-                                    const [startX, startY] = getCoordinatesForPercent(startPercent);
-                                    const [endX, endY] = getCoordinatesForPercent(endPercent);
-                                    const largeArcFlag = endPercent - startPercent > 0.5 ? 1 : 0;
-                                    const pathData = `M 0 0 L ${startX} ${startY} A 1 1 0 ${largeArcFlag} 1 ${endX} ${endY} Z`;
-                                    
-                                    const color = WHEEL_COLORS[index % WHEEL_COLORS.length];
-                                    
-                                    const midAngle = (startPercent + endPercent) * Math.PI; 
-                                    const textRadius = 0.65;
-                                    const textX = Math.cos(midAngle) * textRadius;
-                                    const textY = Math.sin(midAngle) * textRadius;
-                                    const rotationDeg = (midAngle * 180) / Math.PI;
-                                    const fontSize = Math.max(0.032, Math.min(0.065, 0.38 / (totalSlices > 0 ? totalSlices : 1)));
-
-                                    return (
-                                        <g key={student.uid}>
-                                            <path d={pathData} fill={color} stroke="#0f172a" strokeWidth="0.008" />
-                                            <text 
-                                                x={textX} 
-                                                y={textY} 
-                                                fill="white" 
-                                                fontSize={fontSize}
-                                                fontWeight="900"
-                                                fontFamily="system-ui, -apple-system, sans-serif"
-                                                textAnchor="middle" 
-                                                alignmentBaseline="middle"
-                                                transform={`rotate(${rotationDeg}, ${textX}, ${textY})`}
-                                                style={{ textShadow: '1px 1px 2px rgba(0,0,0,0.8)' }}
-                                            >
-                                                {student.displayName.split(' ')[0].toUpperCase()}
-                                            </text>
-                                        </g>
-                                    );
-                                })}
-                            </svg>
-                         </div>
-                         
-                         {/* Merkez Buton */}
-                         <button
-                            type="button"
-                            onClick={spinWheel}
-                            disabled={isRolling || students.length < 2}
-                            aria-label="Çarkı çevir"
-                            title="Çarkı Çevir (Boşluk)"
-                            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full border-[8px] border-slate-900 shadow-[0_0_40px_rgba(255,255,255,0.4)] flex items-center justify-center z-20 cursor-pointer hover:scale-105 active:scale-95 transition-transform group disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80"
-                         >
-                             <div className="absolute inset-0 bg-gradient-to-br from-white to-slate-200 rounded-full" />
-                             <span className="relative text-slate-900 font-black text-lg sm:text-xl tracking-tight group-hover:text-purple-600 transition-colors">{isRolling ? '...' : 'ÇEVİR'}</span>
-                         </button>
-
-                         {/* Kazanan Modalı */}
-                         {winner && !isRolling && (
-                             <div
-                                role="dialog"
-                                aria-modal="true"
-                                aria-label="Çark kazananı"
-                                className="absolute inset-0 z-50 flex items-center justify-center"
-                             >
-                                 <div className="absolute inset-0 bg-black/80 backdrop-blur-md animate-in fade-in duration-300" />
-                                 <div className="relative z-50 text-center animate-in zoom-in-75 duration-300 p-8 sm:p-10 bg-slate-900 border-4 border-yellow-500 rounded-[2.5rem] shadow-[0_0_100px_rgba(234,179,8,0.7)] max-w-md w-full mx-4">
-                                     <PartyPopper className="w-16 h-16 text-yellow-400 mx-auto mb-4 animate-bounce" />
-                                     
-                                     <div className="mb-4">
-                                         <div className="w-24 h-24 mx-auto p-1.5 bg-yellow-500 rounded-full shadow-2xl">
-                                             <UserAvatar user={winner} className="w-full h-full border-4 border-slate-900 text-4xl bg-slate-800" />
-                                         </div>
-                                     </div>
-                                     
-                                     <div className="space-y-1 mb-8">
-                                         <span className="text-xs font-black uppercase tracking-widest text-yellow-400">ŞANSLI SANAL ÖĞRENCİ</span>
-                                         <h3 className="text-3xl sm:text-4xl font-black text-white">{winner.displayName}</h3>
-                                         <p className="text-lg text-slate-400 font-medium">{winner.class || "Sanal Öğrenci"}</p>
-                                     </div>
-
-                                     <div className="grid grid-cols-2 gap-3">
-                                         <Button 
-                                            type="button"
-                                            onClick={removeCurrentStudent} 
-                                            variant="destructive" 
-                                            className="h-14 text-base font-black rounded-xl border border-rose-700 bg-rose-600 hover:bg-rose-500 shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
-                                         >
-                                             <UserMinus className="mr-2 h-5 w-5"/> Listeden Çıkar
-                                         </Button>
-                                         <Button 
-                                            type="button"
-                                            onClick={() => setWinner(null)} 
-                                            className="h-14 text-base font-black bg-emerald-600 hover:bg-emerald-500 border border-emerald-400 text-white rounded-xl shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
-                                         >
-                                             Devam Et
-                                         </Button>
-                                     </div>
-                                     <p className="mt-4 text-[11px] font-semibold text-slate-500">Esc ile kapat</p>
-                                 </div>
-                             </div>
-                         )}
                      </div>
                  </div>
             </main>
+
+            {/* Kazanan Modalı */}
+            {winner && !isRolling && (
+                <div
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Çark kazananı"
+                    className="fixed inset-0 z-[70] flex items-center justify-center p-4"
+                >
+                    <div className="absolute inset-0 bg-slate-950/80 backdrop-blur-md animate-in fade-in duration-300" />
+                    <div className="relative z-10 w-full max-w-md animate-in zoom-in-75 duration-300">
+                        <div className="absolute -inset-[1.5px] rounded-[2.6rem] bg-[conic-gradient(from_140deg,#fde68a,#f59e0b,#f472b6,#a78bfa,#fde68a)] opacity-90 blur-[0.5px]" />
+                        <div className="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-b from-slate-900 via-slate-900 to-indigo-950 p-7 sm:p-9 text-center shadow-[0_0_100px_rgba(234,179,8,0.45)]">
+                            <div className="pointer-events-none absolute -top-24 left-1/2 h-48 w-48 -translate-x-1/2 rounded-full bg-amber-400/20 blur-3xl" />
+                            <PartyPopper className="relative mx-auto mb-4 h-14 w-14 sm:h-16 sm:w-16 text-amber-300 animate-bounce drop-shadow-[0_0_18px_rgba(251,191,36,0.6)]" />
+
+                            <div className="relative mb-5">
+                                <div className="mx-auto h-24 w-24 sm:h-28 sm:w-28 rounded-full bg-[conic-gradient(from_140deg,#fef3c7,#f59e0b,#fde68a,#b45309,#fef3c7)] p-[3px] shadow-[0_12px_35px_rgba(0,0,0,0.55)]">
+                                    <UserAvatar user={winner} className="h-full w-full rounded-full border-4 border-slate-900 bg-slate-800 text-4xl" />
+                                </div>
+                            </div>
+
+                            <div className="relative space-y-1.5 mb-8">
+                                <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-[10px] font-black uppercase tracking-[0.2em] text-amber-300">
+                                    <Sparkles className="h-3 w-3" /> Şanslı Öğrenci
+                                </span>
+                                <h3 className="pt-2 text-3xl sm:text-4xl font-black tracking-tight text-white break-words">{winner.displayName}</h3>
+                                <p className="text-sm sm:text-base font-semibold text-slate-400">{winner.class || "Sanal Öğrenci"}</p>
+                            </div>
+
+                            <div className="relative grid grid-cols-2 gap-3">
+                                <Button
+                                    type="button"
+                                    onClick={removeCurrentStudent}
+                                    variant="destructive"
+                                    className="h-14 text-base font-black rounded-xl border border-rose-700 bg-rose-600 hover:bg-rose-500 shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
+                                >
+                                    <UserMinus className="mr-2 h-5 w-5"/> Listeden Çıkar
+                                </Button>
+                                <Button
+                                    type="button"
+                                    onClick={() => setWinner(null)}
+                                    autoFocus
+                                    className="h-14 text-base font-black bg-emerald-600 hover:bg-emerald-500 border border-emerald-400 text-white rounded-xl shadow-md cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
+                                >
+                                    Devam Et
+                                </Button>
+                            </div>
+                            <p className="relative mt-4 text-[11px] font-semibold text-slate-500">Esc ile kapat</p>
+                        </div>
+                    </div>
+                </div>
+            )}
         </div>
     );
 }

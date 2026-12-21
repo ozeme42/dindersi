@@ -1323,6 +1323,9 @@ export default function ElifbaPortalPage() {
                                             #{currentItem.index} •{' '}
                                             {(() => {
                                                 const meta = getStageItemMeta(currentUnit.id, currentItem.index);
+                                                if (meta?.reading && meta.reading !== meta.name) {
+                                                    return `${meta.name} • ${meta.reading}${meta.arabic ? ` (${meta.arabic})` : ''}`;
+                                                }
                                                 return meta?.arabic
                                                     ? `${meta.name} (${meta.arabic})`
                                                     : meta?.name || currentItem.alt || `Öğe ${currentItem.index}`;
@@ -1383,11 +1386,18 @@ export default function ElifbaPortalPage() {
                                     <div className={cn('w-full min-h-12 px-3 sm:px-5 py-2 flex items-center justify-between gap-2 shrink-0 border-t', currentSingleAccent.footerBg)}>
                                         {(() => {
                                             const meta = getStageItemMeta(currentUnit.id, currentItem.index);
+                                            const primaryLabel = meta?.reading || meta?.name || currentItem.alt || `Öğe ${currentItem.index}`;
+                                            const showSecondaryName = Boolean(meta?.reading && meta.reading !== meta.name);
                                             return (
                                                 <div className="flex items-center gap-2 min-w-0">
                                                     <span className="text-sm sm:text-lg font-black text-slate-900 truncate">
-                                                        {meta?.name || currentItem.alt || `Öğe ${currentItem.index}`}
+                                                        {primaryLabel}
                                                     </span>
+                                                    {showSecondaryName && (
+                                                        <span className="hidden sm:inline text-xs font-bold text-slate-500 truncate">
+                                                            {meta?.name}
+                                                        </span>
+                                                    )}
                                                     {(meta?.arabic || meta?.desc) && (
                                                         <span className="text-xs font-semibold text-slate-600 bg-white px-2 py-0.5 rounded-lg border border-slate-200 truncate max-w-[160px] sm:max-w-md hidden xs:inline-block sm:inline-block">
                                                             {meta.arabic ? `${meta.arabic} • ` : ''}
@@ -1471,9 +1481,11 @@ export default function ElifbaPortalPage() {
                                     const isListened = (listenedMap[currentUnit.id] || []).includes(idx);
                                     const accent = getItemAccent(idx);
                                     const meta = getStageItemMeta(currentUnit.id, item.index);
-                                    const label = meta?.arabic
-                                        ? `${meta.name} (${meta.arabic})`
-                                        : meta?.name || item.alt || `Öğe ${item.index}`;
+                                    const label =
+                                        meta?.reading ||
+                                        (meta?.arabic
+                                            ? `${meta.name} (${meta.arabic})`
+                                            : meta?.name || item.alt || `Öğe ${item.index}`);
 
                                     return (
                                         <div

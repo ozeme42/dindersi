@@ -439,7 +439,7 @@ export function StudentLetterReportDialog({
                                         {item.meta.arabic && (
                                             <span className="font-serif text-lg leading-none">{item.meta.arabic}</span>
                                         )}
-                                        <span>#{item.index} {item.meta.name}</span>
+                                        <span>#{item.index} {item.meta.reading || item.meta.name}</span>
                                         <Badge className={cn(
                                             "text-[9px] px-1 py-0 h-4",
                                             item.status === '-' ? "bg-rose-600 text-white" : "bg-amber-600 text-white"
@@ -589,7 +589,12 @@ export function StudentLetterReportDialog({
 
                                     {/* Harf Adı ve Mahreç Açıklaması */}
                                     <div className="text-center pt-1 pb-2">
-                                        <span className="text-xs font-black block truncate">{meta.name}</span>
+                                        <span className="text-xs font-black block truncate">{meta.reading || meta.name}</span>
+                                        {meta.reading && meta.reading !== meta.name && (
+                                            <span className={cn("text-[10px] font-bold block truncate", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
+                                                {meta.name}
+                                            </span>
+                                        )}
                                         {meta.desc && (
                                             <span className={cn("text-[10px] block line-clamp-1 mt-0.5", ambianceTheme === 'dark' ? "text-slate-400" : "text-slate-500")}>
                                                 {meta.desc}

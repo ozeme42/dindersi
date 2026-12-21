@@ -439,6 +439,39 @@ export function StructuredSummaryViewer({
     setDraft(summary);
   }, [summary]);
 
+  // Akıllı tahta kısayolları: + / - / 0 ile yazı boyutu (düzenleme ve diyalog dışında)
+  useEffect(() => {
+    if (!mounted) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (isEditing || e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      if (document.querySelector('[role="dialog"]:not([data-state="closed"]), [role="alertdialog"]:not([data-state="closed"])')) {
+        return;
+      }
+      if (e.key === '+' || e.key === '=') {
+        e.preventDefault();
+        setFontScale((s) => Math.min(1.45, Number((s + 0.1).toFixed(2))));
+      } else if (e.key === '-' || e.key === '_') {
+        e.preventDefault();
+        setFontScale((s) => Math.max(0.85, Number((s - 0.1).toFixed(2))));
+      } else if (e.key === '0') {
+        e.preventDefault();
+        setFontScale(1);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [mounted, isEditing]);
+
   const activeData = isEditing ? draft : summary;
   const smartboardSections = useMemo(() => toSmartboardSections(activeData), [activeData]);
 
@@ -501,21 +534,29 @@ export function StructuredSummaryViewer({
                 variant="ghost"
                 size="icon"
                 onClick={() => setFontScale((s) => Math.max(0.85, Number((s - 0.1).toFixed(2))))}
-                className="h-8 w-8 rounded-lg text-slate-700 hover:bg-white cursor-pointer"
-                title="Yazıyı Küçült"
+                className="h-8 w-8 rounded-lg text-slate-700 hover:bg-white cursor-pointer active:scale-90 focus-visible:ring-2 focus-visible:ring-amber-400"
+                title="Yazıyı Küçült (-)"
+                aria-label="Yazıyı küçült"
               >
                 <Minus className="h-3.5 w-3.5" />
               </Button>
-              <span className="px-2 text-xs font-extrabold text-slate-700 tabular-nums">
+              <button
+                type="button"
+                onClick={() => setFontScale(1)}
+                title="Yazı boyutunu sıfırla (%100)"
+                aria-label={`Yazı boyutu yüzde ${Math.round(fontScale * 100)}, sıfırlamak için tıkla`}
+                className="px-2 text-xs font-extrabold text-slate-700 tabular-nums cursor-pointer rounded-md hover:bg-white active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+              >
                 %{Math.round(fontScale * 100)}
-              </span>
+              </button>
               <Button
                 type="button"
                 variant="ghost"
                 size="icon"
                 onClick={() => setFontScale((s) => Math.min(1.45, Number((s + 0.1).toFixed(2))))}
-                className="h-8 w-8 rounded-lg text-slate-700 hover:bg-white cursor-pointer"
-                title="Yazıyı Büyüt"
+                className="h-8 w-8 rounded-lg text-slate-700 hover:bg-white cursor-pointer active:scale-90 focus-visible:ring-2 focus-visible:ring-amber-400"
+                title="Yazıyı Büyüt (+)"
+                aria-label="Yazıyı büyüt"
               >
                 <Plus className="h-3.5 w-3.5" />
               </Button>
@@ -526,7 +567,7 @@ export function StructuredSummaryViewer({
               variant="outline"
               size="sm"
               onClick={toggleAllSections}
-              className="h-9 rounded-xl border-2 border-slate-200 bg-white px-3 text-xs font-extrabold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              className="h-9 rounded-xl border-2 border-slate-200 bg-white px-3 text-xs font-extrabold text-slate-700 hover:bg-slate-50 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
             >
               {allCollapsed ? (
                 <>

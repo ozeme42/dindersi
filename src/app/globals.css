@@ -782,6 +782,15 @@ mark, .mark-phosphor, .hl-yellow {
   50% { opacity: 0.95; transform: scale(1.25); }
 }
 
+@keyframes wheel-bulb {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 1; }
+}
+
+.wheel-bulb {
+  animation: wheel-bulb 1.2s ease-in-out infinite;
+}
+
 /* Sketchnote Temasında Güçlü Vurgular */
 .theme-sketchnote strong,
 .theme-sketchnote b,

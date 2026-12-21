@@ -4,7 +4,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { 
     ThumbsUp, ThumbsDown, StopCircle, HelpCircle, Check, X, 
     BarChart3, RefreshCw, Trophy, Timer, ArrowLeft, 
-    Meh, Frown, Smile, Trash2, Zap, RotateCcw
+    Meh, Frown, Smile, Trash2, Zap, RotateCcw,
+    Pause, Play, Square, Keyboard
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -51,6 +52,19 @@ export default function InstantFeedbackPage() {
         setIsTimerRunning(true);
     };
 
+    const pauseTimer = () => {
+        if (timer > 0) setIsTimerRunning(false);
+    };
+
+    const resumeTimer = () => {
+        if (timer > 0) setIsTimerRunning(true);
+    };
+
+    const stopTimer = () => {
+        setIsTimerRunning(false);
+        setTimer(0);
+    };
+
     const handleVote = (key: string) => {
         try { playSound('pop'); } catch (e) {}
         setVotes((prev) => ({
@@ -70,12 +84,72 @@ export default function InstantFeedbackPage() {
         setVotes({});
     };
 
+    const totalVotes = Object.values(votes).reduce((sum, count) => sum + count, 0);
+
+    // Akıllı tahta kısayolları: 1/2 (Evet/Hayır), 1/2/3 (Trafik Işığı), A-D veya 1-4 (Test)
+    useEffect(() => {
+        const onKeyDown = (e: KeyboardEvent) => {
+            if (e.ctrlKey || e.metaKey || e.altKey) return;
+            const target = e.target as HTMLElement | null;
+            if (
+                target &&
+                (target.tagName === 'INPUT' ||
+                    target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' ||
+                    target.isContentEditable)
+            ) {
+                return;
+            }
+            if (document.querySelector('[role="dialog"]:not([data-state="closed"]), [role="alertdialog"]:not([data-state="closed"])')) {
+                return;
+            }
+
+            const key = e.key.toLowerCase();
+            if (mode === 'yes_no') {
+                if (key === '1') {
+                    e.preventDefault();
+                    handleVote('yes');
+                } else if (key === '2') {
+                    e.preventDefault();
+                    handleVote('no');
+                }
+            } else if (mode === 'traffic_light') {
+                if (key === '1') {
+                    e.preventDefault();
+                    handleVote('green');
+                } else if (key === '2') {
+                    e.preventDefault();
+                    handleVote('yellow');
+                } else if (key === '3') {
+                    e.preventDefault();
+                    handleVote('red');
+                }
+            } else if (mode === 'quiz') {
+                const optionKey =
+                    key === 'a' || key === '1' ? 'A' :
+                    key === 'b' || key === '2' ? 'B' :
+                    key === 'c' || key === '3' ? 'C' :
+                    key === 'd' || key === '4' ? 'D' :
+                    null;
+                if (optionKey) {
+                    e.preventDefault();
+                    handleVote(optionKey);
+                }
+            }
+        };
+        window.addEventListener('keydown', onKeyDown);
+        return () => window.removeEventListener('keydown', onKeyDown);
+    }, [mode]);
+
     // --- MOD BİLEŞENLERİ ---
     const YesNoView = () => (
         <div className="grid grid-cols-2 gap-6 sm:gap-8 w-full h-full p-2">
             <button 
+                type="button"
                 onClick={() => handleVote('yes')}
-                className="group relative flex flex-col items-center justify-center bg-emerald-600/20 border-4 border-emerald-500 rounded-[2.5rem] sm:rounded-[3rem] hover:bg-emerald-600/35 transition-all active:scale-95 shadow-xl hover:shadow-emerald-500/20"
+                title="Evet (1)"
+                aria-label={`Evet oyu ver, mevcut ${votes['yes'] || 0} oy`}
+                className="group relative flex flex-col items-center justify-center bg-emerald-600/20 border-4 border-emerald-500 rounded-[2.5rem] sm:rounded-[3rem] hover:bg-emerald-600/35 transition-all active:scale-95 shadow-xl hover:shadow-emerald-500/20 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80"
             >
                 <ThumbsUp className="w-24 h-24 sm:w-32 sm:h-32 text-emerald-400 group-hover:scale-110 transition-transform" />
                 <span className="text-4xl sm:text-6xl font-black text-white mt-4 uppercase tracking-wider">EVET</span>
@@ -84,8 +158,11 @@ export default function InstantFeedbackPage() {
                 </div>
             </button>
             <button 
+                type="button"
                 onClick={() => handleVote('no')}
-                className="group relative flex flex-col items-center justify-center bg-rose-600/20 border-4 border-rose-500 rounded-[2.5rem] sm:rounded-[3rem] hover:bg-rose-600/35 transition-all active:scale-95 shadow-xl hover:shadow-rose-500/20"
+                title="Hayır (2)"
+                aria-label={`Hayır oyu ver, mevcut ${votes['no'] || 0} oy`}
+                className="group relative flex flex-col items-center justify-center bg-rose-600/20 border-4 border-rose-500 rounded-[2.5rem] sm:rounded-[3rem] hover:bg-rose-600/35 transition-all active:scale-95 shadow-xl hover:shadow-rose-500/20 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80"
             >
                 <ThumbsDown className="w-24 h-24 sm:w-32 sm:h-32 text-rose-400 group-hover:scale-110 transition-transform" />
                 <span className="text-4xl sm:text-6xl font-black text-white mt-4 uppercase tracking-wider">HAYIR</span>
@@ -99,15 +176,18 @@ export default function InstantFeedbackPage() {
     const TrafficLightView = () => (
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 w-full h-full p-2">
             {[
-                { key: 'green', label: 'ANLADIM', color: 'bg-emerald-500', icon: Smile, border: 'border-emerald-500', text: 'text-emerald-400', bg: 'bg-emerald-950/40 hover:bg-emerald-900/40' },
-                { key: 'yellow', label: 'KISMEN', color: 'bg-amber-500', icon: Meh, border: 'border-amber-500', text: 'text-amber-400', bg: 'bg-amber-950/40 hover:bg-amber-900/40' },
-                { key: 'red', label: 'ANLAMADIM', color: 'bg-rose-500', icon: Frown, border: 'border-rose-500', text: 'text-rose-400', bg: 'bg-rose-950/40 hover:bg-rose-900/40' }
+                { key: 'green', label: 'ANLADIM', color: 'bg-emerald-500', icon: Smile, border: 'border-emerald-500', text: 'text-emerald-400', bg: 'bg-emerald-950/40 hover:bg-emerald-900/40', hint: '1' },
+                { key: 'yellow', label: 'KISMEN', color: 'bg-amber-500', icon: Meh, border: 'border-amber-500', text: 'text-amber-400', bg: 'bg-amber-950/40 hover:bg-amber-900/40', hint: '2' },
+                { key: 'red', label: 'ANLAMADIM', color: 'bg-rose-500', icon: Frown, border: 'border-rose-500', text: 'text-rose-400', bg: 'bg-rose-950/40 hover:bg-rose-900/40', hint: '3' }
             ].map((item) => (
                 <button 
                     key={item.key}
+                    type="button"
                     onClick={() => handleVote(item.key)}
+                    title={`${item.label} (${item.hint})`}
+                    aria-label={`${item.label} oyu ver, mevcut ${votes[item.key] || 0} oy`}
                     className={cn(
-                        "group relative flex flex-col items-center justify-center border-4 rounded-[2rem] sm:rounded-[2.5rem] transition-all active:scale-95 shadow-lg",
+                        "group relative flex flex-col items-center justify-center border-4 rounded-[2rem] sm:rounded-[2.5rem] transition-all active:scale-95 shadow-lg cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                         item.bg,
                         item.border
                     )}
@@ -139,9 +219,12 @@ export default function InstantFeedbackPage() {
                     return (
                         <button
                             key={opt.key}
+                            type="button"
                             onClick={() => handleVote(opt.key)}
+                            title={`Seçenek ${opt.key} (${opt.key} veya ${options.findIndex(o => o.key === opt.key) + 1})`}
+                            aria-label={`Seçenek ${opt.key} oyu ver, mevcut ${count} oy`}
                             className={cn(
-                                "group relative flex items-center justify-between p-6 sm:p-8 bg-slate-900/60 border-4 rounded-[2rem] sm:rounded-[2.5rem] transition-all active:scale-95 shadow-lg",
+                                "group relative flex items-center justify-between p-6 sm:p-8 bg-slate-900/60 border-4 rounded-[2rem] sm:rounded-[2.5rem] transition-all active:scale-95 shadow-lg cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                                 opt.color.split(' ')[1],
                                 opt.hoverBg
                             )}
@@ -186,6 +269,12 @@ export default function InstantFeedbackPage() {
                 </div>
 
                 <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+                    {/* Toplam Oy */}
+                    <div className="flex items-center gap-2 px-3.5 h-9 rounded-xl bg-slate-800/80 border border-slate-700 text-xs font-bold text-slate-300" title="Toplam verilen oy">
+                        <BarChart3 className="h-4 w-4 text-cyan-400" />
+                        <span>Toplam: {totalVotes}</span>
+                    </div>
+
                     {/* Zamanlayıcı */}
                     <div className={cn(
                         "flex items-center gap-2.5 px-4 py-2 rounded-xl border transition-all",
@@ -196,10 +285,61 @@ export default function InstantFeedbackPage() {
                     </div>
 
                     <div className="flex gap-1.5">
-                        <Button onClick={() => startTimer(10)} variant="outline" size="sm" className="h-9 w-9 p-0 rounded-xl border-slate-700 hover:bg-slate-800 text-sm font-bold">10</Button>
-                        <Button onClick={() => startTimer(30)} variant="outline" size="sm" className="h-9 w-9 p-0 rounded-xl border-slate-700 hover:bg-slate-800 text-sm font-bold">30</Button>
-                        <Button onClick={() => startTimer(60)} variant="outline" size="sm" className="h-9 w-9 p-0 rounded-xl border-slate-700 hover:bg-slate-800 text-sm font-bold">60</Button>
+                        {[10, 30, 60].map((seconds) => (
+                            <Button
+                                key={seconds}
+                                type="button"
+                                onClick={() => startTimer(seconds)}
+                                variant="outline"
+                                size="sm"
+                                aria-label={`${seconds} saniyelik zamanlayıcı başlat`}
+                                className="h-9 w-9 p-0 rounded-xl border-slate-700 hover:bg-slate-800 text-sm font-bold cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                            >
+                                {seconds}
+                            </Button>
+                        ))}
                     </div>
+
+                    {timer > 0 && (
+                        <div className="flex gap-1.5">
+                            {isTimerRunning ? (
+                                <Button
+                                    type="button"
+                                    onClick={pauseTimer}
+                                    variant="outline"
+                                    size="icon"
+                                    aria-label="Zamanlayıcıyı duraklat"
+                                    title="Duraklat"
+                                    className="h-9 w-9 rounded-xl border-amber-500/40 bg-amber-500/10 text-amber-300 hover:bg-amber-500/20 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                                >
+                                    <Pause className="h-4 w-4" />
+                                </Button>
+                            ) : (
+                                <Button
+                                    type="button"
+                                    onClick={resumeTimer}
+                                    variant="outline"
+                                    size="icon"
+                                    aria-label="Zamanlayıcıyı devam ettir"
+                                    title="Devam ettir"
+                                    className="h-9 w-9 rounded-xl border-emerald-500/40 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                                >
+                                    <Play className="h-4 w-4" />
+                                </Button>
+                            )}
+                            <Button
+                                type="button"
+                                onClick={stopTimer}
+                                variant="outline"
+                                size="icon"
+                                aria-label="Zamanlayıcıyı durdur ve sıfırla"
+                                title="Durdur"
+                                className="h-9 w-9 rounded-xl border-rose-500/40 bg-rose-500/10 text-rose-300 hover:bg-rose-500/20 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
+                            >
+                                <Square className="h-4 w-4" />
+                            </Button>
+                        </div>
+                    )}
 
                     <FullscreenToggle elementRef={containerRef} />
                 </div>
@@ -235,9 +375,11 @@ export default function InstantFeedbackPage() {
 
                     <div className="mt-auto pt-3 border-t border-white/10">
                         <Button 
+                            type="button"
                             onClick={resetVotes} 
+                            disabled={totalVotes === 0}
                             variant="ghost" 
-                            className="w-full h-12 justify-start gap-3 text-slate-400 hover:text-rose-400 hover:bg-rose-500/10 rounded-xl font-bold text-sm"
+                            className="w-full h-12 justify-start gap-3 text-slate-400 hover:text-rose-400 hover:bg-rose-500/10 rounded-xl font-bold text-sm cursor-pointer active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:text-slate-400 disabled:hover:bg-transparent disabled:active:scale-100 focus-visible:ring-2 focus-visible:ring-amber-400"
                         >
                             <RotateCcw className="w-4 h-4" /> 
                             <span>Oyları Sıfırla</span>
@@ -259,6 +401,14 @@ export default function InstantFeedbackPage() {
                         {mode === 'traffic_light' && <TrafficLightView />}
                         {mode === 'quiz' && <QuizView />}
                     </div>
+                    {mode !== 'idle' && (
+                        <div className="mt-3 flex items-center justify-center gap-2 text-[11px] font-semibold text-slate-500">
+                            <Keyboard className="h-3.5 w-3.5" />
+                            {mode === 'yes_no' && <span>1: Evet · 2: Hayır</span>}
+                            {mode === 'traffic_light' && <span>1: Anladım · 2: Kısmen · 3: Anlamadım</span>}
+                            {mode === 'quiz' && <span>A / B / C / D veya 1-4 tuşlarıyla oy verin</span>}
+                        </div>
+                    )}
                 </div>
             </main>
         </div>
@@ -268,9 +418,11 @@ export default function InstantFeedbackPage() {
 function ModeButton({ active, onClick, title, subtitle, icon, color }: { active: boolean, onClick: () => void, title: string, subtitle?: string, icon: React.ReactNode, color: string }) {
     return (
         <button
+            type="button"
             onClick={onClick}
+            aria-pressed={active}
             className={cn(
-                "w-full p-3.5 rounded-2xl border-2 text-left transition-all duration-200 group relative overflow-hidden active:scale-98",
+                "w-full p-3.5 rounded-2xl border-2 text-left transition-all duration-200 group relative overflow-hidden cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950",
                 active 
                     ? "border-white/25 bg-slate-800/90 shadow-lg scale-[1.01] z-10" 
                     : "border-transparent bg-slate-900/50 hover:bg-slate-800/60 text-slate-400 hover:text-white"

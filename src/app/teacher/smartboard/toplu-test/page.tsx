@@ -184,32 +184,94 @@ export default function SmartboardTopluTestPage() {
         playAppSound(type === 'correct' ? 'correct' : type === 'ding' ? 'timer' : 'click');
     }, [isMuted]);
 
-    // Keyboard navigation (Arrow keys, space, F for fullscreen, M for menu)
+    // Keyboard navigation (Arrow keys, space, Home/End, R reveal, F fullscreen, M menu, S mute, T theme)
     useEffect(() => {
-        if (viewMode !== 'presenter' || isTestFinished) return;
+        if (viewMode !== 'presenter') return;
         const handleKeyDown = (e: KeyboardEvent) => {
-            if (['INPUT', 'TEXTAREA'].includes((e.target as HTMLElement)?.tagName)) return;
-            
-            if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
-                if (e.key === ' ') e.preventDefault();
+            if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+            const target = e.target as HTMLElement | null;
+            if (
+                target &&
+                (target.tagName === 'INPUT' ||
+                    target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' ||
+                    target.isContentEditable)
+            ) {
+                return;
+            }
+
+            if (
+                showNavMenu ||
+                document.querySelector('[role="dialog"]:not([data-state="closed"]), [role="alertdialog"]:not([data-state="closed"])')
+            ) {
+                return;
+            }
+
+            const key = e.key.toLowerCase();
+
+            if (key === 'f') {
+                e.preventDefault();
+                toggleFullscreen();
+                return;
+            }
+            if (key === 'm') {
+                e.preventDefault();
+                setShowNavMenu((prev) => !prev);
+                return;
+            }
+            if (key === 's') {
+                e.preventDefault();
+                setIsMuted((m) => !m);
+                return;
+            }
+            if (key === 't') {
+                e.preventDefault();
+                setPresenterTheme((t) => (t === 'light' ? 'dark' : 'light'));
+                return;
+            }
+
+            if (isTestFinished) return;
+
+            if (key === 'r') {
+                e.preventDefault();
+                setShowCurrentAnswer((prev) => !prev);
+                return;
+            }
+
+            const isInteractiveTarget =
+                !!target &&
+                (target.tagName === 'BUTTON' ||
+                    target.tagName === 'A' ||
+                    target.getAttribute('role') === 'button');
+
+            if (e.key === 'ArrowRight' || e.key === 'PageDown' || (e.key === ' ' && !isInteractiveTarget)) {
+                e.preventDefault();
                 if (activeTest && currentQuestionIndex < activeTest.questions.length - 1) {
                     handleGoToQuestion(currentQuestionIndex + 1);
                 } else if (activeTest && currentQuestionIndex === activeTest.questions.length - 1 && !isReviewMode) {
                     handleFinishTest();
                 }
             } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+                e.preventDefault();
                 if (currentQuestionIndex > 0) {
                     handleGoToQuestion(currentQuestionIndex - 1);
                 }
-            } else if (e.key === 'f' || e.key === 'F') {
-                toggleFullscreen();
-            } else if (e.key === 'm' || e.key === 'M') {
-                setShowNavMenu(prev => !prev);
+            } else if (e.key === 'Home') {
+                e.preventDefault();
+                if (currentQuestionIndex > 0) {
+                    handleGoToQuestion(0);
+                }
+            } else if (e.key === 'End') {
+                e.preventDefault();
+                if (activeTest && currentQuestionIndex < activeTest.questions.length - 1) {
+                    handleGoToQuestion(activeTest.questions.length - 1);
+                }
             }
         };
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [viewMode, activeTest, currentQuestionIndex, isTestFinished, isReviewMode]);
+    }, [viewMode, activeTest, currentQuestionIndex, isTestFinished, isReviewMode, showNavMenu]);
 
     // Update timer when changing question
     const handleGoToQuestion = (index: number) => {
@@ -568,9 +630,12 @@ export default function SmartboardTopluTestPage() {
                 {/* ─── ÜST BAR: SAYAÇ & SKOR (KULLANICININ WORDWALL EKRANI) ─── */}
                 <header className="px-6 py-4 flex items-center justify-between z-10 shrink-0 select-none">
                     {/* Sol Sayaç: 0:26 */}
-                    <div 
+                    <button
+                        type="button"
                         onClick={() => setIsTimerRunning(r => !r)}
-                        className="flex items-center gap-2 cursor-pointer group"
+                        aria-label={isTimerRunning ? `Sayacı duraklat, kalan süre ${timeLeft} saniye` : `Sayacı başlat, kalan süre ${timeLeft} saniye`}
+                        aria-pressed={isTimerRunning}
+                        className="flex items-center gap-2 cursor-pointer group rounded-xl px-2 -ml-2 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80"
                         title={isTimerRunning ? "Sayacı Duraklat" : "Sayacı Başlat"}
                     >
                         <span className={cn(
@@ -585,10 +650,11 @@ export default function SmartboardTopluTestPage() {
                                 Duraklatıldı
                             </Badge>
                         )}
-                    </div>
+                    </button>
 
                     {/* Sağ Skor: ✔ 0 */}
-                    <div 
+                    <button
+                        type="button"
                         onClick={() => {
                             setScoreCount(c => c + 1);
                             playSound('correct');
@@ -597,15 +663,22 @@ export default function SmartboardTopluTestPage() {
                             e.preventDefault();
                             setScoreCount(c => Math.max(0, c - 1));
                         }}
+                        onKeyDown={(e) => {
+                            if (e.key === 'Backspace' || e.key === 'Delete') {
+                                e.preventDefault();
+                                setScoreCount(c => Math.max(0, c - 1));
+                            }
+                        }}
+                        aria-label={`Doğru sayacı: ${scoreCount}. Artırmak için tıkla veya Enter'a bas, azaltmak için sağ tıkla veya Backspace'e bas`}
                         className={cn(
-                            "flex items-center gap-1.5 text-3xl sm:text-4xl md:text-5xl font-black cursor-pointer select-none group transition-transform active:scale-95",
+                            "flex items-center gap-1.5 text-3xl sm:text-4xl md:text-5xl font-black cursor-pointer select-none group transition-transform active:scale-95 rounded-xl px-2 -mr-2 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                             presenterTheme === 'light' ? "text-slate-900" : "text-white"
                         )}
-                        title="Doğru Sayacı (Artırmak için tıkla, azaltmak için sağ tıkla)"
+                        title="Doğru Sayacı (Artırmak için tıkla, azaltmak için sağ tıkla / Backspace)"
                     >
                         <span className="text-emerald-600 font-black group-hover:scale-110 transition-transform">✔</span>
                         <span>{scoreCount}</span>
-                    </div>
+                    </button>
                 </header>
 
                 {/* ─── ANA ALAN: DEV SORU & 4 RENKLİ 3D ŞIKLAR ─── */}
@@ -640,14 +713,16 @@ export default function SmartboardTopluTestPage() {
                                             const isMcq = q.type === 'mcq';
                                             const letter = isMcq ? getOptionLetter(q.options, q.correctAnswer) : 'AÇIK UÇLU';
                                             return (
-                                                <div 
+                                                <button
+                                                    type="button"
                                                     key={q.id}
                                                     onClick={() => {
                                                         setIsReviewMode(true);
                                                         setCurrentQuestionIndex(idx);
                                                     }}
+                                                    aria-label={`${idx + 1}. soru: ${isMcq ? `doğru cevap ${letter}` : 'açık uçlu soru'}. Birlikte çözmek için aç`}
                                                     className={cn(
-                                                        "group cursor-pointer rounded-2xl p-4 flex flex-col items-center justify-center transition-all hover:scale-105 shadow-md border-2",
+                                                        "group w-full cursor-pointer rounded-2xl p-4 flex flex-col items-center justify-center transition-all hover:scale-105 active:scale-[0.98] shadow-md border-2 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                                                         presenterTheme === 'light'
                                                             ? "bg-slate-50 hover:bg-slate-100 border-slate-200 hover:border-emerald-500 text-slate-800"
                                                             : "bg-slate-800/80 hover:bg-slate-800 border-white/10 hover:border-emerald-400 text-white"
@@ -668,7 +743,7 @@ export default function SmartboardTopluTestPage() {
                                                     <span className="text-[11px] opacity-70 mt-2 line-clamp-1 text-center font-semibold">
                                                         {isMcq ? q.correctAnswer : 'Model Cevap'}
                                                     </span>
-                                                </div>
+                                                </button>
                                             );
                                         })}
                                     </div>
@@ -690,6 +765,7 @@ export default function SmartboardTopluTestPage() {
 
                                     <div className="flex gap-3">
                                         <Button 
+                                            type="button"
                                             variant="outline"
                                             onClick={() => {
                                                 setIsTestFinished(false);
@@ -699,13 +775,14 @@ export default function SmartboardTopluTestPage() {
                                                 setTimeLeft(activeTest.defaultDurationSeconds || 60);
                                                 setIsTimerRunning(activeTest.defaultDurationSeconds > 0);
                                             }}
-                                            className="rounded-xl font-bold"
+                                            className="rounded-xl font-bold cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-white"
                                         >
                                             <RotateCcw className="w-4 h-4 mr-2" /> Yeniden Başlat
                                         </Button>
                                         <Button 
+                                            type="button"
                                             onClick={handleStartReview}
-                                            className="bg-indigo-600 hover:bg-indigo-500 text-white font-black rounded-xl px-6 h-12 shadow-lg shadow-indigo-500/25 text-base"
+                                            className="bg-indigo-600 hover:bg-indigo-500 text-white font-black rounded-xl px-6 h-12 shadow-lg shadow-indigo-500/25 text-base cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-white"
                                         >
                                             <Sparkles className="w-5 h-5 mr-2" /> Soruları Birlikte Çöz & Analiz Et
                                         </Button>
@@ -766,7 +843,10 @@ export default function SmartboardTopluTestPage() {
                                         return (
                                             <button
                                                 key={oIdx}
+                                                type="button"
                                                 onClick={() => handleOptionClick(opt, isCorrectOption)}
+                                                aria-label={`${['A', 'B', 'C', 'D', 'E'][oIdx] || `${oIdx + 1}.`} seçeneği: ${opt}${isRevealed && isCorrectOption ? ' (doğru cevap)' : ''}`}
+                                                aria-pressed={isRevealed && isCorrectOption}
                                                 className={cn(
                                                     "relative flex flex-col items-center justify-center text-center p-4 sm:p-6 rounded-2xl md:rounded-3xl cursor-pointer select-none transition-all duration-150 transform",
                                                     theme.bg,
@@ -774,6 +854,8 @@ export default function SmartboardTopluTestPage() {
                                                     theme.shadow,
                                                     "min-h-[140px] sm:min-h-[170px] md:min-h-[200px] lg:min-h-[220px]",
                                                     "hover:brightness-105 active:translate-y-1",
+                                                    "focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300 focus-visible:ring-offset-4",
+                                                    presenterTheme === 'light' ? "focus-visible:ring-offset-white" : "focus-visible:ring-offset-[#0b101b]",
                                                     isRevealed && isCorrectOption && "ring-8 ring-emerald-400 ring-offset-4 ring-offset-white scale-105 z-10 animate-pulse",
                                                     isRevealed && !isCorrectOption && "opacity-35 grayscale-[35%] scale-[0.98]"
                                                 )}
@@ -822,9 +904,10 @@ export default function SmartboardTopluTestPage() {
                                                 ✏️ Bu sorunun cevabını kağıdınıza veya defterinize kendi cümlelerinizle yazınız.
                                             </p>
                                             <Button
+                                                type="button"
                                                 variant="outline"
                                                 onClick={() => setShowCurrentAnswer(true)}
-                                                className="mt-2 rounded-xl font-bold border-2 border-amber-500/40 text-amber-700 hover:bg-amber-50"
+                                                className="mt-2 rounded-xl font-bold border-2 border-amber-500/40 text-amber-700 hover:bg-amber-50 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-white"
                                             >
                                                 <Eye className="w-5 h-5 mr-2" /> Model Cevabı Tahtada Aç
                                             </Button>
@@ -844,10 +927,11 @@ export default function SmartboardTopluTestPage() {
                                                     </h3>
                                                 </div>
                                                 <Button
+                                                    type="button"
                                                     variant="ghost"
                                                     size="sm"
                                                     onClick={() => setShowCurrentAnswer(false)}
-                                                    className="text-slate-500 hover:text-slate-800"
+                                                    className="text-slate-500 hover:text-slate-800 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
                                                 >
                                                     <EyeOff className="w-4 h-4 mr-1" /> Gizle
                                                 </Button>
@@ -876,9 +960,14 @@ export default function SmartboardTopluTestPage() {
                     {/* Sol Menü Butonu [ ☰ ] */}
                     <div className="flex items-center gap-3">
                         <button
+                            type="button"
                             onClick={() => setShowNavMenu(true)}
+                            aria-label="Sınav menüsünü ve seçenekleri aç"
+                            aria-haspopup="dialog"
+                            aria-expanded={showNavMenu}
+                            aria-keyshortcuts="M"
                             className={cn(
-                                "w-12 h-12 md:w-14 md:h-14 rounded-2xl border-2 flex items-center justify-center transition-all shadow-sm active:scale-95",
+                                "w-12 h-12 md:w-14 md:h-14 rounded-2xl border-2 flex items-center justify-center transition-all shadow-sm active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                                 presenterTheme === 'light'
                                     ? "bg-white border-slate-300 hover:border-slate-400 text-slate-800 hover:bg-slate-50"
                                     : "bg-slate-900 border-slate-700 text-white hover:bg-slate-800"
@@ -898,12 +987,15 @@ export default function SmartboardTopluTestPage() {
                     {/* Orta Gezinti: ◀ 1 / 10 ▶ */}
                     <div className="flex items-center gap-4 sm:gap-8">
                         <button
+                            type="button"
                             onClick={() => handleGoToQuestion(Math.max(0, currentQuestionIndex - 1))}
                             disabled={currentQuestionIndex === 0}
+                            aria-label="Önceki soru"
+                            aria-keyshortcuts="ArrowLeft"
                             className={cn(
-                                "p-2 rounded-xl transition-all active:scale-90",
+                                "p-2 rounded-xl transition-all active:scale-90 cursor-pointer disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                                 presenterTheme === 'light' ? "text-slate-700 hover:text-black" : "text-slate-300 hover:text-white",
-                                currentQuestionIndex === 0 ? "opacity-20 cursor-not-allowed" : "hover:bg-slate-100 dark:hover:bg-slate-800"
+                                currentQuestionIndex === 0 ? "opacity-20" : "hover:bg-slate-100 dark:hover:bg-slate-800"
                             )}
                             title="Önceki Soru (Sol Ok)"
                         >
@@ -918,6 +1010,7 @@ export default function SmartboardTopluTestPage() {
                         </div>
 
                         <button
+                            type="button"
                             onClick={() => {
                                 if (currentQuestionIndex < totalQuestions - 1) {
                                     handleGoToQuestion(currentQuestionIndex + 1);
@@ -925,8 +1018,10 @@ export default function SmartboardTopluTestPage() {
                                     handleFinishTest();
                                 }
                             }}
+                            aria-label={currentQuestionIndex < totalQuestions - 1 ? "Sonraki soru" : "Testi bitir ve cevap anahtarını aç"}
+                            aria-keyshortcuts="ArrowRight"
                             className={cn(
-                                "p-2 rounded-xl transition-all active:scale-90",
+                                "p-2 rounded-xl transition-all active:scale-90 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                                 presenterTheme === 'light' ? "text-slate-700 hover:text-black" : "text-slate-300 hover:text-white",
                                 "hover:bg-slate-100 dark:hover:bg-slate-800"
                             )}
@@ -939,27 +1034,35 @@ export default function SmartboardTopluTestPage() {
                     {/* Sağ Butonlar: Ses & Tam Ekran */}
                     <div className="flex items-center gap-2 sm:gap-4">
                         <button
+                            type="button"
                             onClick={() => setIsMuted(!isMuted)}
+                            aria-label={isMuted ? "Sesi aç" : "Sesi kapat"}
+                            aria-pressed={isMuted}
+                            aria-keyshortcuts="S"
                             className={cn(
-                                "p-2.5 rounded-xl transition-all active:scale-95",
+                                "p-2.5 rounded-xl transition-all active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                                 presenterTheme === 'light' 
                                     ? "text-slate-700 hover:text-black hover:bg-slate-100" 
                                     : "text-slate-300 hover:text-white hover:bg-slate-800"
                             )}
-                            title={isMuted ? "Sesi Aç" : "Sesi Kapat"}
+                            title={isMuted ? "Sesi Aç (S)" : "Sesi Kapat (S)"}
                         >
                             {isMuted ? <VolumeX className="w-7 h-7 md:w-8 md:h-8" /> : <Volume2 className="w-7 h-7 md:w-8 md:h-8" />}
                         </button>
 
                         <button
+                            type="button"
                             onClick={toggleFullscreen}
+                            aria-label={isFullscreen ? "Tam ekrandan çık" : "Tam ekran yap"}
+                            aria-pressed={isFullscreen}
+                            aria-keyshortcuts="F"
                             className={cn(
-                                "p-2.5 rounded-xl transition-all active:scale-95",
+                                "p-2.5 rounded-xl transition-all active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-400/80",
                                 presenterTheme === 'light' 
                                     ? "text-slate-700 hover:text-black hover:bg-slate-100" 
                                     : "text-slate-300 hover:text-white hover:bg-slate-800"
                             )}
-                            title={isFullscreen ? "Tam Ekrandan Çık" : "Tam Ekran Yap (F tuşu)"}
+                            title={isFullscreen ? "Tam Ekrandan Çık (F)" : "Tam Ekran Yap (F)"}
                         >
                             {isFullscreen ? <Minimize className="w-7 h-7 md:w-8 md:h-8" /> : <Maximize className="w-7 h-7 md:w-8 md:h-8" />}
                         </button>
@@ -983,12 +1086,13 @@ export default function SmartboardTopluTestPage() {
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-4">
                             <Button
+                                type="button"
                                 variant="outline"
                                 onClick={() => {
                                     handleFinishTest();
                                     setShowNavMenu(false);
                                 }}
-                                className="h-14 font-bold border-2 border-emerald-500/40 hover:bg-emerald-50 text-emerald-700 dark:hover:bg-emerald-950/50 rounded-2xl flex items-center gap-3 justify-start px-4 text-base"
+                                className="h-14 font-bold border-2 border-emerald-500/40 hover:bg-emerald-50 text-emerald-700 dark:hover:bg-emerald-950/50 rounded-2xl flex items-center gap-3 justify-start px-4 text-base cursor-pointer active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 <ListChecks className="w-6 h-6 text-emerald-600 shrink-0" />
                                 <div className="text-left">
@@ -998,13 +1102,15 @@ export default function SmartboardTopluTestPage() {
                             </Button>
 
                             <Button
+                                type="button"
                                 variant="outline"
                                 onClick={() => {
                                     setIsReviewMode(!isReviewMode);
                                     setShowNavMenu(false);
                                 }}
+                                aria-pressed={isReviewMode}
                                 className={cn(
-                                    "h-14 font-bold border-2 rounded-2xl flex items-center gap-3 justify-start px-4 text-base",
+                                    "h-14 font-bold border-2 rounded-2xl flex items-center gap-3 justify-start px-4 text-base cursor-pointer active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-amber-400",
                                     isReviewMode 
                                         ? "border-indigo-500 bg-indigo-50 text-indigo-700 dark:bg-indigo-950/50" 
                                         : "border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800"
@@ -1018,12 +1124,14 @@ export default function SmartboardTopluTestPage() {
                             </Button>
 
                             <Button
+                                type="button"
                                 variant="outline"
                                 onClick={() => {
                                     setShowCurrentAnswer(!showCurrentAnswer);
                                     setShowNavMenu(false);
                                 }}
-                                className="h-14 font-bold border-2 border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 rounded-2xl flex items-center gap-3 justify-start px-4 text-base"
+                                aria-pressed={showCurrentAnswer}
+                                className="h-14 font-bold border-2 border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 rounded-2xl flex items-center gap-3 justify-start px-4 text-base cursor-pointer active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 {showCurrentAnswer ? <EyeOff className="w-6 h-6 text-amber-600 shrink-0" /> : <Eye className="w-6 h-6 text-amber-600 shrink-0" />}
                                 <div className="text-left">
@@ -1033,13 +1141,14 @@ export default function SmartboardTopluTestPage() {
                             </Button>
 
                             <Button
+                                type="button"
                                 variant="outline"
                                 onClick={() => {
                                     setTimeLeft(activeTest.defaultDurationSeconds || 60);
                                     setIsTimerRunning(true);
                                     setShowNavMenu(false);
                                 }}
-                                className="h-14 font-bold border-2 border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 rounded-2xl flex items-center gap-3 justify-start px-4 text-base"
+                                className="h-14 font-bold border-2 border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 rounded-2xl flex items-center gap-3 justify-start px-4 text-base cursor-pointer active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 <RotateCcw className="w-6 h-6 text-blue-600 shrink-0" />
                                 <div className="text-left">
@@ -1049,20 +1158,22 @@ export default function SmartboardTopluTestPage() {
                             </Button>
 
                             <Button
+                                type="button"
                                 variant="outline"
                                 onClick={() => {
                                     setPresenterTheme(presenterTheme === 'light' ? 'dark' : 'light');
                                 }}
-                                className="h-14 font-bold border-2 border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 rounded-2xl flex items-center gap-3 justify-start px-4 text-base"
+                                className="h-14 font-bold border-2 border-slate-200 hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-800 rounded-2xl flex items-center gap-3 justify-start px-4 text-base cursor-pointer active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 {presenterTheme === 'light' ? <Moon className="w-6 h-6 text-purple-600 shrink-0" /> : <Sun className="w-6 h-6 text-amber-500 shrink-0" />}
                                 <div className="text-left">
                                     <div className="font-black">{presenterTheme === 'light' ? "Koyu Gece Teması" : "Beyaz Tahta Teması"}</div>
-                                    <div className="text-xs opacity-70 font-normal">Görünümü değiştir</div>
+                                    <div className="text-xs opacity-70 font-normal">Görünümü değiştir (T)</div>
                                 </div>
                             </Button>
 
                             <Button
+                                type="button"
                                 variant="outline"
                                 onClick={() => {
                                     if (confirm('Sınav modundan çıkmak istiyor musunuz?')) {
@@ -1070,7 +1181,7 @@ export default function SmartboardTopluTestPage() {
                                         setViewMode('list');
                                     }
                                 }}
-                                className="h-14 font-bold border-2 border-rose-200 hover:bg-rose-50 dark:border-rose-900/50 dark:hover:bg-rose-950/40 text-rose-600 rounded-2xl flex items-center gap-3 justify-start px-4 text-base"
+                                className="h-14 font-bold border-2 border-rose-200 hover:bg-rose-50 dark:border-rose-900/50 dark:hover:bg-rose-950/40 text-rose-600 rounded-2xl flex items-center gap-3 justify-start px-4 text-base cursor-pointer active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 <ArrowLeft className="w-6 h-6 text-rose-600 shrink-0" />
                                 <div className="text-left">
@@ -1080,19 +1191,44 @@ export default function SmartboardTopluTestPage() {
                             </Button>
                         </div>
 
-                        {/* Hızlı Soru Listesi */}
+                        {/* Klavye Kısayolları */}
                         <div className="mt-2 border-t border-slate-200 dark:border-slate-800 pt-4">
+                            <h4 className="font-black text-sm uppercase tracking-wider mb-2 opacity-80">Klavye Kısayolları</h4>
+                            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs font-semibold">
+                                {[
+                                    { keys: '← / →', label: 'Önceki / sonraki soru' },
+                                    { keys: 'Boşluk', label: 'Sonraki soru / bitir' },
+                                    { keys: 'Home / End', label: 'İlk / son soru' },
+                                    { keys: 'R', label: 'Cevabı göster / gizle' },
+                                    { keys: 'F', label: 'Tam ekran' },
+                                    { keys: 'M', label: 'Bu menü' },
+                                    { keys: 'S', label: 'Sesi aç / kapat' },
+                                    { keys: 'T', label: 'Tema değiştir' },
+                                ].map((item) => (
+                                    <div key={item.keys} className="flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 px-2.5 py-1.5">
+                                        <kbd className="px-1.5 py-0.5 rounded-md bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 font-black text-[10px] shrink-0">{item.keys}</kbd>
+                                        <span className="opacity-75 truncate">{item.label}</span>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+
+                        {/* Hızlı Soru Listesi */}
+                        <div className="mt-4 border-t border-slate-200 dark:border-slate-800 pt-4">
                             <h4 className="font-black text-sm uppercase tracking-wider mb-2 opacity-80">Sorulara Git</h4>
                             <div className="flex flex-wrap gap-2 max-h-40 overflow-y-auto p-1">
                                 {activeTest.questions.map((q, qIdx) => (
                                     <button
                                         key={q.id}
+                                        type="button"
                                         onClick={() => {
                                             handleGoToQuestion(qIdx);
                                             setShowNavMenu(false);
                                         }}
+                                        aria-label={`${qIdx + 1}. soruya git`}
+                                        aria-current={qIdx === currentQuestionIndex ? 'step' : undefined}
                                         className={cn(
-                                            "w-10 h-10 rounded-xl font-black text-sm flex items-center justify-center transition-all border-2",
+                                            "w-10 h-10 rounded-xl font-black text-sm flex items-center justify-center transition-all border-2 cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2",
                                             qIdx === currentQuestionIndex
                                                 ? "bg-indigo-600 border-indigo-600 text-white shadow-md scale-105"
                                                 : "bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700"
@@ -1120,13 +1256,14 @@ export default function SmartboardTopluTestPage() {
                     <div className="flex flex-wrap items-center justify-between gap-4 mb-8 pb-6 border-b border-slate-800">
                         <div className="flex items-center gap-3">
                             <Button 
+                                type="button"
                                 variant="ghost" 
                                 onClick={() => {
                                     if (confirm('Değişiklikleri kaydetmeden çıkmak istiyor musunuz?')) {
                                         setViewMode('list');
                                     }
                                 }}
-                                className="text-slate-400 hover:text-white"
+                                className="text-slate-400 hover:text-white cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 <ArrowLeft className="w-5 h-5 mr-1" /> Listeye Dön
                             </Button>
@@ -1137,8 +1274,9 @@ export default function SmartboardTopluTestPage() {
 
                         <div className="flex items-center gap-3">
                             <Button 
+                                type="button"
                                 onClick={handleSaveTest}
-                                className="bg-emerald-600 hover:bg-emerald-500 text-white font-black rounded-xl px-6 h-12 shadow-lg shadow-emerald-950/40 text-base"
+                                className="bg-emerald-600 hover:bg-emerald-500 text-white font-black rounded-xl px-6 h-12 shadow-lg shadow-emerald-950/40 text-base cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                             >
                                 <Check className="w-5 h-5 mr-2" /> Testi Kaydet
                             </Button>
@@ -1240,27 +1378,30 @@ export default function SmartboardTopluTestPage() {
 
                         <div className="flex flex-wrap items-center gap-3">
                             <Button 
+                                type="button"
                                 onClick={handleOpenBankModal}
                                 variant="outline"
-                                className="bg-blue-950/40 border-blue-500/40 text-blue-300 hover:bg-blue-900/60 rounded-xl font-bold h-11"
+                                className="bg-blue-950/40 border-blue-500/40 text-blue-300 hover:bg-blue-900/60 rounded-xl font-bold h-11 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 <Search className="w-4 h-4 mr-2 text-blue-400" /> Soru Bankasından Seç
                             </Button>
 
                             <Button 
+                                type="button"
                                 onClick={() => {
                                     setShowAiModal(true);
                                     setGeneratedAiQuestions([]);
                                 }}
-                                className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold rounded-xl h-11 shadow-md shadow-indigo-900/30"
+                                className="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold rounded-xl h-11 shadow-md shadow-indigo-900/30 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                             >
                                 <Sparkles className="w-4 h-4 mr-2" /> AI ile Soru Üret
                             </Button>
 
                             <Button 
+                                type="button"
                                 onClick={() => setShowManualModal(true)}
                                 variant="outline"
-                                className="bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700 rounded-xl font-bold h-11"
+                                className="bg-slate-800 border-slate-700 text-slate-200 hover:bg-slate-700 rounded-xl font-bold h-11 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 <Plus className="w-4 h-4 mr-1" /> Manuel Soru Ekle
                             </Button>
@@ -1348,28 +1489,37 @@ export default function SmartboardTopluTestPage() {
                                         {/* Aksiyon Butonları */}
                                         <div className="flex flex-col gap-1.5 shrink-0">
                                             <Button 
+                                                type="button"
                                                 variant="ghost" 
                                                 size="icon" 
                                                 onClick={() => handleMoveQuestion(idx, 'up')}
                                                 disabled={idx === 0}
-                                                className="h-8 w-8 text-slate-400 hover:text-white"
+                                                aria-label={`${idx + 1}. soruyu yukarı taşı`}
+                                                title="Yukarı Taşı"
+                                                className="h-8 w-8 text-slate-400 hover:text-white cursor-pointer active:scale-90 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400"
                                             >
                                                 ▲
                                             </Button>
                                             <Button 
+                                                type="button"
                                                 variant="ghost" 
                                                 size="icon" 
                                                 onClick={() => handleMoveQuestion(idx, 'down')}
                                                 disabled={idx === activeTest.questions.length - 1}
-                                                className="h-8 w-8 text-slate-400 hover:text-white"
+                                                aria-label={`${idx + 1}. soruyu aşağı taşı`}
+                                                title="Aşağı Taşı"
+                                                className="h-8 w-8 text-slate-400 hover:text-white cursor-pointer active:scale-90 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400"
                                             >
                                                 ▼
                                             </Button>
                                             <Button 
+                                                type="button"
                                                 variant="ghost" 
                                                 size="icon" 
                                                 onClick={() => handleRemoveQuestion(idx)}
-                                                className="h-8 w-8 text-rose-400 hover:text-rose-300 hover:bg-rose-950/30"
+                                                aria-label={`${idx + 1}. soruyu testten kaldır`}
+                                                title="Soruyu Kaldır"
+                                                className="h-8 w-8 text-rose-400 hover:text-rose-300 hover:bg-rose-950/30 cursor-pointer active:scale-90 focus-visible:ring-2 focus-visible:ring-amber-400"
                                             >
                                                 <Trash2 className="w-4 h-4" />
                                             </Button>
@@ -1458,8 +1608,9 @@ export default function SmartboardTopluTestPage() {
                                                 key={n}
                                                 type="button"
                                                 onClick={() => setAiMcqCount(n)}
+                                                aria-pressed={aiMcqCount === n}
                                                 className={cn(
-                                                    "px-2 py-0.5 rounded-md text-[11px] font-bold border transition-colors",
+                                                    "px-2 py-0.5 rounded-md text-[11px] font-bold border transition-colors cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                                     aiMcqCount === n 
                                                         ? "bg-blue-600 border-blue-400 text-white" 
                                                         : "bg-slate-950/60 border-slate-800 text-slate-400 hover:text-white"
@@ -1490,8 +1641,9 @@ export default function SmartboardTopluTestPage() {
                                                 key={n}
                                                 type="button"
                                                 onClick={() => setAiOpenEndedCount(n)}
+                                                aria-pressed={aiOpenEndedCount === n}
                                                 className={cn(
-                                                    "px-2 py-0.5 rounded-md text-[11px] font-bold border transition-colors",
+                                                    "px-2 py-0.5 rounded-md text-[11px] font-bold border transition-colors cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                                     aiOpenEndedCount === n 
                                                         ? "bg-amber-600 border-amber-400 text-white" 
                                                         : "bg-slate-950/60 border-slate-800 text-slate-400 hover:text-white"
@@ -1526,9 +1678,10 @@ export default function SmartboardTopluTestPage() {
                             </div>
 
                             <Button 
+                                type="button"
                                 onClick={handleGenerateAi}
                                 disabled={isGeneratingAi}
-                                className="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl h-11 shadow-md mt-2"
+                                className="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl h-11 shadow-md mt-2 cursor-pointer active:scale-[0.99] disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 {isGeneratingAi ? (
                                     <>
@@ -1549,6 +1702,7 @@ export default function SmartboardTopluTestPage() {
                                             ✓ {generatedAiQuestions.length} soru üretildi. Teste eklemek istediklerinizi seçin:
                                         </span>
                                         <Button 
+                                            type="button"
                                             variant="ghost" 
                                             size="sm"
                                             onClick={() => {
@@ -1558,7 +1712,7 @@ export default function SmartboardTopluTestPage() {
                                                     setSelectedAiQuestionIds(new Set(generatedAiQuestions.map(q => q.id)));
                                                 }
                                             }}
-                                            className="text-xs text-slate-400 hover:text-white h-7"
+                                            className="text-xs text-slate-400 hover:text-white h-7 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
                                         >
                                             Tümünü Seç / Kaldır
                                         </Button>
@@ -1568,16 +1722,18 @@ export default function SmartboardTopluTestPage() {
                                         {generatedAiQuestions.map(q => {
                                             const isSelected = selectedAiQuestionIds.has(q.id);
                                             return (
-                                                <div 
+                                                <button
                                                     key={q.id}
+                                                    type="button"
                                                     onClick={() => {
                                                         const next = new Set(selectedAiQuestionIds);
                                                         if (next.has(q.id)) next.delete(q.id);
                                                         else next.add(q.id);
                                                         setSelectedAiQuestionIds(next);
                                                     }}
+                                                    aria-pressed={isSelected}
                                                     className={cn(
-                                                        "p-3 rounded-xl border text-xs cursor-pointer transition-all flex items-start gap-2.5",
+                                                        "w-full text-left p-3 rounded-xl border text-xs cursor-pointer transition-all flex items-start gap-2.5 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                                         isSelected ? "bg-indigo-950/60 border-indigo-500/60 text-white" : "bg-slate-950/40 border-slate-800 text-slate-400 opacity-70"
                                                     )}
                                                 >
@@ -1595,7 +1751,7 @@ export default function SmartboardTopluTestPage() {
                                                         </div>
                                                         <p className="font-medium text-slate-200">{q.text}</p>
                                                     </div>
-                                                </div>
+                                                </button>
                                             );
                                         })}
                                     </div>
@@ -1604,13 +1760,14 @@ export default function SmartboardTopluTestPage() {
                         </div>
 
                         <DialogFooter className="pt-3 border-t border-slate-800">
-                            <Button variant="ghost" onClick={() => setShowAiModal(false)} className="text-slate-400">
+                            <Button type="button" variant="ghost" onClick={() => setShowAiModal(false)} className="text-slate-400 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400">
                                 İptal
                             </Button>
                             <Button 
+                                type="button"
                                 onClick={handleAddSelectedAiQuestions}
                                 disabled={selectedAiQuestionIds.size === 0}
-                                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold"
+                                className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold cursor-pointer active:scale-95 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 Seçilen ({selectedAiQuestionIds.size}) Soruyu Teste Ekle
                             </Button>
@@ -1680,9 +1837,10 @@ export default function SmartboardTopluTestPage() {
                             </div>
 
                             <Button 
+                                type="button"
                                 onClick={handleFetchBankQuestions}
                                 disabled={isLoadingBankQuestions}
-                                className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold h-10 rounded-xl"
+                                className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold h-10 rounded-xl cursor-pointer active:scale-[0.99] disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 {isLoadingBankQuestions ? <Loader2 className="w-4 h-4 animate-spin mr-2" /> : <Search className="w-4 h-4 mr-2" />}
                                 Soruları Getir
@@ -1694,13 +1852,14 @@ export default function SmartboardTopluTestPage() {
                                     <div className="flex justify-between items-center text-xs text-slate-400">
                                         <span>{bankQuestions.length} soru listelendi:</span>
                                         <Button 
+                                            type="button"
                                             variant="ghost" 
                                             size="sm"
                                             onClick={() => {
                                                 if (selectedBankQuestionIds.size === bankQuestions.length) setSelectedBankQuestionIds(new Set());
                                                 else setSelectedBankQuestionIds(new Set(bankQuestions.map(q => q.id)));
                                             }}
-                                            className="text-xs text-blue-400 h-6"
+                                            className="text-xs text-blue-400 h-6 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
                                         >
                                             Tümünü Seç / Bırak
                                         </Button>
@@ -1710,16 +1869,18 @@ export default function SmartboardTopluTestPage() {
                                         {bankQuestions.map(q => {
                                             const isSelected = selectedBankQuestionIds.has(q.id);
                                             return (
-                                                <div 
+                                                <button
                                                     key={q.id}
+                                                    type="button"
                                                     onClick={() => {
                                                         const next = new Set(selectedBankQuestionIds);
                                                         if (next.has(q.id)) next.delete(q.id);
                                                         else next.add(q.id);
                                                         setSelectedBankQuestionIds(next);
                                                     }}
+                                                    aria-pressed={isSelected}
                                                     className={cn(
-                                                        "p-3 rounded-xl border text-xs cursor-pointer transition-all flex items-start gap-2.5",
+                                                        "w-full text-left p-3 rounded-xl border text-xs cursor-pointer transition-all flex items-start gap-2.5 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                                         isSelected ? "bg-blue-950/60 border-blue-500/60 text-white" : "bg-slate-950/40 border-slate-800 text-slate-400 hover:border-slate-700"
                                                     )}
                                                 >
@@ -1741,7 +1902,7 @@ export default function SmartboardTopluTestPage() {
                                                             </div>
                                                         )}
                                                     </div>
-                                                </div>
+                                                </button>
                                             );
                                         })}
                                     </div>
@@ -1750,13 +1911,14 @@ export default function SmartboardTopluTestPage() {
                         </div>
 
                         <DialogFooter className="pt-3 border-t border-slate-800">
-                            <Button variant="ghost" onClick={() => setShowBankModal(false)} className="text-slate-400">
+                            <Button type="button" variant="ghost" onClick={() => setShowBankModal(false)} className="text-slate-400 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400">
                                 Kapat
                             </Button>
                             <Button 
+                                type="button"
                                 onClick={handleAddSelectedBankQuestions}
                                 disabled={selectedBankQuestionIds.size === 0}
-                                className="bg-blue-600 hover:bg-blue-500 text-white font-bold"
+                                className="bg-blue-600 hover:bg-blue-500 text-white font-bold cursor-pointer active:scale-95 disabled:cursor-not-allowed focus-visible:ring-2 focus-visible:ring-amber-400"
                             >
                                 Seçilen ({selectedBankQuestionIds.size}) Soruyu Teste Ekle
                             </Button>
@@ -1780,8 +1942,9 @@ export default function SmartboardTopluTestPage() {
                                 <button
                                     type="button"
                                     onClick={() => setManualType('mcq')}
+                                    aria-pressed={manualType === 'mcq'}
                                     className={cn(
-                                        "flex-1 py-2 rounded-lg font-bold text-xs transition-all",
+                                        "flex-1 py-2 rounded-lg font-bold text-xs transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                         manualType === 'mcq' ? "bg-blue-600 text-white" : "text-slate-400 hover:text-white"
                                     )}
                                 >
@@ -1790,8 +1953,9 @@ export default function SmartboardTopluTestPage() {
                                 <button
                                     type="button"
                                     onClick={() => setManualType('open_ended')}
+                                    aria-pressed={manualType === 'open_ended'}
                                     className={cn(
-                                        "flex-1 py-2 rounded-lg font-bold text-xs transition-all",
+                                        "flex-1 py-2 rounded-lg font-bold text-xs transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                         manualType === 'open_ended' ? "bg-amber-600 text-white" : "text-slate-400 hover:text-white"
                                     )}
                                 >
@@ -1817,8 +1981,10 @@ export default function SmartboardTopluTestPage() {
                                             <button
                                                 type="button"
                                                 onClick={() => setManualCorrectIndex(idx)}
+                                                aria-label={`${letter} şıkkını doğru cevap olarak işaretle`}
+                                                aria-pressed={manualCorrectIndex === idx}
                                                 className={cn(
-                                                    "w-8 h-8 rounded-lg font-black text-xs flex items-center justify-center border shrink-0 transition-all",
+                                                    "w-8 h-8 rounded-lg font-black text-xs flex items-center justify-center border shrink-0 transition-all cursor-pointer active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                                     manualCorrectIndex === idx ? "bg-emerald-500 border-emerald-400 text-slate-950" : "bg-slate-800 border-slate-700 text-slate-400"
                                                 )}
                                             >
@@ -1861,10 +2027,10 @@ export default function SmartboardTopluTestPage() {
                         </div>
 
                         <DialogFooter>
-                            <Button variant="ghost" onClick={() => setShowManualModal(false)} className="text-slate-400">
+                            <Button type="button" variant="ghost" onClick={() => setShowManualModal(false)} className="text-slate-400 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400">
                                 İptal
                             </Button>
-                            <Button onClick={handleAddManualQuestion} className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold">
+                            <Button type="button" onClick={handleAddManualQuestion} className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400">
                                 Soruyu Ekle
                             </Button>
                         </DialogFooter>
@@ -1884,11 +2050,11 @@ export default function SmartboardTopluTestPage() {
                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10 pb-6 border-b border-slate-800/80">
                     <div>
                         <div className="flex items-center gap-3 mb-2">
-                            <Link href="/teacher/smartboard">
-                                <Button variant="ghost" size="sm" className="text-slate-400 hover:text-white -ml-3">
+                            <Button asChild variant="ghost" size="sm" className="-ml-3 text-slate-400 hover:text-white cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400">
+                                <Link href="/teacher/smartboard">
                                     <ArrowLeft className="w-5 h-5 mr-1" /> Akıllı Tahta Menüsü
-                                </Button>
-                            </Link>
+                                </Link>
+                            </Button>
                         </div>
                         <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight flex items-center gap-3">
                             <FileText className="w-10 h-10 text-indigo-400" /> Sınıf Testi & Toplu Soru Çözümü
@@ -1900,8 +2066,9 @@ export default function SmartboardTopluTestPage() {
 
                     <div className="flex items-center gap-3">
                         <Button 
+                            type="button"
                             onClick={handleCreateNewTest}
-                            className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-black rounded-2xl px-6 h-14 text-base shadow-xl shadow-indigo-900/30 hover:scale-105 transition-all"
+                            className="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-black rounded-2xl px-6 h-14 text-base shadow-xl shadow-indigo-900/30 hover:scale-105 active:scale-95 transition-all cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                         >
                             <Plus className="w-5 h-5 mr-2" /> Yeni Test Oluştur
                         </Button>
@@ -1921,7 +2088,7 @@ export default function SmartboardTopluTestPage() {
                         <p className="text-slate-400 max-w-md mx-auto mt-2 mb-6">
                             Yapay zeka desteği veya soru bankasıyla sınıfınız için ilk toplu çözümlü testinizi hemen hazırlayın.
                         </p>
-                        <Button onClick={handleCreateNewTest} className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl h-12 px-6">
+                        <Button type="button" onClick={handleCreateNewTest} className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl h-12 px-6 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950">
                             <Plus className="w-4 h-4 mr-2" /> İlk Testi Oluştur
                         </Button>
                     </div>
@@ -1939,19 +2106,23 @@ export default function SmartboardTopluTestPage() {
                                         </Badge>
                                         <div className="flex items-center gap-1">
                                             <Button 
+                                                type="button"
                                                 variant="ghost" 
                                                 size="icon" 
                                                 onClick={() => handleEditTest(test.id)}
-                                                className="h-8 w-8 text-slate-400 hover:text-white rounded-lg"
+                                                aria-label={`${test.title} testini düzenle`}
+                                                className="h-8 w-8 text-slate-400 hover:text-white rounded-lg cursor-pointer active:scale-90 focus-visible:ring-2 focus-visible:ring-amber-400"
                                                 title="Düzenle"
                                             >
                                                 <Edit3 className="w-4 h-4" />
                                             </Button>
                                             <Button 
+                                                type="button"
                                                 variant="ghost" 
                                                 size="icon" 
                                                 onClick={(e) => handleDeleteTest(test.id, e)}
-                                                className="h-8 w-8 text-rose-400 hover:text-rose-300 hover:bg-rose-950/40 rounded-lg"
+                                                aria-label={`${test.title} testini sil`}
+                                                className="h-8 w-8 text-rose-400 hover:text-rose-300 hover:bg-rose-950/40 rounded-lg cursor-pointer active:scale-90 focus-visible:ring-2 focus-visible:ring-amber-400"
                                                 title="Sil"
                                             >
                                                 <Trash2 className="w-4 h-4" />
@@ -1987,8 +2158,9 @@ export default function SmartboardTopluTestPage() {
                                 </div>
 
                                 <Button 
+                                    type="button"
                                     onClick={() => handleStartTest(test.id)}
-                                    className="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-black rounded-2xl h-12 shadow-lg shadow-indigo-950/40 group-hover:scale-[1.02] transition-all text-base"
+                                    className="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-black rounded-2xl h-12 shadow-lg shadow-indigo-950/40 group-hover:scale-[1.02] active:scale-95 transition-all text-base cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                                 >
                                     <Play className="w-5 h-5 mr-2 fill-current" /> Akıllı Tahtada Başlat
                                 </Button>

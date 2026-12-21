@@ -573,26 +573,79 @@ export function PresentationDrawingBoard({
         const handleKeyDown = (e: KeyboardEvent) => {
             if (activeTextInput) return; // Metin yazarken engelle
 
-            if (e.key === 'p' || e.key === 'P') setTool('pen');
-            else if (e.key === 'h' || e.key === 'H') setTool('highlighter');
-            else if (e.key === 'l' || e.key === 'L') setTool('laser');
-            else if (e.key === 'e' || e.key === 'E') setTool('eraser');
-            else if (e.key === 'a' || e.key === 'A') setTool('arrow');
-            else if (e.key === 'r' || e.key === 'R') setTool('rect');
-            else if (e.key === 'c' || e.key === 'C') setTool('circle');
-            else if (e.key === 't' || e.key === 'T') setTool('text');
-            else if (e.ctrlKey && (e.key === 'z' || e.key === 'Z')) {
+            const target = e.target as HTMLElement | null;
+            const isTypingField =
+                !!target &&
+                (target.tagName === 'INPUT' ||
+                    target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' ||
+                    target.isContentEditable);
+            if (isTypingField) return;
+
+            const hasOpenPopover = !!document.querySelector('[role="dialog"][data-state="open"]');
+
+            // Ctrl/Cmd kombinasyonları
+            if (e.ctrlKey || e.metaKey) {
+                const key = e.key.toLowerCase();
+                if (key === 'z' && e.shiftKey) {
+                    e.preventDefault();
+                    redo();
+                } else if (key === 'z') {
+                    e.preventDefault();
+                    undo();
+                } else if (key === 'y') {
+                    e.preventDefault();
+                    redo();
+                } else if (key === 's') {
+                    e.preventDefault();
+                    exportDrawing();
+                }
+                return;
+            }
+
+            if (e.altKey) return;
+
+            if (e.key === 'Escape') {
+                if (!hasOpenPopover) {
+                    e.preventDefault();
+                    onClose();
+                }
+                return;
+            }
+
+            if (hasOpenPopover) return;
+
+            if (e.key === 'd' || e.key === 'D') {
                 e.preventDefault();
-                undo();
-            } else if (e.ctrlKey && (e.key === 'y' || e.key === 'Y')) {
+                onClose();
+            } else if (e.key === 'p' || e.key === 'P') {
+                setTool('pen');
+            } else if (e.key === 'h' || e.key === 'H') {
+                setTool('highlighter');
+            } else if (e.key === 'l' || e.key === 'L') {
+                setTool('laser');
+            } else if (e.key === 'e' || e.key === 'E') {
+                setTool('eraser');
+            } else if (e.key === 'a' || e.key === 'A') {
+                setTool('arrow');
+            } else if (e.key === 'r' || e.key === 'R') {
+                setTool('rect');
+            } else if (e.key === 'c' || e.key === 'C') {
+                setTool('circle');
+            } else if (e.key === 't' || e.key === 'T') {
+                setTool('text');
+            } else if (e.key === '[') {
                 e.preventDefault();
-                redo();
+                setStrokeWidth((w) => Math.max(1, w - 1));
+            } else if (e.key === ']') {
+                e.preventDefault();
+                setStrokeWidth((w) => Math.min(40, w + 1));
             }
         };
 
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [isOpen, activeTextInput, undo, redo]);
+    }, [isOpen, activeTextInput, undo, redo, onClose]);
 
     if (!isOpen) return null;
 
@@ -651,18 +704,32 @@ export function PresentationDrawingBoard({
                         onChange={(e) => setCurrentTextValue(e.target.value)}
                         onKeyDown={(e) => {
                             if (e.key === 'Enter') handleAddText();
-                            if (e.key === 'Escape') setActiveTextInput(null);
+                            if (e.key === 'Escape') {
+                                setActiveTextInput(null);
+                                setCurrentTextValue('');
+                            }
                         }}
+                        aria-label="Tahtaya eklenecek metin"
                         placeholder="Notunuzu yazın ve Enter'a basın..."
                         className={cn(
                             "h-9 px-3 text-sm bg-transparent border-0 font-bold focus:outline-none min-w-[240px]",
                             isDarkMode ? "text-white placeholder:text-slate-500" : "text-slate-900 placeholder:text-slate-400"
                         )}
                     />
-                    <Button size="sm" onClick={handleAddText} className="h-7 px-2.5 text-xs bg-indigo-600 hover:bg-indigo-500 text-white">
+                    <Button type="button" size="sm" onClick={handleAddText} className="h-7 px-2.5 text-xs bg-indigo-600 hover:bg-indigo-500 text-white cursor-pointer active:scale-95">
                         Ekle
                     </Button>
-                    <Button size="sm" variant="ghost" onClick={() => setActiveTextInput(null)} className={cn("h-7 w-7 p-0", isDarkMode ? "text-slate-400 hover:text-white" : "text-slate-500 hover:text-slate-900")}>
+                    <Button
+                        type="button"
+                        size="sm"
+                        variant="ghost"
+                        onClick={() => {
+                            setActiveTextInput(null);
+                            setCurrentTextValue('');
+                        }}
+                        aria-label="Metin eklemeyi iptal et"
+                        className={cn("h-7 w-7 p-0 cursor-pointer active:scale-90", isDarkMode ? "text-slate-400 hover:text-white" : "text-slate-500 hover:text-slate-900")}
+                    >
                         <X className="w-3.5 h-3.5" />
                     </Button>
                 </div>
@@ -700,11 +767,14 @@ export function PresentationDrawingBoard({
                     {/* 1. Ana Araçlar (Kalem, Fosforlu, Lazer, Şekiller, Silgi) */}
                     <div className={cn("flex items-center gap-0.5 pr-1 border-r", isDarkMode ? "border-white/15" : "border-slate-200")}>
                         <Button
+                            type="button"
                             variant="ghost"
                             size="icon"
                             onClick={() => setTool('pen')}
+                            aria-label="Kalem"
+                            aria-pressed={tool === 'pen'}
                             className={cn(
-                                "h-9 w-9 rounded-xl transition-all",
+                                "h-9 w-9 rounded-xl transition-all cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400",
                                 tool === 'pen' ? "bg-indigo-600 text-white shadow-md shadow-indigo-500/40" : (isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")
                             )}
                             title="Kalem (P)"
@@ -713,11 +783,14 @@ export function PresentationDrawingBoard({
                         </Button>
 
                         <Button
+                            type="button"
                             variant="ghost"
                             size="icon"
                             onClick={() => setTool('highlighter')}
+                            aria-label="Fosforlu vurgulayıcı"
+                            aria-pressed={tool === 'highlighter'}
                             className={cn(
-                                "h-9 w-9 rounded-xl transition-all",
+                                "h-9 w-9 rounded-xl transition-all cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400",
                                 tool === 'highlighter' ? "bg-amber-500 text-slate-950 font-bold shadow-md shadow-amber-500/40" : (isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")
                             )}
                             title="Fosforlu Vurgulayıcı (H)"
@@ -726,11 +799,14 @@ export function PresentationDrawingBoard({
                         </Button>
 
                         <Button
+                            type="button"
                             variant="ghost"
                             size="icon"
                             onClick={() => setTool('laser')}
+                            aria-label="Lazer işaretçi"
+                            aria-pressed={tool === 'laser'}
                             className={cn(
-                                "h-9 w-9 rounded-xl transition-all",
+                                "h-9 w-9 rounded-xl transition-all cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400",
                                 tool === 'laser' ? "bg-rose-600 text-white shadow-md shadow-rose-500/40" : (isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")
                             )}
                             title="Lazer İşaretçi (L)"
@@ -742,10 +818,12 @@ export function PresentationDrawingBoard({
                         <Popover>
                             <PopoverTrigger asChild>
                                 <Button
+                                    type="button"
                                     variant="ghost"
                                     size="icon"
+                                    aria-label="Şekiller ve metin araçları"
                                     className={cn(
-                                        "h-9 w-9 rounded-xl transition-all",
+                                        "h-9 w-9 rounded-xl transition-all cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400",
                                         ['arrow', 'rect', 'circle', 'line', 'text'].includes(tool) ? "bg-indigo-600 text-white shadow-md shadow-indigo-500/40" : (isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")
                                     )}
                                     title="Şekiller & Metin"
@@ -761,45 +839,55 @@ export function PresentationDrawingBoard({
                                 <span className={cn("text-[10px] font-bold uppercase tracking-wider block px-2 py-1", isDarkMode ? "text-slate-400" : "text-slate-500")}>Şekiller & Metin</span>
                                 <div className="space-y-1">
                                     <button
+                                        type="button"
                                         onClick={() => setTool('arrow')}
+                                        aria-pressed={tool === 'arrow'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             tool === 'arrow' ? "bg-indigo-600 text-white" : (isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
                                         <MoveRight className="w-4 h-4" /> <span>Ok Çiz (A)</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setTool('rect')}
+                                        aria-pressed={tool === 'rect'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             tool === 'rect' ? "bg-indigo-600 text-white" : (isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
                                         <Square className="w-4 h-4" /> <span>Dikdörtgen (R)</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setTool('circle')}
+                                        aria-pressed={tool === 'circle'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             tool === 'circle' ? "bg-indigo-600 text-white" : (isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
                                         <Circle className="w-4 h-4" /> <span>Çember (C)</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setTool('line')}
+                                        aria-pressed={tool === 'line'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             tool === 'line' ? "bg-indigo-600 text-white" : (isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
                                         <Minus className="w-4 h-4" /> <span>Düz Çizgi</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setTool('text')}
+                                        aria-pressed={tool === 'text'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             tool === 'text' ? "bg-indigo-600 text-white" : (isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
@@ -810,11 +898,14 @@ export function PresentationDrawingBoard({
                         </Popover>
 
                         <Button
+                            type="button"
                             variant="ghost"
                             size="icon"
                             onClick={() => setTool('eraser')}
+                            aria-label="Silgi"
+                            aria-pressed={tool === 'eraser'}
                             className={cn(
-                                "h-9 w-9 rounded-xl transition-all",
+                                "h-9 w-9 rounded-xl transition-all cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400",
                                 tool === 'eraser' ? "bg-slate-700 text-white border border-white/30" : (isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")
                             )}
                             title="Silgi (E)"
@@ -828,8 +919,10 @@ export function PresentationDrawingBoard({
                         <Popover>
                             <PopoverTrigger asChild>
                                 <button
+                                    type="button"
+                                    aria-label="Renk ve kalınlık seç"
                                     className={cn(
-                                        "h-9 px-2 rounded-xl font-bold text-xs flex items-center gap-1.5 border transition-all",
+                                        "h-9 px-2 rounded-xl font-bold text-xs flex items-center gap-1.5 border transition-all cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                         isDarkMode ? "bg-white/10 hover:bg-white/20 text-white border-white/10" : "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-200"
                                     )}
                                     title="Renk & Kalınlık Seç"
@@ -847,9 +940,12 @@ export function PresentationDrawingBoard({
                                     {PRESET_COLORS.map((c) => (
                                         <button
                                             key={c.value}
+                                            type="button"
                                             onClick={() => setColor(c.value)}
+                                            aria-label={`${c.label} rengi`}
+                                            aria-pressed={color === c.value}
                                             className={cn(
-                                                "w-9 h-9 rounded-xl border-2 transition-transform hover:scale-110 active:scale-90 flex items-center justify-center",
+                                                "w-9 h-9 rounded-xl border-2 transition-transform hover:scale-110 active:scale-90 flex items-center justify-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                                 color === c.value ? (isDarkMode ? "border-white shadow-lg scale-105" : "border-slate-900 shadow-lg scale-105") : "border-slate-300/60"
                                             )}
                                             style={{ backgroundColor: c.value }}
@@ -875,9 +971,12 @@ export function PresentationDrawingBoard({
                                         {PRESET_STROKES.map((s) => (
                                             <button
                                                 key={s.value}
+                                                type="button"
                                                 onClick={() => setStrokeWidth(s.value)}
+                                                aria-pressed={strokeWidth === s.value}
+                                                title={`${s.label} kalınlık (${s.value}px)`}
                                                 className={cn(
-                                                    "py-1 rounded-lg text-xs font-bold transition-all border",
+                                                    "py-1 rounded-lg text-xs font-bold transition-all border cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                                     strokeWidth === s.value ? "bg-indigo-600 border-indigo-400 text-white" : (isDarkMode ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-200 hover:bg-slate-100 text-slate-700")
                                                 )}
                                             >
@@ -902,7 +1001,7 @@ export function PresentationDrawingBoard({
                     <div className={cn("flex items-center px-0.5 border-r", isDarkMode ? "border-white/15" : "border-slate-200")}>
                         <Popover>
                             <PopoverTrigger asChild>
-                                <Button variant="ghost" size="icon" className={cn("h-9 w-9 rounded-xl", isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")} title="Tahta Arka Planı">
+                                <Button type="button" variant="ghost" size="icon" aria-label="Tahta arka planı seç" className={cn("h-9 w-9 rounded-xl cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400", isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")} title="Tahta Arka Planı">
                                     <Palette className="w-4 h-4" />
                                 </Button>
                             </PopoverTrigger>
@@ -910,9 +1009,11 @@ export function PresentationDrawingBoard({
                                 <span className={cn("text-[10px] font-bold uppercase tracking-wider block px-2 py-1", isDarkMode ? "text-slate-400" : "text-slate-500")}>Tahta Modu</span>
                                 <div className="space-y-1">
                                     <button
+                                        type="button"
                                         onClick={() => setSurface('transparent')}
+                                        aria-pressed={surface === 'transparent'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             surface === 'transparent' ? "bg-indigo-600 border-indigo-400 text-white" : (isDarkMode ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-200 hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
@@ -920,9 +1021,11 @@ export function PresentationDrawingBoard({
                                         <span>Şeffaf Sunum</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setSurface('dark')}
+                                        aria-pressed={surface === 'dark'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             surface === 'dark' ? "bg-indigo-600 border-indigo-400 text-white" : (isDarkMode ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-200 hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
@@ -930,9 +1033,11 @@ export function PresentationDrawingBoard({
                                         <span>Kara Tahta</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setSurface('white')}
+                                        aria-pressed={surface === 'white'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             surface === 'white' ? "bg-indigo-600 border-indigo-400 text-white" : (isDarkMode ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-200 hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
@@ -940,9 +1045,11 @@ export function PresentationDrawingBoard({
                                         <span>Beyaz Tahta</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setSurface('grid')}
+                                        aria-pressed={surface === 'grid'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             surface === 'grid' ? "bg-indigo-600 border-indigo-400 text-white" : (isDarkMode ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-200 hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
@@ -950,9 +1057,11 @@ export function PresentationDrawingBoard({
                                         <span>Kareli Defter</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setSurface('lined')}
+                                        aria-pressed={surface === 'lined'}
                                         className={cn(
-                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all",
+                                            "w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400",
                                             surface === 'lined' ? "bg-indigo-600 border-indigo-400 text-white" : (isDarkMode ? "border-white/10 hover:bg-white/10 text-slate-300" : "border-slate-200 hover:bg-slate-100 text-slate-700")
                                         )}
                                     >
@@ -967,21 +1076,25 @@ export function PresentationDrawingBoard({
                     {/* 4. Geri Al & Temizle & Diğer */}
                     <div className={cn("flex items-center gap-0.5 px-0.5 border-r", isDarkMode ? "border-white/15" : "border-slate-200")}>
                         <Button
+                            type="button"
                             variant="ghost"
                             size="icon"
                             onClick={undo}
                             disabled={historyStep <= 0}
-                            className={cn("h-9 w-9 rounded-xl disabled:opacity-20", isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")}
+                            aria-label="Geri al"
+                            className={cn("h-9 w-9 rounded-xl disabled:opacity-20 cursor-pointer active:scale-95 disabled:cursor-not-allowed disabled:active:scale-100 focus-visible:ring-2 focus-visible:ring-amber-400", isDarkMode ? "text-slate-300 hover:bg-white/10" : "text-slate-600 hover:bg-slate-100")}
                             title="Geri Al (Ctrl+Z)"
                         >
                             <Undo2 className="w-4 h-4" />
                         </Button>
 
                         <Button
+                            type="button"
                             variant="ghost"
                             size="icon"
                             onClick={clearCanvas}
-                            className="h-9 w-9 rounded-xl text-rose-500 hover:bg-rose-500/15"
+                            aria-label="Tümünü temizle"
+                            className="h-9 w-9 rounded-xl text-rose-500 hover:bg-rose-500/15 cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400"
                             title="Tümünü Temizle"
                         >
                             <Trash2 className="w-4 h-4" />
@@ -989,31 +1102,35 @@ export function PresentationDrawingBoard({
 
                         <Popover>
                             <PopoverTrigger asChild>
-                                <Button variant="ghost" size="icon" className={cn("h-9 w-9 rounded-xl", isDarkMode ? "text-slate-400 hover:bg-white/10" : "text-slate-500 hover:bg-slate-100")} title="Daha Fazla">
+                                <Button type="button" variant="ghost" size="icon" aria-label="Daha fazla seçenek" className={cn("h-9 w-9 rounded-xl cursor-pointer active:scale-95 focus-visible:ring-2 focus-visible:ring-amber-400", isDarkMode ? "text-slate-400 hover:bg-white/10" : "text-slate-500 hover:bg-slate-100")} title="Daha Fazla">
                                     <MoreHorizontal className="w-4 h-4" />
                                 </Button>
                             </PopoverTrigger>
                             <PopoverContent side="top" align="center" className={cn("w-48 p-2 rounded-2xl backdrop-blur-3xl shadow-2xl mb-2", isDarkMode ? "border-white/20 bg-slate-950/95 text-white" : "border-slate-200 bg-white text-slate-900")}>
                                 <div className="space-y-1">
                                     <button
+                                        type="button"
                                         onClick={redo}
                                         disabled={historyStep >= history.length - 1}
-                                        className={cn("w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold disabled:opacity-30 transition-all", isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")}
+                                        className={cn("w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold disabled:opacity-30 transition-all cursor-pointer active:scale-[0.98] disabled:cursor-not-allowed disabled:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400", isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")}
                                     >
                                         <Redo2 className="w-4 h-4" /> <span>İleri Al (Ctrl+Y)</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => setIsLayerVisible(prev => !prev)}
-                                        className={cn("w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all", isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")}
+                                        aria-pressed={!isLayerVisible}
+                                        className={cn("w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400", isDarkMode ? "hover:bg-white/10 text-slate-300" : "hover:bg-slate-100 text-slate-700")}
                                     >
                                         {isLayerVisible ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                                         <span>{isLayerVisible ? 'Çizimleri Gizle' : 'Çizimleri Göster'}</span>
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={exportDrawing}
-                                        className={cn("w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all", isDarkMode ? "hover:bg-white/10 text-emerald-400" : "hover:bg-emerald-50 text-emerald-700")}
+                                        className={cn("w-full flex items-center gap-2 px-2.5 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400", isDarkMode ? "hover:bg-white/10 text-emerald-400" : "hover:bg-emerald-50 text-emerald-700")}
                                     >
-                                        <Download className="w-4 h-4" /> <span>PNG Olarak İndir</span>
+                                        <Download className="w-4 h-4" /> <span>PNG Olarak İndir (Ctrl+S)</span>
                                     </button>
                                 </div>
                             </PopoverContent>
@@ -1023,10 +1140,12 @@ export function PresentationDrawingBoard({
                     {/* 5. Kapat Butonu */}
                     <div className="flex items-center pl-0.5">
                         <Button
+                            type="button"
                             variant="ghost"
                             size="icon"
                             onClick={onClose}
-                            className="h-9 w-9 rounded-xl bg-rose-600 hover:bg-rose-500 text-white shadow-md shadow-rose-600/30 transition-all active:scale-95"
+                            aria-label="Çizim modunu kapat"
+                            className="h-9 w-9 rounded-xl bg-rose-600 hover:bg-rose-500 text-white shadow-md shadow-rose-600/30 transition-all active:scale-95 cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
                             title="Çizim Modunu Kapat (Esc / D)"
                         >
                             <X className="w-4 h-4" />
@@ -1038,9 +1157,10 @@ export function PresentationDrawingBoard({
             {/* Sağ Üst Sabit Hızlı Kapatma Butonu */}
             <div className="fixed top-3 right-4 z-50">
                 <Button
+                    type="button"
                     onClick={onClose}
                     size="sm"
-                    className="h-9 px-3.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs shadow-lg shadow-rose-600/40 gap-1.5 border border-rose-400/40 active:scale-95 transition-all"
+                    className="h-9 px-3.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs shadow-lg shadow-rose-600/40 gap-1.5 border border-rose-400/40 active:scale-95 transition-all cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950"
                 >
                     <X className="w-4 h-4" />
                     <span>Çizimi Kapat (D)</span>

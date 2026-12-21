@@ -16,6 +16,7 @@ import type { UserProfile } from './types';
 export interface AdventureItem {
     id: string;
     name: string;
+    reading?: string;
     imgSrc: string;
     audSrc: string;
     arabic?: string;
@@ -332,7 +333,8 @@ function buildItemsAndRoundsForStage(stage: ElifbaStage): {
                 if (!meta.img || !meta.audio) return null;
                 return {
                     id: `cuz30_${idx + 1}`,
-                    name: src.label || meta.name,
+                    name: src.label || meta.reading || meta.name,
+                    reading: meta.reading,
                     imgSrc: meta.img,
                     audSrc: meta.audio,
                     arabic: meta.arabic,
@@ -359,14 +361,16 @@ function buildItemsAndRoundsForStage(stage: ElifbaStage): {
         const meta = getStageItemMeta(stage.id, it.index);
         const cleanTitle = stage.shortTitle.replace(/^Adım \d+:\s*/, '');
         const fallbackName = `${cleanTitle} • #${it.index}`;
-        const displayName =
+        const validMetaName =
             meta.name && !(meta.name === 'Elif' && (stage.id !== 'cuz1' || it.index > 1))
                 ? meta.name
-                : fallbackName;
+                : '';
+        const displayName = meta.reading || validMetaName || fallbackName;
 
         return {
             id: `${stage.id}_${it.index}`,
             name: displayName,
+            reading: meta.reading,
             imgSrc: it.img,
             audSrc: it.audio,
             arabic: meta.arabic,

@@ -3135,7 +3135,7 @@ export default function QuranTrackerPage() {
                                                                                                 return (
                                                                                                     <span
                                                                                                         key={num}
-                                                                                                        title={`${meta.name}: ${st === '+' ? 'Doğru' : st === 'o' ? 'Yardımla' : st === '-' ? 'Tekrar Gerekiyor' : 'Bakılmadı'}`}
+                                                                                                        title={`${meta.reading || meta.name}: ${st === '+' ? 'Doğru' : st === 'o' ? 'Yardımla' : st === '-' ? 'Tekrar Gerekiyor' : 'Bakılmadı'}`}
                                                                                                         className={cn(
                                                                                                             "w-5 h-5 rounded-md text-[10px] font-bold flex items-center justify-center border",
                                                                                                             st === '+' ? "bg-emerald-500/25 border-emerald-500/50 text-emerald-300 font-bold" :
