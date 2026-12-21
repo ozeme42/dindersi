@@ -38,7 +38,7 @@ function ensureFullscreenShortcutListener() {
       return;
     }
 
-    if (document.querySelector('[role="dialog"][data-state="open"], [role="alertdialog"][data-state="open"]')) {
+    if (document.querySelector('[role="dialog"]:not([data-state="closed"]), [role="alertdialog"]:not([data-state="closed"])')) {
       return;
     }
 

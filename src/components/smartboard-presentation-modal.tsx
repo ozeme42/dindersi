@@ -90,15 +90,31 @@ export function SmartboardPresentationModal({
         if (!isOpen) return;
 
         const handleKeyDown = (e: KeyboardEvent) => {
+            const target = e.target as HTMLElement | null;
+            const isTypingField =
+                !!target &&
+                (target.tagName === 'INPUT' ||
+                    target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' ||
+                    target.isContentEditable);
+            const isButtonOrLink =
+                !!target && (target.tagName === 'BUTTON' || target.tagName === 'A');
+
             if (e.key === 'Escape') {
                 e.preventDefault();
                 onClose();
-            } else if (e.key === 'ArrowRight' || e.key === ' ') {
+            } else if (e.key === 'ArrowRight' || (e.key === ' ' && !isButtonOrLink && !isTypingField)) {
                 e.preventDefault();
                 handleNext();
             } else if (e.key === 'ArrowLeft') {
                 e.preventDefault();
                 handlePrev();
+            } else if (e.key === 'Home') {
+                e.preventDefault();
+                setCurrentIndex(0);
+            } else if (e.key === 'End') {
+                e.preventDefault();
+                setCurrentIndex(Math.max(0, sections.length - 1));
             } else if (e.key === '+' || e.key === '=') {
                 e.preventDefault();
                 handleZoomIn();
@@ -108,12 +124,15 @@ export function SmartboardPresentationModal({
             } else if (e.key === '0') {
                 e.preventDefault();
                 handleZoomReset();
+            } else if (e.key.toLowerCase() === 'f' && !e.ctrlKey && !e.metaKey && !e.altKey && !isTypingField) {
+                e.preventDefault();
+                toggleFullscreen();
             }
         };
 
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [isOpen, handleNext, handlePrev, handleZoomIn, handleZoomOut, handleZoomReset, onClose]);
+    }, [isOpen, handleNext, handlePrev, handleZoomIn, handleZoomOut, handleZoomReset, toggleFullscreen, onClose, sections.length]);
 
     if (!isOpen || !sections || sections.length === 0) return null;
 
@@ -121,6 +140,9 @@ export function SmartboardPresentationModal({
 
     return (
         <div 
+            role="dialog"
+            aria-modal="true"
+            aria-label="Akıllı Tahta Bölüm Sunumu"
             className="fixed inset-0 z-[9999999] bg-slate-950/95 backdrop-blur-xl flex flex-col items-stretch p-2 sm:p-3 overflow-hidden select-text"
             style={{ fontFamily: "'Patrick Hand', 'Neucha', cursive, sans-serif" }}
             onClick={(e) => {
@@ -307,7 +329,7 @@ export function SmartboardPresentationModal({
                             type="button"
                             onClick={handlePrev}
                             disabled={currentIndex === 0}
-                            className="bg-slate-800 hover:bg-cyan-600 disabled:opacity-40 disabled:hover:bg-slate-800 text-white border border-slate-600 rounded-lg px-3.5 py-1 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer disabled:cursor-not-allowed"
+                            className="bg-slate-800 hover:bg-cyan-600 disabled:opacity-40 disabled:hover:bg-slate-800 text-white border border-slate-600 rounded-lg px-3.5 py-1 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer active:scale-95 disabled:cursor-not-allowed disabled:active:scale-100"
                             title="Önceki Bölüm (Sol Ok)"
                         >
                             <ChevronLeft className="w-4 h-4" />
@@ -317,7 +339,7 @@ export function SmartboardPresentationModal({
                             type="button"
                             onClick={handleNext}
                             disabled={currentIndex === sections.length - 1}
-                            className="bg-slate-800 hover:bg-cyan-600 disabled:opacity-40 disabled:hover:bg-slate-800 text-white border border-slate-600 rounded-lg px-3.5 py-1 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer disabled:cursor-not-allowed"
+                            className="bg-slate-800 hover:bg-cyan-600 disabled:opacity-40 disabled:hover:bg-slate-800 text-white border border-slate-600 rounded-lg px-3.5 py-1 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer active:scale-95 disabled:cursor-not-allowed disabled:active:scale-100"
                             title="Sonraki Bölüm (Sağ Ok)"
                         >
                             <span className="hidden sm:inline">Sonraki</span>
@@ -330,8 +352,8 @@ export function SmartboardPresentationModal({
                         <button
                             type="button"
                             onClick={toggleFullscreen}
-                            className="bg-indigo-600 hover:bg-indigo-500 text-white border border-indigo-400 rounded-xl px-3.5 py-1.5 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer shadow-md"
-                            title="Ekranı Kapla"
+                            className="bg-indigo-600 hover:bg-indigo-500 text-white border border-indigo-400 rounded-xl px-3.5 py-1.5 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer shadow-md active:scale-95"
+                            title="Ekranı Kapla (F)"
                         >
                             {isFullscreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
                             <span className="hidden md:inline">{isFullscreen ? 'Normal Boyut' : 'Tam Ekran'}</span>
@@ -339,7 +361,7 @@ export function SmartboardPresentationModal({
                         <button
                             type="button"
                             onClick={onClose}
-                            className="bg-rose-600 hover:bg-rose-500 text-white border border-rose-400 rounded-xl px-3.5 py-1.5 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer shadow-md"
+                            className="bg-rose-600 hover:bg-rose-500 text-white border border-rose-400 rounded-xl px-3.5 py-1.5 text-sm font-bold transition-all flex items-center gap-1.5 cursor-pointer shadow-md active:scale-95"
                             title="Kapat (ESC)"
                         >
                             <X className="w-4 h-4" />
