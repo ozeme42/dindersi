@@ -21,6 +21,17 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from '@/components/ui/accordion';
 
+/** Değişiklikten sonra localStorage'a yerel yedek yazma gecikmesi (çökme/kesinti güvencesi). */
+const LOCAL_BACKUP_DELAY_MS = 1200;
+
+type UnitLocalDraft = {
+    title?: string;
+    steps?: LessonStep[];
+    sourceText?: string;
+    htmlContent?: string;
+    savedAt?: string;
+};
+
 // Adımlara benzersiz ve istikrarlı ID'ler atayan yardımcı fonksiyon
 const addStableIdsToSteps = (steps: LessonStep[]): (LessonStep & { id: string })[] => {
     return steps.map((step, index) => {
@@ -60,6 +71,10 @@ function UnitFlowEditor() {
     const [htmlContent, setHtmlContent] = useState('');
     const [savedSnapshot, setSavedSnapshot] = useState('');
 
+    const localDraftKey = courseId && unitId
+        ? `dindersi_unit_draft_${courseId}_${unitId}`
+        : '';
+
     const serializeUnitState = (t: string, sList: (LessonStep & { id: string })[], src: string, html: string) =>
         JSON.stringify({
             title: t,
@@ -90,12 +105,6 @@ function UnitFlowEditor() {
                 const loadedSteps = addStableIdsToSteps(unitData.steps || []);
                 const loadedHtml = unitData.htmlContent || '';
                 
-                setTitle(unitData.title);
-                setSteps(loadedSteps);
-                setHtmlContent(loadedHtml);
-                setUnit(unitData);
-
-                // Kaynak metin: Eğer ünitede doğrudan metin yoksa tüm konu metinlerini topla
                 let loadedSourceText = (unitData.sourceText || '').trim();
                 if (!loadedSourceText) {
                     try {
@@ -107,8 +116,54 @@ function UnitFlowEditor() {
                         console.warn("Otomatik konu metinleri birleştirme uyarısı:", e);
                     }
                 }
-                setSourceText(loadedSourceText);
-                setSavedSnapshot(serializeUnitState(unitData.title, loadedSteps, loadedSourceText, loadedHtml));
+
+                const serverSnapshot = serializeUnitState(unitData.title, loadedSteps, loadedSourceText, loadedHtml);
+                let nextTitle = unitData.title;
+                let nextSteps = loadedSteps;
+                let nextSourceText = loadedSourceText;
+                let nextHtmlContent = loadedHtml;
+                let restoredFromLocal = false;
+
+                // Çökme/kesinti güvencesi: kaydedilmemiş değişiklikler varsa yerel yedekten geri yükle
+                try {
+                    const raw = localDraftKey ? window.localStorage.getItem(localDraftKey) : null;
+                    if (raw) {
+                        const parsed = JSON.parse(raw) as UnitLocalDraft | null;
+                        if (parsed && Array.isArray(parsed.steps)) {
+                            const localTitle = typeof parsed.title === 'string' ? parsed.title : unitData.title;
+                            const localSteps = addStableIdsToSteps(parsed.steps as LessonStep[]);
+                            const localSourceText = typeof parsed.sourceText === 'string' ? parsed.sourceText : '';
+                            const localHtmlContent = typeof parsed.htmlContent === 'string' ? parsed.htmlContent : '';
+                            const localSnapshot = serializeUnitState(localTitle, localSteps, localSourceText, localHtmlContent);
+                            if (localSnapshot !== serverSnapshot) {
+                                nextTitle = localTitle;
+                                nextSteps = localSteps;
+                                nextSourceText = localSourceText;
+                                nextHtmlContent = localHtmlContent;
+                                restoredFromLocal = true;
+                            } else {
+                                window.localStorage.removeItem(localDraftKey);
+                            }
+                        }
+                    }
+                } catch {
+                    // localStorage kullanılamıyorsa sessizce geç
+                }
+
+                setTitle(nextTitle);
+                setSteps(nextSteps);
+                setHtmlContent(nextHtmlContent);
+                setSourceText(nextSourceText);
+                setUnit(unitData);
+                // Kaydedilmemiş sayılması için referans her zaman sunucudaki hal olmalı
+                setSavedSnapshot(serverSnapshot);
+
+                if (restoredFromLocal) {
+                    toast({
+                        title: "Yerel yedek geri yüklendi",
+                        description: "Kaydedilmemiş değişiklikleriniz bulundu. Kalıcı olması için kaydetmeyi unutmayın.",
+                    });
+                }
 
             } else {
                 toast({ title: "Hata", description: "Ünite bulunamadı.", variant: "destructive" });
@@ -120,7 +175,7 @@ function UnitFlowEditor() {
         } finally {
             setIsLoading(false);
         }
-    }, [courseId, unitId, toast, router]);
+    }, [courseId, unitId, localDraftKey, toast, router]);
     
     useEffect(() => {
         fetchUnitData();
@@ -140,6 +195,25 @@ function UnitFlowEditor() {
         window.addEventListener('beforeunload', onBeforeUnload);
         return () => window.removeEventListener('beforeunload', onBeforeUnload);
     }, [hasUnsavedChanges]);
+
+    // Kaydedilmemiş değişiklikleri ~1.2 sn sonra localStorage'a yedekle (çökme/kesinti güvencesi)
+    useEffect(() => {
+        if (isLoading || !hasUnsavedChanges || !localDraftKey) return;
+        const timer = window.setTimeout(() => {
+            try {
+                window.localStorage.setItem(localDraftKey, JSON.stringify({
+                    savedAt: new Date().toISOString(),
+                    title,
+                    steps,
+                    sourceText,
+                    htmlContent,
+                }));
+            } catch {
+                // localStorage kullanılamıyorsa sessizce geç
+            }
+        }, LOCAL_BACKUP_DELAY_MS);
+        return () => window.clearTimeout(timer);
+    }, [isLoading, hasUnsavedChanges, localDraftKey, title, steps, sourceText, htmlContent]);
 
     const handleRefreshSourceFromTopics = async () => {
         if (!courseId || !unitId) return;
@@ -191,6 +265,9 @@ function UnitFlowEditor() {
                 invalidateClientCurriculumVersion();
                 setUnit((prev) => prev ? { ...prev, ...dataToSave } : prev);
                 setSavedSnapshot(serializeUnitState(title, steps, sourceText, htmlContent));
+                try {
+                    if (localDraftKey) window.localStorage.removeItem(localDraftKey);
+                } catch {}
                 toast({ title: "Başarılı", description: "Ünite akışı kaydedildi." });
                 return true;
             } else {
