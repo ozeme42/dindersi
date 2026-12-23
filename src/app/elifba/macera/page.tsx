@@ -249,7 +249,7 @@ export default function ElifbaMaceraPage() {
     // Kilitli Adım Uyarısı
     const showLockedMessage = (stage: AdventureStage) => {
         if (soundEnabled) playAdventureTone('wrong');
-        setLockedToast(`🔒 "${stage.shortTitle}" kilitli! Ödül: ${stage.badgeIcon} ${stage.badgeName}. Açmak için önce Adım ${stage.id - 1}'in Ustalık Sınavını (%${ADVENTURE_STAGES[stage.id - 2]?.passingScorePercent || 80}) geçmelisin!`);
+        setLockedToast(`🔒 "${stage.shortTitle}" kilidini açmak için önce Adım ${stage.id - 1}'in Ustalık Sınavını (%${ADVENTURE_STAGES[stage.id - 2]?.passingScorePercent || 80}) geçmelisin!`);
         setTimeout(() => setLockedToast(null), 3200);
     };
 
@@ -742,19 +742,6 @@ export default function ElifbaMaceraPage() {
                         ))}
                     </nav>
 
-                    {/* Ödül ve Faz Lejantı */}
-                    <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 text-[10px] sm:text-xs font-bold text-slate-600">
-                        <span className="inline-flex items-center gap-1 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-amber-900">
-                            🎁 Her adımda kazanılacak rozet görünür
-                        </span>
-                        <span className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 shadow-sm">
-                            📖 Keşfet <span className="text-slate-300">→</span> 🎮 Oyun <span className="text-slate-300">→</span> 🏆 Sınav
-                        </span>
-                        <span className="inline-flex items-center gap-1 rounded-full border border-sky-200 bg-sky-50 px-2.5 py-1 text-sky-800">
-                            🔒 Kilitli adımlarda da ödülü ve geçiş barajını gör
-                        </span>
-                    </div>
-
                     {/* DİYARLARIN KIVRIMLI S-EĞRİSİ HARİTASI */}
                     <div className="space-y-5 sm:space-y-8 pb-6 sm:pb-8">
                         {visibleIslands.map(island => {
@@ -833,15 +820,6 @@ export default function ElifbaMaceraPage() {
                                             const stars = playerData.stageStars[stage.id] || 0;
                                             const master = playerData.stageMastered[stage.id];
                                             const isCompleted = master?.examPassed || stars > 0;
-                                            const totalStageRounds = Math.max(1, stage.miniRounds.length);
-                                            const phaseChipBase =
-                                                "inline-flex items-center gap-0.5 rounded-lg border px-1.5 py-0.5 text-[8px] sm:text-[9px] font-extrabold leading-none";
-                                            const phaseChipTone = (done: boolean, doneCls: string) =>
-                                                done
-                                                    ? doneCls
-                                                    : isUnlocked
-                                                    ? "bg-white border-slate-200 text-slate-600"
-                                                    : "bg-slate-100 border-slate-200 text-slate-400";
 
                                             return (
                                                 <div
@@ -904,7 +882,7 @@ export default function ElifbaMaceraPage() {
                                                                 if (soundEnabled) playAdventureTone('click');
                                                                 setLauncherStage(stage);
                                                             }}
-                                                            aria-label={`Adım ${stage.id}: ${stage.shortTitle} — Kazanılacak ödül: ${stage.badgeName}${!isUnlocked ? ' (kilitli)' : ''}`}
+                                                            aria-label={`Adım ${stage.id}: ${stage.shortTitle}`}
                                                             className={cn(
                                                                 "w-[74px] h-[74px] sm:w-24 sm:h-24 rounded-[1.4rem] sm:rounded-[1.75rem] border-b-[6px] sm:border-b-[7px] flex flex-col items-center justify-center relative transition-all cursor-pointer active:border-b-0 active:translate-y-1.5 z-10 overflow-hidden",
                                                                 !isUnlocked
@@ -921,12 +899,7 @@ export default function ElifbaMaceraPage() {
 
                                                             {!isUnlocked ? (
                                                                 <>
-                                                                    <span className="absolute top-1 right-1 sm:top-1.5 sm:right-1.5 flex h-5 w-5 sm:h-6 sm:w-6 items-center justify-center rounded-full bg-slate-500 text-white border-2 border-white shadow z-10">
-                                                                        <Lock className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
-                                                                    </span>
-                                                                    <span className="text-xl sm:text-3xl leading-none mb-0.5 opacity-60 grayscale drop-shadow-sm" aria-hidden>
-                                                                        {stage.badgeIcon}
-                                                                    </span>
+                                                                    <Lock className="w-6 h-6 sm:w-7 sm:h-7 text-slate-400 mb-0.5" />
                                                                     <span className="text-[10px] sm:text-[11px] font-black text-slate-500">
                                                                         Adım {stage.id}
                                                                     </span>
@@ -962,8 +935,8 @@ export default function ElifbaMaceraPage() {
                                                         </button>
                                                     </div>
 
-                                                    {/* Başlık, Kazanılacak Ödül ve 3 Faz Adımı */}
-                                                    <div className="mt-2 sm:mt-2.5 flex flex-col items-center text-center max-w-[164px] sm:max-w-[210px]">
+                                                    {/* Başlık ve 3 Faz Durum Noktaları */}
+                                                    <div className="mt-2 sm:mt-2.5 text-center max-w-[140px] sm:max-w-[180px]">
                                                         <div
                                                             className={cn(
                                                                 "inline-block px-2.5 sm:px-3 py-1 rounded-xl text-[10px] sm:text-xs font-black leading-tight shadow-sm border",
@@ -977,75 +950,32 @@ export default function ElifbaMaceraPage() {
                                                             {stage.shortTitle}
                                                         </div>
 
-                                                        {/* Kazanılacak Rozet Ödülü */}
-                                                        <div
-                                                            className={cn(
-                                                                "mt-1 inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[9px] sm:text-[10px] font-black leading-tight",
-                                                                isUnlocked
-                                                                    ? "bg-amber-50 border-amber-200 text-amber-900"
-                                                                    : "bg-slate-100 border-slate-200 text-slate-500"
-                                                            )}
-                                                        >
-                                                            <span aria-hidden>{stage.badgeIcon}</span>
-                                                            <span className="truncate max-w-[112px] sm:max-w-[160px]">
-                                                                {stage.badgeName}
-                                                            </span>
-                                                        </div>
-
-                                                        {/* Geçilecek 3 Faz: Keşfet → Oyun → Sınav */}
-                                                        <div className="mt-1 flex flex-wrap items-center justify-center gap-1">
-                                                            <span
-                                                                title="1. Faz: Keşfet & Tekrar"
-                                                                className={cn(
-                                                                    phaseChipBase,
-                                                                    phaseChipTone(
-                                                                        !!master?.learnDone,
-                                                                        "bg-sky-50 border-sky-200 text-sky-800"
-                                                                    )
-                                                                )}
-                                                            >
-                                                                <span aria-hidden>📖</span>
-                                                                <span>Keşfet</span>
-                                                            </span>
-                                                            <span
-                                                                title="2. Faz: Pekiştirme Oyunu"
-                                                                className={cn(
-                                                                    phaseChipBase,
-                                                                    phaseChipTone(
-                                                                        !!master?.reinforceDone,
-                                                                        "bg-emerald-50 border-emerald-200 text-emerald-800"
-                                                                    )
-                                                                )}
-                                                            >
-                                                                <span aria-hidden>🎮</span>
-                                                                <span>Oyun</span>
-                                                            </span>
-                                                            <span
-                                                                title="3. Faz: Ustalık Sınavı"
-                                                                className={cn(
-                                                                    phaseChipBase,
-                                                                    phaseChipTone(
-                                                                        !!master?.examPassed,
-                                                                        "bg-amber-50 border-amber-200 text-amber-800"
-                                                                    )
-                                                                )}
-                                                            >
-                                                                <span aria-hidden>🏆</span>
-                                                                <span>Sınav</span>
-                                                            </span>
-                                                        </div>
-
-                                                        {/* Geçiş Barajı / Kazanılan Yıldızlar */}
-                                                        <div
-                                                            className={cn(
-                                                                "mt-1 text-[8px] sm:text-[9px] font-bold leading-tight",
-                                                                isUnlocked ? "text-slate-500" : "text-slate-400"
-                                                            )}
-                                                        >
-                                                            {master?.examPassed
-                                                                ? `Sınav geçildi • ${'⭐'.repeat(stars)}${'☆'.repeat(Math.max(0, 3 - stars))}`
-                                                                : `Geçiş: %${stage.passingScorePercent} • ${totalStageRounds} tur`}
-                                                        </div>
+                                                        {/* 3 Mini Faz Noktası: Keşfet • Pekiştir • Sınav */}
+                                                        {isUnlocked && (
+                                                            <div className="flex items-center justify-center gap-1.5 mt-1">
+                                                                <span
+                                                                    title="1. Keşfet & Tekrar"
+                                                                    className={cn(
+                                                                        "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
+                                                                        master?.learnDone ? "bg-sky-500" : "bg-slate-200"
+                                                                    )}
+                                                                />
+                                                                <span
+                                                                    title="2. Pekiştirme Oyunu"
+                                                                    className={cn(
+                                                                        "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
+                                                                        master?.reinforceDone ? "bg-emerald-500" : "bg-slate-200"
+                                                                    )}
+                                                                />
+                                                                <span
+                                                                    title="3. Ustalık Sınavı"
+                                                                    className={cn(
+                                                                        "w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full ring-2 ring-white",
+                                                                        master?.examPassed ? "bg-amber-500" : "bg-slate-200"
+                                                                    )}
+                                                                />
+                                                            </div>
+                                                        )}
                                                     </div>
                                                 </div>
                                             );
