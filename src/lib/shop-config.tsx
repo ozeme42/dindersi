@@ -14,6 +14,18 @@ import {
   PremiumZekatAltiniBadge,
 } from '@/components/icons/premium/extra-badges-islamic';
 import {
+  PremiumKubbetusSahraBadge,
+  PremiumMescidAksaBadge,
+  PremiumMihrabBadge,
+  PremiumSeccadeBadge,
+} from '@/components/icons/premium/extra-badges-islamic-2';
+import {
+  PremiumDuaBadge,
+  PremiumGulBadge,
+  PremiumTugraBadge,
+  PremiumZemzemBadge,
+} from '@/components/icons/premium/extra-badges-islamic-3';
+import {
   PremiumChampionRingBadge,
   PremiumGoldenWhistleBadge,
   PremiumIceSkateBadge,
@@ -166,6 +178,14 @@ const BADGE_COMPONENTS: Record<string, ComponentType<any>> = {
   ramazan_davulu: framed(PremiumRamazanDavuluBadge, 'gold'),
   zekat_altini: framed(PremiumZekatAltiniBadge, 'gold'),
   cennet_kapisi: framed(PremiumCennetKapisiBadge, 'gold'),
+  kubbetus_sahra: framed(PremiumKubbetusSahraBadge, 'gold'),
+  mescid_aksa: framed(PremiumMescidAksaBadge, 'gold'),
+  mihrap: framed(PremiumMihrabBadge, 'gold'),
+  seccade: framed(PremiumSeccadeBadge, 'gold'),
+  zemzem: framed(PremiumZemzemBadge, 'gold'),
+  gul: framed(PremiumGulBadge, 'gold'),
+  dua: framed(PremiumDuaBadge, 'gold'),
+  tugra: framed(PremiumTugraBadge, 'gold'),
 
   // Spor & Taraftar (3D Kulüp Armaları & Topları)
   fb: PremiumFbBadge,
