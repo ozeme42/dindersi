@@ -6,25 +6,31 @@ import {
   type BadgeFrameTheme,
 } from '@/components/icons/premium/premium-badge-frame';
 import {
+  PremiumAhlakBadge,
+  PremiumCamiBadge,
   PremiumCennetKapisiBadge,
-  PremiumMescidNebeviBadge,
-  PremiumMushafBadge,
-  PremiumRamazanDavuluBadge,
-  PremiumSadakaBadge,
-  PremiumZekatAltiniBadge,
-} from '@/components/icons/premium/extra-badges-islamic';
-import {
+  PremiumDuaBadge,
+  PremiumFanusBadge,
+  PremiumGulBadge,
+  PremiumHilalBadge,
+  PremiumKabeBadge,
+  PremiumKandilBadge,
   PremiumKubbetusSahraBadge,
   PremiumMescidAksaBadge,
+  PremiumMescidNebeviBadge,
   PremiumMihrabBadge,
+  PremiumMushafBadge,
+  PremiumOliveBadge,
+  PremiumQuranBadge,
+  PremiumRamazanDavuluBadge,
+  PremiumSadakaBadge,
   PremiumSeccadeBadge,
-} from '@/components/icons/premium/extra-badges-islamic-2';
-import {
-  PremiumDuaBadge,
-  PremiumGulBadge,
+  PremiumSeljukBadge,
+  PremiumTesbihBadge,
   PremiumTugraBadge,
+  PremiumZekatAltiniBadge,
   PremiumZemzemBadge,
-} from '@/components/icons/premium/extra-badges-islamic-3';
+} from '@/components/icons/premium/islamic-photo-badges';
 import {
   PremiumChampionRingBadge,
   PremiumGoldenWhistleBadge,
@@ -58,19 +64,6 @@ import {
   PremiumMicrophoneBadge,
   PremiumSneakerBadge,
 } from '@/components/icons/premium/extra-badges-fun';
-
-import {
-  PremiumAhlakBadge,
-  PremiumCamiBadge,
-  PremiumFanusBadge,
-  PremiumHilalBadge,
-  PremiumKabeBadge,
-  PremiumKandilBadge,
-  PremiumOliveBadge,
-  PremiumQuranBadge,
-  PremiumSeljukBadge,
-  PremiumTesbihBadge,
-} from '@/components/icons/premium/islamic-badges';
 
 import {
   PremiumArcheryBadge,
@@ -161,7 +154,7 @@ const makeLetter = (letter: string, accent: string, bg: string): ComponentType<a
 };
 
 const BADGE_COMPONENTS: Record<string, ComponentType<any>> = {
-  // İslami & Manevi (3D İllüstrasyonlar)
+  // İslami & Manevi (Gerçek Fotoğraf & Tarihi Eser Görselleri)
   kabe: framed(PremiumKabeBadge, 'gold'),
   cami: framed(PremiumCamiBadge, 'gold'),
   hilal: framed(PremiumHilalBadge, 'gold'),
