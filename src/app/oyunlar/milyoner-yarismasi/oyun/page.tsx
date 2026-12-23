@@ -59,6 +59,9 @@ export default function MilyonerYarismasiOyunPage() {
               question: qText,
               options: opts,
               correctAnswerIndex: correctIdx >= 0 ? correctIdx : 0,
+              explanation: String(
+                q.explanation ?? q.aciklama ?? (q as any).description ?? ''
+              ).trim(),
             };
           })
           .filter((item): item is MiniGameQuestion => item !== null)

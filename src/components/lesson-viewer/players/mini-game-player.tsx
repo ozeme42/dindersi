@@ -31,6 +31,7 @@ interface MiniGamePlayerProps {
   step: MiniGameStep;
   isSmartboard?: boolean;
   isStandalone?: boolean;
+  hideHeaderOnMobile?: boolean;
   className?: string;
   courseId?: string;
   unitId?: string;
@@ -237,6 +238,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
   step, 
   isSmartboard = false, 
   isStandalone = false, 
+  hideHeaderOnMobile = false,
   className = '',
   courseId,
   unitId,
@@ -303,7 +305,8 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
                 id: `cp-${idx + 1}`,
                 question: cp.definition,
                 options: [cp.term],
-                correctAnswerIndex: 0
+                correctAnswerIndex: 0,
+                explanation: cp.definition
               })));
             } else {
               setAutoQuestions([]);
@@ -315,7 +318,8 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
               id: `cp-${idx + 1}`,
               question: cp.definition,
               options: [cp.term],
-              correctAnswerIndex: 0
+              correctAnswerIndex: 0,
+              explanation: cp.definition
             })));
           } else {
             setAutoQuestions([]);
@@ -381,20 +385,23 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
           return {
             id: q.id || `ck-${idx + 1}`,
             cumle: text,
+            aciklama: String(q.explanation || q.aciklama || '').trim(),
             sure: step.timeLimit || 45,
           };
         })
         .filter((q) => q.cumle.split(/\s+/).filter(Boolean).length >= 3);
     } else if (isKelime) {
-      // 🧠 Anahtar Kavram Oyunları Formatı: { id, cevap: 'Kavram', ipucu: 'Tanım' }
+      // 🧠 Anahtar Kavram Oyunları Formatı: { id, cevap: 'Kavram', ipucu: 'Tanım', aciklama: 'Pekiştirme' }
       formattedQuestions = rawQuestions.map((q, idx) => {
         let correctOpt = (q.options && q.options[q.correctAnswerIndex ?? 0]) || 'Kavram';
         // Başındaki harf/madde işaretlerini temizle (örn: "A) Tevhid" -> "Tevhid")
         correctOpt = String(correctOpt).replace(/^[A-Da-d][\)\.\-]\s*/, '').trim();
+        const ipucu = String(q.question || '').trim();
         return {
           id: q.id || `q-${idx + 1}`,
           cevap: correctOpt,
-          ipucu: String(q.question || '').trim(),
+          ipucu,
+          aciklama: String(q.explanation || q.aciklama || ipucu || '').trim(),
           sure: step.timeLimit || 30
         };
       }).filter(q => {
@@ -403,7 +410,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         return !isDummy || rawQuestions.length <= 1;
       });
     } else if (isDy) {
-      // ⚡ Doğru / Yanlış Formatı: { id, q: 'İfade', dy: boolean }
+      // ⚡ Doğru / Yanlış Formatı: { id, q: 'İfade', dy: boolean, aciklama: 'Açıklama' }
       formattedQuestions = rawQuestions.map((q, idx) => {
         const correctOpt = (q.options && q.options[q.correctAnswerIndex ?? 0]) || '';
         const isWrong = correctOpt.toLowerCase().includes('yanlış') || correctOpt.toLowerCase().includes('false');
@@ -411,6 +418,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
           id: q.id || `q-${idx + 1}`,
           q: q.question || 'İfade metni',
           dy: !isWrong,
+          aciklama: String(q.explanation || q.aciklama || '').trim(),
           sure: step.timeLimit || 15
         };
       });
@@ -435,6 +443,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
           q: q.question || 'Soru metni',
           opts: opts,
           dogru: typeof q.correctAnswerIndex === 'number' ? q.correctAnswerIndex : 0,
+          aciklama: String(q.explanation || q.aciklama || '').trim(),
           sure: step.timeLimit || 30
         };
       });
@@ -490,18 +499,35 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
     return shuffleArray(filtered);
   }, [activeTemplate, gameData.sorular, gameKey]);
 
+  const bizimKelimeAviDefinitions = useMemo(() => {
+    if (activeTemplate !== 'bizim-kelime-avi') return undefined;
+    const map: Record<string, string> = {};
+    (gameData.sorular || []).forEach((q: any) => {
+      const term = String(q.cevap || '').trim();
+      const def = String(q.aciklama || q.ipucu || '').trim();
+      if (!term || !def) return;
+      map[term.toLocaleUpperCase('tr-TR')] = def;
+      const compact = term.replace(/\s+/g, '').toLocaleUpperCase('tr-TR');
+      if (compact) map[compact] = def;
+    });
+    return map;
+  }, [activeTemplate, gameData.sorular]);
+
   // Iframe URL'si hash verisiyle
   const iframeSrc = useMemo(() => {
     try {
       const hashStr = encodeURIComponent(JSON.stringify(gameData));
+      // Oyun HTML'leri uzun ömürlü önbelleklenir; içerik değişince sürümü artırın.
+      const atolyeVersion = '20261222e';
+      const kelimeAviVersion = '20261222d';
       // kelime-avi kendi bağımsız dosyasını kullanır
       const baseFile = activeTemplate === 'kelime-avi'
-        ? '/games/kelime-avi.html'
-        : '/games/oyun-atolyesi.html';
+        ? `/games/kelime-avi.html?v=${kelimeAviVersion}`
+        : `/games/oyun-atolyesi.html?v=${atolyeVersion}`;
       return `${baseFile}#${hashStr}`;
     } catch (e) {
       console.error('Hash serileştirme hatası:', e);
-      return '/games/oyun-atolyesi.html';
+      return '/games/oyun-atolyesi.html?v=20261222e';
     }
   }, [gameData, gameKey]);
 
@@ -515,11 +541,17 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
     }
   };
 
+  const [isFrameLoading, setIsFrameLoading] = useState(true);
+
+  useEffect(() => {
+    setIsFrameLoading(true);
+  }, [iframeSrc, gameKey, activeTemplate]);
+
   useEffect(() => {
     const handleMessage = (e: MessageEvent) => {
       if (e.data && e.data.type === 'GAME_BRIDGE_READY') {
-        // oyun-atolyesi.html already boots immediately from location.hash when hash payload is present.
-        if (activeTemplate === 'kelime-avi' || !iframeSrc.includes('#')) {
+        // Oyun dosyaları location.hash varsa doğrudan hash'ten başlar; ikinci kez başlatma.
+        if (!iframeSrc.includes('#')) {
           sendDataToIframe();
         }
       } else if (e.data && e.data.type === 'ATOLYE_GAME_COMPLETED') {
@@ -599,7 +631,8 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
         isFullscreen 
           ? 'fixed inset-0 z-50 bg-slate-950 p-2 md:p-4 min-h-[100dvh]' 
           : cn(
-              'rounded-2xl md:rounded-3xl border shadow-2xl min-h-[380px] sm:min-h-[580px]',
+              'rounded-2xl md:rounded-3xl border shadow-2xl',
+              isStandalone ? 'min-h-0' : 'min-h-[380px] sm:min-h-[580px]',
               isLightMode ? 'border-indigo-200 bg-white' : 'border-white/10 bg-slate-950/80 backdrop-blur-xl',
               className
             )
@@ -612,7 +645,10 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
     >
       {/* Tek Satırlı Kompakt Üst Çubuk (Gizlenebilir) */}
       {!isHeaderHidden ? (
-        <div className="flex items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 select-none shrink-0 z-30 min-h-[44px]">
+        <div className={cn(
+          "items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 select-none shrink-0 z-30 min-h-[44px]",
+          hideHeaderOnMobile ? "hidden md:flex" : "flex"
+        )}>
           {/* Sol: Geri + Aktif Oyun + Konu */}
           <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0 flex-1">
             {backUrl && (
@@ -857,6 +893,7 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
             <KelimeAviBoard
               key={`bizim-ka-${gameKey}`}
               words={bizimKelimeAviWords}
+              wordDefinitions={bizimKelimeAviDefinitions}
               title={topicTitle || step.title || 'Kelime Avı'}
               gameMode={effectiveGameMode}
               onRequestNewRound={() => setGameKey((k) => k + 1)}
@@ -866,11 +903,15 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
                   isTeam: effectiveGameMode === 'takim',
                   score: res.score,
                   correctCount: res.foundCount,
-                  wrongCount: 0,
+                  wrongCount: Math.max(0, res.totalCount - res.foundCount),
                   playedCount: res.foundCount,
                   totalCount: res.totalCount,
                   livesRemaining: 99,
                   outOfLives: false,
+                  missedItems: (res.missedWords || []).map((w) => ({
+                    kavram: w,
+                    aciklama: bizimKelimeAviDefinitions?.[w] || bizimKelimeAviDefinitions?.[w.replace(/\s+/g, '')] || '',
+                  })),
                 });
               }}
             />
@@ -884,15 +925,30 @@ export const MiniGamePlayer: React.FC<MiniGamePlayerProps> = ({
             </div>
           )
         ) : (
-          <iframe
-            key={`${activeTemplate}-${gameKey}`}
-            ref={iframeRef}
-            src={iframeSrc}
-            className="w-full h-full border-0 select-none"
-            allow="autoplay; fullscreen; clipboard-write; encrypted-media"
-            onLoad={sendDataToIframe}
-            title={step.title || 'Oyun Atölyesi'}
-          />
+          <>
+            {isFrameLoading && (
+              <div className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-3 bg-slate-950 text-slate-200">
+                <div className="w-11 h-11 rounded-full border-4 border-slate-700 border-t-amber-400 animate-spin" />
+                <p className="text-xs sm:text-sm font-bold tracking-wide text-slate-300">
+                  Oyun hazırlanıyor...
+                </p>
+              </div>
+            )}
+            <iframe
+              key={`${activeTemplate}-${gameKey}`}
+              ref={iframeRef}
+              src={iframeSrc}
+              className="w-full h-full border-0 select-none"
+              allow="autoplay; fullscreen; clipboard-write; encrypted-media"
+              onLoad={() => {
+                setIsFrameLoading(false);
+                if (!iframeSrc.includes('#')) {
+                  sendDataToIframe();
+                }
+              }}
+              title={step.title || 'Oyun Atölyesi'}
+            />
+          </>
         )}
       </div>
       </div>

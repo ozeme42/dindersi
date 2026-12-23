@@ -10,7 +10,7 @@ import { getCourseQuestionBankStats } from '@/app/student/soru-bankasi/actions';
 
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { BookOpen, GraduationCap, PlayCircle, Target, BrainCircuit, Sparkles, ChevronRight, Map, Trophy, ArrowLeft, BarChart3 } from "lucide-react";
+import { BookOpen, GraduationCap, PlayCircle, Target, BrainCircuit, Sparkles, ChevronRight, Map, Trophy, ArrowLeft, BarChart3, Clock } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
@@ -51,6 +51,7 @@ const CARD_THEMES = [
 // --- KART TASARIMI ---
 const ModernCourseCard = ({ course, index }: { course: EnrichedCourse; index: number }) => {
     const theme = CARD_THEMES[index % CARD_THEMES.length];
+    const hasTests = (course.totalQuestionBankTests || 0) > 0;
 
     return (
         <div className="group relative h-full">
@@ -79,8 +80,12 @@ const ModernCourseCard = ({ course, index }: { course: EnrichedCourse; index: nu
                             {course.displayTitle || course.title}
                         </h3>
                         <p className="text-xs text-slate-500 font-bold flex items-center gap-1.5">
-                            <Sparkles className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                            {course.totalQuestionBankTests || 0} Test Mevcut
+                            {hasTests ? (
+                                <Sparkles className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                            ) : (
+                                <Clock className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                            )}
+                            {hasTests ? `${course.totalQuestionBankTests} Test Mevcut` : 'Sorular hazırlanıyor'}
                         </p>
                     </div>
 
@@ -132,16 +137,23 @@ const ModernCourseCard = ({ course, index }: { course: EnrichedCourse; index: nu
                             </Link>
                         </Button>
 
-                        <Button asChild className={cn(
-                            "col-span-3 h-11 sm:h-12 px-2 sm:px-4 rounded-2xl bg-gradient-to-r border-0 border-b-[4px] text-white font-black text-xs tracking-wider shadow-md hover:brightness-105 active:translate-y-[1px]",
-                            theme.cta
-                        )}>
-                            <Link href={`/student/soru-bankasi/${course.id}`}>
-                                <span className="flex items-center justify-center">
-                                    TEST ÇÖZ <ChevronRight className="w-4 h-4 ml-1 shrink-0" />
-                                </span>
-                            </Link>
-                        </Button>
+                        {hasTests ? (
+                            <Button asChild className={cn(
+                                "col-span-3 h-11 sm:h-12 px-2 sm:px-4 rounded-2xl bg-gradient-to-r border-0 border-b-[4px] text-white font-black text-xs tracking-wider shadow-md hover:brightness-105 active:translate-y-[1px] touch-manipulation",
+                                theme.cta
+                            )}>
+                                <Link href={`/student/soru-bankasi/${course.id}`}>
+                                    <span className="flex items-center justify-center">
+                                        TEST ÇÖZ <ChevronRight className="w-4 h-4 ml-1 shrink-0" />
+                                    </span>
+                                </Link>
+                            </Button>
+                        ) : (
+                            <div className="col-span-3 h-11 sm:h-12 px-2 sm:px-4 rounded-2xl bg-slate-100 border-2 border-slate-200 text-slate-400 font-extrabold text-xs tracking-wider flex items-center justify-center gap-1.5 select-none">
+                                <Clock className="w-4 h-4 shrink-0" />
+                                HAZIRLANIYOR
+                            </div>
+                        )}
                     </div>
                 </div>
             </div>
@@ -327,15 +339,15 @@ export default function SoruBankasiPage() {
                 {/* Üst Geri & Sayfa Başlığı */}
                 <div className="flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0 flex-1">
-                        <Button asChild variant="outline" size="icon" className="w-10 h-10 rounded-xl bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50 shrink-0 md:hidden">
+                        <Button asChild variant="outline" size="icon" aria-label="Öğrenci ana sayfasına dön" className="w-11 h-11 rounded-xl bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 hover:bg-slate-50 shrink-0 md:hidden touch-manipulation">
                             <Link href="/student"><ArrowLeft className="w-5 h-5" /></Link>
                         </Button>
                         <div className="min-w-0 flex-1">
-                            <p className="text-[11px] font-extrabold text-sky-600 uppercase tracking-widest">Soru Bankası</p>
+                            <p className="text-[11px] font-extrabold text-sky-600 uppercase tracking-widest">Öğrenme Yolculuğu</p>
                             <h1 className="text-xl sm:text-2xl font-headline font-black text-slate-900 truncate">Macera Haritası</h1>
                         </div>
                     </div>
-                    <Button asChild variant="outline" className="h-10 px-3.5 rounded-xl bg-white border-2 border-teal-200 border-b-[3px] border-b-teal-300 text-teal-800 hover:bg-teal-50 font-extrabold text-xs shrink-0">
+                    <Button asChild variant="outline" className="h-11 px-3.5 rounded-xl bg-white border-2 border-teal-200 border-b-[3px] border-b-teal-300 text-teal-800 hover:bg-teal-50 font-extrabold text-xs shrink-0 touch-manipulation">
                         <Link href="/student/gelisim" className="flex items-center gap-1.5">
                             <BarChart3 className="w-4 h-4 text-teal-600" />
                             <span>Başarı Tablom</span>
@@ -353,10 +365,10 @@ export default function SoruBankasiPage() {
                             </div>
                             <div className="min-w-0">
                                 <h2 className="text-lg sm:text-2xl font-headline font-black text-white leading-tight">
-                                    Dersini Seç, Bölgeleri Aç!
+                                    Dersini Seç, Yolculuğa Başla!
                                 </h2>
                                 <p className="text-sky-50/90 text-xs sm:text-sm font-semibold mt-1 max-w-xl">
-                                    Konu anlatımlarını incele, soruları çözerek seviyeni ve sıralamanı yükselt.
+                                    Üniteleri ve konuları tamamla, testlerle kendini dene; yanlışlarını inceleyerek öğren.
                                 </p>
                             </div>
                         </div>

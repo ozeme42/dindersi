@@ -15,12 +15,12 @@ import {
   increment,
 } from 'firebase/firestore';
 import { getRegisteredStudioItemsForGame } from '@/lib/quiz-actions';
-import { filterStudioWordList, shuffleArray } from '@/lib/studio-game-helpers';
+import { cleanStudioTermForWordGame, filterStudioWordList, shuffleArray } from '@/lib/studio-game-helpers';
 import { submitStandardGameScore, type GameMissionOptions, type SubmitGameScoreResult } from '@/lib/game-score-server';
 
 export async function getKelimeAviAction(
     { topicId, courseId, unitId }: { topicId?: string; courseId?: string, unitId?: string }
-): Promise<{ concepts: string[] | null; error?: string }> {
+): Promise<{ concepts: string[] | null; definitions?: Record<string, string>; error?: string }> {
     noStore();
     try {
         const effectiveTopicId = (topicId && topicId !== unitId && topicId !== 'preview-topic' && topicId !== 'unit-flow' && topicId !== 'all') 
@@ -46,7 +46,20 @@ export async function getKelimeAviAction(
             };
         }
 
-        return { concepts: JSON.parse(JSON.stringify(shuffleArray(uniqueConcepts))) };
+        const conceptSet = new Set(uniqueConcepts);
+        const definitions: Record<string, string> = {};
+        for (const pair of studio.conceptDefinitions || []) {
+            const term = cleanStudioTermForWordGame(pair.term, { removeSpaces: true, uppercase: true });
+            const def = String(pair.definition || '').trim();
+            if (term && def && conceptSet.has(term) && !definitions[term]) {
+                definitions[term] = def;
+            }
+        }
+
+        return {
+            concepts: JSON.parse(JSON.stringify(shuffleArray(uniqueConcepts))),
+            definitions: JSON.parse(JSON.stringify(definitions)),
+        };
 
     } catch (error: any) {
         console.error("Server Action Error (getKelimeAviAction):", error);

@@ -34,6 +34,9 @@ export default function DogruYanlisZinciriOyunPage() {
             question: String(q.text || ''),
             options: ['Doğru', 'Yanlış'],
             correctAnswerIndex: isTrue ? 0 : 1,
+            explanation: String(
+              q.explanation ?? q.aciklama ?? (q as any).description ?? ''
+            ).trim(),
           };
         });
 

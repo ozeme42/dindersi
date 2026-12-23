@@ -11,7 +11,7 @@ const SYNC_DOC_ID = 'curriculumSync';
 
 // How often a running server instance checks Firestore for new edits.
 // 1 tiny Firestore document read per cooldown window (shared across concurrent requests).
-const FRESH_CHECK_COOLDOWN_MS = 3_000;
+const FRESH_CHECK_COOLDOWN_MS = 10_000;
 
 export interface DirtySyncInput {
     questions?: string[];

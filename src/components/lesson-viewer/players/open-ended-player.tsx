@@ -331,7 +331,7 @@ export function OpenEndedQuestionsPlayer({
                     linear-gradient(to bottom, rgba(210, 203, 190, 0.45) 1px, transparent 1px)
                 `,
                 backgroundSize: '28px 28px',
-                fontFamily: "'Quicksand', sans-serif"
+                fontFamily: "var(--font-poppins), 'Poppins', sans-serif"
             }}
         >
             {/* ══ STYLES (Kullanıcının Verdiği CSS Kuralları) ══ */}
@@ -349,7 +349,7 @@ export function OpenEndedQuestionsPlayer({
                 }
 
                 .title-font {
-                    font-family: 'Fredoka', cursive, sans-serif;
+                    font-family: var(--font-outfit), 'Outfit', sans-serif;
                     color: #4a2c11;
                     letter-spacing: 0.5px;
                 }

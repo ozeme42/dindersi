@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Neucha&family=Outfit:wght@400;500;600;700;800;900&family=Patrick+Hand&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&family=Poppins:wght@500;600;700;800;900&family=Quicksand:wght@600;700&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -685,19 +683,19 @@ html.board-mode .blur-3xl {
 .font-jakarta,
 .font-jakarta *,
 [data-presentation-font="jakarta"] * {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif !important;
 }
 
 .font-playfair,
 .font-playfair *,
 [data-presentation-font="playfair"] * {
-  font-family: 'Playfair Display', Georgia, serif !important;
+  font-family: var(--font-playfair), 'Playfair Display', Georgia, serif !important;
 }
 
 .font-sketchnote,
 .font-sketchnote *,
 [data-presentation-font="sketchnote"] * {
-  font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
+  font-family: var(--font-patrick-hand), 'Patrick Hand', 'Neucha', cursive, sans-serif !important;
 }
 
 .font-caveat,
@@ -710,7 +708,7 @@ html.board-mode .blur-3xl {
 [data-presentation-font="sketchnote"] .unit-banner,
 [data-presentation-font="sketchnote"] [class*="Caveat"],
 [data-presentation-font="sketchnote"] [class*="caveat"] {
-  font-family: 'Caveat', cursive, sans-serif !important;
+  font-family: var(--font-caveat), 'Caveat', cursive, sans-serif !important;
 }
 
 /* ══ SKETCHNOTE / RENKLİ DEFTER NOTU TASARIM SİSTEMİ ══ */
@@ -754,7 +752,7 @@ mark, .mark-phosphor, .hl-yellow {
 
 /* Tezhip & Editoryal Tema Tipografi ve Vurgu Sistemi */
 [data-presentation-theme="editorial-gold"] .editorial-heading {
-  font-family: 'Playfair Display', Georgia, serif !important;
+  font-family: var(--font-playfair), 'Playfair Display', Georgia, serif !important;
   letter-spacing: -0.015em;
 }
 

@@ -14,11 +14,7 @@ export default function StudentLayout({
     // Tam ekran sınav ve oyun sayfalarında sol menüyü gizle
     const isDistractionFree = [
         '/student/ders/',
-        '/student/soru-bankasi/coz',
-        '/student/deneme/coz',
-        '/student/yarismalar/bireysel/oyun',
-        '/student/yarismalar/duello/oyun',
-        '/student/yarismalar/takim/oyun'
+        '/student/deneme/coz'
     ].some(path => pathname.startsWith(path));
 
     return (

@@ -30,6 +30,7 @@ export default function IlimHazinesiOyunPage() {
           question: level.info,
           options: [level.mainWord],
           correctAnswerIndex: 0,
+          explanation: String(level.info || ''),
         }));
 
         return {

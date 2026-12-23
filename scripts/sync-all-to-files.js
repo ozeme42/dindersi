@@ -395,7 +395,7 @@ async function syncAll() {
           id: unitId,
           title: unitData.title || 'İsimsiz Ünite',
           hasUnitOzet: unitHasOzet || unitData.hasUnitOzet === true,
-          hasFlowContent: unitHasFlow || unitData.hasFlowContent === true || unitTopics.some(t => t.hasFlowContent),
+          hasFlowContent: unitHasFlow || unitData.hasFlowContent === true,
           topics: unitTopics,
         });
       }
@@ -428,8 +428,9 @@ async function syncAll() {
   } catch {}
 
   const now = Math.max(Date.now(), (typeof existingVersion.version === 'number' ? existingVersion.version + 1 : 0));
+  const { files: _legacyFiles, ...versionBase } = existingVersion;
   const nextVersion = {
-    ...existingVersion,
+    ...versionBase,
     version: now,
     syncVersion: now,
     updatedAt: new Date(now).toISOString(),

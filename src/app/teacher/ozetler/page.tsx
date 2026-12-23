@@ -68,6 +68,10 @@ import { SummaryVisualEditorToolbar, extractCleanHtmlFromIframe } from '@/compon
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary, serializeStructuredSummaryToHtml } from '@/lib/structured-summary';
 import {
+    summarizeIssuesForUi,
+    validateStructuredSummaryStandard,
+} from '@/lib/structured-summary-standard';
+import {
     FREE_GEMINI_MODELS,
     classBadgeThemes,
     defaultClassTheme,
@@ -1149,7 +1153,9 @@ export default function OzetlerManagementPage() {
                     setRefineInstruction('');
                     toast({
                         title: "Özet Başarıyla Güncellendi! 🌟",
-                        description: "Düzeltmeler uygulandı. Canlı önizlemeyi kontrol edip 'Değişiklikleri Kaydet'e basabilirsiniz."
+                        description: res.quality
+                            ? `Standart puanı: ${res.quality.score}/100${res.quality.errorCount > 0 ? ` · ${res.quality.errorCount} kritik eksik` : ''}. Canlı önizlemeyi kontrol edip 'Değişiklikleri Kaydet'e basabilirsiniz.`
+                            : "Düzeltmeler uygulandı. Canlı önizlemeyi kontrol edip 'Değişiklikleri Kaydet'e basabilirsiniz."
                     });
                 } else {
                     // Stüdyo Modalı üzerinden doğrudan güncelleme & anında kaydetme
@@ -1178,7 +1184,9 @@ export default function OzetlerManagementPage() {
 
                     toast({
                         title: "Özet Başarıyla Düzeltildi ve Kaydedildi! 🌟",
-                        description: "Düzeltmeler özete uygulandı. İsterseniz 'Önceki Haline Geri Al' ile geri dönebilirsiniz."
+                        description: res.quality
+                            ? `Standart puanı: ${res.quality.score}/100${res.quality.errorCount > 0 ? ` · ${res.quality.errorCount} kritik eksik` : ''}. İsterseniz 'Önceki Haline Geri Al' ile geri dönebilirsiniz.`
+                            : "Düzeltmeler özete uygulandı. İsterseniz 'Önceki Haline Geri Al' ile geri dönebilirsiniz."
                     });
                 }
             } else {
@@ -1239,6 +1247,47 @@ export default function OzetlerManagementPage() {
                 description: "Özet yapay zeka düzeltmesi öncesindeki orijinal haline döndürüldü."
             });
         }
+    };
+
+    // Deterministic Standard Check (no AI cost)
+    const handleCheckSummaryStandard = () => {
+        const target = editingItem || activeSelectedItem;
+        const html = editingItem
+            ? (editText.trim() || editingItem.htmlContent?.trim() || '')
+            : (activeSelectedItem?.htmlContent?.trim() || '');
+
+        if (!target || !html) {
+            toast({
+                title: "Denetlenecek Özet Yok",
+                description: "Lütfen önce bir konu veya ünite özeti seçin.",
+                variant: "destructive"
+            });
+            return;
+        }
+
+        const structured = parseStructuredSummary(html);
+        if (!structured) {
+            toast({
+                title: "Standart Denetimi",
+                description: "Bu özet yapılandırılmış v2 biçiminde değil. 'Standartlaştır ve Geliştir' ile yeni standarda dönüştürebilirsiniz."
+            });
+            return;
+        }
+
+        const report = validateStructuredSummaryStandard(structured, {
+            type: target.type,
+            grade: target.grade,
+        });
+        const issuesText = report.issues.length > 0
+            ? summarizeIssuesForUi(report.issues, 3)
+            : "Tüm standart kontrolleri başarılı.";
+
+        toast({
+            title: report.ok
+                ? `Standart Puanı: ${report.score}/100 ✅`
+                : `Standart Puanı: ${report.score}/100 ⚠️`,
+            description: `${report.errorCount} kritik eksik, ${report.warningCount} öneri.\n${issuesText}`
+        });
     };
 
     // Reusable AI Refinement Drawer
@@ -1309,6 +1358,22 @@ export default function OzetlerManagementPage() {
                     <button
                         type="button"
                         disabled={isRefiningAi}
+                        onClick={handleCheckSummaryStandard}
+                        className="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-cyan-500/20 text-slate-300 hover:text-cyan-200 border border-white/10 hover:border-cyan-500/30 transition-all cursor-pointer whitespace-nowrap"
+                    >
+                        📏 Standardı Denetle
+                    </button>
+                    <button
+                        type="button"
+                        disabled={isRefiningAi}
+                        onClick={() => handleAiRefine("Bu özeti DinDersi Özet Standardı v2026.1'e göre denetle ve tüm eksikleri gider: eksik kavram, bölüm maddesi, kritik nokta ve defter notlarını kaynak metne dayanarak tamamla; yarım cümleleri, yazım hatalarını ve tekrarları düzelt; tüm cümleleri tam ve noktalı yap; sınav kelimesini kesinlikle kullanma.")}
+                        className="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-amber-500/20 text-slate-300 hover:text-amber-200 border border-white/10 hover:border-amber-500/30 transition-all cursor-pointer whitespace-nowrap"
+                    >
+                        ✅ Standarda Tamamla
+                    </button>
+                    <button
+                        type="button"
+                        disabled={isRefiningAi}
                         onClick={() => handleAiRefine("Dili ve cümleleri ortaokul öğrencisi seviyesine daha sade, akıcı ve anlaşılır yap.")}
                         className="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-purple-500/20 text-slate-300 hover:text-purple-200 border border-white/10 hover:border-purple-500/30 transition-all cursor-pointer whitespace-nowrap"
                     >
@@ -1317,7 +1382,7 @@ export default function OzetlerManagementPage() {
                     <button
                         type="button"
                         disabled={isRefiningAi}
-                        onClick={() => handleAiRefine("Kilit kavram kartlarını daha vurucu yap ve tanımlardaki kilit kelimeleri <mark> ile fosforla.")}
+                        onClick={() => handleAiRefine("Kilit kavramların highlightKeyword alanlarını, tanımın içinde birebir geçen güçlü ve akılda kalıcı ifadelerle güncelle.")}
                         className="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-yellow-500/20 text-slate-300 hover:text-yellow-200 border border-white/10 hover:border-yellow-500/30 transition-all cursor-pointer whitespace-nowrap"
                     >
                         🏷️ Kavram Vurgularını Artır
@@ -1497,9 +1562,13 @@ export default function OzetlerManagementPage() {
                 setEditingItem(item);
                 setEditText(res.htmlContent);
                 setEditorTab('preview');
+                const q = res.quality;
+                const qualityLine = q
+                    ? `Standart puanı: ${q.score}/100${q.errorCount > 0 ? ` · ${q.errorCount} kritik eksik` : ''}${q.warningCount > 0 ? ` · ${q.warningCount} öneri` : ''}. ${q.topIssues[0] || 'Tüm standart kontrolleri başarılı.'}`
+                    : "Üretilen özeti önizleyin ve kaydetmek için 'Değişiklikleri Kaydet' butonuna basın.";
                 toast({ 
-                    title: "Özet Başarıyla Üretildi! 🌟", 
-                    description: "Üretilen özeti önizleyin ve kaydetmek için 'Değişiklikleri Kaydet' butonuna basın." 
+                    title: q && q.ok ? "Özet Başarıyla Üretildi! 🌟" : "Özet Üretildi — Standart Kontrolü", 
+                    description: qualityLine
                 });
             } else {
                 toast({ title: "Üretim Başarısız", description: res.error || "Yapay zeka yanıt vermedi.", variant: "destructive" });

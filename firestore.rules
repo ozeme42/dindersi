@@ -35,11 +35,6 @@ service cloud.firestore {
       match /questionBankProgress/{courseId} {
         allow read, write: if request.auth.uid == userId || isTeacher(request.auth.uid);
       }
-
-      // Review Items
-      match /reviewItems/{itemId} {
-        allow read, write: if request.auth.uid == userId;
-      }
     }
 
     // Public content that anyone can read
@@ -125,6 +120,11 @@ service cloud.firestore {
         allow write: if isTeacher(request.auth.uid);
     }
     
+    // Internal server-only sync state (Admin SDK bypasses rules; clients must never read/write)
+    match /system/{docId} {
+      allow read, write: if false;
+    }
+
     // Live Presentation Remote Sessions (Akıllı Tahta Telefon Kumandası)
     match /presentationSessions/{sessionId} {
         allow read, write: if true;

@@ -13,11 +13,11 @@ const memoryCache = new Map<string, CacheEntry>();
 
 // Default cache duration: 1 hour (refreshes if older or if explicitly invalidated)
 const DEFAULT_TTL_MS = 60 * 60 * 1000;
-const CACHE_PREFIX = 'dd_cache_v4_';
+const CACHE_PREFIX = 'dd_cache_v5_';
 
 /**
  * Oyun veya harici interaktif etkinlik adımı mı?
- * Öğrenci akışında (didaktik / soru odaklı akışta) oyun adımları yer almaz.
+ * Akışta gizlenmez; yalnızca tamamlanmadan sonraki adıma geçişi kilitlemek için kullanılır.
  */
 export const isGameStep = (step: any): boolean => {
   if (!step) return false;
@@ -141,8 +141,8 @@ export function invalidateCachedData(key: string): void {
 export function getCachedSteps(topicId: string): LessonStep[] | null {
   const steps = getCachedData<LessonStep[]>(`flow_${topicId}`);
   if (!steps || !Array.isArray(steps)) return null;
-  // Öğrenci akışında oyun adımlarını ve yayında olmayan adımları anında filtrele
-  return steps.filter(s => (s.isPublished ?? true) && !isGameStep(s));
+  // Yalnızca yayında olmayan adımları filtrele; oyun adımları akışta kalır
+  return steps.filter(s => s.isPublished ?? true);
 }
 
 export function setCachedSteps(
@@ -151,7 +151,7 @@ export function setCachedSteps(
   ttlMs: number = DEFAULT_TTL_MS
 ): void {
   if (!steps || !Array.isArray(steps)) return;
-  const cleanSteps = steps.filter(s => (s.isPublished ?? true) && !isGameStep(s));
+  const cleanSteps = steps.filter(s => s.isPublished ?? true);
   setCachedData<LessonStep[]>(`flow_${topicId}`, cleanSteps, ttlMs);
 }
 
@@ -202,8 +202,8 @@ function pruneOldCaches(): void {
   for (let i = 0; i < localStorage.length; i++) {
     const k = localStorage.key(i);
     if (k && k.startsWith('dd_cache_')) {
-      // Clean up legacy cache versions immediately (v1, v2, v3)
-      if (k.startsWith('dd_cache_v1_') || k.startsWith('dd_cache_v2_') || k.startsWith('dd_cache_v3_')) {
+      // Clean up legacy cache versions immediately (v1, v2, v3, v4)
+      if (k.startsWith('dd_cache_v1_') || k.startsWith('dd_cache_v2_') || k.startsWith('dd_cache_v3_') || k.startsWith('dd_cache_v4_')) {
         localStorage.removeItem(k);
         continue;
       }

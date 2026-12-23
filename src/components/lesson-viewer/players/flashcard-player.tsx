@@ -191,7 +191,7 @@ export const FlashcardItem = ({
 
         text.style.fontSize = '';
         let fs = parseFloat(window.getComputedStyle(text).fontSize);
-        const minFs = !isTeacher ? 12 : 7;
+        const minFs = !isTeacher ? 10 : 7;
         let iterations = 0;
 
         while ((text.scrollHeight > container.clientHeight + 2 || text.scrollWidth > container.clientWidth + 2) && fs > minFs && iterations < 80) {
@@ -237,10 +237,10 @@ export const FlashcardItem = ({
             return "text-2xl sm:text-3xl md:text-3xl";
         }
 
-        if (maxWordLen > 14 || totalLen > 24) return "text-sm sm:text-base md:text-lg";
-        if (maxWordLen > 9 || totalLen > 16) return "text-base sm:text-lg md:text-xl";
-        if (maxWordLen > 5 || totalLen > 10) return "text-lg sm:text-xl md:text-2xl";
-        return "text-xl sm:text-2xl md:text-3xl";
+        if (maxWordLen > 14 || totalLen > 24) return "text-[11px] sm:text-base md:text-lg";
+        if (maxWordLen > 9 || totalLen > 16) return "text-xs sm:text-lg md:text-xl";
+        if (maxWordLen > 5 || totalLen > 10) return "text-[13px] sm:text-xl md:text-2xl";
+        return "text-sm sm:text-2xl md:text-3xl";
     };
 
     const getDefFontSize = (defText: string) => {
@@ -275,39 +275,39 @@ export const FlashcardItem = ({
             return "text-xl sm:text-2xl md:text-3xl leading-relaxed";
         }
 
-        if (len > 500) return "text-[11px] sm:text-xs leading-snug";
-        if (len > 350) return "text-xs sm:text-[13px] leading-snug";
-        if (len > 220) return "text-[13px] sm:text-sm leading-snug";
-        if (len > 130) return "text-sm sm:text-[15px] leading-snug";
-        if (len > 70) return "text-sm sm:text-base md:text-lg leading-snug";
-        return "text-base sm:text-lg md:text-xl leading-relaxed";
+        if (len > 500) return "text-[10px] sm:text-xs leading-snug";
+        if (len > 350) return "text-[10px] sm:text-[13px] leading-snug";
+        if (len > 220) return "text-[11px] sm:text-sm leading-snug";
+        if (len > 130) return "text-[11px] sm:text-[15px] leading-snug";
+        if (len > 70) return "text-[11px] sm:text-base md:text-lg leading-snug";
+        return "text-xs sm:text-lg md:text-xl leading-relaxed";
     };
 
     const scaleStyles = {
         xs: { 
-            height: isTeacher ? "h-[11rem] sm:h-[12rem]" : "h-[11rem] sm:h-[11.5rem] md:h-[12rem]",
-            minHeight: isTeacher ? "min-h-[10.5rem] sm:min-h-[11.5rem]" : "min-h-[10rem] sm:min-h-[10.5rem]",
-            padding: isTeacher ? "p-3 sm:p-4" : "p-3 sm:p-3.5"
+            height: isTeacher ? "h-[11rem] sm:h-[12rem]" : "h-[7.5rem] sm:h-[11.5rem] md:h-[12rem]",
+            minHeight: isTeacher ? "min-h-[10.5rem] sm:min-h-[11.5rem]" : "min-h-[7rem] sm:min-h-[10.5rem]",
+            padding: isTeacher ? "p-3 sm:p-4" : "p-2 sm:p-3.5"
         },
         sm: { 
-            height: isTeacher ? "h-[13.5rem] sm:h-[15rem]" : "h-[12.5rem] sm:h-[13.5rem] md:h-[14.5rem]",
-            minHeight: isTeacher ? "min-h-[13rem] sm:min-h-[14rem]" : "min-h-[11.5rem] sm:min-h-[12.5rem]",
-            padding: isTeacher ? "p-4 sm:p-5" : "p-3.5 sm:p-4"
+            height: isTeacher ? "h-[13.5rem] sm:h-[15rem]" : "h-[9.5rem] sm:h-[13.5rem] md:h-[14.5rem]",
+            minHeight: isTeacher ? "min-h-[13rem] sm:min-h-[14rem]" : "min-h-[9rem] sm:min-h-[12.5rem]",
+            padding: isTeacher ? "p-4 sm:p-5" : "p-2 sm:p-4"
         },
         md: { 
-            height: isTeacher ? "h-[18rem] sm:h-[20rem]" : "h-[14.5rem] sm:h-[15.5rem] md:h-[17.5rem]",
-            minHeight: isTeacher ? "min-h-[17.5rem] sm:min-h-[19.5rem]" : "min-h-[13rem] sm:min-h-[14rem]",
-            padding: isTeacher ? "p-5 sm:p-6" : "p-4 sm:p-5"
+            height: isTeacher ? "h-[18rem] sm:h-[20rem]" : "h-[11rem] sm:h-[15.5rem] md:h-[17.5rem]",
+            minHeight: isTeacher ? "min-h-[17.5rem] sm:min-h-[19.5rem]" : "min-h-[10.5rem] sm:min-h-[14rem]",
+            padding: isTeacher ? "p-5 sm:p-6" : "p-2 sm:p-5"
         },
         lg: { 
-            height: isTeacher ? "h-[22rem] sm:h-[24rem]" : "h-[16.5rem] sm:h-[18.5rem] md:h-[20.5rem]",
-            minHeight: isTeacher ? "min-h-[22rem] sm:min-h-[24rem]" : "min-h-[15rem] sm:min-h-[17rem]",
-            padding: isTeacher ? "p-6 sm:p-8" : "p-4 sm:p-5"
+            height: isTeacher ? "h-[22rem] sm:h-[24rem]" : "h-[12.5rem] sm:h-[18.5rem] md:h-[20.5rem]",
+            minHeight: isTeacher ? "min-h-[22rem] sm:min-h-[24rem]" : "min-h-[12rem] sm:min-h-[17rem]",
+            padding: isTeacher ? "p-6 sm:p-8" : "p-2.5 sm:p-5"
         },
         xl: { 
-            height: isTeacher ? "h-[27rem] sm:h-[29rem]" : "h-[19rem] sm:h-[21.5rem] md:h-[23.5rem]",
-            minHeight: isTeacher ? "min-h-[27rem] sm:min-h-[29rem]" : "min-h-[17rem] sm:min-h-[19.5rem]",
-            padding: isTeacher ? "p-8 sm:p-10" : "p-5 sm:p-6"
+            height: isTeacher ? "h-[27rem] sm:h-[29rem]" : "h-[14rem] sm:h-[21.5rem] md:h-[23.5rem]",
+            minHeight: isTeacher ? "min-h-[27rem] sm:min-h-[29rem]" : "min-h-[13.5rem] sm:min-h-[19.5rem]",
+            padding: isTeacher ? "p-8 sm:p-10" : "p-2.5 sm:p-6"
         },
     }[cardScale];
 
@@ -339,21 +339,21 @@ export const FlashcardItem = ({
                     
                     <div className="flex items-center justify-between w-full flex-shrink-0 mb-0.5 relative z-10">
                         <span className={cn(
-                            "px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-black",
+                            "px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-xs font-black",
                             isSketchnote ? activeTheme.badge : "bg-white/20 text-white border border-white/30 backdrop-blur-md"
                         )}>
                             #{index + 1}
                         </span>
                         <div className={cn(
-                            "flex items-center gap-1 text-[10px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-2.5 py-0.5 sm:py-1",
+                            "flex items-center gap-0.5 sm:gap-1 text-[8px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-1.5 py-0.5 sm:px-2.5 sm:py-1",
                             isSketchnote ? activeTheme.badge : "text-white bg-white/20 border border-white/30 backdrop-blur-md"
                         )}>
-                            <Sparkles className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-300" />
+                            <Sparkles className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-amber-300" />
                             <span>Kavram</span>
                         </div>
                     </div>
 
-                    <div ref={termContainerRef} className="my-auto py-1 px-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-hidden relative z-10">
+                    <div ref={termContainerRef} className="my-auto py-0.5 px-0.5 sm:py-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-hidden relative z-10">
                         <h3 ref={termTextRef} className={cn(
                             "tracking-normal sm:tracking-wide uppercase leading-tight break-words whitespace-normal [overflow-wrap:break-word] max-w-full px-1 text-center my-auto",
                             isSketchnote ? "font-['Caveat',cursive] font-black text-slate-900 drop-shadow-none" : "font-black text-white drop-shadow-lg",
@@ -365,10 +365,10 @@ export const FlashcardItem = ({
 
                     <div className="flex items-center justify-center flex-shrink-0 mt-0.5 relative z-10">
                         <div className={cn(
-                            "flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
+                            "flex items-center gap-1 sm:gap-1.5 px-2 py-0.5 sm:px-4 sm:py-1.5 rounded-full text-[8px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
                             isSketchnote ? activeTheme.btn : "bg-white/20 hover:bg-white/30 text-white border border-white/30 backdrop-blur-md shadow-sm"
                         )}>
-                            <RotateCw className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                            <RotateCw className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
                             <span>Çevir</span>
                         </div>
                     </div>
@@ -388,21 +388,21 @@ export const FlashcardItem = ({
                     
                     <div className="flex items-center justify-between w-full flex-shrink-0 mb-0.5 relative z-10">
                         <span className={cn(
-                            "px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-black",
+                            "px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-xs font-black",
                             isSketchnote ? activeTheme.badge : "bg-white/20 text-white border border-white/30 backdrop-blur-md"
                         )}>
                             #{index + 1}
                         </span>
                         <div className={cn(
-                            "flex items-center gap-1 text-[10px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-2.5 py-0.5 sm:py-1",
+                            "flex items-center gap-0.5 sm:gap-1 text-[8px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-1.5 py-0.5 sm:px-2.5 sm:py-1",
                             isSketchnote ? activeTheme.badge : "text-white bg-emerald-500/35 border border-emerald-200/45 backdrop-blur-md"
                         )}>
-                            <CheckCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-emerald-200" />
+                            <CheckCircle className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-emerald-200" />
                             <span>Tanım</span>
                         </div>
                     </div>
 
-                    <div ref={defContainerRef} className="my-auto py-1.5 px-1.5 sm:px-2.5 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden relative z-10">
+                    <div ref={defContainerRef} className="my-auto py-0.5 px-0.5 sm:py-1.5 sm:px-2.5 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden relative z-10">
                         <p ref={defTextRef} className={cn(
                             "tracking-normal break-words whitespace-normal [overflow-wrap:break-word] max-w-full text-center my-auto",
                             isSketchnote ? "font-['Patrick_Hand',cursive] font-bold text-slate-900 drop-shadow-none" : "font-bold text-white drop-shadow-md",
@@ -414,10 +414,10 @@ export const FlashcardItem = ({
 
                     <div className="flex items-center justify-center flex-shrink-0 mt-0.5 relative z-10">
                         <div className={cn(
-                            "flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
+                            "flex items-center gap-1 sm:gap-1.5 px-2 py-0.5 sm:px-4 sm:py-1.5 rounded-full text-[8px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
                             isSketchnote ? activeTheme.btn : "bg-white/20 hover:bg-white/30 text-white border border-white/30 backdrop-blur-md shadow-sm"
                         )}>
-                            <RotateCw className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                            <RotateCw className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
                             <span>Kavrama Dön</span>
                         </div>
                     </div>
@@ -493,8 +493,8 @@ export function FlashcardPlayer({
     const getGridClass = () => {
         if (!isTeacher) {
             if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
-            if (totalCards === 2) return "grid-cols-1 sm:grid-cols-2 max-w-3xl mx-auto w-full";
-            return "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 w-full";
+            if (totalCards === 2) return "grid-cols-2 sm:grid-cols-2 max-w-3xl mx-auto w-full";
+            return "grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 w-full";
         }
 
         if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
@@ -522,7 +522,7 @@ export function FlashcardPlayer({
     return (
         <div className={cn("w-full p-1.5 sm:p-3 md:p-4 flex flex-col justify-start mx-auto", isTeacher ? "max-w-full" : "max-w-7xl")}>
             <div className={cn(
-                "relative flex flex-wrap items-center justify-between gap-2 sm:gap-3 mb-3.5 sm:mb-4 py-2.5 px-3.5 sm:py-3 sm:px-5 rounded-2xl border shadow-sm overflow-hidden transition-colors",
+                "relative flex flex-nowrap items-center justify-between gap-1.5 sm:gap-3 mb-2 sm:mb-4 py-1.5 px-2.5 sm:py-3 sm:px-5 rounded-xl sm:rounded-2xl border shadow-sm overflow-hidden transition-colors",
                 isSketchnote 
                     ? "bg-[#fefce8] border-[2.5px] border-[#1e293b] shadow-[4px_4px_0_#1e293b]" 
                     : isLightTheme
@@ -530,20 +530,20 @@ export function FlashcardPlayer({
                     : "bg-slate-900/80 border-white/15 backdrop-blur-xl shadow-lg"
             )}>
                 {!isSketchnote && <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-sky-500 via-indigo-500 to-purple-500" />}
-                <div className="flex-1 flex items-center justify-start gap-2.5 sm:gap-3 text-left min-w-0">
+                <div className="flex-1 flex items-center justify-start gap-1.5 sm:gap-3 text-left min-w-0">
                     <div className={cn(
-                        "w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center font-black shadow-sm shrink-0",
+                        "w-7 h-7 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl flex items-center justify-center font-black shadow-sm shrink-0",
                         isSketchnote ? "bg-[#fde047] text-slate-900 border-2 border-[#1e293b]" : "bg-gradient-to-br from-sky-500 to-indigo-600 text-white"
                     )}>
-                        <Layers className="w-4 h-4 sm:w-5 sm:h-5" />
+                        <Layers className="w-3.5 h-3.5 sm:w-5 sm:h-5" />
                     </div>
                     <div className="flex flex-col items-start min-w-0">
                         <h2 className={cn(
-                            "text-sm sm:text-lg md:text-2xl tracking-tight text-left break-words",
-                            isSketchnote ? "font-['Caveat',cursive] font-black text-slate-900 text-xl sm:text-2xl md:text-3xl" : isLightTheme ? "font-black text-slate-900" : "font-black text-white"
+                            "text-xs sm:text-lg md:text-2xl tracking-tight text-left break-words leading-tight",
+                            isSketchnote ? "font-['Caveat',cursive] font-black text-slate-900 text-base sm:text-2xl md:text-3xl" : isLightTheme ? "font-black text-slate-900" : "font-black text-white"
                         )}>{step.title}</h2>
                         {!isTeacher && (
-                            <p className={cn("text-[11px] sm:text-xs font-medium", isSketchnote || isLightTheme ? "text-slate-500" : "text-slate-400")}>
+                            <p className={cn("hidden sm:block text-[11px] sm:text-xs font-medium", isSketchnote || isLightTheme ? "text-slate-500" : "text-slate-400")}>
                                 Kartlara dokunup çevirerek tanımları incele
                             </p>
                         )}
@@ -568,17 +568,17 @@ export function FlashcardPlayer({
                         <span>{allFlipped ? "Tümünü Kapat" : "Tümünü Çevir"}</span>
                     </Button>
                 ) : (
-                    <div className="flex flex-col items-end gap-1 shrink-0">
+                    <div className="flex flex-col items-end gap-0.5 sm:gap-1 shrink-0">
                         <div className={cn("flex items-center gap-1.5 text-[11px] sm:text-xs font-bold", isSketchnote || isLightTheme ? "text-slate-600" : "text-slate-300")}>
                             <span className="hidden sm:inline">Kart İlerlemesi:</span>
                             <span className={cn("font-extrabold", isSketchnote || isLightTheme ? "text-indigo-600" : "text-indigo-300")}>{flippedCount} / {totalCards}</span>
                             {allFlipped && (
-                                <span className={cn("flex items-center gap-1 text-[10px] font-black border px-2 py-0.5 rounded-full ml-1", isSketchnote || isLightTheme ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-emerald-300 bg-emerald-500/15 border-emerald-400/30")}>
+                                <span className={cn("hidden sm:flex items-center gap-1 text-[10px] font-black border px-2 py-0.5 rounded-full ml-1", isSketchnote || isLightTheme ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-emerald-300 bg-emerald-500/15 border-emerald-400/30")}>
                                     <CheckCircle2 className="w-3 h-3 text-emerald-500" /> Tamamlandı
                                 </span>
                             )}
                         </div>
-                        <div className={cn("w-28 sm:w-36 h-1.5 rounded-full overflow-hidden", isSketchnote || isLightTheme ? "bg-slate-200" : "bg-white/15")}>
+                        <div className={cn("w-16 sm:w-36 h-1 sm:h-1.5 rounded-full overflow-hidden", isSketchnote || isLightTheme ? "bg-slate-200" : "bg-white/15")}>
                             <div 
                                 className="h-full bg-gradient-to-r from-indigo-500 to-emerald-500 transition-all duration-300 rounded-full"
                                 style={{ width: `${totalCards > 0 ? (flippedCount / totalCards) * 100 : 0}%` }}
@@ -588,7 +588,7 @@ export function FlashcardPlayer({
                 )}
             </div>
 
-            <div className={cn("grid gap-2.5 sm:gap-4 md:gap-6 pb-28 transition-all duration-300", getGridClass())}>
+            <div className={cn("grid gap-2 sm:gap-4 md:gap-6 pb-24 sm:pb-28 transition-all duration-300", getGridClass())}>
                 {step.cards.map((card, index) => {
                     const isFlipped = flippedCards.has(index);
                     const theme = FLASHCARD_THEMES[index % FLASHCARD_THEMES.length];
@@ -714,45 +714,45 @@ export function AnagramFlashcardPlayer({
             return "text-2xl sm:text-3xl md:text-4xl";
         }
 
-        if (maxWordLen > 11 || totalLen > 18) return "text-sm sm:text-base md:text-lg";
-        if (maxWordLen > 8 || totalLen > 13) return "text-base sm:text-lg md:text-xl";
-        if (maxWordLen > 5 || totalLen > 8) return "text-lg sm:text-xl md:text-2xl";
-        return "text-xl sm:text-2xl md:text-3xl";
+        if (maxWordLen > 11 || totalLen > 18) return "text-[11px] sm:text-base md:text-lg";
+        if (maxWordLen > 8 || totalLen > 13) return "text-xs sm:text-lg md:text-xl";
+        if (maxWordLen > 5 || totalLen > 8) return "text-[13px] sm:text-xl md:text-2xl";
+        return "text-sm sm:text-2xl md:text-3xl";
     };
 
     const scaleStyles = {
         xs: { 
-            height: isTeacher ? "h-[9.5rem] sm:h-[10.5rem]" : "h-[8rem] sm:h-[9.5rem] md:h-[10.5rem]",
-            minHeight: isTeacher ? "min-h-[8.5rem] sm:min-h-[9.5rem]" : "min-h-[7.5rem] sm:min-h-[8.5rem] md:min-h-[9.5rem]",
-            padding: isTeacher ? "p-2.5 sm:p-3" : "p-2 sm:p-3" 
+            height: isTeacher ? "h-[9.5rem] sm:h-[10.5rem]" : "h-[6.5rem] sm:h-[9.5rem] md:h-[10.5rem]",
+            minHeight: isTeacher ? "min-h-[8.5rem] sm:min-h-[9.5rem]" : "min-h-[6rem] sm:min-h-[8.5rem] md:min-h-[9.5rem]",
+            padding: isTeacher ? "p-2.5 sm:p-3" : "p-1.5 sm:p-3" 
         },
         sm: { 
-            height: isTeacher ? "h-[12rem] sm:h-[13.5rem]" : "h-[12.5rem] sm:h-[13.5rem] md:h-[14.5rem]",
-            minHeight: isTeacher ? "min-h-[11rem] sm:min-h-[12rem]" : "min-h-[11.5rem] sm:min-h-[12.5rem]",
-            padding: isTeacher ? "p-3.5 sm:p-4" : "p-3.5 sm:p-4" 
+            height: isTeacher ? "h-[12rem] sm:h-[13.5rem]" : "h-[8.5rem] sm:h-[13.5rem] md:h-[14.5rem]",
+            minHeight: isTeacher ? "min-h-[11rem] sm:min-h-[12rem]" : "min-h-[8rem] sm:min-h-[12.5rem]",
+            padding: isTeacher ? "p-3.5 sm:p-4" : "p-2 sm:p-4" 
         },
         md: { 
-            height: isTeacher ? "h-[16rem] sm:h-[18rem]" : "h-[12rem] sm:h-[13.5rem] md:h-[15.5rem]",
-            minHeight: isTeacher ? "min-h-[15rem] sm:min-h-[16.5rem]" : "min-h-[11rem] sm:min-h-[12.5rem] md:min-h-[14.5rem]",
-            padding: isTeacher ? "p-4 sm:p-5" : "p-3 sm:p-4" 
+            height: isTeacher ? "h-[16rem] sm:h-[18rem]" : "h-[9.5rem] sm:h-[13.5rem] md:h-[15.5rem]",
+            minHeight: isTeacher ? "min-h-[15rem] sm:min-h-[16.5rem]" : "min-h-[9rem] sm:min-h-[12.5rem] md:min-h-[14.5rem]",
+            padding: isTeacher ? "p-4 sm:p-5" : "p-2 sm:p-4" 
         },
         lg: { 
-            height: isTeacher ? "h-[20.5rem] sm:h-[22.5rem]" : "h-[14.5rem] sm:h-[16.5rem] md:h-[18.5rem]",
-            minHeight: isTeacher ? "min-h-[19.5rem] sm:min-h-[21.5rem]" : "min-h-[13.5rem] sm:min-h-[15.5rem] md:min-h-[17.5rem]",
-            padding: isTeacher ? "p-5 sm:p-6" : "p-4 sm:p-5" 
+            height: isTeacher ? "h-[20.5rem] sm:h-[22.5rem]" : "h-[10.5rem] sm:h-[16.5rem] md:h-[18.5rem]",
+            minHeight: isTeacher ? "min-h-[19.5rem] sm:min-h-[21.5rem]" : "min-h-[10rem] sm:min-h-[15.5rem] md:min-h-[17.5rem]",
+            padding: isTeacher ? "p-5 sm:p-6" : "p-2 sm:p-5" 
         },
         xl: { 
-            height: isTeacher ? "h-[26rem] sm:h-[28rem]" : "h-[17.5rem] sm:h-[20rem] md:h-[22rem]",
-            minHeight: isTeacher ? "min-h-[25rem] sm:min-h-[27rem]" : "min-h-[16.5rem] sm:min-h-[19rem] md:min-h-[21rem]",
-            padding: isTeacher ? "p-6 sm:p-7" : "p-5 sm:p-6" 
+            height: isTeacher ? "h-[26rem] sm:h-[28rem]" : "h-[11.5rem] sm:h-[20rem] md:h-[22rem]",
+            minHeight: isTeacher ? "min-h-[25rem] sm:min-h-[27rem]" : "min-h-[11rem] sm:min-h-[19rem] md:min-h-[21rem]",
+            padding: isTeacher ? "p-6 sm:p-7" : "p-2.5 sm:p-6" 
         },
     }[cardScale];
 
     const getGridClass = () => {
         if (!isTeacher) {
             if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
-            if (totalCards === 2) return "grid-cols-1 sm:grid-cols-2 max-w-3xl mx-auto w-full";
-            return "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 w-full";
+            if (totalCards === 2) return "grid-cols-2 sm:grid-cols-2 max-w-3xl mx-auto w-full";
+            return "grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 w-full";
         }
 
         if (totalCards <= 1) return "grid-cols-1 max-w-md mx-auto w-full";
@@ -780,7 +780,7 @@ export function AnagramFlashcardPlayer({
     return (
         <div className={cn("w-full p-1.5 sm:p-3 md:p-4 flex flex-col justify-start mx-auto", isTeacher ? "max-w-full" : "max-w-7xl")}>
             <div className={cn(
-                "relative flex flex-wrap items-center justify-between gap-2 sm:gap-3 mb-3.5 sm:mb-4 py-2.5 px-3.5 sm:py-3 sm:px-5 rounded-2xl border shadow-sm overflow-hidden transition-colors",
+                "relative flex flex-nowrap items-center justify-between gap-1.5 sm:gap-3 mb-2 sm:mb-4 py-1.5 px-2.5 sm:py-3 sm:px-5 rounded-xl sm:rounded-2xl border shadow-sm overflow-hidden transition-colors",
                 isSketchnote
                     ? "bg-[#fefce8] border-[2.5px] border-[#1e293b] shadow-[4px_4px_0_#1e293b]"
                     : isLightTheme
@@ -788,20 +788,20 @@ export function AnagramFlashcardPlayer({
                     : "bg-slate-900/80 border-white/15 backdrop-blur-xl shadow-lg"
             )}>
                 {!isSketchnote && <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500" />}
-                <div className="flex-1 flex items-center justify-start gap-2.5 sm:gap-3 text-left min-w-0">
+                <div className="flex-1 flex items-center justify-start gap-1.5 sm:gap-3 text-left min-w-0">
                     <div className={cn(
-                        "w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center font-black shadow-sm shrink-0",
+                        "w-7 h-7 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl flex items-center justify-center font-black shadow-sm shrink-0",
                         isSketchnote ? "bg-[#fde047] text-slate-900 border-2 border-[#1e293b]" : "bg-gradient-to-br from-amber-500 to-orange-600 text-white"
                     )}>
-                        <Puzzle className="w-4 h-4 sm:w-5 sm:h-5" />
+                        <Puzzle className="w-3.5 h-3.5 sm:w-5 sm:h-5" />
                     </div>
                     <div className="flex flex-col items-start min-w-0">
                         <h2 className={cn(
-                            "text-sm sm:text-lg md:text-2xl tracking-tight text-left break-words",
-                            isSketchnote ? "font-['Caveat',cursive] font-black text-slate-900 text-xl sm:text-2xl md:text-3xl" : isLightTheme ? "font-black text-slate-900" : "font-black text-white"
+                            "text-xs sm:text-lg md:text-2xl tracking-tight text-left break-words leading-tight",
+                            isSketchnote ? "font-['Caveat',cursive] font-black text-slate-900 text-base sm:text-2xl md:text-3xl" : isLightTheme ? "font-black text-slate-900" : "font-black text-white"
                         )}>{step.title}</h2>
                         {!isTeacher && (
-                            <p className={cn("text-[11px] sm:text-xs font-medium", isSketchnote || isLightTheme ? "text-slate-500" : "text-slate-400")}>
+                            <p className={cn("hidden sm:block text-[11px] sm:text-xs font-medium", isSketchnote || isLightTheme ? "text-slate-500" : "text-slate-400")}>
                                 Karışık harfleri çözüp kartı çevirerek cevabı kontrol et
                             </p>
                         )}
@@ -826,17 +826,17 @@ export function AnagramFlashcardPlayer({
                         <span>{allFlipped ? "Tümünü Kapat" : "Tümünü Çevir"}</span>
                     </Button>
                 ) : (
-                    <div className="flex flex-col items-end gap-1 shrink-0">
+                    <div className="flex flex-col items-end gap-0.5 sm:gap-1 shrink-0">
                         <div className={cn("flex items-center gap-1.5 text-[11px] sm:text-xs font-bold", isSketchnote || isLightTheme ? "text-slate-600" : "text-slate-300")}>
                             <span className="hidden sm:inline">Kart İlerlemesi:</span>
                             <span className={cn("font-extrabold", isSketchnote || isLightTheme ? "text-indigo-600" : "text-indigo-300")}>{flippedCount} / {totalCards}</span>
                             {allFlipped && (
-                                <span className={cn("flex items-center gap-1 text-[10px] font-black border px-2 py-0.5 rounded-full ml-1", isSketchnote || isLightTheme ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-emerald-300 bg-emerald-500/15 border-emerald-400/30")}>
+                                <span className={cn("hidden sm:flex items-center gap-1 text-[10px] font-black border px-2 py-0.5 rounded-full ml-1", isSketchnote || isLightTheme ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-emerald-300 bg-emerald-500/15 border-emerald-400/30")}>
                                     <CheckCircle2 className="w-3 h-3 text-emerald-500" /> Tamamlandı
                                 </span>
                             )}
                         </div>
-                        <div className={cn("w-28 sm:w-36 h-1.5 rounded-full overflow-hidden", isSketchnote || isLightTheme ? "bg-slate-200" : "bg-white/15")}>
+                        <div className={cn("w-16 sm:w-36 h-1 sm:h-1.5 rounded-full overflow-hidden", isSketchnote || isLightTheme ? "bg-slate-200" : "bg-white/15")}>
                             <div 
                                 className="h-full bg-gradient-to-r from-indigo-500 to-emerald-500 transition-all duration-300 rounded-full"
                                 style={{ width: `${totalCards > 0 ? (flippedCount / totalCards) * 100 : 0}%` }}
@@ -846,7 +846,7 @@ export function AnagramFlashcardPlayer({
                 )}
             </div>
 
-            <div className={cn("grid gap-2.5 sm:gap-4 md:gap-6 pb-28 transition-all duration-300", getGridClass())}>
+            <div className={cn("grid gap-2 sm:gap-4 md:gap-6 pb-24 sm:pb-28 transition-all duration-300", getGridClass())}>
                 {step.cards.map((card, index) => {
                     const isFlipped = flippedCards.has(index);
                     const theme = isSketchnote 
@@ -882,27 +882,27 @@ export function AnagramFlashcardPlayer({
                                     
                                     <div className="flex items-center justify-between w-full flex-shrink-0 mb-0.5 relative z-10">
                                         <span className={cn(
-                                            "px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-black",
+                                            "px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-xs font-black",
                                             isSketchnote ? theme.badge : "bg-white/20 text-white border border-white/30 backdrop-blur-md"
                                         )}>
                                             #{index + 1}
                                         </span>
                                         <div className={cn(
-                                            "flex items-center gap-1 text-[10px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-2.5 py-0.5 sm:py-1",
+                                            "flex items-center gap-0.5 sm:gap-1 text-[8px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-1.5 py-0.5 sm:px-2.5 sm:py-1",
                                             isSketchnote ? theme.badge : "text-white bg-white/20 border border-white/30 backdrop-blur-md"
                                         )}>
-                                            <Puzzle className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                                            <Puzzle className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
                                             <span>Anagram</span>
                                         </div>
                                     </div>
 
-                                    <div className="my-auto py-1 px-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden relative z-10">
-                                        <div className="flex flex-wrap items-center justify-center gap-2 max-w-full text-center">
+                                    <div className="my-auto py-0.5 px-0.5 sm:py-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden relative z-10">
+                                        <div className="flex flex-wrap items-center justify-center gap-1 sm:gap-2 max-w-full text-center">
                                             {(card.scrambledWord || '').trim().split(/\s+/).filter(Boolean).map((word, wIdx) => (
                                                 <span
                                                     key={wIdx}
                                                     className={cn(
-                                                        "tracking-[0.12em] sm:tracking-[0.16em] uppercase leading-tight inline-block break-words [overflow-wrap:break-word] px-3 py-1.5 rounded-2xl",
+                                                        "tracking-[0.08em] sm:tracking-[0.16em] uppercase leading-tight inline-block break-words [overflow-wrap:break-word] px-2 py-1 sm:px-3 sm:py-1.5 rounded-xl sm:rounded-2xl",
                                                         isSketchnote
                                                             ? "font-['Caveat',cursive] font-black text-slate-900 bg-white/80 border-2 border-[#1e293b]/20"
                                                             : "font-black text-white bg-white/15 border border-white/25 backdrop-blur-sm shadow-inner drop-shadow-md",
@@ -917,10 +917,10 @@ export function AnagramFlashcardPlayer({
 
                                     <div className="flex items-center justify-center flex-shrink-0 mt-0.5 relative z-10">
                                         <div className={cn(
-                                            "flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
+                                            "flex items-center gap-1 sm:gap-1.5 px-2 py-0.5 sm:px-4 sm:py-1.5 rounded-full text-[8px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
                                             isSketchnote ? theme.btn : "bg-white/20 hover:bg-white/30 text-white border border-white/30 backdrop-blur-md shadow-sm"
                                         )}>
-                                            <RotateCw className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                                            <RotateCw className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
                                             <span>Çözümü Gör</span>
                                         </div>
                                     </div>
@@ -940,27 +940,27 @@ export function AnagramFlashcardPlayer({
                                     
                                     <div className="flex items-center justify-between w-full flex-shrink-0 mb-0.5 relative z-10">
                                         <span className={cn(
-                                            "px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-black",
+                                            "px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[9px] sm:text-xs font-black",
                                             isSketchnote ? theme.badge : "bg-white/20 text-white border border-white/30 backdrop-blur-md"
                                         )}>
                                             #{index + 1}
                                         </span>
                                         <div className={cn(
-                                            "flex items-center gap-1 text-[10px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-2.5 py-0.5 sm:py-1",
+                                            "flex items-center gap-0.5 sm:gap-1 text-[8px] sm:text-[11px] font-black uppercase tracking-wider rounded-full px-1.5 py-0.5 sm:px-2.5 sm:py-1",
                                             isSketchnote ? theme.badge : "text-white bg-emerald-500/35 border border-emerald-200/45 backdrop-blur-md"
                                         )}>
-                                            <CheckCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-emerald-200" />
+                                            <CheckCircle className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5 text-emerald-200" />
                                             <span>Çözüm</span>
                                         </div>
                                     </div>
 
-                                    <div className="my-auto py-1 px-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden relative z-10">
-                                        <div className="flex flex-wrap items-center justify-center gap-2 max-w-full text-center">
+                                    <div className="my-auto py-0.5 px-0.5 sm:py-1 sm:px-2 text-center w-full flex-1 flex items-center justify-center overflow-y-auto overflow-x-hidden relative z-10">
+                                        <div className="flex flex-wrap items-center justify-center gap-1 sm:gap-2 max-w-full text-center">
                                             {(card.correctAnswer || '').trim().split(/\s+/).filter(Boolean).map((word, wIdx) => (
                                                 <span
                                                     key={wIdx}
                                                     className={cn(
-                                                        "tracking-normal sm:tracking-wide uppercase leading-tight inline-block break-words [overflow-wrap:break-word] px-3.5 py-1.5 rounded-2xl",
+                                                        "tracking-normal sm:tracking-wide uppercase leading-tight inline-block break-words [overflow-wrap:break-word] px-2.5 py-1 sm:px-3.5 sm:py-1.5 rounded-xl sm:rounded-2xl",
                                                         isSketchnote
                                                             ? "font-['Caveat',cursive] font-black text-slate-900 bg-white/85 border-2 border-[#1e293b]/20"
                                                             : "font-black text-white bg-white/20 border border-white/30 backdrop-blur-sm shadow-inner drop-shadow-md",
@@ -975,10 +975,10 @@ export function AnagramFlashcardPlayer({
 
                                     <div className="flex items-center justify-center flex-shrink-0 mt-0.5 relative z-10">
                                         <div className={cn(
-                                            "flex items-center gap-1.5 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
+                                            "flex items-center gap-1 sm:gap-1.5 px-2 py-0.5 sm:px-4 sm:py-1.5 rounded-full text-[8px] sm:text-xs font-black uppercase tracking-wider transition-all cursor-pointer",
                                             isSketchnote ? theme.btn : "bg-white/20 hover:bg-white/30 text-white border border-white/30 backdrop-blur-md shadow-sm"
                                         )}>
-                                            <RotateCw className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                                            <RotateCw className="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
                                             <span>Karışık Harfe Dön</span>
                                         </div>
                                     </div>

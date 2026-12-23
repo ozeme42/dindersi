@@ -60,7 +60,48 @@ const nextConfig: NextConfig = {
     "9000-firebase-degerleroyunu-1767537398519.cluster-6frnii43o5blcu522sivebzpii.cloudworkstations.dev",
     "https://6000-firebase-degerleroyunu-1767537398519.cluster-6frnii43o5blcu522sivebzpii.cloudworkstations.dev",
     "https://9000-firebase-degerleroyunu-1767537398519.cluster-6frnii43o5blcu522sivebzpii.cloudworkstations.dev"
-  ]
+  ],
+  async redirects() {
+    return [
+      {
+        source: '/student/soru-bankasi/coz',
+        destination: '/student/soru-bankasi',
+        permanent: false,
+      },
+    ];
+  },
+  async headers() {
+    return [
+      {
+        // version.json is read server-side, but never let a browser cache it if opened directly.
+        source: '/curriculum/version.json',
+        headers: [
+          { key: 'Cache-Control', value: 'no-store, max-age=0, must-revalidate' },
+        ],
+      },
+      {
+        // Every app fetch appends ?v=<version>; versioned URLs are immutable and CDN-friendly.
+        source: '/curriculum/:path((?!version\\.json$).*)',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' },
+        ],
+      },
+      {
+        // Oyun motoru HTML'leri büyük dosyalardır: tekrar açılışlarda tarayıcı önbelleğinden
+        // anında yüklensin, arka planda tazelensin.
+        source: '/games/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=3600, stale-while-revalidate=604800' },
+        ],
+      },
+      {
+        source: '/logo.png',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=2592000' },
+        ],
+      },
+    ];
+  }
 };
 
 export default nextConfig;

@@ -304,8 +304,8 @@ export function getConceptCardFontSize(
 
     if (isDenseRow) {
         if (maxWordLen > 10 || totalLen > 18) return isTeacher ? "text-sm sm:text-base md:text-lg" : "text-xs sm:text-sm md:text-base";
-        if (maxWordLen > 6 || totalLen > 12) return isTeacher ? "text-base sm:text-lg md:text-xl" : "text-sm sm:text-base md:text-lg";
-        return isTeacher ? "text-lg sm:text-xl md:text-2xl" : "text-base sm:text-lg md:text-xl";
+        if (maxWordLen > 6 || totalLen > 12) return isTeacher ? "text-base sm:text-lg md:text-xl" : "text-[13px] sm:text-base md:text-lg";
+        return isTeacher ? "text-lg sm:text-xl md:text-2xl" : "text-sm sm:text-lg md:text-xl";
     }
 
     if (cardScale === 'xl') {
@@ -426,18 +426,18 @@ export function ConceptCardItem({
     }, [item.definition, cardScale, hasDefinition, totalConceptCards, isDefHidden, isTeacher]);
 
     const sketchnoteTitleSize =
-        cardScale === 'xl' ? "text-3xl sm:text-4xl md:text-5xl" :
-        cardScale === 'lg' ? "text-2xl sm:text-3xl md:text-4xl" :
-        cardScale === 'md' ? "text-2xl sm:text-3xl" :
-        cardScale === 'xs' ? "text-lg sm:text-xl" :
-        "text-xl sm:text-2xl md:text-3xl";
+        cardScale === 'xl' ? "text-2xl sm:text-4xl md:text-5xl" :
+        cardScale === 'lg' ? "text-xl sm:text-3xl md:text-4xl" :
+        cardScale === 'md' ? "text-lg sm:text-2xl md:text-3xl" :
+        cardScale === 'xs' ? "text-sm sm:text-xl" :
+        "text-base sm:text-xl md:text-3xl";
 
     const sketchnoteDefSize =
-        cardScale === 'xl' ? "text-xl sm:text-2xl md:text-3xl" :
-        cardScale === 'lg' ? "text-lg sm:text-xl md:text-2xl" :
-        cardScale === 'md' ? "text-base sm:text-lg md:text-xl" :
-        cardScale === 'xs' ? "text-sm sm:text-base" :
-        "text-base sm:text-lg md:text-xl";
+        cardScale === 'xl' ? "text-sm sm:text-xl md:text-3xl" :
+        cardScale === 'lg' ? "text-xs sm:text-lg md:text-2xl" :
+        cardScale === 'md' ? "text-xs sm:text-base md:text-xl" :
+        cardScale === 'xs' ? "text-[11px] sm:text-base" :
+        "text-xs sm:text-base md:text-xl";
 
     if (isSketchnote) {
         return (
@@ -454,11 +454,11 @@ export function ConceptCardItem({
                     sketchnoteTheme?.cardBorder || 'border-[#fde047]',
                     sketchnoteTheme?.shadow || 'shadow-[3px_3px_0_#fde047]',
                     showNewBadge ? "ring-2 ring-amber-400" : "",
-                    totalConceptCards >= 5 ? "p-3.5 sm:p-4" : "p-4 sm:p-5"
+                    totalConceptCards >= 5 ? "p-2.5 sm:p-4" : "p-3 sm:p-5"
                 )}
             >
                 {/* Üst Bar: Numara + Ses + Büyüt + Tür */}
-                <div className="flex items-center justify-between w-full relative z-10 flex-shrink-0 mb-2">
+                <div className="flex items-center justify-between w-full relative z-10 flex-shrink-0 mb-1 sm:mb-2">
                     <div className="flex items-center gap-1.5">
                         <span className={cn("bullet-num w-7 h-7 text-xs font-bold shrink-0", sketchnoteTheme?.numBg || 'bg-[#ca8a04]')}>
                             #{currentNum}
@@ -468,7 +468,7 @@ export function ConceptCardItem({
                                 type="button"
                                 onClick={(e) => { e.stopPropagation(); onSpeak(); }}
                                 className={cn(
-                                    "w-8 h-8 rounded-full flex items-center justify-center transition-all cursor-pointer border",
+                                    "min-w-9 min-h-9 sm:w-8 sm:h-8 sm:min-w-0 sm:min-h-0 rounded-full flex items-center justify-center transition-all cursor-pointer border",
                                     isSpeaking 
                                         ? "bg-amber-400 text-amber-950 border-amber-500 shadow-md ring-2 ring-amber-300" 
                                         : "bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-300"
@@ -482,7 +482,7 @@ export function ConceptCardItem({
                             <button
                                 type="button"
                                 onClick={(e) => { e.stopPropagation(); onZoom(); }}
-                                className="w-8 h-8 rounded-full flex items-center justify-center transition-all cursor-pointer border bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-300"
+                                className="min-w-9 min-h-9 sm:w-8 sm:h-8 sm:min-w-0 sm:min-h-0 rounded-full flex items-center justify-center transition-all cursor-pointer border bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-300"
                                 title="Büyüt (Odak Modu)"
                             >
                                 <Maximize2 className="w-3.5 h-3.5" />
@@ -502,11 +502,11 @@ export function ConceptCardItem({
                 </div>
 
                 {/* Orta Alan: Kavram Rozeti ve Açıklaması */}
-                <div className="my-auto py-2 text-center w-full flex-1 flex flex-col items-center justify-center relative z-10 gap-3 min-h-0">
+                <div className="my-auto py-1 sm:py-2 text-center w-full flex-1 flex flex-col items-center justify-center relative z-10 gap-1.5 sm:gap-3 min-h-0">
                     {/* KAVRAM ROZETİ (Örn: Tevhit, Rahman & Rahim) */}
                     <div className="flex items-center justify-center">
                         <span className={cn(
-                            "font-['Caveat',cursive] font-bold px-4 py-1 rounded-2xl border-[2px] leading-tight text-center shadow-xs",
+                            "font-['Caveat',cursive] font-bold px-2.5 sm:px-4 py-0.5 sm:py-1 rounded-2xl border-[2px] leading-tight text-center shadow-xs",
                             sketchnoteTitleSize,
                             sketchnoteTheme?.badgeClass || 'badge-c-yellow'
                         )}>
@@ -520,7 +520,7 @@ export function ConceptCardItem({
                             <button
                                 type="button"
                                 onClick={(e) => { e.stopPropagation(); onRevealDef?.(); }}
-                                className="w-full py-4 px-3 rounded-2xl border-2 border-dashed border-amber-400 bg-amber-50/90 hover:bg-amber-100 text-amber-900 font-['Patrick_Hand',cursive] text-base sm:text-lg font-bold flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                                className="w-full py-2.5 sm:py-4 px-2.5 sm:px-3 rounded-2xl border-2 border-dashed border-amber-400 bg-amber-50/90 hover:bg-amber-100 text-amber-900 font-['Patrick_Hand',cursive] text-sm sm:text-lg font-bold flex items-center justify-center gap-2 transition-colors cursor-pointer"
                             >
                                 <Eye className="w-4 h-4 shrink-0" />
                                 <span>Tahmin Et • Tanımı Açmak İçin Dokun</span>
@@ -557,9 +557,9 @@ export function ConceptCardItem({
                 isGame3D ? "border-3 sm:border-4 border-b-[8px] sm:border-b-[10px] border-b-black/50 shadow-[0_12px_35px_rgba(0,0,0,0.85)] ring-1 ring-white/20" : "",
                 showNewBadge ? "ring-2 ring-white/50" : "",
                 hasDefinition 
-                    ? (cardScale === 'xl' ? "min-h-[260px] md:min-h-[300px]" : cardScale === 'lg' ? "min-h-[220px] md:min-h-[250px]" : "min-h-[170px] md:min-h-[200px]") 
+                    ? (cardScale === 'xl' ? "min-h-[170px] sm:min-h-[260px] md:min-h-[300px]" : cardScale === 'lg' ? "min-h-[150px] sm:min-h-[220px] md:min-h-[250px]" : "min-h-[130px] sm:min-h-[170px] md:min-h-[200px]") 
                     : scaleStyles.minHeight,
-                totalConceptCards >= 5 ? "p-3 sm:p-3.5 md:p-4" : scaleStyles.padding
+                totalConceptCards >= 5 ? "p-2 sm:p-3.5 md:p-4" : scaleStyles.padding
             )}
         >
             <div className={cn("absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r", theme.topLine)} />
@@ -569,8 +569,8 @@ export function ConceptCardItem({
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-2 w-full relative z-10 flex-shrink-0 mb-1">
-                <div className="flex items-center gap-1.5">
-                    <span className={cn("px-2.5 py-1 rounded-full text-xs font-black backdrop-blur-md", theme.numBadge)}>
+                <div className="flex items-center gap-1 sm:gap-1.5">
+                    <span className={cn("px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[10px] sm:text-xs font-black backdrop-blur-md", theme.numBadge)}>
                         #{currentNum}
                     </span>
                     {onSpeak && (
@@ -578,7 +578,7 @@ export function ConceptCardItem({
                             type="button"
                             onClick={(e) => { e.stopPropagation(); onSpeak(); }}
                             className={cn(
-                                "w-8 h-8 rounded-full flex items-center justify-center transition-all cursor-pointer backdrop-blur-md border",
+                                "min-w-9 min-h-9 sm:w-8 sm:h-8 sm:min-w-0 sm:min-h-0 rounded-full flex items-center justify-center transition-all cursor-pointer backdrop-blur-md border",
                                 isSpeaking 
                                     ? "bg-amber-400 text-amber-950 border-amber-300 shadow-md ring-2 ring-amber-300" 
                                     : "bg-white/20 hover:bg-white/35 text-white border-white/30"
@@ -592,7 +592,7 @@ export function ConceptCardItem({
                         <button
                             type="button"
                             onClick={(e) => { e.stopPropagation(); onZoom(); }}
-                            className="w-8 h-8 rounded-full flex items-center justify-center transition-all cursor-pointer backdrop-blur-md border bg-white/20 hover:bg-white/35 text-white border-white/30"
+                            className="min-w-9 min-h-9 sm:w-8 sm:h-8 sm:min-w-0 sm:min-h-0 rounded-full flex items-center justify-center transition-all cursor-pointer backdrop-blur-md border bg-white/20 hover:bg-white/35 text-white border-white/30"
                             title="Büyüt (Odak Modu)"
                         >
                             <Maximize2 className="w-3.5 h-3.5" />
@@ -600,20 +600,20 @@ export function ConceptCardItem({
                     )}
                 </div>
                 
-                <div className="flex items-center gap-1.5 shrink-0">
+                <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
                     {showNewBadge && (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider bg-amber-400 text-amber-950 border border-amber-300 shadow-sm">
+                        <span className="px-1.5 sm:px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-black uppercase tracking-wider bg-amber-400 text-amber-950 border border-amber-300 shadow-sm">
                             YENİ
                         </span>
                     )}
-                    <div className={cn("flex items-center gap-1 text-[10px] sm:text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full backdrop-blur-md", theme.typeBadge)}>
+                    <div className={cn("hidden sm:flex items-center gap-1 text-[10px] sm:text-[11px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full backdrop-blur-md", theme.typeBadge)}>
                         <theme.icon className={cn("w-3 h-3 sm:w-3.5 sm:h-3.5", theme.iconColor)} /> 
                         <span>{hasDefinition ? ((!isTeacher || totalConceptCards >= 5) ? 'Tanım' : 'Tanım Kartı') : 'Kavram'}</span>
                     </div>
                 </div>
             </div>
 
-            <div className="my-auto py-2 px-1 text-center w-full flex-1 flex flex-col items-center justify-center relative z-10 gap-2 min-h-0">
+            <div className="my-auto py-1 sm:py-2 px-1 text-center w-full flex-1 flex flex-col items-center justify-center relative z-10 gap-1.5 sm:gap-2 min-h-0">
                 <div ref={titleContainerRef} className="w-full flex items-center justify-center overflow-hidden py-0.5 max-w-full">
                     <h3
                         ref={titleTextRef}
@@ -667,7 +667,7 @@ export function ConceptCardItem({
                 )}
             </div>
 
-            <div className="w-full flex items-center justify-center relative z-10 pt-1 flex-shrink-0">
+            <div className="hidden sm:flex w-full items-center justify-center relative z-10 pt-1 flex-shrink-0">
                 <div className="h-1 w-14 rounded-full bg-white/40 backdrop-blur-md shadow-sm" />
             </div>
         </motion.div>
@@ -953,24 +953,24 @@ export function ConceptExplanationPlayer({
 
     const scaleStyles = {
         xs: {
-            minHeight: isTeacher ? "min-h-[85px] md:min-h-[105px]" : "min-h-[75px] md:min-h-[90px]",
-            padding: "p-3 md:p-4",
+            minHeight: isTeacher ? "min-h-[85px] md:min-h-[105px]" : "min-h-[64px] sm:min-h-[75px] md:min-h-[90px]",
+            padding: isTeacher ? "p-3 md:p-4" : "p-2 sm:p-3 md:p-4",
         },
         sm: {
-            minHeight: isTeacher ? "min-h-[110px] md:min-h-[130px]" : "min-h-[95px] md:min-h-[115px]",
-            padding: "p-4 md:p-5",
+            minHeight: isTeacher ? "min-h-[110px] md:min-h-[130px]" : "min-h-[76px] sm:min-h-[95px] md:min-h-[115px]",
+            padding: isTeacher ? "p-4 md:p-5" : "p-2 sm:p-4 md:p-5",
         },
         md: {
-            minHeight: isTeacher ? "min-h-[155px] md:min-h-[180px]" : "min-h-[135px] md:min-h-[155px]",
-            padding: "p-5 md:p-6",
+            minHeight: isTeacher ? "min-h-[155px] md:min-h-[180px]" : "min-h-[88px] sm:min-h-[135px] md:min-h-[155px]",
+            padding: isTeacher ? "p-5 md:p-6" : "p-2.5 sm:p-5 md:p-6",
         },
         lg: {
-            minHeight: isTeacher ? "min-h-[210px] md:min-h-[250px]" : "min-h-[180px] md:min-h-[210px]",
-            padding: "p-6 md:p-8",
+            minHeight: isTeacher ? "min-h-[210px] md:min-h-[250px]" : "min-h-[100px] sm:min-h-[180px] md:min-h-[210px]",
+            padding: isTeacher ? "p-6 md:p-8" : "p-3 sm:p-6 md:p-8",
         },
         xl: {
-            minHeight: isTeacher ? "min-h-[280px] md:min-h-[320px]" : "min-h-[240px] md:min-h-[280px]",
-            padding: "p-8 md:p-10",
+            minHeight: isTeacher ? "min-h-[280px] md:min-h-[320px]" : "min-h-[110px] sm:min-h-[240px] md:min-h-[280px]",
+            padding: isTeacher ? "p-8 md:p-10" : "p-3 sm:p-8 md:p-10",
         },
     }[cardScale];
 
@@ -983,19 +983,21 @@ export function ConceptExplanationPlayer({
         }
 
         if (!isTeacher) {
+            // Tanımsız kavram kartları mobilde iki sütunlu kompakt ızgara kullanır
+            const mobileCols = hasAnyDefinition ? "grid-cols-1" : "grid-cols-2";
             switch (totalConceptCards) {
                 case 0:
                 case 1:
                     return "grid-cols-1 max-w-xl mx-auto w-full";
                 case 2:
-                    return "grid-cols-1 sm:grid-cols-2 max-w-4xl mx-auto w-full";
+                    return `${mobileCols} sm:grid-cols-2 max-w-4xl mx-auto w-full`;
                 case 3:
                 case 4:
                 case 5:
                 case 6:
-                    return "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 w-full";
+                    return `${mobileCols} sm:grid-cols-2 lg:grid-cols-3 w-full`;
                 default:
-                    return "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 w-full";
+                    return `${mobileCols} sm:grid-cols-2 lg:grid-cols-3 w-full`;
             }
         }
 
@@ -1024,10 +1026,10 @@ export function ConceptExplanationPlayer({
     };
 
     const getGapClass = () => {
-        if (totalConceptCards <= 2) return "gap-4 md:gap-6";
-        if (totalConceptCards <= 4) return "gap-3 sm:gap-4 md:gap-5";
-        if (totalConceptCards <= 6) return "gap-2.5 sm:gap-3 md:gap-4";
-        return "gap-2 sm:gap-2.5 md:gap-3";
+        if (totalConceptCards <= 2) return "gap-2 sm:gap-4 md:gap-6";
+        if (totalConceptCards <= 4) return "gap-2 sm:gap-4 md:gap-5";
+        if (totalConceptCards <= 6) return "gap-2 sm:gap-3 md:gap-4";
+        return "gap-1.5 sm:gap-2.5 md:gap-3";
     };
 
     const focusedEntry = focusedConceptIdx !== null && validConcepts[focusedConceptIdx]
@@ -1044,7 +1046,7 @@ export function ConceptExplanationPlayer({
         : false;
 
     return (
-        <div className="w-full mx-auto p-2 md:p-4 animate-in fade-in duration-500 max-w-[98%]">
+        <div className="w-full mx-auto p-1.5 sm:p-2 md:p-4 animate-in fade-in duration-500 max-w-[98%]">
             {/* ══ KAVRAM ODAK / BÜYÜTME MODALI ══ */}
             {focusedEntry && focusedEntry.item.concept !== '[BAŞLIK]' && (
                 <div
@@ -1208,17 +1210,17 @@ export function ConceptExplanationPlayer({
             )}
 
             {isSketchnote ? (
-                <div className="flex flex-col sm:flex-row items-center justify-between gap-2.5 mb-3 py-2.5 px-4 sm:py-3 sm:px-5 rounded-2xl border-[2.5px] border-[#1e293b] bg-white shadow-[4px_4px_0_#1e293b] relative overflow-hidden">
-                    <div className="flex flex-wrap items-center gap-2.5 justify-center sm:justify-start">
-                        <span className="text-2xl sm:text-3xl">⭐</span>
-                        <h2 className="font-['Caveat',cursive] text-2xl sm:text-3xl md:text-4xl font-bold text-[#a16207]">
+                <div className="flex flex-wrap sm:flex-nowrap items-center justify-between gap-1.5 sm:gap-2.5 mb-1.5 sm:mb-3 py-1.5 px-2.5 sm:py-3 sm:px-5 rounded-xl sm:rounded-2xl border-[2px] sm:border-[2.5px] border-[#1e293b] bg-white shadow-[2px_2px_0_#1e293b] sm:shadow-[4px_4px_0_#1e293b] relative overflow-hidden">
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2.5 justify-start min-w-0">
+                        <span className="text-lg sm:text-3xl">⭐</span>
+                        <h2 className="font-['Caveat',cursive] text-lg sm:text-3xl md:text-4xl font-bold text-[#a16207] leading-tight">
                             {title || 'KAVRAMLAR KUTUSU'}
                         </h2>
-                        <span className="font-['Patrick_Hand',cursive] text-xs sm:text-sm font-bold px-3 py-0.5 rounded-full bg-[#ef4444] text-white shadow-[1.5px_1.5px_0_#991b1b]">
+                        <span className="hidden sm:inline font-['Patrick_Hand',cursive] text-xs sm:text-sm font-bold px-3 py-0.5 rounded-full bg-[#ef4444] text-white shadow-[1.5px_1.5px_0_#991b1b]">
                             Önemli Kavram! 🎯
                         </span>
                     </div>
-                    <div className="flex flex-wrap items-center gap-2 justify-center">
+                    <div className="flex flex-wrap items-center gap-1 sm:gap-2 justify-end shrink-0">
                         {hasAnyDefinition && (
                             <button
                                 type="button"
@@ -1227,45 +1229,45 @@ export function ConceptExplanationPlayer({
                                     setRevealedDefs({});
                                 }}
                                 className={cn(
-                                    "font-['Patrick_Hand',cursive] text-xs sm:text-sm font-bold px-3.5 py-1 rounded-full border-[2px] flex items-center gap-1.5 transition-all cursor-pointer",
+                                    "font-['Patrick_Hand',cursive] text-[10px] sm:text-sm font-bold px-2 sm:px-3.5 py-0.5 sm:py-1 min-h-9 sm:min-h-0 rounded-full border-[1.5px] sm:border-[2px] flex items-center gap-1 sm:gap-1.5 transition-all cursor-pointer",
                                     hideDefinitions
                                         ? "bg-[#fef08a] text-[#854d0e] border-[#ca8a04] shadow-[2px_2px_0_#ca8a04]"
                                         : "bg-slate-100 hover:bg-slate-200 text-slate-800 border-slate-400"
                                 )}
                                 title="Kavramların tanımlarını gizleyip öğrencilerden tahmin etmelerini isteyin"
                             >
-                                {hideDefinitions ? <Eye className="w-4 h-4" /> : <EyeOff className="w-4 h-4" />}
+                                {hideDefinitions ? <Eye className="w-3 h-3 sm:w-4 sm:h-4" /> : <EyeOff className="w-3 h-3 sm:w-4 sm:h-4" />}
                                 <span>{hideDefinitions ? "Tüm Tanımları Aç" : "Tanımları Gizle (Tahmin)"}</span>
                             </button>
                         )}
-                        <span className="font-['Patrick_Hand',cursive] text-sm font-bold px-3.5 py-1 rounded-full bg-[#fefce8] text-[#854d0e] border-[1.5px] border-[#ca8a04] shadow-[1.5px_1.5px_0_#ca8a04]">
+                        <span className="font-['Patrick_Hand',cursive] text-[11px] sm:text-sm font-bold px-2 sm:px-3.5 py-0.5 sm:py-1 rounded-full bg-[#fefce8] text-[#854d0e] border-[1.5px] border-[#ca8a04] shadow-[1.5px_1.5px_0_#ca8a04] whitespace-nowrap">
                             {visibleCount} / {totalCards} Açıldı
                         </span>
                     </div>
                 </div>
             ) : !isGame3D ? (
                 <div className={cn(
-                    "flex flex-col sm:flex-row items-center justify-between gap-2.5 mb-3 py-2.5 px-4 sm:py-3 sm:px-5 rounded-2xl border relative overflow-hidden backdrop-blur-xl transition-colors",
+                    "flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-2 gap-y-1 mb-1 sm:mb-3 py-1 px-2 sm:py-3 sm:px-5 rounded-lg sm:rounded-2xl border relative overflow-hidden backdrop-blur-xl transition-colors",
                     isLightTheme
                         ? "bg-white border-slate-200/90 text-slate-900 shadow-md"
                         : "bg-slate-900/90 border-white/10 text-white shadow-xl"
                 )}>
-                    <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500" />
-                    <div className="flex flex-col sm:flex-row items-center gap-2.5 sm:gap-3 text-center sm:text-left">
-                        <div className="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-gradient-to-br from-indigo-500 via-purple-600 to-pink-500 text-white flex items-center justify-center font-black shadow-md border border-white/20 shrink-0">
-                            <Sparkles className="w-4 h-4 text-amber-300" />
+                    <div className="absolute top-0 left-0 right-0 h-0.5 sm:h-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500" />
+                    <div className="flex flex-row items-center gap-1.5 sm:gap-3 text-left min-w-0 flex-1">
+                        <div className="w-5 h-5 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-md sm:rounded-xl bg-gradient-to-br from-indigo-500 via-purple-600 to-pink-500 text-white flex items-center justify-center font-black shadow-md border border-white/20 shrink-0">
+                            <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300" />
                         </div>
-                        <div className="flex flex-col items-center sm:items-start text-center sm:text-left min-w-0">
+                        <div className="flex flex-col items-start text-left min-w-0 flex-1">
                             <h2 className={cn(
-                                "font-black text-base sm:text-lg md:text-2xl tracking-tight break-words",
+                                "font-black text-xs leading-tight sm:text-lg md:text-2xl tracking-tight truncate max-w-full",
                                 isLightTheme ? "text-slate-900" : "text-white"
                             )}>{title || 'Anahtar Kavramlar'}</h2>
-                            <p className={cn("text-[11px] sm:text-xs font-medium", isLightTheme ? "text-slate-500" : "text-slate-400")}>
+                            <p className={cn("hidden sm:block text-[11px] sm:text-xs font-medium", isLightTheme ? "text-slate-500" : "text-slate-400")}>
                                 Dokunarak kartı büyütebilir veya dinleyebilirsin.
                             </p>
                         </div>
                     </div>
-                    <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
+                    <div className="flex flex-wrap items-center justify-end gap-1 sm:gap-2 shrink-0">
                         {hasAnyDefinition && (
                             <button
                                 type="button"
@@ -1274,7 +1276,7 @@ export function ConceptExplanationPlayer({
                                     setRevealedDefs({});
                                 }}
                                 className={cn(
-                                    "px-3.5 py-1.5 rounded-full text-xs font-black border flex items-center gap-1.5 transition-all cursor-pointer",
+                                    "px-2 py-1 sm:px-3.5 sm:py-1.5 min-h-9 sm:min-h-0 rounded-full text-[10px] sm:text-xs font-black border flex items-center gap-1 sm:gap-1.5 transition-all cursor-pointer",
                                     hideDefinitions
                                         ? "bg-amber-400 text-slate-950 border-amber-300 shadow-md"
                                         : isLightTheme
@@ -1283,12 +1285,12 @@ export function ConceptExplanationPlayer({
                                 )}
                                 title="Kavramların tanımlarını gizleyip öğrencilerden tahmin etmelerini isteyin"
                             >
-                                {hideDefinitions ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
+                                {hideDefinitions ? <Eye className="w-3 h-3 sm:w-3.5 sm:h-3.5" /> : <EyeOff className="w-3 h-3 sm:w-3.5 sm:h-3.5" />}
                                 <span>{hideDefinitions ? "Tüm Tanımları Aç" : "Tanımları Gizle (Tahmin)"}</span>
                             </button>
                         )}
                         <span className={cn(
-                            "px-3 py-1 rounded-full text-xs font-extrabold border transition-colors",
+                            "px-1.5 py-0.5 sm:px-3 sm:py-1 rounded-full text-[9px] sm:text-xs font-extrabold border transition-colors whitespace-nowrap",
                             isLightTheme
                                 ? (visibleCount === totalCards ? "bg-emerald-100 text-emerald-800 border-emerald-300" : "bg-indigo-100 text-indigo-800 border-indigo-300")
                                 : (visibleCount === totalCards 
@@ -1565,7 +1567,7 @@ export function ConceptExplanationPlayer({
                             ))}
                         </div>
                     )}
-                    <div className={cn("grid pb-20 transition-all duration-300 items-stretch", getGapClass(), getGridClass())}>
+                    <div className={cn("grid pb-4 sm:pb-20 transition-all duration-300 items-stretch", getGapClass(), getGridClass())}>
                     {(() => {
                         let conceptCount = 0;
                         return visibleConcepts.map((item, index) => {

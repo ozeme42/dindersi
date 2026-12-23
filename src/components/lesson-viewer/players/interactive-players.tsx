@@ -55,7 +55,7 @@ export function VisualPlayer({ step, isMaximized, onToggleMaximize }: { step: Vi
                 "relative flex flex-col items-center justify-center bg-white dark:bg-white/5 backdrop-blur-xl rounded-3xl overflow-hidden shadow-2xl border border-slate-200 dark:border-white/10 transition-all duration-500 ease-in-out",
                 isMaximized 
                     ? "fixed inset-0 z-[40] w-full h-[100dvh] rounded-none border-0 bg-black dark:bg-black" 
-                    : "w-full h-full min-h-[280px] sm:min-h-[420px]"
+                    : "w-full h-full min-h-[340px] sm:min-h-[420px]"
             )}
         >
             <div className="absolute top-4 right-4 z-50">
@@ -66,16 +66,16 @@ export function VisualPlayer({ step, isMaximized, onToggleMaximize }: { step: Vi
                     }}
                     variant="secondary"
                     size="icon"
-                    className="bg-white/80 hover:bg-white text-slate-800 backdrop-blur-md border border-slate-200 rounded-full w-12 h-12 shadow-lg transition-transform hover:scale-110 cursor-pointer"
+                    className="bg-white/80 hover:bg-white text-slate-800 backdrop-blur-md border border-slate-200 rounded-full w-10 h-10 sm:w-12 sm:h-12 shadow-lg transition-transform hover:scale-110 cursor-pointer"
                     title={isMaximized ? "Küçült" : "Tam Ekran Yap"}
                 >
                     {isMaximized ? <Minimize className="h-6 w-6" /> : <Maximize className="h-6 w-6" />}
                 </Button>
             </div>
 
-            <div className="relative w-full h-full flex items-center justify-center">
+            <div className="absolute inset-0 flex items-center justify-center">
                 {hasError ? (
-                    <div className="p-8 max-w-md text-center flex flex-col items-center gap-3 bg-slate-900/90 border border-white/10 rounded-3xl backdrop-blur-xl shadow-2xl z-10 m-4">
+                    <div className="p-5 sm:p-8 w-[calc(100%-2rem)] max-w-md text-center flex flex-col items-center gap-3 bg-slate-900/90 border border-white/10 rounded-3xl backdrop-blur-xl shadow-2xl z-10 m-4">
                         <div className="w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center">
                             <AlertTriangle className="w-7 h-7 text-amber-400" />
                         </div>
@@ -236,7 +236,7 @@ export function InteractiveTrueFalseList({
 
     // Tek tek görünüm için masaüstü/tahta ölçekli büyük tipografi & butonlar
     const getSingleStatementFont = () => {
-        if (!isTeacher) return isFullscreen ? "text-2xl sm:text-3xl md:text-4xl" : "text-xl sm:text-2xl md:text-3xl lg:text-4xl";
+        if (!isTeacher) return isFullscreen ? "text-xl sm:text-3xl md:text-4xl" : "text-lg sm:text-2xl md:text-3xl lg:text-4xl";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-3xl sm:text-5xl md:text-6xl lg:text-[4rem]";
         if (fontSizeScale === 'lg') return "text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem]";
         if (fontSizeScale === 'xs') return "text-2xl md:text-3xl lg:text-4xl";
@@ -244,7 +244,7 @@ export function InteractiveTrueFalseList({
     };
 
     const getSingleBtnClass = () => {
-        if (!isTeacher) return "h-20 sm:h-24 md:h-28 text-xl sm:text-2xl md:text-3xl rounded-2xl sm:rounded-3xl";
+        if (!isTeacher) return "h-16 sm:h-24 md:h-28 text-lg sm:text-2xl md:text-3xl rounded-xl sm:rounded-3xl";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') {
             return "h-28 sm:h-36 md:h-40 text-3xl sm:text-4xl md:text-5xl rounded-3xl";
         }
@@ -258,7 +258,7 @@ export function InteractiveTrueFalseList({
     };
 
     const getSingleIconClass = () => {
-        if (!isTeacher) return "h-7 w-7 sm:h-8 sm:w-8 md:h-9 md:w-9";
+        if (!isTeacher) return "h-6 w-6 sm:h-8 sm:w-8 md:h-9 md:w-9";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "h-10 w-10 sm:h-12 sm:w-12 md:h-14 md:w-14";
         if (fontSizeScale === 'lg') return "h-9 w-9 sm:h-11 sm:w-11 md:h-12 md:w-12";
         if (fontSizeScale === 'xs') return "h-7 w-7";
@@ -336,7 +336,7 @@ export function InteractiveTrueFalseList({
                 isFullscreen
                     ? "fixed inset-0 z-[100] p-3 sm:p-5 w-full h-full rounded-none"
                     : cn(
-                        "w-full h-full min-h-[calc(100vh-7rem)] rounded-2xl md:rounded-3xl p-3 sm:p-5 md:p-6 shadow-2xl",
+                        "w-full h-full min-h-0 md:min-h-[calc(100vh-7rem)] rounded-2xl md:rounded-3xl p-2.5 sm:p-5 md:p-6 shadow-2xl",
                         isGame3dTheme && cn("border-2", activePalette.arenaBorder)
                     )
             )}
@@ -353,11 +353,11 @@ export function InteractiveTrueFalseList({
                 }}
             />
 
-            <div className="relative z-10 flex flex-col w-full h-full gap-3 sm:gap-4 min-h-0">
+            <div className="relative z-10 flex flex-col w-full h-full gap-2 sm:gap-4 min-h-0">
                 {/* ══ 1. ÜST İLERLEME & KONTROL ŞERİDİ ══ */}
                 <div
                     className={cn(
-                        "relative rounded-2xl border backdrop-blur-md shrink-0 w-full overflow-hidden transition-colors duration-500 py-2.5 px-3.5 sm:px-5 shadow-lg",
+                        "relative rounded-xl sm:rounded-2xl border backdrop-blur-md shrink-0 w-full overflow-hidden transition-colors duration-500 py-1.5 px-2 sm:py-2.5 sm:px-5 shadow-lg",
                         isGame3dTheme
                             ? cn(activePalette.headerBg, activePalette.headerBorder)
                             : themeStyles.headerBarClass
@@ -376,22 +376,22 @@ export function InteractiveTrueFalseList({
                         />
                     </div>
 
-                    <div className="flex flex-wrap items-center justify-between gap-2.5">
+                    <div className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2.5">
                         {/* Sol: Başlık ve Sayaçlar */}
-                        <div className="flex items-center gap-2 sm:gap-2.5 flex-wrap">
+                        <div className="flex items-center gap-1.5 sm:gap-2.5 flex-nowrap sm:flex-wrap min-w-0 flex-1 sm:flex-none">
                             <span
                                 className={cn(
-                                    "inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs sm:text-sm font-black uppercase tracking-wider border shadow-sm transition-colors duration-500",
+                                    "inline-flex items-center gap-1 sm:gap-2 px-2 py-1 sm:px-3 sm:py-1 rounded-lg sm:rounded-full text-[11px] sm:text-sm font-black uppercase tracking-wide sm:tracking-wider border shadow-sm transition-colors duration-500 min-w-0",
                                     isGame3dTheme ? activePalette.pillClass : themeStyles.headerPillClass
                                 )}
                             >
-                                <span>⚖️</span>
-                                <span>{step.title || 'Doğru mu Yanlış mı?'}</span>
+                                <span className="shrink-0">⚖️</span>
+                                <span className="truncate">{step.title || 'Doğru mu Yanlış mı?'}</span>
                             </span>
 
                             {viewMode === 'single' && (
                                 <span className={cn(
-                                    "px-2.5 py-1 rounded-full text-xs sm:text-sm font-black tabular-nums border",
+                                    "hidden sm:inline-flex px-2.5 py-1 rounded-full text-xs sm:text-sm font-black tabular-nums border shrink-0",
                                     isLightTheme
                                         ? "bg-white text-slate-800 border-slate-300 shadow-xs"
                                         : "bg-white/15 text-[#faf4e6] border-white/15"
@@ -402,7 +402,7 @@ export function InteractiveTrueFalseList({
 
                             {answeredCount > 0 && (
                                 <span className={cn(
-                                    "px-2.5 py-1 rounded-full text-xs sm:text-sm font-black border",
+                                    "inline-flex px-1.5 py-1 sm:px-2.5 rounded-lg sm:rounded-full text-[10px] sm:text-sm font-black border shrink-0 whitespace-nowrap",
                                     isLightTheme
                                         ? "bg-emerald-100 text-emerald-800 border-emerald-400"
                                         : "bg-[#22a866]/25 text-[#9bf0c2] border-[#3fcf8e]/40"
@@ -414,7 +414,7 @@ export function InteractiveTrueFalseList({
 
                         {/* Orta: Tek Tek Modunda Tıklanabilir Soru Numaraları */}
                         {viewMode === 'single' && (
-                            <div className="flex items-center gap-1.5 flex-wrap justify-center">
+                            <div className="hidden sm:flex items-center gap-1.5 flex-wrap justify-center">
                                 {questions.map((_, idx) => {
                                     const ans = getEffectiveAnswer(idx);
                                     const isActive = idx === safeIndex;
@@ -429,7 +429,7 @@ export function InteractiveTrueFalseList({
                                             }}
                                             title={`${idx + 1}. Soruya Geç`}
                                             className={cn(
-                                                "h-8 sm:h-9 min-w-8 sm:min-w-9 px-2.5 rounded-xl text-xs sm:text-sm font-black transition-all cursor-pointer border-2 flex items-center justify-center tabular-nums",
+                                                "h-9 sm:h-9 min-w-9 sm:min-w-9 px-2.5 rounded-xl text-xs sm:text-sm font-black transition-all cursor-pointer border-2 flex items-center justify-center tabular-nums",
                                                 ans !== undefined
                                                     ? ans.isCorrect
                                                         ? "bg-[#16a34a] border-[#6ee7b7] text-white shadow-sm"
@@ -452,7 +452,7 @@ export function InteractiveTrueFalseList({
                         )}
 
                         {/* Sağ: Tekrar Sor ve Liste / Tek Tek Geçişi */}
-                        <div className="flex flex-wrap items-center justify-end gap-2">
+                        <div className="flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 shrink-0">
                             {isTeacher && viewMode === 'single' && activeIsAnswered && (
                                 <button
                                     type="button"
@@ -486,14 +486,15 @@ export function InteractiveTrueFalseList({
                                     setViewMode(prev => prev === 'single' ? 'list' : 'single');
                                 }}
                                 className={cn(
-                                    "px-3 py-1.5 rounded-xl text-xs sm:text-sm font-black border flex items-center gap-1.5 transition-all cursor-pointer",
+                                    "px-2 sm:px-3 min-h-9 sm:min-h-10 rounded-lg sm:rounded-xl text-[11px] sm:text-sm font-black border flex items-center gap-1 sm:gap-1.5 transition-all cursor-pointer",
                                     isLightTheme
                                         ? "border-slate-300 bg-white text-slate-800 hover:bg-slate-100 shadow-xs"
                                         : "border-white/20 bg-white/10 text-[#faf4e6] hover:bg-white/20"
                                 )}
                                 title={viewMode === 'single' ? 'Tüm soruları liste olarak gör' : 'Soruları tek tek büyük göster'}
                             >
-                                {viewMode === 'single' ? <LayoutGrid className="w-4 h-4" /> : <Square className="w-4 h-4" />}
+                                {viewMode === 'single' ? <LayoutGrid className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> : <Square className="w-3.5 h-3.5 sm:w-4 sm:h-4" />}
+                                <span className="sm:hidden">{viewMode === 'single' ? "Liste" : "Tek Tek"}</span>
                                 <span className="hidden sm:inline">{viewMode === 'single' ? "Tüm Liste" : "Tek Tek"}</span>
                             </button>
                         </div>
@@ -527,13 +528,13 @@ export function InteractiveTrueFalseList({
                                                 ? "ring-4 ring-emerald-500/85"
                                                 : "ring-4 ring-rose-500/85"
                                         ),
-                                        isTeacher ? "mb-6 md:mb-8 p-6 sm:p-10 md:p-14" : "mb-5 sm:mb-7 p-5 sm:p-8 md:p-10"
+                                        isTeacher ? "mb-6 md:mb-8 p-6 sm:p-10 md:p-14" : "mb-3 sm:mb-7 p-3.5 sm:p-8 md:p-10"
                                     )}
                                 >
-                                    <div className="flex flex-wrap items-center justify-between gap-2 mb-4 sm:mb-6">
+                                    <div className="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 mb-2.5 sm:mb-6">
                                         <span
                                             className={cn(
-                                                "inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm md:text-base font-black tracking-wide border shadow-xs transition-colors duration-500",
+                                                "inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-[10px] sm:text-sm md:text-base font-black tracking-wide border shadow-xs transition-colors duration-500",
                                                 isGame3dTheme ? activePalette.pillClass : themeStyles.headerPillClass
                                             )}
                                         >
@@ -548,7 +549,7 @@ export function InteractiveTrueFalseList({
                                                 animate={{ scale: 1, rotate: -2, opacity: 1 }}
                                                 transition={{ type: "spring", stiffness: 360, damping: 20 }}
                                                 className={cn(
-                                                    "inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl border-[3px] bg-white text-xs sm:text-sm md:text-base font-black shadow-md",
+                                                    "inline-flex items-center gap-1 sm:gap-1.5 px-2.5 py-1 sm:px-4 sm:py-1.5 rounded-xl border-[3px] bg-white text-[10px] sm:text-sm md:text-base font-black shadow-md",
                                                     activeIsCorrect
                                                         ? "border-emerald-600 text-emerald-700"
                                                         : "border-rose-600 text-rose-700"
@@ -579,7 +580,7 @@ export function InteractiveTrueFalseList({
                                 </div>
 
                                 {/* TEMAYA UYUMLU 3D DOĞRU / YANLIŞ DÜĞMELERİ */}
-                                <div className={cn("w-full grid grid-cols-2 gap-4 sm:gap-6 md:gap-8", isTeacher ? "max-w-5xl" : "max-w-3xl")}>
+                                <div className={cn("w-full grid grid-cols-2 gap-2.5 sm:gap-6 md:gap-8", isTeacher ? "max-w-5xl" : "max-w-3xl")}>
                                     {[true, false].map((val) => {
                                         const label = val ? "DOĞRU" : "YANLIŞ";
                                         const kbdKey = val ? "D" : "Y";
@@ -598,7 +599,7 @@ export function InteractiveTrueFalseList({
                                                     disabled={activeIsAnswered}
                                                     onClick={() => submitQuestionAnswer(safeIndex, val)}
                                                     className={cn(
-                                                        "relative overflow-hidden w-full font-black tracking-[0.06em] border-2 border-b-[7px] flex items-center justify-center gap-3 sm:gap-4 transition-all duration-150 select-none touch-manipulation shadow-xl",
+                                                        "relative overflow-hidden w-full font-black tracking-[0.06em] border-2 border-b-[7px] flex items-center justify-center gap-2 sm:gap-4 transition-all duration-150 select-none touch-manipulation shadow-xl",
                                                         !activeIsAnswered && "cursor-pointer active:translate-y-1",
                                                         activeIsAnswered && "cursor-default",
                                                         getSingleBtnClass(),
@@ -625,7 +626,7 @@ export function InteractiveTrueFalseList({
                                                     style={!(activeIsAnswered && !isSelected && !isCorrectOption) ? { textShadow: '0 2px 0 rgba(0,0,0,0.25)' } : undefined}
                                                 >
                                                     <span className={cn(
-                                                        "inline-flex items-center justify-center rounded-full p-2 sm:p-2.5 shrink-0",
+                                                        "inline-flex items-center justify-center rounded-full p-1.5 sm:p-2.5 shrink-0",
                                                         activeIsAnswered && !isSelected && !isCorrectOption
                                                             ? (isLightTheme ? "bg-slate-200 text-slate-600" : "bg-white/10 text-slate-300")
                                                             : "bg-white/25 text-white"
@@ -656,7 +657,7 @@ export function InteractiveTrueFalseList({
                                         initial={{ opacity: 0, y: 10 }}
                                         animate={{ opacity: 1, y: 0 }}
                                         className={cn(
-                                            "mt-6 p-4 sm:p-6 rounded-2xl border-2 text-left w-full",
+                                            "mt-3.5 sm:mt-6 p-3 sm:p-6 rounded-2xl border-2 text-left w-full",
                                             isGame3dTheme
                                                 ? "border-[#d8c08a] bg-[#f1e2bf] text-[#1f2a24] shadow-[0_5px_0_rgba(0,0,0,0.22)]"
                                                 : themeStyles.explanationBoxClass,
@@ -677,7 +678,7 @@ export function InteractiveTrueFalseList({
                                 )}
 
                                 {/* ÖNCEKİ / SONRAKİ SORU NAVİGASYONU */}
-                                <div className={cn("w-full flex items-center justify-between gap-3 mt-6 sm:mt-8", isTeacher ? "max-w-5xl" : "max-w-3xl")}>
+                                <div className="w-full flex flex-wrap items-center justify-between gap-2 sm:gap-3 mt-3.5 sm:mt-8">
                                     <button
                                         type="button"
                                         disabled={safeIndex === 0}
@@ -686,7 +687,7 @@ export function InteractiveTrueFalseList({
                                             setActiveIndex(prev => Math.max(0, prev - 1));
                                         }}
                                         className={cn(
-                                            "px-4 sm:px-6 py-3 sm:py-3.5 rounded-2xl font-black text-sm sm:text-base md:text-lg border-2 flex items-center gap-2 transition-all cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed shadow-md",
+                                            "px-3.5 sm:px-6 py-2.5 sm:py-3.5 rounded-2xl font-black text-xs sm:text-base md:text-lg border-2 flex items-center gap-1.5 sm:gap-2 transition-all cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed shadow-md",
                                             isLightTheme
                                                 ? "border-slate-300 bg-white hover:bg-slate-100 text-slate-800"
                                                 : "border-white/25 bg-white/10 hover:bg-white/20 text-[#faf4e6]"
@@ -704,7 +705,7 @@ export function InteractiveTrueFalseList({
                                                 setActiveIndex(prev => Math.min(totalQuestions - 1, prev + 1));
                                             }}
                                             className={cn(
-                                                "px-5 sm:px-8 py-3 sm:py-3.5 rounded-2xl font-black text-sm sm:text-base md:text-lg border-2 border-b-[5px] flex items-center gap-2 transition-all cursor-pointer active:translate-y-0.5",
+                                                "px-4 sm:px-8 py-2.5 sm:py-3.5 rounded-2xl font-black text-xs sm:text-base md:text-lg border-2 border-b-[5px] flex items-center gap-1.5 sm:gap-2 transition-all cursor-pointer active:translate-y-0.5",
                                                 activeIsAnswered
                                                     ? cn(isGame3dTheme ? activePalette.nextBtnClass : themeStyles.nextBtnClass, "scale-[1.03] shadow-lg")
                                                     : isLightTheme
@@ -723,7 +724,7 @@ export function InteractiveTrueFalseList({
                                                 setViewMode('list');
                                             }}
                                             className={cn(
-                                                "px-5 sm:px-7 py-3 sm:py-3.5 rounded-2xl font-black text-sm sm:text-base md:text-lg border-2 border-b-[5px] flex items-center gap-2 transition-all cursor-pointer",
+                                                "px-4 sm:px-7 py-2.5 sm:py-3.5 rounded-2xl font-black text-xs sm:text-base md:text-lg border-2 border-b-[5px] flex items-center gap-1.5 sm:gap-2 transition-all cursor-pointer",
                                                 allAnswered
                                                     ? "bg-[#16a34a] hover:bg-[#15803d] border-[#14532d] text-white shadow-lg"
                                                     : isLightTheme
@@ -774,7 +775,7 @@ export function InteractiveTrueFalseList({
                     </div>
                 ) : (
                     /* LİSTE / ÖZET GÖRÜNÜMÜ (Aktif Temaya Uyumlu, Taşmasız & Yüksek Kontrastlı) */
-                    <div className="flex-1 min-h-0 w-full overflow-y-auto pr-1 pb-24 scrollbar-thin">
+                    <div className="flex-1 min-h-0 w-full overflow-y-auto pr-1 pb-4 sm:pb-24 scrollbar-thin">
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 items-stretch">
                             {questions.map((q: any, index: number) => {
                                 const userAnswer = getEffectiveAnswer(index);
@@ -833,11 +834,12 @@ export function InteractiveTrueFalseList({
                                                 }}
                                                 title="Bu soruyu ekranda büyüt"
                                                 className={cn(
-                                                    "p-2 rounded-xl shrink-0 transition-colors cursor-pointer",
+                                                    "inline-flex items-center justify-center w-9 h-9 rounded-xl shrink-0 transition-colors cursor-pointer",
                                                     isCardLightBg
                                                         ? "bg-black/5 hover:bg-black/10 text-slate-800"
                                                         : "bg-white/10 hover:bg-white/20 text-white"
                                                 )}
+                                                aria-label="Bu soruyu ekranda büyüt"
                                             >
                                                 <Maximize2 className="w-4 h-4" />
                                             </button>

@@ -3,7 +3,7 @@
 import React, { useEffect, useRef } from 'react';
 import { cn } from '@/lib/utils';
 import type { Course, Topic, Unit } from '@/lib/types';
-import { Lock, Check, Play, Workflow, ChevronRight, Sparkles, Star, ArrowLeft, BookOpen, BookText, BookCheck, GraduationCap, Library } from 'lucide-react';
+import { Lock, Check, Play, Workflow, ChevronRight, Sparkles, Star, ArrowLeft, BookOpen, BookText, BookCheck, GraduationCap, Library, Loader2 } from 'lucide-react';
 import Link from 'next/link';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
@@ -13,6 +13,8 @@ interface CourseSidebarProps {
     activeUnitId?: string;
     onSelectTopic: (topic: Topic) => void;
     onSelectUnitFlow?: (unit: Unit) => void;
+    isUnitFlowAvailable?: (unit: Unit) => boolean;
+    pendingContentId?: string | null;
     isTopicUnlocked: (topicId: string) => boolean;
     isTopicCompleted: (topicId: string) => boolean;
     topicProgress?: { [topicId: string]: any };
@@ -26,6 +28,8 @@ export function CourseSidebar({
     activeUnitId,
     onSelectTopic,
     onSelectUnitFlow,
+    isUnitFlowAvailable,
+    pendingContentId,
     isTopicUnlocked,
     isTopicCompleted,
     testCounts,
@@ -37,7 +41,7 @@ export function CourseSidebar({
         if (activeRef.current) {
             activeRef.current.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
-    }, [activeTopic]);
+    }, [activeTopic?.id]);
 
     const sortedUnits = React.useMemo(() => {
         if (!course?.units) return [];
@@ -160,11 +164,15 @@ export function CourseSidebar({
                 <div className="p-3 pb-24 space-y-2">
                     <Accordion type="multiple" defaultValue={activeUnitId ? [activeUnitId] : sortedUnits.map(u => u.id)}>
                         {sortedUnits.map((unit, unitIndex) => {
-                            const sortedTopics = (unit.topics || []).sort((a, b) =>
+                            const sortedTopics = [...(unit.topics || [])].sort((a, b) =>
                                 (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
                             );
                             const unitCompleted = sortedTopics.length > 0 && sortedTopics.every(t => isTopicCompleted(t.id));
                             const unitStarted = sortedTopics.some(t => isTopicCompleted(t.id)) || unit.id === activeUnitId;
+                            const canShowUnitFlow = Boolean(onSelectUnitFlow) && (
+                                isUnitFlowAvailable ? isUnitFlowAvailable(unit) : Boolean((unit as any).hasFlowContent)
+                            );
+                            const isUnitFlowPending = pendingContentId === unit.id;
 
                             return (
                                 <AccordionItem key={unit.id} value={unit.id} className="border-none mb-2">
@@ -196,16 +204,21 @@ export function CourseSidebar({
                                     <AccordionContent className="pt-2 pb-0 pl-2">
 
                                         {/* Ünite akışı */}
-                                        {(onSelectUnitFlow && (unit as any).hasFlowContent) && (
+                                        {canShowUnitFlow && (
                                             <div className="mb-2 ml-2">
                                                 <button
-                                                    onClick={() => onSelectUnitFlow(unit)}
+                                                    onClick={() => onSelectUnitFlow?.(unit)}
                                                     className={cn("w-full text-left px-4 py-3 rounded-2xl border transition-all duration-300 flex items-center gap-3 group/flow active:scale-[0.98]", flowBg)}
                                                 >
                                                     <div className={cn("w-8 h-8 rounded-xl border flex items-center justify-center shrink-0", flowBadge)}>
-                                                        <Library className={cn("w-4 h-4", isDark ? "text-violet-300" : "text-violet-600")} />
+                                                        {isUnitFlowPending
+                                                            ? <Loader2 className={cn("w-4 h-4 animate-spin", isDark ? "text-violet-300" : "text-violet-600")} />
+                                                            : <Library className={cn("w-4 h-4", isDark ? "text-violet-300" : "text-violet-600")} />
+                                                        }
                                                     </div>
-                                                    <span className={cn("text-sm font-black", flowText)}>Ünite Akışını Başlat</span>
+                                                    <span className={cn("text-sm font-black", flowText)}>
+                                                        {isUnitFlowPending ? 'Ünite Akışı Yükleniyor...' : 'Ünite Akışını Başlat'}
+                                                    </span>
                                                     <ChevronRight className={cn("w-4 h-4 ml-auto group-hover/flow:translate-x-0.5 transition-transform", isDark ? "text-violet-400" : "text-violet-500")} />
                                                 </button>
                                             </div>
@@ -218,6 +231,7 @@ export function CourseSidebar({
                                                 const isCompleted = isTopicCompleted(topic.id);
                                                 const isAccessible = isUnlocked || isCompleted;
                                                 const isActive = activeTopic?.id === topic.id;
+                                                const isPending = pendingContentId === topic.id;
                                                 const topicTestCounts = testCounts ? testCounts[topic.id] : null;
                                                 const hasTests = topicTestCounts ? (topicTestCounts.easy > 0 || topicTestCounts.medium > 0 || topicTestCounts.hard > 0) : true;
 
@@ -237,9 +251,11 @@ export function CourseSidebar({
                                                         <button
                                                             onClick={() => isAccessible && onSelectTopic(topic)}
                                                             disabled={!isAccessible || !hasTests}
+                                                            aria-busy={isPending}
                                                             className={cn(
                                                                 "w-full text-left px-3 py-2.5 rounded-2xl border transition-all duration-200 flex items-center gap-3 group/card relative overflow-hidden active:scale-[0.97]",
-                                                                isActive ? topicActiveBg : isCompleted ? topicCompletedBg : !isAccessible || !hasTests ? topicLockedBg : topicDefaultBg
+                                                                isActive ? topicActiveBg : isCompleted ? topicCompletedBg : !isAccessible || !hasTests ? topicLockedBg : topicDefaultBg,
+                                                                isPending && "animate-pulse"
                                                             )}
                                                         >
                                                             {/* Aktif sol çizgi */}
@@ -252,11 +268,13 @@ export function CourseSidebar({
                                                                 "w-7 h-7 rounded-xl flex items-center justify-center border shrink-0 transition-all",
                                                                 isActive ? topicActiveBadge : isCompleted ? topicCompletedBadge : !isAccessible ? topicLockedBadge : topicDefaultBadge
                                                             )}>
-                                                                {!isAccessible
-                                                                    ? <Lock className="w-3.5 h-3.5" />
-                                                                    : isCompleted && !isActive
-                                                                        ? <BookCheck className="w-3.5 h-3.5" />
-                                                                        : <BookText className="w-3.5 h-3.5" />
+                                                                {isPending
+                                                                    ? <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                                                                    : !isAccessible
+                                                                        ? <Lock className="w-3.5 h-3.5" />
+                                                                        : isCompleted
+                                                                            ? <BookCheck className="w-3.5 h-3.5" />
+                                                                            : <BookText className="w-3.5 h-3.5" />
                                                                 }
                                                             </div>
 
@@ -268,13 +286,18 @@ export function CourseSidebar({
                                                                 )}>
                                                                     {topic.title}
                                                                 </span>
-                                                                {!hasTests && isAccessible && (
+                                                                {isPending && (
+                                                                    <span className="text-[9px] font-black uppercase tracking-wide text-indigo-500">
+                                                                        Yükleniyor...
+                                                                    </span>
+                                                                )}
+                                                                {!isPending && !hasTests && isAccessible && (
                                                                     <span className="text-[9px] text-rose-500 font-black uppercase tracking-wide">Soru Yok</span>
                                                                 )}
                                                             </div>
 
                                                             {/* Aktif ok */}
-                                                            {isActive && (
+                                                            {(isActive || isPending) && (
                                                                 <ChevronRight className="w-4 h-4 text-indigo-400 shrink-0" />
                                                             )}
                                                         </button>

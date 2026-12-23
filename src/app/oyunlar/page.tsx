@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import {
   Gamepad2,
@@ -30,6 +30,9 @@ import {
   ChevronRight,
   Zap,
   X,
+  Clock,
+  Compass,
+  Trash2,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
@@ -288,16 +291,60 @@ export const dynamic = 'force-dynamic';
 
 type FilterTab = 'all' | 'popular' | 'new' | 'kavram' | 'test';
 
+const RECENT_GAMES_KEY = 'dindersi:recent-games:v1';
+const MAX_RECENT_GAMES = 6;
+
+const ACTIVITY_BY_HREF = new Map(activityTypes.map((act) => [act.href, act]));
+
 export default function StudentActivitiesPage() {
   const { user } = useAuth();
   const [searchQuery, setSearchQuery] = useState('');
   const [activeFilter, setActiveFilter] = useState<FilterTab>('all');
+  const [recentHrefs, setRecentHrefs] = useState<string[]>([]);
 
   const backUrl = user
     ? user.role === 'teacher' || user.role === 'superadmin'
       ? '/teacher'
       : '/student'
     : '/';
+
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(RECENT_GAMES_KEY);
+      if (!raw) return;
+      const parsed: unknown = JSON.parse(raw);
+      if (Array.isArray(parsed)) {
+        setRecentHrefs(
+          parsed
+            .filter((href): href is string => typeof href === 'string' && ACTIVITY_BY_HREF.has(href))
+            .slice(0, MAX_RECENT_GAMES)
+        );
+      }
+    } catch {
+      // Bozuk veya erişilemeyen localStorage sessizce yok sayılır.
+    }
+  }, []);
+
+  const rememberRecentGame = useCallback((href: string) => {
+    setRecentHrefs((prev) => {
+      const next = [href, ...prev.filter((item) => item !== href)].slice(0, MAX_RECENT_GAMES);
+      try {
+        window.localStorage.setItem(RECENT_GAMES_KEY, JSON.stringify(next));
+      } catch {
+        // Depolama kapalıysa geçmiş sadece bu oturumda tutulur.
+      }
+      return next;
+    });
+  }, []);
+
+  const clearRecentGames = useCallback(() => {
+    setRecentHrefs([]);
+    try {
+      window.localStorage.removeItem(RECENT_GAMES_KEY);
+    } catch {
+      // yoksay
+    }
+  }, []);
 
   const filteredActivities = useMemo(() => {
     const q = searchQuery.toLocaleLowerCase('tr-TR').trim();
@@ -315,30 +362,56 @@ export default function StudentActivitiesPage() {
     });
   }, [searchQuery, activeFilter]);
 
+  const filterCounts = useMemo(
+    () => ({
+      all: activityTypes.length,
+      kavram: activityTypes.filter((a) => a.category === 'kavram').length,
+      test: activityTypes.filter((a) => a.category === 'test').length,
+      new: activityTypes.filter((a) => a.badge === 'YENİ').length,
+      popular: activityTypes.filter((a) => a.badge === 'POPÜLER').length,
+    }),
+    []
+  );
+
+  const recentActivities = useMemo(
+    () =>
+      recentHrefs
+        .map((href) => ACTIVITY_BY_HREF.get(href))
+        .filter((act): act is ActivityItem => Boolean(act)),
+    [recentHrefs]
+  );
+
+  const isFiltering = Boolean(searchQuery.trim()) || activeFilter !== 'all';
+
+  const resetFilters = () => {
+    setSearchQuery('');
+    setActiveFilter('all');
+  };
+
   const filterTabs: Array<{ id: FilterTab; label: string; activeCls: string }> = [
     {
       id: 'all',
-      label: `Tümü (${activityTypes.length})`,
+      label: `Tümü (${filterCounts.all})`,
       activeCls: 'bg-sky-600 text-white border-sky-700 shadow-sm',
     },
     {
       id: 'kavram',
-      label: 'Kavram',
+      label: `Kavram (${filterCounts.kavram})`,
       activeCls: 'bg-emerald-600 text-white border-emerald-700 shadow-sm',
     },
     {
       id: 'test',
-      label: 'Test & Yarış',
+      label: `Test & Yarış (${filterCounts.test})`,
       activeCls: 'bg-indigo-600 text-white border-indigo-700 shadow-sm',
     },
     {
       id: 'new',
-      label: 'Yeni',
+      label: `Yeni (${filterCounts.new})`,
       activeCls: 'bg-violet-600 text-white border-violet-700 shadow-sm',
     },
     {
       id: 'popular',
-      label: 'Popüler',
+      label: `Popüler (${filterCounts.popular})`,
       activeCls: 'bg-amber-500 text-white border-amber-600 shadow-sm',
     },
   ];
@@ -404,6 +477,32 @@ export default function StudentActivitiesPage() {
 
       {/* ════════ ANA İÇERİK ════════ */}
       <main className="w-full max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-4 sm:pt-5 pb-28 md:pb-10 space-y-4 sm:space-y-5 relative z-10">
+        {/* Hızlı Erişim: Görev Yolculuğu */}
+        {user?.role === 'student' && (
+          <section className="grid grid-cols-1 gap-2.5 sm:gap-3.5" aria-label="Hızlı erişim">
+            <Link
+              href="/student/gorevler"
+              className="group flex items-center gap-3 rounded-2xl sm:rounded-3xl border-2 border-violet-200/90 border-b-[4px] border-b-violet-300 bg-gradient-to-r from-violet-50 via-white to-fuchsia-50 p-3 sm:p-4 shadow-sm hover:-translate-y-0.5 active:translate-y-[1px] transition-all touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 focus-visible:ring-offset-2"
+            >
+              <span className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-violet-500 to-fuchsia-600 text-white flex items-center justify-center shadow-md shrink-0">
+                <Compass className="h-5 w-5" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[10px] font-black uppercase tracking-[0.14em] text-violet-600">
+                  Adım Adım İlerle
+                </span>
+                <span className="block font-headline font-black text-sm sm:text-base text-slate-900 truncate">
+                  Görev Yolculuğu
+                </span>
+                <span className="block text-[11px] font-semibold text-slate-500 truncate">
+                  9 aşamayı tamamla, 10.000 XP kazan
+                </span>
+              </span>
+              <ChevronRight className="w-4 h-4 text-violet-400 group-hover:text-violet-600 group-hover:translate-x-0.5 transition-all shrink-0" />
+            </Link>
+          </section>
+        )}
+
         {/* Kompakt Arama + Yatay Kaydırılabilir Filtre Şeridi */}
         <section className="rounded-2xl sm:rounded-3xl border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 bg-white p-3 sm:p-4 shadow-sm space-y-3">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
@@ -415,13 +514,14 @@ export default function StudentActivitiesPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Oyun veya konu etkinliği ara..."
-                className="w-full h-10 pl-10 pr-9 rounded-xl bg-slate-50 focus:bg-white border-2 border-slate-200 focus:border-sky-400 text-slate-900 text-xs sm:text-sm font-semibold placeholder:text-slate-400 outline-none transition-colors"
+                aria-label="Oyun ara"
+                className="w-full h-10 pl-10 pr-9 rounded-xl bg-slate-50 focus:bg-white border-2 border-slate-200 focus:border-sky-400 focus-visible:ring-2 focus-visible:ring-sky-200 text-slate-900 text-xs sm:text-sm font-semibold placeholder:text-slate-400 outline-none transition-colors"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/70 cursor-pointer"
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/70 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
                   aria-label="Aramayı temizle"
                 >
                   <X className="w-3.5 h-3.5" />
@@ -438,8 +538,9 @@ export default function StudentActivitiesPage() {
                     key={tab.id}
                     type="button"
                     onClick={() => setActiveFilter(tab.id)}
+                    aria-pressed={isActive}
                     className={cn(
-                      'shrink-0 h-9 px-3 rounded-xl text-xs font-extrabold border-2 transition-all cursor-pointer active:scale-95',
+                      'shrink-0 h-9 px-3 rounded-xl text-xs font-extrabold border-2 transition-all cursor-pointer active:scale-95 touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-1',
                       isActive
                         ? tab.activeCls
                         : 'bg-slate-50 hover:bg-slate-100 text-slate-600 border-slate-200'
@@ -451,20 +552,83 @@ export default function StudentActivitiesPage() {
               })}
             </div>
           </div>
+
+          {isFiltering && (
+            <div className="flex items-center justify-between gap-2 pt-0.5">
+              <p className="text-[11px] sm:text-xs font-bold text-slate-500">
+                <span className="text-sky-700 font-black">{filteredActivities.length}</span> oyun bulundu
+              </p>
+              <button
+                type="button"
+                onClick={resetFilters}
+                className="inline-flex items-center gap-1 text-[11px] sm:text-xs font-extrabold text-slate-600 hover:text-sky-700 cursor-pointer touch-manipulation rounded-lg px-1.5 py-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+              >
+                <X className="w-3 h-3" /> Filtreleri temizle
+              </button>
+            </div>
+          )}
         </section>
+
+        {/* Son Oynananlar (yerel geçmiş) */}
+        {recentActivities.length > 0 && !isFiltering && (
+          <section className="rounded-2xl sm:rounded-3xl border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 bg-white p-3 sm:p-4 shadow-sm" aria-label="Son oynadığın oyunlar">
+            <div className="flex items-center justify-between gap-2 mb-2.5">
+              <div className="flex items-center gap-2 min-w-0">
+                <span className="w-7 h-7 rounded-lg bg-sky-50 border border-sky-200 text-sky-600 flex items-center justify-center shrink-0">
+                  <Clock className="w-3.5 h-3.5" />
+                </span>
+                <h2 className="text-xs sm:text-sm font-headline font-black text-slate-900 truncate">
+                  Son Oynadıkların
+                </h2>
+              </div>
+              <button
+                type="button"
+                onClick={clearRecentGames}
+                className="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-bold text-slate-400 hover:text-rose-500 cursor-pointer touch-manipulation rounded-lg px-1.5 py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-300"
+                aria-label="Son oynanan oyun geçmişini temizle"
+              >
+                <Trash2 className="w-3 h-3" /> Temizle
+              </button>
+            </div>
+            <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
+              {recentActivities.map((activity) => {
+                const Icon = activity.icon;
+                const href = `${activity.href}?gameName=${encodeURIComponent(
+                  activity.label
+                )}&gamePath=${encodeURIComponent(activity.href.replace('/oyunlar/', ''))}`;
+                return (
+                  <Link
+                    key={activity.href}
+                    href={href}
+                    onClick={() => rememberRecentGame(activity.href)}
+                    className="group shrink-0 inline-flex items-center gap-2 h-11 pl-2 pr-3.5 rounded-2xl bg-slate-50 hover:bg-white border-2 border-slate-200 hover:border-sky-300 border-b-[3px] border-b-slate-300 text-slate-800 transition-all active:translate-y-[1px] touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                  >
+                    <span
+                      className={cn(
+                        'w-7 h-7 rounded-lg bg-gradient-to-br flex items-center justify-center text-white shadow-sm shrink-0',
+                        activity.gradient
+                      )}
+                    >
+                      <Icon className="w-3.5 h-3.5" />
+                    </span>
+                    <span className="text-xs font-extrabold whitespace-nowrap">{activity.label}</span>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
 
         {/* Oyun Kartları Izgarası */}
         {filteredActivities.length === 0 ? (
           <div className="py-14 px-6 text-center rounded-3xl border-2 border-dashed border-slate-300 bg-white/80">
             <Gamepad2 className="h-12 w-12 text-slate-400 mx-auto mb-3" />
             <p className="text-slate-700 font-extrabold text-base">Aramana uygun oyun bulunamadı.</p>
+            <p className="text-slate-500 text-xs font-semibold mt-1">Farklı bir kelime dene veya filtreleri temizle.</p>
             <button
               type="button"
-              onClick={() => {
-                setSearchQuery('');
-                setActiveFilter('all');
-              }}
-              className="mt-3 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-extrabold cursor-pointer transition-colors"
+              onClick={resetFilters}
+              className="mt-3 px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-extrabold cursor-pointer transition-colors touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2"
             >
               Filtreleri Temizle
             </button>
@@ -478,7 +642,12 @@ export default function StudentActivitiesPage() {
               )}&gamePath=${encodeURIComponent(activity.href.replace('/oyunlar/', ''))}`;
 
               return (
-                <Link key={activity.href} href={href} className="group block">
+                <Link
+                  key={activity.href}
+                  href={href}
+                  onClick={() => rememberRecentGame(activity.href)}
+                  className="group block rounded-2xl touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2"
+                >
                   <div
                     className={cn(
                       'relative h-full rounded-2xl border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 bg-white p-3 sm:p-3.5 shadow-sm hover:-translate-y-0.5 active:translate-y-[1px] transition-all duration-200 flex flex-col justify-between gap-2.5',

@@ -871,27 +871,27 @@ export function ContentListPlayer({
             {!isGame3D && (() => {
                 return (
                     <div className={cn(
-                        "relative z-20 rounded-2xl border flex-shrink-0 w-full max-w-full overflow-hidden mb-2.5 sm:mb-3 transition-all duration-300",
+                        "relative z-20 rounded-xl sm:rounded-2xl border flex-shrink-0 w-full max-w-full overflow-hidden mb-1.5 sm:mb-3 transition-all duration-300",
                         isSketchnote
-                            ? "border-[2.5px] border-[#1e293b] bg-white py-2.5 px-4 sm:px-5 shadow-[4px_4px_0_#1e293b]"
+                            ? "border-2 sm:border-[2.5px] border-[#1e293b] bg-white py-1.5 px-2.5 sm:py-2.5 sm:px-5 shadow-[2px_2px_0_#1e293b] sm:shadow-[4px_4px_0_#1e293b]"
                             : isEditorialGold
-                                ? "border-[#c8a24a]/45 bg-[#fffdf8]/95 py-2.5 px-4 sm:px-5 shadow-[0_12px_34px_rgba(120,85,20,0.08)]"
+                                ? "border-[#c8a24a]/45 bg-[#fffdf8]/95 py-1.5 px-2.5 sm:py-2.5 sm:px-5 shadow-[0_12px_34px_rgba(120,85,20,0.08)]"
                                 : isLightBoard 
-                                    ? "border-slate-200/90 bg-white py-2.5 px-4 sm:px-5 shadow-md" 
-                                    : "border-white/15 bg-slate-900/90 py-2.5 px-4 sm:px-5 shadow-xl backdrop-blur-xl"
+                                    ? "border-slate-200/90 bg-white py-1.5 px-2.5 sm:py-2.5 sm:px-5 shadow-md" 
+                                    : "border-white/15 bg-slate-900/90 py-1.5 px-2.5 sm:py-2.5 sm:px-5 shadow-xl backdrop-blur-xl"
                     )}>
                         {!isSketchnote && (
                             <div className={cn(
-                                "absolute top-0 left-0 right-0 h-1.5",
+                                "absolute top-0 left-0 right-0 h-1 sm:h-1.5",
                                 isEditorialGold
                                     ? "bg-gradient-to-r from-[#0f5132] via-[#c89a38] to-[#0f766e]"
                                     : "bg-gradient-to-r from-cyan-400 via-indigo-500 to-pink-500"
                             )} />
                         )}
-                        <div className="relative flex flex-col sm:flex-row items-center justify-between gap-3">
-                            <div className="flex items-center gap-3 text-center sm:text-left">
+                        <div className="relative flex flex-col sm:flex-row items-center sm:items-center justify-between gap-1.5 sm:gap-3">
+                            <div className="flex items-center gap-2 sm:gap-3 text-left w-full sm:w-auto min-w-0">
                                 <div className={cn(
-                                    "p-2.5 rounded-2xl border shrink-0",
+                                    "p-1.5 sm:p-2.5 rounded-lg sm:rounded-2xl border shrink-0",
                                     isSketchnote
                                         ? "bg-[#fefce8] border-2 border-[#eab308] text-[#854d0e] shadow-[2px_2px_0_#eab308]"
                                         : isEditorialGold
@@ -900,27 +900,27 @@ export function ContentListPlayer({
                                                 ? "bg-indigo-50 border-indigo-200 text-indigo-600 shadow-inner" 
                                                 : "bg-indigo-500/20 border-indigo-500/30 text-indigo-300 shadow-inner"
                                 )}>
-                                    <Sparkles className="h-5 w-5" />
+                                    <Sparkles className="h-4 w-4 sm:h-5 sm:w-5" />
                                 </div>
-                                <div>
+                                <div className="min-w-0 flex-1 sm:flex-none">
                                     {isSketchnote ? (
-                                        <div className="flex flex-col gap-1 text-center sm:text-left">
-                                            <div className="flex flex-wrap items-center gap-2 justify-center sm:justify-start">
-                                                <h2 className="font-['Caveat',cursive] font-bold text-2xl sm:text-3xl md:text-4xl bg-[#e0f2fe] text-[#0f172a] border-[2.5px] border-[#0284c7] px-4 py-0.5 rounded-xl shadow-[3px_3px_0_#0284c7] leading-tight">
+                                        <div className="flex flex-row sm:flex-col items-center sm:items-start gap-1.5 sm:gap-1 text-left min-w-0">
+                                            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 justify-start min-w-0">
+                                                <h2 className="font-['Caveat',cursive] font-bold text-base sm:text-3xl md:text-4xl bg-[#e0f2fe] text-[#0f172a] border-2 sm:border-[2.5px] border-[#0284c7] px-2 sm:px-4 py-0.5 rounded-lg sm:rounded-xl shadow-[2px_2px_0_#0284c7] sm:shadow-[3px_3px_0_#0284c7] leading-tight break-words">
                                                     {step.title}
                                                 </h2>
-                                                <span className="font-['Patrick_Hand',cursive] text-xs font-bold px-3 py-1 rounded-full bg-[#fbcfe8] text-[#9d174d] border border-[#db2777] shadow-[2px_2px_0_#db2777]">
+                                                <span className="hidden sm:inline-block font-['Patrick_Hand',cursive] text-xs font-bold px-3 py-1 rounded-full bg-[#fbcfe8] text-[#9d174d] border border-[#db2777] shadow-[2px_2px_0_#db2777]">
                                                     ⭐ Renkli Defter Notu
                                                 </span>
                                             </div>
-                                            <p className="font-['Patrick_Hand',cursive] text-xs sm:text-sm font-semibold text-slate-600 mt-0.5">
+                                            <p className="hidden sm:block font-['Patrick_Hand',cursive] text-xs sm:text-sm font-semibold text-slate-600 mt-0.5">
                                                 🕌 DinDersi Atölyesi • Önemli İlkeler, Kavramlar ve Ders Özeti
                                             </p>
                                         </div>
                                     ) : (
                                         <>
                                             <h2 className={cn(
-                                                "font-black tracking-tight text-lg sm:text-2xl md:text-3xl",
+                                                "font-black tracking-tight text-[13px] leading-tight sm:text-2xl md:text-3xl break-words",
                                                 isEditorialGold
                                                     ? "editorial-heading text-slate-900"
                                                     : isLightBoard 
@@ -929,7 +929,7 @@ export function ContentListPlayer({
                                             )}>
                                                 {step.title}
                                             </h2>
-                                            <p className={cn("text-[11px] sm:text-xs font-medium", isEditorialGold ? "text-amber-900/70" : isLightBoard ? "text-slate-500" : "text-slate-400")}>
+                                            <p className={cn("hidden sm:block text-[11px] sm:text-xs font-medium", isEditorialGold ? "text-amber-900/70" : isLightBoard ? "text-slate-500" : "text-slate-400")}>
                                                 Maddelere tıklayarak odağı değiştirebilir, hoparlör ikonuyla seslendirebilirsiniz.
                                             </p>
                                         </>
@@ -937,7 +937,7 @@ export function ContentListPlayer({
                                 </div>
                             </div>
 
-                            <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
+                            <div className="flex w-full sm:w-auto flex-wrap items-center justify-end gap-1.5 sm:gap-2 shrink-0">
                                 {isTeacher && sentences.length > 1 && !isSingleCardMode && (
                                     <div
                                         className={cn(
@@ -983,7 +983,7 @@ export function ContentListPlayer({
                                         type="button"
                                         onClick={() => setGame3DView(prev => prev === 'board' ? 'portal' : 'board')}
                                         className={cn(
-                                            "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
+                                            "min-h-9 sm:min-h-0 px-2 sm:px-3 py-1 rounded-lg sm:rounded-xl text-[11px] sm:text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
                                             game3DView === 'portal'
                                                 ? "bg-amber-400 text-amber-950 border-amber-200 shadow"
                                                 : (isLightBoard || isSketchnote)
@@ -1004,7 +1004,7 @@ export function ContentListPlayer({
                                             setRevealedKeywords({});
                                         }}
                                         className={cn(
-                                            "px-3 py-1.5 rounded-full text-xs font-black border flex items-center gap-1.5 transition-all cursor-pointer",
+                                            "min-h-9 sm:min-h-0 px-2 sm:px-3 py-1 rounded-lg sm:rounded-full text-[11px] sm:text-xs font-black border flex items-center gap-1 sm:gap-1.5 transition-all cursor-pointer",
                                             hideKeyTerms
                                                 ? "bg-amber-400 text-slate-950 border-amber-500 shadow-sm"
                                                 : isSketchnote
@@ -1022,12 +1022,13 @@ export function ContentListPlayer({
                                                 <><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></>
                                             )}
                                         </svg>
-                                        <span>{hideKeyTerms ? "Kelimeleri Göster" : "Anahtar Kelimeleri Gizle"}</span>
+                                        <span className="sm:hidden">{hideKeyTerms ? "Kelimeleri Göster" : "Kelimeleri Gizle"}</span>
+                                        <span className="hidden sm:inline">{hideKeyTerms ? "Kelimeleri Göster" : "Anahtar Kelimeleri Gizle"}</span>
                                     </button>
                                 )}
 
                                 {sentences.length > 1 && (
-                                    <div className="flex flex-col items-end">
+                                    <div className="hidden sm:flex flex-col items-end">
                                         <span className={cn(
                                             "px-3 py-1 rounded-full text-xs font-black shadow-sm flex items-center gap-1.5",
                                             isSketchnote
@@ -1100,7 +1101,7 @@ export function ContentListPlayer({
                                                 type="button"
                                                 onClick={() => setManualFocusIndex(idx)}
                                                 className={cn(
-                                                    "w-7 h-7 rounded-lg font-black text-xs border transition-all cursor-pointer",
+                                                    "h-9 w-9 sm:h-7 sm:w-7 rounded-lg font-black text-xs border transition-all cursor-pointer",
                                                     activeIndex === idx
                                                         ? "bg-amber-400 text-amber-950 border-amber-200"
                                                         : "bg-white/10 text-white/75 border-white/15 hover:bg-white/20"
@@ -1116,7 +1117,7 @@ export function ContentListPlayer({
                                         type="button"
                                         onClick={() => setGame3DView(prev => prev === 'board' ? 'portal' : 'board')}
                                         className={cn(
-                                            "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
+                                            "min-h-9 sm:min-h-0 px-2 sm:px-3 py-1 rounded-lg sm:rounded-xl text-[11px] sm:text-xs font-black border transition-all cursor-pointer flex items-center gap-1",
                                             game3DView === 'portal'
                                                 ? "bg-amber-400 text-amber-950 border-amber-200 shadow"
                                                 : (isLightBoard || isSketchnote)
@@ -1137,7 +1138,7 @@ export function ContentListPlayer({
                                             setRevealedKeywords({});
                                         }}
                                         className={cn(
-                                            "px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer",
+                                            "min-h-9 sm:min-h-0 px-3 py-1 rounded-xl text-xs font-black border transition-all cursor-pointer",
                                             hideKeyTerms
                                                 ? "bg-amber-400 text-amber-950 border-amber-200 shadow"
                                                 : "bg-white/10 hover:bg-white/20 text-amber-100 border-white/20"
@@ -1225,7 +1226,7 @@ export function ContentListPlayer({
                                                         e.stopPropagation();
                                                         setRevealedKeywords(prev => ({ ...prev, [index]: true }));
                                                     }}
-                                                    className="mt-2 px-3 py-1 rounded-lg text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 shadow cursor-pointer"
+                                                    className="mt-2 min-h-9 sm:min-h-0 px-3 py-1 rounded-lg text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 shadow cursor-pointer"
                                                 >
                                                     Kelimeyi Aç
                                                 </button>
@@ -1344,7 +1345,7 @@ export function ContentListPlayer({
                                             <button
                                                 type="button"
                                                 onClick={() => setRevealedKeywords(prev => ({ ...prev, [activeIndex]: true }))}
-                                                className="px-3 py-1 rounded-xl text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-xs cursor-pointer"
+                                                className="min-h-9 sm:min-h-0 px-3 py-1 rounded-xl text-xs font-black bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-xs cursor-pointer"
                                             >
                                                 Kelimeyi Aç
                                             </button>
@@ -1604,7 +1605,7 @@ export function ContentListPlayer({
                                                     onClick={(e) => handleSpeakSentence(e, sentence, index)}
                                                     title={speakingIndex === index ? "Okumayı Durdur" : "Cümleyi Sesli Oku (TTS)"}
                                                     className={cn(
-                                                        "w-8 h-8 rounded-lg flex items-center justify-center transition-all cursor-pointer",
+                                                        "w-9 h-9 rounded-lg flex items-center justify-center transition-all cursor-pointer",
                                                         speakingIndex === index 
                                                             ? "bg-emerald-400 text-slate-950 font-black shadow-md ring-2 ring-emerald-300" 
                                                             : actionBtnCls
@@ -1621,7 +1622,7 @@ export function ContentListPlayer({
                                                         setIsModalOpen(true);
                                                     }}
                                                     title="Tam Ekran Sahneye Al"
-                                                    className={cn("w-8 h-8 rounded-lg flex items-center justify-center transition-all cursor-pointer", actionBtnCls)}
+                                                    className={cn("w-9 h-9 rounded-lg flex items-center justify-center transition-all cursor-pointer", actionBtnCls)}
                                                 >
                                                     <Maximize2 className="w-4 h-4" />
                                                 </button>

@@ -120,8 +120,9 @@ async function syncAll() {
     existingVersion = JSON.parse(fs.readFileSync(versionPath, 'utf8'));
   } catch {}
   const now = Math.max(Date.now(), (typeof existingVersion.version === 'number' ? existingVersion.version + 1 : 0));
+  const { files: _legacyFiles, ...versionBase } = existingVersion;
   writeJson(versionPath, {
-    ...existingVersion,
+    ...versionBase,
     version: now,
     syncVersion: now,
     updatedAt: new Date(now).toISOString(),

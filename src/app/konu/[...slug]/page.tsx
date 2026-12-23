@@ -1,8 +1,20 @@
 'use client';
 
-import React, { useEffect, useState, useRef, useMemo } from 'react';
-import { useParams, useSearchParams, useRouter } from 'next/navigation';
-import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import React, { useCallback, useEffect, useState, useRef, useMemo } from 'react';
+import { useParams, usePathname, useSearchParams, useRouter } from 'next/navigation';
+import { fetchCurriculumFresh, CURRICULUM_INVALIDATED_EVENT } from '@/lib/curriculum-fetch';
+import {
+    fetchTopicGameDataCounts,
+    evaluateGameAvailability,
+    type GameAvailability,
+} from '@/lib/topic-game-availability';
+import {
+    readFavoriteGames,
+    readRecentGames,
+    toggleFavoriteGame,
+    recordRecentGame,
+    isTopicGamePrefKey,
+} from '@/lib/topic-game-prefs';
 import {
     Loader2,
     ArrowLeft,
@@ -45,6 +57,9 @@ import {
     Star,
     ChevronRight,
     X,
+    History,
+    CheckCircle2,
+    AlertTriangle,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -67,6 +82,16 @@ import { prepareNotebookSheetForIframe } from '@/lib/notebook-sheet-template';
 import { useToast } from '@/hooks/use-toast';
 import { saveOzetContent } from '@/app/teacher/ozetler/actions';
 import { SummaryVisualEditorToolbar } from '@/components/summary-visual-editor-toolbar';
+
+const TOPIC_TAB_VALUES = ['akis', 'ozet', 'notlar', 'etkinlikler', 'wordwall'] as const;
+type TopicTab = (typeof TOPIC_TAB_VALUES)[number];
+
+function normalizeTopicTab(value: string | null): TopicTab {
+    if (value && (TOPIC_TAB_VALUES as readonly string[]).includes(value)) {
+        return value as TopicTab;
+    }
+    return 'ozet';
+}
 
 // =================================================================================================
 // 1. BİLEŞEN: ÖZET
@@ -567,24 +592,112 @@ const GamesTab = ({
     topicId: string;
     onSwitchToWordwall?: () => void;
 }) => {
-    const [gameFilter, setGameFilter] = useState<'all' | 'team' | 'solo'>('all');
+    const [gameFilter, setGameFilter] = useState<'all' | 'team' | 'solo' | 'favorites' | 'ready'>('all');
     const [searchQuery, setSearchQuery] = useState('');
+    const [favoriteHrefs, setFavoriteHrefs] = useState<string[]>([]);
+    const [recentHrefs, setRecentHrefs] = useState<string[]>([]);
+    const [availability, setAvailability] = useState<Record<string, GameAvailability> | null>(null);
+    const [availabilityLoading, setAvailabilityLoading] = useState(true);
+
+    // Favori ve son oynanan oyun tercihleri (localStorage)
+    useEffect(() => {
+        const syncPrefs = () => {
+            setFavoriteHrefs(readFavoriteGames());
+            setRecentHrefs(readRecentGames());
+        };
+        syncPrefs();
+        const handleStorage = (event: StorageEvent) => {
+            if (isTopicGamePrefKey(event.key)) syncPrefs();
+        };
+        window.addEventListener('storage', handleStorage);
+        return () => window.removeEventListener('storage', handleStorage);
+    }, []);
+
+    // Konu verisinin oyunlara uygunluğunu statik dosyalardan hesapla (0 Firestore okuması)
+    useEffect(() => {
+        let cancelled = false;
+        setAvailability(null);
+        setAvailabilityLoading(true);
+
+        const loadAvailability = async (forceCheck: boolean) => {
+            const counts = await fetchTopicGameDataCounts(topicId, { forceCheck });
+            if (cancelled) return;
+            if (!counts) {
+                setAvailability(null);
+                setAvailabilityLoading(false);
+                return;
+            }
+            const next: Record<string, GameAvailability> = {};
+            for (const game of TOPIC_GAMES) {
+                const result = evaluateGameAvailability(game.href, counts);
+                if (result) next[game.href] = result;
+            }
+            setAvailability(next);
+            setAvailabilityLoading(false);
+        };
+
+        loadAvailability(false);
+        const handleInvalidated = () => {
+            loadAvailability(true);
+        };
+        window.addEventListener(CURRICULUM_INVALIDATED_EVENT, handleInvalidated);
+        return () => {
+            cancelled = true;
+            window.removeEventListener(CURRICULUM_INVALIDATED_EVENT, handleInvalidated);
+        };
+    }, [topicId]);
+
+    const favoriteSet = useMemo(() => new Set(favoriteHrefs), [favoriteHrefs]);
+    const gameByHref = useMemo(() => new Map(TOPIC_GAMES.map((game) => [game.href, game])), []);
+
+    const readyGameCount = useMemo(() => {
+        if (!availability) return 0;
+        return TOPIC_GAMES.filter((game) => availability[game.href]?.level === 'ready').length;
+    }, [availability]);
+
+    const quickLaunchGames = useMemo(() => {
+        const ordered = [...recentHrefs, ...favoriteHrefs]
+            .map((href) => gameByHref.get(href))
+            .filter((game): game is TopicGameItem => Boolean(game));
+        const seen = new Set<string>();
+        const result: TopicGameItem[] = [];
+        for (const game of ordered) {
+            if (seen.has(game.href)) continue;
+            seen.add(game.href);
+            result.push(game);
+            if (result.length >= 4) break;
+        }
+        return result;
+    }, [recentHrefs, favoriteHrefs, gameByHref]);
 
     const normalizedQ = searchQuery.trim().toLocaleLowerCase('tr');
 
     const filteredGames = useMemo(() => {
-        return TOPIC_GAMES.filter((g) => {
+        const matches = TOPIC_GAMES.filter((g) => {
             const matchesType =
                 gameFilter === 'all' ||
                 (gameFilter === 'team' && g.isTeam) ||
-                (gameFilter === 'solo' && !g.isTeam);
+                (gameFilter === 'solo' && !g.isTeam) ||
+                (gameFilter === 'favorites' && favoriteSet.has(g.href)) ||
+                (gameFilter === 'ready' && availability?.[g.href]?.level === 'ready');
             const matchesSearch =
                 !normalizedQ ||
                 g.label.toLocaleLowerCase('tr').includes(normalizedQ) ||
                 g.sub.toLocaleLowerCase('tr').includes(normalizedQ);
             return matchesType && matchesSearch;
         });
-    }, [gameFilter, normalizedQ]);
+
+        if (!availability) return matches;
+
+        const rank = (game: TopicGameItem) => {
+            const level = availability[game.href]?.level;
+            return level === 'ready' ? 0 : level === 'insufficient' ? 2 : 1;
+        };
+        return matches
+            .map((game, index) => ({ game, index }))
+            .sort((a, b) => rank(a.game) - rank(b.game) || a.index - b.index)
+            .map((entry) => entry.game);
+    }, [gameFilter, normalizedQ, favoriteSet, availability]);
 
     const teamGames = useMemo(() => filteredGames.filter((g) => g.isTeam), [filteredGames]);
     const soloGames = useMemo(() => filteredGames.filter((g) => !g.isTeam), [filteredGames]);
@@ -603,63 +716,138 @@ const GamesTab = ({
         return `${game.href}/oyun?${params.toString()}`;
     };
 
+    const handleToggleFavorite = (href: string) => {
+        setFavoriteHrefs(toggleFavoriteGame(href));
+    };
+
+    const handleGameLaunch = (href: string) => {
+        setRecentHrefs(recordRecentGame(href));
+    };
+
+    const getAvailabilityBadge = (href: string) => {
+        const info = availability?.[href];
+        if (!info) return null;
+        if (info.level === 'ready') {
+            return {
+                text: `Hazır · ${info.count} ${info.unit}`,
+                title: `Bu konuda ${info.count} ${info.unit} hazır.`,
+                icon: CheckCircle2,
+                className: 'bg-emerald-50 border-emerald-200 text-emerald-700',
+            };
+        }
+        return {
+            text: info.count === 0 ? 'Veri yok' : 'Veri az',
+            title:
+                info.count === 0
+                    ? `Bu oyun için bu konuda henüz ${info.unit} verisi yok (en az ${info.needed} ${info.unit} gerekli).`
+                    : `Bu oyun için en az ${info.needed} ${info.unit} gerekli; bu konuda ${info.count} ${info.unit} var.`,
+            icon: AlertTriangle,
+            className: 'bg-amber-50 border-amber-200 text-amber-800',
+        };
+    };
+
     const renderGameCard = (activity: TopicGameItem) => {
         const Icon = activity.icon;
+        const isFavorite = favoriteSet.has(activity.href);
+        const badge = getAvailabilityBadge(activity.href);
+        const BadgeIcon = badge?.icon;
         return (
-            <Link key={activity.href} href={buildGameUrl(activity)} className="group block">
-                <div
-                    className={cn(
-                        'relative h-full rounded-2xl border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 bg-white p-3 sm:p-3.5 shadow-sm hover:-translate-y-0.5 active:translate-y-[1px] transition-all duration-150 flex flex-col justify-between gap-2.5',
-                        activity.hoverBorder
-                    )}
+            <div key={activity.href} className="relative h-full">
+                <Link
+                    href={buildGameUrl(activity)}
+                    prefetch={false}
+                    onClick={() => handleGameLaunch(activity.href)}
+                    className="group block h-full"
                 >
-                    <div className="flex items-start justify-between gap-2">
-                        <div
-                            className={cn(
-                                'w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br text-white flex items-center justify-center shadow-sm shrink-0 group-hover:scale-105 transition-transform',
-                                activity.gradient
-                            )}
-                        >
-                            <Icon className="h-5 w-5" />
+                    <div
+                        className={cn(
+                            'relative h-full rounded-2xl border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/80 bg-white p-3 sm:p-3.5 shadow-sm hover:-translate-y-0.5 active:translate-y-[1px] transition-all duration-150 flex flex-col justify-between gap-2.5',
+                            activity.hoverBorder
+                        )}
+                    >
+                        <div className="flex items-start justify-between gap-2">
+                            <div
+                                className={cn(
+                                    'w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br text-white flex items-center justify-center shadow-sm shrink-0 group-hover:scale-105 transition-transform',
+                                    activity.gradient
+                                )}
+                            >
+                                <Icon className="h-5 w-5" />
+                            </div>
+
+                            <div className="flex items-center gap-1 shrink-0">
+                                {activity.isTeam && (
+                                    <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-[9px] font-black uppercase">
+                                        <Users className="w-2.5 h-2.5" />
+                                        <span className="hidden sm:inline">Takımlı</span>
+                                    </span>
+                                )}
+                                {activity.badge && (
+                                    <span
+                                        className={cn(
+                                            'px-1.5 py-0.5 rounded-full text-[9px] font-black uppercase border',
+                                            activity.badge === 'POPÜLER'
+                                                ? 'bg-amber-50 border-amber-200 text-amber-800'
+                                                : 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                                        )}
+                                    >
+                                        {activity.badge}
+                                    </span>
+                                )}
+                                {!activity.badge && !activity.isTeam && (
+                                    <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-slate-600 transition-colors mt-0.5" />
+                                )}
+                            </div>
                         </div>
 
-                        <div className="flex items-center gap-1 shrink-0">
-                            {activity.isTeam && (
-                                <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-[9px] font-black uppercase">
-                                    <Users className="w-2.5 h-2.5" />
-                                    <span className="hidden sm:inline">Takımlı</span>
-                                </span>
-                            )}
-                            {activity.badge && (
+                        <div className="min-w-0 pr-6">
+                            <h4 className="font-headline font-extrabold text-slate-900 text-xs sm:text-sm leading-tight truncate">
+                                {activity.label}
+                            </h4>
+                            <p className="text-slate-500 text-[11px] font-semibold mt-0.5 truncate">
+                                {activity.sub}
+                            </p>
+                            {badge && BadgeIcon && (
                                 <span
+                                    title={badge.title}
                                     className={cn(
-                                        'px-1.5 py-0.5 rounded-full text-[9px] font-black uppercase border',
-                                        activity.badge === 'POPÜLER'
-                                            ? 'bg-amber-50 border-amber-200 text-amber-800'
-                                            : 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                                        'mt-1.5 inline-flex max-w-full items-center gap-1 rounded-full border px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide',
+                                        badge.className
                                     )}
                                 >
-                                    {activity.badge}
+                                    <BadgeIcon className="w-2.5 h-2.5 shrink-0" />
+                                    <span className="truncate">{badge.text}</span>
                                 </span>
-                            )}
-                            {!activity.badge && !activity.isTeam && (
-                                <ChevronRight className="w-4 h-4 text-slate-300 group-hover:text-slate-600 transition-colors mt-0.5" />
                             )}
                         </div>
                     </div>
-
-                    <div className="min-w-0">
-                        <h4 className="font-headline font-extrabold text-slate-900 text-xs sm:text-sm leading-tight truncate">
-                            {activity.label}
-                        </h4>
-                        <p className="text-slate-500 text-[11px] font-semibold mt-0.5 truncate">
-                            {activity.sub}
-                        </p>
-                    </div>
-                </div>
-            </Link>
+                </Link>
+                <button
+                    type="button"
+                    onClick={() => handleToggleFavorite(activity.href)}
+                    aria-pressed={isFavorite}
+                    aria-label={isFavorite ? `${activity.label} favorilerden çıkar` : `${activity.label} favorilere ekle`}
+                    title={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                    className={cn(
+                        'absolute bottom-2.5 right-2.5 z-10 inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-lg border transition-all active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
+                        isFavorite
+                            ? 'border-amber-200 bg-amber-50 text-amber-500'
+                            : 'border-slate-200 bg-white/90 text-slate-300 hover:border-amber-200 hover:text-amber-500'
+                    )}
+                >
+                    <Star className={cn('h-3.5 w-3.5', isFavorite && 'fill-amber-400 text-amber-500')} />
+                </button>
+            </div>
         );
     };
+
+    const filterTabs: Array<{ key: typeof gameFilter; label: string }> = [
+        { key: 'all', label: `Tümü (${TOPIC_GAMES.length})` },
+        { key: 'team', label: `Takımlı (${TOPIC_GAMES.filter((g) => g.isTeam).length})` },
+        { key: 'solo', label: `Bireysel (${TOPIC_GAMES.filter((g) => !g.isTeam).length})` },
+        ...(availability ? [{ key: 'ready' as const, label: `Uygun (${readyGameCount})` }] : []),
+        { key: 'favorites', label: `Favoriler (${favoriteHrefs.length})` },
+    ];
 
     return (
         <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-5 sm:space-y-6 pb-20">
@@ -695,6 +883,59 @@ const GamesTab = ({
                 </button>
             )}
 
+            {/* HIZLI BAŞLAT (Son oynanan & favoriler) */}
+            {quickLaunchGames.length > 0 && (
+                <section className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 p-3 sm:p-4 shadow-sm space-y-2.5">
+                    <div className="flex items-center justify-between gap-2 px-0.5">
+                        <h3 className="text-slate-700 font-extrabold text-xs uppercase tracking-[0.12em] flex items-center gap-2">
+                            <span className="w-6 h-6 rounded-lg bg-amber-100 border border-amber-200 flex items-center justify-center">
+                                <Zap className="w-3.5 h-3.5 text-amber-600" />
+                            </span>
+                            Hızlı Başlat
+                        </h3>
+                        <span className="text-[11px] font-bold text-slate-500">Son oynanan &amp; favoriler</span>
+                    </div>
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                        {quickLaunchGames.map((game) => {
+                            const Icon = game.icon;
+                            const isFavorite = favoriteSet.has(game.href);
+                            return (
+                                <Link
+                                    key={game.href}
+                                    href={buildGameUrl(game)}
+                                    prefetch={false}
+                                    onClick={() => handleGameLaunch(game.href)}
+                                    className="group flex min-w-0 items-center gap-2 rounded-2xl border-2 border-slate-200 bg-slate-50 px-2.5 py-2 hover:border-emerald-300 hover:bg-white active:scale-[0.98] transition-all touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                                >
+                                    <span
+                                        className={cn(
+                                            'w-8 h-8 rounded-xl bg-gradient-to-br text-white flex items-center justify-center shrink-0 shadow-sm',
+                                            game.gradient
+                                        )}
+                                    >
+                                        <Icon className="h-4 w-4" />
+                                    </span>
+                                    <span className="min-w-0 flex-1">
+                                        <span className="block truncate text-[11px] sm:text-xs font-extrabold text-slate-800">
+                                            {game.label}
+                                        </span>
+                                        <span className="flex items-center gap-1 text-[9px] font-bold uppercase tracking-wider text-slate-500">
+                                            {isFavorite ? (
+                                                <Star className="w-2.5 h-2.5 fill-amber-400 text-amber-500" />
+                                            ) : (
+                                                <History className="w-2.5 h-2.5" />
+                                            )}
+                                            {isFavorite ? 'Favori' : 'Son oynanan'}
+                                        </span>
+                                    </span>
+                                    <Play className="w-3.5 h-3.5 text-emerald-600 fill-current shrink-0" />
+                                </Link>
+                            );
+                        })}
+                    </div>
+                </section>
+            )}
+
             {/* ARAMA & FİLTRE */}
             <div className="rounded-3xl bg-white border-2 border-slate-200/90 border-b-[5px] border-b-slate-300/80 p-3 sm:p-4 shadow-sm space-y-3">
                 <div className="relative flex items-center bg-slate-50 border-2 border-slate-200 focus-within:border-emerald-400 focus-within:bg-white rounded-2xl px-3.5 py-2 transition-colors">
@@ -719,19 +960,16 @@ const GamesTab = ({
                 </div>
 
                 <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-                    {[
-                        { key: 'all', label: `Tümü (${TOPIC_GAMES.length})` },
-                        { key: 'team', label: `Sınıf İçi Takımlı (${TOPIC_GAMES.filter((g) => g.isTeam).length})` },
-                        { key: 'solo', label: `Bireysel (${TOPIC_GAMES.filter((g) => !g.isTeam).length})` },
-                    ].map((tab) => {
+                    {filterTabs.map((tab) => {
                         const active = gameFilter === tab.key;
                         return (
                             <button
                                 key={tab.key}
                                 type="button"
-                                onClick={() => setGameFilter(tab.key as any)}
+                                onClick={() => setGameFilter(tab.key)}
+                                aria-pressed={active}
                                 className={cn(
-                                    'flex-shrink-0 px-3 py-1.5 rounded-xl font-extrabold text-xs border-2 transition-all whitespace-nowrap',
+                                    'flex-shrink-0 px-3 py-1.5 rounded-xl font-extrabold text-xs border-2 transition-all whitespace-nowrap cursor-pointer active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400',
                                     active
                                         ? 'bg-emerald-50 border-emerald-400 text-emerald-800 shadow-xs'
                                         : 'bg-slate-50 border-slate-200 text-slate-600 hover:bg-slate-100'
@@ -741,15 +979,48 @@ const GamesTab = ({
                             </button>
                         );
                     })}
+                    {availabilityLoading && (
+                        <span className="ml-auto shrink-0 inline-flex items-center gap-1 pl-2 text-[10px] font-bold text-slate-400">
+                            <Loader2 className="h-3 w-3 animate-spin" />
+                            Veri kontrol ediliyor
+                        </span>
+                    )}
                 </div>
+                {availability && (
+                    <p className="flex items-center gap-1.5 px-0.5 text-[10px] font-semibold text-slate-500">
+                        <CheckCircle2 className="w-3 h-3 shrink-0 text-emerald-500" />
+                        Bu konu için {readyGameCount} oyun hazır; hazır oyunlar önce gösterilir. Rozetler oyunun bu konuda açılıp açılamayacağını gösterir.
+                    </p>
+                )}
             </div>
 
             {filteredGames.length === 0 ? (
-                <div className="py-12 px-4 text-center rounded-3xl border-2 border-dashed border-slate-300 bg-white space-y-2">
+                <div className="py-12 px-4 text-center rounded-3xl border-2 border-dashed border-slate-300 bg-white space-y-2.5">
                     <Gamepad2 className="h-10 w-10 text-emerald-400 mx-auto" />
                     <p className="text-slate-800 font-extrabold text-sm sm:text-base">
-                        Aramanızla eşleşen oyun bulunamadı.
+                        {gameFilter === 'favorites' && favoriteHrefs.length === 0 && !normalizedQ
+                            ? 'Henüz favori oyun eklenmedi.'
+                            : gameFilter === 'ready' && readyGameCount === 0 && !normalizedQ
+                                ? 'Bu konu için verisi hazır oyun bulunamadı.'
+                                : 'Aramanızla eşleşen oyun bulunamadı.'}
                     </p>
+                    {gameFilter === 'favorites' && favoriteHrefs.length === 0 && !normalizedQ && (
+                        <p className="text-slate-500 text-xs font-semibold max-w-md mx-auto">
+                            Oyun kartlarının sağ altındaki yıldıza dokunarak sık kullandığın oyunları buraya ekleyebilirsin.
+                        </p>
+                    )}
+                    {(gameFilter !== 'all' || normalizedQ) && (
+                        <button
+                            type="button"
+                            onClick={() => {
+                                setGameFilter('all');
+                                setSearchQuery('');
+                            }}
+                            className="inline-flex items-center justify-center px-4 py-2 rounded-xl text-xs font-extrabold border-2 border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 active:scale-95 transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                        >
+                            Filtreleri Temizle
+                        </button>
+                    )}
                 </div>
             ) : (
                 <div className="space-y-6">
@@ -858,17 +1129,27 @@ const FlowTab = ({
 // ANA SAYFA
 // =================================================================================================
 function TopicPageContent() {
-    const { user } = useAuth();
+    const { user, loading: authLoading } = useAuth();
     const router = useRouter();
+    const pathname = usePathname();
     const params = useParams();
     const searchParams = useSearchParams();
     const slug = (params?.slug as string[]) || [];
     const [courseId, unitId, topicId] = slug.slice(0, 3);
-    const initialTab =
-        searchParams.get('tab') === 'akis' && !user ? 'ozet' : searchParams.get('tab') || 'ozet';
-    const [activeTab, setActiveTab] = useState(initialTab);
+    const urlTab = normalizeTopicTab(searchParams.get('tab'));
+    const initialTab: TopicTab = urlTab === 'akis' && !authLoading && !user ? 'ozet' : urlTab;
+    const [activeTab, setActiveTab] = useState<TopicTab>(initialTab);
+    const [visitedTabs, setVisitedTabs] = useState<Record<TopicTab, boolean>>(() => ({
+        akis: false,
+        ozet: false,
+        notlar: false,
+        etkinlikler: false,
+        wordwall: false,
+        [initialTab]: true,
+    }));
     const [hasFlow, setHasFlow] = useState(false);
     const [flowStepsCount, setFlowStepsCount] = useState(0);
+    const [flowLoaded, setFlowLoaded] = useState(false);
     const courseName = searchParams.get('courseName') || 'Ders';
     const unitName = searchParams.get('unitName') || 'Ünite';
     const topicName = searchParams.get('topicName') || 'Konu';
@@ -876,37 +1157,70 @@ function TopicPageContent() {
     const canShowFlow = !!user && hasFlow;
     const canEditSummary = user?.role === 'teacher' || user?.role === 'superadmin';
 
+    const markTabVisited = useCallback((tab: TopicTab) => {
+        setVisitedTabs((prev) => (prev[tab] ? prev : { ...prev, [tab]: true }));
+    }, []);
+
+    const handleTabChange = useCallback(
+        (nextValue: string) => {
+            const nextTab = normalizeTopicTab(nextValue);
+            if (nextTab === 'akis' && !user) return;
+            setActiveTab(nextTab);
+            markTabVisited(nextTab);
+            const nextParams = new URLSearchParams(searchParams.toString());
+            if (nextTab === 'ozet') {
+                nextParams.delete('tab');
+            } else {
+                nextParams.set('tab', nextTab);
+            }
+            const query = nextParams.toString();
+            router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+        },
+        [markTabVisited, pathname, router, searchParams, user]
+    );
+
     useEffect(() => {
-        if (!user && activeTab === 'akis') {
-            setActiveTab('ozet');
+        if (activeTab !== 'akis' || authLoading) return;
+        if (!user || (flowLoaded && !hasFlow)) {
+            handleTabChange('ozet');
         }
-    }, [user, activeTab]);
+    }, [activeTab, authLoading, user, flowLoaded, hasFlow, handleTabChange]);
 
     useEffect(() => {
         let isMounted = true;
-        if (!user || !topicId || topicId === 'undefined') return;
+        if (!user || !topicId || topicId === 'undefined') {
+            setFlowLoaded(true);
+            return () => {
+                isMounted = false;
+            };
+        }
+        setFlowLoaded(false);
         const loadFlowCount = async () => {
-            if (courseId && unitId) {
+            try {
+                if (courseId && unitId) {
+                    try {
+                        const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
+                        const snap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
+                        if (!isMounted) return;
+                        if (snap.exists() && Array.isArray(snap.data()?.steps) && snap.data().steps.length > 0) {
+                            setHasFlow(true);
+                            setFlowStepsCount(snap.data().steps.length);
+                            return;
+                        }
+                    } catch {}
+                }
                 try {
-                    const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
-                    const snap = await getDocFromServer(topicRef).catch(() => getDoc(topicRef));
+                    const res = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`, undefined, true);
+                    const data = res.ok ? await res.json() : null;
                     if (!isMounted) return;
-                    if (snap.exists() && Array.isArray(snap.data()?.steps) && snap.data().steps.length > 0) {
+                    if (Array.isArray(data) && data.length > 0) {
                         setHasFlow(true);
-                        setFlowStepsCount(snap.data().steps.length);
-                        return;
+                        setFlowStepsCount(data.length);
                     }
                 } catch {}
+            } finally {
+                if (isMounted) setFlowLoaded(true);
             }
-            try {
-                const res = await fetchCurriculumFresh(`/curriculum/flows/${topicId}.json`, undefined, true);
-                const data = res.ok ? await res.json() : null;
-                if (!isMounted) return;
-                if (Array.isArray(data) && data.length > 0) {
-                    setHasFlow(true);
-                    setFlowStepsCount(data.length);
-                }
-            } catch {}
         };
         loadFlowCount();
         return () => {
@@ -929,7 +1243,7 @@ function TopicPageContent() {
     return (
         <Tabs
             value={activeTab}
-            onValueChange={setActiveTab}
+            onValueChange={handleTabChange}
             className="min-h-[100dvh] bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] font-sans text-slate-900 relative flex flex-col selection:bg-indigo-500 selection:text-white overflow-x-clip"
         >
             {/* Ferah Pastel Arka Plan Işıkları */}
@@ -1014,58 +1328,68 @@ function TopicPageContent() {
 
             <main className="flex-1 w-full">
                 {canShowFlow && (
-                    <TabsContent value="akis" className="m-0 focus:outline-none">
-                        <FlowTab
+                    <TabsContent value="akis" forceMount className="m-0 focus:outline-none data-[state=inactive]:hidden">
+                        {visitedTabs.akis ? (
+                            <FlowTab
+                                courseId={courseId}
+                                unitId={unitId}
+                                topicId={topicId}
+                                title={topicName}
+                                flowStepsCount={flowStepsCount}
+                            />
+                        ) : null}
+                    </TabsContent>
+                )}
+
+                <TabsContent value="ozet" forceMount className="m-0 focus:outline-none data-[state=inactive]:hidden">
+                    {visitedTabs.ozet ? (
+                        <SummaryTab
                             courseId={courseId}
                             unitId={unitId}
                             topicId={topicId}
                             title={topicName}
-                            flowStepsCount={flowStepsCount}
+                            canEdit={canEditSummary}
                         />
-                    </TabsContent>
-                )}
-
-                <TabsContent value="ozet" className="m-0 focus:outline-none">
-                    <SummaryTab
-                        courseId={courseId}
-                        unitId={unitId}
-                        topicId={topicId}
-                        title={topicName}
-                        canEdit={canEditSummary}
-                    />
+                    ) : null}
                 </TabsContent>
 
-                <TabsContent value="notlar" className="m-0 focus:outline-none">
-                    <NotesTab
-                        courseId={courseId}
-                        unitId={unitId}
-                        topicId={topicId}
-                        topicTitle={topicName}
-                        courseName={courseName}
-                        unitName={unitName}
-                    />
+                <TabsContent value="notlar" forceMount className="m-0 focus:outline-none data-[state=inactive]:hidden">
+                    {visitedTabs.notlar ? (
+                        <NotesTab
+                            courseId={courseId}
+                            unitId={unitId}
+                            topicId={topicId}
+                            topicTitle={topicName}
+                            courseName={courseName}
+                            unitName={unitName}
+                        />
+                    ) : null}
                 </TabsContent>
 
-                <TabsContent value="etkinlikler" className="m-0 focus:outline-none">
-                    <GamesTab
-                        courseName={courseName}
-                        unitName={unitName}
-                        topicName={topicName}
-                        courseId={courseId}
-                        unitId={unitId}
-                        topicId={topicId}
-                        onSwitchToWordwall={() => setActiveTab('wordwall')}
-                    />
+                <TabsContent value="etkinlikler" forceMount className="m-0 focus:outline-none data-[state=inactive]:hidden">
+                    {visitedTabs.etkinlikler ? (
+                        <GamesTab
+                            courseName={courseName}
+                            unitName={unitName}
+                            topicName={topicName}
+                            courseId={courseId}
+                            unitId={unitId}
+                            topicId={topicId}
+                            onSwitchToWordwall={() => handleTabChange('wordwall')}
+                        />
+                    ) : null}
                 </TabsContent>
 
-                <TabsContent value="wordwall" className="m-0 focus:outline-none">
-                    <WordwallTab
-                        topicId={topicId}
-                        topicName={topicName}
-                        courseName={courseName}
-                        unitName={unitName}
-                        grade={searchParams.get('className') || searchParams.get('grade') || undefined}
-                    />
+                <TabsContent value="wordwall" forceMount className="m-0 focus:outline-none data-[state=inactive]:hidden">
+                    {visitedTabs.wordwall ? (
+                        <WordwallTab
+                            topicId={topicId}
+                            topicName={topicName}
+                            courseName={courseName}
+                            unitName={unitName}
+                            grade={searchParams.get('className') || searchParams.get('grade') || undefined}
+                        />
+                    ) : null}
                 </TabsContent>
             </main>
         </Tabs>

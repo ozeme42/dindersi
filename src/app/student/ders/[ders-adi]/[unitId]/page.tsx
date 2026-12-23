@@ -15,7 +15,7 @@ import { FullscreenToggle } from "@/components/fullscreen-toggle";
 import { doc, getDoc, getDocFromServer, getDocs, collection, onSnapshot, writeBatch, serverTimestamp, increment, query, orderBy, arrayUnion } from "firebase/firestore";
 import { db } from "@/lib/firebase";
 import { CourseSidebar } from "@/components/course-sidebar";
-import { getCachedSteps, setCachedSteps, isGameStep } from "@/lib/lesson-cache";
+import { getCachedSteps, setCachedSteps } from "@/lib/lesson-cache";
 import { fetchCurriculumFresh } from "@/lib/curriculum-fetch";
 
 type LocalProgress = {
@@ -29,27 +29,57 @@ const EMPTY_TEST_COUNTS = {};
 const MemoizedSidebar = React.memo(CourseSidebar);
 const POINTS_PER_QUESTION = 100;
 
+/**
+ * Manifest'teki hasFlowContent bayrağı, yalnızca alt konularda akış olduğunda da true gelebiliyor.
+ * Öğrenci tarafında "Ünite Akışını Başlat" butonunu yalnızca gerçekten akış içeriği olan ünitelerde
+ * göstermek için statik akış dosyasının varlığını (veya önbelleği) kontrol ederiz.
+ */
+async function detectUnitFlowAvailability(units: Unit[]): Promise<Record<string, boolean>> {
+    const candidates = (units || []).filter(u => Boolean((u as any).hasFlowContent));
+    const entries = await Promise.all(candidates.map(async (unit) => {
+        try {
+            if ((getCachedSteps(unit.id)?.length || 0) > 0) {
+                return [unit.id, true] as const;
+            }
+            const res = await fetch(`/curriculum/flows/${unit.id}.json`, { method: 'HEAD', cache: 'no-store' });
+            return [unit.id, res.ok] as const;
+        } catch {
+            return [unit.id, false] as const;
+        }
+    }));
+    return Object.fromEntries(entries);
+}
+
 function PageContent() {
     const params = useParams();
     const searchParams = useSearchParams();
+    const router = useRouter();
     const { user } = useAuth();
     const courseId = params['ders-adi'] as string;
     const unitIdFromUrl = params.unitId as string;
+    const userId = user?.uid ?? null;
     const { toast } = useToast();
 
     const [course, setCourse] = useState<Course | null>(null);
     const [isLoading, setIsLoading] = useState(true);
+    const [isContentLoading, setIsContentLoading] = useState(false);
+    const [contentSessionKey, setContentSessionKey] = useState(0);
+    const [pendingContent, setPendingContent] = useState<Topic | Unit | null>(null);
+    const [unitFlowAvailability, setUnitFlowAvailability] = useState<Record<string, boolean>>({});
     const [activeContent, setActiveContent] = useState<Topic | Unit | null>(null);
     const [completedTopics, setCompletedTopics] = useState<UserProgress>({});
     const [view, setView] = useState<'map' | 'content'>('map');
     const [localProgressMap, setLocalProgressMap] = useState<{ [topicId: string]: LocalProgress }>({});
     const mainContentRef = useRef<HTMLElement>(null);
     const [isFullscreen, setIsFullscreen] = useState(false);
-    const [isSaving, setIsSaving] = useState(false);
     const { themeMode: globalTheme, setThemeMode: setGlobalTheme } = useTheme();
     const [theme, setTheme] = useState<Theme>('light');
 
-    const startTopicIdFromUrl = useMemo(() => searchParams.get('topicId'), [searchParams]);
+    // Sadece sayfa ilk açıldığında URL'deki topicId'yi dikkate al (sonradan URL'yi biz senkronize ediyoruz).
+    const initialTopicIdFromUrl = useRef<string | null>(searchParams.get('topicId')).current;
+    const courseRequestRef = useRef(0);
+    const contentRequestRef = useRef(0);
+    const savingRef = useRef(false);
     const isTeacher = user?.role === 'teacher' || user?.role === 'superadmin';
 
     // Persist student lesson theme (isolated from teacher smartboard dark default)
@@ -72,10 +102,10 @@ function PageContent() {
 
     const allTopicsInOrder = useMemo(() => {
         if (!course) return [];
-        return (course.units || [])
+        return [...(course.units || [])]
             .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }))
             .flatMap(unit =>
-                (unit.topics || [])
+                [...(unit.topics || [])]
                     .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }))
                     .map(topic => ({ ...topic, unitId: unit.id, unitTitle: unit.title }))
             );
@@ -88,10 +118,10 @@ function PageContent() {
     }, []);
 
     const filterPublishedSteps = useCallback((rawSteps: LessonStep[]): LessonStep[] => {
-        return (rawSteps || []).filter(s => (s.isPublished ?? true) && !isGameStep(s));
+        return (rawSteps || []).filter(s => s.isPublished ?? true);
     }, []);
 
-    const fetchStepsForContent = async (contentId: string, unitId?: string): Promise<LessonStep[]> => {
+    const fetchStepsForContent = useCallback(async (contentId: string, unitId?: string): Promise<LessonStep[]> => {
         const targetUnitId = unitId || unitIdFromUrl;
 
         // 1. CANLI FIRESTORE ÖNCELİĞİ (Sunucudan güncel adımları al; her açılışta son sürüm gelir)
@@ -130,19 +160,20 @@ function PageContent() {
         }
 
         return [];
-    };
+    }, [courseId, unitIdFromUrl, filterPublishedSteps]);
 
     const fetchCourseData = useCallback(async () => {
         if (!courseId) return;
+        const requestId = ++courseRequestRef.current;
         setIsLoading(true);
-        setView('map');
         try {
             const [progressSnap, userSnap, manifestRes] = await Promise.all([
-                user ? getDoc(doc(db, 'users', user.uid, 'progress', courseId)) : Promise.resolve(null),
-                user ? getDoc(doc(db, 'users', user.uid)) : Promise.resolve(null),
+                userId ? getDoc(doc(db, 'users', userId, 'progress', courseId)) : Promise.resolve(null),
+                userId ? getDoc(doc(db, 'users', userId)) : Promise.resolve(null),
                 fetchCurriculumFresh('/curriculum/manifest.json')
             ]);
-            
+            if (requestId !== courseRequestRef.current) return;
+
             const mergedProgress: UserProgress = {};
             if (progressSnap?.exists()) {
                 Object.assign(mergedProgress, progressSnap.data());
@@ -169,7 +200,7 @@ function PageContent() {
                 });
             }
             setCompletedTopics(mergedProgress);
-            
+
             let courseData: Course | undefined;
             if (manifestRes.ok) {
                 const manifest = await manifestRes.json();
@@ -182,6 +213,7 @@ function PageContent() {
             // Fallback: If not in manifest, try fetching from Firestore
             if (!courseData) {
                 const courseDoc = await getDoc(doc(db, 'courses', courseId));
+                if (requestId !== courseRequestRef.current) return;
                 if (courseDoc.exists()) {
                     const cData = { id: courseDoc.id, ...courseDoc.data() } as Course;
                     const unitsSnap = await getDocs(query(collection(db, `courses/${courseId}/units`), orderBy("title", "asc")));
@@ -195,20 +227,48 @@ function PageContent() {
                     courseData = { ...cData, units };
                 }
             }
+            if (requestId !== courseRequestRef.current) return;
 
-            if (!courseData) { setIsLoading(false); return; }
-            courseData.units?.sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
-            courseData.units?.forEach(unit => {
-                unit.topics?.sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
-            });
-            setCourse(courseData);
+            if (!courseData) { return; }
+            const sortedCourse: Course = {
+                ...courseData,
+                units: [...(courseData.units || [])]
+                    .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }))
+                    .map(unit => ({
+                        ...unit,
+                        topics: [...(unit.topics || [])]
+                            .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }))
+                    }))
+            };
+            const availability = await detectUnitFlowAvailability(sortedCourse.units || []);
+            if (requestId !== courseRequestRef.current) return;
+            setUnitFlowAvailability(availability);
+            setCourse(sortedCourse);
         } catch (error: any) {
             console.error("Ders verisi alınırken hata:", error);
-            toast({ title: "Veri Hatası", description: error.message, variant: "destructive" });
+            if (requestId === courseRequestRef.current) {
+                toast({ title: "Veri Hatası", description: error.message, variant: "destructive" });
+            }
         } finally {
-            setIsLoading(false);
+            if (requestId === courseRequestRef.current) {
+                setIsLoading(false);
+            }
         }
-    }, [courseId, user, startTopicIdFromUrl, unitIdFromUrl, toast]);
+    }, [courseId, userId, toast]);
+
+    // Ders değişince tüm ders durumunu sıfırla (kullanıcı belgesi güncellendiğinde tetiklenmez).
+    useEffect(() => {
+        courseRequestRef.current += 1;
+        contentRequestRef.current += 1;
+        setCourse(null);
+        setActiveContent(null);
+        setCompletedTopics({});
+        setLocalProgressMap({});
+        setUnitFlowAvailability({});
+        setPendingContent(null);
+        setIsContentLoading(false);
+        setView('map');
+    }, [courseId]);
 
     useEffect(() => { fetchCourseData(); }, [fetchCourseData]);
 
@@ -221,26 +281,34 @@ function PageContent() {
     }, []);
 
     useEffect(() => {
-        if (isLoading || allTopicsInOrder.length === 0 || activeContent) return;
-        const preloadContent = async (content: Topic | Unit) => {
+        if (isLoading || isContentLoading || allTopicsInOrder.length === 0 || activeContent) return;
+        let cancelled = false;
+        const requestId = ++contentRequestRef.current;
+
+        const preloadTarget = async (content: Topic | Unit, openContent: boolean) => {
             const uId = (content as any).unitId || ('topics' in content ? content.id : unitIdFromUrl);
             const steps = await fetchStepsForContent(content.id, uId);
+            if (cancelled || requestId !== contentRequestRef.current) return;
             setActiveContent({ ...content, steps });
-            if (startTopicIdFromUrl) setView('content');
+            if (openContent) setView('content');
         };
-        if (startTopicIdFromUrl) {
-            const initialTopic = allTopicsInOrder.find(t => t.id === startTopicIdFromUrl);
-            if (initialTopic) { preloadContent(initialTopic); return; }
+
+        if (initialTopicIdFromUrl) {
+            const initialTopic = allTopicsInOrder.find(t => t.id === initialTopicIdFromUrl);
+            if (initialTopic) {
+                void preloadTarget(initialTopic, true);
+                return () => { cancelled = true; };
+            }
         }
         const unitTopics = allTopicsInOrder.filter(t => t.unitId === unitIdFromUrl);
         const searchPool = unitTopics.length > 0 ? unitTopics : allTopicsInOrder;
         const firstUncompletedTopic = searchPool.find(t => !isTopicCompleted(t.id));
         const targetTopic = firstUncompletedTopic || searchPool[0] || allTopicsInOrder[0];
         if (targetTopic) {
-            const uId = (targetTopic as any).unitId || unitIdFromUrl;
-            fetchStepsForContent(targetTopic.id, uId).then(steps => setActiveContent({ ...targetTopic, steps }));
+            void preloadTarget(targetTopic, false);
         }
-    }, [isLoading, allTopicsInOrder, activeContent, isTopicCompleted, startTopicIdFromUrl, unitIdFromUrl]);
+        return () => { cancelled = true; };
+    }, [isLoading, isContentLoading, allTopicsInOrder, activeContent, isTopicCompleted, fetchStepsForContent, unitIdFromUrl, initialTopicIdFromUrl]);
 
     const activeContentData = useMemo(() => {
         if (!course || !activeContent) return null;
@@ -250,49 +318,131 @@ function PageContent() {
         return { type: isUnit ? 'unit' : 'topic', data: activeContent, unitId, courseTitle: course.title, unitTitle } as const;
     }, [course, activeContent]);
 
-    const handleSelectContent = useCallback(async (content: Topic | Unit) => {
-        setIsLoading(true);
-        const uId = (content as any).unitId || ('topics' in content ? content.id : unitIdFromUrl);
-        const steps = await fetchStepsForContent(content.id, uId);
-        setActiveContent({ ...content, steps });
+    const syncContentUrl = useCallback((content: Topic | Unit, targetUnitId?: string) => {
+        if (typeof window === 'undefined') return;
+        const isUnit = 'topics' in content;
+        const selectedUnitId = targetUnitId || (content as any).unitId || (isUnit ? content.id : unitIdFromUrl);
+        const basePath = `/student/ders/${courseId}/${selectedUnitId}`;
+        const nextUrl = isUnit ? basePath : `${basePath}?topicId=${encodeURIComponent(content.id)}`;
+        const currentUrl = `${window.location.pathname}${window.location.search}`;
+        if (currentUrl !== nextUrl) {
+            router.replace(nextUrl, { scroll: false });
+        }
+    }, [courseId, unitIdFromUrl, router]);
+
+    const handleSelectContent = useCallback(async (content: Topic | Unit, options?: { updateUrl?: boolean }) => {
+        if (!content?.id) return;
+        const isUnit = 'topics' in content;
+        if (isUnit && unitFlowAvailability[content.id] === false) {
+            toast({
+                title: 'Ünite Akışı Hazır Değil',
+                description: 'Bu ünitenin akış içeriği henüz yayınlanmamış. Konulardan devam edebilirsin.'
+            });
+            return;
+        }
+        const uId = (content as any).unitId || (isUnit ? content.id : unitIdFromUrl);
+        const requestId = ++contentRequestRef.current;
+        const prevView = view;
+        const prevActive = activeContent;
+        setPendingContent(content);
+        setIsContentLoading(true);
         setView('content');
-        if (window.innerWidth < 768) window.scrollTo(0, 0);
-        setIsLoading(false);
-    }, [unitIdFromUrl]);
+        setContentSessionKey(prev => prev + 1);
+        if (typeof window !== 'undefined' && window.innerWidth < 768) window.scrollTo(0, 0);
+        try {
+            const steps = await fetchStepsForContent(content.id, uId);
+            if (requestId !== contentRequestRef.current) return;
+            if (isUnit && steps.length === 0) {
+                setPendingContent(null);
+                setIsContentLoading(false);
+                setView(prevView);
+                setActiveContent(prevActive);
+                setUnitFlowAvailability(prev => ({ ...prev, [content.id]: false }));
+                toast({
+                    title: 'Ünite Akışı Hazır Değil',
+                    description: 'Bu ünitenin akış içeriği henüz yayınlanmamış. Konulardan devam edebilirsin.'
+                });
+                return;
+            }
+            setActiveContent({ ...content, steps });
+            setIsContentLoading(false);
+            setPendingContent(null);
+            if (options?.updateUrl !== false) syncContentUrl(content, uId);
+        } catch (error) {
+            if (requestId !== contentRequestRef.current) return;
+            console.error('Konu içeriği yüklenemedi:', error);
+            setIsContentLoading(false);
+            setPendingContent(null);
+            setView(prevView);
+            setActiveContent(prevActive);
+            toast({
+                title: 'İçerik Yüklenemedi',
+                description: 'Lütfen tekrar deneyin.',
+                variant: 'destructive'
+            });
+        }
+    }, [unitIdFromUrl, unitFlowAvailability, toast, view, activeContent, fetchStepsForContent, syncContentUrl]);
 
     const onProgressUpdate = useCallback((topicId: string, newProgress: LocalProgress) => {
         setLocalProgressMap(prev => ({ ...prev, [topicId]: newProgress }));
     }, []);
 
-    const handleTopicComplete = async (contentId: string, score: number) => {
-        if (!user || !course || !activeContentData || isSaving) return;
-        setIsSaving(true);
-        const isUnitFlow = activeContentData.type === 'unit';
-        const currentCompletionData = completedTopics[contentId];
-        const currentCompletionCount = currentCompletionData ? (currentCompletionData.completionCount || 0) : 0;
-        let totalScore = 0;
-        let toastTitle = "İçerik Tamamlandı!", toastDescription = "Tebrikler, bu bölümü başarıyla bitirdin!";
-        if (currentCompletionCount < 2) {
-            totalScore = score;
-            toastTitle = currentCompletionCount === 0 ? "Harika! Bölüm Bitti!" : "Bölüm Tekrarı!";
-            toastDescription = `Tebrikler! Bu dersten toplam ${score} Puan kazandın!`;
-        } else {
-            totalScore = 0;
-            toastDescription = "Bu bölümü daha önce tamamladığın için tekrar puan kazanmadın.";
-        }
-        if (user.role !== 'student') {
+    const navigateAfterCompletion = useCallback(async (contentId: string, isUnitFlow: boolean) => {
+        const mapPath = `/student/ders/${courseId}/${activeContentData?.unitId || unitIdFromUrl}`;
+        if (isUnitFlow) {
             setView('map');
-            toast({ title: "Bölüm Tamamlandı (Öğretmen Modu)", description: "Puanlar sadece öğrenciler için kaydedilir." });
-            setIsSaving(false);
+            router.replace(mapPath, { scroll: false });
             return;
         }
+        const currentIndex = allTopicsInOrder.findIndex(t => t.id === contentId);
+        const nextTopic = currentIndex !== -1 ? allTopicsInOrder[currentIndex + 1] : undefined;
+        if (nextTopic) {
+            await handleSelectContent(nextTopic);
+            return;
+        }
+        // Son konu tamamlandı: mobilde haritaya dönülür, masaüstünde bitiş ekranı görünür kalır.
+        setView('map');
+        router.replace(mapPath, { scroll: false });
+    }, [activeContentData?.unitId, allTopicsInOrder, courseId, handleSelectContent, router, unitIdFromUrl]);
+
+    const handleTopicComplete = async (contentId: string, score: number) => {
+        if (!course || !activeContentData) return;
+        if (savingRef.current) return;
+        const isUnitFlow = activeContentData.type === 'unit';
+
+        if (!user) {
+            toast({
+                title: 'Giriş Yapılmadı',
+                description: 'Puanlarını kaydetmek için öğrenci hesabınla giriş yapmalısın.'
+            });
+            await navigateAfterCompletion(contentId, isUnitFlow);
+            return;
+        }
+
+        if (user.role !== 'student') {
+            setView('map');
+            router.replace(`/student/ders/${courseId}/${activeContentData.unitId || unitIdFromUrl}`, { scroll: false });
+            toast({ title: "Bölüm Tamamlandı (Öğretmen Modu)", description: "Puanlar sadece öğrenciler için kaydedilir." });
+            return;
+        }
+
+        savingRef.current = true;
+        const currentCompletionData = completedTopics[contentId];
+        const currentCompletionCount = currentCompletionData ? (currentCompletionData.completionCount || 0) : 0;
+        const newCompletionCount = currentCompletionCount + 1;
+        const willEarnPoints = currentCompletionCount < 2;
+        const totalScore = willEarnPoints ? score : 0;
+        const toastTitle = currentCompletionCount === 0 ? "Harika! Bölüm Bitti!" : "Bölüm Tekrarı!";
+        const toastDescription = willEarnPoints
+            ? `Tebrikler! Bu dersten toplam ${score} Puan kazandın!`
+            : "Bu bölümü daha önce tamamladığın için tekrar puan kazanmadın.";
+
         try {
             const batch = writeBatch(db);
             const progressRef = doc(db, 'users', user.uid, 'progress', course.id);
             const userRef = doc(db, 'users', user.uid);
-            const newCompletionCount = currentCompletionCount + 1;
             batch.set(progressRef, { [contentId]: { completionCount: newCompletionCount, lastCompleted: serverTimestamp() } }, { merge: true });
-            
+
             const userUpdates: Record<string, any> = {
                 completedTopics: arrayUnion(contentId),
                 [`topicCompletionCounts.${contentId}`]: newCompletionCount
@@ -312,23 +462,50 @@ function PageContent() {
             }
             await batch.commit();
             setCompletedTopics(prev => ({ ...prev, [contentId]: { completionCount: newCompletionCount, lastCompleted: new Date().toISOString() } }));
+            setLocalProgressMap(prev => { const n = { ...prev }; delete n[contentId]; return n; });
             toast({ title: toastTitle, description: toastDescription, duration: 5000 });
         } catch (error) {
             console.error("Error saving progress:", error);
-            toast({ title: "Hata", description: "İlerleme kaydedilemedi.", variant: "destructive" });
+            toast({ title: "Hata", description: "İlerleme kaydedilemedi. Lütfen tekrar dene.", variant: "destructive" });
+            throw error;
         } finally {
-            setIsSaving(false);
+            savingRef.current = false;
         }
-        setLocalProgressMap(prev => { const n = { ...prev }; delete n[contentId]; return n; });
-        const currentIndex = allTopicsInOrder.findIndex(t => t.id === (isUnitFlow ? null : contentId));
-        if (currentIndex !== -1 && currentIndex < allTopicsInOrder.length - 1) {
-            const nextTopic = allTopicsInOrder[currentIndex + 1];
-            const prevTopic = allTopicsInOrder[currentIndex];
-            const isNextUnlocked = isTeacher || prevTopic.id === contentId || isTopicUnlocked(nextTopic.id);
-            if (isNextUnlocked) { handleSelectContent(nextTopic); return; }
-        }
-        setView('map');
+
+        await navigateAfterCompletion(contentId, isUnitFlow);
     };
+
+    const handleContinueActive = useCallback(() => {
+        if (!activeContentData) return;
+        const content = activeContentData.data;
+        if (isTopicCompleted(content.id)) {
+            void handleSelectContent(content, { updateUrl: true });
+            return;
+        }
+        setView('content');
+        syncContentUrl(content, activeContentData.unitId);
+        if (typeof window !== 'undefined' && window.innerWidth < 768) window.scrollTo(0, 0);
+    }, [activeContentData, isTopicCompleted, handleSelectContent, syncContentUrl]);
+
+    const handleBackToMap = useCallback(() => {
+        setView('map');
+        const basePath = `/student/ders/${courseId}/${activeContentData?.unitId || unitIdFromUrl}`;
+        if (typeof window !== 'undefined' && window.location.search) {
+            router.replace(basePath, { scroll: false });
+        }
+    }, [activeContentData?.unitId, courseId, router, unitIdFromUrl]);
+
+    const isUnitFlowAvailable = useCallback((unit: Unit) => {
+        const known = unitFlowAvailability[unit.id];
+        if (typeof known === 'boolean') return known;
+        return Boolean((unit as any).hasFlowContent);
+    }, [unitFlowAvailability]);
+
+    const hasNextTopic = useMemo(() => {
+        if (!activeContentData || activeContentData.type !== 'topic') return false;
+        const idx = allTopicsInOrder.findIndex(t => t.id === activeContentData.data.id);
+        return idx !== -1 && idx < allTopicsInOrder.length - 1;
+    }, [activeContentData, allTopicsInOrder]);
 
     const handleLocalMultiAnswer = useCallback((stepIndex: number, questionIndex: number, selectedAnswer: boolean) => {
         if (!activeContentData) return;
@@ -389,6 +566,19 @@ function PageContent() {
         });
         return `/konu/${course.id}/${activeContentData.unitId}/${activeContentData.data.id}?${params.toString()}`;
     }, [course, activeContentData]);
+
+    const isActiveContentCompleted = Boolean(activeContentData && isTopicCompleted(activeContentData.data.id));
+    const headerTitle = isContentLoading
+        ? (pendingContent?.title || 'Yükleniyor...')
+        : (activeContentData?.data.title || '');
+    const headerUnitTitle = isContentLoading
+        ? (pendingContent && 'topics' in pendingContent ? pendingContent.title : (activeContentData?.unitTitle || activeUnitObj?.title || 'Ünite'))
+        : (activeContentData?.unitTitle || 'Ünite');
+    const activeTopicForSidebar = isContentLoading
+        ? (pendingContent && !('topics' in pendingContent) ? (pendingContent as Topic) : null)
+        : (activeContentData?.type === 'topic' ? activeContent : null);
+    const pendingContentId = isContentLoading ? (pendingContent?.id ?? null) : null;
+    const visibleKonuUrl = isContentLoading ? null : konuUrl;
 
     if (isLoading) {
         return (
@@ -483,11 +673,11 @@ function PageContent() {
                                 <div className="flex items-center gap-2">
                                     <button
                                         type="button"
-                                        onClick={() => setView('content')}
+                                        onClick={handleContinueActive}
                                         className="flex-1 h-10 rounded-xl bg-white text-emerald-700 font-black text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.98] transition-transform cursor-pointer"
                                     >
                                         <Play className="w-4 h-4 fill-emerald-600" />
-                                        <span>Derse Devam Et</span>
+                                        <span>{isActiveContentCompleted ? 'Tekrar Et' : 'Derse Devam Et'}</span>
                                         <ChevronRight className="w-4 h-4" />
                                     </button>
                                     {konuUrl && (
@@ -506,10 +696,12 @@ function PageContent() {
 
                     <MemoizedSidebar
                         course={course}
-                        activeTopic={activeContentData?.type === 'topic' ? activeContent : null}
+                        activeTopic={activeTopicForSidebar}
                         activeUnitId={activeUnitObj?.id || unitIdFromUrl}
                         onSelectTopic={(topic) => handleSelectContent(topic)}
                         onSelectUnitFlow={(unit) => handleSelectContent(unit)}
+                        isUnitFlowAvailable={isUnitFlowAvailable}
+                        pendingContentId={pendingContentId}
                         isTopicUnlocked={isTopicUnlocked}
                         isTopicCompleted={isTopicCompleted}
                         topicProgress={localProgressMap}
@@ -536,16 +728,16 @@ function PageContent() {
                                         : "bg-emerald-50 border-emerald-200 text-emerald-700"
                                 )}>
                                     <GraduationCap className="w-3.5 h-3.5" />
-                                    <span className="truncate max-w-[200px]">{activeContentData.unitTitle || 'Ünite'}</span>
+                                    <span className="truncate max-w-[200px]">{headerUnitTitle}</span>
                                 </span>
                                 <h1 className={cn("font-black text-sm truncate", titleColor)}>
-                                    {activeContentData.data.title}
+                                    {headerTitle}
                                 </h1>
                             </div>
                             <div className="flex items-center gap-2 shrink-0">
-                                {konuUrl && (
+                                {visibleKonuUrl && (
                                     <Link
-                                        href={konuUrl}
+                                        href={visibleKonuUrl}
                                         className={cn(
                                             "inline-flex items-center gap-1.5 h-9 px-3 rounded-xl font-extrabold text-xs border transition-all",
                                             theme === 'dark'
@@ -571,7 +763,7 @@ function PageContent() {
                             <Button
                                 variant="ghost"
                                 size="sm"
-                                onClick={() => setView('map')}
+                                onClick={handleBackToMap}
                                 className={cn("h-9 px-2.5 rounded-xl gap-1 font-black text-xs shrink-0 cursor-pointer", mobileBackBtn)}
                             >
                                 <ChevronLeft className="h-4 w-4" />
@@ -579,16 +771,20 @@ function PageContent() {
                             </Button>
 
                             <div className="flex items-center justify-center gap-1.5 min-w-0 flex-1 overflow-hidden px-1">
-                                <GraduationCap className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
+                                {isContentLoading ? (
+                                    <Loader2 className="w-3.5 h-3.5 text-emerald-500 shrink-0 animate-spin" />
+                                ) : (
+                                    <GraduationCap className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
+                                )}
                                 <p className={cn("font-black text-xs truncate", titleColor)}>
-                                    {activeContentData?.data.title}
+                                    {headerTitle}
                                 </p>
                             </div>
 
                             <div className="flex items-center gap-1.5 shrink-0">
-                                {konuUrl && (
+                                {visibleKonuUrl && (
                                     <Link
-                                        href={konuUrl}
+                                        href={visibleKonuUrl}
                                         aria-label="Konu Özeti"
                                         className={cn("h-9 w-9 rounded-xl flex items-center justify-center transition-colors", backBtnCls)}
                                     >
@@ -612,9 +808,24 @@ function PageContent() {
                     )}
 
                     <div className="flex-1 min-h-0 relative w-full flex flex-col overflow-hidden">
-                        {activeContentData ? (
+                        {isContentLoading ? (
+                            <div className="flex h-full w-full items-center justify-center p-6">
+                                <div className="flex flex-col items-center gap-4 text-center">
+                                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-emerald-500/20">
+                                        <Loader2 className="h-7 w-7 text-white animate-spin" />
+                                    </div>
+                                    <div className="space-y-1">
+                                        <p className={cn("font-black text-sm", titleColor)}>İçerik Yükleniyor...</p>
+                                        {pendingContent?.title && (
+                                            <p className={cn("text-xs font-bold", subColor)}>{pendingContent.title}</p>
+                                        )}
+                                    </div>
+                                </div>
+                            </div>
+                        ) : activeContentData ? (
                             <div className={cn("w-full h-full flex-1 min-h-0 flex flex-col", theme === "dark" ? "dark" : "")}>
                                 <LessonContentViewer
+                                    key={`${activeContentData.data.id}-${contentSessionKey}`}
                                     topic={activeContentData.data}
                                     courseId={course.id}
                                     unitId={activeContentData.unitId}
@@ -629,6 +840,11 @@ function PageContent() {
                                     isTeacherMode={false}
                                     animationSpeed="normal"
                                     presentationTheme={theme === 'dark' ? 'cosmic-dark' : 'clean-light'}
+                                    completeButtonText={
+                                        !hasNextTopic
+                                            ? (activeContentData.type === 'unit' ? 'Üniteyi Tamamla' : 'Dersi Tamamla')
+                                            : undefined
+                                    }
                                 />
                             </div>
                         ) : (

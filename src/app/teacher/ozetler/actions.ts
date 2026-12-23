@@ -18,8 +18,18 @@ import {
 } from '@/lib/structured-summary';
 import {
     buildRefineStructuredSummaryPrompt,
-    buildStructuredSummaryPrompt,
+    buildRepairStructuredSummaryPrompt,
 } from '@/ai/flows/structured-summary-prompt';
+import {
+    createSyntheticIssue,
+    evaluateAndRepairStructuredSummary,
+    generateStructuredSummaryWithQuality,
+} from '@/ai/structured-summary-generator';
+import {
+    toOzetQualitySummary,
+    validateStructuredSummaryStandard,
+    type OzetQualitySummary,
+} from '@/lib/structured-summary-standard';
 
 export interface OzetItem {
     id: string;
@@ -447,7 +457,7 @@ export async function generateOzetWithAi(params: {
     topicTitles?: string[];
     apiKey?: string;
     modelName?: string;
-}): Promise<{ success: boolean; htmlContent?: string; error?: string }> {
+}): Promise<{ success: boolean; htmlContent?: string; error?: string; quality?: OzetQualitySummary }> {
     const { title, type, sourceText, grade, courseTitle, unitTitle, topicTitles, apiKey: customKey, modelName: customModel } = params;
 
     try {
@@ -463,40 +473,35 @@ export async function generateOzetWithAi(params: {
         }
 
         const isUnit = type === 'unit';
-        const displayGrade = grade ? `${grade}. Sınıf` : 'Ortaokul';
         const displayTitle = (isUnit ? (unitTitle || title) : title).toUpperCase();
-        const displayCourse = courseTitle || 'Din Kültürü ve Ahlak Bilgisi';
 
-        const prompt = buildStructuredSummaryPrompt({
-            title,
-            type,
-            sourceText,
-            grade,
-            courseTitle,
-            unitTitle,
-            topicTitles,
-        });
-
-        const generatedRaw = await runGeminiWithFallback({
+        const generated = await generateStructuredSummaryWithQuality({
             apiKey: cleanKey,
-            primaryModel: modelName,
-            prompt,
-            generationConfig: {
-                responseMimeType: 'application/json',
-                temperature: 0.35,
+            modelName,
+            promptParams: {
+                title,
+                type,
+                sourceText,
+                grade,
+                courseTitle,
+                unitTitle,
+                topicTitles,
             },
         });
 
-        const parsedStructured = parseStructuredSummary(generatedRaw);
-        const formattedHtml = parsedStructured
-            ? serializeStructuredSummaryToHtml(parsedStructured)
-            : formatNotebookSheetHtml(generatedRaw, {
+        const formattedHtml = generated.summary
+            ? serializeStructuredSummaryToHtml(generated.summary)
+            : formatNotebookSheetHtml(generated.rawText, {
                 title: isUnit ? (unitTitle || title) : title,
                 grade,
                 courseTitle
             });
 
-        return { success: true, htmlContent: formattedHtml };
+        return {
+            success: true,
+            htmlContent: formattedHtml,
+            quality: generated.quality ? toOzetQualitySummary(generated.quality) : undefined,
+        };
     } catch (err: any) {
         console.error('Error generating summary with AI:', err);
         return { success: false, error: err.message || 'Yapay zeka ile özet üretilirken bir hata oluştu.' };
@@ -517,7 +522,7 @@ export async function refineOzetWithAi(params: {
     sourceText?: string;
     apiKey?: string;
     modelName?: string;
-}): Promise<{ success: boolean; htmlContent?: string; error?: string }> {
+}): Promise<{ success: boolean; htmlContent?: string; error?: string; quality?: OzetQualitySummary }> {
     const { currentHtml, instruction, title, type, grade, courseTitle, sourceText, apiKey: customKey, modelName: customModel } = params;
 
     if (!currentHtml || !currentHtml.trim()) {
@@ -543,10 +548,17 @@ export async function refineOzetWithAi(params: {
         const existingStructured = parseStructuredSummary(currentHtml);
 
         if (existingStructured) {
+            const effectiveType: 'topic' | 'unit' =
+                existingStructured.type === 'unit' || type === 'unit' ? 'unit' : 'topic';
+            const currentReport = validateStructuredSummaryStandard(existingStructured, {
+                type: effectiveType,
+                grade,
+            });
             const structuredPrompt = buildRefineStructuredSummaryPrompt({
                 currentSummary: existingStructured,
                 instruction,
                 sourceText,
+                issues: currentReport.errorCount > 0 ? currentReport.issues : undefined,
             });
             const refinedRaw = await runGeminiWithFallback({
                 apiKey: cleanKey,
@@ -557,9 +569,56 @@ export async function refineOzetWithAi(params: {
                     temperature: 0.3,
                 },
             });
-            const parsedRefined = parseStructuredSummary(refinedRaw);
+            let parsedRefined = parseStructuredSummary(refinedRaw);
+
+            if (!parsedRefined) {
+                // JSON recovery: ask the repair prompt to apply the same teacher instruction cleanly.
+                try {
+                    const recoveryRaw = await runGeminiWithFallback({
+                        apiKey: cleanKey,
+                        primaryModel: modelName,
+                        prompt: buildRepairStructuredSummaryPrompt({
+                            summary: existingStructured,
+                            issues: [
+                                createSyntheticIssue(
+                                    'INVALID_REFINE_JSON',
+                                    'summary',
+                                    'Önceki düzenleme yanıtı geçerli JSON değildi. Öğretmen talimatını mevcut özete uygulayarak geçerli JSON döndür.'
+                                ),
+                            ],
+                            type: effectiveType,
+                            grade,
+                            courseTitle,
+                            sourceText,
+                            instruction,
+                        }),
+                        generationConfig: {
+                            responseMimeType: 'application/json',
+                            temperature: 0.25,
+                        },
+                    });
+                    parsedRefined = parseStructuredSummary(recoveryRaw);
+                } catch (recoveryErr: any) {
+                    console.warn('Structured refine recovery warning:', recoveryErr?.message || recoveryErr);
+                }
+            }
+
             if (parsedRefined) {
-                return { success: true, htmlContent: serializeStructuredSummaryToHtml(parsedRefined) };
+                const evaluated = await evaluateAndRepairStructuredSummary({
+                    apiKey: cleanKey,
+                    modelName,
+                    summary: parsedRefined,
+                    type: effectiveType,
+                    grade,
+                    courseTitle,
+                    sourceText,
+                    instruction,
+                });
+                return {
+                    success: true,
+                    htmlContent: serializeStructuredSummaryToHtml(evaluated.summary),
+                    quality: toOzetQualitySummary(evaluated.quality),
+                };
             }
         }
 

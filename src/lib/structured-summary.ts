@@ -42,6 +42,7 @@ export interface StructuredSummaryNoteGroup {
 export interface StructuredSummaryV2 {
   schema: 'dindersi-structured-summary-v2';
   version: 2;
+  standardVersion?: string;
   type?: 'topic' | 'unit';
   header: {
     grade: string;
@@ -67,6 +68,62 @@ const SCRIPT_ID = 'structured-summary-v2';
 
 const CONCEPT_CYCLE: ConceptColor[] = ['amber', 'emerald', 'sky', 'rose', 'violet', 'orange'];
 const SECTION_CYCLE: SectionThemeColor[] = ['sky', 'rose', 'violet', 'amber', 'emerald', 'indigo'];
+
+const SUMMARY_TYPO_FIXES: Array<[RegExp, string]> = [
+  [/İndirilüş/g, 'İndiriliş'],
+  [/indirilüş/g, 'indiriliş'],
+  [/İNDİRİLÜŞ/g, 'İNDİRİLİŞ'],
+  [/Ayetelkkürsi/g, 'Ayetelkürsi'],
+  [/ayetelkkürsi/g, 'ayetelkürsi'],
+  [/Ayetel Kürsi/g, 'Ayetelkürsi'],
+  [/ayetel kürsi/g, 'ayetelkürsi'],
+  [/AYETEL\s*K?KÜRSİ/g, 'AYETELKÜRSİ'],
+];
+
+function cleanSummaryText(value: unknown): string {
+  let text = String(value ?? '')
+    .replace(/[\u200B-\u200D\uFEFF]/g, '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/__([^_]+)__/g, '$1')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\s*\n\s*/g, ' ')
+    .trim();
+  for (const [pattern, replacement] of SUMMARY_TYPO_FIXES) {
+    text = text.replace(pattern, replacement);
+  }
+  return text;
+}
+
+function summaryCompareKey(value: string): string {
+  return cleanSummaryText(value)
+    .toLocaleLowerCase('tr')
+    .replace(/[’‘`´]/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function summaryHighlightPresent(keyword: string, text: string): boolean {
+  const needle = summaryCompareKey(keyword);
+  if (!needle) return false;
+  return summaryCompareKey(text).includes(needle);
+}
+
+function cleanHighlightWords(rawWords: unknown, text: string): string[] | undefined {
+  if (!Array.isArray(rawWords)) return undefined;
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const raw of rawWords) {
+    const word = cleanSummaryText(raw);
+    if (!word || word.length < 2) continue;
+    const key = summaryCompareKey(word);
+    if (seen.has(key)) continue;
+    if (!summaryHighlightPresent(word, text)) continue;
+    seen.add(key);
+    result.push(word);
+    if (result.length >= 4) break;
+  }
+  return result.length > 0 ? result : undefined;
+}
 
 function escapeHtml(text: string): string {
   return String(text || '')
@@ -101,61 +158,78 @@ export function normalizeStructuredSummary(raw: any): StructuredSummaryV2 | null
   if (!raw || typeof raw !== 'object') return null;
 
   const headerObj = raw.header && typeof raw.header === 'object' ? raw.header : {};
-  const title = String(headerObj.title || raw.title || '').trim();
+  const title = cleanSummaryText(headerObj.title || raw.title || '');
   if (!title) return null;
 
+  const seenConceptKeys = new Set<string>();
   const concepts: StructuredSummaryConcept[] = Array.isArray(raw.concepts)
     ? raw.concepts
-        .map((c: any, idx: number): StructuredSummaryConcept | null => {
+        .map((c: any): StructuredSummaryConcept | null => {
           if (!c || typeof c !== 'object') return null;
-          const term = String(c.term || c.concept || '').trim();
-          const definition = String(c.definition || c.desc || '').trim();
+          const term = cleanSummaryText(c.term || c.concept || '');
+          const definition = cleanSummaryText(c.definition || c.desc || c.description || '');
           if (!term || !definition) return null;
-          const color: ConceptColor = CONCEPT_CYCLE.includes(c.color) ? c.color : CONCEPT_CYCLE[idx % CONCEPT_CYCLE.length];
+          const key = summaryCompareKey(term);
+          if (seenConceptKeys.has(key)) return null;
+          seenConceptKeys.add(key);
           return {
             term,
             definition,
-            highlightKeyword: c.highlightKeyword ? String(c.highlightKeyword).trim() : undefined,
-            color,
+            highlightKeyword: c.highlightKeyword ? cleanSummaryText(c.highlightKeyword) : undefined,
+            color: CONCEPT_CYCLE.includes(c.color) ? c.color : undefined,
           };
         })
         .filter((x: StructuredSummaryConcept | null): x is StructuredSummaryConcept => x !== null)
+        .map((c: StructuredSummaryConcept, idx: number) => ({
+          ...c,
+          color: (c.color || CONCEPT_CYCLE[idx % CONCEPT_CYCLE.length]) as ConceptColor,
+        }))
     : [];
 
+  const seenSectionKeys = new Set<string>();
   const sections: StructuredSummarySection[] = Array.isArray(raw.sections)
     ? raw.sections
-        .map((s: any, idx: number): StructuredSummarySection | null => {
+        .map((s: any): StructuredSummarySection | null => {
           if (!s || typeof s !== 'object') return null;
-          const sTitle = String(s.title || '').trim();
+          const sTitle = cleanSummaryText(s.title || '');
+          if (!sTitle) return null;
+          const sectionKey = summaryCompareKey(sTitle);
+          if (seenSectionKeys.has(sectionKey)) return null;
+          seenSectionKeys.add(sectionKey);
+
+          const seenItemKeys = new Set<string>();
           const items: StructuredSummarySectionItem[] = Array.isArray(s.items)
             ? s.items
                 .map((it: any): StructuredSummarySectionItem | null => {
                   if (!it || typeof it !== 'object') return null;
-                  const label = String(it.label || it.title || '').trim();
-                  const text = String(it.text || it.description || '').trim();
+                  const label = cleanSummaryText(it.label || it.title || '');
+                  const text = cleanSummaryText(it.text || it.description || '');
                   if (!text && !label) return null;
+                  const resolvedText = text || label;
+                  const itemKey = summaryCompareKey(resolvedText);
+                  if (seenItemKeys.has(itemKey)) return null;
+                  seenItemKeys.add(itemKey);
                   return {
                     label: label || 'Bilgi',
-                    text: text || label,
-                    highlightWords: Array.isArray(it.highlightWords)
-                      ? it.highlightWords.map((w: any) => String(w).trim()).filter(Boolean)
-                      : undefined,
+                    text: resolvedText,
+                    highlightWords: cleanHighlightWords(it.highlightWords, resolvedText),
                   };
                 })
                 .filter((x: StructuredSummarySectionItem | null): x is StructuredSummarySectionItem => x !== null)
             : [];
-          if (!sTitle || items.length === 0) return null;
-          const themeColor: SectionThemeColor = SECTION_CYCLE.includes(s.themeColor)
-            ? s.themeColor
-            : SECTION_CYCLE[idx % SECTION_CYCLE.length];
+          if (items.length === 0) return null;
           return {
             title: sTitle,
-            subtitle: s.subtitle ? String(s.subtitle).trim() : undefined,
-            themeColor,
+            subtitle: s.subtitle ? cleanSummaryText(s.subtitle) : undefined,
+            themeColor: SECTION_CYCLE.includes(s.themeColor) ? s.themeColor : undefined,
             items,
           };
         })
         .filter((x: StructuredSummarySection | null): x is StructuredSummarySection => x !== null)
+        .map((s: StructuredSummarySection, idx: number) => ({
+          ...s,
+          themeColor: (s.themeColor || SECTION_CYCLE[idx % SECTION_CYCLE.length]) as SectionThemeColor,
+        }))
     : [];
 
   if (concepts.length === 0 && sections.length === 0) return null;
@@ -163,41 +237,60 @@ export function normalizeStructuredSummary(raw: any): StructuredSummaryV2 | null
   let comparisonTable: StructuredSummaryTable | null = null;
   if (raw.comparisonTable && typeof raw.comparisonTable === 'object') {
     const headers = Array.isArray(raw.comparisonTable.headers)
-      ? raw.comparisonTable.headers.map((h: any) => String(h).trim()).filter(Boolean)
+      ? raw.comparisonTable.headers.map((h: any) => cleanSummaryText(h)).filter(Boolean)
       : [];
-    const rows = Array.isArray(raw.comparisonTable.rows)
+    const rawRows = Array.isArray(raw.comparisonTable.rows)
       ? raw.comparisonTable.rows
           .filter((r: any) => Array.isArray(r) && r.length > 0)
-          .map((r: any[]) => r.map((cell) => String(cell ?? '').trim()))
+          .map((r: any[]) => r.map((cell) => cleanSummaryText(cell)))
+          .filter((r: string[]) => r.some((cell) => cell.length > 0))
       : [];
-    if (headers.length > 0 && rows.length > 0) {
+    if (headers.length >= 2 && rawRows.length > 0) {
+      const rows = rawRows.map((row: string[]) => {
+        const normalizedRow = row.slice(0, headers.length);
+        while (normalizedRow.length < headers.length) normalizedRow.push('');
+        return normalizedRow;
+      });
       comparisonTable = {
-        title: String(raw.comparisonTable.title || 'Karşılaştırma ve Özet Tablosu').trim(),
+        title: cleanSummaryText(raw.comparisonTable.title) || 'Karşılaştırma ve Özet Tablosu',
         headers,
         rows,
       };
     }
   }
 
+  const seenCriticalKeys = new Set<string>();
   const criticalPoints: StructuredSummaryCriticalPoint[] = Array.isArray(raw.criticalPoints)
     ? raw.criticalPoints
         .map((p: any): StructuredSummaryCriticalPoint | null => {
           if (!p || typeof p !== 'object') return null;
-          const pTitle = String(p.title || 'Dikkat Edelim').trim();
-          const description = String(p.description || p.text || '').trim();
+          const pTitle = cleanSummaryText(p.title || 'Dikkat Edelim');
+          const description = cleanSummaryText(p.description || p.text || '');
           if (!description) return null;
+          const key = `${summaryCompareKey(pTitle)}::${summaryCompareKey(description)}`;
+          if (seenCriticalKeys.has(key)) return null;
+          seenCriticalKeys.add(key);
           return { title: pTitle, description };
         })
         .filter((x: StructuredSummaryCriticalPoint | null): x is StructuredSummaryCriticalPoint => x !== null)
     : [];
 
+  const seenNotePointKeys = new Set<string>();
   const notebookNotes: StructuredSummaryNoteGroup[] = Array.isArray(raw.notebookNotes)
     ? raw.notebookNotes
         .map((g: any): StructuredSummaryNoteGroup | null => {
           if (!g || typeof g !== 'object') return null;
-          const groupTitle = String(g.groupTitle || g.title || 'Defter Notları').trim();
+          const groupTitle = cleanSummaryText(g.groupTitle || g.title || 'Defter Notları');
           const points = Array.isArray(g.points)
-            ? g.points.map((pt: any) => String(pt ?? '').trim()).filter(Boolean)
+            ? g.points
+                .map((pt: any) => cleanSummaryText(pt))
+                .filter((pt: string) => {
+                  if (!pt) return false;
+                  const key = summaryCompareKey(pt);
+                  if (seenNotePointKeys.has(key)) return false;
+                  seenNotePointKeys.add(key);
+                  return true;
+                })
             : [];
           if (points.length === 0) return null;
           return { groupTitle, points };
@@ -206,27 +299,30 @@ export function normalizeStructuredSummary(raw: any): StructuredSummaryV2 | null
     : [];
 
   const mottoRaw = headerObj.mottoOrQuote;
-  const mottoOrQuote =
-    mottoRaw && typeof mottoRaw === 'object' && String(mottoRaw.text || '').trim()
-      ? {
-          label: String(mottoRaw.label || 'Altın Kural').trim(),
-          text: String(mottoRaw.text).trim(),
-          source: mottoRaw.source ? String(mottoRaw.source).trim() : undefined,
-        }
-      : undefined;
+  const mottoText = mottoRaw && typeof mottoRaw === 'object' ? cleanSummaryText(mottoRaw.text) : '';
+  const mottoOrQuote = mottoText
+    ? {
+        label: cleanSummaryText(mottoRaw.label) || 'Altın Kural',
+        text: mottoText,
+        source: mottoRaw.source ? cleanSummaryText(mottoRaw.source) : undefined,
+      }
+    : undefined;
+
+  const rawStandardVersion = raw.standardVersion ? cleanSummaryText(raw.standardVersion) : '';
 
   return {
     schema: 'dindersi-structured-summary-v2',
     version: 2,
+    ...(rawStandardVersion ? { standardVersion: rawStandardVersion } : {}),
     type: raw.type === 'unit' ? 'unit' : 'topic',
     header: {
-      grade: String(headerObj.grade || 'Ortaokul').trim(),
-      courseTitle: String(headerObj.courseTitle || 'Din Kültürü ve Ahlak Bilgisi').trim(),
-      unitTitle: headerObj.unitTitle ? String(headerObj.unitTitle).trim() : undefined,
+      grade: cleanSummaryText(headerObj.grade) || 'Ortaokul',
+      courseTitle: cleanSummaryText(headerObj.courseTitle) || 'Din Kültürü ve Ahlak Bilgisi',
+      unitTitle: headerObj.unitTitle ? cleanSummaryText(headerObj.unitTitle) : undefined,
       title,
-      subtitle: String(
-        headerObj.subtitle || 'Kapsamlı Konu Özeti, Temel Kavramlar ve Önemli Noktalar'
-      ).trim(),
+      subtitle:
+        cleanSummaryText(headerObj.subtitle) ||
+        'Kapsamlı Konu Özeti, Temel Kavramlar ve Önemli Noktalar',
       mottoOrQuote,
     },
     concepts,
@@ -234,9 +330,7 @@ export function normalizeStructuredSummary(raw: any): StructuredSummaryV2 | null
     comparisonTable,
     criticalPoints,
     notebookNotes,
-    footerQuote: raw.footerQuote
-      ? String(raw.footerQuote).trim()
-      : 'İlim rütbesi rütbelerin en yücesidir.',
+    footerQuote: cleanSummaryText(raw.footerQuote) || 'İlim rütbesi rütbelerin en yücesidir.',
   };
 }
 
@@ -275,6 +369,21 @@ export function parseStructuredSummary(input: unknown): StructuredSummaryV2 | nu
       }
     } catch {
       // Not pure JSON
+    }
+  }
+
+  // 1b. Stray explanation text around a JSON object
+  const firstBrace = trimmed.indexOf('{');
+  const lastBrace = trimmed.lastIndexOf('}');
+  if (firstBrace >= 0 && lastBrace > firstBrace) {
+    try {
+      const candidate = trimmed.slice(firstBrace, lastBrace + 1);
+      const parsed = JSON.parse(candidate);
+      if (parsed && (parsed.version === 2 || parsed.schema === SCRIPT_ID || (parsed.header && (parsed.concepts || parsed.sections)))) {
+        return normalizeStructuredSummary(parsed);
+      }
+    } catch {
+      // Not a recoverable JSON object
     }
   }
 

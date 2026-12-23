@@ -29,10 +29,12 @@ function WordSearchGame() {
   const isStudent = isStudentGameUser(user);
   const { toast } = useToast();
   const searchParams = useSearchParams();
+  const isEmbedded = searchParams.get('embedded') === 'true';
   const containerRef = useRef<HTMLDivElement>(null);
 
   const [gameState, setGameState] = useState<'loading' | 'playing' | 'error'>('loading');
   const [concepts, setConcepts] = useState<string[]>([]);
+  const [definitions, setDefinitions] = useState<Record<string, string>>({});
   const [error, setError] = useState<string | null>(null);
   const [gameKey, setGameKey] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
@@ -62,7 +64,14 @@ function WordSearchGame() {
       setGameState('error');
     } else {
       const list = isMission ? result.concepts.slice(0, 8) : result.concepts;
+      const listSet = new Set(list.map((w) => String(w || '').trim().toLocaleUpperCase('tr-TR')));
+      const nextDefs: Record<string, string> = {};
+      Object.entries(result.definitions || {}).forEach(([term, def]) => {
+        const key = String(term || '').trim().toLocaleUpperCase('tr-TR');
+        if (key && listSet.has(key) && def) nextDefs[key] = String(def);
+      });
       setConcepts(list);
+      setDefinitions(nextDefs);
       setIsScoreSaved(false);
       setGameState('playing');
     }
@@ -166,17 +175,19 @@ function WordSearchGame() {
     >
       {/* Tek Satırlı Kompakt Üst Çubuk (Gizlenebilir) */}
       {!isHeaderHidden ? (
-        <header className="flex items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 shrink-0 z-30 min-h-[44px]">
+        <header className={`${isEmbedded ? 'hidden md:flex' : 'flex'} items-center justify-between gap-2 px-2.5 sm:px-3.5 py-1.5 bg-slate-900/95 border-b border-white/10 shrink-0 z-30 min-h-[44px]`}>
           {/* Sol: Geri + Başlık + Konu */}
           <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0 flex-1">
-            <Link
-              href={backUrl}
-              className="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 active:scale-95 border border-white/10 text-xs font-semibold text-slate-300 hover:text-white transition-all shrink-0 h-8"
-              title="Geri Dön"
-            >
-              <ArrowLeft className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Geri</span>
-            </Link>
+            {!isEmbedded && (
+              <Link
+                href={backUrl}
+                className="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 active:scale-95 border border-white/10 text-xs font-semibold text-slate-300 hover:text-white transition-all shrink-0 h-8"
+                title="Geri Dön"
+              >
+                <ArrowLeft className="w-3.5 h-3.5" />
+                <span className="hidden sm:inline">Geri</span>
+              </Link>
+            )}
 
             <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
               <span className="text-base sm:text-lg shrink-0 leading-none">🔎</span>
@@ -257,10 +268,11 @@ function WordSearchGame() {
         <KelimeAviBoard
           key={`ka-${gameKey}`}
           words={concepts}
+          wordDefinitions={definitions}
           title={topicName}
           gameMode="solo"
           onRequestNewRound={handleRestart}
-          renderEndScreen={({ score, isAllFound, onRestart }) => (
+          renderEndScreen={({ score, isAllFound, onRestart, foundWords, missedWords, getDefinition }) => (
             <div className="fixed inset-0 z-50 overflow-y-auto">
               <GameEndScreen
                 score={score}
@@ -277,6 +289,16 @@ function WordSearchGame() {
                       ? 'Tebrikler! Tüm kelimeleri bularak görevi başarıyla tamamladın.'
                       : 'Maalesef tüm kelimeleri bulamadın. Görevi geçmek için tüm kelimeleri bulmalısın.'
                     : undefined
+                }
+                reviewItems={(isAllFound ? foundWords : missedWords).map((word) => ({
+                  kavram: word,
+                  aciklama: getDefinition(word) || undefined,
+                }))}
+                reviewTitle={isAllFound ? 'Bulduğun Kavramları Pekiştir' : 'Bulamadığın Kavramlar'}
+                reviewHint={
+                  isAllFound
+                    ? 'Kelimeleri ve tanımlarını bir kez daha okuyarak öğrendiklerini kalıcı hale getir.'
+                    : 'Bu kavramların tanımlarını tekrar et, sonra yeniden dene.'
                 }
               />
             </div>

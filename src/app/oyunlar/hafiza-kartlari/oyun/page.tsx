@@ -37,6 +37,7 @@ export default function HafizaKartlariOyunPage() {
                             question: pair.definition,
                             options: [pair.term],
                             correctAnswerIndex: 0,
+                            explanation: pair.definition,
                         });
                     }
                 });

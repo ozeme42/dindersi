@@ -41,7 +41,8 @@ export async function getDogruYanlisZinciriAction(
                     // Boş veya çok kısa tanımlar ile yapay soru üretme
                     if (!isDefinitionValidAndClean(term, def)) return;
                     const isTrue = idx % 2 === 0;
-                    let statement = `${term}, ${def}`;
+                    const correctStatement = `${term}, ${def}`;
+                    let statement = correctStatement;
                     if (!isTrue && definitions.length > 1) {
                         const wrongTerm = (definitions[(idx + 1) % definitions.length] as any).content.term.trim();
                         statement = `${wrongTerm}, ${def}`;
@@ -54,7 +55,8 @@ export async function getDogruYanlisZinciriAction(
                             correctAnswer: isTrue ? 'Doğru' : 'Yanlış',
                             options: ['Doğru', 'Yanlış'],
                             difficulty: 'Orta',
-                            topicId: topicId || ''
+                            topicId: topicId || '',
+                            explanation: correctStatement
                         } as any);
                     }
                 });

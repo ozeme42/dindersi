@@ -350,47 +350,9 @@ function PageContent() {
                     59
                 );
 
-                const [examsSnapshot, todayScoreSnapshot, higherScoreUsers] =
-                    await Promise.all([
-                        getStudentExams(user.uid),
-                        getDocs(
-                            query(
-                                collection(db, 'scoreEvents'),
-                                where('userId', '==', user.uid),
-                                where('timestamp', '>=', Timestamp.fromDate(startOfDay)),
-                                where('timestamp', '<=', Timestamp.fromDate(endOfDay)),
-                                limit(50)
-                            )
-                        ),
-                        getCountFromServer(
-                            query(
-                                collection(db, 'users'),
-                                where('role', '==', 'student'),
-                                where('score', '>', user.score || 0)
-                            )
-                        ),
-                    ]);
-
-                let pendingExams = 0;
-                let solvedExams = 0;
-                if (examsSnapshot.success && examsSnapshot.data) {
-                    pendingExams = examsSnapshot.data.filter(
-                        (a: any) => !a.solvedEvent
-                    ).length;
-                    solvedExams = examsSnapshot.data.length - pendingExams;
-                    setExamStats({ pending: pendingExams, solved: solvedExams });
-                }
-
-                const todayTotal = todayScoreSnapshot.docs.reduce(
-                    (s, d) => s + (d.data().points || 0),
-                    0
-                );
-                const generalRank = (higherScoreUsers.data().count || 0) + 1;
-
-                let classRank = 1;
-                let branchRank = 1;
-
-                if (user.class) {
+                // Sıralama sayımları ve müfredat manifestosu ana sorgularla paralel çalışır.
+                const classRanksPromise: Promise<{ classRank: number; branchRank: number }> = (async () => {
+                    if (!user.class) return { classRank: 1, branchRank: 1 };
                     const userGrade =
                         user.class.match(/\d+/)?.[0] || user.class.split(' - ')[0];
                     try {
@@ -413,25 +375,75 @@ function PageContent() {
                                 )
                             ),
                         ]);
-                        classRank = (higherInGrade.data().count || 0) + 1;
-                        branchRank = (higherInBranch.data().count || 0) + 1;
+                        return {
+                            classRank: (higherInGrade.data().count || 0) + 1,
+                            branchRank: (higherInBranch.data().count || 0) + 1,
+                        };
                     } catch (rErr) {
                         console.warn('Rank count error:', rErr);
+                        return { classRank: 1, branchRank: 1 };
                     }
+                })();
+
+                const totalCoursesPromise: Promise<number> = (async () => {
+                    try {
+                        const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
+                        if (mRes.ok) {
+                            const mData = await mRes.json();
+                            const studentGrade = user.class?.match(/\d+/)?.[0];
+                            const group = mData.classGroups?.find(
+                                (g: any) => g.name === studentGrade
+                            );
+                            return group?.courses?.length || 1;
+                        }
+                    } catch (mErr) {}
+                    return 1;
+                })();
+
+                const [
+                    examsSnapshot,
+                    todayScoreSnapshot,
+                    higherScoreUsers,
+                    classRanks,
+                    totalCoursesCount,
+                ] = await Promise.all([
+                    getStudentExams(user.uid),
+                    getDocs(
+                        query(
+                            collection(db, 'scoreEvents'),
+                            where('userId', '==', user.uid),
+                            where('timestamp', '>=', Timestamp.fromDate(startOfDay)),
+                            where('timestamp', '<=', Timestamp.fromDate(endOfDay)),
+                            limit(50)
+                        )
+                    ),
+                    getCountFromServer(
+                        query(
+                            collection(db, 'users'),
+                            where('role', '==', 'student'),
+                            where('score', '>', user.score || 0)
+                        )
+                    ),
+                    classRanksPromise,
+                    totalCoursesPromise,
+                ]);
+
+                let pendingExams = 0;
+                let solvedExams = 0;
+                if (examsSnapshot.success && examsSnapshot.data) {
+                    pendingExams = examsSnapshot.data.filter(
+                        (a: any) => !a.solvedEvent
+                    ).length;
+                    solvedExams = examsSnapshot.data.length - pendingExams;
+                    setExamStats({ pending: pendingExams, solved: solvedExams });
                 }
 
-                let totalCoursesCount = 1;
-                try {
-                    const mRes = await fetchCurriculumFresh('/curriculum/manifest.json');
-                    if (mRes.ok) {
-                        const mData = await mRes.json();
-                        const studentGrade = user.class?.match(/\d+/)?.[0];
-                        const group = mData.classGroups?.find(
-                            (g: any) => g.name === studentGrade
-                        );
-                        totalCoursesCount = group?.courses?.length || 1;
-                    }
-                } catch (mErr) {}
+                const todayTotal = todayScoreSnapshot.docs.reduce(
+                    (s, d) => s + (d.data().points || 0),
+                    0
+                );
+                const generalRank = (higherScoreUsers.data().count || 0) + 1;
+                const { classRank, branchRank } = classRanks;
 
                 const newStats = {
                     totalCourses: totalCoursesCount,
@@ -925,7 +937,7 @@ function PageContent() {
                                 </h2>
                             </div>
 
-                            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+                            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3">
                                 {[
                                     {
                                         href: '/oyunlar',
@@ -938,16 +950,6 @@ function PageContent() {
                                         badge: 0,
                                     },
                                     {
-                                        href: '/student/deneme',
-                                        icon: FileCog,
-                                        title: 'Denemeler',
-                                        sub: 'Sınav Merkezi',
-                                        iconBox:
-                                            'bg-gradient-to-br from-violet-500 to-purple-600 shadow-[0_6px_14px_-4px_rgba(139,92,246,0.5)] text-white',
-                                        hoverBorder: 'hover:border-violet-300',
-                                        badge: examStats.pending,
-                                    },
-                                    {
                                         href: '/student/ders-notlari',
                                         icon: BookOpen,
                                         title: 'Ders Notları',
@@ -956,6 +958,16 @@ function PageContent() {
                                             'bg-gradient-to-br from-indigo-500 to-blue-600 shadow-[0_6px_14px_-4px_rgba(99,102,241,0.5)] text-white',
                                         hoverBorder: 'hover:border-indigo-300',
                                         badge: 0,
+                                    },
+                                    {
+                                        href: '/student/deneme',
+                                        icon: FileCog,
+                                        title: 'Denemeler',
+                                        sub: 'Sınav Merkezi',
+                                        iconBox:
+                                            'bg-gradient-to-br from-violet-500 to-purple-600 shadow-[0_6px_14px_-4px_rgba(139,92,246,0.5)] text-white',
+                                        hoverBorder: 'hover:border-violet-300',
+                                        badge: examStats.pending,
                                     },
                                     {
                                         href: '/student/shop',

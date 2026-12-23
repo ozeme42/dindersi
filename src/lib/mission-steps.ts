@@ -10,14 +10,16 @@ export interface MissionStepConfig {
 }
 
 /**
- * Pedagojik Görev Yolculuğu Sıralaması (7 Aşama):
+ * Pedagojik Görev Yolculuğu Sıralaması (9 Aşama):
  * 1. Keşif (Görsel Tanıma) -> Kelime Avı
  * 2. Kavrama (Anlam Bağlama) -> Bil Bakalım
- * 3. Hatırlama (Harf Üretme) -> İlim Hazinesi
- * 4. Kurgu (Sözdizimi) -> Cümle Ustası
- * 5. Karar (Parkur Seçimi) -> Doğru Kapı
- * 6. Refleks (Hızlı D/Y) -> Seri D/Y
- * 7. Büyük Final (Ölçme) -> Milyoner
+ * 3. Pekiştirme (Eşleştirme) -> Kavram Eşleştirme
+ * 4. Hatırlama (Harf Üretme) -> İlim Hazinesi
+ * 5. Kurgu (Sözdizimi) -> Cümle Ustası
+ * 6. Karar (Parkur Seçimi) -> Doğru Kapı
+ * 7. Refleks (Hızlı D/Y) -> Seri D/Y
+ * 8. Üretim (Tanımdan Yazma) -> Açık Uçlu Cevaplama
+ * 9. Büyük Final (Ölçme) -> Milyoner
  */
 export const MISSION_STEPS: MissionStepConfig[] = [
   {
@@ -37,9 +39,17 @@ export const MISSION_STEPS: MissionStepConfig[] = [
     rewardHint: 'Anlam Eşleştirme',
   },
   {
+    type: 'eslestirme',
+    label: 'Kavram Eşleştirme',
+    phase: '3. Pekiştirme',
+    desc: 'Kavramları tanımlarıyla eşleştir.',
+    thresholdRule: 'Tüm eşleştirme turlarını tamamla',
+    rewardHint: 'Anlam Pekiştirme',
+  },
+  {
     type: 'ilim-hazinesi',
     label: 'İlim Hazinesi',
-    phase: '3. Hatırlama',
+    phase: '4. Hatırlama',
     desc: 'Harfleri birleştirip sandıkları aç.',
     thresholdRule: 'Tüm hazine aşamalarını tamamla',
     rewardHint: 'Aktif Hatırlama',
@@ -47,7 +57,7 @@ export const MISSION_STEPS: MissionStepConfig[] = [
   {
     type: 'cumle-olusturma',
     label: 'Cümle Ustası',
-    phase: '4. Kurgu',
+    phase: '5. Kurgu',
     desc: 'Karışık kelimelerden cümle kur.',
     thresholdRule: 'Tüm cümleleri doğru sırala',
     rewardHint: 'Cümle İnşası',
@@ -55,7 +65,7 @@ export const MISSION_STEPS: MissionStepConfig[] = [
   {
     type: 'dogru-yol-kosucusu',
     label: 'Doğru Kapı',
-    phase: '5. Karar',
+    phase: '6. Karar',
     desc: 'Doğru kavram kapısından geç.',
     thresholdRule: 'Canın bitmeden en az %60 doğru geç',
     rewardHint: 'Hızlı Muhakeme',
@@ -63,15 +73,23 @@ export const MISSION_STEPS: MissionStepConfig[] = [
   {
     type: 'dogru-yanlis-zinciri',
     label: 'D/Y Zinciri',
-    phase: '6. Refleks',
+    phase: '7. Refleks',
     desc: 'İfadeleri seri şekilde değerlendir.',
     thresholdRule: 'En az %70 doğruluk oranı yakala',
     rewardHint: 'Doğru / Yanlış',
   },
   {
+    type: 'acik-uclu-cevapla',
+    label: 'Açık Uçlu Cevaplama',
+    phase: '8. Üretim',
+    desc: 'Tanımdan kavramı kendin yaz.',
+    thresholdRule: 'En az %50 doğru cevapla',
+    rewardHint: 'Üretim / Ustalık',
+  },
+  {
     type: 'milyoner-yarismasi',
     label: 'Milyoner',
-    phase: '7. Zirve',
+    phase: '9. Zirve',
     desc: '10 basamağı aş, büyük ödüle ulaş.',
     thresholdRule: '1.000 XP büyük ödüle ulaş',
     rewardHint: 'Büyük Final',
@@ -180,6 +198,12 @@ export function buildMissionsReturnUrl(
   return qs ? `/student/gorevler?${qs}` : '/student/gorevler';
 }
 
+export interface AtolyeMissedItem {
+  kavram?: string;
+  aciklama?: string;
+  soru?: string;
+}
+
 export interface AtolyeCompletedPayload {
   sablon: string;
   isTeam: boolean;
@@ -190,6 +214,7 @@ export interface AtolyeCompletedPayload {
   totalCount: number;
   livesRemaining: number;
   outOfLives: boolean;
+  missedItems?: AtolyeMissedItem[];
 }
 
 export function evaluateAtolyeMissionResult({

@@ -6,14 +6,14 @@
  */
 
 import { resolveActiveGeminiConfig } from '@/ai/ai-config-service';
-import { runGeminiWithFallback } from '@/ai/gemini-fallback-runner';
-import { buildStructuredSummaryPrompt } from '@/ai/flows/structured-summary-prompt';
+import { generateStructuredSummaryWithQuality } from '@/ai/structured-summary-generator';
 import { formatNotebookSheetHtml } from '@/lib/notebook-sheet-template';
 import {
   type StructuredSummaryV2,
-  parseStructuredSummary,
   serializeStructuredSummaryToHtml,
 } from '@/lib/structured-summary';
+import type { OzetQualitySummary } from '@/lib/structured-summary-standard';
+import { toOzetQualitySummary } from '@/lib/structured-summary-standard';
 
 export interface GenerateInfographicInput {
   topicSummary: string;
@@ -27,6 +27,7 @@ export interface GenerateInfographicInput {
 export interface GenerateInfographicOutput {
   htmlContent: string;
   structuredData?: StructuredSummaryV2;
+  quality?: OzetQualitySummary;
 }
 
 export async function generateInfographic(
@@ -43,36 +44,30 @@ export async function generateInfographic(
     );
   }
 
-  const prompt = buildStructuredSummaryPrompt({
-    title: input.title || 'Konu Özeti',
-    type: 'topic',
-    sourceText: input.topicSummary,
-    grade: input.grade,
-    courseTitle: input.courseTitle,
-  });
-
-  const generatedRaw = await runGeminiWithFallback({
+  const generated = await generateStructuredSummaryWithQuality({
     apiKey: resolved.apiKey,
-    primaryModel: resolved.modelName,
-    prompt,
-    generationConfig: {
-      responseMimeType: 'application/json',
-      temperature: 0.35,
+    modelName: resolved.modelName || 'gemini-3.6-flash',
+    promptParams: {
+      title: input.title || 'Konu Özeti',
+      type: 'topic',
+      sourceText: input.topicSummary,
+      grade: input.grade,
+      courseTitle: input.courseTitle,
     },
   });
 
-  const parsed = parseStructuredSummary(generatedRaw);
-  if (parsed) {
+  if (generated.summary) {
     return {
-      htmlContent: serializeStructuredSummaryToHtml(parsed),
-      structuredData: parsed,
+      htmlContent: serializeStructuredSummaryToHtml(generated.summary),
+      structuredData: generated.summary,
+      quality: generated.quality ? toOzetQualitySummary(generated.quality) : undefined,
     };
   }
 
-  const htmlContent = formatNotebookSheetHtml(generatedRaw, {
+  const htmlContent = formatNotebookSheetHtml(generated.rawText, {
     title: input.title || 'Konu Özeti',
     grade: input.grade,
     courseTitle: input.courseTitle,
   });
-  return { htmlContent };
+  return { htmlContent, quality: generated.quality ? toOzetQualitySummary(generated.quality) : undefined };
 }

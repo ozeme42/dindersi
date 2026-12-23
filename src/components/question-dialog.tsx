@@ -4,7 +4,6 @@ import { useState, useEffect, useMemo, useRef, useCallback } from "react";
 import { cn } from "@/lib/utils";
 import { playSound, stopSound } from "@/lib/audio-service";
 import type { Question } from "@/lib/types";
-import { addQuestionToReviewList } from "@/app/student/tekrar-et/actions";
 
 // UI Imports
 import { Button } from '@/components/ui/button';
@@ -13,7 +12,6 @@ import {
     Sparkles, MessageSquareText, Eye, EyeOff,
     Volume2, VolumeX, Maximize, Minimize, Sun, Moon, ArrowRight
 } from 'lucide-react';
-import { useAuth } from "@/context/auth-context";
 import confetti from 'canvas-confetti';
 
 // --- AKILLI TAHTA TOPLU SORU ÇÖZÜMÜ BİREBİR PRESETLERİ (SmartboardTopluTestPage) ---
@@ -77,7 +75,6 @@ export function QuestionDialog({
     showCorrectAnswerOnWrong = true,
     activeStudentName
 }: QuestionDialogProps) {
-    const { user } = useAuth();
     const { number, question } = questionData;
 
     // Presentation States
@@ -90,7 +87,6 @@ export function QuestionDialog({
     const [isMuted, setIsMuted] = useState(false);
     const [isFullscreen, setIsFullscreen] = useState(propIsFullscreen);
     const [revealedResult, setRevealedResult] = useState<{ isCorrect: boolean, scoreChange: number } | null>(null);
-    const [questionToReview, setQuestionToReview] = useState<Question | null>(null);
     const intervalRef = useRef<NodeJS.Timeout>();
 
     const questionText = question.text || question.question || question.statement || question.sentenceWithBlank || question.soru || '';
@@ -171,10 +167,6 @@ export function QuestionDialog({
             if (!isMuted) playSound('timeUp');
         }
 
-        if (!isCorrectCheck && user?.role === 'student' && question) {
-            setQuestionToReview(question as Question);
-        }
-
         setUserAnswer(answerToCheck);
         setIsRevealed(true);
 
@@ -187,16 +179,7 @@ export function QuestionDialog({
 
         setRevealedResult({ isCorrect: isCorrectCheck, scoreChange: finalScoreChange });
 
-    }, [isRevealed, isTrueFalse, isMuted, question, pullStrengthConfig, pointsValue, penaltyValue, pullStrength, user, correctAnswer]);
-
-    useEffect(() => {
-        if (questionToReview && user) {
-            addQuestionToReviewList(user.uid, questionToReview).catch(err => {
-                console.error("Failed to add question to review list:", err);
-            });
-            setQuestionToReview(null);
-        }
-    }, [questionToReview, user]);
+    }, [isRevealed, isTrueFalse, isMuted, pullStrengthConfig, pointsValue, penaltyValue, pullStrength, correctAnswer]);
 
     useEffect(() => {
         if (isOpen) {
@@ -206,7 +189,6 @@ export function QuestionDialog({
             setTimeLeft(timerDuration);
             setIsTimerRunning(timerDuration > 0);
             setRevealedResult(null);
-            setQuestionToReview(null);
         }
     }, [isOpen, questionData, timerDuration]);
 

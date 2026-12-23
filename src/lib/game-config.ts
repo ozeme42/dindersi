@@ -56,32 +56,6 @@ export const DEFAULT_GAME_SETTINGS = {
         points: DEFAULT_POINTS,
         penalty: DEFAULT_PENALTY,
     },
-    studentBireysel: {
-        questionCount: { min: 5, max: 50, default: 20, step: 1 },
-        finishScore: { default: 100, min: 0, step: 10 },
-        streakBonus: { default: true },
-        questionTimer: { default: 15, min: 0, max: 60, step: 5 },
-        difficulty: { default: ['Kolay', 'Orta', 'Zor'] },
-        questionTypes: { default: ['mcq', 'tf', 'fitb'] },
-        points: DEFAULT_POINTS,
-        penalty: DEFAULT_PENALTY,
-    },
-    studentTakim: {
-        questionCount: { min: 10, max: 80, default: 40, step: 5 },
-        questionTimer: { default: 0, min: 0, max: 60, step: 5 },
-        finishScore: { default: 150, min: 0, step: 10 },
-        difficulty: { default: ['Kolay', 'Orta', 'Zor'] },
-        questionTypes: { default: ['mcq', 'tf', 'fitb'] },
-        points: DEFAULT_POINTS,
-        penalty: DEFAULT_PENALTY,
-    },
-    studentDuello: {
-        questionCount: { min: 10, max: 50, default: 20, step: 2 },
-        questionTimer: { default: 0, min: 0, max: 60, step: 5 },
-        difficulty: { default: ['Kolay', 'Orta', 'Zor'] },
-        questionTypes: { default: ['mcq', 'tf', 'fitb'] },
-        pullStrength: { Kolay: 10, Orta: 15, Zor: 20 },
-    },
     // Teacher-facing smartboard games
     teacherBireysel: {
         questionCount: { min: 5, max: 50, default: 20, step: 1 },

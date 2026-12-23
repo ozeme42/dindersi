@@ -943,11 +943,18 @@ export async function getUnitOrTopicGameQuestionsAction(params: {
                 let correctIdx = (it.options as any[]).findIndex((o: any) => String(o).trim() === correct);
                 if (correctIdx < 0) correctIdx = 0;
                 if (qText && !/bu konuyla ilgili \d/i.test(qText)) {
+                    const rawExplanation =
+                        (it as any).explanation ??
+                        (it as any).aciklama ??
+                        (it as any).description ??
+                        '';
+                    const explanation = String(rawExplanation || '').trim();
                     mcqQuestions.push({
                         id: it.id || `unit-q-${idx}`,
                         question: qText,
                         options: (it.options as any[]).map((o: any) => String(o).trim()),
-                        correctAnswerIndex: correctIdx
+                        correctAnswerIndex: correctIdx,
+                        ...(explanation ? { explanation } : {})
                     });
                 }
             }
@@ -973,7 +980,8 @@ export async function getUnitOrTopicGameQuestionsAction(params: {
                         id: `derived-mcq-${idx}`,
                         question: `"${cp.definition}" tanımı aşağıdaki hangi kavrama aittir?`,
                         options: opts,
-                        correctAnswerIndex: correctIdx
+                        correctAnswerIndex: correctIdx,
+                        explanation: cp.definition
                     });
                 }
             });

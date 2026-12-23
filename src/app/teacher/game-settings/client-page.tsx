@@ -14,10 +14,7 @@ import {
     Loader2,
     ChevronDown,
     Settings,
-    Sliders,
     Gamepad2,
-    UserCog,
-    Swords,
     MonitorPlay,
 } from 'lucide-react';
 import { DEFAULT_GAME_SETTINGS, QUESTION_TYPES, DIFFICULTY_LEVELS } from '@/lib/game-config';
@@ -326,7 +323,7 @@ function QuestionTimerSettings({
                     id={`${name}-switch`}
                     checked={field.value > 0}
                     onCheckedChange={(checked) => {
-                        field.onChange(checked ? DEFAULT_GAME_SETTINGS.studentBireysel.questionTimer.default : 0);
+                        field.onChange(checked ? 15 : 0);
                     }}
                 />
             </div>
@@ -451,24 +448,6 @@ export function GameSettingsClientPage({ initialSettings }: { initialSettings: t
             title: 'Soru Çözme Alıştırması',
             description: 'Öğrencilerin bağımsız olarak soru çözdüğü alıştırma modunun ayarları.',
             icon: <Gamepad2 className="h-5 w-5 text-emerald-600" />,
-        },
-        {
-            key: 'studentBireysel',
-            title: 'Bireysel Yarışma (Öğrenci)',
-            description: 'Öğrencilerin misafirlerle yarıştığı mod.',
-            icon: <UserCog className="h-5 w-5 text-sky-600" />,
-        },
-        {
-            key: 'studentTakim',
-            title: 'Takım Yarışması (Öğrenci)',
-            description: 'Öğrencilerin misafir takımlarıyla yarıştığı mod.',
-            icon: <Sliders className="h-5 w-5 text-cyan-600" />,
-        },
-        {
-            key: 'studentDuello',
-            title: 'Düello (Öğrenci)',
-            description: 'Öğrencilerin misafirlerle 1v1 yarıştığı mod.',
-            icon: <Swords className="h-5 w-5 text-rose-600" />,
         },
         {
             key: 'teacherBireysel',
@@ -659,10 +638,10 @@ export function GameSettingsClientPage({ initialSettings }: { initialSettings: t
         >
             <form onSubmit={handleSubmit(onSubmit)} className="pb-24">
                 <div className="grid grid-cols-1 xl:grid-cols-2 gap-6 items-start">
-                    {/* Öğrenci Yarışmaları */}
+                    {/* Öğrenci Alıştırmaları */}
                     <div className="space-y-4">
                         <h2 className="text-sm font-black text-emerald-700 uppercase tracking-wider flex items-center gap-2 px-1">
-                            <Gamepad2 className="h-4 w-4" /> Öğrenci Yarışmaları
+                            <Gamepad2 className="h-4 w-4" /> Öğrenci Alıştırmaları
                         </h2>
                         <Accordion type="multiple" className="w-full space-y-3">
                             {settingsMap

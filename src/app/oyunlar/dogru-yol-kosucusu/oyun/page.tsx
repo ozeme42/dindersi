@@ -34,6 +34,7 @@ export default function DogruKapiOyunPage() {
           question: q.q,
           options: [q.correct, q.wrong],
           correctAnswerIndex: 0,
+          explanation: String(q.q || ''),
         }));
 
         return {

@@ -1,8 +1,25 @@
 'use client';
 
-import { useState, useEffect, Suspense, useCallback, useRef } from 'react';
+import { useState, useEffect, Suspense, useCallback, useRef, useMemo } from 'react';
 import { Button } from '@/components/ui/button';
-import { Loader2, ArrowLeft, BookOpen, StickyNote, LayoutTemplate, Plus, Minus } from 'lucide-react';
+import {
+    Loader2,
+    ArrowLeft,
+    BookOpen,
+    StickyNote,
+    LayoutTemplate,
+    Plus,
+    Minus,
+    CheckCircle2,
+    Circle,
+    Star,
+    PlayCircle,
+    ChevronLeft,
+    ChevronRight,
+    Home,
+    Clock,
+    TriangleAlert,
+} from 'lucide-react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -17,6 +34,18 @@ import { getLiveTopicYazilacaklarAction } from '@/app/teacher/smartboard/yazilac
 import { StructuredSummaryViewer } from '@/components/structured-summary-viewer';
 import { parseStructuredSummary } from '@/lib/structured-summary';
 import { fetchCurriculumFresh } from '@/lib/curriculum-fetch';
+import { useAuth } from '@/context/auth-context';
+import { getCourseDisplayInfo } from '@/lib/course-order';
+import {
+    createEmptyTopicStudyState,
+    pullTopicStudyState,
+    readTopicStudyState,
+    recordLastOpenedTopic,
+    subscribeTopicStudyState,
+    toggleTopicFavorite,
+    toggleTopicRead,
+    type TopicStudyState,
+} from '@/lib/topic-study-progress';
 
 async function getHtmlContentForTopic(topicId: string, topicData?: any): Promise<string> {
     if (topicData?.htmlContent && typeof topicData.htmlContent === 'string' && topicData.htmlContent.trim()) {
@@ -39,20 +68,60 @@ interface TopicContent {
     htmlContent: string;
 }
 
+type NavTopic = {
+    id: string;
+    title: string;
+    unitId: string;
+    unitTitle: string;
+    hasOzetContent: boolean;
+    hasYazilacaklarContent: boolean;
+    hasFlowContent: boolean;
+};
+
+type NavUnit = {
+    id: string;
+    title: string;
+    hasUnitOzet: boolean;
+    topics: NavTopic[];
+};
+
+function sortByTitle<T extends { title?: string }>(items: T[]): T[] {
+    return [...items].sort((a, b) =>
+        (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true })
+    );
+}
+
 function DersNotlariDisplayPage() {
     const params = useParams();
+    const { user } = useAuth();
     const slug = params.slug as string[];
     const [courseId, unitId, topicId] = slug || [];
+    const isUnitSummary = topicId === 'unit-summary';
 
     const [content, setContent] = useState<TopicContent | null>(null);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
+    const [emptyMessage, setEmptyMessage] = useState<string | null>(null);
+    const [courseTitle, setCourseTitle] = useState('');
+    const [unitTitle, setUnitTitle] = useState('');
+    const [topicTitle, setTopicTitle] = useState('');
+    const [navUnits, setNavUnits] = useState<NavUnit[]>([]);
+    const [topicHasFlow, setTopicHasFlow] = useState(false);
+    const [studyState, setStudyState] = useState<TopicStudyState>(() => createEmptyTopicStudyState());
     const mainContentRef = useRef<HTMLDivElement>(null);
     const ozetContainerRef = useRef<HTMLDivElement>(null);
+    const requestIdRef = useRef(0);
+    const lastRecordedRef = useRef('');
     const [isFullscreen, setIsFullscreen] = useState(false);
     const [zoomLevel, setZoomLevel] = useState(1.0);
 
-    const backUrl = `/student/ders-notlari`;
+    const uid = user?.uid || null;
+
+    const safeBackUrl = courseId
+        ? `/student/ders-notlari?course=${encodeURIComponent(courseId)}${
+              unitId ? `&unit=${encodeURIComponent(unitId)}` : ''
+          }`
+        : '/student/ders-notlari';
 
     useEffect(() => {
         const handleFullscreenChange = () => {
@@ -62,47 +131,104 @@ function DersNotlariDisplayPage() {
         return () => document.removeEventListener('fullscreenchange', handleFullscreenChange);
     }, []);
 
+    /* ── Çalışma durumu (okundu / favori / son açılan) ── */
+    useEffect(() => {
+        let cancelled = false;
+        setStudyState(readTopicStudyState(uid));
+
+        const unsubscribe = subscribeTopicStudyState(uid, (next) => {
+            if (!cancelled) setStudyState(next);
+        });
+
+        pullTopicStudyState(uid)
+            .then((merged) => {
+                if (!cancelled) setStudyState(merged);
+            })
+            .catch(() => {
+                // Uzak senkron başarısız olsa da yerel durum yeterli
+            });
+
+        return () => {
+            cancelled = true;
+            unsubscribe();
+        };
+    }, [uid]);
+
     const fetchContent = useCallback(async () => {
+        const requestId = ++requestIdRef.current;
+        const isCurrent = () => requestId === requestIdRef.current;
+
         if (!topicId || !courseId || !unitId) {
             setError("Geçersiz URL.");
+            setContent(null);
+            setEmptyMessage(null);
             setIsLoading(false);
             return;
         }
 
         const cacheKey = `ders_notlari_${courseId}_${unitId}_${topicId}`;
         const cached = getCachedData<TopicContent>(cacheKey);
+
+        setError(null);
+        setEmptyMessage(null);
+        setCourseTitle('');
+        setUnitTitle('');
+        setTopicTitle('');
+        setNavUnits([]);
+        setTopicHasFlow(false);
+
         if (cached) {
             setContent(cached);
+            if (cached.courseName) setCourseTitle(cached.courseName);
             setIsLoading(false);
-            if (topicId === 'unit-summary') return;
         } else {
+            setContent(null);
             setIsLoading(true);
         }
 
-        setError(null);
         try {
             let courseData: any = null;
             let unitData: any = null;
             let topicData: any = null;
             let sortedTopics: any[] = [];
             let topicTitle = '';
+            let topicFlowFlag = false;
+            let builtNavUnits: NavUnit[] = [];
 
             try {
                 const manifestRes = await fetchCurriculumFresh('/curriculum/manifest.json');
+                if (!isCurrent()) return;
                 if (manifestRes.ok) {
                     const manifest = await manifestRes.json();
+                    if (!isCurrent()) return;
                     for (const g of manifest.classGroups || []) {
                         for (const c of g.courses || []) {
                             if (c.id === courseId) {
                                 courseData = c;
+                                const sortedUnits = sortByTitle<any>(c.units || []);
+                                builtNavUnits = sortedUnits.map((un: any) => ({
+                                    id: un.id,
+                                    title: un.title || 'Ünite',
+                                    hasUnitOzet: Boolean(un.hasUnitOzet),
+                                    topics: sortByTitle<any>(un.topics || []).map((top: any) => ({
+                                        id: top.id,
+                                        title: top.title || 'Konu',
+                                        unitId: un.id,
+                                        unitTitle: un.title || 'Ünite',
+                                        hasOzetContent: Boolean(top.hasOzetContent),
+                                        hasYazilacaklarContent: Boolean(top.hasYazilacaklarContent),
+                                        hasFlowContent: Boolean(top.hasFlowContent),
+                                    })),
+                                }));
                                 const u = (c.units || []).find((un: any) => un.id === unitId);
                                 if (u) {
                                     unitData = u;
-                                    sortedTopics = (u.topics || []).sort((a: any, b: any) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
+                                    sortedTopics = sortByTitle<any>(u.topics || []);
                                     const t = (u.topics || []).find((top: any) => top.id === topicId);
                                     if (t) {
-                                        topicTitle = t.title;
+                                        topicTitle = t.title || '';
                                         topicData = t;
+                                        topicFlowFlag = Boolean(t.hasFlowContent);
                                     }
                                 }
                             }
@@ -111,21 +237,37 @@ function DersNotlariDisplayPage() {
                 }
             } catch (e) {}
 
+            if (!isCurrent()) return;
+
             if (!courseData && courseId) {
                 try {
                     const courseSnap = await getDoc(doc(db, 'courses', courseId));
-                    if (courseSnap.exists()) courseData = courseSnap.data();
+                    if (!isCurrent()) return;
+                    if (courseSnap.exists()) {
+                        courseData = { id: courseSnap.id, ...courseSnap.data() };
+                    }
                 } catch (e) {}
             }
 
+            if (courseData?.title) setCourseTitle(courseData.title);
+            if (unitData?.title) setUnitTitle(unitData.title);
+            if (topicTitle) setTopicTitle(topicTitle);
+            if (topicData) setTopicHasFlow(topicFlowFlag);
+            setNavUnits(builtNavUnits);
+
             if (topicId === 'unit-summary') {
+                if (cached) return;
+
                 if (sortedTopics.length === 0) {
                     try {
                         const unitRef = doc(db, 'courses', courseId, 'units', unitId);
                         const unitSnap = await getDoc(unitRef);
+                        if (!isCurrent()) return;
                         if (unitSnap.exists()) {
-                            unitData = unitSnap.data() as any;
+                            unitData = { id: unitSnap.id, ...unitSnap.data() } as any;
+                            if (unitData?.title) setUnitTitle(unitData.title);
                             const topicsSnap = await getDocs(query(collection(db, 'courses', courseId, 'units', unitId, 'topics')));
+                            if (!isCurrent()) return;
                             sortedTopics = topicsSnap.docs
                                 .map(d => ({ id: d.id, ...d.data() as any }))
                                 .sort((a, b) => (a.title || '').localeCompare(b.title || '', 'tr', { numeric: true }));
@@ -140,12 +282,14 @@ function DersNotlariDisplayPage() {
                     const tTitle = tData.title || 'Konu';
 
                     const defs = await getAllDefinitionsForTopic(tData.id, tData);
+                    if (!isCurrent()) return;
                     if (defs.length > 0) {
                         allDefinitions.push({ concept: '[BAŞLIK]', definition: tTitle });
                         allDefinitions = [...allDefinitions, ...defs];
                     }
 
                     const tNotes = await getAllNotesForTopic(tData.id, tData);
+                    if (!isCurrent()) return;
                     if (tNotes.length > 0) {
                         allNotes.push(`[BAŞLIK] ${tTitle.toUpperCase()}`);
                         allNotes = [...allNotes, ...tNotes];
@@ -156,8 +300,16 @@ function DersNotlariDisplayPage() {
                 if (!unitHtmlContent) {
                     try {
                         const ozRes = await fetchCurriculumFresh(`/curriculum/ozetler/${unitId}.html`);
+                        if (!isCurrent()) return;
                         if (ozRes.ok) unitHtmlContent = await ozRes.text();
                     } catch (e) {}
+                }
+
+                if (!isCurrent()) return;
+
+                if (allDefinitions.length === 0 && allNotes.length === 0 && !unitHtmlContent) {
+                    setEmptyMessage('Bu ünite için henüz özet veya ders notu eklenmemiş.');
+                    return;
                 }
 
                 const unitContent: TopicContent = {
@@ -169,9 +321,10 @@ function DersNotlariDisplayPage() {
                 };
                 setCachedData(cacheKey, unitContent, 30 * 1000);
                 setContent(unitContent);
-
             } else {
                 const liveStudio = await getLiveTopicYazilacaklarAction({ courseId, unitId, topicId }).catch(() => null);
+                if (!isCurrent()) return;
+
                 if (!topicTitle && liveStudio?.title) {
                     topicTitle = liveStudio.title;
                 }
@@ -179,12 +332,16 @@ function DersNotlariDisplayPage() {
                     try {
                         const topicRef = doc(db, 'courses', courseId, 'units', unitId, 'topics', topicId);
                         const topicSnap = await getDoc(topicRef);
+                        if (!isCurrent()) return;
                         if (topicSnap.exists()) {
-                            topicData = topicSnap.data() as any;
+                            const liveTopic = topicSnap.data() as any;
+                            topicData = { id: topicSnap.id, ...liveTopic };
                             topicTitle = topicData?.title || '';
+                            if (liveTopic?.hasFlowContent) setTopicHasFlow(true);
                         }
                     } catch (e) {}
                 }
+                if (topicTitle) setTopicTitle(topicTitle);
 
                 const isLiveAuthoritative = Boolean(liveStudio?.success && liveStudio.source === 'live');
                 let definitions = (liveStudio?.success && liveStudio.conceptDefinitions.length > 0)
@@ -199,21 +356,26 @@ function DersNotlariDisplayPage() {
 
                 if (definitions.length === 0 && !isLiveAuthoritative) {
                     definitions = await getAllDefinitionsForTopic(topicId, topicData);
+                    if (!isCurrent()) return;
                 }
                 if (notes.length === 0 && !isLiveAuthoritative) {
                     notes = await getAllNotesForTopic(topicId, topicData);
+                    if (!isCurrent()) return;
                 }
                 if (!htmlContent) {
                     htmlContent = await getHtmlContentForTopic(topicId, topicData);
+                    if (!isCurrent()) return;
                 }
 
                 if (!topicTitle) topicTitle = 'Ders Notu';
+                if (!topicTitle) setTopicTitle('Ders Notu');
 
                 if (definitions.length === 0 && notes.length === 0 && !htmlContent) {
-                     if (!cached) {
-                         throw new Error('Bu konu için henüz özet veya ders notu eklenmemiş.');
-                     }
-                     return;
+                    if (!cached) {
+                        setEmptyMessage('Bu konu için henüz özet veya ders notu eklenmemiş.');
+                        return;
+                    }
+                    return;
                 }
 
                 const topicContent: TopicContent = {
@@ -228,17 +390,109 @@ function DersNotlariDisplayPage() {
             }
 
         } catch (e: any) {
+            if (!isCurrent()) return;
             if (!cached) {
-                setError(e.message || 'İçerik alınırken bir hata oluştu.');
+                setError(e?.message || 'İçerik alınırken bir hata oluştu.');
             }
         } finally {
-            setIsLoading(false);
+            if (isCurrent()) setIsLoading(false);
         }
     }, [topicId, courseId, unitId]);
 
     useEffect(() => {
         fetchContent();
     }, [fetchContent]);
+
+    /* ── Son açılan içeriği kaydet (kaldığın yerden devam et) ── */
+    useEffect(() => {
+        if (!content || !courseId || !unitId || !topicId) return;
+
+        const href = isUnitSummary
+            ? `/student/ders-notlari/${courseId}/${unitId}/unit-summary`
+            : `/student/ders-notlari/${courseId}/${unitId}/${topicId}`;
+        const rawCourseName = courseTitle || content.courseName || 'Ders';
+        const rawUnitTitle = unitTitle || (isUnitSummary ? content.title.replace(/\s*Özeti\s*$/i, '') : '');
+        const title = isUnitSummary
+            ? `${rawUnitTitle || 'Ünite'} · Ünite Özeti`
+            : (content.title || topicTitle || 'Ders Notu');
+
+        const recordKey = `${uid || 'guest'}|${href}|${title}`;
+        if (lastRecordedRef.current === recordKey) return;
+        lastRecordedRef.current = recordKey;
+
+        const nextState = recordLastOpenedTopic(uid, {
+            href,
+            title,
+            courseId,
+            courseShort: getCourseDisplayInfo(rawCourseName).short || rawCourseName,
+            unitId,
+            unitTitle: rawUnitTitle || undefined,
+            topicId: isUnitSummary ? undefined : topicId,
+        });
+        setStudyState(nextState);
+    }, [content, courseId, unitId, topicId, isUnitSummary, uid, courseTitle, unitTitle, topicTitle]);
+
+    /* ── Önceki / sonraki konu gezinmesi ── */
+    const topicNavigation = useMemo(() => {
+        if (isUnitSummary) return { prev: null as NavTopic | null, next: null as NavTopic | null };
+        const allTopics = navUnits.flatMap(u => u.topics);
+        let idx = allTopics.findIndex(t => t.id === topicId && t.unitId === unitId);
+        if (idx < 0) idx = allTopics.findIndex(t => t.id === topicId);
+        const current = idx >= 0 ? allTopics[idx] : null;
+        const readyTopics = allTopics.filter(
+            t =>
+                t === current ||
+                t.hasOzetContent ||
+                t.hasYazilacaklarContent ||
+                t.hasFlowContent
+        );
+        const readyIdx = current ? readyTopics.indexOf(current) : -1;
+        return {
+            prev: readyIdx > 0 ? readyTopics[readyIdx - 1] : null,
+            next:
+                readyIdx >= 0 && readyIdx < readyTopics.length - 1
+                    ? readyTopics[readyIdx + 1]
+                    : null,
+        };
+    }, [navUnits, isUnitSummary, topicId, unitId]);
+
+    const summaryNavigation = useMemo(() => {
+        if (!isUnitSummary) return { prev: null as NavUnit | null, next: null as NavUnit | null };
+        const summaries = navUnits.filter(u => u.hasUnitOzet || u.id === unitId);
+        const idx = summaries.findIndex(u => u.id === unitId);
+        if (idx < 0) return { prev: null, next: null };
+        return {
+            prev: idx > 0 ? summaries[idx - 1] : null,
+            next: idx < summaries.length - 1 ? summaries[idx + 1] : null,
+        };
+    }, [navUnits, isUnitSummary, unitId]);
+
+    const isRead = !isUnitSummary && Boolean(topicId) && studyState.readTopicIds.includes(topicId);
+    const isFavorite = !isUnitSummary && Boolean(topicId) && studyState.favoriteTopicIds.includes(topicId);
+
+    const handleToggleRead = () => {
+        if (isUnitSummary || !topicId) return;
+        setStudyState(toggleTopicRead(uid, topicId));
+    };
+
+    const handleToggleFavorite = () => {
+        if (isUnitSummary || !topicId) return;
+        setStudyState(toggleTopicFavorite(uid, topicId));
+    };
+
+    const displayTitle = content?.title
+        || (isUnitSummary
+            ? (unitTitle ? `${unitTitle} Özeti` : 'Ünite Özeti')
+            : (topicTitle || 'Ders Notu'));
+    const rawCourseName = courseTitle || content?.courseName || '';
+    const courseDisplay = getCourseDisplayInfo(rawCourseName);
+    const courseShortLabel = courseDisplay.short || rawCourseName || 'Ders';
+    const courseFullLabel = courseDisplay.full || rawCourseName || 'Ders';
+    const interactiveLessonHref =
+        !isUnitSummary && courseId && unitId && topicId
+            ? `/student/ders/${courseId}/${unitId}?topicId=${topicId}`
+            : null;
+    const showInteractiveLink = Boolean(interactiveLessonHref && topicHasFlow);
 
     if (isLoading) {
         return (
@@ -249,14 +503,87 @@ function DersNotlariDisplayPage() {
         );
     }
 
-    if (error || !content) {
-         return (
-            <div className="min-h-[100dvh] bg-[#f2f7ff] flex flex-col items-center justify-center p-4 sm:p-8 text-center">
-                <div className="bg-white p-6 sm:p-8 rounded-3xl border-2 border-rose-200 border-b-[4px] border-b-rose-300 max-w-md w-full shadow-sm">
-                    <p className="text-rose-600 mb-6 font-bold text-base sm:text-lg break-words">{error || "Bu konu için içerik bulunmuyor."}</p>
-                    <Button asChild className="bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold rounded-2xl w-full h-11">
-                        <Link href={backUrl}><ArrowLeft className="mr-2 h-4 w-4"/> Geri Dön</Link>
-                    </Button>
+    const hasAnyLoadedContent = Boolean(
+        content &&
+            (content.htmlContent ||
+                content.conceptDefinitions.length > 0 ||
+                content.notes.length > 0)
+    );
+
+    if (error || emptyMessage || !content || !hasAnyLoadedContent) {
+        const isError = Boolean(error);
+        const message = error || emptyMessage || 'Bu içerik bulunamadı.';
+        return (
+            <div className="min-h-[100dvh] w-full bg-gradient-to-b from-[#eff6ff] via-[#f7faff] to-[#eef2ff] flex flex-col items-center justify-center p-4 sm:p-8">
+                <div className="w-full max-w-lg space-y-3">
+                    <Link
+                        href={safeBackUrl}
+                        className="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-slate-600 hover:text-indigo-700 px-1.5 py-1 rounded-lg hover:bg-white/70 transition-colors"
+                    >
+                        <ArrowLeft className="h-4 w-4" />
+                        Ders Notlarına Dön
+                    </Link>
+
+                    <div
+                        className={cn(
+                            "bg-white p-6 sm:p-8 rounded-3xl border-2 border-b-[4px] text-center shadow-sm",
+                            isError
+                                ? "border-rose-200 border-b-rose-300"
+                                : "border-amber-200 border-b-amber-300"
+                        )}
+                    >
+                        <div
+                            className={cn(
+                                "w-14 h-14 mx-auto mb-4 rounded-2xl border-2 flex items-center justify-center",
+                                isError
+                                    ? "bg-rose-50 border-rose-200 text-rose-500"
+                                    : "bg-amber-50 border-amber-200 text-amber-500"
+                            )}
+                        >
+                            {isError ? <TriangleAlert className="h-7 w-7" /> : <Clock className="h-7 w-7" />}
+                        </div>
+
+                        {(unitTitle || topicTitle || rawCourseName) && (
+                            <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-1 truncate">
+                                {[unitTitle || rawCourseName, !isUnitSummary ? topicTitle : '']
+                                    .filter(Boolean)
+                                    .join(' · ')}
+                            </p>
+                        )}
+
+                        <h1 className="font-headline font-black text-slate-900 text-base sm:text-lg mb-2 break-words">
+                            {isError ? 'İçerik açılamadı' : 'İçerik hazırlanıyor'}
+                        </h1>
+                        <p className={cn("font-bold text-sm break-words", isError ? "text-rose-600" : "text-amber-700")}>
+                            {message}
+                        </p>
+                        <p className="text-xs font-semibold text-slate-500 mt-2 leading-relaxed">
+                            {isError
+                                ? 'Bağlantıyı kontrol edip tekrar deneyebilir veya ders notlarına dönebilirsin.'
+                                : 'Bu içerik eklendiğinde burada görünecek. Bu sırada diğer konulara göz atabilirsin.'}
+                        </p>
+
+                        <div className="mt-5 flex flex-col sm:flex-row gap-2">
+                            <Button
+                                asChild
+                                className="bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold rounded-2xl w-full h-11"
+                            >
+                                <Link href={safeBackUrl}>
+                                    <ArrowLeft className="mr-2 h-4 w-4"/> Ders Notlarına Dön
+                                </Link>
+                            </Button>
+                            {isError && (
+                                <Button
+                                    type="button"
+                                    variant="outline"
+                                    onClick={() => fetchContent()}
+                                    className="border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 font-extrabold rounded-2xl w-full h-11"
+                                >
+                                    Tekrar Dene
+                                </Button>
+                            )}
+                        </div>
+                    </div>
                 </div>
             </div>
         );
@@ -285,17 +612,52 @@ function DersNotlariDisplayPage() {
                         <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 overflow-hidden">
                             {!isFullscreen && (
                                 <Button asChild size="sm" variant="outline" className="shrink-0 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 font-extrabold rounded-xl h-10 px-3 sm:px-4">
-                                    <Link href={backUrl} className="flex items-center gap-1.5">
+                                    <Link href={safeBackUrl} className="flex items-center gap-1.5">
                                         <ArrowLeft className="h-4 w-4 stroke-[2.5px]"/>
                                         <span className="hidden sm:inline">Geri</span>
                                     </Link>
                                 </Button>
                             )}
                             <h1 className="text-sm sm:text-lg md:text-xl font-headline font-black text-slate-900 truncate tracking-tight min-w-0">
-                                {content?.title || 'Ders Notu'}
+                                {displayTitle}
                             </h1>
                         </div>
-                        <div className="flex items-center gap-2 shrink-0">
+                        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                            {!isUnitSummary && content && (
+                                <>
+                                    <button
+                                        type="button"
+                                        onClick={handleToggleFavorite}
+                                        aria-label={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                                        aria-pressed={isFavorite}
+                                        title={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                                        className={cn(
+                                            "h-10 w-10 rounded-xl border-2 flex items-center justify-center transition-all active:translate-y-[1px]",
+                                            isFavorite
+                                                ? "bg-amber-50 border-amber-300 text-amber-500"
+                                                : "bg-white border-slate-200 text-slate-500 hover:border-amber-300 hover:text-amber-500"
+                                        )}
+                                    >
+                                        <Star className={cn("h-4 w-4 sm:h-5 sm:w-5", isFavorite && "fill-amber-400")} />
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={handleToggleRead}
+                                        aria-label={isRead ? 'Okunmadı olarak işaretle' : 'Okudum olarak işaretle'}
+                                        aria-pressed={isRead}
+                                        title={isRead ? 'Okunmadı olarak işaretle' : 'Okudum olarak işaretle'}
+                                        className={cn(
+                                            "h-10 w-10 sm:w-auto sm:px-3 rounded-xl border-2 flex items-center justify-center gap-1.5 font-extrabold text-xs transition-all active:translate-y-[1px]",
+                                            isRead
+                                                ? "bg-emerald-500 border-emerald-500 text-white"
+                                                : "bg-white border-slate-200 text-slate-600 hover:border-emerald-300 hover:text-emerald-600"
+                                        )}
+                                    >
+                                        {isRead ? <CheckCircle2 className="h-4 w-4" /> : <Circle className="h-4 w-4" />}
+                                        <span className="hidden sm:inline">{isRead ? 'Okundu' : 'Okudum'}</span>
+                                    </button>
+                                </>
+                            )}
                             <div className="[&_button]:!bg-white [&_button]:!text-slate-700 [&_button]:!border-2 [&_button]:!border-slate-200 [&_button]:!h-10 [&_button]:!w-10 [&_button]:!rounded-xl [&_button:hover]:!bg-slate-50">
                                 <FullscreenToggle elementRef={mainContentRef} />
                             </div>
@@ -308,7 +670,91 @@ function DersNotlariDisplayPage() {
                 "flex-grow flex flex-col min-h-0 relative z-10 transition-all duration-300 w-full",
                 !isFullscreen ? "max-w-7xl mx-auto px-3 sm:px-6 pt-4 sm:pt-5" : "p-0"
             )}>
-                <Tabs defaultValue={defaultTab} className="w-full h-full flex flex-col items-center">
+                {!isFullscreen && (
+                    <section className="w-full mb-3 sm:mb-4 rounded-2xl bg-white/90 border-2 border-slate-200/90 border-b-[4px] border-b-slate-300/70 px-3 py-2.5 sm:px-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
+                        <nav
+                            aria-label="Sayfa yolu"
+                            className="flex items-center flex-wrap gap-1 min-w-0 text-[11px] sm:text-xs font-bold text-slate-500"
+                        >
+                            <Link
+                                href="/student/ders-notlari"
+                                className="inline-flex items-center gap-1 hover:text-indigo-700 transition-colors shrink-0"
+                            >
+                                <Home className="w-3.5 h-3.5" />
+                                <span>Ders Notları</span>
+                            </Link>
+                            {(courseShortLabel || courseTitle) && (
+                                <>
+                                    <ChevronRight className="w-3.5 h-3.5 text-slate-300 shrink-0" />
+                                    <Link
+                                        href={`/student/ders-notlari?course=${encodeURIComponent(courseId)}`}
+                                        title={courseFullLabel}
+                                        className="hover:text-indigo-700 transition-colors truncate max-w-[140px] sm:max-w-[220px]"
+                                    >
+                                        {courseShortLabel}
+                                    </Link>
+                                </>
+                            )}
+                            {unitTitle && (
+                                <>
+                                    <ChevronRight className="w-3.5 h-3.5 text-slate-300 shrink-0" />
+                                    <Link
+                                        href={`/student/ders-notlari?course=${encodeURIComponent(courseId)}&unit=${encodeURIComponent(unitId)}`}
+                                        title={unitTitle}
+                                        className="hover:text-indigo-700 transition-colors truncate max-w-[140px] sm:max-w-[240px]"
+                                    >
+                                        {unitTitle}
+                                    </Link>
+                                </>
+                            )}
+                            {!isUnitSummary && (content.title || topicTitle) && (
+                                <>
+                                    <ChevronRight className="w-3.5 h-3.5 text-slate-300 shrink-0" />
+                                    <span
+                                        aria-current="page"
+                                        className="text-slate-800 font-extrabold truncate max-w-[150px] sm:max-w-[280px]"
+                                    >
+                                        {content.title || topicTitle}
+                                    </span>
+                                </>
+                            )}
+                        </nav>
+
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                            {showInteractiveLink && interactiveLessonHref && (
+                                <Link
+                                    href={interactiveLessonHref}
+                                    className="inline-flex items-center gap-1.5 h-8 px-3 rounded-xl bg-violet-50 border-2 border-violet-200 text-violet-700 hover:bg-violet-100 text-[11px] font-extrabold transition-colors active:translate-y-[1px]"
+                                >
+                                    <PlayCircle className="w-3.5 h-3.5" />
+                                    İnteraktif Ders
+                                </Link>
+                            )}
+                            {!isUnitSummary && (
+                                <>
+                                    {isRead && (
+                                        <span className="hidden sm:inline-flex items-center gap-1 h-8 px-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-[10px] font-extrabold">
+                                            <CheckCircle2 className="w-3 h-3" />
+                                            Okundu
+                                        </span>
+                                    )}
+                                    {isFavorite && (
+                                        <span className="hidden sm:inline-flex items-center gap-1 h-8 px-2.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-700 text-[10px] font-extrabold">
+                                            <Star className="w-3 h-3 fill-amber-400" />
+                                            Favori
+                                        </span>
+                                    )}
+                                </>
+                            )}
+                        </div>
+                    </section>
+                )}
+
+                <Tabs
+                    key={`${courseId}_${unitId}_${topicId}_${defaultTab}`}
+                    defaultValue={defaultTab}
+                    className="w-full h-full flex flex-col items-center"
+                >
                     <div className="flex justify-center mb-4 sm:mb-5 w-full">
                         <TabsList className="flex flex-wrap w-full max-w-2xl bg-white border-2 border-slate-200/90 p-1.5 rounded-2xl sm:rounded-full h-auto min-h-[3.25rem] sm:min-h-[3.75rem] shadow-sm gap-1">
                             {hasOzet && (
@@ -459,6 +905,110 @@ function DersNotlariDisplayPage() {
                         </TabsContent>
                     )}
                 </Tabs>
+
+                {!isFullscreen && (
+                    <div className="w-full pb-6 sm:pb-8 mt-2">
+                        {!isUnitSummary && (topicNavigation.prev || topicNavigation.next) && (
+                            <nav
+                                aria-label="Konu gezinme"
+                                className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 max-w-4xl mx-auto w-full"
+                            >
+                                {topicNavigation.prev ? (
+                                    <Link
+                                        href={`/student/ders-notlari/${courseId}/${topicNavigation.prev.unitId}/${topicNavigation.prev.id}`}
+                                        className="group flex items-center gap-3 p-3.5 rounded-2xl bg-white border-2 border-slate-200 border-b-[4px] border-b-slate-300 hover:border-indigo-300 hover:bg-indigo-50/30 shadow-sm transition-all active:translate-y-[1px] min-w-0"
+                                    >
+                                        <div className="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 group-hover:bg-indigo-500 group-hover:border-indigo-500 group-hover:text-white transition-colors">
+                                            <ChevronLeft className="w-5 h-5" />
+                                        </div>
+                                        <div className="min-w-0">
+                                            <span className="block text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+                                                Önceki Konu
+                                            </span>
+                                            <span className="block text-xs sm:text-sm font-black text-slate-800 truncate">
+                                                {topicNavigation.prev.title}
+                                            </span>
+                                            <span className="block text-[10px] font-bold text-slate-400 truncate">
+                                                {topicNavigation.prev.unitTitle}
+                                            </span>
+                                        </div>
+                                    </Link>
+                                ) : (
+                                    <div className="hidden sm:block" aria-hidden="true" />
+                                )}
+
+                                {topicNavigation.next && (
+                                    <Link
+                                        href={`/student/ders-notlari/${courseId}/${topicNavigation.next.unitId}/${topicNavigation.next.id}`}
+                                        className="group flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-white border-2 border-slate-200 border-b-[4px] border-b-slate-300 hover:border-indigo-300 hover:bg-indigo-50/30 shadow-sm transition-all active:translate-y-[1px] min-w-0"
+                                    >
+                                        <div className="min-w-0">
+                                            <span className="block text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+                                                Sonraki Konu
+                                            </span>
+                                            <span className="block text-xs sm:text-sm font-black text-slate-800 truncate">
+                                                {topicNavigation.next.title}
+                                            </span>
+                                            <span className="block text-[10px] font-bold text-slate-400 truncate">
+                                                {topicNavigation.next.unitTitle}
+                                            </span>
+                                        </div>
+                                        <div className="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 group-hover:bg-indigo-500 group-hover:border-indigo-500 group-hover:text-white transition-colors">
+                                            <ChevronRight className="w-5 h-5" />
+                                        </div>
+                                    </Link>
+                                )}
+                            </nav>
+                        )}
+
+                        {isUnitSummary && (summaryNavigation.prev || summaryNavigation.next) && (
+                            <nav
+                                aria-label="Ünite özeti gezinme"
+                                className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 max-w-4xl mx-auto w-full"
+                            >
+                                {summaryNavigation.prev ? (
+                                    <Link
+                                        href={`/student/ders-notlari/${courseId}/${summaryNavigation.prev.id}/unit-summary`}
+                                        className="group flex items-center gap-3 p-3.5 rounded-2xl bg-white border-2 border-cyan-200 border-b-[4px] border-b-cyan-300 hover:bg-cyan-50/50 shadow-sm transition-all active:translate-y-[1px] min-w-0"
+                                    >
+                                        <div className="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-200 text-cyan-600 flex items-center justify-center shrink-0 group-hover:bg-cyan-500 group-hover:border-cyan-500 group-hover:text-white transition-colors">
+                                            <ChevronLeft className="w-5 h-5" />
+                                        </div>
+                                        <div className="min-w-0">
+                                            <span className="block text-[10px] font-extrabold uppercase tracking-wider text-cyan-600/80">
+                                                Önceki Ünite Özeti
+                                            </span>
+                                            <span className="block text-xs sm:text-sm font-black text-slate-800 truncate">
+                                                {summaryNavigation.prev.title} Özeti
+                                            </span>
+                                        </div>
+                                    </Link>
+                                ) : (
+                                    <div className="hidden sm:block" aria-hidden="true" />
+                                )}
+
+                                {summaryNavigation.next && (
+                                    <Link
+                                        href={`/student/ders-notlari/${courseId}/${summaryNavigation.next.id}/unit-summary`}
+                                        className="group flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-white border-2 border-cyan-200 border-b-[4px] border-b-cyan-300 hover:bg-cyan-50/50 shadow-sm transition-all active:translate-y-[1px] min-w-0"
+                                    >
+                                        <div className="min-w-0">
+                                            <span className="block text-[10px] font-extrabold uppercase tracking-wider text-cyan-600/80">
+                                                Sonraki Ünite Özeti
+                                            </span>
+                                            <span className="block text-xs sm:text-sm font-black text-slate-800 truncate">
+                                                {summaryNavigation.next.title} Özeti
+                                            </span>
+                                        </div>
+                                        <div className="w-10 h-10 rounded-xl bg-cyan-50 border border-cyan-200 text-cyan-600 flex items-center justify-center shrink-0 group-hover:bg-cyan-500 group-hover:border-cyan-500 group-hover:text-white transition-colors">
+                                            <ChevronRight className="w-5 h-5" />
+                                        </div>
+                                    </Link>
+                                )}
+                            </nav>
+                        )}
+                    </div>
+                )}
             </main>
         </div>
     );

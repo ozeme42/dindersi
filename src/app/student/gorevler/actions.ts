@@ -201,6 +201,11 @@ export async function getTopicMissionAvailabilityAction({
       cleanTermForTyping: true,
       cleanClue: true,
     });
+    const displayDefPairs = prepareStudioDefinitionPairs(studio.conceptDefinitions, {
+      minTermLength: 2,
+      maxTermLength: 40,
+      cleanClue: true,
+    });
     const treasurePairs = prepareStudioDefinitionPairs(studio.conceptDefinitions, {
       minTermLength: 2,
       maxTermLength: 18,
@@ -218,10 +223,12 @@ export async function getTopicMissionAvailabilityAction({
     const availableSteps: string[] = [];
     if (concepts.length >= 3) availableSteps.push("kelime-avi");
     if (defPairs.length >= 2) availableSteps.push("bil-bakalim");
+    if (displayDefPairs.length >= 2) availableSteps.push("eslestirme");
     if (treasurePairs.length >= 1) availableSteps.push("ilim-hazinesi");
     if (validSentences.length >= 1) availableSteps.push("cumle-olusturma");
     if (defPairs.length >= 2 && distinctPool.size >= 2) availableSteps.push("dogru-yol-kosucusu");
     if (tfCount >= 3 || defPairs.length >= 3) availableSteps.push("dogru-yanlis-zinciri");
+    if (displayDefPairs.length >= 1) availableSteps.push("acik-uclu-cevapla");
     if (mcqCount >= 3) availableSteps.push("milyoner-yarismasi");
 
     return { availableSteps };
@@ -231,10 +238,12 @@ export async function getTopicMissionAvailabilityAction({
       availableSteps: [
         "kelime-avi",
         "bil-bakalim",
+        "eslestirme",
         "ilim-hazinesi",
         "cumle-olusturma",
         "dogru-yol-kosucusu",
         "dogru-yanlis-zinciri",
+        "acik-uclu-cevapla",
         "milyoner-yarismasi",
       ],
     };

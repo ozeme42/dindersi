@@ -32,6 +32,7 @@ export default function BilBakalimOyunPage() {
             question: String(q.text || ''),
             options: [String(q.correctAnswer || '')],
             correctAnswerIndex: 0,
+            explanation: String(q.text || ''),
           }));
 
         return {

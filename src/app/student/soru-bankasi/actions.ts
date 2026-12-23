@@ -218,7 +218,7 @@ export async function getQuestionCounts(topicId: string): Promise<{ easy: number
     } catch {}
 
     const cached = QUESTION_COUNTS_CACHE.get(topicId);
-    if (cached && fileMtimeMs > 0 && cached.mtimeMs === fileMtimeMs) {
+    if (cached && cached.mtimeMs === fileMtimeMs) {
         return { easy: cached.easy, medium: cached.medium, hard: cached.hard };
     }
 
@@ -293,11 +293,12 @@ export async function updateTopicTestProgress(
         const existingTest: any = existingProgress?.[topicId]?.[difficultyKey]?.[testIndex];
         const wasAlreadyPassed = existingTest?.status === 'passed';
 
-        // Cooldown / Anti-spam: Eğer aynı test 10 saniye içinde tekrar gönderildiyse yoksay
+        // Cooldown / Anti-spam: Aynı test 3 saniye içinde tekrar gönderilirse yoksay
+        // (Puan yalnızca ilk geçişte verildiği için kısa bir bekleme suistimali engeller, öğrenciyi kilitlemez.)
         if (existingTest?.updatedAt || existingTest?.date) {
             const lastUpdate = new Date(existingTest.updatedAt || existingTest.date).getTime();
-            if (Date.now() - lastUpdate < 10000) {
-                return { success: false, error: 'İşlemler çok hızlı yapıldı. Lütfen birkaç saniye bekleyin.' };
+            if (Date.now() - lastUpdate < 3000) {
+                return { success: false, error: 'Kayıt çok hızlı tekrarlandı. Birkaç saniye sonra tekrar dene.' };
             }
         }
 

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Hac ve Umre İbadeti — DinDersi Atölyesi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" />
+  <style>
+    @page { size: A4 portrait; margin: 9mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Patrick Hand', 'Neucha', cursive, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.45;
+      padding: 16px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .notebook-sheet {
+      max-width: 1120px;
+      margin: 0 auto;
+      background: #ffffff;
+      background-image: radial-gradient(#cbd5e1 1.15px, transparent 1.15px);
+      background-size: 22px 22px;
+      border-radius: 20px;
+      padding: 20px 24px 28px;
+    }
+    .sheet-brand-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1.5px dashed #cbd5e1;
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #f0f9ff;
+      border: 2px solid #0284c7;
+      border-radius: 999px;
+      padding: 4px 12px;
+      box-shadow: 2px 2px 0 #0284c7;
+      color: #0284c7;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .brand-motto { font-size: 13.5px; color: #64748b; font-style: italic; font-weight: 600; }
+    .header {
+      display: grid;
+      grid-template-columns: minmax(140px, 195px) 1fr minmax(140px, 200px);
+      align-items: center;
+      gap: 14px;
+      border-bottom: 2.5px dashed #94a3b8;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+    .badge-grade {
+      background: #fde047;
+      color: #1e293b;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 6px 12px;
+      border: 2.5px solid #1e293b;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      transform: rotate(-2deg);
+      box-shadow: 3px 3px 0 #1e293b;
+      text-align: center;
+    }
+    .title-area { text-align: center; display: flex; flex-direction: column; align-items: center; }
+    .title-banner {
+      font-family: 'Caveat', cursive;
+      font-size: 31px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 2.5px solid #0284c7;
+      background: #e0f2fe;
+      display: inline-block;
+      padding: 4px 20px;
+      border-radius: 14px;
+      box-shadow: 3px 3px 0 #0284c7;
+      line-height: 1.25;
+    }
+    .subtitle-banner {
+      margin-top: 8px;
+      background: #f472b6;
+      color: #fff;
+      font-size: 15.5px;
+      font-weight: bold;
+      padding: 3px 16px;
+      border-radius: 20px;
+      box-shadow: 2px 2px 0 #be185d;
+      transform: rotate(0.7deg);
+    }
+    .quote-box {
+      font-size: 14px;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 10px;
+      border: 1.5px dashed #94a3b8;
+      border-radius: 10px;
+      text-align: right;
+    }
+    .quote-box strong { color: #0369a1; display: block; font-size: 14.5px; }
+    .box {
+      border: 2.5px solid;
+      border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .box-yellow { background: #fefce8; border-color: #eab308; box-shadow: 3px 3px 0 #eab308; }
+    .box-cyan { background: #f0f9ff; border-color: #0284c7; box-shadow: 3px 3px 0 #0284c7; }
+    .box-pink { background: #fdf2f8; border-color: #ec4899; box-shadow: 3px 3px 0 #ec4899; }
+    .box-purple { background: #faf5ff; border-color: #9333ea; box-shadow: 3px 3px 0 #9333ea; }
+    .box-orange { background: #fff7ed; border-color: #ea580c; box-shadow: 3px 3px 0 #ea580c; }
+    .box-green { background: #f0fdf4; border-color: #16a34a; box-shadow: 3px 3px 0 #16a34a; }
+    .box-title {
+      font-family: 'Caveat', cursive;
+      font-size: 25px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      break-after: avoid;
+    }
+    .box-yellow .box-title { color: #a16207; }
+    .box-cyan .box-title { color: #0369a1; }
+    .box-pink .box-title { color: #be185d; }
+    .box-purple .box-title { color: #7e22ce; }
+    .box-orange .box-title { color: #c2410c; }
+    .box-green .box-title { color: #15803d; }
+    .tag-highlight {
+      background: #ef4444;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 12px;
+      font-family: 'Patrick Hand', cursive;
+      box-shadow: 1px 1px 0 #991b1b;
+    }
+    .sec-sub { font-size: 14.5px; color: #475569; margin-bottom: 10px; font-style: italic; }
+    .concepts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .concept-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.38;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .concept-badge {
+      display: inline-block;
+      font-weight: bold;
+      padding: 1px 10px;
+      border-radius: 20px;
+      font-size: 14.5px;
+      border: 1.5px solid;
+      margin-bottom: 5px;
+    }
+    .badge-c-yellow { background: #fef08a; color: #854d0e; border-color: #ca8a04; }
+    .badge-c-green { background: #bbf7d0; color: #166534; border-color: #16a34a; }
+    .badge-c-cyan { background: #bae6fd; color: #075985; border-color: #0284c7; }
+    .badge-c-pink { background: #fbcfe8; color: #9d174d; border-color: #db2777; }
+    .badge-c-purple { background: #e9d5ff; color: #6b21a8; border-color: #9333ea; }
+    .badge-c-orange { background: #fed7aa; color: #9a3412; border-color: #ea580c; }
+    .columns-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+    .list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 16.5px;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .bullet-num {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      border-radius: 50%;
+      background: #0284c7;
+      color: #fff;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      margin-top: 2px;
+      box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+    }
+    .bullet-num-pink { background: #ec4899; }
+    .bullet-num-purple { background: #9333ea; }
+    .bullet-num-orange { background: #ea580c; }
+    .bullet-num-green { background: #16a34a; }
+    mark { background: #fef08a; padding: 1px 5px; border-radius: 4px; font-weight: bold; color: #854d0e; }
+    .table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid #d8b4fe; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border: 1px solid #e9d5ff; padding: 7px 10px; text-align: left; }
+    th { background: #f3e8ff; color: #581c87; font-weight: bold; }
+    tr { break-inside: avoid; }
+    .traps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .trap-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 15.5px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .trap-card strong { color: #166534; }
+    .footer {
+      border-top: 2px dashed #cbd5e1;
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #64748b;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 768px) {
+      body { padding: 8px; }
+      .notebook-sheet { padding: 14px 12px 24px; }
+      .header { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+      .quote-box { text-align: center; }
+      .concepts-grid, .columns-2, .traps-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { padding: 0; }
+      .notebook-sheet { padding: 0; border-radius: 0; }
+      .concepts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .columns-2, .traps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="notebook-sheet" id="summaryCard">
+    <div class="sheet-brand-bar">
+      <div class="brand-pill"><span>🕌</span> <strong>DinDersi Atölyesi</strong></div>
+      <div class="brand-motto">MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+    </div>
+    <header class="header">
+      <div class="badge-grade">★ 7. Sınıf<br/>Din Kültürü ve Ahlak Bilgisi</div>
+      <div class="title-area">
+        <div class="title-banner">1. Hac ve Umre İbadeti</div>
+        <div class="subtitle-banner">✨ İslam&#39;ın temel ibadetlerinden olan hac ve umrenin anlamı, şartları ve yapılışı.</div>
+      </div>
+      <div class="quote-box"><strong>🌙 Ayet Meali:</strong> “Yolculuğuna gücü yetenlerin haccetmesi, Allah&#39;ın insanlar üzerinde bir hakkıdır.” <em>(Al-i İmran suresi, 97. ayet.)</em></div>
+    </header>
+    <section class="box box-yellow">
+        <div class="box-title">⭐ KAVRAMLAR KUTUSU <span class="tag-highlight">10 Temel Kavram 🎯</span></div>
+        <div class="concepts-grid">
+          <div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Hac</span>
+                <div>İmkânı olan Müslümanların belirli zaman diliminde Kâbe ve çevresindeki kutsal mekânları ziyaret etmelerini içeren <mark>farz bir ibadettir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Umre</span>
+                <div>Hac mevsimi dışında ihrama girilerek Kâbe&#39;nin tavaf edilip say yapılmasından oluşan <mark>sünnet bir ibadettir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">İhram</span>
+                <div>Hac veya umreye niyet eden kişiye <mark>bazı davranışların yasak olması</mark> ve erkeklerin giydiği dikişsiz iki parçalık beyaz örtüdür.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Mikat</span>
+                <div>Hac ve umre yolculuğuna çıkanların Mekke çevresinde <mark>ihrama girmek zorunda oldukları</mark> belirlenmiş sınır yerleridir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-purple">Telbiye</span>
+                <div>Hac ve umre için ihrama girenlerin Allah&#39;ın yüceliğini ve birliğini dile getirdikleri <mark>özel duadır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-orange">Şavt</span>
+                <div>Kâbe&#39;nin etrafında saat yönünün tersine <mark>bir tur dönmeye</mark> verilen addır.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-yellow">Tavaf</span>
+                <div>Hac ve umre ibadetini yapan kişinin Kâbe&#39;nin etrafında yedi şavt yani <mark>yedi kez dönmesidir</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-green">Say</span>
+                <div>Safa ve Merve Tepeleri arasında dördü gidiş, üçü dönüş olmak üzere <mark>toplam yedi defa</mark> gidip gelerek yapılan görevdir.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-cyan">Hacerülesved</span>
+                <div>Kâbe&#39;nin güneydoğu köşesinde yer alan, tavafın başlangıç ve bitiş noktası kabul edilen <mark>parlak siyah taştır</mark>.</div>
+              </div><div class="concept-card">
+                <span class="concept-badge badge-c-pink">Vakfe</span>
+                <div>Hacda Arife günü öğle vaktinden Kurban Bayramı&#39;nın ilk günü sabahına kadar <mark>Arafat&#39;ta bir müddet beklemektir</mark>.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-cyan">
+        <div class="box-title">📌 1. Hac İbadeti ve Önemi</div>
+        <p class="sec-sub">Haccın sözlük ve terim anlamı ile manevi değeri.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num ">1</div>
+                <div class="list-content"><strong>Haccın Anlamı:</strong> Arapçada hac sözcüğü gitmek, yönelmek ve ziyaret etmek anlamına gelir. Dinî bir terim olarak ise belirli mekânları <mark>belirli zamanda</mark> ziyaret etmektir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">2</div>
+                <div class="list-content"><strong>Haccın Nitelikleri:</strong> İslam&#39;ın ibadet esaslarından biri olan hac, hem <mark>mal hem de beden</mark> ile yerine getirilir. Ömründe bir defa hacca giden Müslüman <mark>farzı yerine getirmiş</mark> olur.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">3</div>
+                <div class="list-content"><strong>Manevi Kazanımlar:</strong> Hac ibadeti Allah&#39;ın rızasını kazanmaya vesile olur ve insanı <mark>manevi yönde</mark> geliştirir. Yapılan görevler insanın Allah&#39;a olan <mark>bağlılığını ve teslimiyetini</mark> artırır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">4</div>
+                <div class="list-content"><strong>Toplumsal Birlik:</strong> Hac, dünyanın <mark>farklı bölgelerinden</mark> gelen Müslümanları bir araya getiren önemli bir ibadettir. Bu sayede inananlar arasındaki <mark>birlik ve kardeşlik</mark> duyguları güçlenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">5</div>
+                <div class="list-content"><strong>Tarihi Bilinç:</strong> Müslümanlar bu ibadet sayesinde Hz. Peygamber ve sahabelerin yaşadığı <mark>toprakları yakından</mark> görür. Onların yaşadıkları <mark>zorlukları daha iyi anlayan</mark> inançlı insanlar sabrın önemini fark eder.</div>
+              </div><div class="list-item">
+                <div class="bullet-num ">6</div>
+                <div class="list-content"><strong>Hz. İsmail ve Kâbe:</strong> <mark>Kâbe&#39;nin inşasında</mark> <mark>Hz. İsmail</mark> önemli bir rol üstlenmiştir. İslam&#39;ın temel kaynaklarından hareketle hac ibadeti tarihsel kökenlere dayanır.</div>
+              </div>
+        </div>
+      </section><section class="box box-pink">
+        <div class="box-title">📌 2. Haccın Şartları ve Vacipleri</div>
+        <p class="sec-sub">Haccın kimlere farz olduğu ve yerine getirilmesi gereken temel unsurlar.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-pink">1</div>
+                <div class="list-content"><strong>Farz Olma Şartları:</strong> Haccın farz olması için <mark>Müslüman olmak</mark>, akıllı ve ergenlik çağına girmek gerekir. Ayrıca hür olmak, sağlıklı olmak ve <mark>ekonomik güce sahip olmak</mark> şarttır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">2</div>
+                <div class="list-content"><strong>Yol Güvenliği:</strong> Hacca gidecek bir kişinin <mark>yol güvenliğine</mark> sahip olması aranan temel şartlar arasındadır. Yolculuk için gerekli <mark>maddi ve fiziksel</mark> imkânlar bir arada bulunmalıdır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">3</div>
+                <div class="list-content"><strong>Haccın Farzları:</strong> Haccın farzları <mark>ihrama girmek</mark>, <mark>Arafat&#39;ta vakfe yapmak</mark> ve Kâbe&#39;yi tavaf etmektir. Bu farz eksik yapılırsa hac geçerli kabul edilmez.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">4</div>
+                <div class="list-content"><strong>Haccın Vacipleri:</strong> <mark>Müzdelife&#39;de vakfe</mark> yapmak, <mark>şeytan taşlamak</mark>, say yapmak ve veda tavafı yapmak haccın vaciplerindendir. Vaciplerin terk edilmesi durumunda ceza kurbanı kesilmesi gerekir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">5</div>
+                <div class="list-content"><strong>İhram ve Mikat:</strong> <mark>Mikat sınırlarında</mark> ya da öncesinde ihrama girilir ve iki rekât ihram namazı kılınır. İhrama giren kişi <mark>telbiye duası</mark> okuyarak niyetini yeniler.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-pink">6</div>
+                <div class="list-content"><strong>Tavaf ve Say:</strong> Kâbe etrafında dönmeye tavaf, Safa ile Merve tepeleri arasında gidip gelmeye ise <mark>say denir</mark>. Bu ibadetler Hz. Hacer&#39;in mücadelesini ve teslimiyetini sembolize eder.</div>
+              </div>
+        </div>
+      </section><section class="box box-purple">
+        <div class="box-title">📌 3. Hacla İlgili Mekânlar ve Kavramlar</div>
+        <p class="sec-sub">Kutsal topraklarda ziyaret edilen önemli mekânların anlamları.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-purple">1</div>
+                <div class="list-content"><strong>Kâbe ve Mescid-i Haram:</strong> Mekke&#39;de bulunan ve Müslümanların <mark>kıblesi olan mabede</mark> Kâbe denir. <mark>Tavaf ibadeti</mark> bu kutsal mekânın etrafında gerçekleştirilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">2</div>
+                <div class="list-content"><strong>Arafat ve Vakfe:</strong> Kurban Bayramı&#39;ndan bir gün önce hacı adaylarının toplandığı ve vakfe yaptığı yere <mark>Arafat denir</mark>. Burada öğle ve ikindi namazları <mark>birleştirilerek kılınır</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">3</div>
+                <div class="list-content"><strong>Müzdelife ve Mina:</strong> Arafat ile Mina arasındaki bölgeye <mark>Müzdelife denir</mark>. Kurban Bayramı&#39;nın birinci gününden itibaren <mark>Mina&#39;da şeytan taşlanır</mark> ve kurban kesilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">4</div>
+                <div class="list-content"><strong>Safa ve Merve Tepeleri:</strong> Hz. Hacer&#39;in su arayışı sırasında koştuğu iki tepe <mark>Safa ve Merve</mark> olarak adlandırılır. Bu çabanın sonucunda <mark>zemzem suyu</mark> verilmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">5</div>
+                <div class="list-content"><strong>Hacerülesved&#39;in Önemi:</strong> Kâbe&#39;nin köşesinde yer alan ve <mark>cennetten geldiğine</mark> inanılan taş <mark>Hacerülesved&#39;dir</mark>. Tavafın başlangıç ve bitiş noktası bu taşın olduğu hizada belirlenir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-purple">6</div>
+                <div class="list-content"><strong>Mescid-i Nebevi:</strong> Medine&#39;de bulunan <mark>Mescid-i Nebevi</mark> kutsal toprakları ziyaret eden Müslümanların uğrak yeridir. Hz. Muhammed&#39;in kabri ile minberi arasındaki <mark>Ravza-i Mutahhara</mark> ziyaret edilir.</div>
+              </div>
+        </div>
+      </section><section class="box box-orange">
+        <div class="box-title">📌 4. Umre İbadeti ve Önemi</div>
+        <p class="sec-sub">Hac dışındaki zamanlarda yapılan sünnet ziyaret ibadeti.</p>
+        <div class="columns-2">
+          <div class="list-item">
+                <div class="bullet-num bullet-num-orange">1</div>
+                <div class="list-content"><strong>Umrenin Tanımı:</strong> Umre, ihramlı olarak Kâbe&#39;yi <mark>tavaf edip</mark> ardından say yaptıktan sonra tıraş olup ihramdan çıkmaktır. Bu ibadet <mark>belirli bir zamana</mark> bağlı değildir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">2</div>
+                <div class="list-content"><strong>Hükmü ve Zamanı:</strong> İmkânı olan her Müslüman&#39;ın ömründe bir defa umre yapması <mark>sünnettir</mark>. Umrenin haccın aksine belirli bir vakti olmayıp <mark>yılın her ayında</mark> yapılabilir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">3</div>
+                <div class="list-content"><strong>Umrenin Yapılışı:</strong> Mikat sınırında abdest alınıp <mark>ihrama girilir</mark> ve iki rekât namaz kılınır. Ardından niyet edilip telbiye okunur ve Kâbe&#39;de <mark>tavaf ile say</mark> yapılarak tamamlanır.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">4</div>
+                <div class="list-content"><strong>Hac ile Benzerlikleri:</strong> Umre ibadetinde de hacda olduğu gibi <mark>ihrama girilir</mark>, tavaf ve say yapılır. Gerekli olan ön şartlar ve hazırlık aşamaları her iki ibadette de <mark>benzerlik gösterir</mark>.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">5</div>
+                <div class="list-content"><strong>Manevi Değeri:</strong> Kur&#39;an-ı Kerim&#39;de haccın ve umrenin <mark>Allah için</mark> tamamlanması emredilmiştir. Hz. Muhammed umrenin <mark>günahların affedilmesine</mark> vesile olacağını bildirmiştir.</div>
+              </div><div class="list-item">
+                <div class="bullet-num bullet-num-orange">6</div>
+                <div class="list-content"><strong>Farklı Coğrafyalar:</strong> Müslümanlar umre sayesinde hac mevsimi dışında da <mark>kutsal toprakları ziyaret</mark> etme imkânı bulur. Kâbe&#39;yi <mark>tavaf etmenin</mark> heyecanını ve mutluluğunu yaşarlar.</div>
+              </div>
+        </div>
+      </section>
+    <section class="box box-purple">
+          <div class="box-title">📊 Hac ve Umre İbadetlerinin Karşılaştırılması</div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Ölçüt</th><th>Hac İbadeti</th><th>Umre İbadeti</th></tr></thead>
+              <tbody><tr><td>Dini Hükmü</td><td>Şartları taşıyan Müslümanlara farz olan bir ibadettir.</td><td>İmkânı olan Müslümanlar için sünnet olan bir ibadettir.</td></tr><tr><td>Zamanı</td><td>Yılın belirli günlerinde ve Zilhicce ayında yapılır.</td><td>Hac ayları dışında yılın herhangi bir vaktinde yapılır.</td></tr><tr><td>Vakfe Uygulaması</td><td>Arafat ve Müzdelife&#39;de vakfe yapılması farz ve vaciptir.</td><td>Umre ibadetinde vakfe yapılması kesinlikle yoktur.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+    <section class="box box-green">
+        <div class="box-title">⚡ EN ÇOK KARIŞTIRILANLAR & KRİTİK NOKTALAR ⚠️</div>
+        <div class="traps-grid">
+          <div class="trap-card"><strong>Farz ve Sünnet Ayrımı:</strong> Hac ibadeti şartları taşıyan her Müslüman&#39;a farz iken umre ibadeti sünnet olarak yerine getirilir.</div><div class="trap-card"><strong>Zaman Sınırlaması:</strong> Hac ibadeti sadece yılın belirli günlerinde yapılır ancak umrenin belirli bir zamanı yoktur.</div><div class="trap-card"><strong>Vakfe Unsuru:</strong> Arafat&#39;ta vakfe yapmak haccın en önemli farzlarından biridir ancak umrede vakfe uygulaması bulunmaz.</div><div class="trap-card"><strong>Şeytan Taşlama:</strong> Mina&#39;da şeytan taşlama ve kurban kesme ritüelleri sadece hac ibadetinde gerçekleştirilir.</div>
+        </div>
+      </section>
+    <footer class="footer">
+      <div>🕌 <strong>DinDersi Atölyesi</strong> | MEB Müfredatına Tam Uyumlu Özgün Ders Notu</div>
+      <div>🌱 <em>“Hac ve umre ibadetleri inananları birlik, kardeşlik ve manevi arınma bilinciyle buluşturur.”</em></div>
+    </footer>
+  </div>
+  <script id="structured-summary-v2" type="application/json">{"schema":"dindersi-structured-summary-v2","version":2,"standardVersion":"2026.1","type":"topic","header":{"grade":"7. Sınıf","courseTitle":"Din Kültürü ve Ahlak Bilgisi","unitTitle":"2.ÜNİTE – Hac, Umre ve Kurban","title":"1. Hac ve Umre İbadeti","subtitle":"İslam'ın temel ibadetlerinden olan hac ve umrenin anlamı, şartları ve yapılışı.","mottoOrQuote":{"label":"Ayet Meali","text":"Yolculuğuna gücü yetenlerin haccetmesi, Allah'ın insanlar üzerinde bir hakkıdır.","source":"Al-i İmran suresi, 97. ayet."}},"concepts":[{"term":"Hac","definition":"İmkânı olan Müslümanların belirli zaman diliminde Kâbe ve çevresindeki kutsal mekânları ziyaret etmelerini içeren farz bir ibadettir.","highlightKeyword":"farz bir ibadettir","color":"amber"},{"term":"Umre","definition":"Hac mevsimi dışında ihrama girilerek Kâbe'nin tavaf edilip say yapılmasından oluşan sünnet bir ibadettir.","highlightKeyword":"sünnet bir ibadettir","color":"emerald"},{"term":"İhram","definition":"Hac veya umreye niyet eden kişiye bazı davranışların yasak olması ve erkeklerin giydiği dikişsiz iki parçalık beyaz örtüdür.","highlightKeyword":"bazı davranışların yasak olması","color":"sky"},{"term":"Mikat","definition":"Hac ve umre yolculuğuna çıkanların Mekke çevresinde ihrama girmek zorunda oldukları belirlenmiş sınır yerleridir.","highlightKeyword":"ihrama girmek zorunda oldukları","color":"rose"},{"term":"Telbiye","definition":"Hac ve umre için ihrama girenlerin Allah'ın yüceliğini ve birliğini dile getirdikleri özel duadır.","highlightKeyword":"özel duadır","color":"violet"},{"term":"Şavt","definition":"Kâbe'nin etrafında saat yönünün tersine bir tur dönmeye verilen addır.","highlightKeyword":"bir tur dönmeye","color":"orange"},{"term":"Tavaf","definition":"Hac ve umre ibadetini yapan kişinin Kâbe'nin etrafında yedi şavt yani yedi kez dönmesidir.","highlightKeyword":"yedi kez dönmesidir","color":"amber"},{"term":"Say","definition":"Safa ve Merve Tepeleri arasında dördü gidiş, üçü dönüş olmak üzere toplam yedi defa gidip gelerek yapılan görevdir.","highlightKeyword":"toplam yedi defa","color":"emerald"},{"term":"Hacerülesved","definition":"Kâbe'nin güneydoğu köşesinde yer alan, tavafın başlangıç ve bitiş noktası kabul edilen parlak siyah taştır.","highlightKeyword":"parlak siyah taştır","color":"sky"},{"term":"Vakfe","definition":"Hacda Arife günü öğle vaktinden Kurban Bayramı'nın ilk günü sabahına kadar Arafat'ta bir müddet beklemektir.","highlightKeyword":"Arafat'ta bir müddet beklemektir","color":"rose"}],"sections":[{"title":"1. Hac İbadeti ve Önemi","subtitle":"Haccın sözlük ve terim anlamı ile manevi değeri.","themeColor":"sky","items":[{"label":"Haccın Anlamı","text":"Arapçada hac sözcüğü gitmek, yönelmek ve ziyaret etmek anlamına gelir. Dinî bir terim olarak ise belirli mekânları belirli zamanda ziyaret etmektir.","highlightWords":["belirli zamanda"]},{"label":"Haccın Nitelikleri","text":"İslam'ın ibadet esaslarından biri olan hac, hem mal hem de beden ile yerine getirilir. Ömründe bir defa hacca giden Müslüman farzı yerine getirmiş olur.","highlightWords":["mal hem de beden","farzı yerine getirmiş"]},{"label":"Manevi Kazanımlar","text":"Hac ibadeti Allah'ın rızasını kazanmaya vesile olur ve insanı manevi yönde geliştirir. Yapılan görevler insanın Allah'a olan bağlılığını ve teslimiyetini artırır.","highlightWords":["manevi yönde","bağlılığını ve teslimiyetini"]},{"label":"Toplumsal Birlik","text":"Hac, dünyanın farklı bölgelerinden gelen Müslümanları bir araya getiren önemli bir ibadettir. Bu sayede inananlar arasındaki birlik ve kardeşlik duyguları güçlenir.","highlightWords":["farklı bölgelerinden","birlik ve kardeşlik"]},{"label":"Tarihi Bilinç","text":"Müslümanlar bu ibadet sayesinde Hz. Peygamber ve sahabelerin yaşadığı toprakları yakından görür. Onların yaşadıkları zorlukları daha iyi anlayan inançlı insanlar sabrın önemini fark eder.","highlightWords":["toprakları yakından","zorlukları daha iyi anlayan"]},{"label":"Hz. İsmail ve Kâbe","text":"Kâbe'nin inşasında Hz. İsmail önemli bir rol üstlenmiştir. İslam'ın temel kaynaklarından hareketle hac ibadeti tarihsel kökenlere dayanır.","highlightWords":["Kâbe'nin inşasında","Hz. İsmail"]}]},{"title":"2. Haccın Şartları ve Vacipleri","subtitle":"Haccın kimlere farz olduğu ve yerine getirilmesi gereken temel unsurlar.","themeColor":"rose","items":[{"label":"Farz Olma Şartları","text":"Haccın farz olması için Müslüman olmak, akıllı ve ergenlik çağına girmek gerekir. Ayrıca hür olmak, sağlıklı olmak ve ekonomik güce sahip olmak şarttır.","highlightWords":["Müslüman olmak","ekonomik güce sahip olmak"]},{"label":"Yol Güvenliği","text":"Hacca gidecek bir kişinin yol güvenliğine sahip olması aranan temel şartlar arasındadır. Yolculuk için gerekli maddi ve fiziksel imkânlar bir arada bulunmalıdır.","highlightWords":["yol güvenliğine","maddi ve fiziksel"]},{"label":"Haccın Farzları","text":"Haccın farzları ihrama girmek, Arafat'ta vakfe yapmak ve Kâbe'yi tavaf etmektir. Bu farz eksik yapılırsa hac geçerli kabul edilmez.","highlightWords":["ihrama girmek","Arafat'ta vakfe yapmak"]},{"label":"Haccın Vacipleri","text":"Müzdelife'de vakfe yapmak, şeytan taşlamak, say yapmak ve veda tavafı yapmak haccın vaciplerindendir. Vaciplerin terk edilmesi durumunda ceza kurbanı kesilmesi gerekir.","highlightWords":["Müzdelife'de vakfe","şeytan taşlamak"]},{"label":"İhram ve Mikat","text":"Mikat sınırlarında ya da öncesinde ihrama girilir ve iki rekât ihram namazı kılınır. İhrama giren kişi telbiye duası okuyarak niyetini yeniler.","highlightWords":["Mikat sınırlarında","telbiye duası"]},{"label":"Tavaf ve Say","text":"Kâbe etrafında dönmeye tavaf, Safa ile Merve tepeleri arasında gidip gelmeye ise say denir. Bu ibadetler Hz. Hacer'in mücadelesini ve teslimiyetini sembolize eder.","highlightWords":["say denir"]}]},{"title":"3. Hacla İlgili Mekânlar ve Kavramlar","subtitle":"Kutsal topraklarda ziyaret edilen önemli mekânların anlamları.","themeColor":"violet","items":[{"label":"Kâbe ve Mescid-i Haram","text":"Mekke'de bulunan ve Müslümanların kıblesi olan mabede Kâbe denir. Tavaf ibadeti bu kutsal mekânın etrafında gerçekleştirilir.","highlightWords":["kıblesi olan mabede","tavaf ibadeti"]},{"label":"Arafat ve Vakfe","text":"Kurban Bayramı'ndan bir gün önce hacı adaylarının toplandığı ve vakfe yaptığı yere Arafat denir. Burada öğle ve ikindi namazları birleştirilerek kılınır.","highlightWords":["Arafat denir","birleştirilerek kılınır"]},{"label":"Müzdelife ve Mina","text":"Arafat ile Mina arasındaki bölgeye Müzdelife denir. Kurban Bayramı'nın birinci gününden itibaren Mina'da şeytan taşlanır ve kurban kesilir.","highlightWords":["Müzdelife denir","Mina'da şeytan taşlanır"]},{"label":"Safa ve Merve Tepeleri","text":"Hz. Hacer'in su arayışı sırasında koştuğu iki tepe Safa ve Merve olarak adlandırılır. Bu çabanın sonucunda zemzem suyu verilmiştir.","highlightWords":["Safa ve Merve","zemzem suyu"]},{"label":"Hacerülesved'in Önemi","text":"Kâbe'nin köşesinde yer alan ve cennetten geldiğine inanılan taş Hacerülesved'dir. Tavafın başlangıç ve bitiş noktası bu taşın olduğu hizada belirlenir.","highlightWords":["cennetten geldiğine","Hacerülesved'dir"]},{"label":"Mescid-i Nebevi","text":"Medine'de bulunan Mescid-i Nebevi kutsal toprakları ziyaret eden Müslümanların uğrak yeridir. Hz. Muhammed'in kabri ile minberi arasındaki Ravza-i Mutahhara ziyaret edilir.","highlightWords":["Mescid-i Nebevi","Ravza-i Mutahhara"]}]},{"title":"4. Umre İbadeti ve Önemi","subtitle":"Hac dışındaki zamanlarda yapılan sünnet ziyaret ibadeti.","themeColor":"amber","items":[{"label":"Umrenin Tanımı","text":"Umre, ihramlı olarak Kâbe'yi tavaf edip ardından say yaptıktan sonra tıraş olup ihramdan çıkmaktır. Bu ibadet belirli bir zamana bağlı değildir.","highlightWords":["tavaf edip","belirli bir zamana"]},{"label":"Hükmü ve Zamanı","text":"İmkânı olan her Müslüman'ın ömründe bir defa umre yapması sünnettir. Umrenin haccın aksine belirli bir vakti olmayıp yılın her ayında yapılabilir.","highlightWords":["sünnettir","yılın her ayında"]},{"label":"Umrenin Yapılışı","text":"Mikat sınırında abdest alınıp ihrama girilir ve iki rekât namaz kılınır. Ardından niyet edilip telbiye okunur ve Kâbe'de tavaf ile say yapılarak tamamlanır.","highlightWords":["ihrama girilir","tavaf ile say"]},{"label":"Hac ile Benzerlikleri","text":"Umre ibadetinde de hacda olduğu gibi ihrama girilir, tavaf ve say yapılır. Gerekli olan ön şartlar ve hazırlık aşamaları her iki ibadette de benzerlik gösterir.","highlightWords":["ihrama girilir","benzerlik gösterir"]},{"label":"Manevi Değeri","text":"Kur'an-ı Kerim'de haccın ve umrenin Allah için tamamlanması emredilmiştir. Hz. Muhammed umrenin günahların affedilmesine vesile olacağını bildirmiştir.","highlightWords":["Allah için","günahların affedilmesine"]},{"label":"Farklı Coğrafyalar","text":"Müslümanlar umre sayesinde hac mevsimi dışında da kutsal toprakları ziyaret etme imkânı bulur. Kâbe'yi tavaf etmenin heyecanını ve mutluluğunu yaşarlar.","highlightWords":["kutsal toprakları ziyaret","tavaf etmenin"]}]}],"comparisonTable":{"title":"Hac ve Umre İbadetlerinin Karşılaştırılması","headers":["Ölçüt","Hac İbadeti","Umre İbadeti"],"rows":[["Dini Hükmü","Şartları taşıyan Müslümanlara farz olan bir ibadettir.","İmkânı olan Müslümanlar için sünnet olan bir ibadettir."],["Zamanı","Yılın belirli günlerinde ve Zilhicce ayında yapılır.","Hac ayları dışında yılın herhangi bir vaktinde yapılır."],["Vakfe Uygulaması","Arafat ve Müzdelife'de vakfe yapılması farz ve vaciptir.","Umre ibadetinde vakfe yapılması kesinlikle yoktur."]]},"criticalPoints":[{"title":"Farz ve Sünnet Ayrımı","description":"Hac ibadeti şartları taşıyan her Müslüman'a farz iken umre ibadeti sünnet olarak yerine getirilir."},{"title":"Zaman Sınırlaması","description":"Hac ibadeti sadece yılın belirli günlerinde yapılır ancak umrenin belirli bir zamanı yoktur."},{"title":"Vakfe Unsuru","description":"Arafat'ta vakfe yapmak haccın en önemli farzlarından biridir ancak umrede vakfe uygulaması bulunmaz."},{"title":"Şeytan Taşlama","description":"Mina'da şeytan taşlama ve kurban kesme ritüelleri sadece hac ibadetinde gerçekleştirilir."}],"notebookNotes":[{"groupTitle":"Temel Kavramlar","points":["Hac imkânı olanların Kâbe'yi ve kutsal mekânları ziyaret etmesidir.","Umre hac mevsimi dışında yapılan sünnet ziyaret ibadetidir.","İhram hac veya umreye niyet eden kişiye bazı yasakların başlamasıdır."]},{"groupTitle":"Haccın Unsurları","points":["Haccın farzları ihrama girmek, Arafat vakfesi ve Kâbe tavafıdır.","Şavt Kâbe etrafında saat yönünün tersine bir tur dönmektir.","Say Safa ve Merve tepeleri arasında yedi defa gidip gelmektir."]},{"groupTitle":"Önemli Mekânlar","points":["Arafat Kurban Bayramı'ndan önce vakfe yapılan yerdir.","Mikat ihrama girme sınırlarını belirleyen noktalardır.","Mescid-i Nebevi Medine'de yer alan ve Hz. Muhammed'in kabrinin bulunduğu mesciddir."]}],"footerQuote":"Hac ve umre ibadetleri inananları birlik, kardeşlik ve manevi arınma bilinciyle buluşturur."}</script>
+</body>
+</html>

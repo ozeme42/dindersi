@@ -104,7 +104,7 @@ export async function syncCurriculumManifest(options?: { skipRecord?: boolean })
                     id: uDoc.id,
                     title: uData.title || 'İsimsiz Ünite',
                     hasUnitOzet: !!(uData.htmlContent || uData.hasUnitOzet === true || unitOzetFileExists),
-                    hasFlowContent: !!((uData.steps && uData.steps.length > 0) || uData.hasFlowContent === true || unitFlowFileExists || unitTopics.some(t => t.hasFlowContent)),
+                    hasFlowContent: !!((uData.steps && uData.steps.length > 0) || uData.hasFlowContent === true || unitFlowFileExists),
                     topics: unitTopics
                 });
             }

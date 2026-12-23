@@ -79,6 +79,7 @@ export function GameStartScreen({
   const searchParams = useSearchParams();
   const roleMode = getGameRoleMode(user);
   const isMissionMode = isMission ?? searchParams?.get('mode') === 'mission';
+  const isEmbedded = searchParams?.get('embedded') === 'true';
 
   const resolvedBackUrl = getGameBackUrl({
     user,
@@ -110,15 +111,17 @@ export function GameStartScreen({
               <div className="absolute -top-16 -right-12 w-52 h-52 rounded-full bg-fuchsia-400/25 blur-3xl pointer-events-none" />
               <div className="absolute -bottom-16 -left-12 w-48 h-48 rounded-full bg-sky-400/20 blur-3xl pointer-events-none" />
               <div className="relative z-10 flex items-center justify-between gap-2 mb-5">
-                <button
-                  type="button"
-                  onClick={handleBack}
-                  className="h-9 px-3 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-xs flex items-center gap-1.5 transition-all active:translate-y-[1px] cursor-pointer backdrop-blur-sm"
-                >
-                  <ArrowLeft className="w-3.5 h-3.5" />
-                  <span>Geri</span>
-                </button>
-                <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-emerald-400/20 text-emerald-100 border border-emerald-300/40 flex items-center gap-1.5 backdrop-blur-sm">
+                {!isEmbedded && (
+                  <button
+                    type="button"
+                    onClick={handleBack}
+                    className="h-9 px-3 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-bold text-xs flex items-center gap-1.5 transition-all active:translate-y-[1px] cursor-pointer backdrop-blur-sm"
+                  >
+                    <ArrowLeft className="w-3.5 h-3.5" />
+                    <span>Geri</span>
+                  </button>
+                )}
+                <span className={`${isEmbedded ? 'ml-auto' : ''} px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-emerald-400/20 text-emerald-100 border border-emerald-300/40 flex items-center gap-1.5 backdrop-blur-sm`}>
                   <ListTodo className="w-3.5 h-3.5 text-emerald-200" />
                   GÖREV MODU
                 </span>
@@ -146,23 +149,25 @@ export function GameStartScreen({
           ) : (
             <>
               {/* Üst Navigasyon ve Rol Bilgisi */}
-              <div className="flex items-center justify-between gap-2 px-4 sm:px-6 pt-4 sm:pt-5">
-                <button
-                  type="button"
-                  onClick={handleBack}
-                  className="h-9 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 font-bold text-xs flex items-center gap-1.5 transition-all active:translate-y-[1px] cursor-pointer"
-                >
-                  <ArrowLeft className="w-3.5 h-3.5" />
-                  <span>Geri</span>
-                </button>
+              <div className={`flex items-center justify-between gap-2 px-4 sm:px-6 ${isEmbedded ? 'pt-3 sm:pt-4' : 'pt-4 sm:pt-5'}`}>
+                {!isEmbedded && (
+                  <button
+                    type="button"
+                    onClick={handleBack}
+                    className="h-9 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-600 hover:text-slate-900 font-bold text-xs flex items-center gap-1.5 transition-all active:translate-y-[1px] cursor-pointer"
+                  >
+                    <ArrowLeft className="w-3.5 h-3.5" />
+                    <span>Geri</span>
+                  </button>
+                )}
 
                 {roleMode === 'student' ? (
-                  <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-sky-50 text-sky-700 border border-sky-200 flex items-center gap-1.5">
+                  <span className={`${isEmbedded ? 'ml-auto' : ''} px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-sky-50 text-sky-700 border border-sky-200 flex items-center gap-1.5`}>
                     <Sparkles className="w-3.5 h-3.5 text-sky-500" />
                     ÖĞRENCİ • XP KAZANILIR
                   </span>
                 ) : roleMode === 'guest' ? (
-                  <span className="px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-slate-100 text-slate-600 border border-slate-200 flex items-center gap-1.5">
+                  <span className={`${isEmbedded ? 'ml-auto' : ''} px-3 py-1 rounded-full text-[11px] font-black tracking-wide bg-slate-100 text-slate-600 border border-slate-200 flex items-center gap-1.5`}>
                     <Gamepad2 className="w-3.5 h-3.5 text-slate-500" />
                     SERBEST OYUN
                   </span>

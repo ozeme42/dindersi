@@ -71,6 +71,8 @@ export interface PdfSlidePlayerProps {
     className?: string;
     onNextStep?: () => void;
     onPrevStep?: () => void;
+    onAllPagesViewed?: () => void;
+    onSlideProgress?: (viewed: number, total: number) => void;
 }
 
 let pdfjsLibInstance: any = null;
@@ -92,7 +94,9 @@ export function PdfSlidePlayer({
     hasBottomDock = false, 
     className,
     onNextStep,
-    onPrevStep
+    onPrevStep,
+    onAllPagesViewed,
+    onSlideProgress
 }: PdfSlidePlayerProps) {
     const rawUrl = (step.pdfUrl || '').trim();
 
@@ -133,6 +137,10 @@ export function PdfSlidePlayer({
     const [loadError, setLoadError] = useState<string | null>(null);
     const [showThumbnails, setShowThumbnails] = useState<boolean>(false);
     const [reloadKey, setReloadKey] = useState<number>(0);
+    // Tüm sayfaların incelenme takibi (sonraki adım kilidi için)
+    const [viewedPages, setViewedPages] = useState<Set<number>>(new Set());
+    const [embedLoaded, setEmbedLoaded] = useState<boolean>(false);
+    const allPagesNotifiedRef = useRef<boolean>(false);
 
     const canvasRef = useRef<HTMLCanvasElement>(null);
     const containerRef = useRef<HTMLDivElement>(null);
@@ -301,6 +309,45 @@ export function PdfSlidePlayer({
         }
     }, [pdfDoc, currentPage, renderPage, viewMode, fitMode, scale]);
 
+    // Kaynak veya yeniden yükleme değişince ilerlemeyi sıfırla
+    useEffect(() => {
+        setViewedPages(new Set());
+        setEmbedLoaded(false);
+        allPagesNotifiedRef.current = false;
+    }, [rawUrl, reloadKey]);
+
+    // Görüntülenen sayfayı kaydet
+    useEffect(() => {
+        if (viewMode !== 'slide' || !pdfDoc || numPages <= 0) return;
+        setViewedPages(prev => {
+            if (prev.has(currentPage)) return prev;
+            const next = new Set(prev);
+            next.add(currentPage);
+            return next;
+        });
+    }, [currentPage, pdfDoc, numPages, viewMode]);
+
+    // Gömülü modda (fallback) iframe yüklendiğinde tamamlanmış say
+    const isEmbedMode = viewMode === 'embed';
+    const isSlideCompleted = isEmbedMode
+        ? embedLoaded
+        : (numPages > 0 && viewedPages.size >= numPages);
+
+    useEffect(() => {
+        if (isSlideCompleted && !allPagesNotifiedRef.current) {
+            allPagesNotifiedRef.current = true;
+            onAllPagesViewed?.();
+        }
+    }, [isSlideCompleted, onAllPagesViewed]);
+
+    useEffect(() => {
+        if (isEmbedMode) {
+            onSlideProgress?.(embedLoaded ? 1 : 0, 1);
+        } else {
+            onSlideProgress?.(Math.min(viewedPages.size, numPages), numPages);
+        }
+    }, [isEmbedMode, embedLoaded, viewedPages, numPages, onSlideProgress]);
+
     // Ekran boyutu değiştiğinde yeniden çiz (Debounced ResizeObserver)
     useEffect(() => {
         if (!containerRef.current || !pdfDoc || viewMode !== 'slide') return;
@@ -330,12 +377,12 @@ export function PdfSlidePlayer({
     }, [currentPage, onPrevStep]);
 
     const goToNextPage = useCallback(() => {
-        if (currentPage < numPages) {
+        if (viewMode === 'slide' && numPages > 0 && currentPage < numPages) {
             setCurrentPage(p => Math.min(numPages, p + 1));
-        } else if (onNextStep) {
+        } else if (currentPage >= numPages && isSlideCompleted && onNextStep) {
             onNextStep();
         }
-    }, [currentPage, numPages, onNextStep]);
+    }, [currentPage, numPages, onNextStep, viewMode, isSlideCompleted]);
 
     const goToFirstPage = useCallback(() => setCurrentPage(1), []);
     const goToLastPage = useCallback(() => setCurrentPage(numPages), [numPages]);
@@ -498,6 +545,7 @@ export function PdfSlidePlayer({
                             className="w-full h-full border-0 bg-black block"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                             allowFullScreen
+                            onLoad={() => setEmbedLoaded(true)}
                         />
                     ) : (
                         <div className="flex flex-col items-center justify-center h-full text-slate-500 gap-2">
@@ -524,8 +572,8 @@ export function PdfSlidePlayer({
                         </span>
                     </div>
 
-                    {/* Sağ Kontrol Araçları */}
-                    <div className="flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto">
+                    {/* Sağ Kontrol Araçları (Mobilde gizli, slayt alanı daraltılmaz) */}
+                    <div className="hidden sm:flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-2xl bg-slate-900/80 backdrop-blur-xl border border-white/15 shadow-2xl pointer-events-auto">
                         {/* Görünüm Modu Değiştirici */}
                         {(isGoogleDrive || isDirectPdf) && (
                             <div className="flex items-center bg-black/40 border border-white/10 rounded-xl p-0.5 text-xs font-bold mr-0.5 sm:mr-1">
@@ -533,7 +581,7 @@ export function PdfSlidePlayer({
                                     type="button"
                                     onClick={() => setViewMode('slide')}
                                     className={cn(
-                                        "px-2 py-1 rounded-lg transition-all flex items-center gap-1 cursor-pointer text-[11px]",
+                                        "min-h-9 sm:min-h-0 px-2 py-1 rounded-lg transition-all flex items-center gap-1 cursor-pointer text-[11px]",
                                         viewMode === 'slide' 
                                             ? "bg-rose-600 text-white shadow-sm" 
                                             : "text-slate-400 hover:text-white"
@@ -546,7 +594,7 @@ export function PdfSlidePlayer({
                                     type="button"
                                     onClick={() => setViewMode('embed')}
                                     className={cn(
-                                        "px-2 py-1 rounded-lg transition-all flex items-center gap-1 cursor-pointer text-[11px]",
+                                        "min-h-9 sm:min-h-0 px-2 py-1 rounded-lg transition-all flex items-center gap-1 cursor-pointer text-[11px]",
                                         viewMode === 'embed' 
                                             ? "bg-rose-600 text-white shadow-sm" 
                                             : "text-slate-400 hover:text-white"
@@ -564,7 +612,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={() => setFitMode(m => m === 'fill' ? 'fit' : 'fill')}
                                 className={cn(
-                                    "px-2.5 py-1 rounded-xl text-xs font-bold border transition-all flex items-center gap-1.5 cursor-pointer",
+                                    "min-h-9 sm:min-h-0 min-w-9 px-2.5 py-1 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 cursor-pointer",
                                     fitMode === 'fill' 
                                         ? "bg-indigo-600 border-indigo-400 text-white shadow-md shadow-indigo-600/30" 
                                         : "bg-white/10 border-white/15 text-slate-200 hover:bg-white/20"
@@ -580,7 +628,7 @@ export function PdfSlidePlayer({
                         <button
                             type="button"
                             onClick={() => setReloadKey(k => k + 1)}
-                            className="p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+                            className="min-h-9 sm:min-h-0 min-w-9 p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
                             title="Yeniden Yükle"
                         >
                             <RotateCcw className="w-3.5 h-3.5" />
@@ -590,7 +638,7 @@ export function PdfSlidePlayer({
                         <button
                             type="button"
                             onClick={toggleFullscreen}
-                            className="p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+                            className="min-h-9 sm:min-h-0 min-w-9 p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
                             title="Tam Ekran"
                         >
                             <Maximize2 className="w-3.5 h-3.5" />
@@ -602,7 +650,7 @@ export function PdfSlidePlayer({
                                 href={rawUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 text-xs font-bold transition-colors cursor-pointer"
+                                className="min-h-9 sm:min-h-0 flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 text-xs font-bold transition-colors cursor-pointer"
                                 title="Yeni Sekmede Aç"
                             >
                                 <ExternalLink className="w-3.5 h-3.5" />
@@ -659,7 +707,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={goToPrevPage}
                                 disabled={currentPage <= 1}
-                                className="px-2 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer shrink-0"
+                                className="min-h-9 min-w-9 sm:min-h-0 sm:min-w-0 px-2 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer shrink-0"
                                 title="Önceki Slayt (Sol Ok)"
                             >
                                 <ChevronLeft className="w-4 h-4" />
@@ -670,7 +718,7 @@ export function PdfSlidePlayer({
                             <button
                                 type="button"
                                 onClick={() => setShowThumbnails(true)}
-                                className="px-2.5 sm:px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs md:text-sm shadow-lg shadow-rose-600/30 flex items-center gap-1.5 sm:gap-2 cursor-pointer transition-all hover:scale-105 active:scale-95 shrink-0 whitespace-nowrap"
+                                className="min-h-9 sm:min-h-0 px-2.5 sm:px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs md:text-sm shadow-lg shadow-rose-600/30 flex items-center gap-1.5 sm:gap-2 cursor-pointer transition-all hover:scale-105 active:scale-95 shrink-0 whitespace-nowrap"
                                 title="Tüm Slaytları Görüntüle"
                             >
                                 <Grid className="w-3.5 h-3.5" />
@@ -682,7 +730,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={goToNextPage}
                                 disabled={currentPage >= numPages && !onNextStep}
-                                className="px-2 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer shrink-0"
+                                className="min-h-9 min-w-9 sm:min-h-0 sm:min-w-0 px-2 sm:px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/15 disabled:opacity-20 text-slate-200 hover:text-white border border-white/10 text-xs font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer shrink-0"
                                 title="Sonraki Slayt (Sağ Ok veya Boşluk)"
                             >
                                 <span className="hidden sm:inline">Sonraki</span>
@@ -735,7 +783,7 @@ export function PdfSlidePlayer({
                                 type="button"
                                 onClick={() => setFitMode(m => m === 'fill' ? 'fit' : 'fill')}
                                 className={cn(
-                                    "px-2.5 py-1 rounded-xl text-xs font-bold border transition-all flex items-center gap-1.5 cursor-pointer",
+                                    "min-h-9 sm:min-h-0 min-w-9 px-2.5 py-1 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 cursor-pointer",
                                     fitMode === 'fill' 
                                         ? "bg-indigo-600 border-indigo-400 text-white shadow-md shadow-indigo-600/30" 
                                         : "bg-white/10 border-white/15 text-slate-200 hover:bg-white/20"
@@ -750,7 +798,7 @@ export function PdfSlidePlayer({
                             <button
                                 type="button"
                                 onClick={toggleFullscreen}
-                                className="p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+                                className="min-w-9 min-h-9 sm:min-w-0 sm:min-h-0 inline-flex items-center justify-center p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
                                 title={isTrulyFullscreen ? "Tam Ekrandan Çık (Esc)" : "Tam Ekran Yap"}
                             >
                                 {isTrulyFullscreen ? (
@@ -766,7 +814,7 @@ export function PdfSlidePlayer({
                             <button
                                 type="button"
                                 onClick={() => setIsSlideBarCollapsed(true)}
-                                className="p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
+                                className="min-w-9 min-h-9 sm:min-w-0 sm:min-h-0 inline-flex items-center justify-center p-1.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 transition-colors cursor-pointer"
                                 title="Slayt Çubuğunu Gizle (Tek Simgeye Küçült)"
                             >
                                 <EyeOff className="w-4 h-4" />

@@ -130,6 +130,7 @@ const generateAdaptiveGrid = (words: string[]) => {
 
 export interface KelimeAviBoardProps {
   words: string[];
+  wordDefinitions?: Record<string, string>;
   title?: string;
   gameMode?: 'solo' | 'takim';
   onComplete?: (result: {
@@ -138,18 +139,30 @@ export interface KelimeAviBoardProps {
     totalCount: number;
     elapsedSeconds: number;
     isAllFound: boolean;
+    foundWords: string[];
+    missedWords: string[];
   }) => void;
   renderEndScreen?: (result: {
     score: number;
     isAllFound: boolean;
     elapsedSeconds: number;
     onRestart: () => void;
+    foundWords: string[];
+    missedWords: string[];
+    getDefinition: (word: string) => string;
   }) => React.ReactNode;
   onRequestNewRound?: () => void;
 }
 
+type KelimeAviFeedback = {
+  type: 'success' | 'error' | 'info';
+  title: string;
+  detail?: string;
+};
+
 export function KelimeAviBoard({
   words: incomingWords,
+  wordDefinitions,
   title = 'Kelime Avı',
   gameMode = 'solo',
   onComplete,
@@ -172,6 +185,8 @@ export function KelimeAviBoard({
   const [wrongFlash, setWrongFlash] = useState(false);
   const [isBoardFullscreen, setIsBoardFullscreen] = useState(false);
   const [isPuzzleFocused, setIsPuzzleFocused] = useState(false);
+  const [feedback, setFeedback] = useState<KelimeAviFeedback | null>(null);
+  const feedbackTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const boardRootRef = useRef<HTMLDivElement>(null);
   const arenaRef = useRef<HTMLDivElement>(null);
@@ -232,6 +247,36 @@ export function KelimeAviBoard({
     [incomingWords]
   );
 
+  const showFeedback = useCallback((next: KelimeAviFeedback, durationMs = 2600) => {
+    setFeedback(next);
+    if (feedbackTimerRef.current) clearTimeout(feedbackTimerRef.current);
+    feedbackTimerRef.current = setTimeout(() => {
+      setFeedback(null);
+      feedbackTimerRef.current = null;
+    }, durationMs);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (feedbackTimerRef.current) clearTimeout(feedbackTimerRef.current);
+    };
+  }, []);
+
+  const getDefinition = useCallback(
+    (word: string) => {
+      if (!wordDefinitions) return '';
+      const key = String(word || '').trim().toLocaleUpperCase('tr-TR');
+      if (!key) return '';
+      return (
+        wordDefinitions[key] ||
+        wordDefinitions[key.replace(/\s+/g, '')] ||
+        wordDefinitions[String(word || '').trim()] ||
+        ''
+      );
+    },
+    [wordDefinitions]
+  );
+
   // Her tur en fazla 12 kelime alıp adaptive ızgaraya yerleştir
   const { grid, wordsToFind } = useMemo(() => {
     const clean = incomingWords
@@ -256,6 +301,11 @@ export function KelimeAviBoard({
     setElapsedSeconds(0);
     setIsFinished(false);
     setIsMobileListOpen(false);
+    setFeedback(null);
+    if (feedbackTimerRef.current) {
+      clearTimeout(feedbackTimerRef.current);
+      feedbackTimerRef.current = null;
+    }
   }, [wordsKey, roundNonce]);
 
   useEffect(() => {
@@ -370,10 +420,19 @@ export function KelimeAviBoard({
         const nextColorIdx = foundPaths.length % HIGHLIGHT_COLORS.length;
         const nextFound = new Set(foundWords).add(found);
         const nextScore = score + 10;
+        const foundDefinition = getDefinition(found);
 
         setFoundWords(nextFound);
         setFoundPaths((prev) => [...prev, { word: found, path: line, colorIdx: nextColorIdx }]);
         setScore(nextScore);
+        showFeedback(
+          {
+            type: 'success',
+            title: found,
+            detail: foundDefinition || 'Kavramı buldun! Şimdi tanımını zihninde pekiştir.',
+          },
+          3200
+        );
 
         if (gameMode === 'takim') {
           setTeamScores((prev) => {
@@ -395,12 +454,22 @@ export function KelimeAviBoard({
               totalCount: wordsToFind.length,
               elapsedSeconds,
               isAllFound: true,
+              foundWords: Array.from(nextFound),
+              missedWords: wordsToFind.filter((w) => !nextFound.has(w)),
             });
           }, 480);
         }
       } else {
         if (soundOn) playSound('incorrect');
         setWrongFlash(true);
+        showFeedback(
+          {
+            type: 'error',
+            title: 'Bu harfler bir kavram oluşturmuyor',
+            detail: 'İpucu: Kavramların tanımlarını düşün ve ilk-son harf seçimini kontrol et.',
+          },
+          2200
+        );
         setTimeout(() => setWrongFlash(false), 320);
         if (gameMode === 'takim') {
           setActiveTeam((t) => (t === 0 ? 1 : 0));
@@ -514,6 +583,8 @@ export function KelimeAviBoard({
 
   if (isFinished) {
     if (renderEndScreen) {
+      const foundList = wordsToFind.filter((w) => foundWords.has(w));
+      const missedList = wordsToFind.filter((w) => !foundWords.has(w));
       return (
         <>
           {renderEndScreen({
@@ -521,6 +592,9 @@ export function KelimeAviBoard({
             isAllFound: foundWords.size === wordsToFind.length,
             elapsedSeconds,
             onRestart: triggerRestart,
+            foundWords: foundList,
+            missedWords: missedList,
+            getDefinition,
           })}
         </>
       );
@@ -824,6 +898,34 @@ export function KelimeAviBoard({
           </div>
         )}
       </div>
+
+      {/* ═══ PEDAGOJİK GERİ BİLDİRİM BANDI ═══ */}
+      {feedback && (
+        <div className="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-3 z-40 w-[min(92%,560px)]">
+          <div
+            className={cn(
+              'rounded-2xl border-2 px-4 py-2.5 shadow-2xl backdrop-blur-md animate-in slide-in-from-bottom-3 fade-in duration-200',
+              feedback.type === 'success'
+                ? 'bg-emerald-950/95 border-emerald-400/70 text-emerald-50'
+                : feedback.type === 'error'
+                  ? 'bg-rose-950/95 border-rose-400/70 text-rose-50'
+                  : 'bg-slate-900/95 border-white/25 text-slate-100'
+            )}
+          >
+            <div className="flex items-start gap-2">
+              <span className="text-base leading-none mt-0.5 shrink-0">
+                {feedback.type === 'success' ? '✅' : feedback.type === 'error' ? '🔁' : '💡'}
+              </span>
+              <div className="min-w-0">
+                <p className="font-black text-sm uppercase tracking-wide leading-tight">{feedback.title}</p>
+                {feedback.detail && (
+                  <p className="text-xs font-semibold leading-snug opacity-90 mt-0.5">{feedback.detail}</p>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* ═══ ANA OYUN SAHNESİ: BULMACA SOL/ORTA ALANDA + KELİMELER SAĞ KENARA YASLI ═══ */}
       <div

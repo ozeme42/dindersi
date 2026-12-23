@@ -17,6 +17,7 @@ import {
     Sparkles,
     Zap,
     BarChart3,
+    Gamepad2,
 } from 'lucide-react';
 import { useAuth } from '@/context/auth-context';
 import { UserAvatar } from '@/components/user-avatar';
@@ -120,6 +121,13 @@ export function StudentSidebar() {
             badge: pendingExams,
             accentBg: 'bg-purple-500 text-white shadow-sm shadow-purple-500/30',
             accentText: 'bg-purple-50 text-purple-600',
+        },
+        {
+            href: '/oyunlar',
+            icon: Gamepad2,
+            label: 'Etkinlikler',
+            accentBg: 'bg-cyan-500 text-white shadow-sm shadow-cyan-500/30',
+            accentText: 'bg-cyan-50 text-cyan-600',
         },
         {
             href: '/leaderboard',

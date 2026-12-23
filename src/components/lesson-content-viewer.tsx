@@ -33,13 +33,19 @@ import { playSound } from "@/lib/audio-service";
 import { useAuth } from "@/context/auth-context";
 import { PresentationDrawingBoard } from "@/components/presentation-drawing-board";
 import { PdfSlidePlayer } from "@/components/pdf-slide-player";
-import { isGameStep } from "@/lib/lesson-cache";
 import { splitHtmlIntoSentences } from "./lesson-viewer/tts-helper";
 import {
     isEditorialPresentationTheme,
     isLightPresentationTheme,
     type PresentationThemeId,
 } from "@/lib/presentation-themes";
+import {
+    LESSON_REWARDS,
+    getAutoStudyStepReward,
+    getGameFlowXP,
+    getStudyStepReward,
+    isDirectScoredLessonStep,
+} from "@/lib/lesson-rewards";
 
 // --- TİP TANIMLAMALARI ---
 type LocalProgress = {
@@ -53,7 +59,7 @@ export type LessonContentViewerProps = {
     unitId: string;
     courseTitle: string;
     unitTitle: string;
-    onTopicComplete: (topicId: string, score: number) => void;
+    onTopicComplete: (topicId: string, score: number) => void | Promise<unknown>;
     progress: LocalProgress | undefined;
     onProgressUpdate: (topicId: string, newProgress: LocalProgress) => void;
     isFullscreen: boolean;
@@ -125,6 +131,15 @@ export function getStepTypeBadge(type?: string): string {
         default: return '📌 Slayt';
     }
 }
+/**
+ * Tamamlanmadan sonraki adıma geçişi kilitlenecek oyun/etkinlik adımları.
+ * (Akışta gizlenmezler; yalnızca öğrenci tamamlayınca ilerleme açılır.)
+ */
+export function isCompletionGatedGameStep(step: any): boolean {
+    const type = String(step?.type || '');
+    return ['activityLink', 'miniGame', 'anagramGame', 'kelimeDahasi', 'game', 'wordSearch'].includes(type);
+}
+
 // --- ANA EKRAN: LessonContentViewer ---
 
 export function LessonContentViewer({
@@ -173,10 +188,14 @@ export function LessonContentViewer({
     const [flippedAnagramCards, setFlippedAnagramCards] = useState<Set<number>>(new Set());
     const [exploredCards, setExploredCards] = useState<Set<number>>(new Set());
     const [internalProgress, setInternalProgress] = useState<LocalProgress>(() => ({ answers: {}, score: 0 }));
+    const internalProgressRef = useRef(internalProgress);
+    internalProgressRef.current = internalProgress;
+    const completionBonusAwardedRef = useRef(false);
     
     const [currentStepIndex, setCurrentStepIndex] = useState(0);
     const [direction, setDirection] = useState(1);
     const [isFinished, setIsFinished] = useState(false);
+    const [completionStatus, setCompletionStatus] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
     
     const [isVisualMaximized, setIsVisualMaximized] = useState(false);
       
@@ -256,13 +275,10 @@ export function LessonContentViewer({
         }
     };
 
-    // Steps ve CurrentStep tanımları (öğrencilere oyunlu adımlar HİÇ GELMEZ)
+    // Steps ve CurrentStep tanımları (öğrencilere yalnızca yayında olmayan adımlar gizlenir)
     const rawSteps = useMemo(() => {
         if (!topic?.steps) return [];
         const visible = topic.steps.filter(s => {
-            // Öğrenci modunda veya mobilde oyunlu adımlar ASLA yer almaz (sadece akıllı tahta / öğretmen modunda yer alır)
-            if (!isTeacher && isGameStep(s)) return false;
-            if (isMobile && isGameStep(s)) return false;
             const isPublished = (s.isPublished ?? true) || isTeacher;
             if (!isPublished) return false;
             return true;
@@ -274,7 +290,7 @@ export function LessonContentViewer({
             const { teacherNote: _teacherNote, durationMinutes: _durationMinutes, ...rest } = s as any;
             return rest as LessonStep;
         });
-    }, [topic, isTeacher, isMobile]);
+    }, [topic, isTeacher]);
 
     // Ardışık mcq/fitb adımlarında şıkları dengeli ve üst üste aynı harf (A/B/C/D) gelmeyecek şekilde karıştır
     const [shuffledStepOptions, setShuffledStepOptions] = useState<Record<number, string[]>>({});
@@ -343,48 +359,45 @@ export function LessonContentViewer({
     const isHtmlSlideStep = currentStep?.type === 'htmlSlide';
 
     useEffect(() => {
-        if (currentStep?.type === 'visual') {
-            setIsVisualMaximized(true);
-        } else if (isVisualMaximized) {
-            setIsVisualMaximized(false);
-        }
-    }, [currentStep, isVisualMaximized]);
+        setIsVisualMaximized(currentStep?.type === 'visual' && !isMobile);
+    }, [currentStep?.type, currentStepIndex, isMobile]);
 
     // Resume Dialog Mantığı
     useEffect(() => {
-        if (topic) {
-            const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
-            const savedData = localStorage.getItem(storageKey);
-              
-            if (savedData) {
-                const savedIndex = parseInt(savedData);
-                if (!isNaN(savedIndex) && savedIndex >= 0 && savedIndex < steps.length) {
-                    // Güvenlik: Eğer kayıtlı adım oyun adımıysa sıfırla
-                    if (isGameStep(steps[savedIndex])) {
-                        setCurrentStepIndex(0);
-                        localStorage.removeItem(storageKey);
-                    } else if (savedIndex > 0) {
-                        setSavedStepIndex(savedIndex);
-                        setShowResumeDialog(true);
-                    } else {
-                        setCurrentStepIndex(0);
-                    }
+        if (!topic) return;
+        const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
+        const savedData = localStorage.getItem(storageKey);
+
+        setShowResumeDialog(false);
+        setSavedStepIndex(null);
+        setCompletionStatus('idle');
+
+        if (savedData) {
+            const savedIndex = parseInt(savedData);
+            if (!isNaN(savedIndex) && savedIndex >= 0 && savedIndex < steps.length) {
+                if (savedIndex > 0) {
+                    setSavedStepIndex(savedIndex);
+                    setShowResumeDialog(true);
                 } else {
                     setCurrentStepIndex(0);
                 }
             } else {
                 setCurrentStepIndex(0);
             }
-
-            setInternalProgress({ answers: {}, score: 0 });
-            setIsFinished(false);
-            setRevealedSentencesCount(1);
-            setFlippedCards(new Set());
-            setFlippedAnagramCards(new Set());
-            setIsAnimating(false);
-            setIsVisualMaximized(false);
+        } else {
+            setCurrentStepIndex(0);
         }
-    }, [topic, user?.uid, steps.length]);
+
+        setInternalProgress({ answers: {}, score: 0 });
+        completionBonusAwardedRef.current = false;
+        setIsFinished(false);
+        setRevealedSentencesCount(1);
+        setFlippedCards(new Set());
+        setFlippedAnagramCards(new Set());
+        setExploredCards(new Set());
+        setIsAnimating(false);
+        setIsVisualMaximized(false);
+    }, [topic?.id, user?.uid, steps.length]);
 
     useEffect(() => {
         if (topic && currentStepIndex > 0) {
@@ -407,6 +420,14 @@ export function LessonContentViewer({
 
     const handleRestart = () => {
         setCurrentStepIndex(0);
+        setInternalProgress({ answers: {}, score: 0 });
+        completionBonusAwardedRef.current = false;
+        setRevealedSentencesCount(1);
+        setFlippedCards(new Set());
+        setFlippedAnagramCards(new Set());
+        setExploredCards(new Set());
+        setIsFinished(false);
+        setCompletionStatus('idle');
         if (topic) {
             const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
             localStorage.removeItem(storageKey);
@@ -416,25 +437,38 @@ export function LessonContentViewer({
 
     useEffect(() => {
         const handleMessage = (event: MessageEvent) => {
-            if (event.data.type === 'ACTIVITY_COMPLETED') {
-                const { score, passed } = event.data;
+            if (event.data?.type === 'ACTIVITY_COMPLETED') {
+                const rawScore = Number(event.data.score);
+                const passed = Boolean(event.data.passed);
                 if (passed) {
-                    const currentAnswers = internalProgress.answers[currentStepIndex] || {};
-                    if (!currentAnswers.completed) {
-                        const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { completed: true, score: score } };
-                        // BURADA DEĞİŞİKLİK YAPILDI: Eğer dışarıdan score gelmiyorsa varsayılan olarak 100 ekle
-                        setInternalProgress(prev => ({ score: prev.score + (score > 0 ? score : 100), answers: newAnswers }));
-                        toast({ title: "Tebrikler!", description: `Puanın: ${score}`, className: "bg-green-500 border-none text-slate-900 dark:text-white" });
+                    const flowXP = getGameFlowXP(rawScore);
+                    const wasAlreadyCompleted = !!internalProgressRef.current.answers?.[currentStepIndex]?.completed;
+                    setInternalProgress(prev => {
+                        if (prev.answers?.[currentStepIndex]?.completed) return prev;
+                        return {
+                            score: prev.score + flowXP,
+                            answers: {
+                                ...prev.answers,
+                                [currentStepIndex]: { completed: true, score: flowXP, rawScore: Number.isFinite(rawScore) ? rawScore : 0 },
+                            },
+                        };
+                    });
+                    if (!wasAlreadyCompleted) {
+                        toast({
+                            title: "Tebrikler! 🎉",
+                            description: `+${flowXP} XP kazandın! Oyun ödülü ders akışına eklendi.`,
+                            className: "bg-green-500 border-none text-slate-900 dark:text-white",
+                        });
                         playSound('win');
                     }
                 } else {
-                    toast({ title: "Tekrar Dene", description: `Henüz yeterli puana ulaşamadın.`, variant: "destructive" });
+                    toast({ title: "Tekrar Dene", description: `Etkinliği tamamlamadan sonraki adıma geçemezsin.`, variant: "destructive" });
                 }
             }
         };
         window.addEventListener('message', handleMessage);
         return () => window.removeEventListener('message', handleMessage);
-    }, [currentStepIndex, internalProgress, toast]);
+    }, [currentStepIndex, toast]);
 
     useEffect(() => { if (topic) onProgressUpdate(topic.id, internalProgress); }, [internalProgress, onProgressUpdate, topic]);
 
@@ -451,11 +485,18 @@ export function LessonContentViewer({
         if (isTeacher) return true;
 
         if (isHtmlSlideStep) return true;
-        // Oyun ve etkinlik adımlarında geçiş daima serbesttir (öğrenci asla "Cevabını Seç" ile kilitlenmez)
-        if (isActivityStep || isGameStep(currentStep)) return true;
+        // Oyun/etkinlik adımlarında öğrenci etkinliği tamamlamadan sonraki adıma geçemez
+        if (isCompletionGatedGameStep(currentStep)) {
+            return !!internalProgress.answers[currentStepIndex]?.completed;
+        }
 
         // Yayında olmayan bir adım denk gelirse geçiş asla kilitlenmez
         if (currentStep.isPublished === false) return true;
+
+        if (currentStep.type === 'pdfSlide') {
+            if (isTeacher) return true;
+            return !!internalProgress.answers[currentStepIndex]?.completed;
+        }
 
         const isPassiveStep = ['visual', 'iframe', 'conceptMap', 'video', 'conceptExplanation', 'hookQuestion', 'notebookNote', 'processFlow', 'conceptMatrix', 'categoryTable', 'topicOutline', 'summaryOverview', 'miniGame', 'openEndedQuestions'].includes(currentStep.type);
         if (isPassiveStep) return true;
@@ -495,7 +536,7 @@ export function LessonContentViewer({
         }
 
         if (currentStep.type === 'anagramGame' || (currentStep as any).type === 'kelimeDahasi') {
-            return true;
+            return !!answer?.completed;
         }
 
         if (currentStep.type === 'sentenceScramble') {
@@ -518,21 +559,50 @@ export function LessonContentViewer({
 
     const handleNext = useCallback(() => {
         if (!currentStep) return;
-          
-        if (currentStepIndex === steps.length - 1) {
+        if (isFinished) return;
+
+        const isLastStep = currentStepIndex === steps.length - 1;
+
+        if (isLastStep) {
              if (topic) {
                 const storageKey = `lesson_progress_${user?.uid || 'guest'}_${topic.id}`;
                 localStorage.removeItem(storageKey);
             }
         }
 
-        if (['visual', 'iframe', 'conceptMap', 'video', 'conceptExplanation', 'htmlSlide', 'pdfSlide', 'activityLink', 'miniGame', 'openEndedQuestions', 'clozeParagraph', 'categorySort'].includes(currentStep.type) || isGameStep(currentStep)) {
-            if (internalProgress.answers[currentStepIndex] === undefined) {
-                const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { completed: true } };
-                setInternalProgress(prev => ({...prev, answers: newAnswers }));
+        if (!isTeacher) {
+            // Doğrudan puanı olmayan çalışma adımları (okuma, video, kavram, kart, pdf vb.)
+            // ilk kez tamamlandığında akış XP'si kazandırır. Doğrudan puanlı adımlar
+            // (soru, eşleştirme, oyun vb.) kendi ödüllerini ayrıca ekler.
+            const studyReward = getAutoStudyStepReward(currentStep);
+            const shouldAddCompletionBonus = isLastStep && !completionBonusAwardedRef.current;
+            if (shouldAddCompletionBonus) completionBonusAwardedRef.current = true;
+
+            if (studyReward > 0 || shouldAddCompletionBonus) {
+                setInternalProgress(prev => {
+                    const prevAnswer = prev.answers?.[currentStepIndex];
+                    const shouldAwardStudy = studyReward > 0 && !prevAnswer?.completed;
+                    const extra = (shouldAwardStudy ? studyReward : 0)
+                        + (shouldAddCompletionBonus ? LESSON_REWARDS.topicCompleteBonus : 0);
+                    if (extra <= 0) return prev;
+                    return {
+                        score: prev.score + extra,
+                        answers: shouldAwardStudy
+                            ? {
+                                ...prev.answers,
+                                [currentStepIndex]: {
+                                    ...(prevAnswer || {}),
+                                    completed: true,
+                                    isCorrect: prevAnswer?.isCorrect ?? true,
+                                    awardedXP: (Number(prevAnswer?.awardedXP) || 0) + studyReward,
+                                },
+                            }
+                            : prev.answers,
+                    };
+                });
             }
         }
-        
+
         if (currentStepIndex < steps.length - 1) {
             setDirection(1);
             setCurrentStepIndex(currentStepIndex + 1);
@@ -543,13 +613,40 @@ export function LessonContentViewer({
             setIsAnimating(false);
             setIsVisualMaximized(false); 
         } else {
-            const finalScore = internalProgress.score;
-            setInternalProgress(prev => ({ ...prev, score: finalScore }));
+            // Tamamlama kaydı yalnızca bitiş ekranındaki butonla, tek seferde yapılır.
+            setCompletionStatus('idle');
             setIsFinished(true);
             playSound('win');
-            onTopicComplete(topic!.id, finalScore);
         }
-    }, [currentStep, currentStepIndex, steps.length, internalProgress, onTopicComplete, topic, user?.uid]);
+    }, [currentStep, currentStepIndex, steps.length, topic, user?.uid, isFinished, isTeacher]);
+
+    const handleNextRef = useRef(handleNext);
+    useEffect(() => {
+        handleNextRef.current = handleNext;
+    }, [handleNext]);
+
+    const currentStepIndexRef = useRef(currentStepIndex);
+    useEffect(() => {
+        currentStepIndexRef.current = currentStepIndex;
+    }, [currentStepIndex]);
+
+    const isFinishedRef = useRef(isFinished);
+    useEffect(() => {
+        isFinishedRef.current = isFinished;
+    }, [isFinished]);
+
+    const handleFinish = useCallback(async () => {
+        if (!topic) return;
+        if (completionStatus === 'saving' || completionStatus === 'saved') return;
+        setCompletionStatus('saving');
+        try {
+            await onTopicComplete(topic.id, internalProgress.score);
+            setCompletionStatus('saved');
+        } catch (error) {
+            console.error('Ders tamamlama işlemi kaydedilemedi:', error);
+            setCompletionStatus('error');
+        }
+    }, [topic, completionStatus, onTopicComplete, internalProgress.score]);
 
     const handleAnswer = (answer: string | boolean) => {
         if (internalProgress.answers[currentStepIndex] !== undefined) return;
@@ -558,22 +655,22 @@ export function LessonContentViewer({
         
         if (currentStep.type === 'mcq' || currentStep.type === 'fitb') {
             isCorrect = answer === (currentStep as McqStep).correctAnswer;
-            points = isCorrect ? 250 : 0;
+            points = isCorrect ? LESSON_REWARDS.question : 0;
         } else if (currentStep.type === 'tf') {
             isCorrect = (answer === "Doğru") === (currentStep as TfStep).isTrue;
-            points = isCorrect ? 250 : 0;
+            points = isCorrect ? LESSON_REWARDS.question : 0;
         } else if (currentStep.type === 'anagram') {
             isCorrect = (answer as string).toLocaleUpperCase('tr-TR') === (currentStep as AnagramStep).correctAnswer.toLocaleUpperCase('tr-TR');
-            points = isCorrect ? 250 : 0;
+            points = isCorrect ? LESSON_REWARDS.question : 0;
         } else if (currentStep.type === 'anagramGame' || (currentStep as any).type === 'kelimeDahasi') {
             isCorrect = true;
-            points = 250;
+            points = LESSON_REWARDS.activityStep;
         } else if (currentStep.type === 'sentenceScramble') {
              isCorrect = (answer as string) === (currentStep as SentenceScrambleStep).correctSentence;
-             points = isCorrect ? 250 : 0;
+             points = isCorrect ? LESSON_REWARDS.question : 0;
         } else if (currentStep.type === 'matching' || (currentStep as any).type === 'conceptMatching') {
              isCorrect = true;
-             points = 250;
+             points = LESSON_REWARDS.activityStep;
         }
 
         if (isCorrect) {
@@ -591,7 +688,7 @@ export function LessonContentViewer({
         } else {
             playSound('incorrect');
         }
-        const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { answer, isCorrect, completed: true } };
+        const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { answer, isCorrect, completed: true, awardedXP: points } };
         const newScore = internalProgress.score + points;
         setInternalProgress({ answers: newAnswers, score: newScore });
     };
@@ -611,26 +708,94 @@ export function LessonContentViewer({
         setExploredCards(prev => {
             const next = new Set(prev);
             next.add(cardIndex);
-            if (next.size >= totalCards && internalProgress.answers[currentStepIndex] === undefined) {
-                const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { completed: true } };
-                setInternalProgress(p => ({ ...p, answers: newAnswers }));
+            if (next.size >= totalCards) {
+                const reward = isTeacher ? 0 : getStudyStepReward(currentStep);
+                setInternalProgress(p => {
+                    if (p.answers?.[currentStepIndex]?.completed) return p;
+                    const prevAnswer = p.answers?.[currentStepIndex] || {};
+                    return {
+                        score: p.score + reward,
+                        answers: {
+                            ...p.answers,
+                            [currentStepIndex]: {
+                                ...prevAnswer,
+                                completed: true,
+                                isCorrect: prevAnswer.isCorrect ?? true,
+                                awardedXP: (Number(prevAnswer.awardedXP) || 0) + reward,
+                            },
+                        },
+                    };
+                });
             }
             return next;
         });
-    }, [currentStep, flippedCards, flippedAnagramCards, internalProgress, currentStepIndex]);
+    }, [currentStep, flippedCards, flippedAnagramCards, currentStepIndex, isTeacher]);
 
     const handleSlideScrolledToEnd = useCallback(() => {
-        if (internalProgress.answers && internalProgress.answers[currentStepIndex] === undefined) {
-            const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { completed: true } };
-            setInternalProgress(prev => ({ ...prev, answers: newAnswers }));
-        }
-    }, [currentStepIndex, internalProgress]);
+        const reward = isTeacher ? 0 : getStudyStepReward(currentStep);
+        setInternalProgress(prev => {
+            if (prev.answers?.[currentStepIndex]?.completed) return prev;
+            const prevAnswer = prev.answers?.[currentStepIndex] || {};
+            return {
+                ...prev,
+                score: prev.score + reward,
+                answers: {
+                    ...prev.answers,
+                    [currentStepIndex]: {
+                        ...prevAnswer,
+                        completed: true,
+                        isCorrect: prevAnswer.isCorrect ?? true,
+                        awardedXP: (Number(prevAnswer.awardedXP) || 0) + reward,
+                    },
+                },
+            };
+        });
+    }, [currentStep, currentStepIndex, isTeacher]);
 
-    const handleStepCompleted = useCallback((bonusPoints = 250) => {
+    const [slideViewProgress, setSlideViewProgress] = useState<{ viewed: number; total: number }>({ viewed: 0, total: 0 });
+    useEffect(() => {
+        setSlideViewProgress({ viewed: 0, total: 0 });
+    }, [currentStepIndex]);
+
+    const handleSlideProgress = useCallback((viewed: number, total: number) => {
+        setSlideViewProgress(prev => (prev.viewed === viewed && prev.total === total ? prev : { viewed, total }));
+    }, []);
+
+    const handleAllSlidesViewed = useCallback(() => {
+        const reward = isTeacher ? 0 : getStudyStepReward(currentStep);
+        setInternalProgress(prev => {
+            if (prev.answers?.[currentStepIndex]?.completed) return prev;
+            const prevAnswer = prev.answers?.[currentStepIndex] || {};
+            return {
+                ...prev,
+                score: prev.score + reward,
+                answers: {
+                    ...prev.answers,
+                    [currentStepIndex]: {
+                        ...prevAnswer,
+                        completed: true,
+                        isCorrect: prevAnswer.isCorrect ?? true,
+                        awardedXP: (Number(prevAnswer.awardedXP) || 0) + reward,
+                    },
+                },
+            };
+        });
+    }, [currentStep, currentStepIndex, isTeacher]);
+
+    const handleStepCompleted = useCallback((bonusPoints = LESSON_REWARDS.activityStep) => {
         setInternalProgress(prev => {
             if (prev.answers?.[currentStepIndex]?.completed) return prev;
             playSound('win');
-            const newAnswers = { ...prev.answers, [currentStepIndex]: { completed: true, isCorrect: true } };
+            const prevAnswer = prev.answers?.[currentStepIndex] || {};
+            const newAnswers = {
+                ...prev.answers,
+                [currentStepIndex]: {
+                    ...prevAnswer,
+                    completed: true,
+                    isCorrect: true,
+                    awardedXP: (Number(prevAnswer.awardedXP) || 0) + bonusPoints,
+                },
+            };
             return { score: prev.score + bonusPoints, answers: newAnswers };
         });
     }, [currentStepIndex]);
@@ -664,9 +829,10 @@ export function LessonContentViewer({
     const handleLocalAllTfAnswered = () => {
         if (!currentStep || currentStep.type !== 'trueFalseList') return;
         const answersForStep = internalProgress.answers[currentStepIndex];
-        const correctCount = Object.values(answersForStep || {}).filter((a: any) => a.isCorrect).length;
-        const points = correctCount * 250;
-        const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { ...answersForStep, completed: true } };
+        if (!answersForStep || answersForStep.completed) return;
+        const correctCount = Object.values(answersForStep).filter((a: any) => a.isCorrect).length;
+        const points = correctCount * LESSON_REWARDS.trueFalseQuestion;
+        const newAnswers = { ...internalProgress.answers, [currentStepIndex]: { ...answersForStep, completed: true, awardedXP: points } };
         setInternalProgress(prev => ({ ...prev, score: prev.score + points, answers: newAnswers }));
         if (correctCount > 0) {
             import('canvas-confetti').then(m => m.default({ particleCount: 150, spread: 80, origin: { y: 0.6 } })).catch(() => {});
@@ -769,6 +935,8 @@ export function LessonContentViewer({
         touchStartX.current = null;
         touchStartY.current = null;
 
+        if (showResumeDialog || isFinished) return;
+
         if (Math.abs(diffX) > 60 && Math.abs(diffX) > Math.abs(diffY) * 1.5) {
             if (diffX < 0) {
                 // Sola kaydırma -> Sonraki adım
@@ -785,6 +953,7 @@ export function LessonContentViewer({
     // Klavye Kısayolları ile Sunum & Ders İlerleme (Sağ/Sol Ok, Boşluk, PageUp/Down)
     useEffect(() => {
         const handleKeyDown = (e: KeyboardEvent) => {
+            if (showResumeDialog || isFinished) return;
             const activeEl = document.activeElement;
             if (activeEl && ['INPUT', 'TEXTAREA', 'SELECT'].includes(activeEl.tagName)) return;
             if ((activeEl as HTMLElement)?.isContentEditable) return;
@@ -821,7 +990,7 @@ export function LessonContentViewer({
 
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [isNextButtonEnabled, currentStep, getStepRevealStatus, handleNext]);
+    }, [isNextButtonEnabled, currentStep, getStepRevealStatus, handleNext, showResumeDialog, isFinished]);
 
     if (isFinished) {
         return (
@@ -859,6 +1028,11 @@ export function LessonContentViewer({
                                 <span className={cn("text-xs font-black uppercase tracking-widest", isLightBoard ? "text-amber-700" : "text-amber-400")}>Toplam Puan</span>
                             </div>
                             <span className={cn("text-4xl sm:text-5xl font-black tabular-nums", isLightBoard ? "text-slate-900" : "text-amber-200")}>{internalProgress.score}</span>
+                            {!isTeacher && (
+                                <span className={cn("text-[11px] font-bold text-center leading-snug", isLightBoard ? "text-emerald-700" : "text-emerald-300")}>
+                                    Oyun ve çalışma adımı ödülleri + {LESSON_REWARDS.topicCompleteBonus} XP konu bitirme bonusu dahil
+                                </span>
+                            )}
                         </div>
                     </div>
                     {/* Başarı Rozeti */}
@@ -872,11 +1046,37 @@ export function LessonContentViewer({
                         <span className="font-black text-xs sm:text-sm tracking-wide uppercase">Adımların Tamamlandı · Tebrikler!</span>
                     </div>
                     <Button
-                        onClick={() => onTopicComplete(topic!.id, internalProgress.score)}
-                        className="w-full relative h-13 sm:h-14 px-8 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-500 to-teal-600 hover:brightness-105 text-white font-black text-base sm:text-lg border-2 border-emerald-600 border-b-[4px] border-b-emerald-800 shadow-lg shadow-emerald-500/25 active:translate-y-[1px] transition-all duration-200 overflow-hidden cursor-pointer"
+                        onClick={handleFinish}
+                        disabled={completionStatus === 'saving' || completionStatus === 'saved'}
+                        className={cn(
+                            "w-full relative h-13 sm:h-14 px-8 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-500 to-teal-600 hover:brightness-105 text-white font-black text-base sm:text-lg border-2 border-emerald-600 border-b-[4px] border-b-emerald-800 shadow-lg shadow-emerald-500/25 active:translate-y-[1px] transition-all duration-200 overflow-hidden cursor-pointer disabled:cursor-default disabled:opacity-100",
+                            completionStatus === 'saved' && "from-emerald-600 via-teal-600 to-teal-700",
+                            completionStatus === 'error' && "from-amber-500 via-orange-500 to-rose-500 border-amber-600 border-b-amber-800"
+                        )}
                     >
-                        <span className="relative">{completeButtonText || 'Bitir & Sıradaki Konuya Geç'}</span>
+                        <span className="relative flex items-center justify-center gap-2">
+                            {completionStatus === 'saving' && <Loader2 className="w-5 h-5 animate-spin" />}
+                            {completionStatus === 'saved' && <CheckCircle className="w-5 h-5" />}
+                            {completionStatus === 'error' && <RotateCcw className="w-5 h-5" />}
+                            <span>
+                                {completionStatus === 'saving'
+                                    ? 'Kaydediliyor...'
+                                    : completionStatus === 'saved'
+                                        ? 'Tamamlandı!'
+                                        : completionStatus === 'error'
+                                            ? 'Tekrar Dene'
+                                            : (completeButtonText || 'Bitir & Sıradaki Konuya Geç')}
+                            </span>
+                        </span>
                     </Button>
+                    {completionStatus === 'error' && (
+                        <p className={cn(
+                            "text-xs font-bold -mt-2",
+                            isLightBoard ? "text-rose-600" : "text-rose-300"
+                        )}>
+                            İlerleme kaydedilemedi. Lütfen tekrar dene.
+                        </p>
+                    )}
                     <a href={isTeacher ? "/" : "/student"} className={cn(
                         "px-6 py-2 rounded-xl font-bold transition-all flex items-center justify-center gap-2 text-sm",
                         isLightBoard ? "text-slate-600 hover:text-slate-900 hover:bg-slate-200/70" : "text-slate-400 hover:text-white hover:bg-white/5"
@@ -946,6 +1146,7 @@ export function LessonContentViewer({
         {!isTeacher && (
             <div className={cn(
                 "w-full flex-shrink-0 z-30 px-3 py-2 sm:px-6 sm:py-2.5 backdrop-blur-xl border-b transition-colors",
+                isActivityStep && "max-md:hidden",
                 isLightBoard
                     ? "bg-white/95 border-slate-200/90 text-slate-900 shadow-[0_2px_10px_-4px_rgba(15,23,42,0.06)]"
                     : "bg-slate-950/80 border-white/10 text-white"
@@ -1026,7 +1227,7 @@ export function LessonContentViewer({
             onTouchEnd={handleTouchEnd}
             className={cn(
                 "flex-1 relative w-full", 
-                (isFullWidthStep && !isMobile) ? "overflow-hidden" : `overflow-y-auto overflow-x-hidden scrollbar-thin scrollbar-thumb-indigo-500/20 scrollbar-track-transparent ${isTeacher && isFullscreen && !isImmersiveStep ? 'pb-20' : (isTeacher ? 'pb-24' : 'pb-16')}`
+                (isFullWidthStep && !isMobile) ? "overflow-hidden" : `overflow-y-auto overflow-x-hidden scrollbar-thin scrollbar-thumb-indigo-500/20 scrollbar-track-transparent ${isTeacher && isFullscreen && !isImmersiveStep ? 'pb-20' : (isTeacher ? 'pb-24' : (isFullWidthStep ? 'pb-0' : 'pb-16'))}`
             )}
         >
              {!isTeacher && !isFullWidthStep && animationSpeed !== 'off' && !isPerfMode && (
@@ -1088,7 +1289,15 @@ export function LessonContentViewer({
                     step={currentStep}
                     answer={internalProgress.answers[currentStepIndex]}
                     onAnswer={handleAnswer}
-                    onCorrectAndNext={() => { if (!isTeacher) setTimeout(handleNext, 1000); }}
+                    onCorrectAndNext={() => {
+                        if (isTeacher) return;
+                        const originIndex = currentStepIndex;
+                        window.setTimeout(() => {
+                            if (isFinishedRef.current) return;
+                            if (currentStepIndexRef.current !== originIndex) return;
+                            handleNextRef.current();
+                        }, 1000);
+                    }}
                     stepAnswers={internalProgress.answers[currentStepIndex]}
                     topic={topic}
                     courseId={courseId}
@@ -1101,6 +1310,8 @@ export function LessonContentViewer({
                     flippedAnagramCards={flippedAnagramCards}
                     onCardFlip={handleCardFlip}
                     onSlideScrolledToEnd={handleSlideScrolledToEnd}
+                    onAllSlidesViewed={handleAllSlidesViewed}
+                    onSlideProgress={handleSlideProgress}
                     onMultiAnswer={handleLocalMultiAnswer}
                     onAllTfAnswered={handleLocalAllTfAnswered}
                     onAnimationStart={handleAnimationStart}
@@ -1583,14 +1794,21 @@ export function LessonContentViewer({
                 onClick={(e) => e.stopPropagation()}
             >
                 <div className="max-w-2xl mx-auto flex flex-col gap-2">
-                    {/* Cevap Geri Bildirim Banner'ı */}
-                    {internalProgress.answers[currentStepIndex] && (
+                    {/* Cevap Geri Bildirim Banner'ı (yalnızca gerçekten cevaplanan soru adımlarında) */}
+                    {(() => {
+                        const currentAnswer = internalProgress.answers[currentStepIndex];
+                        const showAnswerBanner =
+                            currentStep?.type !== 'trueFalseList' &&
+                            currentAnswer &&
+                            typeof currentAnswer.isCorrect === 'boolean';
+                        if (!showAnswerBanner) return null;
+                        return (
                         <motion.div 
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             className={cn(
                                 "flex items-center justify-between px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-bold backdrop-blur-md shadow-sm",
-                                internalProgress.answers[currentStepIndex].isCorrect !== false
+                                currentAnswer.isCorrect
                                     ? (isLightBoard
                                         ? "bg-emerald-50 border-emerald-300 text-emerald-800"
                                         : "bg-emerald-500/15 border-emerald-500/40 text-emerald-300 shadow-[0_0_15px_rgba(16,185,129,0.15)]")
@@ -1600,10 +1818,10 @@ export function LessonContentViewer({
                             )}
                         >
                             <div className="flex items-center gap-2">
-                                {internalProgress.answers[currentStepIndex].isCorrect !== false ? (
+                                {currentAnswer.isCorrect ? (
                                     <>
                                         <CheckCircle2 className={cn("w-4 h-4 flex-shrink-0", isLightBoard ? "text-emerald-600" : "text-emerald-400")} />
-                                        <span>Harika! Doğru cevap 🎉 (+250 XP)</span>
+                                        <span>Harika! Doğru cevap 🎉 (+{currentAnswer.awardedXP ?? (['mcq', 'fitb', 'tf', 'anagram', 'sentenceScramble'].includes(currentStep?.type || '') ? LESSON_REWARDS.question : LESSON_REWARDS.activityStep)} XP)</span>
                                     </>
                                 ) : (
                                     <>
@@ -1613,7 +1831,8 @@ export function LessonContentViewer({
                                 )}
                             </div>
                         </motion.div>
-                    )}
+                        );
+                    })()}
 
                     {/* Butonlar Satırı */}
                     <div className="flex items-center gap-2.5 w-full">
@@ -1639,7 +1858,7 @@ export function LessonContentViewer({
                             const { hasUnrevealedItems, currentCount, totalItems } = getStepRevealStatus();
                             const isLastStep = currentStepIndex === steps.length - 1;
                             const isCardStep = ['flashcard', 'anagramFlashcard'].includes(currentStep?.type || '');
-                            const isGame = isActivityStep || isGameStep(currentStep);
+                            const isGame = isCompletionGatedGameStep(currentStep);
                             const isQuizStep = ['mcq', 'fitb', 'tf'].includes(currentStep?.type || '');
 
                             let buttonLabel = "Sonraki Adım";
@@ -1665,9 +1884,15 @@ export function LessonContentViewer({
                                 } else if (currentStep?.type === 'sentenceScramble') {
                                     buttonLabel = "Cümleyi Oluştur";
                                     buttonIcon = <Lock className="w-4 h-4" />;
+                                } else if (currentStep?.type === 'pdfSlide') {
+                                    const totalPages = slideViewProgress.total;
+                                    buttonLabel = totalPages > 0
+                                        ? `Sayfaları İncele (${Math.min(slideViewProgress.viewed, totalPages)}/${totalPages})`
+                                        : "Sayfaları İncele";
+                                    buttonIcon = <Lock className="w-4 h-4" />;
                                 } else if (isGame) {
-                                    buttonLabel = "Sonraki Adım";
-                                    buttonIcon = <ArrowRight className="w-4 h-4 stroke-[2.5]" />;
+                                    buttonLabel = "Etkinliği Tamamla";
+                                    buttonIcon = <Lock className="w-4 h-4" />;
                                 } else if (isQuizStep || currentStep?.type === 'anagram') {
                                     buttonLabel = "Cevabını Seç";
                                     buttonIcon = <Lock className="w-4 h-4" />;

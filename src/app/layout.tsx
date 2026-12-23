@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Poppins, Outfit } from 'next/font/google';
+import { Inter, Poppins, Outfit, Plus_Jakarta_Sans, Playfair_Display, Patrick_Hand, Caveat } from 'next/font/google';
 import { Toaster } from "@/components/ui/toaster"
 import './globals.css';
 import { Providers } from '@/components/providers';
@@ -17,6 +17,7 @@ const poppins = Poppins({
   weight: ['600', '700', '800', '900'],
   subsets: ['latin', 'latin-ext'],
   display: 'swap',
+  preload: false,
   variable: '--font-poppins',
 });
 
@@ -24,6 +25,36 @@ const outfit = Outfit({
   subsets: ['latin', 'latin-ext'],
   display: 'swap',
   variable: '--font-outfit',
+});
+
+// Dekoratif / sunum fontları yalnızca kullanıldıkları ekranlarda indirilir.
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin', 'latin-ext'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-jakarta',
+});
+
+const playfair = Playfair_Display({
+  subsets: ['latin', 'latin-ext'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-playfair',
+});
+
+const patrickHand = Patrick_Hand({
+  weight: '400',
+  subsets: ['latin', 'latin-ext'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-patrick-hand',
+});
+
+const caveat = Caveat({
+  subsets: ['latin', 'latin-ext'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-caveat',
 });
 
 export const metadata: Metadata = {
@@ -55,7 +86,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="tr" suppressHydrationWarning>
-      <body className={`${inter.variable} ${poppins.variable} ${outfit.variable} font-body`}>
+      <body className={`${inter.variable} ${poppins.variable} ${outfit.variable} ${jakarta.variable} ${playfair.variable} ${patrickHand.variable} ${caveat.variable} font-body`}>
           <Providers>
               {children}
               <Toaster />

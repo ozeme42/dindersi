@@ -12,6 +12,7 @@ import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
 import { useAuth } from '@/context/auth-context';
 import { getEvaluationStepTheme, type EvaluationThemeStyles } from '@/lib/presentation-themes';
+import { getGameFlowXP } from '@/lib/lesson-rewards';
 import type { 
     VisualStep, IframeStep, HtmlSlideStep, PdfSlideStep, ActivityLinkStep, 
     FlashcardStep, AnagramFlashcardStep, TrueFalseListStep, ConceptMapStep, 
@@ -79,18 +80,18 @@ function EvaluationThemeArena({
     return (
         <div
             className={cn(
-                "w-full h-full min-h-[72vh] flex flex-col justify-between gap-4 sm:gap-6 p-4 sm:p-6 md:p-8 rounded-3xl overflow-hidden transition-colors duration-500",
+                "w-full h-auto lg:h-full lg:min-h-[72vh] flex flex-col justify-between gap-2 sm:gap-6 p-2 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl overflow-visible lg:overflow-hidden transition-colors duration-500",
                 themeStyles.arenaClass
             )}
             style={themeStyles.arenaGlow ? { backgroundImage: `radial-gradient(circle at 18% 12%, ${themeStyles.arenaGlow}, transparent 55%)` } : undefined}
         >
             {/* Üst Bilgi Çubuğu */}
             <div className={cn(
-                "flex flex-wrap items-center justify-between gap-2 px-4 py-2.5 rounded-2xl border-2 backdrop-blur-md shrink-0",
+                "flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 px-2 py-1 sm:px-4 sm:py-2.5 rounded-xl sm:rounded-2xl border-2 backdrop-blur-md shrink-0",
                 themeStyles.headerBarClass
             )}>
                 <div className={cn(
-                    "inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-2 border-b-[3px] text-xs sm:text-sm font-black uppercase tracking-wider shadow",
+                    "inline-flex items-center gap-1 sm:gap-2 px-2 py-0.5 sm:px-4 sm:py-1.5 rounded-lg sm:rounded-full border-2 border-b-[3px] text-[11px] sm:text-sm font-black uppercase tracking-wide sm:tracking-wider shadow",
                     themeStyles.headerPillClass
                 )}>
                     <span>{badgeIcon}</span>
@@ -103,7 +104,7 @@ function EvaluationThemeArena({
                             type="button"
                             onClick={onRetry}
                             className={cn(
-                                "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-black border-2 border-b-[3px] flex items-center gap-1.5 shadow cursor-pointer active:translate-y-0.5 transition-all",
+                                "px-2.5 py-1 sm:px-4 sm:py-1.5 rounded-lg sm:rounded-xl text-[10px] sm:text-sm font-black border-2 border-b-[3px] flex items-center gap-1 sm:gap-1.5 shadow cursor-pointer active:translate-y-0.5 transition-all",
                                 themeStyles.retryBtnClass
                             )}
                         >
@@ -117,7 +118,7 @@ function EvaluationThemeArena({
             <div className={cn(
                 "relative rounded-[26px] text-center transition-all flex items-center justify-center",
                 themeStyles.questionCardClass,
-                isTeacher ? "p-6 sm:p-8 md:p-11 min-h-[9rem] md:min-h-[12rem]" : "p-5 sm:p-7 min-h-[7rem]"
+                isTeacher ? "p-6 sm:p-8 md:p-11 min-h-[9rem] md:min-h-[12rem]" : "p-2.5 sm:p-7 min-h-[3.75rem] sm:min-h-[7rem]"
             )}>
                 {cardContent}
             </div>
@@ -181,7 +182,7 @@ function McqStepView({
     };
 
     const getMcqOptionFont = () => {
-        if (!isTeacher) return "p-4 sm:p-5 text-base sm:text-lg min-h-[4.25rem]";
+        if (!isTeacher) return "p-2.5 sm:p-5 text-[15px] sm:text-lg min-h-[3.25rem] sm:min-h-[4.25rem]";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl p-6 sm:p-8 md:p-10 min-h-[6rem] md:min-h-[7.5rem]";
         if (fontSizeScale === 'lg') return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-7 md:p-8 min-h-[5.5rem] md:min-h-[7rem]";
         if (fontSizeScale === 'xs') return "text-lg md:text-xl p-4 min-h-[4rem]";
@@ -189,7 +190,7 @@ function McqStepView({
     };
 
     const getMcqBadgeSize = () => {
-        if (!isTeacher) return "h-9 w-9 text-sm sm:h-10 sm:w-10 sm:text-base mr-3";
+        if (!isTeacher) return "h-8 w-8 text-xs sm:h-10 sm:w-10 sm:text-base mr-2.5 sm:mr-3";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "h-14 w-14 sm:h-16 sm:w-16 md:h-20 md:w-20 text-2xl sm:text-3xl md:text-4xl mr-4 md:mr-6";
         if (fontSizeScale === 'lg') return "h-12 w-12 sm:h-14 sm:w-14 md:h-16 md:w-16 text-xl sm:text-2xl md:text-3xl mr-4 md:mr-5";
         if (fontSizeScale === 'xs') return "h-10 w-10 text-lg mr-3";
@@ -225,7 +226,7 @@ function McqStepView({
                 </h3>
             }
         >
-            <div className={cn("grid gap-3 sm:gap-4 md:gap-5", "grid-cols-1 sm:grid-cols-2")}>
+            <div className={cn("grid gap-2 sm:gap-4 md:gap-5", "grid-cols-1 sm:grid-cols-2")}>
                 {step.options.map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
                     const isSelected = effectiveAnswer === option;
@@ -312,7 +313,7 @@ function TfStepView({
     };
 
     const getTfButtonSize = () => {
-        if (!isTeacher) return "h-20 sm:h-24 w-full text-xl sm:text-2xl rounded-2xl border-b-[6px]";
+        if (!isTeacher) return "h-16 sm:h-24 w-full text-lg sm:text-2xl rounded-xl sm:rounded-2xl border-b-[6px]";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') {
             return "h-40 sm:h-48 md:h-56 w-full text-4xl sm:text-5xl md:text-6xl border-b-[10px] md:border-b-[12px] rounded-3xl";
         }
@@ -437,7 +438,7 @@ function FitbStepView({
     };
 
     const getFitbOptionFont = () => {
-        if (!isTeacher) return "p-4 sm:p-5 text-base sm:text-lg min-h-[4.25rem]";
+        if (!isTeacher) return "p-2.5 sm:p-5 text-[15px] sm:text-lg min-h-[3.25rem] sm:min-h-[4.25rem]";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "text-2xl sm:text-3xl md:text-4xl lg:text-5xl p-6 sm:p-8 md:p-10 min-h-[6rem] md:min-h-[7.5rem]";
         if (fontSizeScale === 'lg') return "text-xl sm:text-2xl md:text-3xl lg:text-4xl p-5 sm:p-7 md:p-8 min-h-[5.5rem] md:min-h-[7rem]";
         if (fontSizeScale === 'xs') return "text-lg md:text-xl p-4 min-h-[4rem]";
@@ -445,7 +446,7 @@ function FitbStepView({
     };
 
     const getFitbBadgeSize = () => {
-        if (!isTeacher) return "h-9 w-9 text-sm sm:h-10 sm:w-10 sm:text-base mr-3";
+        if (!isTeacher) return "h-8 w-8 text-xs sm:h-10 sm:w-10 sm:text-base mr-2.5 sm:mr-3";
         if (fontSizeScale === 'xl' || fontSizeScale === 'huge') return "h-14 w-14 sm:h-16 sm:w-16 md:h-20 md:w-20 text-2xl sm:text-3xl md:text-4xl mr-4 md:mr-6";
         if (fontSizeScale === 'lg') return "h-12 w-12 sm:h-14 sm:w-14 md:h-16 md:w-16 text-xl sm:text-2xl md:text-3xl mr-4 md:mr-5";
         if (fontSizeScale === 'xs') return "h-10 w-10 text-lg mr-3";
@@ -479,7 +480,7 @@ function FitbStepView({
                         <>
                             {sentenceParts[0]}
                             <span className={cn(
-                                "inline-block mx-2 px-4 py-0.5 rounded-xl border-2 border-b-4 transition-all",
+                                "inline-block mx-1 sm:mx-2 px-2.5 sm:px-4 py-0.5 max-w-full break-words align-middle rounded-xl border-2 border-b-4 transition-all",
                                 isRevealed
                                     ? "bg-[#22a866] text-white border-[#12663d]"
                                     : themeStyles.blankUnfilledClass
@@ -494,7 +495,7 @@ function FitbStepView({
                 </h3>
             }
         >
-            <div className="grid gap-3 sm:gap-4 md:gap-5 grid-cols-1 sm:grid-cols-2">
+            <div className="grid gap-2 sm:gap-4 md:gap-5 grid-cols-1 sm:grid-cols-2">
                 {(step.options || []).map((option, index) => {
                     const isCorrect = option === step.correctAnswer;
                     const isSelected = effectiveAnswer === option;
@@ -566,7 +567,7 @@ export function getEmbedUrl(url: string): string {
 
 export function StepContent({ 
     step, answer, onAnswer, onCorrectAndNext, stepAnswers, topic, courseId, unitId, courseTitle, unitTitle, isFullscreen, 
-    revealedSentencesCount, flippedCards, flippedAnagramCards, onCardFlip, onSlideScrolledToEnd, onMultiAnswer, onAllTfAnswered,
+    revealedSentencesCount, flippedCards, flippedAnagramCards, onCardFlip, onSlideScrolledToEnd, onAllSlidesViewed, onSlideProgress, onMultiAnswer, onAllTfAnswered,
     onAnimationStart, onAnimationEnd,
     isVisualMaximized,
     onToggleVisualMaximize,
@@ -634,7 +635,7 @@ export function StepContent({
             case 'openEndedQuestions':
                 return <OpenEndedQuestionsPlayer step={step as OpenEndedQuestionsStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} presentationFont={presentationFont} />;
             case 'clozeParagraph':
-                return <ClozeParagraphPlayer step={step as ClozeParagraphStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} onCompleted={() => onStepCompleted?.(250)} />;
+                return <ClozeParagraphPlayer step={step as ClozeParagraphStep} isFullscreen={isFullscreen} fontSizeScale={fontSizeScale} isTeacher={isTeacher} presentationTheme={presentationTheme} onCompleted={() => onStepCompleted?.()} />;
             case 'categorySort':
                 return (
                     <CategorySortingPlayer 
@@ -646,7 +647,7 @@ export function StepContent({
                         courseId={courseId}
                         unitId={unitId}
                         topicId={topic?.id}
-                        onCompleted={() => onStepCompleted?.(250)}
+                        onCompleted={() => onStepCompleted?.()}
                     />
                 );
             case 'notebookNote':
@@ -747,6 +748,8 @@ export function StepContent({
                      hasBottomDock={Boolean(!hideUI)} 
                      onNextStep={onNextStep}
                      onPrevStep={onPrevStep}
+                     onAllPagesViewed={onAllSlidesViewed}
+                     onSlideProgress={onSlideProgress}
                  />
             
             case 'activityLink':
@@ -768,10 +771,14 @@ export function StepContent({
                     autoStart: 'true'
                 });
                 const activityUrl = `${activityStep.activityType}?${params.toString()}`;
+                const isActivityCompleted = isTeacher || Boolean(answer?.completed);
                 return (
                     <div className="absolute inset-0 w-full h-full z-40 bg-slate-950 flex flex-col">
-                        <div className="flex items-center justify-between gap-2 px-3 sm:px-4 py-2 bg-slate-900/95 border-b border-white/10 backdrop-blur-md z-50">
-                            <div className="flex-1 min-w-0 flex items-center justify-center gap-2 text-center">
+                        <div className={cn(
+                            "items-center justify-between gap-2 px-2.5 sm:px-4 py-1.5 sm:py-2 bg-slate-900/95 border-b border-white/10 backdrop-blur-md z-50 shrink-0",
+                            isTeacher ? "flex" : "hidden md:flex"
+                        )}>
+                            <div className="flex-1 min-w-0 flex items-center justify-start sm:justify-center gap-2 text-center">
                                 <span className="p-1.5 rounded-lg bg-orange-500/20 text-orange-400 border border-orange-500/30 shrink-0">
                                     <Gamepad2 className="w-4 h-4" />
                                 </span>
@@ -779,19 +786,46 @@ export function StepContent({
                                     {activityStep.activityLabel || activityStep.title}
                                 </span>
                             </div>
-                            <div className="flex items-center gap-3 shrink-0">
-                                <span className="text-[11px] text-slate-400 hidden sm:inline">
-                                    Etkinlik bittiğinde veya devam etmek için sonraki adıma geçebilirsiniz.
-                                </span>
-                                <button
-                                    type="button"
-                                    onClick={onNextStep}
-                                    className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:opacity-90 active:scale-95 text-white font-black text-xs flex items-center gap-1.5 transition-all shadow-md shadow-indigo-600/30 cursor-pointer"
-                                    title="Sonraki Adıma Geç"
-                                >
-                                    <span>Sonraki Adım</span>
-                                    <ArrowRight className="w-3.5 h-3.5 stroke-[2.5]" />
-                                </button>
+                            <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+                                {isTeacher ? (
+                                    <>
+                                        <span className="text-[11px] text-slate-400 hidden md:inline">
+                                            Etkinlik bittiğinde veya devam etmek için sonraki adıma geçebilirsiniz.
+                                        </span>
+                                        {onNextStep && (
+                                            <button
+                                                type="button"
+                                                onClick={onNextStep}
+                                                className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 hover:opacity-90 active:scale-95 text-white font-black text-xs flex items-center gap-1.5 transition-all shadow-md shadow-indigo-600/30 cursor-pointer"
+                                                title="Sonraki Adıma Geç"
+                                            >
+                                                <span>Sonraki Adım</span>
+                                                <ArrowRight className="w-3.5 h-3.5 stroke-[2.5]" />
+                                            </button>
+                                        )}
+                                    </>
+                                ) : (
+                                    <span
+                                        className={cn(
+                                            "inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[10px] sm:text-[11px] font-black whitespace-nowrap",
+                                            isActivityCompleted
+                                                ? "bg-emerald-500/15 border-emerald-500/35 text-emerald-300"
+                                                : "bg-amber-500/10 border-amber-500/30 text-amber-300"
+                                        )}
+                                    >
+                                        {isActivityCompleted ? (
+                                            <>
+                                                <CheckCircle2 className="w-3.5 h-3.5" />
+                                                Tamamlandı
+                                            </>
+                                        ) : (
+                                            <>
+                                                <Lock className="w-3.5 h-3.5" />
+                                                Etkinliği Tamamla
+                                            </>
+                                        )}
+                                    </span>
+                                )}
                             </div>
                         </div>
                         <iframe
@@ -889,7 +923,6 @@ export function StepContent({
                          step={step as AnagramGameStep} 
                          onAnswered={() => {
                              if (onAnswer) onAnswer("completed");
-                             if (onCorrectAndNext) setTimeout(onCorrectAndNext, 600);
                          }} 
                          isTeacher={isTeacher} 
                          isFullscreen={isFullscreen}
@@ -927,6 +960,9 @@ export function StepContent({
                         unitId={unitId}
                         topicId={topic?.id}
                         presentationTheme={presentationTheme}
+                        onGameCompleted={(payload) => {
+                            if (onStepCompleted) onStepCompleted(getGameFlowXP(payload?.score));
+                        }}
                     />
                 );
             

@@ -198,6 +198,7 @@ export async function getCurriculumForSelection(
                         ...topicData,
                         hasOzetContent: !!topicData.htmlContent,
                         hasYazilacaklarContent,
+                        hasFlowContent: Boolean(topicData.hasFlowContent || (topicData.steps?.length || 0) > 0),
                     };
                 }));
 
@@ -210,7 +211,7 @@ export async function getCurriculumForSelection(
                     return false;
                 });
                 
-                if (unitHasTopicsWithContent || (dataType === 'ozetler' && unitHasOzet)) {
+                if (unitHasTopicsWithContent || ((dataType === 'ozetler' || dataType === 'portal') && unitHasOzet)) {
                     enrichedUnits.push({
                         ...unitDoc,
                         hasUnitOzet: unitHasOzet,

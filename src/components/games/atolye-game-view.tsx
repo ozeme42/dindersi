@@ -58,6 +58,7 @@ function AtolyeGameViewContent({
   const unitName = searchParams.get('unitName') || '';
   const topicNameParam = searchParams.get('topicName') || '';
   const isMission = searchParams.get('mode') === 'mission';
+  const isEmbedded = searchParams.get('embedded') === 'true';
   const isStudent = isStudentGameUser(user);
 
   const backUrl = getGameBackUrl({ user, searchParams });
@@ -342,6 +343,21 @@ function AtolyeGameViewContent({
               ? `10 basamaklı yarışmada ${completedPayload.correctCount} soruyu doğru bilerek ${displayScore} XP kazandın!`
               : `Toplam ${completedPayload.totalCount} bölümden ${completedPayload.correctCount} tanesini başarıyla tamamladın!`
         }
+        reviewItems={completedPayload.missedItems}
+        reviewTitle={
+          isMission
+            ? missionEvaluation.passed
+              ? 'Öğrendiklerini Pekiştir'
+              : 'Kaçırdıklarını Tekrar Et'
+            : 'Öğrendiklerini Pekiştir'
+        }
+        reviewHint={
+          isMission
+            ? missionEvaluation.passed
+              ? 'Bu kavramların tanımlarını kısa bir kez daha okuyarak öğrendiklerini kalıcı hale getir.'
+              : 'Bu kavramların tanımlarını tekrar et, ardından görevi yeniden dene.'
+            : 'Bu kavramların tanımlarını tekrar okuyarak bilgini pekiştir.'
+        }
       />
     );
   }
@@ -361,10 +377,11 @@ function AtolyeGameViewContent({
           }}
           isSmartboard={true}
           isStandalone={true}
+          hideHeaderOnMobile={isEmbedded}
           isMission={isMission}
           missionGoalText={missionStepInfo?.thresholdRule}
           onGameCompleted={handleGameCompleted}
-          backUrl={backUrl}
+          backUrl={isEmbedded ? undefined : backUrl}
           topicTitle={topicTitle || topicNameParam || defaultSubtitle}
           className="flex-1 w-full rounded-none border-0"
         />

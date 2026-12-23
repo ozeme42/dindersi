@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import {
     Loader2, PartyPopper, Repeat, Save, CheckCircle2,
     Home, Trophy, Star, XOctagon, Crown,
-    Gamepad2, Layers, LayoutDashboard, ListTodo, Sparkles, ArrowRight, Gift
+    Gamepad2, Layers, LayoutDashboard, ListTodo, Sparkles, ArrowRight, Gift, Lightbulb, BookOpenCheck
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAuth } from "@/context/auth-context";
@@ -29,6 +29,12 @@ export interface GameEndTeamResult {
     isWinner?: boolean;
 }
 
+export interface GameEndReviewItem {
+    kavram?: string;
+    aciklama?: string;
+    soru?: string;
+}
+
 type GameEndScreenProps = {
     score?: number;
     onSave?: () => void | Promise<any>;
@@ -44,6 +50,9 @@ type GameEndScreenProps = {
     customTitle?: string;
     onPlayAgain?: () => void | Promise<any>;
     teamResults?: GameEndTeamResult[];
+    reviewItems?: GameEndReviewItem[];
+    reviewTitle?: string;
+    reviewHint?: string;
 };
 
 export function GameEndScreen({
@@ -61,7 +70,25 @@ export function GameEndScreen({
     customTitle,
     onPlayAgain,
     teamResults,
+    reviewItems,
+    reviewTitle,
+    reviewHint,
 }: GameEndScreenProps) {
+    const cleanReviewItems = (reviewItems || [])
+        .map((item) => ({
+            kavram: String(item?.kavram || item?.soru || '').trim(),
+            aciklama: String(item?.aciklama || '').trim(),
+            soru: String(item?.soru || '').trim(),
+        }))
+        .filter((item) => item.kavram || item.aciklama);
+    const uniqueReviewItems = cleanReviewItems.filter(
+        (item, idx, arr) =>
+            arr.findIndex(
+                (other) =>
+                    (other.kavram && item.kavram && other.kavram.toLocaleLowerCase('tr-TR') === item.kavram.toLocaleLowerCase('tr-TR')) ||
+                    (!other.kavram && !item.kavram && other.aciklama === item.aciklama)
+            ) === idx
+    );
     const handleRestartAction = onPlayAgain || onRestart;
     const { user, loading: authLoading } = useAuth();
     const { toast } = useToast();
@@ -75,6 +102,7 @@ export function GameEndScreen({
     const isGuest = roleMode === 'guest';
 
     const mode = searchParams?.get('mode');
+    const isEmbedded = searchParams?.get('embedded') === 'true';
     const hasTeamResults = Boolean(teamResults && teamResults.length > 0);
     const isMissionMode = !hasTeamResults && Boolean(isMission ?? (mode === 'mission'));
 
@@ -104,6 +132,7 @@ export function GameEndScreen({
     const allGamesUrl = '/oyunlar';
     const studentHubUrl = '/student';
     const missionsUrl = buildMissionsReturnUrl(searchParams);
+    const missionsRewardUrl = `${missionsUrl}${missionsUrl.includes('?') ? '&' : '?'}claimReward=1`;
     const activeMissionSteps = parseActiveMissionSteps(searchParams);
     const currentMissionIdx = isMissionMode ? getMissionStepIndex(gameSlug, searchParams) : -1;
     const nextMissionStep = isMissionMode ? getNextMissionStep(gameSlug, searchParams) : null;
@@ -371,6 +400,51 @@ export function GameEndScreen({
                         </div>
                     )}
 
+                    {/* PEKİŞTİRME / KAÇIRILANLAR KARTI */}
+                    {uniqueReviewItems.length > 0 && (
+                        <div className="px-4 sm:px-6 pb-4">
+                            <div className="rounded-2xl border-2 border-amber-200/90 bg-gradient-to-b from-amber-50/90 to-orange-50/60 p-3.5 text-left shadow-inner">
+                                <div className="flex items-center justify-between gap-2 mb-2">
+                                    <div className="flex items-center gap-2 min-w-0">
+                                        <span className="w-7 h-7 rounded-xl bg-amber-400/25 border border-amber-300/80 text-amber-800 flex items-center justify-center shrink-0">
+                                            {isPassed ? <BookOpenCheck className="w-4 h-4" /> : <Lightbulb className="w-4 h-4" />}
+                                        </span>
+                                        <h3 className="font-black text-sm text-amber-950 truncate">
+                                            {reviewTitle || (isPassed ? 'Öğrendiklerini Pekiştir' : 'Kaçırdıklarını Tekrar Et')}
+                                        </h3>
+                                    </div>
+                                    <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-white/80 text-amber-800 border border-amber-200 shrink-0">
+                                        {uniqueReviewItems.length} kavram
+                                    </span>
+                                </div>
+                                {reviewHint && (
+                                    <p className="text-[11px] font-semibold text-amber-900/75 leading-snug mb-2">
+                                        {reviewHint}
+                                    </p>
+                                )}
+                                <ul className="space-y-2 max-h-56 overflow-y-auto pr-1">
+                                    {uniqueReviewItems.map((item, idx) => (
+                                        <li
+                                            key={`${item.kavram || item.aciklama}-${idx}`}
+                                            className="rounded-xl bg-white/85 border border-amber-200/70 px-3 py-2 shadow-xs"
+                                        >
+                                            {item.kavram && (
+                                                <div className="font-black text-xs sm:text-sm text-slate-900 leading-tight break-words">
+                                                    {item.kavram}
+                                                </div>
+                                            )}
+                                            {item.aciklama && (
+                                                <p className="text-[11px] sm:text-xs font-medium text-slate-600 leading-snug mt-0.5 break-words">
+                                                    {item.aciklama}
+                                                </p>
+                                            )}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                        </div>
+                    )}
+
                     {/* 1. DURUM: ZİYARETÇİ / MİSAFİR (SADECE OYNAR — Puan/XP/Kayıt CTA yok) */}
                     {!isMissionMode && isGuest && (
                         <div className="p-6 pt-3 space-y-2.5 bg-slate-50/60 border-t border-slate-100">
@@ -382,7 +456,13 @@ export function GameEndScreen({
                                 Tekrar Oyna
                             </Button>
 
-                            {cameFromOyunlarPicker ? (
+                            {isEmbedded ? (
+                                <p className="text-center text-[11px] font-semibold text-slate-500 leading-snug">
+                                    {isPassed
+                                        ? "Etkinlik tamamlandı. Ders akışında alttaki 'Sonraki Adım' butonuyla devam edebilirsin."
+                                        : "Etkinliği tamamlamak için tekrar dene."}
+                                </p>
+                            ) : cameFromOyunlarPicker ? (
                                 <>
                                     <div className="grid grid-cols-2 gap-2">
                                         <Button
@@ -552,7 +632,7 @@ export function GameEndScreen({
                                         </Button>
                                     ) : (
                                         <Button
-                                            onClick={() => saveAndNavigate(missionsUrl)}
+                                            onClick={() => saveAndNavigate(missionsRewardUrl)}
                                             disabled={isSaving || isAdvancing}
                                             className="w-full h-12 text-sm sm:text-base font-black rounded-2xl bg-gradient-to-r from-amber-400 to-orange-500 hover:brightness-105 text-white border-2 border-orange-600 border-b-[4px] border-b-orange-800 shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
                                         >
@@ -608,7 +688,7 @@ export function GameEndScreen({
                     {/* 3. DURUM: ÖĞRENCİ NORMAL MOD (PUAN ALIR VE KAYDEDER) */}
                     {isStudent && !isMissionMode && (
                         <div className="p-6 pt-3 space-y-2.5 bg-slate-50/60 border-t border-slate-100">
-                            {!hasTeamResults && (
+                            {!hasTeamResults && !isEmbedded && (
                                 scoreSaved ? (
                                     <div className="w-full h-11 rounded-2xl bg-emerald-50 border-2 border-emerald-200 text-emerald-700 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm animate-in fade-in">
                                         <CheckCircle2 className="h-4 w-4 text-emerald-600" />
@@ -635,6 +715,24 @@ export function GameEndScreen({
                                 ) : null
                             )}
 
+                            {isEmbedded ? (
+                                <>
+                                    <p className="text-center text-[11px] font-semibold text-slate-500 leading-snug">
+                                        {isPassed
+                                            ? "Etkinlik tamamlandı. Puanın ders akışına eklendi; toplam XP'n konuyu bitirince profiline kaydedilir. Alttaki 'Sonraki Adım' ile devam edebilirsin."
+                                            : "Etkinliği tamamlamak için tekrar dene."}
+                                    </p>
+                                    <Button
+                                        onClick={handleRestartAction}
+                                        variant="outline"
+                                        className="w-full h-11 bg-white border-2 border-slate-200 border-b-[3px] border-b-slate-300 text-slate-700 hover:bg-slate-50 font-bold rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-1.5 cursor-pointer"
+                                    >
+                                        <Repeat className="h-3.5 w-3.5 text-slate-500" />
+                                        Tekrar Oyna
+                                    </Button>
+                                </>
+                            ) : (
+                                <>
                             <div className={cn("grid gap-2", (isFromHome && !cameFromOyunlarPicker) ? "grid-cols-1" : "grid-cols-2")}>
                                 <Button
                                     onClick={handleRestartAction}
@@ -675,12 +773,29 @@ export function GameEndScreen({
                                     Tüm Oyunlar
                                 </Button>
                             </div>
+                                </>
+                            )}
                         </div>
                     )}
 
                     {/* 4. DURUM: ÖĞRETMEN MODU (PUAN / XP / KAYIT YOK) */}
                     {!isMissionMode && isTeacher && (
                         <div className="p-6 pt-3 space-y-2.5 bg-slate-50/60 border-t border-slate-100">
+                            {isEmbedded ? (
+                                <>
+                                    <p className="text-center text-[11px] font-semibold text-slate-500 leading-snug">
+                                        Etkinlik tamamlandı. Ders akışında üstteki "Sonraki Adım" butonuyla devam edebilirsin.
+                                    </p>
+                                    <Button
+                                        onClick={handleRestartAction}
+                                        className="w-full h-11 bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-600 hover:to-indigo-700 text-white font-black rounded-2xl border-2 border-sky-600 border-b-[4px] border-b-blue-800 text-xs sm:text-sm flex items-center justify-center gap-1.5 cursor-pointer"
+                                    >
+                                        <Repeat className="h-3.5 w-3.5" />
+                                        Tekrar Oyna
+                                    </Button>
+                                </>
+                            ) : (
+                                <>
                             <div className="grid grid-cols-2 gap-2">
                                 <Button
                                     onClick={handleRestartAction}
@@ -719,6 +834,8 @@ export function GameEndScreen({
                                     Ana Sayfaya Dön
                                 </Button>
                             </div>
+                                </>
+                            )}
                         </div>
                     )}
                 </Card>
