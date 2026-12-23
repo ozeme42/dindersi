@@ -277,8 +277,14 @@ function PageContent() {
 
     const isTopicUnlocked = useCallback((topicId: string): boolean => {
         if (!topicId) return false;
-        return true;
-    }, []);
+        // Tamamlanmış konular tekrar çalışmak için her zaman açıktır.
+        if (isTopicCompleted(topicId)) return true;
+        const topicIndex = allTopicsInOrder.findIndex(t => t.id === topicId);
+        if (topicIndex === -1) return false;
+        // İlk konu her zaman açıktır; sonraki konular için önceki tüm konular bitmiş olmalıdır.
+        if (topicIndex === 0) return true;
+        return allTopicsInOrder.slice(0, topicIndex).every(t => isTopicCompleted(t.id));
+    }, [allTopicsInOrder, isTopicCompleted]);
 
     useEffect(() => {
         if (isLoading || isContentLoading || allTopicsInOrder.length === 0 || activeContent) return;
@@ -296,19 +302,26 @@ function PageContent() {
         if (initialTopicIdFromUrl) {
             const initialTopic = allTopicsInOrder.find(t => t.id === initialTopicIdFromUrl);
             if (initialTopic) {
-                void preloadTarget(initialTopic, true);
-                return () => { cancelled = true; };
+                if (isTopicUnlocked(initialTopic.id)) {
+                    void preloadTarget(initialTopic, true);
+                    return () => { cancelled = true; };
+                }
+                toast({
+                    title: 'Konu Kilitli',
+                    description: 'Bu konuya geçmek için önceki konuları tamamlamalısın.',
+                });
+                router.replace(`/student/ders/${courseId}/${unitIdFromUrl}`, { scroll: false });
             }
         }
         const unitTopics = allTopicsInOrder.filter(t => t.unitId === unitIdFromUrl);
         const searchPool = unitTopics.length > 0 ? unitTopics : allTopicsInOrder;
-        const firstUncompletedTopic = searchPool.find(t => !isTopicCompleted(t.id));
+        const firstUncompletedTopic = searchPool.find(t => !isTopicCompleted(t.id) && isTopicUnlocked(t.id));
         const targetTopic = firstUncompletedTopic || searchPool[0] || allTopicsInOrder[0];
         if (targetTopic) {
             void preloadTarget(targetTopic, false);
         }
         return () => { cancelled = true; };
-    }, [isLoading, isContentLoading, allTopicsInOrder, activeContent, isTopicCompleted, fetchStepsForContent, unitIdFromUrl, initialTopicIdFromUrl]);
+    }, [isLoading, isContentLoading, allTopicsInOrder, activeContent, isTopicCompleted, isTopicUnlocked, fetchStepsForContent, unitIdFromUrl, initialTopicIdFromUrl, toast, router, courseId]);
 
     const activeContentData = useMemo(() => {
         if (!course || !activeContent) return null;
@@ -330,9 +343,16 @@ function PageContent() {
         }
     }, [courseId, unitIdFromUrl, router]);
 
-    const handleSelectContent = useCallback(async (content: Topic | Unit, options?: { updateUrl?: boolean }) => {
+    const handleSelectContent = useCallback(async (content: Topic | Unit, options?: { updateUrl?: boolean; ignoreLock?: boolean }) => {
         if (!content?.id) return;
         const isUnit = 'topics' in content;
+        if (!isUnit && !options?.ignoreLock && !isTopicUnlocked(content.id)) {
+            toast({
+                title: 'Konu Kilitli',
+                description: 'Bu konuya geçmek için önceki konuları tamamlamalısın.',
+            });
+            return;
+        }
         if (isUnit && unitFlowAvailability[content.id] === false) {
             toast({
                 title: 'Ünite Akışı Hazır Değil',
@@ -381,7 +401,7 @@ function PageContent() {
                 variant: 'destructive'
             });
         }
-    }, [unitIdFromUrl, unitFlowAvailability, toast, view, activeContent, fetchStepsForContent, syncContentUrl]);
+    }, [unitIdFromUrl, unitFlowAvailability, toast, view, activeContent, fetchStepsForContent, syncContentUrl, isTopicUnlocked]);
 
     const onProgressUpdate = useCallback((topicId: string, newProgress: LocalProgress) => {
         setLocalProgressMap(prev => ({ ...prev, [topicId]: newProgress }));
@@ -397,7 +417,8 @@ function PageContent() {
         const currentIndex = allTopicsInOrder.findIndex(t => t.id === contentId);
         const nextTopic = currentIndex !== -1 ? allTopicsInOrder[currentIndex + 1] : undefined;
         if (nextTopic) {
-            await handleSelectContent(nextTopic);
+            // Bu konu az önce tamamlandı; sıradaki konu artık açılmalı.
+            await handleSelectContent(nextTopic, { ignoreLock: true });
             return;
         }
         // Son konu tamamlandı: mobilde haritaya dönülür, masaüstünde bitiş ekranı görünür kalır.
