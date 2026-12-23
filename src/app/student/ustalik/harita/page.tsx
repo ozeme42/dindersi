@@ -106,6 +106,14 @@ const MAP_LEVEL_STYLES: Record<MapLevel, MapLevelStyle> = {
 
 const LEVEL_ORDER: MapLevel[] = [0, 1, 2, 3, 4];
 
+const LEVEL_SHORT_DESCRIPTIONS: Record<MapLevel, string> = {
+    0: 'Henüz başlanmadı',
+    1: 'İlk kez gördün',
+    2: 'Tanımla eşleştirirsin',
+    3: 'Oyunlarda kullanırsın',
+    4: 'Kalıcı hafızada',
+};
+
 function getStudentGrade(userClass?: string | null): string {
     if (userClass) {
         const gradeMatch = userClass.match(/\d+/);
@@ -609,43 +617,74 @@ export default function UnitMapPage() {
                 </section>
 
                 {/* LEJANT */}
-                <section className="rounded-[24px] border border-slate-200/80 bg-white/85 p-3.5 shadow-[0_16px_36px_-32px_rgba(15,23,42,0.45)] backdrop-blur-sm sm:p-4">
-                    <div className="flex flex-wrap items-center justify-between gap-3">
-                        <div className="flex flex-wrap items-center gap-1.5">
-                            <span className="mr-1 text-[10px] font-black uppercase tracking-[0.16em] text-slate-400">
+                <section className="rounded-[24px] border border-slate-200/80 bg-white/85 p-3 shadow-[0_16px_36px_-32px_rgba(15,23,42,0.45)] backdrop-blur-sm sm:p-4">
+                    <div className="flex items-center justify-between gap-2">
+                        <div className="min-w-0">
+                            <p className="text-[10px] font-black uppercase tracking-[0.16em] text-slate-400">
                                 Harita Lejantı
-                            </span>
-                            {LEVEL_ORDER.map((level) => {
-                                const style = MAP_LEVEL_STYLES[level];
-                                const Icon = style.icon;
-                                return (
-                                    <span
-                                        key={level}
-                                        className={cn(
-                                            'inline-flex items-center gap-1 rounded-full border px-2 py-1 text-[10px] font-extrabold',
-                                            style.badge
-                                        )}
-                                    >
-                                        <Icon className="h-3 w-3" />
-                                        {style.label}
-                                    </span>
-                                );
-                            })}
-                            <span className="inline-flex items-center gap-1 rounded-full border border-amber-200 bg-amber-50 px-2 py-1 text-[10px] font-extrabold text-amber-700">
-                                <Clock className="h-3 w-3" />
-                                Tekrar Bekliyor
-                            </span>
+                            </p>
+                            <h2 className="mt-0.5 font-headline text-sm font-black leading-tight text-slate-900 sm:text-base">
+                                Renkler ve işaretler ne demek?
+                            </h2>
                         </div>
                         <button
                             type="button"
                             onClick={() => void loadMap(false)}
-                            className="flex h-9 shrink-0 items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-[11px] font-extrabold text-slate-600 shadow-sm transition-colors hover:bg-slate-50"
+                            className="flex h-10 shrink-0 touch-manipulation items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 text-[11px] font-extrabold text-slate-600 shadow-sm transition-colors hover:bg-slate-50 active:scale-95"
                         >
                             <RefreshCw className="h-3.5 w-3.5" />
                             Yenile
                         </button>
                     </div>
-                    <p className="mt-2 text-[11px] font-semibold leading-snug text-slate-500">
+
+                    <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3">
+                        {LEVEL_ORDER.map((level) => {
+                            const style = MAP_LEVEL_STYLES[level];
+                            const Icon = style.icon;
+                            return (
+                                <div
+                                    key={level}
+                                    className={cn(
+                                        'flex min-h-[48px] min-w-0 items-center gap-2 rounded-2xl border px-2.5 py-2',
+                                        style.badge
+                                    )}
+                                >
+                                    <span
+                                        className={cn(
+                                            'flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border shadow-sm',
+                                            style.node
+                                        )}
+                                    >
+                                        <Icon className="h-4 w-4" />
+                                    </span>
+                                    <span className="min-w-0">
+                                        <span className="block truncate text-[11px] font-black leading-tight sm:text-xs">
+                                            {style.label}
+                                        </span>
+                                        <span className="mt-0.5 block text-[9px] font-bold leading-tight opacity-70 sm:text-[10px]">
+                                            {LEVEL_SHORT_DESCRIPTIONS[level]}
+                                        </span>
+                                    </span>
+                                </div>
+                            );
+                        })}
+
+                        <div className="col-span-2 flex min-h-[48px] min-w-0 items-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-2.5 py-2 text-amber-800 sm:col-span-1">
+                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-amber-200 bg-amber-400 text-white shadow-sm">
+                                <Clock className="h-4 w-4" />
+                            </span>
+                            <span className="min-w-0">
+                                <span className="block truncate text-[11px] font-black leading-tight sm:text-xs">
+                                    Tekrar Bekliyor
+                                </span>
+                                <span className="mt-0.5 block text-[9px] font-bold leading-tight opacity-80 sm:text-[10px]">
+                                    Turuncu saat: tekrar zamanı
+                                </span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <p className="mt-3 rounded-xl bg-slate-50 px-3 py-2 text-[11px] font-semibold leading-relaxed text-slate-500">
                         Renkler konunun ustalık basamağını gösterir. Turuncu saat simgesi, o konuda tekrar
                         bekleyen kavram olduğunu belirtir. Konuya tıklayarak doğrudan derse gidebilirsin.
                     </p>
